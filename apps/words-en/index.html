@@ -90,7 +90,7 @@ app.innerHTML=`<div class="qz">
 <div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}">${opts.map(ob).join('')}</div>
 <div class="qz-fb"></div>
 <div class="qz-bar"><button type="button" class="qz-b" data-a="know" aria-label="もう覚えた">${ic.ok}<small>覚えた</small></button><button type="button" class="qz-b" data-a="hint" aria-label="ヒント">${ic.hint}<small>ヒント</small></button><button type="button" class="qz-b" data-a="spk" aria-label="音声">${ic.spk}<small>音声</small></button></div></div>`;
-if(k==='ear'||k==='txt'||k==='pic')setTimeout(()=>say(w.w),200);
+setTimeout(()=>say(k==='ex'?w.e:w.w),200);
 app.querySelector('.qz-back').onclick=home;const ear=app.querySelector('.qz-ear');if(ear)ear.onclick=()=>say(w.w);
 app.querySelectorAll('.qz-b').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
  if(a==='spk')say(k==='ex'?w.e:w.w);
