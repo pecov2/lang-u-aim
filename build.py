@@ -533,12 +533,13 @@ W.forEach(w=>{if(w.xi){const im=new Image();im.src=w.xi}});
 const ROUNDS=['pic','txt','ex'],SET=10;
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
-<p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の形で3回ずつ出ます。まちがえた問題は、少しあとにもう一度出ます。</p>
+<p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。</p>
 <button class="q-go" type="button" id="go">はじめる</button>
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
 $('#go').onclick=()=>{const fresh=shuf(W.filter(w=>(mem[w.w]||0)<2)),rest=shuf(W.filter(w=>(mem[w.w]||0)>=2));start([...fresh,...rest].slice(0,SET))};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function start(words){const qs=[];ROUNDS.forEach(k=>shuf(words).forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+function start(words){let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
 st={words,qs,i:0,ok:0,miss:{},done:false,prev:null};q()}
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;st.k=k;st.hint=0;
 const same=W.filter(x=>x.p===w.p&&x.w!==w.w&&(k==='txt'||k==='ear'||x.xi));const pool=same.length>=3?same:W.filter(x=>x.w!==w.w&&(k==='txt'||k==='ear'||x.xi));
@@ -593,7 +594,7 @@ def word_app_page(key, words):
     title = f"{name}{len(words)}の四択クイズ"
     lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}<span class="v-ex" lang="{code}">{esc(w.get("e", ""))}</span><span class="v-ext">{esc(w.get("t", ""))}</span></td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でくり返して覚えます。</p></div></section>
+<p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
 <details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
