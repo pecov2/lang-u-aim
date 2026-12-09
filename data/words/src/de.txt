@@ -1,0 +1,100 @@
+apple|der Apfel|/ˈapfl̩/|Ich esse jeden Morgen einen Apfel.|Apfel
+book|das Buch|/buːx/|Dieses Buch ist sehr interessant.|Buch
+car|das Auto|/ˈaʊ̯to/|Mein Vater fährt ein rotes Auto.|Auto
+dog|der Hund|/hʊnt/|Ich gehe mit meinem Hund im Park spazieren.|Hund
+cat|die Katze|/ˈkat͡sə/|Die Katze schläft auf dem Sofa.|Katze
+house|das Haus|/haʊ̯s/|Ihr Haus liegt in der Nähe des Meeres.|Haus
+water|das Wasser|/ˈvasɐ/|Kann ich ein Glas Wasser haben?|Wasser
+friend|der Freund|/fʁɔɪ̯nt/|Sie ist meine beste Freundin.|Freundin
+family|die Familie|/faˈmiːli̯ə/|Ich wohne mit meiner Familie zusammen.|Familie
+school|die Schule|/ˈʃuːlə/|Mein Sohn fährt mit dem Bus zur Schule.|Schule
+teacher|der Lehrer|/ˈleːʁɐ/|Unser Englischlehrer kommt aus Kanada.|Englischlehrer
+money|das Geld|/ɡɛlt/|Ich habe gerade nicht viel Geld.|Geld
+time|die Uhr|/uːɐ̯/|Wie viel Uhr ist es jetzt?|Uhr
+day|der Tag|/taːk/|Einen schönen Tag noch!|Tag
+night|die Nacht|/naxt/|Ich lerne nachts Englisch.|nachts
+morning|der Morgen|/ˈmɔʁɡn̩/|Morgens trinke ich Kaffee.|Morgens
+food|das Essen|/ˈɛsn̩/|Japanisches Essen ist sehr gesund.|Essen
+city|die Stadt|/ʃtat/|Tokio ist eine sehr große Stadt.|Stadt
+country|das Land|/lant/|Aus welchem Land kommen Sie?|Land
+room|das Zimmer|/ˈt͡sɪmɐ/|Mein Zimmer ist im ersten Stock.|Zimmer
+door|die Tür|/tyːɐ̯/|Mach bitte die Tür zu.|Tür
+window|das Fenster|/ˈfɛnstɐ/|Darf ich das Fenster öffnen?|Fenster
+table|der Tisch|/tɪʃ/|Die Schlüssel liegen auf dem Tisch.|Tisch
+chair|der Stuhl|/ʃtuːl/|Setzen Sie sich bitte auf diesen Stuhl.|Stuhl
+bag|die Tasche|/ˈtaʃə/|Diese Tasche ist zu schwer.|Tasche
+shoe|der Schuh|/ʃuː/|Ich brauche neue Schuhe zum Laufen.|Schuhe
+hand|die Hand|/hant/|Wasch dir vor dem Abendessen die Hände.|Hände
+eye|das Auge|/ˈaʊ̯ɡə/|Sie hat große braune Augen.|Augen
+head|der Kopf|/kɔpf/|Mir tut der Kopf weh.|Kopf
+child|das Kind|/kɪnt/|Das Kind spielt mit einem Ball.|Kind
+name|der Name|/ˈnaːmə/|Wie ist Ihr Name?|Name
+job|die Arbeit|/ˈaʁbaɪ̯t/|Meine neue Arbeit gefällt mir.|Arbeit
+train|der Zug|/t͡suːk/|Ich fahre mit dem Zug zur Arbeit.|Zug
+station|der Bahnhof|/ˈbaːnhoːf/|Wo ist der nächste Bahnhof?|Bahnhof
+shop|der Laden|/ˈlaːdn̩/|Dieser Laden öffnet um zehn Uhr.|Laden
+river|der Fluss|/flʊs/|Wir sind am Fluss entlang spaziert.|Fluss
+mountain|der Berg|/bɛʁk/|Der Fuji ist ein berühmter Berg.|Berg
+flower|die Blume|/ˈbluːmə/|Sie hat mir Blumen geschenkt.|Blumen
+weather|das Wetter|/ˈvɛtɐ/|Heute ist das Wetter schön.|Wetter
+word|das Wort|/vɔʁt/|Ich kenne dieses Wort nicht.|Wort
+eat|essen|/ˈɛsn̩/|Was möchtest du essen?|essen
+drink|trinken|/ˈtʁɪŋkn̩/|Ich trinke jeden Tag Tee.|trinke
+go|gehen|/ˈɡeːən/|Lass uns an den Strand gehen!|gehen
+come|kommen|/ˈkɔmən/|Kannst du zur Party kommen?|kommen
+see|sehen|/ˈzeːən/|Von hier aus kann man den Berg sehen.|sehen
+listen|hören|/ˈhøːʁən/|Im Zug höre ich Musik.|höre
+speak|sprechen|/ˈʃpʁɛçn̩/|Sprechen Sie Englisch?|Sprechen
+read|lesen|/ˈleːzn̩/|Ich lese jeden Morgen die Nachrichten.|lese
+write|schreiben|/ˈʃʁaɪ̯bn̩/|Schreiben Sie bitte hier Ihren Namen.|Schreiben
+buy|kaufen|/ˈkaʊ̯fn̩/|Ich möchte ein neues Handy kaufen.|kaufen
+sell|verkaufen|/fɛɐ̯ˈkaʊ̯fn̩/|Hier verkauft man frischen Fisch.|verkauft
+open|öffnen|/ˈœfnən/|Öffnen Sie bitte Ihr Buch.|Öffnen
+close|schließen|/ˈʃliːsn̩/|Kannst du das Fenster schließen?|schließen
+walk|zu Fuß gehen|/t͡suː fuːs ˈɡeːən/|Ich gehe jeden Tag zu Fuß zur Arbeit.|zu Fuß
+run|laufen|/ˈlaʊ̯fn̩/|Er läuft jeden Morgen im Park.|läuft
+sleep|schlafen|/ˈʃlaːfn̩/|Ich schlafe normalerweise sieben Stunden.|schlafe
+swim|schwimmen|/ˈʃvɪmən/|Kannst du schwimmen?|schwimmen
+sing|singen|/ˈzɪŋən/|Sie singt sehr gut.|singt
+cook|kochen|/ˈkɔxn̩/|Ich koche das Abendessen für meine Familie.|koche
+wait|warten|/ˈvaʁtn̩/|Warten Sie bitte einen Moment.|Warten
+help|helfen|/ˈhɛlfn̩/|Kannst du mir helfen?|helfen
+learn|lernen|/ˈlɛʁnən/|Ich möchte Koreanisch lernen.|lernen
+teach|unterrichten|/ʊntɐˈʁɪçtn̩/|Meine Mutter unterrichtet Klavier.|unterrichtet
+give|geben|/ˈɡeːbn̩/|Ich habe ihr ein Geburtstagsgeschenk gegeben.|gegeben
+take|mitnehmen|/ˈmɪtneːmən/|Nimm deinen Regenschirm mit.|Nimm
+make|machen|/ˈmaxn̩/|Lass uns zusammen einen Kuchen machen!|machen
+know|kennen|/ˈkɛnən/|Ich kenne ein gutes Restaurant.|kenne
+think|denken|/ˈdɛŋkn̩/|Ich denke, morgen regnet es.|denke
+live|wohnen|/ˈvoːnən/|Ich wohne in Osaka.|wohne
+forget|vergessen|/fɛɐ̯ˈɡɛsn̩/|Vergiss deinen Reisepass nicht!|Vergiss
+big|groß|/ɡʁoːs/|Das ist ein großer Hund.|großer
+small|klein|/klaɪ̯n/|Ich wohne in einer kleinen Stadt.|kleinen
+hot|heiß|/haɪ̯s/|Heute ist es sehr heiß.|heiß
+cold|kalt|/kalt/|Dieses Wasser ist kalt.|kalt
+new|neu|/nɔɪ̯/|Ich habe eine neue Tasche gekauft.|neue
+old|alt|/alt/|Dieser Tempel ist sehr alt.|alt
+good|gut|/ɡuːt/|Dieser Kaffee ist wirklich gut.|gut
+bad|schlecht|/ʃlɛçt/|Ich habe schlechte Nachrichten.|schlechte
+happy|glücklich|/ˈɡlʏklɪç/|Ich bin glücklich, dich zu sehen.|glücklich
+sad|traurig|/ˈtʁaʊ̯ʁɪç/|Der Film war sehr traurig.|traurig
+easy|einfach|/ˈaɪ̯nfax/|Dieser Test war einfach.|einfach
+difficult|schwierig|/ˈʃviːʁɪç/|Die englische Aussprache ist schwierig.|schwierig
+fast|schnell|/ʃnɛl/|Dieser Zug ist sehr schnell.|schnell
+slow|langsam|/ˈlaŋzaːm/|Das Internet ist heute langsam.|langsam
+long|lang|/laŋ/|Es war ein langer Tag.|langer
+short|kurz|/kʊʁt͡s/|Sie hat kurze Haare.|kurze
+high|hoch|/hoːx/|Dieser Berg ist sehr hoch.|hoch
+cheap|billig|/ˈbɪlɪç/|Dieses Hemd war sehr billig.|billig
+expensive|teuer|/ˈtɔɪ̯ɐ/|Hotels in Tokio sind teuer.|teuer
+beautiful|schön|/ʃøːn/|Was für eine schöne Aussicht!|schöne
+busy|beschäftigt|/bəˈʃɛftɪçt/|Ich bin diese Woche beschäftigt.|beschäftigt
+hungry|hungrig|/ˈhʊŋʁɪç/|Ich habe Hunger. Lass uns zu Mittag essen.|Hunger
+tired|müde|/ˈmyːdə/|Nach der Arbeit bin ich müde.|müde
+young|jung|/jʊŋ/|Sie ist jung und voller Energie.|jung
+kind|nett|/nɛt/|Danke, das ist sehr nett von Ihnen.|nett
+always|immer|/ˈɪmɐ/|Ich stehe immer um sechs Uhr auf.|immer
+often|oft|/ɔft/|Am Wochenende esse ich oft auswärts.|oft
+today|heute|/ˈhɔɪ̯tə/|Heute ist mein Geburtstag.|Heute
+tomorrow|morgen|/ˈmɔʁɡn̩/|Bis morgen!|morgen
+yesterday|gestern|/ˈɡɛstɐn/|Gestern war ich sehr beschäftigt.|Gestern

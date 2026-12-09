@@ -318,7 +318,7 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .qz-word{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(2rem,8vw,2.6rem);line-height:1.2}
 .qz-ipa{margin:6px 0 0;color:#9AA1B0;font-size:1.05rem;font-family:"Lucida Sans Unicode","Arial Unicode MS",sans-serif}
 .qz-sent{margin:0;font-family:var(--serif);font-size:1.25rem;line-height:1.6;font-weight:600}
-.qz-hl{color:var(--c)}
+.qz-hl{color:#2F5BD3}
 .qz-ear{width:86px;height:86px;border-radius:50%;border:none;background:var(--c);color:#fff;display:grid;place-items:center}
 .qz-ear svg{width:40px;height:40px}
 .qz-hint{margin:12px 0 0;font-size:.88rem;color:var(--sub);background:var(--paper);border-radius:10px;padding:6px 12px}
@@ -351,3 +351,4 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .qz-b svg{width:40px;height:40px;padding:8px;border-radius:50%;background:#F1F3F7;color:var(--ink)}
 .v-ipa{display:block;font-family:"Lucida Sans Unicode","Arial Unicode MS",sans-serif;font-size:.78rem;color:var(--sub);font-weight:400}
 @media (max-width:480px){.qz{margin:0 -10px;border-radius:18px}.qz-ans img{width:96px;height:72px}}
+.qz-word:lang(ko),.qz-word:lang(zh-CN),.qz-sent:lang(ko),.qz-sent:lang(zh-CN),.qz-aw b:lang(ko),.qz-aw b:lang(zh-CN),.qz-ae:lang(ko),.qz-ae:lang(zh-CN),.q-mw b:lang(ko),.q-mw b:lang(zh-CN){font-family:var(--sans);font-weight:700}

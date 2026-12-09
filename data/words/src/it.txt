@@ -1,0 +1,100 @@
+apple|la mela|/ˈmeːla/|Mangio una mela ogni mattina.|mela
+book|il libro|/ˈliːbro/|Questo libro è molto interessante.|libro
+car|la macchina|/ˈmakkina/|Mio padre guida una macchina rossa.|macchina
+dog|il cane|/ˈkaːne/|Porto a spasso il mio cane al parco.|cane
+cat|il gatto|/ˈɡatto/|Il gatto dorme sul divano.|gatto
+house|la casa|/ˈkaːsa/|La loro casa è vicino al mare.|casa
+water|l'acqua|/ˈakkwa/|Posso avere un bicchiere d'acqua?|acqua
+friend|l'amico|/aˈmiːko/|Lei è la mia migliore amica.|amica
+family|la famiglia|/faˈmiʎʎa/|Vivo con la mia famiglia.|famiglia
+school|la scuola|/ˈskwɔːla/|Mio figlio va a scuola in autobus.|scuola
+teacher|l'insegnante|/inseɲˈɲante/|Il nostro insegnante d'inglese è canadese.|insegnante
+money|i soldi|/ˈsɔldi/|Adesso non ho molti soldi.|soldi
+time|l'ora|/ˈoːra/|Che ore sono adesso?|ore
+day|la giornata|/dʒorˈnaːta/|Buona giornata!|giornata
+night|la notte|/ˈnɔtte/|Studio inglese di notte.|notte
+morning|la mattina|/matˈtiːna/|La mattina bevo il caffè.|mattina
+food|il cibo|/ˈtʃiːbo/|Il cibo giapponese è molto sano.|cibo
+city|la città|/tʃitˈta/|Tokyo è una città molto grande.|città
+country|il paese|/paˈeːze/|Di che paese sei?|paese
+room|la camera|/ˈkaːmera/|La mia camera è al primo piano.|camera
+door|la porta|/ˈpɔrta/|Chiudi la porta, per favore.|porta
+window|la finestra|/fiˈnɛstra/|Posso aprire la finestra?|finestra
+table|il tavolo|/ˈtaːvolo/|Le chiavi sono sul tavolo.|tavolo
+chair|la sedia|/ˈsɛːdja/|Siediti su questa sedia, per favore.|sedia
+bag|la borsa|/ˈborsa/|Questa borsa è troppo pesante.|borsa
+shoe|la scarpa|/ˈskarpa/|Ho bisogno di scarpe nuove per correre.|scarpe
+hand|la mano|/ˈmaːno/|Lavati le mani prima di cena.|mani
+eye|l'occhio|/ˈɔkkjo/|Ha gli occhi grandi e castani.|occhi
+head|la testa|/ˈtɛsta/|Mi fa male la testa.|testa
+child|il bambino|/bamˈbiːno/|Il bambino sta giocando con una palla.|bambino
+name|il nome|/ˈnoːme/|Qual è il tuo nome?|nome
+job|il lavoro|/laˈvoːro/|Mi piace il mio nuovo lavoro.|lavoro
+train|il treno|/ˈtrɛːno/|Vado al lavoro in treno.|treno
+station|la stazione|/statˈtsjoːne/|Dov'è la stazione più vicina?|stazione
+shop|il negozio|/neˈɡɔttsjo/|Questo negozio apre alle dieci.|negozio
+river|il fiume|/ˈfjuːme/|Abbiamo camminato lungo il fiume.|fiume
+mountain|la montagna|/monˈtaɲɲa/|Il monte Fuji è una montagna famosa.|montagna
+flower|il fiore|/ˈfjoːre/|Mi ha regalato dei fiori.|fiori
+weather|il tempo|/ˈtɛmpo/|Oggi fa bel tempo.|tempo
+word|la parola|/paˈrɔːla/|Non conosco questa parola.|parola
+eat|mangiare|/manˈdʒaːre/|Cosa vuoi mangiare?|mangiare
+drink|bere|/ˈbeːre/|Bevo il tè ogni giorno.|Bevo
+go|andare|/anˈdaːre/|Andiamo al mare!|Andiamo
+come|venire|/veˈniːre/|Puoi venire alla festa?|venire
+see|vedere|/veˈdeːre/|Da qui si vede la montagna.|vede
+listen|ascoltare|/askolˈtaːre/|Ascolto musica in treno.|Ascolto
+speak|parlare|/parˈlaːre/|Parli inglese?|Parli
+read|leggere|/ˈlɛddʒere/|Leggo le notizie ogni mattina.|Leggo
+write|scrivere|/ˈskriːvere/|Scrivi il tuo nome qui, per favore.|Scrivi
+buy|comprare|/komˈpraːre/|Voglio comprare un telefono nuovo.|comprare
+sell|vendere|/ˈvendere/|Qui vendono pesce fresco.|vendono
+open|aprire|/aˈpriːre/|Apri il libro, per favore.|Apri
+close|chiudere|/ˈkjuːdere/|Puoi chiudere la finestra?|chiudere
+walk|camminare|/kammiˈnaːre/|Cammino fino al lavoro ogni giorno.|Cammino
+run|correre|/ˈkorrere/|Lui corre nel parco ogni mattina.|corre
+sleep|dormire|/dorˈmiːre/|Di solito dormo sette ore.|dormo
+swim|nuotare|/nwoˈtaːre/|Sai nuotare?|nuotare
+sing|cantare|/kanˈtaːre/|Lei canta molto bene.|canta
+cook|cucinare|/kutʃiˈnaːre/|Cucino la cena per la mia famiglia.|Cucino
+wait|aspettare|/aspetˈtaːre/|Aspetta un momento, per favore.|Aspetta
+help|aiutare|/ajuˈtaːre/|Mi puoi aiutare?|aiutare
+learn|imparare|/impaˈraːre/|Voglio imparare il coreano.|imparare
+teach|insegnare|/inseɲˈɲaːre/|Mia madre insegna pianoforte.|insegna
+give|dare|/ˈdaːre/|Le ho dato un regalo di compleanno.|dato
+take|prendere|/ˈprɛndere/|Prendi l'ombrello.|Prendi
+make|fare|/ˈfaːre/|Facciamo una torta insieme!|Facciamo
+know|conoscere|/koˈnoʃʃere/|Conosco un buon ristorante.|Conosco
+think|pensare|/penˈsaːre/|Penso che domani pioverà.|Penso
+live|vivere|/ˈviːvere/|Vivo a Osaka.|Vivo
+forget|dimenticare|/dimentiˈkaːre/|Non dimenticare il passaporto.|dimenticare
+big|grande|/ˈɡrande/|Quello è un cane grande.|grande
+small|piccolo|/ˈpikkolo/|Vivo in una piccola città.|piccola
+hot|caldo|/ˈkaldo/|Oggi fa molto caldo.|caldo
+cold|freddo|/ˈfreddo/|Quest'acqua è fredda.|fredda
+new|nuovo|/ˈnwɔːvo/|Ho comprato una borsa nuova.|nuova
+old|vecchio|/ˈvɛkkjo/|Questo tempio è molto vecchio.|vecchio
+good|buono|/ˈbwɔːno/|Questo caffè è davvero buono.|buono
+bad|cattivo|/katˈtiːvo/|Ho una cattiva notizia.|cattiva
+happy|felice|/feˈliːtʃe/|Sono felice di vederti.|felice
+sad|triste|/ˈtriste/|Quel film era molto triste.|triste
+easy|facile|/ˈfaːtʃile/|Questo test era facile.|facile
+difficult|difficile|/difˈfiːtʃile/|La pronuncia inglese è difficile.|difficile
+fast|veloce|/veˈloːtʃe/|Questo treno è molto veloce.|veloce
+slow|lento|/ˈlɛnto/|Oggi internet è lento.|lento
+long|lungo|/ˈluŋɡo/|È stata una giornata lunga.|lunga
+short|corto|/ˈkorto/|Lei ha i capelli corti.|corti
+high|alto|/ˈalto/|Quella montagna è molto alta.|alta
+cheap|economico|/ekoˈnɔːmiko/|Questa camicia era molto economica.|economica
+expensive|caro|/ˈkaːro/|Gli hotel di Tokyo sono cari.|cari
+beautiful|bello|/ˈbɛllo/|Che bel panorama!|bel
+busy|occupato|/okkuˈpaːto/|Questa settimana sono occupato.|occupato
+hungry|avere fame|/aˈveːre ˈfaːme/|Ho fame. Andiamo a pranzo.|fame
+tired|stanco|/ˈstaŋko/|Dopo il lavoro sono stanco.|stanco
+young|giovane|/ˈdʒoːvane/|Lei è giovane e piena di energia.|giovane
+kind|gentile|/dʒenˈtiːle/|Grazie, sei molto gentile.|gentile
+always|sempre|/ˈsɛmpre/|Mi alzo sempre alle sei.|sempre
+often|spesso|/ˈspesso/|Nel fine settimana mangio spesso fuori.|spesso
+today|oggi|/ˈɔddʒi/|Oggi è il mio compleanno.|Oggi
+tomorrow|domani|/doˈmaːni/|A domani!|domani
+yesterday|ieri|/ˈjɛːri/|Ieri ero molto occupato.|Ieri

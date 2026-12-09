@@ -383,7 +383,7 @@ def home(posts, n, pages):
 <p class="lead">英語のやり直しも、はじめての韓国語やスペイン語も。<br>大人の頭で、理屈から、ちゃんと続く形で。例文はタップすると音声で聞けます。</p>
 <p class="hero-try">ためしに聞いてみる：{''.join(f'<button class="say chip" type="button" data-say="{esc(w)}" data-lang="{LANGS[k][3]}" style="--c:{LANGS[k][4]}">{esc(w)}</button>' for k, w in words[:4])}</p></div>
 <div class="hero-art" aria-hidden="true">{floating}</div></div></section>
-{"".join(f'<section class="sec in app-band">{app_cta(k, WORDSETS)}</section>' for k in list(WORDSETS)[:1])}
+{"".join(f'<section class="sec in app-band">{app_cta(k, WORDSETS)}</section>' for k in (['en'] if 'en' in WORDSETS else list(WORDSETS)[:1]))}
 <section class="sec in" id="langs"><div class="sec-h"><p class="kicker">LANGUAGES</p><h2>言語から選ぶ</h2></div><div class="l-tiles">{tiles}</div></section>"""
         title = SITE["name"]
     else:
@@ -494,14 +494,14 @@ def load_wordsets():
         for i, ln in enumerate(open(os.path.join(d, fn), encoding="utf-8"), 1):
             if not ln.strip() or ln.startswith("#"):
                 continue
-            parts = [c.strip() for c in ln.rstrip("\n").split("\t")] + [""] * 7
-            w_, ipa, mean, pos, ex, ext, form = parts[:7]
+            parts = [c.strip() for c in ln.rstrip("\n").split("\t")] + [""] * 8
+            w_, ipa, mean, pos, ex, ext, form, pic = parts[:8]
             if not w_ or not mean or pos not in POS:
                 raise SystemExit(f"data/words/{fn} {i}行目: 「ことば<TAB>発音記号<TAB>意味<TAB>品詞(n/v/a/d)<TAB>例文<TAB>訳<TAB>形」の形にしてください")
             if w_ in seen:
                 raise SystemExit(f"data/words/{fn} {i}行目: 「{w_}」が2回出てきます")
             seen.add(w_)
-            x = {"w": w_, "m": mean, "p": pos}
+            x = {"w": w_, "m": mean, "p": pos, "k": pic or w_}   # k: 例文の絵のキー(英語)
             if ipa:
                 x["ipa"] = ipa
             if ex:
@@ -523,7 +523,8 @@ let mem=load();const learned=()=>W.filter(w=>(mem[w.w]||0)>=2).length;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=S.getVoices().find(v=>v.lang.replace('_','-')===D.tts)||S.getVoices().find(v=>v.lang.startsWith(D.tts.slice(0,2)));if(v)u.voice=v;u.rate=.9;S.speak(u)};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const re_=w=>new RegExp('\\b('+[w.w,w.f].filter(Boolean).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\w*','gi');
+const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','giu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','giu');
 const hl=w=>esc(w.e).replace(re_(w),m=>`<b class="qz-hl">${m}</b>`);
 const ic={ok:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 hint:'<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -598,7 +599,7 @@ def word_app_page(key, words):
 
 def apps_index(sets):
     cards = "".join(f'<a class="app-card" href="/apps/words-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
-                    f'<span class="app-t">{WORD_APP_TITLE[k]}{len(w)}の四択クイズ</span><span class="app-d">基本の単語を、音声つきの四択で。</span></a>' for k, w in sets.items())
+                    f'<span class="app-t">{WORD_APP_TITLE[k]}{len(w)}の四択クイズ</span><span class="app-d">基本の単語を、音声つきの四択で。</span></a>' for k, w in sorted(sets.items(), key=lambda kv: list(LANGS).index(kv[0])))
     body = f"""<section class="l-head"><div class="in"><p class="kicker">APPS</p><h1>アプリ</h1><p>記事で読んだことばを、手を動かして覚えるための無料アプリです。登録はいりません。</p></div></section>
 <section class="sec in"><div class="app-grid">{cards}</div></section>"""
     return page("アプリ", body, "ことばラボの無料学習アプリ。単語の四択クイズなど。", "/apps/")
@@ -644,14 +645,19 @@ def build():
     write("/about/", static_page("このサイトについて", "ABOUT", ABOUT, SITE["tagline"], "/about/"))
     write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY, "ことばラボのプライバシーポリシー。", "/privacy/"))
     write("/404.html", page("ページが見つかりません", '<section class="l-head"><div class="in"><p class="kicker">404</p><h1>ページが見つかりません</h1><p><a href="/">トップページへ戻る</a></p></div></section>', path="/404.html"))
+    # 例文の絵は言語にかかわらず共通(英語のキーごとに1枚)
+    shutil.rmtree(os.path.join(ROOT, "img", "words"), ignore_errors=True)
+    os.makedirs(os.path.join(ROOT, "img", "words", "ex"))
+    made = set()
     for k, w in WORDSETS.items():
-        shutil.rmtree(os.path.join(ROOT, "img", "words", k), ignore_errors=True)
-        os.makedirs(os.path.join(ROOT, "img", "words", k))
-        for i, x in enumerate(w):
-            name = x["w"] if re.fullmatch(r"[a-z]+", x["w"]) else f"{i + 1:03d}"
-            if x.get("e"):   # 例文の絵だけを作る(単語の絵は使わない)
-                open(os.path.join(ROOT, "img", "words", k, f"ex-{name}.svg"), "w", encoding="utf-8").write(word_illus.scene_art(x["w"]))
-                x["xi"] = f"/img/words/{k}/ex-{name}.svg"
+        for x in w:
+            key = x.pop("k")
+            if not x.get("e") or not re.fullmatch(r"[a-z]+", key):
+                continue
+            if key not in made:
+                open(os.path.join(ROOT, "img", "words", "ex", key + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
+                made.add(key)
+            x["xi"] = f"/img/words/ex/{key}.svg"
         write(f"/apps/words-{k}/", word_app_page(k, w))
         urls.append((f"/apps/words-{k}/", None))
     if WORDSETS:

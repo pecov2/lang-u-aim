@@ -1,0 +1,100 @@
+apple|사과|sagwa|저는 매일 아침 사과를 먹어요.|사과
+book|책|chaek|이 책은 정말 재미있어요.|책
+car|자동차|jadongcha|아버지는 빨간 자동차를 운전해요.|자동차
+dog|개|gae|공원에서 개를 산책시켜요.|개
+cat|고양이|goyangi|고양이가 소파에서 자고 있어요.|고양이
+house|집|jip|그들의 집은 바다 근처에 있어요.|집
+water|물|mul|물 한 잔 주시겠어요?|물
+friend|친구|chingu|그녀는 제 가장 친한 친구예요.|친구
+family|가족|gajok|저는 가족과 함께 살아요.|가족
+school|학교|hakgyo|아들은 버스로 학교에 가요.|학교
+teacher|선생님|seonsaengnim|우리 영어 선생님은 캐나다 사람이에요.|선생님
+money|돈|don|지금은 돈이 별로 없어요.|돈
+time|시간|sigan|실례지만, 지금 시간 좀 알려 주시겠어요?|시간
+day|하루|haru|좋은 하루 보내세요!|하루
+night|밤|bam|저는 밤에 영어를 공부해요.|밤
+morning|아침|achim|아침에는 커피를 마셔요.|아침
+food|음식|eumsik|일본 음식은 아주 건강해요.|음식
+city|도시|dosi|도쿄는 아주 큰 도시예요.|도시
+country|나라|nara|어느 나라에서 오셨어요?|나라
+room|방|bang|제 방은 2층에 있어요.|방
+door|문|mun|문 좀 닫아 주세요.|문
+window|창문|changmun|창문을 열어도 돼요?|창문
+table|테이블|teibeul|열쇠는 테이블 위에 있어요.|테이블
+chair|의자|uija|이 의자에 앉으세요.|의자
+bag|가방|gabang|이 가방은 너무 무거워요.|가방
+shoe|신발|sinbal|달리기용 새 신발이 필요해요.|신발
+hand|손|son|저녁 먹기 전에 손을 씻으세요.|손
+eye|눈|nun|그녀는 눈이 크고 갈색이에요.|눈
+head|머리|meori|머리가 아파요.|머리
+child|아이|ai|아이가 공을 가지고 놀고 있어요.|아이
+name|이름|ireum|이름이 뭐예요?|이름
+job|일|il|새 일이 마음에 들어요.|일
+train|전철|jeoncheol|저는 전철로 출근해요.|전철
+station|역|yeok|가장 가까운 역이 어디예요?|역
+shop|가게|gage|이 가게는 열 시에 문을 열어요.|가게
+river|강|gang|우리는 강을 따라 걸었어요.|강
+mountain|산|san|후지산은 유명한 산이에요.|산
+flower|꽃|kkot|그녀가 저에게 꽃을 줬어요.|꽃
+weather|날씨|nalssi|오늘은 날씨가 좋아요.|날씨
+word|단어|daneo|이 단어를 몰라요.|단어
+eat|먹다|meokda|뭐 먹고 싶어요?|먹
+drink|마시다|masida|저는 매일 차를 마셔요.|마셔요
+go|가다|gada|바다에 갑시다!|갑시다
+come|오다|oda|파티에 올 수 있어요?|올
+see|보다|boda|여기서 산이 보여요.|보여요
+listen|듣다|deutda|전철에서 음악을 들어요.|들어요
+speak|말하다|malhada|영어로 말할 수 있어요?|말할
+read|읽다|ikda|매일 아침 뉴스를 읽어요.|읽어요
+write|쓰다|sseuda|여기에 이름을 써 주세요.|써
+buy|사다|sada|새 휴대폰을 사고 싶어요.|사고
+sell|팔다|palda|여기서는 신선한 생선을 팔아요.|팔아요
+open|펴다|pyeoda|책을 펴 주세요.|펴
+close|닫다|datda|창문 좀 닫아 줄래요?|닫아
+walk|걷다|geotda|저는 매일 걸어서 출근해요.|걸어서
+run|달리다|dallida|그는 매일 아침 공원에서 달려요.|달려요
+sleep|자다|jada|보통 일곱 시간 자요.|자요
+swim|수영하다|suyeonghada|수영할 수 있어요?|수영할
+sing|노래하다|noraehada|그녀는 노래를 정말 잘해요.|노래
+cook|요리하다|yorihada|저는 가족을 위해 저녁 식사를 요리해요.|요리해요
+wait|기다리다|gidarida|잠깐만 기다려 주세요.|기다려
+help|돕다|dopda|저 좀 도와줄 수 있어요?|도와
+learn|배우다|baeuda|한국어를 배우고 싶어요.|배우고
+teach|가르치다|gareuchida|어머니는 피아노를 가르쳐요.|가르쳐요
+give|주다|juda|그녀에게 생일 선물을 줬어요.|줬어요
+take|가져가다|gajyeogada|우산을 가져가세요.|가져가세요
+make|만들다|mandeulda|같이 케이크를 만들어요!|만들어요
+know|알다|alda|좋은 식당을 알아요.|알아요
+think|생각하다|saenggakhada|내일 비가 올 거라고 생각해요.|생각해요
+live|살다|salda|저는 오사카에 살아요.|살아요
+forget|잊다|itda|여권 잊지 마세요.|잊지
+big|크다|keuda|저건 큰 개예요.|큰
+small|작다|jakda|저는 작은 마을에 살아요.|작은
+hot|덥다|deopda|오늘은 정말 더워요.|더워요
+cold|차갑다|chagapda|이 물은 차가워요.|차가워요
+new|새|sae|새 가방을 샀어요.|새
+old|오래되다|oraedoeda|이 절은 아주 오래됐어요.|오래됐어요
+good|좋다|jota|이 커피 정말 좋아요.|좋아요
+bad|나쁘다|nappeuda|나쁜 소식이 있어요.|나쁜
+happy|기쁘다|gippeuda|만나서 기뻐요.|기뻐요
+sad|슬프다|seulpeuda|그 영화는 정말 슬펐어요.|슬펐어요
+easy|쉽다|swipda|이번 시험은 쉬웠어요.|쉬웠어요
+difficult|어렵다|eoryeopda|영어 발음은 어려워요.|어려워요
+fast|빠르다|ppareuda|이 기차는 정말 빨라요.|빨라요
+slow|느리다|neurida|오늘은 인터넷이 느려요.|느려요
+long|길다|gilda|긴 하루였어요.|긴
+short|짧다|jjalda|그녀는 머리가 짧아요.|짧아요
+high|높다|nopda|저 산은 정말 높아요.|높아요
+cheap|싸다|ssada|이 셔츠는 정말 쌌어요.|쌌어요
+expensive|비싸다|bissada|도쿄의 호텔은 비싸요.|비싸요
+beautiful|아름답다|areumdapda|정말 아름다운 경치예요!|아름다운
+busy|바쁘다|bappeuda|이번 주는 바빠요.|바빠요
+hungry|배고프다|baegopeuda|배고파요. 점심 먹어요.|배고파요
+tired|피곤하다|pigonhada|퇴근 후에는 피곤해요.|피곤해요
+young|젊다|jeomda|그녀는 젊고 에너지가 넘쳐요.|젊고
+kind|친절하다|chinjeolhada|고마워요. 정말 친절하시네요.|친절하시네요
+always|항상|hangsang|저는 항상 여섯 시에 일어나요.|항상
+often|자주|jaju|주말에는 자주 외식해요.|자주
+today|오늘|oneul|오늘은 제 생일이에요.|오늘
+tomorrow|내일|naeil|내일 봐요!|내일
+yesterday|어제|eoje|어제는 정말 바빴어요.|어제

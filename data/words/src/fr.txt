@@ -1,0 +1,100 @@
+apple|la pomme|/pɔm/|Je mange une pomme tous les matins.|pomme
+book|le livre|/livʁ/|Ce livre est très intéressant.|livre
+car|la voiture|/vwa.tyʁ/|Mon père conduit une voiture rouge.|voiture
+dog|le chien|/ʃjɛ̃/|Je promène mon chien au parc.|chien
+cat|le chat|/ʃa/|Le chat dort sur le canapé.|chat
+house|la maison|/mɛ.zɔ̃/|Leur maison est près de la mer.|maison
+water|l'eau|/o/|Je peux avoir un verre d'eau ?|eau
+friend|l'ami|/a.mi/|C'est ma meilleure amie.|amie
+family|la famille|/fa.mij/|J'habite avec ma famille.|famille
+school|l'école|/e.kɔl/|Mon fils va à l'école en bus.|école
+teacher|le professeur|/pʁɔ.fɛ.sœʁ/|Notre professeur d'anglais vient du Canada.|professeur
+money|l'argent|/aʁ.ʒɑ̃/|Je n'ai pas beaucoup d'argent en ce moment.|argent
+time|l'heure|/œʁ/|Quelle heure est-il ?|heure
+day|la journée|/ʒuʁ.ne/|Bonne journée !|journée
+night|la nuit|/nɥi/|J'étudie l'anglais la nuit.|nuit
+morning|le matin|/ma.tɛ̃/|Le matin, je bois du café.|matin
+food|la nourriture|/nu.ʁi.tyʁ/|La nourriture japonaise est très saine.|nourriture
+city|la ville|/vil/|Tokyo est une très grande ville.|ville
+country|le pays|/pe.i/|De quel pays venez-vous ?|pays
+room|la chambre|/ʃɑ̃bʁ/|Ma chambre est au premier étage.|chambre
+door|la porte|/pɔʁt/|Fermez la porte, s'il vous plaît.|porte
+window|la fenêtre|/fə.nɛtʁ/|Je peux ouvrir la fenêtre ?|fenêtre
+table|la table|/tabl/|Les clés sont sur la table.|table
+chair|la chaise|/ʃɛz/|Asseyez-vous sur cette chaise, s'il vous plaît.|chaise
+bag|le sac|/sak/|Ce sac est trop lourd.|sac
+shoe|la chaussure|/ʃo.syʁ/|J'ai besoin de nouvelles chaussures pour courir.|chaussures
+hand|la main|/mɛ̃/|Lave-toi les mains avant le dîner.|mains
+eye|l'œil|/œj/|Elle a de grands yeux marron.|yeux
+head|la tête|/tɛt/|J'ai mal à la tête.|tête
+child|l'enfant|/ɑ̃.fɑ̃/|L'enfant joue avec un ballon.|enfant
+name|le nom|/nɔ̃/|Quel est votre nom ?|nom
+job|le travail|/tʁa.vaj/|J'aime mon nouveau travail.|travail
+train|le train|/tʁɛ̃/|Je vais au travail en train.|train
+station|la gare|/ɡaʁ/|Où est la gare la plus proche ?|gare
+shop|le magasin|/ma.ɡa.zɛ̃/|Ce magasin ouvre à dix heures.|magasin
+river|la rivière|/ʁi.vjɛʁ/|Nous avons marché le long de la rivière.|rivière
+mountain|la montagne|/mɔ̃.taɲ/|Le mont Fuji est une montagne célèbre.|montagne
+flower|la fleur|/flœʁ/|Elle m'a offert des fleurs.|fleurs
+weather|le temps|/tɑ̃/|Le temps est beau aujourd'hui.|temps
+word|le mot|/mo/|Je ne connais pas ce mot.|mot
+eat|manger|/mɑ̃.ʒe/|Qu'est-ce que tu veux manger ?|manger
+drink|boire|/bwaʁ/|Je bois du thé tous les jours.|bois
+go|aller|/a.le/|Allons à la plage !|Allons
+come|venir|/və.niʁ/|Tu peux venir à la fête ?|venir
+see|voir|/vwaʁ/|D'ici, on voit la montagne.|voit
+listen|écouter|/e.ku.te/|J'écoute de la musique dans le train.|écoute
+speak|parler|/paʁ.le/|Vous parlez anglais ?|parlez
+read|lire|/liʁ/|Je lis les informations tous les matins.|lis
+write|écrire|/e.kʁiʁ/|Écrivez votre nom ici, s'il vous plaît.|Écrivez
+buy|acheter|/aʃ.te/|Je veux acheter un nouveau téléphone.|acheter
+sell|vendre|/vɑ̃dʁ/|Ici, on vend du poisson frais.|vend
+open|ouvrir|/u.vʁiʁ/|Ouvrez votre livre, s'il vous plaît.|Ouvrez
+close|fermer|/fɛʁ.me/|Tu peux fermer la fenêtre ?|fermer
+walk|marcher|/maʁ.ʃe/|Je marche jusqu'au travail tous les jours.|marche
+run|courir|/ku.ʁiʁ/|Il court dans le parc tous les matins.|court
+sleep|dormir|/dɔʁ.miʁ/|D'habitude, je dors sept heures.|dors
+swim|nager|/na.ʒe/|Tu sais nager ?|nager
+sing|chanter|/ʃɑ̃.te/|Elle chante très bien.|chante
+cook|cuisiner|/kɥi.zi.ne/|Je cuisine le dîner pour ma famille.|cuisine
+wait|attendre|/a.tɑ̃dʁ/|Attendez un instant, s'il vous plaît.|Attendez
+help|aider|/e.de/|Tu peux m'aider ?|aider
+learn|apprendre|/a.pʁɑ̃dʁ/|Je veux apprendre le coréen.|apprendre
+teach|enseigner|/ɑ̃.se.ɲe/|Ma mère enseigne le piano.|enseigne
+give|donner|/dɔ.ne/|Je lui ai donné un cadeau d'anniversaire.|donné
+take|prendre|/pʁɑ̃dʁ/|Prends ton parapluie.|Prends
+make|faire|/fɛʁ/|Faisons un gâteau ensemble !|Faisons
+know|connaître|/kɔ.nɛtʁ/|Je connais un bon restaurant.|connais
+think|penser|/pɑ̃.se/|Je pense qu'il va pleuvoir demain.|pense
+live|habiter|/a.bi.te/|J'habite à Osaka.|habite
+forget|oublier|/u.bli.je/|N'oublie pas ton passeport.|oublie
+big|grand|/ɡʁɑ̃/|C'est un grand chien.|grand
+small|petit|/pə.ti/|J'habite dans une petite ville.|petite
+hot|chaud|/ʃo/|Il fait très chaud aujourd'hui.|chaud
+cold|froid|/fʁwa/|Cette eau est froide.|froide
+new|nouveau|/nu.vo/|J'ai acheté un nouveau sac.|nouveau
+old|vieux|/vjø/|Ce temple est très vieux.|vieux
+good|bon|/bɔ̃/|Ce café est vraiment bon.|bon
+bad|mauvais|/mo.vɛ/|J'ai une mauvaise nouvelle.|mauvaise
+happy|heureux|/œ.ʁø/|Je suis heureux de te voir.|heureux
+sad|triste|/tʁist/|Ce film était très triste.|triste
+easy|facile|/fa.sil/|Ce test était facile.|facile
+difficult|difficile|/di.fi.sil/|La prononciation anglaise est difficile.|difficile
+fast|rapide|/ʁa.pid/|Ce train est très rapide.|rapide
+slow|lent|/lɑ̃/|Internet est lent aujourd'hui.|lent
+long|long|/lɔ̃/|C'était une longue journée.|longue
+short|court|/kuʁ/|Elle a les cheveux courts.|courts
+high|haut|/o/|Cette montagne est très haute.|haute
+cheap|bon marché|/bɔ̃ maʁ.ʃe/|Cette chemise était vraiment bon marché.|bon marché
+expensive|cher|/ʃɛʁ/|Les hôtels de Tokyo sont chers.|chers
+beautiful|beau|/bo/|Quelle belle vue !|belle
+busy|occupé|/ɔ.ky.pe/|Je suis occupé cette semaine.|occupé
+hungry|avoir faim|/a.vwaʁ fɛ̃/|J'ai faim. On déjeune ?|faim
+tired|fatigué|/fa.ti.ɡe/|Je suis fatigué après le travail.|fatigué
+young|jeune|/ʒœn/|Elle est jeune et pleine d'énergie.|jeune
+kind|gentil|/ʒɑ̃.ti/|Merci, vous êtes très gentil.|gentil
+always|toujours|/tu.ʒuʁ/|Je me lève toujours à six heures.|toujours
+often|souvent|/su.vɑ̃/|Le week-end, je mange souvent au restaurant.|souvent
+today|aujourd'hui|/o.ʒuʁ.dɥi/|Aujourd'hui, c'est mon anniversaire.|Aujourd'hui
+tomorrow|demain|/də.mɛ̃/|À demain !|demain
+yesterday|hier|/jɛʁ/|J'étais très occupé hier.|hier
