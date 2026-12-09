@@ -898,3 +898,103 @@ badly|不好|bù hǎo|我唱歌唱得不好。|不好
 nearly|差点儿|chàdiǎnr|我差点儿没赶上火车。|差点儿
 secretly|偷偷|tōutōu|他偷偷吃了蛋糕。|偷偷
 neatly|工整|gōngzhěng|请写得工整一点。|工整
+gym|健身房|jiànshēnfáng|我下班后去健身房。|健身房
+pool|游泳池|yóuyǒngchí|孩子们在游泳池里游泳。|游泳池
+theater|剧院|jùyuàn|我们在剧院门口见吧。|剧院
+bakery|面包店|miànbāodiàn|面包店里好香啊。|面包店
+pharmacy|药店|yàodiàn|我在药店买了药。|药店
+playground|游乐场|yóulèchǎng|孩子们在游乐场玩。|游乐场
+bus stop|公交车站|gōngjiāo chēzhàn|我在公交车站等车。|公交车站
+port|港口|gǎngkǒu|港口里有很多船。|港口
+tunnel|隧道|suìdào|火车开进了隧道。|隧道
+classroom|教室|jiàoshì|我们的教室在二楼。|教室
+bell|铃|líng|学校的铃声响了。|铃
+rope|绳子|shéngzi|抓住绳子。|绳子
+ribbon|丝带|sīdài|她在头发上系了一条红丝带。|丝带
+necklace|项链|xiàngliàn|这条项链是我妈妈送的礼物。|项链
+belt|安全带|ānquándài|请系好安全带。|安全带
+boots|雨靴|yǔxuē|穿上雨靴，下雨了。|雨靴
+pajamas|睡衣|shuìyī|换上睡衣吧。|睡衣
+backpack|背包|bēibāo|我的背包很重。|背包
+tissue|纸巾|zhǐjīn|你有纸巾吗？|纸巾
+battery|电池|diànchí|手机电池快没电了。|电池
+garlic|大蒜|dàsuàn|这道菜放了很多大蒜。|大蒜
+cabbage|卷心菜|juǎnxīncài|把卷心菜切碎。|卷心菜
+pumpkin|南瓜|nánguā|我们做了南瓜汤。|南瓜
+cherry|樱桃|yīngtáo|这些樱桃很甜。|樱桃
+pineapple|菠萝|bōluó|我很喜欢新鲜的菠萝。|菠萝
+beans|豆子|dòuzi|我不喜欢吃豆子。|豆子
+toast|吐司|tǔsī|我早饭吃吐司。|吐司
+yogurt|酸奶|suānnǎi|我每天早上喝酸奶。|酸奶
+candy|糖果|tángguǒ|别吃太多糖果。|糖果
+dessert|甜点|tiándiǎn|甜点是什么？|甜点
+parrot|鹦鹉|yīngwǔ|这只鹦鹉会说"你好"。|鹦鹉
+eagle|老鹰|lǎoyīng|一只老鹰在高空飞翔。|老鹰
+swan|天鹅|tiān'é|两只天鹅在湖上游。|天鹅
+bat|蝙蝠|biānfú|蝙蝠白天睡觉。|蝙蝠
+wolf|狼|láng|狼对着月亮嚎叫。|狼
+zebra|斑马|bānmǎ|斑马身上有黑白条纹。|斑马
+giraffe|长颈鹿|chángjǐnglù|长颈鹿在吃树叶。|长颈鹿
+koala|考拉|kǎolā|考拉在树上睡觉。|考拉
+jellyfish|水母|shuǐmǔ|海里有水母。|水母
+snail|蜗牛|wōniú|叶子上有一只蜗牛。|蜗牛
+tear|撕|sī|别把纸撕了。|撕
+bury|埋|mái|狗在院子里埋了一根骨头。|埋
+nap|午睡|wǔshuì|我爷爷吃完午饭会午睡。|午睡
+shave|刮胡子|guā húzi|我爸爸每天早上刮胡子。|刮胡子
+sweat|出汗|chū hàn|我夏天出很多汗。|出很多汗
+tap|拍|pāi|有人轻轻拍了我的肩膀。|轻轻拍了
+press|按|àn|按这个按钮就开始了。|按
+sprinkle|撒|sǎ|在意大利面上撒点奶酪。|撒
+spread|铺|pū|我们把野餐垫铺在这里吧。|铺
+grill|烤|kǎo|我们在火上烤了鱼。|烤了
+chop|切碎|qiēsuì|把洋葱切碎。|切碎
+serve|上菜|shàng cài|晚饭七点上菜。|上菜
+decorate|装饰|zhuāngshì|我们来装饰圣诞树吧！|装饰
+harvest|收割|shōugē|我们秋天收割稻子。|收割
+hunt|捕|bǔ|猫会捕老鼠。|捕
+escape|逃|táo|鸟从笼子里逃出来了。|逃
+attack|袭击|xíjī|鲨鱼袭击了那条鱼。|袭击
+wink|眨眼|zhǎyǎn|她冲我眨了眨眼。|眨了眨眼
+shrug|耸肩|sǒngjiān|他耸耸肩说："不知道。"|耸耸肩
+stare|盯着看|dīngzhe kàn|别盯着别人看。|盯着
+peek|偷看|tōukàn|不许偷看！|偷看
+sniff|闻|wén|狗在闻那个包。|闻
+grab|抓住|zhuāzhù|抓住我的手！|抓住
+toss|扔|rēng|把钥匙扔给我。|扔
+sort|分类|fēnlèi|请把垃圾分类。|分类
+untie|解开|jiěkāi|你能解开这个结吗？|解开
+unpack|打开行李|dǎkāi xíngli|我还没打开行李。|打开行李
+wander|逛|guàng|我们在老城区逛了逛。|逛了逛
+gather|聚|jù|大家都聚在火堆旁边。|聚
+hatch|孵出|fūchū|今天早上小鸡孵出来了。|孵出
+crooked|歪|wāi|那幅画挂歪了。|歪
+spotted|圆点|yuándiǎn|她穿着一条圆点裙子。|圆点
+dull|无聊|wúliáo|会议又长又无聊。|无聊
+silent|寂静|jìjìng|森林里一片寂静。|寂静
+upset|难过|nánguò|她听到那个消息很难过。|难过
+grateful|感激|gǎnjī|我很感激你的帮助。|感激
+embarrassed|不好意思|bù hǎoyìsi|我真不好意思。|不好意思
+confused|糊涂|hútu|我糊涂了，你能再解释一遍吗？|糊涂
+disappointed|失望|shīwàng|他对结果很失望。|失望
+relieved|放心|fàngxīn|听你这么说我就放心了。|放心
+annoyed|烦|fán|别人迟到的时候我会很烦。|烦
+shocked|震惊|zhènjīng|我们被那个消息震惊了。|震惊
+fake|假|jiǎ|这个包是假的。|假
+elderly|老年|lǎonián|请给老年人让座。|老年
+hollow|空心|kōngxīn|这棵树里面是空心的。|空心
+starving|饿死了|è sǐ le|我饿死了！我们去吃饭吧。|饿死了
+rough|粗糙|cūcāo|墙摸起来很粗糙。|粗糙
+smelly|臭|chòu|这双袜子好臭！|臭
+tight|紧|jǐn|这双鞋太紧了。|紧
+plain|纯色|chúnsè|我喜欢纯色的T恤。|纯色
+sadly|难过地|nánguò de|狗难过地看着我。|难过地
+angrily|生气地|shēngqì de|他生气地大喊。|生气地
+politely|礼貌地|lǐmào de|她礼貌地回答了。|礼貌地
+proudly|自豪地|zìháo de|他自豪地给我们看了他的奖牌。|自豪地
+tightly|紧紧|jǐnjǐn|紧紧抓住我的手。|紧紧
+deeply|沉沉|chénchén|宝宝睡得沉沉的。|沉沉
+regularly|定期|dìngqī|我定期运动。|定期
+seriously|认真地|rènzhēn de|请认真地听。|认真地
+hardly|几乎没|jīhū méi|我昨晚几乎没睡。|几乎没
+unfortunately|可惜|kěxī|可惜那家店关门了。|可惜

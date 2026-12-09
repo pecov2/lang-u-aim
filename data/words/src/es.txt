@@ -898,3 +898,103 @@ badly|mal|/mal/|Canto muy mal.|mal
 nearly|por poco|/poɾ ˈpoko/|Por poco pierdo el tren.|Por poco
 secretly|a escondidas|/a eskonˈdiðas/|Se comió el pastel a escondidas.|a escondidas
 neatly|con buena letra|/kon ˈbwena ˈletɾa/|Escribe con buena letra, por favor.|con buena letra
+gym|el gimnasio|/ximˈnasjo/|Voy al gimnasio después del trabajo.|gimnasio
+pool|la piscina|/pisˈθina/|Los niños nadan en la piscina.|piscina
+theater|el teatro|/teˈatɾo/|Quedamos delante del teatro.|teatro
+bakery|la panadería|/panaðeˈɾia/|La panadería huele de maravilla.|panadería
+pharmacy|la farmacia|/faɾˈmaθja/|Compré medicinas en la farmacia.|farmacia
+playground|el parque infantil|/ˈpaɾke imfanˈtil/|Los niños juegan en el parque infantil.|parque infantil
+bus stop|la parada de autobús|/paˈɾaða de awtoˈβus/|Estoy esperando en la parada de autobús.|parada de autobús
+port|el puerto|/ˈpweɾto/|Hay muchos barcos en el puerto.|puerto
+tunnel|el túnel|/ˈtunel/|El tren entró en un túnel.|túnel
+classroom|el aula|/ˈawla/|Nuestra aula está en el segundo piso.|aula
+bell|el timbre|/ˈtimbɾe/|Está sonando el timbre del colegio.|timbre
+rope|la cuerda|/ˈkweɾða/|Agárrate a la cuerda.|cuerda
+ribbon|el lazo|/ˈlaθo/|Se puso un lazo rojo en el pelo.|lazo
+necklace|el collar|/koˈʎaɾ/|Este collar fue un regalo de mi madre.|collar
+belt|el cinturón|/θintuˈɾon/|Abróchate el cinturón de seguridad.|cinturón
+boots|las botas|/ˈbotas/|Ponte las botas. Está lloviendo.|botas
+pajamas|el pijama|/piˈxama/|Ponte el pijama.|pijama
+backpack|la mochila|/moˈtʃila/|Mi mochila pesa mucho.|mochila
+tissue|el pañuelo de papel|/paˈɲwelo de paˈpel/|¿Tienes un pañuelo de papel?|pañuelo de papel
+battery|la batería|/bateˈɾia/|Me queda poca batería en el móvil.|batería
+garlic|el ajo|/ˈaxo/|Este plato lleva mucho ajo.|ajo
+cabbage|la col|/kol/|Corta la col en trozos pequeños.|col
+pumpkin|la calabaza|/kalaˈβaθa/|Hicimos sopa de calabaza.|calabaza
+cherry|la cereza|/θeˈɾeθa/|Estas cerezas son muy dulces.|cerezas
+pineapple|la piña|/ˈpiɲa/|Me encanta la piña fresca.|piña
+beans|las judías|/xuˈðias/|No me gustan las judías.|judías
+toast|la tostada|/tosˈtaða/|Desayuno una tostada.|tostada
+yogurt|el yogur|/ʝoˈɣuɾ/|Tomo yogur todas las mañanas.|yogur
+candy|los caramelos|/kaɾaˈmelos/|No comas demasiados caramelos.|caramelos
+dessert|el postre|/ˈpostɾe/|¿Qué hay de postre?|postre
+parrot|el loro|/ˈloɾo/|El loro sabe decir «hola».|loro
+eagle|el águila|/ˈaɣila/|Un águila vuela alto en el cielo.|águila
+swan|el cisne|/ˈθisne/|Dos cisnes nadan en el lago.|cisnes
+bat|el murciélago|/muɾˈθjelaɣo/|Los murciélagos duermen de día.|murciélagos
+wolf|el lobo|/ˈloβo/|El lobo aúlla a la luna.|lobo
+zebra|la cebra|/ˈθeβɾa/|Las cebras tienen rayas blancas y negras.|cebras
+giraffe|la jirafa|/xiˈɾafa/|La jirafa está comiendo hojas.|jirafa
+koala|el koala|/koˈala/|El koala duerme en el árbol.|koala
+jellyfish|la medusa|/meˈðusa/|Hay medusas en el mar.|medusas
+snail|el caracol|/kaɾaˈkol/|Hay un caracol en la hoja.|caracol
+tear|romper|/romˈpeɾ/|No rompas el papel.|rompas
+bury|enterrar|/enteˈraɾ/|El perro enterró un hueso en el jardín.|enterró
+nap|echarse la siesta|/eˈtʃaɾse la ˈsjesta/|Mi abuelo se echa la siesta después de comer.|siesta
+shave|afeitarse|/afejˈtaɾse/|Mi padre se afeita todas las mañanas.|afeita
+sweat|sudar|/suˈðaɾ/|En verano sudo mucho.|sudo
+tap|dar un toque|/daɾ un ˈtoke/|Alguien me dio un toque en el hombro.|toque
+press|pulsar|/pulˈsaɾ/|Pulsa este botón para empezar.|Pulsa
+sprinkle|espolvorear|/espolβoɾeˈaɾ/|Espolvorea un poco de queso sobre la pasta.|Espolvorea
+spread|extender|/ekstenˈdeɾ/|Extendamos la manta aquí.|Extendamos
+grill|asar|/aˈsaɾ/|Asamos pescado en el fuego.|Asamos
+chop|picar|/piˈkaɾ/|Pica la cebolla muy fina.|Pica
+serve|servir|/seɾˈβiɾ/|La cena se sirve a las siete.|sirve
+decorate|decorar|/dekoˈɾaɾ/|¡Decoremos el árbol de Navidad!|Decoremos
+harvest|cosechar|/koseˈtʃaɾ/|Cosechamos el arroz en otoño.|Cosechamos
+hunt|cazar|/kaˈθaɾ/|Los gatos cazan ratones.|cazan
+escape|escaparse|/eskaˈpaɾse/|El pájaro se escapó de la jaula.|escapó
+attack|atacar|/ataˈkaɾ/|El tiburón atacó al pez.|atacó
+wink|guiñar el ojo|/ɡiˈɲaɾ el ˈoxo/|Ella me guiñó un ojo.|guiñó
+shrug|encogerse de hombros|/eŋkoˈxeɾse de ˈombɾos/|Se encogió de hombros y dijo: «No sé».|encogió de hombros
+stare|mirar fijamente|/miˈɾaɾ fixaˈmente/|No mires fijamente a la gente.|fijamente
+peek|mirar a escondidas|/miˈɾaɾ a eskonˈdiðas/|¡No mires!|mires
+sniff|olfatear|/olfateˈaɾ/|El perro está olfateando la bolsa.|olfateando
+grab|agarrar|/aɣaˈraɾ/|¡Agarra mi mano!|Agarra
+toss|lanzar|/lanˈθaɾ/|Lánzame las llaves.|Lánzame
+sort|separar|/sepaˈɾaɾ/|Separa la basura, por favor.|Separa
+untie|desatar|/desaˈtaɾ/|¿Puedes desatar este nudo?|desatar
+unpack|deshacer la maleta|/desaˈθeɾ la maˈleta/|Todavía no he deshecho la maleta.|deshecho la maleta
+wander|pasear|/paseˈaɾ/|Paseamos por el casco antiguo.|Paseamos
+gather|reunirse|/rewˈniɾse/|Todos se reunieron alrededor del fuego.|reunieron
+hatch|salir del cascarón|/saˈliɾ del kaskaˈɾon/|Los pollitos salieron del cascarón esta mañana.|salieron del cascarón
+crooked|torcido|/toɾˈθiðo/|El cuadro está torcido.|torcido
+spotted|de lunares|/de luˈnaɾes/|Ella lleva un vestido de lunares.|de lunares
+dull|aburrido|/aβuˈriðo/|La reunión fue larga y aburrida.|aburrida
+silent|silencioso|/silenˈθjoso/|El bosque estaba silencioso.|silencioso
+upset|disgustado|/disɣusˈtaðo/|Ella estaba disgustada por la noticia.|disgustada
+grateful|agradecido|/aɣɾaðeˈθiðo/|Te estoy agradecido por tu ayuda.|agradecido
+embarrassed|avergonzado|/aβeɾɣonˈθaðo/|Estaba muy avergonzado.|avergonzado
+confused|confundido|/komfunˈdiðo/|Estoy confundido. ¿Me lo explicas otra vez?|confundido
+disappointed|decepcionado|/deθepθjoˈnaðo/|Él estaba decepcionado con el resultado.|decepcionado
+relieved|aliviado|/aliˈβjaðo/|Me siento aliviado al oír eso.|aliviado
+annoyed|molesto|/moˈlesto/|Me molesta que la gente llegue tarde.|molesta
+shocked|impactado|/impakˈtaðo/|Nos quedamos impactados por la noticia.|impactados
+fake|falso|/ˈfalso/|Este bolso es falso.|falso
+elderly|mayor|/maˈʝoɾ/|Cede el asiento a las personas mayores.|mayores
+hollow|hueco|/ˈweko/|Este árbol está hueco por dentro.|hueco
+starving|muerto de hambre|/ˈmweɾto de ˈambɾe/|¡Estoy muerto de hambre! Vamos a comer.|muerto de hambre
+rough|áspero|/ˈaspeɾo/|La pared es áspera.|áspera
+smelly|apestoso|/apesˈtoso/|¡Estos calcetines son apestosos!|apestosos
+tight|apretado|/apɾeˈtaðo/|Estos zapatos me quedan muy apretados.|apretados
+plain|liso|/ˈliso/|Me gustan las camisetas lisas.|lisas
+sadly|con tristeza|/kon tɾisˈteθa/|El perro me miró con tristeza.|con tristeza
+angrily|con enfado|/kon emˈfaðo/|Gritó con enfado.|con enfado
+politely|con educación|/kon eðukaˈθjon/|Ella respondió con educación.|con educación
+proudly|con orgullo|/kon oɾˈɣuʎo/|Nos enseñó su medalla con orgullo.|con orgullo
+tightly|fuerte|/ˈfweɾte/|Agárrame fuerte la mano.|fuerte
+deeply|profundamente|/pɾoˌfundaˈmente/|El bebé duerme profundamente.|profundamente
+regularly|con regularidad|/kon reɣulaɾiˈðað/|Hago ejercicio con regularidad.|con regularidad
+seriously|en serio|/en ˈseɾjo/|Escucha en serio, por favor.|en serio
+hardly|casi no|/ˈkasi no/|Anoche casi no pude dormir.|casi no
+unfortunately|por desgracia|/poɾ desˈɣɾaθja/|Por desgracia, la tienda estaba cerrada.|Por desgracia

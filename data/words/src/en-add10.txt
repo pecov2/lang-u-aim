@@ -1,0 +1,100 @@
+gym|/dʒɪm/|ジム・体育館|n|I go to the gym after work.|仕事のあとジムに行きます。|
+pool|/puːl/|プール|n|The kids are swimming in the pool.|子どもたちがプールで泳いでいます。|
+theater|/ˈθiːətər/|劇場・映画館|n|Let's meet in front of the theater.|劇場の前で会おう。|
+bakery|/ˈbeɪkəri/|パン屋|n|The bakery smells wonderful.|パン屋さんはすごくいいにおいがします。|
+pharmacy|/ˈfɑːrməsi/|薬局|n|I bought medicine at the pharmacy.|薬局で薬を買いました。|
+playground|/ˈpleɪɡraʊnd/|遊び場・校庭|n|The children are playing on the playground.|子どもたちが遊び場で遊んでいます。|
+bus stop|/ˈbʌs stɒp/|バス停|n|I'm waiting at the bus stop.|バス停で待っています。|
+port|/pɔːrt/|港|n|Many ships are in the port.|港にたくさんの船がいます。|
+tunnel|/ˈtʌnəl/|トンネル|n|The train went into a tunnel.|電車がトンネルに入りました。|
+classroom|/ˈklæsruːm/|教室|n|Our classroom is on the second floor.|私たちの教室は2階にあります。|
+bell|/bɛl/|ベル・鐘|n|The school bell is ringing.|学校のチャイムが鳴っています。|
+rope|/roʊp/|ロープ・なわ|n|Hold on to the rope.|ロープにつかまって。|
+ribbon|/ˈrɪbən/|リボン|n|She tied a red ribbon in her hair.|彼女は髪に赤いリボンを結びました。|
+necklace|/ˈnɛkləs/|ネックレス|n|This necklace was a gift from my mother.|このネックレスは母からの贈り物です。|
+belt|/bɛlt/|ベルト|n|Fasten your seat belt.|シートベルトを締めてください。|
+boots|/buːts/|ブーツ・長靴|n|Wear your boots. It's raining.|長靴をはいて。雨だよ。|
+pajamas|/pəˈdʒɑːməz/|パジャマ|n|Put on your pajamas.|パジャマに着替えて。|
+backpack|/ˈbækpæk/|リュック|n|My backpack is very heavy.|リュックがとても重いです。|
+tissue|/ˈtɪʃuː/|ティッシュ|n|Do you have a tissue?|ティッシュ持ってる？|
+battery|/ˈbætəri/|電池・バッテリー|n|My phone battery is low.|スマホの電池が少ないです。|
+garlic|/ˈɡɑːrlɪk/|にんにく|n|This dish has a lot of garlic.|この料理はにんにくがたっぷり入っています。|
+cabbage|/ˈkæbɪdʒ/|キャベツ|n|Cut the cabbage into small pieces.|キャベツを細かく切って。|
+pumpkin|/ˈpʌmpkɪn/|かぼちゃ|n|We made pumpkin soup.|かぼちゃのスープを作りました。|
+cherry|/ˈtʃɛri/|さくらんぼ|n|These cherries are very sweet.|このさくらんぼはとても甘いです。|cherries
+pineapple|/ˈpaɪnæpəl/|パイナップル|n|I love fresh pineapple.|新鮮なパイナップルが大好きです。|
+beans|/biːnz/|豆|n|I don't like beans.|豆は好きではありません。|
+toast|/toʊst/|トースト|n|I eat toast for breakfast.|朝ごはんにトーストを食べます。|
+yogurt|/ˈjoʊɡərt/|ヨーグルト|n|I have yogurt every morning.|毎朝ヨーグルトを食べます。|
+candy|/ˈkændi/|あめ・お菓子|n|Don't eat too much candy.|お菓子を食べすぎないで。|
+dessert|/dɪˈzɜːrt/|デザート|n|What's for dessert?|デザートは何？|
+parrot|/ˈpærət/|オウム|n|The parrot can say "hello".|そのオウムは「ハロー」と言えます。|
+eagle|/ˈiːɡəl/|ワシ|n|An eagle is flying high in the sky.|ワシが空高く飛んでいます。|
+swan|/swɒn/|白鳥|n|Two swans are swimming on the lake.|2羽の白鳥が湖を泳いでいます。|swans
+bat|/bæt/|コウモリ|n|Bats sleep during the day.|コウモリは昼間に眠ります。|Bats
+wolf|/wʊlf/|オオカミ|n|The wolf is howling at the moon.|オオカミが月に向かってほえています。|
+zebra|/ˈziːbrə/|シマウマ|n|Zebras have black and white stripes.|シマウマには白黒のしま模様があります。|Zebras
+giraffe|/dʒɪˈræf/|キリン|n|The giraffe is eating leaves.|キリンが葉っぱを食べています。|
+koala|/koʊˈɑːlə/|コアラ|n|The koala is sleeping in the tree.|コアラが木の上で寝ています。|
+jellyfish|/ˈdʒɛlifɪʃ/|クラゲ|n|There are jellyfish in the sea.|海にクラゲがいます。|
+snail|/sneɪl/|カタツムリ|n|A snail is on the leaf.|葉っぱにカタツムリがいます。|
+tear|/tɛər/|破る|v|Don't tear the paper.|紙を破らないで。|
+bury|/ˈbɛri/|埋める|v|The dog buried a bone in the garden.|犬が庭に骨を埋めました。|buried
+nap|/næp/|昼寝する|v|My grandfather naps after lunch.|祖父は昼食のあと昼寝をします。|naps
+shave|/ʃeɪv/|ひげをそる|v|My father shaves every morning.|父は毎朝ひげをそります。|shaves
+sweat|/swɛt/|汗をかく|v|I sweat a lot in summer.|夏はたくさん汗をかきます。|
+tap|/tæp/|軽くたたく|v|Someone tapped me on the shoulder.|だれかが私の肩を軽くたたきました。|tapped
+press|/prɛs/|押す|v|Press this button to start.|このボタンを押すと始まります。|Press
+sprinkle|/ˈsprɪŋkəl/|振りかける|v|Sprinkle some cheese on the pasta.|パスタにチーズを振りかけて。|Sprinkle
+spread|/sprɛd/|広げる|v|Let's spread the picnic sheet here.|ここにレジャーシートを広げよう。|
+grill|/ɡrɪl/|(網で)焼く|v|We grilled fish over the fire.|火で魚を焼きました。|grilled
+chop|/tʃɒp/|刻む|v|Chop the onion finely.|玉ねぎをみじん切りにして。|Chop
+serve|/sɜːrv/|(料理を)出す|v|Dinner is served at seven.|夕食は7時にお出しします。|served
+decorate|/ˈdɛkəreɪt/|飾る|v|Let's decorate the Christmas tree.|クリスマスツリーを飾ろう。|
+harvest|/ˈhɑːrvɪst/|収穫する|v|We harvest rice in autumn.|秋に米を収穫します。|
+hunt|/hʌnt/|狩りをする|v|Cats hunt mice.|猫はネズミを狩ります。|
+escape|/ɪˈskeɪp/|逃げる|v|The bird escaped from its cage.|鳥がかごから逃げました。|escaped
+attack|/əˈtæk/|攻撃する・おそう|v|The shark attacked the fish.|サメが魚をおそいました。|attacked
+wink|/wɪŋk/|ウインクする|v|She winked at me.|彼女は私にウインクしました。|winked
+shrug|/ʃrʌɡ/|肩をすくめる|v|He shrugged and said, "I don't know."|彼は肩をすくめて「知らない」と言いました。|shrugged
+stare|/stɛər/|じっと見つめる|v|Don't stare at people.|人をじろじろ見ないで。|
+peek|/piːk/|のぞく|v|No peeking!|のぞいちゃだめ！|peeking
+sniff|/snɪf/|くんくんかぐ|v|The dog is sniffing the bag.|犬がかばんをくんくんかいでいます。|sniffing
+grab|/ɡræb/|つかむ|v|Grab my hand!|私の手をつかんで！|Grab
+toss|/tɒs/|ぽいと投げる|v|Toss me the keys.|鍵をこっちに投げて。|Toss
+sort|/sɔːrt/|分類する・仕分ける|v|Please sort the trash.|ごみを分別してください。|
+untie|/ʌnˈtaɪ/|ほどく|v|Can you untie this knot?|この結び目をほどける？|
+unpack|/ʌnˈpæk/|荷物をほどく|v|I haven't unpacked yet.|まだ荷ほどきしていません。|unpacked
+wander|/ˈwɒndər/|ぶらぶら歩く|v|We wandered around the old town.|旧市街をぶらぶら歩きました。|wandered
+gather|/ˈɡæðər/|集まる・集める|v|Everyone gathered around the fire.|みんなが火の周りに集まりました。|gathered
+hatch|/hætʃ/|(卵から)かえる|v|The eggs hatched this morning.|今朝、卵がかえりました。|hatched
+crooked|/ˈkrʊkɪd/|曲がった・傾いた|a|The picture is crooked.|絵が傾いています。|
+spotted|/ˈspɒtɪd/|水玉の・まだらの|a|She is wearing a spotted dress.|彼女は水玉のワンピースを着ています。|
+dull|/dʌl/|退屈な・ぼんやりした|a|The meeting was long and dull.|会議は長くて退屈でした。|
+silent|/ˈsaɪlənt/|静まりかえった|a|The forest was silent.|森は静まりかえっていました。|
+upset|/ʌpˈsɛt/|動揺した・腹を立てた|a|She was upset about the news.|彼女はその知らせに動揺していました。|
+grateful|/ˈɡreɪtfəl/|感謝している|a|I'm grateful for your help.|手伝ってくれて感謝しています。|
+embarrassed|/ɪmˈbærəst/|恥ずかしい(きまりが悪い)|a|I was so embarrassed.|すごく恥ずかしかった。|
+confused|/kənˈfjuːzd/|混乱した|a|I'm confused. Can you explain again?|わけがわからなくなりました。もう一度説明してくれる？|
+disappointed|/ˌdɪsəˈpɔɪntɪd/|がっかりした|a|He was disappointed with the result.|彼は結果にがっかりしました。|
+relieved|/rɪˈliːvd/|ほっとした|a|I'm relieved to hear that.|それを聞いてほっとしました。|
+annoyed|/əˈnɔɪd/|いらいらした|a|I get annoyed when people are late.|人が遅れてくるといらいらします。|
+shocked|/ʃɒkt/|ショックを受けた|a|We were shocked by the news.|私たちはその知らせにショックを受けました。|
+fake|/feɪk/|偽物の|a|This bag is fake.|このバッグは偽物です。|
+elderly|/ˈɛldərli/|年配の|a|Please give your seat to elderly people.|お年寄りに席をゆずってください。|
+hollow|/ˈhɒloʊ/|中が空洞の|a|This tree is hollow inside.|この木は中が空洞です。|
+starving|/ˈstɑːrvɪŋ/|おなかがぺこぺこの|a|I'm starving! Let's eat.|おなかぺこぺこ！食べよう。|
+rough|/rʌf/|ざらざらした|a|The wall feels rough.|壁はざらざらしています。|
+smelly|/ˈsmɛli/|くさい|a|These socks are smelly!|この靴下くさい！|
+tight|/taɪt/|きつい|a|These shoes are too tight.|この靴はきつすぎます。|
+plain|/pleɪn/|無地の・シンプルな|a|I like plain T-shirts.|無地のTシャツが好きです。|
+sadly|/ˈsædli/|悲しそうに|d|The dog looked at me sadly.|犬が悲しそうに私を見ました。|
+angrily|/ˈæŋɡrɪli/|怒って|d|He shouted angrily.|彼は怒って叫びました。|
+politely|/pəˈlaɪtli/|ていねいに・礼儀正しく|d|She answered politely.|彼女はていねいに答えました。|
+proudly|/ˈpraʊdli/|誇らしげに|d|He proudly showed us his medal.|彼は誇らしげにメダルを見せてくれました。|
+tightly|/ˈtaɪtli/|しっかりと|d|Hold my hand tightly.|私の手をしっかり握って。|
+deeply|/ˈdiːpli/|深く|d|The baby is sleeping deeply.|赤ちゃんはぐっすり眠っています。|
+regularly|/ˈrɛɡjələrli/|定期的に|d|I exercise regularly.|定期的に運動しています。|
+seriously|/ˈsɪəriəsli/|まじめに・本気で|d|Please listen seriously.|まじめに聞いてください。|
+hardly|/ˈhɑːrdli/|ほとんど〜ない|d|I could hardly sleep last night.|昨夜はほとんど眠れませんでした。|
+unfortunately|/ʌnˈfɔːrtʃənətli/|残念ながら|d|Unfortunately, the shop was closed.|残念ながら、お店は閉まっていました。|Unfortunately

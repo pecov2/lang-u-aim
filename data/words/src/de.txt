@@ -898,3 +898,103 @@ badly|schlecht|/ʃlɛçt/|Ich singe schlecht.|schlecht
 nearly|beinahe|/ˈbaɪ̯naːə/|Ich hätte beinahe den Zug verpasst.|beinahe
 secretly|heimlich|/ˈhaɪ̯mlɪç/|Er hat heimlich den Kuchen gegessen.|heimlich
 neatly|ordentlich|/ˈɔʁdn̩tlɪç/|Schreib bitte ordentlich.|ordentlich
+gym|das Fitnessstudio|/ˈfɪtnəsˌʃtuːdi̯o/|Nach der Arbeit gehe ich ins Fitnessstudio.|Fitnessstudio
+pool|das Schwimmbecken|/ˈʃvɪmˌbɛkn̩/|Die Kinder schwimmen im Schwimmbecken.|Schwimmbecken
+theater|das Theater|/teˈaːtɐ/|Treffen wir uns vor dem Theater.|Theater
+bakery|die Bäckerei|/bɛkəˈʁaɪ̯/|Die Bäckerei duftet herrlich.|Bäckerei
+pharmacy|die Apotheke|/apoˈteːkə/|Ich habe in der Apotheke Medikamente gekauft.|Apotheke
+playground|der Spielplatz|/ˈʃpiːlˌplat͡s/|Die Kinder spielen auf dem Spielplatz.|Spielplatz
+bus stop|die Bushaltestelle|/ˈbʊsˌhaltəʃtɛlə/|Ich warte an der Bushaltestelle.|Bushaltestelle
+port|der Hafen|/ˈhaːfn̩/|Im Hafen liegen viele Schiffe.|Hafen
+tunnel|der Tunnel|/ˈtʊnl̩/|Der Zug ist in einen Tunnel gefahren.|Tunnel
+classroom|das Klassenzimmer|/ˈklasn̩ˌt͡sɪmɐ/|Unser Klassenzimmer ist im ersten Stock.|Klassenzimmer
+bell|die Glocke|/ˈɡlɔkə/|Die Schulglocke läutet.|Schulglocke
+rope|das Seil|/zaɪ̯l/|Halt dich am Seil fest.|Seil
+ribbon|die Schleife|/ˈʃlaɪ̯fə/|Sie hat eine rote Schleife im Haar.|Schleife
+necklace|die Halskette|/ˈhalsˌkɛtə/|Diese Halskette war ein Geschenk meiner Mutter.|Halskette
+belt|der Gurt|/ɡʊʁt/|Leg bitte den Sicherheitsgurt an.|Sicherheitsgurt
+boots|die Stiefel|/ˈʃtiːfl̩/|Zieh deine Stiefel an. Es regnet.|Stiefel
+pajamas|der Schlafanzug|/ˈʃlaːfˌʔant͡suːk/|Zieh deinen Schlafanzug an.|Schlafanzug
+backpack|der Rucksack|/ˈʁʊkzak/|Mein Rucksack ist sehr schwer.|Rucksack
+tissue|das Taschentuch|/ˈtaʃn̩ˌtuːx/|Hast du ein Taschentuch?|Taschentuch
+battery|der Akku|/ˈaku/|Mein Handyakku ist fast leer.|Handyakku
+garlic|der Knoblauch|/ˈknoːplaʊ̯x/|In diesem Gericht ist viel Knoblauch.|Knoblauch
+cabbage|der Kohl|/koːl/|Schneid den Kohl in kleine Stücke.|Kohl
+pumpkin|der Kürbis|/ˈkʏʁbɪs/|Wir haben Kürbissuppe gekocht.|Kürbissuppe
+cherry|die Kirsche|/ˈkɪʁʃə/|Diese Kirschen sind sehr süß.|Kirschen
+pineapple|die Ananas|/ˈananas/|Ich liebe frische Ananas.|Ananas
+beans|die Bohnen|/ˈboːnən/|Ich mag keine Bohnen.|Bohnen
+toast|der Toast|/toːst/|Zum Frühstück esse ich Toast.|Toast
+yogurt|der Joghurt|/ˈjoːɡʊʁt/|Ich esse jeden Morgen Joghurt.|Joghurt
+candy|die Süßigkeiten|/ˈzyːsɪçkaɪ̯tn̩/|Iss nicht zu viele Süßigkeiten.|Süßigkeiten
+dessert|der Nachtisch|/ˈnaːxˌtɪʃ/|Was gibt es zum Nachtisch?|Nachtisch
+parrot|der Papagei|/papaˈɡaɪ̯/|Der Papagei kann „Hallo“ sagen.|Papagei
+eagle|der Adler|/ˈaːdlɐ/|Ein Adler fliegt hoch am Himmel.|Adler
+swan|der Schwan|/ʃvaːn/|Zwei Schwäne schwimmen auf dem See.|Schwäne
+bat|die Fledermaus|/ˈfleːdɐˌmaʊ̯s/|Fledermäuse schlafen am Tag.|Fledermäuse
+wolf|der Wolf|/vɔlf/|Der Wolf heult den Mond an.|Wolf
+zebra|das Zebra|/ˈt͡seːbʁa/|Zebras haben schwarze und weiße Streifen.|Zebras
+giraffe|die Giraffe|/ɡiˈʁafə/|Die Giraffe frisst Blätter.|Giraffe
+koala|der Koala|/koˈaːla/|Der Koala schläft im Baum.|Koala
+jellyfish|die Qualle|/ˈkvalə/|Im Meer gibt es Quallen.|Quallen
+snail|die Schnecke|/ˈʃnɛkə/|Auf dem Blatt sitzt eine Schnecke.|Schnecke
+tear|zerreißen|/t͡sɛɐ̯ˈʁaɪ̯sn̩/|Zerreiß das Papier nicht.|Zerreiß
+bury|vergraben|/fɛɐ̯ˈɡʁaːbn̩/|Der Hund hat im Garten einen Knochen vergraben.|vergraben
+nap|ein Nickerchen machen|/ˈnɪkɐçən/|Mein Opa macht nach dem Mittagessen ein Nickerchen.|Nickerchen
+shave|sich rasieren|/ʁaˈziːʁən/|Mein Vater rasiert sich jeden Morgen.|rasiert
+sweat|schwitzen|/ˈʃvɪt͡sn̩/|Im Sommer schwitze ich viel.|schwitze
+tap|tippen|/ˈtɪpn̩/|Jemand hat mir auf die Schulter getippt.|getippt
+press|drücken|/ˈdʁʏkn̩/|Drück diesen Knopf zum Starten.|Drück
+sprinkle|streuen|/ˈʃtʁɔɪ̯ən/|Streu etwas Käse über die Nudeln.|Streu
+spread|ausbreiten|/ˈaʊ̯sbʁaɪ̯tn̩/|Lass uns die Decke hier ausbreiten.|ausbreiten
+grill|grillen|/ˈɡʁɪlən/|Wir haben Fisch über dem Feuer gegrillt.|gegrillt
+chop|hacken|/ˈhakn̩/|Hack die Zwiebel fein.|Hack
+serve|servieren|/zɛʁˈviːʁən/|Das Abendessen wird um sieben serviert.|serviert
+decorate|schmücken|/ˈʃmʏkn̩/|Lass uns den Weihnachtsbaum schmücken!|schmücken
+harvest|ernten|/ˈɛʁntn̩/|Im Herbst ernten wir den Reis.|ernten
+hunt|jagen|/ˈjaːɡn̩/|Katzen jagen Mäuse.|jagen
+escape|entkommen|/ɛntˈkɔmən/|Der Vogel ist aus dem Käfig entkommen.|entkommen
+attack|angreifen|/ˈanɡʁaɪ̯fn̩/|Der Hai hat den Fisch angegriffen.|angegriffen
+wink|zwinkern|/ˈt͡svɪŋkɐn/|Sie hat mir zugezwinkert.|zugezwinkert
+shrug|mit den Schultern zucken|/ˈʃʊltɐn ˈt͡sʊkn̩/|Er zuckte mit den Schultern und sagte: „Keine Ahnung.“|zuckte mit den Schultern
+stare|anstarren|/ˈanʃtaʁən/|Starr die Leute nicht an.|Starr
+peek|gucken|/ˈɡʊkn̩/|Nicht gucken!|gucken
+sniff|schnüffeln|/ˈʃnʏfl̩n/|Der Hund schnüffelt an der Tasche.|schnüffelt
+grab|packen|/ˈpakn̩/|Pack meine Hand!|Pack
+toss|zuwerfen|/ˈt͡suːvɛʁfn̩/|Wirf mir die Schlüssel zu.|Wirf
+sort|trennen|/ˈtʁɛnən/|Trenn bitte den Müll.|Trenn
+untie|aufknoten|/ˈaʊ̯fˌknoːtn̩/|Kannst du diesen Knoten aufknoten?|aufknoten
+unpack|auspacken|/ˈaʊ̯spakn̩/|Ich habe noch nicht ausgepackt.|ausgepackt
+wander|bummeln|/ˈbʊml̩n/|Wir sind durch die Altstadt gebummelt.|gebummelt
+gather|sich versammeln|/fɛɐ̯ˈzaml̩n/|Alle haben sich um das Feuer versammelt.|versammelt
+hatch|schlüpfen|/ˈʃlʏp͡fn̩/|Heute Morgen sind die Küken geschlüpft.|geschlüpft
+crooked|schief|/ʃiːf/|Das Bild hängt schief.|schief
+spotted|gepunktet|/ɡəˈpʊŋktət/|Sie trägt ein gepunktetes Kleid.|gepunktetes
+dull|langweilig|/ˈlaŋvaɪ̯lɪç/|Die Besprechung war lang und langweilig.|langweilig
+silent|still|/ʃtɪl/|Der Wald war still.|still
+upset|aufgewühlt|/ˈaʊ̯fɡəvyːlt/|Sie war wegen der Nachricht aufgewühlt.|aufgewühlt
+grateful|dankbar|/ˈdaŋkbaːɐ̯/|Ich bin dir für deine Hilfe dankbar.|dankbar
+embarrassed|peinlich|/ˈpaɪ̯nlɪç/|Das war mir so peinlich.|peinlich
+confused|verwirrt|/fɛɐ̯ˈvɪʁt/|Ich bin verwirrt. Kannst du das noch mal erklären?|verwirrt
+disappointed|enttäuscht|/ɛntˈtɔɪ̯ʃt/|Er war vom Ergebnis enttäuscht.|enttäuscht
+relieved|erleichtert|/ɛɐ̯ˈlaɪ̯çtɐt/|Ich bin erleichtert, das zu hören.|erleichtert
+annoyed|genervt|/ɡəˈnɛʁft/|Ich bin genervt, wenn Leute zu spät kommen.|genervt
+shocked|schockiert|/ʃɔˈkiːɐ̯t/|Wir waren über die Nachricht schockiert.|schockiert
+fake|gefälscht|/ɡəˈfɛlʃt/|Diese Tasche ist gefälscht.|gefälscht
+elderly|älter|/ˈɛltɐ/|Bitte überlasst älteren Menschen euren Platz.|älteren
+hollow|hohl|/hoːl/|Dieser Baum ist innen hohl.|hohl
+starving|einen Bärenhunger haben|/ˈbɛːʁənˌhʊŋɐ/|Ich habe einen Bärenhunger! Lass uns essen.|Bärenhunger
+rough|rau|/ʁaʊ̯/|Die Wand fühlt sich rau an.|rau
+smelly|stinken|/ˈʃtɪŋkn̩/|Diese Socken stinken!|stinken
+tight|eng|/ɛŋ/|Diese Schuhe sind zu eng.|eng
+plain|einfarbig|/ˈaɪ̯nfaʁbɪç/|Ich mag einfarbige T-Shirts.|einfarbige
+sadly|traurig|/ˈtʁaʊ̯ʁɪç/|Der Hund hat mich traurig angesehen.|traurig
+angrily|wütend|/ˈvyːtn̩t/|Er hat wütend geschrien.|wütend
+politely|höflich|/ˈhøːflɪç/|Sie hat höflich geantwortet.|höflich
+proudly|stolz|/ʃtɔlt͡s/|Er hat uns stolz seine Medaille gezeigt.|stolz
+tightly|fest|/fɛst/|Halt meine Hand fest.|fest
+deeply|tief|/tiːf/|Das Baby schläft tief und fest.|tief
+regularly|regelmäßig|/ˈʁeːɡl̩ˌmɛːsɪç/|Ich mache regelmäßig Sport.|regelmäßig
+seriously|ernsthaft|/ˈɛʁnsthaft/|Hör bitte ernsthaft zu.|ernsthaft
+hardly|kaum|/kaʊ̯m/|Letzte Nacht konnte ich kaum schlafen.|kaum
+unfortunately|leider|/ˈlaɪ̯dɐ/|Leider war der Laden geschlossen.|Leider

@@ -898,3 +898,103 @@ badly|male|/ˈmaːle/|Canto male.|male
 nearly|per poco|/per ˈpɔːko/|Per poco non perdevo il treno.|Per poco
 secretly|di nascosto|/di nasˈkosto/|Ha mangiato la torta di nascosto.|di nascosto
 neatly|in modo ordinato|/in ˈmɔːdo ordiˈnaːto/|Scrivi in modo ordinato, per favore.|ordinato
+gym|la palestra|/paˈlɛstra/|Dopo il lavoro vado in palestra.|palestra
+pool|la piscina|/piʃˈʃiːna/|I bambini nuotano in piscina.|piscina
+theater|il teatro|/teˈaːtro/|Ci vediamo davanti al teatro.|teatro
+bakery|il panificio|/paniˈfiːtʃo/|Il panificio ha un profumo meraviglioso.|panificio
+pharmacy|la farmacia|/farmaˈtʃiːa/|Ho comprato le medicine in farmacia.|farmacia
+playground|il parco giochi|/ˈparko ˈdʒɔːki/|I bambini giocano al parco giochi.|parco giochi
+bus stop|la fermata dell'autobus|/ferˈmaːta dellˈautobus/|Sto aspettando alla fermata dell'autobus.|fermata dell'autobus
+port|il porto|/ˈpɔrto/|Nel porto ci sono molte navi.|porto
+tunnel|la galleria|/ɡalleˈriːa/|Il treno è entrato in una galleria.|galleria
+classroom|l'aula|/ˈaula/|La nostra aula è al primo piano.|aula
+bell|la campanella|/kampaˈnɛlla/|Sta suonando la campanella della scuola.|campanella
+rope|la corda|/ˈkɔrda/|Tieniti alla corda.|corda
+ribbon|il nastro|/ˈnastro/|Si è legata un nastro rosso nei capelli.|nastro
+necklace|la collana|/kolˈlaːna/|Questa collana è un regalo di mia madre.|collana
+belt|la cintura|/tʃinˈtuːra/|Allaccia la cintura di sicurezza.|cintura
+boots|gli stivali|/stiˈvaːli/|Mettiti gli stivali. Piove.|stivali
+pajamas|il pigiama|/piˈdʒaːma/|Mettiti il pigiama.|pigiama
+backpack|lo zaino|/ˈdzaino/|Il mio zaino è molto pesante.|zaino
+tissue|il fazzoletto|/fattsoˈletto/|Hai un fazzoletto?|fazzoletto
+battery|la batteria|/batteˈriːa/|Il telefono ha poca batteria.|batteria
+garlic|l'aglio|/ˈaʎʎo/|In questo piatto c'è molto aglio.|aglio
+cabbage|il cavolo|/ˈkaːvolo/|Taglia il cavolo a pezzetti.|cavolo
+pumpkin|la zucca|/ˈtsukka/|Abbiamo fatto la zuppa di zucca.|zucca
+cherry|la ciliegia|/tʃiˈljɛːdʒa/|Queste ciliegie sono molto dolci.|ciliegie
+pineapple|l'ananas|/ˈaːnanas/|Adoro l'ananas fresco.|ananas
+beans|i fagioli|/faˈdʒɔːli/|Non mi piacciono i fagioli.|fagioli
+toast|il pane tostato|/ˈpaːne tosˈtaːto/|A colazione mangio pane tostato.|pane tostato
+yogurt|lo yogurt|/ˈjɔːɡurt/|Mangio lo yogurt ogni mattina.|yogurt
+candy|le caramelle|/karaˈmɛlle/|Non mangiare troppe caramelle.|caramelle
+dessert|il dolce|/ˈdoltʃe/|Cosa c'è per dolce?|dolce
+parrot|il pappagallo|/pappaˈɡallo/|Il pappagallo sa dire «ciao».|pappagallo
+eagle|l'aquila|/ˈaːkwila/|Un'aquila vola alta nel cielo.|aquila
+swan|il cigno|/ˈtʃiɲɲo/|Due cigni nuotano sul lago.|cigni
+bat|il pipistrello|/pipisˈtrɛllo/|I pipistrelli dormono di giorno.|pipistrelli
+wolf|il lupo|/ˈluːpo/|Il lupo ulula alla luna.|lupo
+zebra|la zebra|/ˈdzɛːbra/|Le zebre hanno strisce bianche e nere.|zebre
+giraffe|la giraffa|/dʒiˈraffa/|La giraffa mangia le foglie.|giraffa
+koala|il koala|/koˈaːla/|Il koala dorme sull'albero.|koala
+jellyfish|la medusa|/meˈduːza/|In mare ci sono le meduse.|meduse
+snail|la lumaca|/luˈmaːka/|C'è una lumaca sulla foglia.|lumaca
+tear|strappare|/strapˈpaːre/|Non strappare la carta.|strappare
+bury|seppellire|/seppelˈliːre/|Il cane ha seppellito un osso in giardino.|seppellito
+nap|fare un pisolino|/ˈfaːre un pizoˈliːno/|Mio nonno fa un pisolino dopo pranzo.|pisolino
+shave|radersi|/ˈraːdersi/|Mio padre si rade ogni mattina.|rade
+sweat|sudare|/suˈdaːre/|D'estate sudo molto.|sudo
+tap|dare un colpetto|/ˈdaːre un kolˈpetto/|Qualcuno mi ha dato un colpetto sulla spalla.|colpetto
+press|premere|/ˈprɛːmere/|Premi questo pulsante per iniziare.|Premi
+sprinkle|spolverare|/spolveˈraːre/|Spolvera un po' di formaggio sulla pasta.|Spolvera
+spread|stendere|/ˈstɛndere/|Stendiamo la tovaglia qui.|Stendiamo
+grill|grigliare|/ɡriʎˈʎaːre/|Abbiamo grigliato il pesce sul fuoco.|grigliato
+chop|tritare|/triˈtaːre/|Trita finemente la cipolla.|Trita
+serve|servire|/serˈviːre/|La cena è servita alle sette.|servita
+decorate|decorare|/dekoˈraːre/|Decoriamo l'albero di Natale!|Decoriamo
+harvest|raccogliere|/rakˈkɔʎʎere/|In autunno raccogliamo il riso.|raccogliamo
+hunt|cacciare|/katˈtʃaːre/|I gatti cacciano i topi.|cacciano
+escape|scappare|/skapˈpaːre/|L'uccellino è scappato dalla gabbia.|scappato
+attack|attaccare|/attakˈkaːre/|Lo squalo ha attaccato il pesce.|attaccato
+wink|fare l'occhiolino|/ˈfaːre lokkjoˈliːno/|Mi ha fatto l'occhiolino.|occhiolino
+shrug|alzare le spalle|/alˈtsaːre le ˈspalle/|Ha alzato le spalle e ha detto: «Non lo so».|alzato le spalle
+stare|fissare|/fisˈsaːre/|Non fissare le persone.|fissare
+peek|sbirciare|/zbirˈtʃaːre/|Non sbirciare!|sbirciare
+sniff|annusare|/annuˈzaːre/|Il cane sta annusando la borsa.|annusando
+grab|afferrare|/afferˈraːre/|Afferra la mia mano!|Afferra
+toss|lanciare|/lanˈtʃaːre/|Lanciami le chiavi.|Lanciami
+sort|separare|/sepaˈraːre/|Separa i rifiuti, per favore.|Separa
+untie|sciogliere|/ˈʃɔʎʎere/|Riesci a sciogliere questo nodo?|sciogliere
+unpack|disfare la valigia|/disˈfaːre la vaˈliːdʒa/|Non ho ancora disfatto la valigia.|disfatto la valigia
+wander|passeggiare|/passedˈdʒaːre/|Abbiamo passeggiato per il centro storico.|passeggiato
+gather|radunarsi|/raduˈnarsi/|Tutti si sono radunati intorno al fuoco.|radunati
+hatch|schiudersi|/ˈskjuːdersi/|Stamattina le uova si sono schiuse.|schiuse
+crooked|storto|/ˈstɔrto/|Il quadro è storto.|storto
+spotted|a pois|/a ˈpwa/|Lei indossa un vestito a pois.|a pois
+dull|noioso|/noˈjoːzo/|La riunione è stata lunga e noiosa.|noiosa
+silent|silenzioso|/silenˈtsjoːzo/|Il bosco era silenzioso.|silenzioso
+upset|turbato|/turˈbaːto/|Era turbata per la notizia.|turbata
+grateful|grato|/ˈɡraːto/|Ti sono grato per il tuo aiuto.|grato
+embarrassed|imbarazzato|/imbaratˈtsaːto/|Ero così imbarazzato.|imbarazzato
+confused|confuso|/konˈfuːzo/|Sono confuso. Puoi spiegarlo di nuovo?|confuso
+disappointed|deluso|/deˈluːzo/|Era deluso dal risultato.|deluso
+relieved|sollevato|/solleˈvaːto/|Sono sollevato di sentirlo.|sollevato
+annoyed|infastidito|/infastiˈdiːto/|Mi sento infastidito quando la gente arriva in ritardo.|infastidito
+shocked|scioccato|/ʃokˈkaːto/|Siamo rimasti scioccati dalla notizia.|scioccati
+fake|falso|/ˈfalso/|Questa borsa è falsa.|falsa
+elderly|anziano|/anˈtsjaːno/|Cedi il posto alle persone anziane.|anziane
+hollow|cavo|/ˈkaːvo/|Questo albero è cavo dentro.|cavo
+starving|morire di fame|/moˈriːre di ˈfaːme/|Muoio di fame! Andiamo a mangiare.|Muoio di fame
+rough|ruvido|/ˈruːvido/|Il muro è ruvido.|ruvido
+smelly|puzzolente|/puttsoˈlɛnte/|Questi calzini sono puzzolenti!|puzzolenti
+tight|stretto|/ˈstretto/|Queste scarpe sono troppo strette.|strette
+plain|in tinta unita|/in ˈtinta uˈniːta/|Mi piacciono le magliette in tinta unita.|in tinta unita
+sadly|tristemente|/tristeˈmente/|Il cane mi ha guardato tristemente.|tristemente
+angrily|con rabbia|/kon ˈrabbja/|Ha gridato con rabbia.|con rabbia
+politely|educatamente|/edukataˈmente/|Lei ha risposto educatamente.|educatamente
+proudly|con orgoglio|/kon orˈɡoʎʎo/|Ci ha mostrato con orgoglio la sua medaglia.|con orgoglio
+tightly|forte|/ˈfɔrte/|Tienimi forte la mano.|forte
+deeply|profondamente|/profondaˈmente/|Il bambino dorme profondamente.|profondamente
+regularly|regolarmente|/reɡolarˈmente/|Faccio sport regolarmente.|regolarmente
+seriously|seriamente|/serjaˈmente/|Ascolta seriamente, per favore.|seriamente
+hardly|a malapena|/a malaˈpeːna/|Stanotte ho dormito a malapena.|a malapena
+unfortunately|purtroppo|/purˈtrɔppo/|Purtroppo il negozio era chiuso.|Purtroppo

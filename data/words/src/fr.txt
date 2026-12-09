@@ -898,3 +898,103 @@ badly|mal|/mal/|Je chante mal.|mal
 nearly|faillir|/fa.jiʁ/|J'ai failli rater le train.|failli
 secretly|en cachette|/ɑ̃ ka.ʃɛt/|Il a mangé le gâteau en cachette.|en cachette
 neatly|proprement|/pʁɔ.pʁə.mɑ̃/|Écris proprement, s'il te plaît.|proprement
+gym|la salle de sport|/sal də spɔʁ/|Je vais à la salle de sport après le travail.|salle de sport
+pool|la piscine|/pi.sin/|Les enfants nagent dans la piscine.|piscine
+theater|le théâtre|/te.ɑtʁ/|Retrouvons-nous devant le théâtre.|théâtre
+bakery|la boulangerie|/bu.lɑ̃ʒ.ʁi/|La boulangerie sent tellement bon.|boulangerie
+pharmacy|la pharmacie|/faʁ.ma.si/|J'ai acheté des médicaments à la pharmacie.|pharmacie
+playground|l'aire de jeux|/ɛʁ də ʒø/|Les enfants jouent sur l'aire de jeux.|aire de jeux
+bus stop|l'arrêt de bus|/a.ʁɛ də bys/|J'attends à l'arrêt de bus.|arrêt de bus
+port|le port|/pɔʁ/|Il y a beaucoup de bateaux dans le port.|port
+tunnel|le tunnel|/ty.nɛl/|Le train est entré dans un tunnel.|tunnel
+classroom|la salle de classe|/sal də klas/|Notre salle de classe est au premier étage.|salle de classe
+bell|la sonnerie|/sɔn.ʁi/|La sonnerie de l'école retentit.|sonnerie
+rope|la corde|/kɔʁd/|Tiens-toi à la corde.|corde
+ribbon|le ruban|/ʁy.bɑ̃/|Elle a noué un ruban rouge dans ses cheveux.|ruban
+necklace|le collier|/kɔ.lje/|Ce collier est un cadeau de ma mère.|collier
+belt|la ceinture|/sɛ̃.tyʁ/|Attachez votre ceinture de sécurité.|ceinture
+boots|les bottes|/bɔt/|Mets tes bottes. Il pleut.|bottes
+pajamas|le pyjama|/pi.ʒa.ma/|Mets ton pyjama.|pyjama
+backpack|le sac à dos|/sak a do/|Mon sac à dos est très lourd.|sac à dos
+tissue|le mouchoir|/mu.ʃwaʁ/|Tu as un mouchoir ?|mouchoir
+battery|la batterie|/ba.tʁi/|Mon téléphone n'a presque plus de batterie.|batterie
+garlic|l'ail|/aj/|Ce plat contient beaucoup d'ail.|ail
+cabbage|le chou|/ʃu/|Coupe le chou en petits morceaux.|chou
+pumpkin|la citrouille|/si.tʁuj/|Nous avons fait une soupe de citrouille.|citrouille
+cherry|la cerise|/sə.ʁiz/|Ces cerises sont très sucrées.|cerises
+pineapple|l'ananas|/a.na.nas/|J'adore l'ananas frais.|ananas
+beans|les haricots|/a.ʁi.ko/|Je n'aime pas les haricots.|haricots
+toast|le pain grillé|/pɛ̃ ɡʁi.je/|Je mange du pain grillé au petit-déjeuner.|pain grillé
+yogurt|le yaourt|/ja.uʁt/|Je mange un yaourt tous les matins.|yaourt
+candy|les bonbons|/bɔ̃.bɔ̃/|Ne mange pas trop de bonbons.|bonbons
+dessert|le dessert|/de.sɛʁ/|Qu'est-ce qu'il y a comme dessert ?|dessert
+parrot|le perroquet|/pɛ.ʁɔ.kɛ/|Le perroquet sait dire « bonjour ».|perroquet
+eagle|l'aigle|/ɛɡl/|Un aigle vole haut dans le ciel.|aigle
+swan|le cygne|/siɲ/|Deux cygnes nagent sur le lac.|cygnes
+bat|la chauve-souris|/ʃov.su.ʁi/|Les chauves-souris dorment le jour.|chauves-souris
+wolf|le loup|/lu/|Le loup hurle à la lune.|loup
+zebra|le zèbre|/zɛbʁ/|Les zèbres ont des rayures noires et blanches.|zèbres
+giraffe|la girafe|/ʒi.ʁaf/|La girafe mange des feuilles.|girafe
+koala|le koala|/kɔ.a.la/|Le koala dort dans l'arbre.|koala
+jellyfish|la méduse|/me.dyz/|Il y a des méduses dans la mer.|méduses
+snail|l'escargot|/ɛs.kaʁ.ɡo/|Il y a un escargot sur la feuille.|escargot
+tear|déchirer|/de.ʃi.ʁe/|Ne déchire pas le papier.|déchire
+bury|enterrer|/ɑ̃.te.ʁe/|Le chien a enterré un os dans le jardin.|enterré
+nap|faire la sieste|/fɛʁ la sjɛst/|Mon grand-père fait la sieste après le déjeuner.|sieste
+shave|se raser|/sə ʁa.ze/|Mon père se rase tous les matins.|rase
+sweat|transpirer|/tʁɑ̃s.pi.ʁe/|Je transpire beaucoup en été.|transpire
+tap|tapoter|/ta.pɔ.te/|Quelqu'un m'a tapé sur l'épaule.|tapé
+press|appuyer|/a.pɥi.je/|Appuie sur ce bouton pour commencer.|Appuie
+sprinkle|saupoudrer|/so.pu.dʁe/|Saupoudre un peu de fromage sur les pâtes.|Saupoudre
+spread|étendre|/e.tɑ̃dʁ/|Étendons la nappe ici.|Étendons
+grill|griller|/ɡʁi.je/|Nous avons grillé du poisson sur le feu.|grillé
+chop|hacher|/a.ʃe/|Hache finement l'oignon.|Hache
+serve|servir|/sɛʁ.viʁ/|Le dîner est servi à sept heures.|servi
+decorate|décorer|/de.kɔ.ʁe/|Décorons le sapin de Noël !|Décorons
+harvest|récolter|/ʁe.kɔl.te/|Nous récoltons le riz en automne.|récoltons
+hunt|chasser|/ʃa.se/|Les chats chassent les souris.|chassent
+escape|s'échapper|/se.ʃa.pe/|L'oiseau s'est échappé de sa cage.|échappé
+attack|attaquer|/a.ta.ke/|Le requin a attaqué le poisson.|attaqué
+wink|faire un clin d'œil|/fɛʁ œ̃ klɛ̃ dœj/|Elle m'a fait un clin d'œil.|clin d'œil
+shrug|hausser les épaules|/o.se le ze.pol/|Il a haussé les épaules et a dit : « Je ne sais pas. »|haussé les épaules
+stare|fixer|/fik.se/|Ne fixe pas les gens.|fixe
+peek|regarder en cachette|/ʁə.ɡaʁ.de ɑ̃ ka.ʃɛt/|On ne regarde pas en cachette !|en cachette
+sniff|renifler|/ʁə.ni.fle/|Le chien renifle le sac.|renifle
+grab|attraper|/a.tʁa.pe/|Attrape ma main !|Attrape
+toss|lancer|/lɑ̃.se/|Lance-moi les clés.|Lance
+sort|trier|/tʁi.je/|Trie les déchets, s'il te plaît.|Trie
+untie|dénouer|/de.nwe/|Tu peux dénouer ce nœud ?|dénouer
+unpack|défaire sa valise|/de.fɛʁ sa va.liz/|Je n'ai pas encore défait ma valise.|défait ma valise
+wander|flâner|/flɑ.ne/|Nous avons flâné dans la vieille ville.|flâné
+gather|se rassembler|/sə ʁa.sɑ̃.ble/|Tout le monde s'est rassemblé autour du feu.|rassemblé
+hatch|éclore|/e.klɔʁ/|Les œufs ont éclos ce matin.|éclos
+crooked|de travers|/də tʁa.vɛʁ/|Le tableau est de travers.|de travers
+spotted|à pois|/a pwa/|Elle porte une robe à pois.|à pois
+dull|ennuyeux|/ɑ̃.nɥi.jø/|La réunion était longue et ennuyeuse.|ennuyeuse
+silent|silencieux|/si.lɑ̃.sjø/|La forêt était silencieuse.|silencieuse
+upset|bouleversé|/bul.vɛʁ.se/|Elle était bouleversée par la nouvelle.|bouleversée
+grateful|reconnaissant|/ʁə.kɔ.nɛ.sɑ̃/|Je te suis reconnaissant pour ton aide.|reconnaissant
+embarrassed|gêné|/ʒe.ne/|J'étais tellement gêné.|gêné
+confused|perdu|/pɛʁ.dy/|Je suis perdu. Tu peux réexpliquer ?|perdu
+disappointed|déçu|/de.sy/|Il était déçu du résultat.|déçu
+relieved|soulagé|/su.la.ʒe/|Je suis soulagé d'entendre ça.|soulagé
+annoyed|agacé|/a.ɡa.se/|Je suis agacé quand les gens sont en retard.|agacé
+shocked|choqué|/ʃɔ.ke/|Nous avons été choqués par la nouvelle.|choqués
+fake|faux|/fo/|Ce sac est faux.|faux
+elderly|âgé|/ɑ.ʒe/|Laissez votre place aux personnes âgées.|âgées
+hollow|creux|/kʁø/|Cet arbre est creux à l'intérieur.|creux
+starving|mourir de faim|/mu.ʁiʁ də fɛ̃/|Je meurs de faim ! Allons manger.|meurs de faim
+rough|rugueux|/ʁy.ɡø/|Le mur est rugueux.|rugueux
+smelly|puant|/pɥɑ̃/|Ces chaussettes sont puantes !|puantes
+tight|serré|/se.ʁe/|Ces chaussures sont trop serrées.|serrées
+plain|uni|/y.ni/|J'aime les t-shirts unis.|unis
+sadly|tristement|/tʁis.tə.mɑ̃/|Le chien m'a regardé tristement.|tristement
+angrily|avec colère|/a.vɛk kɔ.lɛʁ/|Il a crié avec colère.|avec colère
+politely|poliment|/pɔ.li.mɑ̃/|Elle a répondu poliment.|poliment
+proudly|fièrement|/fjɛʁ.mɑ̃/|Il nous a fièrement montré sa médaille.|fièrement
+tightly|fort|/fɔʁ/|Tiens-moi fort la main.|fort
+deeply|profondément|/pʁɔ.fɔ̃.de.mɑ̃/|Le bébé dort profondément.|profondément
+regularly|régulièrement|/ʁe.ɡy.ljɛʁ.mɑ̃/|Je fais du sport régulièrement.|régulièrement
+seriously|sérieusement|/se.ʁjøz.mɑ̃/|Écoute sérieusement, s'il te plaît.|sérieusement
+hardly|à peine|/a pɛn/|J'ai à peine dormi cette nuit.|à peine
+unfortunately|malheureusement|/ma.lœ.ʁøz.mɑ̃/|Malheureusement, le magasin était fermé.|Malheureusement
