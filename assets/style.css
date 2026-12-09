@@ -283,3 +283,14 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-miss img{width:64px;height:48px;border-radius:8px;border:1.5px solid var(--ink);flex:none}
 .v-pic{width:72px;padding:6px 8px!important}
 .v-pic img{width:64px;height:48px;border-radius:8px;border:1.5px solid var(--ink)}
+/* 例文 */
+.q-ex{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--paper);border-radius:14px;padding:12px 14px;margin:12px 0 0}
+.q-ex .say.sm{width:30px;height:30px;font-size:13px;margin:2px 0 0}
+.q-ex p{margin:0;font-family:var(--serif);font-size:1.08rem;font-weight:600;line-height:1.5}
+.q-ex p.q-ext{font-family:var(--sans);font-size:.86rem;font-weight:400;color:var(--sub);margin-top:2px}
+.q-miss li{align-items:flex-start}
+.q-mw p{margin:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.q-mw .say.sm{width:26px;height:26px;font-size:11px;margin:0}
+.q-mx{font-size:.84rem;color:var(--sub);margin-top:2px!important;font-family:var(--serif)}
+.v-ex{display:block;font-family:var(--serif);font-size:.88rem;margin-top:4px}
+.v-ext{display:block;font-size:.78rem;color:var(--sub)}

@@ -481,7 +481,7 @@ WORD_APP_TITLE = {"en": "英単語", "ko": "韓国語の単語", "zh": "中国�
 
 
 def load_wordsets():
-    """data/words/<言語>.tsv を読む。1行 = ことば<TAB>意味<TAB>品詞。# で始まる行は説明。"""
+    """data/words/<言語>.tsv を読む。1行 = ことば<TAB>意味<TAB>品詞<TAB>例文<TAB>例文の訳(例文は省略可)。# で始まる行は説明。"""
     sets, d = {}, os.path.join(ROOT, "data", "words")
     if not os.path.isdir(d):
         return sets
@@ -499,7 +499,10 @@ def load_wordsets():
             if parts[0] in seen:
                 raise SystemExit(f"data/words/{fn} {i}行目: 「{parts[0]}」が2回出てきます")
             seen.add(parts[0])
-            words.append({"w": parts[0], "m": parts[1], "p": parts[2]})
+            x = {"w": parts[0], "m": parts[1], "p": parts[2]}
+            if len(parts) >= 5 and parts[3].strip():
+                x["e"], x["t"] = parts[3].strip(), parts[4].strip()
+            words.append(x)
         if len(words) < 4:
             raise SystemExit(f"data/words/{fn}: 4語以上必要です")
         sets[key] = words
@@ -515,7 +518,8 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=S.getVoices().find(v=>v.lang.replace('_','-')===D.tts)||S.getVoices().find(v=>v.lang.startsWith(D.tts.slice(0,2)));if(v)u.voice=v;u.rate=.9;S.speak(u)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pic=(w,c='')=>`<img class="q-pic ${c}" src="${w.i}" alt="" width="400" height="300">`;
-const spk=t=>S?`<button class="say qbig" type="button" data-say="${esc(t)}" data-lang="${D.tts}" aria-label="読み上げる">🔊</button>`:'';
+const exs=(w,c='')=>w.e?`<div class="q-ex ${c}">${spk(w.e,'sm')}<div><p lang="${D.tts}">${esc(w.e)}</p><p class="q-ext">${esc(w.t)}</p></div></div>`:'';
+const spk=(t,k='qbig')=>S?`<button class="say ${k}" type="button" data-say="${esc(t)}" data-lang="${D.tts}" aria-label="読み上げる">🔊</button>`:'';
 W.forEach(w=>{const im=new Image();im.src=w.i});
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
@@ -543,11 +547,11 @@ app.querySelectorAll('.q-opts button').forEach(b=>b.onclick=()=>{const good=b.da
 if(good){st.ok++;mem[w.w]=(mem[w.w]||0)+1}else{b.classList.add('ng');st.miss.push(w);mem[w.w]=0}save(mem);
 say(w.w);
 const showPic=st.mode==='fx'||st.mode==='ear';
-app.querySelector('.q-next').innerHTML=`${showPic?pic(w,'ans'):''}<p class="q-ans ${good?'g':'b'}">${good?'正解！':'ざんねん'}　<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)} ${spk(w.w)}</p><button type="button" class="q-go">${st.i+1<st.list.length?'次の問題 →':'結果を見る'}</button>`;
+app.querySelector('.q-next').innerHTML=`${showPic?pic(w,'ans'):''}<p class="q-ans ${good?'g':'b'}">${good?'正解！':'ざんねん'}　<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)} ${spk(w.w)}</p>${exs(w)}<button type="button" class="q-go">${st.i+1<st.list.length?'次の問題 →':'結果を見る'}</button>`;
 app.querySelector('.q-next .q-go').onclick=()=>{st.i++;st.i<st.list.length?q():done()};app.querySelector('.q-next .q-go').focus({preventScroll:true})})}
 function done(){const n=st.list.length,p=Math.round(st.ok/n*100);const msg=p===100?'パーフェクト！':p>=80?'よくできました！':p>=50?'あと少し！':'くり返すほど、覚えられます。';
 app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${st.ok}</b> / ${n}</p><p class="q-msg">${msg}</p>
-${st.miss.length?`<p class="q-lbl">まちがえた単語</p><ul class="q-miss">${st.miss.map(w=>`<li><img src="${w.i}" alt="" width="64" height="48">${spk(w.w)}<b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></li>`).join('')}</ul><button class="q-go" type="button" id="again">まちがえた単語だけもう一度</button>`:''}
+${st.miss.length?`<p class="q-lbl">まちがえた単語</p><ul class="q-miss">${st.miss.map(w=>`<li><img src="${w.i}" alt="" width="64" height="48"><div class="q-mw"><p>${spk(w.w,'sm')}<b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p>${w.e?`<p class="q-mx" lang="${D.tts}">${esc(w.e)}</p>`:''}</div></li>`).join('')}</ul><button class="q-go" type="button" id="again">まちがえた単語だけもう一度</button>`:''}
 <button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">同じ単語に2回続けて正解すると「覚えた」になります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
 const a=$('#again');if(a)a.onclick=()=>start(shuf(st.miss),st.mode);$('#back').onclick=home}
 home()})();
@@ -560,9 +564,9 @@ def word_app_page(key, words):
     name = WORD_APP_TITLE[key]
     data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS}, ensure_ascii=False).replace("</", "<\\/")
     title = f"{name}{len(words)}の四択クイズ"
-    lists = "".join(f'<tr><td class="v-pic"><img src="{w["i"]}" alt="" width="64" height="48" loading="lazy"></td><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    lists = "".join(f'<tr><td class="v-pic"><img src="{w["i"]}" alt="" width="64" height="48" loading="lazy"></td><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}<span class="v-ex" lang="{code}">{esc(w.get("e", ""))}</span><span class="v-ext">{esc(w.get("t", ""))}</span></td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>基本の{name}を{len(words)}語。全部の単語にイラストつき。4つの中から選ぶだけで、絵を見て答える・聞いて答えるモードもあります。</p></div></section>
+<p>基本の{name}を{len(words)}語。全部の単語にイラストと例文つき。4つの中から選ぶだけで、絵を見て答える・聞いて答えるモードもあります。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
 <details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th></th><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
