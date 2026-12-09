@@ -698,3 +698,103 @@ immediately|바로|baro|바로 다시 전화해 주세요.|바로
 definitely|꼭|kkok|꼭 갈게요.|꼭
 exactly|정각|jeonggak|정각 세 시예요.|정각
 luckily|다행히|dahaenghi|다행히 비가 안 왔어요.|다행히
+cheek|볼|bol|아기 볼이 빨개요.|볼이
+lip|입술|ipsul|겨울에는 입술이 말라요.|입술
+thumb|엄지|eomji|그가 나에게 엄지를 치켜세웠어요.|엄지
+beard|수염|suyeom|아버지는 수염이 길어요.|수염
+blanket|담요|damyo|담요 하나 더 주시겠어요?|담요
+curtain|커튼|keoteun|커튼 좀 쳐 주세요.|커튼
+shelf|선반|seonban|책을 선반에 올려놔.|선반
+drawer|서랍|seorap|가위는 서랍에 있어요.|서랍
+fridge|냉장고|naengjanggo|냉장고에 우유가 있어.|냉장고
+trash|쓰레기|sseuregi|쓰레기 좀 버려 주세요.|쓰레기
+homework|숙제|sukje|숙제 다 했어?|숙제
+test|시험|siheom|내일 수학 시험이 있어요.|시험
+eraser|지우개|jiugae|지우개 좀 빌려도 돼?|지우개
+ruler|자|ja|자로 선을 그어.|자로
+notebook|공책|gongchaek|공책에 적어.|공책
+pencil|연필|yeonpil|연필을 사용해 주세요.|연필
+sunrise|해돋이|haedoji|산에서 해돋이를 봤어요.|해돋이
+sunset|노을|noeul|오늘 노을이 예뻐요.|노을
+field|들판|deulpan|소들이 들판에 있어요.|들판
+cave|동굴|donggul|이 동굴에는 박쥐가 살아요.|동굴
+waterfall|폭포|pokpo|그 폭포는 아주 높아요.|폭포
+taxi|택시|taeksi|택시 타자.|택시
+ship|배|bae|배가 항구를 떠나고 있어요.|배가
+truck|트럭|teureok|밖에 큰 트럭이 서 있어요.|트럭
+boat|보트|boteu|호수에서 보트를 저었어요.|보트
+salad|샐러드|saelleodeu|샐러드 주세요.|샐러드
+popcorn|팝콘|papkon|팝콘 먹으면서 영화 보자.|팝콘
+lemon|레몬|remon|이 레몬은 아주 시어요.|레몬
+watermelon|수박|subak|바닷가에서 수박을 먹었어요.|수박
+corn|옥수수|oksusu|구운 옥수수는 맛있어요.|옥수수
+mushroom|버섯|beoseot|저는 버섯을 안 좋아해요.|버섯
+deer|사슴|saseum|나라에는 사슴이 많아요.|사슴
+fox|여우|yeou|여우가 길을 가로질러 뛰어갔어요.|여우
+panda|판다|panda|판다가 대나무를 먹고 있어요.|판다
+penguin|펭귄|penggwin|펭귄은 날 수 없어요.|펭귄
+shark|상어|sangeo|수족관에서 상어를 봤어요.|상어
+ant|개미|gaemi|개미들이 설탕을 나르고 있어요.|개미
+passport|여권|yeogwon|여권 잊지 마.|여권
+suitcase|여행 가방|yeohaeng gabang|여행 가방이 너무 무거워요.|여행 가방
+flag|깃발|gitbal|깃발이 바람에 펄럭이고 있어요.|깃발
+marry|결혼하다|gyeolhonhada|두 사람은 작년에 결혼했어요.|결혼했어요
+hate|정말 싫다|jeongmal silta|줄 서서 기다리는 건 정말 싫어요.|정말 싫어요
+brush|닦다|dakda|자기 전에 이를 닦아.|닦아
+comb|빗다|bitda|그녀는 머리를 빗고 있어요.|빗고
+wipe|닦다|dakda|테이블 좀 닦아 주세요.|닦아
+squeeze|짜다|jjada|레몬을 짜.|짜
+stir|젓다|jeotda|수프를 천천히 저어.|저어
+measure|재다|jaeda|방 크기를 재 보자.|재
+weigh|무게를 달다|mugereul dalda|이 가방 무게 좀 달아 주세요.|무게
+bark|짖다|jitda|그 개는 밤에 짖어요.|짖어요
+crawl|기다|gida|아기가 기어 다니고 있어요.|기어
+hop|깡충깡충 뛰다|kkangchungkkangchung ttwida|토끼가 깡충깡충 뛰어갔어요.|깡충깡충
+spin|빙글빙글 돌다|binggeulbinggeul dolda|무용수가 빙글빙글 돌고 있어요.|빙글빙글
+bounce|튀다|twida|공이 높이 튀었어요.|튀었어요
+kneel|무릎을 꿇다|mureupeul kkulta|그는 무릎을 꿇고 청혼했어요.|무릎을 꿇고
+lean|기대다|gidaeda|문에 기대지 마.|기대지
+bend|구부리다|guburida|무릎을 구부려.|구부려
+shiver|떨다|tteolda|추워서 떨고 있어요.|떨고
+blink|눈을 깜빡이다|nuneul kkamppagida|눈을 깜빡이지 않도록 해 봐.|깜빡이지
+frown|얼굴을 찌푸리다|eolgureul jjipurida|왜 얼굴을 찌푸리고 있어?|찌푸리고
+giggle|킥킥거리다|kikkikgeorida|여자아이들이 킥킥거리고 있어요.|킥킥거리고
+scream|비명을 지르다|bimyeongeul jireuda|그녀는 거미를 보고 비명을 질렀어요.|비명을
+cough|기침하다|gichimhada|밤새 기침을 했어요.|기침을
+snore|코를 골다|koreul golda|아버지는 코를 크게 골아요.|코를
+imagine|상상하다|sangsanghada|네가 새라고 상상해 봐.|상상해
+notice|알아차리다|arachari da|표지판을 알아차리지 못했어요.|알아차리지
+prefer|더 좋아하다|deo joahada|저는 커피보다 차를 더 좋아해요.|더 좋아해요
+allow|허락하다|heorakada|여기는 개 출입이 허락되지 않아요.|허락되지
+refuse|거부하다|geobuhada|그는 채소 먹기를 거부했어요.|거부했어요
+apologize|사과하다|sagwahada|늦어서 사과드립니다.|사과드립니다
+pretty|예쁘다|yeppeuda|정말 예쁜 드레스네요!|예쁜
+handsome|잘생기다|jalsaenggida|그 왕자는 아주 잘생겼어요.|잘생겼어요
+curious|호기심이 많다|hogisimi manta|고양이는 호기심이 많은 동물이에요.|호기심이
+patient|참다|chamda|조금만 참아 주세요.|참아
+generous|인심이 좋다|insimi jota|삼촌은 인심이 아주 좋아요.|인심이
+creative|창의적이다|changuijeogida|아이들은 아주 창의적이에요.|창의적이에요
+careless|부주의하다|bujuuihada|그건 부주의한 실수였어요.|부주의한
+foggy|안개가 끼다|angaega kkida|오늘 아침은 안개가 짙어요.|안개가
+humid|습하다|seupada|도쿄의 여름은 아주 습해요.|습해요
+freezing|꽁꽁 얼 것 같다|kkongkkong eol geot gatda|밖은 꽁꽁 얼 것 같아!|꽁꽁
+shallow|얕다|yatda|여기 물은 얕아요.|얕아요
+steep|가파르다|gapareuda|이 언덕은 아주 가팔라요.|가팔라요
+fancy|고급스럽다|gogeupseureopda|고급스러운 레스토랑에서 식사했어요.|고급스러운
+cozy|아늑하다|aneukada|이 카페는 작고 아늑해요.|아늑해요
+tidy|깔끔하다|kkalkkeumhada|그녀의 방은 항상 깔끔해요.|깔끔해요
+dizzy|어지럽다|eojireopda|어지러워요.|어지러워요
+awful|최악이다|choeagida|날씨가 최악이었어요.|최악이었어요
+sore|쑤시다|ssusida|달리기를 해서 다리가 쑤셔요.|쑤셔요
+excellent|훌륭하다|hullyunghada|영어가 훌륭하네요!|훌륭하네요
+loose|헐렁하다|heolleonghada|이 바지는 너무 헐렁해요.|헐렁해요
+actually|사실은|sasireun|사실은 거기 가 본 적이 없어요.|사실은
+especially|특히|teuki|과일을 정말 좋아하는데 특히 사과를 좋아해요.|특히
+somewhere|어딘가에|eodinga-e|열쇠를 어딘가에 두고 왔어요.|어딘가에
+nowhere|어디에도|eodiedo|앉을 데가 어디에도 없어요.|어디에도
+anyway|그래도|geuraedo|비가 왔지만 그래도 나갔어요.|그래도
+instead|대신|daesin|차가 없어서 대신 커피를 마셨어요.|대신
+outdoors|밖에서|bakkeseo|밖에서 점심을 먹었어요.|밖에서
+overnight|밤사이|bamsai|밤사이 눈이 내렸어요.|밤사이
+apart|떨어져|tteoreojyeo|우리는 멀리 떨어져 살아요.|떨어져
+aloud|소리 내어|sori nae-eo|문장을 소리 내어 읽어 주세요.|소리 내어

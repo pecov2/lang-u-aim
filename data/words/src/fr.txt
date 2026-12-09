@@ -698,3 +698,103 @@ immediately|tout de suite|/tud.sɥit/|Rappelle-moi tout de suite, s'il te plaît
 definitely|sans faute|/sɑ̃ fot/|Je viendrai sans faute.|sans faute
 exactly|pile|/pil/|Il est trois heures pile.|pile
 luckily|heureusement|/ø.ʁøz.mɑ̃/|Heureusement, il n'a pas plu.|Heureusement
+cheek|la joue|/ʒu/|Le bébé a les joues rouges.|joues
+lip|la lèvre|/lɛvʁ/|En hiver, j'ai les lèvres sèches.|lèvres
+thumb|le pouce|/pus/|Il m'a levé le pouce.|pouce
+beard|la barbe|/baʁb/|Mon père a une longue barbe.|barbe
+blanket|la couverture|/ku.vɛʁ.tyʁ/|Je peux avoir une autre couverture ?|couverture
+curtain|le rideau|/ʁi.do/|Ferme les rideaux, s'il te plaît.|rideaux
+shelf|l'étagère|/e.ta.ʒɛʁ/|Mets les livres sur l'étagère.|étagère
+drawer|le tiroir|/ti.ʁwaʁ/|Les ciseaux sont dans le tiroir.|tiroir
+fridge|le frigo|/fʁi.ɡo/|Il y a du lait dans le frigo.|frigo
+trash|la poubelle|/pu.bɛl/|Sors la poubelle, s'il te plaît.|poubelle
+homework|les devoirs|/də.vwaʁ/|Tu as fini tes devoirs ?|devoirs
+test|le contrôle|/kɔ̃.tʁol/|J'ai un contrôle de maths demain.|contrôle
+eraser|la gomme|/ɡɔm/|Je peux emprunter ta gomme ?|gomme
+ruler|la règle|/ʁɛɡl/|Trace une ligne avec la règle.|règle
+notebook|le cahier|/ka.je/|Écris-le dans ton cahier.|cahier
+pencil|le crayon|/kʁɛ.jɔ̃/|Utilisez un crayon, s'il vous plaît.|crayon
+sunrise|le lever du soleil|/lə.ve dy sɔ.lɛj/|Nous avons regardé le lever du soleil depuis la montagne.|lever du soleil
+sunset|le coucher de soleil|/ku.ʃe də sɔ.lɛj/|Le coucher de soleil est magnifique aujourd'hui.|coucher de soleil
+field|le champ|/ʃɑ̃/|Les vaches sont dans le champ.|champ
+cave|la grotte|/ɡʁɔt/|Des chauves-souris vivent dans cette grotte.|grotte
+waterfall|la cascade|/kas.kad/|La cascade est très haute.|cascade
+taxi|le taxi|/tak.si/|Prenons un taxi.|taxi
+ship|le bateau|/ba.to/|Le bateau quitte le port.|bateau
+truck|le camion|/ka.mjɔ̃/|Un gros camion est garé dehors.|camion
+boat|la barque|/baʁk/|Nous avons ramé en barque sur le lac.|barque
+salad|la salade|/sa.lad/|Je vais prendre une salade, s'il vous plaît.|salade
+popcorn|le pop-corn|/pɔp.kɔʁn/|Mangeons du pop-corn devant un film.|pop-corn
+lemon|le citron|/si.tʁɔ̃/|Ce citron est très acide.|citron
+watermelon|la pastèque|/pas.tɛk/|Nous avons mangé de la pastèque à la plage.|pastèque
+corn|le maïs|/ma.is/|Le maïs grillé, c'est délicieux.|maïs
+mushroom|le champignon|/ʃɑ̃.pi.ɲɔ̃/|Je n'aime pas les champignons.|champignons
+deer|le cerf|/sɛʁ/|Il y a beaucoup de cerfs à Nara.|cerfs
+fox|le renard|/ʁə.naʁ/|Un renard a traversé la route en courant.|renard
+panda|le panda|/pɑ̃.da/|Le panda mange du bambou.|panda
+penguin|le manchot|/mɑ̃.ʃo/|Les manchots ne savent pas voler.|manchots
+shark|le requin|/ʁə.kɛ̃/|J'ai vu un requin à l'aquarium.|requin
+ant|la fourmi|/fuʁ.mi/|Les fourmis transportent du sucre.|fourmis
+passport|le passeport|/pas.pɔʁ/|N'oublie pas ton passeport.|passeport
+suitcase|la valise|/va.liz/|Ma valise est trop lourde.|valise
+flag|le drapeau|/dʁa.po/|Le drapeau flotte au vent.|drapeau
+marry|se marier|/sə ma.ʁje/|Ils se sont mariés l'année dernière.|mariés
+hate|détester|/de.tɛs.te/|Je déteste faire la queue.|déteste
+brush|se brosser|/sə bʁɔ.se/|Brosse-toi les dents avant de dormir.|Brosse
+comb|se peigner|/sə pe.ɲe/|Elle se peigne les cheveux.|peigne
+wipe|essuyer|/e.sɥi.je/|Essuie la table, s'il te plaît.|Essuie
+squeeze|presser|/pʁɛ.se/|Presse le citron.|Presse
+stir|remuer|/ʁə.mɥe/|Remue la soupe lentement.|Remue
+measure|mesurer|/mə.zy.ʁe/|Mesurons la pièce.|Mesurons
+weigh|peser|/pə.ze/|Pesez ce sac, s'il vous plaît.|Pesez
+bark|aboyer|/a.bwa.je/|Le chien aboie la nuit.|aboie
+crawl|marcher à quatre pattes|/maʁ.ʃe a katʁ pat/|Le bébé marche à quatre pattes.|à quatre pattes
+hop|sautiller|/so.ti.je/|Le lapin est parti en sautillant.|sautillant
+spin|tourner|/tuʁ.ne/|La danseuse tourne sur elle-même.|tourne
+bounce|rebondir|/ʁə.bɔ̃.diʁ/|La balle a rebondi très haut.|rebondi
+kneel|s'agenouiller|/sa.ʒə.nu.je/|Il s'est agenouillé pour la demander en mariage.|agenouillé
+lean|s'appuyer|/sa.pɥi.je/|Ne t'appuie pas contre la porte.|appuie
+bend|plier|/pli.je/|Pliez les genoux.|Pliez
+shiver|grelotter|/ɡʁə.lɔ.te/|Je grelotte de froid.|grelotte
+blink|cligner des yeux|/kli.ɲe de zjø/|Essaie de ne pas cligner des yeux.|cligner des yeux
+frown|froncer les sourcils|/fʁɔ̃.se le suʁ.si/|Pourquoi tu fronces les sourcils ?|fronces les sourcils
+giggle|glousser|/ɡlu.se/|Les filles gloussent.|gloussent
+scream|crier|/kʁi.je/|Elle a crié en voyant l'araignée.|crié
+cough|tousser|/tu.se/|J'ai toussé toute la nuit.|toussé
+snore|ronfler|/ʁɔ̃.fle/|Mon père ronfle très fort.|ronfle
+imagine|imaginer|/i.ma.ʒi.ne/|Imagine que tu es un oiseau.|Imagine
+notice|remarquer|/ʁə.maʁ.ke/|Je n'ai pas remarqué le panneau.|remarqué
+prefer|préférer|/pʁe.fe.ʁe/|Je préfère le thé au café.|préfère
+allow|autoriser|/o.tɔ.ʁi.ze/|Les chiens ne sont pas autorisés ici.|autorisés
+refuse|refuser|/ʁə.fy.ze/|Il a refusé de manger les légumes.|refusé
+apologize|s'excuser|/sɛk.sky.ze/|Je m'excuse d'être en retard.|excuse
+pretty|joli|/ʒɔ.li/|Quelle jolie robe !|jolie
+handsome|beau|/bo/|Le prince est très beau.|beau
+curious|curieux|/ky.ʁjø/|Les chats sont des animaux curieux.|curieux
+patient|patient|/pa.sjɑ̃/|Soyez patient, s'il vous plaît.|patient
+generous|généreux|/ʒe.ne.ʁø/|Mon oncle est très généreux.|généreux
+creative|créatif|/kʁe.a.tif/|Les enfants sont très créatifs.|créatifs
+careless|inattentif|/i.na.tɑ̃.tif/|Il est un peu inattentif en classe.|inattentif
+foggy|brumeux|/bʁy.mø/|Le temps est brumeux ce matin.|brumeux
+humid|humide|/y.mid/|L'été à Tokyo est très humide.|humide
+freezing|glacial|/ɡla.sjal/|Il fait un froid glacial dehors !|glacial
+shallow|peu profond|/pø pʁɔ.fɔ̃/|Ici, l'eau est peu profonde.|peu profonde
+steep|raide|/ʁɛd/|Cette côte est très raide.|raide
+fancy|chic|/ʃik/|Nous avons dîné dans un restaurant chic.|chic
+cozy|douillet|/du.jɛ/|Ce café est petit et douillet.|douillet
+tidy|bien rangé|/bjɛ̃ ʁɑ̃.ʒe/|Sa chambre est toujours bien rangée.|bien rangée
+dizzy|avoir la tête qui tourne|/a.vwaʁ la tɛt ki tuʁn/|J'ai la tête qui tourne.|la tête qui tourne
+awful|affreux|/a.fʁø/|Le temps était affreux.|affreux
+sore|courbaturé|/kuʁ.ba.ty.ʁe/|J'ai les jambes courbaturées à cause de la course.|courbaturées
+excellent|excellent|/ɛk.se.lɑ̃/|Ton anglais est excellent !|excellent
+loose|large|/laʁʒ/|Ce pantalon est trop large.|large
+actually|en fait|/ɑ̃ fɛt/|En fait, je n'y suis jamais allé.|En fait
+especially|surtout|/syʁ.tu/|J'adore les fruits, surtout les pommes.|surtout
+somewhere|quelque part|/kɛl.kə paʁ/|J'ai laissé mes clés quelque part.|quelque part
+nowhere|nulle part|/nyl paʁ/|Il n'y a nulle part où s'asseoir.|nulle part
+anyway|quand même|/kɑ̃ mɛm/|Il pleuvait, mais nous sommes sortis quand même.|quand même
+instead|à la place|/a la plas/|Il n'y avait pas de thé, alors j'ai bu du café à la place.|à la place
+outdoors|en plein air|/ɑ̃ plɛ̃.n‿ɛʁ/|Nous avons déjeuné en plein air.|en plein air
+overnight|pendant la nuit|/pɑ̃.dɑ̃ la nɥi/|Il a neigé pendant la nuit.|pendant la nuit
+apart|loin l'un de l'autre|/lwɛ̃ lœ̃ də lotʁ/|Nous habitons loin l'un de l'autre.|loin l'un de l'autre
+aloud|à voix haute|/a vwa ot/|Lisez la phrase à voix haute, s'il vous plaît.|à voix haute

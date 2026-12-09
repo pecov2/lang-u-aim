@@ -698,3 +698,103 @@ immediately|马上|mǎshàng|请马上给我回电话。|马上
 definitely|一定|yídìng|我一定去。|一定
 exactly|整|zhěng|现在三点整。|整
 luckily|幸好|xìnghǎo|幸好没下雨。|幸好
+cheek|脸颊|liǎnjiá|宝宝的脸颊红红的。|脸颊
+lip|嘴唇|zuǐchún|冬天我的嘴唇很干。|嘴唇
+thumb|大拇指|dàmǔzhǐ|他对我竖起了大拇指。|大拇指
+beard|胡子|húzi|我爸爸留着长胡子。|胡子
+blanket|毯子|tǎnzi|能再给我一条毯子吗？|毯子
+curtain|窗帘|chuānglián|请把窗帘拉上。|窗帘
+shelf|架子|jiàzi|把书放在架子上。|架子
+drawer|抽屉|chōuti|剪刀在抽屉里。|抽屉
+fridge|冰箱|bīngxiāng|冰箱里有牛奶。|冰箱
+trash|垃圾|lājī|请把垃圾拿出去。|垃圾
+homework|作业|zuòyè|你作业写完了吗？|作业
+test|考试|kǎoshì|我明天有数学考试。|考试
+eraser|橡皮|xiàngpí|能借我你的橡皮吗？|橡皮
+ruler|尺子|chǐzi|用尺子画一条线。|尺子
+notebook|笔记本|bǐjìběn|把它写在笔记本上。|笔记本
+pencil|铅笔|qiānbǐ|请用铅笔。|铅笔
+sunrise|日出|rìchū|我们在山上看了日出。|日出
+sunset|夕阳|xīyáng|今天的夕阳很美。|夕阳
+field|田野|tiányě|牛在田野里。|田野
+cave|山洞|shāndòng|这个山洞里住着蝙蝠。|山洞
+waterfall|瀑布|pùbù|那个瀑布很高。|瀑布
+taxi|出租车|chūzūchē|我们坐出租车吧。|出租车
+ship|轮船|lúnchuán|轮船正在离开港口。|轮船
+truck|卡车|kǎchē|外面停着一辆大卡车。|卡车
+boat|小船|xiǎochuán|我们在湖上划小船。|小船
+salad|沙拉|shālā|我要一份沙拉。|沙拉
+popcorn|爆米花|bàomǐhuā|我们边吃爆米花边看电影吧。|爆米花
+lemon|柠檬|níngméng|这个柠檬很酸。|柠檬
+watermelon|西瓜|xīguā|我们在海边吃了西瓜。|西瓜
+corn|玉米|yùmǐ|烤玉米很好吃。|玉米
+mushroom|蘑菇|mógu|我不喜欢蘑菇。|蘑菇
+deer|鹿|lù|奈良有很多鹿。|鹿
+fox|狐狸|húli|一只狐狸跑过了马路。|狐狸
+panda|熊猫|xióngmāo|熊猫在吃竹子。|熊猫
+penguin|企鹅|qǐ'é|企鹅不会飞。|企鹅
+shark|鲨鱼|shāyú|我在水族馆看到了鲨鱼。|鲨鱼
+ant|蚂蚁|mǎyǐ|蚂蚁在搬糖。|蚂蚁
+passport|护照|hùzhào|别忘了带护照。|护照
+suitcase|行李箱|xínglixiāng|我的行李箱太重了。|行李箱
+flag|旗子|qízi|旗子在风中飘扬。|旗子
+marry|结婚|jiéhūn|他们去年结婚了。|结婚
+hate|讨厌|tǎoyàn|我讨厌排队。|讨厌
+brush|刷|shuā|睡觉前要刷牙。|刷牙
+comb|梳|shū|她在梳头发。|梳
+wipe|擦|cā|请擦一下桌子。|擦
+squeeze|挤|jǐ|把柠檬汁挤出来。|挤
+stir|搅|jiǎo|慢慢搅汤。|搅
+measure|量|liáng|我们来量一下房间吧。|量
+weigh|称|chēng|请称一下这个包。|称
+bark|叫|jiào|那只狗晚上会叫。|叫
+crawl|爬|pá|宝宝在地上爬。|爬
+hop|蹦|bèng|兔子蹦蹦跳跳地走了。|蹦蹦跳跳
+spin|转圈|zhuànquān|舞者在转圈。|转圈
+bounce|弹|tán|球弹得很高。|弹
+kneel|跪|guì|他单膝跪下求婚了。|跪
+lean|靠|kào|别靠在门上。|靠
+bend|弯|wān|把膝盖弯一下。|弯
+shiver|发抖|fādǒu|我冷得发抖。|发抖
+blink|眨眼|zhǎyǎn|尽量别眨眼。|眨眼
+frown|皱眉|zhòuméi|你为什么皱眉？|皱眉
+giggle|咯咯笑|gēgē xiào|女孩们在咯咯地笑。|咯咯
+scream|尖叫|jiānjiào|她看到蜘蛛就尖叫起来。|尖叫
+cough|咳嗽|késou|我咳嗽了一整晚。|咳嗽
+snore|打呼噜|dǎ hūlu|我爸爸打呼噜很响。|打呼噜
+imagine|想象|xiǎngxiàng|想象一下你是一只鸟。|想象
+notice|注意到|zhùyì dào|我没注意到那个标志。|注意到
+prefer|更喜欢|gèng xǐhuan|比起咖啡，我更喜欢茶。|更喜欢
+allow|允许|yǔnxǔ|这里不允许带狗。|允许
+refuse|拒绝|jùjué|他拒绝吃蔬菜。|拒绝
+apologize|道歉|dàoqiàn|我为迟到道歉。|道歉
+pretty|漂亮|piàoliang|多漂亮的裙子啊！|漂亮
+handsome|帅|shuài|那个王子很帅。|帅
+curious|好奇|hàoqí|猫是好奇心很强的动物。|好奇
+patient|耐心|nàixīn|请耐心一点。|耐心
+generous|大方|dàfang|我叔叔很大方。|大方
+creative|有创造力|yǒu chuàngzàolì|孩子们很有创造力。|有创造力
+careless|粗心|cūxīn|那是一个粗心的错误。|粗心
+foggy|有雾|yǒu wù|今天早上雾很大。|雾
+humid|潮湿|cháoshī|东京的夏天很潮湿。|潮湿
+freezing|冻死了|dòng sǐ le|外面冷得要冻死了！|冻死了
+shallow|浅|qiǎn|这里的水很浅。|浅
+steep|陡|dǒu|这个坡很陡。|陡
+fancy|高级|gāojí|我们在一家高级餐厅吃了饭。|高级
+cozy|舒适|shūshì|这家咖啡馆小而舒适。|舒适
+tidy|整齐|zhěngqí|她的房间总是很整齐。|整齐
+dizzy|头晕|tóuyūn|我头晕。|头晕
+awful|糟糕|zāogāo|天气很糟糕。|糟糕
+sore|酸痛|suāntòng|跑完步我的腿很酸痛。|酸痛
+excellent|出色|chūsè|你的英语很出色！|出色
+loose|松|sōng|这条裤子太松了。|松
+actually|其实|qíshí|其实我从来没去过那儿。|其实
+especially|特别是|tèbié shì|我很喜欢水果，特别是苹果。|特别是
+somewhere|某个地方|mǒu ge dìfang|我把钥匙忘在某个地方了。|某个地方
+nowhere|哪儿都|nǎr dōu|哪儿都没有地方坐。|哪儿都
+anyway|还是|háishi|虽然下着雨，我们还是出门了。|还是
+instead|改|gǎi|没有茶了，所以我改喝咖啡了。|改
+outdoors|户外|hùwài|我们在户外吃了午饭。|户外
+overnight|一夜之间|yí yè zhī jiān|一夜之间下了雪。|一夜之间
+apart|相隔|xiānggé|我们住在两个相隔很远的城市。|相隔
+aloud|大声|dàshēng|请大声读这个句子。|大声

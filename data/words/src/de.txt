@@ -698,3 +698,103 @@ immediately|sofort|/zoˈfɔʁt/|Ruf mich bitte sofort zurück.|sofort
 definitely|auf jeden Fall|/aʊ̯f ˈjeːdn̩ fal/|Ich komme auf jeden Fall.|auf jeden Fall
 exactly|genau|/ɡəˈnaʊ̯/|Es ist genau drei Uhr.|genau
 luckily|zum Glück|/t͡sʊm ɡlʏk/|Zum Glück hat es nicht geregnet.|Zum Glück
+cheek|die Wange|/ˈvaŋə/|Das Baby hat rote Wangen.|Wangen
+lip|die Lippe|/ˈlɪpə/|Im Winter sind meine Lippen trocken.|Lippen
+thumb|der Daumen|/ˈdaʊ̯mən/|Er hat mir den Daumen hochgehalten.|Daumen
+beard|der Bart|/baːɐ̯t/|Mein Vater hat einen langen Bart.|Bart
+blanket|die Decke|/ˈdɛkə/|Kann ich noch eine Decke haben?|Decke
+curtain|der Vorhang|/ˈfoːɐ̯haŋ/|Zieh bitte die Vorhänge zu.|Vorhänge
+shelf|das Regal|/ʁeˈɡaːl/|Stell die Bücher ins Regal.|Regal
+drawer|die Schublade|/ˈʃuːpˌlaːdə/|Die Schere ist in der Schublade.|Schublade
+fridge|der Kühlschrank|/ˈkyːlʃʁaŋk/|Im Kühlschrank ist Milch.|Kühlschrank
+trash|der Müll|/mʏl/|Bring bitte den Müll raus.|Müll
+homework|die Hausaufgaben|/ˈhaʊ̯sʔaʊ̯fˌɡaːbn̩/|Hast du deine Hausaufgaben gemacht?|Hausaufgaben
+test|die Prüfung|/ˈpʁyːfʊŋ/|Morgen habe ich eine Matheprüfung.|Matheprüfung
+eraser|der Radiergummi|/ʁaˈdiːɐ̯ˌɡʊmi/|Kann ich deinen Radiergummi leihen?|Radiergummi
+ruler|das Lineal|/lineˈaːl/|Zieh eine Linie mit dem Lineal.|Lineal
+notebook|das Heft|/hɛft/|Schreib es in dein Heft.|Heft
+pencil|der Bleistift|/ˈblaɪ̯ʃtɪft/|Bitte benutzt einen Bleistift.|Bleistift
+sunrise|der Sonnenaufgang|/ˈzɔnənˌʔaʊ̯fɡaŋ/|Wir haben den Sonnenaufgang vom Berg aus gesehen.|Sonnenaufgang
+sunset|der Sonnenuntergang|/ˈzɔnənˌʔʊntɐɡaŋ/|Der Sonnenuntergang ist heute wunderschön.|Sonnenuntergang
+field|die Wiese|/ˈviːzə/|Die Kühe sind auf der Wiese.|Wiese
+cave|die Höhle|/ˈhøːlə/|In dieser Höhle leben Fledermäuse.|Höhle
+waterfall|der Wasserfall|/ˈvasɐfal/|Der Wasserfall ist sehr hoch.|Wasserfall
+taxi|das Taxi|/ˈtaksi/|Lass uns ein Taxi nehmen.|Taxi
+ship|das Schiff|/ʃɪf/|Das Schiff verlässt den Hafen.|Schiff
+truck|der Lastwagen|/ˈlastˌvaːɡn̩/|Draußen parkt ein großer Lastwagen.|Lastwagen
+boat|das Boot|/boːt/|Wir sind auf dem See Boot gefahren.|Boot
+salad|der Salat|/zaˈlaːt/|Ich nehme bitte einen Salat.|Salat
+popcorn|das Popcorn|/ˈpɔpkɔʁn/|Lass uns Popcorn essen und einen Film schauen.|Popcorn
+lemon|die Zitrone|/t͡siˈtʁoːnə/|Diese Zitrone ist sehr sauer.|Zitrone
+watermelon|die Wassermelone|/ˈvasɐmeˌloːnə/|Wir haben am Strand Wassermelone gegessen.|Wassermelone
+corn|der Mais|/maɪ̯s/|Gegrillter Mais ist lecker.|Mais
+mushroom|der Pilz|/pɪlt͡s/|Ich mag keine Pilze.|Pilze
+deer|der Hirsch|/hɪʁʃ/|In Nara gibt es viele Hirsche.|Hirsche
+fox|der Fuchs|/fʊks/|Ein Fuchs ist über die Straße gelaufen.|Fuchs
+panda|der Panda|/ˈpanda/|Der Panda frisst Bambus.|Panda
+penguin|der Pinguin|/ˈpɪŋɡuiːn/|Pinguine können nicht fliegen.|Pinguine
+shark|der Hai|/haɪ̯/|Im Aquarium habe ich einen Hai gesehen.|Hai
+ant|die Ameise|/ˈaːmaɪ̯zə/|Die Ameisen tragen Zucker.|Ameisen
+passport|der Reisepass|/ˈʁaɪ̯zəpas/|Vergiss deinen Reisepass nicht.|Reisepass
+suitcase|der Koffer|/ˈkɔfɐ/|Mein Koffer ist zu schwer.|Koffer
+flag|die Fahne|/ˈfaːnə/|Die Fahne weht im Wind.|Fahne
+marry|heiraten|/ˈhaɪ̯ʁaːtn̩/|Sie haben letztes Jahr geheiratet.|geheiratet
+hate|hassen|/ˈhasn̩/|Ich hasse es, Schlange zu stehen.|hasse
+brush|putzen|/ˈpʊt͡sn̩/|Putz dir vor dem Schlafen die Zähne.|Putz
+comb|kämmen|/ˈkɛmən/|Sie kämmt sich die Haare.|kämmt
+wipe|abwischen|/ˈapvɪʃn̩/|Wisch bitte den Tisch ab.|Wisch
+squeeze|auspressen|/ˈaʊ̯spʁɛsn̩/|Press die Zitrone aus.|Press
+stir|umrühren|/ˈʊmʁyːʁən/|Rühr die Suppe langsam um.|Rühr
+measure|messen|/ˈmɛsn̩/|Lass uns das Zimmer messen.|messen
+weigh|wiegen|/ˈviːɡn̩/|Wiegen Sie bitte diese Tasche.|Wiegen
+bark|bellen|/ˈbɛlən/|Der Hund bellt nachts.|bellt
+crawl|krabbeln|/ˈkʁabl̩n/|Das Baby krabbelt.|krabbelt
+hop|hoppeln|/ˈhɔpl̩n/|Der Hase ist weggehoppelt.|weggehoppelt
+spin|sich drehen|/ˈdʁeːən/|Die Tänzerin dreht sich im Kreis.|dreht
+bounce|springen|/ˈʃpʁɪŋən/|Der Ball ist hoch gesprungen.|gesprungen
+kneel|knien|/ˈkniːən/|Er kniete sich hin und machte ihr einen Antrag.|kniete
+lean|sich lehnen|/ˈleːnən/|Lehn dich nicht an die Tür.|Lehn
+bend|beugen|/ˈbɔɪ̯ɡn̩/|Beug die Knie.|Beug
+shiver|zittern|/ˈt͡sɪtɐn/|Ich zittere vor Kälte.|zittere
+blink|blinzeln|/ˈblɪnt͡sl̩n/|Versuch, nicht zu blinzeln.|blinzeln
+frown|die Stirn runzeln|/ʃtɪʁn ˈʁʊnt͡sl̩n/|Warum runzelst du die Stirn?|runzelst
+giggle|kichern|/ˈkɪçɐn/|Die Mädchen kichern.|kichern
+scream|schreien|/ˈʃʁaɪ̯ən/|Sie hat geschrien, als sie die Spinne sah.|geschrien
+cough|husten|/ˈhuːstn̩/|Ich habe die ganze Nacht gehustet.|gehustet
+snore|schnarchen|/ˈʃnaʁçn̩/|Mein Vater schnarcht laut.|schnarcht
+imagine|sich vorstellen|/ˈfoːɐ̯ʃtɛlən/|Stell dir vor, du bist ein Vogel.|Stell
+notice|bemerken|/bəˈmɛʁkn̩/|Ich habe das Schild nicht bemerkt.|bemerkt
+prefer|lieber mögen|/ˈliːbɐ ˈmøːɡn̩/|Ich trinke lieber Tee als Kaffee.|lieber
+allow|erlauben|/ɛɐ̯ˈlaʊ̯bn̩/|Hunde sind hier nicht erlaubt.|erlaubt
+refuse|sich weigern|/ˈvaɪ̯ɡɐn/|Er hat sich geweigert, das Gemüse zu essen.|geweigert
+apologize|sich entschuldigen|/ɛntˈʃʊldɪɡn̩/|Ich entschuldige mich für die Verspätung.|entschuldige
+pretty|hübsch|/hʏpʃ/|Was für ein hübsches Kleid!|hübsches
+handsome|gut aussehend|/ɡuːt ˈaʊ̯sˌzeːənt/|Der Prinz ist sehr gut aussehend.|gut aussehend
+curious|neugierig|/ˈnɔɪ̯ˌɡiːʁɪç/|Katzen sind neugierige Tiere.|neugierige
+patient|geduldig|/ɡəˈdʊldɪç/|Bitte sei geduldig.|geduldig
+generous|großzügig|/ˈɡʁoːsˌt͡syːɡɪç/|Mein Onkel ist sehr großzügig.|großzügig
+creative|kreativ|/kʁeaˈtiːf/|Kinder sind sehr kreativ.|kreativ
+careless|unachtsam|/ˈʊnʔaxtzaːm/|Das war unachtsam von mir.|unachtsam
+foggy|neblig|/ˈneːblɪç/|Heute Morgen ist es neblig.|neblig
+humid|schwül|/ʃvyːl/|Der Sommer in Tokio ist sehr schwül.|schwül
+freezing|eiskalt|/ˈaɪ̯sˈkalt/|Draußen ist es eiskalt!|eiskalt
+shallow|flach|/flax/|Das Wasser ist hier flach.|flach
+steep|steil|/ʃtaɪ̯l/|Dieser Hang ist sehr steil.|steil
+fancy|schick|/ʃɪk/|Wir haben in einem schicken Restaurant gegessen.|schicken
+cozy|gemütlich|/ɡəˈmyːtlɪç/|Dieses Café ist klein und gemütlich.|gemütlich
+tidy|ordentlich|/ˈɔʁdn̩tlɪç/|Ihr Zimmer ist immer ordentlich.|ordentlich
+dizzy|schwindlig|/ˈʃvɪndlɪç/|Mir ist schwindlig.|schwindlig
+awful|furchtbar|/ˈfʊʁçtbaːɐ̯/|Das Wetter war furchtbar.|furchtbar
+sore|Muskelkater haben|/ˈmʊskl̩ˌkaːtɐ/|Vom Laufen habe ich Muskelkater in den Beinen.|Muskelkater
+excellent|ausgezeichnet|/ˈaʊ̯sɡəˌt͡saɪ̯çnət/|Dein Englisch ist ausgezeichnet!|ausgezeichnet
+loose|weit|/vaɪ̯t/|Diese Hose ist zu weit.|weit
+actually|eigentlich|/ˈaɪ̯ɡn̩tlɪç/|Eigentlich war ich noch nie dort.|Eigentlich
+especially|besonders|/bəˈzɔndɐs/|Ich liebe Obst, besonders Äpfel.|besonders
+somewhere|irgendwo|/ˈɪʁɡn̩tˌvoː/|Ich habe meine Schlüssel irgendwo liegen lassen.|irgendwo
+nowhere|nirgends|/ˈnɪʁɡn̩ts/|Man kann nirgends sitzen.|nirgends
+anyway|trotzdem|/ˈtʁɔt͡sdeːm/|Es hat geregnet, aber wir sind trotzdem rausgegangen.|trotzdem
+instead|stattdessen|/ʃtatˈdɛsn̩/|Es gab keinen Tee, also habe ich stattdessen Kaffee getrunken.|stattdessen
+outdoors|draußen|/ˈdʁaʊ̯sn̩/|Wir haben draußen zu Mittag gegessen.|draußen
+overnight|über Nacht|/ˈyːbɐ naxt/|Über Nacht hat es geschneit.|Über Nacht
+apart|weit voneinander|/vaɪ̯t fɔnʔaɪ̯ˈnandɐ/|Wir wohnen weit voneinander entfernt.|weit voneinander
+aloud|laut|/laʊ̯t/|Lies den Satz bitte laut vor.|laut

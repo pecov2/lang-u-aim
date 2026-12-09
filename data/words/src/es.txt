@@ -698,3 +698,103 @@ immediately|enseguida|/enseˈɣiða/|Llámame enseguida, por favor.|enseguida
 definitely|sin falta|/sin ˈfalta/|Iré sin falta.|sin falta
 exactly|en punto|/en ˈpunto/|Son las tres en punto.|en punto
 luckily|por suerte|/poɾ ˈsweɾte/|Por suerte, no llovió.|Por suerte
+cheek|la mejilla|/meˈxiʎa/|El bebé tiene las mejillas rojas.|mejillas
+lip|el labio|/ˈlaβjo/|En invierno se me secan los labios.|labios
+thumb|el pulgar|/pulˈɣaɾ/|Me levantó el pulgar.|pulgar
+beard|la barba|/ˈbaɾβa/|Mi padre tiene una barba larga.|barba
+blanket|la manta|/ˈmanta/|¿Me da otra manta?|manta
+curtain|la cortina|/koɾˈtina/|Cierra las cortinas, por favor.|cortinas
+shelf|la estantería|/estanteˈɾia/|Pon los libros en la estantería.|estantería
+drawer|el cajón|/kaˈxon/|Las tijeras están en el cajón.|cajón
+fridge|la nevera|/neˈβeɾa/|Hay leche en la nevera.|nevera
+trash|la basura|/baˈsuɾa/|Saca la basura, por favor.|basura
+homework|los deberes|/deˈβeɾes/|¿Has terminado los deberes?|deberes
+test|el examen|/ekˈsamen/|Mañana tengo un examen de matemáticas.|examen
+eraser|la goma|/ˈɡoma/|¿Me prestas la goma?|goma
+ruler|la regla|/ˈreɣla/|Traza una línea con la regla.|regla
+notebook|el cuaderno|/kwaˈðeɾno/|Escríbelo en tu cuaderno.|cuaderno
+pencil|el lápiz|/ˈlapiθ/|Usa un lápiz, por favor.|lápiz
+sunrise|el amanecer|/amaneˈθeɾ/|Vimos el amanecer desde la montaña.|amanecer
+sunset|la puesta de sol|/ˈpwesta de sol/|Hoy la puesta de sol es preciosa.|puesta de sol
+field|el campo|/ˈkampo/|Las vacas están en el campo.|campo
+cave|la cueva|/ˈkweβa/|En esta cueva viven murciélagos.|cueva
+waterfall|la cascada|/kasˈkaða/|La cascada es muy alta.|cascada
+taxi|el taxi|/ˈtaksi/|Vamos a coger un taxi.|taxi
+ship|el barco|/ˈbaɾko/|El barco sale del puerto.|barco
+truck|el camión|/kaˈmjon/|Hay un camión grande aparcado fuera.|camión
+boat|la barca|/ˈbaɾka/|Remamos en una barca en el lago.|barca
+salad|la ensalada|/ensaˈlaða/|Para mí, una ensalada, por favor.|ensalada
+popcorn|las palomitas|/paloˈmitas/|Comamos palomitas y veamos una película.|palomitas
+lemon|el limón|/liˈmon/|Este limón está muy ácido.|limón
+watermelon|la sandía|/sanˈdia/|Comimos sandía en la playa.|sandía
+corn|el maíz|/maˈiθ/|El maíz asado está muy rico.|maíz
+mushroom|la seta|/ˈseta/|No me gustan las setas.|setas
+deer|el ciervo|/ˈθjeɾβo/|En Nara hay muchos ciervos.|ciervos
+fox|el zorro|/ˈθoro/|Un zorro cruzó la carretera corriendo.|zorro
+panda|el panda|/ˈpanda/|El panda está comiendo bambú.|panda
+penguin|el pingüino|/piŋˈɡwino/|Los pingüinos no pueden volar.|pingüinos
+shark|el tiburón|/tiβuˈɾon/|Vi un tiburón en el acuario.|tiburón
+ant|la hormiga|/oɾˈmiɣa/|Las hormigas llevan azúcar.|hormigas
+passport|el pasaporte|/pasaˈpoɾte/|No olvides el pasaporte.|pasaporte
+suitcase|la maleta|/maˈleta/|Mi maleta pesa demasiado.|maleta
+flag|la bandera|/banˈdeɾa/|La bandera ondea al viento.|bandera
+marry|casarse|/kaˈsaɾse/|Se casaron el año pasado.|casaron
+hate|odiar|/oˈðjaɾ/|Odio hacer cola.|Odio
+brush|cepillarse|/θepiˈʎaɾse/|Cepíllate los dientes antes de dormir.|Cepíllate
+comb|peinarse|/pejˈnaɾse/|Ella se está peinando.|peinando
+wipe|limpiar|/limˈpjaɾ/|Limpia la mesa, por favor.|Limpia
+squeeze|exprimir|/ekspɾiˈmiɾ/|Exprime el limón.|Exprime
+stir|remover|/remoˈβeɾ/|Remueve la sopa despacio.|Remueve
+measure|medir|/meˈðiɾ/|Vamos a medir la habitación.|medir
+weigh|pesar|/peˈsaɾ/|Pese esta bolsa, por favor.|Pese
+bark|ladrar|/laˈðɾaɾ/|El perro ladra por la noche.|ladra
+crawl|gatear|/ɡateˈaɾ/|El bebé está gateando.|gateando
+hop|saltar|/salˈtaɾ/|El conejo se fue saltando.|saltando
+spin|girar|/xiˈɾaɾ/|La bailarina está girando.|girando
+bounce|botar|/boˈtaɾ/|La pelota botó muy alto.|botó
+kneel|arrodillarse|/aroðiˈʎaɾse/|Se arrodilló y le pidió matrimonio.|arrodilló
+lean|apoyarse|/apoˈʝaɾse/|No te apoyes en la puerta.|apoyes
+bend|doblar|/doˈβlaɾ/|Dobla las rodillas.|Dobla
+shiver|temblar|/temˈblaɾ/|Estoy temblando de frío.|temblando
+blink|parpadear|/paɾpaðeˈaɾ/|Intenta no parpadear.|parpadear
+frown|fruncir el ceño|/fɾunˈθiɾ el ˈθeɲo/|¿Por qué frunces el ceño?|frunces el ceño
+giggle|reírse|/reˈiɾse/|Las niñas se ríen por lo bajo.|ríen por lo bajo
+scream|gritar|/ɡɾiˈtaɾ/|Ella gritó al ver la araña.|gritó
+cough|toser|/toˈseɾ/|He estado tosiendo toda la noche.|tosiendo
+snore|roncar|/roŋˈkaɾ/|Mi padre ronca muy fuerte.|ronca
+imagine|imaginar|/imaxiˈnaɾ/|Imagina que eres un pájaro.|Imagina
+notice|darse cuenta|/ˈdaɾse ˈkwenta/|No me di cuenta de la señal.|cuenta
+prefer|preferir|/pɾefeˈɾiɾ/|Prefiero el té al café.|Prefiero
+allow|permitir|/peɾmiˈtiɾ/|Aquí no se permiten perros.|permiten
+refuse|negarse|/neˈɣaɾse/|Se negó a comer las verduras.|negó
+apologize|disculparse|/diskulˈpaɾse/|Me disculpo por llegar tarde.|disculpo
+pretty|bonito|/boˈnito/|¡Qué vestido tan bonito!|bonito
+handsome|guapo|/ˈɡwapo/|El príncipe es muy guapo.|guapo
+curious|curioso|/kuˈɾjoso/|Los gatos son animales curiosos.|curiosos
+patient|paciente|/paˈθjente/|Sé paciente, por favor.|paciente
+generous|generoso|/xeneˈɾoso/|Mi tío es muy generoso.|generoso
+creative|creativo|/kɾeaˈtiβo/|Los niños son muy creativos.|creativos
+careless|descuidado|/deskwiˈðaðo/|Eres muy descuidado.|descuidado
+foggy|haber niebla|/aˈβeɾ ˈnjeβla/|Esta mañana hay mucha niebla.|niebla
+humid|húmedo|/ˈumeðo/|El verano en Tokio es muy húmedo.|húmedo
+freezing|helador|/elaˈðoɾ/|¡Fuera hace un frío helador!|helador
+shallow|poco profundo|/ˈpoko pɾoˈfundo/|Aquí el agua es poco profunda.|poco profunda
+steep|empinado|/empiˈnaðo/|Esta cuesta es muy empinada.|empinada
+fancy|elegante|/eleˈɣante/|Cenamos en un restaurante elegante.|elegante
+cozy|acogedor|/akoxeˈðoɾ/|Este café es pequeño y acogedor.|acogedor
+tidy|ordenado|/oɾðeˈnaðo/|Su habitación siempre está ordenada.|ordenada
+dizzy|mareado|/maɾeˈaðo/|Estoy mareado.|mareado
+awful|horrible|/oˈriβle/|El tiempo fue horrible.|horrible
+sore|tener agujetas|/teˈneɾ aɣuˈxetas/|Tengo agujetas en las piernas de correr.|agujetas
+excellent|excelente|/eksθeˈlente/|¡Tu inglés es excelente!|excelente
+loose|ancho|/ˈantʃo/|Estos pantalones me quedan demasiado anchos.|anchos
+actually|en realidad|/en realiˈðað/|En realidad, nunca he estado allí.|En realidad
+especially|sobre todo|/ˈsoβɾe ˈtoðo/|Me encanta la fruta, sobre todo las manzanas.|sobre todo
+somewhere|en algún sitio|/en alˈɣun ˈsitjo/|Dejé las llaves en algún sitio.|en algún sitio
+nowhere|en ninguna parte|/en niŋˈɡuna ˈpaɾte/|No hay sitio para sentarse en ninguna parte.|en ninguna parte
+anyway|de todas formas|/de ˈtoðas ˈfoɾmas/|Llovía, pero salimos de todas formas.|de todas formas
+instead|en su lugar|/en su luˈɣaɾ/|No había té, así que tomé café en su lugar.|en su lugar
+outdoors|al aire libre|/al ˈajɾe ˈliβɾe/|Comimos al aire libre.|al aire libre
+overnight|durante la noche|/duˈɾante la ˈnotʃe/|Nevó durante la noche.|durante la noche
+apart|lejos|/ˈlexos/|Vivimos muy lejos el uno del otro.|lejos
+aloud|en voz alta|/en βoθ ˈalta/|Lee la frase en voz alta, por favor.|en voz alta

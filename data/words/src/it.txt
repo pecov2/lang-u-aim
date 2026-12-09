@@ -698,3 +698,103 @@ immediately|subito|/ˈsuːbito/|Richiamami subito, per favore.|subito
 definitely|di sicuro|/di siˈkuːro/|Verrò di sicuro.|di sicuro
 exactly|in punto|/in ˈpunto/|Sono le tre in punto.|in punto
 luckily|per fortuna|/per forˈtuːna/|Per fortuna non è piovuto.|Per fortuna
+cheek|la guancia|/ˈɡwantʃa/|Il bambino ha le guance rosse.|guance
+lip|il labbro|/ˈlabbro/|D'inverno ho le labbra secche.|labbra
+thumb|il pollice|/ˈpɔllitʃe/|Mi ha fatto il pollice in su.|pollice
+beard|la barba|/ˈbarba/|Mio padre ha la barba lunga.|barba
+blanket|la coperta|/koˈpɛrta/|Posso avere un'altra coperta?|coperta
+curtain|la tenda|/ˈtɛnda/|Chiudi le tende, per favore.|tende
+shelf|lo scaffale|/skafˈfaːle/|Metti i libri sullo scaffale.|scaffale
+drawer|il cassetto|/kasˈsetto/|Le forbici sono nel cassetto.|cassetto
+fridge|il frigorifero|/friɡoˈriːfero/|C'è del latte nel frigorifero.|frigorifero
+trash|la spazzatura|/spattsaˈtuːra/|Porta fuori la spazzatura, per favore.|spazzatura
+homework|i compiti|/ˈkompiti/|Hai finito i compiti?|compiti
+test|la verifica|/veˈriːfika/|Domani ho una verifica di matematica.|verifica
+eraser|la gomma|/ˈɡomma/|Mi presti la gomma?|gomma
+ruler|il righello|/riˈɡɛllo/|Traccia una linea con il righello.|righello
+notebook|il quaderno|/kwaˈdɛrno/|Scrivilo sul quaderno.|quaderno
+pencil|la matita|/maˈtiːta/|Usate una matita, per favore.|matita
+sunrise|l'alba|/ˈalba/|Abbiamo guardato l'alba dalla montagna.|alba
+sunset|il tramonto|/traˈmonto/|Oggi il tramonto è bellissimo.|tramonto
+field|il campo|/ˈkampo/|Le mucche sono nel campo.|campo
+cave|la grotta|/ˈɡrɔtta/|In questa grotta vivono i pipistrelli.|grotta
+waterfall|la cascata|/kasˈkaːta/|La cascata è molto alta.|cascata
+taxi|il taxi|/ˈtaksi/|Prendiamo un taxi.|taxi
+ship|la nave|/ˈnaːve/|La nave sta lasciando il porto.|nave
+truck|il camion|/ˈkaːmjon/|Fuori è parcheggiato un grosso camion.|camion
+boat|la barca|/ˈbarka/|Abbiamo remato in barca sul lago.|barca
+salad|l'insalata|/insaˈlaːta/|Per me un'insalata, per favore.|insalata
+popcorn|i popcorn|/ˈpɔpkorn/|Mangiamo i popcorn e guardiamo un film.|popcorn
+lemon|il limone|/liˈmoːne/|Questo limone è molto aspro.|limone
+watermelon|l'anguria|/anˈɡuːrja/|Abbiamo mangiato l'anguria in spiaggia.|anguria
+corn|il mais|/ˈmaːis/|Il mais alla griglia è buonissimo.|mais
+mushroom|il fungo|/ˈfuŋɡo/|Non mi piacciono i funghi.|funghi
+deer|il cervo|/ˈtʃɛrvo/|A Nara ci sono molti cervi.|cervi
+fox|la volpe|/ˈvolpe/|Una volpe ha attraversato la strada di corsa.|volpe
+panda|il panda|/ˈpanda/|Il panda sta mangiando il bambù.|panda
+penguin|il pinguino|/piŋˈɡwiːno/|I pinguini non sanno volare.|pinguini
+shark|lo squalo|/ˈskwaːlo/|Ho visto uno squalo all'acquario.|squalo
+ant|la formica|/forˈmiːka/|Le formiche trasportano lo zucchero.|formiche
+passport|il passaporto|/passaˈpɔrto/|Non dimenticare il passaporto.|passaporto
+suitcase|la valigia|/vaˈliːdʒa/|La mia valigia è troppo pesante.|valigia
+flag|la bandiera|/banˈdjɛːra/|La bandiera sventola al vento.|bandiera
+marry|sposarsi|/spoˈzarsi/|Si sono sposati l'anno scorso.|sposati
+hate|odiare|/oˈdjaːre/|Odio fare la fila.|Odio
+brush|lavarsi|/laˈvarsi/|Lavati i denti prima di dormire.|Lavati
+comb|pettinarsi|/pettiˈnarsi/|Lei si sta pettinando.|pettinando
+wipe|pulire|/puˈliːre/|Pulisci il tavolo, per favore.|Pulisci
+squeeze|spremere|/ˈsprɛːmere/|Spremi il limone.|Spremi
+stir|mescolare|/meskoˈlaːre/|Mescola la zuppa lentamente.|Mescola
+measure|misurare|/mizuˈraːre/|Misuriamo la stanza.|Misuriamo
+weigh|pesare|/peˈzaːre/|Pesi questa borsa, per favore.|Pesi
+bark|abbaiare|/abbaˈjaːre/|Il cane abbaia di notte.|abbaia
+crawl|gattonare|/ɡattoˈnaːre/|Il bambino sta gattonando.|gattonando
+hop|saltellare|/saltelˈlaːre/|Il coniglio è andato via saltellando.|saltellando
+spin|girare|/dʒiˈraːre/|La ballerina sta girando su se stessa.|girando
+bounce|rimbalzare|/rimbalˈtsaːre/|La palla è rimbalzata molto in alto.|rimbalzata
+kneel|inginocchiarsi|/indʒinokˈkjarsi/|Si è inginocchiato e le ha chiesto di sposarlo.|inginocchiato
+lean|appoggiarsi|/appodˈdʒarsi/|Non appoggiarti alla porta.|appoggiarti
+bend|piegare|/pjeˈɡaːre/|Piega le ginocchia.|Piega
+shiver|tremare|/treˈmaːre/|Sto tremando dal freddo.|tremando
+blink|sbattere le palpebre|/ˈzbattere le ˈpalpebre/|Cerca di non sbattere le palpebre.|sbattere le palpebre
+frown|aggrottare la fronte|/aɡɡrotˈtaːre la ˈfronte/|Perché aggrotti la fronte?|aggrotti la fronte
+giggle|ridacchiare|/ridakˈkjaːre/|Le ragazze ridacchiano.|ridacchiano
+scream|urlare|/urˈlaːre/|Ha urlato quando ha visto il ragno.|urlato
+cough|tossire|/tosˈsiːre/|Ho tossito tutta la notte.|tossito
+snore|russare|/rusˈsaːre/|Mio padre russa forte.|russa
+imagine|immaginare|/immadʒiˈnaːre/|Immagina di essere un uccello.|Immagina
+notice|notare|/noˈtaːre/|Non ho notato il cartello.|notato
+prefer|preferire|/prefeˈriːre/|Preferisco il tè al caffè.|Preferisco
+allow|permettere|/perˈmettere/|Qui i cani non sono ammessi.|ammessi
+refuse|rifiutarsi|/rifjuˈtarsi/|Si è rifiutato di mangiare la verdura.|rifiutato
+apologize|scusarsi|/skuˈzarsi/|Mi scuso per il ritardo.|scuso
+pretty|carino|/kaˈriːno/|Che vestito carino!|carino
+handsome|bello|/ˈbɛllo/|Il principe è molto bello.|bello
+curious|curioso|/kuˈrjoːzo/|I gatti sono animali curiosi.|curiosi
+patient|paziente|/patˈtsjɛnte/|Sii paziente, per favore.|paziente
+generous|generoso|/dʒeneˈroːzo/|Mio zio è molto generoso.|generoso
+creative|creativo|/kreaˈtiːvo/|I bambini sono molto creativi.|creativi
+careless|distratto|/disˈtratto/|È stato un errore da distratto.|distratto
+foggy|nebbioso|/nebˈbjoːzo/|È una mattina nebbiosa.|nebbiosa
+humid|umido|/ˈuːmido/|L'estate a Tokyo è molto umida.|umida
+freezing|gelido|/ˈdʒɛːlido/|Fuori fa un freddo gelido!|gelido
+shallow|poco profondo|/ˈpɔːko proˈfondo/|Qui l'acqua è poco profonda.|poco profonda
+steep|ripido|/ˈriːpido/|Questa salita è molto ripida.|ripida
+fancy|elegante|/eleˈɡante/|Abbiamo cenato in un ristorante elegante.|elegante
+cozy|accogliente|/akkoʎˈʎɛnte/|Questo bar è piccolo e accogliente.|accogliente
+tidy|ordinato|/ordiˈnaːto/|La sua camera è sempre ordinata.|ordinata
+dizzy|girare la testa|/dʒiˈraːre la ˈtɛsta/|Mi gira la testa.|gira la testa
+awful|orribile|/orˈriːbile/|Il tempo era orribile.|orribile
+sore|indolenzito|/indolenˈtsiːto/|Ho le gambe indolenzite per la corsa.|indolenzite
+excellent|eccellente|/ettʃelˈlɛnte/|Il tuo inglese è eccellente!|eccellente
+loose|largo|/ˈlarɡo/|Questi pantaloni sono troppo larghi.|larghi
+actually|in realtà|/in realˈta/|In realtà non ci sono mai stato.|In realtà
+especially|soprattutto|/sopratˈtutto/|Adoro la frutta, soprattutto le mele.|soprattutto
+somewhere|da qualche parte|/da ˈkwalke ˈparte/|Ho lasciato le chiavi da qualche parte.|da qualche parte
+nowhere|da nessuna parte|/da nesˈsuːna ˈparte/|Non c'è da sedersi da nessuna parte.|da nessuna parte
+anyway|comunque|/koˈmuŋkwe/|Pioveva, ma siamo usciti comunque.|comunque
+instead|invece|/inˈveːtʃe/|Non c'era il tè, così ho bevuto invece un caffè.|invece
+outdoors|all'aperto|/allaˈpɛrto/|Abbiamo pranzato all'aperto.|all'aperto
+overnight|durante la notte|/duˈrante la ˈnɔtte/|Durante la notte ha nevicato.|Durante la notte
+apart|lontano|/lonˈtaːno/|Abitiamo lontano l'uno dall'altro.|lontano
+aloud|ad alta voce|/ad ˈalta ˈvoːtʃe/|Leggi la frase ad alta voce, per favore.|ad alta voce
