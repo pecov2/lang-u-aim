@@ -357,3 +357,4 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-miss li .q-mk{font-weight:900;width:1.2em;flex:none;margin-top:12px}
 .q-miss li.g .q-mk{color:#2E8B57}.q-miss li.b .q-mk{color:#D9465B}
 #next{background:var(--ink)}
+.q-voice{background:#FFF4E0;border:1px solid #F0D58E;border-radius:12px;padding:10px 14px;font-size:.86rem;line-height:1.7;margin:0 0 14px}

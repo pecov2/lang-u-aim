@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=45f2127f">
+<link rel="stylesheet" href="/assets/style.css?v=d450b6b5">
 </head>
 <body>
 <header class="site"><div class="in">
@@ -41,7 +41,7 @@
 </div><p class="copy">&copy; 2026 ことばラボ</p></footer>
 <script>
 (()=>{const S=window.speechSynthesis;let vs=[];const lv=()=>{vs=S?S.getVoices():[]};if(S){lv();S.onvoiceschanged=lv}else document.documentElement.classList.add('no-tts');
-document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=b.dataset.lang;const v=vs.find(v=>v.lang.replace('_','-')===u.lang)||vs.find(v=>v.lang.startsWith(u.lang.slice(0,2)));if(v)u.voice=v;u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
+document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=b.dataset.lang;u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
 const q=e.target.closest('.qz-o button');if(q){const box=q.closest('.qz');if(box.classList.contains('done'))return;box.classList.add('done');q.classList.add(q.dataset.ok==='1'?'ok':'ng');box.querySelectorAll('button[data-ok="1"]').forEach(x=>x.classList.add('ok'));box.querySelector('.qz-e').hidden=false;return}
 const s=e.target.closest('.slow-t');if(s){const on=document.documentElement.classList.toggle('slow');s.setAttribute('aria-pressed',on);try{localStorage.setItem('slow',on?'1':'')}catch(_){}}});
 try{if(localStorage.getItem('slow')){document.documentElement.classList.add('slow');document.querySelectorAll('.slow-t').forEach(s=>s.setAttribute('aria-pressed','true'))}}catch(_){}
