@@ -1055,3 +1055,290 @@ def word_art(word, seed=None, w=400, h=300):
     pic = fn() if fn else letter_badge(word)
     return (f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">'
             f'{body}<g transform="translate({cx} {cy}) scale(1.08)">{pic}</g></svg>')
+
+
+# ---------- 例文の絵(単語の絵の部品を組み合わせた小さな場面) ----------
+def put(name, x, y, s=.5, rot=0):
+    """単語の絵を、位置 x,y・大きさ s で置く。"""
+    return f'<g transform="translate({f(x)} {f(y)}) rotate({rot}) scale({s})">{DRAW[name]()}</g>'
+
+
+def PP(x, y, s=1, mood="smile", col=None, hair=B):
+    return person(x, y, 40 * s, col or pick(O, P), mood, hair)
+
+
+def bubble(x, y, t, size=26, w=None, left=True):
+    w = w or max(56, len(t) * size * .62 + 28)
+    h = size * 1.6
+    tail = f"L{f(x-w*.25)} {f(y+h/2+18)}L{f(x-w*.05)} {f(y+h/2)}" if left else f"L{f(x+w*.05)} {f(y+h/2+18)}L{f(x+w*.25)} {f(y+h/2)}"
+    d = (f"M{f(x-w/2+10)} {f(y-h/2)}H{f(x+w/2-10)}Q{f(x+w/2)} {f(y-h/2)} {f(x+w/2)} {f(y-h/2+10)}V{f(y+h/2-10)}Q{f(x+w/2)} {f(y+h/2)} {f(x+w/2-10)} {f(y+h/2)}"
+         + (f"H{f(x-w*.05)}{tail}" if left else f"H{f(x+w*.25)}L{f(x+w*.25)} {f(y+h/2)}{tail}") +
+         f"H{f(x-w/2+10)}Q{f(x-w/2)} {f(y+h/2)} {f(x-w/2)} {f(y+h/2-10)}V{f(y-h/2+10)}Q{f(x-w/2)} {f(y-h/2)} {f(x-w/2+10)} {f(y-h/2)}Z")
+    return S(d, C if BG != C else Y) + txt(x, y, t, size)
+
+
+def tree(x, y, s=1):
+    o = S(rd(x - 7 * s, y - 10 * s, 14 * s, 50 * s, 3), pick(O, B))
+    return o + S(blob(x, y - 28 * s, 34 * s, random.Random(int(x * 7 + y)), .08), pick(G, Y))
+
+
+def heart(x, y, s=1, col=None):
+    return S(f"M{f(x)} {f(y-6*s)}Q{f(x-12*s)} {f(y-20*s)} {f(x-22*s)} {f(y-8*s)}Q{f(x-28*s)} {f(y+4*s)} {f(x)} {f(y+22*s)}Q{f(x+28*s)} {f(y+4*s)} {f(x+22*s)} {f(y-8*s)}Q{f(x+12*s)} {f(y-20*s)} {f(x)} {f(y-6*s)}Z", col or pick(RED, P))
+
+
+def sofa(x, y, s=1):
+    return (S(rd(x - 80 * s, y - 30 * s, 160 * s, 40 * s, 12), pick(P, BLUE)) + S(rd(x - 92 * s, y, 184 * s, 34 * s, 12), pick(P, BLUE))
+            + S(rd(x - 96 * s, y - 14 * s, 24 * s, 48 * s, 10), pick(RED, O)) + S(rd(x + 72 * s, y - 14 * s, 24 * s, 48 * s, 10), pick(RED, O)))
+
+
+def bus(x, y, s=1):
+    o = S(rd(x - 70 * s, y - 36 * s, 140 * s, 66 * s, 12), pick(Y, O))
+    for i in range(4):
+        o += S(rd(x - 60 * s + i * 32 * s, y - 26 * s, 24 * s, 20 * s, 3), pick(BLUE, LAV))
+    return o + S(cd(x - 40 * s, y + 32 * s, 11 * s), B) + S(cd(x + 40 * s, y + 32 * s, 11 * s), B)
+
+
+def plate(x, y, s=1, food=None):
+    return S(ed(x, y, 44 * s, 14 * s), C if BG != C else Y) + (food or "")
+
+
+def num(x, y, t, size=34, col=None):
+    return S(cd(x, y, size * .75), col or pick(Y, O)) + txt(x, y, t, size * .8)
+
+
+def sea(x0=-110, x1=110, y=40):
+    return S(f"M{x0} {y}q14 -10 28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0V{y+50}H{x0}Z", pick(BLUE, LAV))
+
+
+SCENE = {}
+
+
+def sc(*names):
+    def deco(fn):
+        for n in names:
+            SCENE[n] = fn
+        return fn
+    return deco
+
+
+@sc("apple")
+def _(): return put("day", 76, -62, .3) + PP(-36, -14, 1.1, "open") + put("apple", 50, 16, .42)
+@sc("book")
+def _(): return put("read", -10, -6, .9) + sparkle(78, -60, 12, C) + txt(74, -20, "!", 40)
+@sc("car")
+def _(): return put("car", 16, 10, .8) + PP(-74, -30, .6, "smile", pick(BLUE, G))
+@sc("dog")
+def _(): return tree(-80, 10, .9) + PP(-12, -20, .9) + put("dog", 64, 20, .42) + ln("M10 14Q40 30 50 12", SW)
+@sc("cat")
+def _(): return sofa(0, 30, .95) + put("cat", 0, -16, .48) + zz(54, -58, 22)
+@sc("house")
+def _(): return sea(-110, 110, 42) + put("house", -30, -14, .62) + put("day", 72, -60, .26)
+@sc("water")
+def _(): return PP(-40, -12, 1.05, "smile") + put("drink", 44, 22, .45) + bubble(48, -64, "?", 30)
+@sc("friend")
+def _(): return PP(-38, -10, 1, "open") + PP(38, -10, 1, "smile", pick(G, BLUE), pick(O, B)) + heart(-6, -74, 1.1) + heart(26, -86, .6)
+@sc("family")
+def _(): return put("house", 0, -12, .5) + PP(-66, 8, .7, "smile", pick(BLUE, G)) + PP(66, 8, .7, "smile", pick(P, O), pick(O, B)) + PP(0, 30, .5)
+@sc("school")
+def _(): return put("school", 50, -8, .55) + bus(-46, 26, .62) + PP(-46, -46, .45)
+@sc("teacher")
+def _(): return put("teacher", -10, -4, .85) + bubble(60, -76, "Hi!", 24)
+@sc("money")
+def _(): return PP(-34, -10, 1.05, "sad") + S(rd(30, 0, 70, 50, 10), pick(BLUE, P)) + coin(66, 24, 10, pick(Y, O)) + txt(76, -38, "…", 30)
+@sc("time")
+def _(): return PP(-46, -6, 1, "open") + put("time", 44, 6, .55) + bubble(-44, -78, "?", 28)
+@sc("day")
+def _(): return put("day", 0, -20, .55) + PP(-64, 20, .7, "smile") + PP(64, 20, .7, "smile", pick(G, BLUE), pick(O, B)) + hand(-90, -30, 20, pick(Y, C), -20)
+@sc("night")
+def _(): return put("night", 66, -56, .38) + put("book", -10, 26, .5) + PP(-10, -32, .7, "smile")
+@sc("morning")
+def _(): return put("morning", 54, -40, .5) + PP(-46, -10, 1, "sleepy") + put("drink", 26, 30, .32)
+@sc("food")
+def _(): return put("food", -30, 0, .58) + put("flower", 58, 8, .32) + sparkle(66, -60, 12, C)
+@sc("city")
+def _(): return put("city", 0, -10, .85) + sparkle(-80, -70, 12, C) + sparkle(84, -60, 10, Y)
+@sc("country")
+def _(): return PP(-44, -8, 1, "smile") + bubble(-30, -78, "?", 28) + put("country", 56, -6, .55)
+@sc("room")
+def _(): return put("house", -40, 0, .62) + arrow(30, 40, 6, -2, pick(O, RED), 8) + num(64, 44, "2F", 30)
+@sc("door")
+def _(): return put("door", -24, 0, .62) + PP(58, -4, .95, "smile") + hand(36, -60, 22, pick(Y, C), -20)
+@sc("window")
+def _(): return put("window", -32, -6, .6) + PP(58, 0, .9, "smile") + bubble(58, -74, "OK?", 22)
+@sc("table")
+def _(): return put("table", 0, 18, .75) + S(cd(-20, -24, 10), pick(Y, O)) + ln("M-12 -18L14 4", SW + 3) + S(rd(10, -2, 12, 8, 2), pick(Y, O))
+@sc("chair")
+def _(): return put("chair", -30, 4, .6) + PP(46, -8, .95, "smile") + hand(12, -34, 22, pick(Y, C), -80)
+@sc("bag")
+def _(): return PP(-40, -6, 1, "sad") + put("bag", 46, 24, .52) + txt(50, -46, "!?", 30) + drop(-70, -50, 8, pick(BLUE, LAV))
+@sc("shoe")
+def _(): return put("run", -10, 0, .65) + put("new", 64, -54, .32)
+@sc("hand")
+def _(): return put("hand", -40, 0, .5) + put("hand", 40, 0, .5) + S(cd(-60, -56, 9), C) + S(cd(66, -50, 12), C) + S(cd(0, -70, 7), C) + put("food", 0, 60, .3)
+@sc("eye")
+def _(): return PP(0, -14, 1.6, "smile") + sparkle(-66, -60, 10, C) + sparkle(66, -60, 10, C)
+@sc("head")
+def _(): return put("head", 0, 0, .72) + ln("M-50 -70l-14 -14M0 -80v-18M50 -70l14 -14", SW + 2, pick(RED, O)) + txt(62, 40, "!", 36)
+@sc("child")
+def _(): return PP(-24, -16, .9) + S(cd(50, 40, 26), pick(RED, BLUE)) + ln("M30 30q20 -20 40 0", 2.5, C) + lines_fast(84, 30, 3, 16, 12)
+@sc("name")
+def _(): return PP(-46, -4, 1, "smile") + bubble(-34, -76, "Name?", 22) + put("name", 58, 26, .42)
+@sc("job")
+def _(): return PP(-28, -10, 1.05, "smile", pick(BLUE, G)) + put("job", 54, 34, .4) + heart(64, -56, .9)
+@sc("train")
+def _(): return put("train", 10, 12, .78) + PP(-14, -26, .38) + put("job", 72, -60, .24)
+@sc("station")
+def _(): return PP(-46, -4, 1, "open") + bubble(-34, -76, "?", 28) + put("station", 56, 12, .5)
+@sc("shop")
+def _(): return put("shop", -30, 0, .7) + put("time", 66, -40, .34) + txt(66, 20, "10:00", 18)
+@sc("river")
+def _(): return put("river", 0, 0, .85) + PP(-34, -40, .4) + PP(10, -36, .4, "smile", pick(G, BLUE), pick(O, B))
+@sc("mountain")
+def _(): return put("mountain", 0, -6, .85) + PP(-80, 30, .4, "open")
+@sc("flower")
+def _(): return PP(-46, -8, 1, "open") + put("flower", 46, 4, .5) + heart(-6, -70, .8)
+@sc("weather")
+def _(): return put("day", 40, -40, .5) + PP(-40, 6, 1, "smile") + sparkle(-80, -60, 10, C)
+@sc("word")
+def _(): return PP(-44, -6, 1, "flat") + put("word", 46, -34, .48) + txt(44, 38, "?", 40)
+@sc("eat")
+def _(): return PP(-46, -12, 1, "open") + put("food", 40, 16, .38) + bubble(-30, -80, "?", 26)
+@sc("drink")
+def _(): return PP(-36, -10, 1, "smile") + S("M26 10H78L72 64H32Z", C if BG != C else Y) + S("M30 28H74L72 64H32Z", pick(G, Y)) + ln("M44 2q-8 -12 0 -24M60 2q-8 -12 0 -24", SW, C if BG != C else B)
+@sc("go")
+def _(): return PP(-56, -10, .9, "open") + arrow(-10, 10, 50, 10, pick(O, RED), 10) + put("day", 76, -56, .26) + S("M50 50q15 -10 30 0t30 0V70H50Z", pick(BLUE, LAV))
+@sc("come")
+def _(): return PP(-44, -10, 1, "smile") + bubble(-30, -78, "Party?", 22) + "".join(S(ed(x, y, 16, 20), c) + ln(f"M{x} {y+20}q6 16 -2 36", 2.5) for x, y, c in [(40, -20, pick(RED, O)), (70, -40, pick(Y, C)), (90, -6, pick(BLUE, LAV))]) + sparkle(56, 40, 10, C)
+@sc("see")
+def _(): return PP(-56, 4, .85, "open") + put("mountain", 40, -10, .55) + put("eye", -56, -70, .2)
+@sc("listen")
+def _(): return put("train", 10, 30, .62) + PP(0, -30, .6, "sleepy") + note(60, -50, 26, pick(P, BLUE)) + note(-60, -60, 20, pick(BLUE, P))
+@sc("speak")
+def _(): return PP(-46, -8, 1, "smile") + bubble(-30, -78, "English?", 20) + PP(54, -8, 1, "open", pick(G, BLUE), pick(O, B))
+@sc("read")
+def _(): return put("read", -30, 0, .6) + S(rd(32, -30, 72, 80, 4), C if BG != C else Y) + txt(68, -16, "NEWS", 16) + ln("M42 6h52M42 20h52M42 34h40", 2.5) + put("day", 76, -66, .22)
+@sc("write")
+def _(): return put("write", -10, 4, .72) + txt(-34, 56, "Ken", 18, B, 700, "'Brush Script MT',cursive")
+@sc("buy")
+def _(): return PP(-40, -8, 1, "open") + heart(-20, -76, .7) + S(rd(36, -20, 50, 84, 10), pick(B, BLUE)) + S(rd(42, -12, 38, 64, 4), pick(LAV, C))
+@sc("sell")
+def _(): return put("shop", -30, -4, .58) + S("M30 30Q60 6 92 30Q60 54 30 30ZM30 30L18 18V42Z", pick(BLUE, LAV)) + dot(78, 26, 4)
+@sc("open")
+def _(): return put("book", -6, 10, .66) + PP(60, -40, .5, "smile") + sparkle(-70, -60, 12, C)
+@sc("close")
+def _(): return put("window", 30, -6, .6) + PP(-60, 0, .9, "smile") + arrow(80, -60, 80, -10, pick(O, RED), 6)
+@sc("walk")
+def _(): return PP(-56, -14, .85) + put("walk", 10, 30, .5) + put("job", 76, -20, .3)
+@sc("run")
+def _(): return tree(-80, 10, .8) + tree(80, 14, .7) + PP(0, -20, .9, "open") + lines_fast(-36, -20, 3, 30, 14) + put("day", 70, -68, .22)
+@sc("sleep")
+def _(): return put("sleep", 0, 10, .75) + num(70, -60, "7h", 26)
+@sc("swim")
+def _(): return put("swim", 0, 0, .8) + bubble(56, -76, "?", 26)
+@sc("sing")
+def _(): return PP(-20, -10, 1.05, "open") + note(54, -40, 30, pick(P, RED)) + note(76, -74, 20, pick(BLUE, G)) + sparkle(-74, -60, 12, C)
+@sc("cook")
+def _(): return put("cook", -40, 10, .55) + PP(50, -10, .95, "smile") + heart(80, -70, .7)
+@sc("wait")
+def _(): return PP(-40, -8, 1, "flat") + put("wait", 52, 0, .42) + bubble(-30, -78, "1 min", 20)
+@sc("help")
+def _(): return PP(-46, -6, .95, "sad") + bubble(-30, -78, "Help?", 22) + PP(50, -6, .95, "smile", pick(G, BLUE), pick(O, B))
+@sc("learn")
+def _(): return PP(-40, -6, 1, "smile") + bubble(48, -40, "한국어", 26) + put("learn", 50, 40, .32)
+@sc("teach")
+def _(): return PP(-56, -14, .85, "smile") + S(rd(-10, 0, 110, 40, 6), B) + "".join(S(rd(-4 + i * 15, 4, 12, 30, 2), C) for i in range(7)) + note(60, -50, 24, pick(P, RED))
+@sc("give")
+def _(): return PP(-56, -6, .9, "smile") + put("give", 0, 20, .42) + PP(60, -6, .9, "open", pick(G, BLUE), pick(O, B)) + put("new", 0, -66, .22)
+@sc("take")
+def _(): return PP(-30, -6, 1, "smile") + S("M40 -50Q70 -86 100 -50Z", pick(BLUE, RED)) + ln("M70 -50V30q0 12 -12 12", SW + 1) + drop(-80, -60, 8, pick(BLUE, LAV)) + drop(-60, -80, 8, pick(BLUE, LAV))
+@sc("make")
+def _(): return PP(-50, -6, .85, "smile") + PP(50, -6, .85, "open", pick(G, BLUE), pick(O, B)) + S("M-30 40H30V70H-30Z", pick(P, Y)) + S("M-34 30H34V44H-34Z", C) + S(cd(0, 22, 8), pick(RED, O))
+@sc("know")
+def _(): return PP(-44, -6, 1, "smile") + put("know", -40, -78, .3) + put("food", 54, 20, .4) + sparkle(56, -40, 12, C)
+@sc("think")
+def _(): return put("think", -30, 20, .7) + put("weather", 50, -50, .34)
+@sc("live")
+def _(): return put("house", 0, -4, .6) + bubble(54, -64, "Osaka", 20) + PP(-64, 30, .5)
+@sc("forget")
+def _(): return PP(-44, -6, 1, "open") + S(rd(30, -20, 54, 72, 8), pick(RED, BLUE)) + txt(57, -2, "PASS", 12, C) + txt(84, -50, "!", 40)
+@sc("big")
+def _(): return put("dog", 20, 0, .8) + PP(-80, 30, .45, "open")
+@sc("small")
+def _(): return put("house", -50, 20, .3) + put("house", 0, 6, .4) + put("house", 54, 24, .3) + tree(86, 30, .5)
+@sc("hot")
+def _(): return put("day", 50, -50, .4) + PP(-30, 0, 1, "tired") + drop(-70, -40, 9, pick(BLUE, LAV)) + drop(10, -50, 7, pick(BLUE, LAV))
+@sc("cold")
+def _(): return put("drink", -40, 10, .5) + put("cold", 50, -10, .38)
+@sc("new")
+def _(): return put("bag", -24, 10, .6) + put("new", 60, -50, .34) + sparkle(-80, -60, 12, C)
+@sc("old")
+def _(): return S("M-90 -30H90L60 -66H-60Z", pick(RED, O)) + S(rd(-70, -30, 140, 16, 3), pick(O, RED)) + S(rd(-60, -14, 16, 80, 3), pick(O, RED)) + S(rd(44, -14, 16, 80, 3), pick(O, RED)) + S(rd(-30, -6, 60, 60, 3), C if BG != C else Y)
+@sc("good")
+def _(): return PP(-40, -6, 1, "smile") + put("drink", 46, 30, .34) + put("good", 50, -50, .3)
+@sc("bad")
+def _(): return PP(-36, -6, 1, "sad") + bubble(40, -60, "…", 30) + S(rd(26, 0, 70, 50, 6), C if BG != C else Y) + S("M26 0L61 30L96 0", "none")
+@sc("happy")
+def _(): return PP(-46, -6, 1, "open") + PP(46, -6, 1, "open", pick(G, BLUE), pick(O, B)) + sparkle(0, -70, 16, C) + heart(0, -30, .8)
+@sc("sad")
+def _(): return PP(-40, -10, 1, "sad") + drop(-50, 0, 7, pick(BLUE, LAV)) + S(rd(26, -40, 80, 60, 6), B) + S(rd(32, -34, 68, 48, 3), pick(LAV, BLUE)) + txt(66, -10, "THE END", 11, C)
+@sc("easy")
+def _(): return S(rd(-30, -60, 100, 120, 6), C if BG != C else Y) + txt(20, -36, "100", 34, pick(RED, O)) + ln("M-14 0l10 10l18 -18M-14 30l10 10l18 -18", SW + 1, pick(RED, O)) + PP(-74, 10, .6, "open")
+@sc("difficult")
+def _(): return PP(-40, -6, 1, "sad") + bubble(40, -52, "th / r / l", 18) + put("difficult", 50, 34, .3)
+@sc("fast")
+def _(): return put("train", 0, 6, .8) + lines_fast(-82, -20, 4, 30, 14)
+@sc("slow")
+def _(): return PP(-46, -6, .95, "flat") + S(rd(10, -40, 90, 64, 6), pick(B, BLUE)) + S(rd(16, -34, 78, 46, 3), C) + S(cd(55, -11, 14), "none") + put("slow", 50, 52, .28)
+@sc("long")
+def _(): return PP(-40, 0, 1, "tired") + put("time", 50, -30, .4) + zz(54, 30, 20)
+@sc("short")
+def _(): return PP(0, -6, 1.4, "smile", pick(P, O), pick(O, B)) + sparkle(70, -60, 12, C)
+@sc("high")
+def _(): return put("mountain", 10, -4, .9) + PP(-74, 36, .4, "open")
+@sc("cheap")
+def _(): return S("M-60 -40L-30 -60Q-20 -40 0 -40Q20 -40 30 -60L60 -40L50 -10H30V60H-30V-10H-50Z", pick(BLUE, G)) + put("cheap", 66, 40, .3)
+@sc("expensive")
+def _(): return put("city", -40, 10, .5) + put("money", 40, 20, .45) + txt(40, -50, "!!", 34)
+@sc("beautiful")
+def _(): return put("mountain", 20, 10, .6) + put("beautiful", 0, -40, .5) + PP(-70, 40, .45, "open")
+@sc("busy")
+def _(): return put("busy", 0, 0, .8)
+@sc("hungry")
+def _(): return PP(-40, -6, 1, "sad") + put("food", 50, 20, .4) + bubble(-30, -78, "Lunch!", 20)
+@sc("tired")
+def _(): return PP(-30, -4, 1.05, "tired") + put("job", 56, 34, .32) + put("night", 64, -56, .24) + zz(-4, -76, 18)
+@sc("young")
+def _(): return PP(-10, -6, 1.1, "open", pick(Y, O), pick(O, B)) + sparkle(-70, -50, 14, C) + sparkle(70, -60, 12, C) + lines_fast(84, 20, 3, 14, 12)
+@sc("kind")
+def _(): return PP(-46, -6, .95, "smile") + put("give", 0, 30, .3) + PP(50, -6, .95, "open", pick(G, BLUE), pick(O, B)) + heart(50, -76, .7)
+@sc("always")
+def _(): return put("time", -40, 0, .5) + txt(-40, 64, "6:00", 20) + PP(50, -6, .9, "sleepy")
+@sc("often")
+def _(): return put("often", -40, 0, .5) + put("food", 50, 10, .4)
+@sc("today")
+def _():
+    o = S(rd(10, 6, 90, 48, 8), pick(P, Y)) + S(rd(22, -24, 66, 32, 8), pick(Y, C)) + ln("M10 24q11 10 22 0t22 0t22 0t22 0", SW, C)
+    o += S(rd(51, -48, 8, 24, 2), pick(BLUE, C)) + drop(55, -58, 8, pick(O, RED))
+    return PP(-46, -6, 1, "open") + o + sparkle(-80, -60, 12, C) + sparkle(96, -40, 10, Y)
+
+
+@sc("tomorrow")
+def _(): return PP(-50, -6, .9, "smile") + bubble(-36, -76, "Bye!", 20) + put("tomorrow", 50, 0, .46)
+@sc("yesterday")
+def _(): return put("yesterday", -46, 0, .46) + put("busy", 50, 10, .4)
+
+
+def scene_art(word, w=400, h=300):
+    """例文の絵。背景は波(地面)の模様で、単語の絵と見分けられるようにする。"""
+    global OFF, BG
+    rnd = random.Random("ex-" + word)
+    bg = BGS[(sum(map(ord, word)) + 3) % len(BGS)]
+    OFF, BG = SCHEME[bg]["off"], bg
+    cx, cy = w / 2, h / 2
+    uid = "x" + "".join(ch for ch in word if ch.isalnum())
+    body = background("dots", w, h, bg, rnd, uid, cx, cy)
+    body += f'<path d="M0 {h*.8:.0f}Q{w*.25:.0f} {h*.74:.0f} {w/2:.0f} {h*.8:.0f}T{w} {h*.8:.0f}V{h}H0Z" fill="{SCHEME[bg]["alt"]}" stroke="{B}" stroke-width="3"/>'
+    fn = SCENE.get(word)
+    pic = fn() if fn else (put(word, 0, 0, .9) if word in DRAW else letter_badge(word))
+    return (f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">'
+            f'{body}<g transform="translate({cx} {cy}) scale(1.15)">{pic}</g></svg>')

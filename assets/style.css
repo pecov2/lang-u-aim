@@ -294,3 +294,9 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-mx{font-size:.84rem;color:var(--sub);margin-top:2px!important;font-family:var(--serif)}
 .v-ex{display:block;font-family:var(--serif);font-size:.88rem;margin-top:4px}
 .v-ext{display:block;font-size:.78rem;color:var(--sub)}
+/* 例文の絵 */
+.q-ex{flex-direction:column;align-items:stretch}
+.q-xpic{display:block;width:100%;max-width:320px;height:auto;aspect-ratio:4/3;border-radius:12px;border:2px solid var(--ink);margin:0 auto 10px}
+.q-xrow{display:flex;gap:10px;align-items:flex-start}
+.q-pic.ans{max-width:150px}
+.v-xpic{display:block;width:120px;height:90px;border-radius:8px;border:1.5px solid var(--ink);margin-top:6px}

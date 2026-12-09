@@ -518,9 +518,9 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=S.getVoices().find(v=>v.lang.replace('_','-')===D.tts)||S.getVoices().find(v=>v.lang.startsWith(D.tts.slice(0,2)));if(v)u.voice=v;u.rate=.9;S.speak(u)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pic=(w,c='')=>`<img class="q-pic ${c}" src="${w.i}" alt="" width="400" height="300">`;
-const exs=(w,c='')=>w.e?`<div class="q-ex ${c}">${spk(w.e,'sm')}<div><p lang="${D.tts}">${esc(w.e)}</p><p class="q-ext">${esc(w.t)}</p></div></div>`:'';
+const exs=(w,c='')=>w.e?`<div class="q-ex ${c}">${w.xi?`<img class="q-xpic" src="${w.xi}" alt="" width="400" height="300">`:''}<div class="q-xrow">${spk(w.e,'sm')}<div><p lang="${D.tts}">${esc(w.e)}</p><p class="q-ext">${esc(w.t)}</p></div></div></div>`:'';
 const spk=(t,k='qbig')=>S?`<button class="say ${k}" type="button" data-say="${esc(t)}" data-lang="${D.tts}" aria-label="読み上げる">🔊</button>`:'';
-W.forEach(w=>{const im=new Image();im.src=w.i});
+W.forEach(w=>{[w.i,w.xi].forEach(u=>{if(u){const im=new Image();im.src=u}})});
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
 <p class="q-lbl">出し方</p><div class="q-seg" data-k="mode"><button data-v="fx" class="on">${D.name} → 日本語</button><button data-v="ja">日本語 → ${D.name}</button><button data-v="pic">絵を見て答える</button>${S?'<button data-v="ear">聞いて答える</button>':''}</div>
@@ -564,9 +564,9 @@ def word_app_page(key, words):
     name = WORD_APP_TITLE[key]
     data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS}, ensure_ascii=False).replace("</", "<\\/")
     title = f"{name}{len(words)}の四択クイズ"
-    lists = "".join(f'<tr><td class="v-pic"><img src="{w["i"]}" alt="" width="64" height="48" loading="lazy"></td><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}<span class="v-ex" lang="{code}">{esc(w.get("e", ""))}</span><span class="v-ext">{esc(w.get("t", ""))}</span></td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    lists = "".join(f'<tr><td class="v-pic"><img src="{w["i"]}" alt="" width="64" height="48" loading="lazy"></td><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}<span class="v-ex" lang="{code}">{esc(w.get("e", ""))}</span><span class="v-ext">{esc(w.get("t", ""))}</span></td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>基本の{name}を{len(words)}語。全部の単語にイラストと例文つき。4つの中から選ぶだけで、絵を見て答える・聞いて答えるモードもあります。</p></div></section>
+<p>基本の{name}を{len(words)}語。全部の単語と例文にイラストつき。4つの中から選ぶだけで、絵を見て答える・聞いて答えるモードもあります。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
 <details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th></th><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
@@ -628,6 +628,9 @@ def build():
             name = x["w"] if re.fullmatch(r"[a-z]+", x["w"]) else f"{i + 1:03d}"
             open(os.path.join(ROOT, "img", "words", k, name + ".svg"), "w", encoding="utf-8").write(word_illus.word_art(x["w"]))
             x["i"] = f"/img/words/{k}/{name}.svg"
+            if x.get("e"):
+                open(os.path.join(ROOT, "img", "words", k, f"ex-{name}.svg"), "w", encoding="utf-8").write(word_illus.scene_art(x["w"]))
+                x["xi"] = f"/img/words/{k}/ex-{name}.svg"
         write(f"/apps/words-{k}/", word_app_page(k, w))
         urls.append((f"/apps/words-{k}/", None))
     if WORDSETS:
