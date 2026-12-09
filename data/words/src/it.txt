@@ -198,3 +198,103 @@ there|lì|/li/|Mettilo lì.|lì
 now|adesso|/aˈdɛsso/|Adesso sono occupato.|Adesso
 soon|presto|/ˈprɛsto/|A presto!|presto
 together|insieme|/inˈsjɛːme/|Mangiamo insieme!|insieme
+breakfast|la colazione|/kolatˈtsjoːne/|Faccio colazione alle sette.|colazione
+lunch|il pranzo|/ˈprandzo/|Andiamo a pranzo insieme!|pranzo
+dinner|la cena|/ˈtʃeːna/|La cena è pronta!|cena
+kitchen|la cucina|/kuˈtʃiːna/|Mia madre è in cucina.|cucina
+bathroom|il bagno|/ˈbaɲɲo/|Dov'è il bagno?|bagno
+bed|il letto|/ˈlɛtto/|Vado a letto alle undici.|letto
+garden|il giardino|/dʒarˈdiːno/|Nel nostro giardino ci sono dei fiori.|giardino
+street|la strada|/ˈstraːda/|In questa strada ci sono molti negozi.|strada
+bridge|il ponte|/ˈponte/|Attraversiamo il ponte.|ponte
+airport|l'aeroporto|/aeroˈpɔrto/|Come arrivo all'aeroporto?|aeroporto
+hotel|l'albergo|/alˈbɛrɡo/|Il nostro albergo è vicino alla stazione.|albergo
+restaurant|il ristorante|/ristoˈrante/|Questo ristorante è molto popolare.|ristorante
+library|la biblioteca|/biblioˈtɛːka/|Ho preso in prestito un libro in biblioteca.|biblioteca
+office|l'ufficio|/ufˈfiːtʃo/|Il mio ufficio è al decimo piano.|ufficio
+bank|la banca|/ˈbanka/|La banca chiude alle tre.|banca
+market|il mercato|/merˈkaːto/|Il mercato è aperto la domenica.|mercato
+beach|la spiaggia|/ˈspjaddʒa/|Abbiamo giocato in spiaggia tutto il giorno.|spiaggia
+island|l'isola|/ˈiːzola/|Il Giappone ha molte isole.|isole
+lake|il lago|/ˈlaːɡo/|C'è una barca sul lago.|lago
+forest|il bosco|/ˈbɔsko/|Abbiamo camminato nel bosco.|bosco
+animal|l'animale|/aniˈmaːle/|Qual è il tuo animale preferito?|animale
+horse|il cavallo|/kaˈvallo/|Il cavallo corre velocemente.|cavallo
+cow|la mucca|/ˈmukka/|Le mucche ci danno il latte.|mucche
+pig|il maiale|/maˈjaːle/|Il maiale dorme nel fango.|maiale
+rabbit|il coniglio|/koˈniʎʎo/|Il coniglio ha le orecchie lunghe.|coniglio
+baby|il neonato|/neoˈnaːto/|Il neonato sta dormendo.|neonato
+boy|il ragazzo|/raˈɡattso/|Quel ragazzo è mio figlio.|ragazzo
+girl|la ragazza|/raˈɡattsa/|La ragazza sta leggendo un libro.|ragazza
+man|l'uomo|/ˈwɔːmo/|Chi è quell'uomo?|uomo
+woman|la donna|/ˈdɔnna/|Quella donna è un medico.|donna
+brother|il fratello|/fraˈtɛllo/|Ho un fratello.|fratello
+sister|la sorella|/soˈrɛlla/|Mia sorella abita a Tokyo.|sorella
+mother|la madre|/ˈmaːdre/|Mia madre fa l'infermiera.|madre
+father|il padre|/ˈpaːdre/|A mio padre piace pescare.|padre
+son|il figlio|/ˈfiʎʎo/|Nostro figlio ha cinque anni.|figlio
+daughter|la figlia|/ˈfiʎʎa/|La loro figlia è una studentessa.|figlia
+glasses|gli occhiali|/okˈkjaːli/|Non riesco a leggere senza occhiali.|occhiali
+pen|la penna|/ˈpenna/|Mi presti la tua penna?|penna
+cake|la torta|/ˈtorta/|Ho fatto una torta al cioccolato.|torta
+chocolate|il cioccolato|/tʃokkoˈlaːto/|Ti piace il cioccolato?|cioccolato
+understand|capire|/kaˈpiːre/|Non capisco.|capisco
+answer|rispondere|/riˈspondere/|Rispondi alla domanda, per favore.|Rispondi
+ask|chiedere|/ˈkjɛːdere/|Posso chiederti una cosa?|chiederti
+smile|sorridere|/sorˈriːdere/|Lei sorride sempre.|sorride
+throw|lanciare|/lanˈtʃaːre/|Non lanciare sassi.|lanciare
+catch|prendere|/ˈprɛndere/|Prendi la palla!|Prendi
+push|premere|/ˈprɛːmere/|Premi il pulsante.|Premi
+pull|tirare|/tiˈraːre/|Tira la porta per aprirla.|Tira
+cut|tagliare|/taʎˈʎaːre/|Taglia la torta in sei pezzi.|Taglia
+break|rompere|/ˈrompere/|Ho rotto un bicchiere.|rotto
+fix|riparare|/ripaˈraːre/|Puoi riparare la mia bici?|riparare
+build|costruire|/kostruˈiːre/|Stanno costruendo una casa nuova.|costruendo
+grow|coltivare|/koltiˈvaːre/|Coltivo pomodori nel giardino.|Coltivo
+hold|tenere|/teˈneːre/|Mi tieni la borsa?|tieni
+bring|portare|/porˈtaːre/|Portate il pranzo, per favore.|Portate
+pay|pagare|/paˈɡaːre/|Posso pagare con la carta?|pagare
+wake|svegliare|/zveʎˈʎaːre/|Svegliami alle sei, per favore.|Svegliami
+wear|indossare|/indosˈsaːre/|Al lavoro indosso un abito.|indosso
+climb|scalare|/skaˈlaːre/|Scaliamo quella montagna!|Scaliamo
+fall|cadere|/kaˈdeːre/|Attenzione, non cadere!|cadere
+hug|abbracciare|/abbratˈtʃaːre/|Ha abbracciato suo figlio.|abbracciato
+shout|gridare|/ɡriˈdaːre/|Non gridare, per favore.|gridare
+smell|profumare|/profuˈmaːre/|Questo fiore profuma molto.|profuma
+taste|il sapore|/saˈpoːre/|Questa zuppa ha un buon sapore.|sapore
+try|provare|/proˈvaːre/|Proviamo di nuovo!|Proviamo
+remember|ricordare|/rikorˈdaːre/|Ti ricordi di me?|ricordi
+believe|credere|/ˈkreːdere/|Non ci posso credere!|credere
+change|cambiare|/kamˈbjaːre/|Voglio cambiare pettinatura.|cambiare
+arrive|arrivare|/arriˈvaːre/|Il treno arriva alle nove.|arriva
+leave|uscire|/uʃˈʃiːre/|Esco di casa alle otto.|Esco
+soft|morbido|/ˈmɔrbido/|Questo cuscino è molto morbido.|morbido
+hard|duro|/ˈduːro/|Questo pane è duro.|duro
+wet|bagnato|/baɲˈɲaːto/|Le mie scarpe sono bagnate.|bagnate
+dry|asciutto|/aʃˈʃutto/|L'asciugamano adesso è asciutto.|asciutto
+thick|spesso|/ˈspesso/|Questo libro è molto spesso.|spesso
+thin|sottile|/sotˈtiːle/|Questo quaderno è sottile.|sottile
+wide|largo|/ˈlarɡo/|Questa strada è molto larga.|larga
+narrow|stretto|/ˈstretto/|Questa via è stretta.|stretta
+deep|profondo|/proˈfondo/|Il lago è molto profondo.|profondo
+famous|famoso|/faˈmoːso/|È un cantante famoso.|famoso
+popular|popolare|/popoˈlaːre/|Questo gioco è popolare tra i bambini.|popolare
+dangerous|pericoloso|/perikoˈloːso/|È pericoloso nuotare qui.|pericoloso
+safe|sicuro|/siˈkuːro/|Questa città è molto sicura.|sicura
+free|gratis|/ˈɡraːtis/|Oggi il museo è gratis.|gratis
+rich|ricco|/ˈrikko/|È diventato ricco.|ricco
+poor|povero|/ˈpɔːvero/|Erano poveri ma felici.|poveri
+lucky|fortunato|/fortuˈnaːto/|Sei proprio fortunato!|fortunato
+sour|aspro|/ˈaspro/|Questo limone è molto aspro.|aspro
+spicy|piccante|/pikˈkante/|Questo curry è troppo piccante.|piccante
+cute|carino|/kaˈriːno/|Che cucciolo carino!|carino
+again|di nuovo|/di ˈnwɔːvo/|Dillo di nuovo, per favore.|di nuovo
+already|già|/dʒa/|Ho già pranzato.|già
+still|ancora|/anˈkoːra/|Sta ancora piovendo.|ancora
+very|molto|/ˈmolto/|Oggi fa molto freddo.|molto
+maybe|forse|/ˈforse/|Forse domani nevica.|Forse
+quickly|in fretta|/in ˈfretta/|Vieni in fretta, per favore!|in fretta
+slowly|lentamente|/lentaˈmente/|Parla lentamente, per favore.|lentamente
+before|prima|/ˈpriːma/|Lavati le mani prima di mangiare.|prima
+after|dopo|/ˈdɔːpo/|Andiamo a fare una passeggiata dopo cena.|dopo
+also|anche|/ˈanke/|Anche a me piacciono i cani.|Anche

@@ -198,3 +198,103 @@ there|거기|geogi|거기에 놔 줘.|거기
 now|지금|jigeum|지금 바빠요.|지금
 soon|곧|got|곧 또 봐요!|곧
 together|같이|gachi|같이 먹어요.|같이
+breakfast|아침 식사|achim siksa|일곱 시에 아침 식사를 해요.|아침 식사
+lunch|점심|jeomsim|같이 점심 먹어요.|점심
+dinner|저녁 식사|jeonyeok siksa|저녁 식사 준비됐어요!|저녁 식사
+kitchen|부엌|bueok|어머니는 부엌에 계세요.|부엌
+bathroom|화장실|hwajangsil|화장실이 어디예요?|화장실
+bed|침대|chimdae|열한 시에 침대에 들어가요.|침대
+garden|정원|jeongwon|우리 집 정원에는 꽃이 있어요.|정원
+street|거리|geori|이 거리에는 가게가 많아요.|거리
+bridge|다리|dari|다리를 건너요.|다리
+airport|공항|gonghang|공항에 어떻게 가요?|공항
+hotel|호텔|hotel|우리 호텔은 역 근처에 있어요.|호텔
+restaurant|식당|sikdang|이 식당은 정말 인기가 많아요.|식당
+library|도서관|doseogwan|도서관에서 책을 빌렸어요.|도서관
+office|회사|hoesa|제 회사는 10층에 있어요.|회사
+bank|은행|eunhaeng|은행은 세 시에 문을 닫아요.|은행
+market|시장|sijang|시장은 일요일에 열어요.|시장
+beach|해변|haebyeon|하루 종일 해변에서 놀았어요.|해변
+island|섬|seom|일본에는 섬이 많아요.|섬
+lake|호수|hosu|호수에 보트가 떠 있어요.|호수
+forest|숲|sup|우리는 숲을 걸었어요.|숲
+animal|동물|dongmul|가장 좋아하는 동물이 뭐예요?|동물
+horse|말|mal|말이 빨리 달리고 있어요.|말
+cow|소|so|소에서 우유가 나와요.|소
+pig|돼지|dwaeji|돼지가 진흙 속에서 자고 있어요.|돼지
+rabbit|토끼|tokki|토끼는 귀가 길어요.|토끼
+baby|아기|agi|아기가 자고 있어요.|아기
+boy|남자아이|namjaai|저 남자아이는 제 아들이에요.|남자아이
+girl|여자아이|yeojaai|여자아이가 책을 읽고 있어요.|여자아이
+man|남자|namja|저 남자는 누구예요?|남자
+woman|여자|yeoja|저 여자는 의사예요.|여자
+brother|형제|hyeongje|저는 형제가 한 명 있어요.|형제
+sister|언니|eonni|언니는 도쿄에 살아요.|언니
+mother|어머니|eomeoni|어머니는 간호사예요.|어머니
+father|아버지|abeoji|아버지는 낚시를 좋아해요.|아버지
+son|아들|adeul|우리 아들은 다섯 살이에요.|아들
+daughter|딸|ttal|그들의 딸은 학생이에요.|딸
+glasses|안경|angyeong|안경이 없으면 못 읽어요.|안경
+pen|펜|pen|펜 좀 빌려도 돼요?|펜
+cake|케이크|keikeu|초콜릿 케이크를 만들었어요.|케이크
+chocolate|초콜릿|chokollit|초콜릿 좋아해요?|초콜릿
+understand|이해하다|ihaehada|이해가 안 돼요.|이해
+answer|대답하다|daedaphada|질문에 대답해 주세요.|대답해
+ask|묻다|mutda|뭐 하나 물어봐도 돼요?|물어봐도
+smile|미소 짓다|miso jitda|그녀는 항상 미소를 지어요.|미소
+throw|던지다|deonjida|돌을 던지지 마세요.|던지지
+catch|잡다|japda|공을 잡아!|잡아
+push|누르다|nureuda|버튼을 누르세요.|누르세요
+pull|당기다|danggida|문을 당겨서 여세요.|당겨서
+cut|자르다|jareuda|케이크를 여섯 조각으로 자르세요.|자르세요
+break|깨다|kkaeda|컵을 깼어요.|깼어요
+fix|고치다|gochida|제 자전거 좀 고쳐 줄 수 있어요?|고쳐
+build|짓다|jitda|그들은 새 집을 짓고 있어요.|짓고
+grow|기르다|gireuda|정원에서 토마토를 길러요.|길러요
+hold|들고 있다|deulgo itda|제 가방 좀 들고 있어 줄래요?|들고 있어
+bring|가져오다|gajyeooda|점심을 가져오세요.|가져오세요
+pay|결제하다|gyeoljehada|카드로 결제할 수 있어요?|결제할
+wake|깨우다|kkaeuda|여섯 시에 깨워 주세요.|깨워
+wear|입다|ipda|출근할 때 정장을 입어요.|입어요
+climb|오르다|oreuda|저 산에 올라가요!|올라가요
+fall|넘어지다|neomeojida|조심해, 넘어지지 마!|넘어지지
+hug|안다|anda|그녀는 아들을 안았어요.|안았어요
+shout|소리치다|sorichida|소리치지 마세요.|소리치지
+smell|냄새가 나다|naemsaega nada|이 꽃은 좋은 냄새가 나요.|냄새
+taste|맛이 나다|masi nada|이 수프는 맛이 좋아요.|맛이
+try|해 보다|hae boda|다시 해 봐요!|해 봐요
+remember|기억하다|gieokhada|저를 기억하세요?|기억하세요
+believe|믿다|mitda|믿을 수 없어요!|믿을
+change|바꾸다|bakkuda|헤어스타일을 바꾸고 싶어요.|바꾸고
+arrive|도착하다|dochakhada|기차는 아홉 시에 도착해요.|도착해요
+leave|나가다|nagada|여덟 시에 집을 나가요.|나가요
+soft|부드럽다|budeureopda|이 베개는 정말 부드러워요.|부드러워요
+hard|딱딱하다|ttakttakhada|이 빵은 딱딱해요.|딱딱해요
+wet|젖다|jeotda|신발이 젖었어요.|젖었어요
+dry|마르다|mareuda|수건이 다 말랐어요.|말랐어요
+thick|두껍다|dukkeopda|이 책은 정말 두꺼워요.|두꺼워요
+thin|얇다|yalda|이 공책은 얇아요.|얇아요
+wide|넓다|neolda|이 길은 정말 넓어요.|넓어요
+narrow|좁다|jopda|이 거리는 좁아요.|좁아요
+deep|깊다|gipda|그 호수는 정말 깊어요.|깊어요
+famous|유명하다|yumyeonghada|그는 유명한 가수예요.|유명한
+popular|인기가 있다|ingiga itda|이 게임은 아이들에게 인기가 있어요.|인기
+dangerous|위험하다|wiheomhada|여기서 수영하는 건 위험해요.|위험해요
+safe|안전하다|anjeonhada|이 도시는 정말 안전해요.|안전해요
+free|무료|muryo|오늘은 박물관이 무료예요.|무료
+rich|부자|buja|그는 부자가 됐어요.|부자
+poor|가난하다|gananhada|그들은 가난했지만 행복했어요.|가난했지만
+lucky|운이 좋다|uni jota|정말 운이 좋네요!|운이 좋네요
+sour|시다|sida|이 레몬은 정말 셔요.|셔요
+spicy|맵다|maepda|이 카레는 너무 매워요.|매워요
+cute|귀엽다|gwiyeopda|정말 귀여운 강아지네요!|귀여운
+again|다시|dasi|다시 말해 주세요.|다시
+already|벌써|beolsseo|벌써 점심 먹었어요.|벌써
+still|아직|ajik|아직 비가 와요.|아직
+very|아주|aju|오늘은 아주 추워요.|아주
+maybe|아마|ama|아마 내일 눈이 올 거예요.|아마
+quickly|빨리|ppalli|빨리 와 주세요!|빨리
+slowly|천천히|cheoncheonhi|천천히 말해 주세요.|천천히
+before|전에|jeone|먹기 전에 손을 씻으세요.|전에
+after|후에|hue|저녁 먹은 후에 산책하러 가요.|후에
+also|-도|do|저도 개를 좋아해요.|도

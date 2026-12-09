@@ -198,3 +198,103 @@ there|dort|/dɔʁt/|Leg es dorthin.|dorthin
 now|jetzt|/jɛt͡st/|Ich bin jetzt beschäftigt.|jetzt
 soon|bald|/balt/|Bis bald!|bald
 together|zusammen|/t͡suˈzamən/|Lass uns zusammen essen.|zusammen
+breakfast|das Frühstück|/ˈfʁyːʃtʏk/|Ich esse um sieben Uhr Frühstück.|Frühstück
+lunch|das Mittagessen|/ˈmɪtaːkʔɛsn̩/|Gehen wir zusammen zum Mittagessen!|Mittagessen
+dinner|das Abendessen|/ˈaːbn̩tʔɛsn̩/|Das Abendessen ist fertig!|Abendessen
+kitchen|die Küche|/ˈkʏçə/|Meine Mutter ist in der Küche.|Küche
+bathroom|die Toilette|/toaˈlɛtə/|Wo ist die Toilette?|Toilette
+bed|das Bett|/bɛt/|Ich gehe um elf Uhr ins Bett.|Bett
+garden|der Garten|/ˈɡaʁtn̩/|In unserem Garten gibt es Blumen.|Garten
+street|die Straße|/ˈʃtʁaːsə/|In dieser Straße gibt es viele Geschäfte.|Straße
+bridge|die Brücke|/ˈbʁʏkə/|Lass uns über die Brücke gehen.|Brücke
+airport|der Flughafen|/ˈfluːkhaːfn̩/|Wie komme ich zum Flughafen?|Flughafen
+hotel|das Hotel|/hoˈtɛl/|Unser Hotel ist in der Nähe vom Bahnhof.|Hotel
+restaurant|das Restaurant|/ʁɛstoˈʁãː/|Dieses Restaurant ist sehr beliebt.|Restaurant
+library|die Bibliothek|/biblioˈteːk/|Ich habe ein Buch aus der Bibliothek ausgeliehen.|Bibliothek
+office|das Büro|/byˈʁoː/|Mein Büro ist im zehnten Stock.|Büro
+bank|die Bank|/baŋk/|Die Bank schließt um drei Uhr.|Bank
+market|der Markt|/maʁkt/|Der Markt ist sonntags geöffnet.|Markt
+beach|der Strand|/ʃtʁant/|Wir haben den ganzen Tag am Strand gespielt.|Strand
+island|die Insel|/ˈɪnzl̩/|Japan hat viele Inseln.|Inseln
+lake|der See|/zeː/|Auf dem See ist ein Boot.|See
+forest|der Wald|/valt/|Wir sind im Wald spazieren gegangen.|Wald
+animal|das Tier|/tiːɐ̯/|Was ist dein Lieblingstier?|Lieblingstier
+horse|das Pferd|/pfeːɐ̯t/|Das Pferd läuft sehr schnell.|Pferd
+cow|die Kuh|/kuː/|Kühe geben uns Milch.|Kühe
+pig|das Schwein|/ʃvaɪ̯n/|Das Schwein schläft im Schlamm.|Schwein
+rabbit|das Kaninchen|/kaˈniːnçən/|Das Kaninchen hat lange Ohren.|Kaninchen
+baby|das Baby|/ˈbeːbi/|Das Baby schläft.|Baby
+boy|der Junge|/ˈjʊŋə/|Der Junge dort ist mein Sohn.|Junge
+girl|das Mädchen|/ˈmɛːtçən/|Das Mädchen liest ein Buch.|Mädchen
+man|der Mann|/man/|Wer ist dieser Mann?|Mann
+woman|die Frau|/fʁaʊ̯/|Diese Frau ist Ärztin.|Frau
+brother|der Bruder|/ˈbʁuːdɐ/|Ich habe einen Bruder.|Bruder
+sister|die Schwester|/ˈʃvɛstɐ/|Meine Schwester wohnt in Tokio.|Schwester
+mother|die Mutter|/ˈmʊtɐ/|Meine Mutter ist Krankenschwester.|Mutter
+father|der Vater|/ˈfaːtɐ/|Mein Vater angelt gern.|Vater
+son|der Sohn|/zoːn/|Unser Sohn ist fünf Jahre alt.|Sohn
+daughter|die Tochter|/ˈtɔxtɐ/|Ihre Tochter ist Studentin.|Tochter
+glasses|die Brille|/ˈbʁɪlə/|Ohne Brille kann ich nicht lesen.|Brille
+pen|der Kuli|/ˈkuːli/|Kann ich deinen Kuli leihen?|Kuli
+cake|der Kuchen|/ˈkuːxn̩/|Ich habe einen Schokoladenkuchen gebacken.|Schokoladenkuchen
+chocolate|die Schokolade|/ʃokoˈlaːdə/|Magst du Schokolade?|Schokolade
+understand|verstehen|/fɛɐ̯ˈʃteːən/|Ich verstehe nicht.|verstehe
+answer|antworten|/ˈantvɔʁtn̩/|Antworte bitte auf die Frage.|Antworte
+ask|fragen|/ˈfʁaːɡn̩/|Darf ich dich etwas fragen?|fragen
+smile|lächeln|/ˈlɛçl̩n/|Sie lächelt immer.|lächelt
+throw|werfen|/ˈvɛʁfn̩/|Wirf keine Steine!|Wirf
+catch|fangen|/ˈfaŋən/|Fang den Ball!|Fang
+push|drücken|/ˈdʁʏkn̩/|Drück den Knopf.|Drück
+pull|ziehen|/ˈt͡siːən/|Zieh die Tür auf.|Zieh
+cut|schneiden|/ˈʃnaɪ̯dn̩/|Schneide den Kuchen in sechs Stücke.|Schneide
+break|zerbrechen|/t͡sɛɐ̯ˈbʁɛçn̩/|Ich habe ein Glas zerbrochen.|zerbrochen
+fix|reparieren|/ʁepaˈʁiːʁən/|Kannst du mein Fahrrad reparieren?|reparieren
+build|bauen|/ˈbaʊ̯ən/|Sie bauen ein neues Haus.|bauen
+grow|anbauen|/ˈanbaʊ̯ən/|Ich baue in meinem Garten Tomaten an.|baue
+hold|halten|/ˈhaltn̩/|Kannst du meine Tasche halten?|halten
+bring|mitbringen|/ˈmɪtbʁɪŋən/|Bringt bitte euer Mittagessen mit.|Bringt
+pay|bezahlen|/bəˈt͡saːlən/|Kann ich mit Karte bezahlen?|bezahlen
+wake|wecken|/ˈvɛkn̩/|Weck mich bitte um sechs Uhr.|Weck
+wear|tragen|/ˈtʁaːɡn̩/|Ich trage einen Anzug zur Arbeit.|trage
+climb|steigen|/ˈʃtaɪ̯ɡn̩/|Lass uns auf diesen Berg steigen!|steigen
+fall|hinfallen|/ˈhɪnfalən/|Pass auf, fall nicht hin!|fall
+hug|umarmen|/ʊmˈʔaʁmən/|Sie hat ihren Sohn umarmt.|umarmt
+shout|schreien|/ˈʃʁaɪ̯ən/|Bitte schrei nicht.|schrei
+smell|riechen|/ˈʁiːçn̩/|Diese Blume riecht gut.|riecht
+taste|schmecken|/ˈʃmɛkn̩/|Diese Suppe schmeckt gut.|schmeckt
+try|versuchen|/fɛɐ̯ˈzuːxn̩/|Lass es uns noch einmal versuchen.|versuchen
+remember|sich erinnern|/ɛɐ̯ˈʔɪnɐn/|Erinnerst du dich an mich?|Erinnerst
+believe|glauben|/ˈɡlaʊ̯bn̩/|Ich kann es nicht glauben!|glauben
+change|ändern|/ˈɛndɐn/|Ich möchte meine Frisur ändern.|ändern
+arrive|ankommen|/ˈankɔmən/|Der Zug kommt um neun Uhr an.|kommt
+leave|verlassen|/fɛɐ̯ˈlasn̩/|Ich verlasse das Haus um acht Uhr.|verlasse
+soft|weich|/vaɪ̯ç/|Dieses Kissen ist sehr weich.|weich
+hard|hart|/haʁt/|Dieses Brot ist hart.|hart
+wet|nass|/nas/|Meine Schuhe sind nass.|nass
+dry|trocken|/ˈtʁɔkn̩/|Das Handtuch ist jetzt trocken.|trocken
+thick|dick|/dɪk/|Dieses Buch ist sehr dick.|dick
+thin|dünn|/dʏn/|Dieses Heft ist dünn.|dünn
+wide|breit|/bʁaɪ̯t/|Diese Straße ist sehr breit.|breit
+narrow|eng|/ɛŋ/|Diese Gasse ist eng.|eng
+deep|tief|/tiːf/|Der See ist sehr tief.|tief
+famous|berühmt|/bəˈʁyːmt/|Er ist ein berühmter Sänger.|berühmter
+popular|beliebt|/bəˈliːpt/|Dieses Spiel ist bei Kindern beliebt.|beliebt
+dangerous|gefährlich|/ɡəˈfɛːɐ̯lɪç/|Hier zu schwimmen ist gefährlich.|gefährlich
+safe|sicher|/ˈzɪçɐ/|Diese Stadt ist sehr sicher.|sicher
+free|kostenlos|/ˈkɔstn̩loːs/|Das Museum ist heute kostenlos.|kostenlos
+rich|reich|/ʁaɪ̯ç/|Er ist reich geworden.|reich
+poor|arm|/aʁm/|Sie waren arm, aber glücklich.|arm
+lucky|Glück haben|/ɡlʏk ˈhaːbn̩/|Du hast so ein Glück!|Glück
+sour|sauer|/ˈzaʊ̯ɐ/|Diese Zitrone ist sehr sauer.|sauer
+spicy|scharf|/ʃaʁf/|Dieses Curry ist zu scharf.|scharf
+cute|süß|/zyːs/|Was für ein süßer Welpe!|süßer
+again|noch einmal|/nɔx ˈaɪ̯nmaːl/|Sag es bitte noch einmal.|noch einmal
+already|schon|/ʃoːn/|Ich habe schon zu Mittag gegessen.|schon
+still|immer noch|/ˈɪmɐ nɔx/|Es regnet immer noch.|immer noch
+very|sehr|/zeːɐ̯/|Heute ist es sehr kalt.|sehr
+maybe|vielleicht|/fiˈlaɪ̯çt/|Vielleicht schneit es morgen.|Vielleicht
+quickly|schnell|/ʃnɛl/|Komm bitte schnell!|schnell
+slowly|langsam|/ˈlaŋzaːm/|Sprich bitte langsam.|langsam
+before|vor|/foːɐ̯/|Wasch dir vor dem Essen die Hände.|vor
+after|nach|/naːx/|Lass uns nach dem Abendessen spazieren gehen.|nach
+also|auch|/aʊ̯x/|Ich mag auch Hunde.|auch

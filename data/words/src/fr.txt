@@ -198,3 +198,103 @@ there|là|/la/|Mets-le là.|là
 now|maintenant|/mɛ̃t.nɑ̃/|Je suis occupé maintenant.|maintenant
 soon|bientôt|/bjɛ̃.to/|À bientôt !|bientôt
 together|ensemble|/ɑ̃.sɑ̃bl/|Mangeons ensemble !|ensemble
+breakfast|le petit-déjeuner|/pə.ti de.ʒœ.ne/|Je prends le petit-déjeuner à sept heures.|petit-déjeuner
+lunch|le déjeuner|/de.ʒœ.ne/|On déjeune ensemble ?|déjeune
+dinner|le dîner|/di.ne/|Le dîner est prêt !|dîner
+kitchen|la cuisine|/kɥi.zin/|Ma mère est dans la cuisine.|cuisine
+bathroom|les toilettes|/twa.lɛt/|Où sont les toilettes ?|toilettes
+bed|le lit|/li/|Je vais au lit à onze heures.|lit
+garden|le jardin|/ʒaʁ.dɛ̃/|Il y a des fleurs dans notre jardin.|jardin
+street|la rue|/ʁy/|Il y a beaucoup de magasins dans cette rue.|rue
+bridge|le pont|/pɔ̃/|Traversons le pont.|pont
+airport|l'aéroport|/a.e.ʁɔ.pɔʁ/|Comment aller à l'aéroport ?|aéroport
+hotel|l'hôtel|/o.tɛl/|Notre hôtel est près de la gare.|hôtel
+restaurant|le restaurant|/ʁɛs.tɔ.ʁɑ̃/|Ce restaurant est très populaire.|restaurant
+library|la bibliothèque|/bi.bli.jɔ.tɛk/|J'ai emprunté un livre à la bibliothèque.|bibliothèque
+office|le bureau|/by.ʁo/|Mon bureau est au dixième étage.|bureau
+bank|la banque|/bɑ̃k/|La banque ferme à trois heures.|banque
+market|le marché|/maʁ.ʃe/|Le marché est ouvert le dimanche.|marché
+beach|la plage|/plaʒ/|Nous avons joué sur la plage toute la journée.|plage
+island|l'île|/il/|Le Japon a beaucoup d'îles.|îles
+lake|le lac|/lak/|Il y a un bateau sur le lac.|lac
+forest|la forêt|/fɔ.ʁɛ/|Nous avons marché dans la forêt.|forêt
+animal|l'animal|/a.ni.mal/|Quel est ton animal préféré ?|animal
+horse|le cheval|/ʃə.val/|Le cheval court très vite.|cheval
+cow|la vache|/vaʃ/|Les vaches nous donnent du lait.|vaches
+pig|le cochon|/kɔ.ʃɔ̃/|Le cochon dort dans la boue.|cochon
+rabbit|le lapin|/la.pɛ̃/|Le lapin a de longues oreilles.|lapin
+baby|le bébé|/be.be/|Le bébé dort.|bébé
+boy|le garçon|/ɡaʁ.sɔ̃/|Ce garçon est mon fils.|garçon
+girl|la fille|/fij/|La fille lit un livre.|fille
+man|l'homme|/ɔm/|Qui est cet homme ?|homme
+woman|la femme|/fam/|Cette femme est médecin.|femme
+brother|le frère|/fʁɛʁ/|J'ai un frère.|frère
+sister|la sœur|/sœʁ/|Ma sœur habite à Tokyo.|sœur
+mother|la mère|/mɛʁ/|Ma mère est infirmière.|mère
+father|le père|/pɛʁ/|Mon père aime la pêche.|père
+son|le fils|/fis/|Notre fils a cinq ans.|fils
+daughter|la fille|/fij/|Leur fille est étudiante.|fille
+glasses|les lunettes|/ly.nɛt/|Je ne peux pas lire sans mes lunettes.|lunettes
+pen|le stylo|/sti.lo/|Je peux emprunter ton stylo ?|stylo
+cake|le gâteau|/ɡa.to/|J'ai fait un gâteau au chocolat.|gâteau
+chocolate|le chocolat|/ʃɔ.kɔ.la/|Tu aimes le chocolat ?|chocolat
+understand|comprendre|/kɔ̃.pʁɑ̃dʁ/|Je ne comprends pas.|comprends
+answer|répondre|/ʁe.pɔ̃dʁ/|Répondez à la question, s'il vous plaît.|Répondez
+ask|demander|/də.mɑ̃.de/|Je peux te demander quelque chose ?|demander
+smile|sourire|/su.ʁiʁ/|Elle sourit toujours.|sourit
+throw|jeter|/ʒə.te/|Ne jette pas de pierres.|jette
+catch|attraper|/a.tʁa.pe/|Attrape le ballon !|Attrape
+push|appuyer|/a.pɥi.je/|Appuie sur le bouton.|Appuie
+pull|tirer|/ti.ʁe/|Tirez la porte pour l'ouvrir.|Tirez
+cut|couper|/ku.pe/|Coupe le gâteau en six parts.|Coupe
+break|casser|/ka.se/|J'ai cassé un verre.|cassé
+fix|réparer|/ʁe.pa.ʁe/|Tu peux réparer mon vélo ?|réparer
+build|construire|/kɔ̃s.tʁɥiʁ/|Ils construisent une nouvelle maison.|construisent
+grow|cultiver|/kyl.ti.ve/|Je cultive des tomates dans mon jardin.|cultive
+hold|tenir|/tə.niʁ/|Tu peux tenir mon sac ?|tenir
+bring|apporter|/a.pɔʁ.te/|Apportez votre déjeuner, s'il vous plaît.|Apportez
+pay|payer|/pe.je/|Je peux payer par carte ?|payer
+wake|réveiller|/ʁe.ve.je/|Réveille-moi à six heures, s'il te plaît.|Réveille
+wear|porter|/pɔʁ.te/|Je porte un costume pour aller au travail.|porte
+climb|grimper|/ɡʁɛ̃.pe/|Grimpons sur cette montagne !|Grimpons
+fall|tomber|/tɔ̃.be/|Attention, ne tombe pas !|tombe
+hug|serrer dans ses bras|/se.ʁe dɑ̃ se bʁa/|Elle a serré son fils dans ses bras.|serré
+shout|crier|/kʁi.je/|Ne crie pas, s'il te plaît.|crie
+smell|sentir|/sɑ̃.tiʁ/|Cette fleur sent bon.|sent
+taste|avoir bon goût|/a.vwaʁ bɔ̃ ɡu/|Cette soupe a bon goût.|bon goût
+try|essayer|/e.se.je/|Essayons encore une fois !|Essayons
+remember|se souvenir|/sə su.və.niʁ/|Tu te souviens de moi ?|souviens
+believe|croire|/kʁwaʁ/|Je n'arrive pas à y croire !|croire
+change|changer|/ʃɑ̃.ʒe/|Je veux changer de coiffure.|changer
+arrive|arriver|/a.ʁi.ve/|Le train arrive à neuf heures.|arrive
+leave|partir|/paʁ.tiʁ/|Je pars de chez moi à huit heures.|pars
+soft|moelleux|/mwa.lø/|Cet oreiller est très moelleux.|moelleux
+hard|dur|/dyʁ/|Ce pain est dur.|dur
+wet|mouillé|/mu.je/|Mes chaussures sont mouillées.|mouillées
+dry|sec|/sɛk/|La serviette est sèche maintenant.|sèche
+thick|épais|/e.pɛ/|Ce livre est très épais.|épais
+thin|mince|/mɛ̃s/|Ce cahier est mince.|mince
+wide|large|/laʁʒ/|Cette route est très large.|large
+narrow|étroit|/e.tʁwa/|Cette rue est étroite.|étroite
+deep|profond|/pʁɔ.fɔ̃/|Le lac est très profond.|profond
+famous|célèbre|/se.lɛbʁ/|C'est un chanteur célèbre.|célèbre
+popular|populaire|/pɔ.py.lɛʁ/|Ce jeu est populaire chez les enfants.|populaire
+dangerous|dangereux|/dɑ̃ʒ.ʁø/|C'est dangereux de nager ici.|dangereux
+safe|sûr|/syʁ/|Cette ville est très sûre.|sûre
+free|gratuit|/ɡʁa.tɥi/|Le musée est gratuit aujourd'hui.|gratuit
+rich|riche|/ʁiʃ/|Il est devenu riche.|riche
+poor|pauvre|/povʁ/|Ils étaient pauvres mais heureux.|pauvres
+lucky|chanceux|/ʃɑ̃.sø/|Tu es vraiment chanceux !|chanceux
+sour|acide|/a.sid/|Ce citron est très acide.|acide
+spicy|épicé|/e.pi.se/|Ce curry est trop épicé.|épicé
+cute|mignon|/mi.ɲɔ̃/|Quel chiot mignon !|mignon
+again|encore|/ɑ̃.kɔʁ/|Encore une fois, s'il vous plaît.|Encore
+already|déjà|/de.ʒa/|J'ai déjà déjeuné.|déjà
+still|toujours|/tu.ʒuʁ/|Il pleut toujours.|toujours
+very|très|/tʁɛ/|Il fait très froid aujourd'hui.|très
+maybe|peut-être|/pø.tɛtʁ/|Il va peut-être neiger demain.|peut-être
+quickly|vite|/vit/|Viens vite, s'il te plaît !|vite
+slowly|lentement|/lɑ̃t.mɑ̃/|Parlez lentement, s'il vous plaît.|lentement
+before|avant|/a.vɑ̃/|Lave-toi les mains avant de manger.|avant
+after|après|/a.pʁɛ/|Allons nous promener après le dîner.|après
+also|aussi|/o.si/|Moi aussi, j'aime les chiens.|aussi

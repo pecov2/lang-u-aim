@@ -198,3 +198,103 @@ there|ahí|/aˈi/|Ponlo ahí.|ahí
 now|ahora|/aˈoɾa/|Ahora estoy ocupado.|Ahora
 soon|pronto|/ˈpɾonto/|¡Hasta pronto!|pronto
 together|juntos|/ˈxuntos/|Comamos juntos.|juntos
+breakfast|el desayuno|/desaˈʝuno/|Tomo el desayuno a las siete.|desayuno
+lunch|el almuerzo|/alˈmweɾθo/|Vamos a tomar el almuerzo juntos.|almuerzo
+dinner|la cena|/ˈθena/|¡La cena está lista!|cena
+kitchen|la cocina|/koˈθina/|Mi madre está en la cocina.|cocina
+bathroom|el baño|/ˈbaɲo/|¿Dónde está el baño?|baño
+bed|la cama|/ˈkama/|Me voy a la cama a las once.|cama
+garden|el jardín|/xaɾˈðin/|Tenemos flores en el jardín.|jardín
+street|la calle|/ˈkaʎe/|Hay muchas tiendas en esta calle.|calle
+bridge|el puente|/ˈpwente/|Crucemos el puente.|puente
+airport|el aeropuerto|/aeɾoˈpweɾto/|¿Cómo llego al aeropuerto?|aeropuerto
+hotel|el hotel|/oˈtel/|Nuestro hotel está cerca de la estación.|hotel
+restaurant|el restaurante|/restawˈɾante/|Este restaurante es muy popular.|restaurante
+library|la biblioteca|/biβljoˈteka/|Saqué un libro de la biblioteca.|biblioteca
+office|la oficina|/ofiˈθina/|Mi oficina está en el décimo piso.|oficina
+bank|el banco|/ˈbaŋko/|El banco cierra a las tres.|banco
+market|el mercado|/meɾˈkaðo/|El mercado abre los domingos.|mercado
+beach|la playa|/ˈplaʝa/|Jugamos en la playa todo el día.|playa
+island|la isla|/ˈisla/|Japón tiene muchas islas.|islas
+lake|el lago|/ˈlaɣo/|Hay un barco en el lago.|lago
+forest|el bosque|/ˈboske/|Caminamos por el bosque.|bosque
+animal|el animal|/aniˈmal/|¿Cuál es tu animal favorito?|animal
+horse|el caballo|/kaˈβaʎo/|El caballo corre muy rápido.|caballo
+cow|la vaca|/ˈbaka/|Las vacas nos dan leche.|vacas
+pig|el cerdo|/ˈθeɾðo/|El cerdo duerme en el barro.|cerdo
+rabbit|el conejo|/koˈnexo/|El conejo tiene las orejas largas.|conejo
+baby|el bebé|/beˈβe/|El bebé está durmiendo.|bebé
+boy|el chico|/ˈtʃiko/|Ese chico es mi hijo.|chico
+girl|la chica|/ˈtʃika/|La chica está leyendo un libro.|chica
+man|el hombre|/ˈombɾe/|¿Quién es ese hombre?|hombre
+woman|la mujer|/muˈxeɾ/|Esa mujer es médica.|mujer
+brother|el hermano|/eɾˈmano/|Tengo un hermano.|hermano
+sister|la hermana|/eɾˈmana/|Mi hermana vive en Tokio.|hermana
+mother|la madre|/ˈmaðɾe/|Mi madre es enfermera.|madre
+father|el padre|/ˈpaðɾe/|A mi padre le gusta pescar.|padre
+son|el hijo|/ˈixo/|Nuestro hijo tiene cinco años.|hijo
+daughter|la hija|/ˈixa/|Su hija es estudiante.|hija
+glasses|las gafas|/ˈɡafas/|No puedo leer sin gafas.|gafas
+pen|el bolígrafo|/boˈliɣɾafo/|¿Me prestas tu bolígrafo?|bolígrafo
+cake|la tarta|/ˈtaɾta/|Hice una tarta de chocolate.|tarta
+chocolate|el chocolate|/tʃokoˈlate/|¿Te gusta el chocolate?|chocolate
+understand|entender|/entenˈdeɾ/|No entiendo.|entiendo
+answer|responder|/responˈdeɾ/|Responde a la pregunta, por favor.|Responde
+ask|preguntar|/pɾeɣunˈtaɾ/|¿Te puedo preguntar algo?|preguntar
+smile|sonreír|/sonreˈiɾ/|Ella siempre sonríe.|sonríe
+throw|tirar|/tiˈɾaɾ/|No tires piedras.|tires
+catch|atrapar|/atɾaˈpaɾ/|¡Atrapa la pelota!|Atrapa
+push|pulsar|/pulˈsaɾ/|Pulsa el botón.|Pulsa
+pull|tirar (de)|/tiˈɾaɾ/|Tira de la puerta para abrirla.|Tira
+cut|cortar|/koɾˈtaɾ/|Corta la tarta en seis trozos.|Corta
+break|romper|/romˈpeɾ/|Rompí un vaso.|Rompí
+fix|arreglar|/areˈɣlaɾ/|¿Puedes arreglar mi bici?|arreglar
+build|construir|/konstɾuˈiɾ/|Están construyendo una casa nueva.|construyendo
+grow|cultivar|/kultiˈβaɾ/|Cultivo tomates en el jardín.|Cultivo
+hold|sostener|/sosteˈneɾ/|¿Me sostienes el bolso?|sostienes
+bring|traer|/tɾaˈeɾ/|Trae tu almuerzo, por favor.|Trae
+pay|pagar|/paˈɣaɾ/|¿Puedo pagar con tarjeta?|pagar
+wake|despertar|/despeɾˈtaɾ/|Despiértame a las seis, por favor.|Despiértame
+wear|ponerse|/poˈneɾse/|Me pongo traje para ir al trabajo.|pongo
+climb|subir|/suˈβiɾ/|Subamos a esa montaña.|Subamos
+fall|caerse|/kaˈeɾse/|¡Cuidado, no te caigas!|caigas
+hug|abrazar|/aβɾaˈθaɾ/|Ella abrazó a su hijo.|abrazó
+shout|gritar|/ɡɾiˈtaɾ/|No grites, por favor.|grites
+smell|oler|/oˈleɾ/|Esta flor huele muy bien.|huele
+taste|saber|/saˈβeɾ/|Esta sopa sabe muy bien.|sabe
+try|intentar|/intenˈtaɾ/|Intentémoslo otra vez.|Intentémoslo
+remember|acordarse|/akoɾˈðaɾse/|¿Te acuerdas de mí?|acuerdas
+believe|creer|/kɾeˈeɾ/|¡No me lo puedo creer!|creer
+change|cambiar|/kamˈbjaɾ/|Quiero cambiar de peinado.|cambiar
+arrive|llegar|/ʎeˈɣaɾ/|El tren llega a las nueve.|llega
+leave|salir|/saˈliɾ/|Salgo de casa a las ocho.|Salgo
+soft|blando|/ˈblando/|Esta almohada es muy blanda.|blanda
+hard|duro|/ˈduɾo/|Este pan está duro.|duro
+wet|mojado|/moˈxaðo/|Mis zapatos están mojados.|mojados
+dry|seco|/ˈseko/|La toalla ya está seca.|seca
+thick|grueso|/ˈɡɾweso/|Este libro es muy grueso.|grueso
+thin|delgado|/delˈɣaðo/|Este cuaderno es delgado.|delgado
+wide|ancho|/ˈantʃo/|Esta carretera es muy ancha.|ancha
+narrow|estrecho|/esˈtɾetʃo/|Esta calle es estrecha.|estrecha
+deep|profundo|/pɾoˈfundo/|El lago es muy profundo.|profundo
+famous|famoso|/faˈmoso/|Es un cantante famoso.|famoso
+popular|popular|/popuˈlaɾ/|Este juego es popular entre los niños.|popular
+dangerous|peligroso|/peliˈɣɾoso/|Es peligroso nadar aquí.|peligroso
+safe|seguro|/seˈɣuɾo/|Esta ciudad es muy segura.|segura
+free|gratis|/ˈɡɾatis/|Hoy el museo es gratis.|gratis
+rich|rico|/ˈriko/|Se hizo rico.|rico
+poor|pobre|/ˈpoβɾe/|Eran pobres pero felices.|pobres
+lucky|afortunado|/afoɾtuˈnaðo/|¡Qué afortunado eres!|afortunado
+sour|ácido|/ˈaθiðo/|Este limón es muy ácido.|ácido
+spicy|picante|/piˈkante/|Este curry es demasiado picante.|picante
+cute|mono|/ˈmono/|¡Qué perrito tan mono!|mono
+again|otra vez|/ˈotɾa βeθ/|Dilo otra vez, por favor.|otra vez
+already|ya|/ʝa/|Ya he comido.|Ya
+still|todavía|/toðaˈβia/|Todavía está lloviendo.|Todavía
+very|muy|/mui/|Hoy hace muy frío.|muy
+maybe|quizás|/kiˈθas/|Quizás nieve mañana.|Quizás
+quickly|deprisa|/deˈpɾisa/|¡Ven deprisa, por favor!|deprisa
+slowly|despacio|/desˈpaθjo/|Habla despacio, por favor.|despacio
+before|antes|/ˈantes/|Lávate las manos antes de comer.|antes
+after|después|/desˈpwes/|Vamos a pasear después de cenar.|después
+also|también|/tamˈbjen/|A mí también me gustan los perros.|también
