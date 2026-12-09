@@ -1,4 +1,4 @@
-# ことば	意味	品詞(n 名詞 / v 動詞 / a 形容詞 / d 副詞など)	例文	例文の訳
+# ことば	意味	品詞(n 名詞 / v 動詞 / a 形容詞 / d 副詞など)	例文	例文の訳	例文の中での形(つづりが変わるときだけ。例 gave)
 apple	りんご	n	I eat an apple every morning.	毎朝りんごを1個食べます。
 book	本	n	This book is very interesting.	この本はとてもおもしろいです。
 car	車	n	My father drives a red car.	父は赤い車を運転しています。
@@ -62,7 +62,7 @@ wait	待つ	v	Please wait a minute.	少し待ってください。
 help	手伝う・助ける	v	Can you help me?	手伝ってもらえますか？
 learn	学ぶ・身につける	v	I want to learn Korean.	韓国語を学びたいです。
 teach	教える	v	My mother teaches piano.	母はピアノを教えています。
-give	あげる・与える	v	I gave her a birthday present.	彼女に誕生日プレゼントをあげました。
+give	あげる・与える	v	I gave her a birthday present.	彼女に誕生日プレゼントをあげました。	gave
 take	取る・持っていく	v	Take your umbrella with you.	傘を持っていきなさい。
 make	作る	v	Let's make a cake together.	いっしょにケーキを作りましょう。
 know	知っている	v	I know a good restaurant.	いいレストランを知っています。

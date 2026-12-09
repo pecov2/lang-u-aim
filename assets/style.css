@@ -300,3 +300,5 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-xrow{display:flex;gap:10px;align-items:flex-start}
 .q-pic.ans{max-width:150px}
 .v-xpic{display:block;width:120px;height:90px;border-radius:8px;border:1.5px solid var(--ink);margin-top:6px}
+.q-fill{margin:12px 0 0;font-family:var(--serif);font-size:1.25rem;font-weight:600;text-align:center;line-height:1.5}
+.q-blank{display:inline-block;min-width:4em;border-bottom:3px solid var(--c);color:transparent}
