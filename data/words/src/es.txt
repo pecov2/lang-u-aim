@@ -98,3 +98,103 @@ often|a menudo|/a meˈnuðo/|A menudo como fuera los fines de semana.|A menudo
 today|hoy|/oj/|Hoy es mi cumpleaños.|Hoy
 tomorrow|mañana|/maˈɲana/|¡Hasta mañana!|mañana
 yesterday|ayer|/aˈʝeɾ/|Ayer estuve muy ocupado.|Ayer
+bread|el pan|/pan/|Como pan en el desayuno.|pan
+egg|el huevo|/ˈweβo/|Este huevo es muy grande.|huevo
+milk|la leche|/ˈletʃe/|Mi hijo bebe leche todos los días.|leche
+rice|el arroz|/aˈroθ/|Comemos arroz todos los días.|arroz
+fish|el pescado|/pesˈkaðo/|A mi gato le encanta el pescado.|pescado
+meat|la carne|/ˈkaɾne/|No como mucha carne.|carne
+fruit|la fruta|/ˈfɾuta/|Compro fruta en el mercado.|fruta
+vegetable|la verdura|/beɾˈðuɾa/|¡Cómete las verduras!|verduras
+tea|el té|/te/|¿Quieres un té?|té
+coffee|el café|/kaˈfe/|Necesito un café.|café
+bird|el pájaro|/ˈpaxaɾo/|Un pájaro está cantando en el árbol.|pájaro
+tree|el árbol|/ˈaɾβol/|Hay un árbol grande en el jardín.|árbol
+sea|el mar|/maɾ/|Nadamos en el mar.|mar
+sky|el cielo|/ˈθjelo/|Hoy el cielo está azul.|cielo
+rain|llover|/ʎoˈβeɾ/|Esta tarde va a llover.|llover
+snow|la nieve|/ˈnjeβe/|Las montañas están blancas de nieve.|nieve
+sun|el sol|/sol/|Hoy el sol brilla mucho.|sol
+moon|la luna|/ˈluna/|La luna está preciosa esta noche.|luna
+star|la estrella|/esˈtɾeʎa/|Veo muchas estrellas.|estrellas
+park|el parque|/ˈpaɾke/|Comamos en el parque.|parque
+hospital|el hospital|/ospiˈtal/|Mi abuela está en el hospital.|hospital
+doctor|el médico|/ˈmeðiko/|Deberías ir al médico.|médico
+bus|el autobús|/awtoˈβus/|El autobús llega tarde otra vez.|autobús
+bike|la bicicleta|/biθiˈkleta/|Voy al colegio en bicicleta.|bicicleta
+plane|el avión|/aˈβjon/|El avión sale a las diez.|avión
+ticket|la entrada|/enˈtɾaða/|Dos entradas, por favor.|entradas
+phone|el teléfono|/teˈlefono/|Mi teléfono está sonando.|teléfono
+computer|el ordenador|/oɾðenaˈðoɾ/|Uso el ordenador en el trabajo.|ordenador
+picture|la foto|/ˈfoto/|¿Nos puedes hacer una foto?|foto
+letter|la carta|/ˈkaɾta/|Escribí una carta a mi abuelo.|carta
+music|la música|/ˈmusika/|Me gusta la música coreana.|música
+movie|la película|/peˈlikula/|Veamos una película esta noche.|película
+game|el juego|/ˈxweɣo/|Los niños están jugando a un juego.|juego
+ball|la pelota|/peˈlota/|¡Tírame la pelota!|pelota
+hat|el sombrero|/somˈbɾeɾo/|Lleva un sombrero negro.|sombrero
+clothes|la ropa|/ˈropa/|Necesito ropa nueva para el trabajo.|ropa
+key|la llave|/ˈʎaβe/|No encuentro mi llave.|llave
+umbrella|el paraguas|/paˈɾaɣwas/|No olvides el paraguas.|paraguas
+week|la semana|/seˈmana/|Voy al gimnasio dos veces por semana.|semana
+birthday|el cumpleaños|/kumpleˈaɲos/|¡Feliz cumpleaños!|cumpleaños
+play|jugar|/xuˈɣaɾ/|Los niños están jugando en el parque.|jugando
+watch|mirar|/miˈɾaɾ/|Miro la tele después de cenar.|Miro
+study|estudiar|/estuˈðjaɾ/|Estudio inglés todos los días.|Estudio
+work|trabajar|/tɾaβaˈxaɾ/|Mi padre trabaja en un banco.|trabaja
+call|llamar|/ʎaˈmaɾ/|Te llamo esta noche.|llamo
+send|enviar|/emˈbjaɾ/|Envíame un correo, por favor.|Envíame
+use|usar|/uˈsaɾ/|¿Puedo usar tu bolígrafo?|usar
+find|encontrar|/eŋkonˈtɾaɾ/|Encontré una moneda en la calle.|Encontré
+lose|perder|/peɾˈðeɾ/|He perdido mi cartera.|perdido
+carry|cargar|/kaɾˈɣaɾ/|¿Puedes cargar con esta caja?|cargar
+wash|lavar|/laˈβaɾ/|Lavo los platos después de cenar.|Lavo
+clean|limpiar|/limˈpjaɾ/|Limpio mi habitación los domingos.|Limpio
+dance|bailar|/bajˈlaɾ/|¡Bailemos juntos!|Bailemos
+draw|dibujar|/diβuˈxaɾ/|A mi hija le gusta dibujar animales.|dibujar
+laugh|reír|/reˈiɾ/|Todos se rieron de su chiste.|rieron
+cry|llorar|/ʎoˈɾaɾ/|El bebé está llorando.|llorando
+sit|sentarse|/senˈtaɾse/|Siéntate, por favor.|Siéntate
+stand|levantarse|/leβanˈtaɾse/|Levántate, por favor.|Levántate
+jump|saltar|/salˈtaɾ/|El gato saltó a la mesa.|saltó
+fly|volar|/boˈlaɾ/|Los pájaros vuelan al sur en invierno.|vuelan
+ride|montar|/monˈtaɾ/|Monto en bici para ir al trabajo.|Monto
+drive|conducir|/konduˈθiɾ/|Mi madre conduce hasta el trabajo.|conduce
+travel|viajar|/bjaˈxaɾ/|Quiero viajar a España.|viajar
+visit|visitar|/bisiˈtaɾ/|La semana pasada visité a mis abuelos.|visité
+meet|encantado|/eŋkanˈtaðo/|Encantado de conocerte.|Encantado
+love|encantar|/eŋkanˈtaɾ/|Me encanta esta canción.|encanta
+like|gustar|/ɡusˈtaɾ/|¿Te gustan los gatos?|gustan
+start|empezar|/empeˈθaɾ/|La película empieza a las siete.|empieza
+finish|terminar|/teɾmiˈnaɾ/|He terminado los deberes.|terminado
+choose|elegir|/eleˈxiɾ/|Elige una carta.|Elige
+light|ligero|/liˈxeɾo/|Este bolso es muy ligero.|ligero
+heavy|pesado|/peˈsaðo/|Esta caja es muy pesada.|pesada
+dark|oscuro|/osˈkuɾo/|Ya está oscuro.|oscuro
+bright|luminoso|/lumiˈnoso/|Esta habitación es muy luminosa.|luminosa
+dirty|sucio|/ˈsuθjo/|Mis zapatos están sucios.|sucios
+full|lleno|/ˈʎeno/|Estoy lleno.|lleno
+empty|vacío|/baˈθio/|La caja está vacía.|vacía
+quiet|tranquilo|/tɾaŋˈkilo/|La biblioteca es muy tranquila.|tranquila
+noisy|ruidoso|/rwiˈðoso/|Esta calle es muy ruidosa.|ruidosa
+strong|fuerte|/ˈfweɾte/|Él es muy fuerte.|fuerte
+weak|débil|/ˈdeβil/|Aquí la señal es débil.|débil
+tall|alto|/ˈalto/|Mi hermano es muy alto.|alto
+sick|enfermo|/emˈfeɾmo/|Hoy estoy enfermo.|enfermo
+warm|cálido|/ˈkaliðo/|Hoy es un día cálido.|cálido
+cool|fresco|/ˈfɾesko/|El aire de la tarde es fresco.|fresco
+sweet|dulce|/ˈdulθe/|Esta tarta es demasiado dulce.|dulce
+delicious|delicioso|/deliˈθjoso/|¡Esta sopa está deliciosa!|deliciosa
+interesting|interesante|/inteɾeˈsante/|Es una idea interesante.|interesante
+angry|enfadado|/emfaˈðaðo/|Mi jefe está enfadado.|enfadado
+sleepy|tener sueño|/teˈneɾ ˈsweɲo/|Tengo sueño.|sueño
+never|nunca|/ˈnuŋka/|Nunca he estado en París.|Nunca
+sometimes|a veces|/a ˈβeθes/|A veces preparo la cena.|A veces
+usually|normalmente|/noɾmalˈmente/|Normalmente voy andando al trabajo.|Normalmente
+early|temprano|/temˈpɾano/|Me levanto temprano.|temprano
+late|tarde|/ˈtaɾde/|Perdón, llego tarde.|tarde
+here|aquí|/aˈki/|¡Ven aquí!|aquí
+there|ahí|/aˈi/|Ponlo ahí.|ahí
+now|ahora|/aˈoɾa/|Ahora estoy ocupado.|Ahora
+soon|pronto|/ˈpɾonto/|¡Hasta pronto!|pronto
+together|juntos|/ˈxuntos/|Comamos juntos.|juntos

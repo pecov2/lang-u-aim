@@ -98,3 +98,103 @@ often|souvent|/su.vɑ̃/|Le week-end, je mange souvent au restaurant.|souvent
 today|aujourd'hui|/o.ʒuʁ.dɥi/|Aujourd'hui, c'est mon anniversaire.|Aujourd'hui
 tomorrow|demain|/də.mɛ̃/|À demain !|demain
 yesterday|hier|/jɛʁ/|J'étais très occupé hier.|hier
+bread|le pain|/pɛ̃/|Je mange du pain au petit-déjeuner.|pain
+egg|l'œuf|/œf/|Cet œuf est très gros.|œuf
+milk|le lait|/lɛ/|Mon fils boit du lait tous les jours.|lait
+rice|le riz|/ʁi/|Nous mangeons du riz tous les jours.|riz
+fish|le poisson|/pwa.sɔ̃/|Mon chat adore le poisson.|poisson
+meat|la viande|/vjɑ̃d/|Je ne mange pas beaucoup de viande.|viande
+fruit|le fruit|/fʁɥi/|J'achète des fruits au marché.|fruits
+vegetable|le légume|/le.ɡym/|Mange tes légumes !|légumes
+tea|le thé|/te/|Tu veux du thé ?|thé
+coffee|le café|/ka.fe/|J'ai besoin d'un café.|café
+bird|l'oiseau|/wa.zo/|Un oiseau chante dans l'arbre.|oiseau
+tree|l'arbre|/aʁbʁ/|Il y a un grand arbre dans le jardin.|arbre
+sea|la mer|/mɛʁ/|Nous avons nagé dans la mer.|mer
+sky|le ciel|/sjɛl/|Le ciel est bleu aujourd'hui.|ciel
+rain|pleuvoir|/plø.vwaʁ/|Il va pleuvoir cet après-midi.|pleuvoir
+snow|la neige|/nɛʒ/|Les montagnes sont blanches de neige.|neige
+sun|le soleil|/sɔ.lɛj/|Le soleil brille fort aujourd'hui.|soleil
+moon|la lune|/lyn/|La lune est belle ce soir.|lune
+star|l'étoile|/e.twal/|Je vois beaucoup d'étoiles.|étoiles
+park|le parc|/paʁk/|Déjeunons au parc !|parc
+hospital|l'hôpital|/o.pi.tal/|Ma grand-mère est à l'hôpital.|hôpital
+doctor|le médecin|/med.sɛ̃/|Tu devrais aller chez le médecin.|médecin
+bus|le bus|/bys/|Le bus est encore en retard.|bus
+bike|le vélo|/ve.lo/|Je vais à l'école à vélo.|vélo
+plane|l'avion|/a.vjɔ̃/|L'avion part à dix heures.|avion
+ticket|le billet|/bi.jɛ/|Deux billets, s'il vous plaît.|billets
+phone|le téléphone|/te.le.fɔn/|Mon téléphone sonne.|téléphone
+computer|l'ordinateur|/ɔʁ.di.na.tœʁ/|J'utilise un ordinateur au travail.|ordinateur
+picture|la photo|/fɔ.to/|Tu peux nous prendre en photo ?|photo
+letter|la lettre|/lɛtʁ/|J'ai écrit une lettre à mon grand-père.|lettre
+music|la musique|/my.zik/|J'aime la musique coréenne.|musique
+movie|le film|/film/|Regardons un film ce soir.|film
+game|le jeu|/ʒø/|Les enfants jouent à un jeu.|jeu
+ball|le ballon|/ba.lɔ̃/|Lance-moi le ballon !|ballon
+hat|le chapeau|/ʃa.po/|Il porte un chapeau noir.|chapeau
+clothes|les vêtements|/vɛt.mɑ̃/|J'ai besoin de nouveaux vêtements pour le travail.|vêtements
+key|la clé|/kle/|Je ne trouve pas ma clé.|clé
+umbrella|le parapluie|/pa.ʁa.plɥi/|N'oublie pas ton parapluie.|parapluie
+week|la semaine|/sə.mɛn/|Je vais à la salle de sport deux fois par semaine.|semaine
+birthday|l'anniversaire|/a.ni.vɛʁ.sɛʁ/|Joyeux anniversaire !|anniversaire
+play|jouer|/ʒwe/|Les enfants jouent dans le parc.|jouent
+watch|regarder|/ʁə.ɡaʁ.de/|Je regarde la télé après le dîner.|regarde
+study|étudier|/e.ty.dje/|J'étudie l'anglais tous les jours.|étudie
+work|travailler|/tʁa.va.je/|Mon père travaille dans une banque.|travaille
+call|appeler|/a.ple/|Je t'appelle ce soir.|appelle
+send|envoyer|/ɑ̃.vwa.je/|Envoie-moi un e-mail, s'il te plaît.|Envoie
+use|utiliser|/y.ti.li.ze/|Je peux utiliser ton stylo ?|utiliser
+find|trouver|/tʁu.ve/|J'ai trouvé une pièce dans la rue.|trouvé
+lose|perdre|/pɛʁdʁ/|J'ai perdu mon portefeuille.|perdu
+carry|porter|/pɔʁ.te/|Tu peux porter cette boîte ?|porter
+wash|laver|/la.ve/|Je lave la vaisselle après le dîner.|lave
+clean|nettoyer|/nɛ.twa.je/|Je nettoie ma chambre le dimanche.|nettoie
+dance|danser|/dɑ̃.se/|Dansons ensemble !|Dansons
+draw|dessiner|/de.si.ne/|Ma fille aime dessiner des animaux.|dessiner
+laugh|rire|/ʁiʁ/|Tout le monde a ri de sa blague.|ri
+cry|pleurer|/plœ.ʁe/|Le bébé pleure.|pleure
+sit|s'asseoir|/a.swaʁ/|Asseyez-vous, s'il vous plaît.|Asseyez
+stand|se lever|/lə.ve/|Levez-vous, s'il vous plaît.|Levez
+jump|sauter|/so.te/|Le chat a sauté sur la table.|sauté
+fly|voler|/vɔ.le/|Les oiseaux volent vers le sud en hiver.|volent
+ride|rouler|/ʁu.le/|Je roule à vélo jusqu'au travail.|roule
+drive|conduire|/kɔ̃.dɥiʁ/|Ma mère conduit jusqu'au travail.|conduit
+travel|voyager|/vwa.ja.ʒe/|Je veux voyager en Espagne.|voyager
+visit|rendre visite|/ʁɑ̃dʁ vi.zit/|J'ai rendu visite à mes grands-parents la semaine dernière.|rendu visite
+meet|rencontrer|/ʁɑ̃.kɔ̃.tʁe/|Ravi de vous rencontrer.|rencontrer
+love|adorer|/a.dɔ.ʁe/|J'adore cette chanson.|adore
+like|aimer|/e.me/|Tu aimes les chats ?|aimes
+start|commencer|/kɔ.mɑ̃.se/|Le film commence à sept heures.|commence
+finish|finir|/fi.niʁ/|J'ai fini mes devoirs.|fini
+choose|choisir|/ʃwa.ziʁ/|Choisis une carte.|Choisis
+light|léger|/le.ʒe/|Ce sac est très léger.|léger
+heavy|lourd|/luʁ/|Cette boîte est trop lourde.|lourde
+dark|sombre|/sɔ̃bʁ/|Il commence à faire sombre.|sombre
+bright|lumineux|/ly.mi.nø/|Cette pièce est très lumineuse.|lumineuse
+dirty|sale|/sal/|Mes chaussures sont sales.|sales
+full|repu|/ʁə.py/|Je suis repu.|repu
+empty|vide|/vid/|La boîte est vide.|vide
+quiet|calme|/kalm/|La bibliothèque est très calme.|calme
+noisy|bruyant|/bʁɥi.jɑ̃/|Cette rue est très bruyante.|bruyante
+strong|fort|/fɔʁ/|Il est très fort.|fort
+weak|faible|/fɛbl/|Ici, le signal est faible.|faible
+tall|grand|/ɡʁɑ̃/|Mon frère est très grand.|grand
+sick|malade|/ma.lad/|Je suis malade aujourd'hui.|malade
+warm|doux|/du/|Il fait doux aujourd'hui.|doux
+cool|frais|/fʁɛ/|L'air du soir est frais.|frais
+sweet|sucré|/sy.kʁe/|Ce gâteau est trop sucré.|sucré
+delicious|délicieux|/de.li.sjø/|Cette soupe est délicieuse !|délicieuse
+interesting|intéressant|/ɛ̃.te.ʁɛ.sɑ̃/|C'est une idée intéressante.|intéressante
+angry|en colère|/ɑ̃ kɔ.lɛʁ/|Mon patron est en colère.|en colère
+sleepy|avoir sommeil|/a.vwaʁ sɔ.mɛj/|J'ai sommeil.|sommeil
+never|jamais|/ʒa.mɛ/|Je ne suis jamais allé à Paris.|jamais
+sometimes|parfois|/paʁ.fwa/|Parfois, je prépare le dîner.|Parfois
+usually|d'habitude|/da.bi.tyd/|D'habitude, je vais au travail à pied.|D'habitude
+early|tôt|/to/|Je me lève tôt.|tôt
+late|en retard|/ɑ̃ ʁə.taʁ/|Désolé, je suis en retard.|en retard
+here|ici|/i.si/|Viens ici !|ici
+there|là|/la/|Mets-le là.|là
+now|maintenant|/mɛ̃t.nɑ̃/|Je suis occupé maintenant.|maintenant
+soon|bientôt|/bjɛ̃.to/|À bientôt !|bientôt
+together|ensemble|/ɑ̃.sɑ̃bl/|Mangeons ensemble !|ensemble

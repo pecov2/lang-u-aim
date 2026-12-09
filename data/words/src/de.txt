@@ -98,3 +98,103 @@ often|oft|/ɔft/|Am Wochenende esse ich oft auswärts.|oft
 today|heute|/ˈhɔɪ̯tə/|Heute ist mein Geburtstag.|Heute
 tomorrow|morgen|/ˈmɔʁɡn̩/|Bis morgen!|morgen
 yesterday|gestern|/ˈɡɛstɐn/|Gestern war ich sehr beschäftigt.|Gestern
+bread|das Brot|/bʁoːt/|Ich esse Brot zum Frühstück.|Brot
+egg|das Ei|/aɪ̯/|Dieses Ei ist sehr groß.|Ei
+milk|die Milch|/mɪlç/|Mein Sohn trinkt jeden Tag Milch.|Milch
+rice|der Reis|/ʁaɪ̯s/|Wir essen jeden Tag Reis.|Reis
+fish|der Fisch|/fɪʃ/|Meine Katze liebt Fisch.|Fisch
+meat|das Fleisch|/flaɪ̯ʃ/|Ich esse nicht viel Fleisch.|Fleisch
+fruit|das Obst|/oːpst/|Ich kaufe Obst auf dem Markt.|Obst
+vegetable|das Gemüse|/ɡəˈmyːzə/|Iss dein Gemüse!|Gemüse
+tea|der Tee|/teː/|Möchtest du Tee?|Tee
+coffee|der Kaffee|/ˈkafe/|Ich brauche einen Kaffee.|Kaffee
+bird|der Vogel|/ˈfoːɡl̩/|Ein Vogel singt im Baum.|Vogel
+tree|der Baum|/baʊ̯m/|Im Garten steht ein großer Baum.|Baum
+sea|das Meer|/meːɐ̯/|Wir sind im Meer geschwommen.|Meer
+sky|der Himmel|/ˈhɪml̩/|Der Himmel ist heute blau.|Himmel
+rain|regnen|/ˈʁeːɡnən/|Heute Nachmittag wird es regnen.|regnen
+snow|der Schnee|/ʃneː/|Die Berge sind weiß vom Schnee.|Schnee
+sun|die Sonne|/ˈzɔnə/|Die Sonne scheint heute sehr hell.|Sonne
+moon|der Mond|/moːnt/|Der Mond ist heute Abend schön.|Mond
+star|der Stern|/ʃtɛʁn/|Ich sehe viele Sterne.|Sterne
+park|der Park|/paʁk/|Lass uns im Park zu Mittag essen.|Park
+hospital|das Krankenhaus|/ˈkʁaŋkn̩haʊ̯s/|Meine Oma ist im Krankenhaus.|Krankenhaus
+doctor|der Arzt|/aːɐ̯t͡st/|Du solltest zum Arzt gehen.|Arzt
+bus|der Bus|/bʊs/|Der Bus ist schon wieder zu spät.|Bus
+bike|das Fahrrad|/ˈfaːɐ̯ʁaːt/|Ich fahre mit dem Fahrrad zur Schule.|Fahrrad
+plane|das Flugzeug|/ˈfluːkt͡sɔɪ̯k/|Das Flugzeug fliegt um zehn Uhr ab.|Flugzeug
+ticket|die Karte|/ˈkaʁtə/|Zwei Karten, bitte.|Karten
+phone|das Handy|/ˈhɛndi/|Mein Handy klingelt.|Handy
+computer|der Computer|/kɔmˈpjuːtɐ/|Ich benutze bei der Arbeit einen Computer.|Computer
+picture|das Foto|/ˈfoːto/|Kannst du ein Foto von uns machen?|Foto
+letter|der Brief|/bʁiːf/|Ich habe meinem Opa einen Brief geschrieben.|Brief
+music|die Musik|/muˈziːk/|Ich mag koreanische Musik.|Musik
+movie|der Film|/fɪlm/|Lass uns heute Abend einen Film schauen.|Film
+game|das Spiel|/ʃpiːl/|Die Kinder spielen ein Spiel.|Spiel
+ball|der Ball|/bal/|Wirf mir den Ball!|Ball
+hat|der Hut|/huːt/|Er trägt einen schwarzen Hut.|Hut
+clothes|die Kleidung|/ˈklaɪ̯dʊŋ/|Ich brauche neue Kleidung für die Arbeit.|Kleidung
+key|der Schlüssel|/ˈʃlʏsl̩/|Ich finde meinen Schlüssel nicht.|Schlüssel
+umbrella|der Regenschirm|/ˈʁeːɡn̩ʃɪʁm/|Vergiss deinen Regenschirm nicht!|Regenschirm
+week|die Woche|/ˈvɔxə/|Ich gehe zweimal pro Woche ins Fitnessstudio.|Woche
+birthday|der Geburtstag|/ɡəˈbuːɐ̯tstaːk/|Alles Gute zum Geburtstag!|Geburtstag
+play|spielen|/ˈʃpiːlən/|Die Kinder spielen im Park.|spielen
+watch|fernsehen|/ˈfɛʁnzeːən/|Nach dem Abendessen sehe ich fern.|sehe ich fern
+study|lernen|/ˈlɛʁnən/|Ich lerne jeden Tag Englisch.|lerne
+work|arbeiten|/ˈaʁbaɪ̯tn̩/|Mein Vater arbeitet bei einer Bank.|arbeitet
+call|anrufen|/ˈanʁuːfn̩/|Ich rufe dich heute Abend an.|rufe
+send|schicken|/ˈʃɪkn̩/|Schick mir bitte eine E-Mail.|Schick
+use|benutzen|/bəˈnʊt͡sn̩/|Darf ich deinen Stift benutzen?|benutzen
+find|finden|/ˈfɪndn̩/|Ich habe auf der Straße eine Münze gefunden.|gefunden
+lose|verlieren|/fɛɐ̯ˈliːʁən/|Ich habe meinen Geldbeutel verloren.|verloren
+carry|tragen|/ˈtʁaːɡn̩/|Kannst du diese Kiste tragen?|tragen
+wash|spülen|/ˈʃpyːlən/|Nach dem Abendessen spüle ich das Geschirr.|spüle
+clean|putzen|/ˈpʊt͡sn̩/|Sonntags putze ich mein Zimmer.|putze
+dance|tanzen|/ˈtant͡sn̩/|Lass uns zusammen tanzen!|tanzen
+draw|zeichnen|/ˈt͡saɪ̯çnən/|Meine Tochter zeichnet gern Tiere.|zeichnet
+laugh|lachen|/ˈlaxn̩/|Alle haben über seinen Witz gelacht.|gelacht
+cry|weinen|/ˈvaɪ̯nən/|Das Baby weint.|weint
+sit|sich setzen|/ˈzɛt͡sn̩/|Setz dich bitte.|Setz
+stand|aufstehen|/ˈaʊ̯fʃteːən/|Steh bitte auf.|Steh
+jump|springen|/ˈʃpʁɪŋən/|Die Katze ist auf den Tisch gesprungen.|gesprungen
+fly|fliegen|/ˈfliːɡn̩/|Im Winter fliegen die Vögel nach Süden.|fliegen
+ride|fahren|/ˈfaːʁən/|Ich fahre mit dem Fahrrad zur Arbeit.|fahre
+drive|Auto fahren|/ˈaʊ̯to ˈfaːʁən/|Meine Mutter fährt mit dem Auto zur Arbeit.|fährt
+travel|reisen|/ˈʁaɪ̯zn̩/|Ich möchte nach Spanien reisen.|reisen
+visit|besuchen|/bəˈzuːxn̩/|Letzte Woche habe ich meine Großeltern besucht.|besucht
+meet|kennenlernen|/ˈkɛnənlɛʁnən/|Schön, Sie kennenzulernen.|kennenzulernen
+love|lieben|/ˈliːbn̩/|Ich liebe dieses Lied.|liebe
+like|mögen|/ˈmøːɡn̩/|Magst du Katzen?|Magst
+start|anfangen|/ˈanfaŋən/|Der Film fängt um sieben Uhr an.|fängt
+finish|beenden|/bəˈʔɛndn̩/|Ich habe meine Hausaufgaben beendet.|beendet
+choose|wählen|/ˈvɛːlən/|Wähl eine Karte.|Wähl
+light|leicht|/laɪ̯çt/|Diese Tasche ist sehr leicht.|leicht
+heavy|schwer|/ʃveːɐ̯/|Diese Kiste ist zu schwer.|schwer
+dark|dunkel|/ˈdʊŋkl̩/|Es wird dunkel.|dunkel
+bright|hell|/hɛl/|Dieses Zimmer ist sehr hell.|hell
+dirty|schmutzig|/ˈʃmʊt͡sɪç/|Meine Schuhe sind schmutzig.|schmutzig
+full|satt|/zat/|Ich bin satt.|satt
+empty|leer|/leːɐ̯/|Die Kiste ist leer.|leer
+quiet|leise|/ˈlaɪ̯zə/|Bitte sei in der Bibliothek leise.|leise
+noisy|laut|/laʊ̯t/|Diese Straße ist sehr laut.|laut
+strong|stark|/ʃtaʁk/|Er ist sehr stark.|stark
+weak|schwach|/ʃvax/|Hier ist das Signal schwach.|schwach
+tall|groß|/ɡʁoːs/|Mein Bruder ist sehr groß.|groß
+sick|krank|/kʁaŋk/|Ich bin heute krank.|krank
+warm|warm|/vaʁm/|Heute ist es warm.|warm
+cool|kühl|/kyːl/|Die Abendluft ist kühl.|kühl
+sweet|süß|/zyːs/|Dieser Kuchen ist zu süß.|süß
+delicious|lecker|/ˈlɛkɐ/|Diese Suppe ist lecker!|lecker
+interesting|interessant|/ɪntəʁɛˈsant/|Das ist eine interessante Idee.|interessante
+angry|wütend|/ˈvyːtn̩t/|Mein Chef ist wütend.|wütend
+sleepy|schläfrig|/ˈʃlɛːfʁɪç/|Ich bin schläfrig.|schläfrig
+never|nie|/niː/|Ich war noch nie in Paris.|nie
+sometimes|manchmal|/ˈmançmaːl/|Manchmal koche ich das Abendessen.|Manchmal
+usually|normalerweise|/nɔʁˈmaːlɐvaɪ̯zə/|Normalerweise gehe ich zu Fuß zur Arbeit.|Normalerweise
+early|früh|/fʁyː/|Ich stehe früh auf.|früh
+late|spät|/ʃpɛːt/|Entschuldigung, dass ich zu spät komme.|spät
+here|hier|/hiːɐ̯/|Komm hierher!|hierher
+there|dort|/dɔʁt/|Leg es dorthin.|dorthin
+now|jetzt|/jɛt͡st/|Ich bin jetzt beschäftigt.|jetzt
+soon|bald|/balt/|Bis bald!|bald
+together|zusammen|/t͡suˈzamən/|Lass uns zusammen essen.|zusammen

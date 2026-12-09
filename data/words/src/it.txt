@@ -98,3 +98,103 @@ often|spesso|/ˈspesso/|Nel fine settimana mangio spesso fuori.|spesso
 today|oggi|/ˈɔddʒi/|Oggi è il mio compleanno.|Oggi
 tomorrow|domani|/doˈmaːni/|A domani!|domani
 yesterday|ieri|/ˈjɛːri/|Ieri ero molto occupato.|Ieri
+bread|il pane|/ˈpaːne/|A colazione mangio il pane.|pane
+egg|l'uovo|/ˈwɔːvo/|Quest'uovo è molto grande.|uovo
+milk|il latte|/ˈlatte/|Mio figlio beve il latte ogni giorno.|latte
+rice|il riso|/ˈriːzo/|Mangiamo riso ogni giorno.|riso
+fish|il pesce|/ˈpeʃʃe/|Il mio gatto adora il pesce.|pesce
+meat|la carne|/ˈkarne/|Non mangio molta carne.|carne
+fruit|la frutta|/ˈfrutta/|Compro la frutta al mercato.|frutta
+vegetable|la verdura|/verˈduːra/|Mangia la verdura!|verdura
+tea|il tè|/tɛ/|Vuoi un tè?|tè
+coffee|il caffè|/kafˈfɛ/|Ho bisogno di un caffè.|caffè
+bird|l'uccello|/utˈtʃɛllo/|Un uccello canta sull'albero.|uccello
+tree|l'albero|/ˈalbero/|In giardino c'è un grande albero.|albero
+sea|il mare|/ˈmaːre/|Abbiamo nuotato nel mare.|mare
+sky|il cielo|/ˈtʃɛːlo/|Oggi il cielo è azzurro.|cielo
+rain|piovere|/ˈpjɔːvere/|Questo pomeriggio pioverà.|pioverà
+snow|la neve|/ˈneːve/|Le montagne sono bianche di neve.|neve
+sun|il sole|/ˈsoːle/|Oggi il sole è molto forte.|sole
+moon|la luna|/ˈluːna/|Stasera la luna è bellissima.|luna
+star|la stella|/ˈstella/|Vedo tante stelle.|stelle
+park|il parco|/ˈparko/|Pranziamo al parco!|parco
+hospital|l'ospedale|/ospeˈdaːle/|Mia nonna è in ospedale.|ospedale
+doctor|il medico|/ˈmɛːdiko/|Dovresti andare dal medico.|medico
+bus|l'autobus|/ˈaːutobus/|L'autobus è di nuovo in ritardo.|autobus
+bike|la bicicletta|/bitʃiˈkletta/|Vado a scuola in bicicletta.|bicicletta
+plane|l'aereo|/aˈɛːreo/|L'aereo parte alle dieci.|aereo
+ticket|il biglietto|/biʎˈʎetto/|Due biglietti, per favore.|biglietti
+phone|il telefono|/teˈlɛːfono/|Il mio telefono sta squillando.|telefono
+computer|il computer|/komˈpjuːter/|Al lavoro uso il computer.|computer
+picture|la foto|/ˈfɔːto/|Ci puoi fare una foto?|foto
+letter|la lettera|/ˈlɛttera/|Ho scritto una lettera a mio nonno.|lettera
+music|la musica|/ˈmuːzika/|Mi piace la musica coreana.|musica
+movie|il film|/film/|Guardiamo un film stasera.|film
+game|il gioco|/ˈdʒɔːko/|I bambini stanno facendo un gioco.|gioco
+ball|la palla|/ˈpalla/|Lanciami la palla!|palla
+hat|il cappello|/kapˈpɛllo/|Lui porta un cappello nero.|cappello
+clothes|i vestiti|/vesˈtiːti/|Ho bisogno di vestiti nuovi per il lavoro.|vestiti
+key|la chiave|/ˈkjaːve/|Non trovo la chiave.|chiave
+umbrella|l'ombrello|/omˈbrɛllo/|Non dimenticare l'ombrello.|ombrello
+week|la settimana|/settiˈmaːna/|Vado in palestra due volte a settimana.|settimana
+birthday|il compleanno|/kompleˈanno/|Buon compleanno!|compleanno
+play|giocare|/dʒoˈkaːre/|I bambini giocano al parco.|giocano
+watch|guardare|/ɡwarˈdaːre/|Dopo cena guardo la TV.|guardo
+study|studiare|/stuˈdjaːre/|Studio inglese ogni giorno.|Studio
+work|lavorare|/lavoˈraːre/|Mio padre lavora in banca.|lavora
+call|chiamare|/kjaˈmaːre/|Ti chiamo stasera.|chiamo
+send|mandare|/manˈdaːre/|Mandami un'email, per favore.|Mandami
+use|usare|/uˈzaːre/|Posso usare la tua penna?|usare
+find|trovare|/troˈvaːre/|Ho trovato una moneta per strada.|trovato
+lose|perdere|/ˈpɛrdere/|Ho perso il portafoglio.|perso
+carry|portare|/porˈtaːre/|Puoi portare questa scatola?|portare
+wash|lavare|/laˈvaːre/|Dopo cena lavo i piatti.|lavo
+clean|pulire|/puˈliːre/|La domenica pulisco la mia camera.|pulisco
+dance|ballare|/balˈlaːre/|Balliamo insieme!|Balliamo
+draw|disegnare|/diseɲˈɲaːre/|A mia figlia piace disegnare animali.|disegnare
+laugh|ridere|/ˈriːdere/|Tutti hanno riso alla sua battuta.|riso
+cry|piangere|/ˈpjandʒere/|Il bambino sta piangendo.|piangendo
+sit|sedersi|/seˈdersi/|Siediti, per favore.|Siediti
+stand|alzarsi|/alˈtsarsi/|Alzati, per favore.|Alzati
+jump|saltare|/salˈtaːre/|Il gatto è saltato sul tavolo.|saltato
+fly|volare|/voˈlaːre/|In inverno gli uccelli volano verso sud.|volano
+ride|andare in bici|/anˈdaːre in ˈbiːtʃi/|Vado al lavoro in bici.|in bici
+drive|guidare|/ɡwiˈdaːre/|Mia madre guida fino al lavoro.|guida
+travel|viaggiare|/vjadˈdʒaːre/|Voglio viaggiare in Spagna.|viaggiare
+visit|andare a trovare|/anˈdaːre a troˈvaːre/|La settimana scorsa sono andato a trovare i nonni.|andato a trovare
+meet|incontrare|/inkonˈtraːre/|Piacere di incontrarti.|incontrarti
+love|adorare|/adoˈraːre/|Adoro questa canzone.|Adoro
+like|piacere|/pjaˈtʃeːre/|Ti piacciono i gatti?|piacciono
+start|iniziare|/initˈtsjaːre/|Il film inizia alle sette.|inizia
+finish|finire|/fiˈniːre/|Ho finito i compiti.|finito
+choose|scegliere|/ˈʃeʎʎere/|Scegli una carta.|Scegli
+light|leggero|/ledˈdʒɛːro/|Questa borsa è molto leggera.|leggera
+heavy|pesante|/peˈsante/|Questa scatola è troppo pesante.|pesante
+dark|buio|/ˈbuːjo/|Si sta facendo buio.|buio
+bright|luminoso|/lumiˈnoːso/|Questa stanza è molto luminosa.|luminosa
+dirty|sporco|/ˈspɔrko/|Le mie scarpe sono sporche.|sporche
+full|pieno|/ˈpjɛːno/|Sono pieno.|pieno
+empty|vuoto|/ˈvwɔːto/|La scatola è vuota.|vuota
+quiet|tranquillo|/tranˈkwillo/|La biblioteca è molto tranquilla.|tranquilla
+noisy|rumoroso|/rumoˈroːso/|Questa strada è molto rumorosa.|rumorosa
+strong|forte|/ˈfɔrte/|Lui è molto forte.|forte
+weak|debole|/ˈdeːbole/|Qui il segnale è debole.|debole
+tall|alto|/ˈalto/|Mio fratello è molto alto.|alto
+sick|malato|/maˈlaːto/|Oggi sono malato.|malato
+warm|mite|/ˈmiːte/|Oggi il tempo è mite.|mite
+cool|fresco|/ˈfresko/|L'aria della sera è fresca.|fresca
+sweet|dolce|/ˈdoltʃe/|Questa torta è troppo dolce.|dolce
+delicious|delizioso|/delitˈtsjoːso/|Questa zuppa è deliziosa!|deliziosa
+interesting|interessante|/interesˈsante/|È un'idea interessante.|interessante
+angry|arrabbiato|/arrabˈbjaːto/|Il mio capo è arrabbiato.|arrabbiato
+sleepy|avere sonno|/aˈveːre ˈsonno/|Ho sonno.|sonno
+never|mai|/ˈmaːi/|Non sono mai stato a Parigi.|mai
+sometimes|a volte|/a ˈvɔlte/|A volte preparo la cena.|A volte
+usually|di solito|/di ˈsɔːlito/|Di solito vado al lavoro a piedi.|Di solito
+early|presto|/ˈprɛsto/|Mi alzo presto.|presto
+late|in ritardo|/in riˈtardo/|Scusa, sono in ritardo.|in ritardo
+here|qui|/kwi/|Vieni qui!|qui
+there|lì|/li/|Mettilo lì.|lì
+now|adesso|/aˈdɛsso/|Adesso sono occupato.|Adesso
+soon|presto|/ˈprɛsto/|A presto!|presto
+together|insieme|/inˈsjɛːme/|Mangiamo insieme!|insieme

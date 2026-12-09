@@ -8,19 +8,19 @@
 import os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALL = {"head": {"t": "頭が痛いです。"}}
+ALL = {"head": {"t": "頭が痛いです。"}, "rain": {"m": "雨が降る", "p": "v"}}
 OVERRIDE = {
-    "es": {"time": {"m": "時刻・〜時"}, "hot": {"m": "暑い", "t": "今日はとても暑い日です。"}, "old": {"m": "古い(歴史がある)"},
+    "es": {"meet": {"m": "はじめまして(会えてうれしい)", "p": "a"}, "quiet": {"t": "図書館はとても静かです。"}, "dark": {"t": "もう暗いです。"}, "carry": {"m": "運ぶ・持つ"}, "watch": {"m": "見る・眺める"}, "time": {"m": "時刻・〜時"}, "hot": {"m": "暑い", "t": "今日はとても暑い日です。"}, "old": {"m": "古い(歴史がある)"},
            "hungry": {"m": "お腹がすく"}, "know": {"m": "知っている(人・場所を)"}},
-    "fr": {"live": {"m": "住む"}, "time": {"m": "時刻・〜時"}, "hungry": {"m": "お腹がすく"}, "know": {"m": "知っている(人・場所を)"}, "eye": {"m": "目(複数形は les yeux)"}},
-    "de": {"live": {"m": "住む"}, "time": {"m": "時計・〜時"}, "walk": {"m": "歩いて行く"}, "take": {"m": "持っていく"}, "know": {"m": "知っている(人・場所を)"},
+    "fr": {"quiet": {"t": "図書館はとても静かです。"}, "warm": {"m": "暖かい・穏やかな"}, "ride": {"m": "(自転車などで)走る"}, "full": {"m": "満腹の"}, "live": {"m": "住む"}, "time": {"m": "時刻・〜時"}, "hungry": {"m": "お腹がすく"}, "know": {"m": "知っている(人・場所を)"}, "eye": {"m": "目(複数形は les yeux)"}},
+    "de": {"wash": {"m": "(食器を)洗う"}, "drive": {"m": "車で行く・運転する"}, "watch": {"m": "テレビを見る"}, "here": {"m": "ここ・ここへ"}, "there": {"m": "そこ・そこへ"}, "live": {"m": "住む"}, "time": {"m": "時計・〜時"}, "walk": {"m": "歩いて行く"}, "take": {"m": "持っていく"}, "know": {"m": "知っている(人・場所を)"},
            "teacher": {"m": "先生・教師"}},
-    "it": {"time": {"m": "時刻・〜時"}, "hungry": {"m": "お腹がすく"}, "money": {"m": "お金"}, "know": {"m": "知っている(人・場所を)"},
+    "it": {"quiet": {"t": "図書館はとても静かです。"}, "warm": {"m": "暖かい・穏やかな"}, "ride": {"m": "自転車で行く"}, "visit": {"m": "訪ねる(会いに行く)"}, "meet": {"m": "会う・知り合う"}, "time": {"m": "時刻・〜時"}, "hungry": {"m": "お腹がすく"}, "money": {"m": "お金"}, "know": {"m": "知っている(人・場所を)"},
            "teacher": {"t": "私たちの英語の先生はカナダ人です。"}},
-    "ko": {"open": {"m": "(本などを)開く"}, "cold": {"m": "冷たい"}, "new": {"m": "新しい〜"}, "train": {"m": "電車"},
+    "ko": {"week": {"m": "1週間"}, "rain": {"m": "雨", "p": "n"}, "open": {"m": "(本などを)開く"}, "cold": {"m": "冷たい"}, "new": {"m": "新しい〜"}, "train": {"m": "電車"},
            "time": {"t": "すみません、今の時間を教えてもらえますか？"}, "speak": {"t": "英語で話せますか？"},
            "teacher": {"t": "私たちの英語の先生はカナダ人です。"}},
-    "zh": {"live": {"m": "住む"}, "cold": {"m": "冷たい・涼しい"}, "train": {"m": "電車"}, "day": {"m": "1日"}, "sleep": {"m": "眠る"},
+    "zh": {"dark": {"m": "暗い・黒い"}, "delicious": {"t": "この料理はおいしい！"}, "soon": {"t": "またすぐに会おうね！"}, "drive": {"m": "車を運転する"}, "live": {"m": "住む"}, "cold": {"m": "冷たい・涼しい"}, "train": {"m": "電車"}, "day": {"m": "1日"}, "sleep": {"m": "眠る"},
            "cook": {"m": "料理する・ご飯を作る"}, "teacher": {"t": "私たちの英語の先生はカナダ人です。"}},
 }
 
@@ -42,9 +42,9 @@ def main(lang, src):
             sys.exit(f"{src} {i}行目: {key} は en.tsv にありません")
         if form not in ex:
             sys.exit(f"{src} {i}行目: 形「{form}」が例文に入っていません")
-        if word in seen:
-            sys.exit(f"{src} {i}行目: 「{word}」が2回出てきます")
-        seen.add(word)
+        if key in seen:
+            sys.exit(f"{src} {i}行目: {key} が2回出てきます")
+        seen.add(key)   # 同じ綴りの単語(例: alto=高い/背が高い)は、英語のキーで区別する
         d = dict(en[key]); d.update(ALL.get(key, {})); d.update(OVERRIDE.get(lang, {}).get(key, {}))
         out.append("\t".join([word, pron, d["m"], d["p"], ex, d["t"], form, key]) + "\n")
     if len(out) - 1 != len(en):
