@@ -498,3 +498,103 @@ abroad|à l'étranger|/a le.tʁɑ̃.ʒe/|Je veux étudier à l'étranger.|étran
 upstairs|en haut|/ɑ̃ o/|Ma chambre est en haut.|en haut
 tonight|ce soir|/sə swaʁ/|Qu'est-ce que tu fais ce soir ?|ce soir
 ago|il y a|/il i a/|Je suis venu au Japon il y a deux ans.|il y a
+shoulder|l'épaule|/e.pol/|J'ai mal aux épaules.|épaules
+stomach|le ventre|/vɑ̃tʁ/|J'ai mal au ventre.|ventre
+heart|le cœur|/kœʁ/|Mon cœur bat très vite.|cœur
+hill|la colline|/kɔ.lin/|Il y a une maison sur la colline.|colline
+sand|le sable|/sabl/|Les enfants jouent dans le sable.|sable
+rainbow|l'arc-en-ciel|/aʁ.kɑ̃.sjɛl/|Regarde ! Il y a un arc-en-ciel !|arc-en-ciel
+ice|le glaçon|/ɡla.sɔ̃/|Je peux avoir des glaçons dans ma boisson ?|glaçons
+storm|la tempête|/tɑ̃.pɛt/|Une grosse tempête arrive.|tempête
+world|le monde|/mɔ̃d/|Je veux voyager dans le monde entier.|monde
+museum|le musée|/my.ze/|Allons au musée.|musée
+zoo|le zoo|/zo/|Nous avons vu des pandas au zoo.|zoo
+post office|la poste|/pɔst/|Où est la poste ?|poste
+supermarket|le supermarché|/sy.pɛʁ.maʁ.ʃe/|Je vais au supermarché tous les jours.|supermarché
+village|le village|/vi.laʒ/|Ma grand-mère habite dans un petit village.|village
+road|la route|/ʁut/|Cette route est très étroite.|route
+corner|le coin|/kwɛ̃/|La boulangerie est au coin de la rue.|coin
+roof|le toit|/twa/|Il y a un chat sur le toit.|toit
+fence|la clôture|/klo.tyʁ/|Le chien a sauté par-dessus la clôture.|clôture
+elevator|l'ascenseur|/a.sɑ̃.sœʁ/|Prenons l'ascenseur.|ascenseur
+towel|la serviette|/sɛʁ.vjɛt/|Je peux utiliser cette serviette ?|serviette
+knife|le couteau|/ku.to/|Attention à ce couteau.|couteau
+fork|la fourchette|/fuʁ.ʃɛt/|Je mange les pâtes avec une fourchette.|fourchette
+spoon|la cuillère|/kɥi.jɛʁ/|Je pourrais avoir une cuillère, s'il vous plaît ?|cuillère
+plate|l'assiette|/a.sjɛt/|Mets le gâteau sur l'assiette.|assiette
+pocket|la poche|/pɔʃ/|Mes clés sont dans ma poche.|poche
+wallet|le portefeuille|/pɔʁ.tə.fœj/|J'ai perdu mon portefeuille.|portefeuille
+button|le bouton|/bu.tɔ̃/|Appuie sur le bouton rouge.|bouton
+candle|la bougie|/bu.ʒi/|Allume la bougie, s'il te plaît.|bougie
+balloon|le ballon|/ba.lɔ̃/|L'enfant a lâché son ballon.|ballon
+kite|le cerf-volant|/sɛʁ.vɔ.lɑ̃/|Faisons voler un cerf-volant.|cerf-volant
+doll|la poupée|/pu.pe/|Ma fille adore sa poupée.|poupée
+guitar|la guitare|/ɡi.taʁ/|Il joue bien de la guitare.|guitare
+piano|le piano|/pja.no/|Elle joue du piano.|piano
+tent|la tente|/tɑ̃t/|Nous avons dormi sous une tente.|tente
+grandmother|la grand-mère|/ɡʁɑ̃.mɛʁ/|Ma grand-mère a quatre-vingt-dix ans.|grand-mère
+grandfather|le grand-père|/ɡʁɑ̃.pɛʁ/|Mon grand-père aime la pêche.|grand-père
+uncle|l'oncle|/ɔ̃kl/|Mon oncle habite au Canada.|oncle
+nurse|l'infirmière|/ɛ̃.fiʁ.mjɛʁ/|L'infirmière est très gentille.|infirmière
+farmer|l'agriculteur|/a.ɡʁi.kyl.tœʁ/|L'agriculteur cultive du riz.|agriculteur
+pillow|l'oreiller|/ɔ.ʁe.je/|Cet oreiller est trop dur.|oreiller
+lift|soulever|/sul.ve/|Tu peux soulever cette boîte ?|soulever
+dig|creuser|/kʁø.ze/|Le chien creuse un trou.|creuse
+roll|rouler|/ʁu.le/|Le ballon a roulé en bas de la colline.|roulé
+bite|mordre|/mɔʁdʁ/|Ne t'inquiète pas. Mon chien ne mord pas.|mord
+lick|lécher|/le.ʃe/|Le chat se lèche la patte.|lèche
+boil|faire bouillir|/fɛʁ bu.jiʁ/|Fais bouillir les œufs dix minutes.|bouillir
+mix|mélanger|/me.lɑ̃.ʒe/|Mélange la farine et le sucre.|Mélange
+peel|éplucher|/e.ply.ʃe/|Tu peux éplucher cette orange ?|éplucher
+fill|remplir|/ʁɑ̃.pliʁ/|Remplis le verre d'eau.|Remplis
+spill|renverser|/ʁɑ̃.vɛʁ.se/|J'ai renversé du café sur ma chemise.|renversé
+sweep|balayer|/ba.le.je/|Balaie le sol, s'il te plaît.|Balaie
+lock|fermer à clé|/fɛʁ.me a kle/|Tu as fermé la porte à clé ?|à clé
+hang|accrocher|/a.kʁɔ.ʃe/|Accroche ton manteau ici.|Accroche
+pack|faire sa valise|/fɛʁ sa va.liz/|Je dois faire ma valise.|valise
+swing|se balancer|/sə ba.lɑ̃.se/|Les enfants se balancent au parc.|balancent
+skate|patiner|/pa.ti.ne/|Tu sais patiner ?|patiner
+ski|skier|/ski.je/|Nous skions tous les hivers.|skions
+sneeze|éternuer|/e.tɛʁ.nɥe/|Je n'arrête pas d'éternuer.|éternuer
+yawn|bâiller|/ba.je/|Il a bâillé en classe.|bâillé
+nod|hocher la tête|/ɔ.ʃe la tɛt/|Elle a hoché la tête en souriant.|hoché la tête
+breathe|respirer|/ʁɛs.pi.ʁe/|Respire profondément.|Respire
+agree|être d'accord|/ɛtʁ da.kɔʁ/|Je suis d'accord avec toi.|d'accord
+promise|promettre|/pʁɔ.mɛtʁ/|Je te promets d'être à l'heure.|promets
+wish|faire un vœu|/fɛʁ œ̃ vø/|Fais un vœu !|vœu
+guess|deviner|/də.vi.ne/|Devine ce qu'il y a dans la boîte.|Devine
+cheer|encourager|/ɑ̃.ku.ʁa.ʒe/|Nous avons encouragé notre équipe.|encouragé
+celebrate|fêter|/fɛ.te/|Fêtons ton anniversaire !|Fêtons
+repeat|répéter|/ʁe.pe.te/|Répétez après moi, s'il vous plaît.|Répétez
+collect|collectionner|/kɔ.lɛk.sjɔ.ne/|Mon fils collectionne les timbres.|collectionne
+deliver|livrer|/li.vʁe/|Ils livrent des pizzas jusqu'à minuit.|livrent
+straight|tout droit|/tu dʁwa/|Allez tout droit sur cette route.|tout droit
+curly|bouclé|/bu.kle/|Ma sœur a les cheveux bouclés.|bouclés
+asleep|endormi|/ɑ̃.dɔʁ.mi/|Le bébé est endormi.|endormi
+rainy|pluvieux|/ply.vjø/|Je n'aime pas les jours pluvieux.|pluvieux
+cloudy|nuageux|/nɥa.ʒø/|Le temps est nuageux aujourd'hui.|nuageux
+windy|venteux|/vɑ̃.tø/|C'est une journée venteuse.|venteuse
+snowy|enneigé|/ɑ̃.ne.ʒe/|C'était un matin enneigé.|enneigé
+gentle|doux|/du/|Mon grand-père est quelqu'un de très doux.|doux
+honest|honnête|/ɔ.nɛt/|Sois honnête avec moi, s'il te plaît.|honnête
+friendly|sympathique|/sɛ̃.pa.tik/|Les gens d'ici sont très sympathiques.|sympathiques
+low|bas|/ba/|Cette table est trop basse.|basse
+flat|plat|/pla/|Ici, le terrain est plat.|plat
+tiny|minuscule|/mi.nys.kyl/|Regarde cette minuscule bestiole !|minuscule
+huge|énorme|/e.nɔʁm/|Ce bateau est énorme.|énorme
+boring|ennuyeux|/ɑ̃.nɥi.jø/|Ce film est ennuyeux.|ennuyeux
+exciting|passionnant|/pa.sjɔ.nɑ̃/|Le match était très passionnant.|passionnant
+scary|effrayant|/e.fʁɛ.jɑ̃/|Ce film était vraiment effrayant.|effrayant
+useful|utile|/y.til/|Cette appli est très utile.|utile
+simple|simple|/sɛ̃pl/|Les règles sont simples.|simples
+wonderful|magnifique|/ma.ɲi.fik/|Quelle vue magnifique !|magnifique
+yet|encore|/ɑ̃.kɔʁ/|Je n'ai pas encore mangé.|encore
+ever|déjà|/de.ʒa/|Tu as déjà vu de la neige ?|déjà
+nearby|près d'ici|/pʁɛ di.si/|Il y a une gare près d'ici ?|près d'ici
+away|au loin|/o lwɛ̃/|L'oiseau s'est envolé au loin.|au loin
+back|de retour|/də ʁə.tuʁ/|Je suis de retour dans un instant.|de retour
+downstairs|en bas|/ɑ̃ ba/|Je t'attends en bas.|en bas
+rarely|rarement|/ʁaʁ.mɑ̃/|Je mange rarement de la viande.|rarement
+recently|récemment|/ʁe.sa.mɑ̃/|J'ai commencé le yoga récemment.|récemment
+loudly|fort|/fɔʁ/|Ne parlez pas fort ici, s'il vous plaît.|fort
+quietly|sans bruit|/sɑ̃ bʁɥi/|Le chat a marché sans bruit.|sans bruit

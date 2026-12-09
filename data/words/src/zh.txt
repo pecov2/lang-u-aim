@@ -498,3 +498,103 @@ abroad|国外|guówài|我想去国外留学。|国外
 upstairs|楼上|lóushàng|我的房间在楼上。|楼上
 tonight|今晚|jīnwǎn|你今晚做什么？|今晚
 ago|前|qián|我两年前来到了日本。|前
+shoulder|肩膀|jiānbǎng|我的肩膀很酸。|肩膀
+stomach|肚子|dùzi|我肚子疼。|肚子
+heart|心|xīn|我的心跳得很快。|心
+hill|山坡|shānpō|山坡上有一座房子。|山坡
+sand|沙子|shāzi|孩子们在玩沙子。|沙子
+rainbow|彩虹|cǎihóng|快看！有彩虹！|彩虹
+ice|冰块|bīngkuài|饮料里能加点儿冰块吗？|冰块
+storm|暴风雨|bàofēngyǔ|一场大暴风雨要来了。|暴风雨
+world|世界|shìjiè|我想去环游世界。|世界
+museum|博物馆|bówùguǎn|我们去博物馆吧。|博物馆
+zoo|动物园|dòngwùyuán|我们在动物园看到了熊猫。|动物园
+post office|邮局|yóujú|邮局在哪儿？|邮局
+supermarket|超市|chāoshì|我每天都去超市。|超市
+village|村子|cūnzi|我奶奶住在一个小村子里。|村子
+road|路|lù|这条路很窄。|路
+corner|拐角|guǎijiǎo|面包店在拐角处。|拐角
+roof|屋顶|wūdǐng|屋顶上有一只猫。|屋顶
+fence|栅栏|zhàlan|狗跳过了栅栏。|栅栏
+elevator|电梯|diàntī|我们坐电梯吧。|电梯
+towel|毛巾|máojīn|我可以用这条毛巾吗？|毛巾
+knife|刀|dāo|小心那把刀。|刀
+fork|叉子|chāzi|我用叉子吃意大利面。|叉子
+spoon|勺子|sháozi|可以给我一把勺子吗？|勺子
+plate|盘子|pánzi|把蛋糕放在盘子上。|盘子
+pocket|口袋|kǒudai|钥匙在我的口袋里。|口袋
+wallet|钱包|qiánbāo|我的钱包丢了。|钱包
+button|按钮|ànniǔ|请按红色的按钮。|按钮
+candle|蜡烛|làzhú|请把蜡烛点上。|蜡烛
+balloon|气球|qìqiú|孩子松手把气球放跑了。|气球
+kite|风筝|fēngzheng|我们去放风筝吧。|风筝
+doll|娃娃|wáwa|我女儿很喜欢她的娃娃。|娃娃
+guitar|吉他|jítā|他吉他弹得很好。|吉他
+piano|钢琴|gāngqín|她在弹钢琴。|钢琴
+tent|帐篷|zhàngpeng|我们睡在帐篷里。|帐篷
+grandmother|奶奶|nǎinai|我奶奶九十岁了。|奶奶
+grandfather|爷爷|yéye|我爷爷喜欢钓鱼。|爷爷
+uncle|叔叔|shūshu|我叔叔住在加拿大。|叔叔
+nurse|护士|hùshi|那位护士很亲切。|护士
+farmer|农民|nóngmín|那位农民种水稻。|农民
+pillow|枕头|zhěntou|这个枕头太硬了。|枕头
+lift|搬起|bānqǐ|你搬得起这个箱子吗？|搬得起
+dig|挖|wā|狗在挖洞。|挖
+roll|滚|gǔn|球滚下了山坡。|滚
+bite|咬|yǎo|别担心，我的狗不咬人。|咬
+lick|舔|tiǎn|猫在舔爪子。|舔
+boil|煮|zhǔ|把鸡蛋煮十分钟。|煮
+mix|搅拌|jiǎobàn|把面粉和糖搅拌在一起。|搅拌
+peel|剥|bāo|你能帮我剥这个橙子吗？|剥
+fill|装满|zhuāngmǎn|把杯子装满水。|装满
+spill|洒|sǎ|我把咖啡洒在衬衫上了。|洒
+sweep|扫|sǎo|请扫一下地。|扫
+lock|锁|suǒ|你锁门了吗？|锁
+hang|挂|guà|把大衣挂在这里。|挂
+pack|收拾行李|shōushi xíngli|我得收拾行李了。|收拾行李
+swing|荡秋千|dàng qiūqiān|孩子们在公园里荡秋千。|荡秋千
+skate|滑冰|huábīng|你会滑冰吗？|滑冰
+ski|滑雪|huáxuě|我们每年冬天都去滑雪。|滑雪
+sneeze|打喷嚏|dǎ pēntì|我一直打喷嚏。|打喷嚏
+yawn|打哈欠|dǎ hāqian|他上课时打了个哈欠。|打了个哈欠
+nod|点头|diǎntóu|她点点头笑了。|点点头
+breathe|呼吸|hūxī|深呼吸。|呼吸
+agree|同意|tóngyì|我同意你的看法。|同意
+promise|保证|bǎozhèng|我保证准时到。|保证
+wish|许愿|xǔyuàn|许个愿吧！|许个愿
+guess|猜|cāi|猜猜箱子里有什么。|猜猜
+cheer|加油|jiāyóu|我们为自己的队加油。|加油
+celebrate|庆祝|qìngzhù|我们来庆祝你的生日吧！|庆祝
+repeat|跟着说|gēnzhe shuō|请跟着我说。|跟着
+collect|收集|shōují|我儿子收集邮票。|收集
+deliver|送|sòng|他们送披萨到半夜十二点。|送
+straight|一直|yìzhí|沿着这条路一直走。|一直
+curly|卷|juǎn|我姐姐是卷发。|卷
+asleep|睡着|shuìzháo|宝宝睡着了。|睡着
+rainy|下雨的|xiàyǔ de|我不喜欢下雨的日子。|下雨的
+cloudy|阴天|yīntiān|今天是阴天。|阴天
+windy|风大|fēng dà|外面风很大。|风很大
+snowy|下雪的|xiàxuě de|那是一个下雪的早晨。|下雪的
+gentle|温和|wēnhé|我爷爷是一个很温和的人。|温和
+honest|诚实|chéngshí|请对我诚实一点。|诚实
+friendly|友好|yǒuhǎo|这里的人都很友好。|友好
+low|矮|ǎi|这张桌子太矮了。|矮
+flat|平|píng|这里的地很平。|平
+tiny|小小的|xiǎoxiǎo de|快看这只小小的虫子！|小小的
+huge|巨大|jùdà|那是一艘巨大的船。|巨大
+boring|没意思|méi yìsi|这部电影没意思。|没意思
+exciting|精彩|jīngcǎi|那场比赛非常精彩。|精彩
+scary|吓人|xiàrén|那部电影真吓人。|吓人
+useful|有用|yǒuyòng|这个应用很有用。|有用
+simple|简单|jiǎndān|规则很简单。|简单
+wonderful|美|měi|多美的景色啊！|美
+yet|还|hái|我还没吃饭。|还
+ever|过|guo|你见过雪吗？|过
+nearby|附近|fùjìn|附近有车站吗？|附近
+away|走|zǒu|鸟飞走了。|飞走
+back|回来|huílai|我马上回来。|回来
+downstairs|楼下|lóuxià|厨房在楼下。|楼下
+rarely|很少|hěn shǎo|我很少吃肉。|很少
+recently|最近|zuìjìn|我最近开始练瑜伽了。|最近
+loudly|大声|dàshēng|请不要在这里大声说话。|大声
+quietly|悄悄地|qiāoqiāo de|猫悄悄地走了过去。|悄悄地

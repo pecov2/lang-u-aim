@@ -498,3 +498,103 @@ abroad|im Ausland|/ɪm ˈaʊ̯slant/|Ich möchte im Ausland studieren.|im Auslan
 upstairs|oben|/ˈoːbn̩/|Mein Zimmer ist oben.|oben
 tonight|heute Abend|/ˈhɔɪ̯tə ˈaːbn̩t/|Was machst du heute Abend?|heute Abend
 ago|vor|/foːɐ̯/|Ich bin vor zwei Jahren nach Japan gekommen.|vor
+shoulder|die Schulter|/ˈʃʊltɐ/|Meine Schultern sind verspannt.|Schultern
+stomach|der Bauch|/baʊ̯x/|Ich habe Bauchschmerzen.|Bauchschmerzen
+heart|das Herz|/hɛʁt͡s/|Mein Herz schlägt ganz schnell.|Herz
+hill|der Hügel|/ˈhyːɡl̩/|Auf dem Hügel steht ein Haus.|Hügel
+sand|der Sand|/zant/|Die Kinder spielen im Sand.|Sand
+rainbow|der Regenbogen|/ˈʁeːɡn̩ˌboːɡn̩/|Schau mal! Ein Regenbogen!|Regenbogen
+ice|das Eis|/aɪ̯s/|Kann ich etwas Eis in mein Getränk haben?|Eis
+storm|der Sturm|/ʃtʊʁm/|Ein großer Sturm kommt.|Sturm
+world|die Welt|/vɛlt/|Ich möchte um die ganze Welt reisen.|Welt
+museum|das Museum|/muˈzeːʊm/|Lass uns ins Museum gehen.|Museum
+zoo|der Zoo|/t͡soː/|Im Zoo haben wir Pandas gesehen.|Zoo
+post office|die Post|/pɔst/|Wo ist die Post?|Post
+supermarket|der Supermarkt|/ˈzuːpɐˌmaʁkt/|Ich gehe jeden Tag in den Supermarkt.|Supermarkt
+village|das Dorf|/dɔʁf/|Meine Oma wohnt in einem kleinen Dorf.|Dorf
+road|die Straße|/ˈʃtʁaːsə/|Diese Straße ist sehr eng.|Straße
+corner|die Ecke|/ˈɛkə/|Die Bäckerei ist an der Ecke.|Ecke
+roof|das Dach|/dax/|Auf dem Dach sitzt eine Katze.|Dach
+fence|der Zaun|/t͡saʊ̯n/|Der Hund ist über den Zaun gesprungen.|Zaun
+elevator|der Aufzug|/ˈaʊ̯ft͡suːk/|Lass uns den Aufzug nehmen.|Aufzug
+towel|das Handtuch|/ˈhanttuːx/|Darf ich dieses Handtuch benutzen?|Handtuch
+knife|das Messer|/ˈmɛsɐ/|Vorsicht mit dem Messer.|Messer
+fork|die Gabel|/ˈɡaːbl̩/|Ich esse Nudeln mit der Gabel.|Gabel
+spoon|der Löffel|/ˈlœfl̩/|Kann ich bitte einen Löffel haben?|Löffel
+plate|der Teller|/ˈtɛlɐ/|Leg den Kuchen auf den Teller.|Teller
+pocket|die Tasche|/ˈtaʃə/|Meine Schlüssel sind in meiner Hosentasche.|Hosentasche
+wallet|der Geldbeutel|/ˈɡɛltbɔɪ̯tl̩/|Ich habe meinen Geldbeutel verloren.|Geldbeutel
+button|der Knopf|/knɔp͡f/|Drück den roten Knopf.|Knopf
+candle|die Kerze|/ˈkɛʁt͡sə/|Zünde bitte die Kerze an.|Kerze
+balloon|der Luftballon|/ˈlʊftbaˌlɔŋ/|Das Kind hat den Luftballon losgelassen.|Luftballon
+kite|der Drachen|/ˈdʁaxn̩/|Lass uns einen Drachen steigen lassen.|Drachen
+doll|die Puppe|/ˈpʊpə/|Meine Tochter liebt ihre Puppe.|Puppe
+guitar|die Gitarre|/ɡiˈtaʁə/|Er spielt gut Gitarre.|Gitarre
+piano|das Klavier|/klaˈviːɐ̯/|Sie spielt Klavier.|Klavier
+tent|das Zelt|/t͡sɛlt/|Wir haben im Zelt geschlafen.|Zelt
+grandmother|die Großmutter|/ˈɡʁoːsˌmʊtɐ/|Meine Großmutter ist neunzig Jahre alt.|Großmutter
+grandfather|der Großvater|/ˈɡʁoːsˌfaːtɐ/|Mein Großvater angelt gern.|Großvater
+uncle|der Onkel|/ˈɔŋkl̩/|Mein Onkel wohnt in Kanada.|Onkel
+nurse|die Krankenschwester|/ˈkʁaŋkn̩ˌʃvɛstɐ/|Die Krankenschwester ist sehr nett.|Krankenschwester
+farmer|der Bauer|/ˈbaʊ̯ɐ/|Der Bauer baut Reis an.|Bauer
+pillow|das Kissen|/ˈkɪsn̩/|Dieses Kissen ist zu hart.|Kissen
+lift|hochheben|/ˈhoːxheːbn̩/|Kannst du diese Kiste hochheben?|hochheben
+dig|graben|/ˈɡʁaːbn̩/|Der Hund gräbt ein Loch.|gräbt
+roll|rollen|/ˈʁɔlən/|Der Ball ist den Hügel hinuntergerollt.|hinuntergerollt
+bite|beißen|/ˈbaɪ̯sn̩/|Keine Sorge. Mein Hund beißt nicht.|beißt
+lick|lecken|/ˈlɛkn̩/|Die Katze leckt sich die Pfote.|leckt
+boil|kochen|/ˈkɔxn̩/|Koch die Eier zehn Minuten.|Koch
+mix|mischen|/ˈmɪʃn̩/|Misch das Mehl und den Zucker.|Misch
+peel|schälen|/ˈʃɛːlən/|Kannst du diese Orange schälen?|schälen
+fill|füllen|/ˈfʏlən/|Füll das Glas mit Wasser.|Füll
+spill|verschütten|/fɛɐ̯ˈʃʏtn̩/|Ich habe Kaffee auf mein Hemd verschüttet.|verschüttet
+sweep|fegen|/ˈfeːɡn̩/|Feg bitte den Boden.|Feg
+lock|abschließen|/ˈapʃliːsn̩/|Hast du die Tür abgeschlossen?|abgeschlossen
+hang|aufhängen|/ˈaʊ̯fhɛŋən/|Häng deinen Mantel hier auf.|Häng
+pack|packen|/ˈpakn̩/|Ich muss meinen Koffer packen.|packen
+swing|schaukeln|/ˈʃaʊ̯kl̩n/|Die Kinder schaukeln im Park.|schaukeln
+skate|Schlittschuh laufen|/ˈʃlɪtʃuː ˈlaʊ̯fn̩/|Kannst du Schlittschuh laufen?|Schlittschuh laufen
+ski|Ski fahren|/ʃiː ˈfaːʁən/|Wir fahren jeden Winter Ski.|Ski
+sneeze|niesen|/ˈniːzn̩/|Ich muss ständig niesen.|niesen
+yawn|gähnen|/ˈɡɛːnən/|Er hat im Unterricht gegähnt.|gegähnt
+nod|nicken|/ˈnɪkn̩/|Sie nickte und lächelte.|nickte
+breathe|atmen|/ˈaːtmən/|Atme tief ein.|Atme
+agree|einverstanden sein|/ˈaɪ̯nfɛɐ̯ʃtandn̩/|Ich bin einverstanden.|einverstanden
+promise|versprechen|/fɛɐ̯ˈʃpʁɛçn̩/|Ich verspreche, pünktlich zu sein.|verspreche
+wish|sich etwas wünschen|/ˈvʏnʃn̩/|Wünsch dir was!|Wünsch
+guess|raten|/ˈʁaːtn̩/|Rate mal, was in der Kiste ist.|Rate
+cheer|anfeuern|/ˈanfɔɪ̯ɐn/|Wir haben unsere Mannschaft angefeuert.|angefeuert
+celebrate|feiern|/ˈfaɪ̯ɐn/|Lass uns deinen Geburtstag feiern!|feiern
+repeat|wiederholen|/viːdɐˈhoːlən/|Kannst du das bitte wiederholen?|wiederholen
+collect|sammeln|/ˈzaml̩n/|Mein Sohn sammelt Briefmarken.|sammelt
+deliver|liefern|/ˈliːfɐn/|Sie liefern Pizza bis Mitternacht.|liefern
+straight|geradeaus|/ɡəʁaːdəˈʔaʊ̯s/|Gehen Sie diese Straße geradeaus.|geradeaus
+curly|lockig|/ˈlɔkɪç/|Meine Schwester hat lockige Haare.|lockige
+asleep|eingeschlafen|/ˈaɪ̯nɡəʃlaːfn̩/|Das Baby ist eingeschlafen.|eingeschlafen
+rainy|regnerisch|/ˈʁeːɡnəʁɪʃ/|Ich mag keine regnerischen Tage.|regnerischen
+cloudy|bewölkt|/bəˈvœlkt/|Heute ist es bewölkt.|bewölkt
+windy|windig|/ˈvɪndɪç/|Draußen ist es sehr windig.|windig
+snowy|verschneit|/fɛɐ̯ˈʃnaɪ̯t/|Es war ein verschneiter Morgen.|verschneiter
+gentle|sanft|/zanft/|Mein Großvater ist ein sanfter Mensch.|sanfter
+honest|ehrlich|/ˈeːɐ̯lɪç/|Sei bitte ehrlich zu mir.|ehrlich
+friendly|freundlich|/ˈfʁɔɪ̯ntlɪç/|Die Leute hier sind sehr freundlich.|freundlich
+low|niedrig|/ˈniːdʁɪç/|Dieser Tisch ist zu niedrig.|niedrig
+flat|flach|/flax/|Das Gelände hier ist flach.|flach
+tiny|winzig|/ˈvɪnt͡sɪç/|Schau mal, dieser winzige Käfer!|winzige
+huge|riesig|/ˈʁiːzɪç/|Das Schiff ist riesig.|riesig
+boring|langweilig|/ˈlaŋvaɪ̯lɪç/|Dieser Film ist langweilig.|langweilig
+exciting|spannend|/ˈʃpanənt/|Das Spiel war sehr spannend.|spannend
+scary|gruselig|/ˈɡʁuːzəlɪç/|Der Film war echt gruselig.|gruselig
+useful|nützlich|/ˈnʏt͡slɪç/|Diese App ist sehr nützlich.|nützlich
+simple|einfach|/ˈaɪ̯nfax/|Die Regeln sind einfach.|einfach
+wonderful|wunderbar|/ˈvʊndɐbaːɐ̯/|Was für eine wunderbare Aussicht!|wunderbare
+yet|noch|/nɔx/|Ich habe noch nicht gegessen.|noch
+ever|schon einmal|/ʃoːn ˈaɪ̯nmaːl/|Hast du schon einmal Schnee gesehen?|schon einmal
+nearby|in der Nähe|/ɪn deːɐ̯ ˈnɛːə/|Gibt es einen Bahnhof in der Nähe?|in der Nähe
+away|weg|/vɛk/|Der Vogel ist weggeflogen.|weggeflogen
+back|zurück|/t͡suˈʁʏk/|Ich bin gleich zurück.|zurück
+downstairs|unten|/ˈʊntn̩/|Die Küche ist unten.|unten
+rarely|selten|/ˈzɛltn̩/|Ich esse selten Fleisch.|selten
+recently|vor Kurzem|/foːɐ̯ ˈkʊʁt͡səm/|Ich habe vor Kurzem mit Yoga angefangen.|vor Kurzem
+loudly|laut|/laʊ̯t/|Bitte sprecht hier nicht laut.|laut
+quietly|leise|/ˈlaɪ̯zə/|Die Katze ging leise.|leise

@@ -1,0 +1,100 @@
+shoulder|/ˈʃoʊldər/|肩|n|My shoulders are stiff.|肩がこっています。|shoulders
+stomach|/ˈstʌmək/|おなか・胃|n|I have a stomachache.|おなかが痛いです。|stomachache
+heart|/hɑːrt/|心臓・心|n|My heart is beating fast.|心臓がドキドキしています。|
+hill|/hɪl/|丘|n|There is a house on the hill.|丘の上に家があります。|
+sand|/sænd/|砂|n|The children are playing in the sand.|子どもたちが砂で遊んでいます。|
+rainbow|/ˈreɪnboʊ/|虹|n|Look! There's a rainbow!|見て！虹が出てるよ！|
+ice|/aɪs/|氷|n|Can I have some ice in my drink?|飲み物に氷を入れてもらえますか？|
+storm|/stɔːrm/|嵐|n|A big storm is coming.|大きな嵐が近づいています。|
+world|/wɜːrld/|世界|n|I want to travel around the world.|世界中を旅したいです。|
+museum|/mjuˈziːəm/|博物館・美術館|n|Let's go to the museum.|美術館に行こう。|
+zoo|/zuː/|動物園|n|We saw pandas at the zoo.|動物園でパンダを見ました。|
+post office|/ˈpoʊst ˌɒfɪs/|郵便局|n|Where is the post office?|郵便局はどこですか？|
+supermarket|/ˈsuːpərmɑːrkɪt/|スーパー|n|I go to the supermarket every day.|毎日スーパーに行きます。|
+village|/ˈvɪlɪdʒ/|村|n|My grandmother lives in a small village.|祖母は小さな村に住んでいます。|
+road|/roʊd/|道路|n|This road is very narrow.|この道はとても狭いです。|
+corner|/ˈkɔːrnər/|角|n|The bakery is on the corner.|パン屋は角にあります。|
+roof|/ruːf/|屋根|n|There is a cat on the roof.|屋根の上に猫がいます。|
+fence|/fɛns/|柵・塀|n|The dog jumped over the fence.|犬が柵を飛びこえました。|
+elevator|/ˈɛlɪveɪtər/|エレベーター|n|Let's take the elevator.|エレベーターに乗ろう。|
+towel|/ˈtaʊəl/|タオル|n|Can I use this towel?|このタオルを使ってもいいですか？|
+knife|/naɪf/|ナイフ・包丁|n|Be careful with that knife.|そのナイフに気をつけて。|
+fork|/fɔːrk/|フォーク|n|I eat pasta with a fork.|パスタはフォークで食べます。|
+spoon|/spuːn/|スプーン|n|Could I have a spoon, please?|スプーンをもらえますか？|
+plate|/pleɪt/|皿|n|Put the cake on the plate.|ケーキをお皿にのせて。|
+pocket|/ˈpɒkɪt/|ポケット|n|My keys are in my pocket.|鍵はポケットの中です。|
+wallet|/ˈwɒlɪt/|財布|n|I lost my wallet.|財布をなくしました。|
+button|/ˈbʌtən/|ボタン|n|Press the red button.|赤いボタンを押してください。|
+candle|/ˈkændəl/|ろうそく|n|Light the candle, please.|ろうそくに火をつけてください。|
+balloon|/bəˈluːn/|風船|n|The child let go of the balloon.|子どもが風船を放してしまいました。|
+kite|/kaɪt/|たこ(凧)|n|Let's fly a kite.|たこをあげよう。|
+doll|/dɒl/|人形|n|My daughter loves her doll.|娘は自分の人形が大好きです。|
+guitar|/ɡɪˈtɑːr/|ギター|n|He plays the guitar well.|彼はギターが上手です。|
+piano|/piˈænoʊ/|ピアノ|n|She is playing the piano.|彼女はピアノを弾いています。|
+tent|/tɛnt/|テント|n|We slept in a tent.|私たちはテントで寝ました。|
+grandmother|/ˈɡrænmʌðər/|祖母・おばあさん|n|My grandmother is ninety years old.|祖母は90歳です。|
+grandfather|/ˈɡrænfɑːðər/|祖父・おじいさん|n|My grandfather likes fishing.|祖父は釣りが好きです。|
+uncle|/ˈʌŋkəl/|おじ|n|My uncle lives in Canada.|おじはカナダに住んでいます。|
+nurse|/nɜːrs/|看護師|n|The nurse is very kind.|その看護師さんはとても優しいです。|
+farmer|/ˈfɑːrmər/|農家の人|n|The farmer grows rice.|その農家の人は米を作っています。|
+pillow|/ˈpɪloʊ/|枕|n|This pillow is too hard.|この枕は硬すぎます。|
+lift|/lɪft/|持ち上げる|v|Can you lift this box?|この箱を持ち上げられる？|
+dig|/dɪɡ/|掘る|v|The dog is digging a hole.|犬が穴を掘っています。|digging
+roll|/roʊl/|転がる・転がす|v|The ball rolled down the hill.|ボールが坂を転がっていきました。|rolled
+bite|/baɪt/|かむ・かみつく|v|Don't worry. My dog doesn't bite.|心配しないで。うちの犬はかまないよ。|
+lick|/lɪk/|なめる|v|The cat is licking its paw.|猫が前足をなめています。|licking
+boil|/bɔɪl/|ゆでる・沸かす|v|Boil the eggs for ten minutes.|卵を10分ゆでてください。|Boil
+mix|/mɪks/|混ぜる|v|Mix the flour and the sugar.|小麦粉と砂糖を混ぜてください。|Mix
+peel|/piːl/|皮をむく|v|Can you peel this orange?|このオレンジの皮をむいてくれる？|
+fill|/fɪl/|満たす・いっぱいにする|v|Fill the glass with water.|コップに水をいっぱい入れて。|Fill
+spill|/spɪl/|こぼす|v|I spilled coffee on my shirt.|シャツにコーヒーをこぼしました。|spilled
+sweep|/swiːp/|掃く|v|Please sweep the floor.|床を掃いてください。|
+lock|/lɒk/|鍵をかける|v|Did you lock the door?|ドアに鍵をかけた？|
+hang|/hæŋ/|掛ける・つるす|v|Hang your coat here.|コートはここに掛けてください。|Hang
+pack|/pæk/|荷造りする|v|I need to pack my suitcase.|スーツケースに荷物を詰めなきゃ。|
+swing|/swɪŋ/|揺れる・振る|v|The children are swinging in the park.|子どもたちが公園でブランコに乗っています。|swinging
+skate|/skeɪt/|スケートをする|v|Can you skate?|スケートはできますか？|
+ski|/skiː/|スキーをする|v|We ski every winter.|私たちは毎年冬にスキーをします。|
+sneeze|/sniːz/|くしゃみをする|v|I can't stop sneezing.|くしゃみが止まりません。|sneezing
+yawn|/jɔːn/|あくびをする|v|He yawned in class.|彼は授業中にあくびをしました。|yawned
+nod|/nɒd/|うなずく|v|She nodded and smiled.|彼女はうなずいてほほえみました。|nodded
+breathe|/briːð/|呼吸する|v|Breathe deeply.|深く呼吸してください。|Breathe
+agree|/əˈɡriː/|賛成する|v|I agree with you.|あなたに賛成です。|
+promise|/ˈprɒmɪs/|約束する|v|I promise I'll be on time.|時間どおりに来ると約束します。|
+wish|/wɪʃ/|願う|v|Make a wish!|願いごとをして！|
+guess|/ɡɛs/|当てる・推測する|v|Guess what's in the box.|箱の中に何があるか当ててみて。|Guess
+cheer|/tʃɪər/|応援する|v|We cheered for our team.|私たちはチームを応援しました。|cheered
+celebrate|/ˈsɛlɪbreɪt/|祝う|v|Let's celebrate your birthday!|あなたの誕生日をお祝いしよう！|
+repeat|/rɪˈpiːt/|くり返す|v|Please repeat after me.|私のあとについてくり返してください。|
+collect|/kəˈlɛkt/|集める|v|My son collects stamps.|息子は切手を集めています。|collects
+deliver|/dɪˈlɪvər/|配達する|v|They deliver pizza until midnight.|夜12時までピザを配達してくれます。|
+straight|/streɪt/|まっすぐな|a|Go straight on this road.|この道をまっすぐ行ってください。|
+curly|/ˈkɜːrli/|巻き毛の|a|My sister has curly hair.|姉は巻き毛です。|
+asleep|/əˈsliːp/|眠っている|a|The baby is asleep.|赤ちゃんは眠っています。|
+rainy|/ˈreɪni/|雨の|a|I don't like rainy days.|雨の日は好きではありません。|
+cloudy|/ˈklaʊdi/|くもりの|a|It's cloudy today.|今日はくもりです。|
+windy|/ˈwɪndi/|風の強い|a|It's very windy outside.|外はとても風が強いです。|
+snowy|/ˈsnoʊi/|雪の多い|a|It was a snowy morning.|雪の朝でした。|
+gentle|/ˈdʒɛntəl/|優しい・穏やかな|a|My grandfather is a gentle person.|祖父は穏やかな人です。|
+honest|/ˈɒnɪst/|正直な|a|Please be honest with me.|正直に言ってください。|
+friendly|/ˈfrɛndli/|人なつこい・親しみやすい|a|The people here are very friendly.|ここの人たちはとても親しみやすいです。|
+low|/loʊ/|低い|a|This table is too low.|このテーブルは低すぎます。|
+flat|/flæt/|平らな|a|The ground here is flat.|ここの地面は平らです。|
+tiny|/ˈtaɪni/|とても小さい|a|Look at this tiny bug!|この小さな虫を見て！|
+huge|/hjuːdʒ/|巨大な|a|That ship is huge.|あの船は巨大です。|
+boring|/ˈbɔːrɪŋ/|つまらない|a|This movie is boring.|この映画はつまらないです。|
+exciting|/ɪkˈsaɪtɪŋ/|わくわくする|a|The game was very exciting.|その試合はとてもわくわくしました。|
+scary|/ˈskɛəri/|怖い(怖がらせる)|a|That movie was really scary.|あの映画は本当に怖かった。|
+useful|/ˈjuːsfəl/|役に立つ|a|This app is very useful.|このアプリはとても役に立ちます。|
+simple|/ˈsɪmpəl/|簡単な・シンプルな|a|The rules are simple.|ルールは簡単です。|
+wonderful|/ˈwʌndərfəl/|すばらしい|a|What a wonderful view!|なんてすばらしい景色！|
+yet|/jɛt/|まだ(〜ない)|d|I haven't eaten yet.|まだ食べていません。|
+ever|/ˈɛvər/|今までに|d|Have you ever seen snow?|雪を見たことはありますか？|
+nearby|/ˌnɪərˈbaɪ/|近くに|d|Is there a station nearby?|近くに駅はありますか？|
+away|/əˈweɪ/|離れて・向こうへ|d|The bird flew away.|鳥は飛んでいってしまいました。|
+back|/bæk/|戻って|d|I'll be back soon.|すぐに戻ります。|
+downstairs|/ˌdaʊnˈstɛərz/|下の階に|d|Breakfast is ready. Come downstairs!|朝ごはんができたよ。下りておいで！|
+rarely|/ˈrɛərli/|めったに〜ない|d|I rarely eat meat.|私はめったに肉を食べません。|
+recently|/ˈriːsəntli/|最近|d|I started yoga recently.|最近ヨガを始めました。|
+loudly|/ˈlaʊdli/|大きな声で|d|Please don't talk loudly here.|ここでは大きな声で話さないでください。|
+quietly|/ˈkwaɪətli/|静かに|d|The cat walked quietly.|猫は静かに歩きました。|

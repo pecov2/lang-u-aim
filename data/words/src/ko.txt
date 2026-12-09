@@ -498,3 +498,103 @@ abroad|해외|haeoe|해외에서 공부하고 싶어요.|해외
 upstairs|위층|wicheung|제 방은 위층에 있어요.|위층
 tonight|오늘 밤|oneul bam|오늘 밤에 뭐 해?|오늘 밤
 ago|전|jeon|2년 전에 일본에 왔어요.|전
+shoulder|어깨|eokkae|어깨가 뭉쳤어요.|어깨
+stomach|배|bae|배가 아파요.|배가
+heart|심장|simjang|심장이 빨리 뛰고 있어요.|심장
+hill|언덕|eondeok|언덕 위에 집이 있어요.|언덕
+sand|모래|morae|아이들이 모래에서 놀고 있어요.|모래
+rainbow|무지개|mujigae|봐! 무지개가 떴어!|무지개
+ice|얼음|eoreum|음료에 얼음 좀 넣어 주시겠어요?|얼음
+storm|폭풍|pokpung|큰 폭풍이 오고 있어요.|폭풍
+world|세계|segye|세계 여행을 하고 싶어요.|세계
+museum|박물관|bangmulgwan|박물관에 가자.|박물관
+zoo|동물원|dongmurwon|동물원에서 판다를 봤어요.|동물원
+post office|우체국|ucheguk|우체국이 어디예요?|우체국
+supermarket|슈퍼마켓|syupeomaket|매일 슈퍼마켓에 가요.|슈퍼마켓
+village|마을|maeul|할머니는 작은 마을에 사세요.|마을
+road|길|gil|이 길은 아주 좁아요.|길
+corner|모퉁이|motungi|빵집은 모퉁이에 있어요.|모퉁이
+roof|지붕|jibung|지붕 위에 고양이가 있어요.|지붕
+fence|울타리|ultari|개가 울타리를 뛰어넘었어요.|울타리
+elevator|엘리베이터|ellibeiteo|엘리베이터를 타자.|엘리베이터
+towel|수건|sugeon|이 수건 써도 돼요?|수건
+knife|칼|kal|그 칼 조심해.|칼
+fork|포크|pokeu|파스타는 포크로 먹어요.|포크
+spoon|숟가락|sutgarak|숟가락 좀 주시겠어요?|숟가락
+plate|접시|jeopsi|케이크를 접시에 올려.|접시
+pocket|주머니|jumeoni|열쇠는 주머니에 있어요.|주머니
+wallet|지갑|jigap|지갑을 잃어버렸어요.|지갑
+button|버튼|beoteun|빨간 버튼을 누르세요.|버튼
+candle|초|cho|초에 불 좀 붙여 주세요.|초에
+balloon|풍선|pungseon|아이가 풍선을 놓쳤어요.|풍선
+kite|연|yeon|연 날리자.|연
+doll|인형|inhyeong|딸은 자기 인형을 정말 좋아해요.|인형
+guitar|기타|gita|그는 기타를 잘 쳐요.|기타
+piano|피아노|piano|그녀는 피아노를 치고 있어요.|피아노
+tent|텐트|tenteu|우리는 텐트에서 잤어요.|텐트
+grandmother|할머니|halmeoni|할머니는 아흔 살이세요.|할머니
+grandfather|할아버지|harabeoji|할아버지는 낚시를 좋아하세요.|할아버지
+uncle|삼촌|samchon|삼촌은 캐나다에 살아요.|삼촌
+nurse|간호사|ganhosa|그 간호사는 아주 친절해요.|간호사
+farmer|농부|nongbu|그 농부는 쌀농사를 지어요.|농부
+pillow|베개|begae|이 베개는 너무 딱딱해요.|베개
+lift|들어 올리다|deureo ollida|이 상자 들어 올릴 수 있어?|들어 올릴
+dig|파다|pada|개가 구멍을 파고 있어요.|파고
+roll|굴러가다|gulleogada|공이 언덕 아래로 굴러갔어요.|굴러갔어요
+bite|물다|mulda|걱정 마. 우리 개는 안 물어.|물어
+lick|핥다|halta|고양이가 앞발을 핥고 있어요.|핥고
+boil|삶다|samda|달걀을 10분 동안 삶으세요.|삶으세요
+mix|섞다|seokda|밀가루와 설탕을 섞으세요.|섞으세요
+peel|껍질을 까다|kkeopjireul kkada|이 오렌지 껍질 좀 까 줄래?|까
+fill|채우다|chaeuda|컵에 물을 가득 채워.|채워
+spill|쏟다|ssotda|셔츠에 커피를 쏟았어요.|쏟았어요
+sweep|쓸다|sseulda|바닥 좀 쓸어 주세요.|쓸어
+lock|잠그다|jamgeuda|문 잠갔어?|잠갔어
+hang|걸다|geolda|코트는 여기에 거세요.|거세요
+pack|짐을 싸다|jimeul ssada|여행 가방에 짐을 싸야 해요.|짐을 싸야
+swing|그네를 타다|geunereul tada|아이들이 공원에서 그네를 타고 있어요.|그네를 타고
+skate|스케이트를 타다|seukeiteureul tada|스케이트 탈 줄 알아요?|스케이트
+ski|스키를 타다|seukireul tada|우리는 매년 겨울에 스키를 타요.|스키를
+sneeze|재채기하다|jaechaegihada|재채기가 멈추지 않아요.|재채기
+yawn|하품하다|hapumhada|그는 수업 중에 하품했어요.|하품했어요
+nod|고개를 끄덕이다|gogaereul kkeudeogida|그녀는 고개를 끄덕이며 웃었어요.|끄덕이며
+breathe|숨을 쉬다|sumeul swida|숨을 깊이 쉬세요.|숨을
+agree|동의하다|donguihada|당신 의견에 동의해요.|동의해요
+promise|약속하다|yaksokada|시간 맞춰 오겠다고 약속할게요.|약속할게요
+wish|소원을 빌다|sowoneul bilda|소원을 빌어!|소원을
+guess|맞히다|machida|상자 안에 뭐가 있는지 맞혀 봐.|맞혀
+cheer|응원하다|eungwonhada|우리는 우리 팀을 응원했어요.|응원했어요
+celebrate|축하하다|chukahada|네 생일을 축하하자!|축하하자
+repeat|따라 하다|ttara hada|저를 따라 하세요.|따라 하세요
+collect|모으다|moeuda|아들은 우표를 모아요.|모아요
+deliver|배달하다|baedalhada|자정까지 피자를 배달해 줘요.|배달해
+straight|똑바로|ttokbaro|이 길로 똑바로 가세요.|똑바로
+curly|곱슬곱슬하다|gopseulgopseulhada|언니는 머리가 곱슬곱슬해요.|곱슬곱슬해요
+asleep|잠들다|jamdeulda|아기가 잠들었어요.|잠들었어요
+rainy|비 오는|bi oneun|비 오는 날은 싫어요.|비 오는
+cloudy|흐리다|heurida|오늘은 흐려요.|흐려요
+windy|바람이 불다|barami bulda|밖에 바람이 많이 불어요.|바람이
+snowy|눈 오는|nun oneun|눈 오는 아침이었어요.|눈 오는
+gentle|온화하다|onhwahada|할아버지는 온화한 분이세요.|온화한
+honest|솔직하다|soljikada|솔직하게 말해 주세요.|솔직하게
+friendly|친근하다|chingeunhada|여기 사람들은 아주 친근해요.|친근해요
+low|낮다|natda|이 테이블은 너무 낮아요.|낮아요
+flat|평평하다|pyeongpyeonghada|여기 땅은 평평해요.|평평해요
+tiny|아주 작다|aju jakda|이 아주 작은 벌레 좀 봐!|아주 작은
+huge|거대하다|geodaehada|저 배는 거대해요.|거대해요
+boring|지루하다|jiruhada|이 영화는 지루해요.|지루해요
+exciting|흥미진진하다|heungmijinjinhada|그 경기는 정말 흥미진진했어요.|흥미진진했어요
+scary|무섭다|museopda|그 영화는 정말 무서웠어요.|무서웠어요
+useful|유용하다|yuyonghada|이 앱은 아주 유용해요.|유용해요
+simple|간단하다|gandanhada|규칙은 간단해요.|간단해요
+wonderful|멋지다|meotjida|정말 멋진 경치네요!|멋진
+yet|아직|ajik|아직 안 먹었어요.|아직
+ever|-ㄴ 적이 있다|-n jeogi itda|눈을 본 적이 있어요?|적이 있어요
+nearby|근처|geuncheo|근처에 역이 있어요?|근처
+away|멀리|meolli|새가 멀리 날아갔어요.|멀리
+back|돌아오다|doraoda|금방 돌아올게요.|돌아올게요
+downstairs|아래층|araecheung|아침 준비됐어. 아래층으로 내려와!|아래층
+rarely|거의 안|geoui an|저는 고기를 거의 안 먹어요.|거의 안
+recently|최근에|choegeune|최근에 요가를 시작했어요.|최근에
+loudly|큰 소리로|keun soriro|여기서 큰 소리로 말하지 마세요.|큰 소리로
+quietly|조용히|joyonghi|고양이가 조용히 걸었어요.|조용히

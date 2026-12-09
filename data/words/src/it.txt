@@ -498,3 +498,103 @@ abroad|all'estero|/alˈlɛstero/|Voglio studiare all'estero.|all'estero
 upstairs|di sopra|/di ˈsoːpra/|La mia camera è di sopra.|di sopra
 tonight|stasera|/staˈseːra/|Cosa fai stasera?|stasera
 ago|fa|/fa/|Sono venuto in Giappone due anni fa.|fa
+shoulder|la spalla|/ˈspalla/|Ho le spalle rigide.|spalle
+stomach|lo stomaco|/ˈstɔːmako/|Mi fa male lo stomaco.|stomaco
+heart|il cuore|/ˈkwɔːre/|Il mio cuore batte forte.|cuore
+hill|la collina|/kolˈliːna/|C'è una casa sulla collina.|collina
+sand|la sabbia|/ˈsabbja/|I bambini giocano con la sabbia.|sabbia
+rainbow|l'arcobaleno|/arkobaˈleːno/|Guarda! C'è l'arcobaleno!|arcobaleno
+ice|il ghiaccio|/ˈɡjattʃo/|Posso avere del ghiaccio nella bibita?|ghiaccio
+storm|la tempesta|/temˈpɛsta/|Sta arrivando una grande tempesta.|tempesta
+world|il mondo|/ˈmondo/|Voglio viaggiare per il mondo.|mondo
+museum|il museo|/muˈzɛːo/|Andiamo al museo.|museo
+zoo|lo zoo|/ˈdzɔːo/|Allo zoo abbiamo visto i panda.|zoo
+post office|l'ufficio postale|/ufˈfiːtʃo posˈtaːle/|Dov'è l'ufficio postale?|ufficio postale
+supermarket|il supermercato|/supermerˈkaːto/|Vado al supermercato ogni giorno.|supermercato
+village|il paese|/paˈeːze/|Mia nonna vive in un piccolo paese.|paese
+road|la strada|/ˈstraːda/|Questa strada è molto stretta.|strada
+corner|l'angolo|/ˈaŋɡolo/|Il panificio è all'angolo.|angolo
+roof|il tetto|/ˈtetto/|C'è un gatto sul tetto.|tetto
+fence|il recinto|/reˈtʃinto/|Il cane ha saltato il recinto.|recinto
+elevator|l'ascensore|/aʃʃenˈsoːre/|Prendiamo l'ascensore.|ascensore
+towel|l'asciugamano|/aʃʃuɡaˈmaːno/|Posso usare questo asciugamano?|asciugamano
+knife|il coltello|/kolˈtɛllo/|Attento a quel coltello.|coltello
+fork|la forchetta|/forˈketta/|Mangio la pasta con la forchetta.|forchetta
+spoon|il cucchiaio|/kukˈkjaːjo/|Mi dà un cucchiaio, per favore?|cucchiaio
+plate|il piatto|/ˈpjatto/|Metti la torta sul piatto.|piatto
+pocket|la tasca|/ˈtaska/|Le chiavi sono in tasca.|tasca
+wallet|il portafoglio|/portaˈfɔʎʎo/|Ho perso il portafoglio.|portafoglio
+button|il pulsante|/pulˈsante/|Premi il pulsante rosso.|pulsante
+candle|la candela|/kanˈdeːla/|Accendi la candela, per favore.|candela
+balloon|il palloncino|/pallonˈtʃiːno/|Il bambino ha lasciato andare il palloncino.|palloncino
+kite|l'aquilone|/akwiˈloːne/|Facciamo volare un aquilone.|aquilone
+doll|la bambola|/ˈbambola/|Mia figlia adora la sua bambola.|bambola
+guitar|la chitarra|/kiˈtarra/|Lui suona bene la chitarra.|chitarra
+piano|il pianoforte|/pjanoˈfɔrte/|Lei sta suonando il pianoforte.|pianoforte
+tent|la tenda|/ˈtɛnda/|Abbiamo dormito in tenda.|tenda
+grandmother|la nonna|/ˈnɔnna/|Mia nonna ha novant'anni.|nonna
+grandfather|il nonno|/ˈnɔnno/|A mio nonno piace pescare.|nonno
+uncle|lo zio|/ˈtsiːo/|Mio zio vive in Canada.|zio
+nurse|l'infermiera|/inferˈmjɛːra/|L'infermiera è molto gentile.|infermiera
+farmer|il contadino|/kontaˈdiːno/|Il contadino coltiva il riso.|contadino
+pillow|il cuscino|/kuʃˈʃiːno/|Questo cuscino è troppo duro.|cuscino
+lift|sollevare|/solleˈvaːre/|Riesci a sollevare questa scatola?|sollevare
+dig|scavare|/skaˈvaːre/|Il cane sta scavando una buca.|scavando
+roll|rotolare|/rotoˈlaːre/|La palla è rotolata giù dalla collina.|rotolata
+bite|mordere|/ˈmɔrdere/|Tranquillo. Il mio cane non morde.|morde
+lick|leccare|/lekˈkaːre/|Il gatto si lecca la zampa.|lecca
+boil|bollire|/bolˈliːre/|Fai bollire le uova per dieci minuti.|bollire
+mix|mescolare|/meskoˈlaːre/|Mescola la farina e lo zucchero.|Mescola
+peel|sbucciare|/zbutˈtʃaːre/|Puoi sbucciare questa arancia?|sbucciare
+fill|riempire|/rjemˈpiːre/|Riempi il bicchiere d'acqua.|Riempi
+spill|rovesciare|/roveʃˈʃaːre/|Ho rovesciato il caffè sulla camicia.|rovesciato
+sweep|spazzare|/spatˈtsaːre/|Spazza il pavimento, per favore.|Spazza
+lock|chiudere a chiave|/ˈkjuːdere a ˈkjaːve/|Hai chiuso la porta a chiave?|a chiave
+hang|appendere|/apˈpɛndere/|Appendi il cappotto qui.|Appendi
+pack|fare la valigia|/ˈfaːre la vaˈliːdʒa/|Devo fare la valigia.|fare la valigia
+swing|andare in altalena|/anˈdaːre in altaˈleːna/|I bambini vanno in altalena al parco.|in altalena
+skate|pattinare|/pattiˈnaːre/|Sai pattinare?|pattinare
+ski|sciare|/ʃiˈaːre/|Sciamo ogni inverno.|Sciamo
+sneeze|starnutire|/starnuˈtiːre/|Non riesco a smettere di starnutire.|starnutire
+yawn|sbadigliare|/zbadiʎˈʎaːre/|Ha sbadigliato durante la lezione.|sbadigliato
+nod|annuire|/annuˈiːre/|Lei ha annuito e ha sorriso.|annuito
+breathe|respirare|/respiˈraːre/|Respira profondamente.|Respira
+agree|essere d'accordo|/ˈɛssere dakˈkɔrdo/|Sono d'accordo con te.|d'accordo
+promise|promettere|/proˈmettere/|Ti prometto che arriverò in orario.|prometto
+wish|esprimere un desiderio|/esˈpriːmere un deziˈdɛːrjo/|Esprimi un desiderio!|desiderio
+guess|indovinare|/indoviˈnaːre/|Indovina cosa c'è nella scatola.|Indovina
+cheer|fare il tifo|/ˈfaːre il ˈtiːfo/|Abbiamo fatto il tifo per la nostra squadra.|il tifo
+celebrate|festeggiare|/festedˈdʒaːre/|Festeggiamo il tuo compleanno!|Festeggiamo
+repeat|ripetere|/riˈpɛːtere/|Ripetete dopo di me, per favore.|Ripetete
+collect|collezionare|/kollettsjoˈnaːre/|Mio figlio colleziona francobolli.|colleziona
+deliver|consegnare|/konseɲˈɲaːre/|Consegnano la pizza fino a mezzanotte.|Consegnano
+straight|dritto|/ˈdritto/|Vada dritto per questa strada.|dritto
+curly|riccio|/ˈrittʃo/|Mia sorella ha i capelli ricci.|ricci
+asleep|addormentato|/addormenˈtaːto/|Il bambino è addormentato.|addormentato
+rainy|piovoso|/pjoˈvoːzo/|Non mi piacciono i giorni piovosi.|piovosi
+cloudy|nuvoloso|/nuvoˈloːzo/|Oggi è nuvoloso.|nuvoloso
+windy|ventoso|/venˈtoːzo/|Oggi è una giornata ventosa.|ventosa
+snowy|nevoso|/neˈvoːzo/|Era una mattina nevosa.|nevosa
+gentle|dolce|/ˈdoltʃe/|Mio nonno è una persona dolce.|dolce
+honest|sincero|/sinˈtʃɛːro/|Sii sincero con me, per favore.|sincero
+friendly|cordiale|/korˈdjaːle/|Qui la gente è molto cordiale.|cordiale
+low|basso|/ˈbasso/|Questo tavolo è troppo basso.|basso
+flat|piatto|/ˈpjatto/|Qui il terreno è piatto.|piatto
+tiny|minuscolo|/miˈnuskolo/|Guarda questo insetto minuscolo!|minuscolo
+huge|enorme|/eˈnɔrme/|Quella nave è enorme.|enorme
+boring|noioso|/noˈjoːzo/|Questo film è noioso.|noioso
+exciting|emozionante|/emottsjoˈnante/|La partita è stata molto emozionante.|emozionante
+scary|spaventoso|/spavenˈtoːzo/|Quel film era davvero spaventoso.|spaventoso
+useful|utile|/ˈuːtile/|Questa app è molto utile.|utile
+simple|semplice|/ˈsempliʧe/|Le regole sono semplici.|semplici
+wonderful|meraviglioso|/meraviʎˈʎoːzo/|Che vista meravigliosa!|meravigliosa
+yet|ancora|/aŋˈkoːra/|Non ho ancora mangiato.|ancora
+ever|mai|/ˈmaːi/|Hai mai visto la neve?|mai
+nearby|qui vicino|/kwi viˈtʃiːno/|C'è una stazione qui vicino?|qui vicino
+away|via|/ˈviːa/|L'uccello è volato via.|via
+back|tornare|/torˈnaːre/|Torno subito.|Torno
+downstairs|di sotto|/di ˈsotto/|La colazione è pronta. Vieni di sotto!|di sotto
+rarely|raramente|/raraˈmente/|Mangio raramente la carne.|raramente
+recently|di recente|/di reˈtʃɛnte/|Ho iniziato yoga di recente.|di recente
+loudly|ad alta voce|/ad ˈalta ˈvoːtʃe/|Non parlate ad alta voce qui, per favore.|ad alta voce
+quietly|in silenzio|/in siˈlɛntsjo/|Il gatto ha camminato in silenzio.|in silenzio

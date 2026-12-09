@@ -498,3 +498,103 @@ abroad|en el extranjero|/en el ekstɾanˈxeɾo/|Quiero estudiar en el extranjero
 upstairs|arriba|/aˈriβa/|Mi habitación está arriba.|arriba
 tonight|esta noche|/ˈesta ˈnotʃe/|¿Qué haces esta noche?|esta noche
 ago|hace|/ˈaθe/|Vine a Japón hace dos años.|hace
+shoulder|el hombro|/ˈombɾo/|Tengo los hombros cargados.|hombros
+stomach|el estómago|/esˈtomaɣo/|Me duele el estómago.|estómago
+heart|el corazón|/koɾaˈθon/|Mi corazón late muy rápido.|corazón
+hill|la colina|/koˈlina/|Hay una casa en la colina.|colina
+sand|la arena|/aˈɾena/|Los niños juegan en la arena.|arena
+rainbow|el arcoíris|/aɾkoˈiɾis/|¡Mira! ¡Hay un arcoíris!|arcoíris
+ice|el hielo|/ˈʝelo/|¿Me pones hielo en la bebida?|hielo
+storm|la tormenta|/toɾˈmenta/|Se acerca una gran tormenta.|tormenta
+world|el mundo|/ˈmundo/|Quiero viajar por todo el mundo.|mundo
+museum|el museo|/muˈseo/|Vamos al museo.|museo
+zoo|el zoo|/θo/|Vimos pandas en el zoo.|zoo
+post office|la oficina de correos|/ofiˈθina de koˈreos/|¿Dónde está la oficina de correos?|oficina de correos
+supermarket|el supermercado|/supeɾmeɾˈkaðo/|Voy al supermercado todos los días.|supermercado
+village|el pueblo|/ˈpweβlo/|Mi abuela vive en un pueblo pequeño.|pueblo
+road|la carretera|/kareˈteɾa/|Esta carretera es muy estrecha.|carretera
+corner|la esquina|/esˈkina/|La panadería está en la esquina.|esquina
+roof|el tejado|/teˈxaðo/|Hay un gato en el tejado.|tejado
+fence|la valla|/ˈbaʎa/|El perro saltó la valla.|valla
+elevator|el ascensor|/asθenˈsoɾ/|Vamos a tomar el ascensor.|ascensor
+towel|la toalla|/toˈaʎa/|¿Puedo usar esta toalla?|toalla
+knife|el cuchillo|/kuˈtʃiʎo/|Ten cuidado con ese cuchillo.|cuchillo
+fork|el tenedor|/teneˈðoɾ/|Como la pasta con tenedor.|tenedor
+spoon|la cuchara|/kuˈtʃaɾa/|¿Me da una cuchara, por favor?|cuchara
+plate|el plato|/ˈplato/|Pon el pastel en el plato.|plato
+pocket|el bolsillo|/bolˈsiʎo/|Tengo las llaves en el bolsillo.|bolsillo
+wallet|la cartera|/kaɾˈteɾa/|He perdido la cartera.|cartera
+button|el botón|/boˈton/|Pulsa el botón rojo.|botón
+candle|la vela|/ˈbela/|Enciende la vela, por favor.|vela
+balloon|el globo|/ˈɡloβo/|El niño soltó el globo.|globo
+kite|la cometa|/koˈmeta/|Vamos a volar una cometa.|cometa
+doll|la muñeca|/muˈɲeka/|A mi hija le encanta su muñeca.|muñeca
+guitar|la guitarra|/ɡiˈtara/|Él toca bien la guitarra.|guitarra
+piano|el piano|/ˈpjano/|Ella está tocando el piano.|piano
+tent|la tienda de campaña|/ˈtjenda de kamˈpaɲa/|Dormimos en una tienda de campaña.|tienda de campaña
+grandmother|la abuela|/aˈβwela/|Mi abuela tiene noventa años.|abuela
+grandfather|el abuelo|/aˈβwelo/|A mi abuelo le gusta pescar.|abuelo
+uncle|el tío|/ˈtio/|Mi tío vive en Canadá.|tío
+nurse|la enfermera|/emfeɾˈmeɾa/|La enfermera es muy amable.|enfermera
+farmer|el agricultor|/aɣɾikulˈtoɾ/|El agricultor cultiva arroz.|agricultor
+pillow|la almohada|/almoˈaða/|Esta almohada es demasiado dura.|almohada
+lift|levantar|/leβanˈtaɾ/|¿Puedes levantar esta caja?|levantar
+dig|cavar|/kaˈβaɾ/|El perro está cavando un hoyo.|cavando
+roll|rodar|/roˈðaɾ/|La pelota rodó colina abajo.|rodó
+bite|morder|/moɾˈðeɾ/|Tranquilo. Mi perro no muerde.|muerde
+lick|lamer|/laˈmeɾ/|El gato se está lamiendo la pata.|lamiendo
+boil|hervir|/eɾˈβiɾ/|Hierve los huevos diez minutos.|Hierve
+mix|mezclar|/meθˈklaɾ/|Mezcla la harina y el azúcar.|Mezcla
+peel|pelar|/peˈlaɾ/|¿Puedes pelar esta naranja?|pelar
+fill|llenar|/ʎeˈnaɾ/|Llena el vaso de agua.|Llena
+spill|derramar|/deraˈmaɾ/|Me derramé café en la camisa.|derramé
+sweep|barrer|/baˈreɾ/|Barre el suelo, por favor.|Barre
+lock|cerrar con llave|/θeˈraɾ kon ˈʎaβe/|¿Cerraste la puerta con llave?|con llave
+hang|colgar|/kolˈɣaɾ/|Cuelga tu abrigo aquí.|Cuelga
+pack|hacer la maleta|/aˈθeɾ la maˈleta/|Tengo que hacer la maleta.|hacer la maleta
+swing|columpiarse|/kolumˈpjaɾse/|Los niños se columpian en el parque.|columpian
+skate|patinar|/patiˈnaɾ/|¿Sabes patinar?|patinar
+ski|esquiar|/eskiˈaɾ/|Esquiamos todos los inviernos.|Esquiamos
+sneeze|estornudar|/estoɾnuˈðaɾ/|No paro de estornudar.|estornudar
+yawn|bostezar|/bosteˈθaɾ/|Él bostezó en clase.|bostezó
+nod|asentir|/asenˈtiɾ/|Ella asintió y sonrió.|asintió
+breathe|respirar|/respiˈɾaɾ/|Respira hondo.|Respira
+agree|estar de acuerdo|/esˈtaɾ de aˈkweɾðo/|Estoy de acuerdo contigo.|de acuerdo
+promise|prometer|/pɾomeˈteɾ/|Te prometo que llegaré a tiempo.|prometo
+wish|pedir un deseo|/peˈðiɾ un deˈseo/|¡Pide un deseo!|deseo
+guess|adivinar|/aðiβiˈnaɾ/|Adivina qué hay en la caja.|Adivina
+cheer|animar|/aniˈmaɾ/|Animamos a nuestro equipo.|Animamos
+celebrate|celebrar|/θeleˈβɾaɾ/|¡Celebremos tu cumpleaños!|Celebremos
+repeat|repetir|/repeˈtiɾ/|Repitan después de mí, por favor.|Repitan
+collect|coleccionar|/kolekθjoˈnaɾ/|Mi hijo colecciona sellos.|colecciona
+deliver|repartir|/repaɾˈtiɾ/|Reparten pizza hasta medianoche.|Reparten
+straight|recto|/ˈrekto/|Sigue todo recto por esta calle.|recto
+curly|rizado|/riˈθaðo/|Mi hermana tiene el pelo rizado.|rizado
+asleep|dormido|/doɾˈmiðo/|El bebé está dormido.|dormido
+rainy|lluvioso|/ʎuˈβjoso/|No me gustan los días lluviosos.|lluviosos
+cloudy|nublado|/nuˈβlaðo/|Hoy está nublado.|nublado
+windy|hacer viento|/aˈθeɾ ˈbjento/|Fuera hace mucho viento.|viento
+snowy|nevado|/neˈβaðo/|Era una mañana nevada.|nevada
+gentle|bondadoso|/bondaˈðoso/|Mi abuelo es una persona bondadosa.|bondadosa
+honest|sincero|/sinˈθeɾo/|Sé sincero conmigo, por favor.|sincero
+friendly|simpático|/simˈpatiko/|La gente de aquí es muy simpática.|simpática
+low|bajo|/ˈbaxo/|Esta mesa es demasiado baja.|baja
+flat|plano|/ˈplano/|Aquí el terreno es plano.|plano
+tiny|diminuto|/dimiˈnuto/|¡Mira este bicho diminuto!|diminuto
+huge|enorme|/eˈnoɾme/|Ese barco es enorme.|enorme
+boring|aburrido|/aβuˈriðo/|Esta película es aburrida.|aburrida
+exciting|emocionante|/emoθjoˈnante/|El partido fue muy emocionante.|emocionante
+scary|de miedo|/de ˈmjeðo/|Esa película daba mucho miedo.|miedo
+useful|útil|/ˈutil/|Esta aplicación es muy útil.|útil
+simple|sencillo|/senˈθiʎo/|Las reglas son sencillas.|sencillas
+wonderful|maravilloso|/maɾaβiˈʎoso/|¡Qué vista tan maravillosa!|maravillosa
+yet|todavía|/toðaˈβia/|Todavía no he comido.|Todavía
+ever|alguna vez|/alˈɣuna βeθ/|¿Has visto la nieve alguna vez?|alguna vez
+nearby|cerca|/ˈθeɾka/|¿Hay una estación cerca?|cerca
+away|lejos|/ˈlexos/|El pájaro se fue volando lejos.|lejos
+back|de vuelta|/de ˈbwelta/|Enseguida estoy de vuelta.|de vuelta
+downstairs|abajo|/aˈβaxo/|El baño está abajo.|abajo
+rarely|casi nunca|/ˈkasi ˈnunka/|Casi nunca como carne.|Casi nunca
+recently|hace poco|/ˈaθe ˈpoko/|Empecé a hacer yoga hace poco.|hace poco
+loudly|en voz alta|/en βoθ ˈalta/|No hablen en voz alta aquí, por favor.|en voz alta
+quietly|sin hacer ruido|/sin aˈθeɾ ˈrwiðo/|El gato caminó sin hacer ruido.|sin hacer ruido
