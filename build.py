@@ -521,7 +521,7 @@ QUIZ_JS = r"""<script>
 (()=>{const D=JSON.parse(document.getElementById('qdata').textContent);const W=D.words,KEY='kq-'+D.lang;
 const $=s=>document.querySelector(s),app=$('#qa');let st={};
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){return{}}},save=m=>{try{localStorage.setItem(KEY,JSON.stringify(m))}catch(_){}};
-let mem=load();const learned=()=>W.filter(w=>(mem[w.w]||0)>=2).length;
+let mem=load();const isDone=w=>(mem[w.w]||0)>=2,learned=()=>W.filter(isDone).length;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
 const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
@@ -540,15 +540,20 @@ spk:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="none" stroke
 W.forEach(w=>{if(w.xi){const im=new Image();im.src=w.xi}});
 const ROUNDS=['pic','txt','ex'],SET=10;
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
-<p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
-<p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。</p>
+<p class="q-stat">習得済み <b>${n}</b> / ${W.length}語<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
+<p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。ときどき習得済みの単語も復習で出ます。</p>
 <button class="q-go" type="button" id="go">はじめる</button>
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}const fresh=shuf(W.filter(w=>(mem[w.w]||0)<2)),rest=shuf(W.filter(w=>(mem[w.w]||0)>=2));start([...fresh,...rest].slice(0,SET))};
+$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function start(words){let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+function pickSet(){const fresh=shuf(W.filter(w=>!isDone(w))),done_=shuf(W.filter(isDone));
+ // 習得済みの単語は、ときどき(およそ2回に1回、1〜2語)復習として混ぜる。未習得が足りないときは習得済みで埋める
+ let nRev=done_.length?(Math.random()<.5?(done_.length>=20&&Math.random()<.5?2:1):0):0;if(fresh.length<SET)nRev=Math.max(nRev,SET-fresh.length);
+ nRev=Math.min(nRev,done_.length);start(fresh.slice(0,SET-nRev),done_.slice(0,nRev))}
+function start(words,rev=[]){let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.length|0],rev:1})});
 for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
-st={words,qs,i:0,ok:0,miss:{},done:false,prev:null};q()}
+st={words,rev,qs,i:0,ok:0,miss:{},revBack:[],done:false,prev:null};q()}
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;st.k=k;st.hint=0;
 const same=W.filter(x=>x.p===w.p&&x.w!==w.w&&(k==='txt'||k==='ear'||x.xi));const pool=same.length>=3?same:W.filter(x=>x.w!==w.w&&(k==='txt'||k==='ear'||x.xi));
 const opts=shuf([w,...shuf(pool).slice(0,3)]);
@@ -562,7 +567,7 @@ const ob=o=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o.w)}
 app.innerHTML=`<div class="qz">
 <div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button>${pv}</div>
 <div class="qz-prog"><i style="width:${st.i/st.qs.length*100}%"></i></div><p class="qz-cnt">${st.i+1} / ${st.qs.length}</p>
-<div class="qz-card">${prompt}<p class="qz-hint" hidden></p></div>
+<div class="qz-card">${cur.rev?'<span class="qz-rev">復習</span>':''}${prompt}<p class="qz-hint" hidden></p></div>
 <div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}">${opts.map(ob).join('')}</div>
 <div class="qz-fb"></div>
 <div class="qz-bar"><button type="button" class="qz-b" data-a="know" aria-label="もう覚えた">${ic.ok}<small>覚えた</small></button><button type="button" class="qz-b" data-a="hint" aria-label="ヒント">${ic.hint}<small>ヒント</small></button><button type="button" class="qz-b" data-a="spk" aria-label="音声">${ic.spk}<small>音声</small></button></div></div>`;
@@ -571,25 +576,33 @@ app.querySelector('.qz-back').onclick=home;const ear=app.querySelector('.qz-ear'
 app.querySelectorAll('.qz-b').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
  if(a==='spk')say(k==='ex'?w.e:w.w);
  if(a==='hint'){const h=app.querySelector('.qz-hint');st.hint++;h.hidden=false;h.innerHTML=k==='ex'?esc(w.t||''):w.e?`<span lang="${D.tts}">${esc(w.e)}</span><br>${esc(w.t)}`:`${esc(D.pos[w.p])}・${esc(w.w[0])}…`}
- if(a==='know'&&!st.done){mem[w.w]=2;save(mem);st.qs=st.qs.filter((x,j)=>j<=st.i||x.w!==w);answer(w,true,null,true)}});
+ if(a==='know'&&!st.done){mem[w.w]=2;save(mem);renderList();st.qs=st.qs.filter((x,j)=>j<=st.i||x.w!==w);answer(w,true,null,true)}});
 app.querySelectorAll('.qz-o').forEach(b=>b.onclick=()=>{if(st.done)return;answer(w,b.dataset.w===w.w,b)});st.done=false}
 function answer(w,good,btn,skip){st.done=true;app.querySelectorAll('.qz-o').forEach(x=>{x.disabled=true;if(x.dataset.w===w.w)x.classList.add('ok')});
 if(btn&&!good)btn.classList.add('ng');
-if(good)st.ok++;else{st.miss[w.w]=(st.miss[w.w]||0)+1;if(st.miss[w.w]<=2)st.qs.splice(Math.min(st.i+4,st.qs.length),0,{w,k:st.qs[st.i].k})}
+if(good)st.ok++;else{st.miss[w.w]=(st.miss[w.w]||0)+1;if(st.qs[st.i].rev&&isDone(w)){mem[w.w]=0;save(mem);st.revBack.push(w)}if(st.miss[w.w]<=2)st.qs.splice(Math.min(st.i+4,st.qs.length),0,{w,k:st.qs[st.i].k})}
 st.prev={w,ok:good};
 const nx=()=>{st.i++;st.i<st.qs.length?q():done()};
 if(good){say(w.w);app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');setTimeout(nx,skip?250:850);return}
 say(w.w);const fb=app.querySelector('.qz-fb');fb.innerHTML=`<div class="qz-ans">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<div><p class="qz-aw"><b lang="${D.tts}">${esc(w.w)}</b> ${w.ipa?`<span>${esc(w.ipa)}</span>`:''}</p><p class="qz-am">(${D.ps[w.p]}) ${esc(w.m)}</p>${w.e?`<p class="qz-ae" lang="${D.tts}">${hl(w)}</p><p class="qz-at">${esc(w.t)}</p>`:''}</div></div><button type="button" class="q-go">次へ →</button>`;
 fb.querySelector('.q-go').onclick=nx;fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
 function done(){
-st.words.forEach(w=>{if(mem[w.w]>=2&&!st.miss[w.w])return;mem[w.w]=st.miss[w.w]?0:(mem[w.w]||0)+1});save(mem);
+st.words.forEach(w=>{if(isDone(w)&&!st.miss[w.w])return;mem[w.w]=st.miss[w.w]?0:(mem[w.w]||0)+1});save(mem);renderList();
 const perfect=st.words.filter(w=>!st.miss[w.w]).length,n=st.words.length;
 const msg=perfect===n?'パーフェクト！':perfect>=8?'よくできました！':perfect>=5?'あと少し！':'くり返すほど、覚えられます。';
 app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${perfect}</b> / ${n}語</p><p class="q-msg">${msg}</p><p class="small">一度もまちがえなかった単語の数です(全${st.qs.length}問)。</p>
 <ul class="q-miss">${st.words.map(w=>`<li class="${st.miss[w.w]?'b':'g'}"><span class="q-mk">${st.miss[w.w]?'×':'○'}</span>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48">`:''}<div class="q-mw"><p><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p>${w.e?`<p class="q-mx" lang="${D.tts}">${esc(w.e)}</p>`:''}</div></li>`).join('')}</ul>
-${Object.keys(st.miss).length?'<button class="q-go" type="button" id="again">まちがえた単語をもう一度</button>':''}<button class="q-go" type="button" id="next">次の10語へ</button>
-<button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">1回の学習で一度もまちがえなかった単語は、2回そろうと「覚えた単語」になります(✓「覚えた」を押した単語はすぐに)。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
-const a=$('#again');if(a)a.onclick=()=>start(st.words.filter(w=>st.miss[w.w]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
+${st.rev.length?`<p class="q-lbl">復習した習得済みの単語</p><ul class="q-miss">${st.rev.map(w=>`<li class="${st.miss[w.w]?'b':'g'}"><span class="q-mk">${st.miss[w.w]?'×':'○'}</span><div class="q-mw"><p><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p><p class="q-mx">${st.miss[w.w]?'まちがえたので「まだ覚えていない単語」に戻しました':'習得済みのままです'}</p></div></li>`).join('')}</ul>`:''}${Object.keys(st.miss).length?'<button class="q-go" type="button" id="again">まちがえた単語をもう一度</button>':''}<button class="q-go" type="button" id="next">次の10語へ</button>
+<button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">1回の学習で一度もまちがえなかった単語は、2回そろうと「習得済み」になります(✓「覚えた」を押した単語はすぐに)。習得済みの単語もときどき復習で出て、まちがえると「まだ覚えていない単語」に戻ります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
+const a=$('#again');if(a)a.onclick=()=>start([...st.words,...st.rev].filter(w=>st.miss[w.w]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
+function renderList(){const box=document.getElementById('qlist');if(!box)return;
+const row=w=>`<li><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p>${w.e?`<p class="ql-e" lang="${D.tts}">${esc(w.e)}</p><p class="ql-t">${esc(w.t)}</p>`:''}</div><button type="button" class="ql-mv" data-w="${esc(w.w)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
+const a=W.filter(w=>!isDone(w)),d=W.filter(isDone),op=box.dataset.open||'todo';
+box.innerHTML=`<div class="ql-tabs"><button type="button" data-t="todo" class="${op==='todo'?'on':''}">まだ覚えていない単語 <b>${a.length}</b></button><button type="button" data-t="done" class="${op==='done'?'on':''}">習得済み <b>${d.length}</b></button></div>
+<ul class="ql">${(op==='todo'?a:d).map(row).join('')||`<li class="ql-empty">${op==='todo'?'すべて習得済みです！':'まだありません。クイズで覚えるか、「習得済みにする」を押すとここに入ります。'}</li>`}</ul>`;
+box.querySelectorAll('.ql-tabs button').forEach(t=>t.onclick=()=>{box.dataset.open=t.dataset.t;renderList()});
+box.querySelectorAll('.ql-mv').forEach(m=>m.onclick=()=>{const w=W.find(x=>x.w===m.dataset.w);mem[w.w]=isDone(w)?0:2;save(mem);renderList();if(document.querySelector('.q-home'))home()})}
+renderList();
 home()})();
 </script>"""
 
@@ -605,7 +618,7 @@ def word_app_page(key, words):
 <p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
-<details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
+<div id="qlist"><details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>"""
     return page(title, body, f"基本の{name}{len(words)}語を四択クイズで覚える無料アプリ。音声つき、まちがえた単語だけの復習もできます。", f"/apps/words-{key}/") .replace("</body>", QUIZ_JS + "\n</body>")
 
 

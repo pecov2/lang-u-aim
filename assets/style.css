@@ -358,3 +358,25 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-miss li.g .q-mk{color:#2E8B57}.q-miss li.b .q-mk{color:#D9465B}
 #next{background:var(--ink)}
 .q-voice{background:#FFF4E0;border:1px solid #F0D58E;border-radius:12px;padding:10px 14px;font-size:.86rem;line-height:1.7;margin:0 0 14px}
+/* 単語一覧(未習得・習得済み) */
+#qlist{margin-top:30px}
+.ql-tabs{display:flex;gap:8px;margin-bottom:12px}
+.ql-tabs button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 8px;font-weight:700;font-size:.9rem;color:var(--sub)}
+.ql-tabs button.on{border-color:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 8%,#fff)}
+.ql-tabs b{margin-left:4px}
+.ql{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ql li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.ql li img{width:64px;height:48px;border-radius:8px;flex:none}
+.ql .say.sm{margin:2px 0 0;flex:none}
+.ql-w{flex:1;min-width:0}
+.ql-w p{margin:0}
+.ql-w b{font-family:var(--serif);font-size:1.05rem;margin-right:6px}
+.ql-w b:lang(ko),.ql-w b:lang(zh-CN){font-family:var(--sans)}
+.ql-ipa{color:#9AA1B0;font-size:.78rem;margin-right:6px}
+.ql-m{font-size:.86rem;font-weight:700}
+.ql-e{font-size:.82rem;color:var(--ink);margin-top:2px!important}
+.ql-t{font-size:.76rem;color:var(--sub)}
+.ql-mv{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:3px 10px;font-size:.72rem;color:var(--sub);align-self:center}
+.ql-empty{justify-content:center;color:var(--sub);font-size:.9rem}
+.qz-rev{position:absolute;left:12px;top:10px;background:#7A5AC8;color:#fff;font-size:.7rem;font-weight:700;border-radius:99px;padding:1px 10px}
+@media (max-width:480px){.ql li img{display:none}}
