@@ -156,16 +156,16 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px
 /* クイズ */
 .quiz{background:var(--ink);color:#fff;border-radius:var(--r);padding:20px 22px 8px;margin:0 0 2em}
 .quiz-h{font-weight:900;margin:0 0 .8em!important;letter-spacing:.1em}
-.qz{margin-bottom:18px}
-.qz-q{margin:0 0 .6em!important;font-weight:700}
-.qz-q span{display:inline-block;background:#E39A1C;color:var(--ink);border-radius:6px;padding:0 7px;margin-right:8px;font-size:.8rem}
-.qz-o{display:flex;flex-wrap:wrap;gap:8px}
-.qz-o button{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;padding:6px 14px}
-.qz-o button:hover{background:rgba(255,255,255,.18)}
-.qz.done .qz-o button{pointer-events:none;opacity:.55}
-.qz-o button.ok{background:#2E8B57;border-color:#2E8B57;opacity:1!important}
-.qz-o button.ng{background:#C8402B;border-color:#C8402B;opacity:1!important}
-.qz-e{margin:.7em 0 0!important;font-size:.9rem;color:#D9DEEA}
+.aq{margin-bottom:18px}
+.aq-q{margin:0 0 .6em!important;font-weight:700}
+.aq-q span{display:inline-block;background:#E39A1C;color:var(--ink);border-radius:6px;padding:0 7px;margin-right:8px;font-size:.8rem}
+.aq-o{display:flex;flex-wrap:wrap;gap:8px}
+.aq-o button{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;padding:6px 14px}
+.aq-o button:hover{background:rgba(255,255,255,.18)}
+.aq.done .aq-o button{pointer-events:none;opacity:.55}
+.aq-o button.ok{background:#2E8B57;border-color:#2E8B57;opacity:1!important}
+.aq-o button.ng{background:#C8402B;border-color:#C8402B;opacity:1!important}
+.aq-e{margin:.7em 0 0!important;font-size:.9rem;color:#D9DEEA}
 
 /* 商品 */
 .prod{position:relative;display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:0 0 1.8em}

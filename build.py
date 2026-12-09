@@ -150,8 +150,8 @@ def quiz_block(lines):
     for i, q in enumerate(qs):
         opts = sorted([q["a"]] + q["x"], key=lambda o: hashlib.md5((q["q"] + o).encode()).hexdigest())
         btns = "".join(f'<button type="button" data-ok="{1 if o == q["a"] else 0}">{esc(o)}</button>' for o in opts)
-        out.append(f'<div class="qz"><p class="qz-q"><span>Q{i + 1}</span>{esc(q["q"])}</p><div class="qz-o">{btns}</div>'
-                   f'<p class="qz-e" hidden>正解: <b>{esc(q["a"])}</b>{("　" + esc(q["e"])) if q.get("e") else ""}</p></div>')
+        out.append(f'<div class="aq"><p class="aq-q"><span>Q{i + 1}</span>{esc(q["q"])}</p><div class="aq-o">{btns}</div>'
+                   f'<p class="aq-e" hidden>正解: <b>{esc(q["a"])}</b>{("　" + esc(q["e"])) if q.get("e") else ""}</p></div>')
     return f'<div class="quiz"><p class="quiz-h">確認クイズ</p>{"".join(out)}</div>'
 
 
@@ -287,7 +287,7 @@ SCRIPT = """<script>
 const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
 const S=window.speechSynthesis;let vs=[];const lv=()=>{vs=S?S.getVoices():[]};if(S){lv();S.onvoiceschanged=lv}else document.documentElement.classList.add('no-tts');
 document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=b.dataset.lang;const pv=pickVoice(vs.length?vs:S.getVoices(),u.lang);if(pv)u.voice=pv;try{const sv=localStorage.getItem('kq-vol');if(sv!==null)u.volume=+sv}catch(_){}u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
-const q=e.target.closest('.qz-o button');if(q){const box=q.closest('.qz');if(box.classList.contains('done'))return;box.classList.add('done');q.classList.add(q.dataset.ok==='1'?'ok':'ng');box.querySelectorAll('button[data-ok="1"]').forEach(x=>x.classList.add('ok'));box.querySelector('.qz-e').hidden=false;return}
+const q=e.target.closest('.aq-o button');if(q){const box=q.closest('.aq');if(box.classList.contains('done'))return;box.classList.add('done');q.classList.add(q.dataset.ok==='1'?'ok':'ng');box.querySelectorAll('button[data-ok="1"]').forEach(x=>x.classList.add('ok'));box.querySelector('.aq-e').hidden=false;return}
 const s=e.target.closest('.slow-t');if(s){const on=document.documentElement.classList.toggle('slow');s.setAttribute('aria-pressed',on);try{localStorage.setItem('slow',on?'1':'')}catch(_){}}});
 try{if(localStorage.getItem('slow')){document.documentElement.classList.add('slow');document.querySelectorAll('.slow-t').forEach(s=>s.setAttribute('aria-pressed','true'))}}catch(_){}
 const h=document.querySelector('header.site');addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});})();
