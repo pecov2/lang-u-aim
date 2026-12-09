@@ -386,3 +386,6 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .q-vol output{min-width:2.4em;text-align:right;font-size:.8rem;color:var(--sub);font-weight:700}
 .qz-volbox{background:#fff;margin:0 -14px;padding:6px 18px 12px;border-top:1px solid #E2E6EE}
 .qz-b.on svg{background:var(--c);color:#fff}
+
+.qz-ans.ok{border-left-color:#2FA36B}
+.qz-new{margin:0 0 6px;font-size:.78rem;font-weight:700;color:var(--c);letter-spacing:.04em}
