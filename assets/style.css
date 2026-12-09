@@ -380,3 +380,9 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .ql-empty{justify-content:center;color:var(--sub);font-size:.9rem}
 .qz-rev{position:absolute;left:12px;top:10px;background:#7A5AC8;color:#fff;font-size:.7rem;font-weight:700;border-radius:99px;padding:1px 10px}
 @media (max-width:480px){.ql li img{display:none}}
+/* 音量 */
+.q-vol{display:flex;align-items:center;gap:8px;font-size:.95rem}
+.q-vol input{flex:1;accent-color:var(--c);height:28px}
+.q-vol output{min-width:2.4em;text-align:right;font-size:.8rem;color:var(--sub);font-weight:700}
+.qz-volbox{background:#fff;margin:0 -14px;padding:6px 18px 12px;border-top:1px solid #E2E6EE}
+.qz-b.on svg{background:var(--c);color:#fff}

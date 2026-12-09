@@ -298,3 +298,103 @@ slowly|lentamente|/lentaˈmente/|Parla lentamente, per favore.|lentamente
 before|prima|/ˈpriːma/|Lavati le mani prima di mangiare.|prima
 after|dopo|/ˈdɔːpo/|Andiamo a fare una passeggiata dopo cena.|dopo
 also|anche|/ˈanke/|Anche a me piacciono i cani.|Anche
+face|la faccia|/ˈfattʃa/|Lavati la faccia.|faccia
+mouth|la bocca|/ˈbokka/|Apri la bocca, per favore.|bocca
+ear|l'orecchio|/oˈrekkjo/|Il cane ha le orecchie grandi.|orecchie
+nose|il naso|/ˈnaːso/|Ho il naso freddo.|naso
+hair|i capelli|/kaˈpelli/|Lei ha i capelli lunghi.|capelli
+foot|il piede|/ˈpjɛːde/|Mi fa male il piede.|piede
+arm|il braccio|/ˈbrattʃo/|Si è rotto il braccio.|braccio
+tooth|il dente|/ˈdɛnte/|Lavati i denti prima di dormire.|denti
+body|il corpo|/ˈkɔrpo/|Lo sport fa bene al corpo.|corpo
+spring|la primavera|/primaˈveːra/|I ciliegi fioriscono in primavera.|primavera
+summer|l'estate|/esˈtaːte/|Adoro l'estate.|estate
+autumn|l'autunno|/auˈtunno/|In autunno le foglie diventano rosse.|autunno
+winter|l'inverno|/inˈvɛrno/|In inverno nevica molto.|inverno
+year|l'anno|/ˈanno/|Buon anno!|anno
+month|il mese|/ˈmeːse/|Vado a Osaka una volta al mese.|mese
+hour|l'ora|/ˈoːra/|Il film dura due ore.|ore
+color|il colore|/koˈloːre/|Che colore ti piace?|colore
+number|il numero|/ˈnuːmero/|Qual è il tuo numero di telefono?|numero
+question|la domanda|/doˈmanda/|Avete domande?|domande
+idea|l'idea|/iˈdɛːa/|È una buona idea!|idea
+problem|il problema|/proˈblɛːma/|Nessun problema!|problema
+story|la storia|/ˈstɔːrja/|Raccontami una storia.|storia
+song|la canzone|/kanˈtsoːne/|Questa canzone è molto popolare.|canzone
+shirt|la camicia|/kaˈmiːtʃa/|Ho comprato una camicia bianca.|camicia
+coat|il cappotto|/kapˈpɔtto/|Mettiti il cappotto. Fa freddo.|cappotto
+cup|la tazza|/ˈtattsa/|Vorrei una tazza di tè.|tazza
+bottle|la bottiglia|/botˈtiʎʎa/|Ho comprato una bottiglia d'acqua.|bottiglia
+box|la scatola|/ˈskaːtola/|Cosa c'è nella scatola?|scatola
+desk|la scrivania|/skrivaˈniːa/|La mia scrivania è molto disordinata.|scrivania
+wall|il muro|/ˈmuːro/|C'è un quadro sul muro.|muro
+floor|il pavimento|/paviˈmento/|Il gatto dorme sul pavimento.|pavimento
+fire|il fuoco|/ˈfwɔːko/|Attenzione al fuoco.|fuoco
+wind|il vento|/ˈvɛnto/|Oggi il vento è forte.|vento
+cloud|la nuvola|/ˈnuːvola/|Non c'è nemmeno una nuvola nel cielo.|nuvola
+leaf|la foglia|/ˈfɔʎʎa/|Una foglia è caduta dall'albero.|foglia
+grass|l'erba|/ˈɛrba/|Sediamoci sull'erba.|erba
+stone|la pietra|/ˈpjɛːtra/|Questa pietra è molto pesante.|pietra
+gift|il regalo|/reˈɡaːlo/|Grazie per il regalo!|regalo
+holiday|il giorno festivo|/ˈdʒorno fesˈtiːvo/|Domani è un giorno festivo.|giorno festivo
+party|la festa|/ˈfɛsta/|Ieri sera abbiamo fatto una festa.|festa
+want|volere|/voˈleːre/|Voglio una bici nuova.|Voglio
+need|avere bisogno|/aˈveːre biˈzoɲɲo/|Ho bisogno del tuo aiuto.|bisogno
+hope|sperare|/speˈraːre/|Spero che ti piaccia.|Spero
+enjoy|godersi|/ɡoˈdersi/|Goditi il viaggio!|Goditi
+say|dire|/ˈdiːre/|Cosa hai detto?|detto
+tell|dire|/ˈdiːre/|Dimmi il tuo nome, per favore.|Dimmi
+show|mostrare|/mosˈtraːre/|Mi mostri il biglietto, per favore.|mostri
+put|mettere|/ˈmettere/|Metti la borsa qui.|Metti
+turn|girare|/dʒiˈraːre/|Gira a sinistra all'angolo.|Gira
+get|ricevere|/riˈtʃeːvere/|Ho ricevuto una lettera dal mio amico.|ricevuto
+keep|tenere|/teˈneːre/|Puoi tenerlo.|tenerlo
+borrow|prendere in prestito|/ˈprɛndere in presˈtiːto/|Posso prendere in prestito il tuo ombrello?|prendere in prestito
+lend|prestare|/presˈtaːre/|Mi presti un po' di soldi?|presti
+return|restituire|/restituˈiːre/|Restituisci il libro entro venerdì, per favore.|Restituisci
+rest|riposarsi|/ripoˈsarsi/|Riposiamoci un po'.|Riposiamoci
+practice|esercitarsi|/ezertʃiˈtarsi/|Mi esercito al pianoforte ogni giorno.|esercito
+check|controllare|/kontrolˈlaːre/|Controllate le risposte, per favore.|Controllate
+explain|spiegare|/spjeˈɡaːre/|Puoi spiegarlo di nuovo?|spiegarlo
+decide|decidere|/deˈtʃiːdere/|Non riesco a decidere.|decidere
+feel|sentirsi|/senˈtirsi/|Oggi mi sento felice.|sento
+hear|sentire|/senˈtiːre/|Mi senti?|senti
+look|guardare|/ɡwarˈdaːre/|Guarda quell'uccello!|Guarda
+worry|preoccuparsi|/preokkuˈparsi/|Non preoccuparti.|preoccuparti
+thank|ringraziare|/rinɡratˈtsjaːre/|La ringrazio molto.|ringrazio
+invite|invitare|/inviˈtaːre/|Mi ha invitato alla sua festa.|invitato
+join|unirsi|/uˈnirsi/|Posso unirmi a voi?|unirmi
+win|vincere|/ˈvintʃere/|La nostra squadra ha vinto la partita.|vinto
+count|contare|/konˈtaːre/|Contiamo fino a dieci.|Contiamo
+kick|calciare|/kalˈtʃaːre/|Calcia la palla!|Calcia
+move|traslocare|/trazloˈkaːre/|Abbiamo traslocato in una casa nuova.|traslocato
+same|stesso|/ˈstesso/|Abbiamo la stessa borsa.|stessa
+different|diverso|/diˈvɛrso/|Queste due tazze sono diverse.|diverse
+important|importante|/imporˈtante/|Il sonno è molto importante.|importante
+right|giusto|/ˈdʒusto/|Giusto!|Giusto
+wrong|sbagliato|/zbaʎˈʎaːto/|Questa risposta è sbagliata.|sbagliata
+true|vero|/ˈveːro/|È vero?|vero
+special|speciale|/speˈtʃaːle/|Oggi è un giorno speciale.|speciale
+bored|annoiarsi|/annoˈjarsi/|Mi annoio.|annoio
+excited|emozionato|/emottsjoˈnaːto/|I bambini sono emozionati.|emozionati
+surprised|sorpreso|/sorˈpreːso/|Sono rimasto sorpreso dalla notizia.|sorpreso
+afraid|avere paura|/aˈveːre paˈuːra/|Ho paura dei cani.|paura
+nervous|nervoso|/nerˈvoːso/|Prima dell'esame sono nervoso.|nervoso
+careful|attento|/atˈtɛnto/|Stai attento!|attento
+healthy|sano|/ˈsaːno/|La verdura è sana.|sana
+fresh|fresco|/ˈfresko/|Queste uova sono fresche.|fresche
+ready|pronto|/ˈpronto/|Sei pronto?|pronto
+perfect|perfetto|/perˈfɛtto/|Il tuo inglese è perfetto!|perfetto
+round|rotondo|/roˈtondo/|Il tavolo è rotondo.|rotondo
+loud|alto|/ˈalto/|La musica è troppo alta.|alta
+lonely|solo|/ˈsoːlo/|Mi sento solo.|solo
+almost|quasi|/ˈkwaːzi/|Sono quasi pronto.|quasi
+only|solo|/ˈsoːlo/|Ho solo un fratello.|solo
+really|davvero|/davˈveːro/|Mi piace davvero questo film.|davvero
+too|troppo|/ˈtrɔppo/|Questo caffè è troppo caldo.|troppo
+enough|abbastanza|/abbasˈtantsa/|Ho abbastanza tempo.|abbastanza
+outside|fuori|/ˈfwɔːri/|Giochiamo fuori!|fuori
+inside|dentro|/ˈdentro/|Piove. Restiamo dentro.|dentro
+everywhere|dappertutto|/dapperˈtutto/|Ho cercato dappertutto.|dappertutto
+someday|un giorno|/un ˈdʒorno/|Un giorno voglio andare in Italia.|Un giorno
+finally|finalmente|/finalˈmente/|Finalmente siamo arrivati.|Finalmente

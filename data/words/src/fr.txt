@@ -298,3 +298,103 @@ slowly|lentement|/lɑ̃t.mɑ̃/|Parlez lentement, s'il vous plaît.|lentement
 before|avant|/a.vɑ̃/|Lave-toi les mains avant de manger.|avant
 after|après|/a.pʁɛ/|Allons nous promener après le dîner.|après
 also|aussi|/o.si/|Moi aussi, j'aime les chiens.|aussi
+face|le visage|/vi.zaʒ/|Lave-toi le visage.|visage
+mouth|la bouche|/buʃ/|Ouvrez la bouche, s'il vous plaît.|bouche
+ear|l'oreille|/ɔ.ʁɛj/|Le chien a de grandes oreilles.|oreilles
+nose|le nez|/ne/|J'ai le nez froid.|nez
+hair|les cheveux|/ʃə.vø/|Elle a les cheveux longs.|cheveux
+foot|le pied|/pje/|J'ai mal au pied.|pied
+arm|le bras|/bʁa/|Il s'est cassé le bras.|bras
+tooth|la dent|/dɑ̃/|Brosse-toi les dents avant de dormir.|dents
+body|le corps|/kɔʁ/|Le sport est bon pour le corps.|corps
+spring|le printemps|/pʁɛ̃.tɑ̃/|Les cerisiers fleurissent au printemps.|printemps
+summer|l'été|/e.te/|J'adore l'été.|été
+autumn|l'automne|/o.tɔn/|En automne, les feuilles deviennent rouges.|automne
+winter|l'hiver|/i.vɛʁ/|Il neige beaucoup en hiver.|hiver
+year|l'année|/a.ne/|Bonne année !|année
+month|le mois|/mwa/|Je vais à Osaka une fois par mois.|mois
+hour|l'heure|/œʁ/|Le film dure deux heures.|heures
+color|la couleur|/ku.lœʁ/|Quelle couleur aimes-tu ?|couleur
+number|le numéro|/ny.me.ʁo/|Quel est ton numéro de téléphone ?|numéro
+question|la question|/kɛs.tjɔ̃/|Vous avez des questions ?|questions
+idea|l'idée|/i.de/|C'est une bonne idée !|idée
+problem|le problème|/pʁɔ.blɛm/|Pas de problème !|problème
+story|l'histoire|/is.twaʁ/|Raconte-moi une histoire.|histoire
+song|la chanson|/ʃɑ̃.sɔ̃/|Cette chanson est très populaire.|chanson
+shirt|la chemise|/ʃə.miz/|J'ai acheté une chemise blanche.|chemise
+coat|le manteau|/mɑ̃.to/|Mets ton manteau. Il fait froid.|manteau
+cup|la tasse|/tas/|Je voudrais une tasse de thé.|tasse
+bottle|la bouteille|/bu.tɛj/|J'ai acheté une bouteille d'eau.|bouteille
+box|la boîte|/bwat/|Qu'est-ce qu'il y a dans la boîte ?|boîte
+desk|le bureau|/by.ʁo/|Mon bureau est très en désordre.|bureau
+wall|le mur|/myʁ/|Il y a un tableau sur le mur.|mur
+floor|le sol|/sɔl/|Le chat dort sur le sol.|sol
+fire|le feu|/fø/|Attention au feu.|feu
+wind|le vent|/vɑ̃/|Le vent est fort aujourd'hui.|vent
+cloud|le nuage|/nɥaʒ/|Il n'y a pas de nuages dans le ciel.|nuages
+leaf|la feuille|/fœj/|Une feuille est tombée de l'arbre.|feuille
+grass|l'herbe|/ɛʁb/|Asseyons-nous sur l'herbe.|herbe
+stone|la pierre|/pjɛʁ/|Cette pierre est très lourde.|pierre
+gift|le cadeau|/ka.do/|Merci pour le cadeau !|cadeau
+holiday|le jour férié|/ʒuʁ fe.ʁje/|Demain, c'est un jour férié.|jour férié
+party|la fête|/fɛt/|Nous avons fait une fête hier soir.|fête
+want|vouloir|/vu.lwaʁ/|Je veux un nouveau vélo.|veux
+need|avoir besoin de|/a.vwaʁ bə.zwɛ̃ də/|J'ai besoin de ton aide.|besoin
+hope|espérer|/ɛs.pe.ʁe/|J'espère que ça te plaît.|espère
+enjoy|profiter|/pʁɔ.fi.te/|Profite bien de ton voyage !|Profite
+say|dire|/diʁ/|Qu'est-ce que tu as dit ?|dit
+tell|dire|/diʁ/|Dites-moi votre nom, s'il vous plaît.|Dites
+show|montrer|/mɔ̃.tʁe/|Montrez-moi votre billet, s'il vous plaît.|Montrez
+put|mettre|/mɛtʁ/|Mets ton sac ici.|Mets
+turn|tourner|/tuʁ.ne/|Tournez à gauche au coin.|Tournez
+get|recevoir|/ʁə.sə.vwaʁ/|J'ai reçu une lettre de mon ami.|reçu
+keep|garder|/ɡaʁ.de/|Tu peux le garder.|garder
+borrow|emprunter|/ɑ̃.pʁœ̃.te/|Je peux emprunter ton parapluie ?|emprunter
+lend|prêter|/pʁɛ.te/|Tu peux me prêter un peu d'argent ?|prêter
+return|rendre|/ʁɑ̃dʁ/|Rendez le livre avant vendredi, s'il vous plaît.|Rendez
+rest|se reposer|/sə ʁə.po.ze/|Reposons-nous un peu.|Reposons
+practice|pratiquer|/pʁa.ti.ke/|Je pratique le piano tous les jours.|pratique
+check|vérifier|/ve.ʁi.fje/|Vérifiez vos réponses, s'il vous plaît.|Vérifiez
+explain|expliquer|/ɛks.pli.ke/|Tu peux l'expliquer encore une fois ?|expliquer
+decide|décider|/de.si.de/|Je n'arrive pas à décider.|décider
+feel|se sentir|/sə sɑ̃.tiʁ/|Je me sens heureux aujourd'hui.|sens
+hear|entendre|/ɑ̃.tɑ̃dʁ/|Tu m'entends ?|entends
+look|regarder|/ʁə.ɡaʁ.de/|Regarde cet oiseau !|Regarde
+worry|s'inquiéter|/sɛ̃.kje.te/|Ne t'inquiète pas.|inquiète
+thank|remercier|/ʁə.mɛʁ.sje/|Je vous remercie beaucoup.|remercie
+invite|inviter|/ɛ̃.vi.te/|Elle m'a invité à sa fête.|invité
+join|se joindre|/sə ʒwɛ̃dʁ/|Je peux me joindre à vous ?|joindre
+win|gagner|/ɡa.ɲe/|Notre équipe a gagné le match.|gagné
+count|compter|/kɔ̃.te/|Comptons jusqu'à dix.|Comptons
+kick|taper|/ta.pe/|Tape dans le ballon !|Tape
+move|déménager|/de.me.na.ʒe/|Nous avons déménagé dans une nouvelle maison.|déménagé
+same|même|/mɛm/|Nous avons le même sac.|même
+different|différent|/di.fe.ʁɑ̃/|Ces deux tasses sont différentes.|différentes
+important|important|/ɛ̃.pɔʁ.tɑ̃/|Le sommeil est très important.|important
+right|exact|/ɛɡ.zakt/|C'est exact !|exact
+wrong|faux|/fo/|Cette réponse est fausse.|fausse
+true|vrai|/vʁɛ/|C'est vrai ?|vrai
+special|spécial|/spe.sjal/|Aujourd'hui est un jour spécial.|spécial
+bored|s'ennuyer|/sɑ̃.nɥi.je/|Je m'ennuie.|ennuie
+excited|excité|/ɛk.si.te/|Les enfants sont tout excités.|excités
+surprised|surpris|/syʁ.pʁi/|J'ai été surpris par la nouvelle.|surpris
+afraid|avoir peur|/a.vwaʁ pœʁ/|J'ai peur des chiens.|peur
+nervous|nerveux|/nɛʁ.vø/|Je suis nerveux avant l'examen.|nerveux
+careful|faire attention|/fɛʁ a.tɑ̃.sjɔ̃/|Fais attention !|attention
+healthy|sain|/sɛ̃/|Les légumes sont sains.|sains
+fresh|frais|/fʁɛ/|Ces œufs sont frais.|frais
+ready|prêt|/pʁɛ/|Tu es prêt ?|prêt
+perfect|parfait|/paʁ.fɛ/|Ton anglais est parfait !|parfait
+round|rond|/ʁɔ̃/|La table est ronde.|ronde
+loud|fort|/fɔʁ/|La musique est trop forte.|forte
+lonely|seul|/sœl/|Je me sens seul.|seul
+almost|presque|/pʁɛsk/|Je suis presque prêt.|presque
+only|seulement|/sœl.mɑ̃/|J'ai seulement un frère.|seulement
+really|vraiment|/vʁɛ.mɑ̃/|J'aime vraiment ce film.|vraiment
+too|trop|/tʁo/|Ce café est trop chaud.|trop
+enough|assez|/a.se/|J'ai assez de temps.|assez
+outside|dehors|/də.ɔʁ/|Jouons dehors !|dehors
+inside|à l'intérieur|/a lɛ̃.te.ʁjœʁ/|Il pleut. Restons à l'intérieur.|intérieur
+everywhere|partout|/paʁ.tu/|J'ai cherché partout.|partout
+someday|un jour|/œ̃ ʒuʁ/|Un jour, je veux aller en Italie.|Un jour
+finally|enfin|/ɑ̃.fɛ̃/|Nous sommes enfin arrivés.|enfin

@@ -298,3 +298,103 @@ slowly|despacio|/desˈpaθjo/|Habla despacio, por favor.|despacio
 before|antes|/ˈantes/|Lávate las manos antes de comer.|antes
 after|después|/desˈpwes/|Vamos a pasear después de cenar.|después
 also|también|/tamˈbjen/|A mí también me gustan los perros.|también
+face|la cara|/ˈkaɾa/|Lávate la cara.|cara
+mouth|la boca|/ˈboka/|Abre la boca, por favor.|boca
+ear|la oreja|/oˈɾexa/|El perro tiene las orejas grandes.|orejas
+nose|la nariz|/naˈɾiθ/|Tengo la nariz fría.|nariz
+hair|el pelo|/ˈpelo/|Ella tiene el pelo largo.|pelo
+foot|el pie|/pje/|Me duele el pie.|pie
+arm|el brazo|/ˈbɾaθo/|Se rompió el brazo.|brazo
+tooth|el diente|/ˈdjente/|Lávate los dientes antes de dormir.|dientes
+body|el cuerpo|/ˈkweɾpo/|El ejercicio es bueno para el cuerpo.|cuerpo
+spring|la primavera|/pɾimaˈβeɾa/|Los cerezos florecen en primavera.|primavera
+summer|el verano|/beˈɾano/|Me encanta el verano.|verano
+autumn|el otoño|/oˈtoɲo/|En otoño las hojas se ponen rojas.|otoño
+winter|el invierno|/imˈbjeɾno/|En invierno nieva mucho.|invierno
+year|el año|/ˈaɲo/|¡Feliz Año Nuevo!|Año
+month|el mes|/mes/|Voy a Osaka una vez al mes.|mes
+hour|la hora|/ˈoɾa/|La película dura dos horas.|horas
+color|el color|/koˈloɾ/|¿Qué color te gusta?|color
+number|el número|/ˈnumeɾo/|¿Cuál es tu número de teléfono?|número
+question|la pregunta|/pɾeˈɣunta/|¿Tienes alguna pregunta?|pregunta
+idea|la idea|/iˈðea/|¡Qué buena idea!|idea
+problem|el problema|/pɾoˈβlema/|¡No hay problema!|problema
+story|el cuento|/ˈkwento/|Cuéntame un cuento.|cuento
+song|la canción|/kanˈθjon/|Esta canción es muy popular.|canción
+shirt|la camisa|/kaˈmisa/|Compré una camisa blanca.|camisa
+coat|el abrigo|/aˈβɾiɣo/|Ponte el abrigo. Hace frío.|abrigo
+cup|la taza|/ˈtaθa/|Quiero una taza de té.|taza
+bottle|la botella|/boˈteʎa/|Compré una botella de agua.|botella
+box|la caja|/ˈkaxa/|¿Qué hay en la caja?|caja
+desk|el escritorio|/eskɾiˈtoɾjo/|Mi escritorio está muy desordenado.|escritorio
+wall|la pared|/paˈɾeð/|Hay un cuadro en la pared.|pared
+floor|el suelo|/ˈswelo/|El gato duerme en el suelo.|suelo
+fire|el fuego|/ˈfweɣo/|Ten cuidado con el fuego.|fuego
+wind|el viento|/ˈbjento/|Hoy hace mucho viento.|viento
+cloud|la nube|/ˈnuβe/|No hay nubes en el cielo.|nubes
+leaf|la hoja|/ˈoxa/|Cayó una hoja del árbol.|hoja
+grass|la hierba|/ˈʝeɾβa/|Sentémonos en la hierba.|hierba
+stone|la piedra|/ˈpjeðɾa/|Esta piedra es muy pesada.|piedra
+gift|el regalo|/reˈɣalo/|¡Gracias por el regalo!|regalo
+holiday|el día festivo|/ˈdia fesˈtiβo/|Mañana es día festivo.|día festivo
+party|la fiesta|/ˈfjesta/|Anoche hicimos una fiesta.|fiesta
+want|querer|/keˈɾeɾ/|Quiero una bici nueva.|Quiero
+need|necesitar|/neθesiˈtaɾ/|Necesito tu ayuda.|Necesito
+hope|esperar|/espeˈɾaɾ/|Espero que te guste.|Espero
+enjoy|disfrutar|/disfɾuˈtaɾ/|¡Disfruta del viaje!|Disfruta
+say|decir|/deˈθiɾ/|¿Qué has dicho?|dicho
+tell|decir|/deˈθiɾ/|Dime tu nombre, por favor.|Dime
+show|mostrar|/mosˈtɾaɾ/|Muéstreme su billete, por favor.|Muéstreme
+put|poner|/poˈneɾ/|Pon el bolso aquí.|Pon
+turn|girar|/xiˈɾaɾ/|Gira a la izquierda en la esquina.|Gira
+get|recibir|/reθiˈβiɾ/|Recibí una carta de mi amigo.|Recibí
+keep|quedarse con|/keˈðaɾse kon/|Puedes quedártelo.|quedártelo
+borrow|tomar prestado|/toˈmaɾ pɾesˈtaðo/|¿Puedo tomar prestado tu paraguas?|tomar prestado
+lend|prestar|/pɾesˈtaɾ/|¿Me prestas algo de dinero?|prestas
+return|devolver|/deβolˈβeɾ/|Devuelve el libro antes del viernes, por favor.|Devuelve
+rest|descansar|/deskanˈsaɾ/|Descansemos un rato.|Descansemos
+practice|practicar|/pɾaktiˈkaɾ/|Practico piano todos los días.|Practico
+check|comprobar|/kompɾoˈβaɾ/|Comprueba tus respuestas, por favor.|Comprueba
+explain|explicar|/ekspliˈkaɾ/|¿Puedes explicarlo otra vez?|explicarlo
+decide|decidir|/deθiˈðiɾ/|No me puedo decidir.|decidir
+feel|sentirse|/senˈtiɾse/|Hoy me siento feliz.|siento
+hear|oír|/oˈiɾ/|¿Me oyes?|oyes
+look|mirar|/miˈɾaɾ/|¡Mira ese pájaro!|Mira
+worry|preocuparse|/pɾeokuˈpaɾse/|No te preocupes.|preocupes
+thank|agradecer|/aɣɾaðeˈθeɾ/|Te lo agradezco mucho.|agradezco
+invite|invitar|/imbiˈtaɾ/|Me invitó a su fiesta.|invitó
+join|unirse|/uˈniɾse/|¿Puedo unirme?|unirme
+win|ganar|/ɡaˈnaɾ/|Nuestro equipo ganó el partido.|ganó
+count|contar|/konˈtaɾ/|Contemos hasta diez.|Contemos
+kick|patear|/pateˈaɾ/|¡Patea la pelota!|Patea
+move|mudarse|/muˈðaɾse/|Nos mudamos a una casa nueva.|mudamos
+same|mismo|/ˈmismo/|Tenemos el mismo bolso.|mismo
+different|diferente|/difeˈɾente/|Estas dos tazas son diferentes.|diferentes
+important|importante|/impoɾˈtante/|Dormir es muy importante.|importante
+right|correcto|/koˈrekto/|¡Correcto!|Correcto
+wrong|incorrecto|/iŋkoˈrekto/|Esta respuesta es incorrecta.|incorrecta
+true|verdad|/beɾˈðað/|¿Es verdad?|verdad
+special|especial|/espeˈθjal/|Hoy es un día especial.|especial
+bored|aburrido|/aβuˈriðo/|Estoy aburrido.|aburrido
+excited|emocionado|/emoθjoˈnaðo/|Los niños están emocionados.|emocionados
+surprised|sorprendido|/soɾpɾenˈdiðo/|Estoy sorprendido por la noticia.|sorprendido
+afraid|tener miedo|/teˈneɾ ˈmjeðo/|Tengo miedo de los perros.|miedo
+nervous|nervioso|/neɾˈβjoso/|Estoy nervioso antes del examen.|nervioso
+careful|tener cuidado|/teˈneɾ kwiˈðaðo/|¡Ten cuidado!|cuidado
+healthy|sano|/ˈsano/|Las verduras son sanas.|sanas
+fresh|fresco|/ˈfɾesko/|Estos huevos son frescos.|frescos
+ready|listo|/ˈlisto/|¿Estás listo?|listo
+perfect|perfecto|/peɾˈfekto/|¡Tu inglés es perfecto!|perfecto
+round|redondo|/reˈðondo/|La mesa es redonda.|redonda
+loud|fuerte|/ˈfweɾte/|La música está demasiado fuerte.|fuerte
+lonely|solo|/ˈsolo/|Me siento solo.|solo
+almost|casi|/ˈkasi/|Ya casi estoy listo.|casi
+only|solo|/ˈsolo/|Solo tengo un hermano.|Solo
+really|realmente|/realˈmente/|Realmente me gusta esta película.|Realmente
+too|demasiado|/demaˈsjaðo/|Este café está demasiado caliente.|demasiado
+enough|suficiente|/sufiˈθjente/|Tengo suficiente tiempo.|suficiente
+outside|fuera|/ˈfweɾa/|Juguemos fuera.|fuera
+inside|dentro|/ˈdentɾo/|Está lloviendo. Quedémonos dentro.|dentro
+everywhere|por todas partes|/poɾ ˈtoðas ˈpaɾtes/|Lo busqué por todas partes.|por todas partes
+someday|algún día|/alˈɣun ˈdia/|Algún día quiero ir a Italia.|Algún día
+finally|por fin|/poɾ ˈfin/|¡Por fin hemos llegado!|Por fin

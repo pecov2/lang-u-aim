@@ -298,3 +298,103 @@ slowly|langsam|/ˈlaŋzaːm/|Sprich bitte langsam.|langsam
 before|vor|/foːɐ̯/|Wasch dir vor dem Essen die Hände.|vor
 after|nach|/naːx/|Lass uns nach dem Abendessen spazieren gehen.|nach
 also|auch|/aʊ̯x/|Ich mag auch Hunde.|auch
+face|das Gesicht|/ɡəˈzɪçt/|Wasch dir das Gesicht.|Gesicht
+mouth|der Mund|/mʊnt/|Mach bitte den Mund auf.|Mund
+ear|das Ohr|/oːɐ̯/|Der Hund hat große Ohren.|Ohren
+nose|die Nase|/ˈnaːzə/|Meine Nase ist kalt.|Nase
+hair|die Haare|/ˈhaːʁə/|Sie hat lange Haare.|Haare
+foot|der Fuß|/fuːs/|Mir tut der Fuß weh.|Fuß
+arm|der Arm|/aʁm/|Er hat sich den Arm gebrochen.|Arm
+tooth|der Zahn|/t͡saːn/|Putz dir vor dem Schlafen die Zähne.|Zähne
+body|der Körper|/ˈkœʁpɐ/|Sport ist gut für den Körper.|Körper
+spring|der Frühling|/ˈfʁyːlɪŋ/|Im Frühling blühen die Kirschbäume.|Frühling
+summer|der Sommer|/ˈzɔmɐ/|Ich liebe den Sommer.|Sommer
+autumn|der Herbst|/hɛʁpst/|Im Herbst werden die Blätter rot.|Herbst
+winter|der Winter|/ˈvɪntɐ/|Im Winter schneit es viel.|Winter
+year|das Jahr|/jaːɐ̯/|Frohes neues Jahr!|Jahr
+month|der Monat|/ˈmoːnat/|Ich fahre einmal im Monat nach Osaka.|Monat
+hour|die Stunde|/ˈʃtʊndə/|Der Film dauert zwei Stunden.|Stunden
+color|die Farbe|/ˈfaʁbə/|Welche Farbe magst du?|Farbe
+number|die Nummer|/ˈnʊmɐ/|Wie ist deine Telefonnummer?|Telefonnummer
+question|die Frage|/ˈfʁaːɡə/|Haben Sie Fragen?|Fragen
+idea|die Idee|/iˈdeː/|Das ist eine gute Idee!|Idee
+problem|das Problem|/pʁoˈbleːm/|Kein Problem!|Problem
+story|die Geschichte|/ɡəˈʃɪçtə/|Erzähl mir eine Geschichte.|Geschichte
+song|das Lied|/liːt/|Dieses Lied ist sehr beliebt.|Lied
+shirt|das Hemd|/hɛmt/|Ich habe ein weißes Hemd gekauft.|Hemd
+coat|der Mantel|/ˈmantl̩/|Zieh deinen Mantel an. Es ist kalt.|Mantel
+cup|die Tasse|/ˈtasə/|Ich hätte gern eine Tasse Tee.|Tasse
+bottle|die Flasche|/ˈflaʃə/|Ich habe eine Flasche Wasser gekauft.|Flasche
+box|die Kiste|/ˈkɪstə/|Was ist in der Kiste?|Kiste
+desk|der Schreibtisch|/ˈʃʁaɪ̯ptɪʃ/|Mein Schreibtisch ist sehr unordentlich.|Schreibtisch
+wall|die Wand|/vant/|An der Wand hängt ein Bild.|Wand
+floor|der Boden|/ˈboːdn̩/|Die Katze schläft auf dem Boden.|Boden
+fire|das Feuer|/ˈfɔɪ̯ɐ/|Sei vorsichtig mit dem Feuer.|Feuer
+wind|der Wind|/vɪnt/|Heute ist der Wind stark.|Wind
+cloud|die Wolke|/ˈvɔlkə/|Am Himmel ist keine einzige Wolke.|Wolke
+leaf|das Blatt|/blat/|Ein Blatt ist vom Baum gefallen.|Blatt
+grass|das Gras|/ɡʁaːs/|Lass uns ins Gras setzen.|Gras
+stone|der Stein|/ʃtaɪ̯n/|Dieser Stein ist sehr schwer.|Stein
+gift|das Geschenk|/ɡəˈʃɛŋk/|Danke für das Geschenk!|Geschenk
+holiday|der Feiertag|/ˈfaɪ̯ɐtaːk/|Morgen ist ein Feiertag.|Feiertag
+party|die Party|/ˈpaːɐ̯ti/|Gestern Abend hatten wir eine Party.|Party
+want|wollen|/ˈvɔlən/|Ich will ein neues Fahrrad.|will
+need|brauchen|/ˈbʁaʊ̯xn̩/|Ich brauche deine Hilfe.|brauche
+hope|hoffen|/ˈhɔfn̩/|Ich hoffe, es gefällt dir.|hoffe
+enjoy|genießen|/ɡəˈniːsn̩/|Genieß deine Reise!|Genieß
+say|sagen|/ˈzaːɡn̩/|Was hast du gesagt?|gesagt
+tell|sagen|/ˈzaːɡn̩/|Sagen Sie mir bitte Ihren Namen.|Sagen
+show|zeigen|/ˈt͡saɪ̯ɡn̩/|Zeigen Sie mir bitte Ihre Fahrkarte.|Zeigen
+put|legen|/ˈleːɡn̩/|Leg deine Tasche hierhin.|Leg
+turn|abbiegen|/ˈapbiːɡn̩/|Biegen Sie an der Ecke links ab.|Biegen
+get|bekommen|/bəˈkɔmən/|Ich habe einen Brief von meinem Freund bekommen.|bekommen
+keep|behalten|/bəˈhaltn̩/|Du kannst es behalten.|behalten
+borrow|ausleihen|/ˈaʊ̯slaɪ̯ən/|Kann ich deinen Regenschirm ausleihen?|ausleihen
+lend|leihen|/ˈlaɪ̯ən/|Kannst du mir etwas Geld leihen?|leihen
+return|zurückgeben|/t͡suˈʁʏkɡeːbn̩/|Gib das Buch bitte bis Freitag zurück.|Gib
+rest|sich ausruhen|/ˈaʊ̯sʁuːən/|Lass uns ein bisschen ausruhen.|ausruhen
+practice|üben|/ˈyːbn̩/|Ich übe jeden Tag Klavier.|übe
+check|überprüfen|/yːbɐˈpʁyːfn̩/|Überprüft bitte eure Antworten.|Überprüft
+explain|erklären|/ɛɐ̯ˈklɛːʁən/|Kannst du das noch einmal erklären?|erklären
+decide|sich entscheiden|/ɛntˈʃaɪ̯dn̩/|Ich kann mich nicht entscheiden.|entscheiden
+feel|sich fühlen|/ˈfyːlən/|Heute fühle ich mich glücklich.|fühle
+hear|hören|/ˈhøːʁən/|Hörst du mich?|Hörst
+look|schauen|/ˈʃaʊ̯ən/|Schau mal, der Vogel!|Schau
+worry|sich Sorgen machen|/ˈzɔʁɡn̩ ˈmaxn̩/|Mach dir keine Sorgen.|Sorgen
+thank|danken|/ˈdaŋkn̩/|Ich danke Ihnen sehr.|danke
+invite|einladen|/ˈaɪ̯nlaːdn̩/|Sie hat mich zu ihrer Party eingeladen.|eingeladen
+join|mitmachen|/ˈmɪtmaxn̩/|Darf ich mitmachen?|mitmachen
+win|gewinnen|/ɡəˈvɪnən/|Unser Team hat das Spiel gewonnen.|gewonnen
+count|zählen|/ˈt͡sɛːlən/|Lass uns bis zehn zählen.|zählen
+kick|treten|/ˈtʁeːtn̩/|Tritt den Ball!|Tritt
+move|umziehen|/ˈʊmt͡siːən/|Wir sind in ein neues Haus umgezogen.|umgezogen
+same|gleich|/ɡlaɪ̯ç/|Wir haben die gleiche Tasche.|gleiche
+different|verschieden|/fɛɐ̯ˈʃiːdn̩/|Diese zwei Tassen sind verschieden.|verschieden
+important|wichtig|/ˈvɪçtɪç/|Schlaf ist sehr wichtig.|wichtig
+right|richtig|/ˈʁɪçtɪç/|Das ist richtig!|richtig
+wrong|falsch|/falʃ/|Diese Antwort ist falsch.|falsch
+true|wahr|/vaːɐ̯/|Ist das wahr?|wahr
+special|besonders|/bəˈzɔndɐs/|Heute ist ein besonderer Tag.|besonderer
+bored|langweilig|/ˈlaŋvaɪ̯lɪç/|Mir ist langweilig.|langweilig
+excited|aufgeregt|/ˈaʊ̯fɡəʁeːkt/|Die Kinder sind aufgeregt.|aufgeregt
+surprised|überrascht|/yːbɐˈʁaʃt/|Die Nachricht hat mich überrascht.|überrascht
+afraid|Angst haben|/aŋst ˈhaːbn̩/|Ich habe Angst vor Hunden.|Angst
+nervous|nervös|/nɛʁˈvøːs/|Vor der Prüfung bin ich nervös.|nervös
+careful|vorsichtig|/ˈfoːɐ̯zɪçtɪç/|Sei vorsichtig!|vorsichtig
+healthy|gesund|/ɡəˈzʊnt/|Gemüse ist gesund.|gesund
+fresh|frisch|/fʁɪʃ/|Diese Eier sind frisch.|frisch
+ready|fertig|/ˈfɛʁtɪç/|Bist du fertig?|fertig
+perfect|perfekt|/pɛʁˈfɛkt/|Dein Englisch ist perfekt!|perfekt
+round|rund|/ʁʊnt/|Der Tisch ist rund.|rund
+loud|laut|/laʊ̯t/|Die Musik ist zu laut.|laut
+lonely|einsam|/ˈaɪ̯nzaːm/|Ich fühle mich einsam.|einsam
+almost|fast|/fast/|Ich bin fast fertig.|fast
+only|nur|/nuːɐ̯/|Ich habe nur einen Bruder.|nur
+really|wirklich|/ˈvɪʁklɪç/|Ich mag diesen Film wirklich.|wirklich
+too|zu|/t͡suː/|Dieser Kaffee ist zu heiß.|zu
+enough|genug|/ɡəˈnuːk/|Ich habe genug Zeit.|genug
+outside|draußen|/ˈdʁaʊ̯sn̩/|Lass uns draußen spielen.|draußen
+inside|drinnen|/ˈdʁɪnən/|Es regnet. Lass uns drinnen bleiben.|drinnen
+everywhere|überall|/yːbɐˈʔal/|Ich habe überall gesucht.|überall
+someday|eines Tages|/ˈaɪ̯nəs ˈtaːɡəs/|Eines Tages möchte ich nach Italien fahren.|Eines Tages
+finally|endlich|/ˈɛntlɪç/|Endlich sind wir angekommen.|Endlich

@@ -298,3 +298,103 @@ slowly|천천히|cheoncheonhi|천천히 말해 주세요.|천천히
 before|전에|jeone|먹기 전에 손을 씻으세요.|전에
 after|후에|hue|저녁 먹은 후에 산책하러 가요.|후에
 also|-도|do|저도 개를 좋아해요.|도
+face|얼굴|eolgul|얼굴을 씻으세요.|얼굴
+mouth|입|ip|입을 벌려 주세요.|입
+ear|귀|gwi|그 개는 귀가 커요.|귀
+nose|코|ko|코가 차가워요.|코
+hair|머리카락|meorikarak|그녀는 머리카락이 길어요.|머리카락
+foot|발|bal|발이 아파요.|발
+arm|팔|pal|그는 팔이 부러졌어요.|팔
+tooth|이|i|자기 전에 이를 닦으세요.|이를
+body|몸|mom|운동은 몸에 좋아요.|몸
+spring|봄|bom|벚꽃은 봄에 펴요.|봄
+summer|여름|yeoreum|저는 여름을 정말 좋아해요.|여름
+autumn|가을|gaeul|가을에는 나뭇잎이 빨갛게 물들어요.|가을
+winter|겨울|gyeoul|겨울에는 눈이 많이 와요.|겨울
+year|해|hae|새해 복 많이 받으세요!|해
+month|달|dal|한 달에 한 번 오사카에 가요.|달
+hour|시간|sigan|그 영화는 두 시간이에요.|시간
+color|색|saek|무슨 색을 좋아해요?|색
+number|번호|beonho|전화번호가 뭐예요?|번호
+question|질문|jilmun|질문 있어요?|질문
+idea|생각|saenggak|좋은 생각이에요!|생각
+problem|문제|munje|문제없어요!|문제
+story|이야기|iyagi|이야기 하나 해 줘.|이야기
+song|노래|norae|이 노래는 정말 인기가 많아요.|노래
+shirt|셔츠|syeocheu|하얀 셔츠를 샀어요.|셔츠
+coat|코트|koteu|코트를 입으세요. 추워요.|코트
+cup|컵|keop|컵에 차를 따라 주세요.|컵
+bottle|병|byeong|물 한 병 샀어요.|병
+box|상자|sangja|상자 안에 뭐가 들어 있어요?|상자
+desk|책상|chaeksang|제 책상은 정말 지저분해요.|책상
+wall|벽|byeok|벽에 그림이 걸려 있어요.|벽
+floor|바닥|badak|고양이가 바닥에서 자고 있어요.|바닥
+fire|불|bul|불 조심하세요.|불
+wind|바람|baram|오늘은 바람이 세요.|바람
+cloud|구름|gureum|하늘에 구름이 하나도 없어요.|구름
+leaf|잎|ip|나무에서 잎이 하나 떨어졌어요.|잎
+grass|잔디|jandi|잔디에 앉자.|잔디
+stone|돌|dol|이 돌은 정말 무거워요.|돌
+gift|선물|seonmul|선물 고마워요!|선물
+holiday|공휴일|gonghyuil|내일은 공휴일이에요.|공휴일
+party|파티|pati|어젯밤에 파티를 했어요.|파티
+want|갖고 싶다|gatgo sipda|새 자전거를 갖고 싶어요.|갖고 싶어요
+need|필요하다|piryohada|당신의 도움이 필요해요.|필요해요
+hope|바라다|barada|마음에 들기를 바라요.|바라요
+enjoy|즐기다|jeulgida|여행 즐기세요!|즐기세요
+say|말하다|malhada|뭐라고 말했어요?|말했어요
+tell|알려 주다|allyeo juda|이름을 알려 주세요.|알려
+show|보여 주다|boyeo juda|표를 보여 주세요.|보여
+put|놓다|nota|가방은 여기에 놓으세요.|놓으세요
+turn|돌다|dolda|모퉁이에서 왼쪽으로 도세요.|도세요
+get|받다|batda|친구한테서 편지를 받았어요.|받았어요
+keep|가지다|gajida|가져도 돼요.|가져도
+borrow|빌리다|billida|우산 좀 빌려도 돼요?|빌려도
+lend|빌려주다|billyeojuda|돈 좀 빌려줄 수 있어요?|빌려줄
+return|돌려주다|dollyeojuda|금요일까지 책을 돌려주세요.|돌려주세요
+rest|쉬다|swida|잠깐 쉬어요.|쉬어요
+practice|연습하다|yeonseuphada|매일 피아노를 연습해요.|연습해요
+check|확인하다|hwaginhada|답을 확인하세요.|확인하세요
+explain|설명하다|seolmyeonghada|다시 설명해 줄 수 있어요?|설명해
+decide|정하다|jeonghada|못 정하겠어요.|정하겠어요
+feel|느끼다|neukkida|오늘은 행복을 느껴요.|느껴요
+hear|들리다|deullida|제 말 들려요?|들려요
+look|보다|boda|저 새 좀 봐!|봐
+worry|걱정하다|geokjeonghada|걱정하지 마세요.|걱정하지
+thank|감사하다|gamsahada|정말 감사합니다.|감사합니다
+invite|초대하다|chodaehada|그녀가 저를 파티에 초대했어요.|초대했어요
+join|참여하다|chamyeohada|저도 참여해도 돼요?|참여해도
+win|이기다|igida|우리 팀이 경기에서 이겼어요.|이겼어요
+count|세다|seda|열까지 세어 보자.|세어
+kick|차다|chada|공을 차!|차
+move|이사하다|isahada|우리는 새집으로 이사했어요.|이사했어요
+same|같다|gatda|우리는 같은 가방을 가지고 있어요.|같은
+different|다르다|dareuda|이 두 컵은 달라요.|달라요
+important|중요하다|jungyohada|잠은 정말 중요해요.|중요해요
+right|맞다|matda|맞아요!|맞아요
+wrong|틀리다|teullida|이 답은 틀렸어요.|틀렸어요
+true|사실|sasil|그거 사실이에요?|사실
+special|특별하다|teukbyeolhada|오늘은 특별한 날이에요.|특별한
+bored|지루하다|jiruhada|지루해요.|지루해요
+excited|신나다|sinnada|아이들이 신났어요.|신났어요
+surprised|놀라다|nollada|그 소식에 놀랐어요.|놀랐어요
+afraid|무섭다|museopda|저는 개가 무서워요.|무서워요
+nervous|긴장하다|ginjanghada|시험 전에는 긴장돼요.|긴장돼요
+careful|조심하다|josimhada|조심하세요!|조심하세요
+healthy|건강하다|geonganghada|채소는 건강에 좋아요.|건강
+fresh|신선하다|sinseonhada|이 달걀들은 신선해요.|신선해요
+ready|준비되다|junbidoeda|준비됐어요?|준비됐어요
+perfect|완벽하다|wanbyeokhada|영어가 완벽하네요!|완벽하네요
+round|둥글다|dunggeulda|그 테이블은 둥글어요.|둥글어요
+loud|소리가 크다|soriga keuda|음악 소리가 너무 커요.|소리
+lonely|외롭다|oeropda|외로워요.|외로워요
+almost|거의|geoui|거의 다 준비됐어요.|거의
+only|-밖에|bakke|저는 형제가 한 명밖에 없어요.|밖에
+really|정말|jeongmal|이 영화 정말 좋아해요.|정말
+too|너무|neomu|이 커피는 너무 뜨거워요.|너무
+enough|충분히|chungbunhi|시간은 충분히 있어요.|충분히
+outside|밖|bak|밖에서 놀자.|밖에서
+inside|안|an|비가 와요. 안에 있자.|안에
+everywhere|여기저기|yeogijeogi|여기저기 찾아봤어요.|여기저기
+someday|언젠가|eonjenga|언젠가 이탈리아에 가고 싶어요.|언젠가
+finally|드디어|deudieo|드디어 도착했어요.|드디어
