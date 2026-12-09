@@ -598,3 +598,103 @@ rarely|selten|/ˈzɛltn̩/|Ich esse selten Fleisch.|selten
 recently|vor Kurzem|/foːɐ̯ ˈkʊʁt͡səm/|Ich habe vor Kurzem mit Yoga angefangen.|vor Kurzem
 loudly|laut|/laʊ̯t/|Bitte sprecht hier nicht laut.|laut
 quietly|leise|/ˈlaɪ̯zə/|Die Katze ging leise.|leise
+aunt|die Tante|/ˈtantə/|Meine Tante ist Lehrerin.|Tante
+cousin|der Cousin|/kuˈzɛ̃ː/|Ich besuche meinen Cousin.|Cousin
+wife|die Frau|/fʁaʊ̯/|Das ist meine Frau.|Frau
+husband|der Mann|/man/|Mein Mann kocht jeden Abend.|Mann
+chef|der Koch|/kɔx/|Der Koch hat uns ein besonderes Gericht gemacht.|Koch
+firefighter|der Feuerwehrmann|/ˈfɔɪ̯ɐveːɐ̯ˌman/|Der Feuerwehrmann hat das Feuer gelöscht.|Feuerwehrmann
+pilot|der Pilot|/piˈloːt/|Mein Traum ist es, Pilot zu werden.|Pilot
+artist|der Maler|/ˈmaːlɐ/|Der Maler malt ein Bild.|Maler
+dentist|der Zahnarzt|/ˈt͡saːnʔaʁt͡st/|Ich gehe morgen zum Zahnarzt.|Zahnarzt
+waiter|der Kellner|/ˈkɛlnɐ/|Der Kellner hat unsere Getränke gebracht.|Kellner
+toothbrush|die Zahnbürste|/ˈt͡saːnbʏʁstə/|Ich brauche eine neue Zahnbürste.|Zahnbürste
+scissors|die Schere|/ˈʃeːʁə/|Kann ich deine Schere leihen?|Schere
+ladder|die Leiter|/ˈlaɪ̯tɐ/|Er ist die Leiter hinaufgestiegen.|Leiter
+bucket|der Eimer|/ˈaɪ̯mɐ/|Füll den Eimer mit Wasser.|Eimer
+envelope|der Umschlag|/ˈʊmʃlaːk/|Steck den Brief in den Umschlag.|Umschlag
+stamp|die Briefmarke|/ˈbʁiːfˌmaʁkə/|Ich brauche eine Briefmarke für diesen Brief.|Briefmarke
+paper|das Papier|/paˈpiːɐ̯/|Kann ich ein Blatt Papier haben?|Papier
+sock|die Socke|/ˈzɔkə/|Ich finde meine andere Socke nicht.|Socke
+glove|der Handschuh|/ˈhantʃuː/|Zieh deine Handschuhe an. Es ist kalt.|Handschuhe
+scarf|der Schal|/ʃaːl/|Sie trägt einen roten Schal.|Schal
+carrot|die Karotte|/kaˈʁɔtə/|Kaninchen mögen Karotten.|Karotten
+onion|die Zwiebel|/ˈt͡sviːbl̩/|Beim Zwiebelschneiden muss ich weinen.|Zwiebelschneiden
+strawberry|die Erdbeere|/ˈeːɐ̯tˌbeːʁə/|Diese Erdbeeren sind sehr süß.|Erdbeeren
+grape|die Weintraube|/ˈvaɪ̯nˌtʁaʊ̯bə/|Ich habe Weintrauben gekauft.|Weintrauben
+peach|der Pfirsich|/ˈp͡fɪʁzɪç/|Dieser Pfirsich ist weich und saftig.|Pfirsich
+cookie|der Keks|/keːks/|Ich habe mit meinem Sohn Kekse gebacken.|Kekse
+pizza|die Pizza|/ˈpɪt͡sa/|Lass uns eine Pizza bestellen.|Pizza
+noodles|die Nudeln|/ˈnuːdl̩n/|Mittags esse ich Nudeln.|Nudeln
+honey|der Honig|/ˈhoːnɪç/|Ich tue Honig in meinen Tee.|Honig
+butter|die Butter|/ˈbʊtɐ/|Streich Butter aufs Brot.|Butter
+tiger|der Tiger|/ˈtiːɡɐ/|Der Tiger hat Streifen.|Tiger
+snake|die Schlange|/ˈʃlaŋə/|Ich habe Angst vor Schlangen.|Schlangen
+mouse|die Maus|/maʊ̯s/|Die Katze jagt eine Maus.|Maus
+sheep|das Schaf|/ʃaːf/|Auf dem Bauernhof gibt es viele Schafe.|Schafe
+chicken|das Huhn|/huːn/|Die Hühner fressen Mais.|Hühner
+bee|die Biene|/ˈbiːnə/|Auf der Blume sitzt eine Biene.|Biene
+butterfly|der Schmetterling|/ˈʃmɛtɐlɪŋ/|Im Garten fliegt ein Schmetterling.|Schmetterling
+whale|der Wal|/vaːl/|Vom Boot aus haben wir einen Wal gesehen.|Wal
+turtle|die Schildkröte|/ˈʃɪltˌkʁøːtə/|Die Schildkröte läuft sehr langsam.|Schildkröte
+owl|die Eule|/ˈɔɪ̯lə/|Im Baum sitzt eine Eule.|Eule
+chase|jagen|/ˈjaːɡn̩/|Der Hund hat den Ball gejagt.|gejagt
+fight|sich streiten|/ˈʃtʁaɪ̯tn̩/|Meine Brüder streiten sich ständig.|streiten
+sew|nähen|/ˈnɛːən/|Meine Oma hat diese Tasche genäht.|genäht
+iron|bügeln|/ˈbyːɡl̩n/|Ich muss mein Hemd bügeln.|bügeln
+fry|braten|/ˈbʁaːtn̩/|Brat die Eier in der Pfanne.|Brat
+slice|in Scheiben schneiden|/ɪn ˈʃaɪ̯bn̩ ˈʃnaɪ̯dn̩/|Schneid bitte das Brot in Scheiben.|in Scheiben
+chew|kauen|/ˈkaʊ̯ən/|Kau dein Essen gut.|Kau
+swallow|schlucken|/ˈʃlʊkn̩/|Schluck die Tablette mit Wasser.|Schluck
+hit|schlagen|/ˈʃlaːɡn̩/|Er hat den Ball kräftig geschlagen.|geschlagen
+touch|berühren|/bəˈʁyːʁən/|Bitte die Bilder nicht berühren.|berühren
+bow|sich verbeugen|/fɛɐ̯ˈbɔɪ̯ɡn̩/|In Japan verbeugt man sich zur Begrüßung.|verbeugt
+clap|klatschen|/ˈklat͡ʃn̩/|Am Ende haben alle geklatscht.|geklatscht
+jog|joggen|/ˈd͡ʒɔɡn̩/|Ich jogge jeden Morgen im Park.|jogge
+stretch|sich dehnen|/ˈdeːnən/|Dehn dich vor dem Laufen.|Dehn
+dive|springen|/ˈʃpʁɪŋən/|Er ist in den Pool gesprungen.|gesprungen
+surf|surfen|/ˈsœːɐ̯fn̩/|Im Sommer surfen wir.|surfen
+camp|zelten|/ˈt͡sɛltn̩/|Wir haben am See gezeltet.|gezeltet
+hike|wandern|/ˈvandɐn/|Lass uns auf den Berg wandern.|wandern
+rent|mieten|/ˈmiːtn̩/|Wir haben auf Hawaii ein Auto gemietet.|gemietet
+earn|verdienen|/fɛɐ̯ˈdiːnən/|Sie verdient Geld mit Klavierunterricht.|verdient
+cost|kosten|/ˈkɔstn̩/|Wie viel kostet das?|kostet
+print|drucken|/ˈdʁʊkn̩/|Druck bitte diese Seite aus.|Druck
+copy|abschreiben|/ˈapʃʁaɪ̯bn̩/|Schreib die Wörter in dein Heft ab.|Schreib
+type|tippen|/ˈtɪpn̩/|Sie tippt sehr schnell.|tippt
+search|suchen|/ˈzuːxn̩/|Ich habe die Antwort im Internet gesucht.|gesucht
+charge|aufladen|/ˈaʊ̯flaːdn̩/|Ich muss mein Handy aufladen.|aufladen
+recycle|recyceln|/ʁiˈsaɪ̯kl̩n/|Wir recyceln Flaschen und Dosen.|recyceln
+waste|verschwenden|/fɛɐ̯ˈʃvɛndn̩/|Verschwende kein Wasser.|Verschwende
+protect|schützen|/ˈʃʏt͡sn̩/|Eine Sonnenbrille schützt die Augen.|schützt
+forgive|verzeihen|/fɛɐ̯ˈt͡saɪ̯ən/|Bitte verzeih mir.|verzeih
+wild|wild|/vɪlt/|Im Wald haben wir wilde Hirsche gesehen.|wilde
+sticky|klebrig|/ˈkleːbʁɪç/|Meine Hände sind klebrig.|klebrig
+smooth|glatt|/ɡlat/|Dieser Stein ist sehr glatt.|glatt
+crispy|knusprig|/ˈknʊspʁɪç/|Ich mag knuspriges Brathähnchen.|knuspriges
+juicy|saftig|/ˈzaftɪç/|Diese Wassermelone ist saftig.|saftig
+raw|roh|/ʁoː/|Kannst du rohen Fisch essen?|rohen
+ripe|reif|/ʁaɪ̯f/|Diese Bananen sind noch nicht reif.|reif
+frozen|zugefroren|/ˈt͡suːɡəˌfʁoːʁən/|Der See ist zugefroren.|zugefroren
+salty|salzig|/ˈzalt͡sɪç/|Diese Suppe ist zu salzig.|salzig
+bitter|bitter|/ˈbɪtɐ/|Diese Medizin ist bitter.|bitter
+modern|modern|/moˈdɛʁn/|Dieses Gebäude ist sehr modern.|modern
+ancient|uralt|/ˈuːɐ̯ʔalt/|Wir haben einen uralten Tempel besucht.|uralten
+calm|ruhig|/ˈʁuːɪç/|Das Meer ist heute ruhig.|ruhig
+serious|ernst|/ɛʁnst/|Schau nicht so ernst!|ernst
+rude|unhöflich|/ˈʊnhøːflɪç/|Es ist unhöflich, mit vollem Mund zu sprechen.|unhöflich
+jealous|eifersüchtig|/ˈaɪ̯fɐzʏçtɪç/|Mein Hund ist eifersüchtig auf die Katze.|eifersüchtig
+wooden|aus Holz|/aʊ̯s hɔlt͡s/|Wir haben einen Tisch aus Holz.|aus Holz
+striped|gestreift|/ɡəˈʃtʁaɪ̯ft/|Er trägt ein gestreiftes Hemd.|gestreiftes
+golden|golden|/ˈɡɔldn̩/|Im Herbst sind die Felder golden.|golden
+fluffy|flauschig|/ˈflaʊ̯ʃɪç/|Der Welpe ist so flauschig.|flauschig
+even|sogar|/zoˈɡaːɐ̯/|Sogar Kinder können das.|Sogar
+quite|ziemlich|/ˈt͡siːmlɪç/|Heute ist es ziemlich kalt.|ziemlich
+anytime|jederzeit|/ˈjeːdɐt͡saɪ̯t/|Ruf mich jederzeit an.|jederzeit
+forever|für immer|/fyːɐ̯ ˈɪmɐ/|Diesen Tag werde ich für immer in Erinnerung behalten.|für immer
+ahead|voraus|/foˈʁaʊ̯s/|Geh schon voraus. Ich warte hier.|voraus
+upside down|verkehrt herum|/fɛɐ̯ˈkeːɐ̯t hɛˈʁʊm/|Das Bild hängt verkehrt herum.|verkehrt herum
+immediately|sofort|/zoˈfɔʁt/|Ruf mich bitte sofort zurück.|sofort
+definitely|auf jeden Fall|/aʊ̯f ˈjeːdn̩ fal/|Ich komme auf jeden Fall.|auf jeden Fall
+exactly|genau|/ɡəˈnaʊ̯/|Es ist genau drei Uhr.|genau
+luckily|zum Glück|/t͡sʊm ɡlʏk/|Zum Glück hat es nicht geregnet.|Zum Glück

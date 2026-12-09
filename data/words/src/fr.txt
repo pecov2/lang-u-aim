@@ -598,3 +598,103 @@ rarely|rarement|/ʁaʁ.mɑ̃/|Je mange rarement de la viande.|rarement
 recently|récemment|/ʁe.sa.mɑ̃/|J'ai commencé le yoga récemment.|récemment
 loudly|fort|/fɔʁ/|Ne parlez pas fort ici, s'il vous plaît.|fort
 quietly|sans bruit|/sɑ̃ bʁɥi/|Le chat a marché sans bruit.|sans bruit
+aunt|la tante|/tɑ̃t/|Ma tante est professeure.|tante
+cousin|le cousin|/ku.zɛ̃/|Je vais rendre visite à mon cousin.|cousin
+wife|la femme|/fam/|Je vous présente ma femme.|femme
+husband|le mari|/ma.ʁi/|Mon mari prépare le dîner tous les soirs.|mari
+chef|le chef|/ʃɛf/|Le chef nous a préparé un plat spécial.|chef
+firefighter|le pompier|/pɔ̃.pje/|Le pompier a éteint le feu.|pompier
+pilot|le pilote|/pi.lɔt/|Mon rêve, c'est de devenir pilote.|pilote
+artist|le peintre|/pɛ̃tʁ/|Le peintre peint un tableau.|peintre
+dentist|le dentiste|/dɑ̃.tist/|Je vais chez le dentiste demain.|dentiste
+waiter|le serveur|/sɛʁ.vœʁ/|Le serveur a apporté nos boissons.|serveur
+toothbrush|la brosse à dents|/bʁɔs a dɑ̃/|J'ai besoin d'une nouvelle brosse à dents.|brosse à dents
+scissors|les ciseaux|/si.zo/|Je peux emprunter tes ciseaux ?|ciseaux
+ladder|l'échelle|/e.ʃɛl/|Il a monté l'échelle.|échelle
+bucket|le seau|/so/|Remplis le seau d'eau.|seau
+envelope|l'enveloppe|/ɑ̃.vlɔp/|Mets la lettre dans l'enveloppe.|enveloppe
+stamp|le timbre|/tɛ̃bʁ/|Il me faut un timbre pour cette lettre.|timbre
+paper|le papier|/pa.pje/|Je peux avoir une feuille de papier ?|papier
+sock|la chaussette|/ʃo.sɛt/|Je ne trouve pas mon autre chaussette.|chaussette
+glove|le gant|/ɡɑ̃/|Mets tes gants. Il fait froid.|gants
+scarf|l'écharpe|/e.ʃaʁp/|Elle porte une écharpe rouge.|écharpe
+carrot|la carotte|/ka.ʁɔt/|Les lapins aiment les carottes.|carottes
+onion|l'oignon|/ɔ.ɲɔ̃/|Couper des oignons me fait pleurer.|oignons
+strawberry|la fraise|/fʁɛz/|Ces fraises sont très sucrées.|fraises
+grape|le raisin|/ʁɛ.zɛ̃/|J'ai acheté du raisin.|raisin
+peach|la pêche|/pɛʃ/|Cette pêche est tendre et juteuse.|pêche
+cookie|le biscuit|/bis.kɥi/|J'ai fait des biscuits avec mon fils.|biscuits
+pizza|la pizza|/pid.za/|Commandons une pizza !|pizza
+noodles|les nouilles|/nuj/|Je mange des nouilles à midi.|nouilles
+honey|le miel|/mjɛl/|Je mets du miel dans mon thé.|miel
+butter|le beurre|/bœʁ/|Mets du beurre sur le pain.|beurre
+tiger|le tigre|/tiɡʁ/|Le tigre a des rayures.|tigre
+snake|le serpent|/sɛʁ.pɑ̃/|J'ai peur des serpents.|serpents
+mouse|la souris|/su.ʁi/|Le chat poursuit une souris.|souris
+sheep|le mouton|/mu.tɔ̃/|Il y a beaucoup de moutons à la ferme.|moutons
+chicken|la poule|/pul/|Les poules mangent du maïs.|poules
+bee|l'abeille|/a.bɛj/|Il y a une abeille sur la fleur.|abeille
+butterfly|le papillon|/pa.pi.jɔ̃/|Un papillon vole dans le jardin.|papillon
+whale|la baleine|/ba.lɛn/|Nous avons vu une baleine depuis le bateau.|baleine
+turtle|la tortue|/tɔʁ.ty/|La tortue marche très lentement.|tortue
+owl|le hibou|/i.bu/|Il y a un hibou dans l'arbre.|hibou
+chase|courir après|/ku.ʁiʁ a.pʁɛ/|Le chien a couru après la balle.|couru après
+fight|se disputer|/sə dis.py.te/|Mes frères se disputent tout le temps.|disputent
+sew|coudre|/kudʁ/|Ma grand-mère a cousu ce sac.|cousu
+iron|repasser|/ʁə.pa.se/|Je dois repasser ma chemise.|repasser
+fry|faire frire|/fɛʁ fʁiʁ/|Fais frire les œufs à la poêle.|frire
+slice|couper en tranches|/ku.pe ɑ̃ tʁɑ̃ʃ/|Coupe le pain en tranches, s'il te plaît.|en tranches
+chew|mâcher|/mɑ.ʃe/|Mâche bien ta nourriture.|Mâche
+swallow|avaler|/a.va.le/|Avale le médicament avec de l'eau.|Avale
+hit|frapper|/fʁa.pe/|Il a frappé fort dans la balle.|frappé
+touch|toucher|/tu.ʃe/|Ne touchez pas aux tableaux, s'il vous plaît.|touchez
+bow|s'incliner|/sɛ̃.kli.ne/|Au Japon, on s'incline pour se saluer.|incline
+clap|applaudir|/a.plo.diʁ/|À la fin, tout le monde a applaudi.|applaudi
+jog|faire du jogging|/fɛʁ dy dʒɔ.ɡiŋ/|Je fais du jogging dans le parc tous les matins.|jogging
+stretch|s'étirer|/se.ti.ʁe/|Étire-toi avant de courir.|Étire
+dive|plonger|/plɔ̃.ʒe/|Il a plongé dans la piscine.|plongé
+surf|surfer|/sœʁ.fe/|Nous surfons en été.|surfons
+camp|camper|/kɑ̃.pe/|Nous avons campé au bord du lac.|campé
+hike|faire de la randonnée|/fɛʁ də la ʁɑ̃.dɔ.ne/|Faisons une randonnée en montagne.|randonnée
+rent|louer|/lwe/|Nous avons loué une voiture à Hawaï.|loué
+earn|gagner|/ɡa.ɲe/|Elle gagne de l'argent en donnant des cours de piano.|gagne
+cost|coûter|/ku.te/|Combien ça coûte ?|coûte
+print|imprimer|/ɛ̃.pʁi.me/|Imprime cette page, s'il te plaît.|Imprime
+copy|recopier|/ʁə.kɔ.pje/|Recopie les mots dans ton cahier.|Recopie
+type|taper|/ta.pe/|Elle tape très vite au clavier.|tape
+search|chercher|/ʃɛʁ.ʃe/|J'ai cherché la réponse sur Internet.|cherché
+charge|recharger|/ʁə.ʃaʁ.ʒe/|Je dois recharger mon téléphone.|recharger
+recycle|recycler|/ʁə.si.kle/|Nous recyclons les bouteilles et les canettes.|recyclons
+waste|gaspiller|/ɡas.pi.je/|Ne gaspille pas l'eau.|gaspille
+protect|protéger|/pʁɔ.te.ʒe/|Les lunettes de soleil protègent les yeux.|protègent
+forgive|pardonner|/paʁ.dɔ.ne/|Pardonne-moi, s'il te plaît.|Pardonne
+wild|sauvage|/so.vaʒ/|Nous avons vu des cerfs sauvages dans la forêt.|sauvages
+sticky|collant|/kɔ.lɑ̃/|J'ai les mains collantes.|collantes
+smooth|lisse|/lis/|Cette pierre est très lisse.|lisse
+crispy|croustillant|/kʁus.ti.jɑ̃/|J'aime le poulet frit croustillant.|croustillant
+juicy|juteux|/ʒy.tø/|Cette pastèque est juteuse.|juteuse
+raw|cru|/kʁy/|Tu peux manger du poisson cru ?|cru
+ripe|mûr|/myʁ/|Ces bananes ne sont pas encore mûres.|mûres
+frozen|gelé|/ʒə.le/|Le lac est gelé.|gelé
+salty|salé|/sa.le/|Cette soupe est trop salée.|salée
+bitter|amer|/a.mɛʁ/|Ce médicament est amer.|amer
+modern|moderne|/mɔ.dɛʁn/|Ce bâtiment est très moderne.|moderne
+ancient|antique|/ɑ̃.tik/|Nous avons visité un temple antique.|antique
+calm|calme|/kalm/|La mer est calme aujourd'hui.|calme
+serious|sérieux|/se.ʁjø/|Ne fais pas cette tête si sérieuse !|sérieuse
+rude|impoli|/ɛ̃.pɔ.li/|C'est impoli de parler la bouche pleine.|impoli
+jealous|jaloux|/ʒa.lu/|Mon chien est jaloux du chat.|jaloux
+wooden|en bois|/ɑ̃ bwa/|Nous avons une table en bois.|en bois
+striped|rayé|/ʁɛ.je/|Il porte une chemise rayée.|rayée
+golden|doré|/dɔ.ʁe/|En automne, les champs sont dorés.|dorés
+fluffy|duveteux|/dyv.tø/|Ce chiot est tout doux et duveteux.|duveteux
+even|même|/mɛm/|Même les enfants peuvent le faire.|Même
+quite|assez|/a.se/|Il fait assez froid aujourd'hui.|assez
+anytime|n'importe quand|/nɛ̃.pɔʁt kɑ̃/|Appelle-moi n'importe quand.|n'importe quand
+forever|pour toujours|/puʁ tu.ʒuʁ/|Je me souviendrai de ce jour pour toujours.|pour toujours
+ahead|devant|/də.vɑ̃/|Passe devant. Je t'attends ici.|devant
+upside down|à l'envers|/a lɑ̃.vɛʁ/|Le tableau est à l'envers.|à l'envers
+immediately|tout de suite|/tud.sɥit/|Rappelle-moi tout de suite, s'il te plaît.|tout de suite
+definitely|sans faute|/sɑ̃ fot/|Je viendrai sans faute.|sans faute
+exactly|pile|/pil/|Il est trois heures pile.|pile
+luckily|heureusement|/ø.ʁøz.mɑ̃/|Heureusement, il n'a pas plu.|Heureusement

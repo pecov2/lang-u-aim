@@ -598,3 +598,103 @@ rarely|거의 안|geoui an|저는 고기를 거의 안 먹어요.|거의 안
 recently|최근에|choegeune|최근에 요가를 시작했어요.|최근에
 loudly|큰 소리로|keun soriro|여기서 큰 소리로 말하지 마세요.|큰 소리로
 quietly|조용히|joyonghi|고양이가 조용히 걸었어요.|조용히
+aunt|이모|imo|이모는 선생님이에요.|이모
+cousin|사촌|sachon|사촌을 만나러 가요.|사촌
+wife|아내|anae|이쪽은 제 아내예요.|아내
+husband|남편|nampyeon|남편은 매일 밤 저녁을 만들어 줘요.|남편
+chef|요리사|yorisa|요리사가 우리를 위해 특별한 요리를 만들어 줬어요.|요리사
+firefighter|소방관|sobanggwan|소방관이 불을 껐어요.|소방관
+pilot|조종사|jojongsa|제 꿈은 조종사가 되는 거예요.|조종사
+artist|화가|hwaga|화가가 그림을 그리고 있어요.|화가
+dentist|치과|chigwa|내일 치과에 가요.|치과
+waiter|웨이터|weiteo|웨이터가 음료를 가져왔어요.|웨이터
+toothbrush|칫솔|chitsol|새 칫솔이 필요해요.|칫솔
+scissors|가위|gawi|가위 좀 빌려도 돼?|가위
+ladder|사다리|sadari|그는 사다리를 올라갔어요.|사다리
+bucket|양동이|yangdongi|양동이에 물을 채워.|양동이
+envelope|봉투|bongtu|편지를 봉투에 넣어.|봉투
+stamp|우표|upyo|이 편지에 붙일 우표가 필요해요.|우표
+paper|종이|jongi|종이 한 장 주시겠어요?|종이
+sock|양말|yangmal|양말 한 짝을 못 찾겠어요.|양말
+glove|장갑|janggap|장갑 껴. 추워.|장갑
+scarf|목도리|mokdori|그녀는 빨간 목도리를 하고 있어요.|목도리
+carrot|당근|danggeun|토끼는 당근을 좋아해요.|당근
+onion|양파|yangpa|양파를 썰면 눈물이 나요.|양파
+strawberry|딸기|ttalgi|이 딸기는 아주 달아요.|딸기
+grape|포도|podo|포도를 샀어요.|포도
+peach|복숭아|boksunga|이 복숭아는 부드럽고 즙이 많아요.|복숭아
+cookie|쿠키|kuki|아들이랑 쿠키를 구웠어요.|쿠키
+pizza|피자|pija|피자 시키자.|피자
+noodles|국수|guksu|점심에는 국수를 먹어요.|국수
+honey|꿀|kkul|차에 꿀을 넣어요.|꿀
+butter|버터|beoteo|빵에 버터를 발라.|버터
+tiger|호랑이|horangi|호랑이는 줄무늬가 있어요.|호랑이
+snake|뱀|baem|저는 뱀이 무서워요.|뱀
+mouse|쥐|jwi|고양이가 쥐를 쫓고 있어요.|쥐
+sheep|양|yang|농장에는 양이 많아요.|양이
+chicken|닭|dak|닭들이 옥수수를 먹고 있어요.|닭
+bee|벌|beol|꽃에 벌이 앉아 있어요.|벌이
+butterfly|나비|nabi|정원에서 나비가 날고 있어요.|나비
+whale|고래|gorae|배에서 고래를 봤어요.|고래
+turtle|거북이|geobugi|거북이는 아주 천천히 걸어요.|거북이
+owl|부엉이|bueongi|나무에 부엉이가 앉아 있어요.|부엉이
+chase|쫓아가다|jjochagada|개가 공을 쫓아갔어요.|쫓아갔어요
+fight|싸우다|ssauda|형들은 맨날 싸워요.|싸워요
+sew|꿰매다|kkwemaeda|할머니가 찢어진 가방을 꿰매 주셨어요.|꿰매
+iron|다림질하다|darimjilhada|셔츠를 다림질해야 해요.|다림질해야
+fry|부치다|buchida|프라이팬에 달걀을 부쳐.|부쳐
+slice|얇게 썰다|yalge sseolda|빵을 얇게 썰어 주세요.|얇게 썰어
+chew|씹다|ssipda|음식을 꼭꼭 씹어 먹어.|씹어
+swallow|삼키다|samkida|약은 물과 함께 삼키세요.|삼키세요
+hit|치다|chida|그는 공을 세게 쳤어요.|쳤어요
+touch|만지다|manjida|그림을 만지지 마세요.|만지지
+bow|절하다|jeolhada|일본에서는 만나면 고개 숙여 인사해요.|고개 숙여
+clap|박수를 치다|baksureul chida|마지막에 모두가 박수를 쳤어요.|박수를
+jog|조깅하다|joginghada|매일 아침 공원에서 조깅해요.|조깅해요
+stretch|스트레칭하다|seuteuretchinghada|달리기 전에 스트레칭해.|스트레칭해
+dive|뛰어들다|ttwieodeulda|그는 수영장에 뛰어들었어요.|뛰어들었어요
+surf|서핑하다|seopinghada|여름에는 서핑해요.|서핑해요
+camp|캠핑하다|kaempinghada|호숫가에서 캠핑했어요.|캠핑했어요
+hike|등산하다|deungsanhada|산에 등산하러 가자.|등산하러
+rent|빌리다|billida|하와이에서 차를 빌렸어요.|빌렸어요
+earn|벌다|beolda|그녀는 피아노를 가르쳐서 돈을 벌어요.|벌어요
+cost|(돈이) 들다|doni deulda|이거 고치는 데 돈이 얼마나 들어요?|들어요
+print|인쇄하다|inswaehada|이 페이지를 인쇄해 주세요.|인쇄해
+copy|베껴 쓰다|bekkyeo sseuda|단어를 공책에 베껴 써.|베껴
+type|타자를 치다|tajareul chida|그녀는 타자를 아주 빨리 쳐요.|타자를
+search|검색하다|geomsaekada|인터넷으로 답을 검색했어요.|검색했어요
+charge|충전하다|chungjeonhada|휴대폰을 충전해야 해요.|충전해야
+recycle|재활용하다|jaehwaryonghada|병과 캔은 재활용해요.|재활용해요
+waste|낭비하다|nangbihada|물을 낭비하지 마.|낭비하지
+protect|보호하다|bohohada|선글라스는 눈을 보호해 줘요.|보호해
+forgive|용서하다|yongseohada|제발 용서해 주세요.|용서해
+wild|야생의|yasaengui|숲에서 야생 사슴을 봤어요.|야생
+sticky|끈적끈적하다|kkeunjeokkkeunjeokada|손이 끈적끈적해요.|끈적끈적해요
+smooth|매끈하다|maekkeunhada|이 돌은 아주 매끈해요.|매끈해요
+crispy|바삭하다|basakada|바삭한 프라이드치킨을 좋아해요.|바삭한
+juicy|즙이 많다|jeubi manta|이 수박은 즙이 많아요.|즙이 많아요
+raw|날것의|nalgeosui|날생선 먹을 수 있어요?|날생선
+ripe|익다|ikda|이 바나나는 아직 안 익었어요.|익었어요
+frozen|얼다|eolda|호수가 얼었어요.|얼었어요
+salty|짜다|jjada|이 수프는 너무 짜요.|짜요
+bitter|쓰다|sseuda|이 약은 써요.|써요
+modern|현대적이다|hyeondaejeogida|이 건물은 아주 현대적이에요.|현대적이에요
+ancient|고대의|godaeui|고대 사원을 방문했어요.|고대
+calm|잔잔하다|janjanhada|오늘은 바다가 잔잔해요.|잔잔해요
+serious|심각하다|simgakada|그렇게 심각한 얼굴 하지 마!|심각한
+rude|무례하다|muryehada|입에 음식을 넣고 말하는 건 무례해요.|무례해요
+jealous|질투하다|jiltuhada|우리 개는 고양이를 질투해요.|질투해요
+wooden|나무로 된|namuro doen|우리 집에는 나무로 된 테이블이 있어요.|나무로 된
+striped|줄무늬|julmunui|그는 줄무늬 셔츠를 입고 있어요.|줄무늬
+golden|금빛|geumbit|가을에는 들판이 금빛이에요.|금빛
+fluffy|복슬복슬하다|bokseulbokseulhada|그 강아지는 정말 복슬복슬해요.|복슬복슬해요
+even|-도|-do|아이들도 할 수 있어요.|아이들도
+quite|꽤|kkwae|오늘은 꽤 추워요.|꽤
+anytime|언제든지|eonjedeunji|언제든지 전화해.|언제든지
+forever|영원히|yeongwonhi|오늘을 영원히 기억할 거예요.|영원히
+ahead|먼저|meonjeo|먼저 가. 여기서 기다릴게.|먼저
+upside down|거꾸로|geokkuro|그 그림은 거꾸로 걸려 있어요.|거꾸로
+immediately|바로|baro|바로 다시 전화해 주세요.|바로
+definitely|꼭|kkok|꼭 갈게요.|꼭
+exactly|정각|jeonggak|정각 세 시예요.|정각
+luckily|다행히|dahaenghi|다행히 비가 안 왔어요.|다행히

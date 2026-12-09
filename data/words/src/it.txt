@@ -598,3 +598,103 @@ rarely|raramente|/raraˈmente/|Mangio raramente la carne.|raramente
 recently|di recente|/di reˈtʃɛnte/|Ho iniziato yoga di recente.|di recente
 loudly|ad alta voce|/ad ˈalta ˈvoːtʃe/|Non parlate ad alta voce qui, per favore.|ad alta voce
 quietly|in silenzio|/in siˈlɛntsjo/|Il gatto ha camminato in silenzio.|in silenzio
+aunt|la zia|/ˈtsiːa/|Mia zia è insegnante.|zia
+cousin|il cugino|/kuˈdʒiːno/|Vado a trovare mio cugino.|cugino
+wife|la moglie|/ˈmoʎʎe/|Questa è mia moglie.|moglie
+husband|il marito|/maˈriːto/|Mio marito prepara la cena ogni sera.|marito
+chef|lo chef|/ʃɛf/|Lo chef ci ha preparato un piatto speciale.|chef
+firefighter|il vigile del fuoco|/ˈviːdʒile del ˈfwɔːko/|Il vigile del fuoco ha spento l'incendio.|vigile del fuoco
+pilot|il pilota|/piˈlɔːta/|Il mio sogno è diventare pilota.|pilota
+artist|il pittore|/pitˈtoːre/|Il pittore sta dipingendo un quadro.|pittore
+dentist|il dentista|/denˈtista/|Domani vado dal dentista.|dentista
+waiter|il cameriere|/kameˈrjɛːre/|Il cameriere ci ha portato da bere.|cameriere
+toothbrush|lo spazzolino|/spattsoˈliːno/|Mi serve uno spazzolino nuovo.|spazzolino
+scissors|le forbici|/ˈfɔrbitʃi/|Mi presti le forbici?|forbici
+ladder|la scala|/ˈskaːla/|È salito sulla scala.|scala
+bucket|il secchio|/ˈsekkjo/|Riempi il secchio d'acqua.|secchio
+envelope|la busta|/ˈbusta/|Metti la lettera nella busta.|busta
+stamp|il francobollo|/frankoˈbollo/|Mi serve un francobollo per questa lettera.|francobollo
+paper|la carta|/ˈkarta/|Mi dai un foglio di carta?|carta
+sock|il calzino|/kalˈtsiːno/|Non trovo l'altro calzino.|calzino
+glove|il guanto|/ˈɡwanto/|Mettiti i guanti. Fa freddo.|guanti
+scarf|la sciarpa|/ˈʃarpa/|Lei porta una sciarpa rossa.|sciarpa
+carrot|la carota|/kaˈrɔːta/|Ai conigli piacciono le carote.|carote
+onion|la cipolla|/tʃiˈpolla/|Tagliare la cipolla mi fa piangere.|cipolla
+strawberry|la fragola|/ˈfraːɡola/|Queste fragole sono molto dolci.|fragole
+grape|l'uva|/ˈuːva/|Ho comprato dell'uva.|uva
+peach|la pesca|/ˈpɛska/|Questa pesca è morbida e succosa.|pesca
+cookie|il biscotto|/bisˈkɔtto/|Ho fatto i biscotti con mio figlio.|biscotti
+pizza|la pizza|/ˈpittsa/|Ordiniamo una pizza!|pizza
+noodles|i noodles|/ˈnuːdols/|A pranzo mangio i noodles.|noodles
+honey|il miele|/ˈmjɛːle/|Metto il miele nel tè.|miele
+butter|il burro|/ˈburro/|Spalma il burro sul pane.|burro
+tiger|la tigre|/ˈtiːɡre/|La tigre ha le strisce.|tigre
+snake|il serpente|/serˈpɛnte/|Ho paura dei serpenti.|serpenti
+mouse|il topo|/ˈtɔːpo/|Il gatto insegue un topo.|topo
+sheep|la pecora|/ˈpɛːkora/|Nella fattoria ci sono molte pecore.|pecore
+chicken|la gallina|/ɡalˈliːna/|Le galline mangiano il mais.|galline
+bee|l'ape|/ˈaːpe/|C'è un'ape sul fiore.|ape
+butterfly|la farfalla|/farˈfalla/|Una farfalla vola nel giardino.|farfalla
+whale|la balena|/baˈleːna/|Dalla barca abbiamo visto una balena.|balena
+turtle|la tartaruga|/tartaˈruːɡa/|La tartaruga cammina molto lentamente.|tartaruga
+owl|il gufo|/ˈɡuːfo/|C'è un gufo sull'albero.|gufo
+chase|inseguire|/inseˈɡwiːre/|Il cane ha inseguito la palla.|inseguito
+fight|litigare|/litiˈɡaːre/|I miei fratelli litigano sempre.|litigano
+sew|cucire|/kuˈtʃiːre/|Mia nonna ha cucito questa borsa.|cucito
+iron|stirare|/stiˈraːre/|Devo stirare la camicia.|stirare
+fry|friggere|/ˈfriddʒere/|Friggi le uova in padella.|Friggi
+slice|affettare|/affetˈtaːre/|Affetta il pane, per favore.|Affetta
+chew|masticare|/mastiˈkaːre/|Mastica bene il cibo.|Mastica
+swallow|inghiottire|/inɡjotˈtiːre/|Inghiotti la pastiglia con l'acqua.|Inghiotti
+hit|colpire|/kolˈpiːre/|Ha colpito forte la palla.|colpito
+touch|toccare|/tokˈkaːre/|Non toccate i quadri, per favore.|toccate
+bow|inchinarsi|/iŋkiˈnarsi/|In Giappone ci si inchina quando ci si saluta.|inchina
+clap|applaudire|/applauˈdiːre/|Alla fine tutti hanno applaudito.|applaudito
+jog|fare jogging|/ˈfaːre ˈdʒɔɡɡinɡ/|Faccio jogging nel parco ogni mattina.|jogging
+stretch|fare stretching|/ˈfaːre ˈstrɛttʃinɡ/|Fai stretching prima di correre.|stretching
+dive|tuffarsi|/tufˈfarsi/|Si è tuffato in piscina.|tuffato
+surf|fare surf|/ˈfaːre ˈsɛrf/|D'estate facciamo surf.|surf
+camp|campeggiare|/kampedˈdʒaːre/|Abbiamo campeggiato vicino al lago.|campeggiato
+hike|fare escursioni|/ˈfaːre eskurˈsjoːni/|Facciamo un'escursione in montagna.|escursione
+rent|noleggiare|/noledˈdʒaːre/|Abbiamo noleggiato una macchina alle Hawaii.|noleggiato
+earn|guadagnare|/ɡwadaɲˈɲaːre/|Lei guadagna soldi insegnando pianoforte.|guadagna
+cost|costare|/kosˈtaːre/|Quanto costa questo?|costa
+print|stampare|/stamˈpaːre/|Stampa questa pagina, per favore.|Stampa
+copy|copiare|/koˈpjaːre/|Copia le parole sul quaderno.|Copia
+type|scrivere al computer|/ˈskriːvere al komˈpjuːter/|Lei scrive al computer molto velocemente.|scrive al computer
+search|cercare|/tʃerˈkaːre/|Ho cercato la risposta su internet.|cercato
+charge|caricare|/kariˈkaːre/|Devo caricare il telefono.|caricare
+recycle|riciclare|/ritʃiˈklaːre/|Ricicliamo bottiglie e lattine.|Ricicliamo
+waste|sprecare|/spreˈkaːre/|Non sprecare l'acqua.|sprecare
+protect|proteggere|/proˈtɛddʒere/|Gli occhiali da sole proteggono gli occhi.|proteggono
+forgive|perdonare|/perdoˈnaːre/|Perdonami, ti prego.|Perdonami
+wild|selvatico|/selˈvaːtiko/|Nel bosco abbiamo visto dei cervi selvatici.|selvatici
+sticky|appiccicoso|/appittʃiˈkoːzo/|Ho le mani appiccicose.|appiccicose
+smooth|liscio|/ˈliʃʃo/|Questa pietra è molto liscia.|liscia
+crispy|croccante|/krokˈkante/|Mi piace il pollo fritto croccante.|croccante
+juicy|succoso|/sukˈkoːzo/|Questa anguria è succosa.|succosa
+raw|crudo|/ˈkruːdo/|Riesci a mangiare il pesce crudo?|crudo
+ripe|maturo|/maˈtuːro/|Queste banane non sono ancora mature.|mature
+frozen|ghiacciato|/ɡjatˈtʃaːto/|Il lago è ghiacciato.|ghiacciato
+salty|salato|/saˈlaːto/|Questa zuppa è troppo salata.|salata
+bitter|amaro|/aˈmaːro/|Questa medicina è amara.|amara
+modern|moderno|/moˈdɛrno/|Questo edificio è molto moderno.|moderno
+ancient|antico|/anˈtiːko/|Abbiamo visitato un tempio antico.|antico
+calm|calmo|/ˈkalmo/|Oggi il mare è calmo.|calmo
+serious|serio|/ˈsɛːrjo/|Non fare quella faccia così seria!|seria
+rude|maleducato|/maleduˈkaːto/|È maleducato parlare con la bocca piena.|maleducato
+jealous|geloso|/dʒeˈloːzo/|Il mio cane è geloso del gatto.|geloso
+wooden|di legno|/di ˈleɲɲo/|Abbiamo un tavolo di legno.|di legno
+striped|a righe|/a ˈriːɡe/|Lui indossa una camicia a righe.|a righe
+golden|dorato|/doˈraːto/|In autunno i campi sono dorati.|dorati
+fluffy|soffice|/ˈsɔffitʃe/|Il cucciolo è così soffice.|soffice
+even|perfino|/perˈfiːno/|Perfino i bambini possono farlo.|Perfino
+quite|piuttosto|/pjutˈtɔsto/|Oggi fa piuttosto freddo.|piuttosto
+anytime|quando vuoi|/ˈkwando ˈvwɔːi/|Chiamami quando vuoi.|quando vuoi
+forever|per sempre|/per ˈsɛmpre/|Ricorderò questo giorno per sempre.|per sempre
+ahead|avanti|/aˈvanti/|Vai avanti. Io aspetto qui.|avanti
+upside down|capovolto|/kapoˈvɔlto/|Il quadro è capovolto.|capovolto
+immediately|subito|/ˈsuːbito/|Richiamami subito, per favore.|subito
+definitely|di sicuro|/di siˈkuːro/|Verrò di sicuro.|di sicuro
+exactly|in punto|/in ˈpunto/|Sono le tre in punto.|in punto
+luckily|per fortuna|/per forˈtuːna/|Per fortuna non è piovuto.|Per fortuna

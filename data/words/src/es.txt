@@ -598,3 +598,103 @@ rarely|casi nunca|/ˈkasi ˈnunka/|Casi nunca como carne.|Casi nunca
 recently|hace poco|/ˈaθe ˈpoko/|Empecé a hacer yoga hace poco.|hace poco
 loudly|en voz alta|/en βoθ ˈalta/|No hablen en voz alta aquí, por favor.|en voz alta
 quietly|sin hacer ruido|/sin aˈθeɾ ˈrwiðo/|El gato caminó sin hacer ruido.|sin hacer ruido
+aunt|la tía|/ˈtia/|Mi tía es profesora.|tía
+cousin|el primo|/ˈpɾimo/|Voy a visitar a mi primo.|primo
+wife|la esposa|/esˈposa/|Esta es mi esposa.|esposa
+husband|el marido|/maˈɾiðo/|Mi marido prepara la cena todas las noches.|marido
+chef|el chef|/tʃef/|El chef nos preparó un plato especial.|chef
+firefighter|el bombero|/bomˈbeɾo/|El bombero apagó el fuego.|bombero
+pilot|el piloto|/piˈloto/|Mi sueño es ser piloto.|piloto
+artist|el pintor|/pinˈtoɾ/|El pintor está pintando un cuadro.|pintor
+dentist|el dentista|/denˈtista/|Mañana voy al dentista.|dentista
+waiter|el camarero|/kamaˈɾeɾo/|El camarero nos trajo las bebidas.|camarero
+toothbrush|el cepillo de dientes|/θeˈpiʎo de ˈdjentes/|Necesito un cepillo de dientes nuevo.|cepillo de dientes
+scissors|las tijeras|/tiˈxeɾas/|¿Me prestas las tijeras?|tijeras
+ladder|la escalera|/eskaˈleɾa/|Él subió la escalera.|escalera
+bucket|el cubo|/ˈkuβo/|Llena el cubo de agua.|cubo
+envelope|el sobre|/ˈsoβɾe/|Mete la carta en el sobre.|sobre
+stamp|el sello|/ˈseʎo/|Necesito un sello para esta carta.|sello
+paper|el papel|/paˈpel/|¿Me das una hoja de papel?|papel
+sock|el calcetín|/kalθeˈtin/|No encuentro el otro calcetín.|calcetín
+glove|el guante|/ˈɡwante/|Ponte los guantes. Hace frío.|guantes
+scarf|la bufanda|/buˈfanda/|Ella lleva una bufanda roja.|bufanda
+carrot|la zanahoria|/θanaˈoɾja/|A los conejos les gustan las zanahorias.|zanahorias
+onion|la cebolla|/θeˈβoʎa/|Cortar cebolla me hace llorar.|cebolla
+strawberry|la fresa|/ˈfɾesa/|Estas fresas están muy dulces.|fresas
+grape|la uva|/ˈuβa/|Compré unas uvas.|uvas
+peach|el melocotón|/melokoˈton/|Este melocotón es blando y jugoso.|melocotón
+cookie|la galleta|/ɡaˈʎeta/|Hice galletas con mi hijo.|galletas
+pizza|la pizza|/ˈpitsa/|¡Pidamos una pizza!|pizza
+noodles|los fideos|/fiˈðeos/|Para comer tomo fideos.|fideos
+honey|la miel|/mjel/|Le pongo miel al té.|miel
+butter|la mantequilla|/manteˈkiʎa/|Unta mantequilla en el pan.|mantequilla
+tiger|el tigre|/ˈtiɣɾe/|El tigre tiene rayas.|tigre
+snake|la serpiente|/seɾˈpjente/|Me dan miedo las serpientes.|serpientes
+mouse|el ratón|/raˈton/|El gato persigue a un ratón.|ratón
+sheep|la oveja|/oˈβexa/|En la granja hay muchas ovejas.|ovejas
+chicken|la gallina|/ɡaˈʎina/|Las gallinas comen maíz.|gallinas
+bee|la abeja|/aˈβexa/|Hay una abeja en la flor.|abeja
+butterfly|la mariposa|/maɾiˈposa/|Una mariposa vuela en el jardín.|mariposa
+whale|la ballena|/baˈʎena/|Vimos una ballena desde el barco.|ballena
+turtle|la tortuga|/toɾˈtuɣa/|La tortuga camina muy despacio.|tortuga
+owl|el búho|/ˈbuo/|Hay un búho en el árbol.|búho
+chase|perseguir|/peɾseˈɣiɾ/|El perro persiguió la pelota.|persiguió
+fight|pelearse|/peleˈaɾse/|Mis hermanos siempre se pelean.|pelean
+sew|coser|/koˈseɾ/|Mi abuela cosió esta bolsa.|cosió
+iron|planchar|/planˈtʃaɾ/|Tengo que planchar la camisa.|planchar
+fry|freír|/fɾeˈiɾ/|Fríe los huevos en la sartén.|Fríe
+slice|cortar en rebanadas|/koɾˈtaɾ en reβaˈnaðas/|Corta el pan en rebanadas, por favor.|en rebanadas
+chew|masticar|/mastiˈkaɾ/|Mastica bien la comida.|Mastica
+swallow|tragar|/tɾaˈɣaɾ/|Traga la pastilla con agua.|Traga
+hit|golpear|/ɡolpeˈaɾ/|Él golpeó la pelota con fuerza.|golpeó
+touch|tocar|/toˈkaɾ/|No toquen los cuadros, por favor.|toquen
+bow|hacer una reverencia|/aˈθeɾ una reβeˈɾenθja/|En Japón la gente hace una reverencia al saludarse.|reverencia
+clap|aplaudir|/aplauˈðiɾ/|Al final todos aplaudieron.|aplaudieron
+jog|correr|/koˈreɾ/|Corro por el parque todas las mañanas.|Corro
+stretch|estirar|/estiˈɾaɾ/|Estira antes de correr.|Estira
+dive|tirarse|/tiˈɾaɾse/|Se tiró a la piscina.|tiró
+surf|hacer surf|/aˈθeɾ suɾf/|En verano hacemos surf.|surf
+camp|acampar|/akamˈpaɾ/|Acampamos junto al lago.|Acampamos
+hike|hacer senderismo|/aˈθeɾ sendeˈɾismo/|Hagamos senderismo por la montaña.|senderismo
+rent|alquilar|/alkiˈlaɾ/|Alquilamos un coche en Hawái.|Alquilamos
+earn|ganar|/ɡaˈnaɾ/|Ella gana dinero dando clases de piano.|gana
+cost|costar|/kosˈtaɾ/|¿Cuánto cuesta esto?|cuesta
+print|imprimir|/impɾiˈmiɾ/|Imprime esta página, por favor.|Imprime
+copy|copiar|/koˈpjaɾ/|Copia las palabras en tu cuaderno.|Copia
+type|escribir a máquina|/eskɾiˈβiɾ a ˈmakina/|Ella escribe muy rápido en el ordenador.|escribe
+search|buscar|/busˈkaɾ/|Busqué la respuesta en internet.|Busqué
+charge|cargar|/kaɾˈɣaɾ/|Tengo que cargar el móvil.|cargar
+recycle|reciclar|/reθiˈklaɾ/|Reciclamos botellas y latas.|Reciclamos
+waste|desperdiciar|/despeɾðiˈθjaɾ/|No desperdicies el agua.|desperdicies
+protect|proteger|/pɾoteˈxeɾ/|Las gafas de sol protegen los ojos.|protegen
+forgive|perdonar|/peɾðoˈnaɾ/|Perdóname, por favor.|Perdóname
+wild|salvaje|/salˈβaxe/|Vimos ciervos salvajes en el bosque.|salvajes
+sticky|pegajoso|/peɣaˈxoso/|Tengo las manos pegajosas.|pegajosas
+smooth|liso|/ˈliso/|Esta piedra es muy lisa.|lisa
+crispy|crujiente|/kɾuˈxjente/|Me gusta el pollo frito crujiente.|crujiente
+juicy|jugoso|/xuˈɣoso/|Esta sandía está jugosa.|jugosa
+raw|crudo|/ˈkɾuðo/|¿Puedes comer pescado crudo?|crudo
+ripe|maduro|/maˈðuɾo/|Estos plátanos todavía no están maduros.|maduros
+frozen|congelado|/koŋxeˈlaðo/|El lago está congelado.|congelado
+salty|salado|/saˈlaðo/|Esta sopa está demasiado salada.|salada
+bitter|amargo|/aˈmaɾɣo/|Esta medicina es amarga.|amarga
+modern|moderno|/moˈðeɾno/|Este edificio es muy moderno.|moderno
+ancient|antiguo|/anˈtiɣwo/|Visitamos un templo antiguo.|antiguo
+calm|tranquilo|/tɾaŋˈkilo/|Hoy el mar está tranquilo.|tranquilo
+serious|serio|/ˈseɾjo/|¡No pongas esa cara tan seria!|seria
+rude|maleducado|/maleðuˈkaðo/|Es de maleducados hablar con la boca llena.|maleducados
+jealous|celoso|/θeˈloso/|Mi perro se pone celoso del gato.|celoso
+wooden|de madera|/de maˈðeɾa/|Tenemos una mesa de madera.|de madera
+striped|de rayas|/de ˈrajas/|Él lleva una camisa de rayas.|de rayas
+golden|dorado|/doˈɾaðo/|En otoño los campos son dorados.|dorados
+fluffy|peludo|/peˈluðo/|¡Qué cachorro tan peludito!|peludito
+even|incluso|/iŋˈkluso/|Incluso los niños pueden hacerlo.|Incluso
+quite|bastante|/basˈtante/|Hoy hace bastante frío.|bastante
+anytime|cuando quieras|/ˈkwando ˈkjeɾas/|Llámame cuando quieras.|cuando quieras
+forever|para siempre|/ˈpaɾa ˈsjempɾe/|Recordaré este día para siempre.|para siempre
+ahead|adelante|/aðeˈlante/|Sigue adelante. Yo espero aquí.|adelante
+upside down|al revés|/al reˈβes/|El cuadro está al revés.|al revés
+immediately|enseguida|/enseˈɣiða/|Llámame enseguida, por favor.|enseguida
+definitely|sin falta|/sin ˈfalta/|Iré sin falta.|sin falta
+exactly|en punto|/en ˈpunto/|Son las tres en punto.|en punto
+luckily|por suerte|/poɾ ˈsweɾte/|Por suerte, no llovió.|Por suerte
