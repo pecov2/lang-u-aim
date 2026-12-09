@@ -352,3 +352,8 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .v-ipa{display:block;font-family:"Lucida Sans Unicode","Arial Unicode MS",sans-serif;font-size:.78rem;color:var(--sub);font-weight:400}
 @media (max-width:480px){.qz{margin:0 -10px;border-radius:18px}.qz-ans img{width:96px;height:72px}}
 .qz-word:lang(ko),.qz-word:lang(zh-CN),.qz-sent:lang(ko),.qz-sent:lang(zh-CN),.qz-aw b:lang(ko),.qz-aw b:lang(zh-CN),.qz-ae:lang(ko),.qz-ae:lang(zh-CN),.q-mw b:lang(ko),.q-mw b:lang(zh-CN){font-family:var(--sans);font-weight:700}
+.q-how{font-size:.9rem;color:var(--sub);margin:14px 0 0;line-height:1.8}
+.qz-cnt{margin:-8px 0 8px;text-align:right;font-size:.72rem;color:var(--sub)}
+.q-miss li .q-mk{font-weight:900;width:1.2em;flex:none;margin-top:12px}
+.q-miss li.g .q-mk{color:#2E8B57}.q-miss li.b .q-mk{color:#D9465B}
+#next{background:var(--ink)}
