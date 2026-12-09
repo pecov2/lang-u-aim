@@ -798,3 +798,103 @@ outdoors|en plein air|/ɑ̃ plɛ̃.n‿ɛʁ/|Nous avons déjeuné en plein air.|
 overnight|pendant la nuit|/pɑ̃.dɑ̃ la nɥi/|Il a neigé pendant la nuit.|pendant la nuit
 apart|loin l'un de l'autre|/lwɛ̃ lœ̃ də lotʁ/|Nous habitons loin l'un de l'autre.|loin l'un de l'autre
 aloud|à voix haute|/a vwa ot/|Lisez la phrase à voix haute, s'il vous plaît.|à voix haute
+elbow|le coude|/kud/|Je me suis cogné le coude contre le bureau.|coude
+tongue|la langue|/lɑ̃ɡ/|La langue du chien est rose.|langue
+toe|l'orteil|/ɔʁ.tɛj/|Je me suis fait mal à l'orteil.|orteil
+stairs|l'escalier|/ɛs.ka.lje/|Fais attention dans l'escalier.|escalier
+balcony|le balcon|/bal.kɔ̃/|J'étends le linge sur le balcon.|balcon
+carpet|le tapis|/ta.pi/|Le chat dort sur le tapis.|tapis
+vase|le vase|/vɑz/|Mets les fleurs dans le vase.|vase
+bowl|le bol|/bɔl/|Je mange un bol de riz tous les jours.|bol
+kettle|la bouilloire|/bu.jwaʁ/|L'eau de la bouilloire bout.|bouilloire
+pan|la poêle|/pwal/|Fais d'abord chauffer la poêle.|poêle
+castle|le château|/ʃɑ.to/|Nous avons visité un vieux château.|château
+tower|la tour|/tuʁ/|De la tour, on voit toute la ville.|tour
+temple|le temple|/tɑ̃pl/|Il y a beaucoup de temples à Kyoto.|temples
+factory|l'usine|/y.zin/|Mon père travaille dans une usine automobile.|usine
+farm|la ferme|/fɛʁm/|Mon oncle a une ferme.|ferme
+stadium|le stade|/stad/|Le stade était plein de monde.|stade
+desert|le désert|/de.zɛʁ/|Il pleut rarement dans le désert.|désert
+volcano|le volcan|/vɔl.kɑ̃/|Le mont Fuji est un volcan.|volcan
+pond|l'étang|/e.tɑ̃/|Il y a des poissons dans l'étang.|étang
+puddle|la flaque|/flak/|L'enfant a sauté dans la flaque.|flaque
+branch|la branche|/bʁɑ̃ʃ/|Un oiseau est posé sur la branche.|branche
+seed|la graine|/ɡʁɛn/|Nous avons semé des graines.|graines
+pancake|la crêpe|/kʁɛp/|J'ai fait des crêpes pour le petit-déjeuner.|crêpes
+curry|le curry|/ky.ʁi/|Ce curry est un peu épicé.|curry
+sushi|le sushi|/su.ʃi/|Mangeons des sushis ce soir !|sushis
+jam|la confiture|/kɔ̃.fi.tyʁ/|Je mets de la confiture de fraises sur mon pain grillé.|confiture
+cereal|les céréales|/se.ʁe.al/|Je mange des céréales avec du lait.|céréales
+pie|la tarte|/taʁt/|Ma grand-mère fait de la tarte aux pommes.|tarte
+pepper|le poivre|/pwavʁ/|Ajoute du sel et du poivre.|poivre
+goat|la chèvre|/ʃɛvʁ/|La chèvre mange de l'herbe.|chèvre
+squirrel|l'écureuil|/e.ky.ʁœj/|Un écureuil tient une noisette.|écureuil
+kangaroo|le kangourou|/kɑ̃.ɡu.ʁu/|Les kangourous vivent en Australie.|kangourous
+dolphin|le dauphin|/do.fɛ̃/|Le dauphin a sauté hors de l'eau.|dauphin
+octopus|la pieuvre|/pjœvʁ/|La pieuvre a huit bras.|pieuvre
+crab|le crabe|/kʁab/|Un crabe marche sur la plage.|crabe
+camel|le chameau|/ʃa.mo/|Nous sommes montés sur un chameau dans le désert.|chameau
+robot|le robot|/ʁɔ.bo/|Ce robot peut nettoyer le sol.|robot
+rocket|la fusée|/fy.ze/|La fusée est partie dans l'espace.|fusée
+coin|la pièce|/pjɛs/|J'ai trouvé une pièce dans la rue.|pièce
+crown|la couronne|/ku.ʁɔn/|Le roi porte une couronne en or.|couronne
+sigh|soupirer|/su.pi.ʁe/|Elle a soupiré profondément.|soupiré
+whistle|siffler|/si.fle/|Il siffle en travaillant.|siffle
+hum|fredonner|/fʁə.dɔ.ne/|Ma mère fredonne quand elle cuisine.|fredonne
+tickle|chatouiller|/ʃa.tu.je/|Arrête de me chatouiller !|chatouiller
+pinch|pincer|/pɛ̃.se/|Pince-moi. Est-ce que je rêve ?|Pince
+scratch|griffer|/ɡʁi.fe/|Le chat m'a griffé la main.|griffé
+rub|se frotter|/sə fʁɔ.te/|Ne te frotte pas les yeux.|frotte
+pat|tapoter|/ta.pɔ.te/|Il m'a tapoté l'épaule.|tapoté
+pet|caresser|/ka.ʁɛ.se/|Je peux caresser ton chien ?|caresser
+splash|éclabousser|/e.kla.bu.se/|Les enfants s'éclaboussent dans la piscine.|éclaboussent
+soak|tremper|/tʁɑ̃.pe/|J'ai été trempé par la pluie.|trempé
+sink|couler|/ku.le/|La pierre a coulé au fond.|coulé
+sail|naviguer|/na.vi.ɡe/|Nous avons navigué dans la baie.|navigué
+row|ramer|/ʁa.me/|Ramons jusqu'à l'île.|Ramons
+slip|glisser|/ɡli.se/|J'ai glissé sur la glace.|glissé
+crash|percuter|/pɛʁ.ky.te/|La voiture a percuté un arbre.|percuté
+rescue|sauver|/so.ve/|Les pompiers ont sauvé le chat.|sauvé
+explore|explorer|/ɛks.plɔ.ʁe/|Explorons l'île !|Explorons
+discover|découvrir|/de.ku.vʁiʁ/|Ils ont découvert une nouvelle étoile.|découvert
+invent|inventer|/ɛ̃.vɑ̃.te/|Qui a inventé le téléphone ?|inventé
+guide|guider|/ɡi.de/|Elle nous a guidés dans la ville.|guidés
+accept|accepter|/ak.sɛp.te/|Vous acceptez les cartes de crédit ?|acceptez
+complain|se plaindre|/sə plɛ̃dʁ/|Il se plaint toujours de la nourriture.|plaint
+argue|se disputer|/sə dis.py.te/|Mes parents ne se disputent jamais.|disputent
+joke|plaisanter|/plɛ.zɑ̃.te/|Je plaisante !|plaisante
+lie|mentir|/mɑ̃.tiʁ/|Ne me mens pas.|mens
+trust|faire confiance|/fɛʁ kɔ̃.fjɑ̃s/|Je te fais confiance.|confiance
+greet|accueillir|/a.kœ.jiʁ/|Le chien m'accueille à la porte.|accueille
+bloom|fleurir|/flœ.ʁiʁ/|Les roses fleurissent.|fleurissent
+freeze|geler|/ʒə.le/|L'eau gèle à zéro degré.|gèle
+red|rouge|/ʁuʒ/|Elle a un parapluie rouge.|rouge
+blue|bleu|/blø/|Le ciel est bleu aujourd'hui.|bleu
+green|vert|/vɛʁ/|En été, les feuilles sont vertes.|vertes
+yellow|jaune|/ʒon/|J'ai acheté un imperméable jaune.|jaune
+white|blanc|/blɑ̃/|La neige est blanche.|blanche
+black|noir|/nwaʁ/|J'ai un chat noir.|noir
+pink|rose|/ʁoz/|Les fleurs de cerisier sont roses.|roses
+purple|violet|/vjɔ.lɛ/|Les raisins sont violets.|violets
+brown|marron|/ma.ʁɔ̃/|L'ours a un pelage marron.|marron
+gray|gris|/ɡʁi/|Le ciel est gris et nuageux.|gris
+cheerful|gai|/ɡɛ/|Elle est toujours gaie.|gaie
+clumsy|maladroit|/ma.la.dʁwa/|Je suis tellement maladroit ! J'ai encore fait tomber la tasse.|maladroit
+silly|bête|/bɛt/|Ne fais pas de grimaces bêtes !|bêtes
+wise|sage|/saʒ/|Mon grand-père est un homme sage.|sage
+real|vrai|/vʁɛ/|C'est un vrai diamant ?|vrai
+shiny|brillant|/bʁi.jɑ̃/|Il a une voiture neuve toute brillante.|brillante
+rusty|rouillé|/ʁu.je/|Ce vieux vélo est rouillé.|rouillé
+muddy|plein de boue|/plɛ̃ də bu/|Tes chaussures sont pleines de boue !|pleines de boue
+bumpy|cahoteux|/ka.ɔ.tø/|Cette route est très cahoteuse.|cahoteuse
+slippery|glissant|/ɡli.sɑ̃/|Le sol est glissant.|glissant
+certainly|bien sûr|/bjɛ̃ syʁ/|Bien sûr ! Je le fais tout de suite.|Bien sûr
+clearly|clairement|/klɛʁ.mɑ̃/|Parlez clairement, s'il vous plaît.|clairement
+easily|facilement|/fa.sil.mɑ̃/|Il a résolu le puzzle facilement.|facilement
+gently|doucement|/dus.mɑ̃/|Tiens le bébé doucement.|doucement
+happily|joyeusement|/ʒwa.jøz.mɑ̃/|Les enfants jouent joyeusement.|joyeusement
+safely|sain et sauf|/sɛ̃ e sof/|Nous sommes arrivés sains et saufs.|sains et saufs
+badly|mal|/mal/|Je chante mal.|mal
+nearly|faillir|/fa.jiʁ/|J'ai failli rater le train.|failli
+secretly|en cachette|/ɑ̃ ka.ʃɛt/|Il a mangé le gâteau en cachette.|en cachette
+neatly|proprement|/pʁɔ.pʁə.mɑ̃/|Écris proprement, s'il te plaît.|proprement

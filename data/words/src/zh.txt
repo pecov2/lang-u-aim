@@ -798,3 +798,103 @@ outdoors|户外|hùwài|我们在户外吃了午饭。|户外
 overnight|一夜之间|yí yè zhī jiān|一夜之间下了雪。|一夜之间
 apart|相隔|xiānggé|我们住在两个相隔很远的城市。|相隔
 aloud|大声|dàshēng|请大声读这个句子。|大声
+elbow|胳膊肘|gēbozhǒu|我的胳膊肘撞到了桌子。|胳膊肘
+tongue|舌头|shétou|那只狗的舌头是粉红色的。|舌头
+toe|脚趾|jiǎozhǐ|我的脚趾受伤了。|脚趾
+stairs|楼梯|lóutī|走楼梯的时候小心点。|楼梯
+balcony|阳台|yángtái|我在阳台上晾衣服。|阳台
+carpet|地毯|dìtǎn|猫在地毯上睡觉。|地毯
+vase|花瓶|huāpíng|把花插在花瓶里。|花瓶
+bowl|碗|wǎn|我每天吃一碗米饭。|碗
+kettle|水壶|shuǐhú|水壶里的水开了。|水壶
+pan|平底锅|píngdǐguō|先把平底锅烧热。|平底锅
+castle|城堡|chéngbǎo|我们参观了一座古老的城堡。|城堡
+tower|塔|tǎ|从塔上可以看到整座城市。|塔
+temple|寺庙|sìmiào|京都有很多寺庙。|寺庙
+factory|工厂|gōngchǎng|我爸爸在汽车工厂工作。|工厂
+farm|农场|nóngchǎng|我叔叔有一个农场。|农场
+stadium|体育场|tǐyùchǎng|体育场里坐满了人。|体育场
+desert|沙漠|shāmò|沙漠里很少下雨。|沙漠
+volcano|火山|huǒshān|富士山是一座火山。|火山
+pond|池塘|chítáng|池塘里有鱼。|池塘
+puddle|水坑|shuǐkēng|孩子跳进了水坑。|水坑
+branch|树枝|shùzhī|树枝上停着一只鸟。|树枝
+seed|种子|zhǒngzi|我们种下了一些种子。|种子
+pancake|松饼|sōngbǐng|我早饭做了松饼。|松饼
+curry|咖喱|gālí|这个咖喱有点辣。|咖喱
+sushi|寿司|shòusī|我们今晚吃寿司吧！|寿司
+jam|果酱|guǒjiàng|我在吐司上抹草莓果酱。|果酱
+cereal|麦片|màipiàn|我用牛奶泡麦片吃。|麦片
+pie|派|pài|我奶奶会烤苹果派。|派
+pepper|胡椒|hújiāo|加点盐和胡椒。|胡椒
+goat|山羊|shānyáng|山羊在吃草。|山羊
+squirrel|松鼠|sōngshǔ|一只松鼠抱着坚果。|松鼠
+kangaroo|袋鼠|dàishǔ|袋鼠生活在澳大利亚。|袋鼠
+dolphin|海豚|hǎitún|海豚跳出了水面。|海豚
+octopus|章鱼|zhāngyú|章鱼有八条腿。|章鱼
+crab|螃蟹|pángxiè|一只螃蟹在沙滩上走。|螃蟹
+camel|骆驼|luòtuo|我们在沙漠里骑了骆驼。|骆驼
+robot|机器人|jīqìrén|这个机器人会扫地。|机器人
+rocket|火箭|huǒjiàn|火箭飞向了太空。|火箭
+coin|硬币|yìngbì|我在路上捡到了一枚硬币。|硬币
+crown|王冠|wángguān|国王戴着金王冠。|王冠
+sigh|叹气|tànqì|她深深地叹了一口气。|叹了一口气
+whistle|吹口哨|chuī kǒushào|他一边工作一边吹口哨。|吹口哨
+hum|哼歌|hēng gē|我妈妈做饭的时候会哼歌。|哼歌
+tickle|挠痒痒|náo yǎngyang|别挠我痒痒！|挠我痒痒
+pinch|掐|qiā|掐我一下，这是梦吗？|掐
+scratch|抓|zhuā|猫抓了我的手。|抓
+rub|揉|róu|别揉眼睛。|揉
+pat|拍|pāi|他拍了拍我的肩膀。|拍了拍
+pet|摸|mō|我可以摸摸你的狗吗？|摸摸
+splash|玩水|wán shuǐ|孩子们在泳池里玩水。|玩水
+soak|淋湿|línshī|我被雨淋湿了。|淋湿
+sink|沉|chén|石头沉到了底。|沉
+sail|航行|hángxíng|我们驾着帆船航行过海湾。|航行
+row|划船|huá chuán|我们划船去那个岛吧。|划船
+slip|滑倒|huádǎo|我在冰上滑倒了。|滑倒
+crash|撞|zhuàng|汽车撞到了树上。|撞
+rescue|救|jiù|消防员救出了那只猫。|救
+explore|探险|tànxiǎn|我们去岛上探险吧！|探险
+discover|发现|fāxiàn|他们发现了一颗新星。|发现
+invent|发明|fāmíng|电话是谁发明的？|发明
+guide|带领|dàilǐng|她带领我们参观了城市。|带领
+accept|收|shōu|你们收信用卡吗？|收
+complain|抱怨|bàoyuàn|他总是抱怨饭菜。|抱怨
+argue|争吵|zhēngchǎo|我父母从来不争吵。|争吵
+joke|开玩笑|kāi wánxiào|我只是开玩笑！|开玩笑
+lie|说谎|shuōhuǎng|别对我说谎。|说谎
+trust|信任|xìnrèn|我信任你。|信任
+greet|迎接|yíngjiē|狗在门口迎接我。|迎接
+bloom|开|kāi|玫瑰花开了。|开
+freeze|结冰|jiébīng|水在零度时结冰。|结冰
+red|红|hóng|她有一把红伞。|红
+blue|蓝|lán|今天天空很蓝。|蓝
+green|绿|lǜ|夏天叶子是绿的。|绿
+yellow|黄色|huángsè|我买了一件黄色的雨衣。|黄色
+white|白|bái|雪是白的。|白
+black|黑|hēi|我养了一只黑猫。|黑
+pink|粉红色|fěnhóngsè|樱花是粉红色的。|粉红色
+purple|紫色|zǐsè|葡萄是紫色的。|紫色
+brown|棕色|zōngsè|那只熊的毛是棕色的。|棕色
+gray|灰|huī|天空灰蒙蒙的。|灰
+cheerful|开朗|kāilǎng|她总是很开朗。|开朗
+clumsy|笨手笨脚|bèn shǒu bèn jiǎo|我真是笨手笨脚，又把杯子摔了。|笨手笨脚
+silly|傻|shǎ|别做傻乎乎的鬼脸！|傻
+wise|有智慧|yǒu zhìhuì|我爷爷是个有智慧的人。|有智慧
+real|真|zhēn|这是真钻石吗？|真
+shiny|闪亮|shǎnliàng|他有一辆闪亮的新车。|闪亮
+rusty|生锈|shēngxiù|这辆旧自行车生锈了。|生锈
+muddy|满是泥|mǎn shì ní|你的鞋上满是泥！|满是泥
+bumpy|坑坑洼洼|kēngkēngwāwā|这条路坑坑洼洼的。|坑坑洼洼
+slippery|滑|huá|地板很滑。|滑
+certainly|当然|dāngrán|当然！我马上去做。|当然
+clearly|清楚|qīngchu|请说清楚。|清楚
+easily|轻松|qīngsōng|他轻松地解开了拼图。|轻松
+gently|轻轻|qīngqīng|轻轻地抱着宝宝。|轻轻
+happily|开心|kāixīn|孩子们玩得很开心。|开心
+safely|平安|píng'ān|我们平安到达了。|平安
+badly|不好|bù hǎo|我唱歌唱得不好。|不好
+nearly|差点儿|chàdiǎnr|我差点儿没赶上火车。|差点儿
+secretly|偷偷|tōutōu|他偷偷吃了蛋糕。|偷偷
+neatly|工整|gōngzhěng|请写得工整一点。|工整

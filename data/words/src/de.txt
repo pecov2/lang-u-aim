@@ -798,3 +798,103 @@ outdoors|draußen|/ˈdʁaʊ̯sn̩/|Wir haben draußen zu Mittag gegessen.|drauß
 overnight|über Nacht|/ˈyːbɐ naxt/|Über Nacht hat es geschneit.|Über Nacht
 apart|weit voneinander|/vaɪ̯t fɔnʔaɪ̯ˈnandɐ/|Wir wohnen weit voneinander entfernt.|weit voneinander
 aloud|laut|/laʊ̯t/|Lies den Satz bitte laut vor.|laut
+elbow|der Ellbogen|/ˈɛlboːɡn̩/|Ich habe mir den Ellbogen am Tisch gestoßen.|Ellbogen
+tongue|die Zunge|/ˈt͡sʊŋə/|Die Zunge des Hundes ist rosa.|Zunge
+toe|der Zeh|/t͡seː/|Ich habe mir den Zeh verletzt.|Zeh
+stairs|die Treppe|/ˈtʁɛpə/|Sei vorsichtig auf der Treppe.|Treppe
+balcony|der Balkon|/balˈkɔŋ/|Ich hänge die Wäsche auf dem Balkon auf.|Balkon
+carpet|der Teppich|/ˈtɛpɪç/|Die Katze schläft auf dem Teppich.|Teppich
+vase|die Vase|/ˈvaːzə/|Stell die Blumen in die Vase.|Vase
+bowl|die Schüssel|/ˈʃʏsl̩/|Ich esse jeden Tag eine Schüssel Reis.|Schüssel
+kettle|der Wasserkocher|/ˈvasɐˌkɔxɐ/|Der Wasserkocher kocht.|Wasserkocher
+pan|die Pfanne|/ˈp͡fanə/|Mach zuerst die Pfanne heiß.|Pfanne
+castle|das Schloss|/ʃlɔs/|Wir haben ein altes Schloss besucht.|Schloss
+tower|der Turm|/tʊʁm/|Vom Turm aus sieht man die ganze Stadt.|Turm
+temple|der Tempel|/ˈtɛmpl̩/|In Kyoto gibt es viele Tempel.|Tempel
+factory|die Fabrik|/faˈbʁiːk/|Mein Vater arbeitet in einer Autofabrik.|Autofabrik
+farm|der Bauernhof|/ˈbaʊ̯ɐnˌhoːf/|Mein Onkel hat einen Bauernhof.|Bauernhof
+stadium|das Stadion|/ˈʃtaːdi̯ɔn/|Das Stadion war voller Menschen.|Stadion
+desert|die Wüste|/ˈvyːstə/|In der Wüste regnet es selten.|Wüste
+volcano|der Vulkan|/vʊlˈkaːn/|Der Fuji ist ein Vulkan.|Vulkan
+pond|der Teich|/taɪ̯ç/|Im Teich sind Fische.|Teich
+puddle|die Pfütze|/ˈp͡fʏt͡sə/|Das Kind ist in die Pfütze gesprungen.|Pfütze
+branch|der Ast|/ast/|Auf dem Ast sitzt ein Vogel.|Ast
+seed|der Samen|/ˈzaːmən/|Wir haben Samen gesät.|Samen
+pancake|der Pfannkuchen|/ˈp͡fanˌkuːxn̩/|Ich habe Pfannkuchen zum Frühstück gemacht.|Pfannkuchen
+curry|das Curry|/ˈkœʁi/|Dieses Curry ist ein bisschen scharf.|Curry
+sushi|das Sushi|/ˈzuːʃi/|Lass uns heute Abend Sushi essen!|Sushi
+jam|die Marmelade|/maʁməˈlaːdə/|Ich streiche Erdbeermarmelade auf meinen Toast.|Erdbeermarmelade
+cereal|das Müsli|/ˈmyːsli/|Ich esse Müsli mit Milch.|Müsli
+pie|der Kuchen|/ˈkuːxn̩/|Meine Oma backt Apfelkuchen.|Apfelkuchen
+pepper|der Pfeffer|/ˈp͡fɛfɐ/|Gib Salz und Pfeffer dazu.|Pfeffer
+goat|die Ziege|/ˈt͡siːɡə/|Die Ziege frisst Gras.|Ziege
+squirrel|das Eichhörnchen|/ˈaɪ̯çˌhœʁnçən/|Ein Eichhörnchen hält eine Nuss.|Eichhörnchen
+kangaroo|das Känguru|/ˈkɛŋɡuʁu/|Kängurus leben in Australien.|Kängurus
+dolphin|der Delfin|/dɛlˈfiːn/|Der Delfin ist aus dem Wasser gesprungen.|Delfin
+octopus|der Tintenfisch|/ˈtɪntn̩ˌfɪʃ/|Ein Tintenfisch hat acht Arme.|Tintenfisch
+crab|die Krabbe|/ˈkʁabə/|Eine Krabbe läuft über den Strand.|Krabbe
+camel|das Kamel|/kaˈmeːl/|In der Wüste sind wir auf einem Kamel geritten.|Kamel
+robot|der Roboter|/ˈʁɔbɔtɐ/|Dieser Roboter kann den Boden putzen.|Roboter
+rocket|die Rakete|/ʁaˈkeːtə/|Die Rakete ist ins All geflogen.|Rakete
+coin|die Münze|/ˈmʏnt͡sə/|Ich habe auf der Straße eine Münze gefunden.|Münze
+crown|die Krone|/ˈkʁoːnə/|Der König trägt eine goldene Krone.|Krone
+sigh|seufzen|/ˈzɔɪ̯ft͡sn̩/|Sie seufzte tief.|seufzte
+whistle|pfeifen|/ˈp͡faɪ̯fn̩/|Er pfeift bei der Arbeit.|pfeift
+hum|summen|/ˈzʊmən/|Meine Mutter summt beim Kochen.|summt
+tickle|kitzeln|/ˈkɪt͡sl̩n/|Hör auf, mich zu kitzeln!|kitzeln
+pinch|kneifen|/ˈknaɪ̯fn̩/|Kneif mich mal. Ist das ein Traum?|Kneif
+scratch|kratzen|/ˈkʁat͡sn̩/|Die Katze hat mich an der Hand gekratzt.|gekratzt
+rub|reiben|/ˈʁaɪ̯bn̩/|Reib dir nicht die Augen.|Reib
+pat|klopfen|/ˈklɔp͡fn̩/|Er hat mir auf die Schulter geklopft.|geklopft
+pet|streicheln|/ˈʃtʁaɪ̯çl̩n/|Darf ich deinen Hund streicheln?|streicheln
+splash|planschen|/ˈplanʃn̩/|Die Kinder planschen im Pool.|planschen
+soak|klatschnass werden|/ˈklat͡ʃnas/|Ich bin im Regen klatschnass geworden.|klatschnass
+sink|sinken|/ˈzɪŋkn̩/|Der Stein ist auf den Grund gesunken.|gesunken
+sail|segeln|/ˈzeːɡl̩n/|Wir sind über die Bucht gesegelt.|gesegelt
+row|rudern|/ˈʁuːdɐn/|Lass uns zur Insel rudern.|rudern
+slip|ausrutschen|/ˈaʊ̯sʁʊt͡ʃn̩/|Ich bin auf dem Eis ausgerutscht.|ausgerutscht
+crash|prallen|/ˈpʁalən/|Das Auto ist gegen einen Baum geprallt.|geprallt
+rescue|retten|/ˈʁɛtn̩/|Die Feuerwehrleute haben die Katze gerettet.|gerettet
+explore|erkunden|/ɛɐ̯ˈkʊndn̩/|Lass uns die Insel erkunden!|erkunden
+discover|entdecken|/ɛntˈdɛkn̩/|Sie haben einen neuen Stern entdeckt.|entdeckt
+invent|erfinden|/ɛɐ̯ˈfɪndn̩/|Wer hat das Telefon erfunden?|erfunden
+guide|führen|/ˈfyːʁən/|Sie hat uns durch die Stadt geführt.|geführt
+accept|nehmen|/ˈneːmən/|Nehmen Sie Kreditkarten?|Nehmen
+complain|sich beschweren|/bəˈʃveːʁən/|Er beschwert sich immer über das Essen.|beschwert
+argue|streiten|/ˈʃtʁaɪ̯tn̩/|Meine Eltern streiten sich nie.|streiten
+joke|Spaß machen|/ʃpaːs ˈmaxn̩/|Ich mache nur Spaß!|Spaß
+lie|lügen|/ˈlyːɡn̩/|Lüg mich nicht an.|Lüg
+trust|vertrauen|/fɛɐ̯ˈtʁaʊ̯ən/|Ich vertraue dir.|vertraue
+greet|begrüßen|/bəˈɡʁyːsn̩/|Der Hund begrüßt mich an der Tür.|begrüßt
+bloom|blühen|/ˈblyːən/|Die Rosen blühen.|blühen
+freeze|gefrieren|/ɡəˈfʁiːʁən/|Wasser gefriert bei null Grad.|gefriert
+red|rot|/ʁoːt/|Sie hat einen roten Regenschirm.|roten
+blue|blau|/blaʊ̯/|Der Himmel ist heute blau.|blau
+green|grün|/ɡʁyːn/|Im Sommer sind die Blätter grün.|grün
+yellow|gelb|/ɡɛlp/|Ich habe eine gelbe Regenjacke gekauft.|gelbe
+white|weiß|/vaɪ̯s/|Der Schnee ist weiß.|weiß
+black|schwarz|/ʃvaʁt͡s/|Ich habe eine schwarze Katze.|schwarze
+pink|rosa|/ˈʁoːza/|Die Kirschblüten sind rosa.|rosa
+purple|lila|/ˈliːla/|Weintrauben sind lila.|lila
+brown|braun|/bʁaʊ̯n/|Der Bär hat braunes Fell.|braunes
+gray|grau|/ɡʁaʊ̯/|Der Himmel ist grau und bewölkt.|grau
+cheerful|fröhlich|/ˈfʁøːlɪç/|Sie ist immer fröhlich.|fröhlich
+clumsy|ungeschickt|/ˈʊnɡəʃɪkt/|Ich bin so ungeschickt! Mir ist schon wieder die Tasse runtergefallen.|ungeschickt
+silly|albern|/ˈalbɐn/|Mach keine albernen Grimassen!|albernen
+wise|weise|/ˈvaɪ̯zə/|Mein Großvater ist ein weiser Mann.|weiser
+real|echt|/ɛçt/|Ist das ein echter Diamant?|echter
+shiny|glänzend|/ˈɡlɛnt͡sn̩t/|Er hat ein glänzendes neues Auto.|glänzendes
+rusty|rostig|/ˈʁɔstɪç/|Dieses alte Fahrrad ist rostig.|rostig
+muddy|schlammig|/ˈʃlamɪç/|Deine Schuhe sind ganz schlammig!|schlammig
+bumpy|holprig|/ˈhɔlpʁɪç/|Diese Straße ist sehr holprig.|holprig
+slippery|rutschig|/ˈʁʊt͡ʃɪç/|Der Boden ist rutschig.|rutschig
+certainly|selbstverständlich|/ˈzɛlpstfɛɐ̯ʃtɛntlɪç/|Selbstverständlich! Ich mache es sofort.|Selbstverständlich
+clearly|deutlich|/ˈdɔɪ̯tlɪç/|Sprich bitte deutlich.|deutlich
+easily|leicht|/laɪ̯çt/|Er hat das Rätsel leicht gelöst.|leicht
+gently|sanft|/zanft/|Halte das Baby sanft.|sanft
+happily|fröhlich|/ˈfʁøːlɪç/|Die Kinder spielen fröhlich.|fröhlich
+safely|sicher|/ˈzɪçɐ/|Wir sind sicher angekommen.|sicher
+badly|schlecht|/ʃlɛçt/|Ich singe schlecht.|schlecht
+nearly|beinahe|/ˈbaɪ̯naːə/|Ich hätte beinahe den Zug verpasst.|beinahe
+secretly|heimlich|/ˈhaɪ̯mlɪç/|Er hat heimlich den Kuchen gegessen.|heimlich
+neatly|ordentlich|/ˈɔʁdn̩tlɪç/|Schreib bitte ordentlich.|ordentlich

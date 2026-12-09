@@ -798,3 +798,103 @@ outdoors|all'aperto|/allaˈpɛrto/|Abbiamo pranzato all'aperto.|all'aperto
 overnight|durante la notte|/duˈrante la ˈnɔtte/|Durante la notte ha nevicato.|Durante la notte
 apart|lontano|/lonˈtaːno/|Abitiamo lontano l'uno dall'altro.|lontano
 aloud|ad alta voce|/ad ˈalta ˈvoːtʃe/|Leggi la frase ad alta voce, per favore.|ad alta voce
+elbow|il gomito|/ˈɡoːmito/|Ho sbattuto il gomito contro la scrivania.|gomito
+tongue|la lingua|/ˈliŋɡwa/|La lingua del cane è rosa.|lingua
+toe|il dito del piede|/ˈdiːto del ˈpjɛːde/|Mi sono fatto male al dito del piede.|dito del piede
+stairs|le scale|/ˈskaːle/|Attento sulle scale.|scale
+balcony|il balcone|/balˈkoːne/|Stendo il bucato sul balcone.|balcone
+carpet|il tappeto|/tapˈpeːto/|Il gatto dorme sul tappeto.|tappeto
+vase|il vaso|/ˈvaːzo/|Metti i fiori nel vaso.|vaso
+bowl|la ciotola|/ˈtʃɔːtola/|Ogni giorno mangio una ciotola di riso.|ciotola
+kettle|il bollitore|/bolliˈtoːre/|L'acqua nel bollitore sta bollendo.|bollitore
+pan|la padella|/paˈdɛlla/|Prima scalda la padella.|padella
+castle|il castello|/kasˈtɛllo/|Abbiamo visitato un vecchio castello.|castello
+tower|la torre|/ˈtorre/|Dalla torre si vede tutta la città.|torre
+temple|il tempio|/ˈtɛmpjo/|A Kyoto ci sono molti templi.|templi
+factory|la fabbrica|/ˈfabbrika/|Mio padre lavora in una fabbrica di automobili.|fabbrica
+farm|la fattoria|/fattoˈriːa/|Mio zio ha una fattoria.|fattoria
+stadium|lo stadio|/ˈstaːdjo/|Lo stadio era pieno di gente.|stadio
+desert|il deserto|/deˈzɛrto/|Nel deserto piove raramente.|deserto
+volcano|il vulcano|/vulˈkaːno/|Il monte Fuji è un vulcano.|vulcano
+pond|lo stagno|/ˈstaɲɲo/|Nello stagno ci sono dei pesci.|stagno
+puddle|la pozzanghera|/potˈtsaŋɡera/|Il bambino è saltato nella pozzanghera.|pozzanghera
+branch|il ramo|/ˈraːmo/|C'è un uccello sul ramo.|ramo
+seed|il seme|/ˈseːme/|Abbiamo piantato dei semi.|semi
+pancake|il pancake|/ˈpɛnkejk/|Ho fatto i pancake per colazione.|pancake
+curry|il curry|/ˈkarri/|Questo curry è un po' piccante.|curry
+sushi|il sushi|/ˈsuʃʃi/|Stasera mangiamo sushi!|sushi
+jam|la marmellata|/marmelˈlaːta/|Metto la marmellata di fragole sul pane tostato.|marmellata
+cereal|i cereali|/tʃereˈaːli/|Mangio i cereali con il latte.|cereali
+pie|la torta|/ˈtorta/|Mia nonna fa la torta di mele.|torta
+pepper|il pepe|/ˈpeːpe/|Aggiungi sale e pepe.|pepe
+goat|la capra|/ˈkaːpra/|La capra mangia l'erba.|capra
+squirrel|lo scoiattolo|/skoˈjattolo/|Uno scoiattolo tiene una noce.|scoiattolo
+kangaroo|il canguro|/kanˈɡuːro/|I canguri vivono in Australia.|canguri
+dolphin|il delfino|/delˈfiːno/|Il delfino è saltato fuori dall'acqua.|delfino
+octopus|il polpo|/ˈpolpo/|Il polpo ha otto tentacoli.|polpo
+crab|il granchio|/ˈɡraŋkjo/|Un granchio cammina sulla spiaggia.|granchio
+camel|il cammello|/kamˈmɛllo/|Nel deserto siamo andati in cammello.|cammello
+robot|il robot|/roˈbɔt/|Questo robot sa pulire il pavimento.|robot
+rocket|il razzo|/ˈraddzo/|Il razzo è volato nello spazio.|razzo
+coin|la moneta|/moˈneːta/|Ho trovato una moneta per strada.|moneta
+crown|la corona|/koˈroːna/|Il re porta una corona d'oro.|corona
+sigh|sospirare|/sospiˈraːre/|Lei ha sospirato profondamente.|sospirato
+whistle|fischiettare|/fiskjetˈtaːre/|Lui fischietta mentre lavora.|fischietta
+hum|canticchiare|/kantikˈkjaːre/|Mia madre canticchia quando cucina.|canticchia
+tickle|fare il solletico|/ˈfaːre il solˈlɛːtiko/|Smettila di farmi il solletico!|solletico
+pinch|pizzicare|/pittsiˈkaːre/|Pizzicami. È un sogno?|Pizzicami
+scratch|graffiare|/ɡrafˈfjaːre/|Il gatto mi ha graffiato la mano.|graffiato
+rub|strofinarsi|/strofiˈnarsi/|Non strofinarti gli occhi.|strofinarti
+pat|dare una pacca|/ˈdaːre una ˈpakka/|Mi ha dato una pacca sulla spalla.|pacca
+pet|accarezzare|/akkaretˈtsaːre/|Posso accarezzare il tuo cane?|accarezzare
+splash|sguazzare|/zɡwatˈtsaːre/|I bambini sguazzano in piscina.|sguazzano
+soak|bagnarsi fradicio|/baɲˈɲarsi ˈfraːditʃo/|Mi sono bagnato fradicio sotto la pioggia.|fradicio
+sink|affondare|/affonˈdaːre/|La pietra è affondata fino al fondo.|affondata
+sail|veleggiare|/veledˈdʒaːre/|Abbiamo attraversato la baia in barca a vela.|barca a vela
+row|remare|/reˈmaːre/|Remiamo fino all'isola.|Remiamo
+slip|scivolare|/ʃivoˈlaːre/|Sono scivolato sul ghiaccio.|scivolato
+crash|schiantarsi|/skjanˈtarsi/|La macchina si è schiantata contro un albero.|schiantata
+rescue|salvare|/salˈvaːre/|I vigili del fuoco hanno salvato il gatto.|salvato
+explore|esplorare|/esploˈraːre/|Esploriamo l'isola!|Esploriamo
+discover|scoprire|/skoˈpriːre/|Hanno scoperto una nuova stella.|scoperto
+invent|inventare|/invenˈtaːre/|Chi ha inventato il telefono?|inventato
+guide|guidare|/ɡwiˈdaːre/|Lei ci ha guidato per la città.|guidato
+accept|accettare|/attʃetˈtaːre/|Accettate carte di credito?|Accettate
+complain|lamentarsi|/lamenˈtarsi/|Si lamenta sempre del cibo.|lamenta
+argue|litigare|/litiˈɡaːre/|I miei genitori non litigano mai.|litigano
+joke|scherzare|/skerˈtsaːre/|Sto solo scherzando!|scherzando
+lie|mentire|/menˈtiːre/|Non mentirmi.|mentirmi
+trust|fidarsi|/fiˈdarsi/|Mi fido di te.|fido
+greet|accogliere|/akˈkɔʎʎere/|Il cane mi accoglie alla porta.|accoglie
+bloom|fiorire|/fjoˈriːre/|Le rose stanno fiorendo.|fiorendo
+freeze|ghiacciare|/ɡjatˈtʃaːre/|L'acqua ghiaccia a zero gradi.|ghiaccia
+red|rosso|/ˈrosso/|Lei ha un ombrello rosso.|rosso
+blue|blu|/blu/|Oggi il cielo è blu.|blu
+green|verde|/ˈverde/|D'estate le foglie sono verdi.|verdi
+yellow|giallo|/ˈdʒallo/|Ho comprato un impermeabile giallo.|giallo
+white|bianco|/ˈbjaŋko/|La neve è bianca.|bianca
+black|nero|/ˈneːro/|Ho un gatto nero.|nero
+pink|rosa|/ˈrɔːza/|I fiori di ciliegio sono rosa.|rosa
+purple|viola|/ˈvjɔːla/|L'uva è viola.|viola
+brown|marrone|/marˈroːne/|L'orso ha il pelo marrone.|marrone
+gray|grigio|/ˈɡriːdʒo/|Il cielo è grigio e nuvoloso.|grigio
+cheerful|allegro|/alˈleːɡro/|Lei è sempre allegra.|allegra
+clumsy|imbranato|/imbraˈnaːto/|Che imbranato che sono! Mi è caduta di nuovo la tazza.|imbranato
+silly|buffo|/ˈbuffo/|Non fare facce buffe!|buffe
+wise|saggio|/ˈsaddʒo/|Mio nonno è un uomo saggio.|saggio
+real|vero|/ˈveːro/|È un diamante vero?|vero
+shiny|lucido|/ˈluːtʃido/|Ha una macchina nuova tutta lucida.|lucida
+rusty|arrugginito|/arruddʒiˈniːto/|Questa vecchia bici è arrugginita.|arrugginita
+muddy|infangato|/infaŋˈɡaːto/|Hai le scarpe tutte infangate!|infangate
+bumpy|accidentato|/attʃidenˈtaːto/|Questa strada è molto accidentata.|accidentata
+slippery|scivoloso|/ʃivoˈloːzo/|Il pavimento è scivoloso.|scivoloso
+certainly|certo|/ˈtʃɛrto/|Certo! Lo faccio subito.|Certo
+clearly|chiaramente|/kjaraˈmente/|Parla chiaramente, per favore.|chiaramente
+easily|facilmente|/fatʃilˈmente/|Ha risolto il puzzle facilmente.|facilmente
+gently|delicatamente|/delikataˈmente/|Tieni il bambino delicatamente.|delicatamente
+happily|allegramente|/alleɡraˈmente/|I bambini giocano allegramente.|allegramente
+safely|sano e salvo|/ˈsaːno e ˈsalvo/|Siamo arrivati sani e salvi.|sani e salvi
+badly|male|/ˈmaːle/|Canto male.|male
+nearly|per poco|/per ˈpɔːko/|Per poco non perdevo il treno.|Per poco
+secretly|di nascosto|/di nasˈkosto/|Ha mangiato la torta di nascosto.|di nascosto
+neatly|in modo ordinato|/in ˈmɔːdo ordiˈnaːto/|Scrivi in modo ordinato, per favore.|ordinato

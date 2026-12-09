@@ -798,3 +798,103 @@ outdoors|al aire libre|/al ˈajɾe ˈliβɾe/|Comimos al aire libre.|al aire lib
 overnight|durante la noche|/duˈɾante la ˈnotʃe/|Nevó durante la noche.|durante la noche
 apart|lejos|/ˈlexos/|Vivimos muy lejos el uno del otro.|lejos
 aloud|en voz alta|/en βoθ ˈalta/|Lee la frase en voz alta, por favor.|en voz alta
+elbow|el codo|/ˈkoðo/|Me di un golpe en el codo con la mesa.|codo
+tongue|la lengua|/ˈleŋɡwa/|La lengua del perro es rosa.|lengua
+toe|el dedo del pie|/ˈdeðo del pje/|Me hice daño en el dedo del pie.|dedo del pie
+stairs|la escalera|/eskaˈleɾa/|Ten cuidado en la escalera.|escalera
+balcony|el balcón|/balˈkon/|Tiendo la ropa en el balcón.|balcón
+carpet|la alfombra|/alˈfombɾa/|El gato duerme en la alfombra.|alfombra
+vase|el jarrón|/xaˈron/|Pon las flores en el jarrón.|jarrón
+bowl|el cuenco|/ˈkweŋko/|Como un cuenco de arroz todos los días.|cuenco
+kettle|el hervidor|/eɾβiˈðoɾ/|El agua del hervidor está hirviendo.|hervidor
+pan|la sartén|/saɾˈten/|Primero calienta la sartén.|sartén
+castle|el castillo|/kasˈtiʎo/|Visitamos un castillo antiguo.|castillo
+tower|la torre|/ˈtore/|Desde la torre se ve toda la ciudad.|torre
+temple|el templo|/ˈtemplo/|En Kioto hay muchos templos.|templos
+factory|la fábrica|/ˈfaβɾika/|Mi padre trabaja en una fábrica de coches.|fábrica
+farm|la granja|/ˈɡɾaŋxa/|Mi tío tiene una granja.|granja
+stadium|el estadio|/esˈtaðjo/|El estadio estaba lleno de gente.|estadio
+desert|el desierto|/deˈsjeɾto/|En el desierto casi nunca llueve.|desierto
+volcano|el volcán|/bolˈkan/|El monte Fuji es un volcán.|volcán
+pond|el estanque|/esˈtaŋke/|Hay peces en el estanque.|estanque
+puddle|el charco|/ˈtʃaɾko/|El niño saltó al charco.|charco
+branch|la rama|/ˈrama/|Hay un pájaro en la rama.|rama
+seed|la semilla|/seˈmiʎa/|Sembramos unas semillas.|semillas
+pancake|la tortita|/toɾˈtita/|Hice tortitas para desayunar.|tortitas
+curry|el curry|/ˈkuri/|Este curry pica un poco.|curry
+sushi|el sushi|/ˈsuʃi/|¡Comamos sushi esta noche!|sushi
+jam|la mermelada|/meɾmeˈlaða/|Le pongo mermelada de fresa a la tostada.|mermelada
+cereal|los cereales|/θeɾeˈales/|Como cereales con leche.|cereales
+pie|la tarta|/ˈtaɾta/|Mi abuela hace tarta de manzana.|tarta
+pepper|la pimienta|/piˈmjenta/|Añade sal y pimienta.|pimienta
+goat|la cabra|/ˈkaβɾa/|La cabra está comiendo hierba.|cabra
+squirrel|la ardilla|/aɾˈðiʎa/|Una ardilla tiene una nuez.|ardilla
+kangaroo|el canguro|/kaŋˈɡuɾo/|Los canguros viven en Australia.|canguros
+dolphin|el delfín|/delˈfin/|El delfín saltó fuera del agua.|delfín
+octopus|el pulpo|/ˈpulpo/|El pulpo tiene ocho brazos.|pulpo
+crab|el cangrejo|/kaŋˈɡɾexo/|Un cangrejo camina por la playa.|cangrejo
+camel|el camello|/kaˈmeʎo/|Montamos en camello en el desierto.|camello
+robot|el robot|/roˈβot/|Este robot puede limpiar el suelo.|robot
+rocket|el cohete|/koˈete/|El cohete voló al espacio.|cohete
+coin|la moneda|/moˈneða/|Encontré una moneda en la calle.|moneda
+crown|la corona|/koˈɾona/|El rey lleva una corona de oro.|corona
+sigh|suspirar|/suspiˈɾaɾ/|Ella suspiró profundamente.|suspiró
+whistle|silbar|/silˈβaɾ/|Él silba mientras trabaja.|silba
+hum|tararear|/taɾaɾeˈaɾ/|Mi madre tararea cuando cocina.|tararea
+tickle|hacer cosquillas|/aˈθeɾ kosˈkiʎas/|¡No me hagas cosquillas!|cosquillas
+pinch|pellizcar|/peʎiθˈkaɾ/|Pellízcame. ¿Es un sueño?|Pellízcame
+scratch|arañar|/aɾaˈɲaɾ/|El gato me arañó la mano.|arañó
+rub|frotarse|/fɾoˈtaɾse/|No te frotes los ojos.|frotes
+pat|dar palmaditas|/daɾ palmaˈðitas/|Me dio una palmadita en el hombro.|palmadita
+pet|acariciar|/akaɾiˈθjaɾ/|¿Puedo acariciar a tu perro?|acariciar
+splash|chapotear|/tʃapoteˈaɾ/|Los niños chapotean en la piscina.|chapotean
+soak|empaparse|/empaˈpaɾse/|Me empapé con la lluvia.|empapé
+sink|hundirse|/unˈdiɾse/|La piedra se hundió hasta el fondo.|hundió
+sail|navegar|/naβeˈɣaɾ/|Cruzamos la bahía navegando.|navegando
+row|remar|/reˈmaɾ/|Rememos hasta la isla.|Rememos
+slip|resbalarse|/resβaˈlaɾse/|Me resbalé en el hielo.|resbalé
+crash|chocar|/tʃoˈkaɾ/|El coche chocó contra un árbol.|chocó
+rescue|rescatar|/reskaˈtaɾ/|Los bomberos rescataron al gato.|rescataron
+explore|explorar|/eksploˈɾaɾ/|¡Exploremos la isla!|Exploremos
+discover|descubrir|/deskuˈβɾiɾ/|Descubrieron una estrella nueva.|Descubrieron
+invent|inventar|/imbenˈtaɾ/|¿Quién inventó el teléfono?|inventó
+guide|guiar|/ɡiˈaɾ/|Ella nos guió por la ciudad.|guió
+accept|aceptar|/aθepˈtaɾ/|¿Aceptan tarjetas de crédito?|Aceptan
+complain|quejarse|/keˈxaɾse/|Él siempre se queja de la comida.|queja
+argue|discutir|/diskuˈtiɾ/|Mis padres nunca discuten.|discuten
+joke|bromear|/bɾomeˈaɾ/|¡Solo estoy bromeando!|bromeando
+lie|mentir|/menˈtiɾ/|No me mientas.|mientas
+trust|confiar|/komˈfjaɾ/|Confío en ti.|Confío
+greet|recibir|/reθiˈβiɾ/|El perro me recibe en la puerta.|recibe
+bloom|florecer|/floɾeˈθeɾ/|Las rosas están floreciendo.|floreciendo
+freeze|congelarse|/koŋxeˈlaɾse/|El agua se congela a cero grados.|congela
+red|rojo|/ˈroxo/|Ella tiene un paraguas rojo.|rojo
+blue|azul|/aˈθul/|Hoy el cielo está azul.|azul
+green|verde|/ˈbeɾðe/|En verano las hojas son verdes.|verdes
+yellow|amarillo|/amaˈɾiʎo/|Compré un impermeable amarillo.|amarillo
+white|blanco|/ˈblaŋko/|La nieve es blanca.|blanca
+black|negro|/ˈneɣɾo/|Tengo un gato negro.|negro
+pink|rosa|/ˈrosa/|Las flores del cerezo son rosas.|rosas
+purple|morado|/moˈɾaðo/|Las uvas son moradas.|moradas
+brown|marrón|/maˈron/|El oso tiene el pelo marrón.|marrón
+gray|gris|/ɡɾis/|El cielo está gris y nublado.|gris
+cheerful|alegre|/aˈleɣɾe/|Ella siempre está alegre.|alegre
+clumsy|torpe|/ˈtoɾpe/|¡Qué torpe soy! Se me ha vuelto a caer la taza.|torpe
+silly|tonto|/ˈtonto/|¡No pongas caras tontas!|tontas
+wise|sabio|/ˈsaβjo/|Mi abuelo es un hombre sabio.|sabio
+real|de verdad|/de beɾˈðað/|¿Es un diamante de verdad?|de verdad
+shiny|reluciente|/reluˈθjente/|Él tiene un coche nuevo y reluciente.|reluciente
+rusty|oxidado|/oksiˈðaðo/|Esta bici vieja está oxidada.|oxidada
+muddy|lleno de barro|/ˈʎeno de ˈbaro/|¡Tienes los zapatos llenos de barro!|llenos de barro
+bumpy|lleno de baches|/ˈʎeno de ˈβatʃes/|Esta carretera está llena de baches.|llena de baches
+slippery|resbaladizo|/resβalaˈðiθo/|El suelo está resbaladizo.|resbaladizo
+certainly|por supuesto|/poɾ suˈpwesto/|¡Por supuesto! Lo hago enseguida.|Por supuesto
+clearly|con claridad|/kon klaɾiˈðað/|Habla con claridad, por favor.|con claridad
+easily|fácilmente|/ˌfaθilˈmente/|Resolvió el rompecabezas fácilmente.|fácilmente
+gently|con cuidado|/kon kwiˈðaðo/|Coge al bebé con cuidado.|con cuidado
+happily|felizmente|/feˌliθˈmente/|Los niños juegan felizmente.|felizmente
+safely|sanos y salvos|/ˈsanos i ˈsalβos/|Llegamos sanos y salvos.|sanos y salvos
+badly|mal|/mal/|Canto muy mal.|mal
+nearly|por poco|/poɾ ˈpoko/|Por poco pierdo el tren.|Por poco
+secretly|a escondidas|/a eskonˈdiðas/|Se comió el pastel a escondidas.|a escondidas
+neatly|con buena letra|/kon ˈbwena ˈletɾa/|Escribe con buena letra, por favor.|con buena letra

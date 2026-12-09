@@ -798,3 +798,103 @@ outdoors|밖에서|bakkeseo|밖에서 점심을 먹었어요.|밖에서
 overnight|밤사이|bamsai|밤사이 눈이 내렸어요.|밤사이
 apart|떨어져|tteoreojyeo|우리는 멀리 떨어져 살아요.|떨어져
 aloud|소리 내어|sori nae-eo|문장을 소리 내어 읽어 주세요.|소리 내어
+elbow|팔꿈치|palkkumchi|책상에 팔꿈치를 부딪쳤어요.|팔꿈치
+tongue|혀|hyeo|그 개의 혀는 분홍색이에요.|혀
+toe|발가락|balgarak|발가락을 다쳤어요.|발가락
+stairs|계단|gyedan|계단에서 조심해.|계단
+balcony|베란다|beranda|베란다에 빨래를 널어요.|베란다
+carpet|카펫|kapet|고양이가 카펫 위에서 자고 있어요.|카펫
+vase|꽃병|kkotbyeong|꽃을 꽃병에 꽂아.|꽃병
+bowl|그릇|geureut|매일 밥 한 그릇을 먹어요.|그릇
+kettle|주전자|jujeonja|주전자 물이 끓고 있어요.|주전자
+pan|프라이팬|peuraipaen|먼저 프라이팬을 달궈.|프라이팬
+castle|성|seong|오래된 성을 방문했어요.|성을
+tower|타워|tawo|타워에서 도시 전체가 보여요.|타워
+temple|절|jeol|교토에는 절이 많아요.|절이
+factory|공장|gongjang|아버지는 자동차 공장에서 일해요.|공장
+farm|농장|nongjang|삼촌은 농장을 가지고 있어요.|농장
+stadium|경기장|gyeonggijang|경기장은 사람들로 가득했어요.|경기장
+desert|사막|samak|사막에는 비가 거의 안 와요.|사막
+volcano|화산|hwasan|후지산은 화산이에요.|화산
+pond|연못|yeonmot|연못에 물고기가 있어요.|연못
+puddle|물웅덩이|murungdeongi|아이가 물웅덩이에 뛰어들었어요.|물웅덩이
+branch|나뭇가지|namutgaji|나뭇가지에 새가 앉아 있어요.|나뭇가지
+seed|씨앗|ssiat|씨앗을 심었어요.|씨앗
+pancake|팬케이크|paenkeikeu|아침으로 팬케이크를 만들었어요.|팬케이크
+curry|카레|kare|이 카레는 조금 매워요.|카레
+sushi|초밥|chobap|오늘 밤에 초밥 먹자!|초밥
+jam|잼|jaem|토스트에 딸기잼을 발라요.|딸기잼
+cereal|시리얼|sirieol|시리얼을 우유랑 먹어요.|시리얼
+pie|파이|pai|할머니는 사과 파이를 구우세요.|파이
+pepper|후추|huchu|소금과 후추를 넣어.|후추
+goat|염소|yeomso|염소가 풀을 먹고 있어요.|염소
+squirrel|다람쥐|daramjwi|다람쥐가 도토리를 들고 있어요.|다람쥐
+kangaroo|캥거루|kaenggeoru|캥거루는 호주에 살아요.|캥거루
+dolphin|돌고래|dolgorae|돌고래가 물 밖으로 뛰어올랐어요.|돌고래
+octopus|문어|muneo|문어는 다리가 여덟 개예요.|문어
+crab|게|ge|게가 해변을 걷고 있어요.|게가
+camel|낙타|nakta|사막에서 낙타를 탔어요.|낙타
+robot|로봇|robot|이 로봇은 바닥을 청소할 수 있어요.|로봇
+rocket|로켓|roket|로켓이 우주로 날아갔어요.|로켓
+coin|동전|dongjeon|길에서 동전을 주웠어요.|동전
+crown|왕관|wanggwan|왕은 금 왕관을 쓰고 있어요.|왕관
+sigh|한숨을 쉬다|hansumeul swida|그녀는 깊은 한숨을 쉬었어요.|한숨을
+whistle|휘파람을 불다|hwiparameul bulda|그는 일하면서 휘파람을 불어요.|휘파람을
+hum|흥얼거리다|heungeolgeorida|엄마는 요리할 때 흥얼거려요.|흥얼거려요
+tickle|간지럽히다|ganjireopida|간지럽히지 마!|간지럽히지
+pinch|꼬집다|kkojipda|나 좀 꼬집어 봐. 이거 꿈이야?|꼬집어
+scratch|할퀴다|halkwida|고양이가 내 손을 할퀴었어요.|할퀴었어요
+rub|비비다|bibida|눈을 비비지 마.|비비지
+pat|토닥이다|todagida|그가 내 어깨를 토닥였어요.|토닥였어요
+pet|쓰다듬다|sseudadeumda|네 강아지 쓰다듬어도 돼?|쓰다듬어도
+splash|물장구치다|muljangguchida|아이들이 수영장에서 물장구치고 있어요.|물장구치고
+soak|흠뻑 젖다|heumppeok jeotda|비에 흠뻑 젖었어요.|흠뻑
+sink|가라앉다|garaanda|돌이 바닥으로 가라앉았어요.|가라앉았어요
+sail|항해하다|hanghaehada|우리는 요트로 만을 항해했어요.|항해했어요
+row|노를 젓다|noreul jeotda|섬까지 노를 저어 가자.|노를
+slip|미끄러지다|mikkeureojida|얼음에서 미끄러졌어요.|미끄러졌어요
+crash|부딪치다|budichida|차가 나무에 부딪쳤어요.|부딪쳤어요
+rescue|구조하다|gujohada|소방관들이 고양이를 구조했어요.|구조했어요
+explore|탐험하다|tamheomhada|섬을 탐험하자!|탐험하자
+discover|발견하다|balgyeonhada|그들은 새로운 별을 발견했어요.|발견했어요
+invent|발명하다|balmyeonghada|전화는 누가 발명했어요?|발명했어요
+guide|안내하다|annaehada|그녀가 시내를 안내해 줬어요.|안내해
+accept|받다|batda|신용카드 받아요?|받아요
+complain|불평하다|bulpyeonghada|그는 항상 음식에 대해 불평해요.|불평해요
+argue|말다툼하다|maldatumhada|부모님은 절대 말다툼하지 않아요.|말다툼하지
+joke|농담하다|nongdamhada|농담이야!|농담이야
+lie|거짓말하다|geojinmalhada|나한테 거짓말하지 마.|거짓말하지
+trust|믿다|mitda|난 널 믿어.|믿어
+greet|맞이하다|majihada|강아지가 현관에서 나를 맞이해요.|맞이해요
+bloom|피다|pida|장미가 피어 있어요.|피어
+freeze|얼다|eolda|물은 0도에서 얼어요.|얼어요
+red|빨간|ppalgan|그녀는 빨간 우산을 가지고 있어요.|빨간
+blue|파랗다|parata|오늘은 하늘이 파래요.|파래요
+green|초록색|chorokssaek|여름에는 나뭇잎이 초록색이에요.|초록색
+yellow|노란|noran|노란 비옷을 샀어요.|노란
+white|하얗다|hayata|눈은 하얘요.|하얘요
+black|검은|geomeun|검은 고양이를 키워요.|검은
+pink|분홍색|bunhongsaek|벚꽃은 분홍색이에요.|분홍색
+purple|보라색|borasaek|포도는 보라색이에요.|보라색
+brown|갈색|galsaek|그 곰은 털이 갈색이에요.|갈색
+gray|회색|hoesaek|하늘이 회색이고 흐려요.|회색
+cheerful|명랑하다|myeongnanghada|그녀는 항상 명랑해요.|명랑해요
+clumsy|덜렁거리다|deolleonggeorida|난 정말 덜렁거려. 또 컵을 떨어뜨렸어.|덜렁거려
+silly|우스꽝스럽다|useukkwangseureopda|우스꽝스러운 표정 짓지 마!|우스꽝스러운
+wise|지혜롭다|jihyeropda|할아버지는 지혜로운 분이세요.|지혜로운
+real|진짜|jinjja|이거 진짜 다이아몬드예요?|진짜
+shiny|반짝반짝하다|banjjakbanjjakada|그는 반짝반짝한 새 차를 가지고 있어요.|반짝반짝한
+rusty|녹슬다|nokseulda|이 낡은 자전거는 녹슬었어요.|녹슬었어요
+muddy|진흙투성이|jinheuktuseongi|신발이 진흙투성이야!|진흙투성이
+bumpy|울퉁불퉁하다|ultungbultunghada|이 길은 아주 울퉁불퉁해요.|울퉁불퉁해요
+slippery|미끄럽다|mikkeureopda|바닥이 미끄러워요.|미끄러워요
+certainly|물론|mullon|물론이죠! 바로 할게요.|물론
+clearly|또박또박|ttobakttobak|또박또박 말해 주세요.|또박또박
+easily|쉽게|swipge|그는 퍼즐을 쉽게 풀었어요.|쉽게
+gently|살살|salsal|아기를 살살 안아.|살살
+happily|즐겁게|jeulgeopge|아이들이 즐겁게 놀고 있어요.|즐겁게
+safely|무사히|musahi|우리는 무사히 도착했어요.|무사히
+badly|못|mot|저는 노래를 못 해요.|못
+nearly|하마터면|hamateomyeon|하마터면 기차를 놓칠 뻔했어요.|하마터면
+secretly|몰래|mollae|그는 몰래 케이크를 먹었어요.|몰래
+neatly|깔끔하게|kkalkkeumhage|글씨를 깔끔하게 써 주세요.|깔끔하게
