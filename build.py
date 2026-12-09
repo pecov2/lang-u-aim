@@ -1,0 +1,511 @@
+#!/usr/bin/env python3
+"""ことばラボ Kotoba Lab: content/posts/*.md から静的サイトを作る(Myon ミュオンと同じ仕組み)。
+
+使い方: python3 build.py
+- 記事: content/posts/YYYY-MM-DD-slug.md (先頭に YAML の front matter。項目は AUTOPOST.md を参照)
+- 出力: index.html, page/N/, posts/<slug>/, lang/<key>/, tags/<tag>/, img/posts/, feed.xml, sitemap.xml, about/, privacy/, 404.html
+- 記事の中の例文は、ブラウザの読み上げ(Web Speech API)で音声を聞ける
+"""
+import hashlib, html, os, re, shutil, sys
+from datetime import datetime, timezone, timedelta
+
+try:
+    import markdown, yaml
+except ImportError:
+    sys.exit("pip install markdown pyyaml --break-system-packages を実行してください")
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+JST = timezone(timedelta(hours=9))
+esc = lambda s: html.escape(str(s), quote=True)
+
+SITE = {
+    "name": "ことばラボ",
+    "logo": "Kotoba Lab",
+    "catch": "ことばは、大人になってからでも育つ。",
+    "tagline": "英語・韓国語・中国語・スペイン語…。大人の学び直しのための、ことばの教科書。",
+    "url": "https://lang.u-aim.com",
+    "author": "ことばラボ編集部",
+    "per_page": 12,
+    "sns": [],   # 例: [("X", "https://x.com/...")]
+    # アフィリエイト(本・教材の紹介ボックス)。Myon と同じ ID
+    "aff": {
+        "amazon_tag": "aim01-22",
+        "rakuten_id": "1d37b754.97b26f56.1d37b755.887edd0a",
+        "vc_sid": "3574134", "vc_pid": "887147799",
+    },
+}
+
+# 言語(カテゴリー): キー → (英名, 日本語, あいさつ, 読み上げの言語コード, 色, 説明)
+LANGS = {
+    "en": ("ENGLISH", "英語", "Hello", "en-US", "#2F5BD3", "中学英語のやり直しから、仕事で使える英語まで。"),
+    "ko": ("KOREAN", "韓国語", "안녕하세요", "ko-KR", "#D9465B", "ハングルの読み方から、ドラマで聞くフレーズまで。"),
+    "zh": ("CHINESE", "中国語", "你好", "zh-CN", "#C8402B", "発音と声調のコツ、旅で使えるひとこと。"),
+    "es": ("SPANISH", "スペイン語", "¡Hola!", "es-ES", "#E39A1C", "21の国で話される、明るくて読みやすいことば。"),
+    "fr": ("FRENCH", "フランス語", "Bonjour", "fr-FR", "#3C4FA0", "あいさつ、カフェ、旅行。暮らしに近いフランス語。"),
+    "de": ("GERMAN", "ドイツ語", "Hallo", "de-DE", "#3A3A3A", "つづりどおりに読める、理屈で学べることば。"),
+    "it": ("ITALIAN", "イタリア語", "Ciao", "it-IT", "#2E8B57", "ローマ字読みに近い、口に出して楽しいことば。"),
+    "study": ("STUDY", "学び方", "Learn", "", "#7A5AC8", "どの言語にも使える、続け方・覚え方・道具の話。"),
+}
+LEVELS = {"intro": "入門", "basic": "初級", "inter": "中級", "adv": "上級"}
+
+PAPER, INK = "#FBF7EE", "#1E2433"
+
+
+# ---------- 記事を読む ----------
+def load_posts():
+    posts, d = [], os.path.join(ROOT, "content", "posts")
+    for fn in sorted(os.listdir(d)):
+        if not fn.endswith(".md"):
+            continue
+        raw = open(os.path.join(d, fn), encoding="utf-8").read()
+        m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+        if not m:
+            raise SystemExit(f"front matter がありません: {fn}")
+        try:
+            meta = yaml.safe_load(m.group(1)) or {}
+        except yaml.YAMLError as e:
+            raise SystemExit(f"{fn}: front matter の書き方がおかしいです(「: 」を含む値は \"…\" でかこむ)\n{e}")
+        for k in ("title", "date", "description", "lang"):
+            if not meta.get(k):
+                raise SystemExit(f"{fn}: {k} がありません")
+        if meta.get("draft"):
+            continue
+        if meta["lang"] not in LANGS:
+            raise SystemExit(f"{fn}: lang は {', '.join(LANGS)} のどれかにしてください")
+        if meta.get("level") and meta["level"] not in LEVELS:
+            raise SystemExit(f"{fn}: level は {', '.join(LEVELS)} のどれかにしてください")
+        meta["slug"] = meta.get("slug") or fn[11:-3]
+        meta["date"] = str(meta["date"])
+        if meta.get("updated"):
+            meta["updated"] = str(meta["updated"])
+        meta["tags"] = [str(t) for t in (meta.get("tags") or [])]
+        meta["sources"] = meta.get("sources") or []
+        meta["html"], meta["toc"] = render_body(m.group(2), meta)
+        meta["chars"] = len(re.sub(r"<[^>]+>|\s", "", meta["html"]))
+        posts.append(meta)
+    posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
+    return posts
+
+
+# ---------- 本文の部品 ----------
+BOX_TITLES = {"point": "ポイント", "memo": "メモ", "attention": "注意", "tip": "コツ", "culture": "文化のこぼれ話"}
+
+
+def tts_code(lang):
+    return LANGS.get(lang, LANGS["en"])[3]
+
+
+def phrases_block(lines, lang):
+    """:::phrases の中身。1行 = 外国語 | 日本語訳 | 読み(省略可)。"""
+    code = tts_code(lang)
+    rows = []
+    for ln in lines:
+        if not ln.strip():
+            continue
+        parts = [x.strip() for x in ln.strip().lstrip("-").split("|")]
+        fx, ja = parts[0], (parts[1] if len(parts) > 1 else "")
+        yomi = parts[2] if len(parts) > 2 else ""
+        btn = (f'<button class="say" type="button" data-say="{esc(fx)}" data-lang="{code}" aria-label="読み上げる: {esc(fx)}">'
+               f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>') if code else ""
+        rows.append(f'<li>{btn}<div><p class="ph-fx" lang="{esc(code or "ja")}">{esc(fx)}</p>'
+                    + (f'<p class="ph-yomi">{esc(yomi)}</p>' if yomi else "")
+                    + (f'<p class="ph-ja">{esc(ja)}</p>' if ja else "") + "</div></li>")
+    return f'<ul class="phrases">{"".join(rows)}</ul>'
+
+
+def vocab_block(lines, lang):
+    """:::vocab の中身。1行 = 単語 | 意味 | メモ(省略可)。表にする。"""
+    code = tts_code(lang)
+    trs = []
+    for ln in lines:
+        if not ln.strip():
+            continue
+        parts = [x.strip() for x in ln.strip().lstrip("-").split("|")] + ["", ""]
+        btn = f'<button class="say sm" type="button" data-say="{esc(parts[0])}" data-lang="{code}" aria-label="読み上げる">▶</button>' if code else ""
+        trs.append(f'<tr><th lang="{esc(code or "ja")}">{btn}{esc(parts[0])}</th><td>{esc(parts[1])}</td><td class="v-memo">{esc(parts[2])}</td></tr>')
+    return f'<div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>メモ</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>'
+
+
+def quiz_block(lines):
+    """:::quiz の中身。Q: 問題 / A: 正解 / x: まちがいの選択肢 / E: 解説(省略可)。問題ごとに空行で区切る。"""
+    qs, cur = [], None
+    for ln in lines + [""]:
+        s = ln.strip()
+        if not s:
+            if cur and cur.get("q"):
+                qs.append(cur)
+            cur = None
+            continue
+        cur = cur or {"x": []}
+        tag, _, val = s.partition(":")
+        tag, val = tag.strip().upper(), val.strip()
+        if tag == "Q": cur["q"] = val
+        elif tag == "A": cur["a"] = val
+        elif tag == "X": cur["x"].append(val)
+        elif tag == "E": cur["e"] = val
+    out = []
+    for i, q in enumerate(qs):
+        opts = sorted([q["a"]] + q["x"], key=lambda o: hashlib.md5((q["q"] + o).encode()).hexdigest())
+        btns = "".join(f'<button type="button" data-ok="{1 if o == q["a"] else 0}">{esc(o)}</button>' for o in opts)
+        out.append(f'<div class="qz"><p class="qz-q"><span>Q{i + 1}</span>{esc(q["q"])}</p><div class="qz-o">{btns}</div>'
+                   f'<p class="qz-e" hidden>正解: <b>{esc(q["a"])}</b>{("　" + esc(q["e"])) if q.get("e") else ""}</p></div>')
+    return f'<div class="quiz"><p class="quiz-h">確認クイズ</p>{"".join(out)}</div>'
+
+
+def md(text):
+    return markdown.markdown(text, extensions=["extra", "sane_lists"])
+
+
+def render_body(src, meta):
+    stash = []
+
+    def keep(h):
+        stash.append(h)
+        return f"\n\n@@B{len(stash) - 1}@@\n\n"
+
+    def block(m):
+        kind, arg, inner = m.group(1), (m.group(2) or "").strip(), m.group(3)
+        lines = inner.split("\n")
+        if kind == "phrases":
+            return keep(phrases_block(lines, arg or meta["lang"]))
+        if kind == "vocab":
+            return keep(vocab_block(lines, arg or meta["lang"]))
+        if kind == "quiz":
+            return keep(quiz_block(lines))
+        if kind in BOX_TITLES:
+            t = arg or BOX_TITLES[kind]
+            return keep(f'<div class="box box-{kind}"><p class="box-t">{esc(t)}</p>{md(inner)}</div>')
+        raise SystemExit(f"{meta.get('title')}: :::{kind} という囲みはありません")
+
+    src = re.sub(r"^:::(\w+)[ \t]*(.*?)\n(.*?)\n:::[ \t]*$", block, src, flags=re.S | re.M)
+    # {{say en ことば}} → 文中の読み上げボタン
+    src = re.sub(r"\{\{\s*say\s+(\w+)\s+(.+?)\s*\}\}", lambda m: keep_inline(m, stash), src)
+    mk = markdown.Markdown(extensions=["extra", "toc", "sane_lists"], extension_configs={"toc": {"toc_depth": "2"}})
+    out = mk.convert(src)
+    out = re.sub(r"<p>@@B(\d+)@@</p>", lambda m: stash[int(m.group(1))], out)
+    out = re.sub(r"@@B(\d+)@@", lambda m: stash[int(m.group(1))], out)
+    toc = [(t["id"], t["name"]) for t in mk.toc_tokens if t["level"] == 2]
+    return out, toc
+
+
+def keep_inline(m, stash):
+    code, word = tts_code(m.group(1)), m.group(2)
+    stash.append(f'<span class="say-in" lang="{esc(code)}">{esc(word)}<button class="say sm" type="button" data-say="{esc(word)}" data-lang="{code}" aria-label="読み上げる">▶</button></span>')
+    return f"@@B{len(stash) - 1}@@"
+
+
+def product_box(prod, n):
+    from urllib.parse import quote
+    a = SITE["aff"]
+    q = quote(prod.get("keyword") or prod["name"])
+    amazon = f"https://www.amazon.co.jp/s?k={q}" + (f"&tag={quote(a['amazon_tag'])}" if a["amazon_tag"] else "")
+    rs = f"https://search.rakuten.co.jp/search/mall/{q}/"
+    rakuten = f"https://hb.afl.rakuten.co.jp/hgc/{a['rakuten_id']}/?pc={quote(rs, safe='')}&m={quote(rs, safe='')}" if a["rakuten_id"] else rs
+    ys = f"https://shopping.yahoo.co.jp/search?p={q}"
+    yahoo = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={a['vc_sid']}&pid={a['vc_pid']}&vc_url={quote(ys, safe='')}" if a["vc_sid"] else ys
+    rel = 'rel="sponsored nofollow noopener" target="_blank"'
+    kind = prod.get("kind") or "本"
+    return (f'<div class="prod"><span class="prod-pr">PR</span><div class="prod-ic" aria-hidden="true">{esc(kind)}</div>'
+            f'<div class="prod-body"><p class="prod-name">{esc(prod["name"])}</p>'
+            + (f'<p class="prod-note">{esc(prod["note"])}</p>' if prod.get("note") else "") +
+            f'<div class="prod-btns"><a class="pb-amazon" href="{esc(amazon)}" {rel}>Amazonで探す</a>'
+            f'<a class="pb-rakuten" href="{esc(rakuten)}" {rel}>楽天市場で探す</a>'
+            f'<a class="pb-yahoo" href="{esc(yahoo)}" {rel}>Yahoo!ショッピングで探す</a></div></div></div>')
+
+
+def place_products(p):
+    prods = p.get("products") or []
+    body, used = p["html"], set()
+
+    def sub(m):
+        n = int(m.group(1))
+        if n >= len(prods):
+            return ""
+        used.add(n)
+        return product_box(prods[n], n)
+    body = re.sub(r"<p>\s*\{\{\s*product\s+(\d+)\s*\}\}\s*</p>", sub, body)
+    rest = "".join(product_box(prods[n], n) for n in range(len(prods)) if n not in used)
+    if rest:
+        k = body.rfind("<h2")
+        body = body[:k] + rest + body[k:] if k > 0 else body + rest
+    return body
+
+
+# ---------- アイキャッチ(SVG) ----------
+def eyecatch_svg(p):
+    en, ja, hello, code, color, _ = LANGS[p["lang"]]
+    word = str(p.get("phrase") or hello)
+    seed = int(hashlib.md5(p["slug"].encode()).hexdigest(), 16)
+    fs = 112 if len(word) <= 6 else 92 if len(word) <= 10 else 72 if len(word) <= 16 else 54
+    # 吹き出しの形を記事ごとに少しずつ変える
+    bx, by = 70 + seed % 60, 150 + (seed >> 8) % 40
+    dots = "".join(f'<circle cx="{(seed >> (i * 3)) % 1200}" cy="{(seed >> (i * 5)) % 630}" r="{3 + (seed >> i) % 6}" fill="#fff" opacity=".25"/>' for i in range(14))
+    font = "'Fraunces','Noto Serif CJK JP','Noto Serif CJK KR','Noto Serif CJK SC',Georgia,serif"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="{color}"/>{dots}
+<circle cx="{1040 - seed % 80}" cy="{120 + seed % 60}" r="190" fill="#fff" opacity=".08"/>
+<path d="M{bx} {by}h{1060 - bx * 2}a40 40 0 0 1 40 40v220a40 40 0 0 1-40 40H{bx + 190}l-70 70v-70h-{120 - 40}a40 40 0 0 1-40-40V{by + 40}a40 40 0 0 1 40-40z" fill="{PAPER}"/>
+<text x="600" y="{by + 165}" text-anchor="middle" dominant-baseline="middle" font-family="{font}" font-weight="700" font-size="{fs}" fill="{INK}">{esc(word)}</text>
+<text x="{1130}" y="585" text-anchor="end" font-family="Georgia,serif" font-size="30" letter-spacing="6" fill="#fff" opacity=".9">{en}</text>
+<text x="70" y="585" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#fff" opacity=".9">Kotoba Lab</text>
+</svg>"""
+
+
+def lang_art(key, w=120):
+    en, ja, hello, code, color, _ = LANGS[key]
+    return f'<span class="l-ic" style="--c:{color}" aria-hidden="true"><span lang="{esc(code or "en")}">{esc(hello)}</span></span>'
+
+
+# ---------- ページの外枠 ----------
+def css_v():
+    return hashlib.md5(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:8]
+
+
+def header():
+    return f"""<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="{esc(SITE['name'])} トップへ"><span class="logo-b" aria-hidden="true">あ<i>A</i></span><span class="logo-t"><span class="logo-ja">{esc(SITE['name'])}</span><span class="logo-en">{esc(SITE['logo'])}</span></span></a>
+  <nav aria-label="メイン"><a href="/#langs">言語から選ぶ</a><a href="/#latest">新着</a><a href="/lang/study/">学び方</a><a href="/about/">このサイトについて</a></nav>
+</div></header>"""
+
+
+def footer():
+    langs = "".join(f'<li><a href="/lang/{k}/">{v[1]}<span class="en">{v[0]}</span></a></li>' for k, v in LANGS.items())
+    sns = "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in SITE["sns"])
+    return f"""<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><span class="logo-b" aria-hidden="true">あ<i>A</i></span><span class="logo-t"><span class="logo-ja">{esc(SITE['name'])}</span><span class="logo-en">{esc(SITE['logo'])}</span></span></a>
+  <p>{esc(SITE['tagline'])}</p><p class="small">例文の音声は、お使いのブラウザの読み上げ機能を使っています。端末によって声や発音が変わることがあります。</p></div>
+  <div><h2>LANGUAGES</h2><ul class="f-list">{langs}</ul></div>
+  <div><h2>INFO</h2><ul class="f-list"><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com</a></li>{sns}</ul></div>
+</div><p class="copy">&copy; {datetime.now(JST).year} {esc(SITE['name'])}</p></footer>"""
+
+
+SCRIPT = """<script>
+(()=>{const S=window.speechSynthesis;let vs=[];const lv=()=>{vs=S?S.getVoices():[]};if(S){lv();S.onvoiceschanged=lv}else document.documentElement.classList.add('no-tts');
+document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=b.dataset.lang;const v=vs.find(v=>v.lang.replace('_','-')===u.lang)||vs.find(v=>v.lang.startsWith(u.lang.slice(0,2)));if(v)u.voice=v;u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
+const q=e.target.closest('.qz-o button');if(q){const box=q.closest('.qz');if(box.classList.contains('done'))return;box.classList.add('done');q.classList.add(q.dataset.ok==='1'?'ok':'ng');box.querySelectorAll('button[data-ok="1"]').forEach(x=>x.classList.add('ok'));box.querySelector('.qz-e').hidden=false;return}
+const s=e.target.closest('.slow-t');if(s){const on=document.documentElement.classList.toggle('slow');s.setAttribute('aria-pressed',on);try{localStorage.setItem('slow',on?'1':'')}catch(_){}}});
+try{if(localStorage.getItem('slow')){document.documentElement.classList.add('slow');document.querySelectorAll('.slow-t').forEach(s=>s.setAttribute('aria-pressed','true'))}}catch(_){}
+const h=document.querySelector('header.site');addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});})();
+</script>"""
+
+
+def page(title, body, desc="", path="/", og_type="website", extra_head="", img=None):
+    full = f"{title}｜{SITE['name']}" if title != SITE["name"] else f"{SITE['name']}｜{SITE['catch']}"
+    url, d = SITE["url"] + path, desc or SITE["tagline"]
+    og_img = f'<meta property="og:image" content="{esc(SITE["url"] + img)}">\n<meta name="twitter:card" content="summary_large_image">' if img else '<meta name="twitter:card" content="summary">'
+    return f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full)}</title>
+<meta name="description" content="{esc(d)}">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:title" content="{esc(full)}">
+<meta property="og:description" content="{esc(d)}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:site_name" content="{esc(SITE['name'])}">
+{og_img}
+<meta name="theme-color" content="{PAPER}">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])}" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v={css_v()}">
+{extra_head}</head>
+<body>
+{header()}
+<main>
+{body}
+</main>
+{footer()}
+{SCRIPT}
+</body>
+</html>
+"""
+
+
+def write(path, text):
+    full = os.path.join(ROOT, path.strip("/"), "index.html") if not path.endswith((".html", ".xml", ".svg", ".txt")) else os.path.join(ROOT, path.strip("/"))
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    open(full, "w", encoding="utf-8").write(text)
+
+
+def fmt_date(d):
+    y, m, dd = d.split("-")
+    return f"{int(y)}.{int(m):02d}.{int(dd):02d}"
+
+
+def lang_label(key, link=True):
+    ja, color = LANGS[key][1], LANGS[key][4]
+    inner = f'<span class="lbl" style="--c:{color}">{ja}</span>'
+    return f'<a class="lbl-a" href="/lang/{key}/">{inner}</a>' if link else inner
+
+
+def card(p, big=False):
+    lv = f'<span class="lv">{LEVELS[p["level"]]}</span>' if p.get("level") else ""
+    return f"""<article class="card{' big' if big else ''}"><a href="/posts/{esc(p['slug'])}/">
+<img src="/img/posts/{esc(p['slug'])}.svg" alt="" width="1200" height="630" loading="lazy" decoding="async">
+<div class="c-body"><p class="c-meta">{lang_label(p['lang'], False)}{lv}<time datetime="{p['date']}">{fmt_date(p['date'])}</time></p>
+<h3>{esc(p['title'])}</h3>{f'<p class="c-desc">{esc(p["description"])}</p>' if big else ''}</div></a></article>"""
+
+
+def grid(posts, first_big=False):
+    return '<div class="grid">' + "".join(card(p, big=first_big and i == 0) for i, p in enumerate(posts)) + "</div>"
+
+
+def pager(n, pages, base):
+    if pages <= 1:
+        return ""
+    href = lambda i: base if i == 1 else f"{base}page/{i}/"
+    items = "".join(f'<a class="{"cur" if i == n else ""}" href="{href(i)}">{i}</a>' for i in range(1, pages + 1))
+    return f'<nav class="pager" aria-label="ページ">{items}</nav>'
+
+
+# ---------- ページ ----------
+def home(posts, n, pages):
+    per = SITE["per_page"]
+    chunk = posts[(n - 1) * per: n * per]
+    if n == 1:
+        counts = {k: sum(1 for p in posts if p["lang"] == k) for k in LANGS}
+        tiles = "".join(f'<a class="l-tile" href="/lang/{k}/" style="--c:{v[4]}"><span class="l-hello" lang="{esc(v[3] or "en")}">{esc(v[2])}</span>'
+                        f'<span class="l-name">{v[1]}<small>{v[0]}</small></span><span class="l-n">{counts[k]}本</span></a>' for k, v in LANGS.items())
+        words = [("en", "Hello"), ("ko", "안녕하세요"), ("zh", "你好"), ("es", "¡Hola!"), ("fr", "Bonjour"), ("de", "Hallo"), ("it", "Ciao")]
+        floating = "".join(f'<span class="fw fw{i}" style="--c:{LANGS[k][4]}" lang="{LANGS[k][3]}">{esc(w)}</span>' for i, (k, w) in enumerate(words))
+        top = f"""<section class="hero"><div class="in">
+<div class="hero-txt"><p class="kicker">LANGUAGE NOTEBOOK FOR GROWN-UPS</p><h1><span class="nb">ことばは、</span><span class="nb">大人になってからでも</span><span class="nb">育つ。</span></h1>
+<p class="lead">英語のやり直しも、はじめての韓国語やスペイン語も。<br>大人の頭で、理屈から、ちゃんと続く形で。例文はタップすると音声で聞けます。</p>
+<p class="hero-try">ためしに聞いてみる：{''.join(f'<button class="say chip" type="button" data-say="{esc(w)}" data-lang="{LANGS[k][3]}" style="--c:{LANGS[k][4]}">{esc(w)}</button>' for k, w in words[:4])}</p></div>
+<div class="hero-art" aria-hidden="true">{floating}</div></div></section>
+<section class="sec in" id="langs"><div class="sec-h"><p class="kicker">LANGUAGES</p><h2>言語から選ぶ</h2></div><div class="l-tiles">{tiles}</div></section>"""
+        title = SITE["name"]
+    else:
+        top, title = "", f"新着記事 {n}ページ目"
+    body = top + f"""<section class="sec in" id="latest"><div class="sec-h"><p class="kicker">LATEST</p><h2>新着記事</h2></div>
+{grid(chunk, first_big=(n == 1)) if chunk else '<p class="empty">記事を準備中です。</p>'}{pager(n, pages, "/")}</section>"""
+    return page(title, body, path="/" if n == 1 else f"/page/{n}/")
+
+
+def post_page(p, prev, nxt, related):
+    en, ja, hello, code, color, _ = LANGS[p["lang"]]
+    tags = "".join(f'<a href="/tags/{esc(t)}/">#{esc(t)}</a>' for t in p["tags"])
+    toc = ""
+    if len(p["toc"]) >= 3:
+        toc = '<nav class="toc" aria-label="目次"><p>この記事の内容</p><ol>' + "".join(f'<li><a href="#{esc(i)}">{esc(t)}</a></li>' for i, t in p["toc"]) + "</ol></nav>"
+    srcs = ""
+    if p["sources"]:
+        srcs = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
+            f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s["title"])}</a></li>' for s in p["sources"]) + "</ul></section>"
+    has_say = 'class="say' in p["html"]
+    slow = '<button class="slow-t" type="button" aria-pressed="false">ゆっくり読み上げ</button>' if has_say else ""
+    lv = f'<span class="lv">{LEVELS[p["level"]]}</span>' if p.get("level") else ""
+    upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p.get("updated") else ""
+    mins = max(1, round(p["chars"] / 600))
+    nav = '<nav class="pn">' + (f'<a class="prev" href="/posts/{esc(prev["slug"])}/"><small>← 前の記事</small>{esc(prev["title"])}</a>' if prev else "<span></span>") + \
+          (f'<a class="next" href="/posts/{esc(nxt["slug"])}/"><small>次の記事 →</small>{esc(nxt["title"])}</a>' if nxt else "<span></span>") + "</nav>"
+    rel = f'<section class="sec related"><div class="sec-h"><h2>あわせて読みたい</h2></div>{grid(related)}</section>' if related else ""
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "datePublished": p["date"],
+          "dateModified": p.get("updated") or p["date"], "author": {"@type": "Organization", "name": SITE["author"]},
+          "image": SITE["url"] + f"/img/posts/{p['slug']}.png", "inLanguage": "ja",
+          "mainEntityOfPage": SITE["url"] + f"/posts/{p['slug']}/"}
+    import json
+    body = f"""<article class="post in" style="--c:{color}">
+<header class="p-head"><p class="c-meta">{lang_label(p['lang'])}{lv}<time datetime="{p['date']}">{fmt_date(p['date'])}</time>{upd}<span>約{mins}分で読めます</span></p>
+<h1>{esc(p['title'])}</h1><p class="p-lead">{esc(p['description'])}</p>
+<img class="p-eye" src="/img/posts/{esc(p['slug'])}.svg" alt="" width="1200" height="630" fetchpriority="high"></header>
+<div class="p-wrap">{toc}<div class="p-body">{slow}{place_products(p)}</div></div>
+{srcs}<p class="p-tags">{tags}</p>{nav}</article>{rel}"""
+    return page(p["title"], body, p["description"], f"/posts/{p['slug']}/", "article",
+                f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', img=f"/img/posts/{p['slug']}.png")
+
+
+def list_page(title, kicker, lead, posts, path, color=None, desc=""):
+    style = f' style="--c:{color}"' if color else ""
+    body = f"""<section class="l-head"{style}><div class="in"><p class="kicker">{esc(kicker)}</p><h1>{esc(title)}</h1><p>{esc(lead)}</p></div></section>
+<section class="sec in">{grid(posts) if posts else '<p class="empty">この言語の記事はこれから増えていきます。</p>'}</section>"""
+    return page(title, body, desc or lead, path)
+
+
+def static_page(title, kicker, inner, desc, path):
+    return page(title, f'<article class="post in static"><header class="p-head"><p class="kicker">{kicker}</p><h1>{esc(title)}</h1></header><div class="p-body">{inner}</div></article>', desc, path)
+
+
+ABOUT = """<p>ことばラボは、大人になってから外国語を学び直す人のための読みものサイトです。英語のやり直しから、韓国語・中国語・スペイン語・フランス語・ドイツ語・イタリア語のはじめの一歩まで、毎日少しずつ記事を増やしています。</p>
+<h2>大切にしていること</h2><ul><li><strong>理屈から。</strong>丸暗記ではなく、「なぜそう言うのか」を短く説明します。</li>
+<li><strong>声に出す。</strong>例文はタップすると音声で聞けます(ブラウザの読み上げ機能を使っています)。</li>
+<li><strong>続けられる量で。</strong>1記事で覚えるのは、使える表現を数個だけ。</li>
+<li><strong>確かめてから書く。</strong>文法や表現は辞書・公的機関・信頼できる資料で確認し、記事の最後に参考にした情報をのせています。</li></ul>
+<h2>運営</h2><p>u-aim.com が運営しています。同じグループのサイトに、FPS の設定を解説する <a href="https://aim.u-aim.com/">AIM UNIVERSITY</a>、宇宙や神話の読みもの <a href="https://spirit.u-aim.com/">Myon ミュオン</a> があります。</p>
+<p class="small">記事の一部に、本や教材を紹介するアフィリエイトリンク(PR)を含みます。</p>"""
+
+PRIVACY = """<h2>アクセス解析・広告について</h2><p>当サイトでは、サイトの改善のためにアクセス解析ツールを使うことがあります。これらは Cookie を使って匿名のデータを集めることがあり、個人を特定するものではありません。Cookie はブラウザの設定で無効にできます。</p>
+<h2>アフィリエイトについて</h2><p>当サイトは、Amazonアソシエイト、楽天アフィリエイト、バリューコマースなどのアフィリエイトプログラムに参加しています。紹介リンク経由で商品が購入されると、当サイトに紹介料が入ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
+<h2>読み上げ機能について</h2><p>例文の音声は、お使いのブラウザに入っている読み上げ機能(Web Speech API)で再生しています。読み上げる文字が当サイトのサーバーに送られることはありません(ブラウザや OS によっては、その提供元の音声サービスを使う場合があります)。</p>
+<h2>免責事項</h2><p>記事の内容はできるかぎり正確になるよう確かめていますが、その正確さを保証するものではありません。試験の制度や料金などは、必ず公式の情報をご確認ください。</p>"""
+
+
+def feed(posts):
+    items = "".join(f"""<item><title>{esc(p['title'])}</title><link>{SITE['url']}/posts/{p['slug']}/</link><guid>{SITE['url']}/posts/{p['slug']}/</guid>
+<pubDate>{datetime.strptime(p['date'], '%Y-%m-%d').replace(hour=7, tzinfo=JST).strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate><description>{esc(p['description'])}</description></item>""" for p in posts[:20])
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>{esc(SITE['name'])}</title><link>{SITE['url']}/</link><description>{esc(SITE['tagline'])}</description><language>ja</language>
+{items}
+</channel></rss>
+"""
+
+
+def sitemap(urls):
+    body = "".join(f"<url><loc>{SITE['url']}{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>" for u, d in urls)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
+
+
+def png_of(svg_path, png_path):
+    """OGP 用の PNG(X や LINE は SVG を表示できない)。rsvg-convert があれば作る。"""
+    if os.path.exists(png_path) and os.path.getmtime(png_path) >= os.path.getmtime(svg_path):
+        return
+    if shutil.which("rsvg-convert"):
+        os.system(f'rsvg-convert -w 1200 -h 630 "{svg_path}" -o "{png_path}"')
+
+
+def build():
+    posts = load_posts()
+    for d in ("posts", "lang", "tags", "page"):
+        shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
+    os.makedirs(os.path.join(ROOT, "img", "posts"), exist_ok=True)
+    urls = [("/", posts[0]["date"] if posts else None)]
+    pages = max(1, -(-len(posts) // SITE["per_page"]))
+    for n in range(1, pages + 1):
+        write("/" if n == 1 else f"/page/{n}/", home(posts, n, pages))
+    for i, p in enumerate(posts):
+        svg = os.path.join(ROOT, "img", "posts", p["slug"] + ".svg")
+        open(svg, "w", encoding="utf-8").write(eyecatch_svg(p))
+        png_of(svg, svg[:-4] + ".png")
+        prev = posts[i + 1] if i + 1 < len(posts) else None
+        nxt = posts[i - 1] if i > 0 else None
+        same = [q for q in posts if q is not p and q["lang"] == p["lang"]]
+        shared = sorted(same, key=lambda q: -len(set(q["tags"]) & set(p["tags"])))
+        related = (shared + [q for q in posts if q is not p and q not in shared])[:3]
+        write(f"/posts/{p['slug']}/", post_page(p, prev, nxt, related))
+        urls.append((f"/posts/{p['slug']}/", p.get("updated") or p["date"]))
+    for k, (en, ja, hello, code, color, desc) in LANGS.items():
+        lp = [p for p in posts if p["lang"] == k]
+        write(f"/lang/{k}/", list_page(ja if k == "study" else f"{ja}の記事", en, desc, lp, f"/lang/{k}/", color))
+        urls.append((f"/lang/{k}/", lp[0]["date"] if lp else None))
+    tags = sorted({t for p in posts for t in p["tags"]})
+    for t in tags:
+        tp = [p for p in posts if t in p["tags"]]
+        write(f"/tags/{t}/", list_page(f"#{t}", "TAG", f"「{t}」の記事 {len(tp)}本", tp, f"/tags/{t}/"))
+    write("/about/", static_page("このサイトについて", "ABOUT", ABOUT, SITE["tagline"], "/about/"))
+    write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY, "ことばラボのプライバシーポリシー。", "/privacy/"))
+    write("/404.html", page("ページが見つかりません", '<section class="l-head"><div class="in"><p class="kicker">404</p><h1>ページが見つかりません</h1><p><a href="/">トップページへ戻る</a></p></div></section>', path="/404.html"))
+    urls += [("/about/", None), ("/privacy/", None)]
+    write("/feed.xml", feed(posts))
+    write("/sitemap.xml", sitemap(urls))
+    print(f"{len(posts)}本の記事、{len(tags)}個のタグでサイトを作りました")
+
+
+if __name__ == "__main__":
+    build()
