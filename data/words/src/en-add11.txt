@@ -1,0 +1,100 @@
+king|/kɪŋ/|王様|n|The king lives in a big castle.|王様は大きなお城に住んでいます。|
+queen|/kwiːn/|女王・王妃|n|The queen waved to the people.|女王は人々に手を振りました。|
+princess|/ˈprɪnsɛs/|お姫様・王女|n|The princess is wearing a crown.|お姫様は王冠をかぶっています。|
+twin|/twɪn/|双子(の一人)|n|They are twins.|彼らは双子です。|twins
+guest|/ɡɛst/|お客さん|n|We have guests tonight.|今夜はお客さんが来ます。|guests
+customer|/ˈkʌstəmər/|客・顧客|n|The shop has many customers.|その店にはお客さんがたくさんいます。|customers
+driver|/ˈdraɪvər/|運転手|n|The bus driver is very kind.|そのバスの運転手はとても親切です。|
+singer|/ˈsɪŋər/|歌手|n|She wants to be a singer.|彼女は歌手になりたいと思っています。|
+scientist|/ˈsaɪəntɪst/|科学者|n|The scientist is doing an experiment.|科学者が実験をしています。|
+baker|/ˈbeɪkər/|パン職人|n|The baker gets up at four.|パン職人は4時に起きます。|
+hammer|/ˈhæmər/|かなづち|n|Hand me the hammer, please.|かなづちを取ってください。|
+nail|/neɪl/|くぎ|n|Hit the nail with the hammer.|かなづちでくぎを打って。|
+tape|/teɪp/|テープ|n|Do you have any tape?|テープある？|
+glue|/ɡluː/|のり・接着剤|n|I fixed the cup with glue.|接着剤でカップを直しました。|
+needle|/ˈniːdəl/|針|n|Be careful. The needle is sharp.|気をつけて。針はとがっています。|
+broom|/bruːm/|ほうき|n|Sweep the floor with a broom.|ほうきで床を掃いて。|
+sponge|/spʌndʒ/|スポンジ|n|Wash the dishes with a sponge.|スポンジでお皿を洗って。|
+basket|/ˈbæskɪt/|かご|n|The basket is full of apples.|かごはりんごでいっぱいです。|
+jar|/dʒɑːr/|びん(広口の)|n|I can't open this jar.|このびんが開けられません。|
+tray|/treɪ/|おぼん・トレー|n|She carried the cups on a tray.|彼女はおぼんにカップをのせて運びました。|
+earth|/ɜːrθ/|地球|n|The earth goes around the sun.|地球は太陽の周りを回っています。|
+planet|/ˈplænɪt/|惑星|n|Mars is a red planet.|火星は赤い惑星です。|
+shadow|/ˈʃædoʊ/|影|n|My shadow is long in the evening.|夕方は影が長くなります。|
+smoke|/smoʊk/|煙|n|Smoke is coming out of the chimney.|煙突から煙が出ています。|
+lightning|/ˈlaɪtnɪŋ/|稲妻・雷|n|I saw lightning in the sky.|空に稲妻が見えました。|
+thunder|/ˈθʌndər/|雷(の音)|n|The thunder was very loud.|雷の音がとても大きかったです。|
+mud|/mʌd/|泥|n|The pig is playing in the mud.|ブタが泥の中で遊んでいます。|
+dust|/dʌst/|ほこり|n|The shelf is covered with dust.|棚はほこりだらけです。|
+shell|/ʃɛl/|貝がら|n|I found a pretty shell on the beach.|浜辺できれいな貝がらを見つけました。|
+feather|/ˈfɛðər/|羽根|n|This feather is very soft.|この羽根はとてもやわらかいです。|
+puzzle|/ˈpʌzəl/|パズル|n|We finished the puzzle together.|みんなでパズルを完成させました。|
+secret|/ˈsiːkrət/|秘密|n|Can you keep a secret?|秘密を守れる？|
+prize|/praɪz/|賞・賞品|n|She won first prize.|彼女は1等賞をとりました。|
+race|/reɪs/|競走・レース|n|Who won the race?|だれが競走に勝ったの？|
+noise|/nɔɪz/|騒音・物音|n|What's that noise?|あの音は何？|
+sound|/saʊnd/|音|n|I love the sound of the rain.|雨の音が大好きです。|
+message|/ˈmɛsɪdʒ/|メッセージ・伝言|n|I sent her a message.|彼女にメッセージを送りました。|
+address|/əˈdrɛs/|住所|n|Please write your address here.|ここに住所を書いてください。|
+list|/lɪst/|リスト・一覧|n|I made a shopping list.|買い物リストを作りました。|
+price|/praɪs/|値段|n|The price is too high.|値段が高すぎます。|
+knit|/nɪt/|編む|v|My grandmother is knitting a sweater.|祖母がセーターを編んでいます。|knitting
+sketch|/skɛtʃ/|スケッチする|v|He sketched the mountains.|彼は山をスケッチしました。|sketched
+carve|/kɑːrv/|彫る|v|We carved a pumpkin.|かぼちゃを彫りました。|carved
+connect|/kəˈnɛkt/|つなぐ|v|Connect the cable to the TV.|ケーブルをテレビにつないで。|Connect
+divide|/dɪˈvaɪd/|分ける・割る|v|Divide the cake into four pieces.|ケーキを4つに分けて。|Divide
+add|/æd/|加える・足す|v|Add two and three.|2と3を足して。|Add
+calculate|/ˈkælkjəleɪt/|計算する|v|Can you calculate the total?|合計を計算してくれる？|
+spell|/spɛl/|つづる|v|How do you spell your name?|お名前はどうつづりますか？|
+translate|/trænsˈleɪt/|翻訳する|v|Can you translate this into Japanese?|これを日本語に翻訳できる？|
+pronounce|/prəˈnaʊns/|発音する|v|How do you pronounce this word?|この単語はどう発音するの？|
+memorize|/ˈmɛməraɪz/|暗記する|v|I memorized ten new words.|新しい単語を10個暗記しました。|memorized
+review|/rɪˈvjuː/|復習する|v|Let's review today's lesson.|今日のレッスンを復習しよう。|
+prepare|/prɪˈpɛər/|準備する|v|I'm preparing dinner.|夕食の準備をしています。|preparing
+post|/poʊst/|投稿する|v|She posted a photo online.|彼女はネットに写真を投稿しました。|posted
+reply|/rɪˈplaɪ/|返信する|v|Please reply soon.|早めに返信してください。|
+introduce|/ˌɪntrəˈdjuːs/|紹介する|v|Let me introduce my friend.|友だちを紹介します。|
+recommend|/ˌrɛkəˈmɛnd/|すすめる|v|Can you recommend a good restaurant?|いいレストランをすすめてもらえますか？|
+compare|/kəmˈpɛər/|比べる|v|Compare the two pictures.|2枚の絵を比べてみて。|Compare
+suggest|/səˈdʒɛst/|提案する|v|I suggest we take a break.|休憩しようと提案します。|
+describe|/dɪˈskraɪb/|説明する・描写する|v|Can you describe the man?|その男の人の特徴を説明できますか？|
+continue|/kənˈtɪnjuː/|続ける|v|Please continue reading.|続けて読んでください。|
+stop|/stɒp/|止まる・止める|v|Stop! The light is red.|止まって！信号が赤だよ。|Stop
+unlock|/ʌnˈlɒk/|鍵を開ける|v|Can you unlock the door?|ドアの鍵を開けてくれる？|
+fasten|/ˈfæsən/|締める・留める|v|Please fasten your seatbelt.|シートベルトを締めてください。|
+land|/lænd/|着陸する|v|The plane landed safely.|飛行機は無事に着陸しました。|landed
+board|/bɔːrd/|乗りこむ|v|We boarded the plane at nine.|9時に飛行機に乗りこみました。|boarded
+miss|/mɪs/|乗り遅れる・逃す|v|Hurry, or you'll miss the bus.|急がないとバスに乗り遅れるよ。|
+skip|/skɪp/|スキップする|v|The girl is skipping down the street.|女の子が通りをスキップしています。|skipping
+rise|/raɪz/|昇る|v|The sun rises in the east.|太陽は東から昇ります。|rises
+sparkle|/ˈspɑːrkəl/|きらきら光る|v|The stars are sparkling.|星がきらきら光っています。|sparkling
+fragile|/ˈfrædʒaɪl/|壊れやすい|a|Be careful. It's fragile.|気をつけて。壊れやすいよ。|
+stiff|/stɪf/|こわばった・かたい|a|My neck is stiff.|首がこわばっています。|
+blunt|/blʌnt/|切れない・なまくらの|a|This knife is blunt.|このナイフは切れません。|
+dim|/dɪm/|薄暗い|a|The room was dim.|部屋は薄暗かったです。|
+ordinary|/ˈɔːrdənɛri/|ふつうの|a|It was an ordinary day.|ふつうの一日でした。|
+strict|/strɪkt/|厳しい|a|My teacher is very strict.|私の先生はとても厳しいです。|
+talkative|/ˈtɔːkətɪv/|おしゃべりな|a|My sister is very talkative.|姉はとてもおしゃべりです。|
+chewy|/ˈtʃuːi/|もちもちした|a|This bread is soft and chewy.|このパンはやわらかくてもちもちしています。|
+creamy|/ˈkriːmi/|クリーミーな|a|This soup is rich and creamy.|このスープは濃厚でクリーミーです。|
+mild|/maɪld/|(味が)まろやかな・辛くない|a|I'd like a mild curry.|辛くないカレーをお願いします。|
+rotten|/ˈrɒtən/|腐った|a|This apple is rotten.|このりんごは腐っています。|
+burnt|/bɜːrnt/|焦げた|a|The toast is burnt.|トーストが焦げています。|
+stormy|/ˈstɔːrmi/|嵐の|a|It was a stormy night.|嵐の夜でした。|
+chilly|/ˈtʃɪli/|肌寒い|a|It's a little chilly this morning.|今朝は少し肌寒いです。|
+invisible|/ɪnˈvɪzəbəl/|目に見えない|a|Air is invisible.|空気は目に見えません。|
+hidden|/ˈhɪdən/|隠れた|a|We found a hidden door.|隠し扉を見つけました。|
+local|/ˈloʊkəl/|地元の|a|We ate at a local restaurant.|地元のレストランで食べました。|
+foreign|/ˈfɒrən/|外国の|a|I want to learn a foreign language.|外国語を学びたいです。|
+extra|/ˈɛkstrə/|追加の・余分の|a|Can I have an extra pillow?|枕をもう1つもらえますか？|
+whole|/hoʊl/|まるごとの・全部の|a|He ate the whole pizza.|彼はピザをまるごと食べました。|
+slightly|/ˈslaɪtli/|少し・わずかに|d|The door is slightly open.|ドアが少し開いています。|
+completely|/kəmˈpliːtli/|すっかり・完全に|d|I completely forgot.|すっかり忘れていました。|
+mostly|/ˈmoʊstli/|ほとんど・主に|d|The sky is mostly clear.|空はほとんど晴れています。|
+daily|/ˈdeɪli/|毎日|d|I check my email daily.|毎日メールをチェックします。|
+occasionally|/əˈkeɪʒənəli/|ときどき・たまに|d|We occasionally eat out.|私たちはたまに外食します。|
+indoors|/ˌɪnˈdɔːrz/|屋内で|d|The kids played indoors.|子どもたちは家の中で遊びました。|
+backward|/ˈbækwərd/|後ろへ|d|Take one step backward.|一歩後ろに下がって。|
+forward|/ˈfɔːrwərd/|前へ|d|Please move forward.|前に進んでください。|
+sideways|/ˈsaɪdweɪz/|横向きに|d|Crabs walk sideways.|カニは横向きに歩きます。|
+halfway|/ˌhæfˈweɪ/|途中で・半分まで|d|We are halfway up the mountain.|私たちは山の中腹まで来ています。|

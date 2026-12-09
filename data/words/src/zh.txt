@@ -998,3 +998,103 @@ regularly|定期|dìngqī|我定期运动。|定期
 seriously|认真地|rènzhēn de|请认真地听。|认真地
 hardly|几乎没|jīhū méi|我昨晚几乎没睡。|几乎没
 unfortunately|可惜|kěxī|可惜那家店关门了。|可惜
+king|国王|guówáng|国王住在一座大城堡里。|国王
+queen|女王|nǚwáng|女王向人们挥手。|女王
+princess|公主|gōngzhǔ|公主戴着王冠。|公主
+twin|双胞胎|shuāngbāotāi|他们是双胞胎。|双胞胎
+guest|客人|kèrén|今晚有客人来。|客人
+customer|顾客|gùkè|那家店顾客很多。|顾客
+driver|司机|sījī|那位公交车司机很亲切。|司机
+singer|歌手|gēshǒu|她想当歌手。|歌手
+scientist|科学家|kēxuéjiā|科学家正在做实验。|科学家
+baker|面包师|miànbāoshī|面包师四点起床。|面包师
+hammer|锤子|chuízi|请把锤子递给我。|锤子
+nail|钉子|dīngzi|用锤子钉钉子。|钉子
+tape|胶带|jiāodài|你有胶带吗？|胶带
+glue|胶水|jiāoshuǐ|我用胶水把杯子粘好了。|胶水
+needle|针|zhēn|小心，针很尖。|针
+broom|扫帚|sàozhou|用扫帚扫地。|扫帚
+sponge|海绵|hǎimián|用海绵洗碗。|海绵
+basket|篮子|lánzi|篮子里装满了苹果。|篮子
+jar|罐子|guànzi|我打不开这个罐子。|罐子
+tray|托盘|tuōpán|她用托盘端着杯子。|托盘
+earth|地球|dìqiú|地球绕着太阳转。|地球
+planet|行星|xíngxīng|火星是一颗红色的行星。|行星
+shadow|影子|yǐngzi|傍晚我的影子很长。|影子
+smoke|烟|yān|烟囱里冒着烟。|烟
+lightning|闪电|shǎndiàn|我看到天上有闪电。|闪电
+thunder|雷声|léishēng|雷声很响。|雷声
+mud|泥|ní|猪在泥里玩。|泥
+dust|灰尘|huīchén|架子上满是灰尘。|灰尘
+shell|贝壳|bèiké|我在海滩上找到了一个漂亮的贝壳。|贝壳
+feather|羽毛|yǔmáo|这根羽毛很软。|羽毛
+puzzle|拼图|pīntú|我们一起完成了拼图。|拼图
+secret|秘密|mìmì|你能保守秘密吗？|秘密
+prize|奖|jiǎng|她得了一等奖。|奖
+race|比赛|bǐsài|谁赢了赛跑比赛？|比赛
+noise|声音|shēngyīn|那是什么声音？|声音
+sound|声|shēng|我很喜欢下雨的声音。|声
+message|消息|xiāoxi|我给她发了消息。|消息
+address|地址|dìzhǐ|请在这里写上您的地址。|地址
+list|清单|qīngdān|我列了一张购物清单。|清单
+price|价格|jiàgé|价格太高了。|价格
+knit|织|zhī|我奶奶在织毛衣。|织
+sketch|画素描|huà sùmiáo|他画了山的素描。|素描
+carve|雕|diāo|我们雕了一个南瓜。|雕
+connect|连接|liánjiē|把电缆连接到电视上。|连接
+divide|分成|fēnchéng|把蛋糕分成四块。|分成
+add|加|jiā|二加三。|加
+calculate|计算|jìsuàn|你能计算一下总数吗？|计算
+spell|拼写|pīnxiě|您的名字怎么拼写？|拼写
+translate|翻译|fānyì|你能把这个翻译成日语吗？|翻译
+pronounce|发音|fāyīn|这个词怎么发音？|发音
+memorize|背|bèi|我背了十个新单词。|背
+review|复习|fùxí|我们来复习今天的课吧。|复习
+prepare|准备|zhǔnbèi|我在准备晚饭。|准备
+post|发|fā|她在网上发了一张照片。|发
+reply|回复|huífù|请尽快回复。|回复
+introduce|介绍|jièshào|我来介绍一下我的朋友。|介绍
+recommend|推荐|tuījiàn|您能推荐一家好餐厅吗？|推荐
+compare|比较|bǐjiào|比较一下这两幅画。|比较
+suggest|建议|jiànyì|我建议我们休息一下。|建议
+describe|描述|miáoshù|你能描述一下那个男人吗？|描述
+continue|继续|jìxù|请继续读。|继续
+stop|停|tíng|停！红灯了。|停
+unlock|开锁|kāi suǒ|你能把门锁打开吗？|锁打开
+fasten|系好|jìhǎo|请系好安全带。|系好
+land|降落|jiàngluò|飞机平安降落了。|降落
+board|登机|dēngjī|我们九点登机了。|登机
+miss|错过|cuòguò|快点，不然会错过公交车。|错过
+skip|蹦蹦跳跳|bèngbèngtiàotiào|小女孩在街上蹦蹦跳跳地走着。|蹦蹦跳跳
+rise|升起|shēngqǐ|太阳从东方升起。|升起
+sparkle|闪闪发光|shǎnshǎn fāguāng|星星在闪闪发光。|闪闪发光
+fragile|易碎|yìsuì|小心，这是易碎品。|易碎
+stiff|僵硬|jiāngyìng|我的脖子很僵硬。|僵硬
+blunt|钝|dùn|这把刀很钝。|钝
+dim|昏暗|hūn'àn|房间里很昏暗。|昏暗
+ordinary|普通|pǔtōng|那是普通的一天。|普通
+strict|严格|yángé|我的老师很严格。|严格
+talkative|话多|huà duō|我姐姐话很多。|话很多
+chewy|有嚼劲|yǒu jiáojìn|这个面包软软的，很有嚼劲。|有嚼劲
+creamy|浓郁|nóngyù|这碗汤又浓郁又顺滑。|浓郁
+mild|不辣|bú là|我要不辣的咖喱。|不辣
+rotten|烂|làn|这个苹果烂了。|烂
+burnt|焦|jiāo|吐司烤焦了。|焦
+stormy|暴风雨的|bàofēngyǔ de|那是一个暴风雨之夜。|暴风雨之夜
+chilly|凉|liáng|今天早上有点凉。|凉
+invisible|看不见|kàn bu jiàn|空气是看不见的。|看不见
+hidden|隐藏|yǐncáng|我们找到了一扇隐藏的门。|隐藏
+local|当地|dāngdì|我们在一家当地餐厅吃了饭。|当地
+foreign|外国|wàiguó|我想学一门外语。|外语
+extra|多|duō|能再多给我一个枕头吗？|多给
+whole|整个|zhěnggè|他把整个比萨都吃了。|整个
+slightly|稍微|shāowēi|门稍微开着。|稍微
+completely|完全|wánquán|我完全忘了。|完全
+mostly|大部分|dà bùfen|天空大部分是晴朗的。|大部分
+daily|每天|měitiān|我每天查看邮件。|每天
+occasionally|偶尔|ǒu'ěr|我们偶尔出去吃饭。|偶尔
+indoors|室内|shìnèi|孩子们在室内玩。|室内
+backward|往后|wǎng hòu|往后退一步。|往后
+forward|往前|wǎng qián|请往前走。|往前
+sideways|横着|héngzhe|螃蟹横着走。|横着
+halfway|半山腰|bàn shānyāo|我们已经到了半山腰。|半山腰

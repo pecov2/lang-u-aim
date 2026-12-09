@@ -998,3 +998,103 @@ regularly|con regularidad|/kon reɣulaɾiˈðað/|Hago ejercicio con regularidad
 seriously|en serio|/en ˈseɾjo/|Escucha en serio, por favor.|en serio
 hardly|casi no|/ˈkasi no/|Anoche casi no pude dormir.|casi no
 unfortunately|por desgracia|/poɾ desˈɣɾaθja/|Por desgracia, la tienda estaba cerrada.|Por desgracia
+king|el rey|/rej/|El rey vive en un castillo grande.|rey
+queen|la reina|/ˈrejna/|La reina saludó a la gente con la mano.|reina
+princess|la princesa|/pɾinˈθesa/|La princesa lleva una corona.|princesa
+twin|el gemelo|/xeˈmelo/|Son gemelos.|gemelos
+guest|el invitado|/imbiˈtaðo/|Esta noche tenemos invitados.|invitados
+customer|el cliente|/ˈkljente/|La tienda tiene muchos clientes.|clientes
+driver|el conductor|/kondukˈtoɾ/|El conductor del autobús es muy amable.|conductor
+singer|el cantante|/kanˈtante/|Ella quiere ser cantante.|cantante
+scientist|el científico|/θjenˈtifiko/|El científico está haciendo un experimento.|científico
+baker|el panadero|/panaˈðeɾo/|El panadero se levanta a las cuatro.|panadero
+hammer|el martillo|/maɾˈtiʎo/|Pásame el martillo, por favor.|martillo
+nail|el clavo|/ˈklaβo/|Golpea el clavo con el martillo.|clavo
+tape|la cinta adhesiva|/ˈθinta aðeˈsiβa/|¿Tienes cinta adhesiva?|cinta adhesiva
+glue|el pegamento|/peɣaˈmento/|Arreglé la taza con pegamento.|pegamento
+needle|la aguja|/aˈɣuxa/|Cuidado. La aguja pincha.|aguja
+broom|la escoba|/esˈkoβa/|Barre el suelo con la escoba.|escoba
+sponge|la esponja|/esˈponxa/|Lava los platos con la esponja.|esponja
+basket|la cesta|/ˈθesta/|La cesta está llena de manzanas.|cesta
+jar|el tarro|/ˈtaro/|No puedo abrir este tarro.|tarro
+tray|la bandeja|/banˈdexa/|Llevó las tazas en una bandeja.|bandeja
+earth|la Tierra|/ˈtjera/|La Tierra gira alrededor del sol.|Tierra
+planet|el planeta|/plaˈneta/|Marte es un planeta rojo.|planeta
+shadow|la sombra|/ˈsombɾa/|Por la tarde mi sombra es larga.|sombra
+smoke|el humo|/ˈumo/|Sale humo de la chimenea.|humo
+lightning|el relámpago|/reˈlampaɣo/|Vi un relámpago en el cielo.|relámpago
+thunder|el trueno|/ˈtɾweno/|El trueno sonó muy fuerte.|trueno
+mud|el barro|/ˈbaro/|El cerdo juega en el barro.|barro
+dust|el polvo|/ˈpolβo/|La estantería está llena de polvo.|polvo
+shell|la concha|/ˈkontʃa/|Encontré una concha bonita en la playa.|concha
+feather|la pluma|/ˈpluma/|Esta pluma es muy suave.|pluma
+puzzle|el rompecabezas|/rompekaˈβeθas/|Terminamos el rompecabezas juntos.|rompecabezas
+secret|el secreto|/seˈkɾeto/|¿Sabes guardar un secreto?|secreto
+prize|el premio|/ˈpɾemjo/|Ella ganó el primer premio.|premio
+race|la carrera|/kaˈrera/|¿Quién ganó la carrera?|carrera
+noise|el ruido|/ˈrwiðo/|¿Qué es ese ruido?|ruido
+sound|el sonido|/soˈniðo/|Me encanta el sonido de la lluvia.|sonido
+message|el mensaje|/menˈsaxe/|Le mandé un mensaje.|mensaje
+address|la dirección|/diɾekˈθjon/|Escriba aquí su dirección, por favor.|dirección
+list|la lista|/ˈlista/|Hice una lista de la compra.|lista
+price|el precio|/ˈpɾeθjo/|El precio es demasiado alto.|precio
+knit|tejer|/teˈxeɾ/|Mi abuela está tejiendo un jersey.|tejiendo
+sketch|dibujar|/diβuˈxaɾ/|Él dibujó las montañas.|dibujó
+carve|tallar|/taˈʎaɾ/|Tallamos una calabaza.|Tallamos
+connect|conectar|/konekˈtaɾ/|Conecta el cable a la tele.|Conecta
+divide|dividir|/diβiˈðiɾ/|Divide el pastel en cuatro trozos.|Divide
+add|sumar|/suˈmaɾ/|Suma dos y tres.|Suma
+calculate|calcular|/kalkuˈlaɾ/|¿Puedes calcular el total?|calcular
+spell|deletrear|/deletɾeˈaɾ/|¿Cómo se deletrea su nombre?|deletrea
+translate|traducir|/tɾaðuˈθiɾ/|¿Puedes traducir esto al japonés?|traducir
+pronounce|pronunciar|/pɾonunˈθjaɾ/|¿Cómo se pronuncia esta palabra?|pronuncia
+memorize|memorizar|/memoɾiˈθaɾ/|Memoricé diez palabras nuevas.|Memoricé
+review|repasar|/repaˈsaɾ/|Repasemos la lección de hoy.|Repasemos
+prepare|preparar|/pɾepaˈɾaɾ/|Estoy preparando la cena.|preparando
+post|publicar|/puβliˈkaɾ/|Ella publicó una foto en internet.|publicó
+reply|responder|/responˈdeɾ/|Responde pronto, por favor.|Responde
+introduce|presentar|/pɾesenˈtaɾ/|Te presento a mi amigo.|presento
+recommend|recomendar|/rekomenˈdaɾ/|¿Me recomienda un buen restaurante?|recomienda
+compare|comparar|/kompaˈɾaɾ/|Compara los dos dibujos.|Compara
+suggest|proponer|/pɾopoˈneɾ/|Propongo que descansemos un rato.|Propongo
+describe|describir|/deskɾiˈβiɾ/|¿Puede describir al hombre?|describir
+continue|seguir|/seˈɣiɾ/|Sigue leyendo, por favor.|Sigue
+stop|parar|/paˈɾaɾ/|¡Para! El semáforo está en rojo.|Para
+unlock|abrir con llave|/aˈβɾiɾ kon ˈʎaβe/|¿Puedes abrir la puerta con la llave?|con la llave
+fasten|abrocharse|/aβɾoˈtʃaɾse/|Abróchense el cinturón, por favor.|Abróchense
+land|aterrizar|/ateriˈθaɾ/|El avión aterrizó sin problemas.|aterrizó
+board|embarcar|/embaɾˈkaɾ/|Embarcamos en el avión a las nueve.|Embarcamos
+miss|perder|/peɾˈðeɾ/|Date prisa o perderás el autobús.|perderás
+skip|ir dando saltitos|/iɾ ˈdando salˈtitos/|La niña va dando saltitos por la calle.|dando saltitos
+rise|salir|/saˈliɾ/|El sol sale por el este.|sale
+sparkle|brillar|/bɾiˈʎaɾ/|Las estrellas brillan.|brillan
+fragile|frágil|/ˈfɾaxil/|Cuidado. Es frágil.|frágil
+stiff|rígido|/ˈrixiðo/|Tengo el cuello rígido.|rígido
+blunt|desafilado|/desafiˈlaðo/|Este cuchillo está desafilado.|desafilado
+dim|poco iluminado|/ˈpoko ilumiˈnaðo/|La habitación estaba poco iluminada.|poco iluminada
+ordinary|normal|/noɾˈmal/|Fue un día normal.|normal
+strict|estricto|/esˈtɾikto/|Mi profesor es muy estricto.|estricto
+talkative|hablador|/aβlaˈðoɾ/|Mi hermana es muy habladora.|habladora
+chewy|elástico|/eˈlastiko/|Este pan es tierno y elástico.|elástico
+creamy|cremoso|/kɾeˈmoso/|Esta sopa es espesa y cremosa.|cremosa
+mild|suave|/ˈswaβe/|Quiero un curry suave.|suave
+rotten|podrido|/poˈðɾiðo/|Esta manzana está podrida.|podrida
+burnt|quemado|/keˈmaðo/|La tostada está quemada.|quemada
+stormy|tormentoso|/toɾmenˈtoso/|Fue una noche tormentosa.|tormentosa
+chilly|fresco|/ˈfɾesko/|Esta mañana hace un poco de fresco.|fresco
+invisible|invisible|/imbiˈsiβle/|El aire es invisible.|invisible
+hidden|escondido|/eskonˈdiðo/|Encontramos una puerta escondida.|escondida
+local|local|/loˈkal/|Comimos en un restaurante local.|local
+foreign|extranjero|/ekstɾaŋˈxeɾo/|Quiero aprender un idioma extranjero.|extranjero
+extra|de más|/de mas/|¿Me da una almohada de más?|de más
+whole|entero|/enˈteɾo/|Se comió la pizza entera.|entera
+slightly|un poco|/un ˈpoko/|La puerta está un poco abierta.|un poco
+completely|completamente|/komˌpletaˈmente/|Se me olvidó completamente.|completamente
+mostly|casi|/ˈkasi/|El cielo está casi despejado.|casi
+daily|todos los días|/ˈtoðos los ˈðias/|Reviso el correo todos los días.|todos los días
+occasionally|de vez en cuando|/de βeθ en ˈkwando/|De vez en cuando comemos fuera.|De vez en cuando
+indoors|dentro de casa|/ˈdentɾo de ˈkasa/|Los niños jugaron dentro de casa.|dentro de casa
+backward|hacia atrás|/ˈaθja aˈtɾas/|Da un paso hacia atrás.|hacia atrás
+forward|hacia delante|/ˈaθja ðeˈlante/|Avancen hacia delante, por favor.|hacia delante
+sideways|de lado|/de ˈlaðo/|Los cangrejos caminan de lado.|de lado
+halfway|a mitad de|/a miˈtað de/|Estamos a mitad de la montaña.|a mitad de

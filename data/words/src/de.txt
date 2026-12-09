@@ -998,3 +998,103 @@ regularly|regelmäßig|/ˈʁeːɡl̩ˌmɛːsɪç/|Ich mache regelmäßig Sport.|
 seriously|ernsthaft|/ˈɛʁnsthaft/|Hör bitte ernsthaft zu.|ernsthaft
 hardly|kaum|/kaʊ̯m/|Letzte Nacht konnte ich kaum schlafen.|kaum
 unfortunately|leider|/ˈlaɪ̯dɐ/|Leider war der Laden geschlossen.|Leider
+king|der König|/ˈkøːnɪç/|Der König wohnt in einem großen Schloss.|König
+queen|die Königin|/ˈkøːnɪɡɪn/|Die Königin hat den Leuten zugewinkt.|Königin
+princess|die Prinzessin|/pʁɪnˈt͡sɛsɪn/|Die Prinzessin trägt eine Krone.|Prinzessin
+twin|der Zwilling|/ˈt͡svɪlɪŋ/|Sie sind Zwillinge.|Zwillinge
+guest|der Gast|/ɡast/|Heute Abend haben wir Gäste.|Gäste
+customer|der Kunde|/ˈkʊndə/|Der Laden hat viele Kunden.|Kunden
+driver|der Fahrer|/ˈfaːʁɐ/|Der Busfahrer ist sehr nett.|Busfahrer
+singer|der Sänger|/ˈzɛŋɐ/|Sie möchte Sängerin werden.|Sängerin
+scientist|der Wissenschaftler|/ˈvɪsn̩ʃaftlɐ/|Der Wissenschaftler macht ein Experiment.|Wissenschaftler
+baker|der Bäcker|/ˈbɛkɐ/|Der Bäcker steht um vier Uhr auf.|Bäcker
+hammer|der Hammer|/ˈhamɐ/|Gib mir bitte den Hammer.|Hammer
+nail|der Nagel|/ˈnaːɡl̩/|Schlag den Nagel mit dem Hammer ein.|Nagel
+tape|das Klebeband|/ˈkleːbəˌbant/|Hast du Klebeband?|Klebeband
+glue|der Kleber|/ˈkleːbɐ/|Ich habe die Tasse mit Kleber repariert.|Kleber
+needle|die Nadel|/ˈnaːdl̩/|Vorsicht, die Nadel ist spitz.|Nadel
+broom|der Besen|/ˈbeːzn̩/|Feg den Boden mit dem Besen.|Besen
+sponge|der Schwamm|/ʃvam/|Spül das Geschirr mit dem Schwamm.|Schwamm
+basket|der Korb|/kɔʁp/|Der Korb ist voller Äpfel.|Korb
+jar|das Glas|/ɡlaːs/|Ich kriege dieses Glas nicht auf.|Glas
+tray|das Tablett|/taˈblɛt/|Sie hat die Tassen auf einem Tablett getragen.|Tablett
+earth|die Erde|/ˈeːɐ̯də/|Die Erde dreht sich um die Sonne.|Erde
+planet|der Planet|/plaˈneːt/|Der Mars ist ein roter Planet.|Planet
+shadow|der Schatten|/ˈʃatn̩/|Am Abend ist mein Schatten lang.|Schatten
+smoke|der Rauch|/ʁaʊ̯x/|Aus dem Schornstein kommt Rauch.|Rauch
+lightning|der Blitz|/blɪt͡s/|Ich habe einen Blitz am Himmel gesehen.|Blitz
+thunder|der Donner|/ˈdɔnɐ/|Der Donner war sehr laut.|Donner
+mud|der Schlamm|/ʃlam/|Das Schwein spielt im Schlamm.|Schlamm
+dust|der Staub|/ʃtaʊ̯p/|Das Regal ist voller Staub.|Staub
+shell|die Muschel|/ˈmʊʃl̩/|Ich habe am Strand eine schöne Muschel gefunden.|Muschel
+feather|die Feder|/ˈfeːdɐ/|Diese Feder ist sehr weich.|Feder
+puzzle|das Puzzle|/ˈpazl̩/|Wir haben das Puzzle zusammen fertig gemacht.|Puzzle
+secret|das Geheimnis|/ɡəˈhaɪ̯mnɪs/|Kannst du ein Geheimnis bewahren?|Geheimnis
+prize|der Preis|/pʁaɪ̯s/|Sie hat den ersten Preis gewonnen.|Preis
+race|das Rennen|/ˈʁɛnən/|Wer hat das Rennen gewonnen?|Rennen
+noise|das Geräusch|/ɡəˈʁɔɪ̯ʃ/|Was ist das für ein Geräusch?|Geräusch
+sound|der Klang|/klaŋ/|Ich liebe den Klang des Regens.|Klang
+message|die Nachricht|/ˈnaːxˌʁɪçt/|Ich habe ihr eine Nachricht geschickt.|Nachricht
+address|die Adresse|/aˈdʁɛsə/|Schreiben Sie hier bitte Ihre Adresse.|Adresse
+list|die Liste|/ˈlɪstə/|Ich habe eine Einkaufsliste gemacht.|Einkaufsliste
+price|der Preis|/pʁaɪ̯s/|Der Preis ist zu hoch.|Preis
+knit|stricken|/ˈʃtʁɪkn̩/|Meine Oma strickt einen Pullover.|strickt
+sketch|skizzieren|/skɪˈt͡siːʁən/|Er hat die Berge skizziert.|skizziert
+carve|schnitzen|/ˈʃnɪt͡sn̩/|Wir haben einen Kürbis geschnitzt.|geschnitzt
+connect|anschließen|/ˈanʃliːsn̩/|Schließ das Kabel an den Fernseher an.|Schließ
+divide|teilen|/ˈtaɪ̯lən/|Teil den Kuchen in vier Stücke.|Teil
+add|addieren|/aˈdiːʁən/|Addiere zwei und drei.|Addiere
+calculate|ausrechnen|/ˈaʊ̯sʁɛçnən/|Kannst du die Summe ausrechnen?|ausrechnen
+spell|buchstabieren|/buːxʃtaˈbiːʁən/|Wie buchstabiert man Ihren Namen?|buchstabiert
+translate|übersetzen|/yːbɐˈzɛt͡sn̩/|Kannst du das ins Japanische übersetzen?|übersetzen
+pronounce|aussprechen|/ˈaʊ̯sʃpʁɛçn̩/|Wie spricht man dieses Wort aus?|spricht
+memorize|auswendig lernen|/ˈaʊ̯svɛndɪç ˈlɛʁnən/|Ich habe zehn neue Wörter auswendig gelernt.|auswendig gelernt
+review|wiederholen|/viːdɐˈhoːlən/|Lass uns die Lektion von heute wiederholen.|wiederholen
+prepare|vorbereiten|/ˈfoːɐ̯bəˌʁaɪ̯tn̩/|Ich bereite das Abendessen vor.|bereite
+post|posten|/ˈpɔstn̩/|Sie hat ein Foto im Internet gepostet.|gepostet
+reply|antworten|/ˈantvɔʁtn̩/|Bitte antworte bald.|antworte
+introduce|vorstellen|/ˈfoːɐ̯ʃtɛlən/|Darf ich dir meinen Freund vorstellen?|vorstellen
+recommend|empfehlen|/ɛmˈp͡feːlən/|Können Sie ein gutes Restaurant empfehlen?|empfehlen
+compare|vergleichen|/fɛɐ̯ˈɡlaɪ̯çn̩/|Vergleich die zwei Bilder.|Vergleich
+suggest|vorschlagen|/ˈfoːɐ̯ʃlaːɡn̩/|Ich schlage vor, dass wir eine Pause machen.|schlage
+describe|beschreiben|/bəˈʃʁaɪ̯bn̩/|Können Sie den Mann beschreiben?|beschreiben
+continue|weitermachen|/ˈvaɪ̯tɐˌmaxn̩/|Lies bitte weiter.|weiter
+stop|halten|/ˈhaltn̩/|Halt! Die Ampel ist rot.|Halt
+unlock|aufschließen|/ˈaʊ̯fʃliːsn̩/|Kannst du die Tür aufschließen?|aufschließen
+fasten|anschnallen|/ˈanʃnalən/|Bitte schnallen Sie sich an.|schnallen
+land|landen|/ˈlandn̩/|Das Flugzeug ist sicher gelandet.|gelandet
+board|einsteigen|/ˈaɪ̯nʃtaɪ̯ɡn̩/|Wir sind um neun ins Flugzeug eingestiegen.|eingestiegen
+miss|verpassen|/fɛɐ̯ˈpasn̩/|Beeil dich, sonst verpasst du den Bus.|verpasst
+skip|hüpfen|/ˈhʏp͡fn̩/|Das Mädchen hüpft die Straße entlang.|hüpft
+rise|aufgehen|/ˈaʊ̯fɡeːən/|Die Sonne geht im Osten auf.|geht
+sparkle|funkeln|/ˈfʊŋkl̩n/|Die Sterne funkeln.|funkeln
+fragile|zerbrechlich|/t͡sɛɐ̯ˈbʁɛçlɪç/|Vorsicht, das ist zerbrechlich.|zerbrechlich
+stiff|steif|/ʃtaɪ̯f/|Mein Nacken ist steif.|steif
+blunt|stumpf|/ʃtʊmp͡f/|Dieses Messer ist stumpf.|stumpf
+dim|düster|/ˈdyːstɐ/|Das Zimmer war düster.|düster
+ordinary|gewöhnlich|/ɡəˈvøːnlɪç/|Es war ein ganz gewöhnlicher Tag.|gewöhnlicher
+strict|streng|/ʃtʁɛŋ/|Mein Lehrer ist sehr streng.|streng
+talkative|gesprächig|/ɡəˈʃpʁɛːçɪç/|Meine Schwester ist sehr gesprächig.|gesprächig
+chewy|zäh|/t͡sɛː/|Dieses Brot ist weich und schön zäh.|zäh
+creamy|cremig|/ˈkʁeːmɪç/|Diese Suppe ist schön cremig.|cremig
+mild|mild|/mɪlt/|Ich hätte gern ein mildes Curry.|mildes
+rotten|faul|/faʊ̯l/|Dieser Apfel ist faul.|faul
+burnt|verbrannt|/fɛɐ̯ˈbʁant/|Der Toast ist verbrannt.|verbrannt
+stormy|stürmisch|/ˈʃtʏʁmɪʃ/|Es war eine stürmische Nacht.|stürmische
+chilly|kühl|/kyːl/|Heute Morgen ist es etwas kühl.|kühl
+invisible|unsichtbar|/ˈʊnzɪçtbaːɐ̯/|Luft ist unsichtbar.|unsichtbar
+hidden|versteckt|/fɛɐ̯ˈʃtɛkt/|Wir haben eine versteckte Tür gefunden.|versteckte
+local|vor Ort|/foːɐ̯ ɔʁt/|Wir haben in einem Restaurant vor Ort gegessen.|vor Ort
+foreign|Fremd-|/fʁɛmt/|Ich möchte eine Fremdsprache lernen.|Fremdsprache
+extra|zusätzlich|/ˈt͡suːzɛt͡slɪç/|Kann ich ein zusätzliches Kissen haben?|zusätzliches
+whole|ganz|/ɡant͡s/|Er hat die ganze Pizza gegessen.|ganze
+slightly|ein bisschen|/aɪ̯n ˈbɪsçən/|Die Tür ist ein bisschen offen.|ein bisschen
+completely|völlig|/ˈfœlɪç/|Ich habe es völlig vergessen.|völlig
+mostly|größtenteils|/ˈɡʁøːstn̩taɪ̯ls/|Der Himmel ist größtenteils klar.|größtenteils
+daily|täglich|/ˈtɛːklɪç/|Ich lese täglich meine E-Mails.|täglich
+occasionally|ab und zu|/ap ʊnt t͡suː/|Ab und zu gehen wir essen.|Ab und zu
+indoors|drinnen|/ˈdʁɪnən/|Die Kinder haben drinnen gespielt.|drinnen
+backward|rückwärts|/ˈʁʏkvɛʁt͡s/|Geh einen Schritt rückwärts.|rückwärts
+forward|vorwärts|/ˈfoːɐ̯vɛʁt͡s/|Bitte geht vorwärts.|vorwärts
+sideways|seitwärts|/ˈzaɪ̯tvɛʁt͡s/|Krabben laufen seitwärts.|seitwärts
+halfway|auf halbem Weg|/aʊ̯f ˈhalbəm veːk/|Wir sind auf halbem Weg zum Gipfel.|auf halbem Weg

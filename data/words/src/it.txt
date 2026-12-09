@@ -998,3 +998,103 @@ regularly|regolarmente|/reɡolarˈmente/|Faccio sport regolarmente.|regolarmente
 seriously|seriamente|/serjaˈmente/|Ascolta seriamente, per favore.|seriamente
 hardly|a malapena|/a malaˈpeːna/|Stanotte ho dormito a malapena.|a malapena
 unfortunately|purtroppo|/purˈtrɔppo/|Purtroppo il negozio era chiuso.|Purtroppo
+king|il re|/re/|Il re vive in un grande castello.|re
+queen|la regina|/reˈdʒiːna/|La regina ha salutato la gente.|regina
+princess|la principessa|/printʃiˈpessa/|La principessa porta una corona.|principessa
+twin|il gemello|/dʒeˈmɛllo/|Sono gemelli.|gemelli
+guest|l'ospite|/ˈɔspite/|Stasera abbiamo ospiti.|ospiti
+customer|il cliente|/kliˈɛnte/|Il negozio ha molti clienti.|clienti
+driver|l'autista|/auˈtista/|L'autista dell'autobus è molto gentile.|autista
+singer|il cantante|/kanˈtante/|Lei vuole fare la cantante.|cantante
+scientist|lo scienziato|/ʃenˈtsjaːto/|Lo scienziato sta facendo un esperimento.|scienziato
+baker|il fornaio|/forˈnaːjo/|Il fornaio si alza alle quattro.|fornaio
+hammer|il martello|/marˈtɛllo/|Passami il martello, per favore.|martello
+nail|il chiodo|/ˈkjɔːdo/|Batti il chiodo con il martello.|chiodo
+tape|lo scotch|/skɔtʃ/|Hai dello scotch?|scotch
+glue|la colla|/ˈkɔlla/|Ho riparato la tazza con la colla.|colla
+needle|l'ago|/ˈaːɡo/|Attenzione, l'ago punge.|ago
+broom|la scopa|/ˈskoːpa/|Spazza il pavimento con la scopa.|scopa
+sponge|la spugna|/ˈspuɲɲa/|Lava i piatti con la spugna.|spugna
+basket|il cestino|/tʃesˈtiːno/|Il cestino è pieno di mele.|cestino
+jar|il barattolo|/baˈrattolo/|Non riesco ad aprire questo barattolo.|barattolo
+tray|il vassoio|/vasˈsoːjo/|Ha portato le tazze su un vassoio.|vassoio
+earth|la Terra|/ˈtɛrra/|La Terra gira intorno al Sole.|Terra
+planet|il pianeta|/pjaˈneːta/|Marte è un pianeta rosso.|pianeta
+shadow|l'ombra|/ˈombra/|La sera la mia ombra è lunga.|ombra
+smoke|il fumo|/ˈfuːmo/|Esce del fumo dal camino.|fumo
+lightning|il fulmine|/ˈfulmine/|Ho visto un fulmine nel cielo.|fulmine
+thunder|il tuono|/ˈtwɔːno/|Il tuono è stato fortissimo.|tuono
+mud|il fango|/ˈfaŋɡo/|Il maiale gioca nel fango.|fango
+dust|la polvere|/ˈpolvere/|Lo scaffale è pieno di polvere.|polvere
+shell|la conchiglia|/koŋˈkiʎʎa/|Ho trovato una bella conchiglia sulla spiaggia.|conchiglia
+feather|la piuma|/ˈpjuːma/|Questa piuma è molto morbida.|piuma
+puzzle|il puzzle|/ˈpazol/|Abbiamo finito il puzzle insieme.|puzzle
+secret|il segreto|/seˈɡreːto/|Sai mantenere un segreto?|segreto
+prize|il premio|/ˈprɛːmjo/|Lei ha vinto il primo premio.|premio
+race|la gara|/ˈɡaːra/|Chi ha vinto la gara?|gara
+noise|il rumore|/ruˈmoːre/|Cos'è quel rumore?|rumore
+sound|il suono|/ˈswɔːno/|Adoro il suono della pioggia.|suono
+message|il messaggio|/mesˈsaddʒo/|Le ho mandato un messaggio.|messaggio
+address|l'indirizzo|/indiˈrittso/|Scriva qui il suo indirizzo, per favore.|indirizzo
+list|la lista|/ˈlista/|Ho fatto la lista della spesa.|lista
+price|il prezzo|/ˈprɛttso/|Il prezzo è troppo alto.|prezzo
+knit|lavorare a maglia|/lavoˈraːre a ˈmaʎʎa/|Mia nonna sta lavorando a maglia un maglione.|a maglia
+sketch|fare uno schizzo|/ˈfaːre ˈuːno ˈskittso/|Ha fatto uno schizzo delle montagne.|schizzo
+carve|intagliare|/intaʎˈʎaːre/|Abbiamo intagliato una zucca.|intagliato
+connect|collegare|/kolleˈɡaːre/|Collega il cavo alla TV.|Collega
+divide|dividere|/diˈviːdere/|Dividi la torta in quattro pezzi.|Dividi
+add|sommare|/somˈmaːre/|Somma due e tre.|Somma
+calculate|calcolare|/kalkoˈlaːre/|Puoi calcolare il totale?|calcolare
+spell|scrivere (lettera per lettera)|/ˈskriːvere/|Come si scrive il suo nome?|scrive
+translate|tradurre|/traˈdurre/|Puoi tradurre questo in giapponese?|tradurre
+pronounce|pronunciare|/pronunˈtʃaːre/|Come si pronuncia questa parola?|pronuncia
+memorize|memorizzare|/memoridˈdzaːre/|Ho memorizzato dieci parole nuove.|memorizzato
+review|ripassare|/ripasˈsaːre/|Ripassiamo la lezione di oggi.|Ripassiamo
+prepare|preparare|/prepaˈraːre/|Sto preparando la cena.|preparando
+post|pubblicare|/pubbliˈkaːre/|Ha pubblicato una foto online.|pubblicato
+reply|rispondere|/risˈpondere/|Rispondi presto, per favore.|Rispondi
+introduce|presentare|/prezenˈtaːre/|Ti presento il mio amico.|presento
+recommend|consigliare|/konsiʎˈʎaːre/|Mi può consigliare un buon ristorante?|consigliare
+compare|confrontare|/konfronˈtaːre/|Confronta i due disegni.|Confronta
+suggest|proporre|/proˈporre/|Propongo di fare una pausa.|Propongo
+describe|descrivere|/deˈskriːvere/|Può descrivere l'uomo?|descrivere
+continue|continuare|/kontiˈnwaːre/|Continua a leggere, per favore.|Continua
+stop|fermarsi|/ferˈmarsi/|Fermati! Il semaforo è rosso.|Fermati
+unlock|aprire|/aˈpriːre/|Puoi aprire la porta con la chiave?|aprire
+fasten|allacciare|/allatˈtʃaːre/|Allacciate le cinture, per favore.|Allacciate
+land|atterrare|/atterˈraːre/|L'aereo è atterrato senza problemi.|atterrato
+board|imbarcarsi|/imbarˈkarsi/|Ci siamo imbarcati sull'aereo alle nove.|imbarcati
+miss|perdere|/ˈpɛrdere/|Sbrigati o perderai l'autobus.|perderai
+skip|saltellare|/saltelˈlaːre/|La bambina saltella per la strada.|saltella
+rise|sorgere|/ˈsordʒere/|Il sole sorge a est.|sorge
+sparkle|brillare|/brilˈlaːre/|Le stelle brillano.|brillano
+fragile|fragile|/ˈfraːdʒile/|Attenzione, è fragile.|fragile
+stiff|rigido|/ˈriːdʒido/|Ho il collo rigido.|rigido
+blunt|smussato|/zmusˈsaːto/|Questo coltello è smussato.|smussato
+dim|poco illuminato|/ˈpɔːko illumiˈnaːto/|La stanza era poco illuminata.|poco illuminata
+ordinary|normale|/norˈmaːle/|È stata una giornata normale.|normale
+strict|severo|/seˈvɛːro/|Il mio insegnante è molto severo.|severo
+talkative|chiacchierone|/kjakkjeˈroːne/|Mia sorella è molto chiacchierona.|chiacchierona
+chewy|gommoso|/ɡomˈmoːzo/|Questo pane è morbido e gommoso.|gommoso
+creamy|cremoso|/kreˈmoːzo/|Questa zuppa è densa e cremosa.|cremosa
+mild|delicato|/deliˈkaːto/|Vorrei un curry delicato.|delicato
+rotten|marcio|/ˈmartʃo/|Questa mela è marcia.|marcia
+burnt|bruciato|/bruˈtʃaːto/|Il pane tostato è bruciato.|bruciato
+stormy|tempestoso|/tempesˈtoːzo/|È stata una notte tempestosa.|tempestosa
+chilly|fresco|/ˈfresko/|Stamattina fa un po' fresco.|fresco
+invisible|invisibile|/inviˈziːbile/|L'aria è invisibile.|invisibile
+hidden|nascosto|/nasˈkosto/|Abbiamo trovato una porta nascosta.|nascosta
+local|locale|/loˈkaːle/|Abbiamo mangiato in un ristorante locale.|locale
+foreign|straniero|/straˈnjɛːro/|Voglio imparare una lingua straniera.|straniera
+extra|in più|/in ˈpju/|Posso avere un cuscino in più?|in più
+whole|intero|/inˈteːro/|Ha mangiato la pizza intera.|intera
+slightly|leggermente|/leddʒerˈmente/|La porta è leggermente aperta.|leggermente
+completely|completamente|/kompletaˈmente/|Me ne sono completamente dimenticato.|completamente
+mostly|quasi|/ˈkwaːzi/|Il cielo è quasi sereno.|quasi
+daily|ogni giorno|/ˈoɲɲi ˈdʒorno/|Controllo la posta ogni giorno.|ogni giorno
+occasionally|ogni tanto|/ˈoɲɲi ˈtanto/|Ogni tanto mangiamo fuori.|Ogni tanto
+indoors|in casa|/in ˈkaːza/|I bambini hanno giocato in casa.|in casa
+backward|indietro|/inˈdjɛːtro/|Fai un passo indietro.|indietro
+forward|avanti|/aˈvanti/|Andate avanti, per favore.|avanti
+sideways|di lato|/di ˈlaːto/|I granchi camminano di lato.|di lato
+halfway|a metà|/a meˈta/|Siamo a metà della salita.|a metà

@@ -998,3 +998,103 @@ regularly|régulièrement|/ʁe.ɡy.ljɛʁ.mɑ̃/|Je fais du sport régulièremen
 seriously|sérieusement|/se.ʁjøz.mɑ̃/|Écoute sérieusement, s'il te plaît.|sérieusement
 hardly|à peine|/a pɛn/|J'ai à peine dormi cette nuit.|à peine
 unfortunately|malheureusement|/ma.lœ.ʁøz.mɑ̃/|Malheureusement, le magasin était fermé.|Malheureusement
+king|le roi|/ʁwa/|Le roi habite dans un grand château.|roi
+queen|la reine|/ʁɛn/|La reine a salué la foule.|reine
+princess|la princesse|/pʁɛ̃.sɛs/|La princesse porte une couronne.|princesse
+twin|le jumeau|/ʒy.mo/|Ce sont des jumeaux.|jumeaux
+guest|l'invité|/ɛ̃.vi.te/|Nous avons des invités ce soir.|invités
+customer|le client|/kli.jɑ̃/|Ce magasin a beaucoup de clients.|clients
+driver|le chauffeur|/ʃo.fœʁ/|Le chauffeur du bus est très gentil.|chauffeur
+singer|le chanteur|/ʃɑ̃.tœʁ/|Elle veut devenir chanteuse.|chanteuse
+scientist|le scientifique|/sjɑ̃.ti.fik/|Le scientifique fait une expérience.|scientifique
+baker|le boulanger|/bu.lɑ̃.ʒe/|Le boulanger se lève à quatre heures.|boulanger
+hammer|le marteau|/maʁ.to/|Passe-moi le marteau, s'il te plaît.|marteau
+nail|le clou|/klu/|Tape sur le clou avec le marteau.|clou
+tape|le ruban adhésif|/ʁy.bɑ̃ a.de.zif/|Tu as du ruban adhésif ?|ruban adhésif
+glue|la colle|/kɔl/|J'ai réparé la tasse avec de la colle.|colle
+needle|l'aiguille|/e.ɡɥij/|Attention, l'aiguille pique.|aiguille
+broom|le balai|/ba.lɛ/|Balaie le sol avec le balai.|balai
+sponge|l'éponge|/e.pɔ̃ʒ/|Lave la vaisselle avec l'éponge.|éponge
+basket|le panier|/pa.nje/|Le panier est plein de pommes.|panier
+jar|le bocal|/bɔ.kal/|Je n'arrive pas à ouvrir ce bocal.|bocal
+tray|le plateau|/pla.to/|Elle a porté les tasses sur un plateau.|plateau
+earth|la Terre|/tɛʁ/|La Terre tourne autour du Soleil.|Terre
+planet|la planète|/pla.nɛt/|Mars est une planète rouge.|planète
+shadow|l'ombre|/ɔ̃bʁ/|Le soir, mon ombre est longue.|ombre
+smoke|la fumée|/fy.me/|De la fumée sort de la cheminée.|fumée
+lightning|l'éclair|/e.klɛʁ/|J'ai vu un éclair dans le ciel.|éclair
+thunder|le tonnerre|/tɔ.nɛʁ/|Le tonnerre était très fort.|tonnerre
+mud|la boue|/bu/|Le cochon joue dans la boue.|boue
+dust|la poussière|/pu.sjɛʁ/|L'étagère est couverte de poussière.|poussière
+shell|le coquillage|/kɔ.ki.jaʒ/|J'ai trouvé un joli coquillage sur la plage.|coquillage
+feather|la plume|/plym/|Cette plume est très douce.|plume
+puzzle|le puzzle|/pœzl/|Nous avons terminé le puzzle ensemble.|puzzle
+secret|le secret|/sə.kʁɛ/|Tu sais garder un secret ?|secret
+prize|le prix|/pʁi/|Elle a gagné le premier prix.|prix
+race|la course|/kuʁs/|Qui a gagné la course ?|course
+noise|le bruit|/bʁɥi/|C'est quoi, ce bruit ?|bruit
+sound|le son|/sɔ̃/|J'adore le son de la pluie.|son
+message|le message|/me.saʒ/|Je lui ai envoyé un message.|message
+address|l'adresse|/a.dʁɛs/|Écrivez votre adresse ici, s'il vous plaît.|adresse
+list|la liste|/list/|J'ai fait une liste de courses.|liste
+price|le prix|/pʁi/|Le prix est trop élevé.|prix
+knit|tricoter|/tʁi.kɔ.te/|Ma grand-mère tricote un pull.|tricote
+sketch|dessiner|/de.si.ne/|Il a dessiné les montagnes.|dessiné
+carve|sculpter|/skyl.te/|Nous avons sculpté une citrouille.|sculpté
+connect|brancher|/bʁɑ̃.ʃe/|Branche le câble à la télé.|Branche
+divide|partager|/paʁ.ta.ʒe/|Partage le gâteau en quatre.|Partage
+add|additionner|/a.di.sjɔ.ne/|Additionne deux et trois.|Additionne
+calculate|calculer|/kal.ky.le/|Tu peux calculer le total ?|calculer
+spell|épeler|/e.ple/|Comment épelez-vous votre nom ?|épelez
+translate|traduire|/tʁa.dɥiʁ/|Tu peux traduire ça en japonais ?|traduire
+pronounce|prononcer|/pʁɔ.nɔ̃.se/|Comment prononce-t-on ce mot ?|prononce
+memorize|mémoriser|/me.mɔ.ʁi.ze/|J'ai mémorisé dix nouveaux mots.|mémorisé
+review|réviser|/ʁe.vi.ze/|Révisons la leçon d'aujourd'hui.|Révisons
+prepare|préparer|/pʁe.pa.ʁe/|Je prépare le dîner.|prépare
+post|publier|/py.bli.je/|Elle a publié une photo en ligne.|publié
+reply|répondre|/ʁe.pɔ̃dʁ/|Réponds vite, s'il te plaît.|Réponds
+introduce|présenter|/pʁe.zɑ̃.te/|Je te présente mon ami.|présente
+recommend|recommander|/ʁə.kɔ.mɑ̃.de/|Vous pouvez me recommander un bon restaurant ?|recommander
+compare|comparer|/kɔ̃.pa.ʁe/|Compare les deux dessins.|Compare
+suggest|proposer|/pʁɔ.po.ze/|Je propose qu'on fasse une pause.|propose
+describe|décrire|/de.kʁiʁ/|Pouvez-vous décrire l'homme ?|décrire
+continue|continuer|/kɔ̃.ti.nɥe/|Continue à lire, s'il te plaît.|Continue
+stop|s'arrêter|/sa.ʁɛ.te/|Arrête-toi ! Le feu est rouge.|Arrête
+unlock|déverrouiller|/de.ve.ʁu.je/|Tu peux déverrouiller la porte ?|déverrouiller
+fasten|attacher|/a.ta.ʃe/|Attachez votre ceinture, s'il vous plaît.|Attachez
+land|atterrir|/a.te.ʁiʁ/|L'avion a atterri sans problème.|atterri
+board|embarquer|/ɑ̃.baʁ.ke/|Nous avons embarqué dans l'avion à neuf heures.|embarqué
+miss|rater|/ʁa.te/|Dépêche-toi, sinon tu vas rater le bus.|rater
+skip|sautiller|/so.ti.je/|La petite fille sautille dans la rue.|sautille
+rise|se lever|/sə lə.ve/|Le soleil se lève à l'est.|lève
+sparkle|scintiller|/sɛ̃.ti.je/|Les étoiles scintillent.|scintillent
+fragile|fragile|/fʁa.ʒil/|Attention, c'est fragile.|fragile
+stiff|raide|/ʁɛd/|J'ai le cou raide.|raide
+blunt|émoussé|/e.mu.se/|Ce couteau est émoussé.|émoussé
+dim|sombre|/sɔ̃bʁ/|La pièce était sombre.|sombre
+ordinary|ordinaire|/ɔʁ.di.nɛʁ/|C'était une journée ordinaire.|ordinaire
+strict|sévère|/se.vɛʁ/|Mon professeur est très sévère.|sévère
+talkative|bavard|/ba.vaʁ/|Ma sœur est très bavarde.|bavarde
+chewy|moelleux|/mwa.lø/|Ce pain est moelleux.|moelleux
+creamy|crémeux|/kʁe.mø/|Cette soupe est onctueuse et crémeuse.|crémeuse
+mild|doux|/du/|Je voudrais un curry doux.|doux
+rotten|pourri|/pu.ʁi/|Cette pomme est pourrie.|pourrie
+burnt|brûlé|/bʁy.le/|Le pain grillé est brûlé.|brûlé
+stormy|orageux|/ɔ.ʁa.ʒø/|C'était une nuit orageuse.|orageuse
+chilly|frais|/fʁɛ/|Il fait un peu frais ce matin.|frais
+invisible|invisible|/ɛ̃.vi.zibl/|L'air est invisible.|invisible
+hidden|caché|/ka.ʃe/|Nous avons trouvé une porte cachée.|cachée
+local|local|/lɔ.kal/|Nous avons mangé dans un restaurant local.|local
+foreign|étranger|/e.tʁɑ̃.ʒe/|Je veux apprendre une langue étrangère.|étrangère
+extra|supplémentaire|/sy.ple.mɑ̃.tɛʁ/|Je peux avoir un oreiller supplémentaire ?|supplémentaire
+whole|entier|/ɑ̃.tje/|Il a mangé la pizza entière.|entière
+slightly|légèrement|/le.ʒɛʁ.mɑ̃/|La porte est légèrement ouverte.|légèrement
+completely|complètement|/kɔ̃.plɛt.mɑ̃/|J'ai complètement oublié.|complètement
+mostly|presque|/pʁɛsk/|Le ciel est presque dégagé.|presque
+daily|tous les jours|/tu le ʒuʁ/|Je regarde mes mails tous les jours.|tous les jours
+occasionally|de temps en temps|/də tɑ̃ ɑ̃ tɑ̃/|Nous mangeons au restaurant de temps en temps.|de temps en temps
+indoors|à l'intérieur|/a lɛ̃.te.ʁjœʁ/|Les enfants ont joué à l'intérieur.|intérieur
+backward|en arrière|/ɑ̃.n‿a.ʁjɛʁ/|Fais un pas en arrière.|en arrière
+forward|en avant|/ɑ̃.n‿a.vɑ̃/|Faites un pas en avant, s'il vous plaît.|en avant
+sideways|de côté|/də ko.te/|Les crabes marchent de côté.|de côté
+halfway|à mi-chemin|/a mi.ʃə.mɛ̃/|Nous sommes à mi-chemin du sommet.|à mi-chemin

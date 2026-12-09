@@ -998,3 +998,103 @@ regularly|꾸준히|kkujunhi|저는 꾸준히 운동해요.|꾸준히
 seriously|진지하게|jinjihage|진지하게 들어 주세요.|진지하게
 hardly|거의 못|geoui mot|어젯밤에 거의 못 잤어요.|거의 못
 unfortunately|아쉽게도|aswipgedo|아쉽게도 가게가 문을 닫았어요.|아쉽게도
+king|왕|wang|왕은 큰 성에 살아요.|왕은
+queen|여왕|yeowang|여왕이 사람들에게 손을 흔들었어요.|여왕
+princess|공주|gongju|공주는 왕관을 쓰고 있어요.|공주
+twin|쌍둥이|ssangdungi|그들은 쌍둥이예요.|쌍둥이
+guest|손님|sonnim|오늘 밤에 손님이 와요.|손님
+customer|고객|gogaek|그 가게에는 고객이 많아요.|고객
+driver|기사|gisa|그 버스 기사님은 아주 친절해요.|기사
+singer|가수|gasu|그녀는 가수가 되고 싶어 해요.|가수
+scientist|과학자|gwahakja|과학자가 실험을 하고 있어요.|과학자
+baker|제빵사|jeppangsa|제빵사는 4시에 일어나요.|제빵사
+hammer|망치|mangchi|망치 좀 건네주세요.|망치
+nail|못|mot|망치로 못을 박아.|못을
+tape|테이프|teipeu|테이프 있어?|테이프
+glue|접착제|jeopchakje|접착제로 컵을 고쳤어요.|접착제
+needle|바늘|baneul|조심해. 바늘은 뾰족해.|바늘
+broom|빗자루|bitjaru|빗자루로 바닥을 쓸어.|빗자루
+sponge|스펀지|seupeonji|스펀지로 설거지해.|스펀지
+basket|바구니|baguni|바구니에 사과가 가득해요.|바구니
+jar|병|byeong|이 병이 안 열려요.|병이
+tray|쟁반|jaengban|그녀는 쟁반에 컵을 담아 날랐어요.|쟁반
+earth|지구|jigu|지구는 태양 주위를 돌아요.|지구
+planet|행성|haengseong|화성은 붉은 행성이에요.|행성
+shadow|그림자|geurimja|저녁에는 그림자가 길어요.|그림자
+smoke|연기|yeongi|굴뚝에서 연기가 나고 있어요.|연기
+lightning|번개|beongae|하늘에서 번개를 봤어요.|번개
+thunder|천둥|cheondung|천둥소리가 아주 컸어요.|천둥
+mud|진흙|jinheuk|돼지가 진흙에서 놀고 있어요.|진흙
+dust|먼지|meonji|선반이 먼지투성이예요.|먼지
+shell|조개껍데기|jogaekkeopdegi|해변에서 예쁜 조개껍데기를 찾았어요.|조개껍데기
+feather|깃털|gitteol|이 깃털은 아주 부드러워요.|깃털
+puzzle|퍼즐|peojeul|우리는 함께 퍼즐을 완성했어요.|퍼즐
+secret|비밀|bimil|비밀 지킬 수 있어?|비밀
+prize|상|sang|그녀는 1등 상을 받았어요.|상을
+race|경주|gyeongju|누가 경주에서 이겼어?|경주
+noise|소리|sori|저게 무슨 소리야?|소리
+sound|소리|sori|빗소리를 정말 좋아해요.|빗소리
+message|메시지|mesiji|그녀에게 메시지를 보냈어요.|메시지
+address|주소|juso|여기에 주소를 써 주세요.|주소
+list|목록|mongnok|장보기 목록을 만들었어요.|목록
+price|가격|gagyeok|가격이 너무 비싸요.|가격
+knit|뜨개질하다|tteugaejilhada|할머니가 스웨터를 뜨개질하고 계세요.|뜨개질하고
+sketch|스케치하다|seukechihada|그는 산을 스케치했어요.|스케치했어요
+carve|조각하다|jogakada|호박을 조각했어요.|조각했어요
+connect|연결하다|yeongyeolhada|케이블을 TV에 연결해.|연결해
+divide|나누다|nanuda|케이크를 네 조각으로 나눠.|나눠
+add|더하다|deohada|2와 3을 더해.|더해
+calculate|계산하다|gyesanhada|합계를 계산해 줄래?|계산해
+spell|철자를 말하다|cheoljareul malhada|성함 철자가 어떻게 되세요?|철자
+translate|번역하다|beonyeokada|이거 일본어로 번역해 줄 수 있어?|번역해
+pronounce|발음하다|bareumhada|이 단어는 어떻게 발음해?|발음해
+memorize|외우다|oeuda|새 단어를 열 개 외웠어요.|외웠어요
+review|복습하다|bokseupada|오늘 수업을 복습하자.|복습하자
+prepare|준비하다|junbihada|저녁을 준비하고 있어요.|준비하고
+post|올리다|ollida|그녀는 인터넷에 사진을 올렸어요.|올렸어요
+reply|답장하다|dapjanghada|빨리 답장해 주세요.|답장해
+introduce|소개하다|sogaehada|제 친구를 소개할게요.|소개할게요
+recommend|추천하다|chucheonhada|좋은 식당 추천해 주시겠어요?|추천해
+compare|비교하다|bigyohada|두 그림을 비교해 봐.|비교해
+suggest|제안하다|jeanhada|잠깐 쉬자고 제안할게요.|제안할게요
+describe|묘사하다|myosahada|그 남자를 묘사할 수 있어요?|묘사할
+continue|계속하다|gyesokada|계속 읽어 주세요.|계속
+stop|멈추다|meomchuda|멈춰! 빨간불이야.|멈춰
+unlock|열다|yeolda|문 좀 열어 줄래?|열어
+fasten|매다|maeda|안전벨트를 매 주세요.|매
+land|착륙하다|changnyukada|비행기가 무사히 착륙했어요.|착륙했어요
+board|탑승하다|tapseunghada|우리는 9시에 비행기에 탑승했어요.|탑승했어요
+miss|놓치다|nochida|서둘러, 안 그러면 버스 놓쳐.|놓쳐
+skip|깡충깡충 뛰어가다|kkangchungkkangchung ttwieogada|여자아이가 길을 깡충깡충 뛰어가고 있어요.|뛰어가고
+rise|뜨다|tteuda|해는 동쪽에서 떠요.|떠요
+sparkle|반짝이다|banjjagida|별들이 반짝이고 있어요.|반짝이고
+fragile|깨지기 쉽다|kkaejigi swipda|조심해. 깨지기 쉬워.|깨지기 쉬워
+stiff|뻐근하다|ppeogeunhada|목이 뻐근해요.|뻐근해요
+blunt|무디다|mudida|이 칼은 무뎌요.|무뎌요
+dim|어둑하다|eodukada|방은 어둑했어요.|어둑했어요
+ordinary|평범하다|pyeongbeomhada|평범한 하루였어요.|평범한
+strict|엄하다|eomhada|우리 선생님은 아주 엄하세요.|엄하세요
+talkative|수다스럽다|sudaseureopda|언니는 아주 수다스러워요.|수다스러워요
+chewy|쫄깃하다|jjolgitada|이 빵은 부드럽고 쫄깃해요.|쫄깃해요
+creamy|부드럽다|budeureopda|이 수프는 진하고 부드러워요.|부드러워요
+mild|순하다|sunhada|순한 카레로 주세요.|순한
+rotten|썩다|sseokda|이 사과는 썩었어요.|썩었어요
+burnt|타다|tada|토스트가 탔어요.|탔어요
+stormy|폭풍우가 치다|pokpunguga chida|폭풍우가 치는 밤이었어요.|폭풍우가
+chilly|쌀쌀하다|ssalssalhada|오늘 아침은 좀 쌀쌀해요.|쌀쌀해요
+invisible|눈에 보이지 않다|nune boiji anta|공기는 눈에 보이지 않아요.|보이지
+hidden|숨겨진|sumgyeojin|숨겨진 문을 찾았어요.|숨겨진
+local|현지|hyeonji|현지 식당에서 먹었어요.|현지
+foreign|외국|oeguk|외국어를 배우고 싶어요.|외국어
+extra|하나 더|hana deo|베개 하나 더 주시겠어요?|하나 더
+whole|통째로|tongjjaero|그는 피자를 통째로 다 먹었어요.|통째로
+slightly|살짝|saljjak|문이 살짝 열려 있어요.|살짝
+completely|완전히|wanjeonhi|완전히 잊어버렸어요.|완전히
+mostly|대체로|daecheoro|하늘이 대체로 맑아요.|대체로
+daily|매일|maeil|매일 이메일을 확인해요.|매일
+occasionally|가끔|gakkeum|우리는 가끔 외식해요.|가끔
+indoors|실내에서|silnae-eseo|아이들은 실내에서 놀았어요.|실내에서
+backward|뒤로|dwiro|한 걸음 뒤로 물러나.|뒤로
+forward|앞으로|apeuro|앞으로 가 주세요.|앞으로
+sideways|옆으로|yeopeuro|게는 옆으로 걸어요.|옆으로
+halfway|중간|junggan|우리는 산 중간까지 왔어요.|중간
