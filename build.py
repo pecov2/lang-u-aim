@@ -16,6 +16,7 @@ except ImportError:
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 JST = timezone(timedelta(hours=9))
+WORDSETS = {}
 esc = lambda s: html.escape(str(s), quote=True)
 
 SITE = {
@@ -264,7 +265,7 @@ def css_v():
 def header():
     return f"""<header class="site"><div class="in">
   <a class="logo" href="/" aria-label="{esc(SITE['name'])} トップへ"><span class="logo-b" aria-hidden="true">あ<i>A</i></span><span class="logo-t"><span class="logo-ja">{esc(SITE['name'])}</span><span class="logo-en">{esc(SITE['logo'])}</span></span></a>
-  <nav aria-label="メイン"><a href="/#langs">言語から選ぶ</a><a href="/#latest">新着</a><a href="/lang/study/">学び方</a><a href="/about/">このサイトについて</a></nav>
+  <nav aria-label="メイン"><a href="/#langs">言語から選ぶ</a><a href="/#latest">新着</a><a href="/lang/study/">学び方</a><a href="/apps/">アプリ</a><a href="/about/">このサイトについて</a></nav>
 </div></header>"""
 
 
@@ -275,7 +276,7 @@ def footer():
   <div class="f-about"><a class="logo" href="/"><span class="logo-b" aria-hidden="true">あ<i>A</i></span><span class="logo-t"><span class="logo-ja">{esc(SITE['name'])}</span><span class="logo-en">{esc(SITE['logo'])}</span></span></a>
   <p>{esc(SITE['tagline'])}</p><p class="small">例文の音声は、お使いのブラウザの読み上げ機能を使っています。端末によって声や発音が変わることがあります。</p></div>
   <div><h2>LANGUAGES</h2><ul class="f-list">{langs}</ul></div>
-  <div><h2>INFO</h2><ul class="f-list"><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com</a></li>{sns}</ul></div>
+  <div><h2>INFO</h2><ul class="f-list"><li><a href="/apps/">アプリ</a></li><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com</a></li>{sns}</ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} {esc(SITE['name'])}</p></footer>"""
 
 
@@ -380,6 +381,7 @@ def home(posts, n, pages):
 <p class="lead">英語のやり直しも、はじめての韓国語やスペイン語も。<br>大人の頭で、理屈から、ちゃんと続く形で。例文はタップすると音声で聞けます。</p>
 <p class="hero-try">ためしに聞いてみる：{''.join(f'<button class="say chip" type="button" data-say="{esc(w)}" data-lang="{LANGS[k][3]}" style="--c:{LANGS[k][4]}">{esc(w)}</button>' for k, w in words[:4])}</p></div>
 <div class="hero-art" aria-hidden="true">{floating}</div></div></section>
+{"".join(f'<section class="sec in app-band">{app_cta(k, WORDSETS)}</section>' for k in list(WORDSETS)[:1])}
 <section class="sec in" id="langs"><div class="sec-h"><p class="kicker">LANGUAGES</p><h2>言語から選ぶ</h2></div><div class="l-tiles">{tiles}</div></section>"""
         title = SITE["name"]
     else:
@@ -417,7 +419,7 @@ def post_page(p, prev, nxt, related):
 <h1>{esc(p['title'])}</h1><p class="p-lead">{esc(p['description'])}</p>
 <img class="p-eye" src="/img/posts/{esc(p['slug'])}.svg" alt="" width="1200" height="630" fetchpriority="high"></header>
 <div class="p-wrap">{toc}<div class="p-body">{slow}{place_products(p)}</div></div>
-{srcs}<p class="p-tags">{tags}</p>{nav}</article>{rel}"""
+{app_cta(p['lang'], WORDSETS)}{srcs}<p class="p-tags">{tags}</p>{nav}</article>{rel}"""
     return page(p["title"], body, p["description"], f"/posts/{p['slug']}/", "article",
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', img=f"/img/posts/{p['slug']}.png")
 
@@ -470,9 +472,115 @@ def png_of(svg_path, png_path):
         os.system(f'rsvg-convert -w 1200 -h 630 "{svg_path}" -o "{png_path}"')
 
 
+# ---------- アプリ: 単語の四択クイズ ----------
+POS = {"n": "名詞", "v": "動詞", "a": "形容詞", "d": "副詞など"}
+WORD_APP_TITLE = {"en": "英単語", "ko": "韓国語の単語", "zh": "中国語の単語", "es": "スペイン語の単語",
+                  "fr": "フランス語の単語", "de": "ドイツ語の単語", "it": "イタリア語の単語"}
+
+
+def load_wordsets():
+    """data/words/<言語>.tsv を読む。1行 = ことば<TAB>意味<TAB>品詞。# で始まる行は説明。"""
+    sets, d = {}, os.path.join(ROOT, "data", "words")
+    if not os.path.isdir(d):
+        return sets
+    for fn in sorted(os.listdir(d)):
+        key = fn[:-4]
+        if not fn.endswith(".tsv") or key not in WORD_APP_TITLE:
+            continue
+        words, seen = [], set()
+        for i, ln in enumerate(open(os.path.join(d, fn), encoding="utf-8"), 1):
+            if not ln.strip() or ln.startswith("#"):
+                continue
+            parts = ln.rstrip("\n").split("\t")
+            if len(parts) < 3 or parts[2] not in POS:
+                raise SystemExit(f"data/words/{fn} {i}行目: 「ことば<TAB>意味<TAB>品詞(n/v/a/d)」の形にしてください")
+            if parts[0] in seen:
+                raise SystemExit(f"data/words/{fn} {i}行目: 「{parts[0]}」が2回出てきます")
+            seen.add(parts[0])
+            words.append({"w": parts[0], "m": parts[1], "p": parts[2]})
+        if len(words) < 4:
+            raise SystemExit(f"data/words/{fn}: 4語以上必要です")
+        sets[key] = words
+    return sets
+
+
+QUIZ_JS = r"""<script>
+(()=>{const D=JSON.parse(document.getElementById('qdata').textContent);const W=D.words,KEY='kq-'+D.lang;
+const $=s=>document.querySelector(s),app=$('#qa');let st={};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){return{}}},save=m=>{try{localStorage.setItem(KEY,JSON.stringify(m))}catch(_){}};
+let mem=load();const learned=()=>W.filter(w=>(mem[w.w]||0)>=2).length;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=S.getVoices().find(v=>v.lang.replace('_','-')===D.tts)||S.getVoices().find(v=>v.lang.startsWith(D.tts.slice(0,2)));if(v)u.voice=v;u.rate=.9;S.speak(u)};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const spk=t=>S?`<button class="say qbig" type="button" data-say="${esc(t)}" data-lang="${D.tts}" aria-label="読み上げる">🔊</button>`:'';
+function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
+<p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
+<p class="q-lbl">出し方</p><div class="q-seg" data-k="mode"><button data-v="fx" class="on">${D.name} → 日本語</button><button data-v="ja">日本語 → ${D.name}</button>${S?'<button data-v="ear">聞いて答える</button>':''}</div>
+<p class="q-lbl">問題の数</p><div class="q-seg" data-k="n"><button data-v="10" class="on">10問</button><button data-v="20">20問</button><button data-v="${W.length}">全${W.length}問</button></div>
+<p class="q-lbl">出す単語</p><div class="q-seg" data-k="pool"><button data-v="all" class="on">すべて</button><button data-v="new">まだ覚えていない単語</button></div>
+<button class="q-go" type="button" id="go">はじめる</button>
+${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
+app.querySelectorAll('.q-seg button').forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+$('#go').onclick=()=>{const g=k=>app.querySelector(`.q-seg[data-k=${k}] .on`).dataset.v;let pool=g('pool')==='new'?W.filter(w=>(mem[w.w]||0)<2):W;if(!pool.length)pool=W;start(shuf(pool).slice(0,+g('n')),g('mode'))};
+const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
+function start(list,mode){st={list,mode,i:0,ok:0,miss:[]};q()}
+function q(){const w=st.list[st.i],same=W.filter(x=>x.p===w.p&&x.w!==w.w);const others=shuf(same.length>=3?same:W.filter(x=>x.w!==w.w)).slice(0,3);
+const opts=shuf([w,...others]);const ja=st.mode==='ja';
+const prompt=st.mode==='ear'?`<p class="q-ear">${spk(w.w)}<span>音声を聞いて、意味を選んでください</span></p>`:ja?`<p class="q-word ja">${esc(w.m)}</p>`:`<p class="q-word" lang="${D.tts}">${esc(w.w)}</p>${spk(w.w)}`;
+app.innerHTML=`<div class="q-card"><div class="q-top"><span>${st.i+1} / ${st.list.length}</span><span>正解 ${st.ok}</span><button type="button" class="q-quit">やめる</button></div>
+<div class="q-prog"><i style="width:${st.i/st.list.length*100}%"></i></div><p class="q-pos">${D.pos[w.p]}</p>
+<div class="q-prompt">${prompt}</div><div class="q-opts">${opts.map(o=>`<button type="button" data-w="${esc(o.w)}" ${ja?`lang="${D.tts}"`:''}>${esc(ja?o.w:o.m)}</button>`).join('')}</div><div class="q-next"></div></div>`;
+if(st.mode==='ear')setTimeout(()=>say(w.w),250);
+app.querySelector('.q-quit').onclick=home;
+app.querySelectorAll('.q-opts button').forEach(b=>b.onclick=()=>{const good=b.dataset.w===w.w;app.querySelectorAll('.q-opts button').forEach(x=>{x.disabled=true;if(x.dataset.w===w.w)x.classList.add('ok')});
+if(good){st.ok++;mem[w.w]=(mem[w.w]||0)+1}else{b.classList.add('ng');st.miss.push(w);mem[w.w]=0}save(mem);
+if(!ja&&st.mode!=='ear')say(w.w);
+app.querySelector('.q-next').innerHTML=`<p class="q-ans ${good?'g':'b'}">${good?'正解！':'ざんねん'}　<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)} ${spk(w.w)}</p><button type="button" class="q-go">${st.i+1<st.list.length?'次の問題 →':'結果を見る'}</button>`;
+app.querySelector('.q-next .q-go').onclick=()=>{st.i++;st.i<st.list.length?q():done()};app.querySelector('.q-next .q-go').focus()})}
+function done(){const n=st.list.length,p=Math.round(st.ok/n*100);const msg=p===100?'パーフェクト！':p>=80?'よくできました！':p>=50?'あと少し！':'くり返すほど、覚えられます。';
+app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${st.ok}</b> / ${n}</p><p class="q-msg">${msg}</p>
+${st.miss.length?`<p class="q-lbl">まちがえた単語</p><ul class="q-miss">${st.miss.map(w=>`<li>${spk(w.w)}<b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></li>`).join('')}</ul><button class="q-go" type="button" id="again">まちがえた単語だけもう一度</button>`:''}
+<button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">同じ単語に2回続けて正解すると「覚えた」になります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
+const a=$('#again');if(a)a.onclick=()=>start(shuf(st.miss),st.mode);$('#back').onclick=home}
+home()})();
+</script>"""
+
+
+def word_app_page(key, words):
+    en, ja, hello, code, color, _ = LANGS[key]
+    import json
+    name = WORD_APP_TITLE[key]
+    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS}, ensure_ascii=False).replace("</", "<\\/")
+    title = f"{name}{len(words)}の四択クイズ"
+    lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
+<p>基本の{name}を{len(words)}語。4つの中から意味を選ぶだけ。音声つきで、聞いて答えるモードもあります。</p></div></section>
+<section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
+<script type="application/json" id="qdata">{data}</script>
+<details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
+    return page(title, body, f"基本の{name}{len(words)}語を四択クイズで覚える無料アプリ。音声つき、まちがえた単語だけの復習もできます。", f"/apps/words-{key}/") .replace("</body>", QUIZ_JS + "\n</body>")
+
+
+def apps_index(sets):
+    cards = "".join(f'<a class="app-card" href="/apps/words-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
+                    f'<span class="app-t">{WORD_APP_TITLE[k]}{len(w)}の四択クイズ</span><span class="app-d">基本の単語を、音声つきの四択で。</span></a>' for k, w in sets.items())
+    body = f"""<section class="l-head"><div class="in"><p class="kicker">APPS</p><h1>アプリ</h1><p>記事で読んだことばを、手を動かして覚えるための無料アプリです。登録はいりません。</p></div></section>
+<section class="sec in"><div class="app-grid">{cards}</div></section>"""
+    return page("アプリ", body, "ことばラボの無料学習アプリ。単語の四択クイズなど。", "/apps/")
+
+
+def app_cta(lang, sets):
+    if lang not in sets:
+        return ""
+    return (f'<a class="app-cta" href="/apps/words-{lang}/" style="--c:{LANGS[lang][4]}"><span class="app-ic" lang="{LANGS[lang][3]}">{esc(LANGS[lang][2])}</span>'
+            f'<span><small>無料アプリ</small><b>{WORD_APP_TITLE[lang]}{len(sets[lang])}の四択クイズ</b>音声つきで、すき間時間に単語チェック →</span></a>')
+
+
 def build():
     posts = load_posts()
-    for d in ("posts", "lang", "tags", "page"):
+    global WORDSETS
+    WORDSETS = load_wordsets()
+    for d in ("posts", "lang", "tags", "page", "apps"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     os.makedirs(os.path.join(ROOT, "img", "posts"), exist_ok=True)
     urls = [("/", posts[0]["date"] if posts else None)]
@@ -501,6 +609,12 @@ def build():
     write("/about/", static_page("このサイトについて", "ABOUT", ABOUT, SITE["tagline"], "/about/"))
     write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY, "ことばラボのプライバシーポリシー。", "/privacy/"))
     write("/404.html", page("ページが見つかりません", '<section class="l-head"><div class="in"><p class="kicker">404</p><h1>ページが見つかりません</h1><p><a href="/">トップページへ戻る</a></p></div></section>', path="/404.html"))
+    for k, w in WORDSETS.items():
+        write(f"/apps/words-{k}/", word_app_page(k, w))
+        urls.append((f"/apps/words-{k}/", None))
+    if WORDSETS:
+        write("/apps/", apps_index(WORDSETS))
+        urls.append(("/apps/", None))
     urls += [("/about/", None), ("/privacy/", None)]
     write("/feed.xml", feed(posts))
     write("/sitemap.xml", sitemap(urls))
