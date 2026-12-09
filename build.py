@@ -15,6 +15,8 @@ except ImportError:
     sys.exit("pip install markdown pyyaml --break-system-packages を実行してください")
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ROOT)
+import word_illus  # noqa: E402  単語アプリのイラスト(Myon と同じ画風)
 JST = timezone(timedelta(hours=9))
 WORDSETS = {}
 esc = lambda s: html.escape(str(s), quote=True)
@@ -512,10 +514,12 @@ let mem=load();const learned=()=>W.filter(w=>(mem[w.w]||0)>=2).length;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=S.getVoices().find(v=>v.lang.replace('_','-')===D.tts)||S.getVoices().find(v=>v.lang.startsWith(D.tts.slice(0,2)));if(v)u.voice=v;u.rate=.9;S.speak(u)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pic=(w,c='')=>`<img class="q-pic ${c}" src="${w.i}" alt="" width="400" height="300">`;
 const spk=t=>S?`<button class="say qbig" type="button" data-say="${esc(t)}" data-lang="${D.tts}" aria-label="読み上げる">🔊</button>`:'';
+W.forEach(w=>{const im=new Image();im.src=w.i});
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-stat">覚えた単語 <b>${n}</b> / ${W.length}<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
-<p class="q-lbl">出し方</p><div class="q-seg" data-k="mode"><button data-v="fx" class="on">${D.name} → 日本語</button><button data-v="ja">日本語 → ${D.name}</button>${S?'<button data-v="ear">聞いて答える</button>':''}</div>
+<p class="q-lbl">出し方</p><div class="q-seg" data-k="mode"><button data-v="fx" class="on">${D.name} → 日本語</button><button data-v="ja">日本語 → ${D.name}</button><button data-v="pic">絵を見て答える</button>${S?'<button data-v="ear">聞いて答える</button>':''}</div>
 <p class="q-lbl">問題の数</p><div class="q-seg" data-k="n"><button data-v="10" class="on">10問</button><button data-v="20">20問</button><button data-v="${W.length}">全${W.length}問</button></div>
 <p class="q-lbl">出す単語</p><div class="q-seg" data-k="pool"><button data-v="all" class="on">すべて</button><button data-v="new">まだ覚えていない単語</button></div>
 <button class="q-go" type="button" id="go">はじめる</button>
@@ -525,21 +529,25 @@ $('#go').onclick=()=>{const g=k=>app.querySelector(`.q-seg[data-k=${k}] .on`).da
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
 function start(list,mode){st={list,mode,i:0,ok:0,miss:[]};q()}
 function q(){const w=st.list[st.i],same=W.filter(x=>x.p===w.p&&x.w!==w.w);const others=shuf(same.length>=3?same:W.filter(x=>x.w!==w.w)).slice(0,3);
-const opts=shuf([w,...others]);const ja=st.mode==='ja';
-const prompt=st.mode==='ear'?`<p class="q-ear">${spk(w.w)}<span>音声を聞いて、意味を選んでください</span></p>`:ja?`<p class="q-word ja">${esc(w.m)}</p>`:`<p class="q-word" lang="${D.tts}">${esc(w.w)}</p>${spk(w.w)}`;
+const opts=shuf([w,...others]);const fxOpt=st.mode==='ja'||st.mode==='pic';
+const prompt=st.mode==='ear'?`<p class="q-ear">${spk(w.w)}<span>音声を聞いて、意味を選んでください</span></p>`
+ :st.mode==='pic'?`${pic(w,'big')}<p class="q-hint">この絵を${esc(D.name)}で言うと？</p>`
+ :st.mode==='ja'?`${pic(w)}<p class="q-word ja">${esc(w.m)}</p>`
+ :`<div class="q-wrow"><p class="q-word" lang="${D.tts}">${esc(w.w)}</p>${spk(w.w)}</div>`;
 app.innerHTML=`<div class="q-card"><div class="q-top"><span>${st.i+1} / ${st.list.length}</span><span>正解 ${st.ok}</span><button type="button" class="q-quit">やめる</button></div>
 <div class="q-prog"><i style="width:${st.i/st.list.length*100}%"></i></div><p class="q-pos">${D.pos[w.p]}</p>
-<div class="q-prompt">${prompt}</div><div class="q-opts">${opts.map(o=>`<button type="button" data-w="${esc(o.w)}" ${ja?`lang="${D.tts}"`:''}>${esc(ja?o.w:o.m)}</button>`).join('')}</div><div class="q-next"></div></div>`;
+<div class="q-prompt">${prompt}</div><div class="q-opts">${opts.map(o=>`<button type="button" data-w="${esc(o.w)}" ${fxOpt?`lang="${D.tts}"`:''}>${esc(fxOpt?o.w:o.m)}</button>`).join('')}</div><div class="q-next"></div></div>`;
 if(st.mode==='ear')setTimeout(()=>say(w.w),250);
 app.querySelector('.q-quit').onclick=home;
 app.querySelectorAll('.q-opts button').forEach(b=>b.onclick=()=>{const good=b.dataset.w===w.w;app.querySelectorAll('.q-opts button').forEach(x=>{x.disabled=true;if(x.dataset.w===w.w)x.classList.add('ok')});
 if(good){st.ok++;mem[w.w]=(mem[w.w]||0)+1}else{b.classList.add('ng');st.miss.push(w);mem[w.w]=0}save(mem);
-if(!ja&&st.mode!=='ear')say(w.w);
-app.querySelector('.q-next').innerHTML=`<p class="q-ans ${good?'g':'b'}">${good?'正解！':'ざんねん'}　<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)} ${spk(w.w)}</p><button type="button" class="q-go">${st.i+1<st.list.length?'次の問題 →':'結果を見る'}</button>`;
-app.querySelector('.q-next .q-go').onclick=()=>{st.i++;st.i<st.list.length?q():done()};app.querySelector('.q-next .q-go').focus()})}
+say(w.w);
+const showPic=st.mode==='fx'||st.mode==='ear';
+app.querySelector('.q-next').innerHTML=`${showPic?pic(w,'ans'):''}<p class="q-ans ${good?'g':'b'}">${good?'正解！':'ざんねん'}　<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)} ${spk(w.w)}</p><button type="button" class="q-go">${st.i+1<st.list.length?'次の問題 →':'結果を見る'}</button>`;
+app.querySelector('.q-next .q-go').onclick=()=>{st.i++;st.i<st.list.length?q():done()};app.querySelector('.q-next .q-go').focus({preventScroll:true})})}
 function done(){const n=st.list.length,p=Math.round(st.ok/n*100);const msg=p===100?'パーフェクト！':p>=80?'よくできました！':p>=50?'あと少し！':'くり返すほど、覚えられます。';
 app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${st.ok}</b> / ${n}</p><p class="q-msg">${msg}</p>
-${st.miss.length?`<p class="q-lbl">まちがえた単語</p><ul class="q-miss">${st.miss.map(w=>`<li>${spk(w.w)}<b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></li>`).join('')}</ul><button class="q-go" type="button" id="again">まちがえた単語だけもう一度</button>`:''}
+${st.miss.length?`<p class="q-lbl">まちがえた単語</p><ul class="q-miss">${st.miss.map(w=>`<li><img src="${w.i}" alt="" width="64" height="48">${spk(w.w)}<b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></li>`).join('')}</ul><button class="q-go" type="button" id="again">まちがえた単語だけもう一度</button>`:''}
 <button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">同じ単語に2回続けて正解すると「覚えた」になります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
 const a=$('#again');if(a)a.onclick=()=>start(shuf(st.miss),st.mode);$('#back').onclick=home}
 home()})();
@@ -552,12 +560,12 @@ def word_app_page(key, words):
     name = WORD_APP_TITLE[key]
     data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS}, ensure_ascii=False).replace("</", "<\\/")
     title = f"{name}{len(words)}の四択クイズ"
-    lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    lists = "".join(f'<tr><td class="v-pic"><img src="{w["i"]}" alt="" width="64" height="48" loading="lazy"></td><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}</th><td>{esc(w["m"])}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>基本の{name}を{len(words)}語。4つの中から意味を選ぶだけ。音声つきで、聞いて答えるモードもあります。</p></div></section>
+<p>基本の{name}を{len(words)}語。全部の単語にイラストつき。4つの中から選ぶだけで、絵を見て答える・聞いて答えるモードもあります。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
-<details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
+<details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th></th><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></section>"""
     return page(title, body, f"基本の{name}{len(words)}語を四択クイズで覚える無料アプリ。音声つき、まちがえた単語だけの復習もできます。", f"/apps/words-{key}/") .replace("</body>", QUIZ_JS + "\n</body>")
 
 
@@ -610,6 +618,12 @@ def build():
     write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY, "ことばラボのプライバシーポリシー。", "/privacy/"))
     write("/404.html", page("ページが見つかりません", '<section class="l-head"><div class="in"><p class="kicker">404</p><h1>ページが見つかりません</h1><p><a href="/">トップページへ戻る</a></p></div></section>', path="/404.html"))
     for k, w in WORDSETS.items():
+        shutil.rmtree(os.path.join(ROOT, "img", "words", k), ignore_errors=True)
+        os.makedirs(os.path.join(ROOT, "img", "words", k))
+        for i, x in enumerate(w):
+            name = x["w"] if re.fullmatch(r"[a-z]+", x["w"]) else f"{i + 1:03d}"
+            open(os.path.join(ROOT, "img", "words", k, name + ".svg"), "w", encoding="utf-8").write(word_illus.word_art(x["w"]))
+            x["i"] = f"/img/words/{k}/{name}.svg"
         write(f"/apps/words-{k}/", word_app_page(k, w))
         urls.append((f"/apps/words-{k}/", None))
     if WORDSETS:

@@ -1,0 +1,1057 @@
+"""単語アプリのイラスト(Myon ミュオンと同じ 70年代サイケ × シルクスクリーン風)。
+
+word_art(word, seed) で 400×300 の SVG 文字列を返す。
+共通部品(配色・blob・背景・星)は Myon の illus.py と同じもの。
+絵は 中心(0,0)・およそ ±100 の座標で描き、art が真ん中に置く。
+新しい単語の絵は DRAW に関数を足す(なければ単語の頭文字のバッジになる)。
+"""
+import math, random
+
+Y, O, P, G, C = "#F5D66D", "#E87950", "#D985A5", "#78966B", "#F4EBD5"
+B = "#2A2321"      # 線(インク)
+NIGHT = "#33305A"  # 夜空
+RED, BLUE, LAV = "#E5502E", "#3C64C8", "#C9B6F2"
+SW = 3  # 線の太さ(細めの手描き風)
+
+# 背景色ごとの、模様・ずれ(版ずれ)・図柄の配色
+SCHEME = {
+    Y: dict(alt="#EFC54E", off=O, fills=[O, P, G, C]),
+    O: dict(alt="#DE6A40", off=B, fills=[Y, C, P, G]),
+    P: dict(alt="#CF7497", off=B, fills=[Y, C, O, G]),
+    G: dict(alt="#6B8A5F", off=B, fills=[Y, C, P, O]),
+    C: dict(alt="#EDE0C2", off=P, fills=[O, Y, G, P]),
+    NIGHT: dict(alt="#3E3A6A", off="#221F3E", fills=[Y, P, O, C]),
+    LAV: dict(alt="#BBA5EC", off=BLUE, fills=[Y, O, P, C]),
+}
+MOTIFS = ["sun", "moon", "planet", "eye", "flower", "tree", "torii", "pyramid", "head", "atom", "galaxy"]
+
+
+def f(x):
+    return f"{x:.1f}"
+
+
+def blob(cx, cy, r, rnd, amp=0.05, n=12):
+    """少し歪んだ有機的な円(なめらかな閉曲線)。"""
+    pts = []
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        rr = r * (1 + rnd.uniform(-amp, amp))
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    return smooth(pts)
+
+
+def smooth(pts):
+    n = len(pts)
+    d = f"M{f(pts[0][0])} {f(pts[0][1])}"
+    for i in range(n):
+        p0, p1, p2, p3 = pts[i - 1], pts[i], pts[(i + 1) % n], pts[(i + 2) % n]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        d += f"C{f(c1[0])} {f(c1[1])} {f(c2[0])} {f(c2[1])} {f(p2[0])} {f(p2[1])}"
+    return d + "Z"
+
+
+def shape(d, fill, off, dx=6, dy=6, sw=SW, extra=""):
+    """版ずれ風: 下に色を少しずらした影、上に線画の図形。"""
+    dx, dy = dx * .5, dy * .5
+    return (f'<path d="{d}" fill="{off}" opacity=".85" transform="translate({dx} {dy})"/>'
+            f'<path d="{d}" fill="{fill}" stroke="{B}" stroke-width="{sw}" stroke-linejoin="round" {extra}/>')
+
+
+def star(x, y, r, fill=C, sw=3):
+    d = (f"M{f(x)} {f(y-r)}Q{f(x+r*.18)} {f(y-r*.18)} {f(x+r)} {f(y)}Q{f(x+r*.18)} {f(y+r*.18)} {f(x)} {f(y+r)}"
+         f"Q{f(x-r*.18)} {f(y+r*.18)} {f(x-r)} {f(y)}Q{f(x-r*.18)} {f(y-r*.18)} {f(x)} {f(y-r)}Z")
+    return f'<path class="tw" d="{d}" fill="{fill}" stroke="{B}" stroke-width="{sw}" stroke-linejoin="round"/>'
+
+
+def face(cx, cy, s, sleepy=True):
+    e = (f'<path d="M{f(cx-s*.42)} {f(cy-s*.05)}q{f(s*.14)} {f(s*.14)} {f(s*.28)} 0M{f(cx+s*.14)} {f(cy-s*.05)}q{f(s*.14)} {f(s*.14)} {f(s*.28)} 0" '
+         f'fill="none" stroke="{B}" stroke-width="{SW-1}" stroke-linecap="round"/>' if sleepy else
+         f'<circle cx="{f(cx-s*.28)}" cy="{f(cy-s*.05)}" r="{f(s*.07)}" fill="{B}"/><circle cx="{f(cx+s*.28)}" cy="{f(cy-s*.05)}" r="{f(s*.07)}" fill="{B}"/>')
+    return (e + f'<path d="M{f(cx-s*.22)} {f(cy+s*.28)}q{f(s*.22)} {f(s*.2)} {f(s*.44)} 0" fill="none" stroke="{B}" stroke-width="{SW-1}" stroke-linecap="round"/>'
+            f'<circle cx="{f(cx-s*.5)}" cy="{f(cy+s*.2)}" r="{f(s*.1)}" fill="{P}" opacity=".8"/><circle cx="{f(cx+s*.5)}" cy="{f(cy+s*.2)}" r="{f(s*.1)}" fill="{P}" opacity=".8"/>')
+
+
+# ---------- 背景 ----------
+def background(kind, w, h, bg, rnd, uid, cx, cy):
+    sc = SCHEME[bg]
+    out = f'<rect width="{w}" height="{h}" fill="{bg}"/>'
+    if kind == "rays":
+        n = 18
+        for i in range(0, n, 2):
+            a1, a2 = 2 * math.pi * i / n, 2 * math.pi * (i + 1) / n
+            R = max(w, h) * 1.2
+            out += f'<path d="M{f(cx)} {f(cy)}L{f(cx+R*math.cos(a1))} {f(cy+R*math.sin(a1))}L{f(cx+R*math.cos(a2))} {f(cy+R*math.sin(a2))}Z" fill="{sc["alt"]}"/>'
+    elif kind == "rings":
+        R = max(w, h) * 0.95
+        cols = [sc["alt"], bg]
+        k = 0
+        while R > 40:
+            out += f'<path d="{blob(cx, cy, R, rnd, 0.025, 16)}" fill="{cols[k % 2]}"/>'
+            R -= 26
+            k += 1
+    elif kind == "waves":
+        cols = [Y, O, P, G] if bg in (C, NIGHT) else [sc["alt"], C, sc["fills"][0], sc["fills"][2]]
+        bh = 22
+        y0 = h * 0.62
+        for i, c in enumerate(cols):
+            y = y0 + i * bh
+            d = f"M0 {f(y)}"
+            for x in range(0, w + 60, 60):
+                d += f"Q{f(x+15)} {f(y-12)} {f(x+30)} {f(y)}T{f(x+60)} {f(y)}"
+            d += f"V{h}H0Z"
+            out += f'<path d="{d}" fill="{c}" stroke="{B}" stroke-width="3"/>'
+    else:  # dots
+        out += (f'<defs><pattern id="{uid}d" width="14" height="14" patternUnits="userSpaceOnUse">'
+                f'<circle cx="7" cy="7" r="2.4" fill="{sc["alt"]}"/></pattern></defs><rect width="{w}" height="{h}" fill="url(#{uid}d)"/>')
+    return out
+
+
+
+def stars(w, h, rnd, n, avoid, bg):
+    out = ""
+    fill = Y if bg in (NIGHT, P, G, O, LAV) else C
+    for _ in range(n):
+        for _try in range(10):
+            x, y = rnd.uniform(18, w - 18), rnd.uniform(18, h - 18)
+            if all(math.hypot(x - ax, y - ay) > ar for ax, ay, ar in avoid):
+                out += star(x, y, rnd.uniform(6, 12), fill, 2.5)
+                break
+    return out
+
+
+
+
+# ---------- 単語の絵の部品(中心 0,0・およそ ±100 の座標) ----------
+OFF = B   # 影の色(背景ごとに art() が入れ替える)
+BG = C
+
+
+def S(d, fill, sw=SW):
+    """版ずれの影つきの図形。"""
+    return shape(d, fill, OFF, 8, 8, sw)
+
+
+def ln(d, w=SW, col=B):
+    return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def dot(x, y, r, col=B):
+    return f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(r)}" fill="{col}"/>'
+
+
+def cd(x, y, r):
+    return f"M{f(x-r)} {f(y)}a{f(r)} {f(r)} 0 1 0 {f(2*r)} 0a{f(r)} {f(r)} 0 1 0 {f(-2*r)} 0Z"
+
+
+def ed(x, y, rx, ry):
+    return f"M{f(x-rx)} {f(y)}a{f(rx)} {f(ry)} 0 1 0 {f(2*rx)} 0a{f(rx)} {f(ry)} 0 1 0 {f(-2*rx)} 0Z"
+
+
+def rd(x, y, w, h, r=0):
+    if not r:
+        return f"M{f(x)} {f(y)}h{f(w)}v{f(h)}h{f(-w)}Z"
+    return (f"M{f(x+r)} {f(y)}h{f(w-2*r)}a{f(r)} {f(r)} 0 0 1 {f(r)} {f(r)}v{f(h-2*r)}a{f(r)} {f(r)} 0 0 1 {f(-r)} {f(r)}"
+            f"h{f(-(w-2*r))}a{f(r)} {f(r)} 0 0 1 {f(-r)} {f(-r)}v{f(-(h-2*r))}a{f(r)} {f(r)} 0 0 1 {f(r)} {f(-r)}Z")
+
+
+def txt(x, y, t, size, col=B, weight=900, font="Georgia,'Noto Serif CJK JP',serif", anchor="middle"):
+    return (f'<text x="{f(x)}" y="{f(y)}" font-family="{font}" font-weight="{weight}" font-size="{size}" fill="{col}" '
+            f'text-anchor="{anchor}" dominant-baseline="central">{t}</text>')
+
+
+def fc(x, y, s, mood="sleepy"):
+    """顔。mood: sleepy(Myon の寝顔) / smile / open / sad / flat / tired"""
+    o = ""
+    if mood in ("sleepy", "tired"):
+        o += ln(f"M{f(x-s*.42)} {f(y-s*.05)}q{f(s*.14)} {f(s*.14)} {f(s*.28)} 0M{f(x+s*.14)} {f(y-s*.05)}q{f(s*.14)} {f(s*.14)} {f(s*.28)} 0", SW - 1)
+    elif mood == "flat":
+        o += ln(f"M{f(x-s*.4)} {f(y-s*.05)}h{f(s*.24)}M{f(x+s*.16)} {f(y-s*.05)}h{f(s*.24)}", SW - 1)
+    else:
+        o += dot(x - s * .28, y - s * .05, s * .07) + dot(x + s * .28, y - s * .05, s * .07)
+    if mood in ("sleepy", "smile"):
+        o += ln(f"M{f(x-s*.22)} {f(y+s*.28)}q{f(s*.22)} {f(s*.2)} {f(s*.44)} 0", SW - 1)
+    elif mood == "open":
+        o += f'<path d="{ed(x, y+s*.32, s*.16, s*.13)}" fill="{B}"/>'
+    elif mood == "sad":
+        o += ln(f"M{f(x-s*.2)} {f(y+s*.36)}q{f(s*.2)} {f(-s*.18)} {f(s*.4)} 0", SW - 1)
+    else:
+        o += ln(f"M{f(x-s*.16)} {f(y+s*.3)}h{f(s*.32)}", SW - 1)
+    o += dot(x - s * .5, y + s * .2, s * .1, P) + dot(x + s * .5, y + s * .2, s * .1, P)
+    return o
+
+
+def pick(*cols):
+    """背景と同じ色を避けて、最初に使える色を返す。"""
+    for c in cols:
+        if c != BG:
+            return c
+    return C
+
+
+def person(x, y, s, col, mood="smile", hair=B):
+    """胸から上の人。"""
+    o = S(f"M{f(x-s*.9)} {f(y+s*1.5)}Q{f(x-s*.9)} {f(y+s*.55)} {f(x)} {f(y+s*.55)}Q{f(x+s*.9)} {f(y+s*.55)} {f(x+s*.9)} {f(y+s*1.5)}Z", col)
+    o += S(cd(x, y, s * .62), C if BG != C else Y)
+    o += f'<path d="M{f(x-s*.62)} {f(y-s*.05)}Q{f(x-s*.6)} {f(y-s*.7)} {f(x)} {f(y-s*.66)}Q{f(x+s*.6)} {f(y-s*.7)} {f(x+s*.62)} {f(y-s*.05)}Q{f(x+s*.3)} {f(y-s*.42)} {f(x-s*.62)} {f(y-s*.05)}Z" fill="{hair}" stroke="{B}" stroke-width="{SW}" stroke-linejoin="round"/>'
+    return o + fc(x, y + s * .1, s * .55, mood)
+
+
+def calendar(mark):
+    o = S(rd(-70, -62, 140, 132, 14), C if BG != C else Y)
+    o += S(rd(-70, -62, 140, 36, 14), pick(O, RED))
+    o += f'<path d="{rd(-70, -40, 140, 14)}" fill="{pick(O, RED)}"/>' + ln("M-70 -26H70")
+    o += S(rd(-44, -78, 12, 30, 6), B) + S(rd(32, -78, 12, 30, 6), B)
+    for r in range(3):
+        for c_ in range(4):
+            o += dot(-45 + c_ * 30, -6 + r * 26, 5, "#CFC3A6")
+    return o + mark
+
+
+def arrow(x1, y1, x2, y2, col, w=14):
+    a = math.atan2(y2 - y1, x2 - x1)
+    hx, hy = x2 - 22 * math.cos(a), y2 - 22 * math.sin(a)
+    p = lambda ang, r: (x2 - r * math.cos(a + ang), y2 - r * math.sin(a + ang))
+    (ax, ay), (bx, by) = p(.55, 30), p(-.55, 30)
+    return (ln(f"M{f(x1)} {f(y1)}L{f(hx)} {f(hy)}", w + 6) + ln(f"M{f(x1)} {f(y1)}L{f(hx)} {f(hy)}", w, col)
+            + S(f"M{f(x2)} {f(y2)}L{f(ax)} {f(ay)}L{f(bx)} {f(by)}Z", col))
+
+
+def hand(x, y, s, col, rot=0):
+    """手のひら(指を上に)。"""
+    d = (f"M{f(x-s*.55)} {f(y+s*.9)}L{f(x-s*.6)} {f(y)}Q{f(x-s*.95)} {f(y-s*.25)} {f(x-s*.85)} {f(y-s*.45)}Q{f(x-s*.7)} {f(y-s*.55)} {f(x-s*.55)} {f(y-s*.3)}"
+         f"L{f(x-s*.55)} {f(y-s*.9)}Q{f(x-s*.42)} {f(y-s*1.05)} {f(x-s*.3)} {f(y-s*.9)}L{f(x-s*.28)} {f(y-s*.5)}L{f(x-s*.25)} {f(y-s*1.05)}Q{f(x-s*.1)} {f(y-s*1.2)} {f(x+s*.05)} {f(y-s*1.05)}"
+         f"L{f(x+s*.05)} {f(y-s*.5)}L{f(x+s*.12)} {f(y-s*.98)}Q{f(x+s*.27)} {f(y-s*1.1)} {f(x+s*.4)} {f(y-s*.95)}L{f(x+s*.35)} {f(y-s*.4)}L{f(x+s*.48)} {f(y-s*.75)}"
+         f"Q{f(x+s*.62)} {f(y-s*.85)} {f(x+s*.7)} {f(y-s*.68)}L{f(x+s*.55)} {f(y+s*.15)}L{f(x+s*.5)} {f(y+s*.9)}Z")
+    return f'<g transform="rotate({rot} {f(x)} {f(y)})">{S(d, col)}</g>'
+
+
+def note(x, y, s, col):
+    return S(cd(x, y, s * .28), col) + ln(f"M{f(x+s*.26)} {f(y)}V{f(y-s)}q{f(s*.2)} {f(s*.15)} {f(s*.45)} {f(s*.25)}", SW + 1)
+
+
+def coin(x, y, r, col):
+    return S(cd(x, y, r), col) + ln(f"M{f(x)} {f(y-r*.5)}v{f(r)}", SW) + f'<path d="{cd(x, y, r*.72)}" fill="none" stroke="{B}" stroke-width="2"/>'
+
+
+def drop(x, y, s, col):
+    return S(f"M{f(x)} {f(y-s)}Q{f(x+s*.75)} {f(y-s*.05)} {f(x+s*.6)} {f(y+s*.35)}Q{f(x)} {f(y+s*.95)} {f(x-s*.6)} {f(y+s*.35)}Q{f(x-s*.75)} {f(y-s*.05)} {f(x)} {f(y-s)}Z", col)
+
+
+def zz(x, y, s):
+    return (txt(x, y, "Z", s, B) + txt(x + s * .6, y - s * .7, "Z", s * .75, B) + txt(x + s * 1.1, y - s * 1.25, "z", s * .6, B))
+
+
+def sparkle(x, y, r, col=Y):
+    return star(x, y, r, col, 3)
+
+
+def lines_fast(x, y, n=3, ln_=40, gap=16):
+    return "".join(ln(f"M{f(x)} {f(y+i*gap)}h{f(-ln_ + i*8)}", SW + 1) for i in range(n))
+
+
+def mini_house(x, y, s, wall, roof):
+    o = S(f"M{f(x-s*.8)} {f(y-s*.1)}V{f(y+s)}H{f(x+s*.8)}V{f(y-s*.1)}Z", wall)
+    o += S(f"M{f(x-s*1.05)} {f(y)}L{f(x)} {f(y-s*.95)}L{f(x+s*1.05)} {f(y)}Z", roof)
+    o += S(rd(x - s * .22, y + s * .4, s * .44, s * .6, 4), pick(G, O))
+    return o
+
+
+def thumb(up, col):
+    t = (f"M-38 -6L-6 -58Q6 -74 18 -62Q26 -52 18 -30L14 -14H52Q68 -12 66 6Q64 16 56 18Q66 24 62 36Q58 46 50 46Q56 56 48 64Q42 72 30 72H-38Z")
+    o = S(t, col) + S(rd(-70, -14, 32, 90, 6), pick(BLUE, G))
+    o += ln("M52 18H32M50 46H30")
+    return o if up else f'<g transform="rotate(180 0 8)">{o}</g>'
+
+
+DRAW = {}
+
+
+def w(*names):
+    def deco(fn):
+        for n in names:
+            DRAW[n] = fn
+        return fn
+    return deco
+
+
+# ===== 名詞 =====
+@w("apple")
+def _():
+    o = S("M0 -40C-30 -62 -82 -50 -80 0C-78 48 -40 80 -16 72Q0 66 16 72C40 80 78 48 80 0C82 -50 30 -62 0 -40Z", pick(RED, O))
+    o += ln("M0 -40Q-4 -62 6 -80", SW + 3)
+    o += S("M6 -66Q30 -92 54 -72Q30 -50 6 -66Z", pick(G, Y))
+    return o + fc(0, 8, 46)
+
+
+@w("book")
+def _():
+    o = S("M0 -50Q-40 -70 -86 -56V60Q-40 46 0 66Z", pick(BLUE, P))
+    o += S("M0 -50Q40 -70 86 -56V60Q40 46 0 66Z", pick(BLUE, P))
+    o += S("M-4 -42Q-38 -60 -76 -48V50Q-38 38 -4 56Z", C if BG != C else Y)
+    o += S("M4 -42Q38 -60 76 -48V50Q38 38 4 56Z", C if BG != C else Y)
+    for i in range(4):
+        o += ln(f"M-62 {-24+i*18}Q-38 {-34+i*18} -18 {-26+i*18}", 2.5) + ln(f"M18 {-26+i*18}Q38 {-34+i*18} 62 {-24+i*18}", 2.5)
+    return o
+
+
+@w("car")
+def _():
+    o = S("M-96 30V0Q-94 -14 -76 -16L-50 -20L-26 -54Q-20 -62 -8 -62H40Q52 -62 60 -52L80 -20Q96 -16 96 0V30Z", pick(RED, O))
+    o += S("M-20 -22L-6 -48H16V-22Z", C if BG != C else LAV) + S("M26 -22V-48H40Q46 -48 50 -42L64 -22Z", C if BG != C else LAV)
+    o += S(cd(-52, 34, 22), B) + S(cd(52, 34, 22), B) + dot(-52, 34, 8, C) + dot(52, 34, 8, C)
+    o += S(ed(-84, -2, 8, 6), Y)
+    return o
+
+
+@w("dog")
+def _():
+    o = S("M-58 -44Q-80 -40 -74 6Q-70 24 -52 16Z", pick(O, B)) + S("M58 -44Q80 -40 74 6Q70 24 52 16Z", pick(O, B))
+    o += S(blob(0, 0, 62, random.Random(3), .03), pick(Y, C))
+    o += S(ed(0, 30, 28, 22), C if BG != C else LAV)
+    o += S(ed(0, 16, 11, 8), B) + ln("M0 24v12M-12 38q12 10 24 0")
+    return o + dot(-24, -10, 6) + dot(24, -10, 6) + dot(-40, 14, 7, P) + dot(40, 14, 7, P)
+
+
+@w("cat")
+def _():
+    o = S("M-58 -26L-52 -78L-16 -50Z", pick(O, Y)) + S("M58 -26L52 -78L16 -50Z", pick(O, Y))
+    o += S(blob(0, 4, 62, random.Random(4), .03), pick(O, Y))
+    o += fc(0, 4, 56) + ln("M-30 22H-72M-30 30L-68 42M30 22H72M30 30L68 42", 2.5)
+    return o + S("M-6 14H6L0 22Z", P, 2.5)
+
+
+@w("house")
+def _():
+    o = S("M-70 -10V78H70V-10Z", pick(Y, C)) + S("M-90 0L0 -82L90 0Z", pick(RED, O))
+    o += S(rd(-18, 30, 36, 48, 6), pick(G, BLUE)) + dot(10, 56, 4)
+    o += S(rd(-56, 12, 28, 26, 4), pick(BLUE, LAV)) + S(rd(28, 12, 28, 26, 4), pick(BLUE, LAV))
+    return o + S(rd(42, -64, 18, 40, 2), pick(O, B))
+
+
+@w("water")
+def _():
+    o = drop(0, -8, 78, pick(BLUE, LAV)) + fc(0, 22, 40, "smile")
+    return o + ln("M-22 -36Q-34 -16 -32 4", 4, C)
+
+
+@w("friend")
+def _():
+    o = person(-42, -12, 46, pick(O, P), "smile") + person(42, -12, 46, pick(G, BLUE), "smile", pick(O, B))
+    return o + S("M0 -88Q-12 -100 -22 -90Q-28 -78 0 -62Q28 -78 22 -90Q12 -100 0 -88Z", pick(RED, P))
+
+
+@w("family")
+def _():
+    o = person(-56, -20, 42, pick(BLUE, G), "smile") + person(56, -20, 42, pick(P, O), "smile", pick(O, B))
+    return o + person(0, 12, 32, pick(Y, O), "smile", B)
+
+
+@w("school")
+def _():
+    o = S("M-92 -10V76H92V-10Z", pick(C, Y)) + S("M-30 -40V76H30V-40Z", pick(O, RED)) + S("M-40 -36L0 -80L40 -36Z", pick(RED, O))
+    o += S(cd(0, -22, 14), C if BG != C else Y) + ln("M0 -22v-8M0 -22h6")
+    for x in (-78, -54, 34, 58):
+        o += S(rd(x, 8, 20, 20, 3), pick(BLUE, LAV)) + S(rd(x, 40, 20, 20, 3), pick(BLUE, LAV))
+    return o + S(rd(-12, 46, 24, 30, 3), B)
+
+
+@w("teacher")
+def _():
+    o = S(rd(-96, -78, 130, 92, 8), pick(G, B)) + S(rd(-96, -78, 130, 92, 8), pick(G, B))
+    o += txt(-31, -34, "ABC", 34, C) + ln("M-80 -4H18", 3, C)
+    o += person(56, -6, 40, pick(O, P), "smile") + ln("M24 32L-30 -18", SW + 3) + ln("M24 32L-30 -18", SW, Y)
+    return o
+
+
+@w("money")
+def _():
+    o = S(rd(-92, -56, 130, 76, 8), pick(G, Y)) + f'<path d="{cd(-27, -18, 22)}" fill="none" stroke="{B}" stroke-width="{SW}"/>' + txt(-27, -18, "¥", 28)
+    o += coin(30, 40, 32, pick(Y, O)) + coin(70, 10, 26, pick(Y, O))
+    return o + sparkle(80, -50, 14, C if BG != C else Y)
+
+
+@w("time")
+def _():
+    o = S(cd(0, 4, 76), C if BG != C else Y) + f'<path d="{cd(0, 4, 62)}" fill="none" stroke="{B}" stroke-width="2"/>'
+    for i in range(12):
+        a = i * math.pi / 6
+        o += dot(54 * math.cos(a), 4 + 54 * math.sin(a), 4 if i % 3 else 6)
+    o += ln("M0 4L0 -36", SW + 3) + ln("M0 4L30 22", SW + 3) + dot(0, 4, 7, pick(O, RED))
+    return S("M-50 -62L-66 -78", pick(O, RED), SW + 6) + S("M50 -62L66 -78", pick(O, RED), SW + 6) + o
+
+
+@w("day")
+def _():
+    o = ""
+    for i in range(12):
+        a = i * math.pi / 6
+        o += S(f"M{f(54*math.cos(a-.18))} {f(54*math.sin(a-.18))}L{f(88*math.cos(a))} {f(88*math.sin(a))}L{f(54*math.cos(a+.18))} {f(54*math.sin(a+.18))}Z", pick(O, Y), 3)
+    return o + S(cd(0, 0, 54), pick(Y, C)) + fc(0, 0, 48, "smile")
+
+
+@w("night")
+def _():
+    d = "M28 -66A72 72 0 1 0 28 66A56 56 0 1 1 28 -66Z"
+    o = S(d, pick(Y, C)) + ln("M-48 -6q9 9 18 0", 2.5) + dot(-42, 18, 6, P)
+    return o + zz(40, 0, 26) + sparkle(70, -60, 12, C) + sparkle(-80, 60, 9, C)
+
+
+@w("morning")
+def _():
+    o = ""
+    for i in range(7):
+        a = math.pi + i * math.pi / 6
+        o += ln(f"M{f(60*math.cos(a))} {f(20+60*math.sin(a))}L{f(88*math.cos(a))} {f(20+88*math.sin(a))}", SW + 2, pick(O, RED))
+    o += S("M-48 20A48 48 0 0 1 48 20Z", pick(Y, O)) + fc(0, -2, 34, "smile")
+    o += S("M-100 20Q-50 0 0 22Q50 44 100 20V74H-100Z", pick(G, BLUE))
+    return o + S("M-100 46Q-40 30 20 52Q60 64 100 48V74H-100Z", pick(BLUE, G))
+
+
+@w("food")
+def _():
+    o = S("M-82 6H82Q80 70 0 70Q-80 70 -82 6Z", pick(RED, O))
+    o += S(blob(0, 2, 64, random.Random(9), .05, 9).replace("Z", "Z"), C if BG != C else Y)
+    o += f'<path d="M-82 6H82V-40H-82Z" fill="{BG}"/>'  # 上を消して山盛りのごはん
+    o = S("M-82 6H82Q80 70 0 70Q-80 70 -82 6Z", pick(RED, O))
+    o = S("M-70 8Q-70 -46 0 -48Q70 -46 70 8Z", C if BG != C else Y) + o + fc(0, 34, 30, "smile")
+    o += ln("M30 -80L86 -20", SW + 5) + ln("M30 -80L86 -20", SW, pick(O, Y)) + ln("M46 -86L96 -30", SW + 5) + ln("M46 -86L96 -30", SW, pick(O, Y))
+    return o
+
+
+@w("city")
+def _():
+    o = ""
+    for x, h_, col in [(-92, 120, pick(BLUE, LAV)), (-50, 160, pick(O, Y)), (-6, 100, pick(P, RED)), (36, 140, pick(G, BLUE)), (72, 90, pick(Y, O))]:
+        o += S(rd(x, 76 - h_, 34 if x < 70 else 26, h_, 3), col)
+        for yy in range(int(84 - h_), 60, 22):
+            o += dot(x + 11, yy, 4, C) + dot(x + 23 if x < 70 else x + 17, yy, 4, C)
+    return o + ln("M-100 76H100", SW + 1)
+
+
+@w("country")
+def _():
+    o = S(rd(-62, -80, 10, 160, 5), pick(B, O))
+    o += S("M-52 -76Q-10 -92 28 -72Q60 -56 88 -70V-6Q60 8 28 -8Q-10 -28 -52 -12Z", C if BG != C else Y)
+    o += S(cd(16, -42, 18), pick(RED, O))
+    return o + S(ed(-57, 80, 40, 10), pick(G, B)) + sparkle(-62, -90, 10, Y)
+
+
+@w("room")
+def _():
+    o = S("M-90 -76H90V70H-90Z", pick(C, Y)) + ln("M-90 30H90", SW)
+    o += S(rd(-70, -56, 54, 50, 4), pick(BLUE, LAV)) + ln("M-43 -56V-6M-70 -31H-16")
+    o += S(rd(8, 2, 72, 30, 6), pick(O, P)) + S(rd(8, 26, 72, 18, 4), pick(RED, O)) + S(rd(12, -12, 24, 18, 6), C)
+    return o + S("M-56 30L-62 64H-36L-42 30Z", pick(G, Y)) + S(blob(-49, 14, 16, random.Random(1)), pick(G, Y))
+
+
+@w("door")
+def _():
+    o = S(rd(-54, -86, 108, 172, 6), pick(O, RED)) + S(rd(-40, -72, 80, 64, 6), pick(Y, C)) + S(rd(-40, 4, 80, 64, 6), pick(Y, C))
+    return o + S(cd(30, 0, 9), pick(Y, C)) + S(ed(0, 92, 70, 8), pick(B, G))
+
+
+@w("window")
+def _():
+    o = S(rd(-76, -76, 152, 140, 8), pick(C, Y)) + S(rd(-64, -64, 128, 116, 4), pick(BLUE, LAV))
+    o += S(cd(-28, -28, 18), Y) + S(blob(30, 20, 22, random.Random(5)), C) + S(blob(10, 26, 16, random.Random(6)), C)
+    o += ln("M0 -64V52M-64 -6H64", SW + 4) + ln("M0 -64V52M-64 -6H64", SW, pick(C, Y))
+    return o + S(rd(-86, 62, 172, 14, 4), pick(O, RED))
+
+
+@w("table")
+def _():
+    o = S(rd(-60, 6, 12, 74, 3), pick(O, RED)) + S(rd(48, 6, 12, 74, 3), pick(O, RED))
+    o += S(rd(-92, -6, 184, 18, 6), pick(O, RED)) + S(rd(-34, -46, 30, 40, 6), C if BG != C else Y) + ln("M-4 -36q14 0 14 12t-14 10", SW)
+    return o + S(cd(40, -20, 16), pick(RED, P)) + S("M34 -36q6 -10 14 -8", G)
+
+
+@w("chair")
+def _():
+    o = S(rd(-48, -86, 16, 170, 4), pick(O, Y)) + S(rd(-48, -86, 80, 18, 6), pick(O, Y)) + S(rd(-48, -54, 80, 14, 5), pick(O, Y))
+    o += S(rd(-48, 6, 104, 20, 6), pick(RED, P)) + S(rd(40, 26, 16, 60, 4), pick(O, Y))
+    return o
+
+
+@w("bag")
+def _():
+    o = S("M-34 -22V-50Q-34 -78 0 -78Q34 -78 34 -50V-22", "none", SW + 4).replace('fill="none"', 'fill="none"')
+    o = ln("M-34 -18V-48Q-34 -76 0 -76Q34 -76 34 -48V-18", SW + 8) + ln("M-34 -18V-48Q-34 -76 0 -76Q34 -76 34 -48V-18", SW + 2, pick(O, Y))
+    o += S(rd(-76, -30, 152, 110, 14), pick(O, RED)) + S(rd(-76, -30, 152, 40, 14), pick(RED, O))
+    return o + S(rd(-14, -4, 28, 20, 4), pick(Y, C))
+
+
+@w("shoe")
+def _():
+    o = S("M-92 40V-20Q-90 -40 -66 -40H-30Q-22 -20 0 -14L58 0Q92 8 92 30V40Z", pick(RED, BLUE))
+    o += S(rd(-96, 36, 192, 18, 8), C if BG != C else Y)
+    return o + ln("M-26 -24l14 10M-16 -30l14 10M-6 -34l14 10", SW) + ln("M-70 -8H-40", SW, C)
+
+
+@w("hand")
+def _():
+    return hand(0, 8, 90, pick(Y, O)) + sparkle(78, -60, 12, C if BG != C else Y)
+
+
+@w("eye", "see")
+def _():
+    o = ""
+    for i in range(10):
+        a = math.pi + i * math.pi / 9
+        o += ln(f"M{f(96*math.cos(a))} {f(66*math.sin(a))}L{f(120*math.cos(a))} {f(86*math.sin(a))}", SW)
+    o += S("M-96 0Q0 -90 96 0Q0 90 -96 0Z", C if BG != C else Y)
+    o += f'<circle cx="0" cy="0" r="38" fill="{pick(BLUE, G)}" stroke="{B}" stroke-width="{SW}"/>'
+    return o + dot(0, 0, 18) + dot(12, -12, 7, C)
+
+
+@w("head")
+def _():
+    o = S(blob(0, -6, 70, random.Random(11), .02), C if BG != C else Y)
+    o += f'<path d="M-70 -10Q-74 -82 0 -80Q74 -82 70 -10Q40 -50 -6 -44Q-40 -40 -70 -10Z" fill="{pick(B, O)}" stroke="{B}" stroke-width="{SW}"/>'
+    o += fc(0, 14, 56, "smile")
+    return o + S(ed(-72, 10, 10, 16), C if BG != C else Y) + S(ed(72, 10, 10, 16), C if BG != C else Y)
+
+
+@w("child")
+def _():
+    o = person(0, -10, 58, pick(Y, O), "smile", pick(O, B))
+    o += S("M-40 -62Q0 -110 40 -62Z", pick(RED, BLUE)) + S(ed(44, -58, 22, 8), pick(RED, BLUE))
+    return o + S(cd(70, 40, 18), pick(RED, P)) + ln("M70 58V90", 2.5)
+
+
+@w("name")
+def _():
+    o = S(rd(-90, -60, 180, 124, 14), pick(RED, BLUE)) + S(rd(-78, -4, 156, 56, 6), C if BG != C else Y)
+    return o + txt(0, -34, "HELLO", 30, C) + txt(0, 24, "Ken", 34, B, 700, "'Brush Script MT',cursive")
+
+
+@w("job")
+def _():
+    o = ln("M-26 -46V-60Q-26 -70 -16 -70H16Q26 -70 26 -60V-46", SW + 8) + ln("M-26 -46V-60Q-26 -70 -16 -70H16Q26 -70 26 -60V-46", SW, pick(O, Y))
+    o += S(rd(-86, -50, 172, 120, 12), pick(O, RED)) + ln("M-86 0H86", SW)
+    return o + S(rd(-14, -10, 28, 22, 4), pick(Y, C))
+
+
+@w("train")
+def _():
+    o = S(rd(-92, -60, 184, 110, 20), pick(G, BLUE)) + S(rd(-92, 14, 184, 14, 0), C if BG != C else Y)
+    for x in (-74, -30, 14):
+        o += S(rd(x, -42, 34, 34, 5), pick(BLUE, LAV) if pick(G, BLUE) != BLUE else LAV)
+    o += S(rd(58, -42, 22, 34, 5), Y)
+    o += S(cd(-56, 58, 14), B) + S(cd(56, 58, 14), B) + ln("M-100 76H100", SW + 1)
+    return o
+
+
+@w("station")
+def _():
+    o = S(rd(-70, -48, 140, 18, 6), pick(O, RED)) + S(rd(-58, -30, 12, 98, 3), pick(B, O)) + S(rd(46, -30, 12, 98, 3), pick(B, O))
+    o += S(rd(-86, -86, 172, 40, 8), C if BG != C else Y) + txt(0, -66, "STATION", 22, B)
+    return o + S(rd(-30, 30, 60, 16, 4), pick(BLUE, G)) + S(rd(-30, 46, 8, 22, 2), B) + S(rd(22, 46, 8, 22, 2), B) + ln("M-100 70H100", SW + 1)
+
+
+@w("shop")
+def _():
+    o = S(rd(-80, -20, 160, 96, 6), pick(C, Y)) + S(rd(-58, 10, 50, 66, 4), pick(BLUE, G)) + S(rd(6, 10, 54, 40, 4), pick(LAV, BLUE))
+    for i in range(5):
+        col = pick(RED, O) if i % 2 == 0 else (C if BG != C else Y)
+        o += S(f"M{-90+i*36} -60H{-54+i*36}V-24Q{-72+i*36} -6 {-90+i*36} -24Z", col)
+    return o + ln("M-92 -60H92", SW + 1)
+
+
+@w("river")
+def _():
+    o = S("M-100 -70Q-40 -70 -40 -30Q-40 10 10 14Q60 18 60 50Q60 76 100 76H40Q20 76 18 56Q14 32 -30 30Q-90 26 -90 -20Q-90 -48 -100 -48Z", pick(BLUE, LAV))
+    o += ln("M-70 -42q8 -6 16 0M-10 20q8 -6 16 0M40 52q8 -6 16 0", 2.5, C)
+    return o + S(blob(-60, 50, 18, random.Random(2)), pick(G, Y)) + S(blob(70, -40, 22, random.Random(3)), pick(G, Y))
+
+
+@w("mountain")
+def _():
+    o = S("M-100 70L-30 -40L10 14L40 -16L100 70Z", pick(G, BLUE)) + S("M-100 70L-20 -78L60 70Z", pick(BLUE, G))
+    o += S("M-20 -78L-44 -34L-30 -42L-20 -30L-8 -42L4 -34Z", C if BG != C else Y)
+    return o + S(cd(64, -56, 18), pick(Y, O))
+
+
+@w("flower")
+def _():
+    rnd = random.Random(7)
+    o = ln("M0 20V92", SW + 6) + ln("M0 20V92", SW, pick(G, Y)) + S("M0 66Q30 40 52 52Q30 76 0 66Z", pick(G, Y))
+    pc = pick(P, O)
+    for i in range(8):
+        o += f'<g transform="rotate({i*45} 0 -14)">{S(blob(0, -54, 22, rnd, .06, 10), pc)}</g>'
+    return o + S(cd(0, -14, 26), pick(Y, O)) + fc(0, -14, 24, "smile")
+
+
+@w("weather")
+def _():
+    o = ""
+    for i in range(8):
+        a = i * math.pi / 4
+        o += ln(f"M{f(-30+40*math.cos(a))} {f(-30+40*math.sin(a))}L{f(-30+56*math.cos(a))} {f(-30+56*math.sin(a))}", SW + 1, pick(O, RED))
+    o += S(cd(-30, -30, 32), pick(Y, O))
+    o += S("M-40 50Q-62 50 -62 30Q-62 8 -36 10Q-30 -14 0 -14Q30 -14 36 8Q66 4 70 28Q72 50 48 50Z", C if BG != C else LAV)
+    return o + drop(-20, 76, 9, pick(BLUE, LAV)) + drop(14, 82, 9, pick(BLUE, LAV)) + drop(44, 74, 9, pick(BLUE, LAV))
+
+
+@w("word")
+def _():
+    o = S("M-86 -60Q-86 -74 -72 -74H72Q86 -74 86 -60V22Q86 36 72 36H-10L-46 66V36H-72Q-86 36 -86 22Z", C if BG != C else Y)
+    return o + txt(0, -18, "abc", 50, B) + sparkle(84, -84, 12, pick(Y, O))
+
+
+# ===== 動詞 =====
+@w("eat")
+def _():
+    o = S(blob(-14, 6, 66, random.Random(21), .03), pick(Y, C)) + fc(-14, 6, 60, "open")
+    o += ln("M70 -76V-20", SW + 6) + ln("M70 -76V-20", SW, C if BG != C else Y)
+    o += S("M58 -20H82V0Q82 10 70 10Q58 10 58 0Z", C if BG != C else Y) + ln("M70 10V80", SW + 6) + ln("M70 10V80", SW, C if BG != C else Y)
+    return o + S(ed(-14, 30, 18, 10), pick(RED, O))
+
+
+@w("drink")
+def _():
+    o = S("M-50 -50H50L38 78H-38Z", C if BG != C else Y) + S("M-46 -20H46L38 78H-38Z", pick(O, RED))
+    o += ln("M16 -40L40 -96", SW + 6) + ln("M16 -40L40 -96", SW + 1, pick(RED, P)) + fc(0, 30, 34, "smile")
+    return o + dot(-20, -2, 5, C) + dot(14, 6, 4, C)
+
+
+@w("go")
+def _():
+    o = arrow(-80, 20, 84, 20, pick(O, RED), 18)
+    return o + S(rd(-92, -78, 70, 54, 10), C if BG != C else Y) + txt(-57, -51, "GO", 30, pick(RED, O))
+
+
+@w("come")
+def _():
+    o = person(54, -6, 44, pick(BLUE, G), "smile")
+    return o + arrow(-90, 30, 6, 30, pick(O, RED), 16) + hand(-50, -46, 34, pick(Y, C), -10)
+
+
+@w("listen")
+def _():
+    o = S("M-14 -82Q52 -82 52 -18Q52 18 24 38Q6 52 6 68Q4 86 -18 86Q-46 84 -44 54Q-56 24 -56 -18Q-56 -82 -14 -82Z", pick(Y, O))
+    o += ln("M-30 -20Q-30 -56 -4 -56Q24 -56 24 -22Q24 0 4 10Q-10 18 -8 34", SW + 1) + ln("M-12 -24Q-6 -36 6 -28", SW)
+    return o + ln("M72 -40q14 30 0 60M90 -58q24 48 0 96", SW + 1) + note(-82, 50, 30, pick(BLUE, P))
+
+
+@w("speak")
+def _():
+    o = S(blob(-34, 14, 58, random.Random(22), .03), pick(Y, C)) + fc(-34, 14, 52, "open")
+    o += S("M10 -86H92Q100 -86 100 -78V-34Q100 -26 92 -26H44L28 -8L30 -26H10Q2 -26 2 -34V-78Q2 -86 10 -86Z", C if BG != C else LAV)
+    return o + dot(32, -56, 6) + dot(52, -56, 6) + dot(72, -56, 6)
+
+
+@w("read")
+def _():
+    o = S(blob(0, -30, 50, random.Random(23), .03), pick(Y, C)) + fc(0, -36, 44, "smile")
+    o += S("M0 6Q-46 -10 -92 4V80Q-46 66 0 82Z", pick(BLUE, G)) + S("M0 6Q46 -10 92 4V80Q46 66 0 82Z", pick(BLUE, G))
+    return o + ln("M-74 30Q-40 22 -16 30M-74 50Q-40 42 -16 50M16 30Q40 22 74 30M16 50Q40 42 74 50", 2.5, C)
+
+
+@w("write")
+def _():
+    o = S(rd(-86, -70, 120, 150, 6), C if BG != C else Y)
+    for i in range(5):
+        o += ln(f"M-70 {-44+i*24}H{18 if i < 4 else -20}", 2.5, "#B9AE95")
+    o += ln("M-70 -44q14 -14 28 0t28 0t28 0", SW, pick(BLUE, B))
+    o += f'<g transform="rotate(35 40 0)">{S(rd(28, -80, 26, 120, 4), pick(Y, O))}{S("M28 40H54L41 66Z", C)}{S("M36 54H46L41 66Z", B)}{S(rd(28, -94, 26, 16, 4), pick(P, RED))}</g>'
+    return o
+
+
+@w("buy")
+def _():
+    o = ln("M-96 -70H-70L-50 30H60L80 -40H-62", SW + 6) + ln("M-96 -70H-70L-50 30H60L80 -40H-62", SW, pick(BLUE, G))
+    o += S(rd(-46, -62, 40, 40, 6), pick(O, RED)) + S(rd(0, -78, 36, 56, 6), pick(Y, C)) + S(cd(52, -48, 20), pick(RED, P))
+    return o + S(cd(-40, 54, 14), B) + S(cd(50, 54, 14), B)
+
+
+@w("sell")
+def _():
+    o = S("M-40 -76H70Q84 -76 84 -62V40Q84 50 76 56L8 92Q0 96 -8 88L-82 14Q-90 4 -80 -6Z", pick(Y, O))
+    return o + S(cd(54, -46, 12), BG) + txt(14, 10, "¥", 60, pick(RED, B)) + ln("M54 -58Q60 -96 90 -90", SW)
+
+
+@w("open")
+def _():
+    o = S("M-70 -10H70V80H-70Z", pick(O, RED)) + S("M-70 -10L-96 -60L-20 -44L0 -10Z", pick(RED, O)) + S("M70 -10L96 -60L20 -44L0 -10Z", pick(RED, O))
+    return o + sparkle(0, -60, 18, C if BG != C else Y) + sparkle(-34, -84, 10, Y) + sparkle(36, -86, 12, Y)
+
+
+@w("close")
+def _():
+    o = S("M-70 -10H70V80H-70Z", pick(O, RED)) + S("M-80 -30H80V-6H-80Z", pick(RED, O)) + S(rd(-30, 20, 60, 16, 4), pick(Y, C))
+    return o + arrow(0, -96, 0, -38, pick(BLUE, G), 10)
+
+
+@w("walk")
+def _():
+    o = ""
+    for i, (x, y) in enumerate([(-76, 50), (-40, 10), (0, 40), (40, 0), (76, 30)]):
+        r = -20 if i % 2 else 20
+        o += f'<g transform="rotate({r+60} {x} {y})">{S(ed(x, y, 14, 22), pick(O, B))}{S(cd(x, y-30, 7), pick(O, B))}</g>'
+    return o
+
+
+@w("run")
+def _():
+    o = S("M-60 30V-10Q-58 -26 -40 -26H-14Q-8 -12 10 -8L50 2Q76 8 76 26V30Z", pick(RED, BLUE))
+    o += S(rd(-64, 26, 144, 14, 6), C if BG != C else Y)
+    return f'<g transform="rotate(-14 0 0)">{o}</g>' + lines_fast(-70, -30, 4, 50, 18)
+
+
+@w("sleep")
+def _():
+    o = S(rd(-96, 14, 192, 40, 12), pick(BLUE, LAV)) + S(rd(-90, -4, 50, 26, 12), C)
+    o += S(blob(-50, -16, 30, random.Random(31), .03), pick(Y, C)) + fc(-50, -14, 28, "sleepy")
+    o += S("M-28 4Q30 -20 92 10V30H-28Z", pick(P, O))
+    return o + zz(10, -58, 28) + ln("M-96 54V80M96 54V80", SW + 3)
+
+
+@w("swim")
+def _():
+    o = S(blob(-6, -8, 40, random.Random(32), .03), pick(Y, C)) + fc(-6, -8, 36, "smile")
+    o += S("M-6 -48Q-48 -46 -46 -8H34Q36 -46 -6 -48Z", pick(RED, P)) + ln("M-44 -16H32", SW + 3) + ln("M-44 -16H32", SW, pick(BLUE, B))
+    for i in range(3):
+        y = 18 + i * 22
+        o += ln(f"M-100 {y}q16 -12 32 0t32 0t32 0t32 0t32 0t32 0t32 0", SW + 1, pick(BLUE, LAV) if i != 1 else C)
+    return o + ln("M-74 -10q-14 -18 -4 -34M60 -10q14 -18 4 -34", SW + 1)
+
+
+@w("sing")
+def _():
+    o = S(blob(-30, 14, 56, random.Random(33), .03), pick(Y, C)) + fc(-30, 14, 50, "open")
+    return o + note(40, -10, 54, pick(P, RED)) + note(76, -60, 34, pick(BLUE, G)) + sparkle(16, -70, 10, C)
+
+
+@w("cook")
+def _():
+    o = S("M-74 -14H74V40Q74 66 48 66H-48Q-74 66 -74 40Z", pick(RED, O)) + S(rd(-82, -26, 164, 16, 8), pick(O, RED))
+    o += S(rd(-96, -2, 24, 12, 6), B) + S(rd(72, -2, 24, 12, 6), B) + fc(0, 22, 34, "smile")
+    return o + ln("M-30 -40q-12 -14 0 -26t0 -26M0 -40q-12 -14 0 -26t0 -26M30 -40q-12 -14 0 -26t0 -26", SW, C if BG != C else B)
+
+
+@w("wait")
+def _():
+    o = S(rd(-60, -88, 120, 18, 6), pick(O, RED)) + S(rd(-60, 70, 120, 18, 6), pick(O, RED))
+    o += S("M-48 -70H48Q48 -20 8 0Q48 20 48 70H-48Q-48 20 -8 0Q-48 -20 -48 -70Z", C if BG != C else LAV)
+    o += S("M-32 -48H32Q20 -26 0 -14Q-20 -26 -32 -48Z", pick(Y, O)) + S("M-34 66Q0 28 34 66Z", pick(Y, O))
+    return o + ln("M0 -10V50", 3, pick(Y, O))
+
+
+@w("help")
+def _():
+    o = hand(-44, 10, 66, pick(Y, O), 30) + hand(44, 10, 66, pick(P, C), -30)
+    return o + S("M0 -70Q-12 -84 -24 -72Q-30 -60 0 -40Q30 -60 24 -72Q12 -84 0 -70Z", pick(RED, P))
+
+
+@w("learn")
+def _():
+    o = S("M0 -76L96 -40L0 -4L-96 -40Z", pick(B, BLUE)) + S("M-56 -24V20Q0 46 56 20V-24L0 -4Z", pick(B, BLUE))
+    o += ln("M80 -34V28", SW + 1) + S(cd(80, 34, 9), pick(Y, O))
+    return o + S(rd(-60, 46, 120, 24, 6), pick(O, RED)) + S(rd(-50, 66, 100, 20, 6), pick(G, Y)) + sparkle(-80, -76, 12, C)
+
+
+@w("teach")
+def _():
+    o = person(-56, -2, 40, pick(BLUE, G), "smile") + person(52, 30, 28, pick(O, P), "smile", pick(O, B))
+    o += S("M6 -86H90Q98 -86 98 -78V-38Q98 -30 90 -30H44L30 -12L32 -30H6Q-2 -30 -2 -38V-78Q-2 -86 6 -86Z", C if BG != C else Y)
+    return o + txt(48, -58, "A→a", 24)
+
+
+@w("give")
+def _():
+    o = S(rd(-30, -60, 72, 60, 6), pick(RED, P)) + S(rd(-38, -74, 88, 20, 6), pick(P, RED))
+    o += ln("M6 -74V0", 10, C if BG != C else Y) + S("M6 -74Q-24 -100 -24 -80Q-20 -70 6 -74Q36 -100 36 -80Q32 -70 6 -74Z", pick(Y, C))
+    return o + S("M-96 30Q-60 4 -30 8H50Q62 10 58 24Q54 30 40 30H0V40H70Q90 40 94 24Q96 50 70 60H-60L-96 66Z", pick(Y, O))
+
+
+@w("take")
+def _():
+    o = S(cd(10, 50, 34), pick(RED, O)) + S("M10 16q6 -14 16 -12", G)
+    return o + f'<g transform="rotate(180 10 -20)">{hand(10, -20, 64, pick(Y, C))}</g>' + arrow(-80, 70, -80, -30, pick(BLUE, G), 8)
+
+
+@w("make")
+def _():
+    o = f'<g transform="rotate(-35 0 0)">{S(rd(-8, -30, 16, 110, 5), pick(O, Y))}{S(rd(-44, -60, 88, 34, 6), pick(B, BLUE))}</g>'
+    return S(rd(-90, 50, 120, 36, 6), pick(Y, C)) + o + sparkle(60, 40, 14, C) + sparkle(80, 10, 9, Y)
+
+
+@w("know")
+def _():
+    o = S("M-46 -10Q-62 -40 -50 -66Q-30 -100 0 -100Q30 -100 50 -66Q62 -40 46 -10Q34 6 30 26H-30Q-34 6 -46 -10Z", pick(Y, C))
+    o += S(rd(-30, 26, 60, 18, 6), pick(B, BLUE)) + S(rd(-24, 44, 48, 16, 6), pick(B, BLUE)) + fc(0, -48, 40, "smile")
+    for a in (-150, -110, -70, -30):
+        r = math.radians(a)
+        o += ln(f"M{f(76*math.cos(r))} {f(-50+76*math.sin(r)*.9)}L{f(98*math.cos(r))} {f(-50+98*math.sin(r)*.9)}", SW + 1, pick(O, RED))
+    return o
+
+
+@w("think")
+def _():
+    o = S(blob(-36, 30, 54, random.Random(41), .03), pick(Y, C)) + fc(-36, 30, 50, "flat")
+    o += S(cd(16, -24, 8), C) + S(cd(34, -46, 12), C)
+    return o + S("M38 -64Q30 -90 58 -94Q70 -110 90 -96Q112 -92 104 -70Q112 -48 90 -46Q78 -34 62 -44Q38 -40 38 -64Z", C if BG != C else LAV) + txt(72, -70, "?", 30)
+
+
+@w("live")
+def _():
+    o = S("M0 76Q-90 18 -90 -26Q-90 -76 -44 -76Q-14 -76 0 -46Q14 -76 44 -76Q90 -76 90 -26Q90 18 0 76Z", pick(RED, P))
+    return o + ln("M-70 -8H-34L-20 -40L0 26L16 -20L28 -8H70", SW + 4, C if BG != C else Y)
+
+
+@w("forget")
+def _():
+    o = S(blob(-30, 34, 54, random.Random(43), .03), pick(Y, C)) + fc(-30, 34, 50, "flat")
+    o += f'<g opacity=".9">{txt(40, -30, "?", 60, pick(BLUE, B))}</g><g opacity=".55">{txt(76, -70, "?", 40, pick(BLUE, B))}</g>'
+    return o + f'<g opacity=".3">{txt(96, -94, "?", 26, pick(BLUE, B))}</g>'
+
+
+# ===== 形容詞 =====
+def pair(big_first, col):
+    o = S(cd(-40, 18, 56 if big_first else 18), col if big_first else C if BG != C else Y)
+    o += S(cd(56, 50, 20 if big_first else 52), C if BG != C else Y if big_first else col)
+    return o
+
+
+@w("big")
+def _():
+    o = S(blob(-10, 6, 78, random.Random(51), .03), pick(O, Y)) + fc(-10, 6, 70, "smile")
+    return o + S(blob(82, 66, 14, random.Random(52), .03), C if BG != C else Y) + fc(82, 66, 12, "sleepy")
+
+
+@w("small")
+def _():
+    o = S(blob(-50, 0, 66, random.Random(53), .03), C if BG != C else Y) + fc(-50, 0, 60, "sleepy")
+    return o + S(blob(56, 52, 20, random.Random(54), .03), pick(O, P)) + fc(56, 52, 18, "smile") + sparkle(56, 14, 9, Y)
+
+
+@w("hot")
+def _():
+    o = S(rd(-18, -88, 36, 130, 18), C if BG != C else Y) + S(cd(0, 56, 32), pick(RED, O)) + S(rd(-7, -40, 14, 90, 7), pick(RED, O))
+    for i in range(4):
+        o += ln(f"M18 {-70+i*24}h12", SW)
+    return o + ln("M-74 -40q-12 -14 0 -28t0 -28M60 -10q-12 -14 0 -28t0 -28", SW + 1, pick(O, RED))
+
+
+@w("cold")
+def _():
+    o = ""
+    col = pick(BLUE, LAV)
+    for i in range(3):
+        a = i * 60
+        o += f'<g transform="rotate({a})">' + ln("M0 -86V86", SW + 8) + ln("M0 -86V86", SW + 2, C if BG != C else LAV) + "</g>"
+        for s_ in (-1, 1):
+            o += f'<g transform="rotate({a + (0 if s_ > 0 else 180)})">' + ln("M-18 -78L0 -58L18 -78M-14 -46L0 -32L14 -46", SW + 1) + "</g>"
+    return o + S(cd(0, 0, 18), col)
+
+
+@w("new")
+def _():
+    o = ""
+    pts = []
+    for i in range(24):
+        r = 86 if i % 2 == 0 else 70
+        a = i * math.pi / 12
+        pts.append(f"{f(r*math.cos(a))} {f(r*math.sin(a))}")
+    o += S("M" + "L".join(pts) + "Z", pick(RED, O))
+    return o + txt(0, 2, "NEW", 40, C) + sparkle(80, -78, 14, Y) + sparkle(-84, 70, 10, C)
+
+
+@w("old")
+def _():
+    o = S("M-60 -80H50Q66 -80 66 -64V80H-44Q-60 80 -60 64Z", "#E6CF9F")
+    o += S(rd(-76, -92, 152, 24, 12), pick(O, Y)) + S(rd(-76, 68, 152, 24, 12), pick(O, Y))
+    for i in range(4):
+        o += ln(f"M-40 {-44+i*26}H{40 - (i%2)*20}", 2.5, "#9C8460")
+    return o + ln("M44 -68L58 -52L50 -40", 2.5, "#9C8460")
+
+
+@w("good")
+def _():
+    return thumb(True, pick(Y, O)) + sparkle(76, -70, 14, C)
+
+
+@w("bad")
+def _():
+    return thumb(False, pick(LAV, BLUE))
+
+
+@w("happy")
+def _():
+    o = S(blob(0, 4, 72, random.Random(55), .03), pick(Y, O)) + fc(0, 4, 66, "open")
+    return o + sparkle(-82, -62, 14, C) + sparkle(84, -50, 11, C) + sparkle(76, 70, 9, Y)
+
+
+@w("sad")
+def _():
+    o = S(blob(0, 4, 72, random.Random(56), .03), pick(LAV, BLUE)) + fc(0, 4, 66, "sad")
+    return o + drop(-26, 28, 12, pick(BLUE, C)) + S("M-70 -90Q-90 -70 -70 -62Q-40 -60 -50 -86Z", C)
+
+
+@w("easy")
+def _():
+    o = S(cd(0, 0, 78), pick(G, Y)) + ln("M-38 2L-10 30L42 -26", SW + 14) + ln("M-38 2L-10 30L42 -26", SW + 6, C if BG != C else Y)
+    return o + sparkle(78, -64, 12, C)
+
+
+@w("difficult")
+def _():
+    rnd = random.Random(57)
+    d = "M-80 0"
+    for k in range(9):
+        d += f"Q{f(rnd.uniform(-80,80))} {f(rnd.uniform(-80,80))} {f(rnd.uniform(-70,70))} {f(rnd.uniform(-70,70))}"
+    o = ln(d, SW + 10) + ln(d, SW + 3, pick(RED, O))
+    return o + S(blob(70, 64, 24, random.Random(58), .03), pick(Y, C)) + fc(70, 64, 22, "sad")
+
+
+@w("fast")
+def _():
+    o = f'<g transform="rotate(45)">'
+    o += S("M0 -84Q30 -50 26 20H-26Q-30 -50 0 -84Z", C if BG != C else Y) + S(cd(0, -26, 12), pick(BLUE, LAV))
+    o += S("M-26 0L-46 34L-26 26Z", pick(RED, O)) + S("M26 0L46 34L26 26Z", pick(RED, O))
+    o += S("M-16 22H16L0 64Z", pick(O, Y)) + "</g>"
+    return o + lines_fast(-36, 54, 3, 50, 16)
+
+
+@w("slow")
+def _():
+    o = S("M-90 50Q-86 30 -60 30H40Q60 30 66 10L80 -30Q86 -44 96 -36Q100 30 70 50Z", pick(Y, C))
+    o += ln("M78 -34L74 -66M90 -36L96 -66", SW) + dot(74, -70, 5) + dot(97, -70, 5)
+    o += S("M-50 34Q-74 -40 -12 -48Q40 -46 36 0Q32 34 -6 30Q-36 26 -30 -2Q-26 -20 -8 -18", pick(O, P))
+    return o + ln("M-8 -18Q8 -14 6 2Q2 16 -12 10", SW)
+
+
+@w("long")
+def _():
+    o = ""
+    for i in range(7):
+        x = -86 + i * 26
+        o += S(cd(x, 10 + (12 if i % 2 else -12), 18), pick(G, Y))
+    return o + S(cd(88, -4, 22), pick(G, Y)) + dot(84, -10, 4) + dot(96, -10, 4) + ln("M106 0l12 -2", SW, RED)
+
+
+@w("short")
+def _():
+    o = f'<g transform="rotate(-20)">{S(rd(-28, -14, 54, 28, 4), pick(Y, O))}{S("M26 -14L54 0L26 14Z", C)}{S("M44 -5L54 0L44 5Z", B)}{S(rd(-40, -14, 14, 28, 4), pick(P, RED))}</g>'
+    return o + ln("M-90 60H90", SW) + ln("M-90 50V70M90 50V70", SW) + sparkle(-70, -60, 10, C)
+
+
+@w("high")
+def _():
+    o = S(rd(-30, -50, 60, 136, 4), pick(C, Y)) + S("M-38 -50H38L0 -94Z", pick(RED, O))
+    for y in (-30, 0, 30):
+        o += S(rd(-16, y, 32, 18, 3), pick(BLUE, LAV))
+    return o + arrow(70, 70, 70, -70, pick(O, G), 10) + S(blob(-78, -40, 18, random.Random(5)), C)
+
+
+@w("cheap")
+def _():
+    o = S("M-60 -56H50Q62 -56 62 -44V40Q62 50 50 50H-60L-90 -3Z", pick(Y, C)) + S(cd(-60, -3, 8), BG)
+    return o + txt(6, -3, "¥100", 34) + arrow(86, -70, 86, 60, pick(BLUE, G), 8)
+
+
+@w("expensive")
+def _():
+    o = S("M-60 -40L-30 -76H30L60 -40L0 54Z", pick(LAV, BLUE)) + ln("M-60 -40H60M-30 -76L-14 -40L0 54M30 -76L14 -40L0 54M-14 -40L0 -76L14 -40", 2.5)
+    return o + sparkle(70, -70, 16, Y) + sparkle(-74, 10, 11, C) + sparkle(64, 34, 9, Y)
+
+
+@w("beautiful")
+def _():
+    o = ""
+    for i, col in enumerate([RED, O, Y, G, BLUE]):
+        r = 92 - i * 14
+        o += ln(f"M{-r} 50A{r} {r} 0 0 1 {r} 50", 18, B) + ln(f"M{-r} 50A{r} {r} 0 0 1 {r} 50", 12, col if col != BG else C)
+    o += S("M-96 60Q-96 36 -74 40Q-66 24 -48 34Q-30 34 -32 54Q-30 70 -50 70H-82Q-96 70 -96 60Z", C if BG != C else LAV)
+    return o + S("M96 60Q96 36 74 40Q66 24 48 34Q30 34 32 54Q30 70 50 70H82Q96 70 96 60Z", C if BG != C else LAV)
+
+
+@w("busy")
+def _():
+    o = ""
+    for i in range(5):
+        o += S(rd(-84 + i * 3, 50 - i * 18, 90, 16, 3), C if (i % 2 == 0 or BG == C) and BG != C else pick(Y, O))
+    o += S(cd(52, -24, 42), pick(Y, C)) + ln("M52 -24V-50M52 -24L70 -12", SW + 1)
+    o += S(blob(-40, -50, 26, random.Random(61), .03), pick(O, P)) + fc(-40, -50, 24, "flat")
+    return o + drop(-12, -70, 8, pick(BLUE, LAV)) + lines_fast(100, -40, 3, 14, 14)
+
+
+@w("hungry")
+def _():
+    o = S(ed(0, 34, 86, 30), C if BG != C else Y) + S(ed(0, 30, 56, 16), pick(LAV, C))
+    o += S(blob(0, -44, 34, random.Random(62), .03), pick(Y, O)) + fc(0, -44, 32, "sad")
+    return o + txt(70, -70, "…", 30) + ln("M-90 -10L-70 -26M-94 6L-72 0", SW)
+
+
+@w("tired")
+def _():
+    o = S(rd(-78, -36, 140, 72, 12), C if BG != C else Y) + S(rd(62, -16, 16, 32, 5), pick(B, BLUE))
+    o += S(rd(-68, -26, 30, 52, 6), pick(RED, O))
+    return o + S(blob(20, 2, 22, random.Random(63), .03), pick(LAV, P)) + fc(20, 2, 20, "tired") + zz(50, -66, 20)
+
+
+@w("young")
+def _():
+    o = S("M-46 40H46L36 86H-36Z", pick(O, RED)) + S(rd(-52, 32, 104, 14, 5), pick(RED, O))
+    o += ln("M0 34V-20", SW + 6) + ln("M0 34V-20", SW, pick(G, Y))
+    o += S("M0 -18Q-60 -30 -64 -78Q-10 -78 0 -18Z", pick(G, Y)) + S("M0 -24Q50 -40 58 -84Q6 -82 0 -24Z", pick(G, Y))
+    return o + sparkle(70, -10, 10, C) + sparkle(-72, 10, 8, Y)
+
+
+@w("kind")
+def _():
+    o = hand(0, 30, 70, pick(Y, O), 0)
+    return o + S("M0 -46Q-18 -66 -36 -52Q-48 -36 0 -6Q48 -36 36 -52Q18 -66 0 -46Z", pick(RED, P)) + sparkle(-62, -64, 10, C) + sparkle(62, -70, 12, C)
+
+
+# ===== 副詞など =====
+@w("always")
+def _():
+    d = "M0 0C-30 -50 -92 -50 -92 0C-92 50 -30 50 0 0C30 -50 92 -50 92 0C92 50 30 50 0 0Z"
+    return ln(d, 30, B) + ln(d, 20, pick(O, Y)) + sparkle(0, -66, 14, C)
+
+
+@w("often")
+def _():
+    mk = "".join(ln(f"M{-52+c*30} {-12+r*26}l6 6l10 -12", SW + 1, pick(G, RED)) for r in range(3) for c in range(4) if (r * 4 + c) % 3 != 2)
+    return calendar(mk)
+
+
+@w("today")
+def _():
+    return calendar(S(cd(0, 22, 22), pick(RED, O)) + txt(0, 22, "★", 22, C))
+
+
+@w("tomorrow")
+def _():
+    return calendar(arrow(-30, 24, 44, 24, pick(BLUE, G), 8))
+
+
+@w("yesterday")
+def _():
+    return calendar(arrow(30, 24, -44, 24, pick(P, LAV), 8))
+
+
+# ---------- 1枚の絵にする ----------
+BGS = [Y, O, P, G, C, LAV]
+
+
+def letter_badge(word):
+    return S(cd(0, 0, 66), pick(Y, O)) + txt(0, 2, word[:1].upper(), 70)
+
+
+def word_art(word, seed=None, w=400, h=300):
+    """単語のイラスト。背景の色と模様は単語ごとに決まる(毎回同じ絵になる)。"""
+    global OFF, BG
+    rnd = random.Random(seed or word)
+    bg = BGS[sum(map(ord, word)) % len(BGS)]
+    OFF, BG = SCHEME[bg]["off"], bg
+    cx, cy = w / 2, h / 2
+    kind = rnd.choice(["rays", "rings", "dots", "rays", "rings"])
+    uid = "w" + "".join(ch for ch in word if ch.isalnum())
+    body = background(kind, w, h, bg, rnd, uid, cx, cy) + stars(w, h, rnd, 4, [(cx, cy, 130)], bg)
+    fn = DRAW.get(word)
+    pic = fn() if fn else letter_badge(word)
+    return (f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">'
+            f'{body}<g transform="translate({cx} {cy}) scale(1.08)">{pic}</g></svg>')

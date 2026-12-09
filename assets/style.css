@@ -271,3 +271,15 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 .app-cta b{display:block;font-size:1.05rem}
 .app-band{padding-top:0;padding-bottom:10px}
 .app-band .app-cta{margin:0}
+/* 単語のイラスト */
+.q-pic{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:4/3;border-radius:16px;border:2px solid var(--ink);margin:0 auto}
+.q-pic.big{max-width:340px}
+.q-pic.ans{max-width:220px;margin-top:16px;animation:pop .25s ease-out}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.q-prompt{flex-direction:column;padding:6px 0 18px}
+.q-wrow{display:flex;align-items:center;gap:12px;justify-content:center;min-height:110px}
+.q-hint{margin:10px 0 0;color:var(--sub);font-size:.9rem;font-weight:700}
+.q-word.ja{margin-top:10px}
+.q-miss img{width:64px;height:48px;border-radius:8px;border:1.5px solid var(--ink);flex:none}
+.v-pic{width:72px;padding:6px 8px!important}
+.v-pic img{width:64px;height:48px;border-radius:8px;border:1.5px solid var(--ink)}
