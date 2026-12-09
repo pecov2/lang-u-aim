@@ -398,3 +398,103 @@ inside|dentro|/ˈdentro/|Piove. Restiamo dentro.|dentro
 everywhere|dappertutto|/dapperˈtutto/|Ho cercato dappertutto.|dappertutto
 someday|un giorno|/un ˈdʒorno/|Un giorno voglio andare in Italia.|Un giorno
 finally|finalmente|/finalˈmente/|Finalmente siamo arrivati.|Finalmente
+finger|il dito|/ˈdiːto/|Mi sono tagliato il dito.|dito
+knee|il ginocchio|/dʒiˈnɔkkjo/|Quando cammino mi fa male il ginocchio.|ginocchio
+neck|il collo|/ˈkɔllo/|Le giraffe hanno il collo lungo.|collo
+voice|la voce|/ˈvoːtʃe/|Lei ha una bella voce.|voce
+dream|il sogno|/ˈsoɲɲo/|Stanotte ho fatto un sogno strano.|sogno
+plan|il programma|/proˈɡramma/|Che programmi hai per il fine settimana?|programmi
+trip|il viaggio|/ˈvjaddʒo/|Abbiamo fatto un viaggio a Kyoto.|viaggio
+weekend|il fine settimana|/ˈfiːne settiˈmaːna/|Nel fine settimana gioco a tennis.|fine settimana
+season|la stagione|/staˈdʒoːne/|Quale stagione ti piace di più?|stagione
+minute|il minuto|/miˈnuːto/|Aspetta cinque minuti, per favore.|minuti
+future|il futuro|/fuˈtuːro/|In futuro voglio fare il medico.|futuro
+map|la mappa|/ˈmappa/|Guardiamo la mappa.|mappa
+newspaper|il giornale|/dʒorˈnaːle/|Mio padre legge il giornale ogni mattina.|giornale
+magazine|la rivista|/riˈvista/|Ho comprato una rivista di moda.|rivista
+camera|la macchina fotografica|/ˈmakkina fotoˈɡraːfika/|Questa macchina fotografica è molto vecchia.|macchina fotografica
+clock|l'orologio|/oroˈlɔːdʒo/|L'orologio sul muro è indietro.|orologio
+calendar|il calendario|/kalenˈdaːrjo/|L'ho scritto sul calendario.|calendario
+toy|il giocattolo|/dʒoˈkattolo/|Il bambino gioca con un giocattolo.|giocattolo
+sofa|il divano|/diˈvaːno/|Il mio gatto dorme sul divano.|divano
+mirror|lo specchio|/ˈspɛkkjo/|Si è guardata allo specchio.|specchio
+student|lo studente|/stuˈdɛnte/|Sono uno studente universitario.|studente
+soap|il sapone|/saˈpoːne/|Lavati le mani con il sapone.|sapone
+neighbor|il vicino|/viˈtʃiːno/|Il nostro vicino è molto gentile.|vicino
+lamp|la lampada|/ˈlampada/|Accendi la lampada, per favore.|lampada
+sugar|lo zucchero|/ˈtsukkero/|Metti lo zucchero nel caffè?|zucchero
+salt|il sale|/ˈsaːle/|Mi passi il sale, per favore?|sale
+soup|la zuppa|/ˈtsuppa/|Questa zuppa è troppo calda.|zuppa
+sandwich|il panino|/paˈniːno/|Ho preparato un panino per pranzo.|panino
+ice cream|il gelato|/dʒeˈlaːto/|Mangiamo un gelato!|gelato
+juice|il succo|/ˈsukko/|Vorrei un succo d'arancia.|succo
+banana|la banana|/baˈnaːna/|Le scimmie adorano le banane.|banane
+potato|la patata|/paˈtaːta/|Sbuccia le patate, per favore.|patate
+cheese|il formaggio|/forˈmaddʒo/|Mi piace molto il formaggio.|formaggio
+bear|l'orso|/ˈorso/|Nel bosco c'è un orso.|orso
+monkey|la scimmia|/ˈʃimmja/|La scimmia mangia una banana.|scimmia
+elephant|l'elefante|/eleˈfante/|Gli elefanti hanno le orecchie grandi.|elefanti
+lion|il leone|/leˈoːne/|Il leone dorme.|leone
+duck|l'anatra|/ˈaːnatra/|Sul lago ci sono delle anatre.|anatre
+frog|la rana|/ˈraːna/|Una rana è saltata nello stagno.|rana
+police officer|il poliziotto|/politˈtsjɔtto/|Chiedi al poliziotto.|poliziotto
+pick|raccogliere|/rakˈkɔʎʎere/|Lei ha raccolto la spazzatura.|raccolto
+drop|far cadere|/far kaˈdeːre/|Ho fatto cadere il telefono.|cadere
+hide|nascondersi|/nasˈkondersi/|Il gatto si nasconde sotto il letto.|nasconde
+share|dividere|/diˈviːdere/|Dividiamo questa torta.|Dividiamo
+paint|dipingere|/diˈpindʒere/|Abbiamo dipinto il muro di bianco.|dipinto
+pour|versare|/verˈsaːre/|Versa il latte nel bicchiere.|Versa
+bake|cuocere|/ˈkwɔːtʃere/|Mia madre cuoce il pane la domenica.|cuoce
+plant|piantare|/pjanˈtaːre/|Piantiamo dei fiori.|Piantiamo
+feed|dare da mangiare|/ˈdaːre da manˈdʒaːre/|Non date da mangiare agli uccelli.|date da mangiare
+cross|attraversare|/attraverˈsaːre/|Attraversa la strada con attenzione.|Attraversa
+follow|seguire|/seˈɡwiːre/|Mi segua, per favore.|segua
+save|risparmiare|/risparˈmjaːre/|Sto risparmiando per un viaggio.|risparmiando
+spend|spendere|/ˈspɛndere/|Ho speso tutti i miei soldi.|speso
+order|ordinare|/ordiˈnaːre/|Siete pronti per ordinare?|ordinare
+wrap|incartare|/inkarˈtaːre/|Me lo può incartare, per favore?|incartare
+tie|allacciare|/allatˈtʃaːre/|Allacciati le scarpe.|Allacciati
+fold|piegare|/pjeˈɡaːre/|Piega gli asciugamani, per favore.|Piega
+knock|bussare|/busˈsaːre/|Qualcuno sta bussando alla porta.|bussando
+ring|squillare|/skwilˈlaːre/|Sta squillando il telefono.|squillando
+shine|splendere|/ˈsplɛndere/|Splende il sole.|Splende
+blow|soffiare|/sofˈfjaːre/|Soffia sulle candeline!|Soffia
+melt|sciogliersi|/ˈʃɔʎʎersi/|La neve si è sciolta.|sciolta
+float|galleggiare|/ɡalledˈdʒaːre/|Le foglie galleggiano sull'acqua.|galleggiano
+shake|agitare|/adʒiˈtaːre/|Agita bene la bottiglia.|Agita
+point|indicare|/indiˈkaːre/|Non indicare le persone.|indicare
+wave|salutare con la mano|/saluˈtaːre kon la ˈmaːno/|I bambini hanno salutato con la mano.|con la mano
+whisper|sussurrare|/sussurˈraːre/|Mi ha sussurrato all'orecchio.|sussurrato
+stay|alloggiare|/allodˈdʒaːre/|Abbiamo alloggiato in un piccolo albergo.|alloggiato
+hurry|sbrigarsi|/zbriˈɡarsi/|Sbrigati! Arriva l'autobus.|Sbrigati
+relax|rilassarsi|/rilasˈsarsi/|Mi rilasso nella vasca.|rilasso
+thirsty|avere sete|/aˈveːre ˈseːte/|Ho sete.|sete
+shy|timido|/ˈtiːmido/|Mio figlio è molto timido.|timido
+brave|coraggioso|/koradˈdʒoːso/|Il pompiere è stato molto coraggioso.|coraggioso
+proud|orgoglioso|/orɡoʎˈʎoːso/|Sono orgoglioso di te.|orgoglioso
+funny|divertente|/diverˈtɛnte/|È una storia divertente.|divertente
+smart|intelligente|/intelliˈdʒɛnte/|I delfini sono molto intelligenti.|intelligenti
+lazy|pigro|/ˈpiːɡro/|Oggi mi sento pigro.|pigro
+polite|gentile|/dʒenˈtiːle/|Il personale è stato molto gentile.|gentile
+strange|strano|/ˈstraːno/|Ho sentito un rumore strano.|strano
+square|quadrato|/kwaˈdraːto/|La scatola è quadrata.|quadrata
+sharp|affilato|/affiˈlaːto/|Questo coltello è molto affilato.|affilato
+crowded|affollato|/affolˈlaːto/|Il treno era molto affollato.|affollato
+comfortable|comodo|/ˈkɔːmodo/|Questa sedia è comoda.|comoda
+colorful|colorato|/koloˈraːto/|Il giardino è pieno di fiori colorati.|colorati
+messy|in disordine|/in diˈzordine/|La mia camera è in disordine.|in disordine
+favorite|preferito|/prefeˈriːto/|Il blu è il mio colore preferito.|preferito
+awake|sveglio|/ˈzveʎʎo/|Sei ancora sveglio?|sveglio
+alone|da solo|/da ˈsoːlo/|Lei vive da sola.|da sola
+broken|rotto|/ˈrotto/|Il mio orologio è rotto.|rotto
+sunny|soleggiato|/soledˈdʒaːto/|Oggi è una giornata soleggiata.|soleggiata
+later|dopo|/ˈdoːpo/|A dopo!|dopo
+once|una volta|/ˈuːna ˈvɔlta/|Sono stato a Parigi una volta.|una volta
+twice|due volte|/ˈduːe ˈvɔlte/|Mi lavo i denti due volte al giorno.|due volte
+probably|probabilmente|/probabilˈmente/|Domani probabilmente pioverà.|probabilmente
+suddenly|all'improvviso|/allimprovˈviːzo/|All'improvviso è andata via la luce.|All'improvviso
+carefully|attentamente|/attentaˈmente/|Ascoltate attentamente, per favore.|attentamente
+abroad|all'estero|/alˈlɛstero/|Voglio studiare all'estero.|all'estero
+upstairs|di sopra|/di ˈsoːpra/|La mia camera è di sopra.|di sopra
+tonight|stasera|/staˈseːra/|Cosa fai stasera?|stasera
+ago|fa|/fa/|Sono venuto in Giappone due anni fa.|fa

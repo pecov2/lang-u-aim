@@ -398,3 +398,103 @@ inside|drinnen|/ˈdʁɪnən/|Es regnet. Lass uns drinnen bleiben.|drinnen
 everywhere|überall|/yːbɐˈʔal/|Ich habe überall gesucht.|überall
 someday|eines Tages|/ˈaɪ̯nəs ˈtaːɡəs/|Eines Tages möchte ich nach Italien fahren.|Eines Tages
 finally|endlich|/ˈɛntlɪç/|Endlich sind wir angekommen.|Endlich
+finger|der Finger|/ˈfɪŋɐ/|Ich habe mir in den Finger geschnitten.|Finger
+knee|das Knie|/kniː/|Beim Gehen tut mir das Knie weh.|Knie
+neck|der Hals|/hals/|Giraffen haben einen langen Hals.|Hals
+voice|die Stimme|/ˈʃtɪmə/|Sie hat eine schöne Stimme.|Stimme
+dream|der Traum|/tʁaʊ̯m/|Ich hatte letzte Nacht einen seltsamen Traum.|Traum
+plan|der Plan|/plaːn/|Was hast du am Wochenende für Pläne?|Pläne
+trip|die Reise|/ˈʁaɪ̯zə/|Wir haben eine Reise nach Kyoto gemacht.|Reise
+weekend|das Wochenende|/ˈvɔxn̩ʔɛndə/|Am Wochenende spiele ich Tennis.|Wochenende
+season|die Jahreszeit|/ˈjaːʁəsˌt͡saɪ̯t/|Welche Jahreszeit magst du am liebsten?|Jahreszeit
+minute|die Minute|/miˈnuːtə/|Bitte warte fünf Minuten.|Minuten
+future|die Zukunft|/ˈt͡suːkʊnft/|In der Zukunft möchte ich Arzt werden.|Zukunft
+map|die Karte|/ˈkaʁtə/|Lass uns auf die Karte schauen.|Karte
+newspaper|die Zeitung|/ˈt͡saɪ̯tʊŋ/|Mein Vater liest jeden Morgen die Zeitung.|Zeitung
+magazine|die Zeitschrift|/ˈt͡saɪ̯tʃʁɪft/|Ich habe eine Modezeitschrift gekauft.|Modezeitschrift
+camera|die Kamera|/ˈkaməʁa/|Diese Kamera ist sehr alt.|Kamera
+clock|die Uhr|/uːɐ̯/|Die Uhr an der Wand geht nach.|Uhr
+calendar|der Kalender|/kaˈlɛndɐ/|Ich habe es in den Kalender geschrieben.|Kalender
+toy|das Spielzeug|/ˈʃpiːlt͡sɔɪ̯k/|Das Baby spielt mit einem Spielzeug.|Spielzeug
+sofa|das Sofa|/ˈzoːfa/|Meine Katze schläft auf dem Sofa.|Sofa
+mirror|der Spiegel|/ˈʃpiːɡl̩/|Sie hat in den Spiegel geschaut.|Spiegel
+student|der Student|/ʃtuˈdɛnt/|Ich bin Student an der Uni.|Student
+soap|die Seife|/ˈzaɪ̯fə/|Wasch dir die Hände mit Seife.|Seife
+neighbor|der Nachbar|/ˈnaxbaːɐ̯/|Unser Nachbar ist sehr nett.|Nachbar
+lamp|die Lampe|/ˈlampə/|Mach bitte die Lampe an.|Lampe
+sugar|der Zucker|/ˈt͡sʊkɐ/|Nimmst du Zucker in den Kaffee?|Zucker
+salt|das Salz|/zalt͡s/|Gib mir bitte das Salz.|Salz
+soup|die Suppe|/ˈzʊpə/|Diese Suppe ist zu heiß.|Suppe
+sandwich|das Sandwich|/ˈzɛntvɪt͡ʃ/|Ich habe mir ein Sandwich zum Mittagessen gemacht.|Sandwich
+ice cream|das Eis|/aɪ̯s/|Lass uns ein Eis essen!|Eis
+juice|der Saft|/zaft/|Ich hätte gern einen Orangensaft.|Orangensaft
+banana|die Banane|/baˈnaːnə/|Affen lieben Bananen.|Bananen
+potato|die Kartoffel|/kaʁˈtɔfl̩/|Schäl bitte die Kartoffeln.|Kartoffeln
+cheese|der Käse|/ˈkɛːzə/|Ich mag Käse sehr.|Käse
+bear|der Bär|/bɛːɐ̯/|Im Wald ist ein Bär.|Bär
+monkey|der Affe|/ˈafə/|Der Affe isst eine Banane.|Affe
+elephant|der Elefant|/eleˈfant/|Elefanten haben große Ohren.|Elefanten
+lion|der Löwe|/ˈløːvə/|Der Löwe schläft.|Löwe
+duck|die Ente|/ˈɛntə/|Auf dem See sind Enten.|Enten
+frog|der Frosch|/fʁɔʃ/|Ein Frosch ist in den Teich gesprungen.|Frosch
+police officer|der Polizist|/poliˈt͡sɪst/|Frag den Polizisten.|Polizisten
+pick|aufheben|/ˈaʊ̯fheːbn̩/|Sie hat den Müll aufgehoben.|aufgehoben
+drop|fallen lassen|/ˈfalən ˈlasn̩/|Ich habe mein Handy fallen lassen.|fallen lassen
+hide|sich verstecken|/fɛɐ̯ˈʃtɛkn̩/|Die Katze versteckt sich unter dem Bett.|versteckt
+share|teilen|/ˈtaɪ̯lən/|Lass uns diesen Kuchen teilen.|teilen
+paint|streichen|/ˈʃtʁaɪ̯çn̩/|Wir haben die Wand weiß gestrichen.|gestrichen
+pour|gießen|/ˈɡiːsn̩/|Gieß die Milch ins Glas.|Gieß
+bake|backen|/ˈbakn̩/|Meine Mutter backt sonntags Brot.|backt
+plant|pflanzen|/ˈp͡flant͡sn̩/|Lass uns Blumen pflanzen.|pflanzen
+feed|füttern|/ˈfʏtɐn/|Bitte die Vögel nicht füttern.|füttern
+cross|überqueren|/yːbɐˈkveːʁən/|Überquere die Straße vorsichtig.|Überquere
+follow|folgen|/ˈfɔlɡn̩/|Folgen Sie mir bitte.|Folgen
+save|sparen|/ˈʃpaːʁən/|Ich spare Geld für eine Reise.|spare
+spend|ausgeben|/ˈaʊ̯sɡeːbn̩/|Ich habe mein ganzes Geld ausgegeben.|ausgegeben
+order|bestellen|/bəˈʃtɛlən/|Möchten Sie bestellen?|bestellen
+wrap|einpacken|/ˈaɪ̯npakn̩/|Können Sie das bitte einpacken?|einpacken
+tie|binden|/ˈbɪndn̩/|Binde deine Schuhe zu.|Binde
+fold|falten|/ˈfaltn̩/|Falte bitte die Handtücher.|Falte
+knock|klopfen|/ˈklɔp͡fn̩/|Jemand klopft an die Tür.|klopft
+ring|klingeln|/ˈklɪŋl̩n/|Das Telefon klingelt.|klingelt
+shine|scheinen|/ˈʃaɪ̯nən/|Die Sonne scheint.|scheint
+blow|ausblasen|/ˈaʊ̯sblaːzn̩/|Blas die Kerzen aus!|Blas
+melt|schmelzen|/ˈʃmɛlt͡sn̩/|Der Schnee ist geschmolzen.|geschmolzen
+float|schwimmen|/ˈʃvɪmən/|Die Blätter schwimmen auf dem Wasser.|schwimmen
+shake|schütteln|/ˈʃʏtl̩n/|Schüttle die Flasche gut.|Schüttle
+point|zeigen|/ˈt͡saɪ̯ɡn̩/|Zeig nicht mit dem Finger auf Leute.|Zeig
+wave|winken|/ˈvɪŋkn̩/|Die Kinder haben zum Abschied gewinkt.|gewinkt
+whisper|flüstern|/ˈflʏstɐn/|Sie hat mir etwas ins Ohr geflüstert.|geflüstert
+stay|übernachten|/yːbɐˈnaxtn̩/|Wir haben in einem kleinen Hotel übernachtet.|übernachtet
+hurry|sich beeilen|/bəˈʔaɪ̯lən/|Beeil dich! Der Bus kommt.|Beeil
+relax|sich entspannen|/ɛntˈʃpanən/|Im Bad entspanne ich mich.|entspanne
+thirsty|durstig|/ˈdʊʁstɪç/|Ich bin durstig.|durstig
+shy|schüchtern|/ˈʃʏçtɐn/|Mein Sohn ist sehr schüchtern.|schüchtern
+brave|mutig|/ˈmuːtɪç/|Der Feuerwehrmann war sehr mutig.|mutig
+proud|stolz|/ʃtɔlt͡s/|Ich bin stolz auf dich.|stolz
+funny|lustig|/ˈlʊstɪç/|Das ist eine lustige Geschichte.|lustige
+smart|klug|/kluːk/|Delfine sind sehr klug.|klug
+lazy|faul|/faʊ̯l/|Heute bin ich faul.|faul
+polite|höflich|/ˈhøːflɪç/|Das Personal war sehr höflich.|höflich
+strange|seltsam|/ˈzɛltzaːm/|Ich habe ein seltsames Geräusch gehört.|seltsames
+square|quadratisch|/kvaˈdʁaːtɪʃ/|Die Kiste ist quadratisch.|quadratisch
+sharp|scharf|/ʃaʁf/|Dieses Messer ist sehr scharf.|scharf
+crowded|voll|/fɔl/|Der Zug war sehr voll.|voll
+comfortable|bequem|/bəˈkveːm/|Dieser Stuhl ist bequem.|bequem
+colorful|bunt|/bʊnt/|Der Garten ist voller bunter Blumen.|bunter
+messy|unordentlich|/ˈʊnʔɔʁdn̩tlɪç/|Mein Zimmer ist unordentlich.|unordentlich
+favorite|Lieblings-|/ˈliːplɪŋs/|Blau ist meine Lieblingsfarbe.|Lieblingsfarbe
+awake|wach|/vax/|Bist du noch wach?|wach
+alone|allein|/aˈlaɪ̯n/|Sie wohnt allein.|allein
+broken|kaputt|/kaˈpʊt/|Meine Uhr ist kaputt.|kaputt
+sunny|sonnig|/ˈzɔnɪç/|Heute ist es sonnig.|sonnig
+later|später|/ˈʃpɛːtɐ/|Bis später!|später
+once|einmal|/ˈaɪ̯nmaːl/|Ich war einmal in Paris.|einmal
+twice|zweimal|/ˈt͡svaɪ̯maːl/|Ich putze mir zweimal am Tag die Zähne.|zweimal
+probably|wahrscheinlich|/vaːɐ̯ˈʃaɪ̯nlɪç/|Morgen regnet es wahrscheinlich.|wahrscheinlich
+suddenly|plötzlich|/ˈplœt͡slɪç/|Plötzlich ging das Licht aus.|Plötzlich
+carefully|genau|/ɡəˈnaʊ̯/|Hör bitte genau zu.|genau
+abroad|im Ausland|/ɪm ˈaʊ̯slant/|Ich möchte im Ausland studieren.|im Ausland
+upstairs|oben|/ˈoːbn̩/|Mein Zimmer ist oben.|oben
+tonight|heute Abend|/ˈhɔɪ̯tə ˈaːbn̩t/|Was machst du heute Abend?|heute Abend
+ago|vor|/foːɐ̯/|Ich bin vor zwei Jahren nach Japan gekommen.|vor

@@ -1,0 +1,100 @@
+finger|/ˈfɪŋɡər/|指|n|I cut my finger.|指を切りました。|
+knee|/niː/|ひざ|n|My knee hurts when I walk.|歩くとひざが痛みます。|
+neck|/nɛk/|首|n|Giraffes have long necks.|キリンは首が長いです。|necks
+voice|/vɔɪs/|声|n|She has a beautiful voice.|彼女はきれいな声をしています。|
+dream|/driːm/|夢|n|I had a strange dream last night.|昨夜、変な夢を見ました。|
+plan|/plæn/|計画・予定|n|What are your plans for the weekend?|週末の予定は何ですか？|plans
+trip|/trɪp/|旅行|n|We went on a trip to Kyoto.|私たちは京都へ旅行に行きました。|
+weekend|/ˈwiːkɛnd/|週末|n|I play tennis on weekends.|週末はテニスをします。|weekends
+season|/ˈsiːzən/|季節|n|Which season do you like best?|どの季節がいちばん好きですか？|
+minute|/ˈmɪnɪt/|分(時間の)|n|Please wait five minutes.|5分待ってください。|minutes
+future|/ˈfjuːtʃər/|未来・将来|n|I want to be a doctor in the future.|将来は医者になりたいです。|
+map|/mæp/|地図|n|Let's look at the map.|地図を見てみよう。|
+newspaper|/ˈnjuːzpeɪpər/|新聞|n|My father reads the newspaper every morning.|父は毎朝新聞を読みます。|
+magazine|/ˌmæɡəˈziːn/|雑誌|n|I bought a fashion magazine.|ファッション雑誌を買いました。|
+camera|/ˈkæmərə/|カメラ|n|This camera is very old.|このカメラはとても古いです。|
+clock|/klɒk/|時計(置き時計・掛け時計)|n|The clock on the wall is slow.|壁の時計が遅れています。|
+calendar|/ˈkælɪndər/|カレンダー|n|I wrote it on the calendar.|カレンダーに書きました。|
+toy|/tɔɪ/|おもちゃ|n|The baby is playing with a toy.|赤ちゃんがおもちゃで遊んでいます。|
+sofa|/ˈsoʊfə/|ソファー|n|My cat sleeps on the sofa.|うちの猫はソファーで寝ます。|
+mirror|/ˈmɪrər/|鏡|n|She looked in the mirror.|彼女は鏡を見ました。|
+student|/ˈstjuːdənt/|学生・生徒|n|I am a university student.|私は大学生です。|
+soap|/soʊp/|せっけん|n|Wash your hands with soap.|せっけんで手を洗いなさい。|
+neighbor|/ˈneɪbər/|隣人・近所の人|n|Our neighbor is very kind.|うちの隣の人はとても親切です。|
+lamp|/læmp/|電気スタンド・ランプ|n|Turn on the lamp, please.|電気スタンドをつけてください。|
+sugar|/ˈʃʊɡər/|砂糖|n|Do you take sugar in your coffee?|コーヒーに砂糖を入れますか？|
+salt|/sɔːlt/|塩|n|Pass me the salt, please.|塩を取ってください。|
+soup|/suːp/|スープ|n|This soup is too hot.|このスープは熱すぎます。|
+sandwich|/ˈsænwɪtʃ/|サンドイッチ|n|I made a sandwich for lunch.|お昼にサンドイッチを作りました。|
+ice cream|/ˌaɪs ˈkriːm/|アイスクリーム|n|Let's eat ice cream!|アイスクリームを食べよう！|
+juice|/dʒuːs/|ジュース|n|I'd like orange juice.|オレンジジュースをください。|
+banana|/bəˈnɑːnə/|バナナ|n|Monkeys love bananas.|サルはバナナが大好きです。|bananas
+potato|/pəˈteɪtoʊ/|じゃがいも|n|Peel the potatoes, please.|じゃがいもの皮をむいてください。|potatoes
+cheese|/tʃiːz/|チーズ|n|I like cheese very much.|私はチーズが大好きです。|
+bear|/bɛər/|クマ|n|There is a bear in the forest.|森にクマがいます。|
+monkey|/ˈmʌŋki/|サル|n|The monkey is eating a banana.|サルがバナナを食べています。|
+elephant|/ˈɛlɪfənt/|ゾウ|n|Elephants have big ears.|ゾウは耳が大きいです。|Elephants
+lion|/ˈlaɪən/|ライオン|n|The lion is sleeping.|ライオンが寝ています。|
+duck|/dʌk/|アヒル・カモ|n|There are ducks on the lake.|湖にカモがいます。|ducks
+frog|/frɒɡ/|カエル|n|A frog jumped into the pond.|カエルが池に飛びこみました。|
+police officer|/pəˈliːs ˌɒfɪsər/|警察官|n|Ask the police officer.|警察官に聞いてみて。|
+pick|/pɪk/|拾う・摘む|v|She picked up the trash.|彼女はごみを拾いました。|picked
+drop|/drɒp/|落とす|v|I dropped my phone.|スマホを落としました。|dropped
+hide|/haɪd/|隠れる・隠す|v|The cat is hiding under the bed.|猫がベッドの下に隠れています。|hiding
+share|/ʃɛər/|分ける・共有する|v|Let's share this cake.|このケーキを分けよう。|
+paint|/peɪnt/|(ペンキなどを)塗る・描く|v|We painted the wall white.|壁を白く塗りました。|painted
+pour|/pɔːr/|注ぐ|v|Pour the milk into the glass.|牛乳をコップに注いで。|Pour
+bake|/beɪk/|(パンなどを)焼く|v|My mother bakes bread on Sundays.|母は日曜日にパンを焼きます。|bakes
+plant|/plænt/|植える|v|Let's plant some flowers.|花を植えよう。|
+feed|/fiːd/|えさをやる|v|Don't feed the birds.|鳥にえさをやらないでください。|
+cross|/krɒs/|渡る|v|Cross the street carefully.|気をつけて道を渡りなさい。|Cross
+follow|/ˈfɒloʊ/|ついていく・従う|v|Follow me, please.|私についてきてください。|Follow
+save|/seɪv/|貯める・節約する|v|I'm saving money for a trip.|旅行のためにお金を貯めています。|saving
+spend|/spɛnd/|(お金・時間を)使う・過ごす|v|I spent all my money.|お金を全部使ってしまいました。|spent
+order|/ˈɔːrdər/|注文する|v|Are you ready to order?|ご注文はお決まりですか？|
+wrap|/ræp/|包む|v|Could you wrap this, please?|これを包んでもらえますか？|
+tie|/taɪ/|結ぶ|v|Tie your shoes.|靴ひもを結びなさい。|Tie
+fold|/foʊld/|たたむ・折る|v|Please fold the towels.|タオルをたたんでください。|
+knock|/nɒk/|ノックする|v|Someone is knocking on the door.|だれかがドアをノックしています。|knocking
+ring|/rɪŋ/|鳴る|v|The phone is ringing.|電話が鳴っています。|ringing
+shine|/ʃaɪn/|輝く・照る|v|The sun is shining.|太陽が照っています。|shining
+blow|/bloʊ/|吹く・吹き消す|v|Blow out the candles!|ろうそくを吹き消して！|Blow
+melt|/mɛlt/|溶ける|v|The snow melted.|雪が溶けました。|melted
+float|/floʊt/|浮かぶ|v|The leaves are floating on the water.|葉っぱが水に浮かんでいます。|floating
+shake|/ʃeɪk/|振る|v|Shake the bottle well.|びんをよく振ってください。|Shake
+point|/pɔɪnt/|指さす|v|Don't point at people.|人を指さしてはいけません。|
+wave|/weɪv/|手を振る|v|The children waved goodbye.|子どもたちは手を振ってさよならしました。|waved
+whisper|/ˈwɪspər/|ささやく|v|She whispered in my ear.|彼女は私の耳もとでささやきました。|whispered
+stay|/steɪ/|泊まる・滞在する|v|We stayed at a small hotel.|私たちは小さなホテルに泊まりました。|stayed
+hurry|/ˈhʌri/|急ぐ|v|Hurry up! The bus is coming.|急いで！バスが来るよ。|Hurry
+relax|/rɪˈlæks/|くつろぐ・リラックスする|v|I relax in the bath.|お風呂でくつろぎます。|
+thirsty|/ˈθɜːrsti/|のどがかわいた|a|I'm thirsty.|のどがかわきました。|
+shy|/ʃaɪ/|恥ずかしがりの|a|My son is very shy.|息子はとても恥ずかしがりです。|
+brave|/breɪv/|勇敢な|a|The firefighter was very brave.|その消防士はとても勇敢でした。|
+proud|/praʊd/|誇りに思う|a|I'm proud of you.|あなたを誇りに思います。|
+funny|/ˈfʌni/|おかしい・おもしろい|a|That's a funny story.|それはおかしな話ですね。|
+smart|/smɑːrt/|頭がいい|a|Dolphins are very smart.|イルカはとても頭がいいです。|
+lazy|/ˈleɪzi/|怠けた|a|I feel lazy today.|今日はなんだかやる気が出ません。|
+polite|/pəˈlaɪt/|礼儀正しい|a|The staff were very polite.|スタッフはとても礼儀正しかったです。|
+strange|/streɪndʒ/|変な・奇妙な|a|I heard a strange sound.|変な音が聞こえました。|
+square|/skwɛər/|四角い|a|The box is square.|その箱は四角いです。|
+sharp|/ʃɑːrp/|鋭い・よく切れる|a|This knife is very sharp.|このナイフはとてもよく切れます。|
+crowded|/ˈkraʊdɪd/|混んでいる|a|The train was very crowded.|電車はとても混んでいました。|
+comfortable|/ˈkʌmftəbəl/|快適な・心地よい|a|This chair is comfortable.|このいすは座り心地がいいです。|
+colorful|/ˈkʌlərfəl/|色とりどりの|a|The garden is full of colorful flowers.|庭は色とりどりの花でいっぱいです。|
+messy|/ˈmɛsi/|散らかった|a|My room is messy.|私の部屋は散らかっています。|
+favorite|/ˈfeɪvərɪt/|いちばん好きな|a|Blue is my favorite color.|青は私のいちばん好きな色です。|
+awake|/əˈweɪk/|目が覚めている|a|Are you still awake?|まだ起きてる？|
+alone|/əˈloʊn/|ひとりで|a|She lives alone.|彼女はひとりで暮らしています。|
+broken|/ˈbroʊkən/|壊れた|a|My watch is broken.|私の腕時計は壊れています。|
+sunny|/ˈsʌni/|晴れた|a|It's sunny today.|今日は晴れています。|
+later|/ˈleɪtər/|あとで|d|See you later!|またあとでね！|
+once|/wʌns/|1回・一度|d|I have been to Paris once.|パリには一度行ったことがあります。|
+twice|/twaɪs/|2回|d|I brush my teeth twice a day.|1日に2回歯をみがきます。|
+probably|/ˈprɒbəbli/|たぶん|d|It will probably rain tomorrow.|明日はたぶん雨が降るでしょう。|
+suddenly|/ˈsʌdənli/|突然|d|Suddenly, the lights went out.|突然、電気が消えました。|Suddenly
+carefully|/ˈkɛərfəli/|注意深く・ていねいに|d|Please listen carefully.|よく聞いてください。|
+abroad|/əˈbrɔːd/|外国に・海外で|d|I want to study abroad.|海外に留学したいです。|
+upstairs|/ˌʌpˈstɛərz/|上の階に・2階に|d|My room is upstairs.|私の部屋は2階にあります。|
+tonight|/təˈnaɪt/|今夜|d|What are you doing tonight?|今夜は何をするの？|
+ago|/əˈɡoʊ/|〜前に|d|I came to Japan two years ago.|2年前に日本に来ました。|

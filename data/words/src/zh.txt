@@ -398,3 +398,103 @@ inside|里面|lǐmiàn|下雨了，我们待在里面吧。|里面
 everywhere|到处|dàochù|我到处都找过了。|到处
 someday|总有一天|zǒng yǒu yì tiān|总有一天我要去意大利。|总有一天
 finally|终于|zhōngyú|我们终于到了。|终于
+finger|手指|shǒuzhǐ|我切到手指了。|手指
+knee|膝盖|xīgài|我走路的时候膝盖疼。|膝盖
+neck|脖子|bózi|长颈鹿的脖子很长。|脖子
+voice|声音|shēngyīn|她的声音很好听。|声音
+dream|梦|mèng|我昨晚做了一个奇怪的梦。|梦
+plan|计划|jìhuà|你周末有什么计划？|计划
+trip|旅行|lǚxíng|我们去京都旅行了。|旅行
+weekend|周末|zhōumò|我周末打网球。|周末
+season|季节|jìjié|你最喜欢哪个季节？|季节
+minute|分钟|fēnzhōng|请等五分钟。|分钟
+future|将来|jiānglái|我将来想当医生。|将来
+map|地图|dìtú|我们看看地图吧。|地图
+newspaper|报纸|bàozhǐ|我爸爸每天早上看报纸。|报纸
+magazine|杂志|zázhì|我买了一本时尚杂志。|杂志
+camera|相机|xiàngjī|这台相机很旧。|相机
+clock|钟|zhōng|墙上的钟慢了。|钟
+calendar|日历|rìlì|我把它写在日历上了。|日历
+toy|玩具|wánjù|宝宝在玩玩具。|玩具
+sofa|沙发|shāfā|我家的猫在沙发上睡觉。|沙发
+mirror|镜子|jìngzi|她照了照镜子。|镜子
+student|学生|xuésheng|我是大学生。|学生
+soap|肥皂|féizào|用肥皂洗手。|肥皂
+neighbor|邻居|línjū|我们的邻居很热情。|邻居
+lamp|台灯|táidēng|请把台灯打开。|台灯
+sugar|糖|táng|你的咖啡要加糖吗？|糖
+salt|盐|yán|请把盐递给我。|盐
+soup|汤|tāng|这碗汤太烫了。|汤
+sandwich|三明治|sānmíngzhì|我午饭做了一个三明治。|三明治
+ice cream|冰淇淋|bīngqílín|我们吃冰淇淋吧！|冰淇淋
+juice|果汁|guǒzhī|我要一杯橙汁。|橙汁
+banana|香蕉|xiāngjiāo|猴子很喜欢香蕉。|香蕉
+potato|土豆|tǔdòu|请把土豆削皮。|土豆
+cheese|奶酪|nǎilào|我很喜欢奶酪。|奶酪
+bear|熊|xióng|森林里有一只熊。|熊
+monkey|猴子|hóuzi|猴子在吃香蕉。|猴子
+elephant|大象|dàxiàng|大象的耳朵很大。|大象
+lion|狮子|shīzi|狮子在睡觉。|狮子
+duck|鸭子|yāzi|湖上有鸭子。|鸭子
+frog|青蛙|qīngwā|一只青蛙跳进了池塘。|青蛙
+police officer|警察|jǐngchá|去问问警察吧。|警察
+pick|捡|jiǎn|她把垃圾捡起来了。|捡
+drop|掉|diào|我的手机掉了。|掉
+hide|藏|cáng|猫藏在床底下。|藏
+share|分|fēn|我们分着吃这个蛋糕吧。|分
+paint|刷|shuā|我们把墙刷成了白色。|刷
+pour|倒|dào|把牛奶倒进杯子里。|倒
+bake|烤|kǎo|我妈妈星期天烤面包。|烤
+plant|种|zhòng|我们种些花吧。|种
+feed|喂|wèi|请不要喂鸟。|喂
+cross|过|guò|过马路要小心。|过
+follow|跟|gēn|请跟我来。|跟
+save|攒|zǎn|我在攒钱去旅行。|攒
+spend|花|huā|我把钱都花光了。|花
+order|点|diǎn|您可以点菜了吗？|点
+wrap|包|bāo|能帮我包一下吗？|包
+tie|系|jì|把鞋带系好。|系
+fold|叠|dié|请把毛巾叠好。|叠
+knock|敲|qiāo|有人在敲门。|敲
+ring|响|xiǎng|电话响了。|响
+shine|照|zhào|阳光照着大地。|照
+blow|吹|chuī|吹蜡烛吧！|吹
+melt|化|huà|雪化了。|化
+float|漂|piāo|叶子漂在水面上。|漂
+shake|摇|yáo|把瓶子摇一摇。|摇
+point|指|zhǐ|不要用手指着别人。|指着
+wave|挥手|huīshǒu|孩子们挥手说再见。|挥手
+whisper|小声说|xiǎoshēng shuō|她在我耳边小声说话。|小声说
+stay|住|zhù|我们住在一家小酒店。|住
+hurry|快点|kuài diǎn|快点！公交车来了。|快点
+relax|放松|fàngsōng|我在泡澡的时候放松。|放松
+thirsty|渴|kě|我渴了。|渴
+shy|害羞|hàixiū|我儿子很害羞。|害羞
+brave|勇敢|yǒnggǎn|那位消防员非常勇敢。|勇敢
+proud|骄傲|jiāo'ào|我为你骄傲。|骄傲
+funny|好笑|hǎoxiào|这个故事真好笑。|好笑
+smart|聪明|cōngming|海豚很聪明。|聪明
+lazy|懒|lǎn|我今天有点懒。|懒
+polite|有礼貌|yǒu lǐmào|店员很有礼貌。|有礼貌
+strange|奇怪|qíguài|我听到了一个奇怪的声音。|奇怪
+square|方|fāng|这个盒子是方的。|方
+sharp|锋利|fēnglì|这把刀很锋利。|锋利
+crowded|挤|jǐ|电车上很挤。|挤
+comfortable|舒服|shūfu|这把椅子很舒服。|舒服
+colorful|五颜六色|wǔ yán liù sè|花园里开满了五颜六色的花。|五颜六色
+messy|乱|luàn|我的房间很乱。|乱
+favorite|最喜欢的|zuì xǐhuan de|蓝色是我最喜欢的颜色。|最喜欢的
+awake|醒着|xǐngzhe|你还醒着吗？|醒着
+alone|一个人|yí ge rén|她一个人住。|一个人
+broken|坏|huài|我的手表坏了。|坏
+sunny|晴|qíng|今天是晴天。|晴
+later|回头|huítóu|回头见！|回头
+once|一次|yí cì|我去过一次巴黎。|一次
+twice|两次|liǎng cì|我一天刷两次牙。|两次
+probably|可能|kěnéng|明天可能会下雨。|可能
+suddenly|突然|tūrán|突然，灯灭了。|突然
+carefully|认真|rènzhēn|请认真听。|认真
+abroad|国外|guówài|我想去国外留学。|国外
+upstairs|楼上|lóushàng|我的房间在楼上。|楼上
+tonight|今晚|jīnwǎn|你今晚做什么？|今晚
+ago|前|qián|我两年前来到了日本。|前

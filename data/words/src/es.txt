@@ -398,3 +398,103 @@ inside|dentro|/ˈdentɾo/|Está lloviendo. Quedémonos dentro.|dentro
 everywhere|por todas partes|/poɾ ˈtoðas ˈpaɾtes/|Lo busqué por todas partes.|por todas partes
 someday|algún día|/alˈɣun ˈdia/|Algún día quiero ir a Italia.|Algún día
 finally|por fin|/poɾ ˈfin/|¡Por fin hemos llegado!|Por fin
+finger|el dedo|/ˈdeðo/|Me corté el dedo.|dedo
+knee|la rodilla|/roˈðiʎa/|Me duele la rodilla al caminar.|rodilla
+neck|el cuello|/ˈkweʎo/|Las jirafas tienen el cuello largo.|cuello
+voice|la voz|/boθ/|Ella tiene una voz bonita.|voz
+dream|el sueño|/ˈsweɲo/|Anoche tuve un sueño raro.|sueño
+plan|el plan|/plan/|¿Qué planes tienes para el fin de semana?|planes
+trip|el viaje|/ˈbjaxe/|Hicimos un viaje a Kioto.|viaje
+weekend|el fin de semana|/fin de seˈmana/|Juego al tenis los fines de semana.|fines de semana
+season|la estación|/estaˈθjon/|¿Qué estación te gusta más?|estación
+minute|el minuto|/miˈnuto/|Espera cinco minutos, por favor.|minutos
+future|el futuro|/fuˈtuɾo/|En el futuro quiero ser médico.|futuro
+map|el mapa|/ˈmapa/|Miremos el mapa.|mapa
+newspaper|el periódico|/peˈɾjoðiko/|Mi padre lee el periódico todas las mañanas.|periódico
+magazine|la revista|/reˈβista/|Compré una revista de moda.|revista
+camera|la cámara|/ˈkamaɾa/|Esta cámara es muy vieja.|cámara
+clock|el reloj|/reˈlox/|El reloj de la pared va atrasado.|reloj
+calendar|el calendario|/kalenˈdaɾjo/|Lo escribí en el calendario.|calendario
+toy|el juguete|/xuˈɣete/|El bebé está jugando con un juguete.|juguete
+sofa|el sofá|/soˈfa/|Mi gato duerme en el sofá.|sofá
+mirror|el espejo|/esˈpexo/|Ella se miró en el espejo.|espejo
+student|el estudiante|/estuˈðjante/|Soy estudiante universitario.|estudiante
+soap|el jabón|/xaˈβon/|Lávate las manos con jabón.|jabón
+neighbor|el vecino|/beˈθino/|Nuestro vecino es muy amable.|vecino
+lamp|la lámpara|/ˈlampaɾa/|Enciende la lámpara, por favor.|lámpara
+sugar|el azúcar|/aˈθukaɾ/|¿Tomas el café con azúcar?|azúcar
+salt|la sal|/sal/|Pásame la sal, por favor.|sal
+soup|la sopa|/ˈsopa/|Esta sopa está demasiado caliente.|sopa
+sandwich|el sándwich|/ˈsandwitʃ/|Hice un sándwich para el almuerzo.|sándwich
+ice cream|el helado|/eˈlaðo/|¡Comamos helado!|helado
+juice|el zumo|/ˈθumo/|Quiero un zumo de naranja.|zumo
+banana|el plátano|/ˈplatano/|A los monos les encantan los plátanos.|plátanos
+potato|la patata|/paˈtata/|Pela las patatas, por favor.|patatas
+cheese|el queso|/ˈkeso/|Me encanta el queso.|queso
+bear|el oso|/ˈoso/|Hay un oso en el bosque.|oso
+monkey|el mono|/ˈmono/|El mono está comiendo un plátano.|mono
+elephant|el elefante|/eleˈfante/|Los elefantes tienen las orejas grandes.|elefantes
+lion|el león|/leˈon/|El león está durmiendo.|león
+duck|el pato|/ˈpato/|Hay patos en el lago.|patos
+frog|la rana|/ˈrana/|Una rana saltó al estanque.|rana
+police officer|el policía|/poliˈθia/|Pregúntale al policía.|policía
+pick|recoger|/rekoˈxeɾ/|Ella recogió la basura.|recogió
+drop|caerse|/kaˈeɾse/|Se me cayó el móvil.|cayó
+hide|esconderse|/eskonˈdeɾse/|El gato está escondido debajo de la cama.|escondido
+share|compartir|/kompaɾˈtiɾ/|Compartamos este pastel.|Compartamos
+paint|pintar|/pinˈtaɾ/|Pintamos la pared de blanco.|Pintamos
+pour|echar|/eˈtʃaɾ/|Echa la leche en el vaso.|Echa
+bake|hornear|/oɾneˈaɾ/|Mi madre hornea pan los domingos.|hornea
+plant|plantar|/planˈtaɾ/|Plantemos unas flores.|Plantemos
+feed|dar de comer|/daɾ de koˈmeɾ/|No den de comer a los pájaros.|den de comer
+cross|cruzar|/kɾuˈθaɾ/|Cruza la calle con cuidado.|Cruza
+follow|seguir|/seˈɣiɾ/|Síganme, por favor.|Síganme
+save|ahorrar|/aoˈraɾ/|Estoy ahorrando dinero para un viaje.|ahorrando
+spend|gastar|/ɡasˈtaɾ/|Gasté todo mi dinero.|Gasté
+order|pedir|/peˈðiɾ/|¿Ya saben qué van a pedir?|pedir
+wrap|envolver|/embolˈβeɾ/|¿Me lo puede envolver, por favor?|envolver
+tie|atar|/aˈtaɾ/|Átate los cordones.|Átate
+fold|doblar|/doˈβlaɾ/|Dobla las toallas, por favor.|Dobla
+knock|llamar a la puerta|/ʎaˈmaɾ a la ˈpweɾta/|Alguien está llamando a la puerta.|llamando
+ring|sonar|/soˈnaɾ/|Está sonando el teléfono.|sonando
+shine|brillar|/bɾiˈʎaɾ/|Brilla el sol.|Brilla
+blow|soplar|/soˈplaɾ/|¡Sopla las velas!|Sopla
+melt|derretirse|/dereˈtiɾse/|La nieve se derritió.|derritió
+float|flotar|/floˈtaɾ/|Las hojas flotan en el agua.|flotan
+shake|agitar|/axiˈtaɾ/|Agita bien la botella.|Agita
+point|señalar|/seɲaˈlaɾ/|No señales a la gente.|señales
+wave|saludar con la mano|/saluˈðaɾ kon la ˈmano/|Los niños se despidieron con la mano.|con la mano
+whisper|susurrar|/susuˈraɾ/|Me susurró al oído.|susurró
+stay|alojarse|/aloˈxaɾse/|Nos alojamos en un hotel pequeño.|alojamos
+hurry|darse prisa|/ˈdaɾse ˈpɾisa/|¡Date prisa! Viene el autobús.|prisa
+relax|relajarse|/relaˈxaɾse/|Me relajo en el baño.|relajo
+thirsty|tener sed|/teˈneɾ seð/|Tengo sed.|sed
+shy|tímido|/ˈtimiðo/|Mi hijo es muy tímido.|tímido
+brave|valiente|/baˈljente/|El bombero fue muy valiente.|valiente
+proud|orgulloso|/oɾɣuˈʎoso/|Estoy orgulloso de ti.|orgulloso
+funny|gracioso|/ɡɾaˈθjoso/|¡Qué historia tan graciosa!|graciosa
+smart|listo|/ˈlisto/|Los delfines son muy listos.|listos
+lazy|perezoso|/peɾeˈθoso/|Hoy me siento perezoso.|perezoso
+polite|educado|/eðuˈkaðo/|El personal fue muy educado.|educado
+strange|raro|/ˈraɾo/|Oí un ruido raro.|raro
+square|cuadrado|/kwaˈðɾaðo/|La caja es cuadrada.|cuadrada
+sharp|afilado|/afiˈlaðo/|Este cuchillo está muy afilado.|afilado
+crowded|lleno de gente|/ˈʎeno de ˈxente/|El tren iba lleno de gente.|lleno de gente
+comfortable|cómodo|/ˈkomoðo/|Esta silla es cómoda.|cómoda
+colorful|de colores|/de koˈloɾes/|El jardín está lleno de flores de colores.|de colores
+messy|desordenado|/desoɾðeˈnaðo/|Mi habitación está desordenada.|desordenada
+favorite|favorito|/faβoˈɾito/|El azul es mi color favorito.|favorito
+awake|despierto|/desˈpjeɾto/|¿Todavía estás despierto?|despierto
+alone|solo|/ˈsolo/|Ella vive sola.|sola
+broken|roto|/ˈroto/|Mi reloj está roto.|roto
+sunny|soleado|/soleˈaðo/|Hoy hace un día soleado.|soleado
+later|luego|/ˈlweɣo/|¡Hasta luego!|luego
+once|una vez|/ˈuna βeθ/|He estado en París una vez.|una vez
+twice|dos veces|/dos ˈβeθes/|Me lavo los dientes dos veces al día.|dos veces
+probably|probablemente|/pɾoβaβleˈmente/|Probablemente lloverá mañana.|Probablemente
+suddenly|de repente|/de reˈpente/|De repente, se fue la luz.|De repente
+carefully|con atención|/kon atenˈθjon/|Escucha con atención, por favor.|con atención
+abroad|en el extranjero|/en el ekstɾanˈxeɾo/|Quiero estudiar en el extranjero.|en el extranjero
+upstairs|arriba|/aˈriβa/|Mi habitación está arriba.|arriba
+tonight|esta noche|/ˈesta ˈnotʃe/|¿Qué haces esta noche?|esta noche
+ago|hace|/ˈaθe/|Vine a Japón hace dos años.|hace

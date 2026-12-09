@@ -685,12 +685,13 @@ def build():
     for k, w in WORDSETS.items():
         for x in w:
             key = x.pop("k")
-            if not x.get("e") or not re.fullmatch(r"[a-z]+", key):
+            if not x.get("e") or not re.fullmatch(r"[a-z]+( [a-z]+)*", key):
                 continue
+            fn = key.replace(" ", "-")   # 2語のキー(ice cream など)はハイフンでつなぐ
             if key not in made:
-                open(os.path.join(ROOT, "img", "words", "ex", key + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
+                open(os.path.join(ROOT, "img", "words", "ex", fn + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
                 made.add(key)
-            x["xi"] = f"/img/words/ex/{key}.svg"
+            x["xi"] = f"/img/words/ex/{fn}.svg"
         write(f"/apps/words-{k}/", word_app_page(k, w))
         urls.append((f"/apps/words-{k}/", None))
     if WORDSETS:

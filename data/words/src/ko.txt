@@ -398,3 +398,103 @@ inside|안|an|비가 와요. 안에 있자.|안에
 everywhere|여기저기|yeogijeogi|여기저기 찾아봤어요.|여기저기
 someday|언젠가|eonjenga|언젠가 이탈리아에 가고 싶어요.|언젠가
 finally|드디어|deudieo|드디어 도착했어요.|드디어
+finger|손가락|songarak|손가락을 베었어요.|손가락
+knee|무릎|mureup|걸으면 무릎이 아파요.|무릎
+neck|목|mok|기린은 목이 길어요.|목
+voice|목소리|moksori|그녀는 목소리가 예뻐요.|목소리
+dream|꿈|kkum|어젯밤에 이상한 꿈을 꿨어요.|꿈
+plan|계획|gyehoek|주말 계획이 뭐예요?|계획
+trip|여행|yeohaeng|우리는 교토로 여행을 갔어요.|여행
+weekend|주말|jumal|주말에는 테니스를 쳐요.|주말
+season|계절|gyejeol|어느 계절을 제일 좋아해요?|계절
+minute|분|bun|5분만 기다려 주세요.|분
+future|미래|mirae|미래에 의사가 되고 싶어요.|미래
+map|지도|jido|지도를 보자.|지도
+newspaper|신문|sinmun|아버지는 매일 아침 신문을 읽어요.|신문
+magazine|잡지|japji|패션 잡지를 샀어요.|잡지
+camera|카메라|kamera|이 카메라는 아주 오래됐어요.|카메라
+clock|시계|sigye|벽에 있는 시계가 느려요.|시계
+calendar|달력|dallyeok|달력에 적었어요.|달력
+toy|장난감|jangnangam|아기가 장난감을 가지고 놀고 있어요.|장난감
+sofa|소파|sopa|우리 고양이는 소파에서 자요.|소파
+mirror|거울|geoul|그녀는 거울을 봤어요.|거울
+student|학생|haksaeng|저는 대학생이에요.|학생
+soap|비누|binu|비누로 손을 씻으세요.|비누
+neighbor|이웃|iut|우리 이웃은 아주 친절해요.|이웃
+lamp|스탠드|seutaendeu|스탠드 좀 켜 주세요.|스탠드
+sugar|설탕|seoltang|커피에 설탕 넣어요?|설탕
+salt|소금|sogeum|소금 좀 건네주세요.|소금
+soup|수프|supeu|이 수프는 너무 뜨거워요.|수프
+sandwich|샌드위치|saendeuwichi|점심으로 샌드위치를 만들었어요.|샌드위치
+ice cream|아이스크림|aiseukeurim|아이스크림 먹자!|아이스크림
+juice|주스|juseu|오렌지 주스 주세요.|주스
+banana|바나나|banana|원숭이는 바나나를 정말 좋아해요.|바나나
+potato|감자|gamja|감자 껍질 좀 벗겨 주세요.|감자
+cheese|치즈|chijeu|저는 치즈를 정말 좋아해요.|치즈
+bear|곰|gom|숲에 곰이 있어요.|곰
+monkey|원숭이|wonsungi|원숭이가 바나나를 먹고 있어요.|원숭이
+elephant|코끼리|kokkiri|코끼리는 귀가 커요.|코끼리
+lion|사자|saja|사자가 자고 있어요.|사자
+duck|오리|ori|호수에 오리가 있어요.|오리
+frog|개구리|gaeguri|개구리가 연못으로 뛰어들었어요.|개구리
+police officer|경찰관|gyeongchalgwan|경찰관에게 물어봐.|경찰관
+pick|줍다|jupda|그녀는 쓰레기를 주웠어요.|주웠어요
+drop|떨어뜨리다|tteoreotteurida|휴대폰을 떨어뜨렸어요.|떨어뜨렸어요
+hide|숨다|sumda|고양이가 침대 밑에 숨어 있어요.|숨어
+share|나누다|nanuda|이 케이크 나눠 먹자.|나눠
+paint|칠하다|chilhada|벽을 하얗게 칠했어요.|칠했어요
+pour|따르다|ttareuda|우유를 컵에 따라.|따라
+bake|굽다|gupda|어머니는 일요일마다 빵을 구워요.|구워요
+plant|심다|simda|꽃을 심자.|심자
+feed|먹이를 주다|meogireul juda|새에게 먹이를 주지 마세요.|먹이를
+cross|건너다|geonneoda|조심해서 길을 건너세요.|건너세요
+follow|따라오다|ttaraoda|저를 따라오세요.|따라오세요
+save|모으다|moeuda|여행 가려고 돈을 모으고 있어요.|모으고
+spend|쓰다|sseuda|돈을 다 써 버렸어요.|써
+order|주문하다|jumunhada|주문하시겠어요?|주문하시겠어요
+wrap|포장하다|pojanghada|이거 포장해 주시겠어요?|포장해
+tie|묶다|mukda|신발 끈을 묶으세요.|묶으세요
+fold|개다|gaeda|수건 좀 개 주세요.|개
+knock|노크하다|nokeuhada|누가 문을 노크하고 있어요.|노크하고
+ring|울리다|ullida|전화가 울리고 있어요.|울리고
+shine|빛나다|binnada|해가 빛나고 있어요.|빛나고
+blow|불다|bulda|촛불을 불어서 꺼!|불어서
+melt|녹다|nokda|눈이 녹았어요.|녹았어요
+float|뜨다|tteuda|나뭇잎이 물 위에 떠 있어요.|떠
+shake|흔들다|heundeulda|병을 잘 흔드세요.|흔드세요
+point|가리키다|garikida|사람을 손가락으로 가리키지 마세요.|가리키지
+wave|손을 흔들다|soneul heundeulda|아이들이 손을 흔들며 인사했어요.|손을 흔들며
+whisper|속삭이다|soksagida|그녀가 내 귀에 속삭였어요.|속삭였어요
+stay|묵다|mukda|우리는 작은 호텔에 묵었어요.|묵었어요
+hurry|서두르다|seodureuda|서둘러! 버스 온다.|서둘러
+relax|쉬다|swida|목욕하면서 푹 쉬어요.|쉬어요
+thirsty|목마르다|mongmareuda|목말라요.|목말라요
+shy|수줍음을 타다|sujubeumeul tada|우리 아들은 수줍음을 많이 타요.|수줍음
+brave|용감하다|yonggamhada|그 소방관은 아주 용감했어요.|용감했어요
+proud|자랑스럽다|jarangseureopda|네가 자랑스러워.|자랑스러워
+funny|웃기다|utgida|그거 웃긴 이야기네요.|웃긴
+smart|똑똑하다|ttokttokada|돌고래는 아주 똑똑해요.|똑똑해요
+lazy|게으르다|geeureuda|오늘은 좀 게을러요.|게을러요
+polite|예의 바르다|yeui bareuda|직원들이 아주 예의 발랐어요.|예의 발랐어요
+strange|이상하다|isanghada|이상한 소리가 들렸어요.|이상한
+square|네모나다|nemonada|그 상자는 네모나요.|네모나요
+sharp|날카롭다|nalkaropda|이 칼은 아주 날카로워요.|날카로워요
+crowded|붐비다|bumbida|지하철이 아주 붐볐어요.|붐볐어요
+comfortable|편하다|pyeonhada|이 의자는 편해요.|편해요
+colorful|알록달록하다|allokdallokada|정원에 알록달록한 꽃이 가득해요.|알록달록한
+messy|지저분하다|jijeobunhada|제 방은 지저분해요.|지저분해요
+favorite|가장 좋아하는|gajang joahaneun|파란색은 제가 가장 좋아하는 색이에요.|가장 좋아하는
+awake|깨어 있다|kkaeeo itda|아직 깨어 있어?|깨어
+alone|혼자|honja|그녀는 혼자 살아요.|혼자
+broken|고장 나다|gojang nada|제 시계가 고장 났어요.|고장
+sunny|맑다|makda|오늘은 날씨가 맑아요.|맑아요
+later|나중에|najunge|나중에 봐!|나중에
+once|한 번|han beon|파리에 한 번 가 본 적이 있어요.|한 번
+twice|두 번|du beon|하루에 두 번 이를 닦아요.|두 번
+probably|아마|ama|내일은 아마 비가 올 거예요.|아마
+suddenly|갑자기|gapjagi|갑자기 불이 꺼졌어요.|갑자기
+carefully|잘|jal|잘 들으세요.|잘
+abroad|해외|haeoe|해외에서 공부하고 싶어요.|해외
+upstairs|위층|wicheung|제 방은 위층에 있어요.|위층
+tonight|오늘 밤|oneul bam|오늘 밤에 뭐 해?|오늘 밤
+ago|전|jeon|2년 전에 일본에 왔어요.|전

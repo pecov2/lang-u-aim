@@ -398,3 +398,103 @@ inside|à l'intérieur|/a lɛ̃.te.ʁjœʁ/|Il pleut. Restons à l'intérieur.|i
 everywhere|partout|/paʁ.tu/|J'ai cherché partout.|partout
 someday|un jour|/œ̃ ʒuʁ/|Un jour, je veux aller en Italie.|Un jour
 finally|enfin|/ɑ̃.fɛ̃/|Nous sommes enfin arrivés.|enfin
+finger|le doigt|/dwa/|Je me suis coupé le doigt.|doigt
+knee|le genou|/ʒə.nu/|J'ai mal au genou quand je marche.|genou
+neck|le cou|/ku/|Les girafes ont un long cou.|cou
+voice|la voix|/vwa/|Elle a une belle voix.|voix
+dream|le rêve|/ʁɛv/|J'ai fait un rêve bizarre cette nuit.|rêve
+plan|le projet|/pʁɔ.ʒɛ/|Quels sont tes projets pour le week-end ?|projets
+trip|le voyage|/vwa.jaʒ/|Nous avons fait un voyage à Kyoto.|voyage
+weekend|le week-end|/wi.kɛnd/|Je joue au tennis le week-end.|week-end
+season|la saison|/sɛ.zɔ̃/|Quelle saison préfères-tu ?|saison
+minute|la minute|/mi.nyt/|Attendez cinq minutes, s'il vous plaît.|minutes
+future|l'avenir|/av.niʁ/|À l'avenir, je veux être médecin.|avenir
+map|la carte|/kaʁt/|Regardons la carte.|carte
+newspaper|le journal|/ʒuʁ.nal/|Mon père lit le journal tous les matins.|journal
+magazine|le magazine|/ma.ɡa.zin/|J'ai acheté un magazine de mode.|magazine
+camera|l'appareil photo|/a.pa.ʁɛj fɔ.to/|Cet appareil photo est très vieux.|appareil photo
+clock|l'horloge|/ɔʁ.lɔʒ/|L'horloge du mur retarde.|horloge
+calendar|le calendrier|/ka.lɑ̃.dʁi.je/|Je l'ai écrit sur le calendrier.|calendrier
+toy|le jouet|/ʒwɛ/|Le bébé joue avec un jouet.|jouet
+sofa|le canapé|/ka.na.pe/|Mon chat dort sur le canapé.|canapé
+mirror|le miroir|/mi.ʁwaʁ/|Elle s'est regardée dans le miroir.|miroir
+student|l'étudiant|/e.ty.djɑ̃/|Je suis étudiant à l'université.|étudiant
+soap|le savon|/sa.vɔ̃/|Lave-toi les mains avec du savon.|savon
+neighbor|le voisin|/vwa.zɛ̃/|Notre voisin est très gentil.|voisin
+lamp|la lampe|/lɑ̃p/|Allume la lampe, s'il te plaît.|lampe
+sugar|le sucre|/sykʁ/|Tu prends du sucre dans ton café ?|sucre
+salt|le sel|/sɛl/|Passe-moi le sel, s'il te plaît.|sel
+soup|la soupe|/sup/|Cette soupe est trop chaude.|soupe
+sandwich|le sandwich|/sɑ̃d.witʃ/|J'ai fait un sandwich pour le déjeuner.|sandwich
+ice cream|la glace|/ɡlas/|Mangeons une glace !|glace
+juice|le jus|/ʒy/|Je voudrais un jus d'orange.|jus
+banana|la banane|/ba.nan/|Les singes adorent les bananes.|bananes
+potato|la pomme de terre|/pɔm də tɛʁ/|Épluche les pommes de terre, s'il te plaît.|pommes de terre
+cheese|le fromage|/fʁɔ.maʒ/|J'adore le fromage.|fromage
+bear|l'ours|/uʁs/|Il y a un ours dans la forêt.|ours
+monkey|le singe|/sɛ̃ʒ/|Le singe mange une banane.|singe
+elephant|l'éléphant|/e.le.fɑ̃/|Les éléphants ont de grandes oreilles.|éléphants
+lion|le lion|/ljɔ̃/|Le lion dort.|lion
+duck|le canard|/ka.naʁ/|Il y a des canards sur le lac.|canards
+frog|la grenouille|/ɡʁə.nuj/|Une grenouille a sauté dans l'étang.|grenouille
+police officer|le policier|/pɔ.li.sje/|Demande au policier.|policier
+pick|ramasser|/ʁa.ma.se/|Elle a ramassé les déchets.|ramassé
+drop|faire tomber|/fɛʁ tɔ̃.be/|J'ai fait tomber mon téléphone.|tomber
+hide|se cacher|/sə ka.ʃe/|Le chat se cache sous le lit.|cache
+share|partager|/paʁ.ta.ʒe/|Partageons ce gâteau.|Partageons
+paint|peindre|/pɛ̃dʁ/|Nous avons peint le mur en blanc.|peint
+pour|verser|/vɛʁ.se/|Verse le lait dans le verre.|Verse
+bake|faire cuire|/fɛʁ kɥiʁ/|Ma mère fait cuire du pain le dimanche.|fait cuire
+plant|planter|/plɑ̃.te/|Plantons des fleurs.|Plantons
+feed|nourrir|/nu.ʁiʁ/|Ne nourrissez pas les oiseaux.|nourrissez
+cross|traverser|/tʁa.vɛʁ.se/|Traverse la rue prudemment.|Traverse
+follow|suivre|/sɥivʁ/|Suivez-moi, s'il vous plaît.|Suivez
+save|économiser|/e.kɔ.nɔ.mi.ze/|J'économise de l'argent pour un voyage.|économise
+spend|dépenser|/de.pɑ̃.se/|J'ai dépensé tout mon argent.|dépensé
+order|commander|/kɔ.mɑ̃.de/|Vous êtes prêts à commander ?|commander
+wrap|emballer|/ɑ̃.ba.le/|Vous pouvez l'emballer, s'il vous plaît ?|emballer
+tie|nouer|/nwe/|Noue tes lacets.|Noue
+fold|plier|/pli.je/|Plie les serviettes, s'il te plaît.|Plie
+knock|frapper|/fʁa.pe/|Quelqu'un frappe à la porte.|frappe
+ring|sonner|/sɔ.ne/|Le téléphone sonne.|sonne
+shine|briller|/bʁi.je/|Le soleil brille.|brille
+blow|souffler|/su.fle/|Souffle les bougies !|Souffle
+melt|fondre|/fɔ̃dʁ/|La neige a fondu.|fondu
+float|flotter|/flɔ.te/|Les feuilles flottent sur l'eau.|flottent
+shake|secouer|/sə.kwe/|Secoue bien la bouteille.|Secoue
+point|montrer du doigt|/mɔ̃.tʁe dy dwa/|Ne montre pas les gens du doigt.|montre
+wave|faire signe de la main|/fɛʁ siɲ də la mɛ̃/|Les enfants ont fait au revoir de la main.|de la main
+whisper|chuchoter|/ʃy.ʃɔ.te/|Elle m'a chuchoté à l'oreille.|chuchoté
+stay|séjourner|/se.ʒuʁ.ne/|Nous avons séjourné dans un petit hôtel.|séjourné
+hurry|se dépêcher|/sə de.pe.ʃe/|Dépêche-toi ! Le bus arrive.|Dépêche
+relax|se détendre|/sə de.tɑ̃dʁ/|Je me détends dans le bain.|détends
+thirsty|avoir soif|/a.vwaʁ swaf/|J'ai soif.|soif
+shy|timide|/ti.mid/|Mon fils est très timide.|timide
+brave|courageux|/ku.ʁa.ʒø/|Le pompier a été très courageux.|courageux
+proud|fier|/fjɛʁ/|Je suis fier de toi.|fier
+funny|drôle|/dʁol/|C'est une histoire drôle.|drôle
+smart|intelligent|/ɛ̃.te.li.ʒɑ̃/|Les dauphins sont très intelligents.|intelligents
+lazy|paresseux|/pa.ʁɛ.sø/|Je me sens paresseux aujourd'hui.|paresseux
+polite|poli|/pɔ.li/|Le personnel était très poli.|poli
+strange|étrange|/e.tʁɑ̃ʒ/|J'ai entendu un bruit étrange.|étrange
+square|carré|/ka.ʁe/|La boîte est carrée.|carrée
+sharp|tranchant|/tʁɑ̃.ʃɑ̃/|Ce couteau est très tranchant.|tranchant
+crowded|bondé|/bɔ̃.de/|Le train était bondé.|bondé
+comfortable|confortable|/kɔ̃.fɔʁ.tabl/|Cette chaise est confortable.|confortable
+colorful|coloré|/kɔ.lɔ.ʁe/|Le jardin est plein de fleurs colorées.|colorées
+messy|en désordre|/ɑ̃ de.zɔʁdʁ/|Ma chambre est en désordre.|en désordre
+favorite|préféré|/pʁe.fe.ʁe/|Le bleu est ma couleur préférée.|préférée
+awake|réveillé|/ʁe.ve.je/|Tu es encore réveillé ?|réveillé
+alone|seul|/sœl/|Elle vit seule.|seule
+broken|cassé|/ka.se/|Ma montre est cassée.|cassée
+sunny|ensoleillé|/ɑ̃.sɔ.le.je/|C'est une journée ensoleillée.|ensoleillée
+later|plus tard|/ply taʁ/|À plus tard !|plus tard
+once|une fois|/yn fwa/|Je suis allé à Paris une fois.|une fois
+twice|deux fois|/dø fwa/|Je me brosse les dents deux fois par jour.|deux fois
+probably|probablement|/pʁɔ.ba.blə.mɑ̃/|Il va probablement pleuvoir demain.|probablement
+suddenly|soudain|/su.dɛ̃/|Soudain, la lumière s'est éteinte.|Soudain
+carefully|attentivement|/a.tɑ̃.tiv.mɑ̃/|Écoutez attentivement, s'il vous plaît.|attentivement
+abroad|à l'étranger|/a le.tʁɑ̃.ʒe/|Je veux étudier à l'étranger.|étranger
+upstairs|en haut|/ɑ̃ o/|Ma chambre est en haut.|en haut
+tonight|ce soir|/sə swaʁ/|Qu'est-ce que tu fais ce soir ?|ce soir
+ago|il y a|/il i a/|Je suis venu au Japon il y a deux ans.|il y a
