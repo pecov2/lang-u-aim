@@ -576,9 +576,9 @@ const ob=o=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)
 app.innerHTML=`<div class="qz">
 <div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button>${pv}</div>
 <div class="qz-prog"><i style="width:${st.i/st.qs.length*100}%"></i></div><p class="qz-cnt">${st.i+1} / ${st.qs.length}</p>
-<div class="qz-card">${cur.rev?'<span class="qz-rev">復習</span>':''}${prompt}<p class="qz-hint" hidden></p></div>
+<div class="qz-stage"><div class="qz-card">${cur.rev?'<span class="qz-rev">復習</span>':''}${prompt}<p class="qz-hint" hidden></p></div>
 <div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}">${opts.map(ob).join('')}</div>
-<div class="qz-fb"></div>
+<div class="qz-fb" role="dialog" aria-live="polite"></div></div>
 <div class="qz-bar"><button type="button" class="qz-b" data-a="know" aria-label="もう覚えた">${ic.ok}<small>覚えた</small></button><button type="button" class="qz-b" data-a="hint" aria-label="ヒント">${ic.hint}<small>ヒント</small></button><button type="button" class="qz-b" data-a="spk" aria-label="音声">${ic.spk}<small>音声</small></button><button type="button" class="qz-b" data-a="vol" aria-label="音量">${ic.vol}<small>音量</small></button></div><div class="qz-volbox" hidden>${volUI()}</div></div>`;
 setTimeout(()=>say(k==='ex'?w.e:w.w),200);
 app.querySelector('.qz-back').onclick=home;bindVol(app);const ear=app.querySelector('.qz-ear');if(ear)ear.onclick=()=>say(w.w);
@@ -596,7 +596,7 @@ const nx=()=>{st.i++;st.i<st.qs.length?q():done()};
 if(good&&!first){say(w.w);app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');setTimeout(nx,skip?250:850);return}
 if(good)app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');
 say(w.w);const fb=app.querySelector('.qz-fb');fb.innerHTML=`${first?'<p class="qz-new">はじめての単語</p>':''}<div class="qz-ans${good?' ok':''}">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<div><p class="qz-aw"><b lang="${D.tts}">${esc(w.w)}</b> ${w.ipa?`<span>${esc(w.ipa)}</span>`:''}</p><p class="qz-am">(${D.ps[w.p]}) ${esc(w.m)}</p>${w.e?`<p class="qz-ae" lang="${D.tts}">${hl(w)}</p><p class="qz-at">${esc(w.t)}</p>`:''}</div></div><button type="button" class="q-go">次へ →</button>`;
-fb.querySelector('.q-go').onclick=nx;fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
+const go=fb.querySelector('.q-go');go.onclick=nx;try{go.focus({preventScroll:true})}catch(_){}}
 function done(){
 st.words.forEach(w=>{if(isDone(w)&&!st.miss[w.id])return;mem[w.id]=st.miss[w.id]?0:(mem[w.id]||0)+1});save(mem);renderList();
 const perfect=st.words.filter(w=>!st.miss[w.id]).length,n=st.words.length;

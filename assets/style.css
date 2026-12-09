@@ -389,3 +389,16 @@ footer h2{font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:#9A
 
 .qz-ans.ok{border-left-color:#2FA36B}
 .qz-new{margin:0 0 6px;font-size:.78rem;font-weight:700;color:var(--c);letter-spacing:.04em}
+
+/* 説明カードは問題の上に重ねて出す(スクロール位置を変えない) */
+.qz-stage{position:relative}
+.qz-fb{position:absolute;inset:-4px -4px 0;z-index:5;margin:0!important;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:8px;background:rgba(238,242,248,.9);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);border-radius:16px;animation:qzfb .18s ease-out}
+.qz-fb .qz-ans{flex-direction:column;align-items:center;text-align:center;padding:16px;box-shadow:0 12px 30px -18px rgba(30,36,51,.45);border-left:0;border-top:5px solid #D9465B}
+.qz-fb .qz-ans.ok{border-top-color:#2FA36B}
+.qz-fb .qz-ans img{width:200px;height:150px}
+.qz-fb .qz-new{text-align:center;margin:0}
+.qz-fb .q-go{margin-top:0!important}
+@keyframes qzfb{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:480px){.qz-fb .qz-ans img{width:180px;height:135px}}
+.qz-fb{overflow:auto;justify-content:safe center}
+.qz-stage:has(.qz-opts.list) .qz-fb .qz-ans img{width:140px;height:105px}
