@@ -3898,3 +3898,103 @@ sea lion|der Seelöwe|/ˈzeːˌløːvə/|Der Seelöwe balancierte einen Ball auf
 academic|akademisch|/akaˈdeːmɪʃ/|Ihre akademischen Leistungen sind ausgezeichnet.|akademischen
 amateur|Amateur-|/amaˈtøːɐ̯/|Er ist Amateurfotograf.|Amateurfotograf
 biological|leiblich|/ˈlaɪ̯plɪç/|Sie ist seine leibliche Mutter.|leibliche
+log cabin|das Blockhaus|/ˈblɔkˌhaʊ̯s/|Wir wohnten in einem Blockhaus im Wald.|Blockhaus
+convincing|überzeugend|/yːbɐˈt͡sɔɪ̯ɡn̩t/|Ihre Ausrede war nicht überzeugend.|überzeugend
+desperate|verzweifelt|/fɛɐ̯ˈt͡svaɪ̯fl̩t/|Die Katze machte einen verzweifelten Sprung.|verzweifelten
+high tide|die Flut|/fluːt/|Bei Flut ist der Strand klein.|Flut
+environmental|Umwelt-|/ˈʊmvɛlt/|Plastik ist ein großes Umweltproblem.|Umweltproblem
+mosquito net|das Moskitonetz|/mɔsˈkiːtoˌnɛt͡s/|Sie schläft unter einem Moskitonetz.|Moskitonetz
+low tide|das Niedrigwasser|/ˈniːdʁɪçˌvasɐ/|Bei Niedrigwasser finden wir Krabben.|Niedrigwasser
+sea turtle|die Meeresschildkröte|/ˈmeːʁəsˌʃɪltkʁøːtə/|Eine Meeresschildkröte schwamm an uns vorbei.|Meeresschildkröte
+blue whale|der Blauwal|/ˈblaʊ̯ˌvaːl/|Der Blauwal ist das größte Tier.|Blauwal
+bug spray|das Insektenspray|/ɪnˈzɛktn̩ˌʃpʁeː/|Trag vor der Wanderung Insektenspray auf.|Insektenspray
+brown bear|der Braunbär|/ˈbʁaʊ̯nˌbɛːɐ̯/|Ein Braunbär fing einen Fisch.|Braunbär
+military|militärisch|/miliˈtɛːʁɪʃ/|Ein Militärflugzeug flog über die Stadt.|Militärflugzeug
+occasional|vereinzelt|/fɛɐ̯ˈʔaɪ̯nt͡sl̩t/|Heute gibt es vereinzelt Regen.|vereinzelt
+sheepdog|der Hütehund|/ˈhyːtəˌhʊnt/|Der Hütehund treibt die Schafe zusammen.|Hütehund
+random|zufällig|/ˈt͡suːˌfɛlɪç/|Zieh eine zufällige Karte.|zufällige
+respectable|anständig|/ˈanʃtɛndɪç/|Er trägt einen anständigen Anzug.|anständigen
+butterfly net|der Schmetterlingskescher|/ˈʃmɛtɐlɪŋsˌkɛʃɐ/|Der Junge schwang seinen Schmetterlingskescher.|Schmetterlingskescher
+suburban|Vorort-|/ˈfoːɐ̯ˌʔɔʁt/|Sie wohnen in einer ruhigen Vorortsiedlung.|Vorortsiedlung
+unconscious|bewusstlos|/bəˈvʊstloːs/|Der Mann fiel hin und war bewusstlos.|bewusstlos
+vocal|Stimm-|/ʃtɪm/|Sänger machen Stimmübungen.|Stimmübungen
+seedling|der Setzling|/ˈzɛt͡slɪŋ/|Pflanz den Setzling in den Topf.|Setzling
+addition|die Addition|/adiˈt͡si̯oːn/|Zwei plus drei ist eine leichte Addition.|Addition
+attitude|die Einstellung|/ˈaɪ̯nˌʃtɛlʊŋ/|Er hat eine schlechte Einstellung.|Einstellung
+campaign|der Wahlkampf|/ˈvaːlˌkampf/|Der Wahlkampf hat heute begonnen.|Wahlkampf
+fish bowl|das Goldfischglas|/ˈɡɔltfɪʃˌɡlaːs/|Der Goldfisch schwimmt im Goldfischglas.|Goldfischglas
+pet food|das Tierfutter|/ˈtiːɐ̯ˌfʊtɐ/|Wir kaufen jede Woche Tierfutter.|Tierfutter
+chew toy|das Kauspielzeug|/ˈkaʊ̯ˌʃpiːlt͡sɔɪ̯k/|Der Welpe liebt sein Kauspielzeug.|Kauspielzeug
+element|das Element|/eleˈmɛnt/|Sauerstoff ist ein Element.|Element
+expression|der Gesichtsausdruck|/ɡəˈzɪçt͡sˌʔaʊ̯sdʁʊk/|Sie hatte einen überraschten Gesichtsausdruck.|Gesichtsausdruck
+toy car|das Spielzeugauto|/ˈʃpiːlt͡sɔɪ̯kˌʔaʊ̯to/|Er schob sein Spielzeugauto über den Boden.|Spielzeugauto
+generation|die Generation|/ɡenəʁaˈt͡si̯oːn/|In diesem Haus leben drei Generationen.|Generationen
+harmony|die Harmonie|/haʁmoˈniː/|Der Chor singt in Harmonie.|Harmonie
+import|importieren|/ɪmpɔʁˈtiːʁən/|Japan importiert viel Öl.|importiert
+investment|die Investition|/ɪnvɛstiˈt͡si̯oːn/|Ein Haus ist eine große Investition.|Investition
+league|die Liga|/ˈliːɡa/|Unsere Mannschaft hat die Liga gewonnen.|Liga
+loyalty|die Treue|/ˈtʁɔɪ̯ə/|Hunde sind für ihre Treue bekannt.|Treue
+miracle|das Wunder|/ˈvʊndɐ/|Es war ein Wunder, dass er überlebte.|Wunder
+toy train|die Spielzeugeisenbahn|/ˈʃpiːlt͡sɔɪ̯kˌʔaɪ̯zn̩baːn/|Die Spielzeugeisenbahn fährt im Kreis.|Spielzeugeisenbahn
+panic|die Panik|/ˈpaːnɪk/|Die Leute rannten in Panik hinaus.|Panik
+dollhouse|das Puppenhaus|/ˈpʊpn̩ˌhaʊ̯s/|Sie stellte ein kleines Bett ins Puppenhaus.|Puppenhaus
+presence|die Anwesenheit|/ˈanveːzn̩haɪ̯t/|Die Katze bemerkte meine Anwesenheit nicht.|Anwesenheit
+puppet show|das Puppentheater|/ˈpʊpn̩teˌʔaːtɐ/|Die Kinder lachten im Puppentheater.|Puppentheater
+scuba tank|die Tauchflasche|/ˈtaʊ̯xˌflaʃə/|Die Taucherin prüfte ihre Tauchflasche.|Tauchflasche
+rubber|der Gummi|/ˈɡʊmi/|Reifen sind aus Gummi.|Gummi
+servant|der Diener|/ˈdiːnɐ/|Der König rief seinen Diener.|Diener
+source|die Quelle|/ˈkvɛlə/|Diese Quelle ist der Ursprung des Flusses.|Quelle
+card trick|der Kartentrick|/ˈkaʁtn̩ˌtʁɪk/|Zeig mir einen Kartentrick!|Kartentrick
+hide-and-seek|das Versteckspiel|/fɛɐ̯ˈʃtɛkˌʃpiːl/|Die Kinder machten ein Versteckspiel.|Versteckspiel
+tug of war|das Tauziehen|/ˈtaʊ̯ˌt͡siːən/|Unsere Klasse gewann das Tauziehen.|Tauziehen
+diplomat|der Diplomat|/diploˈmaːt/|Der Diplomat arbeitet in der Botschaft.|Diplomat
+philosopher|der Philosoph|/filoˈzoːf/|Sokrates war ein berühmter Philosoph.|Philosoph
+warrior|der Krieger|/ˈkʁiːɡɐ/|Der Krieger hielt Schwert und Schild.|Krieger
+canopy|der Baldachin|/ˈbaldaxiːn/|Das Bett hat einen Baldachin.|Baldachin
+corkscrew|der Korkenzieher|/ˈkɔʁkn̩ˌt͡siːɐ/|Öffne den Wein mit einem Korkenzieher.|Korkenzieher
+forklift|der Gabelstapler|/ˈɡaːbl̩ˌʃtaːplɐ/|Der Gabelstapler hob die Kisten.|Gabelstapler
+mosaic|das Mosaik|/mozaˈiːk/|Der Boden hat ein buntes Mosaik.|Mosaik
+receiver|der Hörer|/ˈhøːʁɐ/|Sie nahm den Hörer ab.|Hörer
+thermostat|der Thermostat|/tɛʁmoˈstaːt/|Dreh den Thermostat etwas herunter.|Thermostat
+highlighter|der Textmarker|/ˈtɛkstˌmaʁkɐ/|Markiere die Schlüsselwörter mit einem Textmarker.|Textmarker
+sack race|das Sackhüpfen|/ˈzakˌhʏpfn̩/|Ich bin beim Sackhüpfen hingefallen.|Sackhüpfen
+peninsula|die Halbinsel|/ˈhalpˌʔɪnzl̩/|Italien ist eine Halbinsel.|Halbinsel
+relay race|der Staffellauf|/ˈʃtafl̩ˌlaʊ̯f/|Sie gab den Stab im Staffellauf weiter.|Staffellauf
+sports day|das Sportfest|/ˈʃpɔʁtˌfɛst/|Die Eltern kamen zum Sportfest.|Sportfest
+knee pads|die Knieschützer|/ˈkniːˌʃʏt͡sɐ/|Trag Knieschützer beim Skaten.|Knieschützer
+commit|begehen|/bəˈɡeːən/|Der Dieb hat ein Verbrechen begangen.|begangen
+field trip|der Schulausflug|/ˈʃuːlˌʔaʊ̯sfluːk/|Wir fuhren beim Schulausflug in den Zoo.|Schulausflug
+coordinate|koordinieren|/koʔɔʁdiˈniːʁən/|Die Tänzer koordinieren ihre Bewegungen.|koordinieren
+lunch break|die Mittagspause|/ˈmɪtaːksˌpaʊ̯zə/|In der Mittagspause spielen wir Fußball.|Mittagspause
+digest|verdauen|/fɛɐ̯ˈdaʊ̯ən/|Schlangen verdauen ihr Futter langsam.|verdauen
+report card|das Zeugnis|/ˈt͡sɔɪ̯knɪs/|Ich habe nur Einsen im Zeugnis.|Zeugnis
+class photo|das Klassenfoto|/ˈklasn̩ˌfoːto/|Alle lächelten für das Klassenfoto.|Klassenfoto
+yearbook|das Jahrbuch|/ˈjaːɐ̯ˌbuːx/|Meine Freunde haben in mein Jahrbuch unterschrieben.|Jahrbuch
+boxing gloves|die Boxhandschuhe|/ˈbɔksˌhantʃuːə/|Er zog rote Boxhandschuhe an.|Boxhandschuhe
+generate|generieren|/ɡenəˈʁiːʁən/|Windräder generieren Strom.|generieren
+impress|beeindrucken|/bəˈʔaɪ̯nˌdʁʊkn̩/|Ihr Bild hat die Lehrerin beeindruckt.|beeindruckt
+install|installieren|/ɪnstaˈliːʁən/|Sie werden eine neue Klimaanlage installieren.|installieren
+justify|rechtfertigen|/ˈʁɛçtˌfɛʁtɪɡn̩/|Man kann Schlagen nicht rechtfertigen.|rechtfertigen
+monitor|überwachen|/yːbɐˈvaxn̩/|Die Pflegerinnen überwachen das Herz des Patienten.|überwachen
+offend|kränken|/ˈkʁɛŋkn̩/|Ich wollte dich nicht kränken.|kränken
+school uniform|die Schuluniform|/ˈʃuːlʔuniˌfɔʁm/|Wir tragen eine Schuluniform.|Schuluniform
+locker room|die Umkleidekabine|/ˈʊmklaɪ̯dəkaˌbiːnə/|Das Team zog sich in der Umkleidekabine um.|Umkleidekabine
+refer|heranziehen|/hɛˈʁanˌt͡siːən/|Zieh die Karte auf Seite 10 heran.|Zieh
+gym class|der Sportunterricht|/ˈʃpɔʁtˌʔʊntɐʁɪçt/|Im Sportunterricht liefen wir Runden.|Sportunterricht
+resist|widerstehen|/viːdɐˈʃteːən/|Ich kann Schokolade nicht widerstehen.|widerstehen
+rotate|rotieren|/ʁoˈtiːʁən/|Die Erde rotiert einmal am Tag.|rotiert
+art class|der Kunstunterricht|/ˈkʊnstˌʔʊntɐʁɪçt/|Im Kunstunterricht malten wir Blumen.|Kunstunterricht
+music room|der Musikraum|/muˈziːkˌʁaʊ̯m/|Das Klavier steht im Musikraum.|Musikraum
+swell|anschwellen|/ˈanˌʃvɛlən/|Mein Knöchel begann anzuschwellen.|anzuschwellen
+trigger|auslösen|/ˈaʊ̯sˌløːzn̩/|Staub kann ein Niesen auslösen.|auslösen
+acceptable|akzeptabel|/aktsɛpˈtaːbl̩/|Ist dieser Preis akzeptabel?|akzeptabel
+ambitious|ehrgeizig|/ˈeːɐ̯ˌɡaɪ̯t͡sɪç/|Sie ist ehrgeizig und arbeitet hart.|ehrgeizig
+math problem|die Matheaufgabe|/ˈmatəˌʔaʊ̯fɡaːbə/|Diese Matheaufgabe ist schwer.|Matheaufgabe
+commercial|Geschäfts-|/ɡəˈʃɛft͡s/|Das ist ein Geschäftsviertel mit vielen Läden.|Geschäftsviertel
+sudoku|das Sudoku|/zuˈdoːku/|Opa löst jeden Morgen ein Sudoku.|Sudoku
+destructive|zerstörerisch|/t͡sɛɐ̯ˈʃtøːʁəʁɪʃ/|Der Sturm war sehr zerstörerisch.|zerstörerisch
+chess board|das Schachbrett|/ˈʃaxˌbʁɛt/|Stell die Figuren auf das Schachbrett.|Schachbrett
+library card|der Bibliotheksausweis|/bibli̯oˈteːksˌʔaʊ̯svaɪ̯s/|Zeig deinen Bibliotheksausweis zum Ausleihen.|Bibliotheksausweis
+book report|die Buchbesprechung|/ˈbuːxbəˌʃpʁɛçʊŋ/|Ich schrieb eine Buchbesprechung über den Roman.|Buchbesprechung
+hesitant|zögerlich|/ˈt͡søːɡɐlɪç/|Der Welpe war zögerlich, ins Wasser zu gehen.|zögerlich
+spelling test|der Rechtschreibtest|/ˈʁɛçtʃʁaɪ̯pˌtɛst/|Ich hatte zehn von zehn im Rechtschreibtest.|Rechtschreibtest

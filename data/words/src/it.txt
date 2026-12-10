@@ -3898,3 +3898,103 @@ sea lion|il leone marino|/leˈone maˈrino/|Il leone marino ha tenuto una palla 
 academic|scolastico|/skoˈlastiko/|Il suo rendimento scolastico è eccellente.|scolastico
 amateur|dilettante|/dilettˈtante/|È un fotografo dilettante.|dilettante
 biological|biologico|/bjoˈlɔdʒiko/|Lei è la sua madre biologica.|biologica
+log cabin|la baita di tronchi|/ˈbaita di ˈtroŋki/|Abbiamo dormito in una baita di tronchi nel bosco.|baita di tronchi
+convincing|convincente|/konvinˈtʃɛnte/|La sua scusa non era convincente.|convincente
+desperate|disperato|/dispeˈrato/|Il gatto fece un salto disperato.|disperato
+high tide|l'alta marea|/ˈalta maˈrɛa/|Con l'alta marea la spiaggia è piccola.|alta marea
+environmental|ambientale|/ambjenˈtale/|La plastica è un grande problema ambientale.|ambientale
+mosquito net|la zanzariera|/dzandzaˈrjɛra/|Dorme sotto una zanzariera.|zanzariera
+low tide|la bassa marea|/ˈbassa maˈrɛa/|Con la bassa marea troviamo i granchi.|bassa marea
+sea turtle|la tartaruga marina|/tartaˈruɡa maˈrina/|Una tartaruga marina ci è passata accanto.|tartaruga marina
+blue whale|la balenottera azzurra|/baleˈnɔttera adˈdzurra/|La balenottera azzurra è l'animale più grande.|balenottera azzurra
+bug spray|il repellente per insetti|/repelˈlɛnte per inˈsɛtti/|Metti il repellente per insetti prima dell'escursione.|repellente per insetti
+brown bear|l'orso bruno|/ˈorso ˈbruno/|Un orso bruno ha preso un pesce.|orso bruno
+military|militare|/miliˈtare/|Un aereo militare ha sorvolato la città.|militare
+occasional|occasionale|/okkazjoˈnale/|Oggi è prevista pioggia occasionale.|occasionale
+sheepdog|il cane pastore|/ˈkane pasˈtore/|Il cane pastore raduna le pecore.|cane pastore
+random|a caso|/a ˈkaːzo/|Scegli una carta a caso.|a caso
+respectable|rispettabile|/rispetˈtabile/|Indossa un abito rispettabile.|rispettabile
+butterfly net|il retino per farfalle|/reˈtino per farˈfalle/|Il bambino ha agitato il retino per farfalle.|retino per farfalle
+suburban|suburbano|/suburˈbano/|Vivono in una tranquilla cittadina suburbana.|suburbana
+unconscious|privo di sensi|/ˈprivo di ˈsɛnsi/|L'uomo è caduto ed era privo di sensi.|privo di sensi
+vocal|vocale|/voˈkale/|I cantanti fanno riscaldamento vocale.|vocale
+seedling|la piantina|/pjanˈtina/|Pianta la piantina nel vaso.|piantina
+addition|l'addizione|/addittˈtsjone/|Due più tre è un'addizione facile.|addizione
+attitude|l'atteggiamento|/atteddʒaˈmento/|Ha un brutto atteggiamento.|atteggiamento
+campaign|la campagna|/kamˈpaɲɲa/|La campagna elettorale è iniziata oggi.|campagna
+fish bowl|la boccia per pesci|/ˈbɔttʃa per ˈpeʃʃi/|Il pesce rosso nuota nella boccia per pesci.|boccia per pesci
+pet food|il cibo per animali|/ˈtʃibo per aniˈmali/|Compriamo cibo per animali ogni settimana.|cibo per animali
+chew toy|il gioco da masticare|/ˈdʒɔko da mastiˈkare/|Il cucciolo adora il suo gioco da masticare.|gioco da masticare
+element|l'elemento chimico|/eleˈmento ˈkimiko/|L'ossigeno è un elemento chimico.|elemento chimico
+expression|l'espressione del viso|/espresˈsjone del ˈvizo/|Aveva un'espressione del viso sorpresa.|espressione del viso
+toy car|la macchinina|/makkiˈnina/|Ha spinto la macchinina sul pavimento.|macchinina
+generation|la generazione|/dʒeneratˈtsjone/|In questa casa vivono tre generazioni.|generazioni
+harmony|l'armonia|/armoˈnia/|Il coro canta in armonia.|armonia
+import|importare|/imporˈtare/|Il Giappone importa molto petrolio.|importa
+investment|l'investimento|/investiˈmento/|Una casa è un grande investimento.|investimento
+league|il campionato|/kampjoˈnato/|La nostra squadra ha vinto il campionato.|campionato
+loyalty|la lealtà|/lealˈta/|I cani sono famosi per la loro lealtà.|lealtà
+miracle|il miracolo|/miˈrakolo/|È stato un miracolo che sia sopravvissuto.|miracolo
+toy train|il trenino|/treˈnino/|Il trenino gira in tondo.|trenino
+panic|il panico|/ˈpaniko/|La gente è scappata in preda al panico.|panico
+dollhouse|la casa delle bambole|/ˈkasa ˈdelle ˈbambole/|Ha messo un lettino nella casa delle bambole.|casa delle bambole
+presence|la presenza|/preˈzɛntsa/|Il gatto non ha notato la mia presenza.|presenza
+puppet show|lo spettacolo di burattini|/spetˈtakolo di buratˈtini/|I bambini hanno riso allo spettacolo di burattini.|spettacolo di burattini
+scuba tank|la bombola da sub|/ˈbombola da sub/|La sub ha controllato la bombola da sub.|bombola da sub
+rubber|il caucciù|/kautˈtʃu/|Gli pneumatici sono di caucciù.|caucciù
+servant|il servitore|/serviˈtore/|Il re chiamò il suo servitore.|servitore
+source|la sorgente|/sorˈdʒɛnte/|Questa è la sorgente del fiume.|sorgente
+card trick|il trucco con le carte|/ˈtrukko kon le ˈkarte/|Fammi vedere un trucco con le carte!|trucco con le carte
+hide-and-seek|il nascondino|/naskonˈdino/|I bambini hanno giocato a nascondino.|nascondino
+tug of war|il tiro alla fune|/ˈtiro ˈalla ˈfune/|La nostra classe ha vinto il tiro alla fune.|tiro alla fune
+diplomat|il diplomatico|/diploˈmatiko/|Il diplomatico lavora all'ambasciata.|diplomatico
+philosopher|il filosofo|/fiˈlɔzofo/|Socrate era un filosofo famoso.|filosofo
+warrior|il guerriero|/ɡwerˈrjɛro/|Il guerriero teneva spada e scudo.|guerriero
+canopy|il baldacchino|/baldakˈkino/|Il letto ha un baldacchino.|baldacchino
+corkscrew|il cavatappi|/kavaˈtappi/|Apri il vino con il cavatappi.|cavatappi
+forklift|il muletto|/muˈletto/|Il muletto ha sollevato le casse.|muletto
+mosaic|il mosaico|/moˈzaiko/|Il pavimento ha un mosaico colorato.|mosaico
+receiver|la cornetta|/korˈnetta/|Ha alzato la cornetta.|cornetta
+thermostat|il termostato|/terˈmɔstato/|Abbassa un po' il termostato.|termostato
+highlighter|l'evidenziatore|/evidentsjaˈtore/|Segna le parole chiave con l'evidenziatore.|evidenziatore
+sack race|la corsa nei sacchi|/ˈkorsa nei ˈsakki/|Sono caduto nella corsa nei sacchi.|corsa nei sacchi
+peninsula|la penisola|/peˈnizola/|L'Italia è una penisola.|penisola
+relay race|la staffetta|/stafˈfetta/|Ha passato il testimone nella staffetta.|staffetta
+sports day|la giornata dello sport|/dʒorˈnata ˈdello spɔrt/|I genitori sono venuti alla giornata dello sport.|giornata dello sport
+knee pads|le ginocchiere|/dʒinokˈkjɛre/|Metti le ginocchiere quando pattini.|ginocchiere
+commit|commettere|/komˈmettere/|Il ladro ha commesso un crimine.|commesso
+field trip|la gita scolastica|/ˈdʒita skoˈlastika/|Siamo andati allo zoo in gita scolastica.|gita scolastica
+coordinate|coordinare|/koordiˈnare/|I ballerini coordinano i movimenti.|coordinano
+lunch break|la pausa pranzo|/ˈpauza ˈprandzo/|Giochiamo a calcio durante la pausa pranzo.|pausa pranzo
+digest|digerire|/didʒeˈrire/|I serpenti digeriscono il cibo lentamente.|digeriscono
+report card|la pagella|/paˈdʒɛlla/|Ho preso tutti dieci in pagella.|pagella
+class photo|la foto di classe|/ˈfɔto di ˈklasse/|Tutti hanno sorriso per la foto di classe.|foto di classe
+yearbook|l'annuario|/annuˈarjo/|I miei amici hanno firmato il mio annuario.|annuario
+boxing gloves|i guantoni da boxe|/ɡwanˈtoni da ˈbɔks/|Si è messo dei guantoni da boxe rossi.|guantoni da boxe
+generate|generare|/dʒeneˈrare/|Le turbine eoliche generano elettricità.|generano
+impress|impressionare|/impressjoˈnare/|Il suo disegno ha impressionato la maestra.|impressionato
+install|installare|/instalˈlare/|Installeranno un nuovo condizionatore.|Installeranno
+justify|giustificare|/dʒustifiˈkare/|Non puoi giustificare il picchiare qualcuno.|giustificare
+monitor|monitorare|/monitoˈrare/|Le infermiere monitorano il cuore del paziente.|monitorano
+offend|offendere|/ofˈfɛndere/|Non volevo offenderti.|offenderti
+school uniform|la divisa scolastica|/diˈviza skoˈlastika/|Indossiamo la divisa scolastica.|divisa scolastica
+locker room|lo spogliatoio|/spoʎʎaˈtojo/|La squadra si è cambiata nello spogliatoio.|spogliatoio
+refer|fare riferimento|/ˈfare riferiˈmento/|Fai riferimento alla mappa a pagina 10.|Fai riferimento
+gym class|l'ora di ginnastica|/ˈora di dʒinˈnastika/|Abbiamo corso giri nell'ora di ginnastica.|ora di ginnastica
+resist|resistere|/reˈsistere/|Non so resistere al cioccolato.|resistere
+rotate|ruotare|/rwoˈtare/|La Terra ruota una volta al giorno.|ruota
+art class|l'ora di arte|/ˈora di ˈarte/|Abbiamo dipinto fiori nell'ora di arte.|ora di arte
+music room|l'aula di musica|/ˈaula di ˈmuzika/|Il pianoforte è nell'aula di musica.|aula di musica
+swell|gonfiarsi|/ɡonˈfjarsi/|La caviglia ha cominciato a gonfiarsi.|gonfiarsi
+trigger|scatenare|/skateˈnare/|La polvere può scatenare uno starnuto.|scatenare
+acceptable|accettabile|/attʃetˈtabile/|Questo prezzo è accettabile?|accettabile
+ambitious|ambizioso|/ambitˈtsjozo/|È ambiziosa e lavora sodo.|ambiziosa
+math problem|il problema di matematica|/proˈblɛma di mateˈmatika/|Questo problema di matematica è difficile.|problema di matematica
+commercial|commerciale|/kommerˈtʃale/|Questa è una zona commerciale con molti negozi.|commerciale
+sudoku|il sudoku|/suˈdɔku/|Il nonno fa il sudoku ogni mattina.|sudoku
+destructive|distruttivo|/distrutˈtivo/|La tempesta è stata molto distruttiva.|distruttiva
+chess board|la scacchiera|/skakˈkjɛra/|Disponi i pezzi sulla scacchiera.|scacchiera
+library card|la tessera della biblioteca|/ˈtɛssera ˈdella bibljoˈtɛka/|Mostra la tessera della biblioteca per i prestiti.|tessera della biblioteca
+book report|la relazione sul libro|/relatˈtsjone sul ˈlibro/|Ho scritto una relazione sul libro.|relazione sul libro
+hesitant|esitante|/eziˈtante/|Il cucciolo era esitante a entrare in acqua.|esitante
+spelling test|il dettato|/detˈtato/|Ho preso dieci su dieci nel dettato.|dettato

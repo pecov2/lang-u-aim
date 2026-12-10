@@ -3898,3 +3898,103 @@ sea lion|l'otarie|/ɔ.ta.ʁi/|L'otarie a tenu un ballon sur son nez.|otarie
 academic|scolaire|/skɔ.lɛʁ/|Son dossier scolaire est excellent.|scolaire
 amateur|amateur|/a.ma.tœʁ/|C'est un photographe amateur.|amateur
 biological|biologique|/bjɔ.lɔ.ʒik/|C'est sa mère biologique.|biologique
+log cabin|la cabane en rondins|/ka.ban ɑ̃ ʁɔ̃.dɛ̃/|Nous avons dormi dans une cabane en rondins.|cabane en rondins
+convincing|convaincant|/kɔ̃.vɛ̃.kɑ̃/|Son excuse n'était pas convaincante.|convaincante
+desperate|désespéré|/de.zɛs.pe.ʁe/|Le chat a fait un saut désespéré.|désespéré
+high tide|la marée haute|/ma.ʁe ot/|La plage est petite à marée haute.|marée haute
+environmental|environnemental|/ɑ̃.vi.ʁɔn.mɑ̃.tal/|Le plastique est un grand problème environnemental.|environnemental
+mosquito net|la moustiquaire|/mus.ti.kɛʁ/|Elle dort sous une moustiquaire.|moustiquaire
+low tide|la marée basse|/ma.ʁe bas/|Nous trouvons des crabes à marée basse.|marée basse
+sea turtle|la tortue de mer|/tɔʁ.ty də mɛʁ/|Une tortue de mer a nagé près de nous.|tortue de mer
+blue whale|la baleine bleue|/ba.lɛn blø/|La baleine bleue est le plus grand animal.|baleine bleue
+bug spray|l'anti-moustique|/ɑ̃.ti.mus.tik/|Mets de l'anti-moustique avant la randonnée.|anti-moustique
+brown bear|l'ours brun|/uʁs bʁœ̃/|Un ours brun a attrapé un poisson.|ours brun
+military|militaire|/mi.li.tɛʁ/|Un avion militaire a survolé la ville.|militaire
+occasional|occasionnel|/ɔ.ka.zjɔ.nɛl/|Prévoyez une pluie occasionnelle aujourd'hui.|occasionnelle
+sheepdog|le chien de berger|/ʃjɛ̃ də bɛʁ.ʒe/|Le chien de berger rassemble les moutons.|chien de berger
+random|au hasard|/o a.zaʁ/|Choisis une carte au hasard.|au hasard
+respectable|respectable|/ʁɛs.pɛk.tabl/|Il porte un costume respectable.|respectable
+butterfly net|le filet à papillons|/fi.lɛ a pa.pi.jɔ̃/|Le garçon a agité son filet à papillons.|filet à papillons
+suburban|de banlieue|/də bɑ̃.ljø/|Ils vivent dans une ville de banlieue calme.|de banlieue
+unconscious|inconscient|/ɛ̃.kɔ̃.sjɑ̃/|L'homme est tombé et était inconscient.|inconscient
+vocal|vocal|/vɔ.kal/|Les chanteurs font des échauffements vocaux.|vocaux
+seedling|le semis|/sə.mi/|Plante le semis dans le pot.|semis
+addition|la somme|/sɔm/|Deux plus trois, c'est une somme facile.|somme
+attitude|l'attitude|/a.ti.tyd/|Il a une mauvaise attitude.|attitude
+campaign|la campagne|/kɑ̃.paɲ/|La campagne électorale a commencé aujourd'hui.|campagne
+fish bowl|le bocal à poisson|/bɔ.kal a pwa.sɔ̃/|Le poisson rouge nage dans le bocal à poisson.|bocal à poisson
+pet food|la nourriture pour animaux|/nu.ʁi.tyʁ puʁ a.ni.mo/|Nous achetons de la nourriture pour animaux chaque semaine.|nourriture pour animaux
+chew toy|le jouet à mâcher|/ʒwɛ a mɑ.ʃe/|Le chiot adore son jouet à mâcher.|jouet à mâcher
+element|l'élément chimique|/e.le.mɑ̃ ʃi.mik/|L'oxygène est un élément chimique.|élément chimique
+expression|la mine|/min/|Elle avait une mine surprise.|mine
+toy car|la petite voiture|/pə.tit vwa.tyʁ/|Il a poussé sa petite voiture sur le sol.|petite voiture
+generation|la génération|/ʒe.ne.ʁa.sjɔ̃/|Trois générations vivent dans cette maison.|générations
+harmony|l'harmonie|/aʁ.mɔ.ni/|La chorale chante en harmonie.|harmonie
+import|importer|/ɛ̃.pɔʁ.te/|Le Japon importe beaucoup de pétrole.|importe
+investment|l'investissement|/ɛ̃.vɛs.tis.mɑ̃/|Une maison est un gros investissement.|investissement
+league|le championnat|/ʃɑ̃.pjɔ.na/|Notre équipe a gagné le championnat.|championnat
+loyalty|la loyauté|/lwa.jo.te/|Les chiens sont connus pour leur loyauté.|loyauté
+miracle|le miracle|/mi.ʁakl/|C'était un miracle qu'il survive.|miracle
+toy train|le train électrique|/tʁɛ̃ e.lɛk.tʁik/|Le train électrique tourne en rond.|train électrique
+panic|la panique|/pa.nik/|Les gens sont sortis en panique.|panique
+dollhouse|la maison de poupée|/mɛ.zɔ̃ də pu.pe/|Elle a mis un petit lit dans la maison de poupée.|maison de poupée
+presence|la présence|/pʁe.zɑ̃s/|Le chat n'a pas remarqué ma présence.|présence
+puppet show|le spectacle de marionnettes|/spɛk.takl də ma.ʁjɔ.nɛt/|Les enfants ont ri au spectacle de marionnettes.|spectacle de marionnettes
+scuba tank|la bouteille de plongée|/bu.tɛj də plɔ̃.ʒe/|La plongeuse a vérifié sa bouteille de plongée.|bouteille de plongée
+rubber|le caoutchouc|/ka.u.tʃu/|Les pneus sont en caoutchouc.|caoutchouc
+servant|le serviteur|/sɛʁ.vi.tœʁ/|Le roi a appelé son serviteur.|serviteur
+source|la source|/suʁs/|Cette fontaine est la source de la rivière.|source
+card trick|le tour de cartes|/tuʁ də kaʁt/|Montre-moi un tour de cartes !|tour de cartes
+hide-and-seek|le cache-cache|/kaʃ.kaʃ/|Les enfants ont joué à cache-cache.|cache-cache
+tug of war|le tir à la corde|/tiʁ a la kɔʁd/|Notre classe a gagné le tir à la corde.|tir à la corde
+diplomat|le diplomate|/di.plɔ.mat/|Le diplomate travaille à l'ambassade.|diplomate
+philosopher|le philosophe|/fi.lɔ.zɔf/|Socrate était un philosophe célèbre.|philosophe
+warrior|le guerrier|/ɡɛ.ʁje/|Le guerrier tenait une épée et un bouclier.|guerrier
+canopy|le baldaquin|/bal.da.kɛ̃/|Le lit a un baldaquin.|baldaquin
+corkscrew|le tire-bouchon|/tiʁ.bu.ʃɔ̃/|Ouvre le vin avec un tire-bouchon.|tire-bouchon
+forklift|le chariot élévateur|/ʃa.ʁjo e.le.va.tœʁ/|Le chariot élévateur a soulevé les caisses.|chariot élévateur
+mosaic|la mosaïque|/mɔ.za.ik/|Le sol a une mosaïque colorée.|mosaïque
+receiver|le combiné|/kɔ̃.bi.ne/|Elle a décroché le combiné.|combiné
+thermostat|le thermostat|/tɛʁ.mɔ.sta/|Baisse un peu le thermostat.|thermostat
+highlighter|le surligneur|/syʁ.li.ɲœʁ/|Marque les mots clés au surligneur.|surligneur
+sack race|la course en sac|/kuʁs ɑ̃ sak/|Je suis tombé pendant la course en sac.|course en sac
+peninsula|la péninsule|/pe.nɛ̃.syl/|L'Italie est une péninsule.|péninsule
+relay race|la course de relais|/kuʁs də ʁə.lɛ/|Elle a passé le témoin dans la course de relais.|course de relais
+sports day|la journée sportive|/ʒuʁ.ne spɔʁ.tiv/|Les parents sont venus voir la journée sportive.|journée sportive
+knee pads|les genouillères|/ʒə.nu.jɛʁ/|Mets des genouillères quand tu patines.|genouillères
+commit|commettre|/kɔ.mɛtʁ/|Le voleur a commis un crime.|commis
+field trip|la sortie scolaire|/sɔʁ.ti skɔ.lɛʁ/|Nous sommes allés au zoo en sortie scolaire.|sortie scolaire
+coordinate|coordonner|/kɔ.ɔʁ.dɔ.ne/|Les danseurs coordonnent leurs mouvements.|coordonnent
+lunch break|la pause déjeuner|/poz de.ʒœ.ne/|On joue au foot pendant la pause déjeuner.|pause déjeuner
+digest|digérer|/di.ʒe.ʁe/|Les serpents digèrent lentement.|digèrent
+report card|le bulletin scolaire|/byl.tɛ̃ skɔ.lɛʁ/|J'ai eu que des A sur mon bulletin scolaire.|bulletin scolaire
+class photo|la photo de classe|/fɔ.to də klas/|Tout le monde a souri pour la photo de classe.|photo de classe
+yearbook|l'album de fin d'année|/al.bɔm də fɛ̃ da.ne/|Mes amis ont signé mon album de fin d'année.|album de fin d'année
+boxing gloves|les gants de boxe|/ɡɑ̃ də bɔks/|Il a mis des gants de boxe rouges.|gants de boxe
+generate|générer|/ʒe.ne.ʁe/|Les éoliennes génèrent de l'électricité.|génèrent
+impress|impressionner|/ɛ̃.pʁɛ.sjɔ.ne/|Son dessin a impressionné la maîtresse.|impressionné
+install|installer|/ɛ̃s.ta.le/|Ils vont installer une nouvelle climatisation.|installer
+justify|justifier|/ʒys.ti.fje/|On ne peut pas justifier de frapper quelqu'un.|justifier
+monitor|surveiller|/syʁ.vɛ.je/|Les infirmières surveillent le cœur du patient.|surveillent
+offend|vexer|/vɛk.se/|Je ne voulais pas te vexer.|vexer
+school uniform|l'uniforme scolaire|/y.ni.fɔʁm skɔ.lɛʁ/|Nous portons un uniforme scolaire.|uniforme scolaire
+locker room|le vestiaire|/vɛs.tjɛʁ/|L'équipe s'est changée au vestiaire.|vestiaire
+refer|se reporter|/sə ʁə.pɔʁ.te/|Reportez-vous à la carte page 10.|Reportez-vous
+gym class|le cours d'EPS|/kuʁ də ə.pe.ɛs/|Nous avons fait des tours en cours d'EPS.|cours d'EPS
+resist|résister|/ʁe.zis.te/|Je ne peux pas résister au chocolat.|résister
+rotate|tourner sur soi-même|/tuʁ.ne syʁ swa.mɛm/|La Terre tourne sur elle-même une fois par jour.|tourne sur elle-même
+art class|le cours d'arts plastiques|/kuʁ daʁ plas.tik/|Nous avons peint des fleurs en cours d'arts plastiques.|cours d'arts plastiques
+music room|la salle de musique|/sal də my.zik/|Le piano est dans la salle de musique.|salle de musique
+swell|enfler|/ɑ̃.fle/|Ma cheville a commencé à enfler.|enfler
+trigger|déclencher|/de.klɑ̃.ʃe/|La poussière peut déclencher un éternuement.|déclencher
+acceptable|acceptable|/ak.sɛp.tabl/|Ce prix est-il acceptable ?|acceptable
+ambitious|ambitieux|/ɑ̃.bi.sjø/|Elle est ambitieuse et travaille dur.|ambitieuse
+math problem|le problème de maths|/pʁɔ.blɛm də mat/|Ce problème de maths est difficile.|problème de maths
+commercial|commercial|/kɔ.mɛʁ.sjal/|C'est une zone commerciale avec beaucoup de magasins.|commerciale
+sudoku|le sudoku|/sy.do.ku/|Papi fait un sudoku tous les matins.|sudoku
+destructive|destructeur|/dɛs.tʁyk.tœʁ/|La tempête a été très destructrice.|destructrice
+chess board|l'échiquier|/e.ʃi.kje/|Place les pièces sur l'échiquier.|échiquier
+library card|la carte de bibliothèque|/kaʁt də bi.bli.jɔ.tɛk/|Montre ta carte de bibliothèque pour emprunter.|carte de bibliothèque
+book report|la fiche de lecture|/fiʃ də lɛk.tyʁ/|J'ai écrit une fiche de lecture sur le roman.|fiche de lecture
+hesitant|hésitant|/e.zi.tɑ̃/|Le chiot était hésitant à entrer dans l'eau.|hésitant
+spelling test|la dictée|/dik.te/|J'ai eu dix sur dix à la dictée.|dictée

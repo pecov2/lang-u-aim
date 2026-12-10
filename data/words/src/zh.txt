@@ -3898,3 +3898,103 @@ sea lion|海狮|hǎishī|海狮用鼻子顶住了球。|海狮
 academic|学业的|xuéyè de|她的学业成绩很优秀。|学业
 amateur|业余的|yèyú de|他是一名业余摄影师。|业余
 biological|亲生的|qīnshēng de|她是他的亲生母亲。|亲生
+log cabin|原木小屋|yuánmù xiǎowū|我们住在树林里的原木小屋。|原木小屋
+convincing|令人信服的|lìng rén xìnfú de|她的借口不能令人信服。|令人信服
+desperate|拼命的|pīnmìng de|猫拼命地跳了过去。|拼命
+high tide|涨潮|zhǎngcháo|涨潮时海滩很窄。|涨潮
+environmental|环境的|huánjìng de|塑料是一个大的环境问题。|环境
+mosquito net|蚊帐|wénzhàng|她睡在蚊帐里。|蚊帐
+low tide|退潮|tuìcháo|退潮时我们找螃蟹。|退潮
+sea turtle|海龟|hǎiguī|一只海龟从我们身边游过。|海龟
+blue whale|蓝鲸|lánjīng|蓝鲸是最大的动物。|蓝鲸
+bug spray|驱虫喷雾|qūchóng pēnwù|远足前喷上驱虫喷雾。|驱虫喷雾
+brown bear|棕熊|zōngxióng|一只棕熊抓到了一条鱼。|棕熊
+military|军用的|jūnyòng de|一架军用飞机飞过城市上空。|军用
+occasional|偶尔的|ǒu'ěr de|今天会有偶尔的阵雨。|偶尔
+sheepdog|牧羊犬|mùyángquǎn|牧羊犬把羊赶到一起。|牧羊犬
+random|随机的|suíjī de|随机抽一张牌。|随机
+respectable|体面的|tǐmiàn de|他穿着一套体面的西装。|体面
+butterfly net|捕虫网|bǔchóngwǎng|男孩挥动了捕虫网。|捕虫网
+suburban|郊区的|jiāoqū de|他们住在安静的郊区小镇。|郊区
+unconscious|失去知觉的|shīqù zhījué de|那个男人倒下失去了知觉。|失去了知觉
+vocal|声乐的|shēngyuè de|歌手们做发声练习。|发声
+seedling|幼苗|yòumiáo|把幼苗种到花盆里。|幼苗
+addition|加法|jiāfǎ|二加三是简单的加法。|加法
+attitude|态度|tàidu|他的态度很差。|态度
+campaign|竞选活动|jìngxuǎn huódòng|竞选活动今天开始了。|竞选活动
+fish bowl|鱼缸|yúgāng|金鱼在鱼缸里游。|鱼缸
+pet food|宠物食品|chǒngwù shípǐn|我们每周买宠物食品。|宠物食品
+chew toy|磨牙玩具|móyá wánjù|小狗很喜欢它的磨牙玩具。|磨牙玩具
+element|元素|yuánsù|氧是一种元素。|元素
+expression|表情|biǎoqíng|她露出惊讶的表情。|表情
+toy car|玩具车|wánjùchē|他在地板上推着玩具车。|玩具车
+generation|代|dài|这个房子里住着三代人。|三代
+harmony|和声|héshēng|合唱团用和声演唱。|和声
+import|进口|jìnkǒu|日本进口大量石油。|进口
+investment|投资品|tóuzīpǐn|房子是一件大投资品。|投资品
+league|联赛|liánsài|我们队赢得了联赛冠军。|联赛
+loyalty|忠心|zhōngxīn|狗以忠心著称。|忠心
+miracle|奇迹|qíjì|他活下来真是个奇迹。|奇迹
+toy train|玩具火车|wánjù huǒchē|玩具火车绕着圈跑。|玩具火车
+panic|恐慌|kǒnghuāng|人们在恐慌中跑了出去。|恐慌
+dollhouse|娃娃屋|wáwawū|她在娃娃屋里放了一张小床。|娃娃屋
+presence|在场|zàichǎng|猫没有察觉到我在场。|在场
+puppet show|木偶戏|mù'ǒuxì|孩子们看木偶戏时笑了。|木偶戏
+scuba tank|潜水气瓶|qiánshuǐ qìpíng|潜水员检查了潜水气瓶。|潜水气瓶
+rubber|橡胶|xiàngjiāo|轮胎是用橡胶做的。|橡胶
+servant|仆人|púrén|国王叫来了仆人。|仆人
+source|源头|yuántóu|这眼泉水是河流的源头。|源头
+card trick|纸牌魔术|zhǐpái móshù|给我变个纸牌魔术吧!|纸牌魔术
+hide-and-seek|捉迷藏|zhuōmícáng|孩子们玩了捉迷藏。|捉迷藏
+tug of war|拔河|báhé|我们班赢了拔河比赛。|拔河
+diplomat|外交官|wàijiāoguān|那位外交官在大使馆工作。|外交官
+philosopher|哲学家|zhéxuéjiā|苏格拉底是著名的哲学家。|哲学家
+warrior|战士|zhànshì|战士拿着剑和盾。|战士
+canopy|华盖|huágài|那张床有华盖。|华盖
+corkscrew|螺旋开瓶器|luóxuán kāipíngqì|用螺旋开瓶器打开葡萄酒。|螺旋开瓶器
+forklift|叉车|chāchē|叉车把箱子举了起来。|叉车
+mosaic|马赛克|mǎsàikè|地板上有彩色的马赛克。|马赛克
+receiver|听筒|tīngtǒng|她拿起了听筒。|听筒
+thermostat|恒温器|héngwēnqì|把恒温器调低一点。|恒温器
+highlighter|荧光笔|yíngguāngbǐ|用荧光笔标出关键词。|荧光笔
+sack race|袋鼠跳比赛|dàishǔ tiào bǐsài|我在袋鼠跳比赛中摔倒了。|袋鼠跳比赛
+peninsula|半岛|bàndǎo|意大利是一个半岛。|半岛
+relay race|接力赛|jiēlìsài|她在接力赛中传了接力棒。|接力赛
+sports day|运动会|yùndònghuì|家长们来看运动会。|运动会
+knee pads|护膝|hùxī|滑冰时要戴护膝。|护膝
+commit|犯|fàn|小偷犯了罪。|犯了
+field trip|实地考察|shídì kǎochá|我们实地考察去了动物园。|实地考察
+coordinate|协调|xiétiáo|舞者们协调动作。|协调
+lunch break|午休|wǔxiū|我们午休时踢足球。|午休
+digest|消化|xiāohuà|蛇消化食物很慢。|消化
+report card|成绩单|chéngjìdān|我的成绩单上全是A。|成绩单
+class photo|班级合影|bānjí héyǐng|大家为拍班级合影露出笑容。|班级合影
+yearbook|毕业纪念册|bìyè jìniàncè|朋友们在我的毕业纪念册上签了名。|毕业纪念册
+boxing gloves|拳击手套|quánjī shǒutào|他戴上了红色的拳击手套。|拳击手套
+generate|产生|chǎnshēng|风力发电机产生电力。|产生
+impress|给…留下深刻印象|gěi… liúxià shēnkè yìnxiàng|她的画给老师留下了深刻印象。|深刻印象
+install|安装|ānzhuāng|他们会安装一台新空调。|安装
+justify|为…辩护|wèi… biànhù|打人是无法辩护的。|辩护
+monitor|监测|jiāncè|护士监测病人的心跳。|监测
+offend|冒犯|màofàn|我不是有意冒犯你。|冒犯
+school uniform|校服|xiàofú|我们穿校服。|校服
+locker room|更衣室|gēngyīshì|队员们在更衣室换了衣服。|更衣室
+refer|参看|cānkàn|请参看第十页的地图。|参看
+gym class|体育课|tǐyùkè|我们在体育课上跑圈。|体育课
+resist|抗拒|kàngjù|我抗拒不了巧克力。|抗拒
+rotate|自转|zìzhuàn|地球每天自转一次。|自转
+art class|美术课|měishùkè|我们在美术课上画了花。|美术课
+music room|音乐教室|yīnyuè jiàoshì|钢琴在音乐教室里。|音乐教室
+swell|肿|zhǒng|我的脚踝开始肿了。|肿
+trigger|引发|yǐnfā|灰尘会引发打喷嚏。|引发
+acceptable|可以接受的|kěyǐ jiēshòu de|这个价格可以接受吗?|可以接受
+ambitious|有雄心的|yǒu xióngxīn de|她很有雄心，工作努力。|雄心
+math problem|数学题|shùxuétí|这道数学题很难。|数学题
+commercial|商业的|shāngyè de|这是一个商店很多的商业区。|商业
+sudoku|数独|shùdú|爷爷每天早上玩数独。|数独
+destructive|破坏性的|pòhuàixìng de|那场风暴破坏性很强。|破坏性
+chess board|棋盘|qípán|把棋子摆在棋盘上。|棋盘
+library card|借书证|jièshūzhèng|借书时请出示借书证。|借书证
+book report|读书报告|dúshū bàogào|我写了那本小说的读书报告。|读书报告
+hesitant|犹豫的|yóuyù de|小狗犹豫着不敢下水。|犹豫
+spelling test|拼写测验|pīnxiě cèyàn|我在拼写测验中得了满分。|拼写测验

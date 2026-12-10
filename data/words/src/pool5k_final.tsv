@@ -492,7 +492,7 @@ n	concert
 n	confidence
 n	corn field
 n	connection
-n	consequence
+n	fish bowl
 n	contact
 n	content
 n	context
@@ -508,7 +508,7 @@ n	criticism
 n	snowboard
 n	currency
 n	custom
-n	dawn
+n	pet food
 n	debate
 n	debt
 n	decade
@@ -523,7 +523,7 @@ n	departure
 n	deposit
 n	footbridge
 n	design
-n	desire
+n	chew toy
 n	destination
 n	device
 n	diary
@@ -586,7 +586,7 @@ n	figure
 n	file
 n	cherry blossom
 n	brick wall
-n	flavor
+n	toy car
 n	focus
 n	force
 n	forecast
@@ -741,7 +741,7 @@ n	novel
 n	nursery
 n	nutrition
 n	object
-n	objective
+n	toy train
 n	obligation
 n	observation
 n	obstacle
@@ -790,7 +790,7 @@ n	phrase
 n	physics
 n	sled dog
 n	pitch
-n	pity
+n	dollhouse
 n	pleasure
 n	plot
 n	poem
@@ -836,7 +836,7 @@ n	property
 n	proportion
 n	proposal
 n	prospect
-n	protection
+n	puppet show
 n	protest
 n	province
 n	purchase
@@ -859,7 +859,7 @@ n	reduction
 n	reference
 n	reflection
 n	region
-n	relation
+n	scuba tank
 n	relationship
 n	relative
 n	relief
@@ -958,7 +958,7 @@ n	style
 n	subject
 n	substance
 n	summary
-n	summit
+n	card trick
 n	surgeon
 n	surgery
 n	surplus
@@ -986,7 +986,7 @@ n	thief
 n	thought
 n	thread
 n	threat
-n	thrill
+n	hide-and-seek
 n	title
 n	tone
 n	topic
@@ -1023,7 +1023,7 @@ n	vocabulary
 n	volume
 n	volunteer
 n	voyage
-n	wage
+n	tug of war
 n	warmth
 n	warning
 n	wealth
@@ -1046,7 +1046,7 @@ v	acknowledge
 v	acquire
 n	safety goggles
 v	adopt
-v	advertise
+n	relay race
 v	advocate
 v	affect
 v	allocate
@@ -1067,7 +1067,7 @@ v	arrest
 v	ascend
 n	scratching post
 v	assert
-v	assess
+n	sports day
 v	assign
 v	assist
 v	associate
@@ -1080,7 +1080,7 @@ v	await
 v	boast
 v	bond
 v	boost
-v	breed
+n	knee pads
 v	broadcast
 v	bully
 v	bump
@@ -1119,7 +1119,7 @@ v	conform
 n	garage door
 v	conquer
 v	consent
-v	conserve
+n	field trip
 v	consist
 v	console
 v	construct
@@ -1148,7 +1148,7 @@ n	tool belt
 n	washing line
 n	overpass
 v	delete
-v	demonstrate
+n	lunch break
 v	deny
 v	depart
 v	deprive
@@ -1178,7 +1178,7 @@ v	distort
 v	distract
 n	measuring cup
 n	rope bridge
-v	donate
+n	report card
 v	download
 v	drain
 v	dwell
@@ -1193,7 +1193,7 @@ n	glue stick
 n	egg timer
 n	pet shop
 v	enclose
-v	encounter
+n	class photo
 v	endanger
 v	endure
 v	enforce
@@ -1207,7 +1207,7 @@ v	entertain
 v	envy
 v	equip
 v	erect
-v	establish
+n	yearbook
 v	evacuate
 v	evaluate
 v	exaggerate
@@ -1221,7 +1221,7 @@ v	expel
 v	explode
 v	exploit
 v	expose
-v	extend
+n	boxing gloves
 v	extract
 v	fade
 v	fascinate
@@ -1321,7 +1321,7 @@ n	baby bottle
 v	oversee
 n	mayonnaise
 v	owe
-v	participate
+n	school uniform
 v	pause
 v	penetrate
 v	perceive
@@ -1344,7 +1344,7 @@ n	vinegar
 v	prosper
 v	provoke
 n	rag doll
-v	pursue
+n	locker room
 v	qualify
 v	quarrel
 v	query
@@ -1372,7 +1372,7 @@ n	ice cream truck
 v	rejoice
 n	soy sauce
 v	relieve
-v	relocate
+n	gym class
 v	renew
 v	renovate
 v	repay
@@ -1411,7 +1411,7 @@ v	shuffle
 n	revolving door
 v	simulate
 v	skim
-v	slash
+n	art class
 v	snatch
 v	soothe
 v	spare
@@ -1424,7 +1424,7 @@ v	stammer
 v	starve
 v	stimulate
 n	stray dog
-v	store
+n	music room
 v	strengthen
 v	strive
 v	struggle
@@ -1513,7 +1513,7 @@ a	bleak
 a	bold
 a	brief
 a	brilliant
-a	broad
+n	math problem
 a	bulky
 n	bottle opener
 a	cautious
@@ -1525,7 +1525,7 @@ a	chief
 a	chronic
 n	gas pump
 a	classic
-a	classical
+n	log cabin
 a	coherent
 a	collective
 a	comic
@@ -1555,7 +1555,7 @@ a	controversial
 a	convenient
 a	conventional
 a	convincing
-a	cooperative
+n	sudoku
 a	corporate
 a	costly
 a	countless
@@ -1586,8 +1586,8 @@ a	diverse
 n	fishing boat
 a	dominant
 n	guide dog
-a	dreadful
-a	drowsy
+n	high tide
+n	chess board
 a	durable
 a	dynamic
 a	eager
@@ -1608,7 +1608,7 @@ a	enthusiastic
 a	entire
 a	environmental
 a	equivalent
-a	essential
+n	library card
 a	eternal
 a	ethical
 a	evident
@@ -1640,8 +1640,8 @@ a	fluent
 n	dead end
 a	forceful
 a	formal
-a	former
-a	fortunate
+n	mosquito net
+n	book report
 a	frank
 n	name tag
 a	functional
@@ -1661,7 +1661,7 @@ a	harmful
 n	dog bowl
 a	hasty
 a	hazardous
-a	hectic
+n	low tide
 a	hesitant
 a	hilarious
 a	historic
@@ -1678,8 +1678,8 @@ a	ignorant
 a	illegal
 a	imaginary
 n	hermit crab
-a	immediate
-a	immense
+n	sea turtle
+n	spelling test
 a	imminent
 a	impatient
 n	high heels
@@ -1704,7 +1704,7 @@ a	inner
 a	innovative
 n	litter box
 a	inspiring
-a	instant
+n	blue whale
 a	intellectual
 a	intelligent
 a	intense
@@ -1724,7 +1724,7 @@ a	isolated
 a	joyful
 n	hamster wheel
 n	crossroads
-a	lasting
+n	bug spray
 a	legal
 a	legendary
 a	legitimate
@@ -1739,7 +1739,7 @@ a	logical
 n	bird cage
 a	magnetic
 a	magnificent
-a	major
+n	brown bear
 a	mandatory
 a	manual
 a	marine
@@ -1814,7 +1814,7 @@ a	physical
 a	playful
 a	plausible
 a	pleased
-a	plentiful
+n	sheepdog
 a	edible
 a	polar
 a	political
@@ -1886,7 +1886,7 @@ a	sensible
 a	sensitive
 a	sentimental
 a	separate
-a	severe
+n	butterfly net
 a	shameful
 a	significant
 a	similar
@@ -2448,7 +2448,7 @@ n	grandson
 n	granddaughter
 n	grandparent
 n	groom
-n	spouse
+n	sack race
 n	roommate
 n	stranger
 n	happiness

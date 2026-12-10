@@ -3898,3 +3898,103 @@ sea lion|o leão-marinho|/leˈɐ̃w maˈɾiɲu/|O leão-marinho equilibrou uma b
 academic|acadêmico|/akaˈdemiku/|O histórico acadêmico dela é excelente.|acadêmico
 amateur|amador|/amaˈdoɾ/|Ele é um fotógrafo amador.|amador
 biological|biológico|/bioˈlɔʒiku/|Ela é a mãe biológica dele.|biológica
+log cabin|a cabana de troncos|/kaˈbɐnɐ dʒi ˈtɾõkus/|Ficamos numa cabana de troncos na floresta.|cabana de troncos
+convincing|convincente|/kõvĩˈsẽtʃi/|A desculpa dela não era convincente.|convincente
+desperate|desesperado|/dezespeˈɾadu/|O gato deu um salto desesperado.|desesperado
+high tide|a maré alta|/maˈɾɛ ˈawtɐ/|A praia fica pequena na maré alta.|maré alta
+environmental|ambiental|/ɐ̃bjẽˈtaw/|O plástico é um grande problema ambiental.|ambiental
+mosquito net|o mosquiteiro|/moskiˈtejɾu/|Ela dorme debaixo de um mosquiteiro.|mosquiteiro
+low tide|a maré baixa|/maˈɾɛ ˈbajʃɐ/|Achamos caranguejos na maré baixa.|maré baixa
+sea turtle|a tartaruga-marinha|/taʁtaˈɾuɡɐ maˈɾĩɲɐ/|Uma tartaruga-marinha nadou perto de nós.|tartaruga-marinha
+blue whale|a baleia-azul|/baˈlejɐ aˈzuw/|A baleia-azul é o maior animal.|baleia-azul
+bug spray|o repelente|/ʁepeˈlẽtʃi/|Passe repelente antes da trilha.|repelente
+brown bear|o urso-pardo|/ˈuʁsu ˈpaʁdu/|Um urso-pardo pegou um peixe.|urso-pardo
+military|militar|/miliˈtaʁ/|Um avião militar sobrevoou a cidade.|militar
+occasional|ocasional|/okaziuˈnaw/|Hoje haverá chuva ocasional.|ocasional
+sheepdog|o cão pastor|/ˈkɐ̃w pasˈtoɾ/|O cão pastor junta as ovelhas.|cão pastor
+random|aleatório|/aleaˈtɔɾju/|Escolha uma carta aleatória.|aleatória
+respectable|respeitável|/ʁespejˈtavew/|Ele usa um terno respeitável.|respeitável
+butterfly net|a rede de borboletas|/ˈʁedʒi dʒi boʁboˈletɐs/|O menino balançou a rede de borboletas.|rede de borboletas
+suburban|suburbano|/subuʁˈbɐnu/|Eles moram numa cidade suburbana tranquila.|suburbana
+unconscious|inconsciente|/ĩkõsiˈẽtʃi/|O homem caiu e ficou inconsciente.|inconsciente
+vocal|vocal|/voˈkaw/|Os cantores fazem aquecimento vocal.|vocal
+seedling|a muda|/ˈmudɐ/|Plante a muda no vaso.|muda
+addition|a adição|/adʒiˈsɐ̃w/|Dois mais três é uma adição fácil.|adição
+attitude|a atitude|/atʃiˈtudʒi/|Ele tem uma atitude ruim.|atitude
+campaign|a campanha|/kɐ̃ˈpɐɲɐ/|A campanha eleitoral começou hoje.|campanha
+fish bowl|o aquário redondo|/aˈkwaɾju ʁeˈdõdu/|O peixinho nada no aquário redondo.|aquário redondo
+pet food|a ração|/ʁaˈsɐ̃w/|Compramos ração toda semana.|ração
+chew toy|o mordedor|/moʁdeˈdoɾ/|O filhote adora o mordedor.|mordedor
+element|o elemento químico|/eleˈmẽtu ˈkimiku/|O oxigênio é um elemento químico.|elemento químico
+expression|a feição|/fejˈsɐ̃w/|Ela tinha uma feição de surpresa.|feição
+toy car|o carrinho de brinquedo|/kaˈʁĩɲu dʒi bɾĩˈkedu/|Ele empurrou o carrinho de brinquedo pelo chão.|carrinho de brinquedo
+generation|a geração|/ʒeɾaˈsɐ̃w/|Três gerações moram nesta casa.|gerações
+harmony|a harmonia|/aʁmoˈniɐ/|O coral canta em harmonia.|harmonia
+import|importar|/ĩpoʁˈtaɾ/|O Japão importa muito petróleo.|importa
+investment|o investimento|/ĩvestʃiˈmẽtu/|Uma casa é um grande investimento.|investimento
+league|a liga|/ˈliɡɐ/|Nosso time ganhou a liga.|liga
+loyalty|a lealdade|/lewˈdadʒi/|Os cães são famosos pela lealdade.|lealdade
+miracle|o milagre|/miˈlaɡɾi/|Foi um milagre ele ter sobrevivido.|milagre
+toy train|o trenzinho|/tɾẽˈzĩɲu/|O trenzinho anda em círculos.|trenzinho
+panic|o pânico|/ˈpɐniku/|As pessoas saíram correndo em pânico.|pânico
+dollhouse|a casa de bonecas|/ˈkazɐ dʒi boˈnɛkɐs/|Ela colocou uma caminha na casa de bonecas.|casa de bonecas
+presence|a presença|/pɾeˈzẽsɐ/|O gato não notou minha presença.|presença
+puppet show|o teatro de fantoches|/teˈatɾu dʒi fɐ̃ˈtɔʃis/|As crianças riram no teatro de fantoches.|teatro de fantoches
+scuba tank|o cilindro de mergulho|/siˈlĩdɾu dʒi meʁˈɡuʎu/|A mergulhadora verificou o cilindro de mergulho.|cilindro de mergulho
+rubber|a borracha natural|/boˈʁaʃɐ natuˈɾaw/|Os pneus são feitos de borracha natural.|borracha natural
+servant|o criado|/kɾiˈadu/|O rei chamou o criado.|criado
+source|a nascente|/naˈsẽtʃi/|Esta fonte é a nascente do rio.|nascente
+card trick|o truque de cartas|/ˈtɾuki dʒi ˈkaʁtɐs/|Mostre-me um truque de cartas!|truque de cartas
+hide-and-seek|o esconde-esconde|/isˈkõdʒi isˈkõdʒi/|As crianças brincaram de esconde-esconde.|esconde-esconde
+tug of war|o cabo de guerra|/ˈkabu dʒi ˈɡɛʁɐ/|Nossa turma ganhou o cabo de guerra.|cabo de guerra
+diplomat|o diplomata|/dʒiploˈmatɐ/|O diplomata trabalha na embaixada.|diplomata
+philosopher|o filósofo|/fiˈlɔzofu/|Sócrates foi um filósofo famoso.|filósofo
+warrior|o guerreiro|/ɡeˈʁejɾu/|O guerreiro segurava espada e escudo.|guerreiro
+canopy|o dossel|/doˈsɛw/|A cama tem um dossel.|dossel
+corkscrew|o saca-rolhas|/ˈsakɐ ˈʁoʎɐs/|Abra o vinho com o saca-rolhas.|saca-rolhas
+forklift|a empilhadeira|/ẽpiʎaˈdejɾɐ/|A empilhadeira levantou as caixas.|empilhadeira
+mosaic|o mosaico|/moˈzajku/|O chão tem um mosaico colorido.|mosaico
+receiver|o fone|/ˈfoni/|Ela atendeu o fone.|fone
+thermostat|o termostato|/teʁmosˈtatu/|Abaixe um pouco o termostato.|termostato
+highlighter|o marca-texto|/ˈmaʁkɐ ˈtestu/|Marque as palavras-chave com o marca-texto.|marca-texto
+sack race|a corrida de saco|/koˈʁidɐ dʒi ˈsaku/|Eu caí na corrida de saco.|corrida de saco
+peninsula|a península|/peˈnĩsulɐ/|A Itália é uma península.|península
+relay race|a corrida de revezamento|/koˈʁidɐ dʒi ʁevezɐˈmẽtu/|Ela passou o bastão na corrida de revezamento.|corrida de revezamento
+sports day|a gincana escolar|/ʒĩˈkɐnɐ iskoˈlaɾ/|Os pais vieram ver a gincana escolar.|gincana escolar
+knee pads|as joelheiras|/ʒoeˈʎejɾɐs/|Use joelheiras quando andar de patins.|joelheiras
+commit|cometer|/komeˈteɾ/|O ladrão cometeu um crime.|cometeu
+field trip|o passeio escolar|/paˈseju iskoˈlaɾ/|Fomos ao zoológico no passeio escolar.|passeio escolar
+coordinate|coordenar|/kooʁdeˈnaɾ/|Os dançarinos coordenam os movimentos.|coordenam
+lunch break|o intervalo do almoço|/ĩteʁˈvalu du awˈmosu/|Jogamos futebol no intervalo do almoço.|intervalo do almoço
+digest|digerir|/dʒiʒeˈɾiɾ/|As cobras digerem a comida devagar.|digerem
+report card|o boletim|/boleˈtʃĩ/|Tirei só notas máximas no boletim.|boletim
+class photo|a foto da turma|/ˈfɔtu dɐ ˈtuʁmɐ/|Todos sorriram para a foto da turma.|foto da turma
+yearbook|o anuário|/anuˈaɾju/|Meus amigos assinaram meu anuário.|anuário
+boxing gloves|as luvas de boxe|/ˈluvɐz dʒi ˈbɔksi/|Ele colocou luvas de boxe vermelhas.|luvas de boxe
+generate|gerar|/ʒeˈɾaɾ/|As turbinas eólicas geram eletricidade.|geram
+impress|impressionar|/ĩpɾesjoˈnaɾ/|O desenho dela impressionou a professora.|impressionou
+install|instalar|/ĩstaˈlaɾ/|Eles vão instalar um ar-condicionado novo.|instalar
+justify|justificar|/ʒustʃifiˈkaɾ/|Você não pode justificar bater em alguém.|justificar
+monitor|monitorar|/monitoˈɾaɾ/|As enfermeiras monitoram o coração do paciente.|monitoram
+offend|ofender|/ofẽˈdeɾ/|Eu não quis te ofender.|ofender
+school uniform|o uniforme escolar|/uniˈfɔʁmi iskoˈlaɾ/|Usamos uniforme escolar.|uniforme escolar
+locker room|o vestiário|/vestʃiˈaɾju/|O time se trocou no vestiário.|vestiário
+refer|consultar|/kõsuwˈtaɾ/|Consulte o mapa da página 10.|Consulte
+gym class|a aula de educação física|/ˈawlɐ dʒi edukaˈsɐ̃w ˈfizikɐ/|Corremos voltas na aula de educação física.|aula de educação física
+resist|resistir|/ʁezisˈtʃiɾ/|Não consigo resistir ao chocolate.|resistir
+rotate|rodar|/ʁoˈdaɾ/|A Terra roda uma vez por dia.|roda
+art class|a aula de artes|/ˈawlɐ dʒi ˈaʁtʃis/|Pintamos flores na aula de artes.|aula de artes
+music room|a sala de música|/ˈsalɐ dʒi ˈmuzikɐ/|O piano fica na sala de música.|sala de música
+swell|inchar|/ĩˈʃaɾ/|Meu tornozelo começou a inchar.|inchar
+trigger|desencadear|/dezẽkadeˈaɾ/|A poeira pode desencadear um espirro.|desencadear
+acceptable|aceitável|/asejˈtavew/|Este preço é aceitável?|aceitável
+ambitious|ambicioso|/ɐ̃bisiˈozu/|Ela é ambiciosa e trabalha muito.|ambiciosa
+math problem|o problema de matemática|/pɾoˈblemɐ dʒi mateˈmatʃikɐ/|Este problema de matemática é difícil.|problema de matemática
+commercial|comercial|/komeʁsiˈaw/|Esta é uma área comercial com muitas lojas.|comercial
+sudoku|o sudoku|/suˈdɔku/|O vovô faz sudoku toda manhã.|sudoku
+destructive|destrutivo|/destɾuˈtʃivu/|A tempestade foi muito destrutiva.|destrutiva
+chess board|o tabuleiro de xadrez|/tabuˈlejɾu dʒi ʃaˈdɾes/|Arrume as peças no tabuleiro de xadrez.|tabuleiro de xadrez
+library card|a carteirinha da biblioteca|/kaʁtejˈɾĩɲɐ dɐ biblioˈtɛkɐ/|Mostre a carteirinha da biblioteca para pegar livros.|carteirinha da biblioteca
+book report|o resumo do livro|/ʁeˈzumu du ˈlivɾu/|Escrevi o resumo do livro sobre o romance.|resumo do livro
+hesitant|hesitante|/eziˈtɐ̃tʃi/|O filhote estava hesitante em entrar na água.|hesitante
+spelling test|o ditado|/dʒiˈtadu/|Tirei dez de dez no ditado.|ditado

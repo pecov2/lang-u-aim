@@ -3898,3 +3898,103 @@ sea lion|el león marino|/leˈon maˈɾi.no/|El león marino sostuvo una pelota 
 academic|académico|/a.kaˈðe.mi.ko/|Su expediente académico es excelente.|académico
 amateur|aficionado|/a.fi.θjoˈna.ðo/|Es un fotógrafo aficionado.|aficionado
 biological|biológico|/bjoˈlo.xi.ko/|Ella es su madre biológica.|biológica
+log cabin|la cabaña de troncos|/kaˈβa.ɲa ðe ˈtɾoŋ.kos/|Nos quedamos en una cabaña de troncos en el bosque.|cabaña de troncos
+convincing|convincente|/kom.binˈθen.te/|Su excusa no era convincente.|convincente
+desperate|desesperado|/de.ses.peˈɾa.ðo/|El gato dio un salto desesperado.|desesperado
+high tide|la marea alta|/maˈɾe.a ˈal.ta/|La playa es pequeña con la marea alta.|marea alta
+environmental|ambiental|/am.bjenˈtal/|El plástico es un gran problema ambiental.|ambiental
+mosquito net|el mosquitero|/mos.kiˈte.ɾo/|Ella duerme bajo un mosquitero.|mosquitero
+low tide|la marea baja|/maˈɾe.a ˈβa.xa/|Encontramos cangrejos con la marea baja.|marea baja
+sea turtle|la tortuga marina|/toɾˈtu.ɣa maˈɾi.na/|Una tortuga marina nadó a nuestro lado.|tortuga marina
+blue whale|la ballena azul|/baˈʎe.na aˈθul/|La ballena azul es el animal más grande.|ballena azul
+bug spray|el repelente de insectos|/re.peˈlen.te ðe inˈsek.tos/|Ponte repelente de insectos antes de la caminata.|repelente de insectos
+brown bear|el oso pardo|/ˈo.so ˈpaɾ.ðo/|Un oso pardo atrapó un pez.|oso pardo
+military|militar|/mi.liˈtaɾ/|Un avión militar voló sobre la ciudad.|militar
+occasional|ocasional|/o.ka.sjoˈnal/|Hoy habrá lluvia ocasional.|ocasional
+sheepdog|el perro pastor|/ˈpe.ro pasˈtoɾ/|El perro pastor reúne a las ovejas.|perro pastor
+random|al azar|/al aˈθaɾ/|Elige una carta al azar.|al azar
+respectable|respetable|/res.peˈta.βle/|Lleva un traje respetable.|respetable
+butterfly net|la red cazamariposas|/red ka.θa.ma.ɾiˈpo.sas/|El niño agitó su red cazamariposas.|red cazamariposas
+suburban|suburbano|/su.βuɾˈβa.no/|Viven en un tranquilo pueblo suburbano.|suburbano
+unconscious|inconsciente|/iŋ.konsˈθjen.te/|El hombre se cayó y quedó inconsciente.|inconsciente
+vocal|vocal|/boˈkal/|Los cantantes hacen calentamiento vocal.|vocal
+seedling|la plántula|/ˈplan.tu.la/|Planta la plántula en la maceta.|plántula
+addition|la suma|/ˈsu.ma/|Dos más tres es una suma fácil.|suma
+attitude|la actitud|/ak.tiˈtuð/|Tiene una mala actitud.|actitud
+campaign|la campaña|/kamˈpa.ɲa/|La campaña electoral empezó hoy.|campaña
+fish bowl|la pecera|/peˈθe.ɾa/|El pez dorado nada en la pecera.|pecera
+pet food|la comida para mascotas|/koˈmi.ða ˈpa.ɾa masˈko.tas/|Compramos comida para mascotas cada semana.|comida para mascotas
+chew toy|el mordedor|/moɾ.ðeˈðoɾ/|Al cachorro le encanta su mordedor.|mordedor
+element|el elemento químico|/e.leˈmen.to ˈki.mi.ko/|El oxígeno es un elemento químico.|elemento químico
+expression|la expresión|/eks.pɾeˈsjon/|Tenía una expresión de sorpresa.|expresión
+toy car|el coche de juguete|/ˈko.tʃe ðe xuˈɣe.te/|Empujó su coche de juguete por el suelo.|coche de juguete
+generation|la generación|/xe.ne.ɾaˈθjon/|En esta casa viven tres generaciones.|generaciones
+harmony|la armonía|/aɾ.moˈni.a/|El coro canta en armonía.|armonía
+import|importar|/im.poɾˈtaɾ/|Japón importa mucho petróleo.|importa
+investment|la inversión|/im.beɾˈsjon/|Una casa es una gran inversión.|inversión
+league|la liga|/ˈli.ɣa/|Nuestro equipo ganó la liga.|liga
+loyalty|la lealtad|/le.alˈtað/|Los perros son famosos por su lealtad.|lealtad
+miracle|el milagro|/miˈla.ɣɾo/|Fue un milagro que sobreviviera.|milagro
+toy train|el tren de juguete|/tɾen de xuˈɣe.te/|El tren de juguete da vueltas en círculo.|tren de juguete
+panic|el pánico|/ˈpa.ni.ko/|La gente salió corriendo presa del pánico.|pánico
+dollhouse|la casa de muñecas|/ˈka.sa ðe muˈɲe.kas/|Puso una camita en la casa de muñecas.|casa de muñecas
+presence|la presencia|/pɾeˈsen.θja/|El gato no notó mi presencia.|presencia
+puppet show|el teatro de títeres|/teˈa.tɾo ðe ˈti.te.ɾes/|Los niños se rieron en el teatro de títeres.|teatro de títeres
+scuba tank|la botella de buceo|/boˈte.ʎa ðe βuˈθe.o/|La buceadora revisó su botella de buceo.|botella de buceo
+rubber|el caucho|/ˈkaw.tʃo/|Los neumáticos son de caucho.|caucho
+servant|el sirviente|/siɾˈβjen.te/|El rey llamó a su sirviente.|sirviente
+source|el origen|/oˈɾi.xen/|Este manantial es el origen del río.|origen
+card trick|el truco de cartas|/ˈtɾu.ko ðe ˈkaɾ.tas/|¡Enséñame un truco de cartas!|truco de cartas
+hide-and-seek|el escondite|/es.konˈdi.te/|Los niños jugaron al escondite.|escondite
+tug of war|el juego de la soga|/ˈxwe.ɣo ðe la ˈso.ɣa/|Nuestra clase ganó el juego de la soga.|juego de la soga
+diplomat|el diplomático|/di.ploˈma.ti.ko/|El diplomático trabaja en la embajada.|diplomático
+philosopher|el filósofo|/fiˈlo.so.fo/|Sócrates fue un filósofo famoso.|filósofo
+warrior|el guerrero|/ɡeˈre.ɾo/|El guerrero llevaba espada y escudo.|guerrero
+canopy|el dosel|/doˈsel/|La cama tiene un dosel.|dosel
+corkscrew|el sacacorchos|/sa.kaˈkoɾ.tʃos/|Abre el vino con un sacacorchos.|sacacorchos
+forklift|la carretilla elevadora|/ka.reˈti.ʎa e.le.βaˈðo.ɾa/|La carretilla elevadora levantó las cajas.|carretilla elevadora
+mosaic|el mosaico|/moˈsaj.ko/|El suelo tiene un mosaico colorido.|mosaico
+receiver|el auricular|/aw.ɾi.kuˈlaɾ/|Ella levantó el auricular.|auricular
+thermostat|el termostato|/teɾ.mosˈta.to/|Baja un poco el termostato.|termostato
+highlighter|el rotulador fluorescente|/ro.tu.laˈðoɾ flwo.ɾesˈθen.te/|Marca las palabras clave con un rotulador fluorescente.|rotulador fluorescente
+sack race|la carrera de sacos|/kaˈre.ɾa ðe ˈsa.kos/|Me caí en la carrera de sacos.|carrera de sacos
+peninsula|la península|/peˈnin.su.la/|Italia es una península.|península
+relay race|la carrera de relevos|/kaˈre.ɾa ðe reˈle.βos/|Pasó el testigo en la carrera de relevos.|carrera de relevos
+sports day|el día del deporte|/ˈdi.a ðel deˈpoɾ.te/|Los padres vinieron a ver el día del deporte.|día del deporte
+knee pads|las rodilleras|/ro.ðiˈʎe.ɾas/|Ponte rodilleras cuando patines.|rodilleras
+commit|cometer|/ko.meˈteɾ/|El ladrón cometió un delito.|cometió
+field trip|la excursión escolar|/eks.kuɾˈsjon es.koˈlaɾ/|Fuimos al zoo de excursión escolar.|excursión escolar
+coordinate|coordinar|/ko.oɾ.ðiˈnaɾ/|Los bailarines coordinan sus movimientos.|coordinan
+lunch break|la pausa del almuerzo|/ˈpaw.sa ðel alˈmweɾ.θo/|Jugamos al fútbol en la pausa del almuerzo.|pausa del almuerzo
+digest|digerir|/di.xeˈɾiɾ/|Las serpientes digieren la comida despacio.|digieren
+report card|la libreta de notas|/liˈβɾe.ta ðe ˈno.tas/|Saqué todo sobresaliente en la libreta de notas.|libreta de notas
+class photo|la foto de clase|/ˈfo.to ðe ˈkla.se/|Todos sonrieron para la foto de clase.|foto de clase
+yearbook|el anuario|/aˈnwa.ɾjo/|Mis amigos firmaron mi anuario.|anuario
+boxing gloves|los guantes de boxeo|/ˈɡwan.tes ðe βokˈse.o/|Se puso unos guantes de boxeo rojos.|guantes de boxeo
+generate|generar|/xe.neˈɾaɾ/|Los aerogeneradores generan electricidad.|generan
+impress|impresionar|/im.pɾe.sjoˈnaɾ/|Su dibujo impresionó a la maestra.|impresionó
+install|instalar|/ins.taˈlaɾ/|Van a instalar un aire acondicionado nuevo.|instalar
+justify|justificar|/xus.ti.fiˈkaɾ/|No puedes justificar pegar a alguien.|justificar
+monitor|vigilar|/bi.xiˈlaɾ/|Las enfermeras vigilan el corazón del paciente.|vigilan
+offend|ofender|/o.fenˈdeɾ/|No quería ofenderte.|ofenderte
+school uniform|el uniforme escolar|/u.niˈfoɾ.me es.koˈlaɾ/|Llevamos uniforme escolar.|uniforme escolar
+locker room|el vestuario|/bes.tuˈa.ɾjo/|El equipo se cambió en el vestuario.|vestuario
+refer|remitirse a|/re.miˈtiɾ.se a/|Remítete al mapa de la página 10.|Remítete
+gym class|la clase de educación física|/ˈkla.se ðe e.ðu.kaˈθjon ˈfi.si.ka/|Corrimos vueltas en la clase de educación física.|clase de educación física
+resist|resistirse|/re.sisˈtiɾ.se/|No puedo resistirme al chocolate.|resistirme
+rotate|rotar|/roˈtaɾ/|La Tierra rota una vez al día.|rota
+art class|la clase de arte|/ˈkla.se ðe ˈaɾ.te/|Pintamos flores en la clase de arte.|clase de arte
+music room|el aula de música|/ˈaw.la ðe ˈmu.si.ka/|El piano está en el aula de música.|aula de música
+swell|hincharse|/inˈtʃaɾ.se/|Mi tobillo empezó a hincharse.|hincharse
+trigger|provocar|/pɾo.βoˈkaɾ/|El polvo puede provocar un estornudo.|provocar
+acceptable|aceptable|/a.θepˈta.βle/|¿Es aceptable este precio?|aceptable
+ambitious|ambicioso|/am.biˈθjo.so/|Es ambiciosa y trabaja mucho.|ambiciosa
+math problem|el problema de matemáticas|/pɾoˈβle.ma ðe ma.teˈma.ti.kas/|Este problema de matemáticas es difícil.|problema de matemáticas
+commercial|comercial|/ko.meɾˈθjal/|Esta es una zona comercial con muchas tiendas.|comercial
+sudoku|el sudoku|/suˈðo.ku/|El abuelo hace sudokus cada mañana.|sudokus
+destructive|destructivo|/des.tɾukˈti.βo/|La tormenta fue muy destructiva.|destructiva
+chess board|el tablero de ajedrez|/taˈβle.ɾo ðe a.xeˈðɾeθ/|Coloca las piezas en el tablero de ajedrez.|tablero de ajedrez
+library card|el carné de biblioteca|/kaɾˈne ðe bi.βljoˈte.ka/|Enseña tu carné de biblioteca para sacar libros.|carné de biblioteca
+book report|la reseña de un libro|/reˈse.ɲa ðe un ˈli.βɾo/|Escribí la reseña de un libro sobre la novela.|reseña de un libro
+hesitant|vacilante|/ba.θiˈlan.te/|El cachorro estaba vacilante ante el agua.|vacilante
+spelling test|el dictado|/dikˈta.ðo/|Saqué diez sobre diez en el dictado.|dictado

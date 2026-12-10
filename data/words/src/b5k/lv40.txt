@@ -1,0 +1,100 @@
+log cabin|3|hm
+convincing|4|ad
+desperate|4|ad
+high tide|3|wx
+environmental|4|ad
+mosquito net|3|hm
+low tide|3|wx
+sea turtle|3|an
+blue whale|3|an
+bug spray|3|hm
+brown bear|3|an
+military|4|ad
+occasional|4|ad
+sheepdog|3|an
+random|4|ad
+respectable|4|ad
+butterfly net|3|sp
+suburban|4|ad
+unconscious|4|ad
+vocal|4|ad
+seedling|3|pl
+addition|3|sc
+attitude|4|ab
+campaign|4|ab
+fish bowl|3|hm
+pet food|3|an
+chew toy|3|an
+element|4|sc
+expression|4|bd
+toy car|3|hm
+generation|4|ab
+harmony|4|ar
+import|4|vb
+investment|4|ab
+league|4|sp
+loyalty|4|ab
+miracle|4|ab
+toy train|3|hm
+panic|4|ab
+dollhouse|3|hm
+presence|4|ab
+puppet show|3|ar
+scuba tank|3|sp
+rubber|3|ab
+servant|4|pp
+source|4|ab
+card trick|3|ar
+hide-and-seek|3|sp
+tug of war|3|sp
+diplomat|4|pp
+philosopher|4|pp
+warrior|4|pp
+canopy|4|hm
+corkscrew|3|hm
+forklift|3|tr
+mosaic|4|ar
+receiver|4|hm
+thermostat|4|hm
+highlighter|3|sc
+sack race|3|sp
+peninsula|4|ps
+relay race|3|sp
+sports day|3|sc
+knee pads|3|sp
+commit|4|vb
+field trip|3|sc
+coordinate|4|vb
+lunch break|3|sc
+digest|4|vb
+report card|3|sc
+class photo|3|sc
+yearbook|3|sc
+boxing gloves|3|sp
+generate|4|vb
+impress|4|vb
+install|4|vb
+justify|4|vb
+monitor|4|vb
+offend|4|vb
+school uniform|3|cl
+locker room|3|sc
+refer|4|vb
+gym class|3|sc
+resist|4|vb
+rotate|4|vb
+art class|3|sc
+music room|3|sc
+swell|4|vb
+trigger|4|vb
+acceptable|4|ad
+ambitious|4|ad
+math problem|3|sc
+commercial|4|ad
+sudoku|3|sp
+destructive|4|ad
+chess board|3|sp
+library card|3|sc
+book report|3|sc
+hesitant|4|ad
+spelling test|3|sc
