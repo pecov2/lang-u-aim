@@ -2898,3 +2898,103 @@ knowledge|le savoir|/sa.vwaʁ/|Les livres nous apportent le savoir.|savoir
 opinion|l'avis|/a.vi/|Quel est ton avis ?|avis
 space|l'espace|/ɛs.pas/|Les astronautes voyagent dans l'espace.|espace
 accident|l'accident|/ak.si.dɑ̃/|Il y a eu un accident de voiture sur la route.|accident
+birth|la naissance|/nɛ.sɑ̃s/|La naissance du bébé a rendu tout le monde heureux.|naissance
+channel|la chaîne de télé|/ʃɛn də te.le/|Change de chaîne, s'il te plaît.|chaîne
+complaint|la réclamation|/ʁe.kla.ma.sjɔ̃/|Le client a fait une réclamation.|réclamation
+departure|le départ|/de.paʁ/|L'heure du départ est 9 h 30.|départ
+education|l'éducation|/e.dy.ka.sjɔ̃/|L'éducation est importante pour les enfants.|éducation
+feature|la fonctionnalité|/fɔ̃k.sjɔ.na.li.te/|Ce téléphone a une nouvelle fonctionnalité.|fonctionnalité
+growth|la croissance|/kʁwa.sɑ̃s/|Le graphique montre la croissance de la plante.|croissance
+instrument|l'instrument|/ɛ̃s.tʁy.mɑ̃/|Tu sais jouer d'un instrument ?|instrument
+luxury|le luxe|/lyks/|Un long bain, c'est un luxe pour moi.|luxe
+object|l'objet|/ɔb.ʒɛ/|Quel est cet objet bizarre dans le ciel ?|objet
+payment|le paiement|/pɛ.mɑ̃/|Vous pouvez faire le paiement par carte.|paiement
+position|la position|/po.zi.sjɔ̃/|Tu joues à quelle position ?|position
+quarter|le quart|/kaʁ/|J'ai mangé un quart de la pizza.|quart
+safety|la sécurité|/se.ky.ʁi.te/|Mets un casque pour ta sécurité.|sécurité
+silk|la soie|/swa/|Ce foulard est en soie.|soie
+stain|la tache|/taʃ/|Il y a une tache de café sur ma chemise.|tache
+tale|le conte de fées|/kɔ̃t də fe/|Elle lit un conte de fées à son fils.|conte de fées
+tone|le ton|/tɔ̃/|Ne me parle pas sur ce ton.|ton
+unit|l'unité|/y.ni.te/|Le mètre est une unité de longueur.|unité
+wildlife|la faune|/fon/|Nous avons vu beaucoup de faune dans la forêt.|faune
+inventor|l'inventeur|/ɛ̃.vɑ̃.tœʁ/|L'inventrice nous a montré sa nouvelle machine.|inventrice
+translator|le traducteur|/tʁa.dyk.tœʁ/|Le traducteur parle cinq langues.|traducteur
+bouquet|le bouquet|/bu.kɛ/|Il lui a offert un bouquet de roses.|bouquet
+crib|le lit de bébé|/li də be.be/|Le bébé dort dans son lit de bébé.|lit de bébé
+hairdryer|le sèche-cheveux|/sɛʃ ʃə.vø/|Elle s'est séché les cheveux au sèche-cheveux.|sèche-cheveux
+projector|le projecteur|/pʁɔ.ʒɛk.tœʁ/|La maîtresse a allumé le projecteur.|projecteur
+timer|le minuteur|/mi.ny.tœʁ/|Règle le minuteur sur dix minutes.|minuteur
+yarn|la laine (à tricoter)|/lɛn/|Mamie tricote avec de la laine rouge.|laine
+vitamin|la vitamine|/vi.ta.min/|Les oranges contiennent beaucoup de vitamine C.|vitamine
+planner|l'agenda|/a.ʒɛ̃.da/|J'écris mes projets dans un agenda.|agenda
+picnic|le pique-nique|/pik.nik/|Faisons un pique-nique au parc.|pique-nique
+grandparent|les grands-parents|/ɡʁɑ̃ pa.ʁɑ̃/|Mes grands-parents habitent à la campagne.|grands-parents
+accountant|le comptable|/kɔ̃.tabl/|Ma tante est comptable.|comptable
+selfie|le selfie|/sɛl.fi/|Prenons un selfie ensemble.|selfie
+south|le sud|/syd/|Les manchots vivent dans le Grand Sud.|Sud
+hairstyle|la coiffure|/kwa.fyʁ/|J'aime ta nouvelle coiffure.|coiffure
+attract|attirer|/a.ti.ʁe/|Les fleurs attirent les abeilles.|attirent
+consider|envisager|/ɑ̃.vi.za.ʒe/|J'envisage d'acheter un vélo.|envisage
+disagree|ne pas être d'accord|/nə pa ɛtʁ da.kɔʁ/|Je ne suis pas d'accord avec toi.|pas d'accord
+handle|manipuler|/ma.ni.py.le/|Manipule la boîte avec soin.|Manipule
+offer|offrir|/ɔ.fʁiʁ/|Il m'a offert sa place.|offert
+punish|punir|/py.niʁ/|Sa mère l'a puni pour avoir menti.|puni
+remain|rester|/ʁɛs.te/|Veuillez rester assis.|rester
+settle|s'installer|/sɛ̃s.ta.le/|La famille s'est installée dans une petite ville.|installée
+surround|entourer|/ɑ̃.tu.ʁe/|Des arbres entourent le lac.|entourent
+appreciate|apprécier|/a.pʁe.sje/|J'apprécie ton aide.|apprécie
+edit|éditer|/e.di.te/|Elle édite une vidéo.|édite
+swap|intervertir|/ɛ̃.tɛʁ.vɛʁ.tiʁ/|Intervertissons nos places.|Intervertissons
+look for|être à la recherche de|/ɛtʁ a la ʁə.ʃɛʁʃ də/|Je suis à la recherche de mes clés.|à la recherche de
+put off|remettre à plus tard|/ʁə.mɛtʁ a ply taʁ/|Ne remets pas tes devoirs à plus tard.|remets
+write down|noter|/nɔ.te/|Note ton nom.|Note
+figure out|piger|/pi.ʒe/|Je n'arrive pas à piger ce casse-tête.|piger
+cut down|abattre|/a.batʁ/|Ils ont abattu le vieil arbre.|abattu
+slow down|ralentir|/ʁa.lɑ̃.tiʁ/|Ralentis ! Tu roules trop vite.|Ralentis
+eat out|manger au restaurant|/mɑ̃.ʒe o ʁɛs.tɔ.ʁɑ̃/|Le vendredi, nous mangeons au restaurant.|mangeons au restaurant
+wash up|se laver les mains|/sə la.ve le mɛ̃/|Lave-toi les mains avant le dîner.|Lave-toi les mains
+private|privé|/pʁi.ve/|C'est une plage privée.|privée
+basic|de base|/də baz/|Je connais l'espagnol de base.|de base
+fair|équitable|/e.ki.tabl/|Ce n'est pas équitable !|équitable
+helpless|sans défense|/sɑ̃ de.fɑ̃s/|L'oisillon est sans défense.|sans défense
+negative|négatif|/ne.ɡa.tif/|Ne sois pas si négatif.|négatif
+rapid|impétueux|/ɛ̃.pe.tɥø/|La rivière a un courant impétueux.|impétueux
+sudden|subit|/sy.bi/|Il y a eu un orage subit.|subit
+urgent|urgent|/yʁ.ʒɑ̃/|C'est un message urgent.|urgent
+available|libre|/libʁ/|Cette place est libre ?|libre
+countless|innombrable|/i.nɔ̃.bʁabl/|Il y a d'innombrables étoiles dans le ciel.|innombrables
+extreme|extrême|/ɛks.tʁɛm/|Le désert connaît une chaleur extrême.|extrême
+harmful|nocif|/nɔ.sif/|Fumer est nocif pour la santé.|nocif
+joyful|joyeux|/ʒwa.jø/|C'était une fête joyeuse.|joyeuse
+naughty|coquin (vilain)|/vi.lɛ̃/|Le vilain chat a renversé le vase.|vilain
+pleased|satisfait|/sa.tis.fɛ/|La maîtresse était satisfaite de mon travail.|satisfaite
+romantic|romantique|/ʁɔ.mɑ̃.tik/|Ils ont fait un dîner romantique.|romantique
+stunning|époustouflant|/e.pus.tu.flɑ̃/|Le coucher de soleil était époustouflant.|époustouflant
+tragic|tragique|/tʁa.ʒik/|Le film a une fin tragique.|tragique
+wealthy|aisé|/e.ze/|Il vient d'une famille aisée.|aisée
+currently|actuellement|/ak.tɥɛl.mɑ̃/|Elle est actuellement à Londres.|actuellement
+honestly|franchement|/fʁɑ̃ʃ.mɑ̃/|Franchement, je ne l'aime pas.|Franchement
+rapidly|rapidement|/ʁa.pid.mɑ̃/|La glace fond rapidement.|rapidement
+earrings|les boucles d'oreilles|/bukl dɔ.ʁɛj/|Elle porte des boucles d'oreilles en or.|boucles d'oreilles
+video|la vidéo|/vi.de.o/|Regardons une vidéo drôle.|vidéo
+report|l'exposé|/ɛks.po.ze/|J'ai écrit un exposé sur les abeilles.|exposé
+flight|le vol|/vɔl/|Notre vol part à midi.|vol
+cinema|le cinéma|/si.ne.ma/|Allons au cinéma.|cinéma
+ham|le jambon|/ʒɑ̃.bɔ̃/|Je voudrais un sandwich au jambon.|jambon
+backyard|la cour de derrière|/kuʁ də dɛ.ʁjɛʁ/|Les enfants jouent dans la cour de derrière.|cour de derrière
+wheel|la roue|/ʁu/|La roue avant de mon vélo est cassée.|roue
+cable|le câble|/kɑbl/|Branche le câble de charge.|câble
+band|le groupe de rock|/ɡʁup də ʁɔk/|Mon frère joue dans un groupe de rock.|groupe de rock
+coast|la côte|/kot/|Nous avons roulé le long de la côte.|côte
+difference|la différence|/di.fe.ʁɑ̃s/|Tu vois la différence ?|différence
+fact|le fait|/fɛ/|Voici un fait amusant sur les baleines.|fait
+law|la loi|/lwa/|Voler est contraire à la loi.|loi
+pain|la douleur|/du.lœʁ/|J'ai une douleur dans le dos.|douleur
+speech|le discours|/dis.kuʁ/|Le maire a fait un discours.|discours
+advertisement|la publicité|/py.bli.si.te/|J'ai vu une publicité pour un nouveau téléphone.|publicité
+border|la frontière|/fʁɔ̃.tjɛʁ/|Nous avons passé la frontière pour entrer en France.|frontière
+chapter|le chapitre|/ʃa.pitʁ/|Lisez le chapitre trois pour les devoirs.|chapitre
+concert|le concert|/kɔ̃.sɛʁ/|Nous sommes allés à un concert hier soir.|concert
+design|le design|/di.zajn/|J'aime le design de cette chaise.|design
+election|l'élection|/e.lɛk.sjɔ̃/|L'élection a lieu le mois prochain.|élection

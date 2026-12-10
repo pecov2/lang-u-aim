@@ -2898,3 +2898,103 @@ knowledge|das Wissen|/ˈvɪsn̩/|Bücher geben uns Wissen.|Wissen
 opinion|die Meinung|/ˈmaɪ̯nʊŋ/|Was ist deine Meinung?|Meinung
 space|der Weltraum|/ˈvɛltˌʁaʊ̯m/|Astronauten reisen im Weltraum.|Weltraum
 accident|der Unfall|/ˈʊnfal/|Auf der Straße gab es einen Autounfall.|Autounfall
+birth|die Geburt|/ɡəˈbuːɐ̯t/|Die Geburt des Babys hat alle glücklich gemacht.|Geburt
+channel|der Sender|/ˈzɛndɐ/|Schalt bitte auf einen anderen Sender um.|Sender
+complaint|die Beschwerde|/bəˈʃveːɐ̯də/|Der Kunde hat eine Beschwerde eingereicht.|Beschwerde
+departure|die Abfahrt|/ˈapˌfaːɐ̯t/|Die Abfahrt ist um 9:30 Uhr.|Abfahrt
+education|die Bildung|/ˈbɪldʊŋ/|Bildung ist wichtig für Kinder.|Bildung
+feature|die Funktion|/fʊŋkˈt͡sjoːn/|Dieses Handy hat eine neue Funktion.|Funktion
+growth|das Wachstum|/ˈvakstuːm/|Das Diagramm zeigt das Wachstum der Pflanze.|Wachstum
+instrument|das Instrument|/ɪnstʁuˈmɛnt/|Kannst du ein Instrument spielen?|Instrument
+luxury|der Luxus|/ˈlʊksʊs/|Ein langes Bad ist für mich ein Luxus.|Luxus
+object|das Objekt|/ɔpˈjɛkt/|Was ist das seltsame Objekt am Himmel?|Objekt
+payment|die Zahlung|/ˈt͡saːlʊŋ/|Sie können die Zahlung mit Karte leisten.|Zahlung
+position|die Position|/poziˈt͡sjoːn/|Auf welcher Position spielst du?|Position
+quarter|das Viertel|/ˈfɪʁtl̩/|Ich habe ein Viertel der Pizza gegessen.|Viertel
+safety|die Sicherheit|/ˈzɪçɐhaɪ̯t/|Trag zur Sicherheit einen Helm.|Sicherheit
+silk|die Seide|/ˈzaɪ̯də/|Dieser Schal ist aus Seide.|Seide
+stain|der Fleck|/flɛk/|Auf meinem Hemd ist ein Kaffeefleck.|Kaffeefleck
+tale|das Märchen|/ˈmɛːɐ̯çən/|Sie liest ihrem Sohn ein Märchen vor.|Märchen
+tone|der Ton|/toːn/|Sprich nicht in diesem Ton mit mir.|Ton
+unit|die Einheit|/ˈaɪ̯nhaɪ̯t/|Der Meter ist eine Einheit der Länge.|Einheit
+wildlife|die Tierwelt|/ˈtiːɐ̯ˌvɛlt/|Wir haben im Wald viel von der Tierwelt gesehen.|Tierwelt
+inventor|der Erfinder|/ɛɐ̯ˈfɪndɐ/|Die Erfinderin hat uns ihre neue Maschine gezeigt.|Erfinderin
+translator|der Übersetzer|/yːbɐˈzɛt͡sɐ/|Der Übersetzer spricht fünf Sprachen.|Übersetzer
+bouquet|der Blumenstrauß|/ˈbluːmənˌʃtʁaʊ̯s/|Er hat ihr einen Strauß Rosen geschenkt.|Strauß
+crib|das Gitterbett|/ˈɡɪtɐˌbɛt/|Das Baby schläft im Gitterbett.|Gitterbett
+hairdryer|der Föhn|/føːn/|Sie hat sich die Haare mit dem Föhn getrocknet.|Föhn
+projector|der Beamer|/ˈbiːmɐ/|Die Lehrerin hat den Beamer eingeschaltet.|Beamer
+timer|der Timer (die Eieruhr)|/ˈtaɪ̯mɐ/|Stell den Timer auf zehn Minuten.|Timer
+yarn|die Wolle|/ˈvɔlə/|Oma strickt mit roter Wolle.|Wolle
+vitamin|das Vitamin|/vitaˈmiːn/|Orangen haben viel Vitamin C.|Vitamin
+planner|der Planer|/ˈplaːnɐ/|Ich schreibe meine Pläne in einen Planer.|Planer
+picnic|das Picknick|/ˈpɪknɪk/|Lass uns im Park ein Picknick machen.|Picknick
+grandparent|die Großeltern|/ˈɡʁoːsˌʔɛltɐn/|Meine Großeltern wohnen auf dem Land.|Großeltern
+accountant|die Buchhalterin (der Buchhalter)|/ˈbuːxˌhaltɐ/|Meine Tante ist Buchhalterin.|Buchhalterin
+selfie|das Selfie|/ˈzɛlfi/|Lass uns zusammen ein Selfie machen.|Selfie
+south|der Süden|/ˈzyːdn̩/|Pinguine leben im tiefen Süden.|Süden
+hairstyle|die Frisur|/fʁiˈzuːɐ̯/|Deine neue Frisur gefällt mir.|Frisur
+attract|anlocken|/ˈanˌlɔkn̩/|Blumen locken Bienen an.|locken
+consider|überlegen|/yːbɐˈleːɡn̩/|Ich überlege, ein Fahrrad zu kaufen.|überlege
+disagree|anderer Meinung sein|/ˈandəʁɐ ˈmaɪ̯nʊŋ/|Ich bin anderer Meinung als du.|anderer Meinung
+handle|behandeln|/bəˈhandl̩n/|Behandle die Kiste vorsichtig.|Behandle
+offer|anbieten|/ˈanˌbiːtn̩/|Er hat mir seinen Platz angeboten.|angeboten
+punish|bestrafen|/bəˈʃtʁaːfn̩/|Seine Mutter hat ihn fürs Lügen bestraft.|bestraft
+remain|bleiben|/ˈblaɪ̯bn̩/|Bitte bleiben Sie sitzen.|bleiben
+settle|sich niederlassen|/zɪç ˈniːdɐˌlasn̩/|Die Familie hat sich in einer kleinen Stadt niedergelassen.|niedergelassen
+surround|umgeben|/ʊmˈɡeːbn̩/|Bäume umgeben den See.|umgeben
+appreciate|zu schätzen wissen|/t͡suː ˈʃɛt͡sn̩ ˈvɪsn̩/|Ich weiß deine Hilfe zu schätzen.|zu schätzen
+edit|bearbeiten|/bəˈʔaʁbaɪ̯tn̩/|Sie bearbeitet ein Video.|bearbeitet
+swap|vertauschen|/fɛɐ̯ˈtaʊ̯ʃn̩/|Lass uns die Plätze vertauschen.|vertauschen
+look for|nach etwas suchen|/naːx ˈʔɛtvas ˈzuːxn̩/|Ich suche nach meinen Schlüsseln.|suche nach
+put off|aufschieben|/ˈaʊ̯fˌʃiːbn̩/|Schieb deine Hausaufgaben nicht auf.|Schieb
+write down|aufschreiben|/ˈaʊ̯fˌʃʁaɪ̯bn̩/|Schreib deinen Namen auf.|Schreib
+figure out|herausfinden (dahinterkommen)|/daˈhɪntɐˌkɔmən/|Ich komme bei diesem Rätsel nicht dahinter.|dahinter
+cut down|fällen|/ˈfɛlən/|Sie haben den alten Baum gefällt.|gefällt
+slow down|langsamer fahren|/ˈlaŋzamɐ/|Fahr langsamer! Du fährst zu schnell.|langsamer
+eat out|essen gehen|/ˈɛsn̩ ˈɡeːən/|Freitags gehen wir essen.|gehen wir essen
+wash up|sich die Hände waschen|/zɪç diː ˈhɛndə ˈvaʃn̩/|Wasch dir vor dem Abendessen die Hände.|Wasch dir
+private|privat|/pʁiˈvaːt/|Das ist ein Privatstrand, privat.|privat
+basic|Grund-|/ɡʁʊnt/|Ich habe Grundkenntnisse in Spanisch.|Grundkenntnisse
+fair|fair|/fɛːɐ̯/|Das ist nicht fair!|fair
+helpless|hilflos|/ˈhɪlfloːs/|Das Vogeljunge ist hilflos.|hilflos
+negative|negativ|/ˈneːɡatiːf/|Sei nicht so negativ.|negativ
+rapid|reißend|/ˈʁaɪ̯sn̩t/|Der Fluss hat eine reißende Strömung.|reißende
+sudden|jäh|/jɛː/|Es gab einen jähen Sturm.|jähen
+urgent|eilig|/ˈaɪ̯lɪç/|Das ist eine eilige Nachricht.|eilige
+available|frei|/fʁaɪ̯/|Ist dieser Platz frei?|frei
+countless|unzählig|/ʊnˈt͡sɛːlɪç/|Am Himmel gibt es unzählige Sterne.|unzählige
+extreme|extrem|/ɛksˈtʁeːm/|In der Wüste herrscht extreme Hitze.|extreme
+harmful|schädlich|/ˈʃɛːtlɪç/|Rauchen ist schädlich für die Gesundheit.|schädlich
+joyful|freudig|/ˈfʁɔɪ̯dɪç/|Es war ein freudiges Fest.|freudiges
+naughty|frech|/fʁɛç/|Die freche Katze hat die Vase umgeworfen.|freche
+pleased|zufrieden|/t͡suˈfʁiːdn̩/|Die Lehrerin war mit meiner Arbeit zufrieden.|zufrieden
+romantic|romantisch|/ʁoˈmantɪʃ/|Sie hatten ein romantisches Abendessen.|romantisches
+stunning|atemberaubend|/ˈaːtəmbəˌʁaʊ̯bn̩t/|Der Sonnenuntergang war atemberaubend.|atemberaubend
+tragic|tragisch|/ˈtʁaːɡɪʃ/|Der Film hat ein tragisches Ende.|tragisches
+wealthy|wohlhabend|/ˈvoːlˌhaːbn̩t/|Er stammt aus einer wohlhabenden Familie.|wohlhabenden
+currently|derzeit|/ˈdeːɐ̯ˌt͡saɪ̯t/|Sie ist derzeit in London.|derzeit
+honestly|ehrlich gesagt|/ˈeːɐ̯lɪç ɡəˈzaːkt/|Ehrlich gesagt mag ich es nicht.|Ehrlich gesagt
+rapidly|rasch|/ʁaʃ/|Das Eis schmilzt rasch.|rasch
+earrings|die Ohrringe|/ˈoːɐ̯ˌʁɪŋə/|Sie trägt goldene Ohrringe.|Ohrringe
+video|das Video|/ˈviːdeo/|Lass uns ein lustiges Video ansehen.|Video
+report|der Bericht|/bəˈʁɪçt/|Ich habe einen Bericht über Bienen geschrieben.|Bericht
+flight|der Flug|/fluːk/|Unser Flug geht um zwölf Uhr.|Flug
+cinema|das Kino|/ˈkiːno/|Lass uns ins Kino gehen.|Kino
+ham|der Schinken|/ˈʃɪŋkn̩/|Ich hätte gern ein Schinkensandwich.|Schinkensandwich
+backyard|der Hinterhof|/ˈhɪntɐˌhoːf/|Die Kinder spielen im Hinterhof.|Hinterhof
+wheel|das Rad|/ʁaːt/|Das Vorderrad meines Fahrrads ist kaputt.|Vorderrad
+cable|das Kabel|/ˈkaːbl̩/|Steck das Ladekabel ein.|Ladekabel
+band|die Band|/bɛnt/|Mein Bruder spielt in einer Rockband.|Rockband
+coast|die Küste|/ˈkʏstə/|Wir sind die Küste entlanggefahren.|Küste
+difference|der Unterschied|/ˈʊntɐˌʃiːt/|Siehst du den Unterschied?|Unterschied
+fact|die Tatsache|/ˈtaːtˌzaxə/|Hier ist eine lustige Tatsache über Wale.|Tatsache
+law|das Gesetz|/ɡəˈzɛt͡s/|Stehlen ist gegen das Gesetz.|Gesetz
+pain|der Schmerz|/ʃmɛʁt͡s/|Ich habe Schmerzen im Rücken.|Schmerzen
+speech|die Rede|/ˈʁeːdə/|Der Bürgermeister hat eine Rede gehalten.|Rede
+advertisement|die Werbung|/ˈvɛʁbʊŋ/|Ich habe Werbung für ein neues Handy gesehen.|Werbung
+border|die Grenze|/ˈɡʁɛnt͡sə/|Wir haben die Grenze nach Frankreich überquert.|Grenze
+chapter|das Kapitel|/kaˈpɪtl̩/|Lest Kapitel drei als Hausaufgabe.|Kapitel
+concert|das Konzert|/kɔnˈt͡sɛʁt/|Wir waren gestern Abend auf einem Konzert.|Konzert
+design|das Design|/diˈzaɪ̯n/|Mir gefällt das Design dieses Stuhls.|Design
+election|die Wahl|/vaːl/|Die Wahl ist nächsten Monat.|Wahl

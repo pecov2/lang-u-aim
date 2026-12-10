@@ -2936,7 +2936,7 @@ south|el sur|/suɾ/|Los pingüinos viven en el extremo sur.|sur
 hairstyle|el peinado|/pejˈna.ðo/|Me gusta tu nuevo peinado.|peinado
 attract|atraer|/a.tɾaˈeɾ/|Las flores atraen a las abejas.|atraen
 consider|considerar|/kon.si.ðeˈɾaɾ/|Estoy considerando comprar una bici.|considerando
-disagree|no estar de acuerdo|/no esˈtaɾ ðe aˈkweɾ.ðo/|No estoy de acuerdo contigo.|no estoy de acuerdo
+disagree|no estar de acuerdo|/no esˈtaɾ ðe aˈkweɾ.ðo/|No estoy de acuerdo contigo.|No estoy de acuerdo
 handle|manipular|/ma.ni.puˈlaɾ/|Manipula la caja con cuidado.|Manipula
 offer|ceder|/θeˈðeɾ/|Me cedió su asiento.|cedió
 punish|castigar|/kas.tiˈɣaɾ/|Su madre lo castigó por mentir.|castigó

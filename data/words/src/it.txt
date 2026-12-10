@@ -2898,3 +2898,103 @@ knowledge|la conoscenza|/konoʃˈʃɛntsa/|I libri ci danno conoscenza.|conoscen
 opinion|l'opinione|/opiˈnjone/|Qual è la tua opinione?|opinione
 space|lo spazio|/ˈspattsjo/|Gli astronauti viaggiano nello spazio.|spazio
 accident|l'incidente|/intʃiˈdɛnte/|C'è stato un incidente stradale.|incidente
+birth|la nascita|/ˈnaʃʃita/|La nascita del bambino ha reso tutti felici.|nascita
+channel|il canale televisivo|/kaˈnale televiˈzivo/|Cambia canale, per favore.|canale
+complaint|il reclamo|/reˈklamo/|Il cliente ha fatto un reclamo.|reclamo
+departure|la partenza|/parˈtɛntsa/|La partenza è alle 9:30.|partenza
+education|l'istruzione|/istrutˈtsjone/|L'istruzione è importante per i bambini.|istruzione
+feature|la funzione|/funˈtsjone/|Questo telefono ha una nuova funzione.|funzione
+growth|la crescita|/ˈkreʃʃita/|Il grafico mostra la crescita della pianta.|crescita
+instrument|lo strumento|/struˈmento/|Sai suonare uno strumento?|strumento
+luxury|il lusso|/ˈlusso/|Un bagno lungo è un lusso per me.|lusso
+object|l'oggetto|/odˈdʒɛtto/|Cos'è quello strano oggetto nel cielo?|oggetto
+payment|il pagamento|/paɡaˈmento/|Può fare il pagamento con la carta.|pagamento
+position|il ruolo|/ˈrwɔlo/|In che ruolo giochi?|ruolo
+quarter|il quarto|/ˈkwarto/|Ho mangiato un quarto della pizza.|quarto
+safety|la sicurezza|/sikuˈrettsa/|Metti il casco per sicurezza.|sicurezza
+silk|la seta|/ˈseta/|Questa sciarpa è di seta.|seta
+stain|la macchia|/ˈmakkja/|C'è una macchia di caffè sulla mia camicia.|macchia
+tale|la fiaba|/ˈfjaba/|Legge una fiaba a suo figlio.|fiaba
+tone|il tono|/ˈtɔno/|Non parlarmi con quel tono.|tono
+unit|l'unità|/uniˈta/|Il metro è un'unità di lunghezza.|unità
+wildlife|la fauna selvatica|/ˈfauna selˈvatika/|Abbiamo visto molta fauna selvatica nel bosco.|fauna selvatica
+inventor|l'inventore|/invenˈtore/|L'inventrice ci ha mostrato la sua nuova macchina.|inventrice
+translator|il traduttore|/tradutˈtore/|Il traduttore parla cinque lingue.|traduttore
+bouquet|il mazzo di fiori|/ˈmattso di ˈfjori/|Le ha regalato un mazzo di rose.|mazzo
+crib|il lettino|/letˈtino/|Il bambino dorme nel lettino.|lettino
+hairdryer|il phon|/fɔn/|Si è asciugata i capelli con il phon.|phon
+projector|il proiettore|/projetˈtore/|La maestra ha acceso il proiettore.|proiettore
+timer|il timer|/ˈtaimer/|Imposta il timer su dieci minuti.|timer
+yarn|la lana|/ˈlana/|La nonna lavora a maglia con la lana rossa.|lana
+vitamin|la vitamina|/vitaˈmina/|Le arance hanno molta vitamina C.|vitamina
+planner|il planner|/ˈplɛnner/|Scrivo i miei impegni in un planner.|planner
+picnic|il picnic|/ˈpiknik/|Facciamo un picnic al parco.|picnic
+grandparent|i nonni|/ˈnɔnni/|I miei nonni vivono in campagna.|nonni
+accountant|la contabile|/konˈtabile/|Mia zia è contabile.|contabile
+selfie|il selfie|/ˈsɛlfi/|Facciamoci un selfie insieme.|selfie
+south|il sud|/sud/|I pinguini vivono nel profondo sud.|sud
+hairstyle|la pettinatura|/pettinaˈtura/|Mi piace la tua nuova pettinatura.|pettinatura
+attract|attirare|/attiˈrare/|I fiori attirano le api.|attirano
+consider|considerare|/konsideˈrare/|Sto considerando di comprare una bici.|considerando
+disagree|non essere d'accordo|/non ˈɛssere dakˈkɔrdo/|Non sono d'accordo con te.|Non sono d'accordo
+handle|maneggiare|/manedˈdʒare/|Maneggia la scatola con cura.|Maneggia
+offer|offrire|/ofˈfrire/|Mi ha offerto il suo posto.|offerto
+punish|punire|/puˈnire/|Sua madre lo ha punito per aver mentito.|punito
+remain|rimanere|/rimaˈnere/|Per favore, rimanete seduti.|rimanete
+settle|stabilirsi|/stabiˈlirsi/|La famiglia si è stabilita in una piccola città.|stabilita
+surround|circondare|/tʃirkonˈdare/|Gli alberi circondano il lago.|circondano
+appreciate|apprezzare|/apprettˈtsare/|Apprezzo il tuo aiuto.|Apprezzo
+edit|editare|/ediˈtare/|Sta editando un video.|editando
+swap|fare cambio|/ˈfare ˈkambjo/|Facciamo cambio di posto.|Facciamo cambio
+look for|essere in cerca di|/ˈɛssere in ˈtʃerka di/|Sono in cerca delle mie chiavi.|in cerca
+put off|rimandare|/rimanˈdare/|Non rimandare i compiti.|rimandare
+write down|annotare (scrivere)|/annoˈtare/|Annota il tuo nome.|Annota
+figure out|risolvere|/riˈsɔlvere/|Non riesco a risolvere questo rompicapo.|risolvere
+cut down|abbattere|/abˈbattere/|Hanno abbattuto il vecchio albero.|abbattuto
+slow down|rallentare|/rallenˈtare/|Rallenta! Vai troppo veloce.|Rallenta
+eat out|mangiare fuori|/manˈdʒare ˈfwɔri/|Il venerdì mangiamo fuori.|mangiamo fuori
+wash up|lavarsi le mani|/laˈvarsi le ˈmani/|Lavati le mani prima di cena.|Lavati le mani
+private|privato|/priˈvato/|Questa è una spiaggia privata.|privata
+basic|di base|/di ˈbaze/|Conosco lo spagnolo di base.|di base
+fair|equo|/ˈɛkwo/|Non è equo!|equo
+helpless|indifeso|/indiˈfezo/|L'uccellino è indifeso.|indifeso
+negative|negativo|/neɡaˈtivo/|Non essere così negativo.|negativo
+rapid|rapido|/ˈrapido/|Il fiume ha una corrente rapida.|rapida
+sudden|improvviso|/improvˈvizo/|C'è stato un temporale improvviso.|improvviso
+urgent|urgente|/urˈdʒɛnte/|Questo è un messaggio urgente.|urgente
+available|libero|/ˈlibero/|Questo posto è libero?|libero
+countless|innumerevole|/innumeˈrevole/|Nel cielo ci sono innumerevoli stelle.|innumerevoli
+extreme|estremo|/esˈtrɛmo/|Il deserto ha un caldo estremo.|estremo
+harmful|dannoso|/danˈnozo/|Fumare è dannoso per la salute.|dannoso
+joyful|gioioso|/dʒoˈjozo/|È stata una festa gioiosa.|gioiosa
+naughty|birichino|/biriˈkino/|Il gatto birichino ha rovesciato il vaso.|birichino
+pleased|soddisfatto|/soddisˈfatto/|La maestra era soddisfatta del mio lavoro.|soddisfatta
+romantic|romantico|/roˈmantiko/|Hanno fatto una cena romantica.|romantica
+stunning|mozzafiato|/mottsaˈfjato/|Il tramonto era mozzafiato.|mozzafiato
+tragic|tragico|/ˈtradʒiko/|Il film ha un finale tragico.|tragico
+wealthy|benestante|/beneˈstante/|Viene da una famiglia benestante.|benestante
+currently|attualmente|/attualˈmente/|Attualmente è a Londra.|Attualmente
+honestly|sinceramente|/sintʃeraˈmente/|Sinceramente, non mi piace.|Sinceramente
+rapidly|rapidamente|/rapidaˈmente/|Il ghiaccio si scioglie rapidamente.|rapidamente
+earrings|gli orecchini|/orekˈkini/|Porta degli orecchini d'oro.|orecchini
+video|il video|/ˈvideo/|Guardiamo un video divertente.|video
+report|la relazione|/relatˈtsjone/|Ho scritto una relazione sulle api.|relazione
+flight|il volo|/ˈvolo/|Il nostro volo parte a mezzogiorno.|volo
+cinema|il cinema|/ˈtʃinema/|Andiamo al cinema.|cinema
+ham|il prosciutto|/proʃˈʃutto/|Vorrei un panino al prosciutto.|prosciutto
+backyard|il cortile sul retro|/korˈtile sul ˈrɛtro/|I bambini giocano nel cortile sul retro.|cortile sul retro
+wheel|la ruota|/ˈrwɔta/|La ruota anteriore della mia bici è rotta.|ruota
+cable|il cavo di ricarica|/ˈkavo di riˈkarika/|Collega il cavo di ricarica.|cavo di ricarica
+band|la band|/bɛnd/|Mio fratello suona in una band rock.|band
+coast|la costa|/ˈkɔsta/|Abbiamo guidato lungo la costa.|costa
+difference|la differenza|/diffeˈrɛntsa/|Vedi la differenza?|differenza
+fact|il fatto|/ˈfatto/|Ecco un fatto curioso sulle balene.|fatto
+law|la legge|/ˈleddʒe/|Rubare è contro la legge.|legge
+pain|il dolore|/doˈlore/|Ho un dolore alla schiena.|dolore
+speech|il discorso|/disˈkorso/|Il sindaco ha fatto un discorso.|discorso
+advertisement|la pubblicità|/pubblitʃiˈta/|Ho visto una pubblicità di un telefono nuovo.|pubblicità
+border|il confine|/konˈfine/|Abbiamo attraversato il confine con la Francia.|confine
+chapter|il capitolo|/kaˈpitolo/|Leggete il capitolo tre per compito.|capitolo
+concert|il concerto|/konˈtʃɛrto/|Ieri sera siamo andati a un concerto.|concerto
+design|il design|/diˈzain/|Mi piace il design di questa sedia.|design
+election|le elezioni|/eletˈtsjoni/|Le elezioni sono il mese prossimo.|elezioni

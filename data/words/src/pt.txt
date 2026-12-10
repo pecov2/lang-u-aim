@@ -2898,3 +2898,103 @@ knowledge|o conhecimento|/koɲesiˈmẽtu/|Os livros nos dão conhecimento.|conh
 opinion|a opinião|/opiniˈɐ̃w̃/|Qual é a sua opinião?|opinião
 space|o espaço|/isˈpasu/|Os astronautas viajam pelo espaço.|espaço
 accident|o acidente|/asiˈdẽtʃi/|Houve um acidente de carro na estrada.|acidente
+birth|o nascimento|/nasiˈmẽtu/|O nascimento do bebê deixou todos felizes.|nascimento
+channel|o canal de TV|/kaˈnaw dʒi teˈve/|Muda de canal, por favor.|canal
+complaint|a reclamação|/ʁeklamaˈsɐ̃w̃/|O cliente fez uma reclamação.|reclamação
+departure|a partida|/paʁˈtʃidɐ/|O horário de partida é 9h30.|partida
+education|a educação|/edukaˈsɐ̃w̃/|A educação é importante para as crianças.|educação
+feature|o recurso|/ʁeˈkuʁsu/|Este celular tem um recurso novo.|recurso
+growth|o crescimento|/kɾesiˈmẽtu/|O gráfico mostra o crescimento da planta.|crescimento
+instrument|o instrumento|/ĩstɾuˈmẽtu/|Você sabe tocar algum instrumento?|instrumento
+luxury|o luxo|/ˈluʃu/|Um banho longo é um luxo para mim.|luxo
+object|o objeto|/obˈʒɛtu/|O que é aquele objeto estranho no céu?|objeto
+payment|o pagamento|/paɡaˈmẽtu/|Você pode fazer o pagamento com cartão.|pagamento
+position|a posição|/poziˈsɐ̃w̃/|Em que posição você joga?|posição
+quarter|a quarta parte|/ˈkwaʁtɐ ˈpaʁtʃi/|Eu comi a quarta parte da pizza.|quarta parte
+safety|a segurança|/seɡuˈɾɐ̃sɐ/|Use capacete por segurança.|segurança
+silk|a seda|/ˈsedɐ/|Este lenço é de seda.|seda
+stain|a mancha|/ˈmɐ̃ʃɐ/|Tem uma mancha de café na minha camisa.|mancha
+tale|o conto de fadas|/ˈkõtu dʒi ˈfadɐs/|Ela lê um conto de fadas para o filho.|conto de fadas
+tone|o tom|/tõ/|Não fale comigo nesse tom.|tom
+unit|a unidade|/uniˈdadʒi/|O metro é uma unidade de comprimento.|unidade
+wildlife|a vida selvagem|/ˈvidɐ sewˈvaʒẽj̃/|Nós vimos muita vida selvagem na floresta.|vida selvagem
+inventor|o inventor|/ĩvẽˈtoʁ/|A inventora nos mostrou sua nova máquina.|inventora
+translator|o tradutor|/tɾaduˈtoʁ/|O tradutor fala cinco línguas.|tradutor
+bouquet|o buquê|/buˈke/|Ele deu a ela um buquê de rosas.|buquê
+crib|o berço com grade|/ˈbeʁsu kõ ˈɡɾadʒi/|O bebê está dormindo no berço com grade.|berço com grade
+hairdryer|o secador de cabelo|/sekaˈdoʁ dʒi kaˈbelu/|Ela secou o cabelo com o secador de cabelo.|secador de cabelo
+projector|o projetor|/pɾoʒeˈtoʁ/|A professora ligou o projetor.|projetor
+timer|o timer (cronômetro)|/ˈtajmeʁ/|Coloque o timer para dez minutos.|timer
+yarn|o fio de lã|/ˈfiu dʒi ˈlɐ̃/|A vovó tricota com fio de lã vermelho.|fio de lã
+vitamin|a vitamina C|/vitaˈminɐ ˈse/|As laranjas têm muita vitamina C.|vitamina C
+planner|o planner|/ˈplɐneʁ/|Eu escrevo meus planos num planner.|planner
+picnic|o piquenique|/pikiˈniki/|Vamos fazer um piquenique no parque.|piquenique
+grandparent|os avós|/aˈvɔs/|Os meus avós moram no campo.|avós
+accountant|a contadora (o contador)|/kõtaˈdoʁ/|Minha tia é contadora.|contadora
+selfie|a selfie|/ˈsɛwfi/|Vamos tirar uma selfie juntos.|selfie
+south|o sul|/suw/|Os pinguins vivem no extremo sul.|sul
+hairstyle|o penteado|/pẽteˈadu/|Gostei do seu penteado novo.|penteado
+attract|atrair|/atɾaˈiʁ/|As flores atraem as abelhas.|atraem
+consider|considerar|/kõsideˈɾaʁ/|Estou considerando comprar uma bicicleta.|considerando
+disagree|discordar|/dʒiskoʁˈdaʁ/|Eu discordo de você.|discordo
+handle|manusear|/manuzeˈaʁ/|Manuseie a caixa com cuidado.|Manuseie
+offer|oferecer|/ofeɾeˈseʁ/|Ele me ofereceu o lugar dele.|ofereceu
+punish|castigar|/kastʃiˈɡaʁ/|A mãe o castigou por mentir.|castigou
+remain|permanecer|/peʁmaneˈseʁ/|Por favor, permaneçam sentados.|permaneçam
+settle|estabelecer-se|/istabeleˈseʁsi/|A família se estabeleceu numa cidade pequena.|estabeleceu
+surround|cercar|/seʁˈkaʁ/|As árvores cercam o lago.|cercam
+appreciate|valorizar (agradecer)|/valoɾiˈzaʁ/|Eu valorizo a sua ajuda.|valorizo
+edit|editar|/edʒiˈtaʁ/|Ela está editando um vídeo.|editando
+swap|trocar de lugar|/tɾoˈkaʁ dʒi luˈɡaʁ/|Vamos trocar de lugar.|trocar de lugar
+look for|estar à procura de|/isˈtaʁ a pɾoˈkuɾɐ dʒi/|Estou à procura das minhas chaves.|à procura
+put off|adiar|/adʒiˈaʁ/|Não adie a lição de casa.|adie
+write down|anotar|/anoˈtaʁ/|Anote o seu nome.|Anote
+figure out|decifrar|/desifˈɾaʁ/|Não consigo decifrar este quebra-cabeça.|decifrar
+cut down|derrubar|/deʁuˈbaʁ/|Eles derrubaram a árvore velha.|derrubaram
+slow down|diminuir a velocidade|/dʒiminuˈiʁ a velosiˈdadʒi/|Diminua a velocidade! Você está dirigindo rápido demais.|Diminua a velocidade
+eat out|comer fora|/koˈmeʁ ˈfɔɾɐ/|Nós comemos fora às sextas.|comemos fora
+wash up|lavar as mãos|/laˈvaʁ as ˈmɐ̃w̃s/|Lave as mãos antes do jantar.|Lave as mãos
+private|particular|/paʁtʃikuˈlaʁ/|Esta é uma praia particular.|particular
+basic|elementar|/elemẽˈtaʁ/|Eu sei espanhol elementar.|elementar
+fair|justo|/ˈʒustu/|Isso não é justo!|justo
+helpless|indefeso|/ĩdeˈfezu/|O filhote de pássaro está indefeso.|indefeso
+negative|negativo|/neɡaˈtʃivu/|Não seja tão negativo.|negativo
+rapid|veloz|/veˈlɔs/|O rio tem uma correnteza veloz.|veloz
+sudden|repentino|/ʁepẽˈtʃinu/|Houve uma tempestade repentina.|repentina
+urgent|urgente|/uʁˈʒẽtʃi/|Esta é uma mensagem urgente.|urgente
+available|disponível|/dʒispoˈnivew/|Este lugar está disponível?|disponível
+countless|incontável|/ĩkõˈtavew/|Há estrelas incontáveis no céu.|incontáveis
+extreme|extremo|/isˈtɾemu/|O deserto tem um calor extremo.|extremo
+harmful|prejudicial|/pɾeʒudʒisiˈaw/|Fumar é prejudicial à saúde.|prejudicial
+joyful|jubiloso|/ʒubiˈlozu/|Foi uma comemoração jubilosa.|jubilosa
+naughty|levado|/leˈvadu/|O gato levado derrubou o vaso.|levado
+pleased|agradado|/aɡɾaˈdadu/|A professora ficou agradada com o meu trabalho.|agradada
+romantic|romântico|/ʁoˈmɐ̃tʃiku/|Eles tiveram um jantar romântico.|romântico
+stunning|estonteante|/istõteˈɐ̃tʃi/|O pôr do sol estava estonteante.|estonteante
+tragic|trágico|/ˈtɾaʒiku/|O filme tem um final trágico.|trágico
+wealthy|abastado|/abasˈtadu/|Ele vem de uma família abastada.|abastada
+currently|atualmente|/atuawˈmẽtʃi/|Ela está atualmente em Londres.|atualmente
+honestly|sinceramente|/sĩseɾɐˈmẽtʃi/|Sinceramente, eu não gosto.|Sinceramente
+rapidly|rapidamente|/ʁapidɐˈmẽtʃi/|O gelo está derretendo rapidamente.|rapidamente
+earrings|os brincos|/ˈbɾĩkus/|Ela está usando brincos de ouro.|brincos
+video|o vídeo|/ˈvidʒiu/|Vamos ver um vídeo engraçado.|vídeo
+report|o relatório|/ʁelaˈtɔɾju/|Eu escrevi um relatório sobre as abelhas.|relatório
+flight|o voo|/ˈvou/|O nosso voo sai ao meio-dia.|voo
+cinema|o cinema|/siˈnemɐ/|Vamos ao cinema.|cinema
+ham|o presunto|/pɾeˈzũtu/|Eu quero um sanduíche de presunto.|presunto
+backyard|o quintal|/kĩˈtaw/|As crianças estão brincando no quintal.|quintal
+wheel|a roda|/ˈʁɔdɐ/|A roda da frente da minha bicicleta está quebrada.|roda
+cable|o cabo|/ˈkabu/|Conecte o cabo de carregamento.|cabo
+band|a banda|/ˈbɐ̃dɐ/|O meu irmão toca numa banda de rock.|banda
+coast|o litoral|/litoˈɾaw/|Nós dirigimos pelo litoral.|litoral
+difference|a diferença|/dʒifeˈɾẽsɐ/|Você vê a diferença?|diferença
+fact|o fato|/ˈfatu/|Aqui está um fato curioso sobre as baleias.|fato
+law|a lei|/ˈlej/|Roubar é contra a lei.|lei
+pain|a dor|/ˈdoʁ/|Estou com uma dor nas costas.|dor
+speech|o discurso|/dʒisˈkuʁsu/|O prefeito fez um discurso.|discurso
+advertisement|o anúncio|/aˈnũsju/|Eu vi um anúncio de um celular novo.|anúncio
+border|a fronteira|/fɾõˈtejɾɐ/|Nós cruzamos a fronteira para a França.|fronteira
+chapter|o capítulo|/kaˈpitulu/|Leiam o capítulo três de lição de casa.|capítulo
+concert|o show|/ˈʃow/|Nós fomos a um show ontem à noite.|show
+design|o design|/dʒiˈzajn/|Eu gosto do design desta cadeira.|design
+election|a eleição|/eleiˈsɐ̃w̃/|A eleição é no mês que vem.|eleição

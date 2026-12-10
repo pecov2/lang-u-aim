@@ -31,8 +31,10 @@ def isletter(ch):
 
 def found(form, ex, cjk):
     """クイズと同じ考え方: 前後が文字でないところに form がある(大文字小文字は無視)。"""
+    if form not in ex:  # make_words.py と同じく、大文字小文字もそのまま入っていること
+        return False
     if cjk:
-        return form in ex
+        return True
     lf, le = form.lower(), ex.lower()
     i = le.find(lf)
     while i >= 0:
@@ -149,6 +151,7 @@ def main():
     for l in LANGS:
         with open(os.path.join(SRC, f"{l}.txt"), "a", encoding="utf-8") as fo:
             fo.write("\n".join(out[l]) + "\n")
+    for l in LANGS:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "make_words.py"), l, os.path.join(SRC, f"{l}.txt")], check=True)
     print("追加しました")
     return 0
