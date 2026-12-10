@@ -52,7 +52,7 @@ n	highway
 n	neighborhood
 n	downtown
 n	suburb
-n	avenue
+n	garden hose
 n	cinema
 n	gallery
 n	church
@@ -306,7 +306,7 @@ a	specific
 a	steady
 a	stupid
 a	sudden
-a	sufficient
+n	bike lane
 a	super
 a	chubby
 a	tender
@@ -435,7 +435,7 @@ n	anniversary
 n	anxiety
 n	apology
 n	appetite
-n	application
+n	leaf blower
 n	appointment
 n	argument
 n	army
@@ -490,7 +490,7 @@ n	complaint
 n	concept
 n	concert
 n	confidence
-n	conflict
+n	corn field
 n	connection
 n	consequence
 n	contact
@@ -543,7 +543,7 @@ n	drama
 n	edge
 n	edition
 n	education
-n	effect
+n	rice field
 n	efficiency
 n	election
 n	element
@@ -564,7 +564,7 @@ n	exhibition
 n	existence
 n	expansion
 n	expectation
-n	expense
+n	wheat field
 n	expert
 n	explanation
 n	explosion
@@ -584,7 +584,7 @@ n	fee
 n	fiction
 n	figure
 n	file
-n	finance
+n	cherry blossom
 n	firm
 n	flavor
 n	focus
@@ -695,7 +695,7 @@ n	limit
 n	link
 n	literature
 n	loan
-n	location
+n	snowball
 n	logic
 n	loss
 n	loyalty
@@ -761,7 +761,7 @@ n	outfit
 n	outline
 n	output
 n	owner
-n	pace
+n	snow angel
 n	life jacket
 n	panel
 n	panic
@@ -788,7 +788,7 @@ n	phenomenon
 n	philosophy
 n	phrase
 n	physics
-n	pioneer
+n	sled dog
 n	pitch
 n	pity
 n	pleasure
@@ -831,7 +831,7 @@ n	profession
 n	professional
 n	profile
 n	progress
-n	proof
+n	ski lift
 n	property
 n	proportion
 n	proposal
@@ -853,7 +853,7 @@ n	ratio
 n	reaction
 n	reality
 n	recognition
-n	recommendation
+n	ski pole
 n	recovery
 n	reduction
 n	reference
@@ -878,7 +878,7 @@ n	revenue
 n	revolution
 n	rhythm
 n	rival
-n	role
+n	green bean
 n	romance
 n	route
 n	routine
@@ -925,7 +925,7 @@ n	site
 n	situation
 n	slogan
 n	slope
-n	society
+n	rowboat
 n	software
 n	soil
 n	solution
@@ -952,7 +952,7 @@ n	strength
 n	stress
 n	stripe
 n	stroke
-n	structure
+n	beach towel
 n	studio
 n	style
 n	subject
@@ -981,7 +981,7 @@ n	hand towel
 n	territory
 n	textbook
 n	theme
-n	therapy
+n	flip-flops
 n	thief
 n	thought
 n	thread
@@ -1015,7 +1015,7 @@ n	vacation
 n	variety
 n	vehicle
 n	version
-n	vessel
+n	swim cap
 n	virtue
 n	virus
 n	vision
@@ -1044,7 +1044,7 @@ v	accumulate
 v	accuse
 v	acknowledge
 v	acquire
-v	adjust
+n	safety goggles
 v	adopt
 v	advertise
 v	advocate
@@ -1062,7 +1062,7 @@ v	appoint
 v	appreciate
 v	approach
 v	approve
-v	arise
+n	paint roller
 v	arrest
 v	ascend
 v	assemble
@@ -1094,7 +1094,7 @@ v	cling
 v	coincide
 v	collaborate
 n	fire hydrant
-v	combine
+n	spray can
 v	command
 v	commit
 v	communicate
@@ -1116,7 +1116,7 @@ n	boarding pass
 v	confine
 v	confirm
 v	conform
-v	confront
+n	garage door
 v	conquer
 v	consent
 v	conserve
@@ -1131,7 +1131,7 @@ v	contradict
 v	contribute
 v	convert
 v	convey
-v	convince
+n	fence post
 v	cooperate
 v	coordinate
 v	cope
@@ -1145,7 +1145,7 @@ v	dare
 v	deceive
 v	declare
 n	tool belt
-v	dedicate
+n	washing line
 v	define
 v	delete
 v	demonstrate
@@ -1176,7 +1176,7 @@ v	dispute
 v	distinguish
 v	distort
 v	distract
-v	distribute
+n	measuring cup
 v	disturb
 v	donate
 v	download
@@ -1190,7 +1190,7 @@ v	embarrass
 v	embrace
 v	emerge
 n	glue stick
-v	employ
+n	egg timer
 v	enable
 v	enclose
 v	encounter
@@ -1216,7 +1216,7 @@ v	exclude
 v	excuse
 v	execute
 n	picture book
-v	exhibit
+n	oven mitt
 v	expel
 v	explode
 v	exploit
@@ -1245,7 +1245,7 @@ v	halt
 v	hesitate
 n	comic book
 v	illuminate
-v	illustrate
+n	dish rack
 v	imitate
 v	immigrate
 v	implement
@@ -1267,7 +1267,7 @@ v	innovate
 v	inquire
 v	insert
 v	insist
-v	inspect
+n	iced tea
 v	inspire
 v	install
 v	instruct
@@ -1281,7 +1281,7 @@ v	interpret
 v	intervene
 v	invest
 n	phone case
-v	irritate
+n	soda
 v	isolate
 v	justify
 v	leap
@@ -1293,8 +1293,8 @@ v	maximize
 v	mediate
 v	meditate
 v	merge
-v	minimize
-v	mislead
+n	cotton swab
+n	mustard
 v	modify
 v	monitor
 v	motivate
@@ -1305,7 +1305,7 @@ v	negotiate
 v	neglect
 v	nominate
 v	nurture
-v	obtain
+n	eye drops
 v	occupy
 v	occur
 v	offend
@@ -1317,9 +1317,9 @@ v	originate
 v	overcome
 v	overflow
 v	overhear
-v	overlook
+n	baby bottle
 v	oversee
-v	overtake
+n	mayonnaise
 v	owe
 v	participate
 v	pause
@@ -1339,8 +1339,8 @@ v	proceed
 v	prohibit
 v	prolong
 v	promote
-v	prompt
-v	propose
+n	sippy cup
+n	vinegar
 v	prosper
 v	provoke
 v	publish
@@ -1368,9 +1368,9 @@ v	register
 v	regulate
 v	rehearse
 v	reinforce
-v	reject
+n	ice cream truck
 v	rejoice
-v	relate
+n	soy sauce
 v	relieve
 v	relocate
 v	renew
@@ -1379,8 +1379,8 @@ v	repay
 v	repel
 v	represent
 v	reproduce
-v	resemble
-v	reserve
+n	food truck
+n	bell pepper
 v	reside
 v	resign
 v	resist
@@ -1395,7 +1395,7 @@ v	retire
 v	retreat
 v	retrieve
 v	reunite
-v	revise
+n	cement mixer
 v	revive
 v	revolve
 v	roam
@@ -1435,7 +1435,7 @@ v	summon
 v	supervise
 v	suppress
 v	surpass
-v	surrender
+n	street sign
 v	suspend
 v	sustain
 v	swap
@@ -1448,7 +1448,7 @@ v	testify
 v	thrive
 v	tighten
 v	tolerate
-v	transform
+n	bus shelter
 v	transmit
 v	transplant
 v	tremble
@@ -1506,7 +1506,7 @@ a	authentic
 a	automatic
 a	available
 a	awkward
-a	bare
+n	parking meter
 a	beneficial
 a	biological
 a	bleak
@@ -1523,7 +1523,7 @@ a	charming
 a	chemical
 a	chief
 a	chronic
-a	civil
+n	gas pump
 a	classic
 a	classical
 a	coherent
@@ -1548,7 +1548,7 @@ a	conservative
 a	considerable
 a	consistent
 a	constant
-a	constructive
+n	car wash
 a	contemporary
 a	continuous
 a	controversial
@@ -1569,7 +1569,7 @@ a	customary
 a	decent
 a	decisive
 a	deliberate
-a	delicate
+n	toll gate
 a	democratic
 a	dependent
 a	desperate
@@ -1583,7 +1583,7 @@ a	disastrous
 a	distinct
 a	distinguished
 a	diverse
-a	domestic
+n	fishing boat
 a	dominant
 a	dramatic
 a	dreadful
@@ -1658,7 +1658,7 @@ a	greedy
 a	gross
 a	handy
 a	harmful
-a	harsh
+n	dog bowl
 a	hasty
 a	hazardous
 a	hectic
@@ -1702,7 +1702,7 @@ a	initial
 a	injured
 a	inner
 a	innovative
-a	insecure
+n	litter box
 a	inspiring
 a	instant
 a	intellectual
@@ -1722,7 +1722,7 @@ a	irrelevant
 a	irresistible
 a	isolated
 a	joyful
-a	junior
+n	hamster wheel
 a	keen
 a	lasting
 a	legal
@@ -1736,7 +1736,7 @@ a	literal
 a	literary
 a	lively
 a	logical
-a	luxurious
+n	bird cage
 a	magnetic
 a	magnificent
 a	major
@@ -1904,7 +1904,7 @@ a	spacious
 a	spectacular
 a	spiritual
 a	spontaneous
-a	stable
+n	lily pad
 a	static
 a	stingy
 a	straightforward
@@ -1950,7 +1950,7 @@ a	tremendous
 a	trivial
 a	troublesome
 a	trustworthy
-a	truthful
+n	pine tree
 a	unanimous
 a	unbearable
 a	uncertain
@@ -1979,7 +1979,7 @@ a	variable
 a	verbal
 a	versatile
 a	viable
-a	vibrant
+n	oak tree
 a	vigorous
 a	virtual
 a	visual
@@ -2099,7 +2099,7 @@ d	urgently
 d	virtually
 d	visibly
 d	widely
-d	willingly
+n	maple leaf
 n	actress
 n	architect
 n	athlete
@@ -2263,7 +2263,7 @@ n	sieve
 n	skewer
 n	speedometer
 n	spotlight
-n	stepladder
+n	lunch tray
 n	stopwatch
 n	stretcher
 n	string
@@ -2411,7 +2411,7 @@ n	postcard
 n	mail
 n	telephone
 n	planner
-n	agenda
+n	bulletin board
 n	memo
 n	highlighter
 n	folder
@@ -2438,7 +2438,7 @@ n	platter
 n	can
 n	packet
 n	birthday card
-n	dusk
+n	test tube
 n	midnight
 n	daylight
 n	darkness

@@ -3698,3 +3698,103 @@ found|설립하다|seollipada|그 학교는 1900년에 설립되었어요.|설�
 comic book|만화책|manhwachaek|그는 매일 밤 만화책을 읽어요.|만화책을
 insist|고집하다|gojipada|그녀는 점심값을 내겠다고 고집했어요.|고집했어요
 phone case|휴대폰 케이스|hyudaepon keiseu|고양이 무늬 휴대폰 케이스를 새로 샀어요.|휴대폰 케이스를
+cotton swab|면봉|myeonbong|면봉으로 귀를 닦아.|면봉으로
+eye drops|안약|anyak|양쪽 눈에 안약을 두 방울씩 넣어.|안약을
+baby bottle|젖병|jeotbyeong|아기가 젖병으로 우유를 마셔요.|젖병으로
+sippy cup|빨대컵|ppaldaekeop|동생은 빨대컵으로 주스를 마셔요.|빨대컵으로
+recite|암송하다|amsonghada|그녀는 반 친구들 앞에서 시를 암송했어요.|암송했어요
+ice cream truck|아이스크림 트럭|aiseukeurim teureok|아이들이 아이스크림 트럭으로 달려갔어요.|아이스크림 트럭으로
+food truck|푸드 트럭|pudeu teureok|푸드 트럭에서 타코를 샀어요.|푸드 트럭에서
+cement mixer|레미콘|remikon|공사장에서 레미콘이 일하고 있어요.|레미콘이
+shuffle|카드를 섞다|kadeureul seokda|게임 전에 카드를 섞어.|카드를 섞어
+starve|굶주리다|gumjurida|물고기가 굶주리지 않게 먹이를 줘.|굶주리지
+street sign|도로 표지판|doro pyojipan|도로 표지판에 메이플 길이라고 쓰여 있어요.|도로 표지판에
+bus shelter|버스 정류장 쉼터|beoseu jeongnyujang swimteo|비를 피해 버스 정류장 쉼터에서 기다렸어요.|버스 정류장 쉼터에서
+bike lane|자전거 도로|jajeongeo doro|자전거는 자전거 도로로 타.|자전거 도로로
+alert|경계하는|gyeonggyehaneun|경비견은 밤새 경계했어요.|경계했어요
+parking meter|주차 요금기|jucha yogeumgi|주차 요금기에 동전을 넣어.|주차 요금기에
+gas pump|주유기|juyugi|아빠가 주유기에서 기름을 넣었어요.|주유기에서
+car wash|세차장|sechajang|세차장에 다녀온 뒤 우리 차가 깨끗해요.|세차장에
+toll gate|톨게이트|tolgeiteu|고속도로 톨게이트에서 멈췄어요.|톨게이트에서
+fishing boat|어선|eoseon|어선이 물고기를 가득 싣고 돌아왔어요.|어선이
+emotional|감정적인|gamjeongjeogin|그녀는 결혼식에서 감정이 북받쳤어요.|감정이 북받쳤어요
+flexible|유연한|yuyeonhan|체조 선수들은 몸이 아주 유연해요.|유연해요
+dog bowl|개 밥그릇|gae bapgeureut|개 밥그릇에 물을 채워.|개 밥그릇에
+imaginary|상상 속의|sangsang sogui|여동생에게는 상상 속의 친구가 있어요.|상상 속의
+litter box|고양이 화장실|goyangi hwajangsil|고양이 화장실을 매일 청소해.|고양이 화장실을
+hamster wheel|쳇바퀴|chetbakwi|햄스터는 밤새 쳇바퀴에서 달려요.|쳇바퀴에서
+bird cage|새장|saejang|앵무새가 새장 안에 앉아 있어요.|새장
+memorable|기억에 남는|gieoge namneun|바다 여행은 기억에 남았어요.|기억에 남았어요
+numerous|수많은|sumaneun|하늘에는 수많은 별이 있어요.|수많은
+permanent|영구적인|yeonggujeogin|이 마커는 지워지지 않는 영구용이에요.|영구용이에요
+profitable|수익성 있는|suikseong inneun|레모네이드 가판대는 수익이 좋았어요.|수익이 좋았어요
+repetitive|반복적인|banbokjeogin|이 노래는 아주 반복적이에요.|반복적이에요
+sentimental|감상적인 (추억이 깃든)|chueogi gitdeun|이 낡은 곰 인형은 추억이 깃든 물건이에요.|추억이 깃든
+lily pad|연잎|yeonip|개구리가 연잎 위에 앉아 있어요.|연잎
+pine tree|소나무|sonamu|공원에 키 큰 소나무가 있어요.|소나무가
+oak tree|참나무|chamnamu|다람쥐가 참나무에 살아요.|참나무에
+maple leaf|단풍잎|danpungip|빨간 단풍잎이 땅에 떨어졌어요.|단풍잎이
+garden hose|정원 호스|jeongwon hoseu|정원 호스로 꽃에 물을 줘.|정원 호스로
+access|이용 권한|iyong gwonhan|모든 학생은 도서관을 이용할 수 있어요.|이용할 수 있어요
+leaf blower|낙엽 송풍기|nagyeop songpunggi|그는 낙엽 송풍기로 길을 치웠어요.|낙엽 송풍기로
+block|블록 (구획)|beullok|도서관은 두 블록 떨어져 있어요.|블록
+corn field|옥수수밭|oksusubat|우리는 옥수수밭에서 길을 잃었어요.|옥수수밭에서
+criticism|비판|bipan|그는 비판받는 걸 싫어해요.|비판받는
+deposit|보증금|bojeunggeum|방 보증금을 냈어요.|보증금을
+rice field|논|non|농부가 논에 모를 심고 있어요.|논에
+wheat field|밀밭|milbat|밀밭은 여름에 금빛이 돼요.|밀밭은
+cherry blossom|벚꽃|beotkkot|벚꽃이 활짝 피었어요.|벚꽃이
+gap|틈|teum|고양이가 담장 틈으로 빠져나갔어요.|틈으로
+guilt|죄책감|joechaekgam|그는 엄마에게 거짓말을 하고 죄책감을 느꼈어요.|죄책감을
+illusion|착시|chaksi|두 선이 달라 보이지만 착시예요.|착시예요
+intelligence|지능|jineung|돌고래는 지능이 높기로 유명해요.|지능이
+launch|발사하다|balsahada|내일 로켓을 발사해요.|발사해요
+snowball|눈덩이|nundeongi|그가 나에게 눈덩이를 던졌어요.|눈덩이를
+minimum|최소|choeso|최소 세 명의 선수가 필요해요.|최소
+nursery|어린이집|eorinijip|남동생은 어린이집에 다녀요.|어린이집에
+snow angel|눈 천사|nun cheonsa|그녀는 마당에서 눈 천사를 만들었어요.|눈 천사를
+sled dog|썰매 개|sseolmae gae|썰매 개들이 우리를 눈 위로 끌어 줬어요.|썰매 개들이
+poverty|가난|ganan|많은 가족이 가난 속에 살아요.|가난
+ski lift|스키 리프트|seuki ripeuteu|스키 리프트를 타고 정상까지 갔어요.|스키 리프트를
+ski pole|스키 폴|seuki pol|눈 속에 스키 폴을 떨어뜨렸어요.|스키 폴을
+green bean|그린빈|geurinbin|저녁에 그린빈을 먹었어요.|그린빈을
+sense|감각|gamgak|개는 후각이 예민해요.|후각이
+rowboat|노 젓는 배|no jeonneun bae|노 젓는 배를 타고 연못을 건넜어요.|노 젓는 배를
+beach towel|비치 타월|bichi tawol|햇볕 아래 비치 타월 위에 누웠어요.|비치 타월
+flip-flops|조리|jori|해변에서는 조리를 신어요.|조리를
+swim cap|수영모|suyeongmo|수영하기 전에 수영모를 써.|수영모를
+bodyguard|경호원|gyeonghowon|그 가수에게는 덩치 큰 경호원이 있어요.|경호원이
+operator|운전 기사 (조작자)|jojakja|크레인 조작자가 철골을 들어 올렸어요.|조작자가
+vendor|노점상|nojeomsang|노점상이 핫도그를 팔아요.|노점상이
+bumper|범퍼|beompeo|차 범퍼가 찌그러졌어요.|범퍼가
+cockpit|조종석|jojongseok|조종사는 조종석에 앉아요.|조종석에
+foil|쿠킹 포일|kuking poil|샌드위치를 쿠킹 포일로 싸.|쿠킹 포일로
+mailbag|우편 가방|upyeon gabang|집배원은 무거운 우편 가방을 메고 있어요.|우편 가방을
+propeller|프로펠러|peuropelleo|비행기 프로펠러가 돌기 시작했어요.|프로펠러가
+lunch tray|식판|sikpan|식판을 식탁으로 가져가.|식판을
+bulletin board|게시판|gesipan|우리 그림이 게시판에 붙어 있어요.|게시판에
+test tube|시험관|siheomgwan|시험관 속 액체가 파랗게 변했어요.|시험관
+equator|적도|jeokdo|적도 근처는 더워요.|적도
+safety goggles|보안경|boangyeong|실험실에서는 보안경을 써.|보안경을
+paint roller|페인트 롤러|peinteu rolleo|아빠가 롤러로 벽을 칠했어요.|롤러로
+bond|유대|yudae|자매 사이에는 강한 유대가 있어요.|유대가
+spray can|스프레이 캔|seupeurei kaen|쓰기 전에 스프레이 캔을 흔들어.|스프레이 캔을
+garage door|차고 문|chago mun|차고 문이 천천히 열렸어요.|차고 문이
+fence post|울타리 기둥|ultari gidung|새가 울타리 기둥에 앉아 있어요.|울타리 기둥에
+washing line|빨래 줄|ppallae jul|양말을 빨래 줄에 걸어.|빨래 줄에
+diagnose|진단하다|jindanhada|의사가 감기라고 진단했어요.|진단했어요
+measuring cup|계량컵|gyeryangkeop|우유는 계량컵으로 재.|계량컵으로
+egg timer|모래시계 타이머|moraesigye taimeo|모래시계 타이머를 뒤집어.|모래시계 타이머를
+envy|부러워하다|bureowohada|너의 긴 방학이 부러워.|부러워
+oven mitt|오븐 장갑|obeun janggap|뜨거운 판을 잡을 땐 오븐 장갑을 껴.|오븐 장갑을
+frustrate|좌절시키다|jwajeolsikida|어려운 퍼즐 때문에 그는 짜증이 났어요.|짜증이 났어요
+dish rack|식기 건조대|sikgi geonjodae|깨끗한 접시를 식기 건조대에 넣어.|식기 건조대에
+iced tea|아이스티|aiseuti|아이스티 한 잔 주세요.|아이스티
+soda|탄산음료|tansaneumnyo|탄산음료를 많이 마시면 이에 나빠요.|탄산음료를
+mustard|머스터드|meoseuteodeu|핫도그에 머스터드를 뿌려.|머스터드를
+occupy|차지하다|chajihada|큰 소파가 방의 절반을 차지해요.|차지해요
+mayonnaise|마요네즈|mayonejeu|달걀을 마요네즈와 섞어.|마요네즈와
+vinegar|식초|sikcho|샐러드에 식초를 조금 넣어.|식초를
+reclaim|되찾다|doechatda|카운터에서 가방을 되찾을 수 있어요.|되찾을
+soy sauce|간장|ganjang|초밥을 간장에 찍어.|간장에
+bell pepper|파프리카|papeurika|샐러드에 빨간 파프리카를 넣었어요.|파프리카를

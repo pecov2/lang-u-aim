@@ -3698,3 +3698,103 @@ found|fonder|/fɔ̃.de/|L'école a été fondée en 1900.|fondée
 comic book|la bande dessinée|/bɑ̃d de.si.ne/|Il lit une bande dessinée tous les soirs.|bande dessinée
 insist|insister|/ɛ̃.sis.te/|Elle a insisté pour payer le déjeuner.|insisté
 phone case|la coque de téléphone|/kɔk də te.le.fɔn/|J'ai acheté une nouvelle coque de téléphone avec des chats.|coque de téléphone
+cotton swab|le coton-tige|/kɔ.tɔ̃.tiʒ/|Nettoie tes oreilles avec un coton-tige.|coton-tige
+eye drops|le collyre|/kɔ.liʁ/|Mets deux gouttes de collyre dans chaque œil.|collyre
+baby bottle|le biberon|/bi.bʁɔ̃/|Le bébé boit son lait au biberon.|biberon
+sippy cup|le gobelet à bec|/ɡɔ.blɛ a bɛk/|Mon petit frère boit du jus dans un gobelet à bec.|gobelet à bec
+recite|réciter|/ʁe.si.te/|Elle a récité un poème devant la classe.|récité
+ice cream truck|le camion de glaces|/ka.mjɔ̃ də ɡlas/|Les enfants ont couru vers le camion de glaces.|camion de glaces
+food truck|le food truck|/fud tʁœk/|Nous avons acheté des tacos dans un food truck.|food truck
+cement mixer|la bétonnière|/be.tɔ.njɛʁ/|Une bétonnière travaille sur le chantier.|bétonnière
+shuffle|battre (les cartes)|/batʁ/|Bats les cartes avant la partie.|Bats
+starve|crever de faim|/kʁə.ve də fɛ̃/|Nourris les poissons pour qu'ils ne crèvent pas de faim.|crèvent pas de faim
+street sign|la plaque de rue|/plak də ʁy/|La plaque de rue indique rue des Érables.|plaque de rue
+bus shelter|l'abribus|/a.bʁi.bys/|Nous avons attendu sous l'abribus à l'abri de la pluie.|abribus
+bike lane|la piste cyclable|/pist si.klabl/|Roule à vélo sur la piste cyclable.|piste cyclable
+alert|vigilant|/vi.ʒi.lɑ̃/|Le chien de garde est resté vigilant toute la nuit.|vigilant
+parking meter|le parcmètre|/paʁk.mɛtʁ/|Mets une pièce dans le parcmètre.|parcmètre
+gas pump|la pompe à essence|/pɔ̃p a e.sɑ̃s/|Papa a fait le plein à la pompe à essence.|pompe à essence
+car wash|la station de lavage|/sta.sjɔ̃ də la.vaʒ/|Notre voiture est propre après la station de lavage.|station de lavage
+toll gate|le péage|/pe.aʒ/|Nous nous sommes arrêtés au péage de l'autoroute.|péage
+fishing boat|le bateau de pêche|/ba.to də pɛʃ/|Un bateau de pêche est rentré avec beaucoup de poissons.|bateau de pêche
+emotional|ému|/e.my/|Elle a été très émue au mariage.|émue
+flexible|souple|/supl/|Les gymnastes sont très souples.|souples
+dog bowl|la gamelle du chien|/ɡa.mɛl dy ʃjɛ̃/|Remplis d'eau la gamelle du chien.|gamelle
+imaginary|imaginaire|/i.ma.ʒi.nɛʁ/|Ma petite sœur a un ami imaginaire.|imaginaire
+litter box|la litière|/li.tjɛʁ/|Nettoie la litière du chat tous les jours.|litière
+hamster wheel|la roue de hamster|/ʁu də am.stɛʁ/|Le hamster court dans sa roue toute la nuit.|roue
+bird cage|la cage à oiseaux|/kaʒ a wa.zo/|Le perroquet est dans sa cage à oiseaux.|cage à oiseaux
+memorable|mémorable|/me.mɔ.ʁabl/|Notre voyage à la mer a été mémorable.|mémorable
+numerous|nombreux|/nɔ̃.bʁø/|Il y a de nombreuses étoiles dans le ciel.|nombreuses
+permanent|permanent|/pɛʁ.ma.nɑ̃/|Ce marqueur est permanent.|permanent
+profitable|rentable|/ʁɑ̃.tabl/|Le stand de limonade a été très rentable.|rentable
+repetitive|répétitif|/ʁe.pe.ti.tif/|Cette chanson est très répétitive.|répétitive
+sentimental|sentimental|/sɑ̃.ti.mɑ̃.tal/|Ce vieil ours en peluche a une valeur sentimentale.|sentimentale
+lily pad|la feuille de nénuphar|/fœj də ne.ny.faʁ/|Une grenouille est assise sur une feuille de nénuphar.|feuille de nénuphar
+pine tree|le pin|/pɛ̃/|Il y a un grand pin dans le parc.|pin
+oak tree|le chêne|/ʃɛn/|Un écureuil vit dans le chêne.|chêne
+maple leaf|la feuille d'érable|/fœj de.ʁabl/|Une feuille d'érable rouge est tombée par terre.|feuille d'érable
+garden hose|le tuyau de jardin|/tɥi.jo də ʒaʁ.dɛ̃/|Arrose les fleurs avec le tuyau de jardin.|tuyau de jardin
+access|l'accès|/ak.sɛ/|Tous les élèves ont accès à la bibliothèque.|accès
+leaf blower|le souffleur de feuilles|/su.flœʁ də fœj/|Il a nettoyé l'allée avec un souffleur de feuilles.|souffleur de feuilles
+block|le pâté de maisons|/pɑ.te də mɛ.zɔ̃/|La bibliothèque est à deux pâtés de maisons.|pâtés de maisons
+corn field|le champ de maïs|/ʃɑ̃ də ma.is/|Nous nous sommes perdus dans un champ de maïs.|champ de maïs
+criticism|la critique|/kʁi.tik/|Il n'aime pas les critiques.|critiques
+deposit|la caution|/ko.sjɔ̃/|Nous avons payé la caution pour la chambre.|caution
+rice field|la rizière|/ʁi.zjɛʁ/|Le paysan plante la rizière.|rizière
+wheat field|le champ de blé|/ʃɑ̃ də ble/|Le champ de blé devient doré en été.|champ de blé
+cherry blossom|la fleur de cerisier|/flœʁ də sə.ʁi.zje/|Les fleurs de cerisier sont épanouies.|fleurs de cerisier
+gap|l'interstice (le trou)|/ɛ̃.tɛʁ.stis/|Le chat s'est glissé par un interstice de la clôture.|interstice
+guilt|la culpabilité|/kyl.pa.bi.li.te/|Il a ressenti de la culpabilité après avoir menti à sa mère.|culpabilité
+illusion|l'illusion|/i.ly.zjɔ̃/|Les deux lignes semblent différentes, mais c'est une illusion.|illusion
+intelligence|l'intelligence|/ɛ̃.te.li.ʒɑ̃s/|Les dauphins sont connus pour leur intelligence.|intelligence
+launch|faire décoller|/fɛʁ de.kɔ.le/|Ils vont faire décoller la fusée demain.|faire décoller
+snowball|la boule de neige|/bul də nɛʒ/|Il m'a lancé une boule de neige.|boule de neige
+minimum|le minimum|/mi.ni.mɔm/|Il faut un minimum de trois joueurs.|minimum
+nursery|la crèche|/kʁɛʃ/|Mon petit frère va à la crèche.|crèche
+snow angel|l'ange de neige|/ɑ̃ʒ də nɛʒ/|Elle a fait un ange de neige dans le jardin.|ange de neige
+sled dog|le chien de traîneau|/ʃjɛ̃ də tʁɛ.no/|Les chiens de traîneau nous ont tirés sur la neige.|chiens de traîneau
+poverty|la pauvreté|/pov.ʁə.te/|Beaucoup de familles vivent dans la pauvreté.|pauvreté
+ski lift|le télésiège|/te.le.sjɛʒ/|Nous avons pris le télésiège jusqu'au sommet.|télésiège
+ski pole|le bâton de ski|/bɑ.tɔ̃ də ski/|J'ai fait tomber mon bâton de ski dans la neige.|bâton de ski
+green bean|le haricot vert|/a.ʁi.ko vɛʁ/|Nous avons mangé des haricots verts au dîner.|haricots verts
+sense|le sens|/sɑ̃s/|Les chiens ont un bon sens de l'odorat.|sens
+rowboat|la barque à rames|/baʁk a ʁam/|Nous avons traversé l'étang en barque à rames.|barque à rames
+beach towel|la serviette de plage|/sɛʁ.vjɛt də plaʒ/|Je me suis allongé au soleil sur ma serviette de plage.|serviette de plage
+flip-flops|les tongs|/tɔ̃ɡ/|Je porte des tongs à la plage.|tongs
+swim cap|le bonnet de bain|/bɔ.nɛ də bɛ̃/|Mets ton bonnet de bain avant de nager.|bonnet de bain
+bodyguard|le garde du corps|/ɡaʁd dy kɔʁ/|Le chanteur a un grand garde du corps.|garde du corps
+operator|l'opérateur|/ɔ.pe.ʁa.tœʁ/|L'opérateur de la grue a soulevé la poutre.|opérateur
+vendor|le marchand ambulant|/maʁ.ʃɑ̃ ɑ̃.by.lɑ̃/|Un marchand ambulant vend des hot-dogs.|marchand ambulant
+bumper|le pare-chocs|/paʁ.ʃɔk/|Le pare-chocs de la voiture est cabossé.|pare-chocs
+cockpit|le cockpit|/kɔk.pit/|Le pilote est assis dans le cockpit.|cockpit
+foil|le papier aluminium|/pa.pje a.ly.mi.njɔm/|Enveloppe le sandwich dans du papier aluminium.|papier aluminium
+mailbag|la sacoche de facteur|/sa.kɔʃ də fak.tœʁ/|Le facteur porte une lourde sacoche de facteur.|sacoche de facteur
+propeller|l'hélice|/e.lis/|L'hélice de l'avion a commencé à tourner.|hélice
+lunch tray|le plateau-repas|/pla.to ʁə.pa/|Porte ton plateau-repas à la table.|plateau-repas
+bulletin board|le tableau d'affichage|/ta.blo da.fi.ʃaʒ/|Nos dessins sont sur le tableau d'affichage.|tableau d'affichage
+test tube|l'éprouvette|/e.pʁu.vɛt/|Le liquide dans l'éprouvette est devenu bleu.|éprouvette
+equator|l'équateur|/e.kwa.tœʁ/|Il fait chaud près de l'équateur.|équateur
+safety goggles|les lunettes de protection|/ly.nɛt də pʁɔ.tɛk.sjɔ̃/|Mets des lunettes de protection au labo.|lunettes de protection
+paint roller|le rouleau à peinture|/ʁu.lo a pɛ̃.tyʁ/|Papa a peint le mur au rouleau à peinture.|rouleau à peinture
+bond|le lien|/ljɛ̃/|Il y a un lien fort entre les sœurs.|lien
+spray can|la bombe de peinture|/bɔ̃b də pɛ̃.tyʁ/|Secoue la bombe de peinture avant de l'utiliser.|bombe de peinture
+garage door|la porte de garage|/pɔʁt də ɡa.ʁaʒ/|La porte de garage s'est ouverte lentement.|porte de garage
+fence post|le piquet de clôture|/pi.kɛ də klo.tyʁ/|Un oiseau est posé sur le piquet de clôture.|piquet de clôture
+washing line|le fil à linge|/fil a lɛ̃ʒ/|Accroche les chaussettes sur le fil à linge.|fil à linge
+diagnose|diagnostiquer|/dja.ɡnɔs.ti.ke/|Le médecin a diagnostiqué un rhume.|diagnostiqué
+measuring cup|le verre doseur|/vɛʁ do.zœʁ/|Utilise un verre doseur pour le lait.|verre doseur
+egg timer|le minuteur à œufs|/mi.ny.tœʁ a ø/|Retourne le minuteur à œufs.|minuteur à œufs
+envy|envier|/ɑ̃.vje/|J'envie tes longues vacances.|envie
+oven mitt|le gant de cuisine|/ɡɑ̃ də kɥi.zin/|Utilise un gant de cuisine pour tenir le plat chaud.|gant de cuisine
+frustrate|frustrer|/fʁys.tʁe/|Le puzzle difficile l'a frustré.|frustré
+dish rack|l'égouttoir|/e.ɡu.twaʁ/|Mets les assiettes propres dans l'égouttoir.|égouttoir
+iced tea|le thé glacé|/te ɡla.se/|Je voudrais un verre de thé glacé.|thé glacé
+soda|le soda|/sɔ.da/|Trop de soda, c'est mauvais pour les dents.|soda
+mustard|la moutarde|/mu.taʁd/|Mets de la moutarde sur ton hot-dog.|moutarde
+occupy|occuper|/ɔ.ky.pe/|Le grand canapé occupe la moitié de la pièce.|occupe
+mayonnaise|la mayonnaise|/ma.jɔ.nɛz/|Mélange les œufs avec de la mayonnaise.|mayonnaise
+vinegar|le vinaigre|/vi.nɛɡʁ/|Ajoute un peu de vinaigre à la salade.|vinaigre
+reclaim|récupérer|/ʁe.ky.pe.ʁe/|Tu peux récupérer ton sac au comptoir.|récupérer
+soy sauce|la sauce soja|/sos sɔ.ʒa/|Trempe le sushi dans la sauce soja.|sauce soja
+bell pepper|le poivron|/pwa.vʁɔ̃/|J'ai mis un poivron rouge dans la salade.|poivron

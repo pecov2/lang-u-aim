@@ -3698,3 +3698,103 @@ found|创办|chuàngbàn|那所学校创办于1900年。|创办
 comic book|漫画书|mànhuà shū|他每天晚上看漫画书。|漫画书
 insist|坚持|jiānchí|她坚持要付午饭钱。|坚持
 phone case|手机壳|shǒujīké|我买了一个有猫图案的新手机壳。|手机壳
+cotton swab|棉签|miánqiān|用棉签清理耳朵。|棉签
+eye drops|眼药水|yǎnyàoshuǐ|每只眼睛滴两滴眼药水。|眼药水
+baby bottle|奶瓶|nǎipíng|宝宝用奶瓶喝奶。|奶瓶
+sippy cup|学饮杯|xuéyǐnbēi|弟弟用学饮杯喝果汁。|学饮杯
+recite|背诵|bèisòng|她在全班面前背诵了一首诗。|背诵
+ice cream truck|冰淇淋车|bīngqílín chē|孩子们跑向冰淇淋车。|冰淇淋车
+food truck|餐车|cānchē|我们在餐车买了塔可。|餐车
+cement mixer|水泥搅拌车|shuǐní jiǎobànchē|工地上有一辆水泥搅拌车在工作。|水泥搅拌车
+shuffle|洗牌|xǐpái|游戏前先洗牌。|洗牌
+starve|挨饿|ái'è|喂喂鱼，别让它们挨饿。|挨饿
+street sign|路牌|lùpái|路牌上写着枫树路。|路牌
+bus shelter|公交候车亭|gōngjiāo hòuchētíng|我们在公交候车亭里避雨等车。|公交候车亭
+bike lane|自行车道|zìxíngchē dào|骑自行车要走自行车道。|自行车道
+alert|警觉的|jǐngjué de|看门狗整夜保持警觉。|警觉
+parking meter|停车咪表|tíngchē mībiǎo|往停车咪表里投一枚硬币。|停车咪表
+gas pump|加油机|jiāyóujī|爸爸在加油机前给车加了油。|加油机
+car wash|洗车场|xǐchēchǎng|去过洗车场后我们的车很干净。|洗车场
+toll gate|收费站|shōufèizhàn|我们在高速公路收费站停了下来。|收费站
+fishing boat|渔船|yúchuán|渔船满载着鱼回来了。|渔船
+emotional|情绪激动的|qíngxù jīdòng|她在婚礼上情绪激动。|情绪激动
+flexible|柔软的|róuruǎn de|体操运动员身体很柔软。|柔软
+dog bowl|狗碗|gǒuwǎn|往狗碗里加水。|狗碗
+imaginary|想象中的|xiǎngxiàng zhōng de|妹妹有一个想象中的朋友。|想象中
+litter box|猫砂盆|māoshāpén|每天清理猫砂盆。|猫砂盆
+hamster wheel|仓鼠跑轮|cāngshǔ pǎolún|仓鼠整夜在跑轮上跑。|跑轮
+bird cage|鸟笼|niǎolóng|鹦鹉待在鸟笼里。|鸟笼
+memorable|难忘的|nánwàng de|那次海边旅行令人难忘。|难忘
+numerous|无数的|wúshù de|天空中有无数的星星。|无数
+permanent|永久的|yǒngjiǔ de|这支记号笔是永久性的。|永久
+profitable|赚钱的|zhuànqián de|柠檬水摊很赚钱。|赚钱
+repetitive|重复的|chóngfù de|这首歌非常重复。|重复
+sentimental|有纪念意义的|yǒu jìniàn yìyì de|这只旧泰迪熊很有纪念意义。|有纪念意义
+lily pad|睡莲叶|shuìlián yè|一只青蛙坐在睡莲叶上。|睡莲叶
+pine tree|松树|sōngshù|公园里有一棵高高的松树。|松树
+oak tree|橡树|xiàngshù|一只松鼠住在橡树上。|橡树
+maple leaf|枫叶|fēngyè|一片红枫叶落在地上。|枫叶
+garden hose|浇花水管|jiāohuā shuǐguǎn|用浇花水管给花浇水。|浇花水管
+access|使用权|shǐyòng quán|所有学生都有图书馆的使用权。|使用权
+leaf blower|吹叶机|chuīyèjī|他用吹叶机清理了小路。|吹叶机
+block|街区|jiēqū|图书馆在两个街区外。|街区
+corn field|玉米地|yùmǐ dì|我们在玉米地里迷路了。|玉米地
+criticism|批评|pīpíng|他不喜欢批评。|批评
+deposit|押金|yājīn|我们付了房间的押金。|押金
+rice field|稻田|dàotián|农民在稻田里插秧。|稻田
+wheat field|麦田|màitián|麦田在夏天变成金色。|麦田
+cherry blossom|樱花|yīnghuā|樱花盛开了。|樱花
+gap|缝隙|fèngxì|猫从篱笆的缝隙钻了过去。|缝隙
+guilt|内疚|nèijiù|他对妈妈撒了谎，感到内疚。|内疚
+illusion|错觉|cuòjué|两条线看起来不一样，但那是错觉。|错觉
+intelligence|智力|zhìlì|海豚以智力高而闻名。|智力
+launch|发射|fāshè|明天要发射火箭。|发射
+snowball|雪球|xuěqiú|他朝我扔了一个雪球。|雪球
+minimum|最少|zuìshǎo|最少需要三名选手。|最少
+nursery|托儿所|tuō'érsuǒ|弟弟上托儿所。|托儿所
+snow angel|雪天使|xuě tiānshǐ|她在院子里做了个雪天使。|雪天使
+sled dog|雪橇犬|xuěqiāo quǎn|雪橇犬拉着我们穿过雪地。|雪橇犬
+poverty|贫困|pínkùn|许多家庭生活在贫困中。|贫困
+ski lift|滑雪缆车|huáxuě lǎnchē|我们坐滑雪缆车到了山顶。|滑雪缆车
+ski pole|滑雪杖|huáxuězhàng|我把滑雪杖掉进雪里了。|滑雪杖
+green bean|四季豆|sìjìdòu|我们晚饭吃了四季豆。|四季豆
+sense|感官(嗅觉)|xiùjué|狗的嗅觉很灵敏。|嗅觉
+rowboat|划艇|huátǐng|我们划着划艇过了池塘。|划艇
+beach towel|沙滩巾|shātānjīn|我躺在阳光下的沙滩巾上。|沙滩巾
+flip-flops|人字拖|rénzìtuō|我在海边穿人字拖。|人字拖
+swim cap|泳帽|yǒngmào|游泳前戴上泳帽。|泳帽
+bodyguard|保镖|bǎobiāo|那位歌手有一个高大的保镖。|保镖
+operator|操作员|cāozuòyuán|吊车操作员吊起了钢梁。|操作员
+vendor|小贩|xiǎofàn|一个小贩在卖热狗。|小贩
+bumper|保险杠|bǎoxiǎngàng|汽车的保险杠凹进去了。|保险杠
+cockpit|驾驶舱|jiàshǐcāng|飞行员坐在驾驶舱里。|驾驶舱
+foil|锡纸|xīzhǐ|用锡纸把三明治包起来。|锡纸
+mailbag|邮袋|yóudài|邮递员背着一个沉重的邮袋。|邮袋
+propeller|螺旋桨|luóxuánjiǎng|飞机的螺旋桨开始转动。|螺旋桨
+lunch tray|餐盘|cānpán|把餐盘端到桌子上。|餐盘
+bulletin board|公告栏|gōnggàolán|我们的画贴在公告栏上。|公告栏
+test tube|试管|shìguǎn|试管里的液体变蓝了。|试管
+equator|赤道|chìdào|赤道附近很热。|赤道
+safety goggles|护目镜|hùmùjìng|在实验室要戴护目镜。|护目镜
+paint roller|油漆滚筒|yóuqī gǔntǒng|爸爸用油漆滚筒刷墙。|油漆滚筒
+bond|纽带|niǔdài|姐妹之间有很强的纽带。|纽带
+spray can|喷漆罐|pēnqī guàn|用之前先摇一摇喷漆罐。|喷漆罐
+garage door|车库门|chēkù mén|车库门慢慢打开了。|车库门
+fence post|栅栏桩|zhàlan zhuāng|一只鸟停在栅栏桩上。|栅栏桩
+washing line|晒衣绳|shàiyīshéng|把袜子挂在晒衣绳上。|晒衣绳
+diagnose|诊断|zhěnduàn|医生诊断为感冒。|诊断
+measuring cup|量杯|liángbēi|用量杯量牛奶。|量杯
+egg timer|煮蛋计时器|zhǔdàn jìshíqì|把煮蛋计时器倒过来。|煮蛋计时器
+envy|羡慕|xiànmù|我羡慕你的长假。|羡慕
+oven mitt|隔热手套|gérè shǒutào|拿热烤盘要戴隔热手套。|隔热手套
+frustrate|使沮丧|jǔsàng|那个难解的拼图让他很沮丧。|沮丧
+dish rack|沥水架|lìshuǐjià|把干净的盘子放到沥水架上。|沥水架
+iced tea|冰茶|bīngchá|请给我一杯冰茶。|冰茶
+soda|汽水|qìshuǐ|喝太多汽水对牙齿不好。|汽水
+mustard|芥末酱|jièmojiàng|在热狗上挤点芥末酱。|芥末酱
+occupy|占据|zhànjù|大沙发占据了房间的一半。|占据
+mayonnaise|蛋黄酱|dànhuángjiàng|把鸡蛋和蛋黄酱拌在一起。|蛋黄酱
+vinegar|醋|cù|在沙拉里加点醋。|醋
+reclaim|领回|lǐnghuí|你可以在柜台领回你的包。|领回
+soy sauce|酱油|jiàngyóu|把寿司蘸一下酱油。|酱油
+bell pepper|甜椒|tiánjiāo|我在沙拉里放了红甜椒。|甜椒

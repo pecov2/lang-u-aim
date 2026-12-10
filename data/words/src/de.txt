@@ -3698,3 +3698,103 @@ found|gründen|/ˈɡʁʏndn̩/|Die Schule wurde 1900 gegründet.|gegründet
 comic book|das Comicheft|/ˈkɔmɪkˌhɛft/|Er liest jeden Abend ein Comicheft.|Comicheft
 insist|darauf bestehen|/ˈdaːʁaʊ̯f bəˈʃteːən/|Sie bestand darauf, das Mittagessen zu bezahlen.|bestand darauf
 phone case|die Handyhülle|/ˈhɛndiˌhʏlə/|Ich habe eine neue Handyhülle mit Katzen gekauft.|Handyhülle
+cotton swab|das Wattestäbchen|/ˈvatəˌʃtɛːpçən/|Mach deine Ohren mit einem Wattestäbchen sauber.|Wattestäbchen
+eye drops|die Augentropfen|/ˈaʊ̯ɡn̩ˌtʁɔpfn̩/|Gib zwei Augentropfen in jedes Auge.|Augentropfen
+baby bottle|die Babyflasche|/ˈbeːbiˌflaʃə/|Das Baby trinkt Milch aus der Babyflasche.|Babyflasche
+sippy cup|der Schnabelbecher|/ˈʃnaːbl̩ˌbɛçɐ/|Mein kleiner Bruder trinkt Saft aus dem Schnabelbecher.|Schnabelbecher
+recite|aufsagen|/ˈaʊ̯fˌzaːɡn̩/|Sie hat vor der Klasse ein Gedicht aufgesagt.|aufgesagt
+ice cream truck|der Eiswagen|/ˈaɪ̯sˌvaːɡn̩/|Die Kinder sind zum Eiswagen gerannt.|Eiswagen
+food truck|der Imbisswagen|/ˈɪmbɪsˌvaːɡn̩/|Wir haben Tacos am Imbisswagen gekauft.|Imbisswagen
+cement mixer|der Betonmischer|/beˈtɔŋˌmɪʃɐ/|Ein Betonmischer arbeitet auf der Baustelle.|Betonmischer
+shuffle|Karten mischen|/ˈkaʁtn̩ ˈmɪʃn̩/|Misch vor dem Spiel die Karten.|Misch
+starve|verhungern|/fɛɐ̯ˈhʊŋɐn/|Füttere die Fische, damit sie nicht verhungern.|verhungern
+street sign|das Straßenschild|/ˈʃtʁaːsn̩ˌʃɪlt/|Auf dem Straßenschild steht Ahornstraße.|Straßenschild
+bus shelter|das Wartehäuschen|/ˈvaʁtəˌhɔɪ̯sçən/|Wir haben im Wartehäuschen vor dem Regen geschützt gewartet.|Wartehäuschen
+bike lane|der Radweg|/ˈʁaːtˌveːk/|Fahr mit dem Rad auf dem Radweg.|Radweg
+alert|wachsam|/ˈvaxzaːm/|Der Wachhund blieb die ganze Nacht wachsam.|wachsam
+parking meter|die Parkuhr|/ˈpaʁkˌʔuːɐ̯/|Wirf eine Münze in die Parkuhr.|Parkuhr
+gas pump|die Zapfsäule|/ˈt͡sapfˌzɔɪ̯lə/|Papa hat an der Zapfsäule getankt.|Zapfsäule
+car wash|die Waschanlage|/ˈvaʃˌʔanlaːɡə/|Nach der Waschanlage ist unser Auto sauber.|Waschanlage
+toll gate|die Mautstelle|/ˈmaʊ̯tˌʃtɛlə/|Wir haben an der Mautstelle der Autobahn gehalten.|Mautstelle
+fishing boat|das Fischerboot|/ˈfɪʃɐˌboːt/|Ein Fischerboot kam mit vielen Fischen zurück.|Fischerboot
+emotional|gerührt|/ɡəˈʁyːɐ̯t/|Sie war auf der Hochzeit sehr gerührt.|gerührt
+flexible|gelenkig|/ɡəˈlɛŋkɪç/|Turner sind sehr gelenkig.|gelenkig
+dog bowl|der Hundenapf|/ˈhʊndn̩ˌnapf/|Füll den Hundenapf mit Wasser.|Hundenapf
+imaginary|ausgedacht|/ˈaʊ̯sɡəˌdaxt/|Meine kleine Schwester hat einen ausgedachten Freund.|ausgedachten
+litter box|das Katzenklo|/ˈkat͡sn̩ˌkloː/|Mach jeden Tag das Katzenklo sauber.|Katzenklo
+hamster wheel|das Hamsterrad|/ˈhamstɐˌʁaːt/|Der Hamster läuft die ganze Nacht im Hamsterrad.|Hamsterrad
+bird cage|der Vogelkäfig|/ˈfoːɡl̩ˌkɛːfɪç/|Der Papagei sitzt in seinem Vogelkäfig.|Vogelkäfig
+memorable|unvergesslich|/ˈʊnfɛɐ̯ˌɡɛslɪç/|Unsere Reise ans Meer war unvergesslich.|unvergesslich
+numerous|zahlreich|/ˈt͡saːlˌʁaɪ̯ç/|Am Himmel sind zahlreiche Sterne.|zahlreiche
+permanent|dauerhaft (wasserfest)|/ˈvasɐˌfɛst/|Dieser Stift ist wasserfest.|wasserfest
+profitable|profitabel (lukrativ)|/lukʁaˈtiːf/|Der Limonadenstand war sehr lukrativ.|lukrativ
+repetitive|eintönig (repetitiv)|/ʁepetiˈtiːf/|Dieses Lied ist sehr repetitiv.|repetitiv
+sentimental|sentimental|/zɛntimɛnˈtaːl/|Dieser alte Teddy hat sentimentalen Wert.|sentimentalen
+lily pad|das Seerosenblatt|/ˈzeːʁoːzn̩ˌblat/|Ein Frosch sitzt auf einem Seerosenblatt.|Seerosenblatt
+pine tree|der Kiefernbaum|/ˈkiːfɐnˌbaʊ̯m/|Im Park steht ein hoher Kiefernbaum.|Kiefernbaum
+oak tree|die Eiche|/ˈaɪ̯çə/|Ein Eichhörnchen lebt in der Eiche.|Eiche
+maple leaf|das Ahornblatt|/ˈaːhɔʁnˌblat/|Ein rotes Ahornblatt fiel auf den Boden.|Ahornblatt
+garden hose|der Wasserschlauch|/ˈvasɐˌʃlaʊ̯x/|Gieß die Blumen mit dem Wasserschlauch.|Wasserschlauch
+access|der Zugang|/ˈt͡suːˌɡaŋ/|Alle Schüler haben Zugang zur Bibliothek.|Zugang
+leaf blower|der Laubbläser|/ˈlaʊ̯pˌblɛːzɐ/|Er hat den Weg mit dem Laubbläser gereinigt.|Laubbläser
+block|der Häuserblock|/ˈhɔɪ̯zɐˌblɔk/|Die Bibliothek ist zwei Häuserblocks entfernt.|Häuserblocks
+corn field|das Maisfeld|/ˈmaɪ̯sˌfɛlt/|Wir haben uns in einem Maisfeld verlaufen.|Maisfeld
+criticism|die Kritik|/kʁiˈtiːk/|Er mag keine Kritik.|Kritik
+deposit|die Kaution|/kaʊ̯ˈt͡si̯oːn/|Wir haben die Kaution für das Zimmer bezahlt.|Kaution
+rice field|das Reisfeld|/ˈʁaɪ̯sˌfɛlt/|Der Bauer bepflanzt das Reisfeld.|Reisfeld
+wheat field|das Weizenfeld|/ˈvaɪ̯t͡sn̩ˌfɛlt/|Das Weizenfeld wird im Sommer golden.|Weizenfeld
+cherry blossom|die Kirschblüte|/ˈkɪʁʃˌblyːtə/|Die Kirschblüten blühen voll.|Kirschblüten
+gap|die Lücke|/ˈlʏkə/|Die Katze schlüpfte durch eine Lücke im Zaun.|Lücke
+guilt|das Schuldgefühl|/ˈʃʊltɡəˌfyːl/|Er hatte ein Schuldgefühl, nachdem er seine Mutter angelogen hatte.|Schuldgefühl
+illusion|die Täuschung|/ˈtɔɪ̯ʃʊŋ/|Die zwei Linien sehen verschieden aus, aber das ist eine Täuschung.|Täuschung
+intelligence|die Intelligenz|/ɪntɛliˈɡɛnt͡s/|Delfine sind für ihre Intelligenz bekannt.|Intelligenz
+launch|starten (Rakete)|/ˈʃtaʁtn̩/|Morgen wird die Rakete gestartet.|gestartet
+snowball|der Schneeball|/ˈʃneːˌbal/|Er hat einen Schneeball nach mir geworfen.|Schneeball
+minimum|das Minimum|/ˈmiːnimʊm/|Man braucht ein Minimum von drei Spielern.|Minimum
+nursery|die Kita|/ˈkiːta/|Mein kleiner Bruder geht in die Kita.|Kita
+snow angel|der Schneeengel|/ˈʃneːˌʔɛŋl̩/|Sie hat im Garten einen Schneeengel gemacht.|Schneeengel
+sled dog|der Schlittenhund|/ˈʃlɪtn̩ˌhʊnt/|Die Schlittenhunde haben uns über den Schnee gezogen.|Schlittenhunde
+poverty|die Armut|/ˈaʁmuːt/|Viele Familien leben in Armut.|Armut
+ski lift|der Skilift|/ˈʃiːˌlɪft/|Wir sind mit dem Skilift nach oben gefahren.|Skilift
+ski pole|der Skistock|/ˈʃiːˌʃtɔk/|Ich habe meinen Skistock in den Schnee fallen lassen.|Skistock
+green bean|die grüne Bohne|/ˈɡʁyːnə ˈboːnə/|Zum Abendessen gab es grüne Bohnen.|grüne Bohnen
+sense|der Sinn|/zɪn/|Hunde haben einen guten Geruchssinn.|Geruchssinn
+rowboat|das Ruderboot|/ˈʁuːdɐˌboːt/|Wir sind mit dem Ruderboot über den Teich gerudert.|Ruderboot
+beach towel|das Strandtuch|/ˈʃtʁantˌtuːx/|Ich lag in der Sonne auf meinem Strandtuch.|Strandtuch
+flip-flops|die Flipflops|/ˈflɪpˌflɔps/|Am Strand trage ich Flipflops.|Flipflops
+swim cap|die Badekappe|/ˈbaːdəˌkapə/|Setz die Badekappe auf, bevor du schwimmst.|Badekappe
+bodyguard|der Leibwächter|/ˈlaɪ̯pˌvɛçtɐ/|Der Sänger hat einen großen Leibwächter.|Leibwächter
+operator|der Kranführer|/ˈkʁaːnˌfyːʁɐ/|Der Kranführer hob den Stahlträger an.|Kranführer
+vendor|der Straßenhändler|/ˈʃtʁaːsn̩ˌhɛndlɐ/|Ein Straßenhändler verkauft Hotdogs.|Straßenhändler
+bumper|die Stoßstange|/ˈʃtoːsˌʃtaŋə/|Die Stoßstange des Autos ist verbeult.|Stoßstange
+cockpit|das Cockpit|/ˈkɔkpɪt/|Der Pilot sitzt im Cockpit.|Cockpit
+foil|die Alufolie|/ˈaːluˌfoːli̯ə/|Wickel das Sandwich in Alufolie.|Alufolie
+mailbag|die Posttasche|/ˈpɔstˌtaʃə/|Der Briefträger hat eine schwere Posttasche.|Posttasche
+propeller|der Propeller|/pʁoˈpɛlɐ/|Der Propeller des Flugzeugs begann sich zu drehen.|Propeller
+lunch tray|das Essenstablett|/ˈɛsn̩sˌtablɛt/|Trag dein Essenstablett zum Tisch.|Essenstablett
+bulletin board|die Pinnwand|/ˈpɪnˌvant/|Unsere Bilder hängen an der Pinnwand.|Pinnwand
+test tube|das Reagenzglas|/ʁeaˈɡɛnt͡sˌɡlaːs/|Die Flüssigkeit im Reagenzglas wurde blau.|Reagenzglas
+equator|der Äquator|/ɛˈkvaːtoːɐ̯/|In der Nähe des Äquators ist es heiß.|Äquators
+safety goggles|die Schutzbrille|/ˈʃʊt͡sˌbʁɪlə/|Trag im Labor eine Schutzbrille.|Schutzbrille
+paint roller|die Farbrolle|/ˈfaʁpˌʁɔlə/|Papa hat die Wand mit der Farbrolle gestrichen.|Farbrolle
+bond|die Verbundenheit|/fɛɐ̯ˈbʊndn̩haɪ̯t/|Zwischen den Schwestern gibt es eine starke Verbundenheit.|Verbundenheit
+spray can|die Sprühdose|/ˈʃpʁyːˌdoːzə/|Schüttle die Sprühdose vor dem Benutzen.|Sprühdose
+garage door|das Garagentor|/ɡaˈʁaːʒn̩ˌtoːɐ̯/|Das Garagentor öffnete sich langsam.|Garagentor
+fence post|der Zaunpfahl|/ˈt͡saʊ̯nˌpfaːl/|Ein Vogel sitzt auf dem Zaunpfahl.|Zaunpfahl
+washing line|die Wäscheschnur|/ˈvɛʃəˌʃnuːɐ̯/|Häng die Socken an die Wäscheschnur.|Wäscheschnur
+diagnose|diagnostizieren|/diaɡnɔstiˈt͡siːʁən/|Der Arzt hat eine Erkältung diagnostiziert.|diagnostiziert
+measuring cup|der Messbecher|/ˈmɛsˌbɛçɐ/|Nimm für die Milch einen Messbecher.|Messbecher
+egg timer|die Eieruhr|/ˈaɪ̯ɐˌʔuːɐ̯/|Dreh die Eieruhr um.|Eieruhr
+envy|beneiden|/bəˈnaɪ̯dn̩/|Ich beneide dich um deine langen Ferien.|beneide
+oven mitt|der Ofenhandschuh|/ˈoːfn̩ˌhantʃuː/|Nimm einen Ofenhandschuh für das heiße Blech.|Ofenhandschuh
+frustrate|frustrieren|/fʁʊsˈtʁiːʁən/|Das schwere Puzzle hat ihn frustriert.|frustriert
+dish rack|das Abtropfgestell|/ˈaptʁɔpfɡəˌʃtɛl/|Stell die sauberen Teller ins Abtropfgestell.|Abtropfgestell
+iced tea|der Eistee|/ˈaɪ̯sˌteː/|Ich hätte gern ein Glas Eistee.|Eistee
+soda|die Limo (Brause)|/ˈbʁaʊ̯zə/|Zu viel Brause ist schlecht für die Zähne.|Brause
+mustard|der Senf|/zɛnf/|Tu etwas Senf auf deinen Hotdog.|Senf
+occupy|einnehmen|/ˈaɪ̯nˌneːmən/|Das große Sofa nimmt das halbe Zimmer ein.|nimmt
+mayonnaise|die Mayonnaise|/majɔˈnɛːzə/|Misch die Eier mit Mayonnaise.|Mayonnaise
+vinegar|der Essig|/ˈɛsɪç/|Gib etwas Essig in den Salat.|Essig
+reclaim|zurückbekommen|/t͡suˈʁʏkbəˌkɔmən/|Du kannst deine Tasche am Schalter zurückbekommen.|zurückbekommen
+soy sauce|die Sojasoße|/ˈzoːjaˌzoːsə/|Tunk das Sushi in Sojasoße.|Sojasoße
+bell pepper|die Paprika|/ˈpapʁika/|Ich habe eine rote Paprika in den Salat getan.|Paprika

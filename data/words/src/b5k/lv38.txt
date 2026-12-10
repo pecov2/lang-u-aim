@@ -1,0 +1,100 @@
+cotton swab|3|hm
+eye drops|3|bd
+baby bottle|3|hm
+sippy cup|3|hm
+recite|4|vb
+ice cream truck|3|tr
+food truck|3|tr
+cement mixer|3|tr
+shuffle|3|vb
+starve|3|vb
+street sign|3|pc
+bus shelter|3|pc
+bike lane|3|pc
+alert|4|ad
+parking meter|3|pc
+gas pump|3|pc
+car wash|3|pc
+toll gate|3|pc
+fishing boat|3|tr
+emotional|4|ad
+flexible|3|ad
+dog bowl|3|an
+imaginary|4|ad
+litter box|3|an
+hamster wheel|3|an
+bird cage|3|an
+memorable|3|ad
+numerous|4|ad
+permanent|4|ad
+profitable|4|ad
+repetitive|4|ad
+sentimental|4|ad
+lily pad|3|pl
+pine tree|3|pl
+oak tree|3|pl
+maple leaf|3|pl
+garden hose|3|hm
+access|4|ab
+leaf blower|3|hm
+block|3|pc
+corn field|3|pl
+criticism|4|ab
+deposit|4|ab
+rice field|3|pl
+wheat field|3|pl
+cherry blossom|3|pl
+gap|3|ab
+guilt|4|ab
+illusion|4|ab
+intelligence|4|ab
+launch|3|vb
+snowball|3|wx
+minimum|4|ab
+nursery|3|pc
+snow angel|3|wx
+sled dog|3|an
+poverty|4|ab
+ski lift|3|sp
+ski pole|3|sp
+green bean|3|fd
+sense|3|ab
+rowboat|3|tr
+beach towel|3|hm
+flip-flops|3|cl
+swim cap|3|cl
+bodyguard|3|pp
+operator|4|pp
+vendor|4|pp
+bumper|3|tr
+cockpit|3|tr
+foil|3|hm
+mailbag|3|hm
+propeller|3|tr
+lunch tray|3|sc
+bulletin board|3|sc
+test tube|3|sc
+equator|4|pl
+safety goggles|3|cl
+paint roller|3|hm
+bond|4|ab
+spray can|3|hm
+garage door|3|hm
+fence post|3|hm
+washing line|3|hm
+diagnose|4|vb
+measuring cup|3|hm
+egg timer|3|hm
+envy|4|vb
+oven mitt|3|hm
+frustrate|4|vb
+dish rack|3|hm
+iced tea|3|fd
+soda|3|fd
+mustard|3|fd
+occupy|4|vb
+mayonnaise|3|fd
+vinegar|3|fd
+reclaim|4|vb
+soy sauce|3|fd
+bell pepper|3|fd

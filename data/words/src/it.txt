@@ -3698,3 +3698,103 @@ found|fondare|/fonˈdare/|La scuola è stata fondata nel 1900.|fondata
 comic book|il fumetto|/fuˈmetto/|Legge un fumetto ogni sera.|fumetto
 insist|insistere|/inˈsistere/|Ha insistito per pagare il pranzo.|insistito
 phone case|la cover del telefono|/ˈkɔver del teˈlɛfono/|Ho comprato una nuova cover del telefono con i gatti.|cover del telefono
+cotton swab|il cotton fioc|/ˈkɔtton ˈfjɔk/|Pulisci le orecchie con un cotton fioc.|cotton fioc
+eye drops|il collirio|/kolˈlirjo/|Metti due gocce di collirio in ogni occhio.|collirio
+baby bottle|il biberon|/ˈbiberon/|Il bambino beve il latte dal biberon.|biberon
+sippy cup|il bicchiere antigoccia|/bikˈkjɛre antiˈɡottʃa/|Il mio fratellino beve il succo dal bicchiere antigoccia.|bicchiere antigoccia
+recite|recitare|/retʃiˈtare/|Ha recitato una poesia davanti alla classe.|recitato
+ice cream truck|il furgoncino dei gelati|/furɡonˈtʃino dei dʒeˈlati/|I bambini sono corsi al furgoncino dei gelati.|furgoncino dei gelati
+food truck|il furgone dello street food|/furˈɡone ˈdello striːt fuːd/|Abbiamo comprato i tacos al furgone dello street food.|furgone dello street food
+cement mixer|la betoniera|/betoˈnjɛra/|Una betoniera lavora nel cantiere.|betoniera
+shuffle|mescolare le carte|/meskoˈlare le ˈkarte/|Mescola le carte prima del gioco.|Mescola le carte
+starve|patire la fame|/paˈtire la ˈfame/|Dai da mangiare ai pesci perché non patiscano la fame.|patiscano la fame
+street sign|il cartello stradale|/karˈtɛllo straˈdale/|Il cartello stradale dice Via degli Aceri.|cartello stradale
+bus shelter|la pensilina|/pensiˈlina/|Abbiamo aspettato sotto la pensilina per ripararci dalla pioggia.|pensilina
+bike lane|la pista ciclabile|/ˈpista tʃiˈklabile/|Vai in bici sulla pista ciclabile.|pista ciclabile
+alert|vigile|/ˈvidʒile/|Il cane da guardia è rimasto vigile tutta la notte.|vigile
+parking meter|il parchimetro|/parˈkimetro/|Metti una moneta nel parchimetro.|parchimetro
+gas pump|la pompa di benzina|/ˈpompa di benˈdzina/|Papà ha fatto il pieno alla pompa di benzina.|pompa di benzina
+car wash|l'autolavaggio|/autolaˈvaddʒo/|La nostra auto è pulita dopo l'autolavaggio.|autolavaggio
+toll gate|il casello|/kaˈzɛllo/|Ci siamo fermati al casello dell'autostrada.|casello
+fishing boat|il peschereccio|/peskeˈrettʃo/|Un peschereccio è tornato con tanto pesce.|peschereccio
+emotional|commosso|/komˈmɔsso/|Al matrimonio era molto commossa.|commossa
+flexible|flessibile (snodato)|/zno ˈdato/|I ginnasti sono molto snodati.|snodati
+dog bowl|la ciotola del cane|/ˈtʃɔtola del ˈkane/|Riempi d'acqua la ciotola del cane.|ciotola del cane
+imaginary|immaginario|/immadʒiˈnarjo/|La mia sorellina ha un amico immaginario.|immaginario
+litter box|la lettiera|/letˈtjɛra/|Pulisci la lettiera del gatto ogni giorno.|lettiera
+hamster wheel|la ruota del criceto|/ˈrwɔta del kriˈtʃeto/|Il criceto corre sulla ruota tutta la notte.|ruota
+bird cage|la gabbia per uccelli|/ˈɡabbja per utˈtʃɛlli/|Il pappagallo è nella sua gabbia per uccelli.|gabbia per uccelli
+memorable|memorabile|/memoˈrabile/|Il nostro viaggio al mare è stato memorabile.|memorabile
+numerous|numeroso|/numeˈrozo/|Ci sono numerose stelle nel cielo.|numerose
+permanent|permanente|/permaˈnɛnte/|Questo pennarello è permanente.|permanente
+profitable|redditizio|/reddiˈtittsjo/|Il chiosco di limonata è stato molto redditizio.|redditizio
+repetitive|ripetitivo|/ripetiˈtivo/|Questa canzone è molto ripetitiva.|ripetitiva
+sentimental|sentimentale|/sentimenˈtale/|Questo vecchio orsetto ha un valore sentimentale.|sentimentale
+lily pad|la foglia di ninfea|/ˈfɔʎʎa di ninˈfɛa/|Una rana è seduta su una foglia di ninfea.|foglia di ninfea
+pine tree|il pino|/ˈpino/|Nel parco c'è un pino alto.|pino
+oak tree|la quercia|/ˈkwɛrtʃa/|Uno scoiattolo vive nella quercia.|quercia
+maple leaf|la foglia d'acero|/ˈfɔʎʎa ˈdatʃero/|Una foglia d'acero rossa è caduta a terra.|foglia d'acero
+garden hose|la canna da giardino|/ˈkanna da dʒarˈdino/|Annaffia i fiori con la canna da giardino.|canna da giardino
+access|l'accesso|/atˈtʃɛsso/|Tutti gli studenti hanno accesso alla biblioteca.|accesso
+leaf blower|il soffiatore di foglie|/soffjaˈtore di ˈfɔʎʎe/|Ha pulito il vialetto con il soffiatore di foglie.|soffiatore di foglie
+block|l'isolato|/izoˈlato/|La biblioteca è a due isolati.|isolati
+corn field|il campo di mais|/ˈkampo di ˈmais/|Ci siamo persi in un campo di mais.|campo di mais
+criticism|la critica|/ˈkritika/|Non gli piacciono le critiche.|critiche
+deposit|la caparra|/kaˈparra/|Abbiamo pagato la caparra per la stanza.|caparra
+rice field|la risaia|/riˈzaja/|Il contadino sta piantando la risaia.|risaia
+wheat field|il campo di grano|/ˈkampo di ˈɡrano/|Il campo di grano diventa dorato d'estate.|campo di grano
+cherry blossom|il fiore di ciliegio|/ˈfjore di tʃiˈljɛdʒo/|I fiori di ciliegio sono in piena fioritura.|fiori di ciliegio
+gap|il varco|/ˈvarko/|Il gatto è passato da un varco nella recinzione.|varco
+guilt|il senso di colpa|/ˈsɛnso di ˈkolpa/|Ha provato senso di colpa dopo aver mentito alla mamma.|senso di colpa
+illusion|l'illusione|/illuˈzjone/|Le due linee sembrano diverse, ma è un'illusione.|illusione
+intelligence|l'intelligenza|/intelliˈdʒɛntsa/|I delfini sono noti per la loro intelligenza.|intelligenza
+launch|lanciare un razzo|/lanˈtʃare un ˈraddzo/|Domani lanceranno un razzo.|lanceranno un razzo
+snowball|la palla di neve|/ˈpalla di ˈneve/|Mi ha tirato una palla di neve.|palla di neve
+minimum|il minimo|/ˈminimo/|Servono un minimo di tre giocatori.|minimo
+nursery|l'asilo nido|/aˈzilo ˈnido/|Il mio fratellino va all'asilo nido.|asilo nido
+snow angel|l'angelo di neve|/ˈandʒelo di ˈneve/|Ha fatto un angelo di neve in giardino.|angelo di neve
+sled dog|il cane da slitta|/ˈkane da ˈzlitta/|I cani da slitta ci hanno trainato sulla neve.|cani da slitta
+poverty|la povertà|/poverˈta/|Molte famiglie vivono in povertà.|povertà
+ski lift|la seggiovia|/seddʒoˈvia/|Siamo saliti in cima con la seggiovia.|seggiovia
+ski pole|la racchetta da sci|/rakˈketta da ʃi/|Mi è caduta la racchetta da sci nella neve.|racchetta da sci
+green bean|il fagiolino|/fadʒoˈlino/|A cena abbiamo mangiato i fagiolini.|fagiolini
+sense|il senso|/ˈsɛnso/|I cani hanno un ottimo senso dell'olfatto.|senso
+rowboat|la barca a remi|/ˈbarka a ˈremi/|Abbiamo attraversato lo stagno in barca a remi.|barca a remi
+beach towel|il telo da mare|/ˈtɛlo da ˈmare/|Mi sono sdraiato al sole sul telo da mare.|telo da mare
+flip-flops|le infradito|/infraˈdito/|In spiaggia porto le infradito.|infradito
+swim cap|la cuffia da piscina|/ˈkuffja da piʃˈʃina/|Metti la cuffia da piscina prima di nuotare.|cuffia da piscina
+bodyguard|la guardia del corpo|/ˈɡwardja del ˈkɔrpo/|Il cantante ha una grossa guardia del corpo.|guardia del corpo
+operator|l'operatore|/operaˈtore/|L'operatore della gru ha sollevato la trave.|operatore
+vendor|l'ambulante|/ambuˈlante/|Un ambulante vende hot dog.|ambulante
+bumper|il paraurti|/paraˈurti/|Il paraurti della macchina è ammaccato.|paraurti
+cockpit|la cabina di pilotaggio|/kaˈbina di pilotˈtaddʒo/|Il pilota siede nella cabina di pilotaggio.|cabina di pilotaggio
+foil|la carta stagnola|/ˈkarta staɲˈɲɔla/|Avvolgi il panino nella carta stagnola.|carta stagnola
+mailbag|la borsa del postino|/ˈborsa del posˈtino/|Il postino ha una borsa del postino pesante.|borsa del postino
+propeller|l'elica|/ˈɛlika/|L'elica dell'aereo ha cominciato a girare.|elica
+lunch tray|il vassoio della mensa|/vasˈsojo ˈdella ˈmensa/|Porta il vassoio della mensa al tavolo.|vassoio della mensa
+bulletin board|la bacheca|/baˈkɛka/|I nostri disegni sono sulla bacheca.|bacheca
+test tube|la provetta|/proˈvetta/|Il liquido nella provetta è diventato blu.|provetta
+equator|l'equatore|/ekwaˈtore/|Vicino all'equatore fa caldo.|equatore
+safety goggles|gli occhiali protettivi|/okˈkjali protetˈtivi/|In laboratorio indossa gli occhiali protettivi.|occhiali protettivi
+paint roller|il rullo|/ˈrullo/|Papà ha dipinto il muro con il rullo.|rullo
+bond|il legame|/leˈɡame/|C'è un forte legame tra le sorelle.|legame
+spray can|la bomboletta spray|/bomboˈletta ˈsprai/|Agita la bomboletta spray prima di usarla.|bomboletta spray
+garage door|la porta del garage|/ˈpɔrta del ɡaˈraʒ/|La porta del garage si è aperta lentamente.|porta del garage
+fence post|il paletto della recinzione|/paˈletto ˈdella retʃinˈtsjone/|Un uccello è sul paletto della recinzione.|paletto della recinzione
+washing line|il filo per stendere|/ˈfilo per ˈstɛndere/|Stendi i calzini sul filo per stendere.|filo per stendere
+diagnose|diagnosticare|/diaɲɲostiˈkare/|Il medico ha diagnosticato un raffreddore.|diagnosticato
+measuring cup|il misurino|/mizuˈrino/|Usa il misurino per il latte.|misurino
+egg timer|il contaminuti|/kontamiˈnuti/|Gira il contaminuti.|contaminuti
+envy|invidiare|/inviˈdjare/|Invidio le tue lunghe vacanze.|Invidio
+oven mitt|il guanto da forno|/ˈɡwanto da ˈforno/|Usa il guanto da forno per la teglia calda.|guanto da forno
+frustrate|frustrare|/frusˈtrare/|Il puzzle difficile l'ha frustrato.|frustrato
+dish rack|lo scolapiatti|/skolaˈpjatti/|Metti i piatti puliti nello scolapiatti.|scolapiatti
+iced tea|il tè freddo|/ˈtɛ ˈfreddo/|Vorrei un bicchiere di tè freddo.|tè freddo
+soda|la bibita gassata|/ˈbibita ɡasˈsata/|Troppa bibita gassata fa male ai denti.|bibita gassata
+mustard|la senape|/ˈsɛnape/|Metti un po' di senape sull'hot dog.|senape
+occupy|occupare|/okkuˈpare/|Il divano grande occupa metà della stanza.|occupa
+mayonnaise|la maionese|/majoˈneze/|Mescola le uova con la maionese.|maionese
+vinegar|l'aceto|/aˈtʃeto/|Aggiungi un po' di aceto all'insalata.|aceto
+reclaim|ritirare|/ritiˈrare/|Puoi ritirare la borsa al banco.|ritirare
+soy sauce|la salsa di soia|/ˈsalsa di ˈsɔja/|Intingi il sushi nella salsa di soia.|salsa di soia
+bell pepper|il peperone|/pepeˈrone/|Ho messo un peperone rosso nell'insalata.|peperone

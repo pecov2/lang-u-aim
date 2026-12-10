@@ -3698,3 +3698,103 @@ found|fundar|/fũˈdaʁ/|A escola foi fundada em 1900.|fundada
 comic book|a revista em quadrinhos|/ʁeˈvistɐ ẽj̃ kwaˈdɾiɲus/|Ele lê uma revista em quadrinhos toda noite.|revista em quadrinhos
 insist|insistir|/ĩsisˈtʃiʁ/|Ela insistiu em pagar o almoço.|insistiu
 phone case|a capinha de celular|/kaˈpiɲɐ dʒi seluˈlaʁ/|Comprei uma capinha de celular nova com gatos.|capinha de celular
+cotton swab|o cotonete|/kotoˈnɛtʃi/|Limpe as orelhas com um cotonete.|cotonete
+eye drops|o colírio|/koˈliɾju/|Pingue duas gotas de colírio em cada olho.|colírio
+baby bottle|a mamadeira|/mɐmaˈdejɾɐ/|O bebê toma leite na mamadeira.|mamadeira
+sippy cup|o copo de transição|/ˈkɔpu dʒi tɾɐ̃ziˈsɐ̃w̃/|Meu irmãozinho bebe suco no copo de transição.|copo de transição
+recite|recitar|/ʁesiˈtaʁ/|Ela recitou um poema na frente da turma.|recitou
+ice cream truck|o carrinho de sorvete|/kaˈʁiɲu dʒi soʁˈvetʃi/|As crianças correram até o carrinho de sorvete.|carrinho de sorvete
+food truck|o food truck|/fudʒi ˈtɾɐki/|Compramos tacos num food truck.|food truck
+cement mixer|a betoneira|/betoˈnejɾɐ/|Uma betoneira trabalha na obra.|betoneira
+shuffle|embaralhar|/ẽbaɾaˈʎaʁ/|Embaralhe as cartas antes do jogo.|Embaralhe
+starve|passar fome|/paˈsaʁ ˈfõmi/|Alimente os peixes para não passarem fome.|passarem fome
+street sign|a placa de rua|/ˈplakɐ dʒi ˈʁuɐ/|A placa de rua diz Rua do Bordo.|placa de rua
+bus shelter|o abrigo de ônibus|/aˈbɾiɡu dʒi ˈonibus/|Esperamos no abrigo de ônibus, fugindo da chuva.|abrigo de ônibus
+bike lane|a ciclovia|/sikloˈviɐ/|Ande de bicicleta na ciclovia.|ciclovia
+alert|alerta|/aˈlɛʁtɐ/|O cão de guarda ficou alerta a noite toda.|alerta
+parking meter|o parquímetro|/paʁˈkimetɾu/|Coloque uma moeda no parquímetro.|parquímetro
+gas pump|a bomba de gasolina|/ˈbõbɐ dʒi ɡazoˈlinɐ/|O papai abasteceu na bomba de gasolina.|bomba de gasolina
+car wash|o lava-rápido|/ˈlavɐ ˈʁapidu/|Nosso carro está limpo depois do lava-rápido.|lava-rápido
+toll gate|o pedágio|/peˈdaʒju/|Paramos no pedágio da rodovia.|pedágio
+fishing boat|o barco de pesca|/ˈbaʁku dʒi ˈpɛskɐ/|Um barco de pesca voltou com muitos peixes.|barco de pesca
+emotional|emotivo|/emoˈtʃivu/|Ela ficou emotiva no casamento.|emotiva
+flexible|flexível|/flekˈsivew/|Os ginastas são muito flexíveis.|flexíveis
+dog bowl|a tigela do cachorro|/tʃiˈʒɛlɐ du kaˈʃoʁu/|Encha a tigela do cachorro de água.|tigela do cachorro
+imaginary|imaginário|/imaʒiˈnaɾju/|Minha irmãzinha tem um amigo imaginário.|imaginário
+litter box|a caixa de areia do gato|/ˈkajʃɐ dʒi aˈɾejɐ du ˈɡatu/|Limpe a caixa de areia do gato todo dia.|caixa de areia do gato
+hamster wheel|a rodinha do hamster|/ʁoˈdʒiɲɐ du ˈɐ̃mstɛʁ/|O hamster corre na rodinha a noite toda.|rodinha
+bird cage|a gaiola|/ɡajˈɔlɐ/|O papagaio está na gaiola.|gaiola
+memorable|memorável|/memoˈɾavew/|Nossa viagem à praia foi memorável.|memorável
+numerous|numeroso|/numeˈɾozu/|Há numerosas estrelas no céu.|numerosas
+permanent|permanente|/peʁmaˈnẽtʃi/|Este marcador é permanente.|permanente
+profitable|lucrativo|/lukɾaˈtʃivu/|A barraca de limonada foi muito lucrativa.|lucrativa
+repetitive|repetitivo|/ʁepetʃiˈtʃivu/|Esta música é muito repetitiva.|repetitiva
+sentimental|sentimental|/sẽtʃimẽˈtaw/|Este ursinho velho tem valor sentimental.|sentimental
+lily pad|a folha de vitória-régia|/ˈfoʎɐ dʒi viˈtɔɾjɐ ˈʁɛʒjɐ/|Um sapo está sentado na folha de vitória-régia.|folha de vitória-régia
+pine tree|o pinheiro|/piˈɲejɾu/|Há um pinheiro alto no parque.|pinheiro
+oak tree|o carvalho|/kaʁˈvaʎu/|Um esquilo mora no carvalho.|carvalho
+maple leaf|a folha de bordo|/ˈfoʎɐ dʒi ˈboʁdu/|Uma folha de bordo vermelha caiu no chão.|folha de bordo
+garden hose|a mangueira de jardim|/mɐ̃ˈɡejɾɐ dʒi ʒaʁˈdʒĩ/|Regue as flores com a mangueira de jardim.|mangueira de jardim
+access|o acesso|/aˈsɛsu/|Todos os alunos têm acesso à biblioteca.|acesso
+leaf blower|o soprador de folhas|/sopɾaˈdoʁ dʒi ˈfoʎɐs/|Ele limpou o caminho com um soprador de folhas.|soprador de folhas
+block|o quarteirão|/kwaʁtejˈɾɐ̃w̃/|A biblioteca fica a dois quarteirões.|quarteirões
+corn field|o milharal|/miʎaˈɾaw/|Nós nos perdemos num milharal.|milharal
+criticism|a crítica|/ˈkɾitʃikɐ/|Ele não gosta de críticas.|críticas
+deposit|a caução|/kawˈsɐ̃w̃/|Pagamos a caução do quarto.|caução
+rice field|o arrozal|/aʁoˈzaw/|O agricultor está plantando o arrozal.|arrozal
+wheat field|o trigal|/tɾiˈɡaw/|O trigal fica dourado no verão.|trigal
+cherry blossom|a flor de cerejeira|/ˈfloʁ dʒi seɾeˈʒejɾɐ/|As flores de cerejeira estão abertas.|flores de cerejeira
+gap|a fresta|/ˈfɾɛstɐ/|O gato passou por uma fresta na cerca.|fresta
+guilt|a culpa|/ˈkuwpɐ/|Ele sentiu culpa depois de mentir para a mãe.|culpa
+illusion|a ilusão|/iluˈzɐ̃w̃/|As duas linhas parecem diferentes, mas é uma ilusão.|ilusão
+intelligence|a inteligência|/ĩteliˈʒẽsjɐ/|Os golfinhos são conhecidos pela inteligência.|inteligência
+launch|lançar|/lɐ̃ˈsaʁ/|Amanhã vão lançar o foguete.|lançar
+snowball|a bola de neve|/ˈbɔlɐ dʒi ˈnɛvi/|Ele jogou uma bola de neve em mim.|bola de neve
+minimum|o mínimo|/ˈminimu/|É preciso um mínimo de três jogadores.|mínimo
+nursery|a creche|/ˈkɾɛʃi/|Meu irmãozinho vai à creche.|creche
+snow angel|o anjo de neve|/ˈɐ̃ʒu dʒi ˈnɛvi/|Ela fez um anjo de neve no quintal.|anjo de neve
+sled dog|o cão de trenó|/ˈkɐ̃w̃ dʒi tɾeˈnɔ/|Os cães de trenó nos puxaram pela neve.|cães de trenó
+poverty|a pobreza|/poˈbɾezɐ/|Muitas famílias vivem na pobreza.|pobreza
+ski lift|o teleférico de esqui|/teleˈfɛɾiku dʒi isˈki/|Subimos ao topo no teleférico de esqui.|teleférico de esqui
+ski pole|o bastão de esqui|/basˈtɐ̃w̃ dʒi isˈki/|Deixei cair o bastão de esqui na neve.|bastão de esqui
+green bean|a vagem|/ˈvaʒẽj̃/|Comemos vagem no jantar.|vagem
+sense|o sentido|/sẽˈtʃidu/|Os cães têm um ótimo sentido do olfato.|sentido
+rowboat|o barco a remo|/ˈbaʁku a ˈʁẽmu/|Atravessamos o lago num barco a remo.|barco a remo
+beach towel|a toalha de praia|/toˈaʎɐ dʒi ˈpɾajɐ/|Deitei ao sol na toalha de praia.|toalha de praia
+flip-flops|as sandálias de dedo|/sɐ̃ˈdaljɐs dʒi ˈdedu/|Uso sandálias de dedo na praia.|sandálias de dedo
+swim cap|a touca de natação|/ˈtowkɐ dʒi nataˈsɐ̃w̃/|Coloque a touca de natação antes de nadar.|touca de natação
+bodyguard|o guarda-costas|/ˈɡwaʁdɐ ˈkɔstɐs/|O cantor tem um guarda-costas grandão.|guarda-costas
+operator|o operador|/opeɾaˈdoʁ/|O operador do guindaste ergueu a viga.|operador
+vendor|o ambulante|/ɐ̃buˈlɐ̃tʃi/|Um ambulante vende cachorro-quente.|ambulante
+bumper|o para-choque|/ˈpaɾɐ ˈʃɔki/|O para-choque do carro está amassado.|para-choque
+cockpit|a cabine do piloto|/kaˈbini du piˈlotu/|O piloto senta na cabine do piloto.|cabine do piloto
+foil|o papel-alumínio|/paˈpɛw aluˈminju/|Embrulhe o sanduíche em papel-alumínio.|papel-alumínio
+mailbag|a bolsa do carteiro|/ˈbowsɐ du kaʁˈtejɾu/|O carteiro carrega uma bolsa do carteiro pesada.|bolsa do carteiro
+propeller|a hélice|/ˈɛlisi/|A hélice do avião começou a girar.|hélice
+lunch tray|a bandeja do refeitório|/bɐ̃ˈdeʒɐ du ʁefejˈtɔɾju/|Leve a bandeja do refeitório até a mesa.|bandeja do refeitório
+bulletin board|o mural (quadro de avisos)|/ˈkwadɾu dʒi aˈvizus/|Nossos desenhos estão no quadro de avisos.|quadro de avisos
+test tube|o tubo de ensaio|/ˈtubu dʒi ẽˈsaju/|O líquido no tubo de ensaio ficou azul.|tubo de ensaio
+equator|a linha do equador|/ˈliɲɐ du ekwaˈdoʁ/|Faz calor perto da linha do equador.|linha do equador
+safety goggles|os óculos de proteção|/ˈɔkulus dʒi pɾoteˈsɐ̃w̃/|Use óculos de proteção no laboratório.|óculos de proteção
+paint roller|o rolo de pintura|/ˈʁolu dʒi pĩˈtuɾɐ/|O papai pintou a parede com o rolo de pintura.|rolo de pintura
+bond|o vínculo|/ˈvĩkulu/|Há um vínculo forte entre as irmãs.|vínculo
+spray can|a lata de spray|/ˈlatɐ dʒi isˈpɾaj/|Agite a lata de spray antes de usar.|lata de spray
+garage door|o portão da garagem|/poʁˈtɐ̃w̃ da ɡaˈɾaʒẽj̃/|O portão da garagem abriu devagar.|portão da garagem
+fence post|o mourão da cerca|/mowˈɾɐ̃w̃ da ˈsɛʁkɐ/|Um pássaro está pousado no mourão da cerca.|mourão da cerca
+washing line|a corda de estender|/ˈkɔʁdɐ dʒi istẽˈdeʁ/|Pendure as meias na corda de estender.|corda de estender
+diagnose|diagnosticar|/dʒiaɡnostʃiˈkaʁ/|O médico diagnosticou um resfriado.|diagnosticou
+measuring cup|o copo medidor|/ˈkɔpu mediˈdoʁ/|Use o copo medidor para o leite.|copo medidor
+egg timer|o timer de ovos|/ˈtajmeʁ dʒi ˈɔvus/|Vire o timer de ovos.|timer de ovos
+envy|invejar|/ĩveˈʒaʁ/|Eu invejo as suas férias longas.|invejo
+oven mitt|a luva de forno|/ˈluvɐ dʒi ˈfoʁnu/|Use a luva de forno para pegar a assadeira quente.|luva de forno
+frustrate|frustrar|/fɾusˈtɾaʁ/|O quebra-cabeça difícil o frustrou.|frustrou
+dish rack|o escorredor de pratos|/iskoʁeˈdoʁ dʒi ˈpɾatus/|Coloque os pratos limpos no escorredor de pratos.|escorredor de pratos
+iced tea|o chá gelado|/ˈʃa ʒeˈladu/|Quero um copo de chá gelado.|chá gelado
+soda|o refrigerante|/ʁefɾiʒeˈɾɐ̃tʃi/|Refrigerante demais faz mal aos dentes.|Refrigerante
+mustard|a mostarda|/mosˈtaʁdɐ/|Coloque mostarda no cachorro-quente.|mostarda
+occupy|ocupar|/okuˈpaʁ/|O sofá grande ocupa metade da sala.|ocupa
+mayonnaise|a maionese|/majoˈnɛzi/|Misture os ovos com maionese.|maionese
+vinegar|o vinagre|/viˈnaɡɾi/|Coloque um pouco de vinagre na salada.|vinagre
+reclaim|recuperar|/ʁekupeˈɾaʁ/|Você pode recuperar sua bolsa no balcão.|recuperar
+soy sauce|o molho de soja|/ˈmoʎu dʒi ˈsɔʒɐ/|Molhe o sushi no molho de soja.|molho de soja
+bell pepper|o pimentão|/pĩmẽˈtɐ̃w̃/|Coloquei um pimentão vermelho na salada.|pimentão
