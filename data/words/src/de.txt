@@ -3298,3 +3298,103 @@ teenager|der Teenager|/ˈtiːnˌʔeːdʒɐ/|Mein Bruder ist ein Teenager.|Teenag
 trap|die Falle|/ˈfalə/|Die Maus sitzt in der Falle.|Falle
 vehicle|das Fahrzeug|/ˈfaːɐ̯ˌt͡sɔɪ̯k/|Im Park sind keine Fahrzeuge erlaubt.|Fahrzeuge
 actress|die Schauspielerin|/ˈʃaʊ̯ʃpiːləʁɪn/|Die Schauspielerin hat einen Preis gewonnen.|Schauspielerin
+president|der Präsident|/pʁɛziˈdɛnt/|Der Präsident hielt eine Rede.|Präsident
+antenna|die Antenne|/anˈtɛnə/|Auf dem Dach ist eine Antenne.|Antenne
+cart|der Einkaufswagen|/ˈaɪ̯nkaʊ̯fsˌvaːɡn̩/|Leg die Taschen in den Einkaufswagen.|Einkaufswagen
+detergent|das Waschmittel|/ˈvaʃˌmɪtl̩/|Gib Waschmittel in die Waschmaschine.|Waschmittel
+lens|das Objektiv|/ɔpjɛkˈtiːf/|Das Objektiv der Kamera ist schmutzig.|Objektiv
+scanner|der Scanner|/ˈskɛnɐ/|Leg das Papier in den Scanner.|Scanner
+trophy|der Pokal|/poˈkaːl/|Unser Team hat einen Pokal gewonnen.|Pokal
+alarm|der Alarm|/aˈlaʁm/|Der Feueralarm klingelt.|Feueralarm
+checkup|die Vorsorgeuntersuchung|/ˈfoːɐ̯zɔʁɡəʔʊntɐˌzuːxʊŋ/|Ich habe heute eine Vorsorgeuntersuchung in der Praxis.|Vorsorgeuntersuchung
+cotton|die Baumwolle|/ˈbaʊ̯mˌvɔlə/|Dieses T-Shirt ist aus Baumwolle.|Baumwolle
+can|die Dose|/ˈdoːzə/|Er hat eine Dose Suppe geöffnet.|Dose
+happiness|das Glücksgefühl|/ˈɡlʏksɡəˌfyːl/|Ein Glücksgefühl kann man nicht mit Geld kaufen.|Glücksgefühl
+litter|der Abfall (auf der Straße)|/ˈapˌfal/|Bitte wirf keinen Abfall in den Park.|Abfall
+tip|das Trinkgeld|/ˈtʁɪŋkˌɡɛlt/|Wir haben dem Kellner Trinkgeld gegeben.|Trinkgeld
+shore|das Ufer|/ˈuːfɐ/|Wir sind am Ufer entlanggegangen.|Ufer
+achieve|verwirklichen|/fɛɐ̯ˈvɪʁklɪçn̩/|Sie hat ihren Traum verwirklicht.|verwirklicht
+belong|gehören|/ɡəˈhøːʁən/|Diese Tasche gehört mir.|gehört
+create|erschaffen|/ɛɐ̯ˈʃafn̩/|Der Künstler hat eine riesige Statue erschaffen.|erschaffen
+enter|eintreten|/ˈaɪ̯nˌtʁeːtn̩/|Bitte klopf, bevor du eintrittst.|eintrittst
+include|beinhalten|/bəˈʔɪnhaltn̩/|Der Preis beinhaltet das Frühstück.|beinhaltet
+mannequin|die Schaufensterpuppe|/ˈʃaʊ̯fɛnstɐˌpʊpə/|Die Schaufensterpuppe trägt einen roten Mantel.|Schaufensterpuppe
+realize|merken|/ˈmɛʁkn̩/|Ich habe gemerkt, dass ich meine Schlüssel zu Hause gelassen hatte.|gemerkt
+require|benötigen|/bəˈnøːtɪɡn̩/|Diese Pflanze benötigt viel Wasser.|benötigt
+spoil|verwöhnen|/fɛɐ̯ˈvøːnən/|Oma verwöhnt ihre Enkel.|verwöhnt
+vote|abstimmen|/ˈapˌʃtɪmən/|Wir haben über den Klassensprecher abgestimmt.|abgestimmt
+bump|sich stoßen|/zɪç ˈʃtoːsn̩/|Ich habe mir den Kopf an der Tür gestoßen.|gestoßen
+imitate|nachahmen|/ˈnaːxˌʔaːmən/|Der Papagei ahmt meine Stimme nach.|ahmt
+look after|aufpassen auf|/ˈaʊ̯fˌpasn̩/|Kannst du auf meine Katze aufpassen?|aufpassen
+calm down|sich beruhigen|/zɪç bəˈʁuːɪɡn̩/|Beruhige dich und atme langsam.|Beruhige
+hang up|auflegen|/ˈaʊ̯fˌleːɡn̩/|Leg noch nicht auf!|Leg
+cheer up|Kopf hoch|/kɔpf hoːx/|Kopf hoch! Morgen ist ein neuer Tag.|Kopf hoch
+look around|herumschauen|/hɛˈʁʊmˌʃaʊ̯ən/|Lass uns auf dem Markt herumschauen.|herumschauen
+fall asleep|einschlafen|/ˈaɪ̯nˌʃlaːfn̩/|Das Baby ist in meinen Armen eingeschlafen.|eingeschlafen
+dress up|sich verkleiden|/zɪç fɛɐ̯ˈklaɪ̯dn̩/|Die Kinder haben sich als Piraten verkleidet.|verkleidet
+make sure|sich vergewissern|/zɪç fɛɐ̯ɡəˈvɪsɐn/|Vergewissere dich, dass die Tür abgeschlossen ist.|Vergewissere
+impossible|unmöglich|/ˈʊnˌmøːklɪç/|Es ist unmöglich, diesen Felsen zu heben.|unmöglich
+electric|elektrisch|/eˈlɛktʁɪʃ/|Er fährt ein Elektroauto, ein elektrisches Auto.|elektrisches
+complete|lückenlos|/ˈlʏkn̩loːs/|Meine Briefmarkensammlung ist lückenlos.|lückenlos
+fine|fein|/faɪ̯n/|Der Sand an diesem Strand ist sehr fein.|fein
+latest|neueste|/ˈnɔɪ̯əstə/|Das ist das neueste Modell.|neueste
+original|Original-|/oʁiɡiˈnaːl/|Das ist das Originalgemälde, keine Kopie.|Originalgemälde
+royal|königlich|/ˈkøːnɪklɪç/|Die königliche Familie lebt im Palast.|königliche
+terrific|spitze|/ˈʃpɪt͡sə/|Das hast du spitze gemacht!|spitze
+weekly|wöchentlich|/ˈvœçn̩tlɪç/|Wir haben montags ein wöchentliches Treffen.|wöchentliches
+brilliant|genial|/ɡeˈni̯aːl/|Sie hatte eine geniale Idee.|geniale
+embarrassing|beschämend|/bəˈʃɛːmənt/|Auf der Bühne hinzufallen war beschämend.|beschämend
+fluent|fließend|/ˈfliːsn̩t/|Sie spricht drei Sprachen fließend.|fließend
+impatient|ungeduldig|/ˈʊnɡəˌdʊldɪç/|Die Kinder warten ungeduldig aufs Mittagessen.|ungeduldig
+medical|medizinisch|/mediˈt͡siːnɪʃ/|Er braucht medizinische Hilfe.|medizinische
+opposite|gegenüberliegend|/ɡeːɡn̩ˈʔyːbɐˌliːɡn̩t/|Die Bank ist auf der gegenüberliegenden Straßenseite.|gegenüberliegenden
+practical|zweckmäßig|/ˈt͡svɛkˌmɛːsɪç/|Diese Stiefel sind sehr zweckmäßig.|zweckmäßig
+sensitive|empfindlich|/ɛmˈpfɪntlɪç/|Meine Zähne sind kälteempfindlich.|kälteempfindlich
+suspicious|verdächtig|/fɛɐ̯ˈdɛçtɪç/|Ein verdächtiger Mann steht an der Tür.|verdächtiger
+unhealthy|ungesund|/ˈʊnɡəˌzʊnt/|Zu viele Süßigkeiten sind ungesund.|ungesund
+wireless|kabellos|/ˈkaːbl̩loːs/|Ich benutze kabellose Kopfhörer.|kabellose
+extremely|äußerst|/ˈɔɪ̯sɐst/|Heute ist es äußerst kalt.|äußerst
+mainly|hauptsächlich|/ˈhaʊ̯ptˌzɛçlɪç/|Pandas fressen hauptsächlich Bambus.|hauptsächlich
+surely|sicherlich|/ˈzɪçɐlɪç/|Du kennst sicherlich die Antwort!|sicherlich
+laptop|der Laptop|/ˈlɛptɔp/|Sie arbeitet an ihrem Laptop.|Laptop
+speaker|der Redner|/ˈʁeːdnɐ/|Der Redner stand auf der Bühne.|Redner
+fever|das Fieber|/ˈfiːbɐ/|Mein Sohn hat Fieber.|Fieber
+stove|der Herd|/heːɐ̯t/|Die Suppe steht auf dem Herd.|Herd
+palace|der Palast|/paˈlast/|Der König lebt in einem Palast.|Palast
+apartment|die Wohnung|/ˈvoːnʊŋ/|Wir wohnen in einer Wohnung im fünften Stock.|Wohnung
+monument|das Denkmal|/ˈdɛŋkˌmaːl/|Auf dem Platz steht ein Denkmal.|Denkmal
+license|der Führerschein|/ˈfyːʁɐˌʃaɪ̯n/|Sie hat ihren Führerschein gemacht.|Führerschein
+adventure|das Abenteuer|/ˈaːbn̩tɔɪ̯ɐ/|Die Jungen sind zu einem Abenteuer aufgebrochen.|Abenteuer
+brain|das Gehirn|/ɡəˈhɪʁn/|Das Gehirn steuert den Körper.|Gehirn
+thimble|der Fingerhut|/ˈfɪŋɐˌhuːt/|Oma benutzt beim Nähen einen Fingerhut.|Fingerhut
+effort|die Mühe|/ˈmyːə/|Er hat sich viel Mühe gegeben, um die Prüfung zu bestehen.|Mühe
+government|die Regierung|/ʁeˈɡiːʁʊŋ/|Die Regierung hat eine neue Brücke gebaut.|Regierung
+meal|die Mahlzeit|/ˈmaːlˌt͡saɪ̯t/|Wir essen drei Mahlzeiten am Tag.|Mahlzeiten
+piece|das Kuchenstück|/ˈkuːxn̩ˌʃtʏk/|Kann ich ein Kuchenstück haben?|Kuchenstück
+tradition|die Tradition|/tʁadiˈt͡si̯oːn/|Reiskuchen zu machen ist eine Neujahrstradition.|Neujahrstradition
+appointment|der Termin|/tɛʁˈmiːn/|Ich habe um drei einen Termin beim Zahnarzt.|Termin
+bunch|das Bündel|/ˈbʏndl̩/|Er hat ein Bündel Bananen gekauft.|Bündel
+clue|die Spur|/ʃpuːɐ̯/|Der Detektiv hat eine Spur gefunden.|Spur
+cover|der Einband|/ˈaɪ̯nˌbant/|Das Buch hat einen roten Einband.|Einband
+discovery|die Entdeckung|/ɛntˈdɛkʊŋ/|Die alten Knochen zu finden war eine große Entdeckung.|Entdeckung
+stencil|die Schablone|/ʃaˈbloːnə/|Sie hat mit einer Schablone Sterne gemalt.|Schablone
+freedom|die Freiheit|/ˈfʁaɪ̯haɪ̯t/|Der Vogel flog in die Freiheit.|Freiheit
+host|der Gastgeber|/ˈɡastˌɡeːbɐ/|Der Gastgeber begrüßte die Gäste.|Gastgeber
+jewelry|der Schmuck|/ʃmʊk/|Sie bewahrt ihren Schmuck in einer Schachtel auf.|Schmuck
+model|das Modell|/moˈdɛl/|Er hat ein Modell von einem Schiff gebaut.|Modell
+orchestra|das Orchester|/ɔʁˈkɛstɐ/|Das Orchester spielte eine Sinfonie.|Orchester
+pleasure|das Vergnügen|/fɛɐ̯ˈɡnyːɡn̩/|Lesen ist mein größtes Vergnügen.|Vergnügen
+present|die Gegenwart|/ˈɡeːɡn̩vaʁt/|Vergiss die Vergangenheit und lebe in der Gegenwart.|Gegenwart
+relative|der Verwandte|/fɛɐ̯ˈvantə/|Alle unsere Verwandten kamen zur Hochzeit.|Verwandten
+series|die Reihe (Buchreihe)|/ˈbuːxˌʁaɪ̯ə/|Ich habe die ganze Buchreihe gelesen.|Buchreihe
+solution|die Lösung|/ˈløːzʊŋ/|Wir haben eine Lösung für das Problem gefunden.|Lösung
+style|der Stil|/ʃtiːl/|Mir gefällt der Stil dieses Hauses.|Stil
+temper|das Temperament|/tɛmpəʁaˈmɛnt/|Er hat ein hitziges Temperament.|Temperament
+treasure|der Schatz|/ʃat͡s/|Die Piraten haben ihren Schatz vergraben.|Schatz
+version|die Version|/vɛʁˈzi̯oːn/|Aktualisiere die App auf die neue Version.|Version
+architect|der Architekt|/aʁçiˈtɛkt/|Der Architekt hat den Plan des Hauses gezeichnet.|Architekt
+programmer|der Programmierer|/pʁoɡʁaˈmiːʁɐ/|Meine Schwester ist Programmiererin.|Programmiererin
+atlas|der Atlas|/ˈatlas/|Such Japan im Atlas.|Atlas
+cellar|der Keller|/ˈkɛlɐ/|Wir lagern Kartoffeln im Keller.|Keller
+diaper|die Windel|/ˈvɪndl̩/|Das Baby braucht eine neue Windel.|Windel
+lighter|das Feuerzeug|/ˈfɔɪ̯ɐˌt͡sɔɪ̯k/|Er hat die Kerze mit einem Feuerzeug angezündet.|Feuerzeug

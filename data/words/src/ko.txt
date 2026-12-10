@@ -3298,3 +3298,103 @@ teenager|십 대|sip dae|우리 형은 십 대예요.|십 대예요
 trap|덫|deot|쥐가 덫에 걸렸어요.|덫에
 vehicle|차량|charyang|공원에는 차량이 들어갈 수 없어요.|차량이
 actress|여배우|yeobaeu|그 여배우는 상을 받았어요.|여배우는
+president|대통령|daetongnyeong|대통령이 연설을 했어요.|대통령이
+antenna|안테나|antena|지붕 위에 안테나가 있어요.|안테나가
+cart|카트|kateu|가방을 카트에 넣어.|카트에
+detergent|세제|seje|세탁기에 세제를 넣어.|세제를
+lens|렌즈|renjeu|카메라 렌즈가 더러워요.|렌즈가
+scanner|스캐너|seukaeneo|종이를 스캐너에 넣어.|스캐너에
+trophy|트로피|teuropi|우리 팀이 트로피를 받았어요.|트로피를
+alarm|경보|gyeongbo|화재 경보가 울리고 있어요.|경보가
+checkup|건강 검진|geongang geomjin|오늘 병원에서 건강 검진이 있어요.|건강 검진이
+cotton|면|myeon|이 티셔츠는 면으로 만들었어요.|면으로
+can|캔 (통조림)|kaen|그는 수프 캔을 땄어요.|캔을
+happiness|행복|haengbok|돈으로 행복을 살 수는 없어요.|행복을
+litter|길거리 쓰레기|gilgeori sseuregi|공원에 길거리 쓰레기를 버리지 마세요.|길거리 쓰레기를
+tip|팁|tip|웨이터에게 팁을 남겼어요.|팁을
+shore|물가|mulga|우리는 물가를 따라 걸었어요.|물가를
+achieve|이루다|iruda|그녀는 꿈을 이뤘어요.|이뤘어요
+belong|것이다 (소유)|geosida|이 가방은 내 거예요.|내 거예요
+create|창조하다|changjohada|예술가가 거대한 조각상을 창조했어요.|창조했어요
+enter|들어가다|deureogada|들어가기 전에 노크하세요.|들어가기
+include|포함하다|pohamhada|요금에 아침 식사가 포함돼요.|포함돼요
+mannequin|마네킹|manekking|쇼윈도의 마네킹이 빨간 코트를 입고 있어요.|마네킹이
+realize|깨닫다|kkaedatda|열쇠를 집에 두고 온 걸 깨달았어요.|깨달았어요
+require|필요로 하다|piryoro hada|이 식물은 물을 많이 필요로 해요.|필요로 해요
+spoil|응석을 받아 주다|eungseogeul bada juda|할머니는 손주들의 응석을 받아 줘요.|응석을 받아 줘요
+vote|투표하다|tupyohada|우리는 반장에게 투표했어요.|투표했어요
+bump|찧다|jjitda|문에 머리를 찧었어요.|찧었어요
+imitate|흉내 내다|hyungnae naeda|앵무새가 내 목소리를 흉내 내요.|흉내 내요
+look after|돌보다|dolboda|내 고양이를 돌봐 줄 수 있어?|돌봐
+calm down|진정하다|jinjeonghada|진정하고 천천히 숨 쉬어.|진정하고
+hang up|끊다 (전화)|kkeunta|아직 전화 끊지 마!|끊지
+cheer up|힘내다|himnaeda|힘내! 내일은 또 다른 날이야.|힘내
+look around|둘러보다|dulleoboda|시장을 둘러보자.|둘러보자
+fall asleep|잠이 들다|jami deulda|아기가 내 품에서 잠이 들었어요.|잠이 들었어요
+dress up|분장하다|bunjanghada|아이들은 해적으로 분장했어요.|분장했어요
+make sure|꼭 확인하다|kkok hwaginhada|문이 잠겼는지 꼭 확인해.|꼭 확인해
+impossible|불가능한|bulganeunghan|이 바위를 드는 건 불가능해요.|불가능해요
+electric|전기의|jeongiui|그는 전기 자동차를 타요.|전기 자동차를
+complete|완전한|wanjeonhan|내 우표 수집이 완성됐어요.|완성됐어요
+fine|고운|goun|이 해변의 모래는 아주 고와요.|고와요
+latest|최신의|choesinui|이게 최신 모델이에요.|최신
+original|원본의|wonbonui|이건 복사본이 아니라 원본 그림이에요.|원본
+royal|왕실의|wangsirui|왕실 가족은 궁전에 살아요.|왕실
+terrific|끝내주는|kkeunnaejuneun|정말 끝내주게 잘했어!|끝내주게
+weekly|매주의|maejuui|매주 월요일에 정기 회의가 있어요.|매주
+brilliant|기발한|gibalhan|그녀에게 기발한 생각이 떠올랐어요.|기발한
+embarrassing|창피한|changpihan|무대에서 넘어진 건 창피했어요.|창피했어요
+fluent|유창한|yuchanghan|그녀는 3개 국어를 유창하게 해요.|유창하게
+impatient|안달하는|andalhaneun|아이들은 점심을 기다리며 안달해요.|안달해요
+medical|의료의|uiryoui|그는 의료 처치가 필요해요.|의료
+opposite|맞은편의|majeunpyeonui|은행은 길 맞은편에 있어요.|맞은편에
+practical|실용적인|siryongjeogin|이 부츠는 아주 실용적이에요.|실용적이에요
+sensitive|민감한|mingamhan|내 이는 찬 것에 민감해요.|민감해요
+suspicious|수상한|susanghan|수상한 남자가 문 옆에 서 있어요.|수상한
+unhealthy|건강에 나쁜|geongange nappeun|사탕을 너무 많이 먹으면 건강에 나빠요.|건강에 나빠요
+wireless|무선의|museonui|나는 무선 이어폰을 써요.|무선
+extremely|극도로|geukdoro|오늘은 극도로 추워요.|극도로
+mainly|주로|juro|판다는 주로 대나무를 먹어요.|주로
+surely|분명히|bunmyeonghi|분명히 너는 답을 알 거야!|분명히
+laptop|노트북|noteubuk|그녀는 노트북으로 일해요.|노트북으로
+speaker|연사|yeonsa|연사가 무대에 섰어요.|연사가
+fever|발열|bareol|아들에게 발열 증상이 있어요.|발열
+stove|가스레인지|gaseureinji|수프가 가스레인지 위에 있어요.|가스레인지
+palace|궁전|gungjeon|왕은 궁전에 살아요.|궁전에
+apartment|아파트|apateu|우리는 5층 아파트에 살아요.|아파트에
+monument|기념비|ginyeombi|광장에 기념비가 있어요.|기념비가
+license|면허|myeonheo|그녀는 운전면허를 땄어요.|운전면허를
+adventure|모험|moheom|소년들은 모험을 떠났어요.|모험을
+brain|뇌|noe|뇌는 몸을 조절해요.|뇌는
+thimble|골무|golmu|할머니는 바느질할 때 골무를 써요.|골무를
+effort|노력|noryeok|그는 시험에 붙으려고 많이 노력했어요.|노력했어요
+government|정부|jeongbu|정부가 새 다리를 지었어요.|정부가
+meal|끼니|kkini|우리는 하루에 세 끼를 먹어요.|세 끼를
+piece|조각|jogak|케이크 한 조각 먹어도 돼?|조각
+tradition|전통|jeontong|떡메치기는 설날 전통이에요.|전통이에요
+appointment|진료 예약|jillyo yeyak|세 시에 치과 진료 예약이 있어요.|진료 예약이
+bunch|송이|songi|그는 바나나 한 송이를 샀어요.|송이를
+clue|단서|danseo|탐정이 단서를 찾았어요.|단서를
+cover|표지|pyoji|그 책은 표지가 빨개요.|표지가
+discovery|발견|balgyeon|오래된 뼈를 찾은 건 대발견이었어요.|대발견이었어요
+stencil|스텐실|seutensil|그녀는 스텐실로 별을 그렸어요.|스텐실로
+freedom|자유|jayu|새는 자유를 향해 날아갔어요.|자유를
+host|주최자|juchoeja|주최자가 손님들을 맞이했어요.|주최자가
+jewelry|장신구|jangsingu|그녀는 장신구를 상자에 보관해요.|장신구를
+model|모형|mohyeong|그는 배 모형을 만들었어요.|모형을
+orchestra|오케스트라|okeseuteura|오케스트라가 교향곡을 연주했어요.|오케스트라가
+pleasure|즐거움|jeulgeoum|독서는 나의 가장 큰 즐거움이에요.|즐거움이에요
+present|지금 이 순간|jigeum i sungan|과거는 잊고 지금 이 순간을 살자.|지금 이 순간을
+relative|친척|chincheok|친척들이 모두 결혼식에 왔어요.|친척들이
+series|시리즈|sirijeu|그 책 시리즈를 다 읽었어요.|시리즈를
+solution|해결책|haegyeolchaek|우리는 문제의 해결책을 찾았어요.|해결책을
+style|양식|yangsik|나는 이 집의 양식이 좋아요.|양식이
+temper|성질|seongjil|그는 성질이 나빠요.|성질이
+treasure|보물|bomul|해적들이 보물을 묻었어요.|보물을
+version|버전|beojeon|앱을 새 버전으로 업데이트해.|버전으로
+architect|건축가|geonchukga|건축가가 집 설계도를 그렸어요.|건축가가
+programmer|프로그래머|peurogeuraemeo|우리 언니는 프로그래머예요.|프로그래머예요
+atlas|지도책|jidochaek|지도책에서 일본을 찾아봐.|지도책에서
+cellar|지하 저장고|jiha jeojanggo|우리는 지하 저장고에 감자를 보관해요.|지하 저장고에
+diaper|기저귀|gijeogwi|아기는 새 기저귀가 필요해요.|기저귀가
+lighter|라이터|raiteo|그는 라이터로 초에 불을 붙였어요.|라이터로

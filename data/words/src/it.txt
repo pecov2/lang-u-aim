@@ -3298,3 +3298,103 @@ teenager|l'adolescente|/adoleʃˈʃɛnte/|Mio fratello è un adolescente.|adoles
 trap|la trappola|/ˈtrappola/|Il topo è nella trappola.|trappola
 vehicle|il veicolo|/veˈikolo/|Nel parco non sono ammessi veicoli.|veicoli
 actress|l'attrice|/atˈtritʃe/|L'attrice ha vinto un premio.|attrice
+president|il presidente|/presiˈdɛnte/|Il presidente ha tenuto un discorso.|presidente
+antenna|l'antenna|/anˈtɛnna/|C'è un'antenna sul tetto.|antenna
+cart|il carrello|/karˈrɛllo/|Metti le borse nel carrello.|carrello
+detergent|il detersivo|/deterˈsivo/|Metti il detersivo nella lavatrice.|detersivo
+lens|l'obiettivo|/objetˈtivo/|L'obiettivo della macchina fotografica è sporco.|obiettivo
+scanner|lo scanner|/ˈskanner/|Metti il foglio nello scanner.|scanner
+trophy|il trofeo|/troˈfɛo/|La nostra squadra ha vinto un trofeo.|trofeo
+alarm|l'allarme|/alˈlarme/|Sta suonando l'allarme antincendio.|allarme
+checkup|il controllo medico|/konˈtrɔllo ˈmɛdiko/|Oggi ho un controllo medico in clinica.|controllo medico
+cotton|il cotone|/koˈtone/|Questa maglietta è di cotone.|cotone
+can|la lattina|/latˈtina/|Ha aperto una lattina di zuppa.|lattina
+happiness|la felicità|/feliʧiˈta/|I soldi non comprano la felicità.|felicità
+litter|i rifiuti|/riˈfjuti/|Non gettate rifiuti nel parco.|rifiuti
+tip|la mancia|/ˈmantʃa/|Abbiamo lasciato la mancia al cameriere.|mancia
+shore|la riva|/ˈriva/|Abbiamo camminato lungo la riva.|riva
+achieve|realizzare|/realidˈdzare/|Ha realizzato il suo sogno.|realizzato
+belong|appartenere|/apparteˈnere/|Questa borsa mi appartiene.|appartiene
+create|creare|/kreˈare/|L'artista ha creato una statua enorme.|creato
+enter|entrare|/enˈtrare/|Bussa prima di entrare.|entrare
+include|includere|/inˈkludere/|Il prezzo include la colazione.|include
+mannequin|il manichino|/maniˈkino/|Il manichino in vetrina indossa un cappotto rosso.|manichino
+realize|accorgersi|/akˈkɔrdʒersi/|Mi sono accorto di aver lasciato le chiavi a casa.|accorto
+require|necessitare|/netʃessiˈtare/|Questa pianta necessita di molta acqua.|necessita
+spoil|viziare|/vitˈtsjare/|La nonna vizia i nipoti.|vizia
+vote|votare|/voˈtare/|Abbiamo votato il capoclasse.|votato
+bump|urtare|/urˈtare/|Ho urtato la testa contro la porta.|urtato
+imitate|imitare|/imiˈtare/|Il pappagallo imita la mia voce.|imita
+look after|badare a|/baˈdare a/|Puoi badare al mio gatto?|badare
+calm down|calmarsi|/kalˈmarsi/|Calmati e respira piano.|Calmati
+hang up|riattaccare|/riattakˈkare/|Non riattaccare ancora!|riattaccare
+cheer up|tirarsi su|/tiˈrarsi su/|Tirati su! Domani è un altro giorno.|Tirati su
+look around|guardarsi intorno|/ɡwarˈdarsi inˈtorno/|Guardiamoci intorno al mercato.|Guardiamoci intorno
+fall asleep|addormentarsi|/addormenˈtarsi/|Il bambino si è addormentato tra le mie braccia.|addormentato
+dress up|travestirsi|/travesˈtirsi/|I bambini si sono travestiti da pirati.|travestiti
+make sure|assicurarsi|/assikuˈrarsi/|Assicurati che la porta sia chiusa a chiave.|Assicurati
+impossible|impossibile|/imposˈsibile/|È impossibile sollevare questa roccia.|impossibile
+electric|elettrico|/eˈlɛttriko/|Guida un'auto elettrica.|elettrica
+complete|completo|/komˈplɛto/|La mia collezione di francobolli è completa.|completa
+fine|fine (sottile)|/ˈfine/|La sabbia di questa spiaggia è molto fine.|fine
+latest|il più recente|/il pju reˈtʃɛnte/|Questo è il modello più recente.|più recente
+original|originale|/oridʒiˈnale/|Questo è il quadro originale, non una copia.|originale
+royal|reale|/reˈale/|La famiglia reale vive nel palazzo.|reale
+terrific|fantastico|/fanˈtastiko/|Hai fatto un lavoro fantastico!|fantastico
+weekly|settimanale|/settimaˈnale/|Abbiamo una riunione settimanale il lunedì.|settimanale
+brilliant|geniale|/dʒeˈnjale/|Ha avuto un'idea geniale.|geniale
+embarrassing|umiliante|/umiˈljante/|Cadere sul palco è stato umiliante.|umiliante
+fluent|fluente|/fluˈɛnte/|Parla tre lingue in modo fluente.|fluente
+impatient|smanioso|/zmaˈnjozo/|I bambini sono smaniosi di pranzare.|smaniosi
+medical|sanitario|/saniˈtarjo/|Ha bisogno di assistenza sanitaria.|sanitaria
+opposite|opposto|/opˈposto/|La banca è sul lato opposto della strada.|opposto
+practical|funzionale|/funtsjoˈnale/|Questi stivali sono molto funzionali.|funzionali
+sensitive|sensibile|/senˈsibile/|I miei denti sono sensibili al freddo.|sensibili
+suspicious|sospetto|/sosˈpɛtto/|Un uomo sospetto è vicino alla porta.|sospetto
+unhealthy|malsano|/malˈsano/|Troppe caramelle sono malsane.|malsane
+wireless|senza fili|/ˈsɛntsa ˈfili/|Uso auricolari senza fili.|senza fili
+extremely|estremamente|/estremaˈmente/|Oggi fa estremamente freddo.|estremamente
+mainly|principalmente|/printʃipalˈmente/|I panda mangiano principalmente bambù.|principalmente
+surely|sicuramente|/sikuraˈmente/|Sicuramente conosci la risposta!|Sicuramente
+laptop|il computer portatile|/komˈpjuter porˈtatile/|Lavora sul suo computer portatile.|computer portatile
+speaker|l'oratore|/oraˈtore/|L'oratore è salito sul palco.|oratore
+fever|la febbre|/ˈfɛbbre/|Mio figlio ha la febbre.|febbre
+stove|il fornello|/forˈnɛllo/|La zuppa è sul fornello.|fornello
+palace|il palazzo reale|/paˈlattso reˈale/|Il re vive in un palazzo reale.|palazzo reale
+apartment|l'appartamento|/appartaˈmento/|Viviamo in un appartamento al quinto piano.|appartamento
+monument|il monumento|/monuˈmento/|C'è un monumento nella piazza.|monumento
+license|la patente|/paˈtɛnte/|Ha preso la patente di guida.|patente
+adventure|l'avventura|/avvenˈtura/|I ragazzi sono partiti per un'avventura.|avventura
+brain|il cervello|/tʃerˈvɛllo/|Il cervello controlla il corpo.|cervello
+thimble|il ditale|/diˈtale/|La nonna usa il ditale quando cuce.|ditale
+effort|lo sforzo|/ˈsfɔrtso/|Ha fatto un grande sforzo per passare l'esame.|sforzo
+government|il governo|/ɡoˈvɛrno/|Il governo ha costruito un ponte nuovo.|governo
+meal|il pasto|/ˈpasto/|Facciamo tre pasti al giorno.|pasti
+piece|il pezzo di torta|/ˈpɛttso di ˈtorta/|Posso avere un pezzo di torta?|pezzo di torta
+tradition|la tradizione|/tradidˈtsjone/|Fare i dolci di riso è una tradizione di Capodanno.|tradizione
+appointment|l'appuntamento|/appuntaˈmento/|Ho un appuntamento dal dentista alle tre.|appuntamento
+bunch|il grappolo|/ˈɡrappolo/|Ha comprato un grappolo di banane.|grappolo
+clue|la traccia|/ˈtrattʃa/|Il detective ha trovato una traccia.|traccia
+cover|la copertina|/koperˈtina/|Il libro ha la copertina rossa.|copertina
+discovery|la scoperta|/skoˈpɛrta/|Trovare le ossa antiche è stata una grande scoperta.|scoperta
+stencil|lo stencil|/ˈstɛnsil/|Ha dipinto delle stelle con uno stencil.|stencil
+freedom|la libertà|/liberˈta/|L'uccello è volato verso la libertà.|libertà
+host|l'anfitrione|/anfiˈtrjone/|L'anfitrione ha accolto gli ospiti.|anfitrione
+jewelry|i gioielli|/dʒoˈjɛlli/|Tiene i suoi gioielli in una scatola.|gioielli
+model|il modellino|/modelˈlino/|Ha costruito un modellino di nave.|modellino
+orchestra|l'orchestra|/orˈkɛstra/|L'orchestra ha suonato una sinfonia.|orchestra
+pleasure|lo svago|/ˈzvaɡo/|Leggere è il mio svago preferito.|svago
+present|il presente|/preˈzɛnte/|Dimentica il passato e vivi il presente.|presente
+relative|il parente|/paˈrɛnte/|Tutti i nostri parenti sono venuti al matrimonio.|parenti
+series|la serie|/ˈsɛrje/|Ho letto tutta la serie di libri.|serie
+solution|la soluzione|/soluˈtsjone/|Abbiamo trovato una soluzione al problema.|soluzione
+style|lo stile|/ˈstile/|Mi piace lo stile di questa casa.|stile
+temper|il caratteraccio|/karatteˈrattʃo/|Ha un caratteraccio.|caratteraccio
+treasure|il tesoro|/teˈzɔro/|I pirati hanno sepolto il loro tesoro.|tesoro
+version|la versione|/verˈsjone/|Aggiorna l'app alla nuova versione.|versione
+architect|l'architetto|/arkiˈtetto/|L'architetto ha disegnato la pianta della casa.|architetto
+programmer|il programmatore|/proɡrammaˈtore/|Mia sorella è programmatrice.|programmatrice
+atlas|l'atlante|/aˈtlante/|Cerca il Giappone nell'atlante.|atlante
+cellar|la cantina|/kanˈtina/|Teniamo le patate in cantina.|cantina
+diaper|il pannolino|/pannoˈlino/|Il bambino ha bisogno di un pannolino nuovo.|pannolino
+lighter|l'accendino|/attʃenˈdino/|Ha acceso la candela con un accendino.|accendino

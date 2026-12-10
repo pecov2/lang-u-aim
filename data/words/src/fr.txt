@@ -3298,3 +3298,103 @@ teenager|l'adolescent|/a.dɔ.le.sɑ̃/|Mon frère est un adolescent.|adolescent
 trap|le piège|/pjɛʒ/|La souris est dans le piège.|piège
 vehicle|le véhicule|/ve.i.kyl/|Les véhicules sont interdits dans le parc.|véhicules
 actress|l'actrice|/ak.tʁis/|L'actrice a gagné un prix.|actrice
+president|le président|/pʁe.zi.dɑ̃/|Le président a fait un discours.|président
+antenna|l'antenne|/ɑ̃.tɛn/|Il y a une antenne sur le toit.|antenne
+cart|le chariot|/ʃa.ʁjo/|Mets les sacs dans le chariot.|chariot
+detergent|la lessive|/le.siv/|Mets de la lessive dans la machine à laver.|lessive
+lens|l'objectif|/ɔb.ʒɛk.tif/|L'objectif de l'appareil photo est sale.|objectif
+scanner|le numériseur|/ny.me.ʁi.zœʁ/|Mets la feuille dans le numériseur.|numériseur
+trophy|le trophée|/tʁɔ.fe/|Notre équipe a gagné un trophée.|trophée
+alarm|l'alarme|/a.laʁm/|L'alarme incendie sonne.|alarme
+checkup|le bilan de santé|/bi.lɑ̃ də sɑ̃.te/|J'ai un bilan de santé à la clinique aujourd'hui.|bilan de santé
+cotton|le coton|/kɔ.tɔ̃/|Ce t-shirt est en coton.|coton
+can|la boîte de conserve|/bwat də kɔ̃.sɛʁv/|Il a ouvert une boîte de conserve de soupe.|boîte de conserve
+happiness|le bonheur|/bɔ.nœʁ/|L'argent ne fait pas le bonheur.|bonheur
+litter|les détritus|/de.tʁi.tys/|Ne jetez pas de détritus dans le parc.|détritus
+tip|le pourboire|/puʁ.bwaʁ/|Nous avons laissé un pourboire au serveur.|pourboire
+shore|le rivage|/ʁi.vaʒ/|Nous avons marché le long du rivage.|rivage
+achieve|réaliser|/ʁe.a.li.ze/|Elle a réalisé son rêve.|réalisé
+belong|appartenir|/a.paʁ.tə.niʁ/|Ce sac m'appartient.|appartient
+create|créer|/kʁe.e/|L'artiste a créé une statue énorme.|créé
+enter|entrer|/ɑ̃.tʁe/|Frappe avant d'entrer.|entrer
+include|inclure|/ɛ̃.klyʁ/|Le prix inclut le petit-déjeuner.|inclut
+mannequin|le mannequin (vitrine)|/man.kɛ̃/|Le mannequin de la vitrine porte un manteau rouge.|mannequin
+realize|se rendre compte|/sə ʁɑ̃dʁ kɔ̃t/|Je me suis rendu compte que j'avais oublié mes clés.|rendu compte
+require|exiger|/ɛɡ.zi.ʒe/|Cette plante exige beaucoup d'eau.|exige
+spoil|gâter|/ɡɑ.te/|Mamie gâte ses petits-enfants.|gâte
+vote|voter|/vɔ.te/|Nous avons voté pour le délégué de classe.|voté
+bump|se cogner|/sə kɔ.ɲe/|Je me suis cogné la tête contre la porte.|cogné
+imitate|imiter|/i.mi.te/|Le perroquet imite ma voix.|imite
+look after|s'occuper de|/sɔ.ky.pe də/|Tu peux t'occuper de mon chat ?|occuper de
+calm down|se calmer|/sə kal.me/|Calme-toi et respire lentement.|Calme-toi
+hang up|raccrocher|/ʁa.kʁɔ.ʃe/|Ne raccroche pas encore !|raccroche
+cheer up|garder le moral|/ɡaʁ.de lə mɔ.ʁal/|Garde le moral ! Demain est un autre jour.|Garde le moral
+look around|faire un tour|/fɛʁ œ̃ tuʁ/|Allons faire un tour au marché.|faire un tour
+fall asleep|s'endormir|/sɑ̃.dɔʁ.miʁ/|Le bébé s'est endormi dans mes bras.|endormi
+dress up|se déguiser|/sə de.ɡi.ze/|Les enfants se sont déguisés en pirates.|déguisés
+make sure|s'assurer|/sa.sy.ʁe/|Assure-toi que la porte est fermée à clé.|Assure-toi
+impossible|impossible|/ɛ̃.pɔ.sibl/|C'est impossible de soulever ce rocher.|impossible
+electric|électrique|/e.lɛk.tʁik/|Il conduit une voiture électrique.|électrique
+complete|complet|/kɔ̃.plɛ/|Ma collection de timbres est complète.|complète
+fine|fin|/fɛ̃/|Le sable de cette plage est très fin.|fin
+latest|le plus récent|/lə ply ʁe.sɑ̃/|C'est le modèle le plus récent.|le plus récent
+original|original|/ɔ.ʁi.ʒi.nal/|C'est le tableau original, pas une copie.|original
+royal|royal|/ʁwa.jal/|La famille royale vit au palais.|royale
+terrific|formidable|/fɔʁ.mi.dabl/|Tu as fait un travail formidable !|formidable
+weekly|hebdomadaire|/ɛb.dɔ.ma.dɛʁ/|Nous avons une réunion hebdomadaire le lundi.|hebdomadaire
+brilliant|génial|/ʒe.njal/|Elle a eu une idée géniale.|géniale
+embarrassing|humiliant|/y.mi.ljɑ̃/|Tomber sur scène, c'était humiliant.|humiliant
+fluent|couramment|/ku.ʁa.mɑ̃/|Elle parle couramment trois langues.|couramment
+impatient|pressé|/pʁe.se/|Les enfants sont pressés de déjeuner.|pressés
+medical|médical|/me.di.kal/|Il a besoin de soins médicaux.|médicaux
+opposite|opposé|/ɔ.po.ze/|La banque est du côté opposé de la rue.|opposé
+practical|fonctionnel|/fɔ̃k.sjɔ.nɛl/|Ces bottes sont très fonctionnelles.|fonctionnelles
+sensitive|sensible|/sɑ̃.sibl/|Mes dents sont sensibles au froid.|sensibles
+suspicious|suspect|/sys.pɛ/|Un homme suspect se tient près de la porte.|suspect
+unhealthy|mauvais pour la santé|/mo.vɛ puʁ la sɑ̃.te/|Trop de bonbons, c'est mauvais pour la santé.|mauvais pour la santé
+wireless|sans fil|/sɑ̃ fil/|J'utilise des écouteurs sans fil.|sans fil
+extremely|extrêmement|/ɛks.tʁɛm.mɑ̃/|Il fait extrêmement froid aujourd'hui.|extrêmement
+mainly|principalement|/pʁɛ̃.si.pal.mɑ̃/|Les pandas mangent principalement du bambou.|principalement
+surely|sûrement|/syʁ.mɑ̃/|Tu connais sûrement la réponse !|sûrement
+laptop|l'ordinateur portable|/ɔʁ.di.na.tœʁ pɔʁ.tabl/|Elle travaille sur son ordinateur portable.|ordinateur portable
+speaker|l'orateur|/ɔ.ʁa.tœʁ/|L'orateur est monté sur scène.|orateur
+fever|la fièvre|/fjɛvʁ/|Mon fils a de la fièvre.|fièvre
+stove|la cuisinière|/kɥi.zi.njɛʁ/|La soupe est sur la cuisinière.|cuisinière
+palace|le palais|/pa.lɛ/|Le roi vit dans un palais.|palais
+apartment|l'appartement|/a.paʁ.tə.mɑ̃/|Nous habitons un appartement au cinquième étage.|appartement
+monument|le monument|/mɔ.ny.mɑ̃/|Il y a un monument sur la place.|monument
+license|le permis de conduire|/pɛʁ.mi də kɔ̃.dɥiʁ/|Elle a eu son permis de conduire.|permis de conduire
+adventure|la grande aventure|/ɡʁɑ̃d a.vɑ̃.tyʁ/|Les garçons sont partis pour une grande aventure.|grande aventure
+brain|le cerveau|/sɛʁ.vo/|Le cerveau contrôle le corps.|cerveau
+thimble|le dé à coudre|/de a kudʁ/|Mamie utilise un dé à coudre pour coudre.|dé à coudre
+effort|l'effort|/e.fɔʁ/|Il a fait un gros effort pour réussir l'examen.|effort
+government|le gouvernement|/ɡu.vɛʁ.nə.mɑ̃/|Le gouvernement a construit un nouveau pont.|gouvernement
+meal|le repas|/ʁə.pa/|Nous prenons trois repas par jour.|repas
+piece|le morceau|/mɔʁ.so/|Je peux avoir un morceau de gâteau ?|morceau
+tradition|la tradition|/tʁa.di.sjɔ̃/|Faire des gâteaux de riz est une tradition du Nouvel An.|tradition
+appointment|le rendez-vous|/ʁɑ̃.de.vu/|J'ai rendez-vous chez le dentiste à trois heures.|rendez-vous
+bunch|le régime (de bananes)|/ʁe.ʒim/|Il a acheté un régime de bananes.|régime
+clue|l'élément (de preuve)|/e.le.mɑ̃/|Le détective a trouvé un élément.|élément
+cover|la jaquette|/ʒa.kɛt/|Le livre a une jaquette rouge.|jaquette
+discovery|la découverte|/de.ku.vɛʁt/|Trouver les vieux os fut une grande découverte.|découverte
+stencil|le pochoir|/pɔ.ʃwaʁ/|Elle a peint des étoiles au pochoir.|pochoir
+freedom|la liberté|/li.bɛʁ.te/|L'oiseau s'est envolé vers la liberté.|liberté
+host|l'hôte|/ot/|L'hôte a accueilli les invités.|hôte
+jewelry|les bijoux|/bi.ʒu/|Elle garde ses bijoux dans une boîte.|bijoux
+model|la maquette|/ma.kɛt/|Il a construit une maquette de bateau.|maquette
+orchestra|l'orchestre|/ɔʁ.kɛstʁ/|L'orchestre a joué une symphonie.|orchestre
+pleasure|le plaisir|/plɛ.ziʁ/|La lecture est mon plus grand plaisir.|plaisir
+present|le présent|/pʁe.zɑ̃/|Oublie le passé et vis le présent.|présent
+relative|le parent (de la famille)|/pa.ʁɑ̃/|Tous nos parents sont venus au mariage.|parents
+series|la série|/se.ʁi/|J'ai lu toute la série de livres.|série
+solution|la solution|/sɔ.ly.sjɔ̃/|Nous avons trouvé une solution au problème.|solution
+style|le style|/stil/|J'aime le style de cette maison.|style
+temper|le caractère (humeur)|/ka.ʁak.tɛʁ/|Il a mauvais caractère.|caractère
+treasure|le trésor|/tʁe.zɔʁ/|Les pirates ont enterré leur trésor.|trésor
+version|la version|/vɛʁ.sjɔ̃/|Mets l'appli à jour vers la nouvelle version.|version
+architect|l'architecte|/aʁ.ʃi.tɛkt/|L'architecte a dessiné le plan de la maison.|architecte
+programmer|le programmeur|/pʁɔ.ɡʁa.mœʁ/|Ma sœur est programmeuse.|programmeuse
+atlas|l'atlas|/a.tlas/|Cherche le Japon dans l'atlas.|atlas
+cellar|la cave|/kav/|Nous gardons les pommes de terre à la cave.|cave
+diaper|la couche-culotte|/kuʃ.ky.lɔt/|Le bébé a besoin d'une couche-culotte propre.|couche-culotte
+lighter|le briquet|/bʁi.kɛ/|Il a allumé la bougie avec un briquet.|briquet

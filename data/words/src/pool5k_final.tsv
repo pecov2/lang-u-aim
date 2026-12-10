@@ -171,7 +171,7 @@ v	offer
 v	organize
 v	own
 v	perform
-v	permit
+n	mannequin
 v	persuade
 v	pray
 v	pretend
@@ -351,7 +351,7 @@ n	coast
 n	college
 n	company
 n	condition
-n	contest
+n	thimble
 n	couple
 n	courage
 n	crime
@@ -554,7 +554,7 @@ n	engineer
 n	enthusiasm
 n	entry
 n	equipment
-n	error
+n	stencil
 n	estate
 n	evolution
 n	example
@@ -2226,7 +2226,6 @@ n	lever
 n	lifejacket
 n	lighter
 n	mailbag
-n	mannequin
 n	marker
 n	medal
 n	megaphone
@@ -2264,7 +2263,6 @@ n	sieve
 n	skewer
 n	speedometer
 n	spotlight
-n	stencil
 n	stepladder
 n	stopwatch
 n	stretcher
@@ -2273,7 +2271,6 @@ n	sunscreen
 n	swimsuit
 n	teaspoon
 n	thermostat
-n	thimble
 n	tile
 n	timer
 n	toilet
@@ -2305,7 +2302,7 @@ p	look for
 p	set up
 p	run out
 p	carry on
-p	come back
+p	calm down
 p	go out
 p	show up
 p	check in
@@ -2329,7 +2326,7 @@ p	write down
 p	get along
 p	get over
 v	quit
-p	go on
+p	cheer up
 p	look forward to
 p	put away
 p	run away
@@ -2353,7 +2350,7 @@ p	cut down
 p	drop off
 p	fall over
 p	get off
-p	get on
+p	fall asleep
 p	give away
 p	go ahead
 p	look out
@@ -2365,7 +2362,7 @@ p	slow down
 p	speed up
 p	stay up
 p	take after
-p	take back
+p	dress up
 p	try out
 p	turn around
 p	blow out

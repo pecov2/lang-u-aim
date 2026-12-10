@@ -3298,3 +3298,103 @@ teenager|el adolescente|/a.ðo.leˈsen.te/|Mi hermano es un adolescente.|adolesc
 trap|la trampa|/ˈtɾam.pa/|El ratón está en la trampa.|trampa
 vehicle|el vehículo|/beˈi.ku.lo/|No se permiten vehículos en el parque.|vehículos
 actress|la actriz|/akˈtɾiθ/|La actriz ganó un premio.|actriz
+president|el presidente|/pɾe.siˈðen.te/|El presidente dio un discurso.|presidente
+antenna|la antena|/anˈte.na/|Hay una antena en el tejado.|antena
+cart|el carrito|/kaˈri.to/|Pon las bolsas en el carrito.|carrito
+detergent|el detergente|/de.teɾˈxen.te/|Echa detergente en la lavadora.|detergente
+lens|el objetivo (lente)|/ˈlen.te/|La lente de la cámara está sucia.|lente
+scanner|el escáner|/esˈka.neɾ/|Pon el papel en el escáner.|escáner
+trophy|el trofeo|/tɾoˈfe.o/|Nuestro equipo ganó un trofeo.|trofeo
+alarm|la alarma|/aˈlaɾ.ma/|Está sonando la alarma de incendios.|alarma
+checkup|el chequeo|/tʃeˈke.o/|Hoy tengo un chequeo en la clínica.|chequeo
+cotton|el algodón|/al.ɣoˈðon/|Esta camiseta es de algodón.|algodón
+can|la lata|/ˈla.ta/|Abrió una lata de sopa.|lata
+happiness|la felicidad|/fe.li.θiˈðað/|El dinero no compra la felicidad.|felicidad
+litter|los desperdicios|/des.peɾˈði.θjos/|No tires desperdicios en el parque.|desperdicios
+tip|la propina|/pɾoˈpi.na/|Dejamos una propina al camarero.|propina
+shore|la orilla|/oˈɾi.ʎa/|Caminamos por la orilla.|orilla
+achieve|cumplir (un sueño)|/kumˈpliɾ/|Cumplió su sueño.|Cumplió
+belong|pertenecer|/peɾ.te.neˈθeɾ/|Esta bolsa me pertenece.|pertenece
+create|crear|/kɾeˈaɾ/|El artista creó una estatua enorme.|creó
+enter|entrar|/enˈtɾaɾ/|Llama antes de entrar.|entrar
+include|incluir|/iŋ.kluˈiɾ/|El precio incluye el desayuno.|incluye
+mannequin|el maniquí|/ma.niˈki/|El maniquí del escaparate lleva un abrigo rojo.|maniquí
+realize|darse cuenta de|/ˈdaɾ.se ˈkwen.ta ðe/|Me di cuenta de que había dejado las llaves en casa.|di cuenta de
+require|requerir|/re.keˈɾiɾ/|Esta planta requiere mucha agua.|requiere
+spoil|mimar|/miˈmaɾ/|La abuela mima a sus nietos.|mima
+vote|votar|/boˈtaɾ/|Votamos por el delegado de clase.|Votamos
+bump|golpearse|/ɡol.peˈaɾ.se/|Me golpeé la cabeza con la puerta.|golpeé
+imitate|imitar|/i.miˈtaɾ/|El loro imita mi voz.|imita
+look after|cuidar|/kwiˈðaɾ/|¿Puedes cuidar a mi gato?|cuidar
+calm down|calmarse|/kalˈmaɾ.se/|Cálmate y respira despacio.|Cálmate
+hang up|colgar el teléfono|/kolˈɣaɾ el teˈle.fo.no/|¡No cuelgues el teléfono todavía!|cuelgues el teléfono
+cheer up|animarse|/a.niˈmaɾ.se/|¡Anímate! Mañana es otro día.|Anímate
+look around|curiosear|/ku.ɾjo.seˈaɾ/|Vamos a curiosear por el mercado.|curiosear
+fall asleep|dormirse|/doɾˈmiɾ.se/|El bebé se durmió en mis brazos.|durmió
+dress up|disfrazarse|/dis.fɾaˈθaɾ.se/|Los niños se disfrazaron de piratas.|disfrazaron
+make sure|asegurarse|/a.se.ɣuˈɾaɾ.se/|Asegúrate de que la puerta esté cerrada.|Asegúrate
+impossible|imposible|/im.poˈsi.βle/|Es imposible levantar esta roca.|imposible
+electric|eléctrico|/eˈlek.tɾi.ko/|Conduce un coche eléctrico.|eléctrico
+complete|íntegro|/ˈin.te.ɣɾo/|Mi colección de sellos está íntegra.|íntegra
+fine|fino|/ˈfi.no/|La arena de esta playa es muy fina.|fina
+latest|novísimo|/noˈβi.si.mo/|Este es el modelo novísimo.|novísimo
+original|original|/o.ɾi.xiˈnal/|Este es el cuadro original, no una copia.|original
+royal|real (de la realeza)|/reˈal/|La familia real vive en el palacio.|real
+terrific|estupendo|/es.tuˈpen.do/|¡Hiciste un trabajo estupendo!|estupendo
+weekly|semanal|/se.maˈnal/|Tenemos una reunión semanal los lunes.|semanal
+brilliant|genial|/xeˈnjal/|Tuvo una idea genial.|genial
+embarrassing|vergonzoso|/beɾ.ɣonˈθo.so/|Caerme en el escenario fue vergonzoso.|vergonzoso
+fluent|con fluidez|/kon fluiˈðeθ/|Habla tres idiomas con fluidez.|con fluidez
+impatient|impaciente|/im.paˈθjen.te/|Los niños están impacientes por comer.|impacientes
+medical|sanitario|/sa.niˈta.ɾjo/|Necesita asistencia sanitaria.|sanitaria
+opposite|opuesto|/oˈpwes.to/|El banco está en el lado opuesto de la calle.|opuesto
+practical|funcional|/fun.θjoˈnal/|Estas botas son muy funcionales.|funcionales
+sensitive|sensible|/senˈsi.βle/|Mis dientes son sensibles al frío.|sensibles
+suspicious|sospechoso|/sos.peˈtʃo.so/|Un hombre sospechoso está junto a la puerta.|sospechoso
+unhealthy|poco saludable|/ˈpo.ko sa.luˈða.βle/|Comer demasiados dulces es poco saludable.|poco saludable
+wireless|inalámbrico|/i.naˈlam.bɾi.ko/|Uso auriculares inalámbricos.|inalámbricos
+extremely|extremadamente|/eks.tɾe.ma.ðaˈmen.te/|Hoy hace un frío extremadamente intenso.|extremadamente
+mainly|principalmente|/pɾin.θi.palˈmen.te/|Los pandas comen principalmente bambú.|principalmente
+surely|seguramente|/se.ɣu.ɾaˈmen.te/|¡Seguramente sabes la respuesta!|Seguramente
+laptop|el ordenador portátil|/oɾ.ðe.naˈðoɾ poɾˈta.til/|Trabaja con su ordenador portátil.|ordenador portátil
+speaker|el orador|/o.ɾaˈðoɾ/|El orador subió al escenario.|orador
+fever|la fiebre|/ˈfje.βɾe/|Mi hijo tiene fiebre.|fiebre
+stove|el fogón|/foˈɣon/|La sopa está en el fogón.|fogón
+palace|el palacio|/paˈla.θjo/|El rey vive en un palacio.|palacio
+apartment|el piso (apartamento)|/a.paɾ.taˈmen.to/|Vivimos en un apartamento en el quinto piso.|apartamento
+monument|el monumento|/mo.nuˈmen.to/|Hay un monumento en la plaza.|monumento
+license|el carné de conducir|/kaɾˈne de kon.duˈθiɾ/|Sacó el carné de conducir.|carné de conducir
+adventure|la aventura|/a.βenˈtu.ɾa/|Los chicos se fueron de aventura.|aventura
+brain|el cerebro|/θeˈɾe.βɾo/|El cerebro controla el cuerpo.|cerebro
+thimble|el dedal|/deˈðal/|La abuela usa un dedal cuando cose.|dedal
+effort|el esfuerzo|/esˈfweɾ.θo/|Hizo un gran esfuerzo para aprobar el examen.|esfuerzo
+government|el gobierno|/ɡoˈβjeɾ.no/|El gobierno construyó un puente nuevo.|gobierno
+meal|la ración|/raˈθjon/|Hacemos tres raciones al día.|raciones
+piece|el trozo|/ˈtɾo.θo/|¿Me das un trozo de tarta?|trozo
+tradition|la tradición|/tɾa.ðiˈθjon/|Hacer pasteles de arroz es una tradición de Año Nuevo.|tradición
+appointment|la cita|/ˈθi.ta/|Tengo cita con el dentista a las tres.|cita
+bunch|el racimo|/raˈθi.mo/|Compró un racimo de plátanos.|racimo
+clue|el indicio|/inˈdi.θjo/|El detective encontró un indicio.|indicio
+cover|la portada|/poɾˈta.ða/|El libro tiene la portada roja.|portada
+discovery|el descubrimiento|/des.ku.βɾiˈmjen.to/|Encontrar los huesos antiguos fue un gran descubrimiento.|descubrimiento
+stencil|la plantilla (estarcido)|/planˈti.ʎa/|Pintó estrellas con una plantilla.|plantilla
+freedom|la libertad|/li.βeɾˈtað/|El pájaro voló hacia la libertad.|libertad
+host|el anfitrión|/am.fiˈtɾjon/|El anfitrión recibió a los invitados.|anfitrión
+jewelry|las joyas|/ˈxo.ʝas/|Guarda sus joyas en una caja.|joyas
+model|la maqueta|/maˈke.ta/|Hizo una maqueta de un barco.|maqueta
+orchestra|la orquesta|/oɾˈkes.ta/|La orquesta tocó una sinfonía.|orquesta
+pleasure|el placer|/plaˈθeɾ/|Leer es mi mayor placer.|placer
+present|el presente|/pɾeˈsen.te/|Olvida el pasado y vive el presente.|presente
+relative|el pariente|/paˈɾjen.te/|Todos nuestros parientes vinieron a la boda.|parientes
+series|la serie|/ˈse.ɾje/|He leído toda la serie de libros.|serie
+solution|la solución|/so.luˈθjon/|Encontramos una solución al problema.|solución
+style|el estilo|/esˈti.lo/|Me gusta el estilo de esta casa.|estilo
+temper|el mal genio|/mal ˈxe.njo/|Tiene muy mal genio.|mal genio
+treasure|el tesoro|/teˈso.ɾo/|Los piratas enterraron su tesoro.|tesoro
+version|la versión|/beɾˈsjon/|Actualiza la app a la nueva versión.|versión
+architect|el arquitecto|/aɾ.kiˈtek.to/|El arquitecto dibujó el plano de la casa.|arquitecto
+programmer|el programador|/pɾo.ɣɾa.maˈðoɾ/|Mi hermana es programadora.|programadora
+atlas|el atlas|/ˈat.las/|Busca Japón en el atlas.|atlas
+cellar|el sótano (bodega)|/boˈðe.ɣa/|Guardamos las patatas en la bodega.|bodega
+diaper|el pañal|/paˈɲal/|El bebé necesita un pañal nuevo.|pañal
+lighter|el mechero|/meˈtʃe.ɾo/|Encendió la vela con un mechero.|mechero

@@ -3298,3 +3298,103 @@ teenager|o adolescente|/adoleˈsẽtʃi/|O meu irmão é adolescente.|adolescent
 trap|a armadilha|/aʁmaˈdʒiʎɐ/|O rato está na armadilha.|armadilha
 vehicle|o veículo|/veˈikulu/|Não são permitidos veículos no parque.|veículos
 actress|a atriz|/aˈtɾis/|A atriz ganhou um prêmio.|atriz
+president|o presidente|/pɾeziˈdẽtʃi/|O presidente fez um discurso.|presidente
+antenna|a antena|/ɐ̃ˈtenɐ/|Há uma antena no telhado.|antena
+cart|o carrinho|/kaˈʁiɲu/|Coloque as sacolas no carrinho.|carrinho
+detergent|o sabão em pó|/saˈbɐ̃w̃ ẽj̃ ˈpɔ/|Coloque sabão em pó na máquina de lavar.|sabão em pó
+lens|a lente|/ˈlẽtʃi/|A lente da câmera está suja.|lente
+scanner|o scanner|/isˈkɐner/|Coloque o papel no scanner.|scanner
+trophy|o troféu|/tɾoˈfɛw/|Nosso time ganhou um troféu.|troféu
+alarm|o alarme|/aˈlaʁmi/|O alarme de incêndio está tocando.|alarme
+checkup|o check-up|/ʃɛˈkapi/|Hoje eu tenho um check-up na clínica.|check-up
+cotton|o algodão|/awɡoˈdɐ̃w̃/|Esta camiseta é de algodão.|algodão
+can|a lata|/ˈlatɐ/|Ele abriu uma lata de sopa.|lata
+happiness|a felicidade|/felisiˈdadʒi/|Dinheiro não compra felicidade.|felicidade
+litter|os detritos|/deˈtɾitus/|Não jogue detritos no parque.|detritos
+tip|a gorjeta|/ɡoʁˈʒetɐ/|Deixamos uma gorjeta para o garçom.|gorjeta
+shore|a margem|/ˈmaʁʒẽj̃/|Nós caminhamos pela margem.|margem
+achieve|realizar|/ʁealiˈzaʁ/|Ela realizou o seu sonho.|realizou
+belong|pertencer|/peʁtẽˈseʁ/|Esta bolsa pertence a mim.|pertence
+create|dar vida a|/daʁ ˈvidɐ a/|O artista deu vida a uma estátua enorme.|deu vida a
+enter|entrar|/ẽˈtɾaʁ/|Bata antes de entrar.|entrar
+include|incluir|/ĩkluˈiʁ/|O preço inclui o café da manhã.|inclui
+mannequin|o manequim|/maneˈkĩ/|O manequim da vitrine veste um casaco vermelho.|manequim
+realize|dar-se conta|/ˈdaʁsi ˈkõtɐ/|Eu me dei conta de que tinha deixado as chaves em casa.|dei conta
+require|exigir|/eziˈʒiʁ/|Esta planta exige muita água.|exige
+spoil|mimar|/miˈmaʁ/|A vovó mima os netos.|mima
+vote|votar|/voˈtaʁ/|Nós votamos no representante da turma.|votamos
+bump|dar uma topada|/daʁ ˈumɐ toˈpadɐ/|Eu dei uma topada com a cabeça na porta.|dei uma topada
+imitate|imitar|/imiˈtaʁ/|O papagaio imita a minha voz.|imita
+look after|cuidar de|/kujˈdaʁ dʒi/|Você pode cuidar do meu gato?|cuidar
+calm down|acalmar-se|/akawˈmaʁsi/|Acalme-se e respire devagar.|Acalme-se
+hang up|desligar o telefone|/dʒizliˈɡaʁ u teˈlɛfoni/|Não desligue o telefone ainda!|desligue o telefone
+cheer up|animar-se|/aniˈmaʁsi/|Anime-se! Amanhã é outro dia.|Anime-se
+look around|olhar ao redor|/oˈʎaʁ aw ʁeˈdɔʁ/|Vamos olhar ao redor do mercado.|olhar ao redor
+fall asleep|adormecer|/adoʁmeˈseʁ/|O bebê adormeceu nos meus braços.|adormeceu
+dress up|fantasiar-se|/fɐ̃taziˈaʁsi/|As crianças se fantasiaram de piratas.|fantasiaram
+make sure|certificar-se|/seʁtʃifiˈkaʁsi/|Certifique-se de que a porta está trancada.|Certifique-se
+impossible|impossível|/ĩpoˈsivew/|É impossível levantar esta pedra.|impossível
+electric|elétrico|/eˈlɛtɾiku/|Ele dirige um carro elétrico.|elétrico
+complete|completo|/kõˈplɛtu/|A minha coleção de selos está completa.|completa
+fine|fininho|/fiˈniɲu/|A areia desta praia é fininha.|fininha
+latest|o mais recente|/majs ʁeˈsẽtʃi/|Este é o modelo mais recente.|mais recente
+original|original|/oɾiʒiˈnaw/|Este é o quadro original, não uma cópia.|original
+royal|real (da realeza)|/ʁeˈaw/|A família real mora no palácio.|real
+terrific|formidável|/foʁmiˈdavew/|Você fez um trabalho formidável!|formidável
+weekly|semanal|/semaˈnaw/|Temos uma reunião semanal às segundas.|semanal
+brilliant|genial|/ʒeniˈaw/|Ela teve uma ideia genial.|genial
+embarrassing|vergonhoso|/veʁɡoˈɲozu/|Cair no palco foi vergonhoso.|vergonhoso
+fluent|fluente|/fluˈẽtʃi/|Ela é fluente em três línguas.|fluente
+impatient|impaciente|/ĩpaˈsjẽtʃi/|As crianças estão impacientes pelo almoço.|impacientes
+medical|de saúde|/dʒi saˈudʒi/|Ele precisa de cuidados de saúde.|de saúde
+opposite|oposto|/oˈpostu/|O banco fica no lado oposto da rua.|oposto
+practical|funcional|/fũsjoˈnaw/|Estas botas são muito funcionais.|funcionais
+sensitive|sensível|/sẽˈsivew/|Os meus dentes são sensíveis ao frio.|sensíveis
+suspicious|suspeito|/susˈpejtu/|Um homem suspeito está perto da porta.|suspeito
+unhealthy|pouco saudável|/ˈpowku sawˈdavew/|Doce demais é pouco saudável.|pouco saudável
+wireless|sem fio|/sẽj̃ ˈfiu/|Eu uso fones sem fio.|sem fio
+extremely|extremamente|/estɾemɐˈmẽtʃi/|Hoje está extremamente frio.|extremamente
+mainly|sobretudo|/sobɾeˈtudu/|Os pandas comem sobretudo bambu.|sobretudo
+surely|decerto|/deˈsɛʁtu/|Decerto você sabe a resposta!|Decerto
+laptop|o notebook|/nowtʃiˈbuki/|Ela trabalha no notebook.|notebook
+speaker|o palestrante|/palesˈtɾɐ̃tʃi/|O palestrante subiu ao palco.|palestrante
+fever|a febre|/ˈfɛbɾi/|Meu filho está com febre.|febre
+stove|o fogão|/foˈɡɐ̃w̃/|A sopa está no fogão.|fogão
+palace|o palácio|/paˈlasju/|O rei mora num palácio.|palácio
+apartment|o apartamento|/apaʁtaˈmẽtu/|Moramos num apartamento no quinto andar.|apartamento
+monument|o monumento|/monuˈmẽtu/|Há um monumento na praça.|monumento
+license|a carteira de motorista|/kaʁˈtejɾɐ dʒi motoˈɾistɐ/|Ela tirou a carteira de motorista.|carteira de motorista
+adventure|a aventura|/avẽˈtuɾɐ/|Os meninos partiram para uma aventura.|aventura
+brain|o cérebro|/ˈsɛɾebɾu/|O cérebro controla o corpo.|cérebro
+thimble|o dedal|/deˈdaw/|A vovó usa um dedal quando costura.|dedal
+effort|o esforço|/isˈfoʁsu/|Ele fez um grande esforço para passar na prova.|esforço
+government|o governo|/ɡoˈveʁnu/|O governo construiu uma ponte nova.|governo
+meal|a refeição|/ʁefejˈsɐ̃w̃/|Fazemos três refeições por dia.|refeições
+piece|o pedaço|/peˈdasu/|Posso comer um pedaço de bolo?|pedaço
+tradition|a tradição|/tɾadʒiˈsɐ̃w̃/|Fazer bolinhos de arroz é uma tradição de Ano-Novo.|tradição
+appointment|a consulta marcada|/kõˈsuwtɐ maʁˈkadɐ/|Tenho consulta marcada no dentista às três.|consulta marcada
+bunch|o cacho|/ˈkaʃu/|Ele comprou um cacho de bananas.|cacho
+clue|a pista|/ˈpistɐ/|O detetive encontrou uma pista.|pista
+cover|a capa do livro|/ˈkapɐ du ˈlivɾu/|A capa do livro é vermelha.|capa do livro
+discovery|a descoberta|/dʒiskoˈbɛʁtɐ/|Encontrar os ossos antigos foi uma grande descoberta.|descoberta
+stencil|o estêncil|/isˈtẽsiw/|Ela pintou estrelas com um estêncil.|estêncil
+freedom|a liberdade|/libeʁˈdadʒi/|O pássaro voou para a liberdade.|liberdade
+host|o anfitrião|/ɐ̃fitɾiˈɐ̃w̃/|O anfitrião recebeu os convidados.|anfitrião
+jewelry|as joias|/ˈʒɔjɐs/|Ela guarda as joias numa caixinha.|joias
+model|a maquete|/maˈkɛtʃi/|Ele montou uma maquete de navio.|maquete
+orchestra|a orquestra|/oʁˈkɛstɾɐ/|A orquestra tocou uma sinfonia.|orquestra
+pleasure|o prazer|/pɾaˈzeʁ/|Ler é o meu maior prazer.|prazer
+present|o momento presente|/moˈmẽtu pɾeˈzẽtʃi/|Esqueça o passado e viva o momento presente.|momento presente
+relative|o parente|/paˈɾẽtʃi/|Todos os nossos parentes vieram ao casamento.|parentes
+series|a série|/ˈsɛɾji/|Eu li a série de livros inteira.|série
+solution|a solução|/soluˈsɐ̃w̃/|Encontramos uma solução para o problema.|solução
+style|o estilo|/isˈtʃilu/|Eu gosto do estilo desta casa.|estilo
+temper|o gênio (temperamento)|/ˈʒeniu/|Ele tem um gênio difícil.|gênio
+treasure|o tesouro|/teˈzowɾu/|Os piratas enterraram o tesouro.|tesouro
+version|a versão|/veʁˈsɐ̃w̃/|Atualize o aplicativo para a nova versão.|versão
+architect|o arquiteto|/aʁkiˈtɛtu/|O arquiteto desenhou a planta da casa.|arquiteto
+programmer|o programador|/pɾoɡɾamaˈdoʁ/|A minha irmã é programadora.|programadora
+atlas|o atlas|/ˈatlas/|Procure o Japão no atlas.|atlas
+cellar|a adega (porão)|/poˈɾɐ̃w̃/|Guardamos as batatas no porão.|porão
+diaper|a fralda|/ˈfɾawdɐ/|O bebê precisa de uma fralda nova.|fralda
+lighter|o isqueiro|/isˈkejɾu/|Ele acendeu a vela com um isqueiro.|isqueiro

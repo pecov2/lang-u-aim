@@ -3298,3 +3298,103 @@ teenager|青少年|qīngshàonián|我哥哥是个青少年。|青少年
 trap|陷阱|xiànjǐng|老鼠掉进了陷阱。|陷阱
 vehicle|车辆|chēliàng|公园里禁止车辆进入。|车辆
 actress|女演员|nǚ yǎnyuán|那位女演员获奖了。|女演员
+president|总统|zǒngtǒng|总统发表了演讲。|总统
+antenna|天线|tiānxiàn|屋顶上有一根天线。|天线
+cart|购物车|gòuwùchē|把袋子放进购物车。|购物车
+detergent|洗衣液|xǐyīyè|往洗衣机里加洗衣液。|洗衣液
+lens|镜头|jìngtóu|相机镜头脏了。|镜头
+scanner|扫描仪|sǎomiáoyí|把纸放进扫描仪。|扫描仪
+trophy|奖杯|jiǎngbēi|我们队赢得了奖杯。|奖杯
+alarm|警报|jǐngbào|火灾警报在响。|警报
+checkup|体检|tǐjiǎn|我今天在诊所体检。|体检
+cotton|棉|mián|这件T恤是棉做的。|棉
+can|罐头|guàntou|他打开了一罐汤罐头。|罐头
+happiness|幸福|xìngfú|金钱买不到幸福。|幸福
+litter|果皮纸屑|guǒpí zhǐxiè|请不要在公园里乱扔果皮纸屑。|果皮纸屑
+tip|小费|xiǎofèi|我们给服务员留了小费。|小费
+shore|岸边|ànbiān|我们沿着岸边散步。|岸边
+achieve|实现|shíxiàn|她实现了自己的梦想。|实现
+belong|属于|shǔyú|这个包属于我。|属于
+create|创作|chuàngzuò|艺术家创作了一座巨大的雕像。|创作
+enter|进入|jìnrù|进入之前请敲门。|进入
+include|包括|bāokuò|价格包括早餐。|包括
+mannequin|人体模特|réntǐ mótè|橱窗里的人体模特穿着红色外套。|人体模特
+realize|察觉|chájué|我察觉到把钥匙忘在家里了。|察觉
+require|需求|xūqiú|这种植物对水的需求很大。|需求
+spoil|宠|chǒng|奶奶很宠孙子孙女。|宠
+vote|投票|tóupiào|我们投票选了班长。|投票
+bump|碰|pèng|我的头碰到了门上。|碰
+imitate|模仿|mófǎng|鹦鹉模仿我的声音。|模仿
+look after|照顾|zhàogù|你能照顾我的猫吗？|照顾
+calm down|冷静|lěngjìng|冷静下来，慢慢呼吸。|冷静
+hang up|挂电话|guà diànhuà|先别挂电话！|挂电话
+cheer up|振作|zhènzuò|振作起来！明天又是新的一天。|振作
+look around|四处看看|sìchù kànkan|我们在市场四处看看吧。|四处看看
+fall asleep|入睡|rùshuì|宝宝在我怀里入睡了。|入睡
+dress up|装扮|zhuāngbàn|孩子们装扮成了海盗。|装扮
+make sure|务必|wùbì|务必确认门锁好了。|务必
+impossible|不可能的|bù kěnéng de|搬起这块石头是不可能的。|不可能
+electric|电动的|diàndòng de|他开电动汽车。|电动
+complete|完整的|wánzhěng de|我的邮票收藏完整了。|完整
+fine|细的|xì de|这片海滩的沙子很细。|细
+latest|最新的|zuìxīn de|这是最新的型号。|最新
+original|原作的|yuánzuò de|这是原作，不是复制品。|原作
+royal|王室的|wángshì de|王室一家住在宫殿里。|王室
+terrific|了不起的|liǎobuqǐ de|你干得真了不起！|了不起
+weekly|每周的|měizhōu de|我们每周一有例会。|每周
+brilliant|绝妙的|juémiào de|她想到了一个绝妙的主意。|绝妙
+embarrassing|丢脸的|diūliǎn de|在台上摔倒真丢脸。|丢脸
+fluent|流利的|liúlì de|她能流利地说三种语言。|流利
+impatient|不耐烦的|bú nàifán de|孩子们等午饭等得不耐烦了。|不耐烦
+medical|医疗的|yīliáo de|他需要医疗护理。|医疗
+opposite|对面的|duìmiàn de|银行在街对面。|对面
+practical|实用的|shíyòng de|这双靴子很实用。|实用
+sensitive|敏感的|mǐngǎn de|我的牙齿对冷的东西很敏感。|敏感
+suspicious|可疑的|kěyí de|一个可疑的男人站在门边。|可疑
+unhealthy|不健康的|bú jiànkāng de|吃太多糖不健康。|不健康
+wireless|无线的|wúxiàn de|我用无线耳机。|无线
+extremely|极其|jíqí|今天极其寒冷。|极其
+mainly|主要|zhǔyào|熊猫主要吃竹子。|主要
+surely|肯定|kěndìng|你肯定知道答案！|肯定
+laptop|笔记本电脑|bǐjìběn diànnǎo|她用笔记本电脑工作。|笔记本电脑
+speaker|演讲者|yǎnjiǎngzhě|演讲者站上了讲台。|演讲者
+fever|发烧|fāshāo|我儿子发烧了。|发烧
+stove|炉子|lúzi|汤在炉子上。|炉子
+palace|宫殿|gōngdiàn|国王住在宫殿里。|宫殿
+apartment|公寓|gōngyù|我们住在五楼的公寓里。|公寓
+monument|纪念碑|jìniànbēi|广场上有一座纪念碑。|纪念碑
+license|驾照|jiàzhào|她拿到了驾照。|驾照
+adventure|冒险|màoxiǎn|男孩们去冒险了。|冒险
+brain|大脑|dànǎo|大脑控制身体。|大脑
+thimble|顶针|dǐngzhen|奶奶缝东西时用顶针。|顶针
+effort|努力|nǔlì|他为了通过考试付出了很大努力。|努力
+government|政府|zhèngfǔ|政府建了一座新桥。|政府
+meal|顿饭|dùn fàn|我们一天吃三顿饭。|三顿饭
+piece|块|kuài|我可以吃一块蛋糕吗？|块
+tradition|传统|chuántǒng|打年糕是新年的传统。|传统
+appointment|预约|yùyuē|我三点有牙医预约。|预约
+bunch|串|chuàn|他买了一串香蕉。|串
+clue|线索|xiànsuǒ|侦探找到了一条线索。|线索
+cover|封面|fēngmiàn|那本书的封面是红色的。|封面
+discovery|重大发现|zhòngdà fāxiàn|找到古老的骨头是一个重大发现。|重大发现
+stencil|镂空模板|lòukōng múbǎn|她用镂空模板画了星星。|镂空模板
+freedom|自由|zìyóu|鸟儿飞向了自由。|自由
+host|主人|zhǔrén|主人迎接了客人。|主人
+jewelry|首饰|shǒushi|她把首饰放在盒子里。|首饰
+model|模型|móxíng|他做了一个船的模型。|模型
+orchestra|管弦乐团|guǎnxián yuètuán|管弦乐团演奏了一首交响曲。|管弦乐团
+pleasure|乐趣|lèqù|读书是我最大的乐趣。|乐趣
+present|当下|dāngxià|忘掉过去，活在当下。|当下
+relative|亲戚|qīnqi|所有亲戚都来参加了婚礼。|亲戚
+series|系列|xìliè|我读完了那套系列书。|系列
+solution|解决办法|jiějué bànfǎ|我们找到了问题的解决办法。|解决办法
+style|风格|fēnggé|我喜欢这座房子的风格。|风格
+temper|脾气|píqi|他脾气不好。|脾气
+treasure|宝藏|bǎozàng|海盗们埋下了宝藏。|宝藏
+version|版本|bǎnběn|把应用更新到新版本。|版本
+architect|建筑师|jiànzhùshī|建筑师画了房子的设计图。|建筑师
+programmer|程序员|chéngxùyuán|我姐姐是程序员。|程序员
+atlas|地图册|dìtúcè|在地图册里找一找日本。|地图册
+cellar|地窖|dìjiào|我们把土豆存放在地窖里。|地窖
+diaper|尿布|niàobù|宝宝需要换新尿布。|尿布
+lighter|打火机|dǎhuǒjī|他用打火机点燃了蜡烛。|打火机
