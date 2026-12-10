@@ -1598,3 +1598,403 @@ gracefully|graciosamente|/ɡɾasjozaˈmẽtʃi/|O cisne nadou graciosamente.|gra
 eagerly|ansiosamente|/ɐ̃sjozaˈmẽtʃi/|As crianças esperaram ansiosamente pelo bolo.|ansiosamente
 carelessly|sem cuidado|/sẽj̃ kujˈdadu/|Ele deixou o celular cair sem cuidado.|sem cuidado
 steadily|constantemente|/kõstɐ̃tʃiˈmẽtʃi/|A neve caiu constantemente a noite toda.|constantemente
+hiker|o trilheiro|/tɾiˈʎejɾu/|Os trilheiros estão subindo a montanha.|trilheiros
+swimmer|o nadador|/nadaˈdoʁ/|Ele é um nadador rápido.|nadador
+skier|o esquiador|/iskjaˈdoʁ/|O esquiador desceu a montanha.|esquiador
+surfer|o surfista|/suʁˈfistɐ/|O surfista está pegando uma onda grande.|surfista
+bride|a noiva|/ˈnojvɐ/|A noiva parece muito feliz.|noiva
+audience|a plateia|/plaˈtɛjɐ/|A plateia aplaudiu bem alto.|plateia
+crowd|a multidão|/muwtʃiˈdɐ̃w̃/|Tem uma multidão na estação.|multidão
+babysitter|a babá|/baˈba/|A babá vem hoje à noite.|babá
+jaw|a mandíbula|/mɐ̃ˈdʒibulɐ/|O leão tem uma mandíbula forte.|mandíbula
+throat|a garganta|/ɡaʁˈɡɐ̃tɐ/|Estou com dor de garganta.|garganta
+fingernail|a unha|/ˈuɲɐ/|Mantenha as unhas curtas.|unhas
+ponytail|o rabo de cavalo|/ˈʁabu dʒi kaˈvalu/|Ela prendeu o cabelo num rabo de cavalo.|rabo de cavalo
+braid|a trança|/ˈtɾɐ̃sɐ/|Minha irmã tem duas tranças.|tranças
+hallway|o corredor|/koʁeˈdoʁ/|Não corra no corredor.|corredor
+porch|o alpendre|/awˈpẽdɾi/|Nós sentamos no alpendre.|alpendre
+garage|a garagem|/ɡaˈɾaʒẽj̃/|O carro está na garagem.|garagem
+mattress|o colchão|/kowˈʃɐ̃w̃/|Este colchão é muito macio.|colchão
+vacuum cleaner|o aspirador de pó|/aspiɾaˈdoʁ dʒi ˈpɔ/|O aspirador de pó é muito barulhento.|aspirador de pó
+remote control|o controle remoto|/kõˈtɾoli ʁeˈmɔtu/|Cadê o controle remoto?|controle remoto
+plug|o plugue|/ˈpluɡi/|Coloque o plugue na tomada.|plugue
+trash can|a lixeira|/liˈʃejɾɐ/|Jogue o lixo na lixeira.|lixeira
+dustpan|a pá de lixo|/ˈpa dʒi ˈliʃu/|Varra a poeira para a pá de lixo.|pá de lixo
+lime|o limão-taiti|/liˌmɐ̃w̃ tajˈtʃi/|Esprema um pouco de limão-taiti no peixe.|limão-taiti
+papaya|o mamão|/maˈmɐ̃w̃/|O mamão é doce e laranja.|mamão
+celery|o salsão|/sawˈsɐ̃w̃/|O salsão é crocante.|salsão
+zucchini|a abobrinha|/aboˈbɾiɲɐ/|A mamãe grelhou a abobrinha.|abobrinha
+asparagus|o aspargo|/asˈpaʁɡu/|O aspargo é verde e fino.|aspargo
+almond|a amêndoa|/aˈmẽdwɐ/|Eu como amêndoas de lanche.|amêndoas
+walnut|a noz|/ˈnɔs/|A noz parece um cérebro.|noz
+brownie|o brownie|/ˈbɾawni/|Eu assei um brownie de chocolate.|brownie
+flour|a farinha|/faˈɾiɲɐ/|Precisamos de farinha para o bolo.|farinha
+dough|a massa (de pão)|/ˈmasɐ/|O padeiro está sovando a massa.|massa
+chipmunk|o tâmia|/ˈtɐ̃mjɐ/|O tâmia encheu as bochechas de sementes.|tâmia
+reindeer|a rena|/ˈʁenɐ/|A rena puxa o trenó na neve.|rena
+cheetah|a chita|/ˈʃitɐ/|A chita é o animal mais rápido.|chita
+toucan|o tucano|/tuˈkɐnu/|O tucano tem um bico grande e colorido.|tucano
+stork|a cegonha|/seˈɡoɲɐ/|Uma cegonha está em cima do telhado.|cegonha
+sloth|o bicho-preguiça|/ˌbiʃupɾeˈɡisɐ/|O bicho-preguiça se move bem devagar.|bicho-preguiça
+lobster|a lagosta|/laˈɡostɐ/|A lagosta tem duas pinças grandes.|lagosta
+squid|a lula|/ˈlulɐ/|A lula tem dez tentáculos.|lula
+oyster|a ostra|/ˈostɾɐ/|Algumas ostras têm pérolas.|ostras
+puffin|o papagaio-do-mar|/papaˌɡajudu ˈmaʁ/|O papagaio-do-mar tem o bico laranja.|papagaio-do-mar
+cocoon|o casulo|/kaˈzulu/|A lagarta fez um casulo.|casulo
+jungle|a selva|/ˈsɛwvɐ/|Muitos macacos vivem na selva.|selva
+oasis|o oásis|/oˈazis/|Tem um oásis no deserto.|oásis
+glacier|a geleira|/ʒeˈlejɾɐ/|A geleira se move bem devagar.|geleira
+canyon|o cânion|/ˈkɐ̃njõ/|Este cânion é muito fundo.|cânion
+riverbank|a margem do rio|/ˈmaʁʒẽj̃ du ˈʁiu/|Nós fizemos um piquenique na margem do rio.|margem do rio
+toolbox|a caixa de ferramentas|/ˈkajʃɐ dʒi feʁɐˈmẽtɐs/|O martelo está na caixa de ferramentas.|caixa de ferramentas
+screwdriver|a chave de fenda|/ˈʃavi dʒi ˈfẽdɐ/|Me passa a chave de fenda.|chave de fenda
+wrench|a chave inglesa|/ˈʃavi ĩˈɡlezɐ/|O encanador usou uma chave inglesa.|chave inglesa
+padlock|o cadeado|/kadeˈadu/|Tem um cadeado no portão.|cadeado
+chain|a corrente|/koˈʁẽtʃi/|A corrente da bicicleta saiu.|corrente
+tape measure|a fita métrica|/ˈfitɐ ˈmɛtɾikɐ/|Meça a mesa com a fita métrica.|fita métrica
+thermometer|o termômetro|/teʁˈmometɾu/|O termômetro marca 38 graus.|termômetro
+zip|fechar o zíper|/feˈʃaʁ u ˈzipeʁ/|Feche o zíper da jaqueta.|zíper
+buckle|a fivela|/fiˈvɛlɐ/|A fivela do cinto é brilhante.|fivela
+shovel|a pá|/ˈpa/|Ele tirou a neve com a pá.|pá
+shear|tosquiar|/toskiˈaʁ/|O fazendeiro está tosquiando a ovelha.|tosquiando
+somersault|dar cambalhota|/daʁ kɐ̃baˈʎɔtɐ/|A criança deu uma cambalhota na grama.|cambalhota
+sprint|disparar (correr)|/dʒispaˈɾaʁ/|Ela disparou até a linha de chegada.|disparou
+drool|babar|/baˈbaʁ/|O bebê está babando enquanto dorme.|babando
+gargle|gargarejar|/ɡaʁɡaɾeˈʒaʁ/|Gargareje quando chegar em casa.|Gargareje
+floss|passar fio dental|/paˈsaʁ ˈfiu dẽˈtaw/|Eu passo fio dental toda noite.|fio dental
+shampoo|o xampu|/ʃɐ̃ˈpu/|Eu lavo o cabelo com xampu todo dia.|xampu
+blow-dry|secar com secador|/seˈkaʁ kõ sekaˈdoʁ/|Ela está secando o cabelo com secador.|com secador
+tuck|pôr para dentro|/ˈpoʁ ˈpaɾɐ ˈdẽtɾu/|Ponha a camisa para dentro.|para dentro
+squint|apertar os olhos|/apeʁˈtaʁ uz ˈɔʎus/|Ele apertou os olhos por causa do sol.|apertou os olhos
+gaze|contemplar|/kõtẽˈplaʁ/|Nós contemplamos as estrelas.|contemplamos
+glance|olhar de relance|/oˈʎaʁ dʒi ʁeˈlɐ̃si/|Ele olhou de relance para o relógio.|de relance
+limp|mancar|/mɐ̃ˈkaʁ/|Ele está mancando porque machucou o pé.|mancando
+stomp|bater os pés|/baˈteʁ us ˈpɛs/|Ela saiu do quarto batendo os pés.|batendo os pés
+label|etiquetar|/etʃikeˈtaʁ/|Etiquete cada caixa com o seu nome.|Etiquete
+click|clicar|/kliˈkaʁ/|Clique no botão azul.|Clique
+scroll|rolar a tela|/ʁoˈlaʁ a ˈtɛlɐ/|Ela está rolando a tela do celular.|rolando a tela
+film|filmar|/fiwˈmaʁ/|O papai está filmando a peça da escola.|filmando
+flick|dar um peteleco|/daʁ ũ peteˈlɛku/|Ele deu um peteleco na moeda.|peteleco
+huddle|amontoar-se|/amõtoˈaʁsi/|Os pinguins se amontoaram no frio.|amontoaram
+cuddle|aconchegar|/akõʃeˈɡaʁ/|Ela dorme aconchegada ao ursinho.|aconchegada
+rummage|remexer|/ʁemeˈʃeʁ/|Ele está remexendo a bolsa atrás das chaves.|remexendo
+sunburned|queimado de sol|/kejˈmadu dʒi ˈsɔw/|Minhas costas estão queimadas de sol.|queimadas de sol
+hairy|cabeludo|/kabeˈludu/|A aranha tem pernas cabeludas.|cabeludas
+toothless|banguela|/bɐ̃ˈɡɛlɐ/|O bebê tem um sorriso banguela.|banguela
+wobbly|capenga|/kaˈpẽɡɐ/|Esta mesa está capenga.|capenga
+prickly|espinhoso|/ispiˈɲozu/|O cacto é espinhoso.|espinhoso
+silky|sedoso|/seˈdozu/|O pelo do gato é sedoso.|sedoso
+scratchy|que pinica|/ki piˈnikɐ/|Este suéter pinica.|pinica
+squishy|fofinho (de apertar)|/foˈfiɲu/|Este brinquedo é macio e fofinho.|fofinho
+stretchy|que estica|/ki isˈtʃikɐ/|Este tecido estica bastante.|estica
+bouncy|saltitante|/sawtʃiˈtɐ̃tʃi/|Esta bola é muito saltitante.|saltitante
+rectangular|retangular|/ʁetɐ̃ɡuˈlaʁ/|A porta é retangular.|retangular
+circular|circular|/siʁkuˈlaʁ/|A mesa é circular.|circular
+glowing|brilhando no escuro|/bɾiˈʎɐ̃du nu isˈkuɾu/|Os vaga-lumes estão brilhando no escuro.|brilhando no escuro
+minty|mentolado|/mẽtoˈladu/|Este chiclete é mentolado.|mentolado
+smoky|enfumaçado|/ẽfumaˈsadu/|A cozinha está enfumaçada.|enfumaçada
+brightly|intensamente|/ĩtẽsaˈmẽtʃi/|O sol está brilhando intensamente.|intensamente
+kindly|gentilmente|/ʒẽtʃiwˈmẽtʃi/|O homem gentilmente nos mostrou o caminho.|gentilmente
+rudely|grosseiramente|/ɡɾosejɾaˈmẽtʃi/|Ele respondeu grosseiramente.|grosseiramente
+underwater|debaixo d'água|/deˈbajʃu ˈdaɡwɐ/|A tartaruga está nadando debaixo d'água.|debaixo d'água
+overhead|por cima (da cabeça)|/poʁ ˈsimɐ/|Um avião passou por cima da nossa cabeça.|por cima
+diver|o mergulhador|/meʁɡuʎaˈdoʁ/|O mergulhador viu uma tartaruga.|mergulhador
+climber|o alpinista|/awpiˈnistɐ/|O alpinista chegou ao topo.|alpinista
+skater|o patinador|/patʃinaˈdoʁ/|O patinador está girando no gelo.|patinador
+runner|o corredor (atleta)|/koʁeˈdoʁ/|O corredor ganhou a corrida.|corredor
+winner|o vencedor|/vẽseˈdoʁ/|O vencedor ganhou uma medalha de ouro.|vencedor
+coach|o técnico|/ˈtɛkniku/|O técnico conversou com o time.|técnico
+pirate|o pirata|/piˈɾatɐ/|O pirata encontrou o tesouro.|pirata
+knight|o cavaleiro|/kavaˈlejɾu/|O cavaleiro usa uma armadura brilhante.|cavaleiro
+skin|a pele|/ˈpɛli/|Proteja a pele do sol.|pele
+bone|o osso|/ˈosu/|O cachorro está roendo um osso.|osso
+muscle|o músculo|/ˈmuskulu/|O exercício fortalece os músculos.|músculos
+pillowcase|a fronha|/ˈfɾoɲɐ/|Eu troquei a fronha.|fronha
+blender|o liquidificador|/likwidʒifikaˈdoʁ/|Eu fiz uma vitamina no liquidificador.|liquidificador
+napkin|o guardanapo|/ɡwaʁdaˈnapu/|Limpe a boca com o guardanapo.|guardanapo
+tablecloth|a toalha de mesa|/toˈaʎɐ dʒi ˈmezɐ/|O café caiu na toalha de mesa.|toalha de mesa
+picture frame|o porta-retratos|/ˌpɔʁtɐʁeˈtɾatus/|Tem um porta-retratos na mesa.|porta-retratos
+wallpaper|o papel de parede|/paˈpɛw dʒi paˈɾedʒi/|Nós colocamos papel de parede novo.|papel de parede
+air conditioner|o ar-condicionado|/ˌaʁkõdʒisjoˈnadu/|Ligue o ar-condicionado.|ar-condicionado
+socket|a tomada|/toˈmadɐ/|Não coloque o dedo na tomada.|tomada
+mug|a caneca|/kaˈnɛkɐ/|Esta é a minha caneca favorita.|caneca
+fries|a batata frita|/baˈtatɐ ˈfɾitɐ/|Eu quero batata frita com o hambúrguer.|batata frita
+popsicle|o picolé|/pikoˈlɛ/|O picolé derrete rápido no calor.|picolé
+chips|a batatinha (chips)|/bataˈtʃiɲɐ/|Ele abriu um pacote de batatinha.|batatinha
+gum|o chiclete|/ʃiˈklɛtʃi/|Não masque chiclete na aula.|chiclete
+jelly|a gelatina|/ʒelaˈtʃinɐ/|A gelatina está balançando no prato.|gelatina
+tangerine|a tangerina|/tɐ̃ʒeˈɾinɐ/|Nós comemos tangerina no inverno.|tangerina
+grapefruit|a toranja|/toˈɾɐ̃ʒɐ/|A toranja é um pouco amarga.|toranja
+raspberry|a framboesa|/fɾɐ̃boˈezɐ/|Eu colhi framboesas do arbusto.|framboesas
+beet|a beterraba|/beteˈʁabɐ/|A beterraba deixa as mãos vermelhas.|beterraba
+turnip|o nabo|/ˈnabu/|O fazendeiro arrancou um nabo grande.|nabo
+calf|o bezerro|/beˈzeʁu/|O bezerro está perto da mãe.|bezerro
+robin|o pisco-de-peito-ruivo|/ˈpisku dʒi ˈpejtu ˈʁujvu/|O pisco-de-peito-ruivo tem o peito vermelho.|pisco-de-peito-ruivo
+sparrow|o pardal|/paʁˈdaw/|Um pardal está na janela.|pardal
+woodpecker|o pica-pau|/ˌpikɐˈpaw/|O pica-pau está bicando a árvore.|pica-pau
+porcupine|o porco-espinho|/ˌpoʁkuisˈpiɲu/|O porco-espinho tem espinhos no corpo.|porco-espinho
+moose|o alce|/ˈawsi/|O alce tem chifres enormes.|alce
+eel|a enguia|/ẽˈɡiɐ/|A enguia parece uma cobra.|enguia
+clam|o marisco|/maˈɾisku/|Nós cavamos mariscos na praia.|mariscos
+shrimp|o camarão|/kamaˈɾɐ̃w̃/|O camarão fica rosa quando cozinha.|camarão
+tadpole|o girino|/ʒiˈɾinu/|Os girinos estão nadando na lagoa.|girinos
+bamboo|o bambu|/bɐ̃ˈbu/|O panda come bambu.|bambu
+vine|a trepadeira|/tɾepaˈdejɾɐ/|Uma trepadeira está subindo pela parede.|trepadeira
+log|a tora|/ˈtɔɾɐ/|Nós sentamos numa tora.|tora
+stump|o toco|/ˈtoku/|Tem uma rã em cima do toco.|toco
+twig|o graveto|/ɡɾaˈvetu/|O pássaro faz o ninho com gravetos.|gravetos
+thorn|o espinho|/isˈpiɲu/|A rosa tem espinhos.|espinhos
+petal|a pétala|/ˈpɛtalɐ/|As pétalas da flor são cor-de-rosa.|pétalas
+root|a raiz|/ʁaˈis/|As raízes da árvore são profundas.|raízes
+rattle|o chocalho|/ʃoˈkaʎu/|O bebê está sacudindo o chocalho.|chocalho
+stroller|o carrinho de bebê|/kaˈʁiɲu dʒi beˈbe/|Ela está empurrando o carrinho de bebê.|carrinho de bebê
+cradle|o berço|/ˈbeʁsu/|O bebê está dormindo no berço.|berço
+tricycle|o triciclo|/tɾiˈsiklu/|Meu irmão anda de triciclo.|triciclo
+jump rope|a corda de pular|/ˈkɔʁdɐ dʒi puˈlaʁ/|Nós brincamos de corda de pular.|corda de pular
+trampoline|a cama elástica|/ˈkɐmɐ eˈlastʃikɐ/|As crianças estão pulando na cama elástica.|cama elástica
+frisbee|o frisbee|/ˈfɾizbi/|O cachorro pegou o frisbee.|frisbee
+grate|ralar|/ʁaˈlaʁ/|Rale o queijo.|Rale
+mash|amassar (batata)|/amaˈsaʁ/|Ela está amassando as batatas.|amassando
+dribble|driblar|/dɾiˈblaʁ/|Ele está driblando com a bola.|driblando
+tackle|dar um carrinho|/daʁ ũ kaˈʁiɲu/|Ele deu um carrinho no jogador.|deu um carrinho
+tidy up|arrumar|/aʁuˈmaʁ/|Arrume o seu quarto.|Arrume
+load|carregar (caminhão)|/kaʁeˈɡaʁ/|Eles estão carregando caixas no caminhão.|carregando
+unload|descarregar|/dʒiskaʁeˈɡaʁ/|Nós descarregamos o carro.|descarregamos
+beep|apitar|/apiˈtaʁ/|O micro-ondas apitou.|apitou
+tick|fazer tique-taque|/faˈzeʁ ˌtʃikiˈtaki/|O relógio está fazendo tique-taque.|tique-taque
+flash|relampejar|/ʁelɐ̃peˈʒaʁ/|Relampejou no céu.|Relampejou
+twinkle|tremeluzir|/tɾemeluˈziʁ/|As estrelas estão tremeluzindo.|tremeluzindo
+leak|ter goteira|/teʁ ɡoˈtejɾɐ/|O telhado está com goteira.|goteira
+thaw|degelar|/deʒeˈlaʁ/|A neve está degelando.|degelando
+steam|fumegar|/fumeˈɡaʁ/|A sopa quente está fumegando.|fumegando
+sizzle|chiar|/ʃiˈaʁ/|A carne está chiando na frigideira.|chiando
+burst|arrebentar|/aʁebẽˈtaʁ/|A bolha arrebentou.|arrebentou
+inflate|encher (de ar)|/ẽˈʃeʁ/|Ele está enchendo uma bola de praia.|enchendo
+deflate|esvaziar|/izvaziˈaʁ/|O balão esvaziou.|esvaziou
+shrink|encolher|/ẽkoˈʎeʁ/|Meu suéter encolheu na lavagem.|encolheu
+dunk|molhar (no leite)|/moˈʎaʁ/|Ele molhou o biscoito no leite.|molhou
+twirl|rodopiar|/ʁodopiˈaʁ/|A menina rodopiou com o vestido novo.|rodopiou
+creep|aproximar-se de mansinho|/apɾosiˈmaʁsi dʒi mɐ̃ˈsiɲu/|O gato se aproximou de mansinho do pássaro.|de mansinho
+weave|tecer|/teˈseʁ/|Ela está tecendo uma cesta.|tecendo
+lace|amarrar o cadarço|/amaˈʁaʁ u kaˈdaʁsu/|Amarre o cadarço dos sapatos.|cadarço
+hoot|piar (coruja)|/piˈaʁ/|Uma coruja piou à noite.|piou
+soapy|ensaboado|/ẽsaboˈadu/|A louça está na água ensaboada.|ensaboada
+grassy|gramado (coberto de grama)|/ɡɾɐˈmadu/|Nós almoçamos num morro gramado.|gramado
+cloudless|sem nuvens|/sẽj̃ ˈnuvẽjs/|Hoje é um dia sem nuvens.|sem nuvens
+chipped|lascado|/lasˈkadu/|Esta xícara está lascada.|lascada
+scratched|arranhado|/aʁɐˈɲadu/|A porta do carro está arranhada.|arranhada
+patched|remendado|/ʁemẽˈdadu/|Ele usa uma calça jeans remendada.|remendada
+polka-dotted|de poá|/dʒi poˈa/|Ela tem um guarda-chuva de poá.|de poá
+plaid|quadriculado|/kwadɾikuˈladu/|Ele está usando uma camisa quadriculada.|quadriculada
+flowery|florido (estampa)|/floˈɾidu/|Ela está usando um vestido florido.|florido
+feathery|plumoso|/pluˈmozu/|O pintinho tem asinhas plumosas.|plumosas
+scaly|escamoso|/iskaˈmozu/|O lagarto tem a pele escamosa.|escamosa
+hoarse|rouco|/ˈʁoku/|Estou rouco de tanto cantar.|rouco
+breathless|sem fôlego|/sẽj̃ ˈfoleɡu/|Eu fiquei sem fôlego depois da corrida.|sem fôlego
+glittery|com glitter|/kõ ˈɡliteʁ/|Ela fez um cartão com glitter.|com glitter
+toasty|quentinho|/kẽˈtʃiɲu/|Está quentinho perto do fogo.|quentinho
+heavily|forte (chuva)|/ˈfɔʁtʃi/|Está chovendo forte.|forte
+evenly|por igual|/poʁ iˈɡwaw/|Passe a manteiga por igual.|por igual
+inside out|do avesso|/du aˈvesu/|Você está com a camisa do avesso.|do avesso
+hand in hand|de mãos dadas|/dʒi ˈmɐ̃wz ˈdadɐs/|Eles andaram de mãos dadas.|de mãos dadas
+side by side|lado a lado|/ˈladu a ˈladu/|Os dois meninos sentaram lado a lado.|lado a lado
+cowboy|o caubói|/kawˈbɔj/|O caubói está andando a cavalo.|caubói
+ballerina|a bailarina|/bajlaˈɾinɐ/|A bailarina está dançando na ponta dos pés.|bailarina
+lumberjack|o lenhador|/leɲaˈdoʁ/|O lenhador está cortando uma árvore.|lenhador
+painter|o pintor|/pĩˈtoʁ/|O pintor está pintando a parede.|pintor
+zookeeper|o tratador|/tɾataˈdoʁ/|O tratador está alimentando a girafa.|tratador
+electrician|o eletricista|/eletɾiˈsistɐ/|O eletricista está consertando a luz.|eletricista
+hairdresser|a cabeleireira|/kabelejˈɾejɾɐ/|A cabeleireira está secando o meu cabelo.|cabeleireira
+dimple|a covinha|/koˈviɲɐ/|Ela tem covinhas quando sorri.|covinhas
+mustache|o bigode|/biˈɡɔdʒi/|Meu tio tem um bigode grande.|bigode
+doorstep|a soleira|/soˈlejɾɐ/|Tem um pacote na soleira da porta.|soleira
+chandelier|o lustre|/ˈlustɾi/|Um lustre está pendurado no teto.|lustre
+rocking chair|a cadeira de balanço|/kaˈdejɾɐ dʒi baˈlɐ̃su/|A vovó está tricotando na cadeira de balanço.|cadeira de balanço
+nightstand|o criado-mudo|/kɾiˌaduˈmudu/|Tem um abajur no criado-mudo.|criado-mudo
+laundry basket|o cesto de roupa|/ˈsestu dʒi ˈʁowpɐ/|Coloque a roupa suja no cesto de roupa.|cesto de roupa
+ironing board|a tábua de passar|/ˈtabwɐ dʒi paˈsaʁ/|A camisa está na tábua de passar.|tábua de passar
+clothespin|o prendedor de roupa|/pɾẽdeˈdoʁ dʒi ˈʁowpɐ/|Pendure as meias com prendedores de roupa.|prendedores de roupa
+coat rack|o cabideiro|/kabiˈdejɾu/|Pendure o chapéu no cabideiro.|cabideiro
+bathrobe|o roupão|/ʁowˈpɐ̃w̃/|Ele está de roupão depois do banho.|roupão
+vest|o colete|/koˈletʃi/|Ele está usando um colete vermelho.|colete
+overalls|o macacão|/makaˈkɐ̃w̃/|O fazendeiro está de macacão azul.|macacão
+mittens|a luva sem dedos|/ˈluvɐ sẽj̃ ˈdedus/|Coloque as luvas sem dedos. Está frio.|luvas sem dedos
+earmuffs|o protetor de orelhas|/pɾoteˈtoʁ dʒi oˈɾeʎɐs/|Ela está usando um protetor de orelhas rosa.|protetor de orelhas
+sneakers|o tênis|/ˈtenis/|Eu comprei um tênis novo.|tênis
+sandals|a sandália|/sɐ̃ˈdaljɐ/|Use sandália na praia.|sandália
+bow tie|a gravata-borboleta|/ɡɾaˌvatɐboʁboˈletɐ/|O menino está de gravata-borboleta.|gravata-borboleta
+taco|o taco|/ˈtaku/|Eu comi um taco no almoço.|taco
+hot dog|o cachorro-quente|/kaˌʃoʁuˈkẽtʃi/|Ele está comendo um cachorro-quente no jogo.|cachorro-quente
+meatball|a almôndega|/awˈmõdeɡɐ/|Tem almôndegas no espaguete.|almôndegas
+seaweed|a alga marinha|/ˈawɡɐ maˈɾiɲɐ/|O bolinho de arroz está enrolado em alga marinha.|alga marinha
+tofu|o tofu|/toˈfu/|Tem tofu na sopa de missô.|tofu
+cheesecake|a torta de queijo|/ˈtɔʁtɐ dʒi ˈkejʒu/|Posso comer um pedaço de torta de queijo?|torta de queijo
+pomegranate|a romã|/ʁoˈmɐ̃/|A romã tem muitas sementes vermelhas.|romã
+blackberry|a amora-preta|/aˌmɔɾɐˈpɾetɐ/|Nós colhemos amoras-pretas na beira da estrada.|amoras-pretas
+mint|a hortelã|/oʁteˈlɐ̃/|As folhas de hortelã têm cheiro fresco.|hortelã
+orca|a orca|/ˈɔʁkɐ/|Uma orca pulou para fora da água.|orca
+chameleon|o camaleão|/kamaleˈɐ̃w̃/|O camaleão mudou de cor.|camaleão
+goose|o ganso|/ˈɡɐ̃su/|Um ganso está correndo atrás do menino.|ganso
+turkey|o peru|/peˈɾu/|O peru tem uma pele vermelha no pescoço.|peru
+bull|o touro|/ˈtowɾu/|O touro tem chifres grandes.|touro
+hyena|a hiena|/iˈenɐ/|A hiena parece que está rindo.|hiena
+meerkat|o suricato|/suɾiˈkatu/|Os suricatos estão em pé olhando em volta.|suricatos
+sea urchin|o ouriço-do-mar|/oˌɾisuduˈmaʁ/|Cuidado com os espinhos do ouriço-do-mar.|ouriço-do-mar
+swamp|o pântano|/ˈpɐ̃tanu/|As rãs vivem no pântano.|pântano
+dune|a duna|/ˈdunɐ/|Nós subimos uma duna grande.|duna
+boulder|o pedregulho|/pedɾeˈɡuʎu/|Um pedregulho enorme está bloqueando a estrada.|pedregulho
+hail|o granizo|/ɡɾaˈnizu/|Está caindo granizo do céu.|granizo
+fog|o nevoeiro|/nevoˈejɾu/|Eu não consigo ver a ponte no nevoeiro.|nevoeiro
+tide|a maré|/maˈɾɛ/|A maré está baixando.|maré
+domino|o dominó|/domiˈnɔ/|As peças de dominó caíram uma atrás da outra.|dominó
+dart|o dardo|/ˈdaʁdu/|Ele jogou um dardo no alvo.|dardo
+pinwheel|o cata-vento|/ˌkatɐˈvẽtu/|O cata-vento está girando com o vento.|cata-vento
+snow globe|o globo de neve|/ˈɡlobu dʒi ˈnɛvi/|Ela sacudiu o globo de neve.|globo de neve
+music box|a caixinha de música|/kajˈʃiɲɐ dʒi ˈmuzikɐ/|A caixinha de música toca uma canção bonita.|caixinha de música
+rubber duck|o patinho de borracha|/paˈtʃiɲu dʒi boˈʁaʃɐ/|Um patinho de borracha está boiando na banheira.|patinho de borracha
+harmonica|a gaita|/ˈɡajtɐ/|O vovô toca gaita.|gaita
+salute|bater continência|/baˈteʁ kõtʃiˈnẽsjɐ/|O soldado bateu continência para a bandeira.|continência
+high-five|bater na mão|/baˈteʁ na ˈmɐ̃w̃/|Eles bateram na mão depois do gol.|bateram na mão
+hoist|hastear|/asteˈaʁ/|Eles hastearam a bandeira.|hastearam
+trim|aparar|/apaˈɾaʁ/|Ela aparou a franja.|aparou
+curl|enrolar-se|/ẽɾoˈlaʁsi/|O gato se enrolou na cama.|enrolou
+dye|tingir|/tʃĩˈʒiʁ/|Ela tingiu o cabelo de rosa.|tingiu
+spray|borrifar|/boʁiˈfaʁ/|Ele está borrifando água nas plantas.|borrifando
+stick|grudar|/ɡɾuˈdaʁ/|Grude o selo no envelope.|Grude
+clip|prender com clipe|/pɾẽˈdeʁ kõ ˈklipi/|Prenda os papéis com clipe.|com clipe
+pin|prender com tachinha|/pɾẽˈdeʁ kõ taˈʃiɲɐ/|Ela prendeu uma foto no quadro com tachinha.|com tachinha
+roll over|rolar (no chão)|/ʁoˈlaʁ/|O cachorro rolou na grama.|rolou
+lie down|deitar-se|/dejˈtaʁsi/|Deite-se e descanse.|Deite-se
+squat|ficar de cócoras|/fiˈkaʁ dʒi ˈkɔkoɾɐs/|Ele ficou de cócoras para olhar a formiga.|de cócoras
+trudge|caminhar com esforço|/kamiˈɲaʁ kõ isˈfoʁsu/|Nós caminhamos com esforço pela neve funda.|com esforço
+glide|deslizar|/dezliˈzaʁ/|O cisne deslizou pelo lago.|deslizou
+soar|planar nas alturas|/plaˈnaʁ naz awˈtuɾɐs/|A águia planou nas alturas.|nas alturas
+swoop|dar um rasante|/daʁ ũ ʁaˈzɐ̃tʃi/|A coruja deu um rasante sobre o rato.|rasante
+pant|arfar|/aʁˈfaʁ/|O cachorro está arfando no calor.|arfando
+growl|rosnar|/ʁozˈnaʁ/|O cachorro rosnou para o estranho.|rosnou
+neigh|relinchar|/ʁelĩˈʃaʁ/|O cavalo relinchou alto.|relinchou
+moo|mugir|/muˈʒiʁ/|A vaca mugiu.|mugiu
+quack|grasnar|/ɡɾazˈnaʁ/|Os patos estão grasnando.|grasnando
+slam|bater (a porta)|/baˈteʁ/|Ele bateu a porta com força.|bateu
+creak|ranger|/ʁɐ̃ˈʒeʁ/|A escada velha range.|range
+rustle|farfalhar|/faʁfaˈʎaʁ/|As folhas farfalharam com o vento.|farfalharam
+sugary|açucarado|/asukaˈɾadu/|Não coma muitos lanches açucarados.|açucarados
+buttery|amanteigado|/amɐ̃tejˈɡadu/|Este croissant é amanteigado.|amanteigado
+cheesy|cheio de queijo|/ˈʃeju dʒi ˈkejʒu/|Eu adoro pizza cheia de queijo.|cheia de queijo
+fruity|frutado|/fɾuˈtadu/|Este chá tem um cheiro frutado.|frutado
+woolly|de lã|/dʒi ˈlɐ̃/|Ela está usando um gorro de lã.|de lã
+crumbly|esfarelento|/isfaɾeˈlẽtu/|Este biscoito é esfarelento.|esfarelento
+mossy|cheio de musgo|/ˈʃeju dʒi ˈmuzɡu/|Cuidado com as pedras cheias de musgo.|cheias de musgo
+thorny|cheio de espinhos|/ˈʃeju dʒi isˈpiɲus/|Este arbusto é cheio de espinhos.|cheio de espinhos
+leafless|sem folhas|/sẽj̃ ˈfoʎɐs/|As árvores ficam sem folhas no inverno.|sem folhas
+newborn|recém-nascido|/ʁeˌsẽjnaˈsidu/|O bebê recém-nascido está dormindo.|recém-nascido
+puzzled|intrigado|/ĩtɾiˈɡadu/|Ele parecia intrigado.|intrigado
+amazed|maravilhado|/maɾaviˈʎadu/|Nós ficamos maravilhados com os fogos.|maravilhados
+terrified|apavorado|/apavoˈɾadu/|O gato ficou apavorado com o cachorro.|apavorado
+delighted|encantado|/ẽkɐ̃ˈtadu/|Ela ficou encantada com o presente.|encantada
+blindfolded|de olhos vendados|/dʒi ˈɔʎuz vẽˈdadus/|A menina de olhos vendados está tentando acertar a melancia.|de olhos vendados
+playfully|de brincadeira|/dʒi bɾĩkaˈdejɾɐ/|Os filhotes estão brigando de brincadeira.|de brincadeira
+shyly|timidamente|/tʃimidaˈmẽtʃi/|Ela sorriu timidamente.|timidamente
+wildly|freneticamente|/fɾenetʃikaˈmẽtʃi/|A torcida vibrou freneticamente.|freneticamente
+joyfully|com alegria|/kõ aleˈɡɾiɐ/|As crianças estão pulando com alegria.|com alegria
+thirstily|sedento|/seˈdẽtu/|O cachorro bebeu água, sedento.|sedento
+detective|o detetive|/deteˈtʃivi/|O detetive está olhando pela lupa.|detetive
+mermaid|a sereia|/seˈɾejɐ/|Uma sereia está sentada numa pedra.|sereia
+wizard|o mago|/ˈmaɡu/|O mago agitou a varinha.|mago
+wardrobe|o guarda-roupa|/ˌɡwaʁdɐˈʁowpɐ/|Meus casacos estão no guarda-roupa.|guarda-roupa
+highchair|o cadeirão|/kadejˈɾɐ̃w̃/|O bebê está comendo no cadeirão.|cadeirão
+armchair|a poltrona|/powˈtɾonɐ/|O vovô está lendo na poltrona.|poltrona
+ladle|a concha (de cozinha)|/ˈkõʃɐ/|Ela está servindo a sopa com a concha.|concha
+spatula|a espátula|/isˈpatulɐ/|Vire a panqueca com a espátula.|espátula
+rolling pin|o rolo de massa|/ˈʁolu dʒi ˈmasɐ/|Ele está abrindo a massa com o rolo de massa.|rolo de massa
+grater|o ralador|/ʁalaˈdoʁ/|Rale o queijo no ralador.|ralador
+colander|o escorredor|/iskoʁeˈdoʁ/|Escorra o macarrão no escorredor.|escorredor
+thermos|a garrafa térmica|/ɡaˈʁafɐ ˈtɛʁmikɐ/|Tem chá quente na minha garrafa térmica.|garrafa térmica
+lunchbox|a lancheira|/lɐ̃ˈʃejɾɐ/|Ela abriu a lancheira.|lancheira
+cardigan|o cardigã|/kaʁdʒiˈɡɐ̃/|Ela está usando um cardigã amarelo.|cardigã
+hoodie|o moletom com capuz|/moleˈtõ kõ kaˈpus/|Ele vestiu o moletom com capuz.|moletom com capuz
+beret|a boina|/ˈbɔjnɐ/|O pintor usa boina.|boina
+headband|a tiara|/tʃiˈaɾɐ/|Ela está usando uma tiara rosa.|tiara
+wig|a peruca|/peˈɾukɐ/|O palhaço está usando uma peruca cacheada.|peruca
+syrup|a calda|/ˈkawdɐ/|Coloque calda nas panquecas.|calda
+burrito|o burrito|/buˈʁitu/|Ele está comendo um burrito grande.|burrito
+ramen|o lámen|/ˈlamẽj̃/|Nós comemos lámen no jantar.|lámen
+milkshake|o milk-shake|/miwkiˈʃejki/|Ela está tomando um milk-shake de morango.|milk-shake
+cocoa|o chocolate quente|/ʃokoˈlatʃi ˈkẽtʃi/|Eu tomo chocolate quente no inverno.|chocolate quente
+leek|o alho-poró|/ˌaʎupoˈɾɔ/|Tem um alho-poró na sacola.|alho-poró
+lychee|a lichia|/liˈʃiɐ/|Ela descascou uma lichia.|lichia
+pistachio|o pistache|/pisˈtaʃi/|Ele está quebrando pistaches.|pistaches
+cranberry|o cranberry|/kɾɐ̃ˈbɛʁi/|A tigela está cheia de cranberry vermelho.|cranberry
+artichoke|a alcachofra|/awkaˈʃofɾɐ/|A alcachofra parece uma flor verde.|alcachofra
+ivy|a hera|/ˈɛɾɐ/|A hera está crescendo na parede.|hera
+fern|a samambaia|/samɐ̃ˈbajɐ/|A samambaia cresce na floresta sombreada.|samambaia
+tulip|a tulipa|/tuˈlipɐ/|As tulipas vermelhas estão florescendo.|tulipas
+daisy|a margarida|/maʁɡaˈɾidɐ/|Ela colheu uma margarida.|margarida
+lotus|a flor de lótus|/ˈfloʁ dʒi ˈlɔtus/|Uma flor de lótus está boiando na lagoa.|flor de lótus
+dandelion|o dente-de-leão|/ˌdẽtʃidʒiliˈɐ̃w̃/|Ele soprou o dente-de-leão.|dente-de-leão
+clover|o trevo|/ˈtɾevu/|Eu achei um trevo de quatro folhas.|trevo
+pine cone|a pinha|/ˈpiɲɐ/|O esquilo está segurando uma pinha.|pinha
+geyser|o gêiser|/ˈʒejzeʁ/|O gêiser jogou água bem alto.|gêiser
+streetlight|o poste de luz|/ˈpɔstʃi dʒi ˈlus/|O poste de luz acendeu à noite.|poste de luz
+ferris wheel|a roda-gigante|/ˌʁɔdɐʒiˈɡɐ̃tʃi/|Nós andamos na roda-gigante.|roda-gigante
+roller coaster|a montanha-russa|/mõˌtɐɲɐˈʁusɐ/|A montanha-russa está descendo rápido.|montanha-russa
+merry-go-round|o carrossel|/kaʁoˈsɛw/|As crianças estão andando no carrossel.|carrossel
+puppet|o fantoche|/fɐ̃ˈtɔʃi/|Ela está brincando com um fantoche.|fantoche
+kaleidoscope|o caleidoscópio|/kalejdosˈkɔpju/|Ele está olhando no caleidoscópio.|caleidoscópio
+scooter|o patinete|/patʃiˈnɛtʃi/|Ela está andando de patinete.|patinete
+unicycle|o monociclo|/monoˈsiklu/|Ele sabe andar de monociclo.|monociclo
+hot-air balloon|o balão de ar quente|/baˈlɐ̃w̃ dʒi ˈaʁ ˈkẽtʃi/|Um balão de ar quente está flutuando no céu.|balão de ar quente
+submarine|o submarino|/subimaˈɾinu/|O submarino está no fundo do mar.|submarino
+canoe|a canoa|/kaˈnoɐ/|Eles estão remando a canoa.|canoa
+lifebuoy|a boia salva-vidas|/ˈbɔjɐ ˌsawvɐˈvidɐs/|Ele jogou a boia salva-vidas na água.|boia salva-vidas
+goggles|os óculos de natação|/ˈɔkulus dʒi nataˈsɐ̃w̃/|Coloque os óculos de natação antes de nadar.|óculos de natação
+surfboard|a prancha de surfe|/ˈpɾɐ̃ʃɐ dʒi ˈsuʁfi/|Ela está carregando a prancha de surfe.|prancha de surfe
+fishing rod|a vara de pescar|/ˈvaɾɐ dʒi pesˈkaʁ/|O vovô está segurando a vara de pescar.|vara de pescar
+cymbal|o prato (instrumento)|/ˈpɾatu/|Ele bateu os pratos um no outro.|pratos
+cello|o violoncelo|/vjolõˈsɛlu/|Ela está tocando violoncelo.|violoncelo
+harp|a harpa|/ˈaʁpɐ/|Ele está tocando harpa.|harpa
+saxophone|o saxofone|/saksoˈfoni/|O homem está tocando saxofone.|saxofone
+tuba|a tuba|/ˈtubɐ/|A tuba é grande e pesada.|tuba
+gong|o gongo|/ˈɡõɡu/|Ele bateu o gongo.|gongo
+maracas|o maracá|/maɾaˈka/|O bebê está sacudindo o maracá.|maracá
+easel|o cavalete|/kavaˈletʃi/|O quadro está no cavalete.|cavalete
+abacus|o ábaco|/ˈabaku/|Ela está contando com o ábaco.|ábaco
+blackboard|a lousa|/ˈlowzɐ/|O professor está escrevendo na lousa.|lousa
+paperclip|o clipe de papel|/ˈklipi dʒi paˈpɛw/|Junte os papéis com um clipe de papel.|clipe de papel
+thumbtack|o percevejo (tachinha)|/peʁseˈveʒu/|O pôster está preso com percevejos.|percevejos
+confetti|o confete|/kõˈfɛtʃi/|Caiu confete nos noivos.|confete
+party hat|o chapéu de festa|/ʃaˈpɛw dʒi ˈfɛstɐ/|Todo mundo está de chapéu de festa.|chapéu de festa
+parasol|a sombrinha|/sõˈbɾiɲɐ/|Ela está andando com uma sombrinha.|sombrinha
+stethoscope|o estetoscópio|/istetosˈkɔpju/|O médico escutou com o estetoscópio.|estetoscópio
+toothpaste|a pasta de dente|/ˈpastɐ dʒi ˈdẽtʃi/|Coloque um pouco de pasta de dente na escova.|pasta de dente
+hairbrush|a escova de cabelo|/isˈkovɐ dʒi kaˈbelu/|Ela está penteando o cabelo com a escova de cabelo.|escova de cabelo
+lipstick|o batom|/baˈtõ/|Ela está passando batom vermelho.|batom
+pliers|o alicate|/aliˈkatʃi/|Ele dobrou o arame com o alicate.|alicate
+saw|o serrote|/seˈʁɔtʃi/|Ele está cortando a tábua com o serrote.|serrote
+hose|a mangueira|/mɐ̃ˈɡejɾɐ/|Ela está regando o jardim com a mangueira.|mangueira
+sprinkler|o irrigador|/iʁiɡaˈdoʁ/|As crianças estão correndo pelo irrigador.|irrigador
+lawnmower|o cortador de grama|/koʁtaˈdoʁ dʒi ˈɡɾɐmɐ/|O papai está empurrando o cortador de grama.|cortador de grama
+pitchfork|o forcado|/foʁˈkadu/|O fazendeiro está levantando o feno com o forcado.|forcado
+birdhouse|a casinha de passarinho|/kaˈziɲɐ dʒi pasaˈɾiɲu/|Um pássaro está olhando pela casinha de passarinho.|casinha de passarinho
+doghouse|a casinha de cachorro|/kaˈziɲɐ dʒi kaˈʃoʁu/|O cachorro está dormindo na casinha de cachorro.|casinha de cachorro
+saddle|a sela|/ˈsɛlɐ/|Ele colocou a sela no cavalo.|sela
+horseshoe|a ferradura|/feʁaˈduɾɐ/|Tem uma ferradura pendurada na porta.|ferradura
+foal|o potro|/ˈpotɾu/|O potro está ao lado da mãe.|potro
+fawn|o filhote de cervo|/fiˈʎɔtʃi dʒi ˈsɛʁvu/|Um filhote de cervo está escondido na grama.|filhote de cervo
+cartwheel|a estrela (acrobacia)|/isˈtɾelɐ/|Ela deu uma estrela na grama.|estrela
+gobble|engolir rápido|/ẽɡoˈliʁ ˈʁapidu/|O cachorro engoliu a comida rápido.|rápido
+beckon|chamar com a mão|/ʃaˈmaʁ kõ a ˈmɐ̃w̃/|Ela me chamou com a mão.|com a mão
+curtsy|fazer mesura|/faˈzeʁ meˈzuɾɐ/|A princesa fez uma mesura.|mesura
+squeak|guinchar|/ɡĩˈʃaʁ/|O rato guinchou.|guinchou
+cluck|cacarejar|/kakaɾeˈʒaʁ/|A galinha está cacarejando.|cacarejando
+baa|balir|/baˈliʁ/|A ovelha baliu.|baliu
+drizzle|regar com um fio|/ʁeˈɡaʁ kõ ũ ˈfiu/|Regue o iogurte com um fio de mel.|com um fio
+half-empty|meio vazio|/ˈmeju vaˈziu/|O copo está meio vazio.|meio vazio
+worn-out|gasto|/ˈɡastu/|Meu tênis está gasto.|gasto
+moldy|mofado|/moˈfadu/|Este pão está mofado.|mofado
+stale|amanhecido|/amɐɲeˈsidu/|O pão está amanhecido e duro.|amanhecido
+sulky|emburrado|/ẽbuˈʁadu/|O menino parece emburrado.|emburrado
+exhausted|exausto|/eˈzawstu/|Depois da corrida, ele estava exausto.|exausto
+startled|assustado (de repente)|/asusˈtadu/|O gato assustado deu um pulo.|assustado
+seasick|enjoado (no barco)|/ẽʒoˈadu/|Ele ficou enjoado no barco.|enjoado
+cautiously|cautelosamente|/kawtelozaˈmẽtʃi/|Ela andou cautelosamente sobre o gelo.|cautelosamente
