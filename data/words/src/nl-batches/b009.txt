@@ -26,7 +26,7 @@ sushi ¦ सुशी|sushī|चलो आज रात सुशी खात�
 jam ¦ जैम|jaim|मैं टोस्ट पर स्ट्रॉबेरी जैम लगाता हूँ।|जैम ¦ مربى|murabbā|أضع مربى الفراولة على الخبز المحمص.|مربى ¦ варенье|varén'ye|Я мажу клубничное варенье на тост.|варенье ¦ a geleia|/ʒeˈlɛjɐ/|Eu passo geleia de morango na torrada.|geleia
 cereal ¦ सीरियल|sīriyal|मैं दूध के साथ सीरियल खाता हूँ।|सीरियल ¦ حبوب الإفطار|ḥubūb al-ifṭār|آكل حبوب الإفطار مع الحليب.|حبوب الإفطار ¦ хлопья|khlóp'ya|Я ем хлопья с молоком.|хлопья ¦ o cereal|/seɾeˈaw/|Eu como cereal com leite.|cereal
 pie ¦ पाई|pāī|मेरी दादी सेब की पाई बनाती हैं।|पाई ¦ فطيرة|faṭīra|تخبز جدتي فطيرة التفاح.|فطيرة ¦ пирог|piróg|Бабушка печёт яблочный пирог.|пирог ¦ a torta|/ˈtɔʁtɐ/|Minha avó faz torta de maçã.|torta
-pepper ¦ काली मिर्च|kālī mirch|नमक और काली मिर्च डालिए।|काली मिर्च ¦ فلفل|filfil|أضف الملح والفلفل.|الفلفل ¦ перец|pérets|Добавь соль и перец.|перец ¦ a pimenta|/piˈmẽtɐ/|Coloque sal e pimenta.|pimenta
+pepper ¦ काली मिर्च|kālī mirch|नमक और काली मिर्च डालिए।|काली मिर्च ¦ فلفل|filfil|أضف الملح والفلفل.|والفلفل ¦ перец|pérets|Добавь соль и перец.|перец ¦ a pimenta|/piˈmẽtɐ/|Coloque sal e pimenta.|pimenta
 goat ¦ बकरी|bakrī|बकरी घास खा रही है।|बकरी ¦ ماعز|māʿiz|الماعز يأكل العشب.|الماعز ¦ коза|kozá|Коза ест траву.|Коза ¦ a cabra|/ˈkabɾɐ/|A cabra está comendo grama.|cabra
 squirrel ¦ गिलहरी|gilahrī|एक गिलहरी अखरोट पकड़े हुए है।|गिलहरी ¦ سنجاب|sinjāb|سنجاب يمسك جوزة.|سنجاب ¦ белка|bélka|Белка держит орех.|Белка ¦ o esquilo|/isˈkilu/|Um esquilo está segurando uma noz.|esquilo
 kangaroo ¦ कंगारू|kaṅgārū|कंगारू ऑस्ट्रेलिया में रहते हैं।|कंगारू ¦ كنغر|kanghar|يعيش الكنغر في أستراليا.|الكنغر ¦ кенгуру|kengurú|Кенгуру живут в Австралии.|Кенгуру ¦ o canguru|/kɐ̃ɡuˈɾu/|Os cangurus vivem na Austrália.|cangurus
