@@ -3398,3 +3398,103 @@ atlas|o atlas|/ˈatlas/|Procure o Japão no atlas.|atlas
 cellar|a adega (porão)|/poˈɾɐ̃w̃/|Guardamos as batatas no porão.|porão
 diaper|a fralda|/ˈfɾawdɐ/|O bebê precisa de uma fralda nova.|fralda
 lighter|o isqueiro|/isˈkejɾu/|Ele acendeu a vela com um isqueiro.|isqueiro
+shoelace|o cadarço|/kaˈdaʁsu/|O seu cadarço está desamarrado.|cadarço
+tub|o pote de sorvete|/ˈpɔtʃi dʒi soʁˈvetʃi/|Comemos um pote de sorvete inteiro.|pote de sorvete
+checkout|a caixa registradora|/ˈkajʃɐ ʁeʒistɾaˈdoɾɐ/|Tem uma fila longa na caixa registradora.|caixa registradora
+x-ray|o raio-X|/ˈʁaju ˈʃis/|O médico olhou o raio-X do meu braço.|raio-X
+safety pin|o alfinete de segurança|/awfiˈnetʃi dʒi seɡuˈɾɐ̃sɐ/|Ela prendeu a saia com um alfinete de segurança.|alfinete de segurança
+packet|o saquinho|/saˈkiɲu/|Ela abriu um saquinho de sementes.|saquinho
+sadness|a tristeza|/tɾisˈtezɐ/|Os olhos dela estavam cheios de tristeza.|tristeza
+inbox|a caixa de entrada|/ˈkajʃɐ dʒi ẽˈtɾadɐ/|Tenho dez e-mails novos na caixa de entrada.|caixa de entrada
+savings|as economias|/ekonoˈmiɐs/|Ele comprou uma bicicleta com as economias.|economias
+straw|o canudo|/kaˈnudu/|Ela bebe suco de canudo.|canudo
+admire|admirar|/adʒimiˈɾaʁ/|Nós admiramos o lindo pôr do sol.|admiramos
+bother|incomodar|/ĩkomoˈdaʁ/|Não me incomode enquanto estudo.|incomode
+damage|danificar|/danifiˈkaʁ/|A tempestade danificou o telhado.|danificou
+exchange|fazer câmbio|/faˈzeʁ ˈkɐ̃bju/|Eu fiz câmbio de ienes para dólares no aeroporto.|fiz câmbio
+inform|notificar|/notʃifiˈkaʁ/|Notifique-nos se você se atrasar.|Notifique-nos
+persuade|convencer|/kõvẽˈseʁ/|Ela convenceu o pai a comprar um filhote.|convenceu
+fire extinguisher|o extintor|/estʃĩˈtoʁ/|Tem um extintor na cozinha.|extintor
+respect|respeitar|/ʁespejˈtaʁ/|Todos respeitam o velho médico.|respeitam
+steal|roubar|/ʁowˈbaʁ/|Alguém roubou minha bicicleta.|roubou
+wonder|perguntar-se|/peʁɡũˈtaʁsi/|Eu me pergunto o que tem dentro da caixa.|pergunto
+communicate|comunicar-se|/komuniˈkaʁsi/|Os golfinhos se comunicam com sons.|comunicam
+insult|insultar|/ĩsuwˈtaʁ/|Não insulte seus colegas de time.|insulte
+sleeping bag|o saco de dormir|/ˈsaku dʒi doʁˈmiʁ/|Dormi num saco de dormir no acampamento.|saco de dormir
+cutting board|a tábua de cortar|/ˈtabwɐ dʒi koʁˈtaʁ/|Coloque as cenouras na tábua de cortar.|tábua de cortar
+hold on|segurar-se|/seɡuˈɾaʁsi/|Segure-se firme!|Segure-se
+look forward to|estar ansioso por|/isˈtaʁ ɐ̃siˈozu poʁ/|Estou ansioso pelas férias de verão.|ansioso pelas
+point out|assinalar|/asinaˈlaʁ/|A professora assinalou o meu erro.|assinalou
+give away|doar|/doˈaʁ/|Nós doamos nossos brinquedos velhos.|doamos
+dish soap|o detergente de louça|/deteʁˈʒẽtʃi dʒi ˈlowsɐ/|Coloque um pouco de detergente de louça na esponja.|detergente de louça
+fountain pen|a caneta-tinteiro|/kaˈnetɐ tʃĩˈtejɾu/|O vovô escreve cartas com caneta-tinteiro.|caneta-tinteiro
+scared|amedrontado|/amedɾõˈtadu/|O gatinho amedrontado se escondeu embaixo da cama.|amedrontado
+plastic|de plástico|/dʒi ˈplastʃiku/|Não use sacolas de plástico.|de plástico
+crazy|maluco|/maˈluku/|Que ideia maluca!|maluca
+fit|caber|/kaˈbeʁ/|Estes sapatos não cabem em mim.|cabem
+main|principal|/pɾĩsiˈpaw/|Esta é a entrada principal.|principal
+pencil case|o estojo|/isˈtoʒu/|Meu estojo está cheio de canetas.|estojo
+flower shop|a floricultura|/floɾikuwˈtuɾɐ/|Comprei rosas na floricultura.|floricultura
+total|total|/toˈtaw/|O custo total é de vinte dólares.|total
+worth|valer|/vaˈleʁ/|Esta moeda antiga vale muito dinheiro.|vale
+bottle opener|o abridor de garrafas|/abɾiˈdoʁ dʒi ɡaˈʁafɐs/|Você me passa o abridor de garrafas?|abridor de garrafas
+endless|sem fim|/sẽj̃ ˈfĩ/|O deserto parece sem fim.|sem fim
+formal|formal|/foʁˈmaw/|Você precisa de roupa formal para a festa.|formal
+high heels|o salto alto|/ˈsawtu ˈawtu/|Ela não consegue andar rápido de salto alto.|salto alto
+merry|Feliz Natal|/feˈlis naˈtaw/|Feliz Natal!|Feliz Natal
+optimistic|otimista|/otʃiˈmistɐ/|Ela é otimista quanto ao futuro.|otimista
+precious|precioso|/pɾesiˈozu/|Esta foto é muito preciosa para mim.|preciosa
+similar|parecido|/paɾeˈsidu/|Os dois gatos são parecidos.|parecidos
+fire station|o quartel dos bombeiros|/kwaʁˈtɛw dus bõˈbejɾus/|O caminhão saiu do quartel dos bombeiros.|quartel dos bombeiros
+unlikely|improvável|/ĩpɾoˈvavew/|É improvável nevar em julho.|improvável
+witty|espirituoso|/ispiɾituˈozu/|Ele fez uma piada espirituosa.|espirituosa
+police station|a delegacia|/deleɡaˈsiɐ/|Ele levou a carteira perdida à delegacia.|delegacia
+naturally|naturalmente|/natuɾawˈmẽtʃi/|O cabelo dela é naturalmente cacheado.|naturalmente
+surprisingly|surpreendentemente|/suʁpɾeẽdʒiˈtʃĩtʃi/|A prova foi surpreendentemente fácil.|surpreendentemente
+smartphone|o smartphone|/isˈmaʁtʃifoni/|Ela olhou o mapa no smartphone.|smartphone
+meeting|a reunião|/ʁewniˈɐ̃w̃/|A reunião começa às dez.|reunião
+headache|a dor de cabeça|/doʁ dʒi kaˈbesɐ/|Estou com dor de cabeça.|dor de cabeça
+pot|a panela|/paˈnɛlɐ/|A mamãe está fazendo sopa numa panela grande.|panela
+furniture|os móveis|/ˈmɔvejs/|Compramos móveis novos para a sala.|móveis
+basement|o subsolo|/subˈsɔlu/|A nossa máquina de lavar fica no subsolo.|subsolo
+warehouse|o armazém|/aʁmaˈzẽj̃/|As caixas ficam guardadas num armazém.|armazém
+guidebook|o guia de viagem|/ˈɡiɐ dʒi viˈaʒẽj̃/|Eu li um guia de viagem sobre Paris.|guia de viagem
+advice|o conselho|/kõˈseʎu/|Meu avô me deu um bom conselho.|conselho
+breath|o fôlego (respiração)|/ʁespiɾaˈsɐ̃w̃/|Faça uma respiração profunda.|respiração
+couple|o casal|/kaˈzaw/|Um casal de idosos está sentado no banco.|casal
+emergency|a emergência|/emeʁˈʒẽsjɐ/|Em caso de emergência, ligue para o 119.|emergência
+habit|o hábito|/ˈabitu/|Roer as unhas é um mau hábito.|hábito
+memory|a lembrança|/lẽˈbɾɐ̃sɐ/|Aquela viagem é a minha melhor lembrança.|lembrança
+power|o poder|/poˈdeʁ/|O rei tinha um grande poder.|poder
+traffic|o trânsito|/ˈtɾɐ̃zitu/|O trânsito está pesado hoje de manhã.|trânsito
+argument|a briga (bate-boca)|/ˈbatʃi ˈbokɐ/|Os irmãos tiveram um bate-boca.|bate-boca
+career|a carreira|/kaˈʁejɾɐ/|Ela teve uma longa carreira como enfermeira.|carreira
+collection|a coleção|/koleˈsɐ̃w̃/|Ele tem uma grande coleção de moedas.|coleção
+crew|a tripulação|/tɾipulaˈsɐ̃w̃/|A tripulação do navio acenou para nós.|tripulação
+discussion|a discussão|/dʒiskuˈsɐ̃w̃/|Tivemos uma discussão sobre o passeio da escola.|discussão
+example|o exemplo|/eˈzẽplu/|Você pode me dar um exemplo?|exemplo
+friendship|a amizade|/amiˈzadʒi/|A amizade deles durou cinquenta anos.|amizade
+hunger|a fome|/ˈfõmi/|No inverno muitos animais morrem de fome.|fome
+fingerprint|a impressão digital|/ĩpɾeˈsɐ̃w̃ dʒiʒiˈtaw/|A polícia encontrou uma impressão digital no copo.|impressão digital
+movement|o movimento|/moviˈmẽtu/|O gato observava cada movimento do rato.|movimento
+owner|o dono|/ˈdonu/|O cachorro correu até o dono.|dono
+poem|o poema|/poˈemɐ/|Ela escreveu um poema sobre o mar.|poema
+pressure|a pressão|/pɾeˈsɐ̃w̃/|Verifique a pressão dos pneus.|pressão
+relief|o alívio|/aˈliviu/|Que alívio! Encontrei as chaves.|alívio
+parking lot|o estacionamento|/istasjonaˈmẽtu/|O estacionamento está lotado.|estacionamento
+speed|a velocidade|/velosiˈdadʒi/|O trem anda em alta velocidade.|velocidade
+subject|a matéria|/maˈtɛɾjɐ/|Matemática é a minha matéria favorita.|matéria
+textbook|o livro didático|/ˈlivɾu dʒiˈdatʃiku/|Abram o livro didático na página dez.|livro didático
+treatment|o tratamento|/tɾataˈmẽtu/|Ele está fazendo tratamento no joelho.|tratamento
+virus|o vírus|/ˈviɾus/|Um vírus pode deixar você doente.|vírus
+athlete|o atleta|/aˈtlɛtɐ/|O atleta treina todos os dias.|atleta
+receptionist|o recepcionista|/ʁesepsjoˈnistɐ/|A recepcionista nos deu a chave do quarto.|recepcionista
+axe|o machado|/maˈʃadu/|Ele rachou a lenha com um machado.|machado
+chopsticks|os hashis|/aˈʃis/|Você consegue comer de hashis?|hashis
+dumbbell|o haltere|/awˈtɛɾi/|Ele levanta um haltere toda manhã.|haltere
+marker|o marcador (canetinha)|/kaneˈtʃiɲɐ/|Escreva seu nome com uma canetinha.|canetinha
+stopwatch|o cronômetro|/kɾoˈnometɾu/|O treinador usou um cronômetro.|cronômetro
+wagon|o vagão|/vaˈɡɐ̃w̃/|As crianças puxavam um vagão vermelho.|vagão
+queue|a fila|/ˈfilɐ/|Esperamos o ônibus na fila.|fila
+sale|a liquidação|/likidaˈsɐ̃w̃/|A loja está fazendo uma grande liquidação.|liquidação
+leather|o couro|/ˈkowɾu/|Esta bolsa é de couro.|couro

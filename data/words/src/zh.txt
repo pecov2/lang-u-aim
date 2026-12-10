@@ -3398,3 +3398,103 @@ atlas|地图册|dìtúcè|在地图册里找一找日本。|地图册
 cellar|地窖|dìjiào|我们把土豆存放在地窖里。|地窖
 diaper|尿布|niàobù|宝宝需要换新尿布。|尿布
 lighter|打火机|dǎhuǒjī|他用打火机点燃了蜡烛。|打火机
+shoelace|鞋带|xiédài|你的鞋带松了。|鞋带
+tub|盒(冰淇淋)|hé|我们吃了一整盒冰淇淋。|一整盒
+checkout|收银台|shōuyíntái|收银台排着长队。|收银台
+x-ray|X光片|X guāngpiàn|医生看了我胳膊的X光片。|X光片
+safety pin|别针|biézhēn|她用别针别住了裙子。|别针
+packet|小包(种子)|xiǎobāo|她打开了一小包种子。|小包
+sadness|悲哀|bēi'āi|她的眼里充满了悲哀。|悲哀
+inbox|收件箱|shōujiànxiāng|我的收件箱里有十封新邮件。|收件箱
+savings|积蓄|jīxù|他用积蓄买了一辆自行车。|积蓄
+straw|吸管|xīguǎn|她用吸管喝果汁。|吸管
+admire|欣赏|xīnshǎng|我们欣赏了美丽的夕阳。|欣赏
+bother|打扰|dǎrǎo|我学习的时候别打扰我。|打扰
+damage|损坏|sǔnhuài|暴风雨损坏了屋顶。|损坏
+exchange|兑换|duìhuàn|我在机场把日元兑换成了美元。|兑换
+inform|告知|gàozhī|如果你迟到，请告知我们。|告知
+persuade|说服|shuōfú|她说服爸爸买了一只小狗。|说服
+fire extinguisher|灭火器|mièhuǒqì|厨房里有一个灭火器。|灭火器
+respect|尊敬|zūnjìng|大家都尊敬那位老医生。|尊敬
+steal|偷|tōu|有人偷了我的自行车。|偷
+wonder|想知道|xiǎng zhīdào|我想知道盒子里有什么。|想知道
+communicate|交流|jiāoliú|海豚用声音交流。|交流
+insult|侮辱|wǔrǔ|不要侮辱你的队友。|侮辱
+sleeping bag|睡袋|shuìdài|在营地我睡在睡袋里。|睡袋
+cutting board|砧板|zhēnbǎn|把胡萝卜放在砧板上。|砧板
+hold on|抓紧|zhuājǐn|抓紧了！|抓紧
+look forward to|期待|qīdài|我很期待暑假。|期待
+point out|指出|zhǐchū|老师指出了我的错误。|指出
+give away|送掉|sòngdiào|我们把旧玩具送掉了。|送掉
+dish soap|洗洁精|xǐjiéjīng|在海绵上挤点洗洁精。|洗洁精
+fountain pen|钢笔|gāngbǐ|爷爷用钢笔写信。|钢笔
+scared|惊恐的|jīngkǒng de|惊恐的小猫躲到了床底下。|惊恐
+plastic|塑料的|sùliào de|不要用塑料袋。|塑料
+crazy|疯狂的|fēngkuáng de|那是个疯狂的主意！|疯狂
+fit|合脚的|héjiǎo de|这双鞋不合脚。|合脚
+main|主要的|zhǔyào de|这是主入口。|主入口
+pencil case|笔袋|bǐdài|我的笔袋里装满了笔。|笔袋
+flower shop|花店|huādiàn|我在花店买了玫瑰。|花店
+total|总的|zǒng de|总费用是二十美元。|总费用
+worth|值|zhí|这枚旧硬币值很多钱。|值
+bottle opener|开瓶器|kāipíngqì|能把开瓶器递给我吗？|开瓶器
+endless|无边无际的|wú biān wú jì de|沙漠看起来无边无际。|无边无际
+formal|正式的|zhèngshì de|那个派对需要穿正式的服装。|正式
+high heels|高跟鞋|gāogēnxié|她穿高跟鞋走不快。|高跟鞋
+merry|快乐的|kuàilè de|圣诞快乐！|快乐
+optimistic|乐观的|lèguān de|她对未来很乐观。|乐观
+precious|珍贵的|zhēnguì de|这张照片对我来说很珍贵。|珍贵
+similar|相似的|xiāngsì de|这两只猫看起来很相似。|相似
+fire station|消防站|xiāofángzhàn|消防车离开了消防站。|消防站
+unlikely|不太可能的(事)|bú tài kěnéng|七月不太可能下雪。|不太可能
+witty|风趣的|fēngqù de|他讲了一个风趣的笑话。|风趣
+police station|警察局|jǐngchájú|他把丢失的钱包送到了警察局。|警察局
+naturally|天生地|tiānshēng de|她的头发天生是卷的。|天生
+surprisingly|出人意料|chū rén yìliào|考试出人意料地简单。|出人意料
+smartphone|智能手机|zhìnéng shǒujī|她用智能手机查看了地图。|智能手机
+meeting|会议|huìyì|会议十点开始。|会议
+headache|头痛|tóutòng|我头痛。|头痛
+pot|锅|guō|妈妈在用大锅煮汤。|锅
+furniture|家具|jiājù|我们给客厅买了新家具。|家具
+basement|地下室|dìxiàshì|我们的洗衣机在地下室。|地下室
+warehouse|仓库|cāngkù|箱子存放在仓库里。|仓库
+guidebook|旅游指南|lǚyóu zhǐnán|我读了一本巴黎的旅游指南。|旅游指南
+advice|忠告|zhōnggào|爷爷给了我很好的忠告。|忠告
+breath|气(呼吸)|qì|深深吸一口气。|吸一口气
+couple|夫妇|fūfù|一对老夫妇坐在长椅上。|夫妇
+emergency|紧急情况|jǐnjí qíngkuàng|遇到紧急情况请打119。|紧急情况
+habit|习惯|xíguàn|咬指甲是个坏习惯。|习惯
+memory|回忆|huíyì|那次旅行是我最美好的回忆。|回忆
+power|权力|quánlì|国王拥有巨大的权力。|权力
+traffic|交通|jiāotōng|今天早上交通很拥堵。|交通
+argument|口角|kǒujué|兄弟俩发生了口角。|口角
+career|职业生涯|zhíyè shēngyá|她有很长的护士职业生涯。|职业生涯
+collection|收藏|shōucáng|他有大量硬币收藏。|收藏
+crew|船员|chuányuán|船员们向我们挥手。|船员
+discussion|商讨|shāngtǎo|我们就郊游的事进行了商讨。|商讨
+example|例子|lìzi|你能举个例子吗？|例子
+friendship|友谊|yǒuyì|他们的友谊持续了五十年。|友谊
+hunger|饥饿|jī'è|冬天很多动物死于饥饿。|饥饿
+fingerprint|指纹|zhǐwén|警察在玻璃杯上发现了指纹。|指纹
+movement|一举一动|yī jǔ yī dòng|猫盯着老鼠的一举一动。|一举一动
+owner|饲主|sìzhǔ|狗跑向了它的饲主。|饲主
+poem|诗|shī|她写了一首关于大海的诗。|诗
+pressure|胎压|tāiyā|检查一下轮胎的胎压。|胎压
+relief|松了一口气|sōngle yī kǒu qì|我松了一口气！钥匙找到了。|松了一口气
+parking lot|停车场|tíngchēchǎng|停车场满了。|停车场
+speed|速度|sùdù|列车高速行驶，速度很快。|速度
+subject|科目|kēmù|数学是我喜欢的科目。|科目
+textbook|课本|kèběn|打开课本第十页。|课本
+treatment|治疗|zhìliáo|他正在接受膝盖的治疗。|治疗
+virus|病毒|bìngdú|病毒会让人生病。|病毒
+athlete|运动员|yùndòngyuán|那位运动员每天训练。|运动员
+receptionist|前台接待员|qiántái jiēdàiyuán|前台接待员给了我们房间钥匙。|前台接待员
+axe|斧头|fǔtou|他用斧头劈柴。|斧头
+chopsticks|筷子|kuàizi|你会用筷子吃饭吗？|筷子
+dumbbell|哑铃|yǎlíng|他每天早上举哑铃。|哑铃
+marker|记号笔|jìhàobǐ|用记号笔写上你的名字。|记号笔
+stopwatch|秒表|miǎobiǎo|教练用了秒表。|秒表
+wagon|小拖车|xiǎo tuōchē|孩子们拉着一辆红色小拖车。|小拖车
+queue|队伍|duìwu|我们排在队伍里等公交车。|队伍
+sale|大减价|dà jiǎnjià|那家店正在大减价。|大减价
+leather|皮革|pígé|这个包是皮革做的。|皮革

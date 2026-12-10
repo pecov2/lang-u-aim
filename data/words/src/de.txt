@@ -3398,3 +3398,103 @@ atlas|der Atlas|/ˈatlas/|Such Japan im Atlas.|Atlas
 cellar|der Keller|/ˈkɛlɐ/|Wir lagern Kartoffeln im Keller.|Keller
 diaper|die Windel|/ˈvɪndl̩/|Das Baby braucht eine neue Windel.|Windel
 lighter|das Feuerzeug|/ˈfɔɪ̯ɐˌt͡sɔɪ̯k/|Er hat die Kerze mit einem Feuerzeug angezündet.|Feuerzeug
+shoelace|der Schnürsenkel|/ˈʃnyːɐ̯ˌzɛŋkl̩/|Dein Schnürsenkel ist offen.|Schnürsenkel
+tub|die Eispackung|/ˈaɪ̯spaˌkʊŋ/|Wir haben eine ganze Eispackung gegessen.|Eispackung
+checkout|die Kasse|/ˈkasə/|An der Kasse ist eine lange Schlange.|Kasse
+x-ray|das Röntgenbild|/ˈʁœntɡn̩ˌbɪlt/|Der Arzt hat sich das Röntgenbild meines Arms angesehen.|Röntgenbild
+safety pin|die Sicherheitsnadel|/ˈzɪçɐhaɪ̯t͡sˌnaːdl̩/|Sie hat ihren Rock mit einer Sicherheitsnadel befestigt.|Sicherheitsnadel
+packet|das Tütchen|/ˈtyːtçən/|Sie hat ein Tütchen Samen geöffnet.|Tütchen
+sadness|die Traurigkeit|/ˈtʁaʊ̯ʁɪçkaɪ̯t/|Ihre Augen waren voller Traurigkeit.|Traurigkeit
+inbox|der Posteingang|/ˈpɔstˌʔaɪ̯nɡaŋ/|Ich habe zehn neue E-Mails im Posteingang.|Posteingang
+savings|die Ersparnisse|/ɛɐ̯ˈʃpaːɐ̯nɪsə/|Er hat sich von seinen Ersparnissen ein Fahrrad gekauft.|Ersparnissen
+straw|der Strohhalm|/ˈʃtʁoːˌhalm/|Sie trinkt Saft mit einem Strohhalm.|Strohhalm
+admire|bewundern|/bəˈvʊndɐn/|Wir haben den schönen Sonnenuntergang bewundert.|bewundert
+bother|stören|/ˈʃtøːʁən/|Stör mich nicht beim Lernen.|Stör
+damage|beschädigen|/bəˈʃɛːdɪɡn̩/|Der Sturm hat das Dach beschädigt.|beschädigt
+exchange|wechseln (Geld)|/ˈvɛksl̩n/|Ich habe am Flughafen Yen in Dollar gewechselt.|gewechselt
+inform|benachrichtigen|/bəˈnaːxʁɪçtɪɡn̩/|Bitte benachrichtige uns, wenn du dich verspätest.|benachrichtige
+persuade|überreden|/yːbɐˈʁeːdn̩/|Sie hat ihren Vater überredet, einen Welpen zu kaufen.|überredet
+fire extinguisher|der Feuerlöscher|/ˈfɔɪ̯ɐˌlœʃɐ/|In der Küche ist ein Feuerlöscher.|Feuerlöscher
+respect|respektieren|/ʁɛspɛkˈtiːʁən/|Alle respektieren den alten Arzt.|respektieren
+steal|stehlen|/ˈʃteːlən/|Jemand hat mein Fahrrad gestohlen.|gestohlen
+wonder|sich fragen|/zɪç ˈfʁaːɡn̩/|Ich frage mich, was in der Kiste ist.|frage mich
+communicate|kommunizieren|/kɔmuniˈt͡siːʁən/|Delfine kommunizieren mit Lauten.|kommunizieren
+insult|beleidigen|/bəˈlaɪ̯dɪɡn̩/|Beleidige deine Mitspieler nicht.|Beleidige
+sleeping bag|der Schlafsack|/ˈʃlaːfˌzak/|Im Camp habe ich in einem Schlafsack geschlafen.|Schlafsack
+cutting board|das Schneidebrett|/ˈʃnaɪ̯dəˌbʁɛt/|Leg die Karotten auf das Schneidebrett.|Schneidebrett
+hold on|sich festhalten|/zɪç ˈfɛstˌhaltn̩/|Halt dich gut fest!|Halt dich
+look forward to|sich freuen auf|/zɪç ˈfʁɔɪ̯ən aʊ̯f/|Ich freue mich auf die Sommerferien.|freue mich auf
+point out|hinweisen auf|/ˈhɪnˌvaɪ̯zn̩/|Die Lehrerin hat mich auf meinen Fehler hingewiesen.|hingewiesen
+give away|verschenken|/fɛɐ̯ˈʃɛŋkn̩/|Wir haben unsere alten Spielsachen verschenkt.|verschenkt
+dish soap|das Spülmittel|/ˈʃpyːlˌmɪtl̩/|Gib etwas Spülmittel auf den Schwamm.|Spülmittel
+fountain pen|der Füller|/ˈfʏlɐ/|Opa schreibt Briefe mit dem Füller.|Füller
+scared|eingeschüchtert|/ˈaɪ̯nɡəˌʃʏçtɐt/|Das eingeschüchterte Kätzchen hat sich unter dem Bett versteckt.|eingeschüchterte
+plastic|Plastik-|/ˈplastɪk/|Benutze keine Plastiktüten.|Plastiktüten
+crazy|verrückt|/fɛɐ̯ˈʁʏkt/|Das ist eine verrückte Idee!|verrückte
+fit|die richtige Größe haben|/ˈʁɪçtɪɡə ˈɡʁøːsə/|Diese Schuhe haben nicht die richtige Größe.|richtige Größe
+main|Haupt-|/haʊ̯pt/|Das ist der Haupteingang.|Haupteingang
+pencil case|das Federmäppchen|/ˈfeːdɐˌmɛpçən/|Mein Federmäppchen ist voller Stifte.|Federmäppchen
+flower shop|der Blumenladen|/ˈbluːmənˌlaːdn̩/|Ich habe im Blumenladen Rosen gekauft.|Blumenladen
+total|gesamt|/ɡəˈzamt/|Die Gesamtkosten betragen zwanzig Dollar.|Gesamtkosten
+worth|wert sein|/veːɐ̯t zaɪ̯n/|Diese alte Münze ist viel Geld wert.|wert
+bottle opener|der Flaschenöffner|/ˈflaʃn̩ˌʔœfnɐ/|Kannst du mir den Flaschenöffner geben?|Flaschenöffner
+endless|endlos|/ˈɛntloːs/|Die Wüste scheint endlos.|endlos
+formal|förmlich|/ˈfœʁmlɪç/|Für die Party braucht man förmliche Kleidung.|förmliche
+high heels|die Stöckelschuhe|/ˈʃtœkl̩ˌʃuːə/|Mit Stöckelschuhen kann sie nicht schnell gehen.|Stöckelschuhen
+merry|frohe|/ˈfʁoːə/|Frohe Weihnachten!|Frohe
+optimistic|optimistisch|/ɔptiˈmɪstɪʃ/|Sie ist optimistisch, was die Zukunft angeht.|optimistisch
+precious|kostbar|/ˈkɔstbaːɐ̯/|Dieses Foto ist mir sehr kostbar.|kostbar
+similar|vergleichbar|/fɛɐ̯ˈɡlaɪ̯çbaːɐ̯/|Die zwei Katzen sehen vergleichbar aus.|vergleichbar
+fire station|die Feuerwache|/ˈfɔɪ̯ɐˌvaxə/|Das Feuerwehrauto hat die Feuerwache verlassen.|Feuerwache
+unlikely|unwahrscheinlich|/ˈʊnvaːɐ̯ˌʃaɪ̯nlɪç/|Schnee im Juli ist unwahrscheinlich.|unwahrscheinlich
+witty|geistreich|/ˈɡaɪ̯stˌʁaɪ̯ç/|Er hat einen geistreichen Witz gemacht.|geistreichen
+police station|die Polizeiwache|/poliˈt͡saɪ̯ˌvaxə/|Er hat die verlorene Geldbörse zur Polizeiwache gebracht.|Polizeiwache
+naturally|von Natur aus|/fɔn naˈtuːɐ̯ aʊ̯s/|Ihre Haare sind von Natur aus lockig.|von Natur aus
+surprisingly|überraschend|/yːbɐˈʁaʃn̩t/|Die Prüfung war überraschend leicht.|überraschend
+smartphone|das Smartphone|/ˈsmaːɐ̯tˌfoːn/|Sie hat die Karte auf ihrem Smartphone angeschaut.|Smartphone
+meeting|die Besprechung|/bəˈʃpʁɛçʊŋ/|Die Besprechung beginnt um zehn.|Besprechung
+headache|die Kopfschmerzen|/ˈkɔpfˌʃmɛʁt͡sn̩/|Ich habe Kopfschmerzen.|Kopfschmerzen
+pot|der Kochtopf|/ˈkɔxˌtɔpf/|Mama kocht Suppe in einem großen Kochtopf.|Kochtopf
+furniture|die Möbel|/ˈmøːbl̩/|Wir haben neue Möbel fürs Wohnzimmer gekauft.|Möbel
+basement|das Untergeschoss|/ˈʊntɐɡəˌʃɔs/|Unsere Waschmaschine steht im Untergeschoss.|Untergeschoss
+warehouse|das Lagerhaus|/ˈlaːɡɐˌhaʊ̯s/|Die Kisten werden in einem Lagerhaus aufbewahrt.|Lagerhaus
+guidebook|der Reiseführer|/ˈʁaɪ̯zəˌfyːʁɐ/|Ich habe einen Reiseführer über Paris gelesen.|Reiseführer
+advice|der Rat (Ratschlag)|/ˈʁaːtˌʃlaːk/|Mein Opa hat mir einen guten Ratschlag gegeben.|Ratschlag
+breath|der Atemzug|/ˈaːtəmˌt͡suːk/|Nimm einen tiefen Atemzug.|Atemzug
+couple|das Ehepaar|/ˈeːəˌpaːɐ̯/|Ein altes Ehepaar sitzt auf der Bank.|Ehepaar
+emergency|der Notfall|/ˈnoːtˌfal/|Im Notfall ruf die 119 an.|Notfall
+habit|die Angewohnheit|/ˈanɡəˌvoːnhaɪ̯t/|Nägelkauen ist eine schlechte Angewohnheit.|Angewohnheit
+memory|das Erlebnis|/ɛɐ̯ˈleːpnɪs/|Diese Reise ist mein schönstes Erlebnis.|Erlebnis
+power|die Macht|/maxt/|Der König hatte große Macht.|Macht
+traffic|der Verkehr|/fɛɐ̯ˈkeːɐ̯/|Heute Morgen ist viel Verkehr.|Verkehr
+argument|der Streit|/ʃtʁaɪ̯t/|Die Brüder hatten einen Streit.|Streit
+career|die Karriere|/kaˈʁi̯eːʁə/|Sie hatte eine lange Karriere als Krankenschwester.|Karriere
+collection|die Sammlung|/ˈzamlʊŋ/|Er hat eine große Münzsammlung.|Münzsammlung
+crew|die Besatzung|/bəˈzat͡sʊŋ/|Die Besatzung des Schiffs hat uns zugewinkt.|Besatzung
+discussion|die Diskussion|/dɪskʊˈsi̯oːn/|Wir hatten eine Diskussion über den Schulausflug.|Diskussion
+example|das Beispiel|/ˈbaɪ̯ʃpiːl/|Kannst du mir ein Beispiel geben?|Beispiel
+friendship|die Freundschaft|/ˈfʁɔɪ̯ntʃaft/|Ihre Freundschaft hielt fünfzig Jahre.|Freundschaft
+hunger|der Hunger|/ˈhʊŋɐ/|Im Winter sterben viele Tiere an Hunger.|Hunger
+fingerprint|der Fingerabdruck|/ˈfɪŋɐˌʔapdʁʊk/|Die Polizei hat einen Fingerabdruck auf dem Glas gefunden.|Fingerabdruck
+movement|die Bewegung|/bəˈveːɡʊŋ/|Die Katze beobachtete jede Bewegung der Maus.|Bewegung
+owner|das Herrchen|/ˈhɛʁçən/|Der Hund lief zu seinem Herrchen.|Herrchen
+poem|das Gedicht|/ɡəˈdɪçt/|Sie hat ein Gedicht über das Meer geschrieben.|Gedicht
+pressure|der Druck|/dʁʊk/|Prüf den Reifendruck.|Reifendruck
+relief|die Erleichterung|/ɛɐ̯ˈlaɪ̯çtəʁʊŋ/|Was für eine Erleichterung! Ich habe meine Schlüssel gefunden.|Erleichterung
+parking lot|der Parkplatz|/ˈpaʁkˌplat͡s/|Der Parkplatz ist voll.|Parkplatz
+speed|die Geschwindigkeit|/ɡəˈʃvɪndɪçkaɪ̯t/|Der Zug fährt mit hoher Geschwindigkeit.|Geschwindigkeit
+subject|das Schulfach|/ˈʃuːlˌfax/|Mathe ist mein Lieblingsschulfach.|Lieblingsschulfach
+textbook|das Lehrbuch (Schulbuch)|/ˈʃuːlˌbuːx/|Schlagt das Schulbuch auf Seite zehn auf.|Schulbuch
+treatment|die Behandlung|/bəˈhandlʊŋ/|Er bekommt eine Behandlung für sein Knie.|Behandlung
+virus|das Virus|/ˈviːʁʊs/|Ein Virus kann dich krank machen.|Virus
+athlete|der Sportler|/ˈʃpɔʁtlɐ/|Der Sportler trainiert jeden Tag.|Sportler
+receptionist|der Rezeptionist|/ʁet͡sɛpt͡si̯oˈnɪst/|Die Rezeptionistin hat uns den Zimmerschlüssel gegeben.|Rezeptionistin
+axe|die Axt|/akst/|Er hat das Holz mit einer Axt gehackt.|Axt
+chopsticks|die Essstäbchen|/ˈɛsˌʃtɛːpçən/|Kannst du mit Essstäbchen essen?|Essstäbchen
+dumbbell|die Hantel|/ˈhantl̩/|Er hebt jeden Morgen eine Hantel.|Hantel
+marker|der Filzstift|/ˈfɪlt͡sˌʃtɪft/|Schreib deinen Namen mit einem Filzstift.|Filzstift
+stopwatch|die Stoppuhr|/ˈʃtɔpˌʔuːɐ̯/|Der Trainer hat eine Stoppuhr benutzt.|Stoppuhr
+wagon|der Bollerwagen|/ˈbɔlɐˌvaːɡn̩/|Die Kinder zogen einen roten Bollerwagen.|Bollerwagen
+queue|die Warteschlange|/ˈvaʁtəˌʃlaŋə/|Wir haben in der Warteschlange auf den Bus gewartet.|Warteschlange
+sale|der Ausverkauf|/ˈaʊ̯sfɛɐ̯ˌkaʊ̯f/|Das Geschäft hat einen großen Ausverkauf.|Ausverkauf
+leather|das Leder|/ˈleːdɐ/|Diese Tasche ist aus Leder.|Leder

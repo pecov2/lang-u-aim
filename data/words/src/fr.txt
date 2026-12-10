@@ -3398,3 +3398,103 @@ atlas|l'atlas|/a.tlas/|Cherche le Japon dans l'atlas.|atlas
 cellar|la cave|/kav/|Nous gardons les pommes de terre à la cave.|cave
 diaper|la couche-culotte|/kuʃ.ky.lɔt/|Le bébé a besoin d'une couche-culotte propre.|couche-culotte
 lighter|le briquet|/bʁi.kɛ/|Il a allumé la bougie avec un briquet.|briquet
+shoelace|le lacet|/la.sɛ/|Ton lacet est défait.|lacet
+tub|le pot (de glace)|/po/|Nous avons mangé tout un pot de glace.|pot
+checkout|la caisse|/kɛs/|Il y a une longue file à la caisse.|caisse
+x-ray|la radiographie|/ʁa.djo.ɡʁa.fi/|Le médecin a regardé la radiographie de mon bras.|radiographie
+safety pin|l'épingle de sûreté|/e.pɛ̃ɡl də syʁ.te/|Elle a fixé sa jupe avec une épingle de sûreté.|épingle de sûreté
+packet|le sachet|/sa.ʃɛ/|Elle a ouvert un sachet de graines.|sachet
+sadness|la tristesse|/tʁis.tɛs/|Ses yeux étaient pleins de tristesse.|tristesse
+inbox|la boîte de réception|/bwat də ʁe.sɛp.sjɔ̃/|J'ai dix nouveaux mails dans ma boîte de réception.|boîte de réception
+savings|les économies|/e.kɔ.nɔ.mi/|Il a acheté un vélo avec ses économies.|économies
+straw|la paille|/paj/|Elle boit du jus avec une paille.|paille
+admire|admirer|/ad.mi.ʁe/|Nous avons admiré le beau coucher de soleil.|admiré
+bother|déranger|/de.ʁɑ̃.ʒe/|Ne me dérange pas pendant que j'étudie.|dérange
+damage|endommager|/ɑ̃.dɔ.ma.ʒe/|La tempête a endommagé le toit.|endommagé
+exchange|changer des devises|/ʃɑ̃.ʒe de də.viz/|J'ai changé des devises à l'aéroport.|changé des devises
+inform|tenir au courant|/tə.niʁ o ku.ʁɑ̃/|Tiens-nous au courant si tu es en retard.|au courant
+persuade|persuader|/pɛʁ.sɥa.de/|Elle a persuadé son père d'acheter un chiot.|persuadé
+fire extinguisher|l'extincteur|/ɛk.stɛ̃k.tœʁ/|Il y a un extincteur dans la cuisine.|extincteur
+respect|respecter|/ʁɛs.pɛk.te/|Tout le monde respecte le vieux médecin.|respecte
+steal|dérober|/de.ʁɔ.be/|Quelqu'un a dérobé mon vélo.|dérobé
+wonder|se demander|/sə də.mɑ̃.de/|Je me demande ce qu'il y a dans la boîte.|demande
+communicate|communiquer|/kɔ.my.ni.ke/|Les dauphins communiquent par des sons.|communiquent
+insult|insulter|/ɛ̃.syl.te/|N'insulte pas tes coéquipiers.|insulte
+sleeping bag|le sac de couchage|/sak də ku.ʃaʒ/|J'ai dormi dans un sac de couchage au camp.|sac de couchage
+cutting board|la planche à découper|/plɑ̃ʃ a de.ku.pe/|Mets les carottes sur la planche à découper.|planche à découper
+hold on|bien se tenir|/bjɛ̃ sə tə.niʁ/|Tiens-toi bien !|Tiens-toi
+look forward to|avoir hâte de|/a.vwaʁ ɑt də/|J'ai hâte d'être en vacances d'été.|hâte
+point out|signaler|/si.ɲa.le/|La maîtresse a signalé mon erreur.|signalé
+give away|faire don de|/fɛʁ dɔ̃ də/|Nous avons fait don de nos vieux jouets.|fait don de
+dish soap|le liquide vaisselle|/li.kid vɛ.sɛl/|Mets du liquide vaisselle sur l'éponge.|liquide vaisselle
+fountain pen|le stylo plume|/sti.lo plym/|Papi écrit des lettres au stylo plume.|stylo plume
+scared|apeuré|/a.pœ.ʁe/|Le chaton apeuré s'est caché sous le lit.|apeuré
+plastic|en plastique|/ɑ̃ plas.tik/|N'utilise pas de sacs en plastique.|en plastique
+crazy|fou|/fu/|C'est une idée folle !|folle
+fit|être à la bonne taille|/ɛtʁ a la bɔn taj/|Ces chaussures ne sont pas à la bonne taille.|à la bonne taille
+main|principal|/pʁɛ̃.si.pal/|C'est l'entrée principale.|principale
+pencil case|la trousse|/tʁus/|Ma trousse est pleine de stylos.|trousse
+flower shop|la boutique de fleurs|/bu.tik də flœʁ/|J'ai acheté des roses à la boutique de fleurs.|boutique de fleurs
+total|total|/tɔ.tal/|Le coût total est de vingt dollars.|total
+worth|valoir|/va.lwaʁ/|Cette vieille pièce vaut beaucoup d'argent.|vaut
+bottle opener|le décapsuleur|/de.kap.sy.lœʁ/|Tu peux me passer le décapsuleur ?|décapsuleur
+endless|sans fin|/sɑ̃ fɛ̃/|Le désert semble sans fin.|sans fin
+formal|habillé (formel)|/a.bi.je/|Il faut une tenue habillée pour la fête.|habillée
+high heels|les talons hauts|/ta.lɔ̃ o/|Elle ne peut pas marcher vite en talons hauts.|talons hauts
+merry|Joyeux Noël|/ʒwa.jø nɔ.ɛl/|Joyeux Noël !|Joyeux Noël
+optimistic|optimiste|/ɔp.ti.mist/|Elle est optimiste pour l'avenir.|optimiste
+precious|inestimable|/i.nɛs.ti.mabl/|Cette photo a pour moi une valeur inestimable.|inestimable
+similar|semblable|/sɑ̃.blabl/|Les deux chats se ressemblent, ils sont semblables.|semblables
+fire station|la caserne de pompiers|/ka.zɛʁn də pɔ̃.pje/|Le camion a quitté la caserne de pompiers.|caserne de pompiers
+unlikely|peu probable|/pø pʁɔ.babl/|Il est peu probable qu'il neige en juillet.|peu probable
+witty|spirituel|/spi.ʁi.tɥɛl/|Il a fait une blague spirituelle.|spirituelle
+police station|le commissariat|/kɔ.mi.sa.ʁja/|Il a apporté le portefeuille perdu au commissariat.|commissariat
+naturally|naturellement|/na.ty.ʁɛl.mɑ̃/|Ses cheveux sont naturellement bouclés.|naturellement
+surprisingly|étonnamment|/e.tɔ.na.mɑ̃/|Le contrôle était étonnamment facile.|étonnamment
+smartphone|le smartphone|/smaʁt.fɔn/|Elle a regardé le plan sur son smartphone.|smartphone
+meeting|la réunion|/ʁe.y.njɔ̃/|La réunion commence à dix heures.|réunion
+headache|le mal de tête|/mal də tɛt/|J'ai mal à la tête.|mal à la tête
+pot|la marmite|/maʁ.mit/|Maman fait de la soupe dans une grande marmite.|marmite
+furniture|les meubles|/mœbl/|Nous avons acheté de nouveaux meubles pour le salon.|meubles
+basement|le sous-sol|/su.sɔl/|Notre machine à laver est au sous-sol.|sous-sol
+warehouse|l'entrepôt|/ɑ̃.tʁə.po/|Les cartons sont stockés dans un entrepôt.|entrepôt
+guidebook|le guide (de voyage)|/ɡid/|J'ai lu un guide sur Paris.|guide
+advice|le conseil|/kɔ̃.sɛj/|Mon grand-père m'a donné un bon conseil.|conseil
+breath|la respiration|/ʁɛs.pi.ʁa.sjɔ̃/|Prends une grande respiration.|respiration
+couple|le couple|/kupl/|Un vieux couple est assis sur le banc.|couple
+emergency|l'urgence|/yʁ.ʒɑ̃s/|En cas d'urgence, appelle le 119.|urgence
+habit|l'habitude|/a.bi.tyd/|Se ronger les ongles est une mauvaise habitude.|habitude
+memory|le bon souvenir|/bɔ̃ su.və.niʁ/|Ce voyage est mon plus beau bon souvenir.|bon souvenir
+power|le pouvoir|/pu.vwaʁ/|Le roi avait un grand pouvoir.|pouvoir
+traffic|la circulation|/siʁ.ky.la.sjɔ̃/|Il y a beaucoup de circulation ce matin.|circulation
+argument|la dispute|/dis.pyt/|Les frères ont eu une dispute.|dispute
+career|la carrière|/ka.ʁjɛʁ/|Elle a eu une longue carrière d'infirmière.|carrière
+collection|la collection|/kɔ.lɛk.sjɔ̃/|Il a une grande collection de pièces.|collection
+crew|l'équipage|/e.ki.paʒ/|L'équipage du bateau nous a fait signe.|équipage
+discussion|la discussion|/dis.ky.sjɔ̃/|Nous avons eu une discussion sur la sortie scolaire.|discussion
+example|l'exemple|/ɛɡ.zɑ̃pl/|Tu peux me donner un exemple ?|exemple
+friendship|l'amitié|/a.mi.tje/|Leur amitié a duré cinquante ans.|amitié
+hunger|la faim|/fɛ̃/|En hiver, beaucoup d'animaux meurent de faim.|faim
+fingerprint|l'empreinte digitale|/ɑ̃.pʁɛ̃t di.ʒi.tal/|La police a trouvé une empreinte digitale sur le verre.|empreinte digitale
+movement|le mouvement|/muv.mɑ̃/|Le chat surveillait chaque mouvement de la souris.|mouvement
+owner|le maître (d'un chien)|/mɛtʁ/|Le chien a couru vers son maître.|maître
+poem|le poème|/pɔ.ɛm/|Elle a écrit un poème sur la mer.|poème
+pressure|la pression|/pʁɛ.sjɔ̃/|Vérifie la pression des pneus.|pression
+relief|le soulagement|/su.laʒ.mɑ̃/|Quel soulagement ! J'ai retrouvé mes clés.|soulagement
+parking lot|le parking|/paʁ.kiŋ/|Le parking est complet.|parking
+speed|la vitesse|/vi.tɛs/|Le train roule à grande vitesse.|vitesse
+subject|la matière scolaire|/ma.tjɛʁ skɔ.lɛʁ/|Les maths sont ma matière scolaire préférée.|matière scolaire
+textbook|le manuel|/ma.nɥɛl/|Ouvrez votre manuel à la page dix.|manuel
+treatment|le traitement|/tʁɛt.mɑ̃/|Il suit un traitement pour son genou.|traitement
+virus|le virus|/vi.ʁys/|Un virus peut te rendre malade.|virus
+athlete|l'athlète|/at.lɛt/|L'athlète s'entraîne tous les jours.|athlète
+receptionist|le réceptionniste|/ʁe.sɛp.sjɔ.nist/|La réceptionniste nous a donné la clé de la chambre.|réceptionniste
+axe|la hache|/aʃ/|Il a fendu le bois avec une hache.|hache
+chopsticks|les baguettes|/ba.ɡɛt/|Tu sais manger avec des baguettes ?|baguettes
+dumbbell|l'haltère|/al.tɛʁ/|Il soulève un haltère chaque matin.|haltère
+marker|le marqueur|/maʁ.kœʁ/|Écris ton nom avec un marqueur.|marqueur
+stopwatch|le chronomètre|/kʁɔ.nɔ.mɛtʁ/|L'entraîneur a utilisé un chronomètre.|chronomètre
+wagon|la charrette|/ʃa.ʁɛt/|Les enfants tiraient une charrette rouge.|charrette
+queue|la file d'attente|/fil da.tɑ̃t/|Nous avons attendu le bus dans la file d'attente.|file d'attente
+sale|les soldes|/sɔld/|Le magasin fait de grandes soldes.|soldes
+leather|le cuir|/kɥiʁ/|Ce sac est en cuir.|cuir

@@ -184,7 +184,7 @@ v	raise
 v	reach
 v	react
 v	realize
-v	receive
+n	fire extinguisher
 v	recognize
 v	record
 v	reduce
@@ -286,7 +286,7 @@ a	nice
 a	odd
 a	official
 a	original
-a	personal
+n	pencil case
 a	pleasant
 a	positive
 a	powerful
@@ -298,7 +298,7 @@ a	recent
 a	regular
 a	responsible
 a	royal
-a	senior
+n	flower shop
 a	single
 a	slight
 a	social
@@ -672,7 +672,7 @@ n	issue
 n	item
 n	jewel
 n	jewelry
-n	joy
+n	fingerprint
 n	judgment
 n	jury
 n	justice
@@ -908,7 +908,7 @@ n	servant
 n	session
 n	setting
 n	settlement
-n	shade
+n	parking lot
 n	shame
 n	shape
 n	shelter
@@ -1515,7 +1515,7 @@ a	brief
 a	brilliant
 a	broad
 a	bulky
-a	casual
+n	bottle opener
 a	cautious
 a	ceremonial
 a	chaotic
@@ -1682,7 +1682,7 @@ a	immediate
 a	immense
 a	imminent
 a	impatient
-a	impolite
+n	high heels
 a	impressive
 a	inadequate
 a	incapable
@@ -1932,7 +1932,7 @@ a	symbolic
 a	sympathetic
 a	synthetic
 a	systematic
-a	talented
+n	fire station
 a	tedious
 a	temporary
 a	tense
@@ -2022,7 +2022,7 @@ d	exceptionally
 d	exclusively
 d	explicitly
 d	extremely
-d	fairly
+n	police station
 d	formerly
 d	fortunately
 d	freely
@@ -2291,7 +2291,7 @@ n	wreath
 n	yarn
 p	give up
 p	look after
-p	find out
+n	sleeping bag
 p	pick up
 p	turn on
 p	turn off
@@ -2303,7 +2303,7 @@ p	set up
 p	run out
 p	carry on
 p	calm down
-p	go out
+n	cutting board
 p	show up
 p	check in
 p	check out
@@ -2363,7 +2363,7 @@ p	speed up
 p	stay up
 p	take after
 p	dress up
-p	try out
+n	dish soap
 p	turn around
 p	blow out
 p	bring up
@@ -2375,7 +2375,7 @@ p	fill up
 p	get back
 p	line up
 p	make sure
-p	mix up
+n	fountain pen
 p	put down
 p	show off
 p	shut down
@@ -2420,7 +2420,7 @@ n	tuxedo
 n	veil
 n	underwear
 n	cotton
-n	wool
+n	safety pin
 n	leather
 n	velvet
 n	fleece

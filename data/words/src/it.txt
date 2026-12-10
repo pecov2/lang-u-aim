@@ -3398,3 +3398,103 @@ atlas|l'atlante|/aˈtlante/|Cerca il Giappone nell'atlante.|atlante
 cellar|la cantina|/kanˈtina/|Teniamo le patate in cantina.|cantina
 diaper|il pannolino|/pannoˈlino/|Il bambino ha bisogno di un pannolino nuovo.|pannolino
 lighter|l'accendino|/attʃenˈdino/|Ha acceso la candela con un accendino.|accendino
+shoelace|il laccio (della scarpa)|/ˈlattʃo/|Hai il laccio slacciato.|laccio
+tub|la vaschetta|/vasˈketta/|Abbiamo mangiato un'intera vaschetta di gelato.|vaschetta
+checkout|la cassa|/ˈkassa/|C'è una lunga fila alla cassa.|cassa
+x-ray|la radiografia|/radjoɡraˈfia/|Il medico ha guardato la radiografia del mio braccio.|radiografia
+safety pin|la spilla da balia|/ˈspilla da ˈbalja/|Ha fissato la gonna con una spilla da balia.|spilla da balia
+packet|la bustina|/busˈtina/|Ha aperto una bustina di semi.|bustina
+sadness|la tristezza|/trisˈtettsa/|I suoi occhi erano pieni di tristezza.|tristezza
+inbox|la posta in arrivo|/ˈpɔsta in arˈrivo/|Ho dieci nuove email nella posta in arrivo.|posta in arrivo
+savings|i risparmi|/risˈparmi/|Ha comprato una bici con i suoi risparmi.|risparmi
+straw|la cannuccia|/kanˈnuttʃa/|Beve il succo con la cannuccia.|cannuccia
+admire|ammirare|/ammiˈrare/|Abbiamo ammirato il bel tramonto.|ammirato
+bother|disturbare|/disturˈbare/|Non disturbarmi mentre studio.|disturbarmi
+damage|danneggiare|/dannedˈdʒare/|La tempesta ha danneggiato il tetto.|danneggiato
+exchange|cambiare valuta|/kamˈbjare vaˈluta/|Ho cambiato valuta all'aeroporto.|cambiato valuta
+inform|avvisare|/avviˈzare/|Avvisaci se arrivi in ritardo.|Avvisaci
+persuade|convincere|/konˈvintʃere/|Ha convinto il papà a comprare un cucciolo.|convinto
+fire extinguisher|l'estintore|/estinˈtore/|C'è un estintore in cucina.|estintore
+respect|rispettare|/rispetˈtare/|Tutti rispettano il vecchio medico.|rispettano
+steal|rubare|/ruˈbare/|Qualcuno mi ha rubato la bici.|rubato
+wonder|chiedersi|/ˈkjɛdersi/|Mi chiedo cosa ci sia nella scatola.|chiedo
+communicate|comunicare|/komuniˈkare/|I delfini comunicano con i suoni.|comunicano
+insult|insultare|/insulˈtare/|Non insultare i tuoi compagni.|insultare
+sleeping bag|il sacco a pelo|/ˈsakko a ˈpelo/|Al campeggio ho dormito nel sacco a pelo.|sacco a pelo
+cutting board|il tagliere|/taʎˈʎɛre/|Metti le carote sul tagliere.|tagliere
+hold on|tenersi forte|/teˈnersi ˈfɔrte/|Tieniti forte!|Tieniti
+look forward to|non vedere l'ora|/non veˈdere ˈlora/|Non vedo l'ora che arrivino le vacanze estive.|vedo l'ora
+point out|far notare|/far noˈtare/|La maestra mi ha fatto notare l'errore.|fatto notare
+give away|regalare|/reɡaˈlare/|Abbiamo regalato i nostri vecchi giocattoli.|regalato
+dish soap|il detersivo per i piatti|/deterˈsivo per i ˈpjatti/|Metti un po' di detersivo per i piatti sulla spugna.|detersivo per i piatti
+fountain pen|la stilografica|/stiloˈɡrafika/|Il nonno scrive lettere con la stilografica.|stilografica
+scared|impaurito|/impauˈrito/|Il gattino impaurito si è nascosto sotto il letto.|impaurito
+plastic|di plastica|/di ˈplastika/|Non usare sacchetti di plastica.|di plastica
+crazy|pazzo|/ˈpattso/|È un'idea pazza!|pazza
+fit|andare bene (taglia)|/anˈdare ˈbɛne/|Queste scarpe non mi vanno bene.|vanno bene
+main|principale|/printʃiˈpale/|Questo è l'ingresso principale.|principale
+pencil case|l'astuccio|/asˈtuttʃo/|Il mio astuccio è pieno di penne.|astuccio
+flower shop|il negozio di fiori|/neˈɡɔttsjo di ˈfjori/|Ho comprato delle rose al negozio di fiori.|negozio di fiori
+total|totale|/toˈtale/|Il costo totale è di venti dollari.|totale
+worth|valere|/vaˈlere/|Questa vecchia moneta vale molti soldi.|vale
+bottle opener|l'apribottiglie|/apribotˈtiʎʎe/|Mi passi l'apribottiglie?|apribottiglie
+endless|infinito (senza fine)|/inˈfinito/|Il deserto sembra infinito.|infinito
+formal|formale|/forˈmale/|Per la festa serve un abito formale.|formale
+high heels|i tacchi alti|/ˈtakki ˈalti/|Con i tacchi alti non riesce a camminare veloce.|tacchi alti
+merry|Buon Natale|/bwɔn naˈtale/|Buon Natale!|Buon Natale
+optimistic|ottimista|/ottiˈmista/|È ottimista riguardo al futuro.|ottimista
+precious|inestimabile|/inestiˈmabile/|Questa foto ha per me un valore inestimabile.|inestimabile
+similar|simile|/ˈsimile/|I due gatti sono simili.|simili
+fire station|la caserma dei pompieri|/kaˈzɛrma dei pomˈpjɛri/|Il camion è uscito dalla caserma dei pompieri.|caserma dei pompieri
+unlikely|improbabile|/improˈbabile/|È improbabile che nevichi a luglio.|improbabile
+witty|arguto|/arˈɡuto/|Ha fatto una battuta arguta.|arguta
+police station|la stazione di polizia|/statˈtsjone di poliˈtsia/|Ha portato il portafoglio smarrito alla stazione di polizia.|stazione di polizia
+naturally|naturalmente|/naturalˈmente/|Ha i capelli naturalmente ricci.|naturalmente
+surprisingly|sorprendentemente|/sorprendenteˈmente/|L'esame è stato sorprendentemente facile.|sorprendentemente
+smartphone|lo smartphone|/ˈzmartfon/|Ha controllato la mappa sullo smartphone.|smartphone
+meeting|la riunione|/rjuˈnjone/|La riunione inizia alle dieci.|riunione
+headache|il mal di testa|/mal di ˈtɛsta/|Ho mal di testa.|mal di testa
+pot|la pentola|/ˈpentola/|La mamma cucina la zuppa in una pentola grande.|pentola
+furniture|i mobili|/ˈmɔbili/|Abbiamo comprato mobili nuovi per il soggiorno.|mobili
+basement|il seminterrato|/semintеrˈrato/|La nostra lavatrice è nel seminterrato.|seminterrato
+warehouse|il magazzino|/maɡadˈdzino/|Le scatole sono conservate in un magazzino.|magazzino
+guidebook|la guida turistica|/ˈɡwida tuˈristika/|Ho letto una guida turistica su Parigi.|guida turistica
+advice|il consiglio|/konˈsiʎʎo/|Il nonno mi ha dato un buon consiglio.|consiglio
+breath|il respiro|/resˈpiro/|Fai un respiro profondo.|respiro
+couple|la coppia|/ˈkɔppja/|Una coppia di anziani è seduta sulla panchina.|coppia
+emergency|l'emergenza|/emerˈdʒɛntsa/|In caso di emergenza chiama il 119.|emergenza
+habit|l'abitudine|/abiˈtudine/|Mangiarsi le unghie è una cattiva abitudine.|abitudine
+memory|il ricordo|/riˈkɔrdo/|Quel viaggio è il mio ricordo più bello.|ricordo
+power|il potere|/poˈtere/|Il re aveva un grande potere.|potere
+traffic|il traffico|/ˈtraffiko/|Stamattina c'è molto traffico.|traffico
+argument|il litigio|/liˈtidʒo/|I fratelli hanno avuto un litigio.|litigio
+career|la carriera|/karˈrjɛra/|Ha avuto una lunga carriera da infermiera.|carriera
+collection|la collezione|/kolletˈtsjone/|Ha una grande collezione di monete.|collezione
+crew|l'equipaggio|/ekwiˈpaddʒo/|L'equipaggio della nave ci ha salutato.|equipaggio
+discussion|la discussione|/diskusˈsjone/|Abbiamo avuto una discussione sulla gita.|discussione
+example|l'esempio|/eˈzɛmpjo/|Mi puoi fare un esempio?|esempio
+friendship|l'amicizia|/amiˈtʃittsja/|La loro amicizia è durata cinquant'anni.|amicizia
+hunger|la fame|/ˈfame/|D'inverno molti animali muoiono di fame.|fame
+fingerprint|l'impronta digitale|/imˈpronta didʒiˈtale/|La polizia ha trovato un'impronta digitale sul bicchiere.|impronta digitale
+movement|il movimento|/moviˈmento/|Il gatto osservava ogni movimento del topo.|movimento
+owner|il padrone|/paˈdrone/|Il cane è corso dal suo padrone.|padrone
+poem|la lirica|/ˈlirika/|Ha scritto una lirica sul mare.|lirica
+pressure|la pressione|/presˈsjone/|Controlla la pressione delle gomme.|pressione
+relief|il sollievo|/solˈljɛvo/|Che sollievo! Ho trovato le chiavi.|sollievo
+parking lot|il parcheggio|/parˈkeddʒo/|Il parcheggio è pieno.|parcheggio
+speed|la velocità|/velotʃiˈta/|Il treno va ad alta velocità.|velocità
+subject|la materia|/maˈtɛrja/|La matematica è la mia materia preferita.|materia
+textbook|il libro di testo|/ˈlibro di ˈtɛsto/|Aprite il libro di testo a pagina dieci.|libro di testo
+treatment|la cura (trattamento)|/trattaˈmento/|Sta facendo un trattamento per il ginocchio.|trattamento
+virus|il virus|/ˈvirus/|Un virus può farti ammalare.|virus
+athlete|l'atleta|/aˈtlɛta/|L'atleta si allena ogni giorno.|atleta
+receptionist|il receptionist|/reˈsɛpʃonist/|La receptionist ci ha dato la chiave della camera.|receptionist
+axe|l'ascia|/ˈaʃʃa/|Ha spaccato la legna con l'ascia.|ascia
+chopsticks|le bacchette|/bakˈkette/|Sai mangiare con le bacchette?|bacchette
+dumbbell|il manubrio (pesi)|/maˈnubrjo/|Ogni mattina solleva un manubrio.|manubrio
+marker|il pennarello|/pennaˈrɛllo/|Scrivi il tuo nome con un pennarello.|pennarello
+stopwatch|il cronometro|/kroˈnɔmetro/|L'allenatore ha usato il cronometro.|cronometro
+wagon|il carretto|/karˈretto/|I bambini tiravano un carretto rosso.|carretto
+queue|la fila|/ˈfila/|Abbiamo aspettato l'autobus in fila.|fila
+sale|i saldi|/ˈsaldi/|Il negozio fa grandi saldi.|saldi
+leather|il cuoio|/ˈkwɔjo/|Questa borsa è di cuoio.|cuoio

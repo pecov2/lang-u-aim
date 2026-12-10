@@ -3398,3 +3398,103 @@ atlas|el atlas|/ˈat.las/|Busca Japón en el atlas.|atlas
 cellar|el sótano (bodega)|/boˈðe.ɣa/|Guardamos las patatas en la bodega.|bodega
 diaper|el pañal|/paˈɲal/|El bebé necesita un pañal nuevo.|pañal
 lighter|el mechero|/meˈtʃe.ɾo/|Encendió la vela con un mechero.|mechero
+shoelace|el cordón (del zapato)|/korˈðon/|Tienes el cordón desatado.|cordón
+tub|la tarrina|/taˈri.na/|Nos comimos una tarrina entera de helado.|tarrina
+checkout|la línea de cajas|/ˈli.ne.a ðe ˈka.xas/|Hay una cola larga en la línea de cajas.|línea de cajas
+x-ray|la radiografía|/ra.ðjo.ɣɾaˈfi.a/|El médico miró la radiografía de mi brazo.|radiografía
+safety pin|el imperdible|/im.peɾˈði.βle/|Se sujetó la falda con un imperdible.|imperdible
+packet|el sobrecito|/so.βɾeˈθi.to/|Abrió un sobrecito de semillas.|sobrecito
+sadness|la tristeza|/tɾisˈte.θa/|Sus ojos estaban llenos de tristeza.|tristeza
+inbox|la bandeja de entrada|/banˈde.xa de enˈtɾa.ða/|Tengo diez correos nuevos en la bandeja de entrada.|bandeja de entrada
+savings|los ahorros|/aˈo.ros/|Se compró una bici con sus ahorros.|ahorros
+straw|la pajita|/paˈxi.ta/|Bebe zumo con una pajita.|pajita
+admire|admirar|/að.miˈɾaɾ/|Admiramos la hermosa puesta de sol.|Admiramos
+bother|estorbar|/es.toɾˈβaɾ/|No me estorbes mientras estudio.|estorbes
+damage|dañar|/daˈɲaɾ/|La tormenta dañó el tejado.|dañó
+exchange|cambiar divisas|/kamˈbjaɾ diˈβi.sas/|Cambié yenes por dólares en el aeropuerto.|Cambié
+inform|avisar|/a.βiˈsaɾ/|Avísanos si llegas tarde.|Avísanos
+persuade|convencer|/kom.benˈθeɾ/|Convenció a su padre para comprar un cachorro.|Convenció
+fire extinguisher|el extintor|/eks.tinˈtoɾ/|Hay un extintor en la cocina.|extintor
+respect|respetar|/res.peˈtaɾ/|Todos respetan al viejo médico.|respetan
+steal|robar|/roˈβaɾ/|Alguien me robó la bici.|robó
+wonder|preguntarse|/pɾe.ɣunˈtaɾ.se/|Me pregunto qué hay dentro de la caja.|pregunto
+communicate|comunicarse|/ko.mu.niˈkaɾ.se/|Los delfines se comunican con sonidos.|comunican
+insult|insultar|/in.sulˈtaɾ/|No insultes a tus compañeros.|insultes
+sleeping bag|el saco de dormir|/ˈsa.ko ðe ðoɾˈmiɾ/|Dormí en un saco de dormir en el campamento.|saco de dormir
+cutting board|la tabla de cortar|/ˈta.βla ðe koɾˈtaɾ/|Pon las zanahorias en la tabla de cortar.|tabla de cortar
+hold on|agarrarse|/a.ɣaˈraɾ.se/|¡Agárrate fuerte!|Agárrate
+look forward to|tener ganas de|/teˈneɾ ˈɣa.nas ðe/|Tengo muchas ganas de que lleguen las vacaciones de verano.|ganas de
+point out|hacer notar|/aˈθeɾ noˈtaɾ/|La maestra me hizo notar mi error.|hizo notar
+give away|regalar|/re.ɣaˈlaɾ/|Regalamos nuestros juguetes viejos.|Regalamos
+dish soap|el jabón de platos|/xaˈβon de ˈpla.tos/|Pon un poco de jabón de platos en la esponja.|jabón de platos
+fountain pen|la pluma estilográfica|/ˈplu.ma es.ti.loˈɣɾa.fi.ka/|El abuelo escribe cartas con pluma estilográfica.|pluma estilográfica
+scared|asustado|/a.susˈta.ðo/|El gatito asustado se escondió debajo de la cama.|asustado
+plastic|de plástico|/de ˈplas.ti.ko/|No uses bolsas de plástico.|de plástico
+crazy|loco|/ˈlo.ko/|¡Es una idea loca!|loca
+fit|quedar bien (talla)|/keˈðaɾ ˈβjen/|Estos zapatos no me quedan bien.|quedan bien
+main|principal|/pɾin.θiˈpal/|Esta es la entrada principal.|principal
+pencil case|el estuche|/esˈtu.tʃe/|Mi estuche está lleno de bolígrafos.|estuche
+flower shop|la floristería|/flo.ɾis.teˈɾi.a/|Compré rosas en la floristería.|floristería
+total|total|/toˈtal/|El coste total es de veinte dólares.|total
+worth|valer|/baˈleɾ/|Esta moneda antigua vale mucho dinero.|vale
+bottle opener|el abrebotellas|/a.βɾe.βoˈte.ʎas/|¿Me pasas el abrebotellas?|abrebotellas
+endless|interminable|/in.teɾ.miˈna.βle/|El desierto parece interminable.|interminable
+formal|formal|/foɾˈmal/|Necesitas ropa formal para la fiesta.|formal
+high heels|los tacones|/taˈko.nes/|No puede caminar rápido con tacones.|tacones
+merry|Feliz Navidad|/feˈliθ na.βiˈðað/|¡Feliz Navidad!|Feliz Navidad
+optimistic|optimista|/op.tiˈmis.ta/|Es optimista sobre el futuro.|optimista
+precious|preciado|/pɾeˈθja.ðo/|Esta foto es muy preciada para mí.|preciada
+similar|parecido|/pa.ɾeˈθi.ðo/|Los dos gatos se ven parecidos.|parecidos
+fire station|el parque de bomberos|/ˈpaɾ.ke ðe bomˈbe.ɾos/|El camión salió del parque de bomberos.|parque de bomberos
+unlikely|poco probable|/ˈpo.ko pɾoˈβa.βle/|Es poco probable que nieve en julio.|poco probable
+witty|ingenioso|/iŋ.xeˈnjo.so/|Hizo un chiste ingenioso.|ingenioso
+police station|la comisaría|/ko.mi.saˈɾi.a/|Llevó la cartera perdida a la comisaría.|comisaría
+naturally|de forma natural|/de ˈfoɾ.ma na.tuˈɾal/|Tiene el pelo rizado de forma natural.|de forma natural
+surprisingly|sorprendentemente|/soɾ.pɾen.den.teˈmen.te/|El examen fue sorprendentemente fácil.|sorprendentemente
+smartphone|el teléfono inteligente|/teˈle.fo.no in.te.liˈxen.te/|Miró el mapa en su teléfono inteligente.|teléfono inteligente
+meeting|la reunión|/re.uˈnjon/|La reunión empieza a las diez.|reunión
+headache|el dolor de cabeza|/doˈloɾ de kaˈβe.θa/|Tengo dolor de cabeza.|dolor de cabeza
+pot|la olla|/ˈo.ʎa/|Mamá está haciendo sopa en una olla grande.|olla
+furniture|los muebles|/ˈmwe.βles/|Compramos muebles nuevos para el salón.|muebles
+basement|el semisótano|/se.mi.ˈso.ta.no/|Nuestra lavadora está en el semisótano.|semisótano
+warehouse|el almacén|/al.maˈθen/|Las cajas están guardadas en un almacén.|almacén
+guidebook|la guía de viaje|/ˈɡi.a ðe ˈβja.xe/|Leí una guía de viaje sobre París.|guía de viaje
+advice|el consejo|/konˈse.xo/|Mi abuelo me dio un buen consejo.|consejo
+breath|el aliento (respiración)|/re̞s.pi.ɾaˈθjon/|Haz una respiración profunda.|respiración
+couple|los esposos|/esˈpo.sos/|Unos esposos ancianos están sentados en el banco.|esposos
+emergency|la emergencia|/e.meɾˈxen.θja/|En caso de emergencia, llama al 119.|emergencia
+habit|el hábito|/ˈa.βi.to/|Morderse las uñas es un mal hábito.|hábito
+memory|la memoria (recuerdo)|/meˈmo.ɾja/|Ese viaje vive en mi memoria como el mejor.|memoria
+power|el poder|/poˈðeɾ/|El rey tenía un gran poder.|poder
+traffic|el tráfico|/ˈtɾa.fi.ko/|Hay mucho tráfico esta mañana.|tráfico
+argument|la riña|/ˈri.ɲa/|Los hermanos tuvieron una riña.|riña
+career|la trayectoria|/tɾa.ʝekˈto.ɾja/|Tuvo una larga trayectoria como enfermera.|trayectoria
+collection|la colección|/ko.lekˈθjon/|Tiene una gran colección de monedas.|colección
+crew|la tripulación|/tɾi.pu.laˈθjon/|La tripulación del barco nos saludó.|tripulación
+discussion|el debate|/deˈβa.te/|Tuvimos un debate sobre la excursión.|debate
+example|el ejemplo|/eˈxem.plo/|¿Me puedes dar un ejemplo?|ejemplo
+friendship|la amistad|/a.misˈtað/|Su amistad duró cincuenta años.|amistad
+hunger|el hambre|/ˈam.bɾe/|En invierno muchos animales mueren de hambre.|hambre
+fingerprint|la huella dactilar|/ˈwe.ʎa ðak.tiˈlaɾ/|La policía encontró una huella dactilar en el vaso.|huella dactilar
+movement|el movimiento|/mo.βiˈmjen.to/|El gato observaba cada movimiento del ratón.|movimiento
+owner|el dueño|/ˈdwe.ɲo/|El perro corrió hacia su dueño.|dueño
+poem|el poema|/poˈe.ma/|Escribió un poema sobre el mar.|poema
+pressure|la presión|/pɾeˈsjon/|Revisa la presión de las ruedas.|presión
+relief|el alivio|/aˈli.βjo/|¡Qué alivio! Encontré las llaves.|alivio
+parking lot|el aparcamiento|/a.paɾ.kaˈmjen.to/|El aparcamiento está lleno.|aparcamiento
+speed|la velocidad|/be.lo.θiˈðað/|El tren va a gran velocidad.|velocidad
+subject|la asignatura|/a.siɣ.naˈtu.ɾa/|Las matemáticas son mi asignatura favorita.|asignatura
+textbook|el libro de texto|/ˈli.βɾo ðe ˈteks.to/|Abrid el libro de texto por la página diez.|libro de texto
+treatment|el tratamiento|/tɾa.taˈmjen.to/|Está recibiendo tratamiento para la rodilla.|tratamiento
+virus|el virus|/ˈbi.ɾus/|Un virus puede enfermarte.|virus
+athlete|el atleta|/atˈle.ta/|El atleta entrena todos los días.|atleta
+receptionist|el recepcionista|/re.θep.θjoˈnis.ta/|La recepcionista nos dio la llave de la habitación.|recepcionista
+axe|el hacha|/ˈa.tʃa/|Cortó la leña con un hacha.|hacha
+chopsticks|los palillos|/paˈli.ʎos/|¿Sabes comer con palillos?|palillos
+dumbbell|la mancuerna|/maŋˈkweɾ.na/|Levanta una mancuerna cada mañana.|mancuerna
+marker|el rotulador|/ro.tu.laˈðoɾ/|Escribe tu nombre con un rotulador.|rotulador
+stopwatch|el cronómetro|/kɾoˈno.me.tɾo/|El entrenador usó un cronómetro.|cronómetro
+wagon|el carrito de juguete|/kaˈri.to ðe xuˈɣe.te/|Los niños tiraban de un carrito de juguete rojo.|carrito de juguete
+queue|la fila de espera|/ˈfi.la ðe esˈpe.ɾa/|Esperamos el autobús en la fila de espera.|fila de espera
+sale|las rebajas|/reˈβa.xas/|La tienda tiene grandes rebajas.|rebajas
+leather|el cuero|/ˈkwe.ɾo/|Este bolso es de cuero.|cuero

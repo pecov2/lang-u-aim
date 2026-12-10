@@ -1,0 +1,100 @@
+shoelace|3|cl
+tub|2|fd
+checkout|3|pc
+x-ray|3|bd
+safety pin|3|cl
+packet|2|hm
+sadness|3|ab
+inbox|2|hm
+savings|3|ab
+straw|2|fd
+admire|3|vb
+bother|3|vb
+damage|3|vb
+exchange|3|vb
+inform|4|vb
+persuade|4|vb
+fire extinguisher|3|hm
+respect|3|vb
+steal|2|vb
+wonder|2|vb
+communicate|4|vb
+insult|4|vb
+sleeping bag|2|tr
+cutting board|2|hm
+hold on|3|vb
+look forward to|3|vb
+point out|3|vb
+give away|3|vb
+dish soap|3|hm
+fountain pen|3|sc
+scared|2|ad
+plastic|3|ad
+crazy|2|ad
+fit|2|ad
+main|2|ad
+pencil case|2|sc
+flower shop|2|pc
+total|2|ad
+worth|2|ad
+bottle opener|3|hm
+endless|3|ad
+formal|2|ad
+high heels|3|cl
+merry|2|ad
+optimistic|4|ad
+precious|3|ad
+similar|3|ad
+fire station|2|pc
+unlikely|4|ad
+witty|4|ad
+police station|2|pc
+naturally|3|ad
+surprisingly|4|ad
+smartphone|3|hm
+meeting|3|pp
+headache|3|bd
+pot|2|hm
+furniture|3|hm
+basement|3|hm
+warehouse|4|pc
+guidebook|3|tr
+advice|2|ab
+breath|2|bd
+couple|2|pp
+emergency|3|ab
+habit|2|ab
+memory|2|ab
+power|2|ab
+traffic|3|tr
+argument|3|ab
+career|4|ab
+collection|3|ar
+crew|2|pp
+discussion|3|ab
+example|3|ab
+friendship|3|ab
+hunger|2|ab
+fingerprint|3|bd
+movement|3|ab
+owner|2|pp
+poem|2|ar
+pressure|4|ab
+relief|2|ab
+parking lot|2|pc
+speed|2|tr
+subject|3|sc
+textbook|3|sc
+treatment|4|bd
+virus|2|bd
+athlete|3|sp
+receptionist|4|pp
+axe|2|hm
+chopsticks|3|fd
+dumbbell|3|sp
+marker|2|sc
+stopwatch|3|sp
+wagon|2|tr
+queue|2|pc
+sale|2|pc
+leather|3|cl
