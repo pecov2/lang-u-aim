@@ -1,0 +1,100 @@
+afford|3|vb
+cancel|3|vb
+water slide|3|sp
+exist|4|vb
+lead|3|vb
+pretend|3|vb
+record|3|vb
+reward|3|vb
+suffer|4|vb
+amaze|3|vb
+concentrate|3|vb
+pause|3|vb
+turn on|3|vb
+check in|3|vb
+sandbox|3|sp
+jungle gym|3|sp
+set off|3|vb
+shower cap|3|hm
+tide pool|3|pl
+show off|3|vb
+coral reef|3|pl
+silver|3|ad
+deaf|3|ad
+fun|3|ab
+female|3|ad
+positive|3|ad
+cough drop|3|bd
+typical|4|ad
+amused|3|ad
+chemical|4|ad
+rain cloud|3|wx
+furious|4|ad
+snowstorm|3|wx
+heat wave|3|wx
+overweight|4|ad
+realistic|4|ad
+skilled|3|ad
+thoughtful|4|ad
+unpleasant|3|ad
+ice rink|3|sp
+paper plane|3|sp
+paper cup|3|hm
+paper bag|3|hm
+suburb|3|pc
+absence|4|ab
+appetite|3|bd
+benefit|4|ab
+concept|4|ab
+crisis|4|ab
+extension cord|3|hm
+edition|4|ab
+expectation|4|ab
+fiction|3|ar
+fund|4|ab
+ceiling fan|3|hm
+identity|4|ab
+insurance|4|ab
+laughter|3|ab
+loan|3|ab
+mercy|4|ab
+network|3|ab
+outline|4|ab
+physics|3|sc
+pottery|3|ar
+progress|4|ab
+reality|4|ab
+rival|3|ab
+desk lamp|3|hm
+slogan|4|ab
+stroke|4|ab
+hand towel|3|hm
+bath mat|3|hm
+biologist|4|pp
+monk|3|pp
+therapist|4|pp
+booth|3|pc
+clothesline|3|hm
+fleet|4|tr
+nail clippers|3|hm
+porcelain|4|hm
+spotlight|3|ar
+ointment|4|bd
+birthday card|3|ab
+bus ticket|3|tr
+acquire|4|vb
+approve|4|vb
+boast|4|vb
+fire hydrant|3|pc
+boarding pass|3|tr
+convey|4|vb
+tool belt|3|cl
+devote|4|vb
+distract|4|vb
+glue stick|3|sc
+coloring book|3|sc
+picture book|3|sc
+found|4|vb
+comic book|3|ar
+insist|4|vb
+phone case|3|hm

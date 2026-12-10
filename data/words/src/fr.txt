@@ -3598,3 +3598,103 @@ kindness|la gentillesse|/ʒɑ̃.ti.jɛs/|Merci pour votre gentillesse.|gentilles
 login|l'identifiant|/i.dɑ̃.ti.fjɑ̃/|Saisis ton identifiant et ton mot de passe.|identifiant
 runway|la piste d'atterrissage|/pist da.te.ʁi.saʒ/|L'avion est sur la piste d'atterrissage.|piste d'atterrissage
 riddle|la devinette|/də.vi.nɛt/|Tu peux résoudre cette devinette ?|devinette
+afford|avoir les moyens|/a.vwaʁ le mwa.jɛ̃/|Nous n'avons pas les moyens d'acheter une nouvelle voiture.|les moyens
+cancel|annuler|/a.ny.le/|Le match a été annulé à cause de la pluie.|annulé
+water slide|le toboggan aquatique|/tɔ.bɔ.ɡɑ̃ a.kwa.tik/|Les enfants adorent le toboggan aquatique.|toboggan aquatique
+exist|exister|/ɛɡ.zis.te/|Les fantômes existent-ils vraiment ?|existent
+lead|mener|/mə.ne/|Le guide nous a menés à travers la forêt.|menés
+pretend|faire semblant|/fɛʁ sɑ̃.blɑ̃/|Le chat a fait semblant de dormir.|fait semblant
+record|enregistrer|/ɑ̃.ʁə.ʒis.tʁe/|Elle a enregistré une chanson avec son téléphone.|enregistré
+reward|récompenser|/ʁe.kɔ̃.pɑ̃.se/|Maman nous a récompensés avec une glace.|récompensés
+suffer|souffrir|/su.fʁiʁ/|Les plantes ont souffert pendant l'été sec.|souffert
+amaze|émerveiller|/e.mɛʁ.ve.je/|Le tour de magie a émerveillé tout le monde.|émerveillé
+concentrate|se concentrer|/sə kɔ̃.sɑ̃.tʁe/|Je n'arrive pas à me concentrer avec ce bruit.|concentrer
+pause|mettre en pause|/mɛtʁ ɑ̃ poz/|Mets la vidéo en pause, s'il te plaît.|en pause
+turn on|allumer|/a.ly.me/|Allume la lumière, s'il te plaît.|Allume
+check in|faire le check-in|/fɛʁ lə tʃɛk.in/|Nous avons fait le check-in à l'hôtel à trois heures.|check-in
+sandbox|le bac à sable|/bak a sabl/|Les enfants jouent dans le bac à sable.|bac à sable
+jungle gym|la cage à poules|/kaʒ a pul/|Il est monté en haut de la cage à poules.|cage à poules
+set off|se mettre en route|/sə mɛtʁ ɑ̃ ʁut/|Nous nous sommes mis en route tôt le matin.|mis en route
+shower cap|le bonnet de douche|/bɔ.nɛ də duʃ/|Elle met un bonnet de douche sous la douche.|bonnet de douche
+tide pool|la flaque de marée|/flak də ma.ʁe/|Nous avons trouvé un crabe dans la flaque de marée.|flaque de marée
+show off|frimer|/fʁi.me/|Il aime frimer avec son nouveau vélo.|frimer
+coral reef|le récif de corail|/ʁe.sif də kɔ.ʁaj/|Des poissons colorés vivent dans le récif de corail.|récif de corail
+silver|argenté|/aʁ.ʒɑ̃.te/|Elle a un vélo argenté.|argenté
+deaf|sourd|/suʁ/|Mon grand-père est un peu sourd.|sourd
+fun|l'amusement|/a.myz.mɑ̃/|Que d'amusement à la plage !|amusement
+female|femelle|/fə.mɛl/|L'oiseau femelle couve les œufs.|femelle
+positive|positif|/pɔ.zi.tif/|Essaie de rester positif !|positif
+cough drop|la pastille pour la gorge|/pas.tij puʁ la ɡɔʁʒ/|J'ai pris une pastille pour la gorge.|pastille pour la gorge
+typical|typique|/ti.pik/|C'est un petit-déjeuner japonais typique.|typique
+amused|amusé|/a.my.ze/|Le public avait l'air amusé.|amusé
+chemical|chimique|/ʃi.mik/|Ils ont fait une expérience chimique.|chimique
+rain cloud|le nuage de pluie|/nɥaʒ də plɥi/|De sombres nuages de pluie arrivent.|nuages de pluie
+furious|furieux|/fy.ʁjø/|Papa était furieux à cause de la fenêtre cassée.|furieux
+snowstorm|la tempête de neige|/tɑ̃.pɛt də nɛʒ/|La tempête de neige a fermé les routes.|tempête de neige
+heat wave|la canicule|/ka.ni.kyl/|Il y a une canicule cette semaine.|canicule
+overweight|en surpoids|/ɑ̃ syʁ.pwa/|Le vétérinaire a dit que notre chat est en surpoids.|en surpoids
+realistic|réaliste|/ʁe.a.list/|Ce dessin de pomme est très réaliste.|réaliste
+skilled|qualifié|/ka.li.fje/|C'est un charpentier qualifié.|qualifié
+thoughtful|attentionné|/a.tɑ̃.sjɔ.ne/|C'est attentionné d'apporter des fleurs.|attentionné
+unpleasant|désagréable|/de.za.ɡʁe.abl/|Les ordures ont une odeur désagréable.|désagréable
+ice rink|la patinoire|/pa.ti.nwaʁ/|Nous sommes allés patiner à la patinoire.|patinoire
+paper plane|l'avion en papier|/a.vjɔ̃ ɑ̃ pa.pje/|Il a lancé un avion en papier dans la pièce.|avion en papier
+paper cup|le gobelet en carton|/ɡɔ.blɛ ɑ̃ kaʁ.tɔ̃/|Elle a bu de l'eau dans un gobelet en carton.|gobelet en carton
+paper bag|le sac en papier|/sak ɑ̃ pa.pje/|Le pain est dans un sac en papier.|sac en papier
+suburb|la banlieue|/bɑ̃.ljø/|Nous habitons dans une banlieue calme.|banlieue
+absence|l'absence|/ap.sɑ̃s/|La maîtresse a remarqué son absence.|absence
+appetite|l'appétit|/a.pe.ti/|Le garçon a beaucoup d'appétit.|appétit
+benefit|le bienfait|/bjɛ̃.fɛ/|Le sport a beaucoup de bienfaits.|bienfaits
+concept|le concept|/kɔ̃.sɛpt/|La gravité est un concept difficile.|concept
+crisis|la crise|/kʁiz/|La ville a fait face à une crise de l'eau.|crise
+extension cord|la rallonge|/ʁa.lɔ̃ʒ/|Utilise une rallonge pour la lampe.|rallonge
+edition|l'édition|/e.di.sjɔ̃/|C'est la première édition du livre.|édition
+expectation|l'attente|/a.tɑ̃t/|Le film a dépassé mes attentes.|attentes
+fiction|la fiction|/fik.sjɔ̃/|J'aime lire de la science-fiction.|fiction
+fund|le fonds|/fɔ̃/|L'école a créé un fonds pour une nouvelle bibliothèque.|fonds
+ceiling fan|le ventilateur de plafond|/vɑ̃.ti.la.tœʁ də pla.fɔ̃/|Le ventilateur de plafond rafraîchit la pièce.|ventilateur de plafond
+identity|l'identité|/i.dɑ̃.ti.te/|Le héros a caché son identité derrière un masque.|identité
+insurance|l'assurance habitation|/a.sy.ʁɑ̃s a.bi.ta.sjɔ̃/|Nous avons une assurance habitation pour la maison.|assurance habitation
+laughter|les rires|/ʁiʁ/|La pièce était pleine de rires.|rires
+loan|l'emprunt|/ɑ̃.pʁœ̃/|Ils ont fait un emprunt pour acheter une maison.|emprunt
+mercy|la clémence|/kle.mɑ̃s/|Le roi a fait preuve de clémence envers le voleur.|clémence
+network|le réseau|/ʁe.zo/|Les ordinateurs sont connectés à un réseau.|réseau
+outline|le contour|/kɔ̃.tuʁ/|Dessine le contour de ta main.|contour
+physics|les sciences physiques|/sjɑ̃s fi.zik/|En sciences physiques, on étudie la lumière.|sciences physiques
+pottery|la poterie|/pɔ.tʁi/|Elle fait de la poterie comme passe-temps.|poterie
+progress|les progrès|/pʁɔ.ɡʁɛ/|Tu fais de bons progrès au piano.|progrès
+reality|la réalité|/ʁe.a.li.te/|Son rêve est devenu réalité.|réalité
+rival|le rival|/ʁi.val/|Les deux équipes sont de vieilles rivales.|rivales
+desk lamp|la lampe de bureau|/lɑ̃p də by.ʁo/|Allume la lampe de bureau pour lire.|lampe de bureau
+slogan|le slogan|/slɔ.ɡɑ̃/|L'affiche a un court slogan.|slogan
+stroke|la nage (style)|/naʒ/|La brasse est ma nage préférée.|nage
+hand towel|l'essuie-mains|/e.sɥi.mɛ̃/|Essuie-toi les mains avec l'essuie-mains.|essuie-mains
+bath mat|le tapis de bain|/ta.pi də bɛ̃/|Mets-toi sur le tapis de bain après ton bain.|tapis de bain
+biologist|le biologiste|/bjɔ.lɔ.ʒist/|Le biologiste étudie les grenouilles.|biologiste
+monk|le moine|/mwan/|Le moine vit dans un temple sur la montagne.|moine
+therapist|le kinésithérapeute|/ki.ne.zi.te.ʁa.pøt/|Le kinésithérapeute l'a aidé à remarcher.|kinésithérapeute
+booth|le stand|/stɑ̃d/|Nous avons acheté de la limonade à un stand.|stand
+clothesline|la corde à linge|/kɔʁd a lɛ̃ʒ/|Les chemises sèchent sur la corde à linge.|corde à linge
+fleet|la flotte|/flɔt/|Une flotte de bateaux est entrée dans le port.|flotte
+nail clippers|le coupe-ongles|/kup.ɔ̃ɡl/|Coupe-toi les ongles avec le coupe-ongles.|coupe-ongles
+porcelain|la porcelaine|/pɔʁ.sə.lɛn/|Cette théière est en porcelaine.|porcelaine
+spotlight|la poursuite|/puʁ.sɥit/|La chanteuse était dans la lumière de la poursuite.|poursuite
+ointment|la pommade|/pɔ.mad/|Mets de la pommade sur la coupure.|pommade
+birthday card|la carte d'anniversaire|/kaʁt da.ni.vɛʁ.sɛʁ/|J'ai écrit une carte d'anniversaire à mon ami.|carte d'anniversaire
+bus ticket|le ticket de bus|/ti.kɛ də bys/|Montre ton ticket de bus au chauffeur.|ticket de bus
+acquire|acquérir|/a.ke.ʁiʁ/|Il a acquis une nouvelle compétence.|acquis
+approve|approuver|/a.pʁu.ve/|La maîtresse a approuvé notre projet.|approuvé
+boast|se vanter|/sə vɑ̃.te/|Il se vante toujours de ses notes.|vante
+fire hydrant|la bouche d'incendie|/buʃ dɛ̃.sɑ̃.di/|Un chien renifle la bouche d'incendie.|bouche d'incendie
+boarding pass|la carte d'embarquement|/kaʁt dɑ̃.baʁ.kə.mɑ̃/|Préparez votre carte d'embarquement.|carte d'embarquement
+convey|transmettre|/tʁɑ̃s.mɛtʁ/|La musique peut transmettre des sentiments.|transmettre
+tool belt|la ceinture à outils|/sɛ̃.tyʁ a u.ti/|Le charpentier porte une ceinture à outils.|ceinture à outils
+devote|consacrer|/kɔ̃.sa.kʁe/|Elle a consacré sa vie à aider les animaux.|consacré
+distract|distraire|/dis.tʁɛʁ/|Ne distrais pas le conducteur.|distrais
+glue stick|le bâton de colle|/bɑ.tɔ̃ də kɔl/|Colle l'image avec le bâton de colle.|bâton de colle
+coloring book|le livre de coloriage|/livʁ də kɔ.lɔ.ʁjaʒ/|Ma sœur colorie son livre de coloriage.|livre de coloriage
+picture book|l'album illustré|/al.bɔm i.lys.tʁe/|Mamie m'a lu un album illustré.|album illustré
+found|fonder|/fɔ̃.de/|L'école a été fondée en 1900.|fondée
+comic book|la bande dessinée|/bɑ̃d de.si.ne/|Il lit une bande dessinée tous les soirs.|bande dessinée
+insist|insister|/ɛ̃.sis.te/|Elle a insisté pour payer le déjeuner.|insisté
+phone case|la coque de téléphone|/kɔk də te.le.fɔn/|J'ai acheté une nouvelle coque de téléphone avec des chats.|coque de téléphone

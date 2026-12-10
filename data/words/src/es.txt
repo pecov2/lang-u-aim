@@ -3598,3 +3598,103 @@ kindness|la amabilidad|/a.ma.βi.liˈðað/|Gracias por su amabilidad.|amabilida
 login|el usuario (inicio de sesión)|/i.ˈni.θjo ðe seˈsjon/|Introduce tu usuario de inicio de sesión y la contraseña.|inicio de sesión
 runway|la pista de aterrizaje|/ˈpis.ta ðe a.te.riˈθa.xe/|El avión está en la pista de aterrizaje.|pista de aterrizaje
 riddle|la adivinanza|/a.ði.βiˈnan.θa/|¿Puedes resolver esta adivinanza?|adivinanza
+afford|permitirse|/peɾ.miˈtiɾ.se/|No podemos permitirnos un coche nuevo.|permitirnos
+cancel|cancelar|/kan.θeˈlaɾ/|El partido se canceló por la lluvia.|canceló
+water slide|el tobogán acuático|/to.βoˈɣan aˈkwa.ti.ko/|A los niños les encanta el tobogán acuático.|tobogán acuático
+exist|existir|/ek.sisˈtiɾ/|¿Existen de verdad los fantasmas?|Existen
+lead|encabezar (conducir)|/en.ka.βeˈθaɾ/|El guía encabezó al grupo por el bosque.|encabezó
+pretend|fingir|/finˈxiɾ/|El gato fingió dormir.|fingió
+record|grabar en audio|/ɡɾaˈβaɾ en ˈaw.ðjo/|Grabó en audio una canción con el móvil.|Grabó en audio
+reward|recompensar|/re.kom.penˈsaɾ/|Mamá nos recompensó con un helado.|recompensó
+suffer|sufrir|/suˈfɾiɾ/|Las plantas sufrieron en el verano seco.|sufrieron
+amaze|asombrar|/a.somˈbɾaɾ/|El truco de magia asombró a todos.|asombró
+concentrate|concentrarse|/kon.θenˈtɾaɾ.se/|No puedo concentrarme con este ruido.|concentrarme
+pause|pausar|/pawˈsaɾ/|Pausa el vídeo, por favor.|Pausa
+turn on|encender|/en.θenˈdeɾ/|Enciende la luz, por favor.|Enciende
+check in|hacer el check-in|/aˈθeɾ el tʃeˈkin/|Hicimos el check-in en el hotel a las tres.|check-in
+sandbox|el arenero|/a.ɾeˈne.ɾo/|Los niños juegan en el arenero.|arenero
+jungle gym|la estructura para trepar|/es.tɾukˈtu.ɾa ˈpa.ɾa tɾeˈpaɾ/|Subió a lo alto de la estructura para trepar.|estructura para trepar
+set off|ponerse en camino|/poˈneɾ.se en kaˈmi.no/|Nos pusimos en camino temprano por la mañana.|pusimos en camino
+shower cap|el gorro de ducha|/ˈɡo.ro ðe ˈðu.tʃa/|Se pone un gorro de ducha en la ducha.|gorro de ducha
+tide pool|la poza de marea|/ˈpo.θa ðe ˈma.ɾe.a/|Encontramos un cangrejo en la poza de marea.|poza de marea
+show off|presumir de|/pɾe.suˈmiɾ ðe/|Le gusta presumir de su bici nueva.|presumir de
+coral reef|el arrecife de coral|/a.reˈθi.fe ðe koˈɾal/|Peces de colores viven en el arrecife de coral.|arrecife de coral
+silver|plateado|/pla.teˈa.ðo/|Tiene una bici plateada.|plateada
+deaf|sordo|/ˈsoɾ.ðo/|Mi abuelo está un poco sordo.|sordo
+fun|la diversión|/di.βeɾˈsjon/|Lo pasamos de maravilla, ¡qué diversión en la playa!|diversión
+female|hembra|/ˈem.bɾa/|El pájaro hembra está incubando los huevos.|hembra
+positive|positivo|/po.siˈti.βo/|¡Intenta ser positivo!|positivo
+cough drop|el caramelo para la tos|/ka.ɾaˈme.lo ˈpa.ɾa la ˈtos/|Tomé un caramelo para la tos por el dolor de garganta.|caramelo para la tos
+typical|típico|/ˈti.pi.ko/|Este es un desayuno japonés típico.|típico
+amused|divertido (entretenido)|/en.tɾe.teˈni.ðo/|El público parecía entretenido.|entretenido
+chemical|de química|/de ˈki.mi.ka/|Hicieron un experimento de química.|de química
+rain cloud|la nube de lluvia|/ˈnu.βe ðe ˈʎu.βja/|Se acercan nubes de lluvia oscuras.|nubes de lluvia
+furious|furioso|/fuˈɾjo.so/|Papá estaba furioso por la ventana rota.|furioso
+snowstorm|la tormenta de nieve|/toɾˈmen.ta ðe ˈnje.βe/|La tormenta de nieve cerró las carreteras.|tormenta de nieve
+heat wave|la ola de calor|/ˈo.la ðe kaˈloɾ/|Esta semana hay una ola de calor.|ola de calor
+overweight|con sobrepeso|/kon so.βɾeˈpe.so/|El veterinario dijo que nuestro gato tiene sobrepeso.|sobrepeso
+realistic|realista|/re.aˈlis.ta/|Este dibujo de una manzana es muy realista.|realista
+skilled|cualificado|/kwa.li.fiˈka.ðo/|Es un carpintero cualificado.|cualificado
+thoughtful|considerado|/kon.si.ðeˈɾa.ðo/|Fue muy considerado de tu parte traer flores.|considerado
+unpleasant|desagradable|/des.a.ɣɾaˈða.βle/|La basura tiene un olor desagradable.|desagradable
+ice rink|la pista de hielo|/ˈpis.ta ðe ˈʝe.lo/|Fuimos a patinar a la pista de hielo.|pista de hielo
+paper plane|el avión de papel|/aˈβjon de paˈpel/|Lanzó un avión de papel por la habitación.|avión de papel
+paper cup|el vaso de papel|/ˈba.so ðe paˈpel/|Bebió agua en un vaso de papel.|vaso de papel
+paper bag|la bolsa de papel|/ˈbol.sa ðe paˈpel/|El pan está en una bolsa de papel.|bolsa de papel
+suburb|las afueras|/aˈfwe.ɾas/|Vivimos en unas afueras tranquilas.|afueras
+absence|la ausencia|/awˈsen.θja/|La maestra notó su ausencia.|ausencia
+appetite|el apetito|/a.peˈti.to/|El niño tiene mucho apetito.|apetito
+benefit|el beneficio|/be.neˈfi.θjo/|El ejercicio tiene muchos beneficios.|beneficios
+concept|el concepto|/konˈθep.to/|La gravedad es un concepto difícil.|concepto
+crisis|la crisis|/ˈkɾi.sis/|El pueblo se enfrentó a una crisis de agua.|crisis
+extension cord|el alargador|/a.laɾ.ɣaˈðoɾ/|Usa un alargador para la lámpara.|alargador
+edition|la edición|/e.ðiˈθjon/|Esta es la primera edición del libro.|edición
+expectation|la expectativa|/eks.pek.taˈti.βa/|La película superó mis expectativas.|expectativas
+fiction|la ficción|/fikˈθjon/|Me gusta leer ciencia ficción.|ficción
+fund|la recaudación|/re.kaw.ðaˈθjon/|La escuela inició una recaudación para una nueva biblioteca.|recaudación
+ceiling fan|el ventilador de techo|/ben.ti.laˈðoɾ ðe ˈte.tʃo/|El ventilador de techo mantiene fresca la habitación.|ventilador de techo
+identity|la identidad|/i.ðen.tiˈðað/|El héroe ocultó su identidad tras una máscara.|identidad
+insurance|la póliza de seguro|/ˈpo.li.θa ðe seˈɣu.ɾo/|Tenemos una póliza de seguro para la casa.|póliza de seguro
+laughter|las risas|/ˈri.sas/|La habitación estaba llena de risas.|risas
+loan|el préstamo|/ˈpɾes.ta.mo/|Pidieron un préstamo para comprar una casa.|préstamo
+mercy|la misericordia|/mi.se.ɾiˈkoɾ.ðja/|El rey tuvo misericordia del ladrón.|misericordia
+network|la red de ordenadores|/reð ðe oɾ.ðe.naˈðo.ɾes/|Los ordenadores están conectados a una red de ordenadores.|red de ordenadores
+outline|el contorno|/konˈtoɾ.no/|Dibuja el contorno de tu mano.|contorno
+physics|la física|/ˈfi.si.ka/|En física aprendemos sobre la luz.|física
+pottery|la alfarería|/al.fa.ɾeˈɾi.a/|Hace alfarería como pasatiempo.|alfarería
+progress|el progreso|/pɾoˈɣɾe.so/|Estás haciendo buenos progresos con el piano.|progresos
+reality|la realidad|/re.a.liˈðað/|Su sueño se hizo realidad.|realidad
+rival|el rival|/riˈβal/|Los dos equipos son viejos rivales.|rivales
+desk lamp|el flexo|/ˈflek.so/|Enciende el flexo para leer.|flexo
+slogan|el lema|/ˈle.ma/|El cartel tiene un lema corto.|lema
+stroke|el estilo de natación|/esˈti.lo ðe na.taˈθjon/|La braza es mi estilo de natación favorito.|estilo de natación
+hand towel|la toalla de manos|/toˈa.ʎa ðe ˈma.nos/|Sécate las manos con la toalla de manos.|toalla de manos
+bath mat|la alfombrilla de baño|/al.fomˈbɾi.ʎa ðe ˈβa.ɲo/|Pisa la alfombrilla de baño después de bañarte.|alfombrilla de baño
+biologist|el biólogo|/biˈo.lo.ɣo/|La bióloga estudia las ranas.|bióloga
+monk|el monje|/ˈmon.xe/|El monje vive en un templo en la montaña.|monje
+therapist|el fisioterapeuta|/fi.sjo.te.ɾaˈpew.ta/|El fisioterapeuta le ayudó a volver a caminar.|fisioterapeuta
+booth|el puesto|/ˈpwes.to/|Compramos limonada en un puesto.|puesto
+clothesline|el tendedero|/ten.deˈðe.ɾo/|Las camisas se secan en el tendedero.|tendedero
+fleet|la flota|/ˈflo.ta/|Una flota de barcos entró en el puerto.|flota
+nail clippers|el cortaúñas|/koɾ.taˈu.ɲas/|Córtate las uñas con el cortaúñas.|cortaúñas
+porcelain|la porcelana|/poɾ.θeˈla.na/|Esta tetera es de porcelana.|porcelana
+spotlight|el foco|/ˈfo.ko/|La cantante se puso bajo el foco.|foco
+ointment|la pomada|/poˈma.ða/|Ponte pomada en el corte.|pomada
+birthday card|la tarjeta de cumpleaños|/taɾˈxe.ta ðe kumˈple.a.ɲos/|Le escribí una tarjeta de cumpleaños a mi amigo.|tarjeta de cumpleaños
+bus ticket|el billete de autobús|/biˈʎe.te ðe aw.toˈβus/|Enséñale el billete de autobús al conductor.|billete de autobús
+acquire|adquirir|/að.kiˈɾiɾ/|Adquirió una nueva habilidad.|Adquirió
+approve|aprobar|/a.pɾoˈβaɾ/|La maestra aprobó nuestro plan.|aprobó
+boast|jactarse|/xakˈtaɾ.se/|Siempre se jacta de sus notas.|jacta
+fire hydrant|la boca de incendios|/ˈbo.ka ðe inˈθen.djos/|Un perro olfatea la boca de incendios.|boca de incendios
+boarding pass|la tarjeta de embarque|/taɾˈxe.ta ðe emˈbaɾ.ke/|Tenga lista la tarjeta de embarque.|tarjeta de embarque
+convey|transmitir|/tɾans.miˈtiɾ/|La música puede transmitir sentimientos.|transmitir
+tool belt|el cinturón de herramientas|/θin.tuˈɾon de e.raˈmjen.tas/|El carpintero lleva un cinturón de herramientas.|cinturón de herramientas
+devote|dedicar|/de.ðiˈkaɾ/|Dedicó su vida a ayudar a los animales.|Dedicó
+distract|distraer|/dis.tɾaˈeɾ/|No distraigas al conductor.|distraigas
+glue stick|la barra de pegamento|/ˈba.ra ðe pe.ɣaˈmen.to/|Pega el dibujo con la barra de pegamento.|barra de pegamento
+coloring book|el libro para colorear|/ˈli.βɾo ˈpa.ɾa ko.loˈɾeaɾ/|Mi hermana pinta en su libro para colorear.|libro para colorear
+picture book|el libro ilustrado|/ˈli.βɾo i.lusˈtɾa.ðo/|La abuela me leyó un libro ilustrado.|libro ilustrado
+found|fundar|/funˈdaɾ/|La escuela se fundó en 1900.|fundó
+comic book|el cómic|/ˈko.mik/|Lee un cómic todas las noches.|cómic
+insist|insistir|/in.sisˈtiɾ/|Insistió en pagar la comida.|Insistió
+phone case|la funda del móvil|/ˈfun.da ðel ˈmo.βil/|Me compré una funda del móvil nueva con gatos.|funda del móvil

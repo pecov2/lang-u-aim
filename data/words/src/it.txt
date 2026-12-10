@@ -3598,3 +3598,103 @@ kindness|la gentilezza|/dʒentiˈlettsa/|Grazie per la sua gentilezza.|gentilezz
 login|il login|/ˈlɔɡin/|Inserisci il login e la password.|login
 runway|la pista di atterraggio|/ˈpista di atterˈraddʒo/|L'aereo è sulla pista di atterraggio.|pista di atterraggio
 riddle|l'indovinello|/indoviˈnɛllo/|Sai risolvere questo indovinello?|indovinello
+afford|permettersi|/perˈmettersi/|Non possiamo permetterci una macchina nuova.|permetterci
+cancel|annullare|/annulˈlare/|La partita è stata annullata per la pioggia.|annullata
+water slide|lo scivolo d'acqua|/ˈʃivolo ˈdakkwa/|I bambini adorano lo scivolo d'acqua.|scivolo d'acqua
+exist|esistere|/eˈzistere/|I fantasmi esistono davvero?|esistono
+lead|condurre|/konˈdurre/|La guida ci ha condotti attraverso il bosco.|condotti
+pretend|fingere|/ˈfindʒere/|Il gatto ha finto di dormire.|finto
+record|registrare|/redʒisˈtrare/|Ha registrato una canzone col telefono.|registrato
+reward|premiare|/preˈmjare/|La mamma ci ha premiato con un gelato.|premiato
+suffer|soffrire|/sofˈfrire/|Le piante hanno sofferto nell'estate secca.|sofferto
+amaze|stupire|/stuˈpire/|Il trucco di magia ha stupito tutti.|stupito
+concentrate|concentrarsi|/kontʃenˈtrarsi/|Con questo rumore non riesco a concentrarmi.|concentrarmi
+pause|mettere in pausa|/ˈmettere in ˈpauza/|Metti in pausa il video, per favore.|in pausa
+turn on|accendere|/atˈtʃɛndere/|Accendi la luce, per favore.|Accendi
+check in|fare il check-in|/ˈfare il tʃekˈin/|Abbiamo fatto il check-in in hotel alle tre.|check-in
+sandbox|la sabbiera|/sabˈbjɛra/|I bambini giocano nella sabbiera.|sabbiera
+jungle gym|la struttura per arrampicarsi|/strutˈtura per arrampiˈkarsi/|È salito in cima alla struttura per arrampicarsi.|struttura per arrampicarsi
+set off|mettersi in cammino|/ˈmettersi in kamˈmino/|Ci siamo messi in cammino la mattina presto.|messi in cammino
+shower cap|la cuffia da doccia|/ˈkuffja da ˈdottʃa/|Mette la cuffia da doccia quando si lava.|cuffia da doccia
+tide pool|la pozza di marea|/ˈpottsa di maˈrɛa/|Abbiamo trovato un granchio nella pozza di marea.|pozza di marea
+show off|sfoggiare|/sfodˈdʒare/|Gli piace sfoggiare la bici nuova.|sfoggiare
+coral reef|la barriera corallina|/barˈrjɛra koralˈlina/|Pesci colorati vivono nella barriera corallina.|barriera corallina
+silver|argentato|/ardʒenˈtato/|Ha una bici argentata.|argentata
+deaf|sordo|/ˈsordo/|Il nonno è un po' sordo.|sordo
+fun|il divertimento|/divertiˈmento/|Al mare c'è stato tanto divertimento.|divertimento
+female|femmina|/ˈfemmina/|L'uccello femmina cova le uova.|femmina
+positive|positivo|/poziˈtivo/|Cerca di restare positivo!|positivo
+cough drop|la caramella per la tosse|/karaˈmɛlla per la ˈtosse/|Ho preso una caramella per la tosse.|caramella per la tosse
+typical|tipico|/ˈtipiko/|Questa è una tipica colazione giapponese.|tipica
+amused|divertito|/diverˈtito/|Il pubblico sembrava divertito.|divertito
+chemical|di chimica|/di ˈkimika/|Hanno fatto un esperimento di chimica.|di chimica
+rain cloud|la nuvola di pioggia|/ˈnuvola di ˈpjɔddʒa/|Arrivano nuvole di pioggia scure.|nuvole di pioggia
+furious|furioso|/fuˈrjozo/|Papà era furioso per la finestra rotta.|furioso
+snowstorm|la tempesta di neve|/temˈpɛsta di ˈneve/|La tempesta di neve ha chiuso le strade.|tempesta di neve
+heat wave|l'ondata di caldo|/onˈdata di ˈkaldo/|Questa settimana c'è un'ondata di caldo.|ondata di caldo
+overweight|in sovrappeso|/in sovrapˈpeso/|Il veterinario ha detto che il nostro gatto è in sovrappeso.|in sovrappeso
+realistic|realistico|/reaˈlistiko/|Questo disegno di una mela è molto realistico.|realistico
+skilled|qualificato|/kwalifiˈkato/|È un falegname qualificato.|qualificato
+thoughtful|premuroso|/premuˈrozo/|È stato premuroso portare dei fiori.|premuroso
+unpleasant|sgradevole|/zɡraˈdevole/|La spazzatura ha un odore sgradevole.|sgradevole
+ice rink|la pista di pattinaggio|/ˈpista di pattiˈnaddʒo/|Siamo andati a pattinare alla pista di pattinaggio.|pista di pattinaggio
+paper plane|l'aeroplanino di carta|/aeroplaˈnino di ˈkarta/|Ha lanciato un aeroplanino di carta nella stanza.|aeroplanino di carta
+paper cup|il bicchiere di carta|/bikˈkjɛre di ˈkarta/|Ha bevuto acqua da un bicchiere di carta.|bicchiere di carta
+paper bag|il sacchetto di carta|/sakˈketto di ˈkarta/|Il pane è in un sacchetto di carta.|sacchetto di carta
+suburb|la periferia|/periˈfɛrja/|Viviamo in una periferia tranquilla.|periferia
+absence|l'assenza|/asˈsɛntsa/|La maestra ha notato la sua assenza.|assenza
+appetite|l'appetito|/appeˈtito/|Il bambino ha molto appetito.|appetito
+benefit|il beneficio|/beneˈfitʃo/|L'esercizio ha molti benefici.|benefici
+concept|il concetto|/konˈtʃɛtto/|La gravità è un concetto difficile.|concetto
+crisis|la crisi|/ˈkrizi/|La città ha affrontato una crisi idrica.|crisi
+extension cord|la prolunga|/proˈluŋɡa/|Usa una prolunga per la lampada.|prolunga
+edition|l'edizione|/editˈtsjone/|Questa è la prima edizione del libro.|edizione
+expectation|l'aspettativa|/aspettaˈtiva/|Il film ha superato le mie aspettative.|aspettative
+fiction|la narrativa (fantascienza)|/fantaʃˈʃɛntsa/|Mi piace leggere la fantascienza.|fantascienza
+fund|la raccolta fondi|/rakˈkɔlta ˈfondi/|La scuola ha avviato una raccolta fondi per una nuova biblioteca.|raccolta fondi
+ceiling fan|il ventilatore a soffitto|/ventilaˈtore a sofˈfitto/|Il ventilatore a soffitto rinfresca la stanza.|ventilatore a soffitto
+identity|l'identità|/identiˈta/|L'eroe ha nascosto la sua identità dietro una maschera.|identità
+insurance|l'assicurazione|/assikuratˈtsjone/|Abbiamo un'assicurazione per la casa.|assicurazione
+laughter|le risate|/riˈzate/|La stanza era piena di risate.|risate
+loan|il prestito|/ˈprɛstito/|Hanno chiesto un prestito per comprare una casa.|prestito
+mercy|la pietà|/pjeˈta/|Il re ha avuto pietà del ladro.|pietà
+network|la rete|/ˈrete/|I computer sono collegati a una rete.|rete
+outline|il contorno|/konˈtorno/|Disegna il contorno della tua mano.|contorno
+physics|la fisica|/ˈfizika/|In fisica studiamo la luce.|fisica
+pottery|la ceramica (vasellame)|/tʃeˈramika/|Fa ceramica per hobby.|ceramica
+progress|i progressi|/proˈɡrɛssi/|Stai facendo buoni progressi col pianoforte.|progressi
+reality|la realtà|/realˈta/|Il suo sogno è diventato realtà.|realtà
+rival|il rivale|/riˈvale/|Le due squadre sono vecchie rivali.|rivali
+desk lamp|la lampada da scrivania|/ˈlampada da skriˈvanja/|Accendi la lampada da scrivania per leggere.|lampada da scrivania
+slogan|lo slogan|/ˈzlɔɡan/|Il poster ha uno slogan breve.|slogan
+stroke|lo stile di nuoto|/ˈstile di ˈnwɔto/|La rana è il mio stile di nuoto preferito.|stile di nuoto
+hand towel|l'asciugamano per le mani|/aʃʃuɡaˈmano per le ˈmani/|Asciugati le mani con l'asciugamano per le mani.|asciugamano per le mani
+bath mat|il tappetino del bagno|/tappeˈtino del ˈbaɲɲo/|Dopo il bagno sali sul tappetino del bagno.|tappetino del bagno
+biologist|il biologo|/biˈɔloɡo/|Il biologo studia le rane.|biologo
+monk|il monaco|/ˈmɔnako/|Il monaco vive in un tempio sulla montagna.|monaco
+therapist|il terapista|/teraˈpista/|Il terapista l'ha aiutato a camminare di nuovo.|terapista
+booth|la bancarella|/bankaˈrɛlla/|Abbiamo comprato la limonata a una bancarella.|bancarella
+clothesline|lo stendibiancheria (filo)|/ˈfilo del bukaˈto/|Le camicie si asciugano sul filo del bucato.|filo del bucato
+fleet|la flotta|/ˈflɔtta/|Una flotta di barche è entrata nel porto.|flotta
+nail clippers|il tagliaunghie|/taʎʎaˈuŋɡje/|Tagliati le unghie con il tagliaunghie.|tagliaunghie
+porcelain|la porcellana|/portʃelˈlana/|Questa teiera è di porcellana.|porcellana
+spotlight|il riflettore|/rifletˈtore/|La cantante era sotto il riflettore.|riflettore
+ointment|la pomata|/poˈmata/|Metti un po' di pomata sul taglio.|pomata
+birthday card|il biglietto d'auguri|/biʎˈʎetto dauˈɡuri/|Ho scritto un biglietto d'auguri al mio amico.|biglietto d'auguri
+bus ticket|il biglietto dell'autobus|/biʎˈʎetto dellˈautobus/|Mostra il biglietto dell'autobus all'autista.|biglietto dell'autobus
+acquire|acquisire|/akkwiˈzire/|Ha acquisito una nuova abilità.|acquisito
+approve|approvare|/approˈvare/|La maestra ha approvato il nostro piano.|approvato
+boast|vantarsi|/vanˈtarsi/|Si vanta sempre dei suoi voti.|vanta
+fire hydrant|l'idrante|/iˈdrante/|Un cane annusa l'idrante.|idrante
+boarding pass|la carta d'imbarco|/ˈkarta dimˈbarko/|Tenete pronta la carta d'imbarco.|carta d'imbarco
+convey|trasmettere|/trazˈmettere/|La musica può trasmettere emozioni.|trasmettere
+tool belt|la cintura portattrezzi|/tʃinˈtura portatˈtrettsi/|Il falegname porta una cintura portattrezzi.|cintura portattrezzi
+devote|dedicare|/dediˈkare/|Ha dedicato la vita ad aiutare gli animali.|dedicato
+distract|distrarre|/disˈtrarre/|Non distrarre l'autista.|distrarre
+glue stick|la colla stick|/ˈkɔlla stik/|Attacca il disegno con la colla stick.|colla stick
+coloring book|l'album da colorare|/ˈalbum da koloˈrare/|Mia sorella colora l'album da colorare.|album da colorare
+picture book|il libro illustrato|/ˈlibro illusˈtrato/|La nonna mi ha letto un libro illustrato.|libro illustrato
+found|fondare|/fonˈdare/|La scuola è stata fondata nel 1900.|fondata
+comic book|il fumetto|/fuˈmetto/|Legge un fumetto ogni sera.|fumetto
+insist|insistere|/inˈsistere/|Ha insistito per pagare il pranzo.|insistito
+phone case|la cover del telefono|/ˈkɔver del teˈlɛfono/|Ho comprato una nuova cover del telefono con i gatti.|cover del telefono

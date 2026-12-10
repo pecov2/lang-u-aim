@@ -3598,3 +3598,103 @@ kindness|친절|chinjeol|친절에 감사드려요.|친절에
 login|로그인|rogeuin|로그인 아이디와 비밀번호를 입력하세요.|로그인
 runway|활주로|hwaljuro|비행기가 활주로에 있어요.|활주로에
 riddle|수수께끼|susukkekki|이 수수께끼 풀 수 있어?|수수께끼
+afford|여유가 있다|yeoyuga itda|새 차를 살 여유가 없어요.|여유가 없어요
+cancel|취소하다|chwisohada|경기는 비 때문에 취소됐어요.|취소됐어요
+water slide|워터 슬라이드|woteo seullaideu|아이들은 워터 슬라이드를 아주 좋아해요.|워터 슬라이드를
+exist|존재하다|jonjaehada|유령은 정말 존재할까?|존재할까
+lead|이끌다|ikkeulda|가이드가 우리를 숲속으로 이끌었어요.|이끌었어요
+pretend|~인 척하다|cheokada|고양이는 자는 척했어요.|자는 척했어요
+record|녹음하다|nogeumhada|그녀는 휴대폰으로 노래를 녹음했어요.|녹음했어요
+reward|상을 주다|sangeul juda|엄마가 상으로 아이스크림을 줬어요.|상으로
+suffer|고통받다|gotongbatda|건조한 여름에 식물들이 고통받았어요.|고통받았어요
+amaze|감탄시키다|gamtansikida|그 마술은 모두를 감탄시켰어요.|감탄시켰어요
+concentrate|집중하다|jipjunghada|이 소음 때문에 집중할 수 없어요.|집중할
+pause|일시 정지하다|ilsi jeongjihada|동영상 일시 정지해 줘.|일시 정지해
+turn on|켜다|kyeoda|불 좀 켜 줘.|켜
+check in|체크인하다|chekeuinhada|우리는 세 시에 호텔에 체크인했어요.|체크인했어요
+sandbox|모래 놀이터|morae noriteo|아이들이 모래 놀이터에서 놀고 있어요.|모래 놀이터에서
+jungle gym|정글짐|jeonggeuljim|그는 정글짐 꼭대기까지 올라갔어요.|정글짐
+set off|출발하다|chulbalhada|우리는 아침 일찍 길을 떠났어요.|길을 떠났어요
+shower cap|샤워캡|syawokaep|그녀는 샤워할 때 샤워캡을 써요.|샤워캡을
+tide pool|조수 웅덩이|josu ungdeongi|조수 웅덩이에서 게를 찾았어요.|조수 웅덩이에서
+show off|자랑하다 (과시하다)|gwasihada|그는 새 자전거를 과시하는 걸 좋아해요.|과시하는
+coral reef|산호초|sanhocho|산호초에는 알록달록한 물고기가 살아요.|산호초에는
+silver|은색의|eunsaegui|그녀는 은색 자전거를 가지고 있어요.|은색
+deaf|귀가 먼|gwiga meon|할아버지는 귀가 조금 어두워요.|귀가 조금 어두워요
+fun|재미|jaemi|바닷가에서 아주 재미있게 놀았어요.|재미있게
+female|암컷의|amkeosui|암컷 새가 알을 품고 있어요.|암컷
+positive|긍정적인|geungjeongjeogin|긍정적으로 생각하자!|긍정적으로
+cough drop|목캔디|mokkaendi|목이 아파서 목캔디를 먹었어요.|목캔디를
+typical|전형적인|jeonhyeongjeogin|이건 전형적인 일본식 아침 식사예요.|전형적인
+amused|재미있어하는|jaemiisseohaneun|관객들은 재미있어하는 것 같았어요.|재미있어하는
+chemical|화학의|hwahagui|그들은 화학 실험을 했어요.|화학
+rain cloud|비구름|bigureum|먹구름 같은 비구름이 몰려와요.|비구름이
+furious|격노한|gyeongnohan|창문이 깨져서 아빠가 몹시 화가 나셨어요.|몹시 화가 나셨어요
+snowstorm|눈보라|nunbora|눈보라 때문에 도로가 폐쇄됐어요.|눈보라
+heat wave|폭염|pogyeom|이번 주에 폭염이 와요.|폭염이
+overweight|과체중의|gwachejungui|수의사가 우리 고양이가 과체중이래요.|과체중이래요
+realistic|사실적인|sasiljeogin|이 사과 그림은 아주 사실적이에요.|사실적이에요
+skilled|숙련된|sungnyeondoen|그는 숙련된 목수예요.|숙련된
+thoughtful|사려 깊은|saryeo gipeun|꽃을 가져오다니 사려 깊구나.|사려 깊구나
+unpleasant|불쾌한|bulkwaehan|쓰레기에서 불쾌한 냄새가 나요.|불쾌한
+ice rink|아이스링크|aiseuringkeu|아이스링크에 스케이트 타러 갔어요.|아이스링크에
+paper plane|종이비행기|jongibihaenggi|그는 방 건너편으로 종이비행기를 날렸어요.|종이비행기를
+paper cup|종이컵|jongikeop|그녀는 종이컵으로 물을 마셨어요.|종이컵으로
+paper bag|종이봉투|jongibongtu|빵은 종이봉투 안에 있어요.|종이봉투
+suburb|교외|gyooe|우리는 조용한 교외에 살아요.|교외에
+absence|결석|gyeolseok|선생님은 그의 결석을 알아챘어요.|결석을
+appetite|식욕|sigyok|그 남자아이는 식욕이 왕성해요.|식욕이
+benefit|이점|ijeom|운동에는 많은 이점이 있어요.|이점이
+concept|개념|gaenyeom|중력은 어려운 개념이에요.|개념이에요
+crisis|위기|wigi|마을은 물 부족 위기에 처했어요.|위기에
+extension cord|멀티탭|meoltitaep|램프에는 멀티탭을 써.|멀티탭을
+edition|판 (책)|pan|이건 그 책의 초판이에요.|초판이에요
+expectation|기대|gidae|영화는 기대 이상이었어요.|기대
+fiction|허구|heogu|나는 공상 과학 같은 허구 이야기를 좋아해요.|허구
+fund|기금|gigeum|학교는 새 도서관을 위한 기금을 시작했어요.|기금을
+ceiling fan|천장 선풍기|cheonjang seonpunggi|천장 선풍기 덕분에 방이 시원해요.|천장 선풍기
+identity|정체|jeongche|영웅은 가면 뒤에 정체를 숨겼어요.|정체를
+insurance|보험|boheom|우리는 집에 보험을 들었어요.|보험을
+laughter|웃음소리|useumsori|방은 웃음소리로 가득했어요.|웃음소리로
+loan|대출|daechul|그들은 집을 사려고 대출을 받았어요.|대출을
+mercy|자비|jabi|왕은 도둑에게 자비를 베풀었어요.|자비를
+network|네트워크|neteuwokeu|컴퓨터들이 네트워크에 연결돼 있어요.|네트워크에
+outline|윤곽|yungwak|네 손의 윤곽을 그려 봐.|윤곽을
+physics|물리학|mullihak|물리 시간에 빛에 대해 배워요.|물리
+pottery|도예|doye|그녀는 취미로 도예를 해요.|도예를
+progress|진전|jinjeon|피아노 실력에 진전이 있네요.|진전이
+reality|현실|hyeonsil|그녀의 꿈은 현실이 되었어요.|현실이
+rival|라이벌|raibeol|두 팀은 오랜 라이벌이에요.|라이벌이에요
+desk lamp|책상 스탠드|chaeksang seutaendeu|책 읽을 때 책상 스탠드를 켜.|책상 스탠드를
+slogan|표어|pyoeo|포스터에 짧은 표어가 있어요.|표어가
+stroke|영법|yeongbeop|평영은 내가 좋아하는 영법이에요.|영법이에요
+hand towel|핸드타월|haendeutawol|핸드타월로 손을 닦아.|핸드타월로
+bath mat|욕실 매트|yoksil maeteu|목욕 후에는 욕실 매트 위에 서.|욕실 매트
+biologist|생물학자|saengmulhakja|생물학자는 개구리를 연구하고 있어요.|생물학자는
+monk|스님|seunim|그 스님은 산속 절에 살아요.|스님은
+therapist|치료사|chiryosa|치료사는 그가 다시 걷도록 도와주었어요.|치료사는
+booth|부스 (가판대)|gapandae|우리는 가판대에서 레모네이드를 샀어요.|가판대에서
+clothesline|빨랫줄|ppallaetjul|셔츠가 빨랫줄에서 마르고 있어요.|빨랫줄에서
+fleet|선단|seondan|선단이 항구로 들어왔어요.|선단이
+nail clippers|손톱깎이|sontopkkakki|손톱깎이로 손톱을 깎아.|손톱깎이로
+porcelain|자기|jagi|이 찻주전자는 자기로 만들었어요.|자기로
+spotlight|스포트라이트|seupoteuraiteu|가수가 스포트라이트 속에 섰어요.|스포트라이트
+ointment|연고|yeongo|베인 곳에 연고를 발라.|연고를
+birthday card|생일 카드|saengil kadeu|친구에게 생일 카드를 썼어요.|생일 카드를
+bus ticket|버스표|beoseupyo|운전기사에게 버스표를 보여 줘.|버스표를
+acquire|습득하다|seupdeukada|그는 새로운 기술을 습득했어요.|습득했어요
+approve|승인하다|seungin hada|선생님이 우리 계획을 승인했어요.|승인했어요
+boast|뽐내다|ppomnaeda|그는 항상 성적을 뽐내요.|뽐내요
+fire hydrant|소화전|sohwajeon|개가 소화전 냄새를 맡고 있어요.|소화전
+boarding pass|탑승권|tapseunggwon|탑승권을 준비해 두세요.|탑승권을
+convey|전하다|jeonhada|음악은 감정을 전할 수 있어요.|전할
+tool belt|공구 벨트|gonggu belteu|목수는 공구 벨트를 차고 있어요.|공구 벨트를
+devote|바치다|bachida|그녀는 동물을 돕는 데 평생을 바쳤어요.|바쳤어요
+distract|주의를 흩뜨리다|juuireul heutteurida|운전자의 주의를 흩뜨리지 마.|주의를 흩뜨리지
+glue stick|딱풀|ttakpul|딱풀로 그림을 붙여.|딱풀로
+coloring book|색칠 공부 책|saekchil gongbu chaek|여동생이 색칠 공부 책에 색칠해요.|색칠 공부 책에
+picture book|그림책|geurimchaek|할머니가 그림책을 읽어 주셨어요.|그림책을
+found|설립하다|seollipada|그 학교는 1900년에 설립되었어요.|설립되었어요
+comic book|만화책|manhwachaek|그는 매일 밤 만화책을 읽어요.|만화책을
+insist|고집하다|gojipada|그녀는 점심값을 내겠다고 고집했어요.|고집했어요
+phone case|휴대폰 케이스|hyudaepon keiseu|고양이 무늬 휴대폰 케이스를 새로 샀어요.|휴대폰 케이스를

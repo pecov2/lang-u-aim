@@ -3598,3 +3598,103 @@ kindness|a gentileza|/ʒẽtʃiˈlezɐ/|Obrigado pela sua gentileza.|gentileza
 login|o login|/ˈlɔɡĩ/|Digite o seu login e a senha.|login
 runway|a pista de pouso|/ˈpistɐ dʒi ˈpowzu/|O avião está na pista de pouso.|pista de pouso
 riddle|a adivinha|/adʒiˈviɲɐ/|Você consegue resolver esta adivinha?|adivinha
+afford|ter condições de|/teʁ kõdʒiˈsõjs dʒi/|Não temos condições de comprar um carro novo.|condições de
+cancel|cancelar|/kɐ̃seˈlaʁ/|O jogo foi cancelado por causa da chuva.|cancelado
+water slide|o tobogã aquático|/toboˈɡɐ̃ aˈkwatʃiku/|As crianças adoram o tobogã aquático.|tobogã aquático
+exist|existir|/ezisˈtʃiʁ/|Os fantasmas existem mesmo?|existem
+lead|liderar|/lideˈɾaʁ/|O guia liderou o grupo pela floresta.|liderou
+pretend|fingir|/fĩˈʒiʁ/|O gato fingiu dormir.|fingiu
+record|gravar|/ɡɾaˈvaʁ/|Ela gravou uma música no celular.|gravou
+reward|recompensar|/ʁekõpẽˈsaʁ/|A mamãe nos recompensou com sorvete.|recompensou
+suffer|sofrer|/soˈfɾeʁ/|As plantas sofreram no verão seco.|sofreram
+amaze|maravilhar|/maɾaviˈʎaʁ/|O truque de mágica maravilhou a todos.|maravilhou
+concentrate|concentrar-se|/kõsẽˈtɾaʁsi/|Não consigo me concentrar com esse barulho.|concentrar
+pause|pausar|/pawˈzaʁ/|Pause o vídeo, por favor.|Pause
+turn on|acender|/asẽˈdeʁ/|Acenda a luz, por favor.|Acenda
+check in|fazer o check-in|/faˈzeʁ u ʃɛˈkĩ/|Fizemos o check-in no hotel às três.|check-in
+sandbox|a caixa de areia|/ˈkajʃɐ dʒi aˈɾejɐ/|As crianças brincam na caixa de areia.|caixa de areia
+jungle gym|o trepa-trepa|/ˈtɾɛpɐ ˈtɾɛpɐ/|Ele subiu no alto do trepa-trepa.|trepa-trepa
+set off|pôr-se a caminho|/ˈpoʁsi a kaˈmiɲu/|Nós nos pusemos a caminho cedo de manhã.|a caminho
+shower cap|a touca de banho|/ˈtowkɐ dʒi ˈbɐɲu/|Ela usa touca de banho no chuveiro.|touca de banho
+tide pool|a poça de maré|/ˈposɐ dʒi maˈɾɛ/|Encontramos um caranguejo na poça de maré.|poça de maré
+show off|exibir|/eziˈbiʁ/|Ele gosta de exibir a bicicleta nova.|exibir
+coral reef|o recife de coral|/ʁeˈsifi dʒi koˈɾaw/|Peixes coloridos vivem no recife de coral.|recife de coral
+silver|prateado|/pɾateˈadu/|Ela tem uma bicicleta prateada.|prateada
+deaf|surdo|/ˈsuʁdu/|Meu avô é um pouco surdo.|surdo
+fun|a diversão|/dʒiveʁˈsɐ̃w̃/|Tivemos muita diversão na praia.|diversão
+female|fêmea|/ˈfemiɐ/|O pássaro fêmea está chocando os ovos.|fêmea
+positive|positivo|/poziˈtʃivu/|Tente ficar positivo!|positivo
+cough drop|a pastilha para tosse|/pasˈtʃiʎɐ ˈpaɾɐ ˈtɔsi/|Tomei uma pastilha para tosse.|pastilha para tosse
+typical|típico|/ˈtʃipiku/|Este é um café da manhã japonês típico.|típico
+amused|divertido (achando graça)|/aˈʃɐ̃du ˈɡɾasɐ/|A plateia parecia estar achando graça.|achando graça
+chemical|de química|/dʒi ˈkimikɐ/|Eles fizeram um experimento de química.|de química
+rain cloud|a nuvem de chuva|/ˈnuvẽj̃ dʒi ˈʃuvɐ/|Nuvens de chuva escuras estão chegando.|Nuvens de chuva
+furious|furioso|/fuɾiˈozu/|O papai ficou furioso com a janela quebrada.|furioso
+snowstorm|a tempestade de neve|/tẽpesˈtadʒi dʒi ˈnevi/|A tempestade de neve fechou as estradas.|tempestade de neve
+heat wave|a onda de calor|/ˈõdɐ dʒi kaˈloʁ/|Esta semana tem uma onda de calor.|onda de calor
+overweight|acima do peso|/aˈsimɐ du ˈpezu/|O veterinário disse que nosso gato está acima do peso.|acima do peso
+realistic|realista|/ʁeaˈlistɐ/|Este desenho de uma maçã é muito realista.|realista
+skilled|qualificado|/kwalifiˈkadu/|Ele é um carpinteiro qualificado.|qualificado
+thoughtful|atencioso|/atẽsiˈozu/|Foi atencioso da sua parte trazer flores.|atencioso
+unpleasant|desagradável|/dʒizaɡɾaˈdavew/|O lixo tem um cheiro desagradável.|desagradável
+ice rink|o rinque de patinação|/ˈʁĩki dʒi patʃinaˈsɐ̃w̃/|Fomos patinar no rinque de patinação.|rinque de patinação
+paper plane|o aviãozinho de papel|/avjɐ̃wˈziɲu dʒi paˈpɛw/|Ele jogou um aviãozinho de papel pelo quarto.|aviãozinho de papel
+paper cup|o copo de papel|/ˈkɔpu dʒi paˈpɛw/|Ela bebeu água num copo de papel.|copo de papel
+paper bag|o saco de papel|/ˈsaku dʒi paˈpɛw/|O pão está num saco de papel.|saco de papel
+suburb|o subúrbio|/suˈbuʁbju/|Moramos num subúrbio tranquilo.|subúrbio
+absence|a ausência|/awˈzẽsjɐ/|A professora notou a ausência dele.|ausência
+appetite|o apetite|/apeˈtʃitʃi/|O menino tem muito apetite.|apetite
+benefit|o benefício|/beneˈfisju/|O exercício tem muitos benefícios.|benefícios
+concept|o conceito|/kõˈsejtu/|A gravidade é um conceito difícil.|conceito
+crisis|a crise|/ˈkɾizi/|A cidade enfrentou uma crise de água.|crise
+extension cord|a extensão (elétrica)|/estẽˈsɐ̃w̃/|Use uma extensão para a luminária.|extensão
+edition|a edição|/edʒiˈsɐ̃w̃/|Esta é a primeira edição do livro.|edição
+expectation|a expectativa|/espektaˈtʃivɐ/|O filme superou as minhas expectativas.|expectativas
+fiction|a ficção|/fikˈsɐ̃w̃/|Eu gosto de ler ficção científica.|ficção
+fund|a vaquinha|/vaˈkiɲɐ/|A escola fez uma vaquinha para uma nova biblioteca.|vaquinha
+ceiling fan|o ventilador de teto|/vẽtʃilaˈdoʁ dʒi ˈtɛtu/|O ventilador de teto refresca o quarto.|ventilador de teto
+identity|a identidade|/idẽtʃiˈdadʒi/|O herói escondeu sua identidade atrás de uma máscara.|identidade
+insurance|o seguro residencial|/seˈɡuɾu ʁezidẽsiˈaw/|Temos seguro residencial para a casa.|seguro residencial
+laughter|as risadas|/ʁiˈzadɐs/|A sala estava cheia de risadas.|risadas
+loan|o empréstimo|/ẽˈpɾɛstʃimu/|Eles fizeram um empréstimo para comprar uma casa.|empréstimo
+mercy|a misericórdia|/mizeɾiˈkɔʁdʒjɐ/|O rei teve misericórdia do ladrão.|misericórdia
+network|a rede de computadores|/ˈʁedʒi dʒi kõputaˈdoɾis/|Os computadores estão ligados a uma rede de computadores.|rede de computadores
+outline|o contorno|/kõˈtoʁnu/|Desenhe o contorno da sua mão.|contorno
+physics|a física|/ˈfizikɐ/|Na física aprendemos sobre a luz.|física
+pottery|a cerâmica|/seˈɾɐmikɐ/|Ela faz cerâmica como hobby.|cerâmica
+progress|o progresso|/pɾoˈɡɾɛsu/|Você está fazendo bom progresso no piano.|progresso
+reality|a realidade|/ʁealiˈdadʒi/|O sonho dela virou realidade.|realidade
+rival|o rival|/ʁiˈvaw/|Os dois times são velhos rivais.|rivais
+desk lamp|a luminária de mesa|/luminaˈɾiɐ dʒi ˈmezɐ/|Acenda a luminária de mesa para ler.|luminária de mesa
+slogan|o lema|/ˈlemɐ/|O cartaz tem um lema curto.|lema
+stroke|o nado (estilo)|/ˈnadu/|O nado peito é o meu nado favorito.|nado
+hand towel|a toalha de mão|/toˈaʎɐ dʒi ˈmɐ̃w̃/|Seque as mãos com a toalha de mão.|toalha de mão
+bath mat|o tapete de banheiro|/taˈpetʃi dʒi bɐˈɲejɾu/|Pise no tapete de banheiro depois do banho.|tapete de banheiro
+biologist|o biólogo|/biˈɔloɡu/|O biólogo estuda sapos.|biólogo
+monk|o monge|/ˈmõʒi/|O monge mora num templo na montanha.|monge
+therapist|o fisioterapeuta|/fizjoteɾaˈpewtɐ/|O fisioterapeuta o ajudou a andar de novo.|fisioterapeuta
+booth|a barraquinha|/baʁaˈkiɲɐ/|Compramos limonada numa barraquinha.|barraquinha
+clothesline|o varal|/vaˈɾaw/|As camisas estão secando no varal.|varal
+fleet|a frota|/ˈfɾɔtɐ/|Uma frota de barcos entrou no porto.|frota
+nail clippers|o cortador de unhas|/koʁtaˈdoʁ dʒi ˈuɲɐs/|Corte as unhas com o cortador de unhas.|cortador de unhas
+porcelain|a porcelana|/poʁseˈlɐnɐ/|Este bule é de porcelana.|porcelana
+spotlight|o holofote|/oloˈfɔtʃi/|A cantora ficou sob o holofote.|holofote
+ointment|a pomada|/poˈmadɐ/|Passe pomada no corte.|pomada
+birthday card|o cartão de aniversário|/kaʁˈtɐ̃w̃ dʒi aniveʁˈsaɾju/|Escrevi um cartão de aniversário para meu amigo.|cartão de aniversário
+bus ticket|a passagem de ônibus|/paˈsaʒẽj̃ dʒi ˈonibus/|Mostre a passagem de ônibus ao motorista.|passagem de ônibus
+acquire|adquirir|/adʒikiˈɾiʁ/|Ele adquiriu uma nova habilidade.|adquiriu
+approve|aprovar|/apɾoˈvaʁ/|A professora aprovou o nosso plano.|aprovou
+boast|gabar-se|/ɡaˈbaʁsi/|Ele sempre se gaba das notas.|gaba
+fire hydrant|o hidrante|/idɾɐ̃tʃi/|Um cachorro está cheirando o hidrante.|hidrante
+boarding pass|o cartão de embarque|/kaʁˈtɐ̃w̃ dʒi ẽˈbaʁki/|Deixe o cartão de embarque pronto.|cartão de embarque
+convey|transmitir|/tɾɐ̃zmiˈtʃiʁ/|A música pode transmitir sentimentos.|transmitir
+tool belt|o cinto de ferramentas|/ˈsĩtu dʒi feʁaˈmẽtɐs/|O carpinteiro usa um cinto de ferramentas.|cinto de ferramentas
+devote|dedicar|/dedʒiˈkaʁ/|Ela dedicou a vida a ajudar os animais.|dedicou
+distract|distrair|/dʒistɾaˈiʁ/|Não distraia o motorista.|distraia
+glue stick|a cola bastão|/ˈkɔlɐ basˈtɐ̃w̃/|Cole a figura com a cola bastão.|cola bastão
+coloring book|o livro de colorir|/ˈlivɾu dʒi koloˈɾiʁ/|Minha irmã pinta o livro de colorir.|livro de colorir
+picture book|o livro ilustrado|/ˈlivɾu ilusˈtɾadu/|A vovó leu um livro ilustrado para mim.|livro ilustrado
+found|fundar|/fũˈdaʁ/|A escola foi fundada em 1900.|fundada
+comic book|a revista em quadrinhos|/ʁeˈvistɐ ẽj̃ kwaˈdɾiɲus/|Ele lê uma revista em quadrinhos toda noite.|revista em quadrinhos
+insist|insistir|/ĩsisˈtʃiʁ/|Ela insistiu em pagar o almoço.|insistiu
+phone case|a capinha de celular|/kaˈpiɲɐ dʒi seluˈlaʁ/|Comprei uma capinha de celular nova com gatos.|capinha de celular

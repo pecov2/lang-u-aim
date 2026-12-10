@@ -138,7 +138,7 @@ v	correct
 v	create
 v	damage
 v	deal
-v	defend
+n	water slide
 v	delay
 v	depend
 v	destroy
@@ -228,7 +228,7 @@ a	possible
 a	impossible
 a	scared
 a	relaxed
-a	terrible
+n	coral reef
 a	amazing
 a	normal
 a	usual
@@ -300,7 +300,7 @@ a	responsible
 a	royal
 n	flower shop
 a	single
-a	slight
+n	cough drop
 a	social
 a	specific
 a	steady
@@ -517,7 +517,7 @@ n	defeat
 n	definition
 n	degree
 n	delight
-n	demand
+n	extension cord
 n	department
 n	departure
 n	deposit
@@ -618,7 +618,7 @@ n	ground
 n	growth
 n	guarantee
 n	guard
-n	guidance
+n	ceiling fan
 n	guilt
 n	harm
 n	harmony
@@ -898,7 +898,7 @@ n	sculpture
 n	section
 n	sector
 n	security
-n	selection
+n	desk lamp
 n	sense
 n	sensation
 n	sentence
@@ -977,7 +977,7 @@ n	teenager
 n	temper
 n	tendency
 n	tension
-n	term
+n	hand towel
 n	territory
 n	textbook
 n	theme
@@ -1006,7 +1006,7 @@ n	trick
 n	triumph
 n	tune
 n	tutor
-n	twist
+n	bath mat
 n	union
 n	unit
 n	unity
@@ -1093,7 +1093,7 @@ v	clarify
 v	cling
 v	coincide
 v	collaborate
-v	collapse
+n	fire hydrant
 v	combine
 v	command
 v	commit
@@ -1112,7 +1112,7 @@ v	concentrate
 v	conclude
 v	condemn
 v	conduct
-v	confess
+n	boarding pass
 v	confine
 v	confirm
 v	conform
@@ -1144,7 +1144,7 @@ v	cure
 v	dare
 v	deceive
 v	declare
-v	decline
+n	tool belt
 v	dedicate
 v	define
 v	delete
@@ -1189,7 +1189,7 @@ v	eliminate
 v	embarrass
 v	embrace
 v	emerge
-v	emphasize
+n	glue stick
 v	employ
 v	enable
 v	enclose
@@ -1202,7 +1202,7 @@ v	enhance
 v	enlarge
 v	enrich
 v	enroll
-v	ensure
+n	coloring book
 v	entertain
 v	envy
 v	equip
@@ -1215,7 +1215,7 @@ v	exceed
 v	exclude
 v	excuse
 v	execute
-v	exhaust
+n	picture book
 v	exhibit
 v	expel
 v	explode
@@ -1243,7 +1243,7 @@ v	grip
 v	groan
 v	halt
 v	hesitate
-v	identify
+n	comic book
 v	illuminate
 v	illustrate
 v	imitate
@@ -1280,7 +1280,7 @@ v	interfere
 v	interpret
 v	intervene
 v	invest
-v	involve
+n	phone case
 v	irritate
 v	isolate
 v	justify
@@ -1603,7 +1603,7 @@ a	embarrassing
 a	emotional
 a	endless
 a	energetic
-a	enormous
+n	rain cloud
 a	enthusiastic
 a	entire
 a	environmental
@@ -1686,7 +1686,7 @@ n	high heels
 a	impressive
 a	inadequate
 a	incapable
-a	incredible
+n	snowstorm
 a	independent
 a	indifferent
 a	indirect
@@ -1758,7 +1758,7 @@ a	metropolitan
 a	military
 a	minimal
 a	miserable
-a	mobile
+n	heat wave
 a	moderate
 a	modest
 a	moist
@@ -1998,7 +1998,7 @@ a	worldwide
 a	worthwhile
 a	worthy
 a	youthful
-d	absolutely
+n	ice rink
 d	accidentally
 d	alike
 d	apparently
@@ -2025,7 +2025,7 @@ d	extremely
 n	police station
 d	formerly
 n	flower bed
-d	freely
+n	paper plane
 d	fully
 d	generally
 d	genuinely
@@ -2049,7 +2049,7 @@ d	nevertheless
 d	newly
 n	bird feeder
 d	notably
-d	obviously
+n	paper cup
 d	officially
 d	otherwise
 d	partially
@@ -2091,7 +2091,7 @@ d	surprisingly
 d	temporarily
 d	thoroughly
 n	bus driver
-d	truly
+n	paper bag
 d	typically
 d	ultimately
 d	unexpectedly
@@ -2223,7 +2223,7 @@ n	jigsaw
 n	keychain
 n	lens
 n	lever
-n	lifejacket
+n	nail clippers
 n	lighter
 n	mailbag
 n	marker
@@ -2317,7 +2317,7 @@ p	grow up
 p	hang up
 p	hold on
 p	keep up
-p	log in
+n	sandbox
 p	sign up
 p	throw away
 p	try on
@@ -2329,7 +2329,7 @@ v	quit
 p	cheer up
 p	look forward to
 p	put away
-p	run away
+n	jungle gym
 p	take part
 p	turn down
 p	turn up
@@ -2353,7 +2353,7 @@ p	get off
 p	fall asleep
 p	give away
 p	go ahead
-p	look out
+n	shower cap
 p	move on
 p	pay back
 p	run into
@@ -2365,7 +2365,7 @@ p	take after
 p	dress up
 n	dish soap
 p	turn around
-p	blow out
+n	tide pool
 p	bring up
 p	call back
 p	catch up
@@ -2437,7 +2437,7 @@ n	handful
 n	platter
 n	can
 n	packet
-n	sack
+n	birthday card
 n	dusk
 n	midnight
 n	daylight
@@ -2488,7 +2488,7 @@ n	runway
 n	takeoff
 n	landing
 n	weekday
-n	era
+n	bus ticket
 n	north
 n	south
 n	east

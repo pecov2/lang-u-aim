@@ -3598,3 +3598,103 @@ kindness|die Freundlichkeit|/ˈfʁɔɪ̯ntlɪçkaɪ̯t/|Danke für Ihre Freundli
 login|der Login|/ˈlɔɡɪn/|Gib deinen Login und dein Passwort ein.|Login
 runway|die Startbahn|/ˈʃtaʁtˌbaːn/|Das Flugzeug steht auf der Startbahn.|Startbahn
 riddle|das Rätselspiel (Scherzfrage)|/ˈʃɛʁt͡sˌfʁaːɡə/|Kannst du diese Scherzfrage lösen?|Scherzfrage
+afford|sich leisten|/zɪç ˈlaɪ̯stn̩/|Wir können uns kein neues Auto leisten.|leisten
+cancel|absagen|/ˈapˌzaːɡn̩/|Das Spiel wurde wegen Regen abgesagt.|abgesagt
+water slide|die Wasserrutsche|/ˈvasɐˌʁʊt͡ʃə/|Die Kinder lieben die Wasserrutsche.|Wasserrutsche
+exist|existieren|/ɛksɪsˈtiːʁən/|Gibt es Gespenster wirklich? Existieren sie?|Existieren
+lead|anführen|/ˈanˌfyːʁən/|Die Führerin hat uns durch den Wald angeführt.|angeführt
+pretend|so tun, als ob|/zoː tuːn als ɔp/|Die Katze tat so, als ob sie schliefe.|tat so, als ob
+record|aufnehmen|/ˈaʊ̯fˌneːmən/|Sie hat ein Lied mit dem Handy aufgenommen.|aufgenommen
+reward|belohnen|/bəˈloːnən/|Mama hat uns mit Eis belohnt.|belohnt
+suffer|leiden|/ˈlaɪ̯dn̩/|Die Pflanzen haben im trockenen Sommer gelitten.|gelitten
+amaze|verblüffen|/fɛɐ̯ˈblʏfn̩/|Der Zaubertrick hat alle verblüfft.|verblüfft
+concentrate|sich konzentrieren|/zɪç kɔnt͡sɛnˈtʁiːʁən/|Bei diesem Lärm kann ich mich nicht konzentrieren.|konzentrieren
+pause|pausieren|/paʊ̯ˈziːʁən/|Pausiere bitte das Video.|Pausiere
+turn on|einschalten|/ˈaɪ̯nˌʃaltn̩/|Schalte bitte das Licht ein.|Schalte
+check in|einchecken|/ˈaɪ̯nˌt͡ʃɛkn̩/|Wir haben um drei im Hotel eingecheckt.|eingecheckt
+sandbox|der Sandkasten|/ˈzantˌkastn̩/|Die Kinder spielen im Sandkasten.|Sandkasten
+jungle gym|das Klettergerüst|/ˈklɛtɐɡəˌʁʏst/|Er ist ganz oben auf das Klettergerüst geklettert.|Klettergerüst
+set off|aufbrechen|/ˈaʊ̯fˌbʁɛçn̩/|Wir sind früh am Morgen aufgebrochen.|aufgebrochen
+shower cap|die Duschhaube|/ˈdʊʃˌhaʊ̯bə/|Sie trägt beim Duschen eine Duschhaube.|Duschhaube
+tide pool|der Gezeitentümpel|/ɡəˈt͡saɪ̯tn̩ˌtʏmpl̩/|Wir haben im Gezeitentümpel einen Krebs gefunden.|Gezeitentümpel
+show off|angeben|/ˈanˌɡeːbn̩/|Er gibt gern mit seinem neuen Fahrrad an.|gibt
+coral reef|das Korallenriff|/koˈʁalənˌʁɪf/|Bunte Fische leben im Korallenriff.|Korallenriff
+silver|silbern|/ˈzɪlbɐn/|Sie hat ein silbernes Fahrrad.|silbernes
+deaf|taub (schwerhörig)|/ˈʃveːɐ̯ˌhøːʁɪç/|Mein Opa ist ein bisschen schwerhörig.|schwerhörig
+fun|der Spaß|/ʃpaːs/|Wir hatten viel Spaß am Strand.|Spaß
+female|weiblich|/ˈvaɪ̯plɪç/|Der weibliche Vogel brütet die Eier aus.|weibliche
+positive|positiv|/ˈpoːzitiːf/|Bleib positiv!|positiv
+cough drop|das Hustenbonbon|/ˈhuːstn̩bɔŋˌbɔŋ/|Ich habe ein Hustenbonbon gegen die Halsschmerzen genommen.|Hustenbonbon
+typical|typisch|/ˈtyːpɪʃ/|Das ist ein typisches japanisches Frühstück.|typisches
+amused|belustigt|/bəˈlʊstɪçt/|Das Publikum sah belustigt aus.|belustigt
+chemical|chemisch|/ˈçeːmɪʃ/|Sie haben ein chemisches Experiment gemacht.|chemisches
+rain cloud|die Regenwolke|/ˈʁeːɡn̩ˌvɔlkə/|Dunkle Regenwolken ziehen auf.|Regenwolken
+furious|rasend|/ˈʁaːzn̩t/|Papa war rasend wegen des kaputten Fensters.|rasend
+snowstorm|der Schneesturm|/ˈʃneːˌʃtʊʁm/|Der Schneesturm hat die Straßen gesperrt.|Schneesturm
+heat wave|die Hitzewelle|/ˈhɪt͡səˌvɛlə/|Diese Woche gibt es eine Hitzewelle.|Hitzewelle
+overweight|übergewichtig|/ˈyːbɐɡəˌvɪçtɪç/|Der Tierarzt sagte, unsere Katze sei übergewichtig.|übergewichtig
+realistic|realistisch|/ʁeaˈlɪstɪʃ/|Diese Zeichnung eines Apfels ist sehr realistisch.|realistisch
+skilled|gelernt|/ɡəˈlɛʁnt/|Er ist ein gelernter Tischler.|gelernter
+thoughtful|aufmerksam|/ˈaʊ̯fmɛʁkzaːm/|Es war aufmerksam von dir, Blumen mitzubringen.|aufmerksam
+unpleasant|unangenehm|/ˈʊnʔanɡəˌneːm/|Der Müll riecht unangenehm.|unangenehm
+ice rink|die Eisbahn|/ˈaɪ̯sˌbaːn/|Wir sind auf der Eisbahn Schlittschuh gelaufen.|Eisbahn
+paper plane|der Papierflieger|/paˈpiːɐ̯ˌfliːɡɐ/|Er warf einen Papierflieger durchs Zimmer.|Papierflieger
+paper cup|der Pappbecher|/ˈpapˌbɛçɐ/|Sie hat Wasser aus einem Pappbecher getrunken.|Pappbecher
+paper bag|die Papiertüte|/paˈpiːɐ̯ˌtyːtə/|Das Brot ist in einer Papiertüte.|Papiertüte
+suburb|der Vorort|/ˈfoːɐ̯ˌʔɔʁt/|Wir wohnen in einem ruhigen Vorort.|Vorort
+absence|die Abwesenheit|/ˈapveːzn̩haɪ̯t/|Die Lehrerin bemerkte seine Abwesenheit.|Abwesenheit
+appetite|der Appetit|/apeˈtiːt/|Der Junge hat großen Appetit.|Appetit
+benefit|der Nutzen|/ˈnʊt͡sn̩/|Sport hat viel Nutzen.|Nutzen
+concept|der Begriff (Konzept)|/kɔnˈt͡sɛpt/|Schwerkraft ist ein schwieriges Konzept.|Konzept
+crisis|die Krise|/ˈkʁiːzə/|Die Stadt stand vor einer Wasserkrise.|Wasserkrise
+extension cord|das Verlängerungskabel|/fɛɐ̯ˈlɛŋəʁʊŋsˌkaːbl̩/|Nimm ein Verlängerungskabel für die Lampe.|Verlängerungskabel
+edition|die Auflage|/ˈaʊ̯fˌlaːɡə/|Das ist die erste Auflage des Buches.|Auflage
+expectation|die Erwartung|/ɛɐ̯ˈvaʁtʊŋ/|Der Film war besser als meine Erwartungen.|Erwartungen
+fiction|die Fiktion (Sci-Fi)|/fɪkˈt͡si̯oːn/|Ich lese gern Science-Fiction, also Fiktion.|Fiktion
+fund|der Fonds|/fɔ̃ː/|Die Schule hat einen Fonds für eine neue Bibliothek gegründet.|Fonds
+ceiling fan|der Deckenventilator|/ˈdɛkn̩vɛntiˌlaːtoːɐ̯/|Der Deckenventilator hält das Zimmer kühl.|Deckenventilator
+identity|die Identität|/idɛntiˈtɛːt/|Der Held versteckte seine Identität hinter einer Maske.|Identität
+insurance|die Versicherung|/fɛɐ̯ˈzɪçəʁʊŋ/|Wir haben eine Versicherung für unser Haus.|Versicherung
+laughter|das Gelächter|/ɡəˈlɛçtɐ/|Der Raum war voller Gelächter.|Gelächter
+loan|der Kredit|/kʁeˈdiːt/|Sie haben einen Kredit für ein Haus aufgenommen.|Kredit
+mercy|die Gnade|/ˈɡnaːdə/|Der König zeigte dem Dieb Gnade.|Gnade
+network|das Netzwerk|/ˈnɛt͡sˌvɛʁk/|Die Computer sind mit einem Netzwerk verbunden.|Netzwerk
+outline|der Umriss|/ˈʊmˌʁɪs/|Zeichne den Umriss deiner Hand.|Umriss
+physics|die Physik|/fyˈziːk/|In Physik lernen wir etwas über Licht.|Physik
+pottery|die Töpferei|/tœpfəˈʁaɪ̯/|Sie macht Töpferei als Hobby.|Töpferei
+progress|der Fortschritt|/ˈfɔʁtˌʃʁɪt/|Du machst gute Fortschritte am Klavier.|Fortschritte
+reality|die Wirklichkeit|/ˈvɪʁklɪçkaɪ̯t/|Ihr Traum wurde Wirklichkeit.|Wirklichkeit
+rival|der Rivale|/ʁiˈvaːlə/|Die beiden Teams sind alte Rivalen.|Rivalen
+desk lamp|die Schreibtischlampe|/ˈʃʁaɪ̯ptɪʃˌlampə/|Mach zum Lesen die Schreibtischlampe an.|Schreibtischlampe
+slogan|der Slogan|/ˈsloːɡn̩/|Auf dem Plakat steht ein kurzer Slogan.|Slogan
+stroke|der Schwimmstil|/ˈʃvɪmˌʃtiːl/|Brustschwimmen ist mein liebster Schwimmstil.|Schwimmstil
+hand towel|das Gästehandtuch|/ˈɡɛstəˌhantuːx/|Trockne dir die Hände mit dem Gästehandtuch ab.|Gästehandtuch
+bath mat|der Badvorleger|/ˈbaːtfoːɐ̯ˌleːɡɐ/|Stell dich nach dem Baden auf den Badvorleger.|Badvorleger
+biologist|der Biologe|/bioˈloːɡə/|Der Biologe erforscht Frösche.|Biologe
+monk|der Mönch|/mœnç/|Der Mönch lebt in einem Tempel auf dem Berg.|Mönch
+therapist|der Therapeut|/teʁaˈpɔɪ̯t/|Der Therapeut hat ihm geholfen, wieder zu gehen.|Therapeut
+booth|der Stand|/ʃtant/|Wir haben an einem Stand Limonade gekauft.|Stand
+clothesline|die Wäscheleine|/ˈvɛʃəˌlaɪ̯nə/|Die Hemden trocknen auf der Wäscheleine.|Wäscheleine
+fleet|die Flotte|/ˈflɔtə/|Eine Flotte von Booten fuhr in den Hafen.|Flotte
+nail clippers|der Nagelknipser|/ˈnaːɡl̩ˌknɪpsɐ/|Schneide deine Nägel mit dem Nagelknipser.|Nagelknipser
+porcelain|das Porzellan|/pɔʁt͡sɛˈlaːn/|Diese Teekanne ist aus Porzellan.|Porzellan
+spotlight|das Rampenlicht|/ˈʁampn̩ˌlɪçt/|Die Sängerin stand im Rampenlicht.|Rampenlicht
+ointment|die Salbe|/ˈzalbə/|Tu etwas Salbe auf den Schnitt.|Salbe
+birthday card|die Geburtstagskarte|/ɡəˈbuːɐ̯tstaːksˌkaʁtə/|Ich habe meinem Freund eine Geburtstagskarte geschrieben.|Geburtstagskarte
+bus ticket|die Busfahrkarte|/ˈbʊsˌfaːɐ̯kaʁtə/|Zeig dem Fahrer deine Busfahrkarte.|Busfahrkarte
+acquire|erwerben|/ɛɐ̯ˈvɛʁbn̩/|Er hat eine neue Fähigkeit erworben.|erworben
+approve|genehmigen|/ɡəˈneːmɪɡn̩/|Die Lehrerin hat unseren Plan genehmigt.|genehmigt
+boast|prahlen|/ˈpʁaːlən/|Er prahlt immer mit seinen Noten.|prahlt
+fire hydrant|der Hydrant|/hyˈdʁant/|Ein Hund schnüffelt am Hydranten.|Hydranten
+boarding pass|die Bordkarte|/ˈbɔʁtˌkaʁtə/|Halten Sie Ihre Bordkarte bereit.|Bordkarte
+convey|vermitteln|/fɛɐ̯ˈmɪtl̩n/|Musik kann Gefühle vermitteln.|vermitteln
+tool belt|der Werkzeuggürtel|/ˈvɛʁkt͡sɔɪ̯kˌɡʏʁtl̩/|Der Handwerker trägt einen Werkzeuggürtel.|Werkzeuggürtel
+devote|widmen|/ˈvɪtmən/|Sie hat ihr Leben den Tieren gewidmet.|gewidmet
+distract|ablenken|/ˈapˌlɛŋkn̩/|Lenk den Fahrer nicht ab.|Lenk
+glue stick|der Klebestift|/ˈkleːbəˌʃtɪft/|Kleb das Bild mit dem Klebestift auf.|Klebestift
+coloring book|das Malbuch|/ˈmaːlˌbuːx/|Meine Schwester malt in ihrem Malbuch.|Malbuch
+picture book|das Bilderbuch|/ˈbɪldɐˌbuːx/|Oma hat mir ein Bilderbuch vorgelesen.|Bilderbuch
+found|gründen|/ˈɡʁʏndn̩/|Die Schule wurde 1900 gegründet.|gegründet
+comic book|das Comicheft|/ˈkɔmɪkˌhɛft/|Er liest jeden Abend ein Comicheft.|Comicheft
+insist|darauf bestehen|/ˈdaːʁaʊ̯f bəˈʃteːən/|Sie bestand darauf, das Mittagessen zu bezahlen.|bestand darauf
+phone case|die Handyhülle|/ˈhɛndiˌhʏlə/|Ich habe eine neue Handyhülle mit Katzen gekauft.|Handyhülle

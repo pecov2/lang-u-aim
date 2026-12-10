@@ -3598,3 +3598,103 @@ kindness|好意|hǎoyì|谢谢你的好意。|好意
 login|登录名|dēnglùmíng|输入你的登录名和密码。|登录名
 runway|飞机跑道|fēijī pǎodào|飞机在飞机跑道上。|飞机跑道
 riddle|谜语|míyǔ|你能猜出这个谜语吗？|谜语
+afford|买得起|mǎi de qǐ|我们买不起新车。|买不起
+cancel|取消|qǔxiāo|比赛因为下雨取消了。|取消
+water slide|水滑梯|shuǐ huátī|孩子们最喜欢水滑梯。|水滑梯
+exist|存在|cúnzài|鬼真的存在吗？|存在
+lead|率领|shuàilǐng|导游率领我们穿过森林。|率领
+pretend|假装|jiǎzhuāng|猫假装睡着了。|假装
+record|录音|lùyīn|她用手机录了一首歌。|录
+reward|奖励|jiǎnglì|妈妈奖励我们吃冰淇淋。|奖励
+suffer|受苦|shòukǔ|干燥的夏天里植物受了苦。|受了苦
+amaze|使惊叹|jīngtàn|那个魔术让大家惊叹不已。|惊叹
+concentrate|集中注意力|jízhōng zhùyìlì|这么吵，我无法集中注意力。|集中注意力
+pause|暂停|zàntíng|请暂停视频。|暂停
+turn on|开灯|kāi dēng|请开灯。|开灯
+check in|入住登记|rùzhù dēngjì|我们三点在酒店办了入住登记。|入住登记
+sandbox|沙坑|shākēng|孩子们在沙坑里玩。|沙坑
+jungle gym|攀爬架|pānpájià|他爬到了攀爬架的顶上。|攀爬架
+set off|动身|dòngshēn|我们一大早就动身了。|动身
+shower cap|浴帽|yùmào|她洗澡时戴浴帽。|浴帽
+tide pool|潮池|cháochí|我们在潮池里发现了一只螃蟹。|潮池
+show off|炫耀|xuànyào|他喜欢炫耀他的新自行车。|炫耀
+coral reef|珊瑚礁|shānhújiāo|色彩缤纷的鱼生活在珊瑚礁里。|珊瑚礁
+silver|银色的|yínsè de|她有一辆银色的自行车。|银色
+deaf|耳背的|ěrbèi de|爷爷有点耳背。|耳背
+fun|欢乐|huānlè|我们在海边度过了欢乐的时光。|欢乐
+female|雌性的|cíxìng de|雌鸟正在孵蛋。|雌
+positive|积极的|jījí de|保持积极吧！|积极
+cough drop|润喉糖|rùnhóutáng|我嗓子疼，吃了颗润喉糖。|润喉糖
+typical|典型的|diǎnxíng de|这是典型的日式早餐。|典型
+amused|被逗乐的|bèi dòulè de|观众们好像被逗乐了。|逗乐
+chemical|化学的|huàxué de|他们做了一个化学实验。|化学
+rain cloud|雨云|yǔyún|乌黑的雨云正在靠近。|雨云
+furious|暴怒的|bàonù de|窗户破了，爸爸暴怒了。|暴怒
+snowstorm|暴风雪|bàofēngxuě|暴风雪导致道路封闭。|暴风雪
+heat wave|热浪|rèlàng|这周有热浪。|热浪
+overweight|超重的|chāozhòng de|兽医说我们的猫超重了。|超重
+realistic|逼真的|bīzhēn de|这幅苹果画非常逼真。|逼真
+skilled|熟练的|shúliàn de|他是一位熟练的木匠。|熟练
+thoughtful|体贴的|tǐtiē de|你带花来，真体贴。|体贴
+unpleasant|难闻的|nánwén de|垃圾发出难闻的气味。|难闻
+ice rink|溜冰场|liūbīngchǎng|我们去溜冰场滑冰了。|溜冰场
+paper plane|纸飞机|zhǐ fēijī|他把纸飞机扔到了房间另一头。|纸飞机
+paper cup|纸杯|zhǐbēi|她用纸杯喝了水。|纸杯
+paper bag|纸袋|zhǐdài|面包在纸袋里。|纸袋
+suburb|郊区|jiāoqū|我们住在一个安静的郊区。|郊区
+absence|缺席|quēxí|老师注意到了他的缺席。|缺席
+appetite|胃口|wèikǒu|那个男孩胃口很好。|胃口
+benefit|好处|hǎochu|运动有很多好处。|好处
+concept|概念|gàiniàn|重力是一个很难的概念。|概念
+crisis|危机|wēijī|小镇面临缺水危机。|危机
+extension cord|延长线|yánchángxiàn|台灯要用延长线。|延长线
+edition|版(书)|bǎn|这是那本书的第一版。|第一版
+expectation|期望|qīwàng|电影超出了我的期望。|期望
+fiction|科幻小说|kēhuàn xiǎoshuō|我喜欢读科幻小说。|科幻小说
+fund|基金|jījīn|学校为新图书馆设立了基金。|基金
+ceiling fan|吊扇|diàoshàn|吊扇让房间保持凉爽。|吊扇
+identity|身份|shēnfèn|英雄用面具隐藏了自己的身份。|身份
+insurance|保险|bǎoxiǎn|我们给房子上了保险。|保险
+laughter|笑声|xiàoshēng|房间里充满了笑声。|笑声
+loan|贷款|dàikuǎn|他们贷款买了房子。|贷款
+mercy|仁慈|réncí|国王对小偷表现出仁慈。|仁慈
+network|网络|wǎngluò|电脑都连在网络上。|网络
+outline|轮廓|lúnkuò|画出你手的轮廓。|轮廓
+physics|物理|wùlǐ|我们在物理课上学习光。|物理
+pottery|陶艺|táoyì|她把陶艺当作爱好。|陶艺
+progress|进展|jìnzhǎn|你的钢琴进展很顺利。|进展
+reality|现实|xiànshí|她的梦想成了现实。|现实
+rival|对手|duìshǒu|这两支队是老对手。|对手
+desk lamp|书桌台灯|shūzhuō táidēng|看书时打开书桌台灯。|书桌台灯
+slogan|标语|biāoyǔ|海报上有一句简短的标语。|标语
+stroke|泳姿|yǒngzī|蛙泳是我最喜欢的泳姿。|泳姿
+hand towel|擦手巾|cāshǒujīn|用擦手巾擦手。|擦手巾
+bath mat|浴室地垫|yùshì dìdiàn|洗完澡站在浴室地垫上。|浴室地垫
+biologist|生物学家|shēngwù xuéjiā|生物学家正在研究青蛙。|生物学家
+monk|僧人|sēngrén|那位僧人住在山上的寺庙里。|僧人
+therapist|治疗师|zhìliáoshī|治疗师帮助他重新走路。|治疗师
+booth|摊位|tānwèi|我们在摊位上买了柠檬水。|摊位
+clothesline|晾衣绳|liàngyīshéng|衬衫在晾衣绳上晾着。|晾衣绳
+fleet|船队|chuánduì|一支船队驶进了港口。|船队
+nail clippers|指甲刀|zhǐjiadāo|用指甲刀剪指甲。|指甲刀
+porcelain|瓷器|cíqì|这个茶壶是瓷的，是瓷器。|瓷器
+spotlight|聚光灯|jùguāngdēng|歌手站在聚光灯下。|聚光灯
+ointment|药膏|yàogāo|在伤口上涂点药膏。|药膏
+birthday card|生日卡|shēngrì kǎ|我给朋友写了一张生日卡。|生日卡
+bus ticket|公交车票|gōngjiāo chēpiào|把公交车票给司机看。|公交车票
+acquire|掌握|zhǎngwò|他掌握了一项新技能。|掌握
+approve|批准|pīzhǔn|老师批准了我们的计划。|批准
+boast|吹嘘|chuīxū|他总是吹嘘自己的成绩。|吹嘘
+fire hydrant|消防栓|xiāofángshuān|一只狗在闻消防栓。|消防栓
+boarding pass|登机牌|dēngjīpái|请准备好登机牌。|登机牌
+convey|传达|chuándá|音乐能传达情感。|传达
+tool belt|工具腰带|gōngjù yāodài|木匠系着工具腰带。|工具腰带
+devote|献身|xiànshēn|她献身于帮助动物。|献身
+distract|分散注意力|fēnsàn zhùyìlì|别分散司机的注意力。|分散
+glue stick|固体胶|gùtǐjiāo|用固体胶把画贴上。|固体胶
+coloring book|涂色书|túsè shū|妹妹在涂色书上涂颜色。|涂色书
+picture book|绘本|huìběn|奶奶给我读了一本绘本。|绘本
+found|创办|chuàngbàn|那所学校创办于1900年。|创办
+comic book|漫画书|mànhuà shū|他每天晚上看漫画书。|漫画书
+insist|坚持|jiānchí|她坚持要付午饭钱。|坚持
+phone case|手机壳|shǒujīké|我买了一个有猫图案的新手机壳。|手机壳
