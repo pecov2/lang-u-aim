@@ -2198,3 +2198,103 @@ sluggish|träge|/ˈtʁɛːɡə/|Morgens fühle ich mich träge.|träge
 clumsily|tollpatschig|/ˈtɔlˌpat͡ʃɪç/|Er hat den Teller tollpatschig fallen lassen.|tollpatschig
 generously|freigebig|/ˈfʁaɪ̯ˌɡeːbɪç/|Sie hat ihre Kekse freigebig geteilt.|freigebig
 anxiously|bang|/baŋ/|Sie warteten bang auf die Nachricht.|bang
+hump|der Höcker|/ˈhœkɐ/|Das Kamel hat einen Höcker auf dem Rücken.|Höcker
+mane|die Mähne|/ˈmɛːnə/|Der Löwe hat eine große Mähne.|Mähne
+tusk|der Stoßzahn|/ˈʃtoːsˌt͡saːn/|Das Walross hat zwei lange Stoßzähne.|Stoßzähne
+hoof|der Huf|/huːf/|Das Pferd hob den Huf.|Huf
+claw|die Schere (Krebs)|/ˈʃeːʁə/|Der Krebs öffnete seine Schere.|Schere
+paw|die Pfote|/ˈp͡foːtə/|Das Kätzchen leckte seine Pfote.|Pfote
+beak|der Schnabel|/ˈʃnaːbl̩/|Der Vogel hat einen Wurm im Schnabel.|Schnabel
+fin|die Rückenflosse|/ˈʁʏkn̩ˌflɔsə/|Die Rückenflosse eines Hais ragt aus dem Wasser.|Rückenflosse
+antler|das Geweih|/ɡəˈvaɪ̯/|Der Hirsch hat ein großes Geweih.|Geweih
+horn|das Horn|/hɔʁn/|Das Nashorn hat ein Horn auf der Nase.|Horn
+whisker|das Schnurrhaar|/ˈʃnʊʁˌhaːɐ̯/|Die Katze hat lange weiße Schnurrhaare.|Schnurrhaare
+tail|der Schwanz|/ʃvant͡s/|Der Hund wedelt mit dem Schwanz.|Schwanz
+trunk|der Rüssel|/ˈʁʏsl̩/|Der Elefant spritzte mit dem Rüssel Wasser.|Rüssel
+fang|der Giftzahn|/ˈɡɪftˌt͡saːn/|Die Schlange zeigte ihre Giftzähne.|Giftzähne
+pouch|der Beutel|/ˈbɔɪ̯tl̩/|Das Junge sitzt im Beutel seiner Mutter.|Beutel
+tentacle|der Fangarm|/ˈfaŋˌʔaʁm/|Ein Krake hat acht Fangarme.|Fangarme
+snout|die Schnauze|/ˈʃnaʊ̯t͡sə/|Das Schwein wühlt mit der Schnauze in der Erde.|Schnauze
+nest|das Nest|/nɛst/|Im Nest liegen drei Eier.|Nest
+web|das Spinnennetz|/ˈʃpɪnənˌnɛt͡s/|Eine Spinne webt ein Spinnennetz.|Spinnennetz
+flock|der Schwarm (Vögel)|/ʃvaʁm/|Ein Vogelschwarm fliegt nach Süden.|Vogelschwarm
+swarm|der Bienenschwarm|/ˈbiːnənˌʃvaʁm/|Ein Bienenschwarm fliegt um den Baum.|Bienenschwarm
+hive|der Bienenstock|/ˈbiːnənˌʃtɔk/|Die Bienen fliegen in den Bienenstock.|Bienenstock
+skunk|das Stinktier|/ˈʃtɪŋkˌtiːɐ̯/|Das Stinktier hob den Schwanz.|Stinktier
+armadillo|das Gürteltier|/ˈɡʏʁtl̩ˌtiːɐ̯/|Das Gürteltier rollte sich zu einer Kugel.|Gürteltier
+platypus|das Schnabeltier|/ˈʃnaːbl̩ˌtiːɐ̯/|Das Schnabeltier hat einen Schnabel wie eine Ente.|Schnabeltier
+bison|der Bison|/ˈbiːzɔn/|Ein Bison steht im Schnee.|Bison
+yak|der Jak|/jak/|Der Jak hat langes Fell.|Jak
+alpaca|das Alpaka|/alˈpaka/|Das Alpaka hat einen flauschigen Hals.|Alpaka
+lynx|der Luchs|/lʊks/|Der Luchs hat Haarbüschel an den Ohren.|Luchs
+leopard|der Leopard|/leoˈpaʁt/|Ein Leopard ruht auf einem Baum.|Leopard
+gazelle|die Gazelle|/ɡaˈt͡sɛlə/|Die Gazelle rennt sehr schnell.|Gazelle
+warthog|das Warzenschwein|/ˈvaʁt͡sn̩ˌʃvaɪ̯n/|Das Warzenschwein hat gebogene Hauer.|Warzenschwein
+baboon|der Pavian|/ˈpaːvi̯aːn/|Ein Pavian sitzt auf einem Felsen.|Pavian
+lemur|der Lemur|/leˈmuːɐ̯/|Der Lemur hat einen gestreiften Schwanz.|Lemur
+orangutan|der Orang-Utan|/ˈoːʁaŋˌʔuːtan/|Ein Orang-Utan schwingt an einem Ast.|Orang-Utan
+chimpanzee|der Schimpanse|/ʃɪmˈpanzə/|Der Schimpanse isst eine Banane.|Schimpanse
+anteater|der Ameisenbär|/ˈaːmaɪ̯zn̩ˌbɛːɐ̯/|Der Ameisenbär hat eine lange Nase.|Ameisenbär
+wombat|der Wombat|/ˈvɔmbat/|Ein Wombat gräbt ein Loch.|Wombat
+opossum|das Opossum|/oˈpɔsʊm/|Das Opossum hängt am Schwanz.|Opossum
+badger|der Dachs|/daks/|Der Dachs hat einen weißen Streifen im Gesicht.|Dachs
+weasel|das Wiesel|/ˈviːzl̩/|Das Wiesel hat einen langen, dünnen Körper.|Wiesel
+ferret|das Frettchen|/ˈfʁɛtçən/|Das Frettchen spielt in einer Röhre.|Frettchen
+vulture|der Geier|/ˈɡaɪ̯ɐ/|Ein Geier sitzt auf einem toten Baum.|Geier
+heron|der Reiher|/ˈʁaɪ̯ɐ/|Ein Reiher steht im Wasser.|Reiher
+kingfisher|der Eisvogel|/ˈaɪ̯sˌfoːɡl̩/|Der Eisvogel hat einen Fisch gefangen.|Eisvogel
+canary|der Kanarienvogel|/kaˈnaːʁi̯ənˌfoːɡl̩/|Der Kanarienvogel singt in seinem Käfig.|Kanarienvogel
+cockatoo|der Kakadu|/ˈkakadu/|Der Kakadu stellte seine Haube auf.|Kakadu
+emu|der Emu|/ˈeːmu/|Der Emu kann nicht fliegen.|Emu
+albatross|der Albatros|/ˈalbatʁɔs/|Ein Albatros gleitet über das Meer.|Albatros
+stingray|der Stachelrochen|/ˈʃtaxl̩ˌʁɔxn̩/|Ein Stachelrochen schwimmt am Meeresboden.|Stachelrochen
+swordfish|der Schwertfisch|/ˈʃveːɐ̯tˌfɪʃ/|Der Schwertfisch hat eine lange, spitze Nase.|Schwertfisch
+piranha|der Piranha|/piˈʁanja/|Der Piranha hat scharfe Zähne.|Piranha
+catfish|der Wels|/vɛls/|Der Wels hat Barteln.|Wels
+salmon|der Lachs|/laks/|Der Lachs springt den Wasserfall hinauf.|Lachs
+tuna|der Thunfisch|/ˈtuːnˌfɪʃ/|Ein großer Thunfisch schwimmt schnell.|Thunfisch
+sardine|die Sardine|/zaʁˈdiːnə/|Die Sardinen schwimmen zusammen.|Sardinen
+mussel|die Miesmuschel|/ˈmiːsˌmʊʃl̩/|Auf dem Felsen sitzen Miesmuscheln.|Miesmuscheln
+scallop|die Jakobsmuschel|/ˈjaːkɔpsˌmʊʃl̩/|Sie hat eine Jakobsmuschel gefunden.|Jakobsmuschel
+barnacle|die Seepocke|/ˈzeːˌpɔkə/|Am Boot kleben Seepocken.|Seepocken
+coral|die Koralle|/koˈʁalə/|Bunte Fische schwimmen um die Koralle.|Koralle
+anemone|die Seeanemone|/ˈzeːʔaˌneːmoːnə/|Ein Clownfisch versteckt sich in der Seeanemone.|Seeanemone
+iguana|der Leguan|/leˈɡuaːn/|Ein Leguan liegt in der Sonne.|Leguan
+gecko|der Gecko|/ˈɡɛko/|Ein Gecko klettert am Fenster hoch.|Gecko
+salamander|der Salamander|/zalaˈmandɐ/|Unter dem nassen Baumstamm sitzt ein Salamander.|Salamander
+cobra|die Kobra|/ˈkoːbʁa/|Die Kobra hob den Kopf.|Kobra
+scorpion|der Skorpion|/skɔʁˈpi̯oːn/|Der Skorpion hat einen Stachel am Schwanz.|Skorpion
+centipede|der Tausendfüßer|/ˈtaʊ̯zn̩tˌfyːsɐ/|Der Tausendfüßer hat viele Beine.|Tausendfüßer
+termite|die Termite|/tɛʁˈmiːtə/|Termiten fressen das Holz.|Termiten
+cricket|die Grille|/ˈɡʁɪlə/|Eine Grille zirpt im Gras.|Grille
+cicada|die Zikade|/t͡siˈkaːdə/|Eine Zikade singt auf dem Baum.|Zikade
+flea|der Floh|/floː/|Der Hund kratzt sich wegen eines Flohs.|Flohs
+wasp|die Wespe|/ˈvɛspə/|Eine Wespe fliegt neben dem Saft.|Wespe
+bumblebee|die Hummel|/ˈhʊml̩/|Eine pelzige Hummel sitzt auf der Blume.|Hummel
+slug|die Nacktschnecke|/ˈnaktˌʃnɛkə/|Eine Nacktschnecke kriecht über das Blatt.|Nacktschnecke
+mantis|die Gottesanbeterin|/ˈɡɔtəsʔanˌbeːtəʁɪn/|Die Gottesanbeterin hob ihre Vorderbeine.|Gottesanbeterin
+sting|stechen|/ˈʃtɛçn̩/|Eine Biene hat mich in den Arm gestochen.|gestochen
+squawk|kreischen|/ˈkʁaɪ̯ʃn̩/|Der Papagei kreischte laut.|kreischte
+coil|sich ringeln|/zɪç ˈʁɪŋl̩n/|Die Schlange ringelte sich um den Ast.|ringelte sich
+migrate|ziehen (Zugvögel)|/ˈt͡siːən/|Die Vögel ziehen im Winter nach Süden.|ziehen
+preen|sich putzen (Gefieder)|/zɪç ˈpʊt͡sn̩/|Der Schwan putzt sein Gefieder.|putzt sein Gefieder
+burrow|einen Gang graben|/ˈaɪ̯nən ɡaŋ ˈɡʁaːbn̩/|Der Maulwurf hat einen Gang unter der Erde gegraben.|Gang
+venomous|giftig (Tier)|/ˈɡɪftɪç/|Manche Schlangen sind giftig.|giftig
+nocturnal|nachtaktiv|/ˈnaxtˌʔaktiːf/|Eulen sind nachtaktiv.|nachtaktiv
+harmless|harmlos|/ˈhaʁmloːs/|Diese Spinne ist harmlos.|harmlos
+endangered|vom Aussterben bedroht|/fɔm ˈaʊ̯sˌʃtɛʁbn̩ bəˈdʁoːt/|Der Panda ist vom Aussterben bedroht.|vom Aussterben bedroht
+extinct|ausgestorben|/ˈaʊ̯sɡəˌʃtɔʁbn̩/|Die Dinosaurier sind ausgestorben.|ausgestorben
+cuddly|knuddelig|/ˈknʊdəlɪç/|Der Welpe ist weich und knuddelig.|knuddelig
+jet ski|der Jetski|/ˈd͡ʒɛtˌʃiː/|Er fährt Jetski.|Jetski
+chariot|der Streitwagen|/ˈʃtʁaɪ̯tˌvaːɡn̩/|Zwei Pferde ziehen einen Streitwagen.|Streitwagen
+glider|das Segelflugzeug|/ˈzeːɡl̩fluːkˌt͡sɔɪ̯k/|Ein Segelflugzeug fliegt ohne Motor.|Segelflugzeug
+speedboat|das Schnellboot|/ˈʃnɛlˌboːt/|Das Schnellboot rast über den See.|Schnellboot
+ringmaster|der Zirkusdirektor|/ˈt͡sɪʁkʊsdiˌʁɛktoːɐ̯/|Der Zirkusdirektor trägt eine rote Jacke.|Zirkusdirektor
+stilts|die Stelzen|/ˈʃtɛlt͡sn̩/|Der Junge läuft auf Stelzen.|Stelzen
+ogre|der Oger|/ˈoːɡɐ/|Der Oger wohnt in einer Höhle.|Oger
+troll|der Troll|/tʁɔl/|Ein Troll versteckt sich unter der Brücke.|Troll
+scepter|das Zepter|/ˈt͡sɛptɐ/|Die Königin hält ein Zepter.|Zepter
+goblet|der Kelch|/kɛlç/|Der König trinkt aus einem goldenen Kelch.|Kelch
+potion|der Zaubertrank|/ˈt͡saʊ̯bɐˌtʁaŋk/|Die Hexe hat einen grünen Zaubertrank gebraut.|Zaubertrank
+costume|das Kostüm|/kɔsˈtyːm/|Sie trägt ein Katzenkostüm.|Katzenkostüm
+haunted house|das Spukhaus|/ˈʃpuːkˌhaʊ̯s/|Im Spukhaus wohnt ein Gespenst.|Spukhaus

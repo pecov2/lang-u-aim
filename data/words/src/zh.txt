@@ -1435,7 +1435,7 @@ grasshopper|蚂蚱|màzha|蚂蚱跳进了草丛里。|蚂蚱
 seahorse|海马|hǎimǎ|海马在慢慢地游。|海马
 starfish|海星|hǎixīng|我在海滩上发现了一只海星。|海星
 pelican|鹈鹕|tíhú|鹈鹕抓住了一条鱼。|鹈鹕
-llama|羊驼|yángtuó|羊驼的毛又长又蓬松。|羊驼
+llama|美洲驼|měizhōutuó|美洲驼的毛又长又蓬松。|美洲驼
 orchard|果园|guǒyuán|我们在果园里摘了苹果。|果园
 greenhouse|温室|wēnshì|西红柿在温室里生长。|温室
 windmill|风车|fēngchē|风车在风中转动。|风车
@@ -2198,3 +2198,103 @@ sluggish|懒洋洋的|lǎnyángyáng de|早上我总是懒洋洋的。|懒洋洋
 clumsily|笨手笨脚地|bènshǒu-bènjiǎo de|他笨手笨脚地把盘子摔了。|笨手笨脚地
 generously|大方地|dàfang de|她大方地分给大家饼干。|大方地
 anxiously|焦急地|jiāojí de|他们焦急地等待消息。|焦急地
+hump|驼峰|tuófēng|骆驼背上有驼峰。|驼峰
+mane|鬃毛|zōngmáo|狮子有一大圈鬃毛。|鬃毛
+tusk|长牙|chángyá|海象有两根长牙。|长牙
+hoof|蹄子|tízi|马抬起了蹄子。|蹄子
+claw|钳子（螃蟹的）|qiánzi|螃蟹张开了钳子。|钳子
+paw|爪子|zhuǎzi|小猫舔了舔爪子。|爪子
+beak|鸟嘴|niǎozuǐ|鸟用鸟嘴叼着一条虫子。|鸟嘴
+fin|鳍|qí|鲨鱼的鳍露出了水面。|鳍
+antler|鹿角|lùjiǎo|鹿有一对大鹿角。|鹿角
+horn|角|jiǎo|犀牛的鼻子上有角。|角
+whisker|胡须（猫的）|húxū|猫有长长的白胡须。|胡须
+tail|尾巴|wěiba|狗在摇尾巴。|尾巴
+trunk|象鼻|xiàngbí|大象用象鼻喷水。|象鼻
+fang|毒牙|dúyá|蛇露出了毒牙。|毒牙
+pouch|育儿袋|yù'érdài|小袋鼠在妈妈的育儿袋里。|育儿袋
+tentacle|触手|chùshǒu|章鱼有八条触手。|触手
+snout|拱嘴|gǒngzuǐ|猪用拱嘴拱土。|拱嘴
+nest|鸟窝|niǎowō|鸟窝里有三个蛋。|鸟窝
+web|蜘蛛网|zhīzhūwǎng|蜘蛛正在结蜘蛛网。|蜘蛛网
+flock|鸟群|niǎoqún|鸟群正往南飞。|鸟群
+swarm|一大群（虫）|yí dà qún|一大群蜜蜂围着树飞。|一大群
+hive|蜂箱|fēngxiāng|蜜蜂正飞进蜂箱。|蜂箱
+skunk|臭鼬|chòuyòu|臭鼬竖起了尾巴。|臭鼬
+armadillo|犰狳|qiúyú|犰狳缩成了一个球。|犰狳
+platypus|鸭嘴兽|yāzuǐshòu|鸭嘴兽有像鸭子一样的嘴。|鸭嘴兽
+bison|野牛|yěniú|一头野牛站在雪中。|野牛
+yak|牦牛|máoniú|牦牛的毛很长。|牦牛
+alpaca|羊驼|yángtuó|羊驼的脖子毛茸茸的。|羊驼
+lynx|猞猁|shēlì|猞猁的耳朵上有簇毛。|猞猁
+leopard|豹子|bàozi|一只豹子在树上休息。|豹子
+gazelle|瞪羚|dènglíng|瞪羚跑得很快。|瞪羚
+warthog|疣猪|yóuzhū|疣猪有弯弯的獠牙。|疣猪
+baboon|狒狒|fèifei|一只狒狒坐在岩石上。|狒狒
+lemur|狐猴|húhóu|狐猴的尾巴是一圈一圈的条纹。|狐猴
+orangutan|猩猩|xīngxing|猩猩抓着树枝荡来荡去。|猩猩
+chimpanzee|黑猩猩|hēixīngxing|黑猩猩正在吃香蕉。|黑猩猩
+anteater|食蚁兽|shíyǐshòu|食蚁兽的鼻子很长。|食蚁兽
+wombat|袋熊|dàixióng|袋熊正在挖洞。|袋熊
+opossum|负鼠|fùshǔ|负鼠用尾巴倒挂着。|负鼠
+badger|獾|huān|獾的脸上有白色条纹。|獾
+weasel|黄鼠狼|huángshǔláng|黄鼠狼的身体又细又长。|黄鼠狼
+ferret|雪貂|xuědiāo|雪貂在管子里玩。|雪貂
+vulture|秃鹫|tūjiù|一只秃鹫停在枯树上。|秃鹫
+heron|苍鹭|cānglù|一只苍鹭站在水里。|苍鹭
+kingfisher|翠鸟|cuìniǎo|翠鸟抓到了一条鱼。|翠鸟
+canary|金丝雀|jīnsīquè|金丝雀在笼子里唱歌。|金丝雀
+cockatoo|凤头鹦鹉|fèngtóu yīngwǔ|凤头鹦鹉竖起了冠羽。|凤头鹦鹉
+emu|鸸鹋|érmiáo|鸸鹋不会飞。|鸸鹋
+albatross|信天翁|xìntiānwēng|信天翁在海面上滑翔。|信天翁
+stingray|魟鱼|hóngyú|魟鱼在海底游。|魟鱼
+swordfish|剑鱼|jiànyú|剑鱼有长长的尖嘴。|剑鱼
+piranha|食人鱼|shírényú|食人鱼有锋利的牙齿。|食人鱼
+catfish|鲶鱼|niányú|鲶鱼有胡须。|鲶鱼
+salmon|三文鱼|sānwényú|三文鱼正在跳上瀑布。|三文鱼
+tuna|金枪鱼|jīnqiāngyú|一条大金枪鱼游得很快。|金枪鱼
+sardine|沙丁鱼|shādīngyú|沙丁鱼们一起游。|沙丁鱼
+mussel|青口贝|qīngkǒubèi|岩石上附着青口贝。|青口贝
+scallop|扇贝|shànbèi|她发现了一个扇贝壳。|扇贝
+barnacle|藤壶|ténghú|小船上粘着藤壶。|藤壶
+coral|珊瑚|shānhú|五颜六色的鱼在珊瑚周围游。|珊瑚
+anemone|海葵|hǎikuí|小丑鱼躲在海葵里。|海葵
+iguana|鬣蜥|lièxī|一只鬣蜥趴在阳光下。|鬣蜥
+gecko|壁虎|bìhǔ|一只壁虎正在爬窗户。|壁虎
+salamander|蝾螈|róngyuán|湿木头下面有一只蝾螈。|蝾螈
+cobra|眼镜蛇|yǎnjìngshé|眼镜蛇抬起了头。|眼镜蛇
+scorpion|蝎子|xiēzi|蝎子的尾巴上有毒针。|蝎子
+centipede|蜈蚣|wúgōng|蜈蚣有很多脚。|蜈蚣
+termite|白蚁|báiyǐ|白蚁正在啃木头。|白蚁
+cricket|蟋蟀|xīshuài|一只蟋蟀在草丛里叫。|蟋蟀
+cicada|知了|zhīliǎo|知了在树上叫。|知了
+flea|跳蚤|tiàozao|狗因为跳蚤在挠痒。|跳蚤
+wasp|黄蜂|huángfēng|一只黄蜂在果汁附近飞。|黄蜂
+bumblebee|熊蜂|xióngfēng|一只毛茸茸的熊蜂停在花上。|熊蜂
+slug|鼻涕虫|bítìchóng|鼻涕虫在叶子上爬。|鼻涕虫
+mantis|螳螂|tángláng|螳螂举起了前腿。|螳螂
+sting|蜇|zhē|一只蜜蜂蜇了我的胳膊。|蜇
+squawk|刺耳地叫|cì'ěr de jiào|鹦鹉刺耳地叫了起来。|刺耳地叫
+coil|盘绕|pánrào|蛇盘绕在树枝上。|盘绕
+migrate|迁徙|qiānxǐ|鸟儿冬天向南迁徙。|迁徙
+preen|梳理羽毛|shūlǐ yǔmáo|天鹅正在梳理羽毛。|梳理羽毛
+burrow|打洞|dǎdòng|鼹鼠在地下打洞。|打洞
+venomous|有毒的|yǒudú de|有些蛇是有毒的。|有毒的
+nocturnal|夜行性的|yèxíngxìng de|猫头鹰是夜行性的。|夜行性的
+harmless|无害的|wúhài de|这只蜘蛛是无害的。|无害的
+endangered|濒危的|bīnwēi de|大熊猫是濒危动物。|濒危
+extinct|灭绝的|mièjué de|恐龙已经灭绝了。|灭绝
+cuddly|让人想抱的|ràng rén xiǎng bào de|小狗软软的，让人想抱。|让人想抱
+jet ski|水上摩托|shuǐshàng mótuō|他正在骑水上摩托。|水上摩托
+chariot|战车|zhànchē|两匹马拉着战车。|战车
+glider|滑翔机|huáxiángjī|滑翔机没有引擎也能飞。|滑翔机
+speedboat|快艇|kuàitǐng|快艇在湖上飞驰。|快艇
+ringmaster|马戏团团长|mǎxìtuán tuánzhǎng|马戏团团长穿着红色的外套。|马戏团团长
+stilts|高跷|gāoqiāo|男孩踩着高跷走路。|高跷
+ogre|食人魔|shírénmó|食人魔住在山洞里。|食人魔
+troll|巨魔|jùmó|一个巨魔躲在桥下。|巨魔
+scepter|权杖|quánzhàng|女王拿着权杖。|权杖
+goblet|高脚杯|gāojiǎobēi|国王用金色的高脚杯喝东西。|高脚杯
+potion|魔药|móyào|女巫做了绿色的魔药。|魔药
+costume|装扮服|zhuāngbànfú|她穿着猫咪装扮服。|装扮服
+haunted house|鬼屋|guǐwū|鬼屋里住着幽灵。|鬼屋

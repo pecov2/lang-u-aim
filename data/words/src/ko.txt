@@ -2198,3 +2198,103 @@ sluggish|나른한|nareunhan|아침에는 몸이 나른해요.|나른해요
 clumsily|서투르게|seotureuge|그는 서투르게 접시를 떨어뜨렸어요.|서투르게
 generously|아낌없이|akkimeopsi|그녀는 쿠키를 아낌없이 나눠 주었어요.|아낌없이
 anxiously|초조하게|chojohage|그들은 초조하게 소식을 기다렸어요.|초조하게
+hump|혹|hok|낙타는 등에 혹이 있어요.|혹이
+mane|갈기|galgi|사자는 큰 갈기가 있어요.|갈기
+tusk|엄니|eomni|바다코끼리는 긴 엄니가 두 개 있어요.|엄니
+hoof|발굽|balgup|말이 발굽을 들어 올렸어요.|발굽
+claw|집게발|jipgebal|게가 집게발을 벌렸어요.|집게발
+paw|(동물의) 발|(dongmurui) bal|새끼 고양이가 앞발을 핥았어요.|앞발
+beak|부리|buri|새가 부리로 지렁이를 물고 있어요.|부리
+fin|지느러미|jineureomi|상어의 지느러미가 물 밖으로 나와 있어요.|지느러미
+antler|사슴뿔|saseumppul|사슴에게 큰 사슴뿔이 있어요.|사슴뿔
+horn|뿔|ppul|코뿔소는 코 위에 뿔이 있어요.|뿔이
+whisker|수염(동물의)|suyeom|고양이는 길고 하얀 수염이 있어요.|수염
+tail|꼬리|kkori|개가 꼬리를 흔들고 있어요.|꼬리
+trunk|(코끼리의) 코|(kokkiriui) ko|코끼리가 코로 물을 뿌렸어요.|코로
+fang|독니|dongni|뱀이 독니를 드러냈어요.|독니
+pouch|육아낭|yuganang|아기 캥거루가 엄마의 육아낭 속에 있어요.|육아낭
+tentacle|다리(문어의)|dari|문어는 다리가 여덟 개예요.|다리가
+snout|주둥이|judung-i|돼지가 주둥이로 흙을 파고 있어요.|주둥이
+nest|둥지|dungji|둥지 안에 알이 세 개 있어요.|둥지
+web|거미줄|geomijul|거미가 거미줄을 치고 있어요.|거미줄
+flock|떼|tte|새 떼가 남쪽으로 날아가요.|떼
+swarm|(벌레의) 큰 무리|(beollerui) keun muri|벌들이 큰 무리를 지어 나무 주위를 날고 있어요.|큰 무리
+hive|벌통|beoltong|꿀벌들이 벌통으로 들어가고 있어요.|벌통
+skunk|스컹크|seukeongkeu|스컹크가 꼬리를 들어 올렸어요.|스컹크
+armadillo|아르마딜로|areumadillo|아르마딜로가 몸을 둥글게 말았어요.|아르마딜로
+platypus|오리너구리|orineoguri|오리너구리는 오리 같은 부리가 있어요.|오리너구리
+bison|들소|deulso|들소가 눈 속에 서 있어요.|들소
+yak|야크|yakeu|야크는 털이 길어요.|야크
+alpaca|알파카|alpaka|알파카의 목은 복슬복슬해요.|알파카
+lynx|스라소니|seurasoni|스라소니는 귀 끝에 털이 있어요.|스라소니
+leopard|표범|pyobeom|표범이 나무 위에서 쉬고 있어요.|표범
+gazelle|가젤|gajel|가젤이 빠르게 달리고 있어요.|가젤
+warthog|혹멧돼지|hongmetdwaeji|혹멧돼지는 휘어진 엄니가 있어요.|혹멧돼지
+baboon|개코원숭이|gaekowonsung-i|개코원숭이가 바위 위에 앉아 있어요.|개코원숭이
+lemur|여우원숭이|yeouwonsung-i|여우원숭이의 꼬리는 줄무늬예요.|여우원숭이
+orangutan|오랑우탄|orang-utan|오랑우탄이 나뭇가지에 매달려 흔들리고 있어요.|오랑우탄
+chimpanzee|침팬지|chimpaenji|침팬지가 바나나를 먹고 있어요.|침팬지
+anteater|개미핥기|gaemihalgi|개미핥기는 코가 길어요.|개미핥기
+wombat|웜뱃|wombaet|웜뱃이 구멍을 파고 있어요.|웜뱃
+opossum|주머니쥐|jumeonijwi|주머니쥐가 꼬리로 매달려 있어요.|주머니쥐
+badger|오소리|osori|오소리의 얼굴에는 하얀 줄이 있어요.|오소리
+weasel|족제비|jokjebi|족제비는 몸이 가늘고 길어요.|족제비
+ferret|페럿|peleot|페럿이 통 속에서 놀고 있어요.|페럿
+vulture|대머리수리|daemeorisuri|대머리수리가 마른 나무에 앉아 있어요.|대머리수리
+heron|왜가리|waegari|왜가리가 물속에 서 있어요.|왜가리
+kingfisher|물총새|mulchongsae|물총새가 물고기를 잡았어요.|물총새
+canary|카나리아|kanaria|카나리아가 새장 안에서 노래하고 있어요.|카나리아
+cockatoo|앵무새(코카투)|aengmusae|코카투 앵무새가 볏을 세웠어요.|앵무새
+emu|에뮤|emyu|에뮤는 날지 못해요.|에뮤
+albatross|알바트로스|albateuroseu|알바트로스가 바다 위를 활공하고 있어요.|알바트로스
+stingray|가오리|gaori|가오리가 바다 밑을 헤엄치고 있어요.|가오리
+swordfish|황새치|hwangsaechi|황새치는 길고 뾰족한 주둥이가 있어요.|황새치
+piranha|피라냐|piranya|피라냐는 날카로운 이빨이 있어요.|피라냐
+catfish|메기|megi|메기는 수염이 있어요.|메기
+salmon|연어|yeoneo|연어가 폭포를 뛰어오르고 있어요.|연어
+tuna|참치|chamchi|큰 참치가 빠르게 헤엄치고 있어요.|참치
+sardine|정어리|jeong-eori|정어리들이 함께 헤엄치고 있어요.|정어리
+mussel|홍합|honghap|바위에 홍합이 붙어 있어요.|홍합
+scallop|가리비|garibi|그녀는 가리비 껍데기를 발견했어요.|가리비
+barnacle|따개비|ttaegaebi|보트에 따개비가 붙어 있어요.|따개비
+coral|산호|sanho|알록달록한 물고기들이 산호 주위를 헤엄쳐요.|산호
+anemone|말미잘|malmijal|흰동가리가 말미잘 속에 숨어 있어요.|말미잘
+iguana|이구아나|iguana|이구아나가 햇볕 아래 엎드려 있어요.|이구아나
+gecko|도마뱀붙이|domabaembuchi|도마뱀붙이가 창문을 기어오르고 있어요.|도마뱀붙이
+salamander|도롱뇽|dorongnyong|젖은 통나무 밑에 도롱뇽이 있어요.|도롱뇽
+cobra|코브라|kobeura|코브라가 머리를 들어 올렸어요.|코브라
+scorpion|전갈|jeongal|전갈의 꼬리에는 독침이 있어요.|전갈
+centipede|지네|jine|지네는 다리가 많아요.|지네
+termite|흰개미|huingaemi|흰개미가 나무를 갉아 먹고 있어요.|흰개미
+cricket|귀뚜라미|gwitturami|풀숲에서 귀뚜라미가 울고 있어요.|귀뚜라미
+cicada|매미|maemi|매미가 나무에서 울고 있어요.|매미
+flea|벼룩|byeoruk|개가 벼룩 때문에 긁고 있어요.|벼룩
+wasp|말벌|malbeol|말벌이 주스 근처를 날고 있어요.|말벌
+bumblebee|호박벌|hobakbeol|복슬복슬한 호박벌이 꽃에 앉아 있어요.|호박벌
+slug|민달팽이|mindalpaeng-i|민달팽이가 잎 위를 기어가고 있어요.|민달팽이
+mantis|사마귀|samagwi|사마귀가 앞다리를 들어 올렸어요.|사마귀
+sting|쏘다|ssoda|벌이 내 팔을 쏘았어요.|쏘았어요
+squawk|깍깍거리다|kkakkkakgeorida|앵무새가 큰 소리로 깍깍거렸어요.|깍깍거렸어요
+coil|똬리를 틀다|ttwarireul teulda|뱀이 나뭇가지에 똬리를 틀었어요.|똬리를 틀었어요
+migrate|이동하다(철새가)|idonghada|새들은 겨울에 남쪽으로 이동해요.|이동해요
+preen|깃털을 다듬다|gitteoreul dadeumda|백조가 깃털을 다듬고 있어요.|깃털을 다듬고
+burrow|굴을 파다|gureul pada|두더지가 땅속에 굴을 팠어요.|굴을 팠어요
+venomous|독이 있는|dogi inneun|독이 있는 뱀도 있어요.|독이 있는
+nocturnal|야행성의|yahaengseong-ui|부엉이는 야행성이에요.|야행성
+harmless|해가 없는|haega eomneun|이 거미는 해가 없어요.|해가 없어요
+endangered|멸종 위기의|myeoljong wigiui|판다는 멸종 위기의 동물이에요.|멸종 위기의
+extinct|멸종한|myeoljonghan|공룡은 멸종했어요.|멸종했어요
+cuddly|껴안고 싶은|kkyeoango sipeun|강아지는 부드러워서 껴안고 싶어요.|껴안고 싶어요
+jet ski|수상 오토바이|susang otobai|그는 수상 오토바이를 타고 있어요.|수상 오토바이
+chariot|전차(고대의)|jeoncha|말 두 마리가 전차를 끌고 있어요.|전차
+glider|글라이더|geullaideo|글라이더가 엔진 없이 날고 있어요.|글라이더
+speedboat|모터보트|moteobouteu|모터보트가 호수를 빠르게 달리고 있어요.|모터보트
+ringmaster|서커스 단장|seokeoseu danjang|서커스 단장은 빨간 윗옷을 입고 있어요.|서커스 단장
+stilts|죽마|jungma|남자아이가 죽마를 타고 걷고 있어요.|죽마
+ogre|도깨비(식인 거인)|dokkaebi|도깨비는 동굴에 살아요.|도깨비
+troll|트롤|teurol|트롤이 다리 밑에 숨어 있어요.|트롤
+scepter|홀(왕의 지팡이)|hol|여왕이 홀을 들고 있어요.|홀을
+goblet|술잔(굽 달린)|sulgan|왕이 금 술잔으로 마시고 있어요.|술잔
+potion|물약|mullyak|마녀가 초록색 물약을 만들었어요.|물약
+costume|코스튬|koseutyum|그녀는 고양이 코스튬을 입고 있어요.|코스튬
+haunted house|유령의 집|yuryeong-ui jip|유령의 집에는 유령이 살아요.|유령의 집

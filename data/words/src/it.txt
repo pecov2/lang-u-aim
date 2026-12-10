@@ -2198,3 +2198,103 @@ sluggish|fiacco|/ˈfjakko/|Al mattino mi sento fiacco.|fiacco
 clumsily|goffamente|/ɡoffaˈmente/|Ha fatto cadere il piatto goffamente.|goffamente
 generously|generosamente|/dʒenerozaˈmente/|Lei ha diviso i biscotti generosamente.|generosamente
 anxiously|con ansia|/kon ˈansja/|Aspettavano la notizia con ansia.|con ansia
+hump|la gobba|/ˈɡobba/|Il cammello ha una gobba sulla schiena.|gobba
+mane|la criniera|/kriˈnjɛːra/|Il leone ha una grande criniera.|criniera
+tusk|la zanna|/ˈtsanna/|Il tricheco ha due zanne lunghe.|zanne
+hoof|lo zoccolo|/ˈtsɔkkolo/|Il cavallo ha sollevato lo zoccolo.|zoccolo
+claw|la chela|/ˈkɛːla/|Il granchio ha aperto la chela.|chela
+paw|la zampa|/ˈtsampa/|Il gattino si è leccato la zampa.|zampa
+beak|il becco|/ˈbekko/|L'uccello tiene un verme nel becco.|becco
+fin|la pinna dorsale|/ˈpinna dorˈsaːle/|La pinna dorsale di uno squalo spunta dall'acqua.|pinna dorsale
+antler|le corna (di cervo)|/ˈkɔrna/|Il cervo ha grandi corna ramificate.|corna
+horn|il corno|/ˈkɔrno/|Il rinoceronte ha un corno sul naso.|corno
+whisker|il baffo (del gatto)|/ˈbaffo/|Il gatto ha lunghi baffi bianchi.|baffi
+tail|la coda|/ˈkoːda/|Il cane scodinzola con la coda.|coda
+trunk|la proboscide|/proˈbɔʃʃide/|L'elefante ha spruzzato acqua con la proboscide.|proboscide
+fang|la zanna velenosa|/ˈtsanna veleˈnoːza/|Il serpente ha mostrato le zanne velenose.|zanne velenose
+pouch|il marsupio|/marˈsuːpjo/|Il piccolo è nel marsupio della mamma.|marsupio
+tentacle|il tentacolo|/tenˈtaːkolo/|Il polpo ha otto tentacoli.|tentacoli
+snout|il grugno|/ˈɡruɲɲo/|Il maiale scava con il grugno.|grugno
+nest|il nido|/ˈniːdo/|Nel nido ci sono tre uova.|nido
+web|la ragnatela|/raɲɲaˈteːla/|Un ragno sta tessendo una ragnatela.|ragnatela
+flock|lo stormo|/ˈstormo/|Uno stormo di uccelli vola verso sud.|stormo
+swarm|lo sciame|/ˈʃaːme/|Uno sciame di api vola intorno all'albero.|sciame
+hive|l'alveare|/alveˈaːre/|Le api entrano nell'alveare.|alveare
+skunk|la moffetta|/mofˈfetta/|La moffetta ha alzato la coda.|moffetta
+armadillo|l'armadillo|/armaˈdillo/|L'armadillo si è chiuso a palla.|armadillo
+platypus|l'ornitorinco|/ornitoˈrinko/|L'ornitorinco ha un becco come un'anatra.|ornitorinco
+bison|il bisonte|/biˈzonte/|Un bisonte sta in piedi nella neve.|bisonte
+yak|lo yak|/jak/|Lo yak ha il pelo lungo.|yak
+alpaca|l'alpaca|/alˈpaːka/|L'alpaca ha il collo soffice.|alpaca
+lynx|la lince|/ˈlintʃe/|La lince ha ciuffi di pelo sulle orecchie.|lince
+leopard|il leopardo|/leoˈpardo/|Un leopardo riposa su un albero.|leopardo
+gazelle|la gazzella|/ɡadˈdzɛlla/|La gazzella corre velocissima.|gazzella
+warthog|il facocero|/fakoˈtʃɛːro/|Il facocero ha zanne ricurve.|facocero
+baboon|il babbuino|/babbuˈiːno/|Un babbuino è seduto su una roccia.|babbuino
+lemur|il lemure|/ˈlɛːmure/|Il lemure ha la coda a strisce.|lemure
+orangutan|l'orango|/oˈraŋɡo/|Un orango si dondola da un ramo.|orango
+chimpanzee|lo scimpanzé|/ʃimpanˈtse/|Lo scimpanzé mangia una banana.|scimpanzé
+anteater|il formichiere|/formiˈkjɛːre/|Il formichiere ha un muso lungo.|formichiere
+wombat|il vombato|/vomˈbaːto/|Un vombato sta scavando una buca.|vombato
+opossum|l'opossum|/oˈpɔssum/|L'opossum è appeso per la coda.|opossum
+badger|il tasso|/ˈtasso/|Il tasso ha una striscia bianca sul muso.|tasso
+weasel|la donnola|/ˈdɔnnola/|La donnola ha il corpo lungo e sottile.|donnola
+ferret|il furetto|/fuˈretto/|Il furetto gioca in un tubo.|furetto
+vulture|l'avvoltoio|/avvolˈtoːjo/|Un avvoltoio è appollaiato su un albero secco.|avvoltoio
+heron|l'airone|/aiˈroːne/|Un airone sta in piedi nell'acqua.|airone
+kingfisher|il martin pescatore|/marˈtin peskaˈtoːre/|Il martin pescatore ha preso un pesce.|martin pescatore
+canary|il canarino|/kanaˈriːno/|Il canarino canta nella gabbia.|canarino
+cockatoo|il cacatua|/kakaˈtuːa/|Il cacatua ha alzato la cresta.|cacatua
+emu|l'emù|/eˈmu/|L'emù non sa volare.|emù
+albatross|l'albatro|/ˈalbatro/|Un albatro plana sopra il mare.|albatro
+stingray|la razza|/ˈrattsa/|Una razza nuota sul fondo del mare.|razza
+swordfish|il pesce spada|/ˈpeʃʃe ˈspaːda/|Il pesce spada ha un muso lungo e appuntito.|pesce spada
+piranha|il piranha|/piˈraɲɲa/|Il piranha ha denti affilati.|piranha
+catfish|il pesce gatto|/ˈpeʃʃe ˈɡatto/|Il pesce gatto ha i baffi.|pesce gatto
+salmon|il salmone|/salˈmoːne/|Il salmone risale la cascata saltando.|salmone
+tuna|il tonno|/ˈtonno/|Un grosso tonno nuota veloce.|tonno
+sardine|la sardina|/sarˈdiːna/|Le sardine nuotano insieme.|sardine
+mussel|la cozza|/ˈkɔttsa/|Sulla roccia ci sono delle cozze.|cozze
+scallop|la capasanta|/kapaˈsanta/|Lei ha trovato una conchiglia di capasanta.|capasanta
+barnacle|il balano|/ˈbaːlano/|Sulla barca sono attaccati dei balani.|balani
+coral|il corallo|/koˈrallo/|Pesci colorati nuotano intorno al corallo.|corallo
+anemone|l'anemone di mare|/aˈnɛːmone di ˈmaːre/|Un pesce pagliaccio si nasconde nell'anemone di mare.|anemone di mare
+iguana|l'iguana|/iˈɡwaːna/|Un'iguana prende il sole.|iguana
+gecko|il geco|/ˈdʒɛːko/|Un geco si arrampica sulla finestra.|geco
+salamander|la salamandra|/salaˈmandra/|Sotto il tronco bagnato c'è una salamandra.|salamandra
+cobra|il cobra|/ˈkɔːbra/|Il cobra ha sollevato la testa.|cobra
+scorpion|lo scorpione|/skorˈpjoːne/|Lo scorpione ha un pungiglione sulla coda.|scorpione
+centipede|il millepiedi|/milleˈpjɛːdi/|Il millepiedi ha tantissime zampe.|millepiedi
+termite|la termite|/terˈmiːte/|Le termiti mangiano il legno.|termiti
+cricket|il grillo|/ˈɡrillo/|Un grillo canta nell'erba.|grillo
+cicada|la cicala|/tʃiˈkaːla/|Una cicala canta sull'albero.|cicala
+flea|la pulce|/ˈpultʃe/|Il cane si gratta per una pulce.|pulce
+wasp|la vespa|/ˈvɛspa/|Una vespa vola vicino al succo.|vespa
+bumblebee|il bombo|/ˈbombo/|Un bombo peloso è sul fiore.|bombo
+slug|la lumaca senza guscio|/luˈmaːka ˈsɛntsa ˈɡuʃʃo/|Una lumaca senza guscio striscia sulla foglia.|lumaca senza guscio
+mantis|la mantide religiosa|/ˈmantide reliˈdʒoːza/|La mantide religiosa ha alzato le zampe anteriori.|mantide religiosa
+sting|pungere|/ˈpundʒere/|Un'ape mi ha punto il braccio.|punto
+squawk|strillare|/strilˈlaːre/|Il pappagallo ha strillato forte.|strillato
+coil|attorcigliarsi|/attortʃiʎˈʎarsi/|Il serpente si è attorcigliato al ramo.|attorcigliato
+migrate|migrare|/miˈɡraːre/|Gli uccelli migrano a sud in inverno.|migrano
+preen|lisciarsi le piume|/liʃˈʃarsi le ˈpjuːme/|Il cigno si liscia le piume.|liscia le piume
+burrow|scavare una tana|/skaˈvaːre ˈuna ˈtaːna/|La talpa ha scavato una tana sottoterra.|tana
+venomous|velenoso|/veleˈnoːzo/|Alcuni serpenti sono velenosi.|velenosi
+nocturnal|notturno|/notˈturno/|I gufi sono notturni.|notturni
+harmless|innocuo|/inˈnɔːkuo/|Questo ragno è innocuo.|innocuo
+endangered|in via di estinzione|/in ˈviːa di estinˈtsjoːne/|Il panda è un animale in via di estinzione.|in via di estinzione
+extinct|estinto|/esˈtinto/|I dinosauri sono estinti.|estinti
+cuddly|coccoloso|/kokkoˈloːzo/|Il cucciolo è morbido e coccoloso.|coccoloso
+jet ski|la moto d'acqua|/ˈmɔːto ˈdakkwa/|Lui va sulla moto d'acqua.|moto d'acqua
+chariot|la biga|/ˈbiːɡa/|Due cavalli tirano una biga.|biga
+glider|l'aliante|/aˈljante/|Un aliante vola senza motore.|aliante
+speedboat|il motoscafo|/motoˈskaːfo/|Il motoscafo sfreccia sul lago.|motoscafo
+ringmaster|il direttore del circo|/diretˈtoːre del ˈtʃirko/|Il direttore del circo indossa una giacca rossa.|direttore del circo
+stilts|i trampoli|/ˈtrampoli/|Il bambino cammina sui trampoli.|trampoli
+ogre|l'orco|/ˈɔrko/|L'orco vive in una grotta.|orco
+troll|il troll|/trɔll/|Un troll si nasconde sotto il ponte.|troll
+scepter|lo scettro|/ˈʃɛttro/|La regina tiene uno scettro.|scettro
+goblet|il calice|/ˈkaːlitʃe/|Il re beve da un calice d'oro.|calice
+potion|la pozione|/potˈtsjoːne/|La strega ha preparato una pozione verde.|pozione
+costume|il costume|/kosˈtuːme/|Lei indossa un costume da gatto.|costume
+haunted house|la casa stregata|/ˈkaːza streˈɡaːta/|Nella casa stregata vive un fantasma.|casa stregata

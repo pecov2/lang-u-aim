@@ -2198,3 +2198,103 @@ sluggish|mou (sans énergie)|/mu/|Le matin, je me sens tout mou.|mou
 clumsily|maladroitement|/ma.la.dʁwat.mɑ̃/|Il a fait tomber l'assiette maladroitement.|maladroitement
 generously|généreusement|/ʒe.ne.ʁøz.mɑ̃/|Elle a partagé ses biscuits généreusement.|généreusement
 anxiously|anxieusement|/ɑ̃k.sjøz.mɑ̃/|Ils ont attendu les nouvelles anxieusement.|anxieusement
+hump|la bosse|/bɔs/|Le chameau a une bosse sur le dos.|bosse
+mane|la crinière|/kʁi.njɛʁ/|Le lion a une grande crinière.|crinière
+tusk|la défense|/de.fɑ̃s/|Le morse a deux longues défenses.|défenses
+hoof|le sabot|/sa.bo/|Le cheval a levé son sabot.|sabot
+claw|la pince (de crabe)|/pɛ̃s/|Le crabe a ouvert sa pince.|pince
+paw|la patte|/pat/|Le chaton s'est léché la patte.|patte
+beak|le bec|/bɛk/|L'oiseau tient un ver dans son bec.|bec
+fin|l'aileron|/ɛl.ʁɔ̃/|L'aileron d'un requin sort de l'eau.|aileron
+antler|les bois (de cerf)|/bwa/|Le cerf a de grands bois.|bois
+horn|la corne|/kɔʁn/|Le rhinocéros a une corne sur le nez.|corne
+whisker|la moustache (de chat)|/mus.taʃ/|Le chat a de longues moustaches blanches.|moustaches
+tail|la queue|/kø/|Le chien remue la queue.|queue
+trunk|la trompe|/tʁɔ̃p/|L'éléphant a arrosé avec sa trompe.|trompe
+fang|le crochet (de serpent)|/kʁɔ.ʃɛ/|Le serpent a montré ses crochets.|crochets
+pouch|la poche ventrale|/pɔʃ vɑ̃.tʁal/|Le petit est dans la poche ventrale de sa mère.|poche ventrale
+tentacle|le tentacule|/tɑ̃.ta.kyl/|La pieuvre a huit tentacules.|tentacules
+snout|le groin|/ɡʁwɛ̃/|Le cochon fouille la terre avec son groin.|groin
+nest|le nid|/ni/|Il y a trois œufs dans le nid.|nid
+web|la toile d'araignée|/twal da.ʁɛ.ɲe/|Une araignée tisse sa toile d'araignée.|toile d'araignée
+flock|la volée (d'oiseaux)|/vɔ.le/|Une volée d'oiseaux part vers le sud.|volée
+swarm|l'essaim|/e.sɛ̃/|Un essaim d'abeilles vole autour de l'arbre.|essaim
+hive|la ruche|/ʁyʃ/|Les abeilles rentrent dans la ruche.|ruche
+skunk|la mouffette|/mu.fɛt/|La mouffette a levé la queue.|mouffette
+armadillo|le tatou|/ta.tu/|Le tatou s'est roulé en boule.|tatou
+platypus|l'ornithorynque|/ɔʁ.ni.tɔ.ʁɛ̃k/|L'ornithorynque a un bec comme un canard.|ornithorynque
+bison|le bison|/bi.zɔ̃/|Un bison se tient dans la neige.|bison
+yak|le yack|/jak/|Le yack a de longs poils.|yack
+alpaca|l'alpaga|/al.pa.ɡa/|L'alpaga a le cou tout duveteux.|alpaga
+lynx|le lynx|/lɛ̃ks/|Le lynx a des touffes de poils aux oreilles.|lynx
+leopard|le léopard|/le.ɔ.paʁ/|Un léopard se repose dans un arbre.|léopard
+gazelle|la gazelle|/ɡa.zɛl/|La gazelle court très vite.|gazelle
+warthog|le phacochère|/fa.kɔ.ʃɛʁ/|Le phacochère a des défenses recourbées.|phacochère
+baboon|le babouin|/ba.bwɛ̃/|Un babouin est assis sur un rocher.|babouin
+lemur|le lémurien|/le.my.ʁjɛ̃/|Le lémurien a une queue rayée.|lémurien
+orangutan|l'orang-outan|/ɔ.ʁɑ̃.u.tɑ̃/|Un orang-outan se balance à une branche.|orang-outan
+chimpanzee|le chimpanzé|/ʃɛ̃.pɑ̃.ze/|Le chimpanzé mange une banane.|chimpanzé
+anteater|le fourmilier|/fuʁ.mi.lje/|Le fourmilier a un long museau.|fourmilier
+wombat|le wombat|/wɔm.bat/|Un wombat creuse un trou.|wombat
+opossum|l'opossum|/ɔ.pɔ.sɔm/|L'opossum est suspendu par la queue.|opossum
+badger|le blaireau|/blɛ.ʁo/|Le blaireau a une bande blanche sur la tête.|blaireau
+weasel|la belette|/bə.lɛt/|La belette a un corps long et fin.|belette
+ferret|le furet|/fy.ʁɛ/|Le furet joue dans un tube.|furet
+vulture|le vautour|/vo.tuʁ/|Un vautour est perché sur un arbre mort.|vautour
+heron|le héron|/e.ʁɔ̃/|Un héron se tient dans l'eau.|héron
+kingfisher|le martin-pêcheur|/maʁ.tɛ̃ pɛ.ʃœʁ/|Le martin-pêcheur a attrapé un poisson.|martin-pêcheur
+canary|le canari|/ka.na.ʁi/|Le canari chante dans sa cage.|canari
+cockatoo|le cacatoès|/ka.ka.tɔ.ɛs/|Le cacatoès a dressé sa huppe.|cacatoès
+emu|l'émeu|/e.mø/|L'émeu ne peut pas voler.|émeu
+albatross|l'albatros|/al.ba.tʁos/|Un albatros plane au-dessus de la mer.|albatros
+stingray|la raie|/ʁɛ/|Une raie nage au fond de la mer.|raie
+swordfish|l'espadon|/ɛs.pa.dɔ̃/|L'espadon a un long rostre pointu.|espadon
+piranha|le piranha|/pi.ʁa.na/|Le piranha a des dents pointues.|piranha
+catfish|le poisson-chat|/pwa.sɔ̃.ʃa/|Le poisson-chat a des barbillons.|poisson-chat
+salmon|le saumon|/so.mɔ̃/|Le saumon remonte la cascade en sautant.|saumon
+tuna|le thon|/tɔ̃/|Un gros thon nage très vite.|thon
+sardine|la sardine|/saʁ.din/|Les sardines nagent ensemble.|sardines
+mussel|la moule|/mul/|Il y a des moules sur le rocher.|moules
+scallop|la coquille Saint-Jacques|/kɔ.kij sɛ̃.ʒak/|Elle a trouvé une coquille Saint-Jacques.|coquille Saint-Jacques
+barnacle|la bernache (coquillage)|/bɛʁ.naʃ/|Des bernaches sont collées au bateau.|bernaches
+coral|le corail|/kɔ.ʁaj/|Des poissons colorés nagent autour du corail.|corail
+anemone|l'anémone de mer|/a.ne.mɔn də mɛʁ/|Un poisson-clown se cache dans l'anémone de mer.|anémone de mer
+iguana|l'iguane|/i.ɡwan/|Un iguane se prélasse au soleil.|iguane
+gecko|le gecko|/ʒe.ko/|Un gecko grimpe sur la fenêtre.|gecko
+salamander|la salamandre|/sa.la.mɑ̃dʁ/|Il y a une salamandre sous la bûche mouillée.|salamandre
+cobra|le cobra|/kɔ.bʁa/|Le cobra a levé la tête.|cobra
+scorpion|le scorpion|/skɔʁ.pjɔ̃/|Le scorpion a un dard au bout de la queue.|scorpion
+centipede|le mille-pattes|/mil.pat/|Le mille-pattes a beaucoup de pattes.|mille-pattes
+termite|le termite|/tɛʁ.mit/|Les termites mangent le bois.|termites
+cricket|le grillon|/ɡʁi.jɔ̃/|Un grillon chante dans l'herbe.|grillon
+cicada|la cigale|/si.ɡal/|Une cigale chante dans l'arbre.|cigale
+flea|la puce|/pys/|Le chien se gratte à cause d'une puce.|puce
+wasp|la guêpe|/ɡɛp/|Une guêpe vole près du jus.|guêpe
+bumblebee|le bourdon|/buʁ.dɔ̃/|Un bourdon tout poilu est sur la fleur.|bourdon
+slug|la limace|/li.mas/|Une limace rampe sur la feuille.|limace
+mantis|la mante religieuse|/mɑ̃t ʁə.li.ʒjøz/|La mante religieuse a levé ses pattes avant.|mante religieuse
+sting|piquer|/pi.ke/|Une abeille m'a piqué au bras.|piqué
+squawk|criailler|/kʁi.a.je/|Le perroquet a criaillé très fort.|criaillé
+coil|s'enrouler|/sɑ̃.ʁu.le/|Le serpent s'est enroulé autour de la branche.|enroulé
+migrate|migrer|/mi.ɡʁe/|Les oiseaux migrent vers le sud en hiver.|migrent
+preen|se lisser les plumes|/sə li.se le plym/|Le cygne se lisse les plumes.|lisse les plumes
+burrow|creuser un terrier|/kʁø.ze œ̃ tɛ.ʁje/|La taupe a creusé un terrier sous terre.|terrier
+venomous|venimeux|/və.ni.mø/|Certains serpents sont venimeux.|venimeux
+nocturnal|nocturne|/nɔk.tyʁn/|Les hiboux sont nocturnes.|nocturnes
+harmless|inoffensif|/i.nɔ.fɑ̃.sif/|Cette araignée est inoffensive.|inoffensive
+endangered|menacé d'extinction|/mə.na.se dɛk.stɛ̃k.sjɔ̃/|Le panda est un animal menacé d'extinction.|menacé d'extinction
+extinct|disparu (espèce)|/dis.pa.ʁy/|Les dinosaures ont disparu.|disparu
+cuddly|câlin|/kɑ.lɛ̃/|Le chiot est doux et câlin.|câlin
+jet ski|le jet-ski|/dʒɛt.ski/|Il fait du jet-ski.|jet-ski
+chariot|le char (antique)|/ʃaʁ/|Deux chevaux tirent un char.|char
+glider|le planeur|/pla.nœʁ/|Un planeur vole sans moteur.|planeur
+speedboat|le hors-bord|/ɔʁ.bɔʁ/|Le hors-bord file sur le lac.|hors-bord
+ringmaster|le Monsieur Loyal|/mə.sjø lwa.jal/|Monsieur Loyal porte une veste rouge.|Monsieur Loyal
+stilts|les échasses|/e.ʃas/|Le garçon marche avec des échasses.|échasses
+ogre|l'ogre|/ɔɡʁ/|L'ogre vit dans une grotte.|ogre
+troll|le troll|/tʁɔl/|Un troll se cache sous le pont.|troll
+scepter|le sceptre|/sɛptʁ/|La reine tient un sceptre.|sceptre
+goblet|le gobelet (à pied)|/ɡɔ.blɛ/|Le roi boit dans un gobelet en or.|gobelet
+potion|la potion|/pɔ.sjɔ̃/|La sorcière a fait une potion verte.|potion
+costume|le déguisement|/de.ɡiz.mɑ̃/|Elle porte un déguisement de chat.|déguisement
+haunted house|la maison hantée|/mɛ.zɔ̃ ɑ̃.te/|Un fantôme vit dans la maison hantée.|maison hantée

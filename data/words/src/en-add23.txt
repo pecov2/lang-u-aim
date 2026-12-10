@@ -1,0 +1,100 @@
+hump|/hʌmp/|(ラクダの)こぶ|n|A camel has a hump on its back.|ラクダは背中にこぶがあります。|
+mane|/meɪn/|たてがみ|n|The lion has a big mane.|ライオンには大きなたてがみがあります。|
+tusk|/tʌsk/|きば(ゾウなどの)|n|The walrus has two long tusks.|セイウチには長いきばが2本あります。|tusks
+hoof|/hʊf/|ひづめ|n|The horse lifted its hoof.|馬がひづめを持ち上げました。|
+claw|/klɔː/|(カニなどの)はさみ・かぎづめ|n|The crab opened its claw.|カニがはさみを開きました。|
+paw|/pɔː/|(動物の)足・肉球|n|The kitten licked its paw.|子ネコが前足をなめました。|
+beak|/biːk/|くちばし|n|The bird is holding a worm in its beak.|鳥がくちばしでミミズをくわえています。|
+fin|/fɪn/|ひれ|n|A shark's fin is sticking out of the water.|サメのひれが水面から出ています。|
+antler|/ˈæntlər/|(シカの)枝角|n|The deer has big antlers.|シカには大きな枝角があります。|antlers
+horn|/hɔːrn/|角(つの)|n|The rhino has a horn on its nose.|サイは鼻の上に角があります。|
+whisker|/ˈwɪskər/|(ネコなどの)ひげ|n|The cat has long white whiskers.|ネコには長くて白いひげがあります。|whiskers
+tail|/teɪl/|しっぽ|n|The dog is wagging its tail.|犬がしっぽをふっています。|
+trunk|/trʌŋk/|(ゾウの)鼻|n|The elephant sprayed water with its trunk.|ゾウが鼻で水をかけました。|
+fang|/fæŋ/|きば(ヘビなどの)|n|The snake showed its fangs.|ヘビがきばを見せました。|fangs
+pouch|/paʊtʃ/|(カンガルーの)袋|n|The baby kangaroo is in its mother's pouch.|カンガルーの赤ちゃんはお母さんの袋の中にいます。|
+tentacle|/ˈtentəkl/|(タコの)足・触手|n|An octopus has eight tentacles.|タコには足が8本あります。|tentacles
+snout|/snaʊt/|(ブタなどの)鼻先|n|The pig is digging with its snout.|ブタが鼻先で土をほっています。|
+nest|/nest/|巣|n|There are three eggs in the nest.|巣の中に卵が3個あります。|
+web|/web/|クモの巣|n|A spider is making a web.|クモが巣を作っています。|
+flock|/flɑːk/|(鳥や羊の)群れ|n|A flock of birds is flying south.|鳥の群れが南へ飛んでいきます。|
+swarm|/swɔːrm/|(虫の)大群|n|A swarm of bees is flying around the tree.|ハチの大群が木のまわりを飛んでいます。|
+hive|/haɪv/|ミツバチの巣箱|n|The bees are flying into the hive.|ミツバチが巣箱に入っていきます。|
+skunk|/skʌŋk/|スカンク|n|The skunk raised its tail.|スカンクがしっぽを上げました。|
+armadillo|/ˌɑːrməˈdɪloʊ/|アルマジロ|n|The armadillo rolled into a ball.|アルマジロが丸くなりました。|
+platypus|/ˈplætɪpəs/|カモノハシ|n|A platypus has a bill like a duck.|カモノハシにはアヒルのようなくちばしがあります。|
+bison|/ˈbaɪsn/|バイソン|n|A bison is standing in the snow.|バイソンが雪の中に立っています。|
+yak|/jæk/|ヤク|n|The yak has long hair.|ヤクは長い毛をしています。|
+alpaca|/ælˈpækə/|アルパカ|n|The alpaca has a fluffy neck.|アルパカの首はふわふわです。|
+lynx|/lɪŋks/|オオヤマネコ|n|A lynx has tufts on its ears.|オオヤマネコの耳には房毛があります。|
+leopard|/ˈlepərd/|ヒョウ|n|A leopard is resting in a tree.|ヒョウが木の上で休んでいます。|
+gazelle|/ɡəˈzel/|ガゼル|n|The gazelle is running fast.|ガゼルが速く走っています。|
+warthog|/ˈwɔːrthɑːɡ/|イボイノシシ|n|The warthog has curved tusks.|イボイノシシには曲がったきばがあります。|
+baboon|/bæˈbuːn/|ヒヒ|n|A baboon is sitting on a rock.|ヒヒが岩の上にすわっています。|
+lemur|/ˈliːmər/|キツネザル|n|The lemur has a striped tail.|キツネザルのしっぽはしま模様です。|
+orangutan|/əˈræŋətæn/|オランウータン|n|An orangutan is swinging from a branch.|オランウータンが枝からぶら下がって揺れています。|
+chimpanzee|/ˌtʃɪmpænˈziː/|チンパンジー|n|The chimpanzee is eating a banana.|チンパンジーがバナナを食べています。|
+anteater|/ˈæntiːtər/|アリクイ|n|The anteater has a long nose.|アリクイは長い鼻をしています。|
+wombat|/ˈwɑːmbæt/|ウォンバット|n|A wombat is digging a hole.|ウォンバットが穴をほっています。|
+opossum|/əˈpɑːsəm/|オポッサム|n|The opossum is hanging by its tail.|オポッサムがしっぽでぶら下がっています。|
+badger|/ˈbædʒər/|アナグマ|n|A badger has a white stripe on its face.|アナグマの顔には白いすじがあります。|
+weasel|/ˈwiːzl/|イタチ|n|A weasel has a long, thin body.|イタチは細長い体をしています。|
+ferret|/ˈferɪt/|フェレット|n|The ferret is playing in a tube.|フェレットが筒の中で遊んでいます。|
+vulture|/ˈvʌltʃər/|ハゲワシ|n|A vulture is sitting on a dead tree.|ハゲワシが枯れ木にとまっています。|
+heron|/ˈherən/|サギ|n|A heron is standing in the water.|サギが水の中に立っています。|
+kingfisher|/ˈkɪŋfɪʃər/|カワセミ|n|The kingfisher caught a fish.|カワセミが魚をつかまえました。|
+canary|/kəˈneri/|カナリア|n|The canary is singing in its cage.|カナリアがかごの中で歌っています。|
+cockatoo|/ˈkɑːkətuː/|オウム(冠羽のある)|n|The cockatoo raised its crest.|オウムがとさかのような冠羽を立てました。|
+emu|/ˈiːmjuː/|エミュー|n|An emu cannot fly.|エミューは飛べません。|
+albatross|/ˈælbətrɔːs/|アホウドリ|n|An albatross is gliding over the sea.|アホウドリが海の上を滑空しています。|
+stingray|/ˈstɪŋreɪ/|アカエイ|n|A stingray is swimming on the sea floor.|アカエイが海の底を泳いでいます。|
+swordfish|/ˈsɔːrdfɪʃ/|メカジキ|n|The swordfish has a long, pointed nose.|メカジキには長くとがった口先があります。|
+piranha|/pɪˈrɑːnə/|ピラニア|n|A piranha has sharp teeth.|ピラニアには鋭い歯があります。|
+catfish|/ˈkætfɪʃ/|ナマズ|n|The catfish has whiskers.|ナマズにはひげがあります。|
+salmon|/ˈsæmən/|サケ|n|The salmon is jumping up the waterfall.|サケが滝を跳び上がっています。|
+tuna|/ˈtuːnə/|マグロ|n|A big tuna is swimming fast.|大きなマグロが速く泳いでいます。|
+sardine|/sɑːrˈdiːn/|イワシ|n|The sardines are swimming together.|イワシがいっしょに泳いでいます。|sardines
+mussel|/ˈmʌsl/|ムール貝|n|There are mussels on the rock.|岩にムール貝がついています。|mussels
+scallop|/ˈskæləp/|ホタテ貝|n|She found a scallop shell.|彼女はホタテ貝の殻を見つけました。|
+barnacle|/ˈbɑːrnəkl/|フジツボ|n|Barnacles are stuck to the boat.|ボートにフジツボがくっついています。|Barnacles
+coral|/ˈkɔːrəl/|サンゴ|n|Colorful fish swim around the coral.|色とりどりの魚がサンゴのまわりを泳いでいます。|
+anemone|/əˈneməni/|イソギンチャク|n|A clownfish is hiding in the anemone.|クマノミがイソギンチャクの中にかくれています。|
+iguana|/ɪˈɡwɑːnə/|イグアナ|n|An iguana is lying in the sun.|イグアナが日なたで寝そべっています。|
+gecko|/ˈɡekoʊ/|ヤモリ|n|A gecko is climbing the window.|ヤモリが窓をのぼっています。|
+salamander|/ˈsæləmændər/|サンショウウオ|n|A salamander is under the wet log.|しめった丸太の下にサンショウウオがいます。|
+cobra|/ˈkoʊbrə/|コブラ|n|The cobra raised its head.|コブラが頭を持ち上げました。|
+scorpion|/ˈskɔːrpiən/|サソリ|n|A scorpion has a stinger on its tail.|サソリのしっぽには毒針があります。|
+centipede|/ˈsentɪpiːd/|ムカデ|n|A centipede has many legs.|ムカデにはたくさんの足があります。|
+termite|/ˈtɜːrmaɪt/|シロアリ|n|Termites are eating the wood.|シロアリが木を食べています。|Termites
+cricket|/ˈkrɪkɪt/|コオロギ|n|A cricket is chirping in the grass.|草むらでコオロギが鳴いています。|
+cicada|/sɪˈkeɪdə/|セミ|n|A cicada is singing on the tree.|セミが木で鳴いています。|
+flea|/fliː/|ノミ|n|The dog is scratching because of a flea.|犬はノミのせいでかいています。|
+wasp|/wɑːsp/|スズメバチ|n|A wasp is flying near the juice.|スズメバチがジュースの近くを飛んでいます。|
+bumblebee|/ˈbʌmblbiː/|マルハナバチ|n|A fuzzy bumblebee is on the flower.|ふさふさのマルハナバチが花にとまっています。|
+slug|/slʌɡ/|ナメクジ|n|A slug is crawling on the leaf.|ナメクジが葉の上をはっています。|
+mantis|/ˈmæntɪs/|カマキリ|n|The mantis raised its front legs.|カマキリが前足を上げました。|
+sting|/stɪŋ/|(ハチなどが)刺す|v|A bee stung my arm.|ハチがわたしの腕を刺しました。|stung
+squawk|/skwɔːk/|ギャーギャー鳴く|v|The parrot squawked loudly.|オウムが大きな声でギャーギャー鳴きました。|squawked
+coil|/kɔɪl/|とぐろを巻く|v|The snake coiled around the branch.|ヘビが枝にとぐろを巻きました。|coiled
+migrate|/ˈmaɪɡreɪt/|渡る・移動する|v|The birds migrate south in winter.|鳥は冬に南へ渡ります。|
+preen|/priːn/|(羽を)整える|v|The swan is preening its feathers.|白鳥がくちばしで羽を整えています。|preening
+burrow|/ˈbɜːroʊ/|穴をほって進む|v|The mole burrowed under the ground.|モグラが地面の下に穴をほって進みました。|burrowed
+venomous|/ˈvenəməs/|毒のある|a|Some snakes are venomous.|毒のあるヘビもいます。|
+nocturnal|/nɑːkˈtɜːrnl/|夜行性の|a|Owls are nocturnal.|フクロウは夜行性です。|
+harmless|/ˈhɑːrmləs/|無害な・害のない|a|This spider is harmless.|このクモは害がありません。|
+endangered|/ɪnˈdeɪndʒərd/|絶滅の危機にある|a|Pandas are an endangered animal.|パンダは絶滅の危機にある動物です。|
+extinct|/ɪkˈstɪŋkt/|絶滅した|a|Dinosaurs are extinct.|恐竜は絶滅しました。|
+cuddly|/ˈkʌdli/|抱きしめたくなる|a|The puppy is soft and cuddly.|子犬はやわらかくて抱きしめたくなります。|
+jet ski|/ˈdʒet skiː/|水上バイク|n|He is riding a jet ski.|彼は水上バイクに乗っています。|
+chariot|/ˈtʃæriət/|(古代の)戦車|n|Two horses are pulling a chariot.|2頭の馬が戦車を引いています。|
+glider|/ˈɡlaɪdər/|グライダー|n|A glider is flying without an engine.|グライダーがエンジンなしで飛んでいます。|
+speedboat|/ˈspiːdboʊt/|モーターボート|n|The speedboat is racing across the lake.|モーターボートが湖を猛スピードで走っています。|
+ringmaster|/ˈrɪŋmæstər/|(サーカスの)団長|n|The ringmaster is wearing a red coat.|サーカスの団長は赤い上着を着ています。|
+stilts|/stɪlts/|竹馬|n|The boy is walking on stilts.|男の子が竹馬で歩いています。|
+ogre|/ˈoʊɡər/|(物語の)鬼・人食い鬼|n|The ogre lives in a cave.|鬼はほら穴に住んでいます。|
+troll|/troʊl/|トロール(物語の怪物)|n|A troll is hiding under the bridge.|トロールが橋の下にかくれています。|
+scepter|/ˈseptər/|(王の)しゃく・王笏|n|The queen is holding a scepter.|女王が王笏を持っています。|
+goblet|/ˈɡɑːblət/|(脚つきの)杯|n|The king is drinking from a golden goblet.|王さまが金の杯で飲んでいます。|
+potion|/ˈpoʊʃn/|水薬・魔法の薬|n|The witch made a green potion.|魔女が緑色の魔法の薬を作りました。|
+costume|/ˈkɑːstuːm/|仮装の衣装|n|She is wearing a cat costume.|彼女はネコの仮装をしています。|
+haunted house|/ˌhɔːntɪd ˈhaʊs/|おばけ屋敷|n|A ghost lives in the haunted house.|おばけ屋敷にはおばけが住んでいます。|

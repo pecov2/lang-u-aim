@@ -2198,3 +2198,103 @@ sluggish|aletargado|/a.le.taɾˈɣa.ðo/|Por la mañana me siento aletargado.|al
 clumsily|torpemente|/toɾ.peˈmen.te/|Él dejó caer el plato torpemente.|torpemente
 generously|generosamente|/xe.ne.ɾo.saˈmen.te/|Ella compartió sus galletas generosamente.|generosamente
 anxiously|con ansiedad|/kon an.sjeˈðað/|Esperaron las noticias con ansiedad.|con ansiedad
+hump|la joroba|/xoˈɾo.βa/|El camello tiene una joroba en la espalda.|joroba
+mane|la melena|/meˈle.na/|El león tiene una gran melena.|melena
+tusk|el colmillo|/kolˈmi.ʎo/|La morsa tiene dos colmillos largos.|colmillos
+hoof|la pezuña|/peˈθu.ɲa/|El caballo levantó la pezuña.|pezuña
+claw|la pinza|/ˈpin.θa/|El cangrejo abrió la pinza.|pinza
+paw|la pata|/ˈpa.ta/|El gatito se lamió la pata.|pata
+beak|el pico|/ˈpi.ko/|El pájaro lleva un gusano en el pico.|pico
+fin|la aleta dorsal|/aˈle.ta ðoɾˈsal/|La aleta dorsal de un tiburón sale del agua.|aleta dorsal
+antler|la cornamenta|/koɾ.naˈmen.ta/|El ciervo tiene una gran cornamenta.|cornamenta
+horn|el cuerno|/ˈkweɾ.no/|El rinoceronte tiene un cuerno en la nariz.|cuerno
+whisker|el bigote (de gato)|/biˈɣo.te/|El gato tiene bigotes largos y blancos.|bigotes
+tail|la cola|/ˈko.la/|El perro mueve la cola.|cola
+trunk|la trompa|/ˈtɾom.pa/|El elefante echó agua con la trompa.|trompa
+fang|el colmillo venenoso|/kolˈmi.ʎo βe.neˈno.so/|La serpiente enseñó sus colmillos venenosos.|colmillos venenosos
+pouch|la bolsa marsupial|/ˈbol.sa maɾ.suˈpjal/|La cría está en la bolsa marsupial de su madre.|bolsa marsupial
+tentacle|el tentáculo|/tenˈta.ku.lo/|El pulpo tiene ocho tentáculos.|tentáculos
+snout|el hocico|/oˈθi.ko/|El cerdo escarba con el hocico.|hocico
+nest|el nido|/ˈni.ðo/|Hay tres huevos en el nido.|nido
+web|la telaraña|/te.laˈɾa.ɲa/|Una araña está tejiendo una telaraña.|telaraña
+flock|la bandada|/banˈda.ða/|Una bandada de pájaros vuela hacia el sur.|bandada
+swarm|el enjambre|/eŋˈxam.bɾe/|Un enjambre de abejas vuela alrededor del árbol.|enjambre
+hive|la colmena|/kolˈme.na/|Las abejas entran en la colmena.|colmena
+skunk|la mofeta|/moˈfe.ta/|La mofeta levantó la cola.|mofeta
+armadillo|el armadillo|/aɾ.maˈði.ʎo/|El armadillo se enrolló como una bola.|armadillo
+platypus|el ornitorrinco|/oɾ.ni.toˈriŋ.ko/|El ornitorrinco tiene un pico como el de un pato.|ornitorrinco
+bison|el bisonte|/biˈson.te/|Un bisonte está en la nieve.|bisonte
+yak|el yak|/ʝak/|El yak tiene el pelo largo.|yak
+alpaca|la alpaca|/alˈpa.ka/|La alpaca tiene el cuello esponjoso.|alpaca
+lynx|el lince|/ˈlin.θe/|El lince tiene mechones en las orejas.|lince
+leopard|el leopardo|/le.oˈpaɾ.ðo/|Un leopardo descansa en un árbol.|leopardo
+gazelle|la gacela|/ɡaˈθe.la/|La gacela corre muy rápido.|gacela
+warthog|el facóquero|/faˈko.ke.ɾo/|El facóquero tiene colmillos curvos.|facóquero
+baboon|el babuino|/baˈβwi.no/|Un babuino está sentado en una roca.|babuino
+lemur|el lémur|/ˈle.muɾ/|El lémur tiene la cola a rayas.|lémur
+orangutan|el orangután|/o.ɾaŋ.ɡuˈtan/|Un orangután se balancea en una rama.|orangután
+chimpanzee|el chimpancé|/t͡ʃim.panˈθe/|El chimpancé se come un plátano.|chimpancé
+anteater|el oso hormiguero|/ˈo.so oɾ.miˈɣe.ɾo/|El oso hormiguero tiene un hocico largo.|oso hormiguero
+wombat|el wombat|/ˈwom.bat/|Un wombat está cavando un agujero.|wombat
+opossum|la zarigüeya|/θa.ɾiˈɣwe.ʝa/|La zarigüeya cuelga de la cola.|zarigüeya
+badger|el tejón|/teˈxon/|El tejón tiene una raya blanca en la cara.|tejón
+weasel|la comadreja|/ko.maˈðɾe.xa/|La comadreja tiene el cuerpo largo y delgado.|comadreja
+ferret|el hurón|/uˈɾon/|El hurón juega dentro de un tubo.|hurón
+vulture|el buitre|/ˈbwi.tɾe/|Un buitre está posado en un árbol seco.|buitre
+heron|la garza|/ˈɡaɾ.θa/|Una garza está de pie en el agua.|garza
+kingfisher|el martín pescador|/maɾˈtim pes.kaˈðoɾ/|El martín pescador atrapó un pez.|martín pescador
+canary|el canario|/kaˈna.ɾjo/|El canario canta en su jaula.|canario
+cockatoo|la cacatúa|/ka.kaˈtu.a/|La cacatúa levantó la cresta.|cacatúa
+emu|el emú|/eˈmu/|El emú no puede volar.|emú
+albatross|el albatros|/al.ˈβa.tɾos/|Un albatros planea sobre el mar.|albatros
+stingray|la raya|/ˈra.ʝa/|Una raya nada por el fondo del mar.|raya
+swordfish|el pez espada|/peθ esˈpa.ða/|El pez espada tiene la nariz larga y puntiaguda.|pez espada
+piranha|la piraña|/piˈɾa.ɲa/|La piraña tiene dientes afilados.|piraña
+catfish|el bagre|/ˈba.ɣɾe/|El bagre tiene bigotes.|bagre
+salmon|el salmón|/salˈmon/|El salmón salta por la cascada.|salmón
+tuna|el atún|/aˈtun/|Un gran atún nada muy rápido.|atún
+sardine|la sardina|/saɾˈði.na/|Las sardinas nadan juntas.|sardinas
+mussel|el mejillón|/me.xiˈʎon/|Hay mejillones en la roca.|mejillones
+scallop|la vieira|/ˈbjej.ɾa/|Ella encontró una concha de vieira.|vieira
+barnacle|el percebe|/peɾˈθe.βe/|Hay percebes pegados al barco.|percebes
+coral|el coral|/koˈɾal/|Peces de colores nadan alrededor del coral.|coral
+anemone|la anémona|/aˈne.mo.na/|Un pez payaso se esconde en la anémona.|anémona
+iguana|la iguana|/iˈɣwa.na/|Una iguana toma el sol.|iguana
+gecko|el geco|/ˈxe.ko/|Un geco trepa por la ventana.|geco
+salamander|la salamandra|/sa.laˈman.dɾa/|Hay una salamandra bajo el tronco húmedo.|salamandra
+cobra|la cobra|/ˈko.βɾa/|La cobra levantó la cabeza.|cobra
+scorpion|el escorpión|/es.koɾˈpjon/|El escorpión tiene un aguijón en la cola.|escorpión
+centipede|el ciempiés|/θjemˈpjes/|El ciempiés tiene muchas patas.|ciempiés
+termite|la termita|/teɾˈmi.ta/|Las termitas se comen la madera.|termitas
+cricket|el grillo|/ˈɡɾi.ʎo/|Un grillo canta en la hierba.|grillo
+cicada|la cigarra|/θiˈɣa.ra/|Una cigarra canta en el árbol.|cigarra
+flea|la pulga|/ˈpul.ɣa/|El perro se rasca por una pulga.|pulga
+wasp|la avispa|/aˈβis.pa/|Una avispa vuela cerca del zumo.|avispa
+bumblebee|el abejorro|/a.βeˈxo.ro/|Un abejorro peludo está en la flor.|abejorro
+slug|la babosa|/baˈβo.sa/|Una babosa se arrastra por la hoja.|babosa
+mantis|la mantis religiosa|/ˈman.tis re.liˈxjo.sa/|La mantis religiosa levantó las patas delanteras.|mantis religiosa
+sting|picar (un insecto)|/piˈkaɾ/|Una abeja me picó en el brazo.|picó
+squawk|dar chillidos|/daɾ t͡ʃiˈʎi.ðos/|El loro dio chillidos muy fuertes.|chillidos
+coil|enroscarse|/en.rosˈkaɾ.se/|La serpiente se enroscó en la rama.|enroscó
+migrate|migrar|/miˈɣɾaɾ/|Los pájaros migran al sur en invierno.|migran
+preen|acicalarse|/a.θi.kaˈlaɾ.se/|El cisne se acicala las plumas.|acicala
+burrow|excavar una madriguera|/eks.kaˈβaɾ ˈu.na ma.ðɾiˈɣe.ɾa/|El topo excavó una madriguera bajo tierra.|madriguera
+venomous|venenoso|/be.neˈno.so/|Algunas serpientes son venenosas.|venenosas
+nocturnal|nocturno|/nokˈtuɾ.no/|Los búhos son nocturnos.|nocturnos
+harmless|inofensivo|/i.no.fenˈsi.βo/|Esta araña es inofensiva.|inofensiva
+endangered|en peligro de extinción|/em peˈli.ɣɾo ðe eks.tinˈθjon/|El panda es un animal en peligro de extinción.|en peligro de extinción
+extinct|extinto|/eksˈtin.to/|Los dinosaurios están extintos.|extintos
+cuddly|achuchable|/a.t͡ʃuˈt͡ʃa.βle/|El cachorro es suave y achuchable.|achuchable
+jet ski|la moto acuática|/ˈmo.to aˈkwa.ti.ka/|Él va en moto acuática.|moto acuática
+chariot|el carro de guerra|/ˈka.ro ðe ˈɣe.ra/|Dos caballos tiran del carro de guerra.|carro de guerra
+glider|el planeador|/pla.ne.aˈðoɾ/|Un planeador vuela sin motor.|planeador
+speedboat|la lancha motora|/ˈlan.t͡ʃa moˈto.ɾa/|La lancha motora cruza el lago a toda velocidad.|lancha motora
+ringmaster|el maestro de ceremonias del circo|/maˈes.tɾo ðe θe.ɾeˈmo.njas/|El maestro de ceremonias del circo lleva una chaqueta roja.|maestro de ceremonias
+stilts|los zancos|/ˈθaŋ.kos/|El niño camina con zancos.|zancos
+ogre|el ogro|/ˈo.ɣɾo/|El ogro vive en una cueva.|ogro
+troll|el trol|/tɾol/|Un trol se esconde debajo del puente.|trol
+scepter|el cetro|/ˈθe.tɾo/|La reina sostiene un cetro.|cetro
+goblet|la copa (de pie)|/ˈko.pa/|El rey bebe de una copa de oro.|copa
+potion|la poción|/poˈθjon/|La bruja hizo una poción verde.|poción
+costume|el disfraz|/disˈfɾaθ/|Ella lleva un disfraz de gato.|disfraz
+haunted house|la casa encantada|/ˈka.sa eŋ.kanˈta.ða/|En la casa encantada vive un fantasma.|casa encantada
