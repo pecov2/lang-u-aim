@@ -428,7 +428,7 @@ n	card game
 n	advertisement
 n	agreement
 n	ambition
-n	amount
+n	ice tray
 n	anger
 n	angle
 n	anniversary
@@ -445,7 +445,7 @@ n	spring onion
 n	attitude
 n	authority
 n	average
-n	bargain
+n	star map
 n	barrier
 n	basis
 n	behavior
@@ -494,7 +494,7 @@ n	corn field
 n	connection
 n	fish bowl
 n	contact
-n	content
+n	half moon
 n	context
 n	contract
 n	contrast
@@ -527,7 +527,7 @@ n	chew toy
 n	destination
 n	hula hoop
 n	diary
-n	difficulty
+n	solar eclipse
 n	dimension
 n	disaster
 n	discount
@@ -549,7 +549,7 @@ n	election
 n	element
 n	emotion
 n	empire
-n	employment
+n	northern lights
 n	engineer
 n	enthusiasm
 n	entry
@@ -588,7 +588,7 @@ n	cherry blossom
 n	brick wall
 n	toy car
 n	skateboard ramp
-n	force
+n	milky way
 n	forecast
 n	form
 n	format
@@ -606,7 +606,7 @@ n	gender
 n	generation
 n	helipad
 n	gesture
-n	glory
+n	apple pie
 n	grade
 n	graduate
 n	grain
@@ -701,7 +701,7 @@ n	loss
 n	loyalty
 n	luxury
 n	deck chair
-n	majority
+n	banana split
 n	margin
 n	marriage
 n	mass
@@ -720,7 +720,7 @@ n	minister
 n	minority
 n	miracle
 n	mission
-n	mixture
+n	chicken soup
 n	model
 n	motion
 n	motivation
@@ -749,7 +749,7 @@ n	occasion
 n	occupation
 n	officer
 n	full moon
-n	opponent
+n	salt shaker
 n	opportunity
 n	option
 n	orchestra
@@ -770,7 +770,7 @@ n	paragraph
 n	parliament
 n	participant
 n	partner
-n	passage
+n	chocolate bar
 n	passion
 n	patience
 n	pattern
@@ -825,7 +825,7 @@ n	priority
 n	privacy
 n	privilege
 n	procedure
-n	process
+n	corn dog
 n	production
 n	profession
 n	professional
@@ -841,7 +841,7 @@ n	protest
 n	province
 n	straw hat
 n	purpose
-n	quantity
+n	cream puff
 n	quarter
 n	quote
 n	radio
@@ -906,7 +906,7 @@ n	sequence
 n	series
 n	servant
 n	session
-n	setting
+n	egg roll
 n	settlement
 n	parking lot
 n	shame
@@ -964,7 +964,7 @@ n	surgery
 n	surplus
 n	survival
 n	symbol
-n	sympathy
+n	fruit salad
 n	symptom
 n	tale
 n	tank
@@ -1025,7 +1025,7 @@ n	volunteer
 n	voyage
 n	tug of war
 n	ski jacket
-n	warning
+n	ginger cookie
 n	wealth
 n	wedding
 n	welfare
@@ -1050,7 +1050,7 @@ n	relay race
 v	advocate
 n	coat hook
 v	allocate
-v	alter
+n	mixing bowl
 v	amaze
 v	amuse
 v	announce
@@ -1069,7 +1069,7 @@ n	scratching post
 v	assert
 n	sports day
 n	window seat
-v	assist
+n	grilled cheese
 v	associate
 v	assume
 v	assure
@@ -1084,7 +1084,7 @@ n	knee pads
 n	flight attendant
 v	bully
 v	bump
-v	capture
+n	sugar bowl
 v	cast
 v	cease
 v	cherish
@@ -1102,7 +1102,7 @@ v	commute
 v	compensate
 v	compile
 v	complement
-v	compose
+n	jelly bean
 v	comprehend
 v	compromise
 v	conceal
@@ -1122,7 +1122,7 @@ v	consent
 n	field trip
 v	consist
 v	console
-v	construct
+n	lemon tart
 v	consult
 v	consume
 v	contemplate
@@ -1137,7 +1137,7 @@ v	coordinate
 n	umbrella stand
 v	correspond
 v	counsel
-v	criticize
+n	maple syrup
 v	crush
 v	cultivate
 v	cure
@@ -1150,7 +1150,7 @@ n	overpass
 v	delete
 n	lunch break
 v	deny
-v	depart
+n	mashed potatoes
 v	deprive
 v	derive
 v	descend
@@ -1164,7 +1164,7 @@ v	dictate
 v	differ
 v	digest
 n	night light
-v	disappoint
+n	onion rings
 v	discard
 v	discharge
 v	disclose
@@ -1183,7 +1183,7 @@ v	download
 v	drain
 v	dwell
 v	edit
-v	educate
+n	orange juice
 v	elect
 v	eliminate
 v	embarrass
@@ -1195,7 +1195,7 @@ n	pet shop
 v	enclose
 n	class photo
 n	floor lamp
-v	endure
+n	peanut butter
 v	enforce
 v	engage
 v	enhance
@@ -1209,7 +1209,7 @@ v	equip
 v	erect
 n	yearbook
 n	candle holder
-v	evaluate
+n	pork chop
 v	exaggerate
 v	exceed
 v	exclude
@@ -1255,7 +1255,7 @@ v	impress
 v	imprison
 v	incline
 v	incorporate
-v	indicate
+n	rice cracker
 v	induce
 v	indulge
 v	infect
@@ -1346,7 +1346,7 @@ v	provoke
 n	rag doll
 n	locker room
 v	qualify
-v	quarrel
+n	pepper mill
 v	query
 v	radiate
 v	reassure
@@ -1361,7 +1361,7 @@ v	recruit
 v	refer
 v	refine
 v	reform
-v	refresh
+n	salad bowl
 v	refund
 v	regain
 v	register
@@ -1386,7 +1386,7 @@ v	resign
 v	resist
 n	stamp album
 v	resort
-v	restore
+n	sesame seeds
 v	restrain
 v	restrict
 v	resume
@@ -1427,7 +1427,7 @@ n	stray dog
 n	music room
 n	shopping list
 v	strive
-v	struggle
+n	shaved ice
 v	subscribe
 v	substitute
 v	subtract
@@ -1460,7 +1460,7 @@ v	update
 v	upgrade
 v	urge
 v	utilize
-v	vanish
+n	shrimp tempura
 v	vary
 v	venture
 v	verify
@@ -1474,7 +1474,7 @@ a	absurd
 a	academic
 a	acceptable
 a	accidental
-a	adequate
+n	plastic bag
 a	adjacent
 a	advanced
 a	adverse
@@ -1492,7 +1492,7 @@ n	grocery bag
 a	anonymous
 a	anxious
 a	apparent
-a	appealing
+n	spring roll
 a	appropriate
 a	approximate
 a	artificial
@@ -1516,7 +1516,7 @@ a	brilliant
 n	math problem
 n	credit card
 n	bottle opener
-a	cautious
+n	coffee bean
 a	ceremonial
 a	chaotic
 a	charming
@@ -1557,7 +1557,7 @@ a	conventional
 a	convincing
 n	sudoku
 a	corporate
-a	costly
+n	steamed bun
 a	countless
 a	courageous
 a	credible
@@ -1575,7 +1575,7 @@ n	speed limit
 a	desperate
 a	destructive
 a	detailed
-a	determined
+n	sugar cube
 a	diligent
 a	diplomatic
 a	disabled
@@ -1623,7 +1623,7 @@ a	explicit
 a	exquisite
 a	extensive
 a	external
-a	extraordinary
+n	sweet potato
 a	extreme
 a	fabulous
 a	faint
@@ -1644,7 +1644,7 @@ n	mosquito net
 n	book report
 n	ticket machine
 n	name tag
-a	functional
+n	tomato sauce
 a	fundamental
 a	furious
 a	genetic
@@ -1665,7 +1665,7 @@ n	low tide
 a	hesitant
 a	hilarious
 a	historic
-a	historical
+n	vegetable soup
 a	holy
 a	hopeful
 a	hopeless
@@ -1728,7 +1728,7 @@ n	bug spray
 a	legal
 n	turnstile
 a	legitimate
-a	lengthy
+n	whipped cream
 a	lifelong
 a	likely
 a	limited
@@ -1744,7 +1744,7 @@ a	mandatory
 a	manual
 a	marine
 a	marvelous
-a	massive
+n	candy cane
 a	mature
 a	meaningful
 a	mechanical
@@ -1761,7 +1761,7 @@ a	miserable
 n	heat wave
 a	moderate
 n	train track
-a	moist
+n	gingerbread house
 a	monthly
 a	moral
 a	mortal
@@ -1893,7 +1893,7 @@ a	similar
 a	sincere
 a	skeptical
 a	skilled
-a	skillful
+n	carry-on bag
 a	slender
 a	sloppy
 a	sociable
@@ -1927,9 +1927,9 @@ a	supreme
 a	surgical
 a	suspicious
 a	sustainable
-a	swift
+n	overhead bin
 a	symbolic
-a	sympathetic
+n	birthday candle
 a	synthetic
 a	systematic
 n	fire station
@@ -1961,7 +1961,7 @@ a	unemployed
 a	unexpected
 a	unfair
 a	unfamiliar
-a	unfortunate
+n	paper plate
 a	unhealthy
 a	unlikely
 a	unnecessary
@@ -1996,8 +1996,8 @@ a	wireless
 a	witty
 a	worldwide
 a	worthwhile
-a	worthy
-a	youthful
+n	tray table
+n	water bottle
 n	ice rink
 d	accidentally
 d	alike
@@ -2127,7 +2127,7 @@ n	operator
 n	performer
 n	philosopher
 n	suspenders
-n	physicist
+n	baking tray
 n	politician
 n	president
 n	producer

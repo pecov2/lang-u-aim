@@ -4098,3 +4098,103 @@ organic|有机的|yǒujī de|我们买有机蔬菜。|有机
 level crossing|铁路道口|tiělù dàokǒu|在铁路道口停下。|铁路道口
 waiting room|候诊室|hòuzhěnshì|我们坐在候诊室里。|候诊室
 luggage cart|行李推车|xíngli tuīchē|把行李箱放到行李推车上。|行李推车
+carry-on bag|随身行李包|suíshēn xínglibāo|我的随身行李包能放进座位下面。|随身行李包
+overhead bin|头顶行李舱|tóudǐng xínglicāng|把外套放进头顶行李舱。|头顶行李舱
+unemployed|失业的|shīyè de|他已经失业一个月了。|失业
+tray table|小桌板|xiǎozhuōbǎn|请收起小桌板。|小桌板
+laundromat|自助洗衣店|zìzhù xǐyīdiàn|我在自助洗衣店洗衣服。|自助洗衣店
+ambition|抱负|bàofù|她的抱负是成为飞行员。|抱负
+star map|星图|xīngtú|我们在星图上找到了北斗七星。|星图
+category|类别|lèibié|把卡片按类别分好。|类别
+half moon|半月|bànyuè|天上挂着半月。|半月
+debt|债务|zhàiwù|他还清了债务。|债务
+solar eclipse|日食|rìshí|我们用特制眼镜看了日食。|日食
+northern lights|北极光|běijíguāng|我们在芬兰看到了北极光。|北极光
+faith|信心|xìnxīn|我对我的队伍有信心。|信心
+milky way|银河|yínhé|今晚的银河很美。|银河
+apple pie|苹果派|píngguǒpài|奶奶烤了苹果派。|苹果派
+headline|标题|biāotí|标题用了很大的字。|标题
+independence|独立|dúlì|那个国家赢得了独立。|独立
+jewel|宝石|bǎoshí|王冠上有一颗红宝石。|宝石
+lifestyle|生活方式|shēnghuó fāngshì|他有健康的生活方式。|生活方式
+banana split|香蕉船|xiāngjiāochuán|我们分吃了一份香蕉船。|香蕉船
+chicken soup|鸡汤|jītāng|我生病时妈妈做了鸡汤。|鸡汤
+salt shaker|盐瓶|yánpíng|请把盐瓶递给我。|盐瓶
+chocolate bar|巧克力棒|qiǎokèlìbàng|他把巧克力棒掰成两半。|巧克力棒
+policy|政策|zhèngcè|那所学校有禁止带手机的政策。|政策
+corn dog|玉米热狗|yùmǐ règǒu|我在集市上吃了玉米热狗。|玉米热狗
+cream puff|泡芙|pàofú|这个泡芙里满是奶油。|泡芙
+reputation|名声|míngshēng|那家餐厅名声很好。|名声
+scale|体重秤|tǐzhòngchèng|我站上了体重秤。|体重秤
+egg roll|蛋卷|dànjuǎn|蛋卷很酥脆。|蛋卷
+sponsor|赞助商|zànzhùshāng|一家饮料公司是我们队的赞助商。|赞助商
+fruit salad|水果沙拉|shuǐguǒ shālā|水果沙拉里有葡萄和哈密瓜。|水果沙拉
+tragedy|悲剧|bēijù|《罗密欧与朱丽叶》是有名的悲剧。|悲剧
+ginger cookie|姜饼干|jiāng bǐnggān|姜饼干闻起来又甜又香辣。|姜饼干
+housekeeper|管家|guǎnjiā|管家打扫房间。|管家
+baking tray|烤盘|kǎopán|把饼干放在烤盘上。|烤盘
+arena|竞技场|jìngjìchǎng|演唱会在一个巨大的竞技场举行。|竞技场
+catalog|商品目录|shāngpǐn mùlù|妈妈从商品目录上订购了一盏灯。|商品目录
+cutlery|餐具|cānjù|把餐具摆到桌上。|餐具
+harness|安全吊带|ānquán diàodài|登山者检查了她的安全吊带。|安全吊带
+pamphlet|小册子|xiǎocèzi|拿一本博物馆的小册子。|小册子
+scaffold|脚手架|jiǎoshǒujià|工人们站在脚手架上。|脚手架
+typewriter|打字机|dǎzìjī|爷爷用打字机写信。|打字机
+veil|面纱|miànshā|新娘戴着长长的白色面纱。|面纱
+counselor|心理辅导老师|xīnlǐ fǔdǎo lǎoshī|我和学校的心理辅导老师谈了谈。|心理辅导老师
+parka|派克大衣|pàikè dàyī|在雪中要穿派克大衣。|派克大衣
+mixing bowl|搅拌盆|jiǎobànpén|把鸡蛋打进搅拌盆里。|搅拌盆
+grilled cheese|烤奶酪三明治|kǎo nǎilào sānmíngzhì|我午饭做了烤奶酪三明治。|烤奶酪三明治
+sugar bowl|糖罐|tángguàn|糖罐在茶壶旁边。|糖罐
+jelly bean|软糖豆|ruǎntángdòu|我最喜欢红色的软糖豆。|软糖豆
+lemon tart|柠檬挞|níngméng tà|柠檬挞酸酸甜甜的。|柠檬挞
+maple syrup|枫糖浆|fēngtángjiāng|在煎饼上淋枫糖浆。|枫糖浆
+mashed potatoes|土豆泥|tǔdòuní|土豆泥和鸡肉很配。|土豆泥
+onion rings|洋葱圈|yángcōngquān|我点了汉堡和洋葱圈。|洋葱圈
+orange juice|橙汁|chéngzhī|我每天早上喝橙汁。|橙汁
+peanut butter|花生酱|huāshēngjiàng|在吐司上抹花生酱。|花生酱
+pork chop|猪排|zhūpái|爸爸烤了猪排。|猪排
+fascinate|使着迷|shǐ zháomí|恐龙让我儿子着迷。|着迷
+grind|磨|mó|我每天早上磨咖啡豆。|磨
+rice cracker|米饼|mǐbǐng|奶奶很喜欢配茶吃米饼。|米饼
+insure|投保|tóubǎo|我们给车投保了。|投保
+linger|久久不散|jiǔjiǔ bù sàn|咖喱的味道在厨房里久久不散。|久久不散
+multiply|乘|chéng|三乘以四。|乘以
+oppose|反对|fǎnduì|很多人反对修新路。|反对
+pose|摆姿势|bǎi zīshì|孩子们为拍照摆了姿势。|摆了姿势
+pepper mill|胡椒研磨器|hújiāo yánmóqì|在沙拉上转动胡椒研磨器。|胡椒研磨器
+salad bowl|沙拉碗|shālāwǎn|那个沙拉碗是木头做的。|沙拉碗
+renovate|翻修|fānxiū|他们要翻修那座老房子。|翻修
+sesame seeds|芝麻|zhīma|在米饭上撒些芝麻。|芝麻
+scrape|刮掉|guādiào|把车窗上的冰刮掉。|刮掉
+soothe|安抚|ānfǔ|妈妈安抚了哭闹的婴儿。|安抚
+shaved ice|刨冰|bàobīng|天热时我们吃了刨冰。|刨冰
+tempt|诱惑|yòuhuò|蛋糕诱惑了我。|诱惑
+shrimp tempura|天妇罗炸虾|tiānfùluó zháxiā|天妇罗炸虾是我的最爱。|天妇罗炸虾
+plastic bag|塑料袋|sùliàodài|不要把塑料袋扔进海里。|塑料袋
+spring roll|春卷|chūnjuǎn|春卷里塞满了蔬菜。|春卷
+coffee bean|咖啡豆|kāfēidòu|这些咖啡豆来自巴西。|咖啡豆
+competitive|好胜的|hàoshèng de|我哥哥非常好胜。|好胜
+steamed bun|包子|bāozi|我买了一个热乎乎的包子。|包子
+sugar cube|方糖|fāngtáng|往红茶里放一块方糖。|方糖
+dynamic|充满活力的|chōngmǎn huólì de|她是一位充满活力的舞者。|充满活力
+sweet potato|红薯|hóngshǔ|我们烤了红薯。|红薯
+tomato sauce|番茄酱汁|fānqié jiàngzhī|在意面上浇番茄酱汁。|番茄酱汁
+vegetable soup|蔬菜汤|shūcàitāng|这碗蔬菜汤里有胡萝卜和豆子。|蔬菜汤
+industrial|工业的|gōngyè de|这里是工业区。|工业
+interior|室内的|shìnèi de|他们把室内的墙刷成了白色。|室内
+whipped cream|鲜奶油|xiān nǎiyóu|在派上挤点鲜奶油。|鲜奶油
+candy cane|拐杖糖|guǎizhàngtáng|圣诞树上挂着拐杖糖。|拐杖糖
+gingerbread house|姜饼屋|jiāngbǐngwū|我们做了一个姜饼屋。|姜饼屋
+outgoing|外向的|wàixiàng de|我妹妹很外向，很快就能交到朋友。|外向
+predictable|可预见的|kě yùjiàn de|那部电影的结局完全可以预见。|可以预见
+regional|地方的|dìfāng de|我们尝了一道地方菜。|地方
+retired|退休的|tuìxiū de|我爷爷已经退休了。|退休
+slender|细长的|xìcháng de|长颈鹿有细长的脖子。|细长
+birthday candle|生日蜡烛|shēngrì làzhú|吹灭生日蜡烛吧!|生日蜡烛
+paper plate|纸盘|zhǐpán|野餐时我们用了纸盘。|纸盘
+water bottle|水瓶|shuǐpíng|别忘了你的水瓶。|水瓶
+customs|海关|hǎiguān|我们在机场通过了海关。|海关
+ice tray|冰格|bīnggé|往冰格里加水。|冰格
+barrier|路障|lùzhàng|路障挡住了道路。|路障
+chemistry|化学|huàxué|我们在化学课上做了实验。|化学

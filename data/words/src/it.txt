@@ -4098,3 +4098,103 @@ organic|bio|/ˈbiːo/|Compriamo verdure bio.|bio
 level crossing|il passaggio a livello|/pasˈsaddʒo a liˈvɛllo/|Fermati al passaggio a livello.|passaggio a livello
 waiting room|la sala d'attesa|/ˈsala datˈtesa/|Eravamo seduti in sala d'attesa.|sala d'attesa
 luggage cart|il carrello portabagagli|/karˈrɛllo portabaˈɡaʎʎi/|Metti le valigie sul carrello portabagagli.|carrello portabagagli
+carry-on bag|il bagaglio a mano|/baˈɡaʎʎo a ˈmano/|Il mio bagaglio a mano entra sotto il sedile.|bagaglio a mano
+overhead bin|la cappelliera|/kappelˈljɛra/|Metti il cappotto nella cappelliera.|cappelliera
+unemployed|disoccupato|/dizokkuˈpato/|È disoccupato da un mese.|disoccupato
+tray table|il tavolino ribaltabile|/tavoˈlino ribalˈtabile/|Per favore, chiudete il tavolino ribaltabile.|tavolino ribaltabile
+laundromat|la lavanderia a gettoni|/lavandeˈria a dʒetˈtoni/|Lavo i vestiti alla lavanderia a gettoni.|lavanderia a gettoni
+ambition|l'ambizione|/ambitˈtsjone/|La sua ambizione è diventare pilota.|ambizione
+star map|la mappa stellare|/ˈmappa stelˈlare/|Abbiamo trovato l'Orsa Maggiore sulla mappa stellare.|mappa stellare
+category|la categoria|/kateɡoˈria/|Metti le carte in ogni categoria.|categoria
+half moon|la mezzaluna|/meddzaˈluna/|Una mezzaluna brillava nel cielo.|mezzaluna
+debt|il debito|/ˈdebito/|Ha saldato il suo debito.|debito
+solar eclipse|l'eclissi solare|/eˈklissi soˈlare/|Abbiamo guardato l'eclissi solare con occhiali speciali.|eclissi solare
+northern lights|l'aurora boreale|/auˈrɔra boreˈale/|Abbiamo visto l'aurora boreale in Finlandia.|aurora boreale
+faith|la fiducia|/fiˈdutʃa/|Ho fiducia nella mia squadra.|fiducia
+milky way|la Via Lattea|/ˈvia ˈlattea/|La Via Lattea è bellissima stanotte.|Via Lattea
+apple pie|la torta di mele|/ˈtorta di ˈmele/|La nonna ha fatto una torta di mele.|torta di mele
+headline|il titolo di giornale|/ˈtitolo di dʒorˈnale/|Il titolo di giornale era a caratteri grandi.|titolo di giornale
+independence|l'indipendenza|/indipenˈdɛntsa/|Il paese ha ottenuto l'indipendenza.|indipendenza
+jewel|il gioiello|/dʒoˈjɛllo/|La corona ha un gioiello rosso.|gioiello
+lifestyle|lo stile di vita|/ˈstile di ˈvita/|Ha uno stile di vita sano.|stile di vita
+banana split|la banana split|/baˈnana ˈsplit/|Abbiamo diviso una banana split.|banana split
+chicken soup|il brodo di pollo|/ˈbrɔdo di ˈpollo/|La mamma ha fatto il brodo di pollo quando ero malato.|brodo di pollo
+salt shaker|la saliera|/saˈljɛra/|Passami la saliera, per favore.|saliera
+chocolate bar|la tavoletta di cioccolato|/tavoˈletta di tʃokkoˈlato/|Ha spezzato la tavoletta di cioccolato a metà.|tavoletta di cioccolato
+policy|la politica|/poˈlitika/|La scuola ha una politica contro i cellulari.|politica
+corn dog|il corn dog|/kɔrn dɔɡ/|Ho mangiato un corn dog alla fiera.|corn dog
+cream puff|il bignè|/biɲˈɲɛ/|Questo bignè è pieno di crema.|bignè
+reputation|la reputazione|/reputatˈtsjone/|Il ristorante ha una buona reputazione.|reputazione
+scale|la bilancia|/biˈlantʃa/|Sono salito sulla bilancia.|bilancia
+egg roll|l'involtino all'uovo|/involˈtino alˈlwɔvo/|L'involtino all'uovo era croccante.|involtino all'uovo
+sponsor|lo sponsor|/ˈspɔnsor/|Un'azienda di bevande è il nostro sponsor.|sponsor
+fruit salad|la macedonia|/matʃeˈdɔnja/|La macedonia ha uva e melone.|macedonia
+tragedy|la tragedia|/traˈdʒɛdja/|Romeo e Giulietta è una tragedia famosa.|tragedia
+ginger cookie|il biscotto allo zenzero|/bisˈkɔtto ˈallo ˈdzɛndzero/|Il biscotto allo zenzero profuma di dolce e spezie.|biscotto allo zenzero
+housekeeper|la governante|/ɡoverˈnante/|La governante pulisce le stanze.|governante
+baking tray|la teglia da forno|/ˈteʎʎa da ˈforno/|Metti i biscotti sulla teglia da forno.|teglia da forno
+arena|l'arena|/aˈrɛːna/|Il concerto si è tenuto in un'enorme arena.|arena
+catalog|il catalogo|/kaˈtaloɡo/|La mamma ha ordinato una lampada dal catalogo.|catalogo
+cutlery|le posate|/poˈsate/|Metti le posate in tavola.|posate
+harness|l'imbracatura|/imbrakaˈtura/|La scalatrice ha controllato l'imbracatura.|imbracatura
+pamphlet|l'opuscolo|/oˈpuskolo/|Prendi un opuscolo sul museo.|opuscolo
+scaffold|l'impalcatura|/impalkaˈtura/|Gli operai erano sull'impalcatura.|impalcatura
+typewriter|la macchina da scrivere|/ˈmakkina da ˈskrivere/|Il nonno scriveva lettere a macchina da scrivere.|macchina da scrivere
+veil|il velo|/ˈveːlo/|La sposa indossava un lungo velo bianco.|velo
+counselor|lo psicologo scolastico|/psiˈkɔloɡo skoˈlastiko/|Ho parlato con lo psicologo scolastico.|psicologo scolastico
+parka|il parka|/ˈparka/|Metti il parka sulla neve.|parka
+mixing bowl|la terrina|/terˈrina/|Rompi le uova nella terrina.|terrina
+grilled cheese|il toast al formaggio|/ˈtɔst al forˈmaddʒo/|Ho fatto un toast al formaggio per pranzo.|toast al formaggio
+sugar bowl|la zuccheriera|/dzukkeˈrjɛra/|La zuccheriera è accanto alla teiera.|zuccheriera
+jelly bean|la caramella gommosa|/karaˈmɛlla ɡomˈmosa/|Le caramelle gommose rosse sono le mie preferite.|caramelle gommose
+lemon tart|la crostata al limone|/krosˈtata al liˈmone/|La crostata al limone è dolce e aspra.|crostata al limone
+maple syrup|lo sciroppo d'acero|/ʃiˈrɔppo ˈdatʃero/|Versa lo sciroppo d'acero sui pancake.|sciroppo d'acero
+mashed potatoes|il purè di patate|/puˈrɛ di paˈtate/|Il purè di patate sta bene con il pollo.|purè di patate
+onion rings|gli anelli di cipolla|/aˈnɛlli di tʃiˈpolla/|Ho ordinato anelli di cipolla con l'hamburger.|anelli di cipolla
+orange juice|il succo d'arancia|/ˈsukko daˈrantʃa/|Bevo succo d'arancia ogni mattina.|succo d'arancia
+peanut butter|il burro di arachidi|/ˈburro di aˈrakidi/|Spalma il burro di arachidi sul toast.|burro di arachidi
+pork chop|la braciola di maiale|/braˈtʃɔla di maˈjale/|Papà ha grigliato una braciola di maiale.|braciola di maiale
+fascinate|affascinare|/affaʃʃiˈnare/|I dinosauri affascinano mio figlio.|affascinano
+grind|macinare|/matʃiˈnare/|Macino il caffè ogni mattina.|Macino
+rice cracker|il cracker di riso|/ˈkrɛker di ˈriso/|La nonna adora i cracker di riso col tè.|cracker di riso
+insure|assicurare|/assikuˈrare/|Abbiamo assicurato la macchina.|assicurato
+linger|indugiare|/induˈdʒare/|L'odore di curry indugiava in cucina.|indugiava
+multiply|moltiplicare|/moltipliˈkare/|Moltiplica tre per quattro.|Moltiplica
+oppose|opporsi|/opˈporsi/|Molte persone si oppongono alla nuova strada.|oppongono
+pose|mettersi in posa|/ˈmettersi in ˈpɔza/|I bambini si sono messi in posa per una foto.|messi in posa
+pepper mill|il macinapepe|/matʃinaˈpepe/|Gira il macinapepe sopra l'insalata.|macinapepe
+salad bowl|l'insalatiera|/insalaˈtjɛra/|L'insalatiera è di legno.|insalatiera
+renovate|ristrutturare|/ristruttuˈrare/|Ristruttureranno la vecchia casa.|Ristruttureranno
+sesame seeds|i semi di sesamo|/ˈsemi di ˈsɛzamo/|Cospargi i semi di sesamo sul riso.|semi di sesamo
+scrape|raschiare|/rasˈkjare/|Raschia il ghiaccio dal finestrino.|Raschia
+soothe|tranquillizzare|/trankwillidˈdzare/|La mamma ha tranquillizzato il bambino che piangeva.|tranquillizzato
+shaved ice|la granita|/ɡraˈnita/|Abbiamo mangiato una granita in una giornata calda.|granita
+tempt|tentare|/tenˈtare/|La torta mi ha tentato.|tentato
+shrimp tempura|la tempura di gamberi|/temˈpura di ˈɡamberi/|La tempura di gamberi è la mia preferita.|tempura di gamberi
+plastic bag|il sacchetto di plastica|/sakˈketto di ˈplastika/|Non gettare il sacchetto di plastica in mare.|sacchetto di plastica
+spring roll|l'involtino primavera|/invoˈltino primaˈvɛra/|L'involtino primavera è pieno di verdure.|involtino primavera
+coffee bean|il chicco di caffè|/ˈkikko di kafˈfɛ/|Questi chicchi di caffè vengono dal Brasile.|chicchi di caffè
+competitive|competitivo|/kompetiˈtivo/|Mio fratello è molto competitivo.|competitivo
+steamed bun|il panino al vapore|/paˈnino al vaˈpore/|Ho comprato un panino al vapore caldo.|panino al vapore
+sugar cube|la zolletta di zucchero|/dzolˈletta di ˈdzukkero/|Metti una zolletta di zucchero nel tè.|zolletta di zucchero
+dynamic|dinamico|/diˈnamiko/|È una ballerina dinamica.|dinamica
+sweet potato|la patata dolce|/paˈtata ˈdoltʃe/|Abbiamo arrostito una patata dolce.|patata dolce
+tomato sauce|il sugo di pomodoro|/ˈsuɡo di pomoˈdɔro/|Versa il sugo di pomodoro sulla pasta.|sugo di pomodoro
+vegetable soup|la minestra di verdure|/miˈnɛstra di verˈdure/|Questa minestra di verdure ha carote e fagioli.|minestra di verdure
+industrial|industriale|/industriˈale/|Questa è una zona industriale.|industriale
+interior|interno|/inˈtɛrno/|Hanno dipinto di bianco le pareti interne.|interne
+whipped cream|la panna montata|/ˈpanna monˈtata/|Metti la panna montata sulla torta.|panna montata
+candy cane|il bastoncino di zucchero|/bastonˈtʃino di ˈdzukkero/|Un bastoncino di zucchero pende dall'albero.|bastoncino di zucchero
+gingerbread house|la casetta di pan di zenzero|/kaˈzetta di pan di ˈdzɛndzero/|Abbiamo fatto una casetta di pan di zenzero.|casetta di pan di zenzero
+outgoing|estroverso|/estroˈvɛrso/|Mia sorella è estroversa e fa amicizia facilmente.|estroversa
+predictable|prevedibile|/preveˈdibile/|Il finale del film era prevedibile.|prevedibile
+regional|regionale|/redʒoˈnale/|Abbiamo assaggiato un piatto regionale.|regionale
+retired|in pensione|/in penˈsjone/|Mio nonno è in pensione.|in pensione
+slender|snello|/ˈznɛllo/|La giraffa ha un collo snello.|snello
+birthday candle|la candelina di compleanno|/kandeˈlina di kompleˈanno/|Soffia sulle candeline di compleanno!|candeline di compleanno
+paper plate|il piatto di carta|/ˈpjatto di ˈkarta/|Al picnic abbiamo usato piatti di carta.|piatti di carta
+water bottle|la borraccia|/borˈrattʃa/|Non dimenticare la borraccia.|borraccia
+customs|la dogana|/doˈɡana/|Abbiamo passato la dogana all'aeroporto.|dogana
+ice tray|la vaschetta del ghiaccio|/vasˈketta del ˈɡjattʃo/|Riempi d'acqua la vaschetta del ghiaccio.|vaschetta del ghiaccio
+barrier|la barriera|/barˈrjɛra/|Una barriera blocca la strada.|barriera
+chemistry|la chimica|/ˈkimika/|Abbiamo fatto un esperimento nell'ora di chimica.|chimica

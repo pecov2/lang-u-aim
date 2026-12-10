@@ -4098,3 +4098,103 @@ organic|유기농의|yuginongui|우리는 유기농 채소를 사.|유기농
 level crossing|건널목|geonneolmok|건널목에서 멈춰.|건널목에서
 waiting room|대기실|daegisil|우리는 대기실에 앉아 있었어.|대기실에
 luggage cart|수하물 카트|suhamul kateu|여행 가방을 수하물 카트에 실어.|수하물 카트에
+carry-on bag|기내용 가방|ginaeyong gabang|기내용 가방은 좌석 아래에 들어가.|기내용 가방은
+overhead bin|머리 위 짐칸|meori wi jimkan|코트를 머리 위 짐칸에 넣어.|머리 위 짐칸에
+unemployed|실직한|siljikhan|그는 한 달째 실직 상태야.|실직
+tray table|좌석 테이블|jwaseok teibeul|좌석 테이블을 원래대로 올려 주세요.|좌석 테이블을
+laundromat|빨래방|ppallaebang|빨래방에서 옷을 빨아.|빨래방에서
+ambition|포부|pobu|그녀의 포부는 조종사가 되는 거야.|포부는
+star map|별자리 지도|byeoljari jido|별자리 지도에서 북두칠성을 찾았어.|별자리 지도에서
+category|범주|beomju|카드를 각 범주로 나눠.|범주로
+half moon|반달|bandal|하늘에 반달이 빛났어.|반달이
+debt|빚|bit|그는 빚을 다 갚았어.|빚을
+solar eclipse|일식|ilsik|특수 안경으로 일식을 봤어.|일식을
+northern lights|오로라|orora|핀란드에서 오로라를 봤어.|오로라를
+faith|신뢰|sinroe|나는 우리 팀을 신뢰해.|신뢰해
+milky way|은하수|eunhasu|오늘 밤은 은하수가 아름다워.|은하수가
+apple pie|애플파이|aepeulpai|할머니가 애플파이를 구웠어.|애플파이를
+headline|헤드라인|hedeurain|헤드라인은 큰 글씨였어.|헤드라인은
+independence|독립|dongnip|그 나라는 독립을 쟁취했어.|독립을
+jewel|보석|boseok|왕관에 빨간 보석이 박혀 있어.|보석이
+lifestyle|생활 방식|saenghwal bangsik|그는 건강한 생활 방식을 갖고 있어.|생활 방식을
+banana split|바나나 스플릿|banana seupeullit|우리는 바나나 스플릿을 나눠 먹었어.|바나나 스플릿을
+chicken soup|닭고기 수프|dakgogi supeu|아플 때 엄마가 닭고기 수프를 만들어 줬어.|닭고기 수프를
+salt shaker|소금통|sogeumtong|소금통 좀 건네줘.|소금통
+chocolate bar|판 초콜릿|pan chokollit|그는 판 초콜릿을 반으로 쪼갰어.|판 초콜릿을
+policy|방침|bangchim|그 학교는 휴대폰 금지 방침이 있어.|방침이
+corn dog|콘도그|kondogeu|축제에서 콘도그를 먹었어.|콘도그를
+cream puff|슈크림|syukeurim|이 슈크림은 커스터드가 가득해.|슈크림은
+reputation|평판|pyeongpan|그 식당은 평판이 좋아.|평판이
+scale|체중계|chejunggye|체중계에 올라갔어.|체중계에
+egg roll|에그롤|egeurol|에그롤이 바삭했어.|에그롤이
+sponsor|스폰서|seuponseo|음료 회사가 우리 팀의 스폰서야.|스폰서야
+fruit salad|과일 샐러드|gwail saelleodeu|과일 샐러드에 포도와 멜론이 들어 있어.|과일 샐러드에
+tragedy|비극|bigeuk|로미오와 줄리엣은 유명한 비극이야.|비극이야
+ginger cookie|생강 쿠키|saenggang kuki|생강 쿠키는 달고 매콤한 냄새가 나.|생강 쿠키는
+housekeeper|가사도우미|gasadoumi|가사도우미가 방을 청소해.|가사도우미가
+baking tray|오븐 팬|obeun paen|쿠키를 오븐 팬에 올려.|오븐 팬에
+arena|아레나|arena|콘서트는 거대한 아레나에서 열렸어.|아레나에서
+catalog|카탈로그|katallogeu|엄마는 카탈로그로 램프를 주문했어.|카탈로그로
+cutlery|식기류|sikgiryu|식기류를 식탁에 놓아.|식기류를
+harness|하네스|haneseu|등반가가 하네스를 점검했어.|하네스를
+pamphlet|팸플릿|paempeullit|박물관 팸플릿을 가져가.|팸플릿을
+scaffold|비계|bigye|작업자들이 비계 위에 서 있었어.|비계
+typewriter|타자기|tajagi|할아버지는 타자기로 편지를 썼어.|타자기로
+veil|베일|beil|신부는 긴 흰색 베일을 썼어.|베일을
+counselor|상담 교사|sangdam gyosa|학교 상담 교사와 이야기했어.|상담 교사와
+parka|파카|paka|눈 속에서는 파카를 입어.|파카를
+mixing bowl|믹싱볼|miksingbol|달걀을 믹싱볼에 깨 넣어.|믹싱볼에
+grilled cheese|그릴드 치즈 샌드위치|geurildeu chijeu saendeuwichi|점심으로 그릴드 치즈 샌드위치를 만들었어.|그릴드 치즈 샌드위치를
+sugar bowl|설탕 그릇|seoltang geureut|설탕 그릇은 찻주전자 옆에 있어.|설탕 그릇은
+jelly bean|젤리빈|jellibin|빨간 젤리빈이 제일 좋아.|젤리빈이
+lemon tart|레몬 타르트|remon tareuteu|레몬 타르트는 새콤달콤해.|레몬 타르트는
+maple syrup|메이플 시럽|meipeul sireop|팬케이크에 메이플 시럽을 뿌려.|메이플 시럽을
+mashed potatoes|으깬 감자|eukkaen gamja|으깬 감자는 닭고기와 잘 어울려.|으깬 감자는
+onion rings|어니언링|eonieonring|햄버거와 함께 어니언링을 시켰어.|어니언링을
+orange juice|오렌지 주스|orenji juseu|매일 아침 오렌지 주스를 마셔.|오렌지 주스를
+peanut butter|땅콩버터|ttangkongbeoteo|토스트에 땅콩버터를 발라.|땅콩버터를
+pork chop|돼지갈비|dwaejigalbi|아빠가 돼지갈비를 구웠어.|돼지갈비를
+fascinate|매료시키다|maeryosikida|공룡은 아들을 매료시켜.|매료시켜
+grind|분쇄하다|bunswaehada|매일 아침 커피콩을 분쇄해.|분쇄해
+rice cracker|쌀과자|ssalgwaja|할머니는 차와 쌀과자를 아주 좋아해.|쌀과자를
+insure|보험에 들다|boheome deulda|우리는 차를 보험에 들었어.|보험에 들었어
+linger|남아 있다|nama itda|카레 냄새가 부엌에 남아 있었어.|남아 있었어
+multiply|곱하다|gopada|3에 4를 곱해.|곱해
+oppose|반대하다|bandaehada|많은 사람이 새 도로에 반대해.|반대해
+pose|포즈를 취하다|pojeureul chwihada|아이들이 사진을 위해 포즈를 취했어.|포즈를
+pepper mill|후추 그라인더|huchu geuraindeo|샐러드 위에서 후추 그라인더를 돌려.|후추 그라인더를
+salad bowl|샐러드 그릇|saelleodeu geureut|그 샐러드 그릇은 나무로 만들어졌어.|샐러드 그릇은
+renovate|리모델링하다|rimodellinghada|그들은 오래된 집을 리모델링할 거야.|리모델링할
+sesame seeds|참깨|chamkkae|밥에 참깨를 뿌려.|참깨를
+scrape|긁어내다|geulgeonaeda|차 창문의 얼음을 긁어내.|긁어내
+soothe|진정시키다|jinjeongsikida|엄마가 우는 아기를 진정시켰어.|진정시켰어
+shaved ice|빙수|bingsu|더운 날 빙수를 먹었어.|빙수를
+tempt|유혹하다|yuhokada|케이크가 나를 유혹했어.|유혹했어
+shrimp tempura|새우튀김|saeutwigim|새우튀김을 제일 좋아해.|새우튀김을
+plastic bag|비닐봉지|binilbongji|비닐봉지를 바다에 버리지 마.|비닐봉지를
+spring roll|춘권|chungwon|춘권에는 채소가 가득 들어 있어.|춘권에는
+coffee bean|커피콩|keopikong|이 커피콩은 브라질산이야.|커피콩은
+competitive|승부욕이 강한|seungbuyogi ganghan|우리 형은 승부욕이 아주 강해.|승부욕이
+steamed bun|찐빵|jjinppang|따끈한 찐빵을 샀어.|찐빵을
+sugar cube|각설탕|gakseoltang|홍차에 각설탕을 넣어.|각설탕을
+dynamic|역동적인|yeokdongjeogin|그녀는 역동적인 무용수야.|역동적인
+sweet potato|고구마|goguma|고구마를 구웠어.|고구마를
+tomato sauce|토마토소스|tomatososeu|파스타에 토마토소스를 부어.|토마토소스를
+vegetable soup|채소 수프|chaeso supeu|이 채소 수프에는 당근과 콩이 들어 있어.|채소 수프에는
+industrial|공업의|gongeobui|여기는 공업 지대야.|공업
+interior|실내의|sillaeui|그들은 실내 벽을 하얗게 칠했어.|실내
+whipped cream|휘핑크림|hwipingkeurim|파이에 휘핑크림을 올려.|휘핑크림을
+candy cane|지팡이 사탕|jipangi satang|트리에 지팡이 사탕이 걸려 있어.|지팡이 사탕이
+gingerbread house|과자 집|gwaja jip|우리는 과자 집을 만들었어.|과자 집을
+outgoing|사교적인|sagyojeogin|여동생은 사교적이라 금방 친구를 사귀어.|사교적이라
+predictable|예측 가능한|yecheuk ganeunghan|그 영화의 결말은 예측 가능했어.|예측 가능했어
+regional|지역의|jiyeogui|그 지역 향토 요리를 먹어 봤어.|지역
+retired|은퇴한|euntoehan|할아버지는 은퇴하셨어.|은퇴하셨어
+slender|가느다란|ganeudaran|기린은 가느다란 목을 가졌어.|가느다란
+birthday candle|생일 초|saengil cho|생일 초를 불어서 꺼!|생일 초를
+paper plate|종이 접시|jongi jeopsi|소풍에서 종이 접시를 썼어.|종이 접시를
+water bottle|물병|mulbyeong|물병 잊지 마.|물병
+customs|세관|segwan|공항에서 세관을 통과했어.|세관을
+ice tray|얼음틀|eoreumteul|얼음틀에 물을 채워.|얼음틀에
+barrier|차단막|chadanmak|차단막이 도로를 막고 있어.|차단막이
+chemistry|화학|hwahak|화학 시간에 실험을 했어.|화학

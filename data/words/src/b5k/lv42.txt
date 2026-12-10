@@ -1,0 +1,100 @@
+carry-on bag|3|tr
+overhead bin|3|tr
+unemployed|4|ad
+tray table|3|tr
+laundromat|3|pc
+ambition|4|ab
+star map|3|ps
+category|4|ab
+half moon|3|ps
+debt|4|ab
+solar eclipse|3|ps
+northern lights|3|ps
+faith|4|ab
+milky way|3|ps
+apple pie|3|fd
+headline|4|ab
+independence|4|ab
+jewel|3|cl
+lifestyle|4|ab
+banana split|3|fd
+chicken soup|3|fd
+salt shaker|3|hm
+chocolate bar|3|fd
+policy|4|ab
+corn dog|3|fd
+cream puff|3|fd
+reputation|4|ab
+scale|3|hm
+egg roll|3|fd
+sponsor|4|pp
+fruit salad|3|fd
+tragedy|4|ab
+ginger cookie|3|fd
+housekeeper|4|pp
+baking tray|3|hm
+arena|4|pc
+catalog|3|hm
+cutlery|3|hm
+harness|4|sp
+pamphlet|3|hm
+scaffold|4|pc
+typewriter|3|hm
+veil|4|cl
+counselor|4|pp
+parka|3|cl
+mixing bowl|3|hm
+grilled cheese|3|fd
+sugar bowl|3|hm
+jelly bean|3|fd
+lemon tart|3|fd
+maple syrup|3|fd
+mashed potatoes|3|fd
+onion rings|3|fd
+orange juice|3|fd
+peanut butter|3|fd
+pork chop|3|fd
+fascinate|4|vb
+grind|4|vb
+rice cracker|3|fd
+insure|4|vb
+linger|4|vb
+multiply|4|vb
+oppose|4|vb
+pose|4|vb
+pepper mill|3|hm
+salad bowl|3|hm
+renovate|4|vb
+sesame seeds|3|fd
+scrape|4|vb
+soothe|4|vb
+shaved ice|3|fd
+tempt|4|vb
+shrimp tempura|3|fd
+plastic bag|3|hm
+spring roll|3|fd
+coffee bean|3|fd
+competitive|4|ad
+steamed bun|3|fd
+sugar cube|3|fd
+dynamic|4|ad
+sweet potato|3|fd
+tomato sauce|3|fd
+vegetable soup|3|fd
+industrial|4|ad
+interior|4|ad
+whipped cream|3|fd
+candy cane|3|fd
+gingerbread house|3|fd
+outgoing|4|ad
+predictable|4|ad
+regional|4|ad
+retired|4|ad
+slender|4|ad
+birthday candle|3|hm
+paper plate|3|hm
+water bottle|3|hm
+customs|4|pc
+ice tray|3|hm
+barrier|4|pc
+chemistry|4|sc

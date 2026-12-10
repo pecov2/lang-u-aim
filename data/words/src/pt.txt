@@ -4098,3 +4098,103 @@ organic|orgânico|/oʁˈɡɐniku/|Compramos legumes orgânicos.|orgânicos
 level crossing|a passagem de nível|/paˈsaʒẽj dʒi ˈnivew/|Pare na passagem de nível.|passagem de nível
 waiting room|a sala de espera|/ˈsalɐ dʒi isˈpɛɾɐ/|Ficamos sentados na sala de espera.|sala de espera
 luggage cart|o carrinho de bagagem|/kaˈʁĩɲu dʒi baˈɡaʒẽj/|Coloque as malas no carrinho de bagagem.|carrinho de bagagem
+carry-on bag|a bagagem de mão|/baˈɡaʒẽj dʒi ˈmɐ̃w/|Minha bagagem de mão cabe embaixo do assento.|bagagem de mão
+overhead bin|o bagageiro|/baɡaˈʒejɾu/|Coloque o casaco no bagageiro.|bagageiro
+unemployed|desempregado|/dezẽpɾeˈɡadu/|Ele está desempregado há um mês.|desempregado
+tray table|a mesinha|/meˈzĩɲɐ/|Por favor, feche a mesinha.|mesinha
+laundromat|a lavanderia self-service|/lavɐ̃deˈɾiɐ sɛwfi ˈseʁvis/|Lavo minhas roupas na lavanderia self-service.|lavanderia self-service
+ambition|a ambição|/ɐ̃biˈsɐ̃w/|A ambição dela é ser piloto.|ambição
+star map|o mapa estelar|/ˈmapɐ isteˈlaɾ/|Achamos a Ursa Maior no mapa estelar.|mapa estelar
+category|a categoria|/kateɡoˈɾiɐ/|Coloque os cartões em cada categoria.|categoria
+half moon|a meia-lua|/ˈmejɐ ˈluɐ/|Uma meia-lua brilhava no céu.|meia-lua
+debt|a dívida|/ˈdʒividɐ/|Ele pagou a dívida.|dívida
+solar eclipse|o eclipse solar|/eˈklipsi soˈlaɾ/|Vimos o eclipse solar com óculos especiais.|eclipse solar
+northern lights|a aurora boreal|/awˈɾɔɾɐ boɾeˈaw/|Vimos a aurora boreal na Finlândia.|aurora boreal
+faith|a fé|/ˈfɛ/|Tenho fé no meu time.|fé
+milky way|a Via Láctea|/ˈviɐ ˈlaktʃiɐ/|A Via Láctea está linda hoje à noite.|Via Láctea
+apple pie|a torta de maçã|/ˈtɔʁtɐ dʒi maˈsɐ̃/|A vovó assou uma torta de maçã.|torta de maçã
+headline|a manchete|/mɐ̃ˈʃɛtʃi/|A manchete estava em letras grandes.|manchete
+independence|a independência|/ĩdepẽˈdẽsjɐ/|O país conquistou a independência.|independência
+jewel|a joia|/ˈʒɔjɐ/|A coroa tem uma joia vermelha.|joia
+lifestyle|o estilo de vida|/isˈtʃilu dʒi ˈvidɐ/|Ele tem um estilo de vida saudável.|estilo de vida
+banana split|a banana split|/baˈnɐnɐ isˈplitʃi/|Dividimos uma banana split.|banana split
+chicken soup|a canja|/ˈkɐ̃ʒɐ/|A mamãe fez canja quando eu estava doente.|canja
+salt shaker|o saleiro|/saˈlejɾu/|Me passe o saleiro, por favor.|saleiro
+chocolate bar|a barra de chocolate|/ˈbaʁɐ dʒi ʃokoˈlatʃi/|Ele partiu a barra de chocolate ao meio.|barra de chocolate
+policy|a política|/poˈlitʃikɐ/|A escola tem uma política de proibir celulares.|política
+corn dog|o corn dog|/kɔʁn ˈdɔɡi/|Comi um corn dog na feira.|corn dog
+cream puff|a bomba de creme|/ˈbõbɐ dʒi ˈkɾemi/|Esta bomba de creme está cheia de recheio.|bomba de creme
+reputation|a reputação|/ʁeputaˈsɐ̃w/|O restaurante tem boa reputação.|reputação
+scale|a balança|/baˈlɐ̃sɐ/|Subi na balança.|balança
+egg roll|o rolinho de ovo|/ʁoˈlĩɲu dʒi ˈovu/|O rolinho de ovo estava crocante.|rolinho de ovo
+sponsor|o patrocinador|/patɾosinaˈdoɾ/|Uma empresa de bebidas é o patrocinador do time.|patrocinador
+fruit salad|a salada de frutas|/saˈladɐ dʒi ˈfɾutɐs/|A salada de frutas tem uva e melão.|salada de frutas
+tragedy|a tragédia|/tɾaˈʒɛdʒiɐ/|Romeu e Julieta é uma tragédia famosa.|tragédia
+ginger cookie|o biscoito de gengibre|/bisˈkojtu dʒi ʒẽˈʒibɾi/|O biscoito de gengibre tem cheiro doce e picante.|biscoito de gengibre
+housekeeper|a governanta|/ɡoveʁˈnɐ̃tɐ/|A governanta limpa os quartos.|governanta
+baking tray|a assadeira|/asaˈdejɾɐ/|Coloque os biscoitos na assadeira.|assadeira
+arena|a arena|/aˈɾenɐ/|O show foi numa arena enorme.|arena
+catalog|o catálogo|/kaˈtaloɡu/|A mamãe pediu um abajur pelo catálogo.|catálogo
+cutlery|os talheres|/taˈʎɛɾis/|Coloque os talheres na mesa.|talheres
+harness|a cadeirinha de escalada|/kadejˈɾĩɲɐ dʒi iskaˈladɐ/|A alpinista conferiu a cadeirinha de escalada.|cadeirinha de escalada
+pamphlet|o folheto|/foˈʎetu/|Pegue um folheto sobre o museu.|folheto
+scaffold|o andaime|/ɐ̃ˈdajmi/|Os operários estavam no andaime.|andaime
+typewriter|a máquina de escrever|/ˈmakinɐ dʒi iskɾeˈveɾ/|O vovô escrevia cartas na máquina de escrever.|máquina de escrever
+veil|o véu|/ˈvɛw/|A noiva usava um véu branco longo.|véu
+counselor|o orientador|/oɾjẽtaˈdoɾ/|Conversei com o orientador da escola.|orientador
+parka|a parca|/ˈpaʁkɐ/|Use a parca na neve.|parca
+mixing bowl|a tigela de misturar|/tʃiˈʒɛlɐ dʒi mistuˈɾaɾ/|Quebre os ovos na tigela de misturar.|tigela de misturar
+grilled cheese|o misto-quente|/ˈmistu ˈkẽtʃi/|Fiz um misto-quente para o almoço.|misto-quente
+sugar bowl|o açucareiro|/asukaˈɾejɾu/|O açucareiro está ao lado do bule.|açucareiro
+jelly bean|a jujuba|/ʒuˈʒubɐ/|Eu gosto mais das jujubas vermelhas.|jujubas
+lemon tart|a torta de limão|/ˈtɔʁtɐ dʒi liˈmɐ̃w/|A torta de limão é doce e azedinha.|torta de limão
+maple syrup|o xarope de bordo|/ʃaˈɾɔpi dʒi ˈboʁdu/|Coloque xarope de bordo nas panquecas.|xarope de bordo
+mashed potatoes|o purê de batata|/puˈɾe dʒi baˈtatɐ/|O purê de batata combina com frango.|purê de batata
+onion rings|os anéis de cebola|/aˈnɛjz dʒi seˈbolɐ/|Pedi anéis de cebola com o hambúrguer.|anéis de cebola
+orange juice|o suco de laranja|/ˈsuku dʒi laˈɾɐ̃ʒɐ/|Tomo suco de laranja toda manhã.|suco de laranja
+peanut butter|a pasta de amendoim|/ˈpastɐ dʒi amẽˈdoĩ/|Passe pasta de amendoim na torrada.|pasta de amendoim
+pork chop|a costeleta de porco|/kosteˈletɐ dʒi ˈpoʁku/|O papai grelhou uma costeleta de porco.|costeleta de porco
+fascinate|fascinar|/fasiˈnaɾ/|Os dinossauros fascinam meu filho.|fascinam
+grind|moer|/moˈeɾ/|Eu moo café toda manhã.|moo
+rice cracker|o biscoito de arroz|/bisˈkojtu dʒi aˈʁoz/|A vovó adora biscoito de arroz com chá.|biscoito de arroz
+insure|fazer seguro|/faˈzeɾ seˈɡuɾu/|Fizemos seguro do carro.|seguro
+linger|persistir|/peʁsisˈtʃiɾ/|O cheiro de curry persistiu na cozinha.|persistiu
+multiply|multiplicar|/muwtʃipliˈkaɾ/|Multiplique três por quatro.|Multiplique
+oppose|opor-se|/oˈpoʁsi/|Muitas pessoas se opõem à nova estrada.|opõem
+pose|posar|/poˈzaɾ/|As crianças posaram para uma foto.|posaram
+pepper mill|o moedor de pimenta|/moeˈdoɾ dʒi piˈmẽtɐ/|Gire o moedor de pimenta sobre a salada.|moedor de pimenta
+salad bowl|a saladeira|/salaˈdejɾɐ/|A saladeira é de madeira.|saladeira
+renovate|restaurar|/ʁestawˈɾaɾ/|Eles vão restaurar a casa velha.|restaurar
+sesame seeds|o gergelim|/ʒeʁʒeˈlĩ/|Polvilhe gergelim no arroz.|gergelim
+scrape|raspar|/ʁasˈpaɾ/|Raspe o gelo da janela do carro.|Raspe
+soothe|acalmar|/akawˈmaɾ/|A mãe acalmou o bebê que chorava.|acalmou
+shaved ice|a raspadinha|/ʁaspaˈdʒĩɲɐ/|Comemos raspadinha num dia quente.|raspadinha
+tempt|seduzir|/seduˈziɾ/|O bolo me seduziu.|seduziu
+shrimp tempura|o tempurá de camarão|/tẽpuˈɾa dʒi kamaˈɾɐ̃w/|Tempurá de camarão é o meu favorito.|Tempurá de camarão
+plastic bag|a sacola plástica|/saˈkɔlɐ ˈplastʃikɐ/|Não jogue a sacola plástica no mar.|sacola plástica
+spring roll|o rolinho primavera|/ʁoˈlĩɲu pɾimaˈvɛɾɐ/|O rolinho primavera é recheado de legumes.|rolinho primavera
+coffee bean|o grão de café|/ˈɡɾɐ̃w dʒi kaˈfɛ/|Estes grãos de café vêm do Brasil.|grãos de café
+competitive|competitivo|/kõpetʃiˈtʃivu/|Meu irmão é muito competitivo.|competitivo
+steamed bun|o pãozinho no vapor|/pɐ̃wˈzĩɲu nu vaˈpoɾ/|Comprei um pãozinho no vapor quentinho.|pãozinho no vapor
+sugar cube|o cubo de açúcar|/ˈkubu dʒi aˈsukaɾ/|Coloque um cubo de açúcar no chá.|cubo de açúcar
+dynamic|dinâmico|/dʒiˈnɐmiku/|Ela é uma dançarina dinâmica.|dinâmica
+sweet potato|a batata-doce|/baˈtatɐ ˈdosi/|Assamos uma batata-doce.|batata-doce
+tomato sauce|o molho de tomate|/ˈmoʎu dʒi toˈmatʃi/|Coloque molho de tomate no macarrão.|molho de tomate
+vegetable soup|a sopa de legumes|/ˈsopɐ dʒi leˈɡumis/|Esta sopa de legumes tem cenoura e feijão.|sopa de legumes
+industrial|industrial|/ĩdustɾiˈaw/|Esta é uma área industrial.|industrial
+interior|interno|/ĩˈtɛʁnu/|Eles pintaram as paredes internas de branco.|internas
+whipped cream|o chantili|/ʃɐ̃tʃiˈli/|Coloque chantili na torta.|chantili
+candy cane|a bengala doce|/bẽˈɡalɐ ˈdosi/|Uma bengala doce está pendurada na árvore.|bengala doce
+gingerbread house|a casinha de gengibre|/kaˈzĩɲɐ dʒi ʒẽˈʒibɾi/|Fizemos uma casinha de gengibre.|casinha de gengibre
+outgoing|extrovertido|/istɾoveʁˈtʃidu/|Minha irmã é extrovertida e faz amigos fácil.|extrovertida
+predictable|previsível|/pɾeviˈzivew/|O final do filme era previsível.|previsível
+regional|regional|/ʁeʒjoˈnaw/|Provamos um prato regional.|regional
+retired|aposentado|/apozẽˈtadu/|Meu avô é aposentado.|aposentado
+slender|esbelto|/izˈbɛwtu/|A girafa tem um pescoço esbelto.|esbelto
+birthday candle|a vela de aniversário|/ˈvɛlɐ dʒi aniveʁˈsaɾju/|Sopre as velas de aniversário!|velas de aniversário
+paper plate|o prato de papel|/ˈpɾatu dʒi paˈpɛw/|Usamos pratos de papel no piquenique.|pratos de papel
+water bottle|a garrafinha|/ɡaʁaˈfĩɲɐ/|Não esqueça a garrafinha.|garrafinha
+customs|a alfândega|/awˈfɐ̃deɡɐ/|Passamos pela alfândega no aeroporto.|alfândega
+ice tray|a forminha de gelo|/foʁˈmĩɲɐ dʒi ˈʒelu/|Encha a forminha de gelo com água.|forminha de gelo
+barrier|a barreira|/baˈʁejɾɐ/|Uma barreira bloqueia a estrada.|barreira
+chemistry|a química|/ˈkimikɐ/|Fizemos um experimento na aula de química.|química

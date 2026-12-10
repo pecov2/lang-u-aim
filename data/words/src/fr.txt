@@ -4098,3 +4098,103 @@ organic|bio|/bjo/|Nous achetons des légumes bio.|bio
 level crossing|le passage à niveau|/pa.saʒ a ni.vo/|Arrête-toi au passage à niveau.|passage à niveau
 waiting room|la salle d'attente|/sal da.tɑ̃t/|Nous étions assis dans la salle d'attente.|salle d'attente
 luggage cart|le chariot à bagages|/ʃa.ʁjo a ba.ɡaʒ/|Mets les valises sur le chariot à bagages.|chariot à bagages
+carry-on bag|le bagage cabine|/ba.ɡaʒ ka.bin/|Mon bagage cabine tient sous le siège.|bagage cabine
+overhead bin|le coffre à bagages|/kɔfʁ a ba.ɡaʒ/|Mets ton manteau dans le coffre à bagages.|coffre à bagages
+unemployed|au chômage|/o ʃo.maʒ/|Il est au chômage depuis un mois.|au chômage
+tray table|la tablette rabattable|/ta.blɛt ʁa.ba.tabl/|Veuillez relever votre tablette rabattable.|tablette rabattable
+laundromat|la laverie|/lav.ʁi/|Je lave mes vêtements à la laverie.|laverie
+ambition|l'ambition|/ɑ̃.bi.sjɔ̃/|Son ambition est de devenir pilote.|ambition
+star map|la carte du ciel|/kaʁt dy sjɛl/|Nous avons trouvé la Grande Ourse sur la carte du ciel.|carte du ciel
+category|la catégorie|/ka.te.ɡɔ.ʁi/|Range les cartes dans chaque catégorie.|catégorie
+half moon|la demi-lune|/də.mi.lyn/|Une demi-lune brillait dans le ciel.|demi-lune
+debt|la dette|/dɛt/|Il a remboursé sa dette.|dette
+solar eclipse|l'éclipse solaire|/e.klips sɔ.lɛʁ/|Nous avons regardé l'éclipse solaire avec des lunettes spéciales.|éclipse solaire
+northern lights|l'aurore boréale|/o.ʁɔʁ bɔ.ʁe.al/|Nous avons vu l'aurore boréale en Finlande.|aurore boréale
+faith|la foi|/fwa/|J'ai foi en mon équipe.|foi
+milky way|la Voie lactée|/vwa lak.te/|La Voie lactée est belle ce soir.|Voie lactée
+apple pie|la tarte aux pommes|/taʁt o pɔm/|Mamie a fait une tarte aux pommes.|tarte aux pommes
+headline|le gros titre|/ɡʁo titʁ/|Le gros titre était en grandes lettres.|gros titre
+independence|l'indépendance|/ɛ̃.de.pɑ̃.dɑ̃s/|Le pays a gagné son indépendance.|indépendance
+jewel|le joyau|/ʒwa.jo/|La couronne a un joyau rouge.|joyau
+lifestyle|le mode de vie|/mɔd də vi/|Il a un mode de vie sain.|mode de vie
+banana split|la banane split|/ba.nan split/|Nous avons partagé une banane split.|banane split
+chicken soup|la soupe au poulet|/sup o pu.lɛ/|Maman a fait de la soupe au poulet quand j'étais malade.|soupe au poulet
+salt shaker|la salière|/sa.ljɛʁ/|Passe-moi la salière, s'il te plaît.|salière
+chocolate bar|la tablette de chocolat|/ta.blɛt də ʃɔ.kɔ.la/|Il a cassé la tablette de chocolat en deux.|tablette de chocolat
+policy|la consigne|/kɔ̃.siɲ/|L'école a une consigne anti-portable.|consigne
+corn dog|le corn dog|/kɔʁn dɔɡ/|J'ai mangé un corn dog à la fête foraine.|corn dog
+cream puff|le chou à la crème|/ʃu a la kʁɛm/|Ce chou à la crème est plein de crème pâtissière.|chou à la crème
+reputation|la réputation|/ʁe.py.ta.sjɔ̃/|Le restaurant a une bonne réputation.|réputation
+scale|le pèse-personne|/pɛz.pɛʁ.sɔn/|Je suis monté sur le pèse-personne.|pèse-personne
+egg roll|le pâté impérial|/pɑ.te ɛ̃.pe.ʁjal/|Le pâté impérial était croustillant.|pâté impérial
+sponsor|le sponsor|/spɔ̃.sɔʁ/|Une marque de boissons est notre sponsor.|sponsor
+fruit salad|la salade de fruits|/sa.lad də fʁɥi/|La salade de fruits contient du raisin et du melon.|salade de fruits
+tragedy|la tragédie|/tʁa.ʒe.di/|Roméo et Juliette est une tragédie célèbre.|tragédie
+ginger cookie|le biscuit au gingembre|/bis.kɥi o ʒɛ̃.ʒɑ̃bʁ/|Le biscuit au gingembre sent bon les épices.|biscuit au gingembre
+housekeeper|la gouvernante|/ɡu.vɛʁ.nɑ̃t/|La gouvernante nettoie les chambres.|gouvernante
+baking tray|la plaque de cuisson|/plak də kɥi.sɔ̃/|Mets les biscuits sur la plaque de cuisson.|plaque de cuisson
+arena|l'arène|/a.ʁɛn/|Le concert a eu lieu dans une immense arène.|arène
+catalog|le catalogue|/ka.ta.lɔɡ/|Maman a commandé une lampe dans le catalogue.|catalogue
+cutlery|les couverts|/ku.vɛʁ/|Mets les couverts sur la table.|couverts
+harness|le baudrier|/bo.dʁi.je/|La grimpeuse a vérifié son baudrier.|baudrier
+pamphlet|la brochure|/bʁɔ.ʃyʁ/|Prends une brochure sur le musée.|brochure
+scaffold|l'échafaudage|/e.ʃa.fo.daʒ/|Les ouvriers étaient sur l'échafaudage.|échafaudage
+typewriter|la machine à écrire|/ma.ʃin a e.kʁiʁ/|Papi écrivait des lettres à la machine à écrire.|machine à écrire
+veil|le voile|/vwal/|La mariée portait un long voile blanc.|voile
+counselor|le conseiller d'orientation|/kɔ̃.sɛ.je dɔ.ʁjɑ̃.ta.sjɔ̃/|J'ai parlé au conseiller d'orientation.|conseiller d'orientation
+parka|la parka|/paʁ.ka/|Mets ta parka dans la neige.|parka
+mixing bowl|le saladier|/sa.la.dje/|Casse les œufs dans le saladier.|saladier
+grilled cheese|le croque au fromage|/kʁɔk o fʁɔ.maʒ/|J'ai fait un croque au fromage pour le déjeuner.|croque au fromage
+sugar bowl|le sucrier|/sy.kʁi.je/|Le sucrier est à côté de la théière.|sucrier
+jelly bean|le bonbon haricot|/bɔ̃.bɔ̃ a.ʁi.ko/|Je préfère les bonbons haricots rouges.|bonbons haricots
+lemon tart|la tarte au citron|/taʁt o si.tʁɔ̃/|La tarte au citron est sucrée et acidulée.|tarte au citron
+maple syrup|le sirop d'érable|/si.ʁo de.ʁabl/|Verse du sirop d'érable sur les crêpes.|sirop d'érable
+mashed potatoes|la purée|/py.ʁe/|La purée va bien avec le poulet.|purée
+onion rings|les rondelles d'oignon|/ʁɔ̃.dɛl dɔ.ɲɔ̃/|J'ai commandé des rondelles d'oignon avec mon burger.|rondelles d'oignon
+orange juice|le jus d'orange|/ʒy dɔ.ʁɑ̃ʒ/|Je bois du jus d'orange tous les matins.|jus d'orange
+peanut butter|le beurre de cacahuète|/bœʁ də ka.ka.wɛt/|Étale du beurre de cacahuète sur le toast.|beurre de cacahuète
+pork chop|la côtelette de porc|/kot.lɛt də pɔʁ/|Papa a grillé une côtelette de porc.|côtelette de porc
+fascinate|fasciner|/fa.si.ne/|Les dinosaures fascinent mon fils.|fascinent
+grind|moudre|/mudʁ/|Je mouds du café chaque matin.|mouds
+rice cracker|le craquelin de riz|/kʁak.lɛ̃ də ʁi/|Mamie adore les craquelins de riz avec le thé.|craquelins de riz
+insure|assurer|/a.sy.ʁe/|Nous avons assuré la voiture.|assuré
+linger|s'attarder|/sa.taʁ.de/|L'odeur du curry s'attardait dans la cuisine.|s'attardait
+multiply|multiplier|/myl.ti.pli.je/|Multiplie trois par quatre.|Multiplie
+oppose|s'opposer|/sɔ.po.ze/|Beaucoup de gens s'opposent à la nouvelle route.|s'opposent
+pose|prendre la pose|/pʁɑ̃dʁ la poz/|Les enfants ont pris la pose pour une photo.|pris la pose
+pepper mill|le moulin à poivre|/mu.lɛ̃ a pwavʁ/|Tourne le moulin à poivre au-dessus de la salade.|moulin à poivre
+salad bowl|le bol à salade|/bɔl a sa.lad/|Le bol à salade est en bois.|bol à salade
+renovate|rénover|/ʁe.nɔ.ve/|Ils vont rénover la vieille maison.|rénover
+sesame seeds|les graines de sésame|/ɡʁɛn də se.zam/|Saupoudre des graines de sésame sur le riz.|graines de sésame
+scrape|gratter|/ɡʁa.te/|Gratte la glace sur la vitre.|Gratte
+soothe|apaiser|/a.pɛ.ze/|La mère a apaisé le bébé qui pleurait.|apaisé
+shaved ice|la glace pilée|/ɡlas pi.le/|Nous avons mangé de la glace pilée un jour de chaleur.|glace pilée
+tempt|tenter|/tɑ̃.te/|Le gâteau m'a tenté.|tenté
+shrimp tempura|la tempura de crevettes|/tɑ̃.py.ʁa də kʁə.vɛt/|La tempura de crevettes est mon plat préféré.|tempura de crevettes
+plastic bag|le sac plastique|/sak plas.tik/|Ne jette pas le sac plastique dans la mer.|sac plastique
+spring roll|le rouleau de printemps|/ʁu.lo də pʁɛ̃.tɑ̃/|Le rouleau de printemps est rempli de légumes.|rouleau de printemps
+coffee bean|le grain de café|/ɡʁɛ̃ də ka.fe/|Ces grains de café viennent du Brésil.|grains de café
+competitive|compétitif|/kɔ̃.pe.ti.tif/|Mon frère est très compétitif.|compétitif
+steamed bun|la brioche vapeur|/bʁi.jɔʃ va.pœʁ/|J'ai acheté une brioche vapeur chaude.|brioche vapeur
+sugar cube|le morceau de sucre|/mɔʁ.so də sykʁ/|Mets un morceau de sucre dans ton thé.|morceau de sucre
+dynamic|dynamique|/di.na.mik/|C'est une danseuse dynamique.|dynamique
+sweet potato|la patate douce|/pa.tat dus/|Nous avons rôti une patate douce.|patate douce
+tomato sauce|la sauce tomate|/sos tɔ.mat/|Verse de la sauce tomate sur les pâtes.|sauce tomate
+vegetable soup|la soupe de légumes|/sup də le.ɡym/|Cette soupe de légumes contient des carottes et des haricots.|soupe de légumes
+industrial|industriel|/ɛ̃.dys.tʁi.jɛl/|C'est une zone industrielle.|industrielle
+interior|intérieur|/ɛ̃.te.ʁjœʁ/|Ils ont peint les murs intérieurs en blanc.|intérieurs
+whipped cream|la crème chantilly|/kʁɛm ʃɑ̃.ti.ji/|Mets de la crème chantilly sur la tarte.|crème chantilly
+candy cane|le sucre d'orge|/sykʁ dɔʁʒ/|Un sucre d'orge pend au sapin.|sucre d'orge
+gingerbread house|la maison en pain d'épices|/mɛ.zɔ̃ ɑ̃ pɛ̃ de.pis/|Nous avons fait une maison en pain d'épices.|maison en pain d'épices
+outgoing|sociable|/sɔ.sjabl/|Ma sœur est sociable et se fait vite des amis.|sociable
+predictable|prévisible|/pʁe.vi.zibl/|La fin du film était prévisible.|prévisible
+regional|régional|/ʁe.ʒjɔ.nal/|Nous avons goûté un plat régional.|régional
+retired|retraité|/ʁə.tʁɛ.te/|Mon grand-père est retraité.|retraité
+slender|élancé|/e.lɑ̃.se/|La girafe a un cou élancé.|élancé
+birthday candle|la bougie d'anniversaire|/bu.ʒi da.ni.vɛʁ.sɛʁ/|Souffle les bougies d'anniversaire !|bougies d'anniversaire
+paper plate|l'assiette en carton|/a.sjɛt ɑ̃ kaʁ.tɔ̃/|Nous avons utilisé des assiettes en carton au pique-nique.|assiettes en carton
+water bottle|la gourde|/ɡuʁd/|N'oublie pas ta gourde.|gourde
+customs|la douane|/dwan/|Nous avons passé la douane à l'aéroport.|douane
+ice tray|le bac à glaçons|/bak a ɡla.sɔ̃/|Remplis le bac à glaçons d'eau.|bac à glaçons
+barrier|la barrière|/ba.ʁjɛʁ/|Une barrière bloque la route.|barrière
+chemistry|la chimie|/ʃi.mi/|Nous avons fait une expérience en cours de chimie.|chimie

@@ -4098,3 +4098,103 @@ organic|ecológico|/e.koˈlo.xi.ko/|Compramos verduras ecológicas.|ecológicas
 level crossing|el paso a nivel|/ˈpa.so a niˈβel/|Para en el paso a nivel.|paso a nivel
 waiting room|la sala de espera|/ˈsa.la ðe esˈpe.ɾa/|Estábamos sentados en la sala de espera.|sala de espera
 luggage cart|el carrito de equipaje|/kaˈri.to ðe e.kiˈpa.xe/|Pon las maletas en el carrito de equipaje.|carrito de equipaje
+carry-on bag|el equipaje de mano|/e.kiˈpa.xe ðe ˈma.no/|Mi equipaje de mano cabe debajo del asiento.|equipaje de mano
+overhead bin|el compartimento superior|/kom.paɾ.tiˈmen.to su.peˈɾjoɾ/|Pon el abrigo en el compartimento superior.|compartimento superior
+unemployed|desempleado|/de.sem.pleˈa.ðo/|Lleva un mes desempleado.|desempleado
+tray table|la mesita plegable|/meˈsi.ta pleˈɣa.βle/|Por favor, suba la mesita plegable.|mesita plegable
+laundromat|la lavandería|/la.βan.deˈɾi.a/|Lavo la ropa en la lavandería.|lavandería
+ambition|la ambición|/am.biˈθjon/|Su ambición es ser piloto.|ambición
+star map|el mapa estelar|/ˈma.pa es.teˈlaɾ/|Encontramos la Osa Mayor en el mapa estelar.|mapa estelar
+category|la categoría|/ka.te.ɣoˈɾi.a/|Pon las tarjetas en cada categoría.|categoría
+half moon|la media luna|/ˈme.ðja ˈlu.na/|Una media luna brillaba en el cielo.|media luna
+debt|la deuda|/ˈdew.ða/|Pagó toda su deuda.|deuda
+solar eclipse|el eclipse solar|/eˈklip.se soˈlaɾ/|Vimos el eclipse solar con gafas especiales.|eclipse solar
+northern lights|la aurora boreal|/awˈɾo.ɾa βo.ɾeˈal/|Vimos la aurora boreal en Finlandia.|aurora boreal
+faith|la fe|/fe/|Tengo fe en mi equipo.|fe
+milky way|la Vía Láctea|/ˈbi.a ˈlak.te.a/|La Vía Láctea está preciosa esta noche.|Vía Láctea
+apple pie|la tarta de manzana|/ˈtaɾ.ta ðe manˈθa.na/|La abuela horneó una tarta de manzana.|tarta de manzana
+headline|el titular|/ti.tuˈlaɾ/|El titular estaba en letras grandes.|titular
+independence|la independencia|/in.de.penˈden.θja/|El país ganó su independencia.|independencia
+jewel|la joya|/ˈxo.ʝa/|La corona tiene una joya roja.|joya
+lifestyle|el estilo de vida|/esˈti.lo ðe ˈβi.ða/|Tiene un estilo de vida sano.|estilo de vida
+banana split|el banana split|/baˈna.na esˈplit/|Compartimos un banana split.|banana split
+chicken soup|la sopa de pollo|/ˈso.pa ðe ˈpo.ʎo/|Mamá hizo sopa de pollo cuando estaba enfermo.|sopa de pollo
+salt shaker|el salero|/saˈle.ɾo/|Pásame el salero, por favor.|salero
+chocolate bar|la tableta de chocolate|/taˈβle.ta ðe tʃo.koˈla.te/|Partió la tableta de chocolate por la mitad.|tableta de chocolate
+policy|la política|/poˈli.ti.ka/|La escuela tiene una política de no usar móviles.|política
+corn dog|el perrito de maíz|/peˈri.to ðe maˈiθ/|Comí un perrito de maíz en la feria.|perrito de maíz
+cream puff|el profiterol|/pɾo.fi.teˈɾol/|Este profiterol está lleno de crema.|profiterol
+reputation|la reputación|/re.pu.taˈθjon/|El restaurante tiene buena reputación.|reputación
+scale|la báscula|/ˈbas.ku.la/|Me subí a la báscula.|báscula
+egg roll|el rollito de huevo|/roˈʎi.to ðe ˈwe.βo/|El rollito de huevo estaba crujiente.|rollito de huevo
+sponsor|el patrocinador|/pa.tɾo.θi.naˈðoɾ/|Una empresa de bebidas es nuestro patrocinador.|patrocinador
+fruit salad|la macedonia|/ma.θeˈðo.nja/|La macedonia tiene uvas y melón.|macedonia
+tragedy|la tragedia|/tɾaˈxe.ðja/|Romeo y Julieta es una tragedia famosa.|tragedia
+ginger cookie|la galleta de jengibre|/ɡaˈʎe.ta ðe xeŋˈxi.βɾe/|La galleta de jengibre huele dulce y especiada.|galleta de jengibre
+housekeeper|la ama de llaves|/ˈa.ma ðe ˈʎa.βes/|El ama de llaves limpia las habitaciones.|ama de llaves
+baking tray|la bandeja de horno|/banˈde.xa ðe ˈoɾ.no/|Pon las galletas en la bandeja de horno.|bandeja de horno
+arena|el pabellón|/pa.βeˈʎon/|El concierto fue en un enorme pabellón.|pabellón
+catalog|el catálogo|/kaˈta.lo.ɣo/|Mamá pidió una lámpara del catálogo.|catálogo
+cutlery|los cubiertos|/kuˈβjeɾ.tos/|Pon los cubiertos en la mesa.|cubiertos
+harness|el arnés|/aɾˈnes/|La escaladora revisó su arnés.|arnés
+pamphlet|el folleto|/foˈʎe.to/|Coge un folleto del museo.|folleto
+scaffold|el andamio|/anˈda.mjo/|Los obreros estaban en el andamio.|andamio
+typewriter|la máquina de escribir|/ˈma.ki.na ðe es.kɾiˈβiɾ/|El abuelo escribía cartas a máquina de escribir.|máquina de escribir
+veil|el velo|/ˈbe.lo/|La novia llevaba un largo velo blanco.|velo
+counselor|el orientador|/o.ɾjen.taˈðoɾ/|Hablé con el orientador del colegio.|orientador
+parka|la parka|/ˈpaɾ.ka/|Ponte la parka en la nieve.|parka
+mixing bowl|el bol para mezclar|/bol ˈpa.ɾa meθˈklaɾ/|Casca los huevos en el bol para mezclar.|bol para mezclar
+grilled cheese|el sándwich de queso fundido|/ˈsan.wit͡ʃ de ˈke.so funˈdi.ðo/|Hice un sándwich de queso fundido para comer.|sándwich de queso fundido
+sugar bowl|el azucarero|/a.θu.kaˈɾe.ɾo/|El azucarero está junto a la tetera.|azucarero
+jelly bean|la gominola de judía|/ɡo.miˈno.la ðe xuˈði.a/|Las gominolas de judía rojas son mis favoritas.|gominolas de judía
+lemon tart|la tarta de limón|/ˈtaɾ.ta ðe liˈmon/|La tarta de limón es dulce y ácida.|tarta de limón
+maple syrup|el sirope de arce|/siˈɾo.pe ðe ˈaɾ.θe/|Echa sirope de arce a las tortitas.|sirope de arce
+mashed potatoes|el puré de patatas|/puˈɾe ðe paˈta.tas/|El puré de patatas va bien con el pollo.|puré de patatas
+onion rings|los aros de cebolla|/ˈa.ɾos ðe θeˈβo.ʎa/|Pedí aros de cebolla con la hamburguesa.|aros de cebolla
+orange juice|el zumo de naranja|/ˈθu.mo ðe naˈɾan.xa/|Bebo zumo de naranja cada mañana.|zumo de naranja
+peanut butter|la mantequilla de cacahuete|/man.teˈki.ʎa ðe ka.kaˈwe.te/|Unta mantequilla de cacahuete en la tostada.|mantequilla de cacahuete
+pork chop|la chuleta de cerdo|/tʃuˈle.ta ðe ˈθeɾ.ðo/|Papá asó una chuleta de cerdo.|chuleta de cerdo
+fascinate|fascinar|/fas.θiˈnaɾ/|Los dinosaurios fascinan a mi hijo.|fascinan
+grind|moler|/moˈleɾ/|Muelo café cada mañana.|Muelo
+rice cracker|la galleta de arroz|/ɡaˈʎe.ta ðe aˈroθ/|A la abuela le encantan las galletas de arroz con té.|galletas de arroz
+insure|asegurar|/a.se.ɣuˈɾaɾ/|Aseguramos el coche.|Aseguramos
+linger|persistir|/peɾ.sisˈtiɾ/|El olor a curry persistía en la cocina.|persistía
+multiply|multiplicar|/mul.ti.pliˈkaɾ/|Multiplica tres por cuatro.|Multiplica
+oppose|oponerse|/o.poˈneɾ.se/|Mucha gente se opone a la nueva carretera.|opone
+pose|posar|/poˈsaɾ/|Los niños posaron para una foto.|posaron
+pepper mill|el molinillo de pimienta|/mo.liˈni.ʎo ðe piˈmjen.ta/|Gira el molinillo de pimienta sobre la ensalada.|molinillo de pimienta
+salad bowl|la ensaladera|/en.sa.laˈðe.ɾa/|La ensaladera es de madera.|ensaladera
+renovate|remodelar|/re.mo.ðeˈlaɾ/|Van a remodelar la casa vieja.|remodelar
+sesame seeds|el sésamo|/ˈse.sa.mo/|Espolvorea sésamo sobre el arroz.|sésamo
+scrape|raspar|/rasˈpaɾ/|Raspa el hielo de la ventanilla.|Raspa
+soothe|tranquilizar|/tɾaŋ.ki.liˈθaɾ/|La madre tranquilizó al bebé que lloraba.|tranquilizó
+shaved ice|el raspado|/rasˈpa.ðo/|Comimos raspado en un día caluroso.|raspado
+tempt|tentar|/tenˈtaɾ/|El pastel me tentó.|tentó
+shrimp tempura|el tempura de gambas|/temˈpu.ɾa ðe ˈɡam.bas/|El tempura de gambas es mi favorito.|tempura de gambas
+plastic bag|la bolsa de plástico|/ˈbol.sa ðe ˈplas.ti.ko/|No tires la bolsa de plástico al mar.|bolsa de plástico
+spring roll|el rollito de primavera|/roˈʎi.to ðe pɾi.maˈβe.ɾa/|El rollito de primavera está relleno de verduras.|rollito de primavera
+coffee bean|el grano de café|/ˈɡɾa.no ðe kaˈfe/|Estos granos de café vienen de Brasil.|granos de café
+competitive|competitivo|/kom.pe.tiˈti.βo/|Mi hermano es muy competitivo.|competitivo
+steamed bun|el bollo al vapor|/ˈbo.ʎo al βaˈpoɾ/|Compré un bollo al vapor caliente.|bollo al vapor
+sugar cube|el terrón de azúcar|/teˈron de aˈθu.kaɾ/|Echa un terrón de azúcar al té.|terrón de azúcar
+dynamic|dinámico|/diˈna.mi.ko/|Es una bailarina dinámica.|dinámica
+sweet potato|el boniato|/boˈnja.to/|Asamos un boniato.|boniato
+tomato sauce|la salsa de tomate|/ˈsal.sa ðe toˈma.te/|Echa salsa de tomate a la pasta.|salsa de tomate
+vegetable soup|la sopa de verduras|/ˈso.pa ðe βeɾˈðu.ɾas/|Esta sopa de verduras tiene zanahoria y judías.|sopa de verduras
+industrial|industrial|/in.dus.tɾiˈal/|Esta es una zona industrial.|industrial
+interior|interior|/in.teˈɾjoɾ/|Pintaron de blanco las paredes interiores.|interiores
+whipped cream|la nata montada|/ˈna.ta monˈta.ða/|Pon nata montada sobre la tarta.|nata montada
+candy cane|el bastón de caramelo|/basˈton de ka.ɾaˈme.lo/|Un bastón de caramelo cuelga del árbol.|bastón de caramelo
+gingerbread house|la casita de jengibre|/kaˈsi.ta ðe xeŋˈxi.βɾe/|Hicimos una casita de jengibre.|casita de jengibre
+outgoing|extrovertido|/eks.tɾo.βeɾˈti.ðo/|Mi hermana es extrovertida y hace amigos fácilmente.|extrovertida
+predictable|predecible|/pɾe.ðeˈθi.βle/|El final de la película era predecible.|predecible
+regional|regional|/re.xjoˈnal/|Probamos un plato regional.|regional
+retired|jubilado|/xu.βiˈla.ðo/|Mi abuelo está jubilado.|jubilado
+slender|esbelto|/esˈβel.to/|La jirafa tiene un cuello esbelto.|esbelto
+birthday candle|la vela de cumpleaños|/ˈbe.la ðe kum.pleˈa.ɲos/|¡Sopla las velas de cumpleaños!|velas de cumpleaños
+paper plate|el plato de papel|/ˈpla.to ðe paˈpel/|Usamos platos de papel en el pícnic.|platos de papel
+water bottle|la cantimplora|/kan.timˈplo.ɾa/|No olvides la cantimplora.|cantimplora
+customs|la aduana|/aˈðwa.na/|Pasamos la aduana en el aeropuerto.|aduana
+ice tray|la cubitera|/ku.βiˈte.ɾa/|Llena la cubitera de agua.|cubitera
+barrier|la barrera|/baˈre.ɾa/|Una barrera bloquea la carretera.|barrera
+chemistry|la química|/ˈki.mi.ka/|Hicimos un experimento en clase de química.|química
