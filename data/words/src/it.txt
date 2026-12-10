@@ -1298,3 +1298,103 @@ downward|verso il basso|/ˈvɛrso il ˈbasso/|La strada scende verso il basso fi
 patiently|pazientemente|/pattsjenteˈmente/|Il gatto ha aspettato pazientemente.|pazientemente
 bravely|coraggiosamente|/koraddʒosaˈmente/|Il pompiere ha salvato coraggiosamente il bambino.|coraggiosamente
 calmly|con calma|/kon ˈkalma/|Ascolta con calma, per favore.|con calma
+dancer|la ballerina|/balleˈriːna/|La ballerina gira sul palco.|ballerina
+sailor|il marinaio|/mariˈnaːjo/|Il marinaio tira una corda.|marinaio
+carpenter|il falegname|/faleɲˈɲaːme/|Il falegname sta costruendo uno scaffale.|falegname
+plumber|l'idraulico|/iˈdrauliko/|L'idraulico ha riparato il nostro lavandino.|idraulico
+gardener|il giardiniere|/dʒardiˈnjɛːre/|Il giardiniere sta potando i cespugli.|giardiniere
+cashier|il cassiere|/kasˈsjɛːre/|Il cassiere mi ha dato il resto.|cassiere
+tourist|il turista|/tuˈrista/|I turisti stanno facendo foto.|turisti
+champion|la campionessa|/kampjoˈnessa/|Lei è la campionessa di tennis.|campionessa
+toddler|il bimbo piccolo|/ˈbimbo ˈpikkolo/|Il bimbo piccolo sta imparando a camminare.|bimbo piccolo
+heel|il tallone|/talˈloːne/|La scarpa mi fa male al tallone.|tallone
+fist|il pugno|/ˈpuɲɲo/|Ha alzato il pugno in aria.|pugno
+lap|il grembo|/ˈɡrɛmbo/|Il gatto dorme sul mio grembo.|grembo
+bathtub|la vasca da bagno|/ˈvaska da ˈbaɲɲo/|La vasca da bagno è piena di bolle.|vasca da bagno
+oven|il forno|/ˈforno/|Il pane sta cuocendo nel forno.|forno
+microwave|il microonde|/mikroˈonde/|Scalda la zuppa nel microonde.|microonde
+toaster|il tostapane|/tostaˈpaːne/|Il pane è saltato fuori dal tostapane.|tostapane
+closet|l'armadio|/arˈmaːdjo/|Appendi il cappotto nell'armadio.|armadio
+attic|la soffitta|/sofˈfitta/|In soffitta ci sono vecchie scatole.|soffitta
+hanger|la gruccia|/ˈɡruttʃa/|Metti la camicia su una gruccia.|gruccia
+alarm clock|la sveglia|/ˈzveʎʎa/|La mia sveglia suona alle sei.|sveglia
+bookmark|il segnalibro|/seɲɲaˈliːbro/|Ho messo un segnalibro nel libro.|segnalibro
+sticker|l'adesivo|/adeˈziːvo/|Lei ha attaccato un adesivo a stella sul quaderno.|adesivo
+plum|la prugna|/ˈpruɲɲa/|Queste prugne sono viola.|prugne
+mango|il mango|/ˈmaŋɡo/|Questo mango è dolce.|mango
+melon|il melone|/meˈloːne/|Tagliamo il melone.|melone
+blueberry|il mirtillo|/mirˈtillo/|Ho messo i mirtilli sullo yogurt.|mirtilli
+omelet|la frittata|/fritˈtaːta/|Mio papà ha fatto una frittata.|frittata
+spaghetti|gli spaghetti|/spaˈɡetti/|A cena abbiamo mangiato gli spaghetti.|spaghetti
+hamburger|l'hamburger|/amˈburɡer/|Lui sta mangiando un grosso hamburger.|hamburger
+pretzel|il pretzel|/ˈprɛtsel/|Ho comprato un pretzel in stazione.|pretzel
+porridge|il porridge|/ˈpɔrridʒ/|D'inverno mangio il porridge caldo.|porridge
+lemonade|la limonata|/limoˈnaːta/|Una limonata fresca, per favore.|limonata
+donkey|l'asino|/ˈaːzino/|L'asino porta delle borse.|asino
+lamb|l'agnellino|/aɲɲelˈliːno/|L'agnellino beve il latte.|agnellino
+beetle|lo scarabeo|/skaraˈbɛːo/|Mio fratello ha preso uno scarabeo.|scarabeo
+caterpillar|il bruco|/ˈbruːko/|Un bruco sta mangiando una foglia.|bruco
+goldfish|il pesce rosso|/ˈpeʃʃe ˈrosso/|Ho due pesci rossi.|pesci rossi
+pigeon|il piccione|/pitˈtʃoːne/|I piccioni camminano nel parco.|piccioni
+seagull|il gabbiano|/ɡabˈbjaːno/|Un gabbiano vola sopra il mare.|gabbiano
+lizard|la lucertola|/luˈtʃɛrtola/|Una lucertola è su una roccia.|lucertola
+otter|la lontra|/ˈlontra/|La lontra galleggia a pancia in su.|lontra
+crocodile|il coccodrillo|/kokkoˈdrillo/|Il coccodrillo ha i denti aguzzi.|coccodrillo
+barn|la stalla|/ˈstalla/|Le mucche sono nella stalla.|stalla
+cabin|la baita|/ˈbaːita/|Abbiamo dormito in una baita nel bosco.|baita
+skyscraper|il grattacielo|/ɡrattaˈtʃɛːlo/|In città ci sono molti grattacieli.|grattacieli
+cactus|il cactus|/ˈkaktus/|Il cactus non ha bisogno di molta acqua.|cactus
+sunflower|il girasole|/dʒiraˈsoːle/|I girasoli sono più alti di me.|girasoli
+acorn|la ghianda|/ˈɡjanda/|Lo scoiattolo tiene una ghianda.|ghianda
+pebble|il sassolino|/sassoˈliːno/|Ho lanciato un sassolino nel fiume.|sassolino
+comet|la cometa|/koˈmeːta/|Abbiamo visto una cometa nel cielo.|cometa
+sled|lo slittino|/zlitˈtiːno/|I bambini vanno sullo slittino.|slittino
+skateboard|lo skateboard|/ˈskeitbord/|Mio fratello va a scuola in skateboard.|skateboard
+seesaw|l'altalena a bilico|/altaˈleːna a ˈbiːliko/|Giochiamo sull'altalena a bilico.|altalena a bilico
+yo-yo|lo yo-yo|/joˈjɔ/|Lui gioca con lo yo-yo.|yo-yo
+dice|i dadi|/ˈdaːdi/|Tira i dadi.|dadi
+pedal|pedalare|/pedaˈlaːre/|Lei sta pedalando in salita.|pedalando
+steer|guidare|/ɡwiˈdaːre/|Papà sta guidando la barca.|guidando
+honk|suonare il clacson|/swoˈnaːre il ˈklakson/|Il tassista ha suonato il clacson.|clacson
+brake|frenare|/freˈnaːre/|La macchina ha frenato all'improvviso.|frenato
+scramble|strapazzare|/strapatˈtsaːre/|Ho fatto due uova strapazzate.|strapazzate
+wag|scodinzolare|/skodintsoˈlaːre/|Il cane sta scodinzolando.|scodinzolando
+purr|fare le fusa|/ˈfaːre le ˈfuːza/|Il gatto faceva le fusa sul mio grembo.|fusa
+hiss|soffiare|/sofˈfjaːre/|Il serpente mi ha soffiato contro.|soffiato
+howl|ululare|/uluˈlaːre/|Il lupo ha ululato alla luna.|ululato
+peck|beccare|/bekˈkaːre/|Le galline stanno beccando il mais.|beccando
+wobble|traballare|/trabalˈlaːre/|Il tavolo traballa.|traballa
+sway|ondeggiare|/ondedˈdʒaːre/|Gli alberi ondeggiano nel vento.|ondeggiano
+snuggle|accoccolarsi|/akkokkoˈlarsi/|Il cucciolo si è accoccolato vicino a me.|accoccolato
+sunbathe|prendere il sole|/ˈprɛndere il ˈsoːle/|Stanno prendendo il sole in spiaggia.|prendendo il sole
+crouch|accovacciarsi|/akkovatˈtʃarsi/|Il gatto si è accovacciato dietro il divano.|accovacciato
+dodge|schivare|/skiˈvaːre/|Lui ha schivato la palla.|schivato
+aim|mirare|/miˈraːre/|Mira al centro.|Mira
+score|segnare|/seɲˈɲaːre/|Lei ha segnato un gol.|segnato
+tumble|rotolare giù|/rotoˈlaːre dʒu/|Le mele sono rotolate giù dal sacchetto.|rotolate
+drill|trapanare|/trapaˈnaːre/|Lui sta trapanando il muro.|trapanando
+staple|pinzare|/pinˈtsaːre/|Pinza i fogli insieme.|Pinza
+browse|dare un'occhiata|/ˈdaːre unokˈkjaːta/|Sto solo dando un'occhiata, grazie.|occhiata
+text|mandare un messaggio|/manˈdaːre un mesˈsaddʒo/|Ti mando un messaggio più tardi.|messaggio
+unplug|staccare la spina|/stakˈkaːre la ˈspiːna/|Stacca la spina del ferro da stiro.|spina
+sharpen|temperare|/tempeˈraːre/|Devo temperare la matita.|temperare
+fizzy|frizzante|/fridˈdzante/|Mi piacciono le bibite frizzanti.|frizzanti
+foamy|schiumoso|/skjuˈmoːso/|Il latte è schiumoso.|schiumoso
+crunchy|croccante|/krokˈkante/|Queste carote sono croccanti.|croccanti
+bushy|folto|/ˈfolto/|La volpe ha una coda folta.|folta
+steamy|pieno di vapore|/ˈpjɛːno di vaˈpoːre/|Il bagno è pieno di vapore.|pieno di vapore
+leafy|alberato|/alberˈaːto/|Abbiamo passeggiato in un viale alberato.|alberato
+shady|all'ombra|/alˈlombra/|Riposiamoci all'ombra.|all'ombra
+puffy|gonfio|/ˈɡonfjo/|Stamattina ho gli occhi gonfi.|gonfi
+oval|ovale|/oˈvaːle/|Lo specchio è ovale.|ovale
+triangular|triangolare|/triaŋɡoˈlaːre/|Questo tramezzino è triangolare.|triangolare
+spooky|spettrale|/spetˈtraːle/|Quella vecchia casa sembra spettrale.|spettrale
+grumpy|scontroso|/skonˈtroːso/|Lui è scontroso la mattina.|scontroso
+barefoot|scalzo|/ˈskaltso/|I bambini corrono scalzi.|scalzi
+sleeveless|senza maniche|/ˈsɛntsa ˈmaːnike/|Lei indossa un vestito senza maniche.|senza maniche
+homemade|fatto in casa|/ˈfatto in ˈkaːza/|Questo è pane fatto in casa.|fatto in casa
+noisily|rumorosamente|/rumorozaˈmente/|Ha mangiato la zuppa rumorosamente.|rumorosamente
+lazily|pigramente|/piɡraˈmente/|Il gatto si è stiracchiato pigramente.|pigramente
+hungrily|avidamente|/avidaˈmente/|Il bambino ha mangiato avidamente.|avidamente
+smoothly|dolcemente|/doltʃeˈmente/|Il pattinatore scivolava dolcemente sul ghiaccio.|dolcemente
+loosely|senza stringere|/ˈsɛntsa ˈstrindʒere/|Lega il nastro senza stringere.|senza stringere

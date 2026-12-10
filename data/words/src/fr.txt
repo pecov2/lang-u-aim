@@ -1298,3 +1298,103 @@ downward|vers le bas|/vɛʁ lə bɑ/|La route descend vers le bas jusqu'à la me
 patiently|patiemment|/pa.sja.mɑ̃/|Le chat a attendu patiemment.|patiemment
 bravely|courageusement|/ku.ʁa.ʒøz.mɑ̃/|Le pompier a courageusement sauvé l'enfant.|courageusement
 calmly|calmement|/kal.mə.mɑ̃/|Écoute calmement, s'il te plaît.|calmement
+dancer|la danseuse|/dɑ̃.søz/|La danseuse tourne sur la scène.|danseuse
+sailor|le marin|/ma.ʁɛ̃/|Le marin tire une corde.|marin
+carpenter|le menuisier|/mə.nɥi.zje/|Le menuisier fabrique une étagère.|menuisier
+plumber|le plombier|/plɔ̃.bje/|Le plombier a réparé notre évier.|plombier
+gardener|le jardinier|/ʒaʁ.di.nje/|Le jardinier taille les buissons.|jardinier
+cashier|le caissier|/ke.sje/|Le caissier m'a rendu la monnaie.|caissier
+tourist|le touriste|/tu.ʁist/|Les touristes prennent des photos.|touristes
+champion|la championne|/ʃɑ̃.pjɔn/|C'est la championne de tennis.|championne
+toddler|le tout-petit|/tu.pə.ti/|Le tout-petit apprend à marcher.|tout-petit
+heel|le talon|/ta.lɔ̃/|Ma chaussure me fait mal au talon.|talon
+fist|le poing|/pwɛ̃/|Il a levé le poing en l'air.|poing
+lap|les genoux|/ʒə.nu/|Le chat dort sur mes genoux.|genoux
+bathtub|la baignoire|/bɛ.ɲwaʁ/|La baignoire est pleine de bulles.|baignoire
+oven|le four|/fuʁ/|Le pain cuit dans le four.|four
+microwave|le micro-ondes|/mi.kʁo.ɔ̃d/|Réchauffe la soupe au micro-ondes.|micro-ondes
+toaster|le grille-pain|/ɡʁij.pɛ̃/|Le pain a sauté du grille-pain.|grille-pain
+closet|le placard|/pla.kaʁ/|Range ton manteau dans le placard.|placard
+attic|le grenier|/ɡʁə.nje/|Il y a de vieilles boîtes au grenier.|grenier
+hanger|le cintre|/sɛ̃tʁ/|Mets ta chemise sur un cintre.|cintre
+alarm clock|le réveil|/ʁe.vɛj/|Mon réveil sonne à six heures.|réveil
+bookmark|le marque-page|/maʁk.paʒ/|J'ai mis un marque-page dans mon livre.|marque-page
+sticker|l'autocollant|/o.to.kɔ.lɑ̃/|Elle a collé un autocollant étoile sur son cahier.|autocollant
+plum|la prune|/pʁyn/|Ces prunes sont violettes.|prunes
+mango|la mangue|/mɑ̃ɡ/|Cette mangue est sucrée.|mangue
+melon|le melon|/mə.lɔ̃/|Coupons le melon.|melon
+blueberry|la myrtille|/miʁ.tij/|J'ai mis des myrtilles sur mon yaourt.|myrtilles
+omelet|l'omelette|/ɔm.lɛt/|Mon père a fait une omelette.|omelette
+spaghetti|les spaghettis|/spa.ɡe.ti/|On a mangé des spaghettis au dîner.|spaghettis
+hamburger|le hamburger|/am.buʁ.ɡœʁ/|Il mange un gros hamburger.|hamburger
+pretzel|le bretzel|/bʁɛt.zɛl/|J'ai acheté un bretzel à la gare.|bretzel
+porridge|le porridge|/pɔ.ʁidʒ/|En hiver, je mange du porridge chaud.|porridge
+lemonade|la limonade|/li.mɔ.nad/|Une limonade bien fraîche, s'il vous plaît.|limonade
+donkey|l'âne|/ɑn/|L'âne porte des sacs.|âne
+lamb|l'agneau|/a.ɲo/|L'agneau boit du lait.|agneau
+beetle|le scarabée|/ska.ʁa.be/|Mon frère a attrapé un scarabée.|scarabée
+caterpillar|la chenille|/ʃə.nij/|Une chenille mange une feuille.|chenille
+goldfish|le poisson rouge|/pwa.sɔ̃ ʁuʒ/|J'ai deux poissons rouges.|poissons rouges
+pigeon|le pigeon|/pi.ʒɔ̃/|Des pigeons marchent dans le parc.|pigeons
+seagull|la mouette|/mwɛt/|Une mouette vole au-dessus de la mer.|mouette
+lizard|le lézard|/le.zaʁ/|Un lézard est sur un rocher.|lézard
+otter|la loutre|/lutʁ/|La loutre flotte sur le dos.|loutre
+crocodile|le crocodile|/kʁɔ.kɔ.dil/|Le crocodile a des dents pointues.|crocodile
+barn|la grange|/ɡʁɑ̃ʒ/|Les vaches sont dans la grange.|grange
+cabin|la cabane|/ka.ban/|On a dormi dans une cabane dans la forêt.|cabane
+skyscraper|le gratte-ciel|/ɡʁat.sjɛl/|Il y a beaucoup de gratte-ciel en ville.|gratte-ciel
+cactus|le cactus|/kak.tys/|Le cactus n'a pas besoin de beaucoup d'eau.|cactus
+sunflower|le tournesol|/tuʁ.nə.sɔl/|Les tournesols sont plus grands que moi.|tournesols
+acorn|le gland|/ɡlɑ̃/|L'écureuil tient un gland.|gland
+pebble|le caillou|/ka.ju/|J'ai lancé un caillou dans la rivière.|caillou
+comet|la comète|/kɔ.mɛt/|On a vu une comète dans le ciel.|comète
+sled|la luge|/lyʒ/|Les enfants font de la luge.|luge
+skateboard|le skateboard|/skɛt.bɔʁd/|Mon frère va à l'école en skateboard.|skateboard
+seesaw|la balançoire à bascule|/ba.lɑ̃.swaʁ a bas.kyl/|Jouons sur la balançoire à bascule.|balançoire à bascule
+yo-yo|le yo-yo|/jo.jo/|Il joue au yo-yo.|yo-yo
+dice|les dés|/de/|Lance les dés.|dés
+pedal|pédaler|/pe.da.le/|Elle pédale dans la montée.|pédale
+steer|piloter|/pi.lɔ.te/|Papa pilote le bateau.|pilote
+honk|klaxonner|/klak.sɔ.ne/|Le chauffeur de taxi a klaxonné.|klaxonné
+brake|freiner|/fʁe.ne/|La voiture a freiné brusquement.|freiné
+scramble|brouiller|/bʁu.je/|J'ai fait deux œufs brouillés.|brouillés
+wag|remuer|/ʁə.mɥe/|Le chien remue la queue.|remue
+purr|ronronner|/ʁɔ̃.ʁɔ.ne/|Le chat a ronronné sur mes genoux.|ronronné
+hiss|siffler|/si.fle/|Le serpent a sifflé vers moi.|sifflé
+howl|hurler|/yʁ.le/|Le loup a hurlé à la lune.|hurlé
+peck|picorer|/pi.kɔ.ʁe/|Les poules picorent le maïs.|picorent
+wobble|être bancal|/ɛtʁ bɑ̃.kal/|La table est bancale.|bancale
+sway|se balancer|/sə ba.lɑ̃.se/|Les arbres se balancent dans le vent.|balancent
+snuggle|se blottir|/sə blɔ.tiʁ/|Le chiot s'est blotti contre moi.|blotti
+sunbathe|bronzer|/bʁɔ̃.ze/|Ils bronzent sur la plage.|bronzent
+crouch|s'accroupir|/sa.kʁu.piʁ/|Le chat s'est accroupi derrière le canapé.|accroupi
+dodge|esquiver|/ɛs.ki.ve/|Il a esquivé le ballon.|esquivé
+aim|viser|/vi.ze/|Vise le centre.|Vise
+score|marquer|/maʁ.ke/|Elle a marqué un but.|marqué
+tumble|dégringoler|/de.ɡʁɛ̃.ɡɔ.le/|Les pommes ont dégringolé du sac.|dégringolé
+drill|percer|/pɛʁ.se/|Il perce un trou dans le mur.|perce
+staple|agrafer|/a.ɡʁa.fe/|Agrafe les feuilles ensemble.|Agrafe
+browse|regarder|/ʁə.ɡaʁ.de/|Je regarde seulement, merci.|regarde
+text|envoyer un texto|/ɑ̃.vwa.je œ̃ tɛk.sto/|Je t'envoie un texto plus tard.|texto
+unplug|débrancher|/de.bʁɑ̃.ʃe/|Débranche le fer à repasser.|Débranche
+sharpen|tailler|/ta.je/|Je dois tailler mon crayon.|tailler
+fizzy|gazeux|/ɡa.zø/|J'aime les boissons gazeuses.|gazeuses
+foamy|mousseux|/mu.sø/|Le lait est mousseux.|mousseux
+crunchy|croquant|/kʁɔ.kɑ̃/|Ces carottes sont croquantes.|croquantes
+bushy|touffu|/tu.fy/|Le renard a une queue touffue.|touffue
+steamy|plein de vapeur|/plɛ̃ də va.pœʁ/|La salle de bain est pleine de vapeur.|vapeur
+leafy|ombragé|/ɔ̃.bʁa.ʒe/|Nous avons marché dans une rue ombragée.|ombragée
+shady|à l'ombre|/a lɔ̃bʁ/|Reposons-nous à l'ombre.|à l'ombre
+puffy|gonflé|/ɡɔ̃.fle/|J'ai les yeux gonflés ce matin.|gonflés
+oval|ovale|/ɔ.val/|Le miroir est ovale.|ovale
+triangular|triangulaire|/tʁi.jɑ̃.ɡy.lɛʁ/|Ce sandwich est triangulaire.|triangulaire
+spooky|lugubre|/ly.ɡybʁ/|Cette vieille maison a l'air lugubre.|lugubre
+grumpy|grognon|/ɡʁɔ.ɲɔ̃/|Il est grognon le matin.|grognon
+barefoot|pieds nus|/pje ny/|Les enfants courent pieds nus.|pieds nus
+sleeveless|sans manches|/sɑ̃ mɑ̃ʃ/|Elle porte une robe sans manches.|sans manches
+homemade|fait maison|/fɛ mɛ.zɔ̃/|C'est du pain fait maison.|fait maison
+noisily|bruyamment|/bʁɥi.ja.mɑ̃/|Il a mangé sa soupe bruyamment.|bruyamment
+lazily|paresseusement|/pa.ʁɛ.søz.mɑ̃/|Le chat s'est étiré paresseusement.|paresseusement
+hungrily|avec appétit|/a.vɛk a.pe.ti/|Le garçon a mangé avec appétit.|avec appétit
+smoothly|en douceur|/ɑ̃ du.sœʁ/|Le patineur glisse en douceur sur la glace.|en douceur
+loosely|sans serrer|/sɑ̃ se.ʁe/|Noue le ruban sans serrer.|sans serrer

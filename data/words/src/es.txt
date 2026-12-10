@@ -1298,3 +1298,103 @@ downward|hacia abajo|/ˈaθja aˈβaxo/|El camino va hacia abajo, hasta el mar.|
 patiently|con paciencia|/kon paˈθjenθja/|El gato esperó con paciencia.|con paciencia
 bravely|con valentía|/kon balenˈtia/|El bombero salvó al niño con valentía.|con valentía
 calmly|con calma|/kon ˈkalma/|Por favor, escucha con calma.|con calma
+dancer|la bailarina|/bajlaˈɾina/|La bailarina está girando en el escenario.|bailarina
+sailor|el marinero|/maɾiˈneɾo/|El marinero está tirando de una cuerda.|marinero
+carpenter|el carpintero|/kaɾpinˈteɾo/|El carpintero está haciendo una estantería.|carpintero
+plumber|el fontanero|/fontaˈneɾo/|El fontanero arregló nuestro fregadero.|fontanero
+gardener|el jardinero|/xaɾðiˈneɾo/|El jardinero está podando los arbustos.|jardinero
+cashier|el cajero|/kaˈxeɾo/|El cajero me dio el cambio.|cajero
+tourist|el turista|/tuˈɾista/|Los turistas están sacando fotos.|turistas
+champion|la campeona|/kampeˈona/|Ella es la campeona de tenis.|campeona
+toddler|el niño pequeño|/ˈniɲo peˈkeɲo/|El niño pequeño está aprendiendo a andar.|niño pequeño
+heel|el talón|/taˈlon/|El zapato me hace daño en el talón.|talón
+fist|el puño|/ˈpuɲo/|Él levantó el puño en el aire.|puño
+lap|el regazo|/reˈɣaθo/|El gato duerme en mi regazo.|regazo
+bathtub|la bañera|/baˈɲeɾa/|La bañera está llena de burbujas.|bañera
+oven|el horno|/ˈoɾno/|El pan se está haciendo en el horno.|horno
+microwave|el microondas|/mikɾoˈondas/|Calienta la sopa en el microondas.|microondas
+toaster|la tostadora|/tostaˈðoɾa/|La tostada saltó de la tostadora.|tostadora
+closet|el armario|/aɾˈmaɾjo/|Cuelga el abrigo en el armario.|armario
+attic|el desván|/desˈβan/|Hay cajas viejas en el desván.|desván
+hanger|la percha|/ˈpeɾtʃa/|Pon la camisa en una percha.|percha
+alarm clock|el despertador|/despeɾtaˈðoɾ/|Mi despertador suena a las seis.|despertador
+bookmark|el marcapáginas|/maɾkaˈpaxinas/|Puse un marcapáginas en el libro.|marcapáginas
+sticker|la pegatina|/peɣaˈtina/|Ella puso una pegatina de estrella en su cuaderno.|pegatina
+plum|la ciruela|/θiˈɾwela/|Estas ciruelas son moradas.|ciruelas
+mango|el mango|/ˈmaŋɡo/|Este mango está dulce.|mango
+melon|el melón|/meˈlon/|Vamos a cortar el melón.|melón
+blueberry|el arándano|/aˈɾandano/|Puse arándanos en mi yogur.|arándanos
+omelet|la tortilla francesa|/toɾˈtiʎa fɾanˈθesa/|Mi papá hizo una tortilla francesa.|tortilla francesa
+spaghetti|los espaguetis|/espaˈɣetis/|Cenamos espaguetis.|espaguetis
+hamburger|la hamburguesa|/ambuɾˈɣesa/|Él se está comiendo una hamburguesa grande.|hamburguesa
+pretzel|el pretzel|/ˈpɾetsel/|Compré un pretzel en la estación.|pretzel
+porridge|las gachas de avena|/ˈɡatʃas de aˈβena/|En invierno como gachas de avena calientes.|gachas de avena
+lemonade|la limonada|/limoˈnaða/|Una limonada fría, por favor.|limonada
+donkey|el burro|/ˈburo/|El burro está cargando bolsas.|burro
+lamb|el cordero|/koɾˈðeɾo/|El cordero está bebiendo leche.|cordero
+beetle|el escarabajo|/eskaɾaˈβaxo/|Mi hermano atrapó un escarabajo.|escarabajo
+caterpillar|la oruga|/oˈɾuɣa/|Una oruga se está comiendo una hoja.|oruga
+goldfish|el pez de colores|/peθ de koˈloɾes/|Tengo dos peces de colores.|peces de colores
+pigeon|la paloma|/paˈloma/|Las palomas caminan por el parque.|palomas
+seagull|la gaviota|/ɡaˈβjota/|Una gaviota vuela sobre el mar.|gaviota
+lizard|el lagarto|/laˈɣaɾto/|Un lagarto está sobre una roca.|lagarto
+otter|la nutria|/ˈnutɾja/|La nutria flota boca arriba.|nutria
+crocodile|el cocodrilo|/kokoˈðɾilo/|El cocodrilo tiene dientes afilados.|cocodrilo
+barn|el establo|/esˈtaβlo/|Las vacas están en el establo.|establo
+cabin|la cabaña|/kaˈβaɲa/|Nos quedamos en una cabaña en el bosque.|cabaña
+skyscraper|el rascacielos|/raskaˈθjelos/|Hay muchos rascacielos en la ciudad.|rascacielos
+cactus|el cactus|/ˈkaktus/|El cactus no necesita mucha agua.|cactus
+sunflower|el girasol|/xiɾaˈsol/|Los girasoles son más altos que yo.|girasoles
+acorn|la bellota|/beˈʎota/|La ardilla tiene una bellota.|bellota
+pebble|la piedrecita|/pjeðɾeˈθita/|Tiré una piedrecita al río.|piedrecita
+comet|el cometa|/koˈmeta/|Vimos un cometa en el cielo nocturno.|cometa
+sled|el trineo|/tɾiˈneo/|Los niños van en trineo.|trineo
+skateboard|el monopatín|/monopaˈtin/|Mi hermano va al colegio en monopatín.|monopatín
+seesaw|el balancín|/balanˈθin/|Vamos a jugar en el balancín.|balancín
+yo-yo|el yoyó|/ʝoˈʝo/|Él está jugando con un yoyó.|yoyó
+dice|los dados|/ˈdaðos/|Tira los dados.|dados
+pedal|pedalear|/peðaleˈaɾ/|Ella está pedaleando cuesta arriba.|pedaleando
+steer|llevar el timón|/ʎeˈβaɾ el tiˈmon/|Papá lleva el timón del barco.|timón
+honk|tocar el claxon|/toˈkaɾ el ˈklakson/|El taxista tocó el claxon.|claxon
+brake|frenar|/fɾeˈnaɾ/|El coche frenó de repente.|frenó
+scramble|revolver|/reβolˈβeɾ/|Hice dos huevos revueltos.|revueltos
+wag|mover|/moˈβeɾ/|El perro está moviendo la cola.|moviendo
+purr|ronronear|/ronroneˈaɾ/|El gato ronroneó en mi regazo.|ronroneó
+hiss|sisear|/siseˈaɾ/|La serpiente me siseó.|siseó
+howl|aullar|/awˈʎaɾ/|El lobo aulló a la luna.|aulló
+peck|picotear|/pikoteˈaɾ/|Las gallinas están picoteando el maíz.|picoteando
+wobble|tambalearse|/tambaleˈaɾse/|La mesa se tambalea.|tambalea
+sway|balancearse|/balanθeˈaɾse/|Los árboles se balancean con el viento.|balancean
+snuggle|acurrucarse|/akuruˈkaɾse/|El cachorro se acurrucó junto a mí.|acurrucó
+sunbathe|tomar el sol|/toˈmaɾ el sol/|Están tomando el sol en la playa.|tomando el sol
+crouch|agacharse|/aɣaˈtʃaɾse/|El gato se agachó detrás del sofá.|agachó
+dodge|esquivar|/eskiˈβaɾ/|Él esquivó la pelota.|esquivó
+aim|apuntar|/apunˈtaɾ/|Apunta al centro.|Apunta
+score|marcar|/maɾˈkaɾ/|Ella marcó un gol.|marcó
+tumble|caer rodando|/kaˈeɾ roˈðando/|Las manzanas cayeron rodando de la bolsa.|rodando
+drill|taladrar|/talaˈðɾaɾ/|Él está taladrando un agujero en la pared.|taladrando
+staple|grapar|/ɡɾaˈpaɾ/|Grapa los papeles.|Grapa
+browse|mirar|/miˈɾaɾ/|Solo estoy mirando, gracias.|mirando
+text|mandar un mensaje|/manˈdaɾ un menˈsaxe/|Luego te mando un mensaje.|mensaje
+unplug|desenchufar|/desentʃuˈfaɾ/|Desenchufa la plancha.|Desenchufa
+sharpen|sacar punta|/saˈkaɾ ˈpunta/|Tengo que sacarle punta al lápiz.|punta
+fizzy|con gas|/kon ɡas/|Me gustan las bebidas con gas.|con gas
+foamy|espumoso|/espuˈmoso/|La leche está espumosa.|espumosa
+crunchy|crujiente|/kɾuˈxjente/|Estas zanahorias están crujientes.|crujientes
+bushy|tupido|/tuˈpiðo/|El zorro tiene una cola tupida.|tupida
+steamy|lleno de vapor|/ˈʎeno de βaˈpoɾ/|El baño está lleno de vapor.|lleno de vapor
+leafy|frondoso|/fɾonˈdoso/|Paseamos por una calle frondosa.|frondosa
+shady|a la sombra|/a la ˈsombɾa/|Descansemos a la sombra.|a la sombra
+puffy|hinchado|/inˈtʃaðo/|Esta mañana tengo los ojos hinchados.|hinchados
+oval|ovalado|/oβaˈlaðo/|El espejo es ovalado.|ovalado
+triangular|triangular|/tɾjaŋɡuˈlaɾ/|Este sándwich es triangular.|triangular
+spooky|tenebroso|/teneˈβɾoso/|Esa casa vieja parece tenebrosa.|tenebrosa
+grumpy|gruñón|/ɡɾuˈɲon/|Él está gruñón por la mañana.|gruñón
+barefoot|descalzo|/desˈkalθo/|Los niños corren descalzos.|descalzos
+sleeveless|sin mangas|/sin ˈmaŋɡas/|Ella lleva un vestido sin mangas.|sin mangas
+homemade|casero|/kaˈseɾo/|Este es pan casero.|casero
+noisily|ruidosamente|/rwiðosaˈmente/|Él se tomó la sopa ruidosamente.|ruidosamente
+lazily|perezosamente|/peɾeθosaˈmente/|El gato se estiró perezosamente.|perezosamente
+hungrily|con hambre|/kon ˈambɾe/|El niño comió con mucha hambre.|hambre
+smoothly|suavemente|/swaβeˈmente/|El patinador se deslizó suavemente sobre el hielo.|suavemente
+loosely|sin apretar|/sin apɾeˈtaɾ/|Ata la cinta sin apretar.|sin apretar

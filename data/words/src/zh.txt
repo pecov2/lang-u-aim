@@ -1298,3 +1298,103 @@ downward|向下|xiàngxià|这条路向下通往大海。|向下
 patiently|耐心地|nàixīn de|猫耐心地等着。|耐心地
 bravely|勇敢地|yǒnggǎn de|消防员勇敢地救出了孩子。|勇敢地
 calmly|冷静地|lěngjìng de|请冷静地听。|冷静地
+dancer|舞蹈演员|wǔdǎo yǎnyuán|舞蹈演员在舞台上转圈。|舞蹈演员
+sailor|水手|shuǐshǒu|水手在拉绳子。|水手
+carpenter|木匠|mùjiang|木匠在做架子。|木匠
+plumber|水管工|shuǐguǎngōng|水管工帮我们修好了水槽。|水管工
+gardener|园丁|yuándīng|园丁在修剪灌木。|园丁
+cashier|收银员|shōuyínyuán|收银员把零钱给了我。|收银员
+tourist|游客|yóukè|游客们在拍照。|游客
+champion|冠军|guànjūn|她是网球冠军。|冠军
+toddler|幼儿|yòu'ér|幼儿在学走路。|幼儿
+heel|脚后跟|jiǎohòugen|鞋子把我的脚后跟磨疼了。|脚后跟
+fist|拳头|quántou|他把拳头举向空中。|拳头
+lap|大腿上|dàtuǐ shang|猫在我的大腿上睡觉。|大腿上
+bathtub|浴缸|yùgāng|浴缸里满是泡泡。|浴缸
+oven|烤箱|kǎoxiāng|面包正在烤箱里烤着。|烤箱
+microwave|微波炉|wēibōlú|用微波炉热一下汤。|微波炉
+toaster|烤面包机|kǎo miànbāo jī|面包从烤面包机里弹了出来。|烤面包机
+closet|衣柜|yīguì|把外套挂在衣柜里。|衣柜
+attic|阁楼|gélóu|阁楼里有旧箱子。|阁楼
+hanger|衣架|yījià|把衬衫挂在衣架上。|衣架
+alarm clock|闹钟|nàozhōng|我的闹钟六点响。|闹钟
+bookmark|书签|shūqiān|我在书里夹了一张书签。|书签
+sticker|贴纸|tiēzhǐ|她在笔记本上贴了星星贴纸。|贴纸
+plum|李子|lǐzi|这些李子是紫色的。|李子
+mango|芒果|mángguǒ|这个芒果很甜。|芒果
+melon|甜瓜|tiánguā|我们切甜瓜吧。|甜瓜
+blueberry|蓝莓|lánméi|我在酸奶上放了蓝莓。|蓝莓
+omelet|煎蛋卷|jiān dànjuǎn|爸爸做了煎蛋卷。|煎蛋卷
+spaghetti|意大利面|yìdàlì miàn|我们晚饭吃了意大利面。|意大利面
+hamburger|汉堡包|hànbǎobāo|他在吃一个大汉堡包。|汉堡包
+pretzel|椒盐卷饼|jiāoyán juǎnbǐng|我在车站买了一个椒盐卷饼。|椒盐卷饼
+porridge|粥|zhōu|冬天我喝热粥。|粥
+lemonade|柠檬水|níngméngshuǐ|请给我一杯冰柠檬水。|柠檬水
+donkey|驴|lǘ|驴在驮东西。|驴
+lamb|小羊|xiǎoyáng|小羊在喝奶。|小羊
+beetle|甲虫|jiǎchóng|弟弟抓到了一只甲虫。|甲虫
+caterpillar|毛毛虫|máomaochóng|毛毛虫在吃叶子。|毛毛虫
+goldfish|金鱼|jīnyú|我养了两条金鱼。|金鱼
+pigeon|鸽子|gēzi|鸽子在公园里走来走去。|鸽子
+seagull|海鸥|hǎi'ōu|海鸥在海上飞。|海鸥
+lizard|蜥蜴|xīyì|一只蜥蜴待在石头上。|蜥蜴
+otter|海獭|hǎitǎ|海獭仰面漂在水上。|海獭
+crocodile|鳄鱼|èyú|鳄鱼有锋利的牙齿。|鳄鱼
+barn|牛棚|niúpéng|牛在牛棚里。|牛棚
+cabin|小木屋|xiǎo mùwū|我们住在森林里的小木屋。|小木屋
+skyscraper|摩天大楼|mótiān dàlóu|城市里有很多摩天大楼。|摩天大楼
+cactus|仙人掌|xiānrénzhǎng|仙人掌不需要很多水。|仙人掌
+sunflower|向日葵|xiàngrìkuí|向日葵比我还高。|向日葵
+acorn|橡子|xiàngzǐ|松鼠拿着一颗橡子。|橡子
+pebble|小石子|xiǎo shízǐ|我往河里扔了一颗小石子。|小石子
+comet|彗星|huìxīng|我们在夜空中看到了彗星。|彗星
+sled|雪橇|xuěqiāo|孩子们在坐雪橇。|雪橇
+skateboard|滑板|huábǎn|哥哥踩着滑板去上学。|滑板
+seesaw|跷跷板|qiāoqiāobǎn|我们去玩跷跷板吧。|跷跷板
+yo-yo|悠悠球|yōuyōuqiú|他在玩悠悠球。|悠悠球
+dice|骰子|tóuzi|掷骰子吧。|骰子
+pedal|蹬|dēng|她正蹬着自行车上坡。|蹬
+steer|掌舵|zhǎngduò|爸爸在给小船掌舵。|掌舵
+honk|按喇叭|àn lǎba|出租车司机按了喇叭。|按了喇叭
+brake|刹车|shāchē|汽车突然刹车了。|刹车
+scramble|炒|chǎo|我炒了两个鸡蛋。|炒
+wag|摇|yáo|小狗在摇尾巴。|摇
+purr|打呼噜|dǎ hūlu|猫在我腿上打呼噜。|打呼噜
+hiss|发出嘶嘶声|fāchū sīsī shēng|蛇对我发出嘶嘶声。|嘶嘶声
+howl|嚎叫|háojiào|狼对着月亮嚎叫。|嚎叫
+peck|啄|zhuó|鸡在啄玉米。|啄
+wobble|摇晃|yáohuàng|桌子摇摇晃晃的。|摇摇晃晃
+sway|摇摆|yáobǎi|树在风中摇摆。|摇摆
+snuggle|依偎|yīwēi|小狗依偎在我身边。|依偎
+sunbathe|晒太阳|shài tàiyáng|他们在海滩上晒太阳。|晒太阳
+crouch|蹲伏|dūnfú|猫蹲伏在沙发后面。|蹲伏
+dodge|躲开|duǒkāi|他躲开了球。|躲开
+aim|瞄准|miáozhǔn|瞄准中间。|瞄准
+score|进球|jìnqiú|她进了一个球。|进了一个球
+tumble|滚落|gǔnluò|苹果从袋子里滚落出来。|滚落
+drill|钻|zuān|他在墙上钻孔。|钻
+staple|订|dìng|把文件订在一起。|订
+browse|随便看看|suíbiàn kànkan|我只是随便看看，谢谢。|随便看看
+text|发信息|fā xìnxī|我待会儿给你发信息。|发信息
+unplug|拔掉插头|bádiào chātóu|把熨斗的插头拔掉。|插头拔掉
+sharpen|削|xiāo|我得削铅笔了。|削
+fizzy|有气泡的|yǒu qìpào de|我喜欢有气泡的饮料。|有气泡的
+foamy|起泡沫的|qǐ pàomò de|牛奶起了泡沫。|泡沫
+crunchy|脆的|cuì de|这些胡萝卜很脆。|脆
+bushy|毛茸茸的|máoróngróng de|狐狸有一条毛茸茸的尾巴。|毛茸茸的
+steamy|热气腾腾的|rèqì téngténg de|浴室里热气腾腾的。|热气腾腾的
+leafy|绿树成荫的|lǜshù chéngyīn de|我们走在绿树成荫的街道上。|绿树成荫的
+shady|阴凉的|yīnliáng de|我们在阴凉的地方休息吧。|阴凉的
+puffy|浮肿的|fúzhǒng de|今天早上我的眼睛有点浮肿。|浮肿
+oval|椭圆形的|tuǒyuánxíng de|那面镜子是椭圆形的。|椭圆形的
+triangular|三角形的|sānjiǎoxíng de|这个三明治是三角形的。|三角形的
+spooky|阴森的|yīnsēn de|那座老房子看起来阴森森的。|阴森森
+grumpy|脾气不好的|píqì bù hǎo de|他早上脾气不好。|脾气不好
+barefoot|光着脚的|guāngzhe jiǎo de|孩子们光着脚在跑。|光着脚
+sleeveless|无袖的|wúxiù de|她穿着无袖连衣裙。|无袖
+homemade|自制的|zìzhì de|这是自制的面包。|自制的
+noisily|大声地|dàshēng de|他大声地喝着汤。|大声地
+lazily|懒洋洋地|lǎnyángyáng de|猫懒洋洋地伸了个懒腰。|懒洋洋地
+hungrily|狼吞虎咽地|lángtūn hǔyàn de|男孩狼吞虎咽地吃着。|狼吞虎咽地
+smoothly|顺滑地|shùnhuá de|滑冰的人在冰上顺滑地滑行。|顺滑地
+loosely|松松地|sōngsōng de|把丝带松松地系上。|松松地

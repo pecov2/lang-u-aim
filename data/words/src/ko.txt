@@ -1298,3 +1298,103 @@ downward|아래로|araero|길이 바다 쪽 아래로 이어져요.|아래로
 patiently|참을성 있게|chameulseong itge|고양이는 참을성 있게 기다렸어요.|참을성 있게
 bravely|용감하게|yonggamhage|소방관은 용감하게 아이를 구했어요.|용감하게
 calmly|침착하게|chimchakage|침착하게 들어 주세요.|침착하게
+dancer|무용수|muyongsu|무용수가 무대에서 빙글빙글 돌고 있어요.|무용수
+sailor|선원|seonwon|선원이 밧줄을 당기고 있어요.|선원
+carpenter|목수|moksu|목수가 선반을 만들고 있어요.|목수
+plumber|배관공|baegwangong|배관공이 싱크대를 고쳐 줬어요.|배관공
+gardener|정원사|jeongwonsa|정원사가 덤불을 다듬고 있어요.|정원사
+cashier|계산원|gyesanwon|계산원이 거스름돈을 줬어요.|계산원
+tourist|관광객|gwangwanggaek|관광객들이 사진을 찍고 있어요.|관광객
+champion|챔피언|chaempieon|그녀는 테니스 챔피언이에요.|챔피언
+toddler|아기|agi|아기가 걷는 연습을 하고 있어요.|아기
+heel|발뒤꿈치|balttwikkumchi|신발 때문에 발뒤꿈치가 아파요.|발뒤꿈치
+fist|주먹|jumeok|그는 주먹을 높이 들었어요.|주먹
+lap|무릎|mureup|고양이가 제 무릎 위에서 자고 있어요.|무릎
+bathtub|욕조|yokjo|욕조가 거품으로 가득해요.|욕조
+oven|오븐|obeun|오븐에서 빵이 구워지고 있어요.|오븐
+microwave|전자레인지|jeonjareinji|수프를 전자레인지에 데워.|전자레인지
+toaster|토스터|toseuteo|토스터에서 빵이 튀어나왔어요.|토스터
+closet|옷장|otjang|코트는 옷장에 걸어.|옷장
+attic|다락방|darakbang|다락방에 오래된 상자가 있어요.|다락방
+hanger|옷걸이|otgeori|셔츠를 옷걸이에 걸어.|옷걸이
+alarm clock|자명종|jamyeongjong|자명종이 6시에 울려요.|자명종
+bookmark|책갈피|chaekgalpi|책에 책갈피를 끼웠어요.|책갈피
+sticker|스티커|seutikeo|그녀는 공책에 별 스티커를 붙였어요.|스티커
+plum|자두|jadu|이 자두는 보라색이에요.|자두
+mango|망고|manggo|이 망고는 달아요.|망고
+melon|멜론|mellon|멜론을 자르자.|멜론
+blueberry|블루베리|beulluberi|요구르트에 블루베리를 올렸어요.|블루베리
+omelet|오믈렛|omeullet|아빠가 오믈렛을 만들었어요.|오믈렛
+spaghetti|스파게티|seupageti|저녁으로 스파게티를 먹었어요.|스파게티
+hamburger|햄버거|haembeogeo|그는 큰 햄버거를 먹고 있어요.|햄버거
+pretzel|프레첼|peurechel|역에서 프레첼을 샀어요.|프레첼
+porridge|죽|juk|겨울에는 따뜻한 죽을 먹어요.|죽
+lemonade|레모네이드|remoneideu|차가운 레모네이드 한 잔 주세요.|레모네이드
+donkey|당나귀|dangnagwi|당나귀가 짐을 나르고 있어요.|당나귀
+lamb|새끼 양|saekki yang|새끼 양이 우유를 마시고 있어요.|새끼 양
+beetle|딱정벌레|ttakjeongbeolle|남동생이 딱정벌레를 잡았어요.|딱정벌레
+caterpillar|애벌레|aebeolle|애벌레가 잎을 먹고 있어요.|애벌레
+goldfish|금붕어|geumbung-eo|금붕어를 두 마리 키워요.|금붕어
+pigeon|비둘기|bidulgi|공원에서 비둘기들이 걷고 있어요.|비둘기
+seagull|갈매기|galmaegi|갈매기가 바다 위를 날고 있어요.|갈매기
+lizard|도마뱀|domabaem|도마뱀이 바위 위에 있어요.|도마뱀
+otter|해달|haedal|해달이 등을 대고 떠 있어요.|해달
+crocodile|악어|ageo|악어는 이빨이 날카로워요.|악어
+barn|헛간|heotgan|소들은 헛간 안에 있어요.|헛간
+cabin|오두막|odumak|숲속 오두막에 묵었어요.|오두막
+skyscraper|고층 빌딩|gocheung bilding|도시에는 고층 빌딩이 많아요.|고층 빌딩
+cactus|선인장|seoninjang|선인장은 물이 많이 필요 없어요.|선인장
+sunflower|해바라기|haebaragi|해바라기가 저보다 키가 커요.|해바라기
+acorn|도토리|dotori|다람쥐가 도토리를 들고 있어요.|도토리
+pebble|조약돌|joyakdol|강에 조약돌을 던졌어요.|조약돌
+comet|혜성|hyeseong|밤하늘에 혜성이 보였어요.|혜성
+sled|썰매|sseolmae|아이들이 썰매를 타고 있어요.|썰매
+skateboard|스케이트보드|seukeiteubodeu|형은 스케이트보드를 타고 학교에 가요.|스케이트보드
+seesaw|시소|siso|시소 타고 놀자.|시소
+yo-yo|요요|yoyo|그는 요요를 가지고 놀고 있어요.|요요
+dice|주사위|jusawi|주사위를 던져.|주사위
+pedal|페달을 밟다|pedareul batda|그녀는 언덕길에서 페달을 밟고 있어요.|페달을
+steer|조종하다|jojonghada|아빠가 보트를 조종하고 있어요.|조종하고
+honk|경적을 울리다|gyeongjeogeul ullida|택시 기사가 경적을 울렸어요.|경적을
+brake|브레이크를 밟다|beureikeureul batda|차가 갑자기 브레이크를 밟았어요.|브레이크를
+scramble|스크램블하다|seukeuraembeulhada|달걀 두 개로 스크램블을 만들었어요.|스크램블을
+wag|흔들다|heundeulda|개가 꼬리를 흔들고 있어요.|흔들고
+purr|가르랑거리다|gareuranggeorida|고양이가 무릎 위에서 가르랑거렸어요.|가르랑거렸어요
+hiss|쉭쉭거리다|swiksswikgeorida|뱀이 저에게 쉭쉭거렸어요.|쉭쉭거렸어요
+howl|울부짖다|ulbujitda|늑대가 달을 보며 울부짖었어요.|울부짖었어요
+peck|쪼다|jjoda|닭들이 옥수수를 쪼고 있어요.|쪼고
+wobble|흔들거리다|heundeulgeorida|테이블이 흔들거려요.|흔들거려요
+sway|흔들리다|heundeullida|나무들이 바람에 흔들리고 있어요.|흔들리고
+snuggle|파고들다|pagodeulda|강아지가 제 품에 파고들었어요.|파고들었어요
+sunbathe|일광욕을 하다|ilgwangyogeul hada|그들은 해변에서 일광욕을 하고 있어요.|일광욕을
+crouch|웅크리다|ungkeurida|고양이가 소파 뒤에 웅크렸어요.|웅크렸어요
+dodge|피하다|pihada|그는 공을 재빨리 피했어요.|피했어요
+aim|겨누다|gyeonuda|한가운데를 겨눠.|겨눠
+score|골을 넣다|goreul neota|그녀가 골을 넣었어요.|골을 넣었어요
+tumble|굴러떨어지다|gulleotteoreojida|봉지에서 사과가 굴러떨어졌어요.|굴러떨어졌어요
+drill|구멍을 뚫다|gumeongeul ttulta|그는 벽에 드릴로 구멍을 뚫고 있어요.|뚫고
+staple|스테이플러로 찍다|seuteipeulleoro jjikda|서류를 스테이플러로 찍어.|스테이플러로
+browse|구경하다|gugyeonghada|그냥 구경하는 거예요, 고마워요.|구경하는
+text|문자를 보내다|munjareul bonaeda|이따가 문자 보낼게.|문자
+unplug|플러그를 뽑다|peulleogeureul ppopda|다리미 플러그를 뽑아.|플러그를
+sharpen|깎다|kkakda|연필을 깎아야 해.|깎아야
+fizzy|탄산이 든|tansani deun|저는 탄산음료를 좋아해요.|탄산
+foamy|거품이 많은|geopumi maneun|우유에 거품이 많아요.|거품이
+crunchy|아삭아삭한|asagasakan|이 당근은 아삭아삭해요.|아삭아삭해요
+bushy|털이 풍성한|teori pungseonghan|여우는 꼬리털이 풍성해요.|풍성해요
+steamy|김이 자욱한|gimi jaukan|욕실에 김이 자욱해요.|김이 자욱해요
+leafy|나뭇잎이 우거진|namunnipi ugeojin|나뭇잎이 우거진 길을 걸었어요.|나뭇잎이 우거진
+shady|그늘진|geuneuljin|그늘진 곳에서 쉬자.|그늘진
+puffy|부은|bueun|오늘 아침 눈이 부었어요.|부었어요
+oval|타원형의|tawonhyeongui|그 거울은 타원형이에요.|타원형
+triangular|삼각형의|samgakhyeongui|이 샌드위치는 삼각형이에요.|삼각형
+spooky|으스스한|euseuseuhan|저 낡은 집은 으스스해 보여요.|으스스해
+grumpy|심술이 난|simsuri nan|그는 아침에 심술이 나 있어요.|심술이
+barefoot|맨발의|maenbarui|아이들이 맨발로 뛰고 있어요.|맨발로
+sleeveless|민소매의|minsomae-ui|그녀는 민소매 원피스를 입고 있어요.|민소매
+homemade|집에서 만든|jibeseo mandeun|이건 집에서 만든 빵이에요.|집에서 만든
+noisily|시끄럽게|sikkeureopge|그는 시끄럽게 수프를 먹었어요.|시끄럽게
+lazily|느긋하게|neugeutage|고양이가 느긋하게 기지개를 켰어요.|느긋하게
+hungrily|허겁지겁|heogeopjigeop|남자아이는 허겁지겁 먹었어요.|허겁지겁
+smoothly|부드럽게|budeureopge|스케이터가 얼음 위를 부드럽게 미끄러졌어요.|부드럽게
+loosely|느슨하게|neuseunhage|리본은 느슨하게 묶어.|느슨하게

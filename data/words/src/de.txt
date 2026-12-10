@@ -1298,3 +1298,103 @@ downward|nach unten|/naːx ˈʊntn̩/|Die Straße führt nach unten zum Meer.|na
 patiently|geduldig|/ɡəˈdʊldɪç/|Die Katze hat geduldig gewartet.|geduldig
 bravely|mutig|/ˈmuːtɪç/|Der Feuerwehrmann hat das Kind mutig gerettet.|mutig
 calmly|ruhig|/ˈʁuːɪç/|Hör bitte ruhig zu.|ruhig
+dancer|die Tänzerin|/ˈtɛnt͡səʁɪn/|Die Tänzerin dreht sich auf der Bühne.|Tänzerin
+sailor|der Seemann|/ˈzeːˌman/|Der Seemann zieht an einem Seil.|Seemann
+carpenter|der Schreiner|/ˈʃʁaɪ̯nɐ/|Der Schreiner baut ein Regal.|Schreiner
+plumber|der Klempner|/ˈklɛmpnɐ/|Der Klempner hat unsere Spüle repariert.|Klempner
+gardener|der Gärtner|/ˈɡɛʁtnɐ/|Der Gärtner schneidet die Büsche.|Gärtner
+cashier|der Kassierer|/kaˈsiːʁɐ/|Der Kassierer hat mir das Wechselgeld gegeben.|Kassierer
+tourist|der Tourist|/tuˈʁɪst/|Die Touristen machen Fotos.|Touristen
+champion|die Meisterin|/ˈmaɪ̯stəʁɪn/|Sie ist Tennismeisterin.|Tennismeisterin
+toddler|das Kleinkind|/ˈklaɪ̯nˌkɪnt/|Das Kleinkind lernt laufen.|Kleinkind
+heel|die Ferse|/ˈfɛʁzə/|Mein Schuh drückt an der Ferse.|Ferse
+fist|die Faust|/faʊ̯st/|Er hob die Faust in die Luft.|Faust
+lap|der Schoß|/ʃoːs/|Die Katze schläft auf meinem Schoß.|Schoß
+bathtub|die Badewanne|/ˈbaːdəˌvanə/|Die Badewanne ist voller Schaum.|Badewanne
+oven|der Ofen|/ˈoːfn̩/|Das Brot backt im Ofen.|Ofen
+microwave|die Mikrowelle|/ˈmiːkʁoˌvɛlə/|Mach die Suppe in der Mikrowelle warm.|Mikrowelle
+toaster|der Toaster|/ˈtoːstɐ/|Der Toast ist aus dem Toaster gesprungen.|Toaster
+closet|der Schrank|/ʃʁaŋk/|Häng deinen Mantel in den Schrank.|Schrank
+attic|der Dachboden|/ˈdaxˌboːdn̩/|Auf dem Dachboden stehen alte Kisten.|Dachboden
+hanger|der Kleiderbügel|/ˈklaɪ̯dɐˌbyːɡl̩/|Häng dein Hemd auf einen Kleiderbügel.|Kleiderbügel
+alarm clock|der Wecker|/ˈvɛkɐ/|Mein Wecker klingelt um sechs.|Wecker
+bookmark|das Lesezeichen|/ˈleːzəˌt͡saɪ̯çn̩/|Ich habe ein Lesezeichen ins Buch gelegt.|Lesezeichen
+sticker|der Aufkleber|/ˈaʊ̯fˌkleːbɐ/|Sie hat einen Sternaufkleber auf ihr Heft geklebt.|Sternaufkleber
+plum|die Pflaume|/ˈp͡flaʊ̯mə/|Diese Pflaumen sind lila.|Pflaumen
+mango|die Mango|/ˈmaŋɡo/|Diese Mango ist süß.|Mango
+melon|die Melone|/meˈloːnə/|Lass uns die Melone aufschneiden.|Melone
+blueberry|die Blaubeere|/ˈblaʊ̯ˌbeːʁə/|Ich habe Blaubeeren auf meinen Joghurt getan.|Blaubeeren
+omelet|das Omelett|/ɔmˈlɛt/|Mein Papa hat ein Omelett gemacht.|Omelett
+spaghetti|die Spaghetti|/ʃpaˈɡɛti/|Zum Abendessen gab es Spaghetti.|Spaghetti
+hamburger|der Hamburger|/ˈhɛmbœʁɡɐ/|Er isst einen großen Hamburger.|Hamburger
+pretzel|die Brezel|/ˈbʁeːt͡sl̩/|Ich habe am Bahnhof eine Brezel gekauft.|Brezel
+porridge|der Haferbrei|/ˈhaːfɐˌbʁaɪ̯/|Im Winter esse ich warmen Haferbrei.|Haferbrei
+lemonade|die Limonade|/limoˈnaːdə/|Eine kalte Limonade, bitte.|Limonade
+donkey|der Esel|/ˈeːzl̩/|Der Esel trägt Taschen.|Esel
+lamb|das Lamm|/lam/|Das Lamm trinkt Milch.|Lamm
+beetle|der Käfer|/ˈkɛːfɐ/|Mein Bruder hat einen Käfer gefangen.|Käfer
+caterpillar|die Raupe|/ˈʁaʊ̯pə/|Eine Raupe frisst ein Blatt.|Raupe
+goldfish|der Goldfisch|/ˈɡɔltˌfɪʃ/|Ich habe zwei Goldfische.|Goldfische
+pigeon|die Taube|/ˈtaʊ̯bə/|Im Park laufen Tauben herum.|Tauben
+seagull|die Möwe|/ˈmøːvə/|Eine Möwe fliegt über das Meer.|Möwe
+lizard|die Eidechse|/ˈaɪ̯dɛksə/|Eine Eidechse sitzt auf einem Stein.|Eidechse
+otter|der Otter|/ˈɔtɐ/|Der Otter treibt auf dem Rücken.|Otter
+crocodile|das Krokodil|/kʁokoˈdiːl/|Das Krokodil hat spitze Zähne.|Krokodil
+barn|die Scheune|/ˈʃɔɪ̯nə/|Die Kühe sind in der Scheune.|Scheune
+cabin|die Hütte|/ˈhʏtə/|Wir haben in einer Hütte im Wald übernachtet.|Hütte
+skyscraper|der Wolkenkratzer|/ˈvɔlkn̩ˌkʁat͡sɐ/|In der Stadt gibt es viele Wolkenkratzer.|Wolkenkratzer
+cactus|der Kaktus|/ˈkaktʊs/|Ein Kaktus braucht nicht viel Wasser.|Kaktus
+sunflower|die Sonnenblume|/ˈzɔnənˌbluːmə/|Die Sonnenblumen sind größer als ich.|Sonnenblumen
+acorn|die Eichel|/ˈaɪ̯çl̩/|Das Eichhörnchen hält eine Eichel.|Eichel
+pebble|der Kieselstein|/ˈkiːzl̩ˌʃtaɪ̯n/|Ich habe einen Kieselstein in den Fluss geworfen.|Kieselstein
+comet|der Komet|/koˈmeːt/|Wir haben einen Kometen am Nachthimmel gesehen.|Kometen
+sled|der Schlitten|/ˈʃlɪtn̩/|Die Kinder fahren Schlitten.|Schlitten
+skateboard|das Skateboard|/ˈskeɪ̯tˌbɔːɐ̯t/|Mein Bruder fährt mit dem Skateboard zur Schule.|Skateboard
+seesaw|die Wippe|/ˈvɪpə/|Lass uns auf der Wippe spielen.|Wippe
+yo-yo|das Jo-Jo|/joˈjoː/|Er spielt mit einem Jo-Jo.|Jo-Jo
+dice|der Würfel|/ˈvʏʁfl̩/|Wirf den Würfel.|Würfel
+pedal|treten|/ˈtʁeːtn̩/|Sie tritt bergauf kräftig in die Pedale.|tritt
+steer|steuern|/ˈʃtɔɪ̯ɐn/|Papa steuert das Boot.|steuert
+honk|hupen|/ˈhuːpn̩/|Der Taxifahrer hat gehupt.|gehupt
+brake|bremsen|/ˈbʁɛmzn̩/|Das Auto hat plötzlich gebremst.|gebremst
+scramble|verrühren|/fɛɐ̯ˈʁyːʁən/|Ich habe zwei Eier zu Rührei verrührt.|verrührt
+wag|wedeln|/ˈveːdl̩n/|Der Hund wedelt mit dem Schwanz.|wedelt
+purr|schnurren|/ˈʃnʊʁən/|Die Katze hat auf meinem Schoß geschnurrt.|geschnurrt
+hiss|zischen|/ˈt͡sɪʃn̩/|Die Schlange hat mich angezischt.|angezischt
+howl|heulen|/ˈhɔɪ̯lən/|Der Wolf hat den Mond angeheult.|angeheult
+peck|picken|/ˈpɪkn̩/|Die Hühner picken Mais.|picken
+wobble|wackeln|/ˈvakl̩n/|Der Tisch wackelt.|wackelt
+sway|schwanken|/ˈʃvaŋkn̩/|Die Bäume schwanken im Wind.|schwanken
+snuggle|kuscheln|/ˈkʊʃl̩n/|Der Welpe hat sich an mich gekuschelt.|gekuschelt
+sunbathe|sich sonnen|/zɪç ˈzɔnən/|Sie sonnen sich am Strand.|sonnen
+crouch|sich ducken|/zɪç ˈdʊkn̩/|Die Katze hat sich hinter dem Sofa geduckt.|geduckt
+dodge|ausweichen|/ˈaʊ̯sˌvaɪ̯çn̩/|Er ist dem Ball ausgewichen.|ausgewichen
+aim|zielen|/ˈt͡siːlən/|Ziel auf die Mitte.|Ziel
+score|ein Tor schießen|/aɪ̯n toːɐ̯ ˈʃiːsn̩/|Sie hat ein Tor geschossen.|Tor
+tumble|purzeln|/ˈpʊʁt͡sl̩n/|Die Äpfel sind aus der Tüte gepurzelt.|gepurzelt
+drill|bohren|/ˈboːʁən/|Er bohrt ein Loch in die Wand.|bohrt
+staple|heften|/ˈhɛftn̩/|Heft die Blätter zusammen.|Heft
+browse|sich umsehen|/zɪç ˈʊmˌzeːən/|Ich sehe mich nur um, danke.|sehe mich nur um
+text|schreiben|/ˈʃʁaɪ̯bn̩/|Ich schreibe dir später.|schreibe
+unplug|ausstecken|/ˈaʊ̯sˌʃtɛkn̩/|Steck das Bügeleisen aus.|Steck
+sharpen|spitzen|/ˈʃpɪt͡sn̩/|Ich muss meinen Bleistift spitzen.|spitzen
+fizzy|sprudelnd|/ˈʃpʁuːdl̩nt/|Ich mag sprudelnde Getränke.|sprudelnde
+foamy|schaumig|/ˈʃaʊ̯mɪç/|Die Milch ist schaumig.|schaumig
+crunchy|knackig|/ˈknakɪç/|Diese Karotten sind knackig.|knackig
+bushy|buschig|/ˈbʊʃɪç/|Der Fuchs hat einen buschigen Schwanz.|buschigen
+steamy|dampfig|/ˈdamp͡fɪç/|Das Badezimmer ist ganz dampfig.|dampfig
+leafy|grün|/ɡʁyːn/|Wir sind eine grüne Allee entlanggegangen.|grüne
+shady|schattig|/ˈʃatɪç/|Lass uns an einem schattigen Platz ausruhen.|schattigen
+puffy|geschwollen|/ɡəˈʃvɔlən/|Meine Augen sind heute Morgen geschwollen.|geschwollen
+oval|oval|/oˈvaːl/|Der Spiegel ist oval.|oval
+triangular|dreieckig|/ˈdʁaɪ̯ˌʔɛkɪç/|Dieses Sandwich ist dreieckig.|dreieckig
+spooky|unheimlich|/ˈʊnhaɪ̯mlɪç/|Das alte Haus sieht unheimlich aus.|unheimlich
+grumpy|mürrisch|/ˈmʏʁɪʃ/|Er ist morgens mürrisch.|mürrisch
+barefoot|barfuß|/ˈbaːɐ̯fuːs/|Die Kinder laufen barfuß.|barfuß
+sleeveless|ärmellos|/ˈɛʁml̩loːs/|Sie trägt ein ärmelloses Kleid.|ärmelloses
+homemade|selbst gemacht|/zɛlpst ɡəˈmaxt/|Das ist selbst gemachtes Brot.|selbst gemachtes
+noisily|laut|/laʊ̯t/|Er hat seine Suppe laut geschlürft.|laut
+lazily|faul|/faʊ̯l/|Die Katze hat sich faul gestreckt.|faul
+hungrily|gierig|/ˈɡiːʁɪç/|Der Junge hat gierig gegessen.|gierig
+smoothly|geschmeidig|/ɡəˈʃmaɪ̯dɪç/|Der Eisläufer glitt geschmeidig über das Eis.|geschmeidig
+loosely|locker|/ˈlɔkɐ/|Bind das Band locker.|locker
