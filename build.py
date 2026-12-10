@@ -17,6 +17,8 @@ except ImportError:
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 import word_illus  # noqa: E402  単語アプリのイラスト(Myon と同じ画風)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import word_levels  # noqa: E402  単語帳(試験のレベル・テーマ)の振り分け
 JST = timezone(timedelta(hours=9))
 WORDSETS = {}
 esc = lambda s: html.escape(str(s), quote=True)
@@ -518,11 +520,74 @@ def load_wordsets():
     return sets
 
 
+# ---- 単語帳(試験のレベル別・テーマ別) ----
+# レベルは tools/word_levels.py の目安(CEFR A1〜C1 を 1〜5 とした)。同じ単語が別の試験の単語帳に入ることもある。
+_ACAD = {"an", "pl", "wx", "bd", "ab", "vb", "ad", "pc", "pp", "tm", "tr", "sc", "hm", "ps"}           # TOEFL
+_IELTS = _ACAD | {"fd", "cl"}                                                                          # IELTS
+_BIZ = {"vb", "ad", "ab", "pp", "pc", "tr", "hm", "sc", "tm", "fd", "cl", "ps", "wx", "bd"}            # TOEIC
+EXAMS = {
+    "en": [
+        ("TOEFL", "#1F6FD8", [("TOEFL 3.5〜", "(旧60点目安)", {3}, _ACAD), ("TOEFL 4.5〜", "(旧85点目安)", {4}, _ACAD), ("TOEFL 5.5〜", "(旧105点目安)", {5}, _ACAD)]),
+        ("IELTS", "#E3784C", [("IELTS Level1", "6.0", {3}, _IELTS), ("IELTS Level2", "6.5", {4}, _IELTS), ("IELTS Level3", "7.0", {5}, _IELTS)]),
+        ("TOEIC", "#9B5CC4", [("TOEIC Level1", "600", {2, 3}, _BIZ), ("TOEIC Level2", "730", {4}, _BIZ), ("TOEIC Level3", "860", {5}, _BIZ)]),
+        ("大学受験", "#10B57A", [("大学受験 Level1", "", {2}, None), ("大学受験 Level2", "", {3}, None), ("大学受験 Level3", "", {4, 5}, None)]),
+        ("英検", "#D9465F", [("英検5級", "", "1a", None), ("英検4級", "", "1b", None), ("英検3級", "", {2}, None), ("英検準2級", "", {3}, None),
+                            ("英検2級", "", "4a", None), ("英検準1級", "", "4b", None), ("英検1級", "", {5}, None)]),
+    ],
+    "ko": [("TOPIK", "#2F7FD0", [("TOPIK 1級", "", {1}, None), ("TOPIK 2級", "", {2}, None), ("TOPIK 3級", "", {3}, None), ("TOPIK 4級", "", {4}, None), ("TOPIK 5・6級", "", {5}, None)])],
+    "zh": [("HSK", "#D9443A", [("HSK 1級", "", {1}, None), ("HSK 2級", "", {2}, None), ("HSK 3級", "", {3}, None), ("HSK 4級", "", {4}, None), ("HSK 5級", "", {5}, None)])],
+    "es": [("DELE", "#E0A21C", [("DELE A1", "", {1}, None), ("DELE A2", "", {2}, None), ("DELE B1", "", {3}, None), ("DELE B2", "", {4}, None), ("DELE C1", "", {5}, None)])],
+    "fr": [("DELF・DALF", "#3D63C8", [("DELF A1", "", {1}, None), ("DELF A2", "", {2}, None), ("DELF B1", "", {3}, None), ("DELF B2", "", {4}, None), ("DALF C1", "", {5}, None)])],
+    "de": [("Goethe-Zertifikat", "#3E8E4E", [("Goethe A1", "", {1}, None), ("Goethe A2", "", {2}, None), ("Goethe B1", "", {3}, None), ("Goethe B2", "", {4}, None), ("Goethe C1", "", {5}, None)])],
+    "it": [("CILS", "#1E9A6E", [("CILS A1", "", {1}, None), ("CILS A2", "", {2}, None), ("CILS B1", "UNO", {3}, None), ("CILS B2", "DUE", {4}, None), ("CILS C1", "TRE", {5}, None)])],
+}
+THEME_COLOR = "#E08A2E"
+
+
+def make_books(key, words, en_words):
+    """言語 key の単語帳。各単語帳は単語の番号(words の位置)のリストを持つ。"""
+    info = {w["id"]: (w["p"], i) for i, w in enumerate(en_words)}
+    meta = []
+    for i, w in enumerate(words):
+        pos, ei = info.get(w["id"], (w["p"], i))
+        meta.append((word_levels.level_of(w["id"], pos, ei), word_levels.theme_of(w["id"], pos), ei))
+
+    def pick(lv, themes):
+        if isinstance(lv, str):   # "1a"/"1b" や "4a"/"4b": そのレベルを追加順で前半・後半に分ける
+            n = int(lv[0])
+            idx = [i for i, m in enumerate(meta) if m[0] == n and (themes is None or m[1] in themes)]
+            half = (len(idx) + 1) // 2
+            return idx[:half] if lv[1] == "a" else idx[half:]
+        return [i for i, m in enumerate(meta) if m[0] in lv and (themes is None or m[1] in themes)]
+
+    groups = []
+    for g, color, items in EXAMS.get(key, []):
+        bs = []
+        for j, (t, sub, lv, th) in enumerate(items):
+            ids = pick(lv, th)
+            if len(ids) >= 4:
+                bs.append({"id": f"x{len(groups)}-{j}", "t": t, "s": sub, "n": j + 1, "ids": ids})
+        if bs:
+            groups.append({"g": g, "c": color, "b": bs})
+    tb = []
+    for j, (code, name) in enumerate(word_levels.THEME_NAMES.items()):
+        ids = [i for i, m in enumerate(meta) if m[1] == code]
+        if len(ids) >= 4:
+            tb.append({"id": "t-" + code, "t": name, "s": "", "n": len(tb) + 1, "ids": ids})
+    groups.append({"g": "テーマ別", "c": THEME_COLOR, "b": tb})
+    return groups
+
+
 QUIZ_JS = r"""<script>
 (()=>{const D=JSON.parse(document.getElementById('qdata').textContent);const W=D.words,KEY='kq-'+D.lang;
 const $=s=>document.querySelector(s),app=$('#qa');let st={};
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){return{}}},save=m=>{try{localStorage.setItem(KEY,JSON.stringify(m))}catch(_){}};
-let mem=load();const isDone=w=>(mem[w.id]||0)>=2,learned=()=>W.filter(isDone).length;
+let mem=load();const isDone=w=>(mem[w.id]||0)>=2;
+/* 単語帳: 選んだ単語帳の単語だけを出題・一覧表示する(選択はこの端末に保存) */
+const BOOKS=D.books||[],BK='kq-'+D.lang+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
+let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>W[i]).filter(Boolean):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
+try{const b=findB(localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
+const learned=()=>WB.filter(isDone).length;
 const SK='kq-'+D.lang+'-seen';let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
 Object.keys(mem).forEach(id=>seen.add(id));const saveSeen=()=>{try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(_){}};
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -548,7 +613,8 @@ spk:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="none" stroke
 W.forEach(w=>{if(w.xi){const im=new Image();im.src=w.xi}});
 const ROUNDS=['pic','txt','ex'],SET=10;
 function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
-<p class="q-stat">習得済み <b>${n}</b> / ${W.length}語<span class="q-bar"><i style="width:${n/W.length*100}%"></i></span></p>
+${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
+<p class="q-stat">習得済み <b>${n}</b> / ${WB.length}語<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
 <p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。ときどき習得済みの単語も復習で出ます。</p>
 <p class="q-lbl">読み上げの音量</p>${volUI()}
 <button class="q-go" type="button" id="go">はじめる</button>
@@ -558,9 +624,18 @@ function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-lbl">ほかの端末の記録を読み込む</p><p class="q-sync-d">引き継ぎリンクをこの端末で開くか、リンク(コード)をここに貼り付けてください。</p>
 <textarea id="sxi" rows="2" placeholder="引き継ぎリンクまたはコード"></textarea><button type="button" class="q-sync-b" id="sxr">読み込む</button></details>
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-bindVol(app);bindSync();$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
+const bk=$('#bk');if(bk)bk.onclick=books;bindVol(app);bindSync();$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function pickSet(){const fresh=shuf(W.filter(w=>!isDone(w))),done_=shuf(W.filter(isDone));
+function books(){const card=(b,g,num)=>{const ws=b?b.ids.map(i=>W[i]).filter(Boolean):W,d=ws.filter(isDone).length,cur=(book?book.id:'')===(b?b.id:'');
+ return `<button type="button" class="bk-c" style="--bc:${g?g.c:'#5A6178'}" data-b="${b?esc(b.id):''}">${cur?'<span class="bk-now">学習中</span>':''}<span class="bk-t">${esc(b?b.t:'すべての単語')}</span>${b&&b.s?`<span class="bk-s">${esc(b.s)}</span>`:''}<span class="bk-n" aria-hidden="true">${num}</span><span class="bk-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span><span class="bk-cnt">${d}/${ws.length}</span></button>`};
+app.innerHTML=`<div class="bk"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
+<div class="bk-grid bk-all">${card(null,null,'')}</div>
+${BOOKS.map((g,i)=>`<h3 class="bk-g">${i+1}. ${esc(g.g)}</h3><div class="bk-grid">${g.b.map(b=>card(b,g,b.n)).join('')}</div>`).join('')}
+<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。同じ単語が別の単語帳に入っていることもあります。習得済みの記録は単語帳どうしで共通です。</p></div>`;
+app.querySelector('.qz-back').onclick=home;
+app.querySelectorAll('.bk-c').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);renderList();home();scrollTo({top:app.getBoundingClientRect().top+scrollY-80})});
+scrollTo({top:app.getBoundingClientRect().top+scrollY-80})}
+function pickSet(){const fresh=shuf(WB.filter(w=>!isDone(w))),done_=shuf(WB.filter(isDone));
  // 習得済みの単語は、ときどき(およそ2回に1回、1〜2語)復習として混ぜる。未習得が足りないときは習得済みで埋める
  let nRev=done_.length?(Math.random()<.5?(done_.length>=20&&Math.random()<.5?2:1):0):0;if(fresh.length<SET)nRev=Math.max(nRev,SET-fresh.length);
  nRev=Math.min(nRev,done_.length);start(fresh.slice(0,SET-nRev),done_.slice(0,nRev))}
@@ -613,7 +688,7 @@ ${st.rev.length?`<p class="q-lbl">復習した習得済みの単語</p><ul class
 const a=$('#again');if(a)a.onclick=()=>start([...st.words,...st.rev].filter(w=>st.miss[w.id]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
 function renderList(){const box=document.getElementById('qlist');if(!box)return;
 const row=w=>`<li data-w="${esc(w.id)}" tabindex="0" role="button" aria-label="${esc(w.w)} のカードを開く"><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p></div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
-const a=W.filter(w=>!isDone(w)),d=W.filter(isDone),op=box.dataset.open||'todo';
+const a=WB.filter(w=>!isDone(w)),d=WB.filter(isDone),op=box.dataset.open||'todo';
 box.innerHTML=`<div class="ql-tabs"><button type="button" data-t="todo" class="${op==='todo'?'on':''}">まだ覚えていない単語 <b>${a.length}</b></button><button type="button" data-t="done" class="${op==='done'?'on':''}">習得済み <b>${d.length}</b></button></div>
 <ul class="ql">${(op==='todo'?a:d).map(row).join('')||`<li class="ql-empty">${op==='todo'?'すべて習得済みです！':'まだありません。クイズで覚えるか、「習得済みにする」を押すとここに入ります。'}</li>`}</ul>`;
 box.querySelectorAll('.ql-tabs button').forEach(t=>t.onclick=()=>{box.dataset.open=t.dataset.t;renderList()});
@@ -683,11 +758,11 @@ chk().then(ok=>{if(!ok)home()})})();
 </script>"""
 
 
-def word_app_page(key, words):
+def word_app_page(key, words, books=None):
     en, ja, hello, code, color, _ = LANGS[key]
     import json
     name = WORD_APP_TITLE[key]
-    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS, "ps": POS_S}, ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS, "ps": POS_S, "books": books or []}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     title = f"{name}{len(words)}の四択クイズ"
     lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
@@ -766,7 +841,7 @@ def build():
                 open(os.path.join(ROOT, "img", "words", "ex", fn + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
                 made.add(key)
             x["xi"] = f"/img/words/ex/{fn}.svg"
-        write(f"/apps/words-{k}/", word_app_page(k, w))
+        write(f"/apps/words-{k}/", word_app_page(k, w, make_books(k, w, WORDSETS["en"])))
         urls.append((f"/apps/words-{k}/", None))
     if WORDSETS:
         write("/apps/", apps_index(WORDSETS))
