@@ -81,10 +81,10 @@ surprised ¦ हैरान|hairān|ख़बर सुनकर मैं ह�
 afraid ¦ डर लगना|ḍar lagnā|मुझे कुत्तों से डर लगता है।|डर ¦ خائف|khāʾif|أنا خائف من الكلاب.|خائف ¦ бояться|boyát'sya|Я боюсь собак.|боюсь ¦ ter medo|/teʁ ˈmedu/|Eu tenho medo de cachorros.|medo
 nervous ¦ घबराया हुआ|ghabrāyā huā|परीक्षा से पहले मैं घबराया हुआ हूँ।|घबराया हुआ ¦ متوتر|mutawattir|أنا متوتر قبل الاختبار.|متوتر ¦ нервничать|nérvnichat'|Я нервничаю перед экзаменом.|нервничаю ¦ nervoso|/neʁˈvozu/|Estou nervoso antes da prova.|nervoso
 careful ¦ सावधान|sāvdhān|सावधान रहिए!|सावधान ¦ حذر|ḥadhir|كن حذرا!|حذرا ¦ осторожный|ostorózhnyy|Будь осторожен!|осторожен ¦ cuidadoso|/kujdaˈdozu/|Seja cuidadoso!|cuidadoso
-healthy ¦ सेहतमंद|sehatmand|सब्ज़ियाँ सेहतमंद होती हैं।|सेहतमंद ¦ صحي|ṣiḥḥī|الخضار صحية.|صحية ¦ полезный|poléznyy|Овощи полезны.|полезны ¦ saudável|/sawˈdavew/|Os legumes são saudáveis.|saudáveis
+healthy ¦ सेहतमंद|sehatmand|सब्ज़ियाँ सेहतमंद होती हैं।|सेहतमंद ¦ صحي|ṣiḥḥī|الخضار صحية.|صحية ¦ здоровый|zdoróvyy|Овощи — здоровая еда.|здоровая ¦ saudável|/sawˈdavew/|Os legumes são saudáveis.|saudáveis
 fresh ¦ ताज़ा|tāzā|ये अंडे ताज़े हैं।|ताज़े ¦ طازج|ṭāzaj|هذا البيض طازج.|طازج ¦ свежий|svézhiy|Эти яйца свежие.|свежие ¦ fresco (novo)|/ˈfɾesku/|Estes ovos são frescos.|frescos
 ready ¦ तैयार|taiyār|क्या आप तैयार हैं?|तैयार ¦ مستعد|mustaʿidd|هل أنت مستعد؟|مستعد ¦ готовый|gotóvyy|Ты готов?|готов ¦ pronto|/ˈpɾõtu/|Você está pronto?|pronto
-perfect ¦ बेहतरीन|behtarīn|आपकी अंग्रेज़ी बेहतरीन है!|बेहतरीन ¦ ممتاز|mumtāz|لغتك الإنجليزية ممتازة!|ممتازة ¦ отличный|otlíchnyy|У тебя отличный английский!|отличный ¦ perfeito|/peʁˈfejtu/|Seu inglês é perfeito!|perfeito
+perfect ¦ बेहतरीन|behtarīn|आपकी अंग्रेज़ी बेहतरीन है!|बेहतरीन ¦ مثالي|mithālī|لغتك الإنجليزية مثالية!|مثالية ¦ идеальный|ideál'nyy|У тебя идеальный английский!|идеальный ¦ perfeito|/peʁˈfejtu/|Seu inglês é perfeito!|perfeito
 round ¦ गोल|gol|मेज़ गोल है।|गोल ¦ مستدير|mustadīr|الطاولة مستديرة.|مستديرة ¦ круглый|krúglyy|Стол круглый.|круглый ¦ redondo|/ʁeˈdõdu/|A mesa é redonda.|redonda
 loud ¦ ज़ोर से|zor se|संगीत बहुत ज़ोर से बज रहा है।|ज़ोर से ¦ مرتفع (صوت)|murtafiʿ|صوت الموسيقى مرتفع جدا.|مرتفع ¦ громкий|grómkiy|Музыка слишком громкая.|громкая ¦ alto (som)|/ˈawtu/|A música está alta demais.|alta
 lonely ¦ अकेला|akelā|मैं अकेला महसूस करता हूँ।|अकेला ¦ وحيد|waḥīd|أشعر أنني وحيد.|وحيد ¦ одинокий|odinókiy|Мне одиноко.|одиноко ¦ solitário|/soliˈtaɾju/|Eu me sinto solitário.|solitário
@@ -96,5 +96,5 @@ enough ¦ काफ़ी|kāfī|मेरे पास काफ़ी सम�
 outside ¦ बाहर|bāhar|चलो बाहर खेलते हैं।|बाहर ¦ في الخارج|fī al-khārij|لنلعب في الخارج.|في الخارج ¦ на улице|na úlitse|Давай поиграем на улице.|на улице ¦ lá fora|/la ˈfɔɾɐ/|Vamos brincar lá fora.|lá fora
 inside ¦ अंदर|andar|बारिश हो रही है। चलो अंदर रहते हैं।|अंदर ¦ في الداخل|fī ad-dākhil|إنها تمطر. لنبق في الداخل.|في الداخل ¦ внутри|vnutrí|Идёт дождь. Давай останемся внутри.|внутри ¦ dentro|/ˈdẽtɾu/|Está chovendo. Vamos ficar dentro de casa.|dentro
 everywhere ¦ हर जगह|har jagah|मैंने हर जगह ढूँढ़ा।|हर जगह ¦ في كل مكان|fī kull makān|بحثت في كل مكان.|في كل مكان ¦ везде|vezdé|Я искал везде.|везде ¦ em todo lugar|/ẽj̃ ˈtodu luˈɡaʁ/|Eu procurei em todo lugar.|em todo lugar
-someday ¦ किसी दिन|kisī din|मैं किसी दिन इटली जाना चाहता हूँ।|किसी दिन ¦ يوما ما|yawman mā|أريد أن أذهب إلى إيطاليا يوما ما.|يوما ما ¦ когда-нибудь|kogdá-nibud'|Я хочу когда-нибудь поехать в Италию.|когда-нибудь ¦ um dia|/ũ ˈdʒiɐ/|Eu quero ir à Itália um dia.|um dia
+someday ¦ किसी दिन|kisī din|मैं किसी दिन इटली जाना चाहता हूँ।|किसी दिन ¦ يوما ما|yawman mā|أريد أن أذهب إلى إيطاليا يوما ما.|يوما ما ¦ однажды|odnázhdy|Я хочу однажды поехать в Италию.|однажды ¦ um dia|/ũ ˈdʒiɐ/|Eu quero ir à Itália um dia.|um dia
 finally ¦ आख़िरकार|ākhirkār|आख़िरकार हम पहुँच गए।|आख़िरकार ¦ أخيرا|akhīran|وصلنا أخيرا.|أخيرا ¦ наконец|nakonéts|Мы наконец приехали.|наконец ¦ finalmente|/finawˈmẽtʃi/|Finalmente nós chegamos.|Finalmente

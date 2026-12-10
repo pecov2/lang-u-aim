@@ -38,7 +38,7 @@ lion ¦ शेर|sher|शेर सो रहा है।|शेर ¦ أسد|
 duck ¦ बत्तख़|battakh|झील पर बत्तख़ें हैं।|बत्तख़ें ¦ بطة|baṭṭa|توجد بطات على البحيرة.|بطات ¦ утка|útka|На озере плавают утки.|утки ¦ o pato|/ˈpatu/|Há patos no lago.|patos
 frog ¦ मेंढक|mẽḍhak|एक मेंढक तालाब में कूद गया।|मेंढक ¦ ضفدع|ḍifdaʿ|قفز ضفدع في البركة.|ضفدع ¦ лягушка|lyagúshka|Лягушка прыгнула в пруд.|Лягушка ¦ o sapo|/ˈsapu/|Um sapo pulou no lago.|sapo
 police officer ¦ पुलिसवाला|pulisvālā|पुलिसवाले से पूछिए।|पुलिसवाले ¦ شرطي|shurṭī|اسأل الشرطي.|الشرطي ¦ полицейский|politséyskiy|Спросите полицейского.|полицейского ¦ o policial|/polisiˈaw/|Pergunte ao policial.|policial
-pick ¦ उठाना|uṭhānā|उसने कचरा उठाया।|उठाया ¦ رفع|rafaʿa|رفعت القمامة عن الأرض.|رفعت ¦ поднять|podnyát'|Она подняла мусор.|подняла ¦ recolher|/ʁekoˈʎeʁ/|Ela recolheu o lixo.|recolheu
+pick ¦ उठाना|uṭhānā|उसने कचरा उठाया।|उठाया ¦ التقط (من الأرض)|iltaqaṭa|التقطت القمامة عن الأرض.|التقطت ¦ подобрать|podobrát'|Она подобрала мусор.|подобрала ¦ recolher|/ʁekoˈʎeʁ/|Ela recolheu o lixo.|recolheu
 drop ¦ गिराना|girānā|मैंने अपना फ़ोन गिरा दिया।|गिरा ¦ أوقع|awqaʿa|أوقعت هاتفي.|أوقعت ¦ уронить|uronít'|Я уронил телефон.|уронил ¦ deixar cair|/dejˈʃaʁ kaˈiʁ/|Eu deixei cair o celular.|deixei cair
 hide ¦ छिपना|chhipnā|बिल्ली बिस्तर के नीचे छिप रही है।|छिप ¦ اختبأ|ikhtabaʾa|القطة تختبئ تحت السرير.|تختبئ ¦ прятаться|pryátat'sya|Кошка прячется под кроватью.|прячется ¦ esconder-se|/iskõˈdeʁsi/|O gato está se escondendo debaixo da cama.|escondendo
 share ¦ बाँटना|bā̃ṭnā|चलो यह केक बाँटते हैं।|बाँटते ¦ تقاسم|taqāsama|لنتقاسم هذه الكعكة.|لنتقاسم ¦ поделить|podelít'|Давай поделим этот торт.|поделим ¦ dividir|/dʒiviˈdʒiʁ/|Vamos dividir este bolo.|dividir
