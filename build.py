@@ -449,7 +449,7 @@ ABOUT = """<p>ことばラボは、大人になってから外国語を学び直
 
 PRIVACY = """<h2>アクセス解析・広告について</h2><p>当サイトでは、サイトの改善のためにアクセス解析ツールを使うことがあります。これらは Cookie を使って匿名のデータを集めることがあり、個人を特定するものではありません。Cookie はブラウザの設定で無効にできます。</p>
 <h2>アフィリエイトについて</h2><p>当サイトは、Amazonアソシエイト、楽天アフィリエイト、バリューコマースなどのアフィリエイトプログラムに参加しています。紹介リンク経由で商品が購入されると、当サイトに紹介料が入ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<h2>読み上げ機能について</h2><p>例文の音声は、お使いのブラウザに入っている読み上げ機能(Web Speech API)で再生しています。読み上げる文字が当サイトのサーバーに送られることはありません(ブラウザや OS によっては、その提供元の音声サービスを使う場合があります)。</p>
+<h2>学習の記録について</h2><p>単語アプリの習得の記録は、お使いのブラウザの中(localStorage)だけに保存され、当サイトのサーバーには送られません。「ほかの端末に引き継ぐ」で作るリンクには記録が入っていますが、これもリンクを開いたブラウザの中だけで読み込まれます。リンクを他人に送ると記録を見られるので、ご自身の端末どうしで使ってください。</p><h2>読み上げ機能について</h2><p>例文の音声は、お使いのブラウザに入っている読み上げ機能(Web Speech API)で再生しています。読み上げる文字が当サイトのサーバーに送られることはありません(ブラウザや OS によっては、その提供元の音声サービスを使う場合があります)。</p>
 <h2>免責事項</h2><p>記事の内容はできるかぎり正確になるよう確かめていますが、その正確さを保証するものではありません。試験の制度や料金などは、必ず公式の情報をご確認ください。</p>"""
 
 
@@ -552,8 +552,13 @@ function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
 <p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。ときどき習得済みの単語も復習で出ます。</p>
 <p class="q-lbl">読み上げの音量</p>${volUI()}
 <button class="q-go" type="button" id="go">はじめる</button>
+<details class="q-sync"><summary>ほかの端末に引き継ぐ</summary>
+<p class="q-sync-d">スマホとパソコンなどで習得の記録をそろえられます。7言語ぶんをまとめて引き継ぎます。</p>
+<p class="q-lbl">この端末の記録を送る</p><button type="button" class="q-sync-b" id="sx">引き継ぎリンクを作る</button><div id="sxo"></div>
+<p class="q-lbl">ほかの端末の記録を読み込む</p><p class="q-sync-d">引き継ぎリンクをこの端末で開くか、リンク(コード)をここに貼り付けてください。</p>
+<textarea id="sxi" rows="2" placeholder="引き継ぎリンクまたはコード"></textarea><button type="button" class="q-sync-b" id="sxr">読み込む</button></details>
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-bindVol(app);$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
+bindVol(app);bindSync();$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
 function pickSet(){const fresh=shuf(W.filter(w=>!isDone(w))),done_=shuf(W.filter(isDone));
  // 習得済みの単語は、ときどき(およそ2回に1回、1〜2語)復習として混ぜる。未習得が足りないときは習得済みで埋める
@@ -633,7 +638,48 @@ wcEl.querySelector('.wc-mv').onclick=()=>{mem[w.id]=isDone(w)?0:2;save(mem);cons
 let sx=null;const c=wcEl.querySelector('.wc-card');c.ontouchstart=e=>{sx=e.touches[0].clientX};c.ontouchend=e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)wcard(list,dx<0?i+1:i-1)};
 try{wcEl.querySelector('.wc-x').focus({preventScroll:true})}catch(_){};say(w.w)}
 renderList();
-home()})();
+/* 引き継ぎ(端末間の同期): kq- で始まる記録をまとめてコードにする */
+const b64e=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const b64d=t=>{t=t.replace(/-/g,'+').replace(/_/g,'/');const s=atob(t+'==='.slice((t.length+3)%4));const u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
+const pipe=async(u,cs)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(cs)).arrayBuffer());
+// 単語は全言語で同じ並び(ids)なので、番号の位置で記録を詰める: m=各単語の段階(.=なし), s=出題済みのビット列
+const IDS=W.map(w=>w.id);
+function packData(){const l={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);const g=k&&k.match(/^kq-([a-z]{2})$/);if(!g)continue;
+  let m={},sn=[];try{m=JSON.parse(localStorage.getItem(k))||{}}catch(_){}try{sn=JSON.parse(localStorage.getItem(k+'-seen')||'[]')}catch(_){}const ss=new Set(sn);
+  const ms=IDS.map(id=>id in m?String(Math.min(9,Math.max(0,m[id]|0))):'.').join('').replace(/\.+$/,'');const bits=new Uint8Array(Math.ceil(IDS.length/8));IDS.forEach((id,j)=>{if(ss.has(id))bits[j>>3]|=1<<(j&7)});
+  l[g[1]]={m:ms,s:b64e(bits)}}
+ const o={v:2,l};try{const v=localStorage.getItem('kq-vol');if(v!==null)o.vol=v}catch(_){}return o}
+function unpack(o){if(o.v===1)return o.d;const d={};for(const lg in o.l||{}){const x=o.l[lg],m={},sn=[];
+  (x.m||'').split('').forEach((c,j)=>{if(c!=='.'&&IDS[j])m[IDS[j]]=+c});const bits=x.s?b64d(x.s):new Uint8Array(0);IDS.forEach((id,j)=>{if(bits[j>>3]&(1<<(j&7)))sn.push(id)});
+  d['kq-'+lg]=JSON.stringify(m);d['kq-'+lg+'-seen']=JSON.stringify(sn)}if(o.vol!=null)d['kq-vol']=o.vol;return d}
+async function makeCode(){const raw=new TextEncoder().encode(JSON.stringify(packData()));
+ if(window.CompressionStream){try{return 'z'+b64e(await pipe(raw,new CompressionStream('deflate-raw')))}catch(_){}}return 'j'+b64e(raw)}
+async function readCode(t){t=(t||'').trim();const m=t.match(/[#&]sync=([A-Za-z0-9_-]+)/);if(m)t=m[1];if(!/^[zj][A-Za-z0-9_-]+$/.test(t))throw 0;
+ let u=b64d(t.slice(1));if(t[0]==='z'){if(!window.DecompressionStream)throw 1;u=await pipe(u,new DecompressionStream('deflate-raw'))}
+ const o=JSON.parse(new TextDecoder().decode(u));if(!o||!(o.d||o.l))throw 0;return unpack(o)}
+function applyData(d,over){let n=0;if(over){const rm=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('kq-')&&k!=='kq-vol'&&!(k in d))rm.push(k)}rm.forEach(k=>localStorage.removeItem(k))}for(const k in d){if(!k.startsWith('kq-'))continue;const v=d[k];
+ if(k==='kq-vol'){if(over)localStorage.setItem(k,v);continue}
+ if(k.endsWith('-seen')){let a=[];try{a=over?[]:JSON.parse(localStorage.getItem(k)||'[]')}catch(_){}localStorage.setItem(k,JSON.stringify([...new Set([...a,...JSON.parse(v)])]));continue}
+ let cur={};try{cur=over?{}:JSON.parse(localStorage.getItem(k)||'{}')}catch(_){}const inc=JSON.parse(v);for(const id in inc){if(!over&&(cur[id]||0)>=inc[id])continue;cur[id]=inc[id]}
+ localStorage.setItem(k,JSON.stringify(cur))}
+ for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&/^kq-[a-z]{2}$/.test(k)){try{n+=Object.values(JSON.parse(localStorage.getItem(k))).filter(v=>v>=2).length}catch(_){}}}
+ mem=load();seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}Object.keys(mem).forEach(id=>seen.add(id));
+ try{const sv=localStorage.getItem('kq-vol');if(sv!==null)VOL=Math.min(1,Math.max(0,+sv))}catch(_){}return n}
+function syncAsk(d){const langs=Object.keys(d).filter(k=>/^kq-[a-z]{2}$/.test(k));const cnt=langs.reduce((a,k)=>{try{return a+Object.values(JSON.parse(d[k])).filter(v=>v>=2).length}catch(_){return a}},0);
+ app.innerHTML=`<div class="q-card q-home q-sync-ask"><p class="q-stat">引き継ぎデータがあります</p><p class="q-how">${langs.length}言語・習得済み <b>${cnt}</b>語ぶんの記録です。この端末の記録とどうしますか？</p>
+<button class="q-go" type="button" id="sm">この端末の記録と合わせる</button><button class="q-sync-b" type="button" id="so">この端末の記録を置きかえる</button><button class="q-reset" type="button" id="sc">やめる</button></div>`;
+ const done=over=>{const n=applyData(d,over);try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}renderList();home();const h=$('.q-home');if(h){const p=document.createElement('p');p.className='q-sync-ok';p.textContent=`引き継ぎました(全言語で習得済み ${n}語)`;h.prepend(p)}};
+ $('#sm').onclick=()=>done(false);$('#so').onclick=()=>done(true);$('#sc').onclick=()=>{try{history.replaceState(null,'',location.pathname)}catch(_){}home()}}
+function bindSync(){const sx=$('#sx');if(!sx)return;
+ sx.onclick=async()=>{const code=await makeCode();const url=location.origin+location.pathname+'#sync='+code;const o=$('#sxo');
+  o.innerHTML=`<textarea readonly rows="3"></textarea><div class="q-sync-row"><button type="button" class="q-sync-b" id="sxc">コピー</button>${navigator.share?'<button type="button" class="q-sync-b" id="sxs">共有</button>':''}</div><p class="q-sync-d">このリンクをLINEやメールで自分に送って、ほかの端末で開いてください。記録はリンクの中だけに入っていて、サーバーには送られません。</p>`;
+  const ta=o.querySelector('textarea');ta.value=url;
+  $('#sxc').onclick=async()=>{try{await navigator.clipboard.writeText(url)}catch(_){ta.select();document.execCommand('copy')}$('#sxc').textContent='コピーしました'};
+  const sh=$('#sxs');if(sh)sh.onclick=()=>navigator.share({title:'ことばラボの引き継ぎリンク',url}).catch(()=>{})};
+ $('#sxr').onclick=async()=>{const b=$('#sxr');try{syncAsk(await readCode($('#sxi').value))}catch(_){b.textContent='読み込めませんでした。もう一度確かめてください'}}}
+const chk=async()=>{if(/[#&]sync=/.test(location.hash)){try{syncAsk(await readCode(location.hash));return true}catch(_){}}return false};
+window.addEventListener('hashchange',()=>{chk().then(ok=>{if(ok)scrollTo({top:app.getBoundingClientRect().top+scrollY-80})})});
+chk().then(ok=>{if(!ok)home()})})();
 </script>"""
 
 
