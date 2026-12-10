@@ -78,7 +78,7 @@ def main():
     keys = plan(n)
     bad = []
     en_keys = [ln.split("\t")[0] for ln in open(os.path.join(ROOT, "data/words/en.tsv"), encoding="utf-8") if not ln.startswith("#")]
-    already = n * 100 <= len(en_keys) - 1 and keys[0] in en_keys
+    already = keys[0] in en_keys
     # --- 英語 ---
     en = [l.rstrip("\n").split("|") for l in open(os.path.join(SRC, f"en-add{n}.txt"), encoding="utf-8") if l.strip()]
     if [r[0] for r in en] != keys:
