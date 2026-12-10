@@ -36,7 +36,7 @@ monkey ¦ बंदर|bandar|बंदर केला खा रहा है�
 elephant ¦ हाथी|hāthī|हाथी के कान बड़े होते हैं।|हाथी ¦ فيل|fīl|للفيل أذنان كبيرتان.|للفيل ¦ слон|slon|У слона большие уши.|слона ¦ o elefante|/eleˈfɐ̃tʃi/|Os elefantes têm orelhas grandes.|elefantes
 lion ¦ शेर|sher|शेर सो रहा है।|शेर ¦ أسد|asad|الأسد نائم.|الأسد ¦ лев|lev|Лев спит.|Лев ¦ o leão|/leˈɐ̃w̃/|O leão está dormindo.|leão
 duck ¦ बत्तख़|battakh|झील पर बत्तख़ें हैं।|बत्तख़ें ¦ بطة|baṭṭa|توجد بطات على البحيرة.|بطات ¦ утка|útka|На озере плавают утки.|утки ¦ o pato|/ˈpatu/|Há patos no lago.|patos
-frog ¦ मेंढक|mẽḍhak|एक मेंढक तालाब में कूद गया।|मेंढक ¦ ضفدع|ḍifdaʿ|قفز ضفدع في البركة.|ضفدع ¦ лягушка|lyagúshka|Лягушка прыгнула в пруд.|Лягушка ¦ o sapo|/ˈsapu/|Um sapo pulou no lago.|sapo
+frog ¦ मेंढक|mẽḍhak|एक मेंढक तालाब में कूद गया।|मेंढक ¦ ضفدع|ḍifdaʿ|قفز ضفدع في البركة.|ضفدع ¦ лягушка|lyagúshka|Лягушка прыгнула в пруд.|Лягушка ¦ a rã|/ˈʁɐ̃/|Uma rã pulou no lago.|rã
 police officer ¦ पुलिसवाला|pulisvālā|पुलिसवाले से पूछिए।|पुलिसवाले ¦ شرطي|shurṭī|اسأل الشرطي.|الشرطي ¦ полицейский|politséyskiy|Спросите полицейского.|полицейского ¦ o policial|/polisiˈaw/|Pergunte ao policial.|policial
 pick ¦ उठाना|uṭhānā|उसने कचरा उठाया।|उठाया ¦ التقط (من الأرض)|iltaqaṭa|التقطت القمامة عن الأرض.|التقطت ¦ подобрать|podobrát'|Она подобрала мусор.|подобрала ¦ recolher|/ʁekoˈʎeʁ/|Ela recolheu o lixo.|recolheu
 drop ¦ गिराना|girānā|मैंने अपना फ़ोन गिरा दिया।|गिरा ¦ أوقع|awqaʿa|أوقعت هاتفي.|أوقعت ¦ уронить|uronít'|Я уронил телефон.|уронил ¦ deixar cair|/dejˈʃaʁ kaˈiʁ/|Eu deixei cair o celular.|deixei cair

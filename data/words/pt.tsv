@@ -437,7 +437,7 @@ o macaco	/maˈkaku/	サル	n	O macaco está comendo uma banana.	サルがバナ�
 o elefante	/eleˈfɐ̃tʃi/	ゾウ	n	Os elefantes têm orelhas grandes.	ゾウは耳が大きいです。	elefantes	elephant
 o leão	/leˈɐ̃w̃/	ライオン	n	O leão está dormindo.	ライオンが寝ています。	leão	lion
 o pato	/ˈpatu/	アヒル・カモ	n	Há patos no lago.	湖にカモがいます。	patos	duck
-o sapo	/ˈsapu/	カエル	n	Um sapo pulou no lago.	カエルが池に飛びこみました。	sapo	frog
+a rã	/ˈʁɐ̃/	カエル	n	Uma rã pulou no lago.	カエルが池に飛びこみました。	rã	frog
 o policial	/polisiˈaw/	警察官	n	Pergunte ao policial.	警察官に聞いてみて。	policial	police officer
 recolher	/ʁekoˈʎeʁ/	拾う・摘む	v	Ela recolheu o lixo.	彼女はごみを拾いました。	recolheu	pick
 deixar cair	/dejˈʃaʁ kaˈiʁ/	落とす	v	Eu deixei cair o celular.	スマホを落としました。	deixei cair	drop
@@ -1283,7 +1283,7 @@ espetado	/ispeˈtadu/	とげとげの	a	O ouriço tem pelos espetados.	ハリネ
 mole	/ˈmɔli/	ふやけた・びしょびしょの	a	Meu cereal ficou mole.	シリアルがふやけてしまいました。	mole	soggy
 gorduroso	/ɡoʁduˈɾozu/	油っこい	a	Estas batatas fritas estão gordurosas demais.	このポテトは油っこすぎます。	gordurosas	greasy
 embaraçado	/ẽbaɾaˈsadu/	もつれた・からまった	a	Os cabos estão todos embaraçados.	コードがすっかりからまっています。	embaraçados	tangled
-amassado	/amaˈsadu/	しわくちゃの	a	Minha camisa está amassada.	シャツがしわくちゃです。	amassada	wrinkled
+amarrotado	/amaʁoˈtadu/	しわくちゃの	a	Minha camisa está amarrotada.	シャツがしわくちゃです。	amarrotada	wrinkled
 xadrez	/ʃaˈdɾes/	チェック柄の・市松模様の	a	Ela tem uma saia xadrez.	彼女はチェック柄のスカートを持っています。	xadrez	checkered
 careca	/kaˈɾɛkɐ/	はげた	a	Meu avô é careca.	祖父ははげています。	careca	bald
 musculoso	/muskuˈlozu/	筋肉質の	a	Ele tem braços musculosos.	彼の腕は筋肉もりもりです。	musculosos	muscular
@@ -1399,3 +1399,203 @@ preguiçosamente	/pɾeɡisozaˈmẽtʃi/	だらだらと・のんびりと	d	O g
 vorazmente	/voɾazˈmẽtʃi/	がつがつと	d	O menino comeu vorazmente.	男の子はがつがつ食べました。	vorazmente	hungrily
 suavemente	/suaviˈmẽtʃi/	なめらかに・すいすいと	d	O patinador deslizava suavemente no gelo.	スケーターは氷の上をなめらかにすべりました。	suavemente	smoothly
 sem apertar	/sẽj̃ apeʁˈtaʁ/	ゆるく	d	Amarre a fita sem apertar.	リボンはゆるく結んで。	sem apertar	loosely
+a pianista	/pjɐˈnistɐ/	ピアニスト	n	A pianista está tocando uma música linda.	ピアニストがきれいな曲をひいています。	pianista	pianist
+o juiz	/ʒuˈis/	審判	n	O juiz apitou.	審判が笛を吹きました。	juiz	referee
+o salva-vidas	/ˌsawvɐˈvidɐs/	ライフガード・監視員	n	O salva-vidas está observando os nadadores.	監視員が泳いでいる人を見守っています。	salva-vidas	lifeguard
+o carteiro	/kaʁˈtejɾu/	郵便配達員	n	O carteiro trouxe uma carta.	郵便屋さんが手紙を持ってきました。	carteiro	mail carrier
+o florista	/floˈɾistɐ/	花屋さん(人)	n	O florista fez um buquê para mim.	花屋さんが花束を作ってくれました。	florista	florist
+o veterinário	/veteɾiˈnaɾju/	獣医	n	Nós levamos o cachorro ao veterinário.	犬を獣医さんに連れて行きました。	veterinário	vet
+o pastor	/pasˈtoʁ/	羊飼い	n	O pastor está cuidando das ovelhas.	羊飼いが羊の番をしています。	pastor	shepherd
+a barriguinha	/baʁiˈɡiɲɐ/	おなか	n	O cachorrinho me mostrou a barriguinha.	子犬がおなかを見せてきました。	barriguinha	belly
+a cintura	/sĩˈtuɾɐ/	腰・ウエスト	n	Ela amarrou um cinto na cintura.	彼女は腰にベルトを巻きました。	cintura	waist
+o chuveiro	/ʃuˈvejɾu/	シャワー	n	Eu tomo banho de chuveiro toda manhã.	毎朝シャワーを浴びます。	chuveiro	shower
+a maçaneta	/masaˈnetɐ/	ドアノブ	n	Gire a maçaneta para abrir a porta.	ドアノブを回してドアを開けて。	maçaneta	doorknob
+o interruptor	/ĩteʁupˈtoʁ/	電気のスイッチ	n	O interruptor fica ao lado da porta.	電気のスイッチはドアの横にあります。	interruptor	light switch
+o tapetinho	/tapeˈtʃiɲu/	じゅうたん・ラグ	n	O gato está deitado no tapetinho.	ねこがラグの上で寝そべっています。	tapetinho	rug
+o banquinho	/bɐ̃ˈkiɲu/	丸いす・スツール	n	Ele está sentado em um banquinho.	彼は丸いすに座っています。	banquinho	stool
+o armário da cozinha	/aʁˈmaɾju da koˈziɲɐ/	食器棚・戸棚	n	As xícaras estão no armário da cozinha.	コップは食器棚に入っています。	armário da cozinha	cupboard
+o beliche	/beˈliʃi/	二段ベッド	n	Meu irmão dorme na parte de cima do beliche.	兄は二段ベッドの上で寝ます。	beliche	bunk bed
+a roupa lavada	/ˈʁowpɐ laˈvadɐ/	洗濯物	n	A mamãe está estendendo a roupa lavada lá fora.	母が洗濯物を外に干しています。	roupa lavada	laundry
+o bule	/ˈbuli/	ティーポット・きゅうす	n	Sirva o chá do bule.	ティーポットからお茶をついで。	bule	teapot
+a ervilha	/eʁˈviʎɐ/	エンドウ豆・グリーンピース	n	Há cinco ervilhas na vagem.	さやの中に豆が5つあります。	ervilhas	pea
+a berinjela	/beɾĩˈʒɛlɐ/	ナス	n	Eu grelhei uma berinjela.	ナスを焼きました。	berinjela	eggplant
+o rabanete	/ʁabaˈnetʃi/	ラディッシュ・大根	n	Nós tiramos um rabanete grande da terra.	大きな大根を土から抜きました。	rabanete	radish
+a castanha	/kasˈtɐɲɐ/	栗	n	Nós catamos castanhas na floresta.	森で栗を拾いました。	castanhas	chestnut
+o cupcake	/kapˈkejki/	カップケーキ	n	Ela colocou uma cereja no cupcake.	彼女はカップケーキにサクランボをのせました。	cupcake	cupcake
+o pudim	/puˈdʒĩ/	プリン	n	Este pudim está balançando.	このプリンはぷるぷるしています。	pudim	pudding
+o ketchup	/ˈkɛtʃupi/	ケチャップ	n	Coloque um pouco de ketchup nas batatas fritas.	ポテトにケチャップをかけて。	ketchup	ketchup
+o algodão-doce	/awɡoˌdɐ̃wˈdosi/	綿あめ	n	As crianças estão comendo algodão-doce na festa.	子どもたちがお祭りで綿あめを食べています。	algodão-doce	cotton candy
+a vitamina	/vitaˈminɐ/	スムージー	n	Eu fiz uma vitamina de banana.	バナナのスムージーを作りました。	vitamina	smoothie
+a bolacha salgada	/boˈlaʃɐ sawˈɡadɐ/	クラッカー	n	Eu comi queijo com bolacha salgada.	クラッカーにチーズをのせて食べました。	bolacha salgada	cracker
+o galo	/ˈɡalu/	おんどり	n	O galo canta de manhã.	おんどりは朝に鳴きます。	galo	rooster
+o filhote de urso	/fiˈʎɔtʃi dʒi ˈuʁsu/	(クマ・ライオンなどの)子ども	n	O filhote de urso está brincando com a mãe.	子グマが母グマと遊んでいます。	filhote de urso	cub
+a mariposa	/maɾiˈpozɐ/	ガ(蛾)	n	Uma mariposa está voando em volta da luminária.	ガが電灯のまわりを飛んでいます。	mariposa	moth
+a libélula	/liˈbɛlulɐ/	トンボ	n	Uma libélula pousou no meu dedo.	トンボが私の指にとまりました。	libélula	dragonfly
+o vaga-lume	/ˌvaɡɐˈlumi/	ホタル	n	Nós vimos vaga-lumes perto do rio.	川べりでホタルを見ました。	vaga-lumes	firefly
+o gafanhoto	/ɡafɐˈɲotu/	バッタ	n	Um gafanhoto pulou na grama.	バッタが草むらに跳びこみました。	gafanhoto	grasshopper
+o cavalo-marinho	/kaˌvalumaˈɾiɲu/	タツノオトシゴ	n	Um cavalo-marinho está nadando devagar.	タツノオトシゴがゆっくり泳いでいます。	cavalo-marinho	seahorse
+a estrela-do-mar	/isˌtɾeladuˈmaʁ/	ヒトデ	n	Eu achei uma estrela-do-mar na praia.	浜辺でヒトデを見つけました。	estrela-do-mar	starfish
+o pelicano	/peliˈkɐnu/	ペリカン	n	O pelicano pegou um peixe.	ペリカンが魚をつかまえました。	pelicano	pelican
+a lhama	/ˈʎɐmɐ/	リャマ	n	A lhama tem pelo comprido e fofo.	リャマは長くてふわふわの毛をしています。	lhama	llama
+o pomar	/poˈmaʁ/	果樹園	n	Nós colhemos maçãs no pomar.	果樹園でリンゴをとりました。	pomar	orchard
+a estufa	/isˈtufɐ/	温室・ビニールハウス	n	Os tomates estão crescendo na estufa.	温室でトマトが育っています。	estufa	greenhouse
+o moinho de vento	/moˈiɲu dʒi ˈvẽtu/	風車	n	O moinho de vento está girando com o vento.	風車が風で回っています。	moinho de vento	windmill
+o iglu	/iˈɡlu/	イグルー(氷の家)	n	Eles construíram um iglu de neve.	彼らは雪でイグルーを作りました。	iglu	igloo
+a casa na árvore	/ˈkazɐ na ˈaʁvoɾi/	ツリーハウス	n	As crianças estão brincando na casa na árvore.	子どもたちがツリーハウスで遊んでいます。	casa na árvore	treehouse
+a fogueira	/foˈɡejɾɐ/	キャンプファイヤー・たき火	n	Nós sentamos em volta da fogueira.	みんなでたき火を囲んで座りました。	fogueira	campfire
+o boneco de neve	/boˈnɛku dʒi ˈnɛvi/	雪だるま	n	Vamos fazer um boneco de neve.	雪だるまを作ろう。	boneco de neve	snowman
+o castelo de areia	/kasˈtɛlu dʒi aˈɾejɐ/	砂の城	n	Nós fizemos um castelo de areia na praia.	浜辺で砂の城を作りました。	castelo de areia	sandcastle
+o binóculo	/biˈnɔkulu/	双眼鏡	n	Eu observei os pássaros com o binóculo.	双眼鏡で鳥を見ました。	binóculo	binoculars
+o paraquedas	/paɾaˈkɛdɐs/	パラシュート	n	O paraquedas se abriu no céu.	空でパラシュートが開きました。	paraquedas	parachute
+a âncora	/ˈɐ̃koɾɐ/	いかり	n	Os marinheiros lançaram a âncora.	船員たちがいかりを下ろしました。	âncora	anchor
+o lampião	/lɐ̃piˈɐ̃w̃/	ランタン・ちょうちん	n	Ela está segurando um lampião no escuro.	彼女は暗やみでランタンを持っています。	lampião	lantern
+a ampulheta	/ɐ̃puˈʎetɐ/	砂時計	n	A areia da ampulheta está caindo.	砂時計の砂が落ちています。	ampulheta	hourglass
+o cofrinho	/koˈfɾiɲu/	ブタの貯金箱	n	Eu coloquei uma moeda no meu cofrinho.	ブタの貯金箱に硬貨を入れました。	cofrinho	piggy bank
+o globo	/ˈɡlobu/	地球儀	n	Ele está girando o globo.	彼は地球儀を回しています。	globo	globe
+o carrinho de mão	/kaˈʁiɲu dʒi ˈmɐ̃w̃/	手押し車・一輪車	n	Ele está empurrando um carrinho de mão cheio de terra.	彼は土でいっぱいの一輪車を押しています。	carrinho de mão	wheelbarrow
+o snorkel	/isˈnɔʁkew/	シュノーケル	n	Eu usei um snorkel para ver os peixes.	シュノーケルをつけて魚を見ました。	snorkel	snorkel
+embalar	/ẽbaˈlaʁ/	(ゆりかごなどを)ゆらす	v	Ela está embalando o bebê para dormir.	彼女は赤ちゃんをゆらして寝かしつけています。	embalando	rock
+dar banho	/daʁ ˈbɐ̃ɲu/	(動物などを)お風呂に入れる	v	Nós demos banho no cachorro no quintal.	庭で犬をお風呂に入れました。	demos banho	bathe
+esguichar	/izɡiˈʃaʁ/	(水を)ピュッと飛ばす	v	Ele esguichou água em mim.	彼は私に水をピュッとかけました。	esguichou	squirt
+atravessar a pé	/atɾaveˈsaʁ a ˈpɛ/	(水の中を)歩いてわたる	v	Nós atravessamos o riacho a pé.	小川を歩いてわたりました。	a pé	wade
+amontoar	/amõtoˈaʁ/	積み上げる	v	Ele amontoou os livros na mesa.	彼は机に本を積み上げました。	amontoou	pile
+espalhar	/ispaˈʎaʁ/	まき散らす	v	Ela espalhou sementes pelo chão.	彼女は地面に種をまきました。	espalhou	scatter
+brotar	/bɾoˈtaʁ/	芽を出す	v	As sementes brotaram.	種が芽を出しました。	brotaram	sprout
+murchar	/muʁˈʃaʁ/	しおれる	v	As flores murcharam no calor.	暑さで花がしおれました。	murcharam	wilt
+amadurecer	/amaduɾeˈseʁ/	熟す	v	Os tomates estão amadurecendo no sol.	トマトが日なたで熟してきています。	amadurecendo	ripen
+pastar	/pasˈtaʁ/	草を食べる	v	As vacas estão pastando no campo.	牛が野原で草を食べています。	pastando	graze
+galopar	/ɡaloˈpaʁ/	(馬が)全速力で走る	v	O cavalo galopou pelo campo.	馬は野原を全速力でかけていきました。	galopou	gallop
+gingar	/ʒĩˈɡaʁ/	よちよち歩く	v	Os patos foram gingando até a lagoa.	アヒルがよちよちと池へ歩いていきました。	gingando	waddle
+rastejar	/ʁasteˈʒaʁ/	(ヘビが)にょろにょろ進む	v	Uma cobra rastejou pela trilha.	ヘビが道をにょろにょろと横切りました。	rastejou	slither
+esvoaçar	/izvoaˈsaʁ/	ひらひら飛ぶ	v	Uma borboleta está esvoaçando sobre as flores.	チョウが花の上をひらひら飛んでいます。	esvoaçando	flutter
+estar pendurado	/isˈtaʁ pẽduˈɾadu/	ぶら下がる・ぶらぶらさせる	v	O macaco está pendurado em um galho.	サルが枝からぶら下がっています。	pendurado	dangle
+à deriva	/a deˈɾivɐ/	ただよう	v	O barco ficou à deriva no mar.	ボートは沖へ流されていきました。	à deriva	drift
+passar voando	/paˈsaʁ voˈɐ̃du/	びゅんと走る	v	Um carro esporte passou voando por nós.	スポーツカーがびゅんと通り過ぎました。	passou voando	zoom
+derrapar	/deʁaˈpaʁ/	(車などが)すべる	v	O carro derrapou no gelo.	車が氷の上ですべりました。	derrapou	skid
+rebocar	/ʁeboˈkaʁ/	(車などを)引っぱる	v	O caminhão está rebocando um carro.	トラックが車を引っぱっています。	rebocando	tow
+calibrar	/kaliˈbɾaʁ/	(空気を)入れる	v	Eu calibrei o pneu da bicicleta.	自転車のタイヤに空気を入れました。	calibrei	pump
+estalar	/istaˈlaʁ/	(指を)パチンと鳴らす	v	Ele estalou os dedos.	彼は指をパチンと鳴らしました。	estalou	snap
+implorar	/ĩploˈɾaʁ/	ねだる	v	O cachorro está implorando por comida.	犬が食べ物をねだっています。	implorando	beg
+cutucar (com o dedo)	/kutuˈkaʁ/	つつく	v	Ele me cutucou com o dedo.	彼は指で私をつつきました。	cutucou	poke
+espatifar-se	/ispatʃiˈfaʁsi/	粉々に割る	v	O prato se espatifou no chão.	お皿が床で粉々に割れました。	espatifou	smash
+abanar-se	/abɐˈnaʁsi/	あおぐ	v	Ela se abanou com um papel.	彼女は紙で自分をあおぎました。	abanou	fan
+aveludado	/aveluˈdadu/	うぶ毛の生えた・ふわふわの	a	O pêssego tem a casca aveludada.	モモの皮はうぶ毛でふわふわです。	aveludada	fuzzy
+cintilante	/sĩtʃiˈlɐ̃tʃi/	きらきらの	a	Ela está usando sapatos cintilantes.	彼女はきらきらの靴をはいています。	cintilantes	sparkly
+encaroçado	/ẽkaɾoˈsadu/	でこぼこの・だまのある	a	Este travesseiro está encaroçado.	この枕はでこぼこしています。	encaroçado	lumpy
+amassado	/amaˈsadu/	へこんだ	a	A lata está amassada.	その缶はへこんでいます。	amassada	dented
+rachado	/ʁaˈʃadu/	ひびの入った	a	A tela do meu celular está rachada.	スマホの画面にひびが入っています。	rachada	cracked
+caído	/kaˈidu/	たれた・ぺたんとした	a	O coelho tem orelhas caídas.	そのウサギは耳がたれています。	caídas	floppy
+pontudo	/põˈtudu/	とがった	a	A bruxa tem um chapéu pontudo.	魔女はとがった帽子をかぶっています。	pontudo	pointy
+em zigue-zague	/ẽj̃ ˌziɡiˈzaɡi/	ジグザグの	a	Tem uma linha em zigue-zague na camisa dele.	彼のシャツにはジグザグの線があります。	em zigue-zague	zigzag
+gosmento	/ɡozˈmẽtu/	ぬるぬるの	a	O caracol deixou um rastro gosmento.	カタツムリがぬるぬるの跡を残しました。	gosmento	slimy
+puxa-puxa	/ˌpuʃɐˈpuʃɐ/	とろとろの・ねばねばの	a	O queijo está quente e todo puxa-puxa.	チーズが熱くてとろとろです。	puxa-puxa	gooey
+entulhado	/ẽtuˈʎadu/	散らかった	a	Minha mesa está entulhada.	私の机は散らかっています。	entulhada	cluttered
+impecável	/ĩpeˈkavew/	しみ一つない・ぴかぴかの	a	A cozinha está impecável.	台所はぴかぴかです。	impecável	spotless
+desbotado	/dezboˈtadu/	色あせた	a	Esta calça jeans está desbotada.	このジーンズは色あせています。	desbotada	faded
+transbordando	/tɾɐ̃zboʁˈdɐ̃du/	あふれている	a	A banheira está transbordando.	お風呂があふれています。	transbordando	overflowing
+ensopado	/ẽsoˈpadu/	びしょぬれの	a	Eu fiquei ensopado na chuva.	雨でびしょぬれになりました。	ensopado	drenched
+sem parar	/sẽj̃ paˈɾaʁ/	せっせと・忙しそうに	d	As formigas estão trabalhando sem parar.	アリがせっせと働いています。	sem parar	busily
+sonolenta	/sonoˈlẽtɐ/	眠そうに	d	Ela esfregou os olhos, sonolenta.	彼女は眠そうに目をこすりました。	sonolenta	sleepily
+animadamente	/animadaˈmẽtʃi/	元気よく・明るく	d	Ele acenou animadamente.	彼は元気よく手をふりました。	animadamente	cheerfully
+nervosamente	/neʁvozaˈmẽtʃi/	そわそわと・緊張して	d	Ela esperou nervosamente a vez dela.	彼女は緊張して自分の番を待ちました。	nervosamente	nervously
+com curiosidade	/kõ kuɾjoziˈdadʒi/	興味しんしんで	d	O gato olhou para a caixa com curiosidade.	ねこは興味しんしんで箱を見ました。	com curiosidade	curiously
+o malabarista	/malabaˈɾistɐ/	ジャグラー・曲芸師	n	O malabarista está jogando cinco bolas.	ジャグラーがボールを5つジャグリングしています。	malabarista	juggler
+o acrobata	/akɾoˈbatɐ/	アクロバット・軽業師	n	O acrobata está andando na corda.	軽業師が綱の上を歩いています。	acrobata	acrobat
+o maestro	/maˈɛstɾu/	指揮者	n	O maestro está balançando a batuta.	指揮者が指揮棒をふっています。	maestro	conductor
+o barbeiro	/baʁˈbejɾu/	床屋さん・理容師	n	O barbeiro está cortando o meu cabelo.	床屋さんが私の髪を切っています。	barbeiro	barber
+o alfaiate	/awfajˈatʃi/	仕立て屋	n	O alfaiate está medindo o meu braço.	仕立て屋さんが私の腕の長さを測っています。	alfaiate	tailor
+o pescador	/peskaˈdoʁ/	漁師・釣り人	n	O pescador pegou um peixe grande.	釣り人が大きな魚を釣りました。	pescador	fisherman
+o apicultor	/apikuwˈtoʁ/	養蜂家	n	O apicultor está segurando um favo de mel.	養蜂家がハチの巣を持っています。	apicultor	beekeeper
+o goleiro	/ɡoˈlejɾu/	ゴールキーパー	n	O goleiro pegou a bola.	ゴールキーパーがボールをキャッチしました。	goleiro	goalkeeper
+o cílio	/ˈsilju/	まつげ	n	Ela tem cílios compridos.	彼女はまつげが長いです。	cílios	eyelash
+a palma da mão	/ˈpawmɐ da ˈmɐ̃w̃/	手のひら	n	Eu escrevi um lembrete na palma da mão.	手のひらにメモを書きました。	palma da mão	palm
+a ruga	/ˈʁuɡɐ/	しわ	n	Minha avó tem rugas em volta dos olhos.	祖母は目のまわりにしわがあります。	rugas	wrinkle
+a sarda	/ˈsaʁdɐ/	そばかす	n	O menino tem sardas no nariz.	男の子は鼻にそばかすがあります。	sardas	freckle
+a torneira	/toʁˈnejɾɐ/	蛇口	n	Feche a torneira.	蛇口を閉めて。	torneira	faucet
+o capacho	/kaˈpaʃu/	玄関マット	n	Limpe os pés no capacho.	玄関マットで足をふいて。	capacho	doormat
+a lava-louças	/ˌlavɐˈlowsɐs/	食器洗い機	n	Coloque os pratos na lava-louças.	お皿を食器洗い機に入れて。	lava-louças	dishwasher
+a máquina de lavar	/ˈmakinɐ dʒi laˈvaʁ/	洗濯機	n	A máquina de lavar está centrifugando.	洗濯機が回っています。	máquina de lavar	washing machine
+a lareira	/laˈɾejɾɐ/	暖炉	n	Nós sentamos perto da lareira.	私たちは暖炉のそばに座りました。	lareira	fireplace
+a estante	/isˈtɐ̃tʃi/	本棚	n	A estante está cheia de livros.	本棚は本でいっぱいです。	estante	bookshelf
+a colcha	/ˈkowʃɐ/	キルト・掛けぶとん	n	Minha avó fez esta colcha.	このキルトは祖母が作りました。	colcha	quilt
+a tampa	/ˈtɐ̃pɐ/	ふた	n	Coloque a tampa na panela.	鍋にふたをして。	tampa	lid
+a jarra	/ˈʒaʁɐ/	水差し	n	Tem leite na jarra.	水差しに牛乳が入っています。	jarra	jug
+o croissant	/kɾwaˈsɐ̃/	クロワッサン	n	Eu comi um croissant no café da manhã.	朝ごはんにクロワッサンを食べました。	croissant	croissant
+o bagel	/ˈbejɡew/	ベーグル	n	Ela passou cream cheese no bagel.	彼女はベーグルにクリームチーズをぬりました。	bagel	bagel
+o kiwi	/kiˈwi/	キウイ	n	Corte o kiwi ao meio.	キウイを半分に切って。	kiwi	kiwi
+o damasco	/daˈmasku/	アンズ・アプリコット	n	Os damascos são pequenos e laranjas.	アンズは小さくてオレンジ色です。	damascos	apricot
+a uva-passa	/ˌuvɐˈpasɐ/	レーズン	n	Tem uva-passa neste pão.	このパンにはレーズンが入っています。	uva-passa	raisin
+o picles	/ˈpikles/	ピクルス	n	Eu gosto de picles no sanduíche.	サンドイッチにピクルスが入っているのが好きです。	picles	pickle
+o cozido	/koˈzidu/	シチュー	n	A mamãe fez cozido de carne.	母がビーフシチューを作りました。	cozido	stew
+o cubo de gelo	/ˈkubu dʒi ˈʒelu/	角氷・氷	n	Coloque uns cubos de gelo na minha bebida.	飲み物に氷を入れて。	cubos de gelo	ice cube
+o marshmallow	/maʁʃiˈmɛlow/	マシュマロ	n	Nós tostamos marshmallow na fogueira.	火でマシュマロを焼きました。	marshmallow	marshmallow
+o gengibre	/ʒẽˈʒibɾi/	ショウガ	n	Chá de gengibre esquenta o corpo.	ショウガ湯は体をあたためます。	gengibre	ginger
+o pintinho	/pĩˈtʃiɲu/	ひよこ	n	O pintinho saiu do ovo.	ひよこが卵から出てきました。	pintinho	chick
+o patinho	/paˈtʃiɲu/	子ガモ・アヒルの子	n	Os patinhos estão seguindo a mãe.	子ガモたちがお母さんについていきます。	patinhos	duckling
+o porquinho	/poʁˈkiɲu/	子ブタ	n	O porquinho está brincando na lama.	子ブタが泥んこで遊んでいます。	porquinho	piglet
+o pônei	/ˈponej/	ポニー	n	Minha irmã andou de pônei.	妹はポニーに乗りました。	pônei	pony
+a toupeira	/towˈpejɾɐ/	モグラ	n	Uma toupeira saiu da terra.	モグラが地面から顔を出しました。	toupeira	mole
+o gavião	/ɡaviˈɐ̃w̃/	タカ	n	Um gavião está voando alto no céu.	タカが空高く飛んでいます。	gavião	hawk
+o sapo	/ˈsapu/	ヒキガエル	n	Tem um sapo embaixo da folha.	ヒキガエルが葉っぱの下にいます。	sapo	toad
+a morsa	/ˈmɔʁsɐ/	セイウチ	n	A morsa tem presas compridas.	セイウチは長いきばを持っています。	morsa	walrus
+o corvo	/ˈkoʁvu/	カラス	n	Um corvo está pousado na cerca.	カラスがへいの上にとまっています。	corvo	crow
+o beija-flor	/ˌbejʒɐˈfloʁ/	ハチドリ	n	Um beija-flor está bebendo de uma flor.	ハチドリが花のみつを吸っています。	beija-flor	hummingbird
+o riacho	/ʁiˈaʃu/	小川	n	Nós atravessamos um riacho pequeno.	小さな小川をわたりました。	riacho	stream
+o prado	/ˈpɾadu/	草原・牧草地	n	Há muitas flores no prado.	草原にたくさんの花が咲いています。	prado	meadow
+o píer	/ˈpieʁ/	桟橋	n	Nós andamos até o fim do píer.	桟橋の先まで歩きました。	píer	pier
+o pingente de gelo	/pĩˈʒẽtʃi dʒi ˈʒelu/	つらら	n	Há pingentes de gelo pendurados no telhado.	屋根からつららが下がっています。	pingentes de gelo	icicle
+o monte de feno	/ˈmõtʃi dʒi ˈfenu/	干し草の山	n	As crianças pularam no monte de feno.	子どもたちが干し草の山に飛びこみました。	monte de feno	haystack
+o espantalho	/ispɐ̃ˈtaʎu/	かかし	n	Tem um espantalho no campo.	畑にかかしが立っています。	espantalho	scarecrow
+a lupa	/ˈlupɐ/	虫めがね	n	Eu olhei a formiga com uma lupa.	虫めがねでアリを見ました。	lupa	magnifying glass
+o regador	/ʁeɡaˈdoʁ/	じょうろ	n	Ela está regando as flores com o regador.	彼女はじょうろで花に水をやっています。	regador	watering can
+o pincel	/pĩˈsɛw/	絵筆	n	Lave o pincel depois de pintar.	絵をかいたら絵筆を洗って。	pincel	paintbrush
+o giz de cera	/ˈʒiz dʒi ˈseɾɐ/	クレヨン	n	A criança está desenhando com giz de cera.	子どもがクレヨンで絵をかいています。	giz de cera	crayon
+o giz	/ˈʒis/	チョーク	n	Nós desenhamos no chão com giz.	地面にチョークで絵をかきました。	giz	chalk
+a bolinha de gude	/boˈliɲɐ dʒi ˈɡudʒi/	ビー玉	n	As bolinhas de gude rolaram pelo chão.	ビー玉が床を転がっていきました。	bolinhas de gude	marble
+o grampeador	/ɡɾɐ̃peaˈdoʁ/	ホチキス	n	Posso pegar o seu grampeador emprestado?	ホチキスを貸してくれる？	grampeador	stapler
+o curativo	/kuɾaˈtʃivu/	包帯・ばんそうこう	n	A enfermeira colocou um curativo no meu joelho.	看護師さんがひざにばんそうこうをはってくれました。	curativo	bandage
+dar puxões	/daʁ puˈʃõjs/	ぐいっと引っぱる	v	O cachorro deu puxões na corda.	犬がロープをぐいっと引っぱりました。	deu puxões	tug
+dar um tapa	/daʁ ũ ˈtapɐ/	ぴしゃりとたたく	v	Ele matou a mosca com um tapa.	彼はハエをぴしゃりとたたきました。	um tapa	swat
+esmagar	/izmaˈɡaʁ/	ぺちゃんこにつぶす	v	Eu esmaguei o meu sanduíche na bolsa.	かばんの中でサンドイッチがぺちゃんこになりました。	esmaguei	squash
+embolar	/ẽboˈlaʁ/	くしゃくしゃに丸める	v	Ela embolou o papel.	彼女は紙をくしゃくしゃに丸めました。	embolou	crumple
+torcer (a toalha)	/toʁˈseʁ/	しぼる	v	Torça a toalha.	タオルをしぼって。	Torça	wring
+remendar	/ʁemẽˈdaʁ/	つくろう・直す	v	A vovó está remendando a minha meia.	祖母が靴下をつくろっています。	remendando	mend
+contornar	/kõtoʁˈnaʁ/	なぞる	v	Contorne as letras com o dedo.	指で文字をなぞって。	Contorne	trace
+rabiscar	/ʁabisˈkaʁ/	落書きする	v	Ele rabiscou no caderno.	彼はノートに落書きしました。	rabiscou	doodle
+fazer garranchos	/faˈzeʁ ɡaˈʁɐ̃ʃus/	なぐり書きする	v	O bebê fez garranchos na parede.	赤ちゃんが壁になぐり書きしました。	garranchos	scribble
+capinar	/kapiˈnaʁ/	草むしりをする	v	Nós capinamos o jardim.	庭の草むしりをしました。	capinamos	weed
+podar	/poˈdaʁ/	(枝を)刈りこむ	v	O papai está podando a árvore.	父が木の枝を刈りこんでいます。	podando	prune
+tostar	/tosˈtaʁ/	(火で)あぶる・焼く	v	Nós tostamos batata-doce na fogueira.	たき火でサツマイモを焼きました。	tostamos	roast
+cozinhar em fogo baixo	/koziˈɲaʁ ẽj̃ ˈfoɡu ˈbajʃu/	ことこと煮る	v	Deixe a sopa cozinhar em fogo baixo por uma hora.	スープを1時間ことこと煮て。	em fogo baixo	simmer
+sorver	/soʁˈveʁ/	ずるずるすする	v	Ele sorveu o macarrão fazendo barulho.	彼は麺をずるずるすすりました。	sorveu	slurp
+devorar	/devoˈɾaʁ/	むしゃむしゃ食べる	v	O coelho está devorando a alface.	ウサギがレタスをむしゃむしゃ食べています。	devorando	munch
+soluçar	/soluˈsaʁ/	しゃっくりする	v	Eu não consigo parar de soluçar.	しゃっくりが止まりません。	soluçar	hiccup
+corar	/koˈɾaʁ/	顔を赤らめる	v	Ela corou quando ele sorriu para ela.	彼にほほえまれて、彼女は顔を赤らめました。	corou	blush
+fazer bico	/faˈzeʁ ˈbiku/	口をとがらせる	v	A menina fez bico porque estava brava.	女の子は怒って口をとがらせました。	fez bico	pout
+sorrir de orelha a orelha	/soˈʁiʁ dʒi oˈɾeʎɐ a oˈɾeʎɐ/	にっこり笑う	v	Ele sorriu de orelha a orelha para mim.	彼は私ににっこり笑いました。	de orelha a orelha	grin
+chorar aos soluços	/ʃoˈɾaʁ aws soˈlusus/	すすり泣く	v	A criança chorava aos soluços no canto.	子どもがすみですすり泣いていました。	aos soluços	sob
+dar uma risadinha	/daʁ ˈumɐ ʁizaˈdʒiɲɐ/	くすくす笑う	v	O vovô deu uma risadinha com a piada.	祖父は冗談にくすくす笑いました。	risadinha	chuckle
+dar uma cotovelada	/daʁ ˈumɐ kotoveˈladɐ/	ひじでつつく	v	Ela me deu uma cotovelada.	彼女はひじで私をつつきました。	cotovelada	nudge
+desdobrar	/dezdoˈbɾaʁ/	(たたんだものを)広げる	v	Ele desdobrou o mapa.	彼は地図を広げました。	desdobrou	unfold
+empoleirar-se	/ẽpoleˈjaʁsi/	(鳥が)とまる	v	Um pássaro se empoleirou no galho.	鳥が枝にとまりました。	empoleirou	perch
+pairar	/pajˈɾaʁ/	空中に止まる	v	O helicóptero está pairando sobre o prédio.	ヘリコプターがビルの上で止まっています。	pairando	hover
+arrepiado	/aʁepiˈadu/	縮れた・チリチリの	a	Meu cabelo fica arrepiado quando chove.	雨の日は髪がチリチリになります。	arrepiado	frizzy
+lustroso	/lusˈtɾozu/	つやつやの	a	O cavalo tem o pelo lustroso.	その馬はつやつやの毛をしています。	lustroso	glossy
+desnivelado	/dezniveˈladu/	かたむいた・いびつな	a	O bolo ficou desnivelado.	ケーキがかたむいています。	desnivelado	lopsided
+pintadinho	/pĩtaˈdʒiɲu/	小さな斑点のある	a	O pássaro botou ovos pintadinhos.	鳥が斑点のある卵を産みました。	pintadinhos	speckled
+transparente	/tɾɐ̃spaˈɾẽtʃi/	透明な	a	O copo é transparente.	そのガラスは透明です。	transparente	transparent
+em branco	/ẽj̃ ˈbɾɐ̃ku/	何も書いていない	a	Escreva o seu nome no papel em branco.	白い紙に名前を書いて。	em branco	blank
+deserto (vazio)	/deˈzɛʁtu/	人けのない	a	A praia estava deserta no inverno.	冬の浜辺には人がいませんでした。	deserta	deserted
+enluarado	/ẽluaˈɾadu/	月明かりの	a	Nós andamos pelo caminho enluarado.	月明かりの道を歩きました。	enluarado	moonlit
+empanturrado	/ẽpɐ̃tuˈʁadu/	おなかいっぱいの	a	Estou empanturrado depois do jantar.	夕食のあとでおなかがいっぱいです。	empanturrado	stuffed
+marejado	/maɾeˈʒadu/	涙ぐんだ	a	Os olhos dela ficaram marejados depois do filme.	映画のあと彼女の目は涙ぐんでいました。	marejados	teary
+ereto	/eˈɾɛtu/	まっすぐ立った	a	Sente-se ereto na cadeira.	いすにまっすぐ座って。	ereto	upright
+rasgado	/ʁazˈɡadu/	破れた	a	Minha calça jeans está rasgada no joelho.	ジーンズのひざが破れています。	rasgada	torn
+entortado	/ẽtoʁˈtadu/	曲がった	a	O garfo está entortado.	フォークが曲がっています。	entortado	bent
+cheio de nós	/ˈʃeju dʒi ˈnɔs/	結び目のできた	a	A corda está cheia de nós.	ロープに結び目ができています。	cheia de nós	knotted
+derretido	/deʁeˈtʃidu/	とけた	a	O sorvete está derretido.	アイスクリームがとけています。	derretido	melted
+em silêncio	/ẽj̃ siˈlẽsju/	静かに・黙って	d	O gato andou em silêncio.	ねこは静かに歩きました。	em silêncio	silently
+graciosamente	/ɡɾasjozaˈmẽtʃi/	優雅に	d	O cisne nadou graciosamente.	白鳥は優雅に泳ぎました。	graciosamente	gracefully
+ansiosamente	/ɐ̃sjozaˈmẽtʃi/	わくわくして・熱心に	d	As crianças esperaram ansiosamente pelo bolo.	子どもたちはわくわくしてケーキを待ちました。	ansiosamente	eagerly
+sem cuidado	/sẽj̃ kujˈdadu/	不注意に・うっかり	d	Ele deixou o celular cair sem cuidado.	彼はうっかりスマホを落としました。	sem cuidado	carelessly
+constantemente	/kõstɐ̃tʃiˈmẽtʃi/	着実に・少しずつ	d	A neve caiu constantemente a noite toda.	雪は一晩じゅう降り続きました。	constantemente	steadily

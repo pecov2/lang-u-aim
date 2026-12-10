@@ -29,7 +29,7 @@ yogurt ¦ दही|dahī|मैं हर सुबह दही खाता �
 candy ¦ टॉफ़ी|ṭôfī|ज़्यादा टॉफ़ियाँ मत खाओ।|टॉफ़ियाँ ¦ حلوى|ḥalwā|لا تأكل الكثير من الحلوى.|الحلوى ¦ конфеты|konféty|Не ешь слишком много конфет.|конфет ¦ a bala|/ˈbalɐ/|Não coma bala demais.|bala
 dessert ¦ मिठाई|miṭhāī|मिठाई में क्या है?|मिठाई ¦ تحلية|taḥliya|ماذا يوجد للتحلية؟|للتحلية ¦ десерт|desért|Что на десерт?|десерт ¦ a sobremesa|/sobɾeˈmezɐ/|O que tem de sobremesa?|sobremesa
 parrot ¦ तोता|totā|तोता "हैलो" बोल सकता है।|तोता ¦ ببغاء|babbaghāʾ|يستطيع الببغاء أن يقول "مرحبا".|الببغاء ¦ попугай|popugáy|Попугай умеет говорить «привет».|Попугай ¦ o papagaio|/papaˈɡaju/|O papagaio sabe dizer "olá".|papagaio
-eagle ¦ बाज़|bāz|एक बाज़ आसमान में ऊँचा उड़ रहा है।|बाज़ ¦ نسر|nasr|نسر يحلق عاليا في السماء.|نسر ¦ орёл|oryól|Высоко в небе летит орёл.|орёл ¦ a águia|/ˈaɡjɐ/|Uma águia está voando alto no céu.|águia
+eagle ¦ गरुड़|garuṛ|एक गरुड़ आसमान में ऊँचा उड़ रहा है।|गरुड़ ¦ نسر|nasr|نسر يحلق عاليا في السماء.|نسر ¦ орёл|oryól|Высоко в небе летит орёл.|орёл ¦ a águia|/ˈaɡjɐ/|Uma águia está voando alto no céu.|águia
 swan ¦ हंस|hans|झील पर दो हंस तैर रहे हैं।|हंस ¦ بجعة|bajaʿa|بجعتان تسبحان في البحيرة.|بجعتان ¦ лебедь|lébed'|По озеру плывут два лебедя.|лебедя ¦ o cisne|/ˈsizni/|Dois cisnes estão nadando no lago.|cisnes
 bat ¦ चमगादड़|chamgādaṛ|चमगादड़ दिन में सोते हैं।|चमगादड़ ¦ خفاش|khuffāsh|تنام الخفافيش في النهار.|الخفافيش ¦ летучая мышь|letúchaya mysh'|Летучие мыши спят днём.|Летучие мыши ¦ o morcego|/moʁˈseɡu/|Os morcegos dormem durante o dia.|morcegos
 wolf ¦ भेड़िया|bheṛiyā|भेड़िया चाँद की ओर हुआँ-हुआँ कर रहा है।|भेड़िया ¦ ذئب|dhiʾb|الذئب يعوي للقمر.|الذئب ¦ волк|volk|Волк воет на луну.|Волк ¦ o lobo|/ˈlobu/|O lobo está uivando para a lua.|lobo

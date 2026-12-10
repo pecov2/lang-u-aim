@@ -4,7 +4,7 @@ heart ¦ दिल|dil|मेरा दिल तेज़ी से धड़�
 hill ¦ पहाड़ी|pahāṛī|पहाड़ी पर एक घर है।|पहाड़ी ¦ تل|tall|يوجد بيت على التل.|التل ¦ холм|kholm|На холме стоит дом.|холме ¦ a colina|/koˈlinɐ/|Há uma casa na colina.|colina
 sand ¦ रेत|ret|बच्चे रेत में खेल रहे हैं।|रेत ¦ رمل|raml|الأطفال يلعبون في الرمل.|الرمل ¦ песок|pesók|Дети играют в песке.|песке ¦ a areia|/aˈɾejɐ/|As crianças estão brincando na areia.|areia
 rainbow ¦ इंद्रधनुष|indradhanuṣ|देखो! इंद्रधनुष!|इंद्रधनुष ¦ قوس قزح|qaws quzaḥ|انظر! قوس قزح!|قوس قزح ¦ радуга|ráduga|Смотри! Радуга!|Радуга ¦ o arco-íris|/ˌaʁkuˈiɾis/|Olha! Um arco-íris!|arco-íris
-ice ¦ बर्फ़ के टुकड़े|barf ke ṭukṛe|क्या मेरी ड्रिंक में बर्फ़ के टुकड़े मिल सकते हैं?|बर्फ़ के टुकड़े ¦ جليد|jalīd|هل يمكنني الحصول على بعض الجليد في مشروبي؟|الجليد ¦ лёд|lyod|Можно мне льда в напиток?|льда ¦ o gelo|/ˈʒelu/|Pode colocar gelo na minha bebida?|gelo
+ice ¦ बर्फ़ (जमा पानी)|barf|क्या मेरी ड्रिंक में थोड़ी बर्फ़ मिल सकती है?|बर्फ़ ¦ جليد|jalīd|هل يمكنني الحصول على بعض الجليد في مشروبي؟|الجليد ¦ лёд|lyod|Можно мне льда в напиток?|льда ¦ o gelo|/ˈʒelu/|Pode colocar gelo na minha bebida?|gelo
 storm ¦ तूफ़ान|tūfān|एक बड़ा तूफ़ान आ रहा है।|तूफ़ान ¦ عاصفة|ʿāṣifa|عاصفة كبيرة قادمة.|عاصفة ¦ буря|búrya|Надвигается сильная буря.|буря ¦ a tempestade|/tẽpesˈtadʒi/|Uma grande tempestade está chegando.|tempestade
 world ¦ दुनिया|duniyā|मैं पूरी दुनिया घूमना चाहता हूँ।|दुनिया ¦ عالم|ʿālam|أريد أن أسافر حول العالم.|العالم ¦ мир|mir|Я хочу путешествовать по всему миру.|миру ¦ o mundo|/ˈmũdu/|Eu quero viajar pelo mundo.|mundo
 museum ¦ संग्रहालय|saṅgrahālay|चलो संग्रहालय चलते हैं।|संग्रहालय ¦ متحف|matḥaf|لنذهب إلى المتحف.|المتحف ¦ музей|muzéy|Давай сходим в музей.|музей ¦ o museu|/muˈzew/|Vamos ao museu.|museu
