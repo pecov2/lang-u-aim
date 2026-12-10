@@ -2575,7 +2575,7 @@ amazing|incrível|/ĩˈkɾivew/|A vista lá de cima é incrível.|incrível
 able|capaz|/kaˈpas/|O bebê já é capaz de andar.|capaz
 direct|direto|/dʒiˈɾɛtu/|Este é um voo direto para Londres.|direto
 general|geral|/ʒeˈɾaw/|Este livro é para o público geral.|geral
-mean|malvado (maldoso)|/mawˈdozu/|Não seja maldoso com o seu irmãozinho.|maldoso
+mean|maldoso|/mawˈdozu/|Não seja maldoso com o seu irmãozinho.|maldoso
 powerful|poderoso|/podeˈɾozu/|Este é um ímã muito poderoso.|poderoso
 social|social|/soˈsjaw/|As formigas são insetos sociais.|sociais
 ugly|feio|/ˈfeju/|O patinho achava que era feio.|feio
@@ -2598,3 +2598,103 @@ skirt|a saia|/ˈsajɐ/|Ela está usando uma saia comprida.|saia
 charger|o carregador|/kaʁeɡaˈdoʁ/|Eu esqueci o carregador do celular.|carregador
 salary|o salário|/saˈlaɾju/|Ele recebe o salário todo mês.|salário
 scar|a cicatriz|/sikaˈtɾis/|Ele tem uma cicatriz no braço.|cicatriz
+sidewalk|a calçada|/kawˈsadɐ/|Por favor, ande na calçada.|calçada
+flowerpot|o vaso de planta|/ˈvazu dʒi ˈplɐ̃tɐ/|Eu plantei uma semente no vaso de planta.|vaso de planta
+entrance|a entrada|/ẽˈtɾadɐ/|Nós nos encontramos na entrada do zoológico.|entrada
+tool|a ferramenta|/feʁɐˈmẽtɐ/|O martelo é uma ferramenta útil.|ferramenta
+tour|o passeio guiado|/paˈseju ɡiˈadu/|Nós fizemos um passeio guiado pelo castelo antigo.|passeio guiado
+article|o artigo|/aʁˈtʃiɡu/|Eu li um artigo sobre o espaço.|artigo
+chance|a chance|/ˈʃɐ̃si/|É a sua chance de fazer um gol!|chance
+culture|a cultura|/kuwˈtuɾɐ/|Nós aprendemos sobre a cultura japonesa.|cultura
+environment|o meio ambiente|/ˈmeju ɐ̃biˈẽtʃi/|Nós precisamos proteger o meio ambiente.|meio ambiente
+humor|o humor|/uˈmoʁ/|O meu avô tem senso de humor.|humor
+moment|o momento|/moˈmẽtu/|Espere um momento, por favor.|momento
+result|o resultado|/ʁezuwˈtadu/|Ela ficou feliz com o resultado da prova.|resultado
+value|o valor|/vaˈloʁ/|Esta moeda antiga tem muito valor.|valor
+arrow|a seta|/ˈsɛtɐ/|Siga a seta até a saída.|seta
+century|o século|/ˈsɛkulu/|Este castelo tem cinco séculos.|séculos
+comment|o comentário|/komẽˈtaɾju/|Ela escreveu um comentário legal na minha foto.|comentário
+decision|a decisão|/deziˈzɐ̃w̃/|Foi uma decisão difícil.|decisão
+distance|a distância|/dʒisˈtɐ̃sjɐ/|A distância entre as duas cidades é de dez quilômetros.|distância
+expert|o especialista|/ispesjaˈlistɐ/|Ele é especialista em aves.|especialista
+grammar|a gramática|/ɡɾaˈmatʃikɐ/|A gramática inglesa não é tão difícil.|gramática
+improvement|a melhora|/meˈʎɔɾɐ/|Tem uma grande melhora na sua escrita.|melhora
+leader|a líder|/ˈlidɛʁ/|Ela é a líder do nosso time.|líder
+navy|a marinha|/maˈɾiɲɐ/|O meu tio foi da marinha.|marinha
+partner|o par (parceiro)|/ˈpaʁ/|Encontre um par e dancem juntos.|par
+poison|o veneno|/veˈnenu/|Alguns cogumelos têm veneno.|veneno
+property|a propriedade|/pɾopɾjeˈdadʒi/|Este terreno é propriedade particular.|propriedade
+resident|o morador|/moɾaˈdoʁ/|Os moradores da cidade limparam o parque.|moradores
+signal|o sinal de partida|/siˈnaw dʒi paʁˈtʃidɐ/|O técnico deu o sinal de partida.|sinal de partida
+spot|o cantinho|/kɐ̃ˈtʃiɲu/|Este é um bom cantinho para um piquenique.|cantinho
+surgery|a cirurgia|/siɾuʁˈʒiɐ/|O meu cachorro fez uma cirurgia na pata.|cirurgia
+thought|o pensamento|/pẽsaˈmẽtu/|Ela estava perdida em pensamentos.|pensamentos
+tune|a melodia|/meloˈdʒiɐ/|Ele está assobiando uma melodia alegre.|melodia
+volume|o volume|/voˈlumi/|Abaixe o volume, por favor.|volume
+designer|a estilista|/istʃiˈlistɐ/|A estilista está desenhando um vestido novo.|estilista
+secretary|a secretária|/sekɾeˈtaɾjɐ/|A secretária atendeu o telefone.|secretária
+barrel|o barril|/baˈʁiw/|Tem água da chuva no barril.|barril
+container|o recipiente|/ʁesipiˈẽtʃi/|Coloque as sobras num recipiente.|recipiente
+firework|os fogos de artifício|/ˈfɔɡuz dʒi aʁtʃiˈfisju/|Nós vimos os fogos de artifício no céu de verão.|fogos de artifício
+microphone|o microfone|/mikɾoˈfoni/|A cantora está segurando um microfone.|microfone
+swimsuit|o maiô|/majˈo/|Ela vestiu o maiô.|maiô
+windshield|o para-brisa|/ˌpaɾɐˈbɾizɐ/|Tem uma folha no para-brisa.|para-brisa
+barbecue|o churrasco|/ʃuˈʁasku/|Nós fizemos um churrasco no quintal.|churrasco
+postcard|o cartão-postal|/kaʁˌtɐ̃w̃ posˈtaw/|Eu mandei um cartão-postal de Paris.|cartão-postal
+snack|o lanche|/ˈlɐ̃ʃi/|Eu como uma maçã de lanche.|lanche
+sunlight|a luz do sol|/ˈlus du ˈsɔw/|As plantas precisam da luz do sol para crescer.|luz do sol
+curiosity|a curiosidade|/kuɾjoziˈdadʒi/|O gato olhou dentro da caixa com curiosidade.|curiosidade
+podcast|o podcast|/ˈpɔdʒikastʃi/|Eu escuto um podcast no trem.|podcast
+landing|o pouso|/ˈpozu/|O avião fez um pouso suave.|pouso
+sweatshirt|o moletom|/moleˈtõ/|Ele está usando um moletom cinza.|moletom
+apply|candidatar-se|/kɐ̃dʒidaˈtaʁsi/|Ela se candidatou a um emprego na padaria.|candidatou
+cheat|trapacear|/tɾapaseˈaʁ/|Não trapaceie na prova.|trapaceie
+depend|depender|/depẽˈdeʁ/|Os nossos planos dependem do tempo.|dependem
+express|expressar|/ispɾeˈsaʁ/|Ela expressou os sentimentos numa canção.|expressou
+match|combinar|/kõbiˈnaʁ/|Os seus sapatos combinam com a bolsa.|combinam
+produce|produzir|/pɾoduˈziʁ/|Esta fazenda produz muito arroz.|produz
+regret|arrepender-se|/aʁepẽˈdeʁsi/|Eu me arrependo de ter comido tanto bolo.|arrependo
+rush|ir às pressas|/iʁ as ˈpɾɛsɐs/|As pessoas foram às pressas pegar o trem.|às pressas
+support|apoiar|/apojˈaʁ/|A minha família apoia o meu sonho.|apoia
+announce|anunciar|/anũsiˈaʁ/|A professora anunciou os vencedores.|anunciou
+cure|curar|/kuˈɾaʁ/|Este remédio vai curar a sua tosse.|curar
+register|registrar-se|/ʁeʒisˈtɾaʁsi/|Por favor, registre-se na recepção.|registre-se
+put on|calçar|/kawˈsaʁ/|Calce as botas antes de sair.|Calce
+fill in|preencher|/pɾeẽˈʃeʁ/|Por favor, preencha este formulário.|preencha
+throw away|jogar fora|/ʒoˈɡaʁ ˈfɔɾɐ/|Não jogue fora as garrafas vazias.|jogue fora
+turn down|abaixar|/abajˈʃaʁ/|Abaixe a música, por favor.|Abaixe
+take place|realizar-se|/ʁeawiˈzaʁsi/|A festa se realiza em agosto.|realiza
+pay back|pagar de volta|/paˈɡaʁ dʒi ˈvɔwtɐ/|Eu te pago de volta amanhã.|pago de volta
+call back|ligar de volta|/liˈɡaʁ dʒi ˈvɔwtɐ/|Você pode me ligar de volta mais tarde?|ligar de volta
+sort out|organizar|/oʁɡaniˈzaʁ/|Ela está organizando as roupas velhas.|organizando
+normal|normal|/noʁˈmaw/|A temperatura dele está normal agora.|normal
+active|ativo|/aˈtʃivu/|A minha avó é muito ativa.|ativa
+double|duplo|/ˈduplu/|Eu quero um sorvete duplo.|duplo
+glad|contente|/kõˈtẽtʃi/|Estou contente de te ver de novo.|contente
+medium|médio|/ˈmɛdʒju/|Eu quero o tamanho médio, por favor.|médio
+previous|anterior|/ɐ̃teɾiˈoʁ/|O dono anterior pintou a casa de azul.|anterior
+specific|específico|/ispeˈsifiku/|Você quer uma cor específica?|específica
+unique|único|/ˈuniku/|Cada floco de neve é único.|único
+athletic|atlético|/aˈtlɛtʃiku/|A minha irmã é muito atlética.|atlética
+complicated|complicado|/kõpliˈkadu/|Esta máquina é muito complicada.|complicada
+evil|malvado|/mawˈvadu/|A bruxa malvada mora num castelo escuro.|malvada
+global|global|/ɡloˈbaw/|A mudança climática é um problema global.|global
+informal|informal|/ĩfoʁˈmaw/|Foi uma festa informal em casa.|informal
+mysterious|misterioso|/misteɾiˈozu/|Nós achamos uma caixa misteriosa no sótão.|misteriosa
+peaceful|pacífico|/paˈsifiku/|A vila é calma e pacífica.|pacífica
+reliable|confiável|/kõfiˈavew/|O meu carro velho ainda é confiável.|confiável
+spectacular|espetacular|/ispetakuˈlaʁ/|Os fogos foram espetaculares.|espetaculares
+thrilling|eletrizante|/eletɾiˈzɐ̃tʃi/|A montanha-russa foi eletrizante.|eletrizante
+useless|inútil|/iˈnutʃiw/|Este guarda-chuva quebrado é inútil.|inútil
+apparently|pelo jeito|/pelu ˈʒejtu/|Pelo jeito, vai nevar hoje à noite.|Pelo jeito
+generally|geralmente|/ʒeɾawˈmẽtʃi/|Eu geralmente acordo às sete.|geralmente
+personally|pessoalmente|/pesoawˈmẽtʃi/|Pessoalmente, eu prefiro o verão.|Pessoalmente
+urgently|urgentemente|/uʁʒẽtʃiˈmẽtʃi/|Nós precisamos urgentemente de um médico.|urgentemente
+jeans|a calça jeans|/ˈkawsɐ ˈdʒĩs/|Ele está usando uma calça jeans azul.|calça jeans
+headphones|os fones de ouvido|/ˈfonis dʒi oˈvidu/|Ela está ouvindo música com fones de ouvido.|fones de ouvido
+interview|a entrevista|/ẽtɾeˈvistɐ/|Eu tenho uma entrevista de emprego amanhã.|entrevista
+blister|a bolha no pé|/ˈboʎɐ nu ˈpɛ/|Eu fiquei com uma bolha no pé por causa do sapato novo.|bolha no pé
+highway|a rodovia|/ʁodoˈviɐ/|Muitos carros estão andando na rodovia.|rodovia
+van|a van|/ˈvɐ̃/|A família foi acampar de van.|van
+exit|a saída|/saˈidɐ/|Onde fica a saída?|saída
+pipe|o cano|/ˈkɐnu/|A água vem pelo cano.|cano

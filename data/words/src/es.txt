@@ -2598,3 +2598,103 @@ skirt|la falda|/ˈfal.da/|Lleva una falda larga.|falda
 charger|el cargador|/kaɾ.ɣaˈðoɾ/|Olvidé el cargador del móvil.|cargador
 salary|el sueldo|/ˈswel.do/|Cobra su sueldo cada mes.|sueldo
 scar|la cicatriz|/θi.kaˈtɾiθ/|Tiene una cicatriz en el brazo.|cicatriz
+sidewalk|la acera|/aˈθe.ɾa/|Por favor, camina por la acera.|acera
+flowerpot|la maceta|/maˈθe.ta/|Planté una semilla en la maceta.|maceta
+entrance|la puerta de entrada|/ˈpweɾ.ta ðe enˈtɾa.ða/|Nos vimos en la puerta de entrada del zoo.|puerta de entrada
+tool|la herramienta|/e.raˈmjen.ta/|El martillo es una herramienta útil.|herramienta
+tour|la visita guiada|/biˈsi.ta ɣiˈa.ða/|Hicimos una visita guiada al castillo antiguo.|visita guiada
+article|el artículo|/aɾˈti.ku.lo/|Leí un artículo sobre el espacio.|artículo
+chance|la oportunidad|/o.poɾ.tu.niˈðað/|¡Es tu oportunidad de marcar un gol!|oportunidad
+culture|la cultura|/kulˈtu.ɾa/|Aprendimos sobre la cultura japonesa.|cultura
+environment|el medio ambiente|/ˈme.ðjo amˈbjen.te/|Debemos proteger el medio ambiente.|medio ambiente
+humor|el humor|/uˈmoɾ/|Mi abuelo tiene buen sentido del humor.|humor
+moment|el momento|/moˈmen.to/|Espere un momento, por favor.|momento
+result|el resultado|/re.sulˈta.ðo/|Estaba contenta con el resultado del examen.|resultado
+value|el valor|/baˈloɾ/|Esta moneda antigua tiene mucho valor.|valor
+arrow|la flecha|/ˈfle.tʃa/|Sigue la flecha hasta la salida.|flecha
+century|el siglo|/ˈsi.ɣlo/|Este castillo tiene cinco siglos.|siglos
+comment|el comentario|/ko.menˈta.ɾjo/|Escribió un comentario bonito en mi foto.|comentario
+decision|la decisión|/de.θiˈsjon/|Fue una decisión difícil.|decisión
+distance|la distancia|/disˈtan.θja/|La distancia entre los dos pueblos es de diez kilómetros.|distancia
+expert|el experto|/eksˈpeɾ.to/|Es un experto en aves.|experto
+grammar|la gramática|/ɡɾaˈma.ti.ka/|La gramática inglesa no es tan difícil.|gramática
+improvement|la mejora|/meˈxo.ɾa/|Hay una gran mejora en tu escritura.|mejora
+leader|la líder (el líder)|/ˈli.ðeɾ/|Ella es la líder de nuestro equipo.|líder
+navy|la marina|/maˈɾi.na/|Mi tío estuvo en la marina.|marina
+partner|la pareja|/paˈɾe.xa/|Busca una pareja y bailad juntos.|pareja
+poison|el veneno|/beˈne.no/|Algunas setas tienen veneno.|veneno
+property|la propiedad|/pɾo.pjeˈðað/|Este terreno es propiedad privada.|propiedad
+resident|el habitante|/a.βiˈtan.te/|Los habitantes del pueblo limpiaron el parque.|habitantes
+signal|la indicación|/in.di.kaˈθjon/|El entrenador dio la indicación para empezar.|indicación
+spot|el sitio|/ˈsi.tjo/|Este es un buen sitio para un pícnic.|sitio
+surgery|la operación|/o.pe.ɾaˈθjon/|A mi perro le hicieron una operación en la pata.|operación
+thought|el pensamiento|/pen.saˈmjen.to/|Estaba perdida en sus pensamientos.|pensamientos
+tune|la melodía|/me.loˈði.a/|Silba una melodía alegre.|melodía
+volume|el volumen|/boˈlu.men/|Baja el volumen, por favor.|volumen
+designer|la diseñadora (el diseñador)|/di.se.ɲaˈðo.ɾa/|La diseñadora está dibujando un vestido nuevo.|diseñadora
+secretary|la secretaria|/se.kɾeˈta.ɾja/|La secretaria contestó el teléfono.|secretaria
+barrel|el barril|/baˈril/|Hay agua de lluvia en el barril.|barril
+container|el recipiente|/re.θiˈpjen.te/|Pon las sobras en un recipiente.|recipiente
+firework|los fuegos artificiales|/ˈfwe.ɣos aɾ.ti.fiˈθja.les/|Vimos los fuegos artificiales en el cielo de verano.|fuegos artificiales
+microphone|el micrófono|/miˈkɾo.fo.no/|La cantante tiene un micrófono.|micrófono
+swimsuit|el bañador|/ba.ɲaˈðoɾ/|Se puso el bañador.|bañador
+windshield|el parabrisas|/pa.ɾaˈβɾi.sas/|Hay una hoja en el parabrisas.|parabrisas
+barbecue|la barbacoa|/baɾ.βaˈko.a/|Hicimos una barbacoa en el patio.|barbacoa
+postcard|la postal|/posˈtal/|Mandé una postal desde París.|postal
+snack|la merienda|/meˈɾjen.da/|Como una manzana de merienda.|merienda
+sunlight|la luz del sol|/luθ ðel sol/|Las plantas necesitan la luz del sol para crecer.|luz del sol
+curiosity|la curiosidad|/ku.ɾjo.siˈðað/|El gato miró dentro de la caja con curiosidad.|curiosidad
+podcast|el pódcast|/ˈpoð.kast/|Escucho un pódcast en el tren.|pódcast
+landing|el aterrizaje|/a.te.riˈθa.xe/|El avión hizo un aterrizaje suave.|aterrizaje
+sweatshirt|la sudadera|/su.ðaˈðe.ɾa/|Lleva una sudadera gris.|sudadera
+apply|solicitar|/so.li.θiˈtaɾ/|Solicitó un trabajo en la panadería.|Solicitó
+cheat|hacer trampa|/aˈθeɾ ˈtɾam.pa/|No hagas trampa en el examen.|hagas trampa
+depend|depender|/de.penˈdeɾ/|Nuestros planes dependen del tiempo.|dependen
+express|expresar|/eks.pɾeˈsaɾ/|Expresó sus sentimientos en una canción.|Expresó
+match|combinar|/kom.biˈnaɾ/|Tus zapatos combinan con tu bolso.|combinan
+produce|producir|/pɾo.ðuˈθiɾ/|Esta granja produce mucho arroz.|produce
+regret|arrepentirse|/a.re.penˈtiɾ.se/|Me arrepiento de haber comido tanta tarta.|arrepiento
+rush|apresurarse|/a.pɾe.suˈɾaɾ.se/|La gente se apresuró para coger el tren.|apresuró
+support|apoyar|/a.poˈʝaɾ/|Mi familia apoya mi sueño.|apoya
+announce|anunciar|/a.nunˈθjaɾ/|La maestra anunció a los ganadores.|anunció
+cure|curar|/kuˈɾaɾ/|Esta medicina te curará la tos.|curará
+register|registrarse|/re.xisˈtɾaɾ.se/|Regístrese en la recepción, por favor.|Regístrese
+put on|calzarse|/kalˈθaɾ.se/|Cálzate las botas antes de salir.|Cálzate
+fill in|rellenar|/re.ʎeˈnaɾ/|Por favor, rellene este formulario.|rellene
+throw away|tirar a la basura|/tiˈɾaɾ a la βaˈsu.ɾa/|No tires a la basura las botellas vacías.|tires a la basura
+turn down|bajar (el volumen)|/baˈxaɾ/|Baja la música, por favor.|Baja
+take place|celebrarse (tener lugar)|/θe.leˈβɾaɾ.se/|La fiesta se celebra en agosto.|celebra
+pay back|devolver el dinero|/de.βolˈβeɾ el diˈne.ɾo/|Mañana te devuelvo el dinero.|devuelvo el dinero
+call back|devolver la llamada|/de.βolˈβeɾ la ʎaˈma.ða/|¿Puedes devolverme la llamada luego?|devolverme la llamada
+sort out|poner en orden|/poˈneɾ en ˈoɾ.ðen/|Está poniendo en orden su ropa vieja.|poniendo en orden
+normal|dentro de lo normal|/ˈden.tɾo ðe lo noɾˈmal/|Su temperatura ya está dentro de lo normal.|dentro de lo normal
+active|activo|/akˈti.βo/|Mi abuela es muy activa.|activa
+double|doble|/ˈdo.βle/|Quiero una bola doble de helado.|doble
+glad|contento|/konˈten.to/|Estoy contento de volver a verte.|contento
+medium|mediano|/meˈðja.no/|Quiero una talla mediana, por favor.|mediana
+previous|anterior|/an.teˈɾjoɾ/|El dueño anterior pintó la casa de azul.|anterior
+specific|específico|/es.peˈθi.fi.ko/|¿Quieres un color específico?|específico
+unique|único|/ˈu.ni.ko/|Cada copo de nieve es único.|único
+athletic|atlético|/atˈle.ti.ko/|Mi hermana es muy atlética.|atlética
+complicated|complicado|/kom.pliˈka.ðo/|Esta máquina es muy complicada.|complicada
+evil|malvado|/malˈβa.ðo/|La bruja malvada vive en un castillo oscuro.|malvada
+global|global|/ɡloˈβal/|El cambio climático es un problema global.|global
+informal|informal|/im.foɾˈmal/|Fue una fiesta informal en casa.|informal
+mysterious|misterioso|/mis.teˈɾjo.so/|Encontramos una caja misteriosa en el desván.|misteriosa
+peaceful|pacífico|/paˈθi.fi.ko/|El pueblo es callado y pacífico.|pacífico
+reliable|fiable|/ˈfja.βle/|Mi coche viejo todavía es fiable.|fiable
+spectacular|espectacular|/es.pek.ta.kuˈlaɾ/|Los fuegos artificiales fueron espectaculares.|espectaculares
+thrilling|trepidante|/tɾe.piˈðan.te/|La montaña rusa fue trepidante.|trepidante
+useless|inútil|/iˈnu.til/|Este paraguas roto es inútil.|inútil
+apparently|al parecer|/al paɾeˈθeɾ/|Al parecer, esta noche va a nevar.|Al parecer
+generally|por lo general|/poɾ lo xeneˈɾal/|Por lo general me levanto a las siete.|Por lo general
+personally|personalmente|/peɾ.soˌnal.ˈmen.te/|Personalmente, prefiero el verano.|Personalmente
+urgently|urgentemente|/uɾ.xen.teˈmen.te/|Necesitamos un médico urgentemente.|urgentemente
+jeans|los vaqueros|/baˈke.ɾos/|Lleva unos vaqueros azules.|vaqueros
+headphones|los auriculares|/aw.ɾi.kuˈla.ɾes/|Escucha música con auriculares.|auriculares
+interview|la entrevista|/en.tɾeˈβis.ta/|Mañana tengo una entrevista de trabajo.|entrevista
+blister|la ampolla|/amˈpo.ʎa/|Me salió una ampolla en el pie por los zapatos nuevos.|ampolla
+highway|la autopista|/aw.toˈpis.ta/|Muchos coches circulan por la autopista.|autopista
+van|la furgoneta|/fuɾ.ɣoˈne.ta/|La familia fue de acampada en furgoneta.|furgoneta
+exit|la salida|/saˈli.ða/|¿Dónde está la salida?|salida
+pipe|la tubería|/tu.βeˈɾi.a/|El agua viene por la tubería.|tubería

@@ -2598,3 +2598,103 @@ skirt|la jupe|/ʒyp/|Elle porte une jupe longue.|jupe
 charger|le chargeur|/ʃaʁ.ʒœʁ/|J'ai oublié mon chargeur de téléphone.|chargeur
 salary|le salaire|/sa.lɛʁ/|Il reçoit son salaire tous les mois.|salaire
 scar|la cicatrice|/si.ka.tʁis/|Il a une cicatrice sur le bras.|cicatrice
+sidewalk|le trottoir|/tʁɔ.twaʁ/|Marchez sur le trottoir, s'il vous plaît.|trottoir
+flowerpot|le pot de fleurs|/po də flœʁ/|J'ai planté une graine dans le pot de fleurs.|pot de fleurs
+entrance|l'entrée|/ɑ̃.tʁe/|On s'est retrouvés à l'entrée du zoo.|entrée
+tool|l'outil|/u.ti/|Le marteau est un outil utile.|outil
+tour|la visite guidée|/vi.zit ɡi.de/|Nous avons fait une visite guidée du vieux château.|visite guidée
+article|l'article|/aʁ.tikl/|J'ai lu un article sur l'espace.|article
+chance|la chance (occasion)|/ʃɑ̃s/|C'est ta chance de marquer un but !|chance
+culture|la culture|/kyl.tyʁ/|Nous avons appris la culture japonaise.|culture
+environment|l'environnement|/ɑ̃.vi.ʁɔn.mɑ̃/|Nous devons protéger l'environnement.|environnement
+humor|l'humour|/y.muʁ/|Mon grand-père a le sens de l'humour.|humour
+moment|l'instant|/ɛ̃s.tɑ̃/|Attendez un instant, s'il vous plaît.|instant
+result|le résultat|/ʁe.zyl.ta/|Elle était contente du résultat de l'examen.|résultat
+value|la valeur|/va.lœʁ/|Cette vieille pièce a une grande valeur.|valeur
+arrow|la flèche|/flɛʃ/|Suivez la flèche jusqu'à la sortie.|flèche
+century|le siècle|/sjɛkl/|Ce château a cinq siècles.|siècles
+comment|le commentaire|/kɔ.mɑ̃.tɛʁ/|Elle a écrit un gentil commentaire sous ma photo.|commentaire
+decision|la décision|/de.si.zjɔ̃/|C'était une décision difficile.|décision
+distance|la distance|/dis.tɑ̃s/|La distance entre les deux villes est de dix kilomètres.|distance
+expert|l'expert|/ɛks.pɛʁ/|C'est un expert des oiseaux.|expert
+grammar|la grammaire|/ɡʁa.mɛʁ/|La grammaire anglaise n'est pas si difficile.|grammaire
+improvement|le progrès|/pʁɔ.ɡʁɛ/|Il y a un gros progrès dans ta rédaction.|progrès
+leader|la cheffe d'équipe|/ʃɛf de.kip/|C'est la cheffe d'équipe de notre groupe.|cheffe d'équipe
+navy|la marine|/ma.ʁin/|Mon oncle était dans la marine.|marine
+partner|le partenaire|/paʁ.tə.nɛʁ/|Trouvez un partenaire et dansez ensemble.|partenaire
+poison|le poison|/pwa.zɔ̃/|Certains champignons contiennent du poison.|poison
+property|la propriété|/pʁɔ.pʁi.je.te/|Ce terrain est une propriété privée.|propriété
+resident|l'habitant|/a.bi.tɑ̃/|Les habitants de la ville ont nettoyé le parc.|habitants
+signal|le signal|/si.ɲal/|L'entraîneur a donné le signal du départ.|signal
+spot|l'endroit|/ɑ̃.dʁwa/|C'est un bon endroit pour un pique-nique.|endroit
+surgery|l'opération|/ɔ.pe.ʁa.sjɔ̃/|Mon chien a subi une opération à la patte.|opération
+thought|la pensée|/pɑ̃.se/|Elle était perdue dans ses pensées.|pensées
+tune|la mélodie|/me.lɔ.di/|Il siffle une mélodie joyeuse.|mélodie
+volume|le volume|/vɔ.lym/|Baisse le volume, s'il te plaît.|volume
+designer|la styliste|/sti.list/|La styliste dessine une nouvelle robe.|styliste
+secretary|la secrétaire|/sə.kʁe.tɛʁ/|La secrétaire a répondu au téléphone.|secrétaire
+barrel|le tonneau|/tɔ.no/|Il y a de l'eau de pluie dans le tonneau.|tonneau
+container|le récipient|/ʁe.si.pjɑ̃/|Mets les restes dans un récipient.|récipient
+firework|le feu d'artifice|/fø daʁ.ti.fis/|Nous avons regardé le feu d'artifice dans le ciel d'été.|feu d'artifice
+microphone|le micro|/mi.kʁo/|La chanteuse tient un micro.|micro
+swimsuit|le maillot de bain|/ma.jo də bɛ̃/|Elle a mis son maillot de bain.|maillot de bain
+windshield|le pare-brise|/paʁ.bʁiz/|Il y a une feuille sur le pare-brise.|pare-brise
+barbecue|le barbecue|/baʁ.bə.kju/|Nous avons fait un barbecue dans le jardin.|barbecue
+postcard|la carte postale|/kaʁt pɔs.tal/|J'ai envoyé une carte postale de Paris.|carte postale
+snack|le goûter|/ɡu.te/|Je mange une pomme au goûter.|goûter
+sunlight|la lumière du soleil|/ly.mjɛʁ dy sɔ.lɛj/|Les plantes ont besoin de la lumière du soleil pour pousser.|lumière du soleil
+curiosity|la curiosité|/ky.ʁjo.zi.te/|Le chat a regardé dans la boîte avec curiosité.|curiosité
+podcast|le podcast|/pɔd.kast/|J'écoute un podcast dans le train.|podcast
+landing|l'atterrissage|/a.te.ʁi.saʒ/|L'avion a fait un atterrissage en douceur.|atterrissage
+sweatshirt|le sweat|/swit/|Il porte un sweat gris.|sweat
+apply|postuler|/pɔs.ty.le/|Elle a postulé pour un emploi à la boulangerie.|postulé
+cheat|tricher|/tʁi.ʃe/|Ne triche pas pendant l'examen.|triche
+depend|dépendre|/de.pɑ̃dʁ/|Nos projets dépendent de la météo.|dépendent
+express|exprimer|/ɛks.pʁi.me/|Elle a exprimé ses sentiments dans une chanson.|exprimé
+match|aller avec (assorti)|/a.le a.vɛk/|Tes chaussures vont bien avec ton sac.|vont bien avec
+produce|produire|/pʁɔ.dɥiʁ/|Cette ferme produit beaucoup de riz.|produit
+regret|regretter|/ʁə.ɡʁɛ.te/|Je regrette d'avoir mangé autant de gâteau.|regrette
+rush|se ruer|/sə ʁɥe/|Les gens se sont rués vers le train.|rués
+support|soutenir|/sut.niʁ/|Ma famille soutient mon rêve.|soutient
+announce|annoncer|/a.nɔ̃.se/|La maîtresse a annoncé les gagnants.|annoncé
+cure|guérir|/ɡe.ʁiʁ/|Ce médicament va guérir ta toux.|guérir
+register|s'enregistrer|/sɑ̃.ʁə.ʒis.tʁe/|Veuillez vous enregistrer à l'accueil.|enregistrer
+put on|enfiler|/ɑ̃.fi.le/|Enfile tes bottes avant de sortir.|Enfile
+fill in|compléter|/kɔ̃.ple.te/|Veuillez compléter ce formulaire.|compléter
+throw away|jeter à la poubelle|/ʒə.te a la pu.bɛl/|Ne jette pas les bouteilles vides à la poubelle.|jette pas les bouteilles vides à la poubelle
+turn down|baisser|/be.se/|Baisse la musique, s'il te plaît.|Baisse
+take place|avoir lieu|/a.vwaʁ ljø/|La fête a lieu en août.|a lieu
+pay back|rembourser|/ʁɑ̃.buʁ.se/|Je te rembourse demain.|rembourse
+call back|retéléphoner|/ʁə.te.le.fɔ.ne/|Tu peux me retéléphoner plus tard ?|retéléphoner
+sort out|faire le tri|/fɛʁ lə tʁi/|Elle fait le tri dans ses vieux vêtements.|fait le tri
+normal|normal|/nɔʁ.mal/|Sa température est normale maintenant.|normale
+active|actif|/ak.tif/|Ma grand-mère est très active.|active
+double|double|/dubl/|Je voudrais une glace double.|double
+glad|content|/kɔ̃.tɑ̃/|Je suis content de te revoir.|content
+medium|moyen|/mwa.jɛ̃/|Je voudrais une taille moyenne, s'il vous plaît.|moyenne
+previous|précédent|/pʁe.se.dɑ̃/|Le propriétaire précédent a peint la maison en bleu.|précédent
+specific|particulier|/paʁ.ti.ky.lje/|Tu veux une couleur particulière ?|particulière
+unique|unique|/y.nik/|Chaque flocon de neige est unique.|unique
+athletic|sportif|/spɔʁ.tif/|Ma sœur est très sportive.|sportive
+complicated|compliqué|/kɔ̃.pli.ke/|Cette machine est très compliquée.|compliquée
+evil|maléfique|/ma.le.fik/|La sorcière maléfique vit dans un château sombre.|maléfique
+global|mondial|/mɔ̃.djal/|Le changement climatique est un problème mondial.|mondial
+informal|décontracté|/de.kɔ̃.tʁak.te/|C'était une fête décontractée à la maison.|décontractée
+mysterious|mystérieux|/mis.te.ʁjø/|Nous avons trouvé une boîte mystérieuse au grenier.|mystérieuse
+peaceful|paisible|/pɛ.zibl/|Le village est calme et paisible.|paisible
+reliable|fiable|/fjabl/|Ma vieille voiture est toujours fiable.|fiable
+spectacular|spectaculaire|/spɛk.ta.ky.lɛʁ/|Le feu d'artifice était spectaculaire.|spectaculaire
+thrilling|palpitant|/pal.pi.tɑ̃/|Le tour de montagnes russes était palpitant.|palpitant
+useless|inutile|/i.ny.til/|Ce parapluie cassé est inutile.|inutile
+apparently|apparemment|/a.pa.ʁa.mɑ̃/|Apparemment, il va neiger ce soir.|Apparemment
+generally|en général|/ɑ̃ ʒe.ne.ʁal/|En général, je me lève à sept heures.|En général
+personally|personnellement|/pɛʁ.sɔ.nɛl.mɑ̃/|Personnellement, je préfère l'été.|Personnellement
+urgently|d'urgence|/dyʁ.ʒɑ̃s/|Nous avons besoin d'un médecin d'urgence.|d'urgence
+jeans|le jean|/dʒin/|Il porte un jean bleu.|jean
+headphones|le casque audio|/kask o.djo/|Elle écoute de la musique avec un casque audio.|casque audio
+interview|l'entretien|/ɑ̃.tʁə.tjɛ̃/|J'ai un entretien d'embauche demain.|entretien
+blister|la cloque|/klɔk/|J'ai une cloque au pied à cause des chaussures neuves.|cloque
+highway|l'autoroute|/o.to.ʁut/|Beaucoup de voitures roulent sur l'autoroute.|autoroute
+van|la camionnette|/ka.mjɔ.nɛt/|La famille est partie camper en camionnette.|camionnette
+exit|la sortie|/sɔʁ.ti/|Où est la sortie ?|sortie
+pipe|le tuyau|/tɥi.jo/|L'eau passe par le tuyau.|tuyau

@@ -2598,3 +2598,103 @@ skirt|la gonna|/ˈɡonna/|Indossa una gonna lunga.|gonna
 charger|il caricabatterie|/karikabatteˈriːe/|Ho dimenticato il caricabatterie del telefono.|caricabatterie
 salary|lo stipendio|/stiˈpɛndjo/|Riceve lo stipendio ogni mese.|stipendio
 scar|la cicatrice|/tʃikaˈtritʃe/|Ha una cicatrice sul braccio.|cicatrice
+sidewalk|il marciapiede|/martʃaˈpjɛde/|Per favore, cammina sul marciapiede.|marciapiede
+flowerpot|il vaso da fiori|/ˈvazo da ˈfjori/|Ho piantato un seme nel vaso da fiori.|vaso da fiori
+entrance|l'ingresso|/inˈɡrɛsso/|Ci siamo visti all'ingresso dello zoo.|ingresso
+tool|l'attrezzo|/atˈtrettso/|Il martello è un attrezzo utile.|attrezzo
+tour|la visita guidata|/ˈvizita ɡwiˈdata/|Abbiamo fatto una visita guidata del vecchio castello.|visita guidata
+article|l'articolo|/arˈtikolo/|Ho letto un articolo sullo spazio.|articolo
+chance|l'occasione|/okkaˈzjone/|È la tua occasione per fare gol!|occasione
+culture|la cultura|/kulˈtura/|Abbiamo studiato la cultura giapponese.|cultura
+environment|l'ambiente|/amˈbjɛnte/|Dobbiamo proteggere l'ambiente.|ambiente
+humor|l'umorismo|/umoˈrizmo/|Mio nonno ha senso dell'umorismo.|umorismo
+moment|il momento|/moˈmento/|Aspetti un momento, per favore.|momento
+result|il risultato|/rizulˈtato/|Era contenta del risultato del compito.|risultato
+value|il valore|/vaˈlore/|Questa vecchia moneta ha un grande valore.|valore
+arrow|la freccia|/ˈfrettʃa/|Segui la freccia fino all'uscita.|freccia
+century|il secolo|/ˈsɛkolo/|Questo castello ha cinque secoli.|secoli
+comment|il commento|/komˈmento/|Ha scritto un bel commento sulla mia foto.|commento
+decision|la decisione|/detʃiˈzjone/|È stata una decisione difficile.|decisione
+distance|la distanza|/disˈtantsa/|La distanza tra i due paesi è di dieci chilometri.|distanza
+expert|l'esperto|/esˈpɛrto/|È un esperto di uccelli.|esperto
+grammar|la grammatica|/ɡramˈmatika/|La grammatica inglese non è così difficile.|grammatica
+improvement|il miglioramento|/miʎʎoraˈmento/|C'è un grande miglioramento nella tua scrittura.|miglioramento
+leader|la leader|/ˈlider/|Lei è la leader della nostra squadra.|leader
+navy|la marina|/maˈrina/|Mio zio era in marina.|marina
+partner|il compagno|/komˈpaɲɲo/|Trova un compagno e ballate insieme.|compagno
+poison|il veleno|/veˈleno/|Alcuni funghi contengono veleno.|veleno
+property|la proprietà|/proprjeˈta/|Questo terreno è proprietà privata.|proprietà
+resident|l'abitante|/abiˈtante/|Gli abitanti del paese hanno pulito il parco.|abitanti
+signal|il segnale|/seɲˈɲale/|L'allenatore ha dato il segnale di partenza.|segnale
+spot|il posto|/ˈposto/|Questo è un buon posto per un picnic.|posto
+surgery|l'operazione|/operatˈtsjone/|Il mio cane ha subito un'operazione alla zampa.|operazione
+thought|il pensiero|/penˈsjɛro/|Era persa nei suoi pensieri.|pensieri
+tune|il motivetto|/motiˈvetto/|Fischietta un motivetto allegro.|motivetto
+volume|il volume|/voˈlume/|Abbassa il volume, per favore.|volume
+designer|la stilista|/stiˈlista/|La stilista disegna un vestito nuovo.|stilista
+secretary|la segretaria|/seɡreˈtarja/|La segretaria ha risposto al telefono.|segretaria
+barrel|il barile|/baˈrile/|C'è acqua piovana nel barile.|barile
+container|il contenitore|/konteniˈtore/|Metti gli avanzi in un contenitore.|contenitore
+firework|i fuochi d'artificio|/ˈfwɔki dartiˈfitʃo/|Abbiamo visto i fuochi d'artificio nel cielo d'estate.|fuochi d'artificio
+microphone|il microfono|/miˈkrɔfono/|La cantante tiene un microfono.|microfono
+swimsuit|il costume da bagno|/kosˈtume da ˈbaɲɲo/|Si è messa il costume da bagno.|costume da bagno
+windshield|il parabrezza|/paraˈbreddza/|C'è una foglia sul parabrezza.|parabrezza
+barbecue|la grigliata|/ɡriʎˈʎata/|Abbiamo fatto una grigliata in giardino.|grigliata
+postcard|la cartolina|/kartoˈlina/|Ho mandato una cartolina da Parigi.|cartolina
+snack|lo spuntino|/spunˈtino/|Mangio una mela come spuntino.|spuntino
+sunlight|la luce del sole|/ˈlutʃe del ˈsole/|Le piante hanno bisogno della luce del sole per crescere.|luce del sole
+curiosity|la curiosità|/kurjoziˈta/|Il gatto ha guardato nella scatola con curiosità.|curiosità
+podcast|il podcast|/ˈpɔdkast/|Ascolto un podcast in treno.|podcast
+landing|l'atterraggio|/atterˈraddʒo/|L'aereo ha fatto un atterraggio morbido.|atterraggio
+sweatshirt|la felpa|/ˈfelpa/|Indossa una felpa grigia.|felpa
+apply|candidarsi|/kandiˈdarsi/|Si è candidata per un lavoro in panetteria.|candidata
+cheat|imbrogliare|/imbroʎˈʎare/|Non imbrogliare durante il compito.|imbrogliare
+depend|dipendere|/diˈpɛndere/|I nostri piani dipendono dal tempo.|dipendono
+express|esprimere|/esˈprimere/|Ha espresso i suoi sentimenti in una canzone.|espresso
+match|abbinarsi|/abbiˈnarsi/|Le tue scarpe si abbinano alla borsa.|abbinano
+produce|produrre|/proˈdurre/|Questa fattoria produce molto riso.|produce
+regret|pentirsi|/penˈtirsi/|Mi pento di aver mangiato tanta torta.|pento
+rush|correre in fretta|/ˈkorrere in ˈfretta/|La gente è corsa in fretta a prendere il treno.|corsa in fretta
+support|sostenere|/sosteˈnere/|La mia famiglia sostiene il mio sogno.|sostiene
+announce|annunciare|/annunˈtʃare/|La maestra ha annunciato i vincitori.|annunciato
+cure|guarire|/ɡwaˈrire/|Questa medicina ti farà guarire dalla tosse.|guarire
+register|registrarsi|/redʒisˈtrarsi/|Per favore, si registri alla reception.|registri
+put on|mettersi|/ˈmettersi/|Mettiti gli stivali prima di uscire.|Mettiti
+fill in|compilare|/kompiˈlare/|Per favore, compili questo modulo.|compili
+throw away|buttare via|/butˈtare ˈvia/|Non buttare via le bottiglie vuote.|buttare via
+turn down|abbassare|/abbasˈsare/|Abbassa la musica, per favore.|Abbassa
+take place|svolgersi|/ˈzvɔldʒersi/|La festa si svolge ad agosto.|svolge
+pay back|ridare i soldi|/riˈdare i ˈsɔldi/|Domani ti ridò i soldi.|ridò i soldi
+call back|richiamare|/rikjaˈmare/|Puoi richiamarmi più tardi?|richiamarmi
+sort out|sistemare|/sisteˈmare/|Sta sistemando i suoi vestiti vecchi.|sistemando
+normal|nella norma|/ˈnella ˈnɔrma/|Adesso la sua temperatura è nella norma.|nella norma
+active|attivo|/atˈtivo/|Mia nonna è molto attiva.|attiva
+double|doppio|/ˈdoppjo/|Vorrei un gelato doppio.|doppio
+glad|contento|/konˈtɛnto/|Sono contento di rivederti.|contento
+medium|medio|/ˈmɛdjo/|Vorrei una taglia media, per favore.|media
+previous|precedente|/pretʃeˈdɛnte/|Il proprietario precedente ha dipinto la casa di blu.|precedente
+specific|specifico|/speˈtʃifiko/|Vuoi un colore specifico?|specifico
+unique|unico|/ˈuniko/|Ogni fiocco di neve è unico.|unico
+athletic|atletico|/aˈtlɛtiko/|Mia sorella è molto atletica.|atletica
+complicated|complicato|/kompliˈkato/|Questa macchina è molto complicata.|complicata
+evil|malvagio|/malˈvadʒo/|La strega malvagia vive in un castello buio.|malvagia
+global|globale|/ɡloˈbale/|Il cambiamento climatico è un problema globale.|globale
+informal|informale|/inforˈmale/|Era una festa informale a casa.|informale
+mysterious|misterioso|/misteˈrjozo/|Abbiamo trovato una scatola misteriosa in soffitta.|misteriosa
+peaceful|pacifico (tranquillo)|/paˈtʃifiko/|Il villaggio è silenzioso e pacifico.|pacifico
+reliable|affidabile|/affiˈdabile/|La mia vecchia auto è ancora affidabile.|affidabile
+spectacular|spettacolare|/spettakoˈlare/|I fuochi d'artificio erano spettacolari.|spettacolari
+thrilling|da brivido|/da ˈbrivido/|Il giro sulle montagne russe è stato da brivido.|da brivido
+useless|inutile|/iˈnutile/|Questo ombrello rotto è inutile.|inutile
+apparently|a quanto pare|/a ˈkwanto ˈpare/|A quanto pare, stanotte nevicherà.|A quanto pare
+generally|in genere|/in ˈdʒɛnere/|In genere mi alzo alle sette.|In genere
+personally|personalmente|/personalˈmente/|Personalmente, preferisco l'estate.|Personalmente
+urgently|urgentemente|/urdʒenteˈmente/|Abbiamo bisogno urgentemente di un medico.|urgentemente
+jeans|i jeans|/dʒins/|Indossa dei jeans blu.|jeans
+headphones|le cuffie|/ˈkuffje/|Ascolta musica con le cuffie.|cuffie
+interview|il colloquio|/kolˈlɔkwjo/|Domani ho un colloquio di lavoro.|colloquio
+blister|la vescica|/veʃˈʃika/|Ho una vescica sul piede per le scarpe nuove.|vescica
+highway|l'autostrada|/autoˈstrada/|Molte auto viaggiano in autostrada.|autostrada
+van|il furgone|/furˈɡone/|La famiglia è andata in campeggio con il furgone.|furgone
+exit|l'uscita|/uʃˈʃita/|Dov'è l'uscita?|uscita
+pipe|il tubo|/ˈtubo/|L'acqua passa nel tubo.|tubo

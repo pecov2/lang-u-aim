@@ -2598,3 +2598,103 @@ skirt|der Rock|/ʁɔk/|Sie trägt einen langen Rock.|Rock
 charger|das Ladegerät|/ˈlaːdəɡəˌʁɛːt/|Ich habe mein Handy-Ladegerät vergessen.|Ladegerät
 salary|das Gehalt|/ɡəˈhalt/|Er bekommt jeden Monat sein Gehalt.|Gehalt
 scar|die Narbe|/ˈnaʁbə/|Er hat eine Narbe am Arm.|Narbe
+sidewalk|der Gehweg|/ˈɡeːveːk/|Bitte geh auf dem Gehweg.|Gehweg
+flowerpot|der Blumentopf|/ˈbluːmənˌtɔp͡f/|Ich habe einen Samen in den Blumentopf gepflanzt.|Blumentopf
+entrance|der Eingang|/ˈaɪ̯nˌɡaŋ/|Wir haben uns am Eingang des Zoos getroffen.|Eingang
+tool|das Werkzeug|/ˈvɛʁkˌt͡sɔɪ̯k/|Ein Hammer ist ein nützliches Werkzeug.|Werkzeug
+tour|die Führung|/ˈfyːʁʊŋ/|Wir haben eine Führung durch die alte Burg gemacht.|Führung
+article|der Artikel|/aʁˈtiːkl̩/|Ich habe einen Artikel über den Weltraum gelesen.|Artikel
+chance|die Chance|/ˈʃɑ̃ːsə/|Das ist deine Chance, ein Tor zu schießen!|Chance
+culture|die Kultur|/kʊlˈtuːɐ̯/|Wir haben etwas über die japanische Kultur gelernt.|Kultur
+environment|die Umwelt|/ˈʊmˌvɛlt/|Wir müssen die Umwelt schützen.|Umwelt
+humor|der Humor|/huˈmoːɐ̯/|Mein Opa hat viel Humor.|Humor
+moment|der Moment|/moˈmɛnt/|Bitte warten Sie einen Moment.|Moment
+result|das Ergebnis|/ɛɐ̯ˈɡeːpnɪs/|Sie war mit dem Ergebnis der Prüfung zufrieden.|Ergebnis
+value|der Wert|/veːɐ̯t/|Diese alte Münze hat einen hohen Wert.|Wert
+arrow|der Pfeil|/p͡faɪ̯l/|Folge dem Pfeil zum Ausgang.|Pfeil
+century|das Jahrhundert|/jaːɐ̯ˈhʊndɐt/|Diese Burg ist fünf Jahrhunderte alt.|Jahrhunderte
+comment|der Kommentar|/kɔmɛnˈtaːɐ̯/|Sie hat einen netten Kommentar zu meinem Foto geschrieben.|Kommentar
+decision|die Entscheidung|/ɛntˈʃaɪ̯dʊŋ/|Das war eine schwere Entscheidung.|Entscheidung
+distance|die Entfernung|/ɛntˈfɛʁnʊŋ/|Die Entfernung zwischen den beiden Orten beträgt zehn Kilometer.|Entfernung
+expert|der Experte|/ɛksˈpɛʁtə/|Er ist ein Experte für Vögel.|Experte
+grammar|die Grammatik|/ɡʁaˈmatɪk/|Die englische Grammatik ist nicht so schwer.|Grammatik
+improvement|die Verbesserung|/fɛɐ̯ˈbɛsəʁʊŋ/|Dein Schreiben zeigt eine große Verbesserung.|Verbesserung
+leader|die Leiterin (der Leiter)|/ˈlaɪ̯təʁɪn/|Sie ist die Leiterin unseres Teams.|Leiterin
+navy|die Marine|/maˈʁiːnə/|Mein Onkel war bei der Marine.|Marine
+partner|der Partner|/ˈpaʁtnɐ/|Such dir einen Partner und tanzt zusammen.|Partner
+poison|das Gift|/ɡɪft/|Manche Pilze enthalten Gift.|Gift
+property|das Eigentum|/ˈaɪ̯ɡn̩tuːm/|Dieses Grundstück ist privates Eigentum.|Eigentum
+resident|der Bewohner|/bəˈvoːnɐ/|Die Bewohner der Stadt haben den Park sauber gemacht.|Bewohner
+signal|das Zeichen|/ˈt͡saɪ̯çn̩/|Der Trainer gab das Zeichen zum Start.|Zeichen
+spot|die Stelle|/ˈʃtɛlə/|Das ist eine gute Stelle für ein Picknick.|Stelle
+surgery|die Operation|/opəʁaˈt͡si̯oːn/|Mein Hund hatte eine Operation am Bein.|Operation
+thought|der Gedanke|/ɡəˈdaŋkə/|Sie war in Gedanken versunken.|Gedanken
+tune|die Melodie|/meloˈdiː/|Er pfeift eine fröhliche Melodie.|Melodie
+volume|die Lautstärke|/ˈlaʊ̯tˌʃtɛʁkə/|Mach bitte die Lautstärke leiser.|Lautstärke
+designer|die Designerin (der Designer)|/diˈzaɪ̯nəʁɪn/|Die Designerin zeichnet ein neues Kleid.|Designerin
+secretary|die Sekretärin|/zekʁeˈtɛːʁɪn/|Die Sekretärin ist ans Telefon gegangen.|Sekretärin
+barrel|das Fass|/fas/|Im Fass ist Regenwasser.|Fass
+container|der Behälter|/bəˈhɛltɐ/|Tu die Reste in einen Behälter.|Behälter
+firework|das Feuerwerk|/ˈfɔɪ̯ɐˌvɛʁk/|Wir haben das Feuerwerk am Sommerhimmel gesehen.|Feuerwerk
+microphone|das Mikrofon|/mikʁoˈfoːn/|Die Sängerin hält ein Mikrofon.|Mikrofon
+swimsuit|der Badeanzug|/ˈbaːdəʔanˌt͡suːk/|Sie hat ihren Badeanzug angezogen.|Badeanzug
+windshield|die Windschutzscheibe|/ˈvɪntʃʊt͡sˌʃaɪ̯bə/|Auf der Windschutzscheibe liegt ein Blatt.|Windschutzscheibe
+barbecue|das Grillfest|/ˈɡʁɪlˌfɛst/|Wir haben im Garten ein Grillfest gemacht.|Grillfest
+postcard|die Postkarte|/ˈpɔstˌkaʁtə/|Ich habe eine Postkarte aus Paris geschickt.|Postkarte
+snack|der Snack|/snɛk/|Ich esse einen Apfel als Snack.|Snack
+sunlight|das Sonnenlicht|/ˈzɔnənˌlɪçt/|Pflanzen brauchen Sonnenlicht zum Wachsen.|Sonnenlicht
+curiosity|die Neugier|/ˈnɔɪ̯ɡiːɐ̯/|Die Katze schaute voller Neugier in die Kiste.|Neugier
+podcast|der Podcast|/ˈpɔtkaːst/|Ich höre im Zug einen Podcast.|Podcast
+landing|die Landung|/ˈlandʊŋ/|Das Flugzeug hatte eine sanfte Landung.|Landung
+sweatshirt|das Sweatshirt|/ˈsvɛtʃœːɐ̯t/|Er trägt ein graues Sweatshirt.|Sweatshirt
+apply|sich bewerben|/zɪç bəˈvɛʁbn̩/|Sie hat sich um eine Stelle in der Bäckerei beworben.|beworben
+cheat|schummeln|/ˈʃʊml̩n/|Schummle nicht bei der Prüfung.|Schummle
+depend|abhängen|/ˈapˌhɛŋən/|Unsere Pläne hängen vom Wetter ab.|hängen
+express|ausdrücken|/ˈaʊ̯sˌdʁʏkn̩/|Sie hat ihre Gefühle in einem Lied ausgedrückt.|ausgedrückt
+match|passen zu|/ˈpasn̩ t͡suː/|Deine Schuhe passen zu deiner Tasche.|passen
+produce|erzeugen|/ɛɐ̯ˈt͡sɔɪ̯ɡn̩/|Dieser Hof erzeugt viel Reis.|erzeugt
+regret|bereuen|/bəˈʁɔɪ̯ən/|Ich bereue, so viel Kuchen gegessen zu haben.|bereue
+rush|eilen|/ˈaɪ̯lən/|Die Leute eilten zum Zug.|eilten
+support|unterstützen|/ʊntɐˈʃtʏt͡sn̩/|Meine Familie unterstützt meinen Traum.|unterstützt
+announce|bekannt geben|/bəˈkant ˈɡeːbn̩/|Die Lehrerin hat die Gewinner bekannt gegeben.|bekannt gegeben
+cure|heilen|/ˈhaɪ̯lən/|Diese Medizin wird deinen Husten heilen.|heilen
+register|sich registrieren|/zɪç ʁeɡɪsˈtʁiːʁən/|Bitte registrieren Sie sich am Empfang.|registrieren
+put on|anziehen|/ˈanˌt͡siːən/|Zieh deine Stiefel an, bevor du rausgehst.|Zieh
+fill in|ausfüllen|/ˈaʊ̯sˌfʏlən/|Bitte füllen Sie dieses Formular aus.|füllen
+throw away|wegwerfen|/ˈvɛkˌvɛʁfn̩/|Wirf die leeren Flaschen nicht weg.|Wirf
+turn down|leiser machen|/ˈlaɪ̯zɐ ˈmaxn̩/|Mach bitte die Musik leiser.|leiser
+take place|stattfinden|/ˈʃtatˌfɪndn̩/|Das Fest findet im August statt.|findet
+pay back|zurückzahlen|/t͡suˈʁʏkˌt͡saːlən/|Ich zahle es dir morgen zurück.|zahle
+call back|zurückrufen|/t͡suˈʁʏkˌʁuːfn̩/|Kannst du mich später zurückrufen?|zurückrufen
+sort out|aussortieren|/ˈaʊ̯szɔʁˌtiːʁən/|Sie sortiert ihre alten Kleider aus.|sortiert
+normal|normal|/nɔʁˈmaːl/|Seine Temperatur ist jetzt normal.|normal
+active|aktiv|/akˈtiːf/|Meine Oma ist sehr aktiv.|aktiv
+double|doppelt|/ˈdɔpl̩t/|Ich hätte gern eine doppelte Portion Eis.|doppelte
+glad|froh|/fʁoː/|Ich bin froh, dich wiederzusehen.|froh
+medium|mittel|/ˈmɪtl̩/|Ich hätte gern die mittlere Größe.|mittlere
+previous|vorherig|/ˈfoːɐ̯heːʁɪç/|Der vorherige Besitzer hat das Haus blau gestrichen.|vorherige
+specific|bestimmt|/bəˈʃtɪmt/|Möchtest du eine bestimmte Farbe?|bestimmte
+unique|einzigartig|/ˈaɪ̯nt͡sɪçˌʔaːɐ̯tɪç/|Jede Schneeflocke ist einzigartig.|einzigartig
+athletic|sportlich|/ˈʃpɔʁtlɪç/|Meine Schwester ist sehr sportlich.|sportlich
+complicated|kompliziert|/kɔmpliˈt͡siːɐ̯t/|Diese Maschine ist sehr kompliziert.|kompliziert
+evil|böse|/ˈbøːzə/|Die böse Hexe wohnt in einem dunklen Schloss.|böse
+global|global|/ɡloˈbaːl/|Der Klimawandel ist ein globales Problem.|globales
+informal|zwanglos|/ˈt͡svaŋloːs/|Es war eine zwanglose Party zu Hause.|zwanglose
+mysterious|geheimnisvoll|/ɡəˈhaɪ̯mnɪsˌfɔl/|Wir haben auf dem Dachboden eine geheimnisvolle Kiste gefunden.|geheimnisvolle
+peaceful|friedlich|/ˈfʁiːtlɪç/|Das Dorf ist still und friedlich.|friedlich
+reliable|zuverlässig|/ˈt͡suːfɛɐ̯ˌlɛsɪç/|Mein altes Auto ist immer noch zuverlässig.|zuverlässig
+spectacular|spektakulär|/ʃpɛktakuˈlɛːɐ̯/|Das Feuerwerk war spektakulär.|spektakulär
+thrilling|aufregend|/ˈaʊ̯fˌʁeːɡn̩t/|Die Achterbahnfahrt war aufregend.|aufregend
+useless|nutzlos|/ˈnʊt͡sloːs/|Dieser kaputte Schirm ist nutzlos.|nutzlos
+apparently|anscheinend|/ˈanʃaɪ̯nənt/|Anscheinend schneit es heute Nacht.|Anscheinend
+generally|im Allgemeinen|/ɪm ˈalɡəˌmaɪ̯nən/|Im Allgemeinen stehe ich um sieben auf.|Im Allgemeinen
+personally|persönlich|/pɛʁˈzøːnlɪç/|Ich persönlich mag den Sommer am liebsten.|persönlich
+urgently|dringend|/ˈdʁɪŋənt/|Wir brauchen dringend einen Arzt.|dringend
+jeans|die Jeans|/d͡ʒiːns/|Er trägt blaue Jeans.|Jeans
+headphones|die Kopfhörer|/ˈkɔp͡fˌhøːʁɐ/|Sie hört Musik mit Kopfhörern.|Kopfhörern
+interview|das Vorstellungsgespräch|/ˈfoːɐ̯ʃtɛlʊŋsɡəˌʃpʁɛːç/|Ich habe morgen ein Vorstellungsgespräch.|Vorstellungsgespräch
+blister|die Wasserblase|/ˈvasɐˌblaːzə/|Ich habe von den neuen Schuhen eine Wasserblase am Fuß.|Wasserblase
+highway|die Autobahn|/ˈaʊ̯toˌbaːn/|Viele Autos fahren auf der Autobahn.|Autobahn
+van|der Kleinbus|/ˈklaɪ̯nˌbʊs/|Die Familie ist mit dem Kleinbus zum Campen gefahren.|Kleinbus
+exit|der Ausgang|/ˈaʊ̯sˌɡaŋ/|Wo ist der Ausgang?|Ausgang
+pipe|das Rohr|/ʁoːɐ̯/|Das Wasser kommt durch das Rohr.|Rohr

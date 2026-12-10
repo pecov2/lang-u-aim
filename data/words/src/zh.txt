@@ -2598,3 +2598,103 @@ skirt|裙子|qúnzi|她穿着一条长裙子。|裙子
 charger|充电器|chōngdiànqì|我忘带手机充电器了。|充电器
 salary|工资|gōngzī|他每个月领工资。|工资
 scar|伤疤|shāngbā|他的胳膊上有一道伤疤。|伤疤
+sidewalk|人行道|rénxíngdào|请走人行道。|人行道
+flowerpot|花盆|huāpén|我在花盆里种了一颗种子。|花盆
+entrance|入口|rùkǒu|我们在动物园入口见面了。|入口
+tool|工具|gōngjù|锤子是一种有用的工具。|工具
+tour|参观游览|cānguān yóulǎn|我们参加了古城堡的参观游览。|参观游览
+article|文章|wénzhāng|我读了一篇关于太空的文章。|文章
+chance|机会|jīhuì|这是你进球的机会！|机会
+culture|文化|wénhuà|我们学习了日本文化。|文化
+environment|环境|huánjìng|我们必须保护环境。|环境
+humor|幽默|yōumò|我爷爷很有幽默感。|幽默
+moment|一会儿|yíhuìr|请等一会儿。|一会儿
+result|结果|jiéguǒ|她对考试结果很满意。|结果
+value|价值|jiàzhí|这枚古钱币的价值很高。|价值
+arrow|箭头|jiàntóu|跟着箭头走到出口。|箭头
+century|世纪|shìjì|这座城堡已有五个世纪的历史了。|世纪
+comment|评论|pínglùn|她在我的照片下写了一条好评论。|评论
+decision|抉择|juézé|那是一个艰难的抉择。|抉择
+distance|距离|jùlí|两个镇之间的距离是十公里。|距离
+expert|专家|zhuānjiā|他是鸟类专家。|专家
+grammar|语法|yǔfǎ|英语语法不是那么难。|语法
+improvement|进步|jìnbù|你的作文有了很大的进步。|进步
+leader|队长|duìzhǎng|她是我们队的队长。|队长
+navy|海军|hǎijūn|我叔叔以前在海军服役。|海军
+partner|搭档|dādàng|找一个搭档一起跳舞吧。|搭档
+poison|毒|dú|有些蘑菇含有毒。|毒
+property|私人财产|sīrén cáichǎn|这块地是私人财产。|私人财产
+resident|居民|jūmín|镇上的居民打扫了公园。|居民
+signal|信号|xìnhào|教练发出了开始的信号。|信号
+spot|地方|dìfang|这里是野餐的好地方。|地方
+surgery|手术|shǒushù|我家的狗腿部做了手术。|手术
+thought|沉思|chénsī|她陷入了沉思。|沉思
+tune|曲调|qǔdiào|他用口哨吹着一首欢快的曲调。|曲调
+volume|音量|yīnliàng|请把音量调低。|音量
+designer|设计师|shèjìshī|设计师在画一条新裙子。|设计师
+secretary|秘书|mìshū|秘书接了电话。|秘书
+barrel|木桶|mùtǒng|木桶里积了雨水。|木桶
+container|容器|róngqì|把剩菜放进容器里。|容器
+firework|烟花|yānhuā|我们看了夏日夜空中的烟花。|烟花
+microphone|麦克风|màikèfēng|歌手拿着麦克风。|麦克风
+swimsuit|泳衣|yǒngyī|她换上了泳衣。|泳衣
+windshield|挡风玻璃|dǎngfēng bōli|挡风玻璃上有一片叶子。|挡风玻璃
+barbecue|烧烤|shāokǎo|我们在后院烧烤了。|烧烤
+postcard|明信片|míngxìnpiàn|我从巴黎寄了一张明信片。|明信片
+snack|零食|língshí|我把苹果当零食吃。|零食
+sunlight|阳光|yángguāng|植物生长需要阳光。|阳光
+curiosity|好奇心|hàoqíxīn|猫带着好奇心往箱子里看。|好奇心
+podcast|播客|bōkè|我在火车上听播客。|播客
+landing|着陆|zhuólù|飞机平稳地着陆了。|着陆
+sweatshirt|卫衣|wèiyī|他穿着一件灰色卫衣。|卫衣
+apply|申请|shēnqǐng|她申请了面包店的工作。|申请
+cheat|作弊|zuòbì|考试时不要作弊。|作弊
+depend|取决于|qǔjué yú|我们的计划取决于天气。|取决于
+express|表达|biǎodá|她用歌曲表达了自己的心情。|表达
+match|相配|xiāngpèi|你的鞋和包很相配。|相配
+produce|生产|shēngchǎn|这个农场生产很多大米。|生产
+regret|后悔|hòuhuǐ|我后悔吃了那么多蛋糕。|后悔
+rush|急忙|jímáng|人们急忙去赶火车。|急忙
+support|支持|zhīchí|家人支持我的梦想。|支持
+announce|宣布|xuānbù|老师宣布了获胜者。|宣布
+cure|治好|zhìhǎo|这个药能治好你的咳嗽。|治好
+register|登记|dēngjì|请在前台登记。|登记
+put on|穿上|chuānshàng|出门前穿上靴子。|穿上
+fill in|填写|tiánxiě|请填写这张表格。|填写
+throw away|扔掉|rēngdiào|别把空瓶子扔掉。|扔掉
+turn down|调小|tiáoxiǎo|请把音乐调小一点。|调小
+take place|举行|jǔxíng|节日在八月举行。|举行
+pay back|还钱|huán qián|我明天还你钱。|还你钱
+call back|回电话|huí diànhuà|你等会儿能给我回电话吗？|回电话
+sort out|整理|zhěnglǐ|她在整理旧衣服。|整理
+normal|正常的|zhèngcháng de|他的体温现在正常了。|正常
+active|活跃的|huóyuè de|我奶奶非常活跃。|活跃
+double|双份的|shuāngfèn de|我要一个双份的冰淇淋。|双份
+glad|开心的|kāixīn de|很开心再次见到你。|开心
+medium|中号的|zhōnghào de|请给我中号的。|中号
+previous|以前的|yǐqián de|以前的房主把房子漆成了蓝色。|以前
+specific|特定的|tèdìng de|你想要特定的颜色吗？|特定
+unique|独一无二的|dú yī wú èr de|每一片雪花都是独一无二的。|独一无二
+athletic|擅长运动的|shàncháng yùndòng de|我姐姐很擅长运动。|擅长运动
+complicated|复杂的|fùzá de|这台机器非常复杂。|复杂
+evil|邪恶的|xié'è de|邪恶的女巫住在一座黑暗的城堡里。|邪恶
+global|全球的|quánqiú de|气候变化是一个全球问题。|全球
+informal|非正式的|fēi zhèngshì de|那是一个在家里的非正式聚会。|非正式
+mysterious|神秘的|shénmì de|我们在阁楼里发现了一个神秘的箱子。|神秘
+peaceful|宁静的|níngjìng de|那个村子安静又宁静。|宁静
+reliable|可靠的|kěkào de|我的旧车还很可靠。|可靠
+spectacular|壮观的|zhuàngguān de|烟花非常壮观。|壮观
+thrilling|惊险刺激的|jīngxiǎn cìjī de|过山车非常惊险刺激。|惊险刺激
+useless|没用的|méiyòng de|这把坏伞没用了。|没用
+apparently|好像|hǎoxiàng|好像今晚会下雪。|好像
+generally|通常|tōngcháng|我通常七点起床。|通常
+personally|就我个人而言|jiù wǒ gèrén ér yán|就我个人而言，我最喜欢夏天。|个人
+urgently|紧急地|jǐnjí de|我们急需一位医生。|急需
+jeans|牛仔裤|niúzǎikù|他穿着一条蓝色牛仔裤。|牛仔裤
+headphones|耳机|ěrjī|她戴着耳机听音乐。|耳机
+interview|面试|miànshì|我明天有一个面试。|面试
+blister|水泡|shuǐpào|新鞋把我的脚磨出了水泡。|水泡
+highway|高速公路|gāosù gōnglù|很多车在高速公路上行驶。|高速公路
+van|面包车|miànbāochē|那家人开着面包车去露营了。|面包车
+exit|出口处|chūkǒuchù|出口处在哪里？|出口处
+pipe|管道|guǎndào|水通过管道流过来。|管道
