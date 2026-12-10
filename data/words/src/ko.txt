@@ -2698,3 +2698,103 @@ highway|고속도로|gosokdoro|많은 차가 고속도로를 달리고 있어요
 van|승합차|seunghapcha|그 가족은 승합차를 타고 캠핑을 갔어요.|승합차를
 exit|출구|chulgu|출구가 어디예요?|출구가
 pipe|관|gwan|물은 관을 통해 흘러와요.|관을
+visa|비자|bija|이 나라에 가려면 비자가 필요해요.|비자가
+attention|주목|jumok|주목해 주세요.|주목해
+character|등장인물|deungjanginmul|그 이야기의 주인공은 여우예요.|주인공은
+danger|위험|wiheom|그 표지판은 위험을 알려 줘요.|위험을
+event|행사|haengsa|학교 행사는 대성공이었어요.|행사는
+insect|곤충|gonchung|딱정벌레는 곤충이에요.|곤충이에요
+mood|기분|gibun|그녀는 오늘 기분이 좋아요.|기분이
+rule|규칙|gyuchik|게임 규칙을 지켜 주세요.|규칙을
+victory|승리|seungni|팀은 승리를 축하했어요.|승리를
+average|평균|pyeonggyun|그의 점수는 평균보다 높았어요.|평균보다
+ceremony|식|sik|결혼식은 정원에서 열렸어요.|결혼식은
+community|지역 사회|jiyeok sahoe|우리 지역 사회에는 여름 축제가 있어요.|지역 사회에는
+degree|도|do|오늘은 30도예요.|30도예요
+document|서류|seoryu|이 서류에 서명해 주세요.|서류에
+explanation|설명|seolmyeong|선생님 설명은 알기 쉬웠어요.|설명은
+graph|그래프|geuraepeu|이 그래프는 기온을 보여 줘요.|그래프는
+injury|부상|busang|그는 다리에 부상을 입었어요.|부상을
+length|길이|giri|탁자의 길이를 재 주세요.|길이를
+nightmare|악몽|angmong|어젯밤에 악몽을 꿨어요.|악몽을
+patience|인내심|innaesim|낚시에는 인내심이 많이 필요해요.|인내심이
+pole|깃대|gitdae|깃발이 깃대 꼭대기에 있어요.|깃대
+protest|시위|siwi|사람들이 거리에서 시위를 했어요.|시위를
+route|경로|gyeongno|이게 역까지 가장 빠른 경로예요.|경로예요
+signature|서명|seomyeong|여기에 서명해 주세요.|서명해
+staff|스태프|seutaepeu|호텔 스태프들은 아주 친절했어요.|스태프들은
+symbol|상징|sangjing|비둘기는 평화의 상징이에요.|상징이에요
+threat|위협|wihyeop|오염은 야생 동물에게 위협이에요.|위협이에요
+tutor|과외 선생님|gwaoe seonsaengnim|과외 선생님이 수학을 도와줘요.|과외 선생님이
+volunteer|자원봉사자|jawonbongsaja|자원봉사자들이 해변을 청소하고 있어요.|자원봉사자들이
+editor|편집자|pyeonjipja|편집자가 잡지를 검토하고 있어요.|편집자가
+soldier|병정|byeongjeong|장난감 병정이 선반 위에 서 있어요.|병정이
+bolt|볼트|bolteu|그는 스패너로 볼트를 조였어요.|볼트를
+cottage|시골집|sigoljip|그들은 호숫가의 작은 시골집에 살아요.|시골집에
+flask|플라스크|peullaseukeu|과학자가 플라스크에 액체를 부었어요.|플라스크에
+pantry|식료품 저장실|singnyopum jeojangsil|통조림은 식료품 저장실에 있어요.|식료품 저장실에
+teaspoon|티스푼|tiseupun|설탕을 티스푼으로 하나 넣으세요.|티스푼으로
+wiper|와이퍼|waipeo|비 속에서 와이퍼가 움직이고 있어요.|와이퍼가
+siren|사이렌|sairen|사이렌 소리가 들려요.|사이렌
+mail|우편물|upyeonmul|오늘 아침에 우편물이 왔어요.|우편물이
+supper|저녁밥|jeonyeokbap|우리는 6시에 저녁밥을 먹어요.|저녁밥을
+grandson|손자|sonja|할아버지가 손자와 놀고 있어요.|손자와
+confusion|혼란|hollan|붐비는 역은 혼란스러웠어요.|혼란스러웠어요
+blog|블로그|beullogeu|그녀는 요리 블로그를 써요.|블로그를
+weekday|평일|pyeongil|그 가게는 평일에 문을 열어요.|평일에
+dryer|건조기|geonjogi|옷은 건조기에 있어요.|건조기에
+arrange|꽂다 (꽃을)|kkotda|그녀는 꽃병에 꽃을 꽂았어요.|꽂았어요
+compete|겨루다|gyeoruda|열 팀이 경주에서 겨룰 거예요.|겨룰
+destroy|부수다|busuda|폭풍이 오래된 다리를 부쉈어요.|부쉈어요
+fail|떨어지다 (시험)|tteoreojida|그는 운전면허 시험에 떨어졌어요.|떨어졌어요
+mention|언급하다|eongeupada|그녀가 네 이름을 언급했어.|언급했어
+prove|증명하다|jeungmyeonghada|그걸 증명할 수 있어요?|증명할
+release|놓아주다|noajuda|그들은 새를 하늘로 놓아주었어요.|놓아주었어요
+scare|겁주다|geopjuda|큰 소리가 고양이를 겁주었어요.|겁주었어요
+suppose|~것 같다|geot gatda|너 배고픈 것 같은데.|것 같은데
+annoy|짜증 나게 하다|jjajeung nage hada|파리 때문에 짜증 나요.|짜증 나요
+delete|삭제하다|sakjehada|오래된 사진을 삭제했어요.|삭제했어요
+retire|은퇴하다|euntoehada|할아버지는 작년에 은퇴하셨어요.|은퇴하셨어요
+take off|벗다|beotda|신발을 벗어 주세요.|벗어
+hand in|제출하다|jechulhada|금요일까지 숙제를 제출하세요.|제출하세요
+try on|써 보다|sseo boda|이 모자 써 봐도 돼요?|써 봐도
+turn up|높이다|nopida|라디오 소리 좀 높여 줘.|높여
+turn into|~로 변하다|ro byeonhada|애벌레가 나비로 변했어요.|변했어요
+run into|우연히 만나다|uyeonhi mannada|가게에서 선생님을 우연히 만났어요.|우연히 만났어요
+catch up|따라잡다|ttarajapda|기다려! 금방 따라잡을게.|따라잡을게
+take out|내다 버리다|naeda beorida|쓰레기 좀 내다 버려 줘.|내다 버려
+usual|늘 먹는|neul meongneun|늘 먹던 커피로 주세요.|늘 먹던
+alive|살아 있는|sara inneun|그 물고기는 아직 살아 있어요.|살아 있어요
+equal|똑같은|ttokgateun|케이크를 똑같은 크기로 잘라 줘.|똑같은
+grand|웅장한|ungjanghan|그 호텔에는 웅장한 계단이 있어요.|웅장한
+minor|가벼운|gabyeoun|그냥 가벼운 상처였어요.|가벼운
+proper|제대로 된|jedaero doen|하이킹에는 제대로 된 신발을 신으세요.|제대로 된
+steady|흔들리지 않는|heundeulliji anneun|사다리를 흔들리지 않게 잡아 줘.|흔들리지 않게
+unknown|미지의|mijiui|그들은 미지의 섬을 탐험했어요.|미지의
+attractive|매력적인|maeryeokjeogin|그 정원은 아주 매력적이에요.|매력적이에요
+confident|자신 있는|jasin inneun|그녀는 연설에 자신이 있어요.|자신이
+exotic|이국적인|igukjeogin|그 동물원에는 이국적인 새가 많아요.|이국적인
+greedy|욕심 많은|yoksim maneun|욕심 많은 개가 뼈를 다 가져갔어요.|욕심 많은
+injured|다친|dachin|다친 새는 날 수 없었어요.|다친
+native|원산의|wonsanui|캥거루는 호주 원산이에요.|원산이에요
+physical|신체의|sincheui|수영은 좋은 신체 운동이에요.|신체
+ridiculous|황당한|hwangdanghan|그는 황당한 모자를 쓰고 있어요.|황당한
+stingy|인색한|insaekan|인색하게 굴지 마. 사탕 나눠 줘.|인색하게
+timid|겁 많은|geop maneun|겁 많은 토끼가 바위 뒤에 숨었어요.|겁 많은
+valuable|값비싼|gapbissan|이 반지는 아주 값비싸요.|값비싸요
+basically|기본적으로|gibonjeogeuro|기본적으로 그 게임은 쉬워요.|기본적으로
+greatly|크게|keuge|마을이 크게 변했어요.|크게
+possibly|어쩌면|eojjeomyeon|내일은 어쩌면 눈이 올지도 몰라요.|어쩌면
+widely|널리|neolli|영어는 널리 쓰여요.|널리
+blouse|블라우스|beullauseu|그녀는 흰 블라우스를 입고 있어요.|블라우스를
+tablet|태블릿|taebeullit|아이가 태블릿으로 그림을 그리고 있어요.|태블릿으로
+schedule|일정|iljeong|이번 주는 일정이 꽉 찼어요.|일정이
+rash|발진|baljin|아기 팔에 빨간 발진이 났어요.|발진이
+neighborhood|주변|jubyeon|우리 집 주변에 좋은 공원이 있어요.|주변에
+beef|소고기|sogogi|저녁으로 소고기 스튜를 먹었어요.|소고기
+lobby|로비|robi|호텔 로비에서 만나요.|로비에서
+motor|모터|moteo|그 보트에는 작은 모터가 달려 있어요.|모터가
+sheet|시트|siteu|그녀는 침대에 깨끗한 시트를 깔았어요.|시트를
+award|표창|pyochang|그는 그림으로 표창을 받았어요.|표창을
+choice|선택|seontaek|디저트는 세 가지 중에서 선택할 수 있어요.|선택할
+detail|세부|sebu|그림의 세부를 보세요.|세부를

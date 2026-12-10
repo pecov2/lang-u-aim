@@ -2698,3 +2698,103 @@ highway|高速公路|gāosù gōnglù|很多车在高速公路上行驶。|高�
 van|面包车|miànbāochē|那家人开着面包车去露营了。|面包车
 exit|出口处|chūkǒuchù|出口处在哪里？|出口处
 pipe|管道|guǎndào|水通过管道流过来。|管道
+visa|签证|qiānzhèng|去这个国家需要签证。|签证
+attention|注意|zhùyì|请大家注意。|注意
+character|人物|rénwù|那个故事的主要人物是一只狐狸。|人物
+danger|风险|fēngxiǎn|这个标志提醒有风险。|风险
+event|活动|huódòng|学校的活动非常成功。|活动
+insect|昆虫|kūnchóng|甲虫是一种昆虫。|昆虫
+mood|心情|xīnqíng|她今天心情很好。|心情
+rule|规则|guīzé|请遵守游戏规则。|规则
+victory|胜利|shènglì|球队庆祝了胜利。|胜利
+average|平均|píngjūn|他的分数高于平均。|平均
+ceremony|典礼|diǎnlǐ|婚礼典礼在花园里举行。|典礼
+community|社区|shèqū|我们社区有一个夏日祭。|社区
+degree|度|dù|今天三十度。|三十度
+document|文件|wénjiàn|请在这份文件上签字。|文件
+explanation|说明|shuōmíng|老师的说明很清楚。|说明
+graph|曲线图|qūxiàntú|这张曲线图显示气温。|曲线图
+injury|伤|shāng|他的腿受了伤。|伤
+length|长度|chángdù|请量一下桌子的长度。|长度
+nightmare|噩梦|èmèng|我昨晚做了个噩梦。|噩梦
+patience|耐性|nàixìng|钓鱼需要很大的耐性。|耐性
+pole|旗杆|qígān|旗子在旗杆顶上。|旗杆
+protest|抗议|kàngyì|人们在街上进行抗议。|抗议
+route|路线|lùxiàn|这是去车站最快的路线。|路线
+signature|签名|qiānmíng|请在这里签名。|签名
+staff|工作人员|gōngzuò rényuán|酒店的工作人员非常亲切。|工作人员
+symbol|象征|xiàngzhēng|鸽子是和平的象征。|象征
+threat|威胁|wēixié|污染是对野生动物的威胁。|威胁
+tutor|家教|jiājiào|家教帮我学数学。|家教
+volunteer|志愿者|zhìyuànzhě|志愿者们在打扫海滩。|志愿者
+editor|编辑|biānjí|编辑在审阅杂志。|编辑
+soldier|士兵|shìbīng|玩具士兵站在架子上。|士兵
+bolt|螺栓|luóshuān|他用扳手拧紧了螺栓。|螺栓
+cottage|小屋|xiǎowū|他们住在湖边的一座小屋里。|小屋
+flask|烧瓶|shāopíng|科学家把液体倒进烧瓶。|烧瓶
+pantry|食品储藏室|shípǐn chǔcángshì|罐头在食品储藏室里。|食品储藏室
+teaspoon|茶匙|cháchí|加一茶匙糖。|茶匙
+wiper|雨刷|yǔshuā|雨中雨刷在来回摆动。|雨刷
+siren|警报声|jǐngbàoshēng|我听到了警报声。|警报声
+mail|邮件|yóujiàn|今天早上邮件到了。|邮件
+supper|晚餐|wǎncān|我们六点吃晚餐。|晚餐
+grandson|孙子|sūnzi|老爷爷在和孙子玩。|孙子
+confusion|混乱|hùnluàn|拥挤的车站一片混乱。|混乱
+blog|博客|bókè|她写了一个关于做饭的博客。|博客
+weekday|工作日|gōngzuòrì|那家店工作日营业。|工作日
+dryer|烘干机|hōnggānjī|衣服在烘干机里。|烘干机
+arrange|插(花)|chā|她把花插在花瓶里。|插
+compete|竞争|jìngzhēng|十支队伍将在比赛中竞争。|竞争
+destroy|摧毁|cuīhuǐ|暴风雨摧毁了那座旧桥。|摧毁
+fail|没通过|méi tōngguò|他没通过驾照考试。|没通过
+mention|提到|tídào|她提到了你的名字。|提到
+prove|证明|zhèngmíng|你能证明吗？|证明
+release|放飞|fàngfēi|他们把鸟放飞到天空中。|放飞
+scare|吓|xià|大的声音吓到了猫。|吓
+suppose|猜想|cāixiǎng|我猜想你饿了。|猜想
+annoy|烦人|fánrén|苍蝇真烦人。|烦人
+delete|删除|shānchú|我删除了旧照片。|删除
+retire|退休|tuìxiū|我爷爷去年退休了。|退休
+take off|脱|tuō|请把鞋脱掉。|脱
+hand in|交|jiāo|星期五前交作业。|交
+try on|试戴|shìdài|我可以试戴这顶帽子吗？|试戴
+turn up|调大|tiáodà|请把收音机调大一点。|调大
+turn into|变成|biànchéng|毛毛虫变成了蝴蝶。|变成
+run into|碰见|pèngjiàn|我在商店碰见了老师。|碰见
+catch up|赶上|gǎnshàng|等等！我马上赶上你。|赶上
+take out|倒掉(垃圾)|dàodiào|请把垃圾倒掉。|倒掉
+usual|平常的|píngcháng de|我要平常喝的咖啡。|平常
+alive|活着的|huózhe de|那条鱼还活着。|活着
+equal|相等的|xiāngděng de|把蛋糕切成相等的几块。|相等
+grand|宏伟的|hóngwěi de|那家酒店有一座宏伟的楼梯。|宏伟
+minor|轻微的|qīngwēi de|那只是一个轻微的伤口。|轻微
+proper|合适的|héshì de|去远足要穿合适的鞋。|合适
+steady|稳的|wěn de|把梯子扶稳。|稳
+unknown|未知的|wèizhī de|他们探索了一座未知的岛屿。|未知
+attractive|有吸引力的|yǒu xīyǐnlì de|那个花园看起来很有吸引力。|有吸引力
+confident|自信的|zìxìn de|她对演讲很自信。|自信
+exotic|奇异的|qíyì de|那个动物园有很多奇异的鸟。|奇异
+greedy|贪心的|tānxīn de|贪心的狗把骨头都拿走了。|贪心
+injured|受伤的|shòushāng de|受伤的鸟飞不起来了。|受伤
+native|原产的|yuánchǎn de|袋鼠原产于澳大利亚。|原产
+physical|身体的|shēntǐ de|游泳是很好的身体锻炼。|身体
+ridiculous|荒唐可笑的|huāngtáng kěxiào de|他戴着一顶荒唐可笑的帽子。|荒唐可笑
+stingy|小气的|xiǎoqi de|别小气，分点糖吧。|小气
+timid|胆小的|dǎnxiǎo de|胆小的兔子躲到了石头后面。|胆小
+valuable|贵重的|guìzhòng de|这枚戒指很贵重。|贵重
+basically|基本上|jīběnshang|基本上这个游戏很简单。|基本上
+greatly|大大地|dàdà de|小镇大大地改变了。|大大
+possibly|或许|huòxǔ|明天或许会下雪。|或许
+widely|广泛地|guǎngfàn de|英语被广泛使用。|广泛
+blouse|女衬衫|nǚ chènshān|她穿着一件白色女衬衫。|女衬衫
+tablet|平板电脑|píngbǎn diànnǎo|孩子在平板电脑上画画。|平板电脑
+schedule|日程|rìchéng|这周我的日程排满了。|日程
+rash|皮疹|pízhěn|宝宝的胳膊上起了红色皮疹。|皮疹
+neighborhood|小区|xiǎoqū|我们小区有一个很好的公园。|小区
+beef|牛肉|niúròu|我们晚饭吃了炖牛肉。|牛肉
+lobby|大堂|dàtáng|我们在酒店大堂见吧。|大堂
+motor|马达|mǎdá|那艘船装有一个小马达。|马达
+sheet|床单|chuángdān|她在床上铺了干净的床单。|床单
+award|奖项|jiǎngxiàng|他的画获得了奖项。|奖项
+choice|选择|xuǎnzé|甜点有三种可以选择。|选择
+detail|细节|xìjié|看看这幅画的细节。|细节

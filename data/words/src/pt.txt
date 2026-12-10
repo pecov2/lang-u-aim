@@ -2698,3 +2698,103 @@ highway|a rodovia|/ʁodoˈviɐ/|Muitos carros estão andando na rodovia.|rodovia
 van|a van|/ˈvɐ̃/|A família foi acampar de van.|van
 exit|a saída|/saˈidɐ/|Onde fica a saída?|saída
 pipe|o cano|/ˈkɐnu/|A água vem pelo cano.|cano
+visa|o visto|/ˈvistu/|Você precisa de visto para visitar este país.|visto
+attention|a atenção|/atẽˈsɐ̃w̃/|Atenção, por favor!|Atenção
+character|o personagem|/peʁsoˈnaʒẽj̃/|O personagem principal da história é uma raposa.|personagem
+danger|o perigo|/peˈɾiɡu/|A placa avisa do perigo.|perigo
+event|o evento|/eˈvẽtu/|O evento da escola foi um grande sucesso.|evento
+insect|o inseto|/ĩˈsɛtu/|O besouro é um inseto.|inseto
+mood|o astral|/asˈtɾaw/|Ela está de bom astral hoje.|astral
+rule|a regra|/ˈʁɛɡɾɐ/|Por favor, siga as regras do jogo.|regras
+victory|a vitória|/viˈtɔɾjɐ/|O time comemorou a vitória.|vitória
+average|a média|/ˈmɛdʒjɐ/|A nota dele ficou acima da média.|média
+ceremony|a cerimônia|/seɾiˈmonjɐ/|A cerimônia de casamento foi num jardim.|cerimônia
+community|a comunidade|/komuniˈdadʒi/|A nossa comunidade tem uma festa de verão.|comunidade
+degree|o grau|/ˈɡɾaw/|Hoje está fazendo trinta graus.|graus
+document|o documento|/dokuˈmẽtu/|Por favor, assine este documento.|documento
+explanation|a explicação|/isplikaˈsɐ̃w̃/|A explicação do professor foi clara.|explicação
+graph|o gráfico de linha|/ˈɡɾafiku dʒi ˈʎĩɲɐ/|Este gráfico de linha mostra a temperatura.|gráfico de linha
+injury|a lesão|/leˈzɐ̃w̃/|Ele tem uma lesão na perna.|lesão
+length|o comprimento|/kõpɾiˈmẽtu/|Meça o comprimento da mesa.|comprimento
+nightmare|o pesadelo|/pezaˈdelu/|Eu tive um pesadelo ontem à noite.|pesadelo
+patience|a paciência|/pasiˈẽsjɐ/|Pescar exige muita paciência.|paciência
+pole|o mastro|/ˈmastɾu/|A bandeira está no alto do mastro.|mastro
+protest|o protesto|/pɾoˈtɛstu/|As pessoas fizeram um protesto na rua.|protesto
+route|a rota|/ˈʁɔtɐ/|Esta é a rota mais rápida até a estação.|rota
+signature|a assinatura|/asinaˈtuɾɐ/|Coloque a sua assinatura aqui, por favor.|assinatura
+staff|a equipe (pessoal)|/eˈkipi/|A equipe do hotel foi muito simpática.|equipe
+symbol|o símbolo|/ˈsĩbolu/|A pomba é um símbolo da paz.|símbolo
+threat|a ameaça|/ameˈasɐ/|A poluição é uma ameaça para a vida selvagem.|ameaça
+tutor|o professor particular|/pɾofeˈsoʁ paʁtʃikuˈlaʁ/|O meu professor particular me ajuda em matemática.|professor particular
+volunteer|o voluntário|/voluˈtaɾju/|Os voluntários estão limpando a praia.|voluntários
+editor|o editor|/ediˈtoʁ/|O editor está revisando a revista.|editor
+soldier|o soldado|/sowˈdadu/|O soldadinho de brinquedo está na prateleira.|soldadinho
+bolt|o parafuso com porca|/paɾaˈfuzu kõ ˈpɔɾkɐ/|Ele apertou o parafuso com porca usando a chave.|parafuso com porca
+cottage|a casinha de campo|/kaˈziɲɐ dʒi ˈkɐ̃pu/|Eles moram numa casinha de campo perto do lago.|casinha de campo
+flask|o frasco (de laboratório)|/ˈfɾasku/|A cientista colocou um líquido no frasco.|frasco
+pantry|a despensa|/desˈpẽsɐ/|As latas estão na despensa.|despensa
+teaspoon|a colher de chá|/koˈʎɛʁ dʒi ˈʃa/|Acrescente uma colher de chá de açúcar.|colher de chá
+wiper|o limpador de para-brisa|/lĩpaˈdoʁ dʒi ˌpaɾɐˈbɾizɐ/|Os limpadores de para-brisa se mexem na chuva.|limpadores de para-brisa
+siren|a sirene|/siˈɾeni/|Eu estou ouvindo uma sirene.|sirene
+mail|a correspondência|/koʁespõˈdẽsjɐ/|A correspondência chegou hoje de manhã.|correspondência
+supper|a ceia|/ˈsejɐ/|Nós fazemos a ceia às seis.|ceia
+grandson|o neto|/ˈnɛtu/|O vovô está brincando com o neto.|neto
+confusion|a confusão|/kõfuˈzɐ̃w̃/|Havia confusão na estação lotada.|confusão
+blog|o blog|/ˈblɔɡi/|Ela escreve um blog de culinária.|blog
+weekday|o dia útil|/ˈdʒiɐ ˈutʃiw/|A loja abre nos dias úteis.|dias úteis
+dryer|a secadora|/sekaˈdoɾɐ/|As roupas estão na secadora.|secadora
+arrange|arranjar|/aʁɐ̃ˈʒaʁ/|Ela arranjou as flores num vaso.|arranjou
+compete|competir|/kõpeˈtʃiʁ/|Dez equipes vão competir na corrida.|competir
+destroy|destruir|/destɾuˈiʁ/|A tempestade destruiu a ponte velha.|destruiu
+fail|reprovar (ser reprovado)|/ʁepɾoˈvaʁ/|Ele foi reprovado no exame de direção.|reprovado
+mention|mencionar|/mẽsjoˈnaʁ/|Ela mencionou o seu nome.|mencionou
+prove|provar|/pɾoˈvaʁ/|Você consegue provar isso?|provar
+release|soltar|/sowˈtaʁ/|Eles soltaram o pássaro no céu.|soltaram
+scare|assustar|/asusˈtaʁ/|O barulho alto assustou o gato.|assustou
+suppose|supor|/suˈpoʁ/|Eu suponho que você esteja com fome.|suponho
+annoy|irritar|/iʁiˈtaʁ/|A mosca está me irritando.|irritando
+delete|deletar|/deleˈtaʁ/|Eu deletei as fotos antigas.|deletei
+retire|aposentar-se|/apozẽˈtaʁsi/|O meu avô se aposentou no ano passado.|aposentou
+take off|descalçar|/deskawˈsaʁ/|Por favor, descalce os sapatos.|descalce
+hand in|entregar a tarefa|/ẽtɾeˈɡaʁ a taˈɾɛfɐ/|Entreguem a tarefa até sexta.|Entreguem a tarefa
+try on|experimentar (roupa)|/ispeɾimẽˈtaʁ/|Posso experimentar este chapéu?|experimentar
+turn up|aumentar o volume|/awmẽˈtaʁ u voˈlumi/|Aumente o volume do rádio, por favor.|Aumente o volume
+turn into|transformar-se em|/tɾɐ̃sfoʁˈmaʁsi ẽj̃/|A lagarta se transformou em borboleta.|transformou em
+run into|encontrar por acaso|/ẽkõˈtɾaʁ poʁ aˈkazu/|Eu encontrei o meu professor por acaso na loja.|por acaso
+catch up|alcançar|/awkɐ̃ˈsaʁ/|Espera! Eu já te alcanço.|alcanço
+take out|levar para fora|/leˈvaʁ ˈpaɾɐ ˈfɔɾɐ/|Leve o lixo para fora, por favor.|para fora
+usual|de sempre|/dʒi ˈsẽpɾi/|Eu quero o café de sempre.|de sempre
+alive|vivo|/ˈvivu/|O peixe ainda está vivo.|vivo
+equal|igual|/iˈɡwaw/|Corte o bolo em pedaços iguais.|iguais
+grand|imponente|/ĩpoˈnẽtʃi/|O hotel tem uma escadaria imponente.|imponente
+minor|superficial|/supeʁfisiˈaw/|Foi só um corte superficial.|superficial
+proper|adequado|/adeˈkwadu/|Use sapatos adequados para a trilha.|adequados
+steady|firme|/ˈfiʁmi/|Segure a escada firme.|firme
+unknown|desconhecido|/dʒiskoɲeˈsidu/|Eles exploraram uma ilha desconhecida.|desconhecida
+attractive|atraente|/atɾaˈẽtʃi/|O jardim é muito atraente.|atraente
+confident|confiante|/kõfiˈɐ̃tʃi/|Ela está confiante no discurso.|confiante
+exotic|exótico|/eˈzɔtʃiku/|O zoológico tem muitas aves exóticas.|exóticas
+greedy|ganancioso|/ɡɐ̃nɐ̃siˈozu/|O cachorro ganancioso pegou todos os ossos.|ganancioso
+injured|ferido|/feˈɾidu/|O pássaro ferido não conseguia voar.|ferido
+native|nativo|/naˈtʃivu/|Os cangurus são nativos da Austrália.|nativos
+physical|físico|/ˈfizikiu/|Nadar é um bom exercício físico.|físico
+ridiculous|ridículo|/ʁiˈdʒikulu/|Ele está usando um chapéu ridículo.|ridículo
+stingy|pão-duro|/ˌpɐ̃w̃ˈduɾu/|Não seja pão-duro. Divida as balas.|pão-duro
+timid|medroso|/meˈdɾozu/|O coelho medroso se escondeu atrás de uma pedra.|medroso
+valuable|valioso|/vaʎiˈozu/|Este anel é muito valioso.|valioso
+basically|basicamente|/bazikɐˈmẽtʃi/|Basicamente, o jogo é fácil.|Basicamente
+greatly|bastante|/basˈtɐ̃tʃi/|A cidade mudou bastante.|bastante
+possibly|possivelmente|/posivewˈmẽtʃi/|Possivelmente vai nevar amanhã.|Possivelmente
+widely|amplamente|/ɐ̃plɐˈmẽtʃi/|O inglês é amplamente falado.|amplamente
+blouse|a blusa|/ˈbluzɐ/|Ela está usando uma blusa branca.|blusa
+tablet|o tablet|/ˈtɛbletʃi/|A criança está desenhando no tablet.|tablet
+schedule|a agenda|/aˈʒẽdɐ/|A minha agenda está cheia esta semana.|agenda
+rash|a brotoeja|/bɾotoˈeʒɐ/|A bebê está com uma brotoeja vermelha no braço.|brotoeja
+neighborhood|o bairro|/ˈbajʁu/|Tem um parque bonito no meu bairro.|bairro
+beef|a carne de boi|/ˈkaʁni dʒi ˈboj/|Nós jantamos ensopado de carne de boi.|carne de boi
+lobby|o saguão|/saˈɡwɐ̃w̃/|Vamos nos encontrar no saguão do hotel.|saguão
+motor|o motor|/moˈtoʁ/|O barco tem um motor pequeno.|motor
+sheet|o lençol|/lẽˈsɔw/|Ela colocou um lençol limpo na cama.|lençol
+award|a premiação|/pɾemjaˈsɐ̃w̃/|Ele recebeu uma premiação pela pintura.|premiação
+choice|a escolha|/isˈkoʎɐ/|Você tem a escolha entre três sobremesas.|escolha
+detail|o detalhe|/deˈtaʎi/|Olhe os detalhes do quadro.|detalhes

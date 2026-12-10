@@ -2698,3 +2698,103 @@ highway|die Autobahn|/ˈaʊ̯toˌbaːn/|Viele Autos fahren auf der Autobahn.|Aut
 van|der Kleinbus|/ˈklaɪ̯nˌbʊs/|Die Familie ist mit dem Kleinbus zum Campen gefahren.|Kleinbus
 exit|der Ausgang|/ˈaʊ̯sˌɡaŋ/|Wo ist der Ausgang?|Ausgang
 pipe|das Rohr|/ʁoːɐ̯/|Das Wasser kommt durch das Rohr.|Rohr
+visa|das Visum|/ˈviːzʊm/|Für dieses Land braucht man ein Visum.|Visum
+attention|die Aufmerksamkeit|/ˈaʊ̯fmɛʁkzaːmkaɪ̯t/|Darf ich um Ihre Aufmerksamkeit bitten?|Aufmerksamkeit
+character|die Figur|/fiˈɡuːɐ̯/|Die Hauptfigur der Geschichte ist ein Fuchs.|Hauptfigur
+danger|die Gefahr|/ɡəˈfaːɐ̯/|Das Schild warnt vor Gefahr.|Gefahr
+event|die Veranstaltung|/fɛɐ̯ˈʔanʃtaltʊŋ/|Die Veranstaltung der Schule war ein großer Erfolg.|Veranstaltung
+insect|das Insekt|/ɪnˈzɛkt/|Ein Käfer ist ein Insekt.|Insekt
+mood|die Laune|/ˈlaʊ̯nə/|Sie hat heute gute Laune.|Laune
+rule|die Regel|/ˈʁeːɡl̩/|Bitte halte dich an die Regeln des Spiels.|Regeln
+victory|der Sieg|/ziːk/|Die Mannschaft hat ihren Sieg gefeiert.|Sieg
+average|der Durchschnitt|/ˈdʊʁçʃnɪt/|Seine Note war über dem Durchschnitt.|Durchschnitt
+ceremony|die Zeremonie|/t͡seʁemoˈniː/|Die Hochzeitszeremonie war in einem Garten.|Hochzeitszeremonie
+community|die Gemeinde|/ɡəˈmaɪ̯ndə/|Unsere Gemeinde hat ein Sommerfest.|Gemeinde
+degree|der Grad|/ɡʁaːt/|Heute sind es dreißig Grad.|Grad
+document|das Dokument|/dokuˈmɛnt/|Bitte unterschreiben Sie dieses Dokument.|Dokument
+explanation|die Erklärung|/ɛɐ̯ˈklɛːʁʊŋ/|Die Erklärung der Lehrerin war klar.|Erklärung
+graph|die Kurve|/ˈkʊʁvə/|Diese Kurve zeigt die Temperatur.|Kurve
+injury|die Verletzung|/fɛɐ̯ˈlɛt͡sʊŋ/|Er hat eine Verletzung am Bein.|Verletzung
+length|die Länge|/ˈlɛŋə/|Miss die Länge des Tisches.|Länge
+nightmare|der Albtraum|/ˈalpˌtʁaʊ̯m/|Ich hatte letzte Nacht einen Albtraum.|Albtraum
+patience|die Geduld|/ɡəˈdʊlt/|Angeln braucht viel Geduld.|Geduld
+pole|die Stange|/ˈʃtaŋə/|Die Fahne ist oben an der Stange.|Stange
+protest|der Protest|/pʁoˈtɛst/|Die Leute haben auf der Straße Protest gemacht.|Protest
+route|die Route|/ˈʁuːtə/|Das ist die schnellste Route zum Bahnhof.|Route
+signature|die Unterschrift|/ˈʊntɐˌʃʁɪft/|Bitte setzen Sie hier Ihre Unterschrift.|Unterschrift
+staff|das Personal|/pɛʁzoˈnaːl/|Das Hotelpersonal war sehr freundlich.|Hotelpersonal
+symbol|das Symbol|/zʏmˈboːl/|Die Taube ist ein Symbol für Frieden.|Symbol
+threat|die Bedrohung|/bəˈdʁoːʊŋ/|Verschmutzung ist eine Bedrohung für die Tiere.|Bedrohung
+tutor|der Nachhilfelehrer|/ˈnaːxhɪlfəˌleːʁɐ/|Mein Nachhilfelehrer hilft mir in Mathe.|Nachhilfelehrer
+volunteer|der Freiwillige|/ˈfʁaɪ̯ˌvɪlɪɡə/|Freiwillige räumen den Strand auf.|Freiwillige
+editor|der Redakteur|/ʁedakˈtøːɐ̯/|Der Redakteur prüft die Zeitschrift.|Redakteur
+soldier|der Soldat|/zɔlˈdaːt/|Der Spielzeugsoldat steht auf dem Regal.|Spielzeugsoldat
+bolt|der Bolzen (die Schraube)|/ˈbɔlt͡sn̩/|Er hat den Bolzen mit dem Schlüssel festgezogen.|Bolzen
+cottage|das Häuschen|/ˈhɔɪ̯sçən/|Sie wohnen in einem kleinen Häuschen am See.|Häuschen
+flask|der Kolben|/ˈkɔlbn̩/|Die Forscherin hat eine Flüssigkeit in den Kolben gegossen.|Kolben
+pantry|die Speisekammer|/ˈʃpaɪ̯zəˌkamɐ/|Die Dosen sind in der Speisekammer.|Speisekammer
+teaspoon|der Teelöffel|/ˈteːˌlœfl̩/|Gib einen Teelöffel Zucker dazu.|Teelöffel
+wiper|der Scheibenwischer|/ˈʃaɪ̯bn̩ˌvɪʃɐ/|Die Scheibenwischer bewegen sich im Regen.|Scheibenwischer
+siren|die Sirene|/ziˈʁeːnə/|Ich höre eine Sirene.|Sirene
+mail|die Briefpost|/ˈbʁiːfˌpɔst/|Die Briefpost ist heute Morgen gekommen.|Briefpost
+supper|das Abendbrot|/ˈaːbn̩tˌbʁoːt/|Wir essen um sechs Uhr Abendbrot.|Abendbrot
+grandson|der Enkel|/ˈɛŋkl̩/|Der alte Mann spielt mit seinem Enkel.|Enkel
+confusion|das Durcheinander|/dʊʁçʔaɪ̯ˈnandɐ/|Im vollen Bahnhof herrschte Durcheinander.|Durcheinander
+blog|der Blog|/blɔk/|Sie schreibt einen Blog über das Kochen.|Blog
+weekday|der Werktag|/ˈvɛʁkˌtaːk/|Der Laden hat an Werktagen geöffnet.|Werktagen
+dryer|der Trockner|/ˈtʁɔknɐ/|Die Kleider sind im Trockner.|Trockner
+arrange|arrangieren|/aʁɑ̃ˈʒiːʁən/|Sie hat die Blumen in einer Vase arrangiert.|arrangiert
+compete|antreten|/ˈanˌtʁeːtn̩/|Zehn Teams treten im Rennen an.|treten
+destroy|zerstören|/t͡sɛɐ̯ˈʃtøːʁən/|Der Sturm hat die alte Brücke zerstört.|zerstört
+fail|durchfallen|/ˈdʊʁçˌfalən/|Er ist durch die Fahrprüfung gefallen.|durch
+mention|erwähnen|/ɛɐ̯ˈvɛːnən/|Sie hat deinen Namen erwähnt.|erwähnt
+prove|beweisen|/bəˈvaɪ̯zn̩/|Kannst du das beweisen?|beweisen
+release|freilassen|/ˈfʁaɪ̯ˌlasn̩/|Sie haben den Vogel freigelassen.|freigelassen
+scare|erschrecken|/ɛɐ̯ˈʃʁɛkn̩/|Der laute Knall hat die Katze erschreckt.|erschreckt
+suppose|annehmen|/ˈanˌneːmən/|Ich nehme an, du hast Hunger.|nehme an
+annoy|nerven|/ˈnɛʁfn̩/|Die Fliege nervt mich.|nervt
+delete|löschen|/ˈlœʃn̩/|Ich habe die alten Fotos gelöscht.|gelöscht
+retire|in Rente gehen|/ɪn ˈʁɛntə ˈɡeːən/|Mein Opa ist letztes Jahr in Rente gegangen.|in Rente
+take off|ausziehen|/ˈaʊ̯sˌt͡siːən/|Zieh bitte die Schuhe aus.|Zieh
+hand in|abgeben|/ˈapˌɡeːbn̩/|Gebt die Hausaufgaben bis Freitag ab.|Gebt
+try on|anprobieren|/ˈanpʁoˌbiːʁən/|Darf ich diesen Hut anprobieren?|anprobieren
+turn up|lauter machen|/ˈlaʊ̯tɐ ˈmaxn̩/|Mach bitte das Radio lauter.|lauter
+turn into|sich verwandeln in|/zɪç fɛɐ̯ˈvandl̩n ɪn/|Die Raupe hat sich in einen Schmetterling verwandelt.|verwandelt
+run into|zufällig treffen|/ˈt͡suːfɛlɪç ˈtʁɛfn̩/|Ich habe meinen Lehrer zufällig im Laden getroffen.|zufällig
+catch up|einholen|/ˈaɪ̯nˌhoːlən/|Warte! Ich hole dich gleich ein.|hole
+take out|rausbringen|/ˈʁaʊ̯sˌbʁɪŋən/|Bring bitte den Müll raus.|Bring
+usual|üblich|/ˈyːplɪç/|Ich nehme meinen üblichen Kaffee.|üblichen
+alive|lebendig|/leˈbɛndɪç/|Der Fisch ist noch lebendig.|lebendig
+equal|gleich groß|/ɡlaɪ̯ç ɡʁoːs/|Schneide den Kuchen in gleich große Stücke.|gleich große
+grand|prächtig|/ˈpʁɛçtɪç/|Das Hotel hat eine prächtige Treppe.|prächtige
+minor|geringfügig|/ɡəˈʁɪŋˌfyːɡɪç/|Es war nur ein geringfügiger Schnitt.|geringfügiger
+proper|geeignet|/ɡəˈʔaɪ̯ɡnət/|Zieh zum Wandern geeignete Schuhe an.|geeignete
+steady|standfest|/ˈʃtantˌfɛst/|Halt die Leiter standfest.|standfest
+unknown|unbekannt|/ˈʊnbəˌkant/|Sie haben eine unbekannte Insel erkundet.|unbekannte
+attractive|attraktiv|/atʁakˈtiːf/|Der Garten sieht sehr attraktiv aus.|attraktiv
+confident|selbstbewusst|/ˈzɛlpstbəˌvʊst/|Sie ist selbstbewusst vor ihrer Rede.|selbstbewusst
+exotic|exotisch|/ɛˈksoːtɪʃ/|Der Zoo hat viele exotische Vögel.|exotische
+greedy|raffgierig|/ˈʁafˌɡiːʁɪç/|Der raffgierige Hund hat alle Knochen genommen.|raffgierige
+injured|verletzt|/fɛɐ̯ˈlɛt͡st/|Der verletzte Vogel konnte nicht fliegen.|verletzte
+native|heimisch|/ˈhaɪ̯mɪʃ/|Kängurus sind in Australien heimisch.|heimisch
+physical|körperlich|/ˈkœʁpɐlɪç/|Schwimmen ist gute körperliche Bewegung.|körperliche
+ridiculous|lächerlich|/ˈlɛçɐlɪç/|Er trägt einen lächerlichen Hut.|lächerlichen
+stingy|geizig|/ˈɡaɪ̯t͡sɪç/|Sei nicht geizig. Teil deine Bonbons.|geizig
+timid|scheu|/ʃɔɪ̯/|Das scheue Kaninchen hat sich hinter einem Stein versteckt.|scheue
+valuable|wertvoll|/ˈveːɐ̯tˌfɔl/|Dieser Ring ist sehr wertvoll.|wertvoll
+basically|im Grunde|/ɪm ˈɡʁʊndə/|Im Grunde ist das Spiel leicht.|Im Grunde
+greatly|gewaltig|/ɡəˈvaltɪç/|Die Stadt hat sich gewaltig verändert.|gewaltig
+possibly|möglicherweise|/ˈmøːklɪçɐˌvaɪ̯zə/|Morgen schneit es möglicherweise.|möglicherweise
+widely|weit verbreitet|/vaɪ̯t fɛɐ̯ˈbʁaɪ̯tət/|Englisch ist weit verbreitet.|weit verbreitet
+blouse|die Bluse|/ˈbluːzə/|Sie trägt eine weiße Bluse.|Bluse
+tablet|das Tablet|/ˈtɛblət/|Das Kind malt auf einem Tablet.|Tablet
+schedule|der Terminplan|/tɛʁˈmiːnˌplaːn/|Mein Terminplan ist diese Woche voll.|Terminplan
+rash|der Ausschlag|/ˈaʊ̯sˌʃlaːk/|Das Baby hat einen roten Ausschlag am Arm.|Ausschlag
+neighborhood|die Nachbarschaft|/ˈnaxbaːɐ̯ʃaft/|In meiner Nachbarschaft gibt es einen schönen Park.|Nachbarschaft
+beef|das Rindfleisch|/ˈʁɪntˌflaɪ̯ʃ/|Wir haben Rindfleischeintopf mit Rindfleisch gegessen.|Rindfleisch
+lobby|die Lobby|/ˈlɔbi/|Treffen wir uns in der Hotellobby, in der Lobby.|Lobby
+motor|der Motor|/ˈmoːtoːɐ̯/|Das Boot hat einen kleinen Motor.|Motor
+sheet|das Laken|/ˈlaːkn̩/|Sie hat ein sauberes Laken aufs Bett gelegt.|Laken
+award|die Auszeichnung|/ˈaʊ̯sˌt͡saɪ̯çnʊŋ/|Er hat eine Auszeichnung für sein Bild bekommen.|Auszeichnung
+choice|die Auswahl|/ˈaʊ̯sˌvaːl/|Du hast die Auswahl zwischen drei Desserts.|Auswahl
+detail|das Detail|/deˈtaɪ̯/|Sieh dir die Details des Bildes an.|Details

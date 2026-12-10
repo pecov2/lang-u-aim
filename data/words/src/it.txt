@@ -2698,3 +2698,103 @@ highway|l'autostrada|/autoˈstrada/|Molte auto viaggiano in autostrada.|autostra
 van|il furgone|/furˈɡone/|La famiglia è andata in campeggio con il furgone.|furgone
 exit|l'uscita|/uʃˈʃita/|Dov'è l'uscita?|uscita
 pipe|il tubo|/ˈtubo/|L'acqua passa nel tubo.|tubo
+visa|il visto|/ˈvisto/|Serve un visto per visitare questo paese.|visto
+attention|l'attenzione|/attenˈtsjone/|Posso avere la vostra attenzione, per favore?|attenzione
+character|il personaggio|/persoˈnaddʒo/|Il personaggio principale della storia è una volpe.|personaggio
+danger|il pericolo|/peˈrikolo/|Il cartello avverte del pericolo.|pericolo
+event|l'evento|/eˈvɛnto/|L'evento della scuola è stato un grande successo.|evento
+insect|l'insetto|/inˈsɛtto/|Lo scarabeo è un insetto.|insetto
+mood|l'umore|/uˈmore/|Oggi è di buon umore.|umore
+rule|la regola|/ˈrɛɡola/|Per favore, rispetta le regole del gioco.|regole
+victory|la vittoria|/vitˈtɔrja/|La squadra ha festeggiato la vittoria.|vittoria
+average|la media|/ˈmɛdja/|Il suo voto era sopra la media.|media
+ceremony|la cerimonia|/tʃeriˈmɔnja/|La cerimonia di nozze era in un giardino.|cerimonia
+community|la comunità|/komuniˈta/|La nostra comunità ha una festa d'estate.|comunità
+degree|il grado|/ˈɡrado/|Oggi ci sono trenta gradi.|gradi
+document|il documento|/dokuˈmento/|Per favore, firmi questo documento.|documento
+explanation|la spiegazione|/spjeɡatˈtsjone/|La spiegazione della maestra era chiara.|spiegazione
+graph|il diagramma|/diaˈɡramma/|Questo diagramma mostra la temperatura.|diagramma
+injury|la ferita|/feˈrita/|Ha una ferita alla gamba.|ferita
+length|la lunghezza|/lunˈɡettsa/|Misura la lunghezza del tavolo.|lunghezza
+nightmare|l'incubo|/ˈinkubo/|Stanotte ho fatto un incubo.|incubo
+patience|la pazienza|/patˈtsjɛntsa/|Pescare richiede molta pazienza.|pazienza
+pole|il palo|/ˈpalo/|La bandiera è in cima al palo.|palo
+protest|la protesta|/proˈtɛsta/|La gente ha fatto una protesta in strada.|protesta
+route|il percorso|/perˈkorso/|Questo è il percorso più veloce per la stazione.|percorso
+signature|la firma|/ˈfirma/|Metta qui la sua firma, per favore.|firma
+staff|il personale|/persoˈnale/|Il personale dell'albergo era molto gentile.|personale
+symbol|il simbolo|/ˈsimbolo/|La colomba è un simbolo di pace.|simbolo
+threat|la minaccia|/miˈnattʃa/|L'inquinamento è una minaccia per la fauna.|minaccia
+tutor|il tutor (insegnante privato)|/ˈtjutor/|Il mio tutor mi aiuta in matematica.|tutor
+volunteer|il volontario|/volonˈtarjo/|I volontari stanno pulendo la spiaggia.|volontari
+editor|il redattore|/redatˈtore/|Il redattore sta controllando la rivista.|redattore
+soldier|il soldato|/solˈdato/|Il soldatino giocattolo è sulla mensola.|soldatino
+bolt|il bullone|/bulˈlone/|Ha stretto il bullone con la chiave.|bullone
+cottage|il cottage|/ˈkɔttedʒ/|Vivono in un piccolo cottage vicino al lago.|cottage
+flask|la beuta|/ˈbɛuta/|La scienziata ha versato un liquido nella beuta.|beuta
+pantry|la dispensa|/disˈpɛnsa/|Le scatolette sono in dispensa.|dispensa
+teaspoon|il cucchiaino|/kukkjaˈino/|Aggiungi un cucchiaino di zucchero.|cucchiaino
+wiper|il tergicristallo|/terdʒikrisˈtallo/|I tergicristalli si muovono sotto la pioggia.|tergicristalli
+siren|la sirena dell'ambulanza|/siˈrɛna dellambuˈlantsa/|Sento la sirena dell'ambulanza.|sirena dell'ambulanza
+mail|la posta|/ˈpɔsta/|La posta è arrivata stamattina.|posta
+supper|la cenetta|/tʃeˈnetta/|Facciamo una cenetta alle sei.|cenetta
+grandson|il nipotino|/nipoˈtino/|Il nonno gioca con il nipotino.|nipotino
+confusion|la confusione|/konfuˈzjone/|Nella stazione affollata c'era confusione.|confusione
+blog|il blog|/blɔɡ/|Scrive un blog di cucina.|blog
+weekday|il giorno feriale|/ˈdʒorno feˈrjale/|Il negozio è aperto nei giorni feriali.|giorni feriali
+dryer|l'asciugatrice|/aʃʃuɡaˈtritʃe/|I vestiti sono nell'asciugatrice.|asciugatrice
+arrange|disporre|/disˈporre/|Ha disposto i fiori in un vaso.|disposto
+compete|gareggiare|/ɡaredˈdʒare/|Dieci squadre gareggeranno nella corsa.|gareggeranno
+destroy|distruggere|/disˈtruddʒere/|La tempesta ha distrutto il vecchio ponte.|distrutto
+fail|essere bocciato|/ˈɛssere botˈtʃato/|È stato bocciato all'esame di guida.|bocciato
+mention|menzionare|/mentsjoˈnare/|Ha menzionato il tuo nome.|menzionato
+prove|dimostrare|/dimosˈtrare/|Puoi dimostrarlo?|dimostrarlo
+release|liberare|/libeˈrare/|Hanno liberato l'uccello nel cielo.|liberato
+scare|spaventare|/spavenˈtare/|Il rumore forte ha spaventato il gatto.|spaventato
+suppose|supporre|/supˈporre/|Suppongo che tu abbia fame.|Suppongo
+annoy|infastidire|/infastiˈdire/|La mosca mi sta infastidendo.|infastidendo
+delete|eliminare|/elimiˈnare/|Ho eliminato le foto vecchie.|eliminato
+retire|andare in pensione|/anˈdare in penˈsjone/|Mio nonno è andato in pensione l'anno scorso.|in pensione
+take off|togliersi|/ˈtɔʎʎersi/|Togliti le scarpe, per favore.|Togliti
+hand in|consegnare i compiti|/konseɲˈɲare i ˈkompiti/|Consegnate i compiti entro venerdì.|Consegnate i compiti
+try on|provarsi|/proˈvarsi/|Posso provarmi questo cappello?|provarmi
+turn up|alzare (il volume)|/alˈtsare/|Alza la radio, per favore.|Alza
+turn into|trasformarsi in|/trasforˈmarsi in/|Il bruco si è trasformato in farfalla.|trasformato in
+run into|imbattersi in|/imˈbattersi in/|Mi sono imbattuto nel mio insegnante al negozio.|imbattuto
+catch up|raggiungere|/radˈdʒundʒere/|Aspetta! Ti raggiungo subito.|raggiungo
+take out|portare fuori|/porˈtare ˈfwɔri/|Porta fuori la spazzatura, per favore.|Porta fuori
+usual|solito|/ˈsɔlito/|Prendo il solito caffè.|solito
+alive|vivo|/ˈvivo/|Il pesce è ancora vivo.|vivo
+equal|uguale|/uˈɡwale/|Taglia la torta in parti uguali.|uguali
+grand|grandioso|/ɡranˈdjozo/|L'albergo ha una scala grandiosa.|grandiosa
+minor|lieve|/ˈljɛve/|Era solo un taglio lieve.|lieve
+proper|adatto|/aˈdatto/|Metti scarpe adatte per l'escursione.|adatte
+steady|fermo|/ˈfermo/|Tieni ferma la scala.|ferma
+unknown|sconosciuto|/skonoʃˈʃuto/|Hanno esplorato un'isola sconosciuta.|sconosciuta
+attractive|attraente|/attraˈɛnte/|Il giardino è molto attraente.|attraente
+confident|sicuro di sé|/siˈkuro di ˈse/|È sicura di sé per il discorso.|sicura di sé
+exotic|esotico|/eˈzɔtiko/|Lo zoo ha molti uccelli esotici.|esotici
+greedy|avido (ingordo)|/inˈɡordo/|Il cane ingordo ha preso tutte le ossa.|ingordo
+injured|ferito|/feˈrito/|L'uccello ferito non poteva volare.|ferito
+native|originario|/oridʒiˈnarjo/|I canguri sono originari dell'Australia.|originari
+physical|fisico|/ˈfiziko/|Nuotare è un buon esercizio fisico.|fisico
+ridiculous|ridicolo|/riˈdikolo/|Indossa un cappello ridicolo.|ridicolo
+stingy|tirchio|/ˈtirkjo/|Non essere tirchio. Dividi le caramelle.|tirchio
+timid|timoroso|/timoˈrozo/|Il coniglio timoroso si è nascosto dietro una roccia.|timoroso
+valuable|prezioso|/pretˈtsjozo/|Questo anello è molto prezioso.|prezioso
+basically|in pratica|/in ˈpratika/|In pratica, il gioco è facile.|In pratica
+greatly|notevolmente|/notevolˈmente/|Il paese è cambiato notevolmente.|notevolmente
+possibly|magari|/maˈɡari/|Domani magari nevica.|magari
+widely|ampiamente|/ampjaˈmente/|L'inglese è ampiamente parlato.|ampiamente
+blouse|la camicetta|/kamiˈtʃetta/|Indossa una camicetta bianca.|camicetta
+tablet|il tablet|/ˈtɛblet/|Il bambino disegna sul tablet.|tablet
+schedule|l'agenda|/aˈdʒɛnda/|Questa settimana ho l'agenda piena.|agenda
+rash|l'eruzione cutanea|/eruˈtsjone kuˈtanea/|La bambina ha un'eruzione cutanea rossa sul braccio.|eruzione cutanea
+neighborhood|il quartiere|/kwarˈtjɛre/|Nel mio quartiere c'è un bel parco.|quartiere
+beef|il manzo|/ˈmandzo/|Abbiamo mangiato lo spezzatino di manzo.|manzo
+lobby|la hall|/ɔl/|Ci vediamo nella hall dell'albergo.|hall
+motor|il motore|/moˈtore/|La barca ha un piccolo motore.|motore
+sheet|il lenzuolo|/lenˈtswɔlo/|Ha messo un lenzuolo pulito sul letto.|lenzuolo
+award|il riconoscimento|/rikonoʃʃiˈmento/|Ha vinto un riconoscimento per il suo quadro.|riconoscimento
+choice|la scelta|/ˈʃelta/|Hai la scelta tra tre dolci.|scelta
+detail|il dettaglio|/detˈtaʎʎo/|Guarda i dettagli del quadro.|dettagli

@@ -2698,3 +2698,103 @@ highway|la autopista|/aw.toˈpis.ta/|Muchos coches circulan por la autopista.|au
 van|la furgoneta|/fuɾ.ɣoˈne.ta/|La familia fue de acampada en furgoneta.|furgoneta
 exit|la salida|/saˈli.ða/|¿Dónde está la salida?|salida
 pipe|la tubería|/tu.βeˈɾi.a/|El agua viene por la tubería.|tubería
+visa|el visado|/biˈsa.ðo/|Necesitas un visado para visitar este país.|visado
+attention|la atención|/a.tenˈθjon/|¿Me prestan atención, por favor?|atención
+character|el personaje|/peɾ.soˈna.xe/|El personaje principal del cuento es un zorro.|personaje
+danger|el peligro|/peˈli.ɣɾo/|La señal avisa del peligro.|peligro
+event|el evento|/eˈβen.to/|El evento del colegio fue un gran éxito.|evento
+insect|el insecto|/inˈsek.to/|El escarabajo es un insecto.|insecto
+mood|estado de ánimo|/esˈta.ðo ðe ˈa.ni.mo/|Hoy tiene buen estado de ánimo.|estado de ánimo
+rule|la norma|/ˈnoɾ.ma/|Por favor, sigue las normas del juego.|normas
+victory|la victoria|/bikˈto.ɾja/|El equipo celebró su victoria.|victoria
+average|la media|/ˈme.ðja/|Su nota fue superior a la media.|media
+ceremony|la ceremonia|/θe.ɾeˈmo.nja/|La ceremonia de boda fue en un jardín.|ceremonia
+community|la comunidad|/ko.mu.niˈðað/|Nuestra comunidad tiene una fiesta de verano.|comunidad
+degree|el grado|/ˈɡɾa.ðo/|Hoy hace treinta grados.|grados
+document|el documento|/do.kuˈmen.to/|Por favor, firme este documento.|documento
+explanation|la explicación|/eks.pli.kaˈθjon/|La explicación del profesor fue clara.|explicación
+graph|la gráfica|/ˈɡɾa.fi.ka/|Esta gráfica muestra la temperatura.|gráfica
+injury|la lesión|/leˈsjon/|Tiene una lesión en la pierna.|lesión
+length|la longitud|/lon.xiˈtuð/|Mide la longitud de la mesa.|longitud
+nightmare|la pesadilla|/pe.saˈði.ʎa/|Anoche tuve una pesadilla.|pesadilla
+patience|la paciencia|/paˈθjen.θja/|Pescar requiere mucha paciencia.|paciencia
+pole|el mástil|/ˈmas.til/|La bandera está en lo alto del mástil.|mástil
+protest|la protesta|/pɾoˈtes.ta/|La gente hizo una protesta en la calle.|protesta
+route|la ruta|/ˈru.ta/|Esta es la ruta más rápida a la estación.|ruta
+signature|la firma|/ˈfiɾ.ma/|Ponga su firma aquí, por favor.|firma
+staff|el personal|/peɾ.soˈnal/|El personal del hotel fue muy amable.|personal
+symbol|el símbolo|/ˈsim.bo.lo/|La paloma es un símbolo de paz.|símbolo
+threat|la amenaza|/a.meˈna.θa/|La contaminación es una amenaza para la fauna.|amenaza
+tutor|el profesor particular|/pɾo.feˈsoɾ paɾ.ti.kuˈlaɾ/|Mi profesor particular me ayuda con las matemáticas.|profesor particular
+volunteer|el voluntario|/bo.lunˈta.ɾjo/|Los voluntarios están limpiando la playa.|voluntarios
+editor|el editor|/e.ðiˈtoɾ/|El editor está revisando la revista.|editor
+soldier|el soldado|/solˈda.ðo/|El soldadito de juguete está en el estante.|soldadito
+bolt|el perno|/ˈpeɾ.no/|Apretó el perno con la llave.|perno
+cottage|la casita de campo|/kaˈsi.ta ðe ˈkam.po/|Viven en una casita de campo junto al lago.|casita de campo
+flask|el matraz|/maˈtɾaθ/|La científica echó un líquido en el matraz.|matraz
+pantry|la despensa|/desˈpen.sa/|Las latas están en la despensa.|despensa
+teaspoon|la cucharadita|/ku.tʃa.ɾaˈði.ta/|Añade una cucharadita de azúcar.|cucharadita
+wiper|el limpiaparabrisas|/lim.pja.pa.ɾaˈβɾi.sas/|Los limpiaparabrisas se mueven bajo la lluvia.|limpiaparabrisas
+siren|la sirena de ambulancia|/siˈɾe.na ðe am.buˈlan.θja/|Oigo una sirena de ambulancia.|sirena de ambulancia
+mail|el correo|/koˈre.o/|El correo llegó esta mañana.|correo
+supper|la cena ligera|/ˈθe.na liˈxe.ɾa/|Tomamos una cena ligera a las seis.|cena ligera
+grandson|el nieto|/ˈnje.to/|El abuelo está jugando con su nieto.|nieto
+confusion|la confusión|/kom.fuˈsjon/|Había confusión en la estación llena de gente.|confusión
+blog|el blog|/bloɣ/|Escribe un blog de cocina.|blog
+weekday|el día laborable|/ˈdi.a la.βoˈɾa.βle/|La tienda abre los días laborables.|días laborables
+dryer|la secadora|/se.kaˈðo.ɾa/|La ropa está en la secadora.|secadora
+arrange|colocar|/ko.loˈkaɾ/|Colocó las flores en un jarrón.|Colocó
+compete|competir|/kom.peˈtiɾ/|Diez equipos competirán en la carrera.|competirán
+destroy|destruir|/desˈtɾwiɾ/|La tormenta destruyó el puente viejo.|destruyó
+fail|suspender|/sus.penˈdeɾ/|Suspendió el examen de conducir.|Suspendió
+mention|mencionar|/men.θjoˈnaɾ/|Mencionó tu nombre.|Mencionó
+prove|demostrar|/de.mosˈtɾaɾ/|¿Puedes demostrarlo?|demostrarlo
+release|soltar (liberar)|/solˈtaɾ/|Soltaron el pájaro al cielo.|Soltaron
+scare|asustar|/a.susˈtaɾ/|El ruido fuerte asustó al gato.|asustó
+suppose|suponer|/su.poˈneɾ/|Supongo que tienes hambre.|Supongo
+annoy|molestar|/mo.lesˈtaɾ/|La mosca me está molestando.|molestando
+delete|eliminar|/e.li.miˈnaɾ/|Eliminé las fotos viejas.|Eliminé
+retire|jubilarse|/xu.βiˈlaɾ.se/|Mi abuelo se jubiló el año pasado.|jubiló
+take off|quitarse|/kiˈtaɾ.se/|Quítate los zapatos, por favor.|Quítate
+hand in|entregar|/en.tɾeˈɣaɾ/|Entregad los deberes antes del viernes.|Entregad
+try on|probarse|/pɾoˈβaɾ.se/|¿Puedo probarme este sombrero?|probarme
+turn up|subir el volumen|/suˈβiɾ el boˈlu.men/|Sube el volumen de la radio, por favor.|Sube el volumen
+turn into|convertirse en|/kom.beɾˈtiɾ.se en/|La oruga se convirtió en mariposa.|convirtió en
+run into|encontrarse con|/en.konˈtɾaɾ.se kon/|Me encontré con mi profesor en la tienda.|encontré con
+catch up|alcanzar|/al.kanˈθaɾ/|¡Espera! Ya te alcanzo.|alcanzo
+take out|sacar (la basura)|/saˈkaɾ/|Saca la basura, por favor.|Saca
+usual|de siempre|/de ˈsjem.pɾe/|Quiero el café de siempre.|de siempre
+alive|vivo|/ˈbi.βo/|El pez todavía está vivo.|vivo
+equal|igual|/iˈɣwal/|Corta el pastel en partes iguales.|iguales
+grand|grandioso|/ɡɾan.ˈdjo.so/|El hotel tiene una escalera grandiosa.|grandiosa
+minor|leve|/ˈle.βe/|Solo fue un corte leve.|leve
+proper|adecuado|/a.ðeˈkwa.ðo/|Lleva un calzado adecuado para la excursión.|adecuado
+steady|firme|/ˈfiɾ.me/|Sujeta la escalera firme.|firme
+unknown|desconocido|/des.ko.noˈθi.ðo/|Exploraron una isla desconocida.|desconocida
+attractive|atractivo|/a.tɾakˈti.βo/|El jardín es muy atractivo.|atractivo
+confident|seguro de sí mismo|/seˈɣu.ɾo/|Está segura de sí misma para el discurso.|segura de sí misma
+exotic|exótico|/ekˈso.ti.ko/|El zoo tiene muchas aves exóticas.|exóticas
+greedy|codicioso (glotón)|/ko.ðiˈθjo.so/|El perro codicioso se llevó todos los huesos.|codicioso
+injured|herido|/eˈɾi.ðo/|El pájaro herido no podía volar.|herido
+native|nativo (autóctono)|/naˈti.βo/|Los canguros son nativos de Australia.|nativos
+physical|físico|/ˈfi.si.ko/|Nadar es un buen ejercicio físico.|físico
+ridiculous|ridículo|/riˈði.ku.lo/|Lleva un sombrero ridículo.|ridículo
+stingy|tacaño|/taˈka.ɲo/|No seas tacaño. Comparte tus caramelos.|tacaño
+timid|miedoso|/mjeˈðo.so/|El conejo miedoso se escondió detrás de una roca.|miedoso
+valuable|valioso|/baˈljo.so/|Este anillo es muy valioso.|valioso
+basically|básicamente|/ˈba.si.ka.men.te/|Básicamente, el juego es fácil.|Básicamente
+greatly|enormemente|/e.noɾ.meˈmen.te/|El pueblo ha cambiado enormemente.|enormemente
+possibly|posiblemente|/po.si.βleˈmen.te/|Posiblemente nieve mañana.|Posiblemente
+widely|ampliamente|/am.pljaˈmen.te/|El inglés se habla ampliamente.|ampliamente
+blouse|la blusa|/ˈblu.sa/|Lleva una blusa blanca.|blusa
+tablet|la tableta|/taˈβle.ta/|El niño dibuja en una tableta.|tableta
+schedule|la agenda (horario)|/aˈxen.da/|Esta semana tengo la agenda llena.|agenda
+rash|el sarpullido|/saɾ.puˈʎi.ðo/|La bebé tiene un sarpullido rojo en el brazo.|sarpullido
+neighborhood|el barrio|/ˈba.rjo/|Hay un parque bonito en mi barrio.|barrio
+beef|la carne de res|/ˈkaɾ.ne ðe res/|Cenamos estofado de carne de res.|carne de res
+lobby|el vestíbulo|/besˈti.βu.lo/|Nos vemos en el vestíbulo del hotel.|vestíbulo
+motor|el motor|/moˈtoɾ/|La barca tiene un motor pequeño.|motor
+sheet|la sábana|/ˈsa.βa.na/|Puso una sábana limpia en la cama.|sábana
+award|el galardón|/ɡa.laɾˈðon/|Ganó un galardón por su cuadro.|galardón
+choice|la elección|/e.lekˈθjon/|Tienes a elegir entre tres postres.|elegir
+detail|el detalle|/deˈta.ʎe/|Mira los detalles del cuadro.|detalles

@@ -2698,3 +2698,103 @@ highway|l'autoroute|/o.to.ʁut/|Beaucoup de voitures roulent sur l'autoroute.|au
 van|la camionnette|/ka.mjɔ.nɛt/|La famille est partie camper en camionnette.|camionnette
 exit|la sortie|/sɔʁ.ti/|Où est la sortie ?|sortie
 pipe|le tuyau|/tɥi.jo/|L'eau passe par le tuyau.|tuyau
+visa|le visa|/vi.za/|Il faut un visa pour visiter ce pays.|visa
+attention|l'attention|/a.tɑ̃.sjɔ̃/|Votre attention, s'il vous plaît.|attention
+character|le personnage|/pɛʁ.sɔ.naʒ/|Le personnage principal de l'histoire est un renard.|personnage
+danger|le danger|/dɑ̃.ʒe/|Le panneau signale un danger.|danger
+event|l'événement|/e.vɛn.mɑ̃/|L'événement de l'école a été un grand succès.|événement
+insect|l'insecte|/ɛ̃.sɛkt/|Le scarabée est un insecte.|insecte
+mood|l'humeur|/y.mœʁ/|Elle est de bonne humeur aujourd'hui.|humeur
+rule|le règlement|/ʁɛ.ɡlə.mɑ̃/|Respecte le règlement du jeu, s'il te plaît.|règlement
+victory|la victoire|/vik.twaʁ/|L'équipe a fêté sa victoire.|victoire
+average|la moyenne|/mwa.jɛn/|Sa note était au-dessus de la moyenne.|moyenne
+ceremony|la cérémonie|/se.ʁe.mɔ.ni/|La cérémonie de mariage a eu lieu dans un jardin.|cérémonie
+community|la communauté|/kɔ.my.no.te/|Notre communauté organise une fête d'été.|communauté
+degree|le degré|/də.ɡʁe/|Il fait trente degrés aujourd'hui.|degrés
+document|le document|/dɔ.ky.mɑ̃/|Veuillez signer ce document.|document
+explanation|l'explication|/ɛks.pli.ka.sjɔ̃/|L'explication du professeur était claire.|explication
+graph|la courbe (graphique)|/kuʁb/|Cette courbe montre la température.|courbe
+injury|la blessure|/blɛ.syʁ/|Il a une blessure à la jambe.|blessure
+length|la longueur|/lɔ̃.ɡœʁ/|Mesure la longueur de la table.|longueur
+nightmare|le cauchemar|/koʃ.maʁ/|J'ai fait un cauchemar cette nuit.|cauchemar
+patience|la patience|/pa.sjɑ̃s/|La pêche demande beaucoup de patience.|patience
+pole|le mât|/mɑ/|Le drapeau est en haut du mât.|mât
+protest|la manifestation|/ma.ni.fɛs.ta.sjɔ̃/|Des gens ont fait une manifestation dans la rue.|manifestation
+route|l'itinéraire|/i.ti.ne.ʁɛʁ/|C'est l'itinéraire le plus rapide pour la gare.|itinéraire
+signature|la signature|/si.ɲa.tyʁ/|Mettez votre signature ici, s'il vous plaît.|signature
+staff|le personnel|/pɛʁ.sɔ.nɛl/|Le personnel de l'hôtel était très gentil.|personnel
+symbol|le symbole|/sɛ̃.bɔl/|La colombe est un symbole de paix.|symbole
+threat|la menace|/mə.nas/|La pollution est une menace pour la faune.|menace
+tutor|le professeur particulier|/pʁɔ.fɛ.sœʁ paʁ.ti.ky.lje/|Mon professeur particulier m'aide en maths.|professeur particulier
+volunteer|le bénévole|/be.ne.vɔl/|Des bénévoles nettoient la plage.|bénévoles
+editor|le rédacteur|/ʁe.dak.tœʁ/|Le rédacteur relit le magazine.|rédacteur
+soldier|le soldat|/sɔl.da/|Le petit soldat de plomb est sur l'étagère.|soldat
+bolt|le boulon|/bu.lɔ̃/|Il a serré le boulon avec une clé.|boulon
+cottage|le cottage|/kɔ.taʒ/|Ils vivent dans un petit cottage au bord du lac.|cottage
+flask|la fiole|/fjɔl/|La scientifique a versé un liquide dans la fiole.|fiole
+pantry|le garde-manger|/ɡaʁd.mɑ̃.ʒe/|Les conserves sont dans le garde-manger.|garde-manger
+teaspoon|la cuillère à café|/kɥi.jɛʁ a ka.fe/|Ajoute une cuillère à café de sucre.|cuillère à café
+wiper|l'essuie-glace|/e.sɥi.ɡlas/|Les essuie-glaces bougent sous la pluie.|essuie-glaces
+siren|la sirène d'ambulance|/si.ʁɛn dɑ̃.by.lɑ̃s/|J'entends une sirène d'ambulance.|sirène d'ambulance
+mail|le courrier|/ku.ʁje/|Le courrier est arrivé ce matin.|courrier
+supper|le souper|/su.pe/|Nous prenons le souper à six heures.|souper
+grandson|le petit-fils|/pə.ti.fis/|Le vieil homme joue avec son petit-fils.|petit-fils
+confusion|la confusion|/kɔ̃.fy.zjɔ̃/|C'était la confusion dans la gare bondée.|confusion
+blog|le blog|/blɔɡ/|Elle écrit un blog de cuisine.|blog
+weekday|le jour de semaine|/ʒuʁ də sə.mɛn/|Le magasin est ouvert les jours de semaine.|jours de semaine
+dryer|le sèche-linge|/sɛʃ.lɛ̃ʒ/|Les vêtements sont dans le sèche-linge.|sèche-linge
+arrange|arranger|/a.ʁɑ̃.ʒe/|Elle a arrangé les fleurs dans un vase.|arrangé
+compete|concourir|/kɔ̃.ku.ʁiʁ/|Dix équipes vont concourir dans la course.|concourir
+destroy|détruire|/de.tʁɥiʁ/|La tempête a détruit le vieux pont.|détruit
+fail|échouer|/e.ʃwe/|Il a échoué à l'examen du permis.|échoué
+mention|mentionner|/mɑ̃.sjɔ.ne/|Elle a mentionné ton nom.|mentionné
+prove|prouver|/pʁu.ve/|Tu peux le prouver ?|prouver
+release|relâcher|/ʁə.lɑ.ʃe/|Ils ont relâché l'oiseau dans le ciel.|relâché
+scare|effrayer|/e.fʁe.je/|Le bruit fort a effrayé le chat.|effrayé
+suppose|supposer|/sy.po.ze/|Je suppose que tu as faim.|suppose
+annoy|agacer|/a.ɡa.se/|La mouche m'agace.|agace
+delete|supprimer|/sy.pʁi.me/|J'ai supprimé les vieilles photos.|supprimé
+retire|prendre sa retraite|/pʁɑ̃dʁ sa ʁə.tʁɛt/|Mon grand-père a pris sa retraite l'an dernier.|pris sa retraite
+take off|enlever|/ɑ̃l.ve/|Enlève tes chaussures, s'il te plaît.|Enlève
+hand in|remettre|/ʁə.mɛtʁ/|Remettez vos devoirs avant vendredi.|Remettez
+try on|essayer un vêtement|/e.se.je ɛ̃ vɛt.mɑ̃/|Je peux essayer ce chapeau ?|essayer
+turn up|augmenter le son|/o.ɡmɑ̃.te lə sɔ̃/|Augmente le son de la radio, s'il te plaît.|Augmente le son
+turn into|se transformer en|/sə tʁɑ̃s.fɔʁ.me ɑ̃/|La chenille s'est transformée en papillon.|transformée en
+run into|tomber sur|/tɔ̃.be syʁ/|Je suis tombé sur mon prof au magasin.|tombé sur
+catch up|rattraper|/ʁa.tʁa.pe/|Attends ! Je vais te rattraper.|rattraper
+take out|sortir (la poubelle)|/sɔʁ.tiʁ/|Sors la poubelle, s'il te plaît.|Sors
+usual|habituel|/a.bi.tɥɛl/|Je prends mon café habituel.|habituel
+alive|vivant|/vi.vɑ̃/|Le poisson est encore vivant.|vivant
+equal|égal|/e.ɡal/|Coupe le gâteau en parts égales.|égales
+grand|grandiose|/ɡʁɑ̃.djoz/|L'hôtel a un escalier grandiose.|grandiose
+minor|mineur|/mi.nœʁ/|Ce n'était qu'une coupure mineure.|mineure
+proper|approprié|/a.pʁɔ.pʁi.je/|Porte des chaussures appropriées pour la randonnée.|appropriées
+steady|stable (bien tenu)|/stabl/|Tiens l'échelle bien stable.|stable
+unknown|inconnu|/ɛ̃.kɔ.ny/|Ils ont exploré une île inconnue.|inconnue
+attractive|attrayant|/a.tʁɛ.jɑ̃/|Le jardin est très attrayant.|attrayant
+confident|confiant|/kɔ̃.fjɑ̃/|Elle est confiante pour son discours.|confiante
+exotic|exotique|/ɛɡ.zɔ.tik/|Le zoo a beaucoup d'oiseaux exotiques.|exotiques
+greedy|gourmand (avide)|/a.vid/|Le chien avide a pris tous les os.|avide
+injured|blessé|/ble.se/|L'oiseau blessé ne pouvait pas voler.|blessé
+native|originaire|/ɔ.ʁi.ʒi.nɛʁ/|Les kangourous sont originaires d'Australie.|originaires
+physical|physique|/fi.zik/|La natation est un bon exercice physique.|physique
+ridiculous|ridicule|/ʁi.di.kyl/|Il porte un chapeau ridicule.|ridicule
+stingy|radin|/ʁa.dɛ̃/|Ne sois pas radin. Partage tes bonbons.|radin
+timid|craintif|/kʁɛ̃.tif/|Le lapin craintif s'est caché derrière un rocher.|craintif
+valuable|précieux (de valeur)|/pʁe.sjø/|Cette bague est très précieuse.|précieuse
+basically|en gros|/ɑ̃ ɡʁo/|En gros, le jeu est facile.|En gros
+greatly|énormément|/e.nɔʁ.me.mɑ̃/|La ville a énormément changé.|énormément
+possibly|possiblement|/pɔ.sibl.mɑ̃/|Il va possiblement neiger demain.|possiblement
+widely|largement|/laʁ.ʒə.mɑ̃/|L'anglais est largement parlé.|largement
+blouse|le chemisier|/ʃə.mi.zje/|Elle porte un chemisier blanc.|chemisier
+tablet|la tablette|/ta.blɛt/|L'enfant dessine sur une tablette.|tablette
+schedule|l'emploi du temps|/ɑ̃.plwa dy tɑ̃/|Mon emploi du temps est chargé cette semaine.|emploi du temps
+rash|les rougeurs|/ʁu.ʒœʁ/|Le bébé a des rougeurs sur le bras.|rougeurs
+neighborhood|le voisinage|/vwa.zi.naʒ/|Il y a un joli parc dans mon voisinage.|voisinage
+beef|le bœuf|/bœf/|Nous avons mangé un ragoût de bœuf.|bœuf
+lobby|le hall|/ol/|Retrouvons-nous dans le hall de l'hôtel.|hall
+motor|le moteur|/mɔ.tœʁ/|Le bateau a un petit moteur.|moteur
+sheet|le drap|/dʁa/|Elle a mis un drap propre sur le lit.|drap
+award|la récompense (prix)|/ʁe.kɔ̃.pɑ̃s/|Il a reçu une récompense pour son tableau.|récompense
+choice|le choix|/ʃwa/|Tu as le choix entre trois desserts.|choix
+detail|le détail|/de.taj/|Regarde les détails du tableau.|détails
