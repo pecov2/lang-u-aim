@@ -3098,3 +3098,103 @@ height|a altura|/awˈtuɾɐ/|Qual é a altura desta torre?|altura
 invention|a invenção|/ĩvẽˈsɐ̃w̃/|O telefone foi uma grande invenção.|invenção
 material|o material|/mateɾiˈaw/|De que material é esta bolsa?|material
 officer|o oficial|/ofisiˈaw/|O oficial deu ordens aos soldados.|oficial
+permission|a permissão|/peʁmiˈsɐ̃w̃/|Você precisa de permissão para entrar nesta sala.|permissão
+prayer|a oração|/oɾaˈsɐ̃w̃/|Ela fez uma oração antes do jantar.|oração
+rank|a patente|/paˈtẽtʃi/|Ele tem a patente de capitão.|patente
+scene|a cena|/ˈsenɐ/|Esta é a minha cena favorita do filme.|cena
+slope|a encosta (pista)|/ẽˈkɔstɐ/|Nós descemos a encosta esquiando.|encosta
+strength|a força|/ˈfoʁsɐ/|Ele levantou a pedra com toda a força.|força
+task|a tarefa|/taˈɾɛfɐ/|A minha tarefa é lavar a louça.|tarefa
+tournament|o torneio|/toʁˈneju/|O nosso time ganhou o torneio de tênis.|torneio
+vacation|as férias|/ˈfɛɾjɐs/|Nós fomos à praia nas férias.|férias
+youth|a juventude|/ʒuvẽˈtudʒi/|O vovô jogava futebol na juventude.|juventude
+landlord|o senhorio|/seɲoˈɾiu/|O nosso senhorio mora no andar de baixo.|senhorio
+trainer|o adestrador|/adestɾaˈdoʁ/|O adestrador está ensinando truques ao cachorro.|adestrador
+bud|o broto|/ˈbɾotu/|Na primavera a árvore tem brotos novos.|brotos
+crust|a casca do pão|/ˈkaskɐ du ˈpɐ̃w̃/|Eu não gosto da casca do pão.|casca do pão
+hood|o capuz|/kaˈpus/|Põe o capuz. Está chovendo.|capuz
+ramp|a rampa|/ˈʁɐ̃pɐ/|A cadeira de rodas subiu a rampa.|rampa
+toothpick|o palito de dente|/paˈlitu dʒi ˈdẽtʃi/|Ele pegou a azeitona com um palito de dente.|palito de dente
+lotion|a loção|/loˈsɐ̃w̃/|Passe um pouco de loção nas mãos secas.|loção
+flu|a gripe|/ˈɡɾipi/|Ele ficou de cama com gripe.|gripe
+locker|o escaninho|/iskaˈniɲu/|Eu guardei a bolsa no escaninho.|escaninho
+crumb|a migalha|/miˈɡaʎɐ/|Tem migalhas na mesa.|migalhas
+roommate|o colega de quarto|/koˈlɛɡɐ dʒi ˈkwaʁtu/|O meu colega de quarto cozinha bem.|colega de quarto
+recycling|a reciclagem|/ʁesiˈklaʒẽj̃/|A reciclagem ajuda o planeta.|reciclagem
+notification|a notificação|/notʃifikaˈsɐ̃w̃/|Chegou uma notificação no meu celular.|notificação
+west|o oeste|/oˈɛstʃi/|O sol se põe no oeste.|oeste
+bangs|a franja|/ˈfɾɐ̃ʒɐ/|Ela cortou a franja curta.|franja
+become|tornar-se|/toʁˈnaʁsi/|Ela quer se tornar médica.|tornar
+control|controlar|/kõtɾoˈlaʁ/|Ele controla o drone pelo celular.|controla
+discuss|debater|/debaˈteʁ/|Vamos debater o plano.|debater
+ignore|ignorar|/iɡnoˈɾaʁ/|O gato me ignorou.|ignorou
+own|ser dono de|/ˈdonu/|O meu tio é dono de uma padaria.|dono
+reach|chegar até|/ʃeˈɡaʁ aˈtɛ/|Eu não chego até a prateleira de cima.|chego até
+replace|substituir|/subistʃituˈiʁ/|O papai substituiu a lâmpada.|substituiu
+solve|resolver|/ʁezowˈveʁ/|Ela resolveu o problema de matemática.|resolveu
+threaten|ameaçar|/ameaˈsaʁ/|As nuvens escuras ameaçam chuva.|ameaçam
+attach|anexar|/anekˈsaʁ/|Anexe a foto ao e-mail.|Anexe
+entertain|entreter|/ẽtɾeˈteʁ/|O mágico entreteve as crianças.|entreteve
+upgrade|melhorar|/meʎoˈɾaʁ/|Nós melhoramos o nosso computador.|melhoramos
+run out|ficar sem|/fiˈkaʁ sẽj̃/|Nós ficamos sem leite.|ficamos sem
+break down|enguiçar|/ẽɡiˈsaʁ/|O nosso carro enguiçou na estrada.|enguiçou
+get over|se recuperar|/si ʁekupeˈɾaʁ/|Ela se recuperou do resfriado rapidinho.|recuperou
+hand out|distribuir|/dʒistɾibuˈiʁ/|A professora distribuiu as provas.|distribuiu
+fall over|tombar|/tõˈbaʁ/|A bicicleta tombou com o vento.|tombou
+stay up|ficar acordado|/fiˈkaʁ akoʁˈdadu/|Eu fiquei acordado até tarde para ler.|fiquei acordado
+get back|chegar em casa|/ʃeˈɡaʁ ẽj̃ ˈkazɐ/|Que horas você chegou em casa?|chegou em casa
+necessary|necessário|/neseˈsaɾju/|A água é necessária para a vida.|necessária
+international|internacional|/ĩteʁnasjoˈnaw/|Esta é uma escola internacional.|internacional
+clear|límpido|/ˈlĩpidu/|A água do lago é límpida.|límpida
+familiar|familiar|/familiˈaʁ/|Aquele rosto parece familiar.|familiar
+ill|adoentado|/adoẽˈtadu/|Ela ficou adoentada por uma semana.|adoentada
+odd|desparelhado|/dʒispaɾeˈʎadu/|Ele está de meias desparelhadas.|desparelhadas
+regular|regular|/ʁeɡuˈlaʁ/|O exercício regular faz bem.|regular
+chubby|gordinho|/ɡoʁˈdʒiɲu/|O bebê tem as bochechas gordinhas.|gordinhas
+vast|vasto|/ˈvastu/|O deserto é vasto.|vasto
+bold|audacioso|/awdasiˈozu/|O cavaleiro audacioso lutou contra o dragão.|audacioso
+eager|ansioso|/ɐ̃siˈozu/|As crianças estão ansiosas para abrir os presentes.|ansiosas
+faint|abafado|/abaˈfadu/|Eu ouvi um som abafado.|abafado
+hopeful|esperançoso|/ispeɾɐ̃ˈsozu/|Nós estamos esperançosos com o futuro.|esperançosos
+magnificent|magnífico|/maɡˈnifiku/|O palácio é magnífico.|magnífico
+nutritious|nutritivo|/nutɾiˈtʃivu/|Os ovos são nutritivos.|nutritivos
+polar|polar|/poˈlaʁ/|As regiões polares são muito frias.|polares
+seasonal|da estação|/da istaˈsɐ̃w̃/|Esta loja vende frutas da estação.|da estação
+suitable|apropriado|/apɾopɾiˈadu/|Este filme é apropriado para crianças.|apropriado
+unfair|injusto|/ĩˈʒustu/|A decisão do juiz foi injusta.|injusta
+well-known|conhecido|/koɲeˈsidu/|Ela é uma cantora conhecida.|conhecida
+entirely|inteiramente|/ĩtejɾɐˈmẽtʃi/|O muro está inteiramente coberto de hera.|inteiramente
+lately|ultimamente|/uwtʃimɐˈmẽtʃi/|Ultimamente eu ando muito ocupado.|Ultimamente
+simply|de forma simples|/dʒi ˈfɔʁmɐ ˈsĩplis/|Ela se veste de forma simples.|de forma simples
+handbag|a bolsa de mão|/ˈbowsɐ dʒi ˈmɐ̃w̃/|Ela guarda as chaves na bolsa de mão.|bolsa de mão
+password|a senha|/ˈseɲɐ/|Não conte a sua senha para ninguém.|senha
+medicine|o remédio|/ʁeˈmɛdʒju/|Tome este remédio depois das refeições.|remédio
+recipe|a receita culinária|/ʁeˈsejtɐ kuliˈnaɾjɐ/|Esta é a receita de biscoito da vovó.|receita
+church|a igreja|/iˈɡɾeʒɐ/|Há uma igreja antiga na vila.|igreja
+oatmeal|a aveia|/aˈvejɐ/|Eu como aveia no café da manhã.|aveia
+prison|a prisão|/pɾiˈzɐ̃w̃/|O ladrão foi para a prisão.|prisão
+seat|o assento|/aˈsẽtu/|Por favor, sente-se no assento.|assento
+action|a ação|/aˈsɐ̃w̃/|Eu gosto de filmes de ação.|ação
+beauty|a beleza|/beˈlezɐ/|Nós admiramos a beleza das flores.|beleza
+company|a empresa|/ẽˈpɾezɐ/|O meu pai trabalha numa empresa grande.|empresa
+disease|a doença|/doˈẽsɐ/|Os médicos combatem a doença.|doença
+fear|o medo|/ˈmedu/|Ele tem medo de aranha.|medo
+level|o nível|/ˈnivew/|Eu passei do nível cinco do jogo.|nível
+peace|a paz|/ˈpas/|Todos nós queremos a paz mundial.|paz
+success|o sucesso|/suˈsɛsu/|O show foi um grande sucesso.|sucesso
+anniversary|o aniversário de casamento|/aniveʁˈsaɾju/|Hoje é o aniversário de casamento dos meus pais.|aniversário de casamento
+brand|a marca|/ˈmaʁkɐ/|De que marca são os seus sapatos?|marca
+citizen|o cidadão|/sidaˈdɐ̃w̃/|Todo cidadão pode votar.|cidadão
+conversation|a conversa|/kõˈvɛʁsɐ/|Nós tivemos uma conversa longa.|conversa
+diary|o diário|/dʒiˈaɾju/|Eu escrevo no meu diário toda noite.|diário
+engineer|o engenheiro|/ẽʒeˈɲejɾu/|O engenheiro projetou a ponte.|engenheiro
+file|o arquivo|/aʁˈkivu/|Salve o arquivo antes de fechar.|arquivo
+highlight|o ponto alto|/ˈpõtu ˈawtu/|Os fogos foram o ponto alto da noite.|ponto alto
+invitation|o convite|/kõˈvitʃi/|Nós recebemos um convite para a festa.|convite
+mayor|o prefeito|/pɾeˈfejtu/|O prefeito inaugurou a nova biblioteca.|prefeito
+opportunity|a oportunidade|/opoʁtuniˈdadʒi/|É uma ótima oportunidade para aprender.|oportunidade
+personality|a personalidade|/peʁsonaliˈdadʒi/|Ela tem uma personalidade alegre.|personalidade
+prediction|a previsão|/pɾeviˈzɐ̃w̃/|A minha previsão estava certa.|previsão
+reaction|a reação|/ʁeaˈsɐ̃w̃/|A reação dele foi engraçada.|reação
+section|a seção|/seˈsɐ̃w̃/|A seção infantil fica lá em cima.|seção
+software|o software|/ˈsɔftwɛʁ/|Instale o software novo.|software

@@ -3098,3 +3098,103 @@ height|高度|gāodù|这座塔的高度是多少？|高度
 invention|发明物|fāmíngwù|电话是伟大的发明物。|发明物
 material|材料|cáiliào|这个包是用什么材料做的？|材料
 officer|军官|jūnguān|军官向士兵们下达了命令。|军官
+permission|许可|xǔkě|进这个房间需要许可。|许可
+prayer|祷告|dǎogào|她在晚饭前做了祷告。|祷告
+rank|军衔|jūnxián|他的军衔是上尉。|军衔
+scene|场景|chǎngjǐng|这是电影里我最喜欢的场景。|场景
+slope|斜坡|xiépō|我们滑雪滑下了斜坡。|斜坡
+strength|力气|lìqi|他用尽全身力气举起了石头。|力气
+task|任务|rènwu|我的任务是洗碗。|任务
+tournament|锦标赛|jǐnbiāosài|我们队赢得了网球锦标赛。|锦标赛
+vacation|休假|xiūjià|我们休假时去了海边。|休假
+youth|年轻时|niánqīng shí|爷爷年轻时踢足球。|年轻时
+landlord|房东|fángdōng|我们的房东住在楼下。|房东
+trainer|驯兽师|xùnshòushī|驯兽师在教狗表演。|驯兽师
+bud|花苞|huābāo|春天树上长出了新花苞。|花苞
+crust|面包皮|miànbāopí|我不喜欢面包皮。|面包皮
+hood|兜帽|dōumào|戴上兜帽，下雨了。|兜帽
+ramp|坡道|pōdào|轮椅上了坡道。|坡道
+toothpick|牙签|yáqiān|他用牙签扎起了橄榄。|牙签
+lotion|乳液|rǔyè|在干燥的手上抹点乳液。|乳液
+flu|流感|liúgǎn|他得了流感躺在床上。|流感
+locker|储物柜|chǔwùguì|我把包放进了储物柜。|储物柜
+crumb|碎屑|suìxiè|桌子上有面包碎屑。|碎屑
+roommate|室友|shìyǒu|我的室友很会做饭。|室友
+recycling|回收利用|huíshōu lìyòng|回收利用对地球有好处。|回收利用
+notification|通知|tōngzhī|我手机上收到了一条通知。|通知
+west|西方|xīfāng|太阳在西方落下。|西方
+bangs|刘海|liúhǎi|她把刘海剪短了。|刘海
+become|成为|chéngwéi|她想成为一名医生。|成为
+control|操控|cāokòng|他用手机操控无人机。|操控
+discuss|讨论|tǎolùn|我们讨论一下这个计划吧。|讨论
+ignore|不理|bù lǐ|猫不理我。|不理
+own|拥有|yōngyǒu|我叔叔拥有一家面包店。|拥有
+reach|够得着|gòu de zháo|我够不着最上面的架子。|够不着
+replace|更换|gēnghuàn|爸爸更换了灯泡。|更换
+solve|解|jiě|她解出了数学题。|解出
+threaten|预示|yùshì|乌云预示着要下雨。|预示
+attach|附上|fùshàng|把照片附在邮件里。|附在
+entertain|带来欢乐|dàilái huānlè|魔术师给孩子们带来了欢乐。|带来了欢乐
+upgrade|升级|shēngjí|我们升级了电脑。|升级
+run out|用光|yòngguāng|牛奶用光了。|用光
+break down|抛锚|pāomáo|我们的车在高速公路上抛锚了。|抛锚
+get over|痊愈|quányù|她的感冒很快就痊愈了。|痊愈
+hand out|分发|fēnfā|老师分发了试卷。|分发
+fall over|倒下|dǎoxià|自行车被风吹倒了，倒下了。|倒下
+stay up|熬夜|áoyè|我熬夜看书。|熬夜
+get back|到家|dàojiā|你几点到家的？|到家
+necessary|必需的|bìxū de|水是生命必需的。|必需
+international|国际的|guójì de|这是一所国际学校。|国际
+clear|清澈的|qīngchè de|湖水很清澈。|清澈
+familiar|眼熟的|yǎnshú de|那张脸看着很眼熟。|眼熟
+ill|生病的|shēngbìng de|她病了一个星期，一直生病。|生病
+odd|不成对的|bù chéngduì de|他穿着不成对的袜子。|不成对
+regular|规律的|guīlǜ de|规律的运动对身体好。|规律
+chubby|胖嘟嘟的|pàngdūdū de|宝宝的脸蛋胖嘟嘟的。|胖嘟嘟
+vast|广阔的|guǎngkuò de|沙漠很广阔。|广阔
+bold|大胆的|dàdǎn de|大胆的骑士与龙搏斗。|大胆
+eager|急切的|jíqiè de|孩子们急切地想打开礼物。|急切
+faint|微弱的|wēiruò de|我听到了一个微弱的声音。|微弱
+hopeful|充满希望的|chōngmǎn xīwàng de|我们对未来充满希望。|充满希望
+magnificent|壮丽的|zhuànglì de|那座宫殿非常壮丽。|壮丽
+nutritious|有营养的|yǒu yíngyǎng de|鸡蛋很有营养。|有营养
+polar|极地的|jídì de|极地非常寒冷。|极地
+seasonal|应季的|yìngjì de|这家店卖应季水果。|应季
+suitable|适合的|shìhé de|这部电影适合孩子看。|适合
+unfair|不公平的|bù gōngpíng de|裁判的判决不公平。|不公平
+well-known|知名的|zhīmíng de|她是一位知名歌手。|知名
+entirely|全部|quánbù|墙全部被常春藤覆盖了。|全部
+lately|近来|jìnlái|我近来很忙。|近来
+simply|朴素地|pǔsù de|她穿得很朴素。|朴素
+handbag|手提包|shǒutíbāo|她把钥匙放在手提包里。|手提包
+password|密码|mìmǎ|不要把密码告诉任何人。|密码
+medicine|药|yào|这个药饭后吃。|药
+recipe|食谱|shípǔ|这是奶奶的饼干食谱。|食谱
+church|教堂|jiàotáng|村里有一座古老的教堂。|教堂
+oatmeal|燕麦粥|yànmàizhōu|我早餐吃燕麦粥。|燕麦粥
+prison|监狱|jiānyù|小偷被送进了监狱。|监狱
+seat|座位|zuòwèi|请就座，坐到座位上。|座位
+action|动作|dòngzuò|我喜欢动作片。|动作
+beauty|秀美|xiùměi|我们赞叹花儿的秀美。|秀美
+company|公司|gōngsī|我爸爸在一家大公司工作。|公司
+disease|疾病|jíbìng|医生与疾病作斗争。|疾病
+fear|恐惧|kǒngjù|他对蜘蛛有恐惧。|恐惧
+level|关卡|guānqiǎ|我通过了游戏的第五关卡。|关卡
+peace|和平|hépíng|我们都希望世界和平。|和平
+success|成功|chénggōng|那场演出非常成功，大获成功。|成功
+anniversary|纪念日|jìniànrì|今天是我父母的结婚纪念日。|纪念日
+brand|品牌|pǐnpái|你的鞋是什么品牌的？|品牌
+citizen|公民|gōngmín|每个公民都可以投票。|公民
+conversation|对话|duìhuà|我们进行了一次长谈，一段很长的对话。|对话
+diary|日记|rìjì|我每天晚上写日记。|日记
+engineer|工程师|gōngchéngshī|工程师设计了这座桥。|工程师
+file|文档|wéndàng|关闭之前先保存文档。|文档
+highlight|亮点|liàngdiǎn|烟花是那晚的亮点。|亮点
+invitation|请柬|qǐngjiǎn|我们收到了派对的请柬。|请柬
+mayor|市长|shìzhǎng|市长为新图书馆揭幕。|市长
+opportunity|机遇|jīyù|这是一个学习的好机遇。|机遇
+personality|性格|xìnggé|她性格开朗。|性格
+prediction|预言|yùyán|我的预言成真了。|预言
+reaction|反应|fǎnyìng|他的反应很好笑。|反应
+section|区|qū|儿童区在楼上。|儿童区
+software|软件|ruǎnjiàn|安装新软件吧。|软件

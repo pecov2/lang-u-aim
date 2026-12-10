@@ -3098,3 +3098,103 @@ height|l'altezza|/alˈtettsa/|Qual è l'altezza di questa torre?|altezza
 invention|l'invenzione|/invenˈtsjone/|Il telefono è stato una grande invenzione.|invenzione
 material|il materiale|/mateˈrjale/|Di che materiale è questa borsa?|materiale
 officer|l'ufficiale|/uffiˈtʃale/|L'ufficiale ha dato ordini ai soldati.|ufficiale
+permission|il permesso|/perˈmesso/|Serve il permesso per entrare in questa stanza.|permesso
+prayer|la preghiera|/preˈɡjɛra/|Ha detto una preghiera prima di cena.|preghiera
+rank|il rango|/ˈraŋɡo/|Ha il rango di capitano.|rango
+scene|la scena|/ˈʃɛna/|Questa è la mia scena preferita del film.|scena
+slope|il pendio|/penˈdio/|Siamo scesi con gli sci lungo il pendio.|pendio
+strength|la forza|/ˈfɔrtsa/|Ha sollevato la roccia con tutta la sua forza.|forza
+task|il compito|/ˈkompito/|Il mio compito è lavare i piatti.|compito
+tournament|il torneo|/torˈnɛo/|La nostra squadra ha vinto il torneo di tennis.|torneo
+vacation|le vacanze|/vaˈkantse/|Siamo andati al mare in vacanza.|vacanza
+youth|la giovinezza|/dʒoviˈnettsa/|Il nonno giocava a calcio in gioventù, nella giovinezza.|giovinezza
+landlord|il padrone di casa|/paˈdrone di ˈkaza/|Il nostro padrone di casa abita al piano di sotto.|padrone di casa
+trainer|l'addestratore|/addestraˈtore/|L'addestratore insegna dei trucchi al cane.|addestratore
+bud|il bocciolo|/botˈtʃɔlo/|In primavera l'albero ha nuovi boccioli.|boccioli
+crust|la crosta|/ˈkrɔsta/|Non mi piace la crosta del pane.|crosta
+hood|il cappuccio|/kapˈputtʃo/|Mettiti il cappuccio. Piove.|cappuccio
+ramp|la rampa|/ˈrampa/|La sedia a rotelle è salita sulla rampa.|rampa
+toothpick|lo stuzzicadenti|/stuttsikaˈdɛnti/|Ha preso l'oliva con uno stuzzicadenti.|stuzzicadenti
+lotion|la lozione|/lotˈtsjone/|Metti un po' di lozione sulle mani secche.|lozione
+flu|l'influenza|/influˈɛntsa/|È rimasto a letto con l'influenza.|influenza
+locker|l'armadietto|/armaˈdjetto/|Ho messo la borsa nell'armadietto.|armadietto
+crumb|la briciola|/ˈbritʃola/|Ci sono briciole sul tavolo.|briciole
+roommate|il coinquilino|/koinkwiˈlino/|Il mio coinquilino cucina molto bene.|coinquilino
+recycling|il riciclaggio|/ritʃiˈkladdʒo/|Il riciclaggio aiuta il pianeta.|riciclaggio
+notification|la notifica|/noˈtifika/|Mi è arrivata una notifica sul telefono.|notifica
+west|l'ovest|/ˈɔvest/|Il sole tramonta a ovest.|ovest
+bangs|la frangia|/ˈfrandʒa/|Si è tagliata la frangia corta.|frangia
+become|diventare|/divenˈtare/|Vuole diventare medico.|diventare
+control|comandare|/komanˈdare/|Comanda il drone con il telefono.|Comanda
+discuss|discutere|/disˈkutere/|Discutiamo il piano.|Discutiamo
+ignore|ignorare|/iɲɲoˈrare/|Il gatto mi ha ignorato.|ignorato
+own|possedere|/posseˈdere/|Mio zio possiede una panetteria.|possiede
+reach|arrivare a|/arriˈvare a/|Non arrivo al ripiano più alto.|arrivo
+replace|sostituire|/sostituˈire/|Papà ha sostituito la lampadina.|sostituito
+solve|svolgere|/ˈzvɔldʒere/|Ha svolto il problema di matematica.|svolto
+threaten|minacciare|/minatˈtʃare/|Le nuvole nere minacciano pioggia.|minacciano
+attach|allegare|/alleˈɡare/|Allega la foto all'email.|Allega
+entertain|intrattenere|/intratteˈnere/|Il mago ha intrattenuto i bambini.|intrattenuto
+upgrade|potenziare|/potenˈtsjare/|Abbiamo potenziato il computer.|potenziato
+run out|rimanere senza|/rimaˈnere ˈsɛntsa/|Siamo rimasti senza latte.|rimasti senza
+break down|guastarsi|/ɡwasˈtarsi/|La nostra macchina si è guastata in autostrada.|guastata
+get over|rimettersi|/riˈmettersi/|Si è rimessa presto dal raffreddore.|rimessa
+hand out|distribuire|/distribuˈire/|La maestra ha distribuito le verifiche.|distribuito
+fall over|ribaltarsi|/ribalˈtarsi/|La bici si è ribaltata per il vento.|ribaltata
+stay up|restare sveglio|/resˈtare ˈzveʎʎo/|Sono rimasto sveglio fino a tardi per leggere.|sveglio
+get back|rientrare|/rienˈtrare/|A che ora sei rientrato?|rientrato
+necessary|necessario|/netʃesˈsarjo/|L'acqua è necessaria per la vita.|necessaria
+international|internazionale|/internattsjoˈnale/|Questa è una scuola internazionale.|internazionale
+clear|limpido|/ˈlimpido/|L'acqua del lago è limpida.|limpida
+familiar|familiare|/famiˈljare/|Quella faccia mi è familiare.|familiare
+ill|ammalato|/ammaˈlato/|È stata ammalata per una settimana.|ammalata
+odd|spaiato|/spaˈjato/|Porta calzini spaiati.|spaiati
+regular|regolare|/reɡoˈlare/|L'esercizio regolare fa bene.|regolare
+chubby|paffuto|/pafˈfuto/|Il bambino ha le guance paffute.|paffute
+vast|vasto|/ˈvasto/|Il deserto è vasto.|vasto
+bold|audace|/auˈdatʃe/|Il cavaliere audace ha combattuto il drago.|audace
+eager|impaziente|/impatˈtsjɛnte/|I bambini sono impazienti di aprire i regali.|impazienti
+faint|fioco|/ˈfjɔko/|Ho sentito un suono fioco.|fioco
+hopeful|fiducioso|/fiduˈtʃozo/|Siamo fiduciosi nel futuro.|fiduciosi
+magnificent|magnifico|/maɲˈɲifiko/|Il palazzo è magnifico.|magnifico
+nutritious|nutriente|/nutriˈɛnte/|Le uova sono nutrienti.|nutrienti
+polar|polare|/poˈlare/|Le regioni polari sono molto fredde.|polari
+seasonal|di stagione|/di staˈdʒone/|Questo negozio vende frutta di stagione.|di stagione
+suitable|idoneo|/iˈdɔneo/|Questo film è idoneo ai bambini.|idoneo
+unfair|ingiusto|/inˈdʒusto/|La decisione dell'arbitro è stata ingiusta.|ingiusta
+well-known|noto|/ˈnɔto/|È una cantante nota.|nota
+entirely|del tutto|/del ˈtutto/|Il muro è del tutto coperto d'edera.|del tutto
+lately|ultimamente|/ultimaˈmente/|Ultimamente sono molto impegnato.|Ultimamente
+simply|semplicemente|/sempliˈtʃemente/|Si veste semplicemente.|semplicemente
+handbag|la borsetta|/borˈsetta/|Tiene le chiavi nella borsetta.|borsetta
+password|la password|/ˈpasswɔrd/|Non dire a nessuno la tua password.|password
+medicine|la medicina|/mediˈtʃina/|Prendi questa medicina dopo i pasti.|medicina
+recipe|la ricetta di cucina|/riˈtʃɛtta di kuˈtʃina/|Questa è la ricetta dei biscotti della nonna.|ricetta
+church|la chiesa|/ˈkjɛza/|Nel paese c'è una vecchia chiesa.|chiesa
+oatmeal|i fiocchi d'avena|/ˈfjɔkki daˈvena/|Mangio i fiocchi d'avena a colazione.|fiocchi d'avena
+prison|la prigione|/priˈdʒone/|Il ladro è finito in prigione.|prigione
+seat|il posto a sedere|/ˈposto a seˈdere/|Prego, si accomodi al suo posto a sedere.|posto a sedere
+action|l'azione|/atˈtsjone/|Mi piacciono i film d'azione.|azione
+beauty|la bellezza|/belˈlettsa/|Abbiamo ammirato la bellezza dei fiori.|bellezza
+company|l'azienda|/adˈdzjɛnda/|Mio padre lavora in una grande azienda.|azienda
+disease|la malattia|/malatˈtia/|I medici combattono la malattia.|malattia
+fear|la paura|/ˈpaura/|Ha paura dei ragni.|paura
+level|il livello|/liˈvɛllo/|Ho finito il livello cinque del gioco.|livello
+peace|la pace|/ˈpatʃe/|Tutti vogliamo la pace nel mondo.|pace
+success|il successo|/sutˈtʃɛsso/|Lo spettacolo è stato un grande successo.|successo
+anniversary|l'anniversario|/anniverˈsarjo/|Oggi è l'anniversario di matrimonio dei miei genitori.|anniversario
+brand|la marca|/ˈmarka/|Di che marca sono le tue scarpe?|marca
+citizen|il cittadino|/tʃittaˈdino/|Ogni cittadino può votare.|cittadino
+conversation|la conversazione|/konversatˈtsjone/|Abbiamo fatto una lunga conversazione.|conversazione
+diary|il diario|/ˈdjarjo/|Scrivo sul mio diario ogni sera.|diario
+engineer|l'ingegnere|/indʒeɲˈɲɛre/|L'ingegnere ha progettato il ponte.|ingegnere
+file|il file|/ˈfail/|Salva il file prima di chiuderlo.|file
+highlight|il momento clou|/moˈmento ˈklu/|I fuochi d'artificio sono stati il momento clou della serata.|momento clou
+invitation|l'invito|/inˈvito/|Abbiamo ricevuto un invito alla festa.|invito
+mayor|il sindaco|/ˈsindako/|Il sindaco ha inaugurato la nuova biblioteca.|sindaco
+opportunity|l'opportunità|/opportuniˈta/|È una grande opportunità per imparare.|opportunità
+personality|la personalità|/personaliˈta/|Ha una personalità allegra.|personalità
+prediction|la previsione|/previˈzjone/|La mia previsione era giusta.|previsione
+reaction|la reazione|/reatˈtsjone/|La sua reazione è stata divertente.|reazione
+section|la sezione|/setˈtsjone/|La sezione per bambini è al piano di sopra.|sezione
+software|il software|/ˈsɔftwer/|Installa il nuovo software.|software

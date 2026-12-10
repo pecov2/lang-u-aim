@@ -3098,3 +3098,103 @@ height|die Höhe|/ˈhøːə/|Wie groß ist die Höhe dieses Turms?|Höhe
 invention|die Erfindung|/ɛɐ̯ˈfɪndʊŋ/|Das Telefon war eine große Erfindung.|Erfindung
 material|das Material|/mateˈʁi̯aːl/|Aus welchem Material ist diese Tasche?|Material
 officer|der Offizier|/ɔfiˈt͡siːɐ̯/|Der Offizier gab den Soldaten Befehle.|Offizier
+permission|die Erlaubnis|/ɛɐ̯ˈlaʊ̯pnɪs/|Du brauchst eine Erlaubnis, um diesen Raum zu betreten.|Erlaubnis
+prayer|das Gebet|/ɡəˈbeːt/|Sie hat vor dem Abendessen ein Gebet gesprochen.|Gebet
+rank|der Dienstgrad|/ˈdiːnstˌɡʁaːt/|Er hat den Dienstgrad Hauptmann.|Dienstgrad
+scene|die Szene|/ˈst͡seːnə/|Das ist meine Lieblingsszene im Film.|Lieblingsszene
+slope|der Hang|/haŋ/|Wir sind den Hang hinuntergefahren.|Hang
+strength|die Kraft|/kʁaft/|Er hob den Felsen mit aller Kraft.|Kraft
+task|die Aufgabe|/ˈaʊ̯fˌɡaːbə/|Meine Aufgabe ist es, abzuwaschen.|Aufgabe
+tournament|das Turnier|/tʊʁˈniːɐ̯/|Unser Team hat das Tennisturnier gewonnen.|Tennisturnier
+vacation|der Urlaub|/ˈuːɐ̯laʊ̯p/|Wir sind im Urlaub an den Strand gefahren.|Urlaub
+youth|die Jugend|/ˈjuːɡn̩t/|Opa hat in seiner Jugend Fußball gespielt.|Jugend
+landlord|der Vermieter|/fɛɐ̯ˈmiːtɐ/|Unser Vermieter wohnt unten.|Vermieter
+trainer|der Hundetrainer|/ˈhʊndəˌtʁɛːnɐ/|Der Hundetrainer bringt dem Hund Tricks bei.|Hundetrainer
+bud|die Knospe|/ˈknɔspə/|Im Frühling hat der Baum neue Knospen.|Knospen
+crust|die Brotrinde|/ˈbʁoːtˌʁɪndə/|Ich mag die Brotrinde nicht.|Brotrinde
+hood|die Kapuze|/kaˈpuːt͡sə/|Setz die Kapuze auf. Es regnet.|Kapuze
+ramp|die Rampe|/ˈʁampə/|Der Rollstuhl fuhr die Rampe hinauf.|Rampe
+toothpick|der Zahnstocher|/ˈt͡saːnˌʃtɔxɐ/|Er hat die Olive mit einem Zahnstocher genommen.|Zahnstocher
+lotion|die Lotion|/loˈt͡sjoːn/|Creme deine trockenen Hände mit Lotion ein.|Lotion
+flu|die Grippe|/ˈɡʁɪpə/|Er lag mit Grippe im Bett.|Grippe
+locker|das Schließfach|/ˈʃliːsˌfax/|Ich habe meine Tasche ins Schließfach gelegt.|Schließfach
+crumb|der Krümel|/ˈkʁyːml̩/|Auf dem Tisch sind Krümel.|Krümel
+roommate|der Mitbewohner|/ˈmɪtbəˌvoːnɐ/|Mein Mitbewohner kocht sehr gut.|Mitbewohner
+recycling|das Recycling|/ʁiˈsaɪ̯klɪŋ/|Recycling hilft dem Planeten.|Recycling
+notification|die Benachrichtigung|/bəˈnaːxʁɪçtɪɡʊŋ/|Ich habe eine Benachrichtigung auf dem Handy bekommen.|Benachrichtigung
+west|der Westen|/ˈvɛstn̩/|Die Sonne geht im Westen unter.|Westen
+bangs|die Stirnfransen|/ˈʃtɪʁnˌfʁanzn̩/|Sie hat sich die Stirnfransen kurz geschnitten.|Stirnfransen
+become|werden|/ˈveːɐ̯dn̩/|Sie will Ärztin werden.|werden
+control|fernsteuern|/ˈfɛʁnˌʃtɔɪ̯ɐn/|Er steuert die Drohne mit dem Handy fern.|steuert
+discuss|besprechen|/bəˈʃpʁɛçn̩/|Lass uns den Plan besprechen.|besprechen
+ignore|ignorieren|/ɪɡnoˈʁiːʁən/|Die Katze hat mich ignoriert.|ignoriert
+own|besitzen|/bəˈzɪt͡sn̩/|Mein Onkel besitzt eine Bäckerei.|besitzt
+reach|heranreichen|/hɛˈʁanˌʁaɪ̯çn̩/|Ich komme nicht an das oberste Regal heran.|komme nicht an
+replace|ersetzen (auswechseln)|/ˈaʊ̯sˌvɛksl̩n/|Papa hat die Glühbirne ausgewechselt.|ausgewechselt
+solve|lösen|/ˈløːzn̩/|Sie hat die Matheaufgabe gelöst.|gelöst
+threaten|drohen|/ˈdʁoːən/|Dunkle Wolken drohen mit Regen.|drohen
+attach|anhängen|/ˈanˌhɛŋən/|Häng das Foto an die E-Mail an.|Häng
+entertain|unterhalten|/ʊntɐˈhaltn̩/|Der Zauberer hat die Kinder unterhalten.|unterhalten
+upgrade|aufrüsten|/ˈaʊ̯fˌʁʏstn̩/|Wir haben unseren Computer aufgerüstet.|aufgerüstet
+run out|ausgehen|/ˈaʊ̯sˌɡeːən/|Uns ist die Milch ausgegangen.|ausgegangen
+break down|eine Panne haben|/ˈpanə/|Unser Auto hatte auf der Autobahn eine Panne.|Panne
+get over|überstehen|/yːbɐˈʃteːən/|Sie hat ihre Erkältung schnell überstanden.|überstanden
+hand out|austeilen|/ˈaʊ̯sˌtaɪ̯lən/|Die Lehrerin hat die Tests ausgeteilt.|ausgeteilt
+fall over|umfallen|/ˈʊmˌfalən/|Das Fahrrad ist im Wind umgefallen.|umgefallen
+stay up|aufbleiben|/ˈaʊ̯fˌblaɪ̯bn̩/|Ich bin lange aufgeblieben, um zu lesen.|aufgeblieben
+get back|zurückkommen|/t͡suˈʁʏkˌkɔmən/|Wann bist du zurückgekommen?|zurückgekommen
+necessary|notwendig|/ˈnoːtˌvɛndɪç/|Wasser ist notwendig zum Leben.|notwendig
+international|international|/ˌɪntɐnat͡sjoˈnaːl/|Das ist eine internationale Schule.|internationale
+clear|klar|/klaːɐ̯/|Das Wasser im See ist klar.|klar
+familiar|bekannt|/bəˈkant/|Das Gesicht kommt mir bekannt vor.|bekannt
+ill|erkrankt|/ɛɐ̯ˈkʁaŋkt/|Sie war eine Woche lang erkrankt.|erkrankt
+odd|unpaarig|/ˈʊnpaːʁɪç/|Er trägt unpaarige Socken.|unpaarige
+regular|kontinuierlich|/kɔntinuˈiːɐ̯lɪç/|Kontinuierlicher Sport ist gut für dich.|Kontinuierlicher
+chubby|pausbäckig|/ˈpaʊ̯sˌbɛkɪç/|Das Baby ist pausbäckig.|pausbäckig
+vast|ausgedehnt|/ˈaʊ̯sɡəˌdeːnt/|Die Wüste ist ausgedehnt.|ausgedehnt
+bold|kühn|/kyːn/|Der kühne Ritter kämpfte gegen den Drachen.|kühne
+eager|begierig|/bəˈɡiːʁɪç/|Die Kinder sind begierig, ihre Geschenke zu öffnen.|begierig
+faint|kaum hörbar|/kaʊ̯m ˈhøːɐ̯baːɐ̯/|Ich habe ein kaum hörbares Geräusch gehört.|kaum hörbares
+hopeful|hoffnungsvoll|/ˈhɔfnʊŋsˌfɔl/|Wir sind hoffnungsvoll, was die Zukunft angeht.|hoffnungsvoll
+magnificent|großartig (herrlich)|/ˈhɛʁlɪç/|Der Palast ist herrlich.|herrlich
+nutritious|nahrhaft|/ˈnaːɐ̯haft/|Eier sind nahrhaft.|nahrhaft
+polar|polar|/poˈlaːɐ̯/|Polare Gebiete sind sehr kalt.|Polare
+seasonal|saisonal|/zɛzoˈnaːl/|Dieser Laden verkauft saisonales Obst.|saisonales
+suitable|passend|/ˈpasn̩t/|Dieser Film ist passend für Kinder.|passend
+unfair|unfair|/ˈʊnfɛːɐ̯/|Die Entscheidung des Schiedsrichters war unfair.|unfair
+well-known|namhaft|/ˈnaːmhaft/|Sie ist eine namhafte Sängerin.|namhafte
+entirely|gänzlich|/ˈɡɛnt͡slɪç/|Die Mauer ist gänzlich mit Efeu bedeckt.|gänzlich
+lately|in letzter Zeit|/ɪn ˈlɛt͡stɐ t͡saɪ̯t/|In letzter Zeit bin ich sehr beschäftigt.|In letzter Zeit
+simply|schlicht|/ʃlɪçt/|Sie kleidet sich schlicht.|schlicht
+handbag|die Handtasche|/ˈhantˌtaʃə/|Sie hat ihre Schlüssel in der Handtasche.|Handtasche
+password|das Passwort|/ˈpasvɔʁt/|Sag niemandem dein Passwort.|Passwort
+medicine|das Medikament|/medikaˈmɛnt/|Nimm dieses Medikament nach dem Essen.|Medikament
+recipe|das Kochrezept|/ˈkɔxʁeˌt͡sɛpt/|Das ist Omas Kochrezept für Kekse.|Kochrezept
+church|die Kirche|/ˈkɪʁçə/|Im Dorf gibt es eine alte Kirche.|Kirche
+oatmeal|die Haferflocken|/ˈhaːfɐˌflɔkn̩/|Ich esse Haferflocken zum Frühstück.|Haferflocken
+prison|das Gefängnis|/ɡəˈfɛŋnɪs/|Der Dieb kam ins Gefängnis.|Gefängnis
+seat|der Sitzplatz|/ˈzɪt͡sˌplat͡s/|Bitte nehmen Sie Ihren Sitzplatz ein.|Sitzplatz
+action|die Action|/ˈɛkʃn̩/|Ich mag Actionfilme.|Actionfilme
+beauty|die Schönheit|/ˈʃøːnhaɪ̯t/|Wir haben die Schönheit der Blumen bewundert.|Schönheit
+company|die Firma|/ˈfɪʁma/|Mein Vater arbeitet bei einer großen Firma.|Firma
+disease|die Krankheit|/ˈkʁaŋkhaɪ̯t/|Ärzte bekämpfen Krankheiten.|Krankheiten
+fear|die Angst (Furcht)|/fʊʁçt/|Er hat Furcht vor Spinnen.|Furcht
+level|das Level|/ˈlɛvl̩/|Ich habe Level fünf im Spiel geschafft.|Level
+peace|der Frieden|/ˈfʁiːdn̩/|Wir alle wollen Frieden auf der Welt.|Frieden
+success|der Erfolg|/ɛɐ̯ˈfɔlk/|Die Show war ein großer Erfolg.|Erfolg
+anniversary|der Jahrestag|/ˈjaːʁəsˌtaːk/|Heute ist der Hochzeitstag, der Jahrestag meiner Eltern.|Jahrestag
+brand|die Marke|/ˈmaʁkə/|Welche Marke sind deine Schuhe?|Marke
+citizen|der Bürger|/ˈbʏʁɡɐ/|Jeder Bürger darf wählen.|Bürger
+conversation|das Gespräch|/ɡəˈʃpʁɛːç/|Wir hatten ein langes Gespräch.|Gespräch
+diary|das Tagebuch|/ˈtaːɡəˌbuːx/|Ich schreibe jeden Abend in mein Tagebuch.|Tagebuch
+engineer|der Ingenieur|/ɪnʒeˈni̯øːɐ̯/|Der Ingenieur hat die Brücke entworfen.|Ingenieur
+file|die Datei|/daˈtaɪ̯/|Speichere die Datei, bevor du sie schließt.|Datei
+highlight|der Höhepunkt|/ˈhøːəˌpʊŋkt/|Das Feuerwerk war der Höhepunkt des Abends.|Höhepunkt
+invitation|die Einladung|/ˈaɪ̯nˌlaːdʊŋ/|Wir haben eine Einladung zur Party bekommen.|Einladung
+mayor|der Bürgermeister|/ˈbʏʁɡɐˌmaɪ̯stɐ/|Der Bürgermeister hat die neue Bibliothek eröffnet.|Bürgermeister
+opportunity|die Gelegenheit|/ɡəˈleːɡn̩haɪ̯t/|Das ist eine tolle Gelegenheit zum Lernen.|Gelegenheit
+personality|die Persönlichkeit|/pɛʁˈzøːnlɪçkaɪ̯t/|Sie hat eine fröhliche Persönlichkeit.|Persönlichkeit
+prediction|die Vorhersage|/ˈfoːɐ̯heːɐ̯ˌzaːɡə/|Meine Vorhersage war richtig.|Vorhersage
+reaction|die Reaktion|/ʁeakˈt͡sjoːn/|Seine Reaktion war lustig.|Reaktion
+section|der Bereich|/bəˈʁaɪ̯ç/|Der Kinderbereich ist oben.|Kinderbereich
+software|die Software|/ˈsɔftvɛːɐ̯/|Installiere die neue Software.|Software

@@ -3098,3 +3098,103 @@ height|높이|nopi|이 탑의 높이는 얼마예요?|높이는
 invention|발명|balmyeong|전화는 대단한 발명이었어요.|발명이었어요
 material|소재|soje|이 가방은 무슨 소재로 만들었어요?|소재로
 officer|장교|janggyo|장교가 병사들에게 명령을 내렸어요.|장교가
+permission|허가|heoga|이 방에 들어가려면 허가가 필요해요.|허가가
+prayer|기도|gido|그녀는 저녁 식사 전에 기도를 했어요.|기도를
+rank|계급|gyegeup|그는 대위 계급이에요.|계급이에요
+scene|장면|jangmyeon|이게 영화에서 내가 제일 좋아하는 장면이야.|장면이야
+slope|비탈|bital|우리는 스키를 타고 비탈을 내려왔어요.|비탈을
+strength|힘|him|그는 온 힘을 다해 바위를 들어 올렸어요.|힘을
+task|할 일|hal il|내 할 일은 설거지예요.|할 일은
+tournament|토너먼트|toneomeonteu|우리 팀이 테니스 토너먼트에서 우승했어요.|토너먼트에서
+vacation|휴가|hyuga|휴가 때 바닷가에 갔어요.|휴가
+youth|젊은 시절|jeolmeun sijeol|할아버지는 젊은 시절에 축구를 했어요.|젊은 시절에
+landlord|집주인|jipjuin|집주인은 아래층에 살아요.|집주인은
+trainer|조련사|joryeonsa|조련사가 개에게 재주를 가르치고 있어요.|조련사가
+bud|꽃봉오리|kkotbongori|봄이 되면 나무에 새 꽃봉오리가 맺혀요.|꽃봉오리가
+crust|빵 껍질|ppang kkeopjil|저는 빵 껍질을 안 좋아해요.|빵 껍질을
+hood|후드|hudeu|후드를 써. 비가 와.|후드를
+ramp|경사로|gyeongsaro|휠체어가 경사로를 올라갔어요.|경사로를
+toothpick|이쑤시개|issusigae|그는 이쑤시개로 올리브를 집었어요.|이쑤시개로
+lotion|로션|rosyeon|건조한 손에 로션을 좀 발라.|로션을
+flu|독감|dokgam|그는 독감으로 누워 있었어요.|독감으로
+locker|사물함|samulham|가방을 사물함에 넣었어요.|사물함에
+crumb|부스러기|buseureogi|식탁 위에 빵 부스러기가 있어요.|부스러기가
+roommate|룸메이트|rummeiteu|내 룸메이트는 요리를 잘해요.|룸메이트는
+recycling|재활용|jaehwaryong|재활용은 지구에 도움이 돼요.|재활용은
+notification|알림|allim|휴대폰에 알림이 왔어요.|알림이
+west|서쪽|seojjok|해는 서쪽으로 져요.|서쪽으로
+bangs|앞머리|ammeori|그녀는 앞머리를 짧게 잘랐어요.|앞머리를
+become|되다|doeda|그녀는 의사가 되고 싶어 해요.|되고
+control|조작하다|jojakada|그는 휴대폰으로 드론을 조작해요.|조작해요
+discuss|의논하다|uinonhada|그 계획에 대해 의논하자.|의논하자
+ignore|무시하다|musihada|고양이가 나를 무시했어요.|무시했어요
+own|경영하다|gyeongyeonghada|삼촌은 빵집을 경영해요.|경영해요
+reach|손이 닿다|soni data|맨 위 선반에 손이 안 닿아요.|손이 안 닿아요
+replace|갈아 끼우다|gara kkiuda|아빠가 전구를 갈아 끼웠어요.|갈아 끼웠어요
+solve|풀어내다|pureonaeda|그녀는 수학 문제를 풀어냈어요.|풀어냈어요
+threaten|위협하다|wihyeopada|먹구름이 금방이라도 비를 뿌릴 듯 위협해요.|위협해요
+attach|첨부하다|cheombuhada|사진을 이메일에 첨부하세요.|첨부하세요
+entertain|즐겁게 해 주다|jeulgeopge hae juda|마술사가 아이들을 즐겁게 해 주었어요.|즐겁게 해 주었어요
+upgrade|업그레이드하다|eopgeureideuhada|우리는 컴퓨터를 업그레이드했어요.|업그레이드했어요
+run out|다 떨어지다|da tteoreojida|우유가 다 떨어졌어요.|다 떨어졌어요
+break down|고장이 나다|gojangi nada|고속도로에서 차가 고장이 났어요.|고장이 났어요
+get over|낫다|natda|그녀는 감기에서 금방 나았어요.|나았어요
+hand out|나눠 주다|nanwo juda|선생님이 시험지를 나눠 주셨어요.|나눠
+fall over|쓰러지다|sseureojida|바람에 자전거가 쓰러졌어요.|쓰러졌어요
+stay up|늦게까지 안 자다|neutgekkaji an jada|책을 읽느라 늦게까지 안 잤어요.|늦게까지
+get back|귀가하다|gwigahada|몇 시에 귀가했어?|귀가했어
+necessary|필요한|piryohan|물은 살아가는 데 필요해요.|필요해요
+international|국제적인|gukjejeogin|여기는 국제 학교예요.|국제
+clear|맑은|malgeun|호수의 물이 맑아요.|맑아요
+familiar|낯익은|nanigeun|저 얼굴은 낯익어요.|낯익어요
+ill|병이 난|byeongi nan|그녀는 일주일 동안 병이 나 있었어요.|병이 나
+odd|짝이 안 맞는|jjagi an manneun|그는 짝이 안 맞는 양말을 신고 있어요.|짝이 안 맞는
+regular|규칙적인|gyuchikjeogin|규칙적인 운동은 몸에 좋아요.|규칙적인
+chubby|통통한|tongtonghan|아기는 볼이 통통해요.|통통해요
+vast|광대한|gwangdaehan|사막은 광대해요.|광대해요
+bold|대담한|daedamhan|대담한 기사가 용과 싸웠어요.|대담한
+eager|몹시 ~하고 싶어 하는|mopsi|아이들은 선물을 몹시 열어 보고 싶어 해요.|몹시
+faint|희미한|himihan|희미한 소리가 들렸어요.|희미한
+hopeful|희망에 찬|himange chan|우리는 미래에 대해 희망에 차 있어요.|희망에 차
+magnificent|장엄한|jangeomhan|그 궁전은 장엄해요.|장엄해요
+nutritious|영양가 높은|yeongyangga nopeun|달걀은 영양가가 높아요.|영양가가 높아요
+polar|극지의|geukjiui|극지방은 아주 추워요.|극지방은
+seasonal|제철의|jecheorui|이 가게는 제철 과일을 팔아요.|제철
+suitable|적합한|jeokapan|이 영화는 아이들에게 적합해요.|적합해요
+unfair|불공평한|bulgongpyeonghan|심판의 판정은 불공평했어요.|불공평했어요
+well-known|잘 알려진|jal allyeojin|그녀는 잘 알려진 가수예요.|잘 알려진
+entirely|온통|ontong|벽이 온통 담쟁이로 덮여 있어요.|온통
+lately|요즘|yojeum|요즘 아주 바빠요.|요즘
+simply|수수하게|susuhage|그녀는 옷을 수수하게 입어요.|수수하게
+handbag|핸드백|haendeubaek|그녀는 열쇠를 핸드백에 넣어 둬요.|핸드백에
+password|비밀번호|bimilbeonho|비밀번호는 아무에게도 말하지 마.|비밀번호는
+medicine|약|yak|이 약은 식후에 드세요.|약은
+recipe|레시피|resipi|이건 할머니의 쿠키 레시피예요.|레시피예요
+church|교회|gyohoe|마을에 오래된 교회가 있어요.|교회가
+oatmeal|오트밀|oteumil|저는 아침으로 오트밀을 먹어요.|오트밀을
+prison|감옥|gamok|도둑은 감옥에 갔어요.|감옥에
+seat|자리|jari|자리에 앉으세요.|자리에
+action|액션|aeksyeon|저는 액션 영화를 좋아해요.|액션
+beauty|아름다움|areumdaum|우리는 꽃의 아름다움에 감탄했어요.|아름다움에
+company|기업|gieop|아빠는 큰 기업에 다니세요.|기업에
+disease|질병|jilbyeong|의사들은 질병과 싸워요.|질병과
+fear|두려움|duryeoum|그는 거미에 대한 두려움이 있어요.|두려움이
+level|레벨|rebel|게임 레벨 5를 깼어요.|레벨
+peace|평화|pyeonghwa|우리 모두 세계 평화를 원해요.|평화를
+success|성공|seonggong|그 쇼는 대성공이었어요.|대성공이었어요
+anniversary|기념일|ginyeomil|오늘은 부모님의 결혼기념일이에요.|결혼기념일이에요
+brand|브랜드|beuraendeu|네 신발은 어느 브랜드야?|브랜드야
+citizen|시민|simin|시민은 누구나 투표할 수 있어요.|시민은
+conversation|대화|daehwa|우리는 긴 대화를 나눴어요.|대화를
+diary|일기|ilgi|저는 매일 밤 일기를 써요.|일기를
+engineer|엔지니어|enjinieo|엔지니어가 그 다리를 설계했어요.|엔지니어가
+file|파일|pail|닫기 전에 파일을 저장해.|파일을
+highlight|하이라이트|hairaiteu|불꽃놀이가 그날 밤의 하이라이트였어요.|하이라이트였어요
+invitation|초대장|chodaejang|파티 초대장을 받았어요.|초대장을
+mayor|시장님|sijangnim|시장님이 새 도서관을 개관했어요.|시장님이
+opportunity|찬스|chanseu|이건 배울 수 있는 좋은 찬스예요.|찬스예요
+personality|성격|seonggyeok|그녀는 밝은 성격이에요.|성격이에요
+prediction|예측|yecheuk|내 예측이 맞았어요.|예측이
+reaction|반응|baneung|그의 반응이 웃겼어요.|반응이
+section|코너|koneo|어린이 코너는 위층에 있어요.|코너는
+software|소프트웨어|sopeuteuweeo|새 소프트웨어를 설치해.|소프트웨어를

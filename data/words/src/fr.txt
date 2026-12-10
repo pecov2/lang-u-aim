@@ -3098,3 +3098,103 @@ height|la hauteur|/o.tœʁ/|Quelle est la hauteur de cette tour ?|hauteur
 invention|l'invention|/ɛ̃.vɑ̃.sjɔ̃/|Le téléphone a été une grande invention.|invention
 material|la matière|/ma.tjɛʁ/|En quelle matière est ce sac ?|matière
 officer|l'officier|/ɔ.fi.sje/|L'officier a donné des ordres aux soldats.|officier
+permission|l'autorisation|/o.tɔ.ʁi.za.sjɔ̃/|Il faut une autorisation pour entrer dans cette salle.|autorisation
+prayer|la prière|/pʁi.jɛʁ/|Elle a dit une prière avant le dîner.|prière
+rank|le grade|/ɡʁad/|Il a le grade de capitaine.|grade
+scene|la séquence|/se.kɑ̃s/|C'est ma séquence préférée du film.|séquence
+slope|la pente|/pɑ̃t/|Nous avons descendu la pente à ski.|pente
+strength|la force|/fɔʁs/|Il a soulevé le rocher de toutes ses forces.|forces
+task|la tâche|/tɑʃ/|Ma tâche, c'est de faire la vaisselle.|tâche
+tournament|le tournoi|/tuʁ.nwa/|Notre équipe a gagné le tournoi de tennis.|tournoi
+vacation|les vacances|/va.kɑ̃s/|Nous sommes allés à la plage en vacances.|vacances
+youth|la jeunesse|/ʒœ.nɛs/|Papi jouait au foot dans sa jeunesse.|jeunesse
+landlord|le propriétaire|/pʁɔ.pʁi.je.tɛʁ/|Notre propriétaire habite en bas.|propriétaire
+trainer|le dresseur|/dʁɛ.sœʁ/|Le dresseur apprend des tours au chien.|dresseur
+bud|le bourgeon|/buʁ.ʒɔ̃/|Au printemps, l'arbre a de nouveaux bourgeons.|bourgeons
+crust|la croûte|/kʁut/|Je n'aime pas la croûte du pain.|croûte
+hood|la capuche|/ka.pyʃ/|Mets ta capuche. Il pleut.|capuche
+ramp|la rampe d'accès|/ʁɑ̃p dak.sɛ/|Le fauteuil roulant a monté la rampe d'accès.|rampe d'accès
+toothpick|le cure-dent|/kyʁ dɑ̃/|Il a pris l'olive avec un cure-dent.|cure-dent
+lotion|la lotion|/lo.sjɔ̃/|Mets un peu de lotion sur tes mains sèches.|lotion
+flu|la grippe|/ɡʁip/|Il est resté au lit avec la grippe.|grippe
+locker|le casier|/ka.zje/|J'ai mis mon sac dans le casier.|casier
+crumb|la miette|/mjɛt/|Il y a des miettes sur la table.|miettes
+roommate|le colocataire|/kɔ.lɔ.ka.tɛʁ/|Mon colocataire cuisine très bien.|colocataire
+recycling|le recyclage|/ʁə.si.klaʒ/|Le recyclage aide la planète.|recyclage
+notification|la notification|/nɔ.ti.fi.ka.sjɔ̃/|J'ai reçu une notification sur mon téléphone.|notification
+west|l'ouest|/wɛst/|Le soleil se couche à l'ouest.|ouest
+bangs|la frange|/fʁɑ̃ʒ/|Elle s'est coupé la frange courte.|frange
+become|devenir|/də.v(ə).niʁ/|Elle veut devenir médecin.|devenir
+control|télécommander|/te.le.kɔ.mɑ̃.de/|Il télécommande le drone avec son téléphone.|télécommande
+discuss|discuter de|/dis.ky.te/|Discutons du plan.|Discutons
+ignore|ignorer|/i.ɲɔ.ʁe/|Le chat m'a ignoré.|ignoré
+own|posséder|/pɔ.se.de/|Mon oncle possède une boulangerie.|possède
+reach|atteindre|/a.tɛ̃dʁ/|Je n'arrive pas à atteindre l'étagère du haut.|atteindre
+replace|remplacer|/ʁɑ̃.pla.se/|Papa a remplacé l'ampoule.|remplacé
+solve|résoudre|/ʁe.zudʁ/|Elle a résolu le problème de maths.|résolu
+threaten|menacer|/mə.na.se/|Les nuages noirs menacent de pluie.|menacent
+attach|joindre|/ʒwɛ̃dʁ/|Joins la photo à l'e-mail.|Joins
+entertain|divertir|/di.vɛʁ.tiʁ/|Le magicien a diverti les enfants.|diverti
+upgrade|améliorer (un ordinateur)|/a.me.ljɔ.ʁe/|Nous avons amélioré notre ordinateur.|amélioré
+run out|ne plus avoir de|/nə ply a.vwaʁ/|Nous n'avons plus de lait.|n'avons plus de
+break down|tomber en panne|/tɔ̃.be ɑ̃ pan/|Notre voiture est tombée en panne sur l'autoroute.|tombée en panne
+get over|guérir de|/ɡe.ʁiʁ də/|Elle a vite guéri de son rhume.|guéri de
+hand out|distribuer|/dis.tʁi.bɥe/|La maîtresse a distribué les contrôles.|distribué
+fall over|se renverser|/sə ʁɑ̃.vɛʁ.se/|Le vélo s'est renversé à cause du vent.|renversé
+stay up|veiller tard|/ve.je taʁ/|J'ai veillé tard pour lire.|veillé tard
+get back|revenir|/ʁəv.niʁ/|Tu es revenu à quelle heure ?|revenu
+necessary|nécessaire|/ne.se.sɛʁ/|L'eau est nécessaire à la vie.|nécessaire
+international|international|/ɛ̃.tɛʁ.na.sjɔ.nal/|C'est une école internationale.|internationale
+clear|limpide|/lɛ̃.pid/|L'eau du lac est limpide.|limpide
+familiar|familier|/fa.mi.lje/|Ce visage m'est familier.|familier
+ill|souffrant|/su.fʁɑ̃/|Elle a été souffrante pendant une semaine.|souffrante
+odd|dépareillé|/de.pa.ʁɛ.je/|Il porte des chaussettes dépareillées.|dépareillées
+regular|régulier|/ʁe.ɡy.lje/|L'exercice régulier est bon pour toi.|régulier
+chubby|potelé|/pɔ.tle/|Le bébé a des joues potelées.|potelées
+vast|immense|/i.mɑ̃s/|Le désert est immense.|immense
+bold|audacieux|/o.da.sjø/|Le chevalier audacieux a combattu le dragon.|audacieux
+eager|impatient|/ɛ̃.pa.sjɑ̃/|Les enfants sont impatients d'ouvrir leurs cadeaux.|impatients
+faint|étouffé|/e.tu.fe/|J'ai entendu un bruit étouffé.|étouffé
+hopeful|plein d'espoir|/plɛ̃ dɛs.pwaʁ/|Nous sommes pleins d'espoir pour l'avenir.|pleins d'espoir
+magnificent|somptueux|/sɔ̃p.tɥø/|Le palais est somptueux.|somptueux
+nutritious|nutritif|/ny.tʁi.tif/|Les œufs sont nutritifs.|nutritifs
+polar|polaire|/pɔ.lɛʁ/|Les régions polaires sont très froides.|polaires
+seasonal|de saison|/də sɛ.zɔ̃/|Ce magasin vend des fruits de saison.|de saison
+suitable|adapté|/a.dap.te/|Ce film est adapté aux enfants.|adapté
+unfair|injuste|/ɛ̃.ʒyst/|La décision de l'arbitre était injuste.|injuste
+well-known|connu|/kɔ.ny/|C'est une chanteuse connue.|connue
+entirely|totalement|/tɔ.tal.mɑ̃/|Le mur est totalement couvert de lierre.|totalement
+lately|ces derniers temps|/se dɛʁ.nje tɑ̃/|Ces derniers temps, je suis très occupé.|Ces derniers temps
+simply|simplement|/sɛ̃.plə.mɑ̃/|Elle s'habille simplement.|simplement
+handbag|le sac à main|/sak a mɛ̃/|Elle garde ses clés dans son sac à main.|sac à main
+password|le mot de passe|/mo də pas/|Ne dis ton mot de passe à personne.|mot de passe
+medicine|le médicament|/me.di.ka.mɑ̃/|Prends ce médicament après les repas.|médicament
+recipe|la recette|/ʁə.sɛt/|C'est la recette des biscuits de Mamie.|recette
+church|l'église|/e.ɡliz/|Il y a une vieille église dans le village.|église
+oatmeal|les flocons d'avoine|/flɔ.kɔ̃ da.vwan/|Je mange des flocons d'avoine au petit-déjeuner.|flocons d'avoine
+prison|la prison|/pʁi.zɔ̃/|Le voleur a été envoyé en prison.|prison
+seat|la place assise (le siège)|/sjɛʒ/|Prenez un siège, je vous en prie.|siège
+action|l'action|/ak.sjɔ̃/|J'aime les films d'action.|action
+beauty|la beauté|/bo.te/|Nous avons admiré la beauté des fleurs.|beauté
+company|l'entreprise|/ɑ̃.tʁə.pʁiz/|Mon père travaille dans une grande entreprise.|entreprise
+disease|la maladie|/ma.la.di/|Les médecins combattent la maladie.|maladie
+fear|la peur|/pœʁ/|Il a peur des araignées.|peur
+level|le niveau|/ni.vo/|J'ai fini le niveau cinq du jeu.|niveau
+peace|la paix|/pɛ/|Nous voulons tous la paix dans le monde.|paix
+success|le succès|/syk.sɛ/|Le spectacle a été un grand succès.|succès
+anniversary|l'anniversaire de mariage|/a.ni.vɛʁ.sɛʁ də ma.ʁjaʒ/|Aujourd'hui, c'est l'anniversaire de mariage de mes parents.|anniversaire de mariage
+brand|la marque|/maʁk/|Tes chaussures sont de quelle marque ?|marque
+citizen|le citoyen|/si.twa.jɛ̃/|Chaque citoyen peut voter.|citoyen
+conversation|la conversation|/kɔ̃.vɛʁ.sa.sjɔ̃/|Nous avons eu une longue conversation.|conversation
+diary|le journal intime|/ʒuʁ.nal ɛ̃.tim/|J'écris dans mon journal intime tous les soirs.|journal intime
+engineer|l'ingénieur|/ɛ̃.ʒe.njœʁ/|L'ingénieur a conçu le pont.|ingénieur
+file|le fichier|/fi.ʃje/|Enregistre le fichier avant de le fermer.|fichier
+highlight|le moment fort|/mɔ.mɑ̃ fɔʁ/|Le feu d'artifice a été le moment fort de la soirée.|moment fort
+invitation|l'invitation|/ɛ̃.vi.ta.sjɔ̃/|Nous avons reçu une invitation à la fête.|invitation
+mayor|le maire|/mɛʁ/|Le maire a inauguré la nouvelle bibliothèque.|maire
+opportunity|l'opportunité|/ɔ.pɔʁ.ty.ni.te/|C'est une belle opportunité d'apprendre.|opportunité
+personality|la personnalité|/pɛʁ.sɔ.na.li.te/|Elle a une personnalité joyeuse.|personnalité
+prediction|la prédiction|/pʁe.dik.sjɔ̃/|Ma prédiction était juste.|prédiction
+reaction|la réaction|/ʁe.ak.sjɔ̃/|Sa réaction était drôle.|réaction
+section|la section|/sɛk.sjɔ̃/|La section enfants est à l'étage.|section
+software|le logiciel|/lɔ.ʒi.sjɛl/|Installe le nouveau logiciel.|logiciel

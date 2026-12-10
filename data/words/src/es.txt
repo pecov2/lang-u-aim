@@ -3098,3 +3098,103 @@ height|la altura|/alˈtu.ɾa/|¿Cuál es la altura de esta torre?|altura
 invention|el invento|/imˈben.to/|El teléfono fue un gran invento.|invento
 material|el material|/ma.teˈɾjal/|¿De qué material es esta bolsa?|material
 officer|el oficial|/o.fiˈθjal/|El oficial dio órdenes a los soldados.|oficial
+permission|el permiso|/peɾˈmi.so/|Necesitas permiso para entrar en esta sala.|permiso
+prayer|la oración (rezo)|/o.ɾaˈθjon/|Dijo una oración antes de cenar.|oración
+rank|el rango|/ˈraŋ.ɡo/|Tiene el rango de capitán.|rango
+scene|la escena|/esˈθe.na/|Esta es mi escena favorita de la película.|escena
+slope|la pendiente (pista)|/penˈdjen.te/|Bajamos esquiando la pendiente.|pendiente
+strength|la fuerza|/ˈfweɾ.θa/|Levantó la roca con toda su fuerza.|fuerza
+task|la tarea (doméstica)|/taˈɾe.a/|Mi tarea es lavar los platos.|tarea
+tournament|el torneo|/toɾˈne.o/|Nuestro equipo ganó el torneo de tenis.|torneo
+vacation|las vacaciones|/ba.kaˈθjo.nes/|Fuimos a la playa de vacaciones.|vacaciones
+youth|la juventud|/xu.βenˈtuð/|El abuelo jugaba al fútbol en su juventud.|juventud
+landlord|el arrendador|/a.ren.daˈðoɾ/|Nuestro arrendador vive abajo.|arrendador
+trainer|el adiestrador|/a.ðjes.tɾaˈðoɾ/|El adiestrador le enseña trucos al perro.|adiestrador
+bud|el brote|/ˈbɾo.te/|En primavera el árbol tiene brotes nuevos.|brotes
+crust|la corteza (del pan)|/koɾˈte.θa/|No me gusta la corteza del pan.|corteza
+hood|la capucha|/kaˈpu.tʃa/|Ponte la capucha. Está lloviendo.|capucha
+ramp|la rampa|/ˈram.pa/|La silla de ruedas subió por la rampa.|rampa
+toothpick|el palillo de dientes|/paˈli.ʎo ðe ˈðjen.tes/|Tomó la aceituna con un palillo de dientes.|palillo de dientes
+lotion|la loción (crema)|/loˈθjon/|Ponte un poco de loción en las manos secas.|loción
+flu|la gripe|/ˈɡɾi.pe/|Se quedó en cama con gripe.|gripe
+locker|la taquilla|/taˈki.ʎa/|Guardé la mochila en la taquilla.|taquilla
+crumb|la miga|/ˈmi.ɣa/|Hay migas en la mesa.|migas
+roommate|el compañero de piso|/kom.paˈɲe.ɾo ðe ˈpi.so/|Mi compañero de piso cocina muy bien.|compañero de piso
+recycling|el reciclaje|/re.θiˈkla.xe/|El reciclaje ayuda al planeta.|reciclaje
+notification|la notificación|/no.ti.fi.kaˈθjon/|Me llegó una notificación al móvil.|notificación
+west|el oeste|/oˈes.te/|El sol se pone por el oeste.|oeste
+bangs|el flequillo|/fleˈki.ʎo/|Se cortó el flequillo corto.|flequillo
+become|llegar a ser|/ʎeˈɣaɾ a seɾ/|Quiere llegar a ser médica.|llegar a ser
+control|controlar|/kon.tɾoˈlaɾ/|Controla el dron con el móvil.|Controla
+discuss|hablar de (discutir)|/dis.kuˈtiɾ/|Discutamos el plan.|Discutamos
+ignore|ignorar|/iɣ.noˈɾaɾ/|El gato me ignoró.|ignoró
+own|ser dueño de|/ˈdwe.ɲo/|Mi tío es dueño de una panadería.|dueño
+reach|llegar a|/ʎeˈɣaɾ a/|No llego al estante de arriba.|llego
+replace|reemplazar|/re.em.plaˈθaɾ/|Papá reemplazó la bombilla.|reemplazó
+solve|solucionar|/so.lu.θjoˈnaɾ/|Solucionó el problema de matemáticas.|Solucionó
+threaten|amenazar|/a.me.naˈθaɾ/|Las nubes negras amenazan con lluvia.|amenazan
+attach|adjuntar|/að.xunˈtaɾ/|Adjunta la foto al correo.|Adjunta
+entertain|entretener|/en.tɾe.teˈneɾ/|El mago entretuvo a los niños.|entretuvo
+upgrade|mejorar (actualizar)|/me.xoˈɾaɾ/|Mejoramos nuestro ordenador.|Mejoramos
+run out|quedarse sin|/keˈðaɾ.se sin/|Nos quedamos sin leche.|quedamos sin
+break down|averiarse|/a.βeˈɾjaɾ.se/|Nuestro coche se averió en la autopista.|averió
+get over|superar|/su.peˈɾaɾ/|Superó pronto el resfriado.|Superó
+hand out|distribuir|/dis.tɾiˈβwiɾ/|La maestra distribuyó los exámenes.|distribuyó
+fall over|volcarse|/bolˈkaɾ.se/|La bici se volcó con el viento.|volcó
+stay up|trasnochar|/tɾas.noˈtʃaɾ/|Trasnoché para leer.|Trasnoché
+get back|volver|/bolˈβeɾ/|¿A qué hora volviste?|volviste
+necessary|necesario|/ne.θeˈsa.ɾjo/|El agua es necesaria para la vida.|necesaria
+international|internacional|/in.teɾ.na.θjoˈnal/|Esta es una escuela internacional.|internacional
+clear|cristalino|/kɾis.taˈli.no/|El agua del lago es cristalina.|cristalina
+familiar|conocido (familiar)|/fa.miˈljaɾ/|Esa cara me resulta familiar.|familiar
+ill|indispuesto|/in.disˈpwes.to/|Estuvo indispuesta una semana.|indispuesta
+odd|desparejado|/des.pa.ɾeˈxa.ðo/|Lleva calcetines desparejados.|desparejados
+regular|regular|/re.ɣuˈlaɾ/|El ejercicio regular es bueno para ti.|regular
+chubby|regordete|/re.ɣoɾˈðe.te/|El bebé tiene las mejillas regordetas.|regordetas
+vast|vasto|/ˈbas.to/|El desierto es vasto.|vasto
+bold|audaz|/awˈðaθ/|El caballero audaz luchó contra el dragón.|audaz
+eager|deseoso|/de.seˈo.so/|Los niños están deseosos de abrir los regalos.|deseosos
+faint|tenue|/ˈte.nwe/|Oí un sonido tenue.|tenue
+hopeful|esperanzado|/es.pe.ɾanˈθa.ðo/|Estamos esperanzados con el futuro.|esperanzados
+magnificent|magnífico|/maɣˈni.fi.ko/|El palacio es magnífico.|magnífico
+nutritious|nutritivo|/nu.tɾiˈti.βo/|Los huevos son nutritivos.|nutritivos
+polar|polar|/poˈlaɾ/|Las regiones polares son muy frías.|polares
+seasonal|de temporada|/de tem.poˈɾa.ða/|Esta tienda vende fruta de temporada.|de temporada
+suitable|apto|/ˈap.to/|Esta película es apta para niños.|apta
+unfair|injusto|/iŋˈxus.to/|La decisión del árbitro fue injusta.|injusta
+well-known|reconocido|/re.ko.noˈθi.ðo/|Es una cantante reconocida.|reconocida
+entirely|por completo|/poɾ komˈple.to/|La pared está cubierta de hiedra por completo.|por completo
+lately|últimamente|/ˈul.ti.ma.men.te/|Últimamente estoy muy ocupado.|Últimamente
+simply|con sencillez|/kon sen.θiˈʎeθ/|Viste con sencillez.|con sencillez
+handbag|el bolso de mano|/ˈbol.so ðe ˈma.no/|Guarda las llaves en el bolso de mano.|bolso de mano
+password|la contraseña|/kon.tɾaˈse.ɲa/|No le digas a nadie tu contraseña.|contraseña
+medicine|la medicina (medicamento)|/me.ði.kaˈmen.to/|Tómate este medicamento después de comer.|medicamento
+recipe|la receta de cocina|/reˈθe.ta ðe koˈθi.na/|Esta es la receta de galletas de la abuela.|receta
+church|la iglesia|/iˈɣle.sja/|Hay una iglesia antigua en el pueblo.|iglesia
+oatmeal|la avena|/aˈβe.na/|Desayuno avena.|avena
+prison|la cárcel|/ˈkaɾ.θel/|El ladrón fue a la cárcel.|cárcel
+seat|el asiento|/aˈsjen.to/|Tome asiento, por favor.|asiento
+action|la acción|/akˈθjon/|Me gustan las películas de acción.|acción
+beauty|la belleza|/beˈʎe.θa/|Admiramos la belleza de las flores.|belleza
+company|la empresa|/emˈpɾe.sa/|Mi padre trabaja en una empresa grande.|empresa
+disease|la enfermedad|/em.feɾ.meˈðað/|Los médicos luchan contra la enfermedad.|enfermedad
+fear|el miedo|/ˈmje.ðo/|Tiene miedo a las arañas.|miedo
+level|el nivel|/niˈβel/|Pasé el nivel cinco del juego.|nivel
+peace|la paz|/paθ/|Todos queremos la paz mundial.|paz
+success|el éxito|/ˈek.si.to/|El espectáculo fue un gran éxito.|éxito
+anniversary|el aniversario|/a.ni.βeɾˈsa.ɾjo/|Hoy es el aniversario de boda de mis padres.|aniversario
+brand|la marca|/ˈmaɾ.ka/|¿De qué marca son tus zapatos?|marca
+citizen|el ciudadano|/θju.ðaˈða.no/|Todo ciudadano puede votar.|ciudadano
+conversation|la conversación|/kom.beɾ.saˈθjon/|Tuvimos una conversación larga.|conversación
+diary|el diario|/ˈdja.ɾjo/|Escribo en mi diario todas las noches.|diario
+engineer|el ingeniero|/iŋ.xeˈnje.ɾo/|El ingeniero diseñó el puente.|ingeniero
+file|el archivo|/aɾˈtʃi.βo/|Guarda el archivo antes de cerrarlo.|archivo
+highlight|lo más destacado|/lo mas des.taˈka.ðo/|Los fuegos artificiales fueron lo más destacado de la noche.|lo más destacado
+invitation|la invitación|/im.bi.taˈθjon/|Recibimos una invitación a la fiesta.|invitación
+mayor|el alcalde|/alˈkal.de/|El alcalde inauguró la nueva biblioteca.|alcalde
+opportunity|la posibilidad|/po.si.βi.liˈðað/|Es una gran posibilidad de aprender.|posibilidad
+personality|la personalidad|/peɾ.so.na.liˈðað/|Tiene una personalidad alegre.|personalidad
+prediction|la predicción|/pɾe.ðikˈθjon/|Mi predicción fue correcta.|predicción
+reaction|la reacción|/re.akˈθjon/|Su reacción fue graciosa.|reacción
+section|el área|/ˈa.ɾe.a/|El área infantil está arriba.|área
+software|el software (programa)|/ˈsof.weɾ/|Instala el software nuevo.|software
