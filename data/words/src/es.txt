@@ -1898,3 +1898,103 @@ shyly|con timidez|/kon timiˈðeθ/|Ella sonrió con timidez.|con timidez
 wildly|como locos|/ˈkomo ˈlokos/|Los aficionados animaban como locos.|como locos
 joyfully|con alegría|/kon aleˈɣɾia/|Los niños saltan con alegría.|con alegría
 thirstily|con sed|/kon seð/|El perro bebió con mucha sed.|sed
+detective|el detective|/de.tekˈti.βe/|El detective mira con una lupa.|detective
+mermaid|la sirena|/siˈɾe.na/|Una sirena está sentada en una roca.|sirena
+wizard|el hechicero|/e.t͡ʃiˈθe.ɾo/|El hechicero agitó su varita.|hechicero
+wardrobe|el ropero|/roˈpe.ɾo/|Mis abrigos están en el ropero.|ropero
+highchair|la trona|/ˈtɾo.na/|El bebé está comiendo en la trona.|trona
+armchair|el sillón|/siˈʎon/|El abuelo lee en el sillón.|sillón
+ladle|el cucharón|/ku.t͡ʃaˈɾon/|Ella sirve la sopa con un cucharón.|cucharón
+spatula|la espátula|/esˈpa.tu.la/|Dale la vuelta al panqueque con la espátula.|espátula
+rolling pin|el rodillo|/roˈði.ʎo/|Él estira la masa con un rodillo.|rodillo
+grater|el rallador|/ra.ʎaˈðoɾ/|Ralla el queso con el rallador.|rallador
+colander|el colador|/ko.laˈðoɾ/|Escurre la pasta en el colador.|colador
+thermos|el termo|/ˈteɾ.mo/|Hay té caliente en mi termo.|termo
+lunchbox|la fiambrera|/fjamˈbɾe.ɾa/|Ella abrió su fiambrera.|fiambrera
+cardigan|la chaqueta de punto|/t͡ʃaˈke.ta ðe ˈpun.to/|Ella lleva una chaqueta de punto amarilla.|chaqueta de punto
+hoodie|la sudadera con capucha|/su.ðaˈðe.ɾa kon kaˈpu.t͡ʃa/|Él se puso la sudadera con capucha.|sudadera con capucha
+beret|la boina|/ˈboj.na/|El pintor lleva una boina.|boina
+headband|la diadema|/dja.ˈðe.ma/|Ella lleva una diadema rosa.|diadema
+wig|la peluca|/peˈlu.ka/|El payaso lleva una peluca rizada.|peluca
+syrup|el sirope|/siˈɾo.pe/|Echa sirope sobre los panqueques.|sirope
+burrito|el burrito|/buˈri.to/|Él está comiendo un burrito grande.|burrito
+ramen|el ramen|/ˈra.men/|Cenamos ramen.|ramen
+milkshake|la malteada|/mal.teˈa.ða/|Ella está tomando una malteada de fresa.|malteada
+cocoa|el chocolate caliente|/t͡ʃo.koˈla.te kaˈljen.te/|En invierno tomo chocolate caliente.|chocolate caliente
+leek|el puerro|/ˈpwe.ro/|Hay un puerro en la bolsa de la compra.|puerro
+lychee|el lichi|/ˈli.t͡ʃi/|Ella peló un lichi.|lichi
+pistachio|el pistacho|/pisˈta.t͡ʃo/|Él está abriendo pistachos.|pistachos
+cranberry|el arándano rojo|/aˈɾan.da.no ˈro.xo/|El cuenco está lleno de arándanos rojos.|arándanos rojos
+artichoke|la alcachofa|/al.kaˈt͡ʃo.fa/|La alcachofa parece una flor verde.|alcachofa
+ivy|la hiedra|/ˈʝe.ðɾa/|La hiedra crece en la pared.|hiedra
+fern|el helecho|/eˈle.t͡ʃo/|Los helechos crecen en el bosque sombrío.|helechos
+tulip|el tulipán|/tu.liˈpan/|Los tulipanes rojos han florecido.|tulipanes
+daisy|la margarita|/maɾ.ɣaˈɾi.ta/|Ella cogió una margarita.|margarita
+lotus|el loto|/ˈlo.to/|Un loto flota en el estanque.|loto
+dandelion|el diente de león|/ˈdjen.te ðe leˈon/|Él sopló el diente de león.|diente de león
+clover|el trébol|/ˈtɾe.βol/|Encontré un trébol de cuatro hojas.|trébol
+pine cone|la piña de pino|/ˈpi.ɲa ðe ˈpi.no/|La ardilla tiene una piña de pino.|piña de pino
+geyser|el géiser|/ˈxej.seɾ/|El géiser lanzó agua muy alto.|géiser
+streetlight|la farola|/faˈɾo.la/|La farola se encendió por la noche.|farola
+ferris wheel|la noria|/ˈno.ɾja/|Nos subimos a la noria.|noria
+roller coaster|la montaña rusa|/monˈta.ɲa ˈru.sa/|La montaña rusa baja muy rápido.|montaña rusa
+merry-go-round|el tiovivo|/tjoˈβi.βo/|Los niños están montando en el tiovivo.|tiovivo
+puppet|el títere|/ˈti.te.ɾe/|Ella juega con un títere de mano.|títere
+kaleidoscope|el caleidoscopio|/ka.lej.ðosˈko.pjo/|Él está mirando por un caleidoscopio.|caleidoscopio
+scooter|el patinete|/pa.tiˈne.te/|Ella va en patinete.|patinete
+unicycle|el monociclo|/mo.noˈθi.klo/|Él sabe montar en monociclo.|monociclo
+hot-air balloon|el globo aerostático|/ˈɡlo.βo a.e.ɾosˈta.ti.ko/|Un globo aerostático flota en el cielo.|globo aerostático
+submarine|el submarino|/suβ.maˈɾi.no/|El submarino está en lo profundo del mar.|submarino
+canoe|la canoa|/kaˈno.a/|Ellos reman en una canoa.|canoa
+lifebuoy|el salvavidas|/sal.βaˈβi.ðas/|Él lanzó un salvavidas al agua.|salvavidas
+goggles|las gafas de natación|/ˈɡa.fas ðe na.taˈθjon/|Ponte las gafas de natación antes de nadar.|gafas de natación
+surfboard|la tabla de surf|/ˈta.βla ðe suɾf/|Ella lleva una tabla de surf.|tabla de surf
+fishing rod|la caña de pescar|/ˈka.ɲa ðe pesˈkaɾ/|El abuelo sostiene una caña de pescar.|caña de pescar
+cymbal|el platillo|/plaˈti.ʎo/|Él chocó los platillos.|platillos
+cello|el violonchelo|/bjo.lonˈt͡ʃe.lo/|Ella toca el violonchelo.|violonchelo
+harp|el arpa|/ˈaɾ.pa/|Él toca el arpa.|arpa
+saxophone|el saxofón|/sak.soˈfon/|El hombre toca el saxofón.|saxofón
+tuba|la tuba|/ˈtu.βa/|La tuba es grande y pesada.|tuba
+gong|el gong|/ɡoŋ/|Él golpeó el gong.|gong
+maracas|las maracas|/maˈɾa.kas/|El bebé agita las maracas.|maracas
+easel|el caballete|/ka.βaˈʎe.te/|El cuadro está en el caballete.|caballete
+abacus|el ábaco|/ˈa.βa.ko/|Ella cuenta con un ábaco.|ábaco
+blackboard|la pizarra|/piˈθa.ra/|La maestra escribe en la pizarra.|pizarra
+paperclip|el clip|/klip/|Junta los papeles con un clip.|clip
+thumbtack|la chincheta|/t͡ʃinˈt͡ʃe.ta/|El póster está sujeto con chinchetas.|chinchetas
+confetti|el confeti|/konˈfe.ti/|Cayó confeti sobre los novios.|confeti
+party hat|el gorro de fiesta|/ˈɡo.ro ðe ˈfjes.ta/|Todos llevan un gorro de fiesta.|gorro de fiesta
+parasol|la sombrilla|/somˈbɾi.ʎa/|Ella camina con una sombrilla.|sombrilla
+stethoscope|el estetoscopio|/es.te.tosˈko.pjo/|La médica escuchó con el estetoscopio.|estetoscopio
+toothpaste|la pasta de dientes|/ˈpas.ta ðe ˈðjen.tes/|Pon un poco de pasta de dientes en el cepillo.|pasta de dientes
+hairbrush|el cepillo de pelo|/θeˈpi.ʎo ðe ˈpe.lo/|Ella se peina con un cepillo de pelo.|cepillo de pelo
+lipstick|el pintalabios|/pin.taˈla.βjos/|Ella se pone pintalabios rojo.|pintalabios
+pliers|los alicates|/a.liˈka.tes/|Él dobló el alambre con unos alicates.|alicates
+saw|la sierra|/ˈsje.ra/|Él corta la tabla con una sierra.|sierra
+hose|la manguera|/maŋˈɡe.ɾa/|Ella riega el jardín con la manguera.|manguera
+sprinkler|el aspersor|/as.peɾˈsoɾ/|Los niños corren por el agua del aspersor.|aspersor
+lawnmower|el cortacésped|/koɾ.taˈθes.peð/|Papá empuja el cortacésped.|cortacésped
+pitchfork|la horca|/ˈoɾ.ka/|El granjero levanta paja con una horca.|horca
+birdhouse|la casita para pájaros|/kaˈsi.ta ˈpa.ɾa ˈpa.xa.ɾos/|Un pájaro se asoma por la casita para pájaros.|casita para pájaros
+doghouse|la caseta del perro|/kaˈse.ta ðel ˈpe.ro/|El perro duerme en su caseta.|caseta
+saddle|la silla de montar|/ˈsi.ʎa ðe monˈtaɾ/|Él le puso la silla de montar al caballo.|silla de montar
+horseshoe|la herradura|/e.raˈðu.ɾa/|Hay una herradura colgada en la puerta.|herradura
+foal|el potro|/ˈpo.tɾo/|El potro está junto a su madre.|potro
+fawn|el cervatillo|/θeɾ.βaˈti.ʎo/|Un cervatillo se esconde en la hierba.|cervatillo
+cartwheel|hacer la rueda|/aˈθeɾ la ˈrwe.ða/|Ella hizo la rueda en el césped.|la rueda
+gobble|engullir|/eŋ.ɡuˈʎiɾ/|El perro engulló su comida.|engulló
+beckon|hacer señas|/aˈθeɾ ˈse.ɲas/|Ella me hizo señas para que me acercara.|hizo señas
+curtsy|flexionar las rodillas (saludo)|/flek.sjoˈnaɾ las roˈði.ʎas/|La princesa saludó flexionando las rodillas.|flexionando las rodillas
+squeak|chillar|/t͡ʃiˈʎaɾ/|El ratón chilló.|chilló
+cluck|cacarear|/ka.ka.ɾeˈaɾ/|La gallina está cacareando.|cacareando
+baa|balar|/baˈlaɾ/|La oveja baló.|baló
+drizzle|echar un chorrito|/eˈt͡ʃaɾ un t͡ʃoˈri.to/|Echa un chorrito de miel sobre el yogur.|chorrito
+half-empty|medio vacío|/ˈme.ðjo βaˈθi.o/|El vaso está medio vacío.|medio vacío
+worn-out|gastado|/ɡasˈta.ðo/|Mis zapatillas están gastadas.|gastadas
+moldy|mohoso|/moˈo.so/|Este pan está mohoso.|mohoso
+stale|duro (pan)|/ˈdu.ɾo/|El pan está duro y seco.|duro
+sulky|enfurruñado|/em.fu.ruˈɲa.ðo/|El niño parece enfurruñado.|enfurruñado
+exhausted|agotado|/a.ɣoˈta.ðo/|Después de la carrera, estaba agotado.|agotado
+startled|sobresaltado|/so.βɾe.salˈta.ðo/|El gato sobresaltado dio un salto.|sobresaltado
+seasick|mareado (en barco)|/ma.ɾeˈa.ðo/|Él se mareó en el barco.|mareó
+cautiously|con cautela|/kon kawˈte.la/|Ella cruzó el hielo con cautela.|con cautela

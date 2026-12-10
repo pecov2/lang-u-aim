@@ -1898,3 +1898,103 @@ shyly|timidamente|/timidaˈmente/|Lei ha sorriso timidamente.|timidamente
 wildly|come matti|/ˈkoːme ˈmatti/|I tifosi hanno esultato come matti.|come matti
 joyfully|con gioia|/kon ˈdʒɔːja/|I bambini saltano con gioia.|con gioia
 thirstily|assetato|/asseˈtaːto/|Il cane ha bevuto assetato.|assetato
+detective|il detective|/deˈtɛktiv/|Il detective guarda con una lente d'ingrandimento.|detective
+mermaid|la sirena|/siˈrɛːna/|Una sirena è seduta su uno scoglio.|sirena
+wizard|lo stregone|/streˈɡoːne/|Lo stregone ha agitato la bacchetta.|stregone
+wardrobe|il guardaroba|/ɡwardaˈrɔːba/|I miei cappotti sono nel guardaroba.|guardaroba
+highchair|il seggiolone|/seddʒoˈloːne/|Il bambino mangia nel seggiolone.|seggiolone
+armchair|la poltrona|/polˈtroːna/|Il nonno legge in poltrona.|poltrona
+ladle|il mestolo|/ˈmestolo/|Lei serve la zuppa con il mestolo.|mestolo
+spatula|la spatola|/ˈspaːtola/|Gira il pancake con la spatola.|spatola
+rolling pin|il mattarello|/mattaˈrɛllo/|Lui stende l'impasto con il mattarello.|mattarello
+grater|la grattugia|/ɡratˈtuːdʒa/|Grattugia il formaggio con la grattugia.|la grattugia
+colander|lo scolapasta|/skolaˈpasta/|Scola la pasta nello scolapasta.|scolapasta
+thermos|il thermos|/ˈtɛrmos/|Nel mio thermos c'è tè caldo.|thermos
+lunchbox|il portapranzo|/portaˈprandzo/|Lei ha aperto il portapranzo.|portapranzo
+cardigan|il cardigan|/ˈkardiɡan/|Lei indossa un cardigan giallo.|cardigan
+hoodie|la felpa con cappuccio|/ˈfelpa kon kapˈputtʃo/|Lui si è messo la felpa con cappuccio.|felpa con cappuccio
+beret|il basco|/ˈbasko/|Il pittore porta il basco.|basco
+headband|il cerchietto|/tʃerˈkjetto/|Lei porta un cerchietto rosa.|cerchietto
+wig|la parrucca|/parˈrukka/|Il pagliaccio porta una parrucca riccia.|parrucca
+syrup|lo sciroppo|/ʃiˈrɔppo/|Versa lo sciroppo sui pancake.|sciroppo
+burrito|il burrito|/burˈriːto/|Lui mangia un grande burrito.|burrito
+ramen|il ramen|/ˈraːmen/|A cena abbiamo mangiato il ramen.|ramen
+milkshake|il frappè|/frapˈpɛ/|Lei beve un frappè alla fragola.|frappè
+cocoa|la cioccolata calda|/tʃokkoˈlaːta ˈkalda/|D'inverno bevo la cioccolata calda.|cioccolata calda
+leek|il porro|/ˈpɔrro/|Nella borsa della spesa c'è un porro.|porro
+lychee|il litchi|/ˈlitʃi/|Lei ha sbucciato un litchi.|litchi
+pistachio|il pistacchio|/pisˈtakkjo/|Lui sta sgusciando i pistacchi.|pistacchi
+cranberry|il mirtillo rosso|/mirˈtillo ˈrosso/|La ciotola è piena di mirtilli rossi.|mirtilli rossi
+artichoke|il carciofo|/karˈtʃɔːfo/|Il carciofo sembra un fiore verde.|carciofo
+ivy|l'edera|/ˈɛːdera/|L'edera cresce sul muro.|edera
+fern|la felce|/ˈfeltʃe/|Nel bosco ombroso crescono le felci.|felci
+tulip|il tulipano|/tuliˈpaːno/|I tulipani rossi sono fioriti.|tulipani
+daisy|la margherita|/marɡeˈriːta/|Lei ha raccolto una margherita.|margherita
+lotus|il loto|/ˈlɔːto/|Un fiore di loto galleggia nello stagno.|loto
+dandelion|il soffione|/sofˈfjoːne/|Lui ha soffiato sul soffione.|soffione
+clover|il trifoglio|/triˈfɔʎʎo/|Ho trovato un quadrifoglio tra il trifoglio.|trifoglio
+pine cone|la pigna|/ˈpiɲɲa/|Lo scoiattolo tiene una pigna.|pigna
+geyser|il geyser|/ˈɡaizer/|Il geyser ha sparato l'acqua in alto.|geyser
+streetlight|il lampione|/lamˈpjoːne/|Di notte il lampione si è acceso.|lampione
+ferris wheel|la ruota panoramica|/ˈrwɔːta panoˈraːmika/|Siamo saliti sulla ruota panoramica.|ruota panoramica
+roller coaster|le montagne russe|/monˈtaɲɲe ˈrusse/|Le montagne russe scendono velocissime.|montagne russe
+merry-go-round|la giostra|/ˈdʒɔstra/|I bambini sono sulla giostra.|giostra
+puppet|il burattino|/buratˈtiːno/|Lei gioca con un burattino.|burattino
+kaleidoscope|il caleidoscopio|/kaleidoˈskɔːpjo/|Lui guarda dentro un caleidoscopio.|caleidoscopio
+scooter|il monopattino|/monopatˈtiːno/|Lei va in monopattino.|monopattino
+unicycle|il monociclo|/monoˈtʃiːklo/|Lui sa andare sul monociclo.|monociclo
+hot-air balloon|la mongolfiera|/monɡolˈfjɛːra/|Una mongolfiera vola nel cielo.|mongolfiera
+submarine|il sottomarino|/sottomaˈriːno/|Il sottomarino è in fondo al mare.|sottomarino
+canoe|la canoa|/kaˈnɔːa/|Loro remano in canoa.|canoa
+lifebuoy|il salvagente|/salvaˈdʒɛnte/|Lui ha lanciato un salvagente in acqua.|salvagente
+goggles|gli occhialini|/okkjaˈliːni/|Metti gli occhialini prima di nuotare.|occhialini
+surfboard|la tavola da surf|/ˈtaːvola da surf/|Lei porta una tavola da surf.|tavola da surf
+fishing rod|la canna da pesca|/ˈkanna da ˈpeska/|Il nonno tiene una canna da pesca.|canna da pesca
+cymbal|il piatto|/ˈpjatto/|Lui ha battuto i piatti.|piatti
+cello|il violoncello|/vjolonˈtʃɛllo/|Lei suona il violoncello.|violoncello
+harp|l'arpa|/ˈarpa/|Lui suona l'arpa.|arpa
+saxophone|il sassofono|/sasˈsɔːfono/|L'uomo suona il sassofono.|sassofono
+tuba|la tuba|/ˈtuːba/|La tuba è grande e pesante.|tuba
+gong|il gong|/ɡɔŋɡ/|Lui ha colpito il gong.|gong
+maracas|le maracas|/maˈrakas/|Il bambino agita le maracas.|maracas
+easel|il cavalletto|/kavalˈletto/|Il quadro è sul cavalletto.|cavalletto
+abacus|l'abaco|/ˈaːbako/|Lei conta con l'abaco.|abaco
+blackboard|la lavagna|/laˈvaɲɲa/|La maestra scrive alla lavagna.|lavagna
+paperclip|la graffetta|/ɡrafˈfetta/|Tieni insieme i fogli con una graffetta.|graffetta
+thumbtack|la puntina|/punˈtiːna/|Il poster è fissato con le puntine.|puntine
+confetti|i coriandoli|/koˈrjandoli/|Sugli sposi sono caduti i coriandoli.|coriandoli
+party hat|il cappellino da festa|/kappelˈliːno da ˈfɛsta/|Tutti portano un cappellino da festa.|cappellino da festa
+parasol|il parasole|/paraˈsoːle/|Lei passeggia con il parasole.|parasole
+stethoscope|lo stetoscopio|/stetoˈskɔːpjo/|La dottoressa ha ascoltato con lo stetoscopio.|stetoscopio
+toothpaste|il dentifricio|/dentiˈfriːtʃo/|Metti un po' di dentifricio sullo spazzolino.|dentifricio
+hairbrush|la spazzola|/ˈspattsola/|Lei si pettina con la spazzola.|spazzola
+lipstick|il rossetto|/rosˈsetto/|Lei si mette il rossetto rosso.|rossetto
+pliers|le pinze|/ˈpintse/|Lui ha piegato il filo con le pinze.|pinze
+saw|la sega|/ˈseːɡa/|Lui taglia l'asse con la sega.|sega
+hose|la canna dell'acqua|/ˈkanna delˈlakkwa/|Lei annaffia il giardino con la canna dell'acqua.|canna dell'acqua
+sprinkler|l'irrigatore|/irriɡaˈtoːre/|I bambini corrono sotto l'irrigatore.|irrigatore
+lawnmower|il tosaerba|/tozaˈɛrba/|Papà spinge il tosaerba.|tosaerba
+pitchfork|il forcone|/forˈkoːne/|Il contadino solleva il fieno con il forcone.|forcone
+birdhouse|la casetta per uccelli|/kaˈzetta per utˈtʃɛlli/|Un uccellino si affaccia dalla casetta per uccelli.|casetta per uccelli
+doghouse|la cuccia|/ˈkuttʃa/|Il cane dorme nella cuccia.|cuccia
+saddle|la sella|/ˈsɛlla/|Lui ha messo la sella al cavallo.|sella
+horseshoe|il ferro di cavallo|/ˈfɛrro di kaˈvallo/|Sulla porta è appeso un ferro di cavallo.|ferro di cavallo
+foal|il puledro|/puˈleːdro/|Il puledro sta accanto alla mamma.|puledro
+fawn|il cerbiatto|/tʃerˈbjatto/|Un cerbiatto si nasconde nell'erba.|cerbiatto
+cartwheel|fare la ruota|/ˈfaːre la ˈrwɔːta/|Lei ha fatto la ruota sul prato.|la ruota
+gobble|divorare|/divoˈraːre/|Il cane ha divorato la sua pappa.|divorato
+beckon|fare cenno|/ˈfaːre ˈtʃenno/|Lei mi ha fatto cenno di avvicinarmi.|cenno
+curtsy|fare la riverenza|/ˈfaːre la riveˈrɛntsa/|La principessa ha fatto la riverenza.|riverenza
+squeak|squittire|/skwitˈtiːre/|Il topo ha squittito.|squittito
+cluck|chiocciare|/kjotˈtʃaːre/|La gallina sta chiocciando.|chiocciando
+baa|belare|/beˈlaːre/|La pecora ha belato.|belato
+drizzle|versare un filo di|/verˈsaːre un ˈfiːlo di/|Versa un filo di miele sullo yogurt.|filo di
+half-empty|mezzo vuoto|/ˈmɛddzo ˈvwɔːto/|Il bicchiere è mezzo vuoto.|mezzo vuoto
+worn-out|consumato|/konsuˈmaːto/|Le mie scarpe da ginnastica sono consumate.|consumate
+moldy|ammuffito|/ammufˈfiːto/|Questo pane è ammuffito.|ammuffito
+stale|raffermo|/rafˈfermo/|Il pane è raffermo e duro.|raffermo
+sulky|imbronciato|/imbronˈtʃaːto/|Il bambino sembra imbronciato.|imbronciato
+exhausted|sfinito|/sfiˈniːto/|Dopo la corsa era sfinito.|sfinito
+startled|spaventato|/spavenˈtaːto/|Il gatto spaventato è saltato su.|spaventato
+seasick|che ha il mal di mare|/ke a il mal di ˈmaːre/|Sulla barca gli è venuto il mal di mare.|mal di mare
+cautiously|con cautela|/kon kauˈtɛːla/|Lei ha attraversato il ghiaccio con cautela.|con cautela

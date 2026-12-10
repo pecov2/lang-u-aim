@@ -1898,3 +1898,103 @@ shyly|timidement|/ti.mid.mɑ̃/|Elle a souri timidement.|timidement
 wildly|comme des fous|/kɔm de fu/|Les supporters ont applaudi comme des fous.|comme des fous
 joyfully|avec joie|/a.vɛk ʒwa/|Les enfants sautent avec joie.|avec joie
 thirstily|avidement|/a.vid.mɑ̃/|Le chien a bu avidement.|avidement
+detective|le détective|/de.tɛk.tiv/|Le détective regarde avec une loupe.|détective
+mermaid|la sirène|/si.ʁɛn/|Une sirène est assise sur un rocher.|sirène
+wizard|le sorcier|/sɔʁ.sje/|Le sorcier a agité sa baguette.|sorcier
+wardrobe|l'armoire|/aʁ.mwaʁ/|Mes manteaux sont dans l'armoire.|armoire
+highchair|la chaise haute|/ʃɛz ot/|Le bébé mange dans sa chaise haute.|chaise haute
+armchair|le fauteuil|/fo.tœj/|Grand-père lit dans le fauteuil.|fauteuil
+ladle|la louche|/luʃ/|Elle sert la soupe avec une louche.|louche
+spatula|la spatule|/spa.tyl/|Retourne la crêpe avec la spatule.|spatule
+rolling pin|le rouleau à pâtisserie|/ʁu.lo a pa.tis.ʁi/|Il étale la pâte avec un rouleau à pâtisserie.|rouleau à pâtisserie
+grater|la râpe|/ʁap/|Râpe le fromage avec la râpe.|la râpe
+colander|la passoire|/pa.swaʁ/|Égoutte les pâtes dans la passoire.|passoire
+thermos|le thermos|/tɛʁ.mos/|Il y a du thé chaud dans mon thermos.|thermos
+lunchbox|la boîte à lunch|/bwat a lœntʃ/|Elle a ouvert sa boîte à lunch.|boîte à lunch
+cardigan|le gilet en laine|/ʒi.lɛ ɑ̃ lɛn/|Elle porte un gilet en laine jaune.|gilet en laine
+hoodie|le sweat à capuche|/swɛt a ka.pyʃ/|Il a mis son sweat à capuche.|sweat à capuche
+beret|le béret|/be.ʁɛ/|Le peintre porte un béret.|béret
+headband|le serre-tête|/sɛʁ.tɛt/|Elle porte un serre-tête rose.|serre-tête
+wig|la perruque|/pe.ʁyk/|Le clown porte une perruque frisée.|perruque
+syrup|le sirop|/si.ʁo/|Verse du sirop sur les crêpes.|sirop
+burrito|le burrito|/bu.ʁi.to/|Il mange un gros burrito.|burrito
+ramen|les ramen|/ʁa.mɛn/|Nous avons mangé des ramen au dîner.|ramen
+milkshake|le milk-shake|/milk.ʃɛk/|Elle boit un milk-shake à la fraise.|milk-shake
+cocoa|le chocolat chaud|/ʃɔ.kɔ.la ʃo/|En hiver, je bois du chocolat chaud.|chocolat chaud
+leek|le poireau|/pwa.ʁo/|Il y a un poireau dans le sac de courses.|poireau
+lychee|le litchi|/li.tʃi/|Elle a épluché un litchi.|litchi
+pistachio|la pistache|/pis.taʃ/|Il ouvre des pistaches.|pistaches
+cranberry|la canneberge|/kan.bɛʁʒ/|Le bol est plein de canneberges rouges.|canneberges
+artichoke|l'artichaut|/aʁ.ti.ʃo/|L'artichaut ressemble à une fleur verte.|artichaut
+ivy|le lierre|/ljɛʁ/|Le lierre pousse sur le mur.|lierre
+fern|la fougère|/fu.ʒɛʁ/|Les fougères poussent dans la forêt ombragée.|fougères
+tulip|la tulipe|/ty.lip/|Les tulipes rouges sont en fleur.|tulipes
+daisy|la pâquerette|/pɑ.kʁɛt/|Elle a cueilli une pâquerette.|pâquerette
+lotus|le lotus|/lɔ.tys/|Un lotus flotte sur l'étang.|lotus
+dandelion|le pissenlit|/pi.sɑ̃.li/|Il a soufflé sur le pissenlit.|pissenlit
+clover|le trèfle|/tʁɛfl/|J'ai trouvé un trèfle à quatre feuilles.|trèfle
+pine cone|la pomme de pin|/pɔm də pɛ̃/|L'écureuil tient une pomme de pin.|pomme de pin
+geyser|le geyser|/ʒɛ.zɛʁ/|Le geyser a projeté de l'eau très haut.|geyser
+streetlight|le réverbère|/ʁe.vɛʁ.bɛʁ/|Le réverbère s'est allumé la nuit.|réverbère
+ferris wheel|la grande roue|/ɡʁɑ̃d ʁu/|Nous sommes montés dans la grande roue.|grande roue
+roller coaster|les montagnes russes|/mɔ̃.taɲ ʁys/|Les montagnes russes descendent très vite.|montagnes russes
+merry-go-round|le manège|/ma.nɛʒ/|Les enfants font un tour de manège.|manège
+puppet|la marionnette|/ma.ʁjɔ.nɛt/|Elle joue avec une marionnette.|marionnette
+kaleidoscope|le kaléidoscope|/ka.le.i.dɔ.skɔp/|Il regarde dans un kaléidoscope.|kaléidoscope
+scooter|la trottinette|/tʁɔ.ti.nɛt/|Elle roule en trottinette.|trottinette
+unicycle|le monocycle|/mɔ.nɔ.sikl/|Il sait faire du monocycle.|monocycle
+hot-air balloon|la montgolfière|/mɔ̃.ɡɔl.fjɛʁ/|Une montgolfière flotte dans le ciel.|montgolfière
+submarine|le sous-marin|/su.ma.ʁɛ̃/|Le sous-marin est au fond de la mer.|sous-marin
+canoe|le canoë|/ka.nɔ.e/|Ils pagaient dans un canoë.|canoë
+lifebuoy|la bouée de sauvetage|/bwe də sov.taʒ/|Il a lancé une bouée de sauvetage dans l'eau.|bouée de sauvetage
+goggles|les lunettes de natation|/ly.nɛt də na.ta.sjɔ̃/|Mets tes lunettes de natation avant de nager.|lunettes de natation
+surfboard|la planche de surf|/plɑ̃ʃ də sœʁf/|Elle porte une planche de surf.|planche de surf
+fishing rod|la canne à pêche|/kan a pɛʃ/|Grand-père tient une canne à pêche.|canne à pêche
+cymbal|la cymbale|/sɛ̃.bal/|Il a frappé les cymbales.|cymbales
+cello|le violoncelle|/vjɔ.lɔ̃.sɛl/|Elle joue du violoncelle.|violoncelle
+harp|la harpe|/aʁp/|Il joue de la harpe.|harpe
+saxophone|le saxophone|/sak.sɔ.fɔn/|L'homme joue du saxophone.|saxophone
+tuba|le tuba|/ty.ba/|Le tuba est grand et lourd.|tuba
+gong|le gong|/ɡɔ̃ɡ/|Il a frappé le gong.|gong
+maracas|les maracas|/ma.ʁa.kas/|Le bébé secoue des maracas.|maracas
+easel|le chevalet|/ʃə.va.lɛ/|Le tableau est posé sur le chevalet.|chevalet
+abacus|le boulier|/bu.lje/|Elle compte avec un boulier.|boulier
+blackboard|le tableau noir|/ta.blo nwaʁ/|La maîtresse écrit au tableau noir.|tableau noir
+paperclip|le trombone|/tʁɔ̃.bɔn/|Attache les feuilles avec un trombone.|trombone
+thumbtack|la punaise|/py.nɛz/|L'affiche est fixée avec des punaises.|punaises
+confetti|les confettis|/kɔ̃.fe.ti/|Des confettis sont tombés sur les mariés.|confettis
+party hat|le chapeau de fête|/ʃa.po də fɛt/|Tout le monde porte un chapeau de fête.|chapeau de fête
+parasol|l'ombrelle|/ɔ̃.bʁɛl/|Elle se promène avec une ombrelle.|ombrelle
+stethoscope|le stéthoscope|/ste.tɔ.skɔp/|La médecin a écouté avec un stéthoscope.|stéthoscope
+toothpaste|le dentifrice|/dɑ̃.ti.fʁis/|Mets un peu de dentifrice sur ta brosse à dents.|dentifrice
+hairbrush|la brosse à cheveux|/bʁɔs a ʃə.vø/|Elle se coiffe avec une brosse à cheveux.|brosse à cheveux
+lipstick|le rouge à lèvres|/ʁuʒ a lɛvʁ/|Elle met du rouge à lèvres rouge.|rouge à lèvres
+pliers|la pince|/pɛ̃s/|Il a plié le fil avec une pince.|pince
+saw|la scie|/si/|Il coupe la planche avec une scie.|scie
+hose|le tuyau d'arrosage|/tɥi.jo da.ʁo.zaʒ/|Elle arrose le jardin avec le tuyau d'arrosage.|tuyau d'arrosage
+sprinkler|l'arroseur|/a.ʁo.zœʁ/|Les enfants courent sous l'arroseur.|arroseur
+lawnmower|la tondeuse|/tɔ̃.døz/|Papa pousse la tondeuse.|tondeuse
+pitchfork|la fourche|/fuʁʃ/|Le fermier soulève le foin avec une fourche.|fourche
+birdhouse|le nichoir|/ni.ʃwaʁ/|Un oiseau regarde par le trou du nichoir.|nichoir
+doghouse|la niche|/niʃ/|Le chien dort dans sa niche.|niche
+saddle|la selle|/sɛl/|Il a mis une selle sur le cheval.|selle
+horseshoe|le fer à cheval|/fɛʁ a ʃə.val/|Un fer à cheval est accroché à la porte.|fer à cheval
+foal|le poulain|/pu.lɛ̃/|Le poulain est debout à côté de sa mère.|poulain
+fawn|le faon|/fɑ̃/|Un faon se cache dans l'herbe.|faon
+cartwheel|faire la roue|/fɛʁ la ʁu/|Elle a fait la roue sur la pelouse.|la roue
+gobble|engloutir|/ɑ̃.ɡlu.tiʁ/|Le chien a englouti sa nourriture.|englouti
+beckon|faire signe|/fɛʁ siɲ/|Elle m'a fait signe de venir.|fait signe
+curtsy|faire une révérence|/fɛʁ yn ʁe.ve.ʁɑ̃s/|La princesse a fait une révérence.|révérence
+squeak|couiner|/kwi.ne/|La souris a couiné.|couiné
+cluck|caqueter|/kak.te/|La poule caquette.|caquette
+baa|bêler|/be.le/|Le mouton a bêlé.|bêlé
+drizzle|arroser d'un filet|/a.ʁo.ze dœ̃ fi.lɛ/|Arrose le yaourt d'un filet de miel.|filet
+half-empty|à moitié vide|/a mwa.tje vid/|Le verre est à moitié vide.|à moitié vide
+worn-out|usé|/y.ze/|Mes baskets sont usées.|usées
+moldy|moisi|/mwa.zi/|Ce pain est moisi.|moisi
+stale|rassis|/ʁa.si/|Le pain est rassis et dur.|rassis
+sulky|boudeur|/bu.dœʁ/|Le garçon a l'air boudeur.|boudeur
+exhausted|épuisé|/e.pɥi.ze/|Après la course, il était épuisé.|épuisé
+startled|effarouché|/e.fa.ʁu.ʃe/|Le chat effarouché a sauté en l'air.|effarouché
+seasick|qui a le mal de mer|/ki a lə mal də mɛʁ/|Il a eu le mal de mer sur le bateau.|mal de mer
+cautiously|prudemment|/pʁy.da.mɑ̃/|Elle a traversé la glace prudemment.|prudemment

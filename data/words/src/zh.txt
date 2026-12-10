@@ -1424,7 +1424,7 @@ cupcake|纸杯蛋糕|zhǐbēi dàngāo|她在纸杯蛋糕上放了一颗樱桃�
 pudding|布丁|bùdīng|这个布丁颤巍巍的。|布丁
 ketchup|番茄酱|fānqiéjiàng|在薯条上挤点番茄酱吧。|番茄酱
 cotton candy|棉花糖|miánhuatáng|孩子们在庙会上吃棉花糖。|棉花糖
-smoothie|奶昔|nǎixī|我做了香蕉奶昔。|奶昔
+smoothie|果昔|guǒxī|我做了香蕉果昔。|果昔
 cracker|饼干|bǐnggān|我把奶酪放在饼干上吃。|饼干
 rooster|公鸡|gōngjī|公鸡早上会打鸣。|公鸡
 cub|幼崽|yòuzǎi|小熊幼崽在和妈妈玩。|幼崽
@@ -1898,3 +1898,103 @@ shyly|害羞地|hàixiū de|她害羞地笑了。|害羞地
 wildly|疯狂地|fēngkuáng de|粉丝们疯狂地欢呼。|疯狂地
 joyfully|欢快地|huānkuài de|孩子们欢快地跳着。|欢快地
 thirstily|大口大口地|dàkǒu dàkǒu de|狗大口大口地喝水。|大口大口地
+detective|侦探|zhēntàn|侦探正在用放大镜看。|侦探
+mermaid|美人鱼|měirényú|美人鱼坐在岩石上。|美人鱼
+wizard|巫师|wūshī|巫师挥了挥魔杖。|巫师
+wardrobe|衣橱|yīchú|我的外套在衣橱里。|衣橱
+highchair|儿童餐椅|értóng cānyǐ|宝宝坐在儿童餐椅上吃饭。|儿童餐椅
+armchair|扶手椅|fúshǒuyǐ|爷爷坐在扶手椅上看书。|扶手椅
+ladle|汤勺|tāngsháo|她正在用汤勺盛汤。|汤勺
+spatula|锅铲|guōchǎn|用锅铲把松饼翻过来。|锅铲
+rolling pin|擀面杖|gǎnmiànzhàng|他正在用擀面杖擀面团。|擀面杖
+grater|擦丝器|cāsīqì|用擦丝器把奶酪擦成丝。|擦丝器
+colander|沥水篮|lìshuǐlán|用沥水篮把意大利面的水沥干。|沥水篮
+thermos|保温瓶|bǎowēnpíng|我的保温瓶里有热茶。|保温瓶
+lunchbox|饭盒|fànhé|她打开了饭盒。|饭盒
+cardigan|开衫|kāishān|她穿着一件黄色的开衫。|开衫
+hoodie|连帽衫|liánmàoshān|他穿上了连帽衫。|连帽衫
+beret|贝雷帽|bèiléimào|那位画家戴着贝雷帽。|贝雷帽
+headband|发箍|fàgū|她戴着粉红色的发箍。|发箍
+wig|假发|jiǎfà|小丑戴着卷卷的假发。|假发
+syrup|糖浆|tángjiāng|在松饼上浇糖浆。|糖浆
+burrito|墨西哥肉卷|mòxīgē ròujuǎn|他正在吃一个大大的墨西哥肉卷。|墨西哥肉卷
+ramen|拉面|lāmiàn|我们晚饭吃了拉面。|拉面
+milkshake|奶昔|nǎixī|她正在喝草莓奶昔。|奶昔
+cocoa|可可|kěkě|冬天我喝热可可。|可可
+leek|大葱|dàcōng|购物袋里有一根大葱。|大葱
+lychee|荔枝|lìzhī|她剥了一颗荔枝。|荔枝
+pistachio|开心果|kāixīnguǒ|他正在剥开心果。|开心果
+cranberry|蔓越莓|mànyuèméi|碗里装满了红红的蔓越莓。|蔓越莓
+artichoke|洋蓟|yángjì|洋蓟看起来像一朵绿色的花。|洋蓟
+ivy|常春藤|chángchūnténg|墙上长着常春藤。|常春藤
+fern|蕨类|juélèi|阴暗的森林里长着蕨类。|蕨类
+tulip|郁金香|yùjīnxiāng|红色的郁金香开了。|郁金香
+daisy|雏菊|chújú|她摘了一朵雏菊。|雏菊
+lotus|莲花|liánhuā|池塘里漂着一朵莲花。|莲花
+dandelion|蒲公英|púgōngyīng|他吹了吹蒲公英。|蒲公英
+clover|三叶草|sānyècǎo|我在三叶草丛里找到了四叶草。|三叶草
+pine cone|松果|sōngguǒ|松鼠拿着一个松果。|松果
+geyser|间歇泉|jiànxiēquán|间歇泉把水喷得很高。|间歇泉
+streetlight|路灯|lùdēng|到了晚上，路灯亮了。|路灯
+ferris wheel|摩天轮|mótiānlún|我们坐了摩天轮。|摩天轮
+roller coaster|过山车|guòshānchē|过山车正飞快地往下冲。|过山车
+merry-go-round|旋转木马|xuánzhuǎn mùmǎ|孩子们正在坐旋转木马。|旋转木马
+puppet|手偶|shǒu'ǒu|她正在玩手偶。|手偶
+kaleidoscope|万花筒|wànhuātǒng|他正在往万花筒里看。|万花筒
+scooter|滑板车|huábǎnchē|她正在骑滑板车。|滑板车
+unicycle|独轮车|dúlúnchē|他会骑独轮车。|独轮车
+hot-air balloon|热气球|rèqìqiú|一个热气球飘在空中。|热气球
+submarine|潜水艇|qiánshuǐtǐng|潜水艇在深深的海底。|潜水艇
+canoe|独木舟|dúmùzhōu|他们正在划独木舟。|独木舟
+lifebuoy|救生圈|jiùshēngquān|他把救生圈扔进了水里。|救生圈
+goggles|泳镜|yǒngjìng|游泳前戴上泳镜。|泳镜
+surfboard|冲浪板|chōnglàngbǎn|她正扛着冲浪板。|冲浪板
+fishing rod|钓鱼竿|diàoyúgān|爷爷拿着钓鱼竿。|钓鱼竿
+cymbal|钹|bó|他把钹敲得很响。|钹
+cello|大提琴|dàtíqín|她正在拉大提琴。|大提琴
+harp|竖琴|shùqín|他正在弹竖琴。|竖琴
+saxophone|萨克斯|sàkèsī|那个男人正在吹萨克斯。|萨克斯
+tuba|大号|dàhào|大号又大又重。|大号
+gong|锣|luó|他敲了一下锣。|锣
+maracas|沙锤|shāchuí|宝宝正在摇沙锤。|沙锤
+easel|画架|huàjià|画放在画架上。|画架
+abacus|算盘|suànpan|她正在用算盘算数。|算盘
+blackboard|黑板|hēibǎn|老师正在黑板上写字。|黑板
+paperclip|回形针|huíxíngzhēn|用回形针把纸夹在一起。|回形针
+thumbtack|图钉|túdīng|海报是用图钉钉住的。|图钉
+confetti|彩色纸屑|cǎisè zhǐxiè|彩色纸屑落在新郎新娘身上。|彩色纸屑
+party hat|派对帽|pàiduìmào|大家都戴着派对帽。|派对帽
+parasol|阳伞|yángsǎn|她打着阳伞走路。|阳伞
+stethoscope|听诊器|tīngzhěnqì|医生用听诊器听了听。|听诊器
+toothpaste|牙膏|yágāo|在牙刷上挤一点牙膏。|牙膏
+hairbrush|发梳|fàshū|她正在用发梳梳头。|发梳
+lipstick|口红|kǒuhóng|她正在涂红色的口红。|口红
+pliers|钳子|qiánzi|他用钳子把铁丝弄弯了。|钳子
+saw|锯子|jùzi|他正在用锯子锯木板。|锯子
+hose|水管|shuǐguǎn|她正在用水管给花园浇水。|水管
+sprinkler|洒水器|sǎshuǐqì|孩子们在洒水器的水里跑来跑去。|洒水器
+lawnmower|割草机|gēcǎojī|爸爸正在推割草机。|割草机
+pitchfork|草叉|cǎochā|农民正在用草叉叉起干草。|草叉
+birdhouse|鸟屋|niǎowū|一只鸟正从鸟屋里往外看。|鸟屋
+doghouse|狗屋|gǒuwū|狗正在狗屋里睡觉。|狗屋
+saddle|马鞍|mǎ'ān|他给马套上了马鞍。|马鞍
+horseshoe|马蹄铁|mǎtítiě|门上挂着一个马蹄铁。|马蹄铁
+foal|小马驹|xiǎo mǎjū|小马驹站在妈妈身边。|小马驹
+fawn|小鹿|xiǎolù|一只小鹿躲在草丛里。|小鹿
+cartwheel|侧手翻|cèshǒufān|她在草地上做了一个侧手翻。|侧手翻
+gobble|狼吞虎咽|lángtūn-hǔyàn|狗狼吞虎咽地吃完了食物。|狼吞虎咽
+beckon|招手|zhāoshǒu|她向我招手。|招手
+curtsy|行屈膝礼|xíng qūxīlǐ|公主行了一个屈膝礼。|屈膝礼
+squeak|吱吱叫|zhīzhī jiào|老鼠吱吱叫了一声。|吱吱叫
+cluck|咯咯叫|gēgē jiào|母鸡正在咯咯叫。|咯咯叫
+baa|咩咩叫|miēmiē jiào|羊咩咩叫了起来。|咩咩叫
+drizzle|淋上|línshàng|在酸奶上淋上一点蜂蜜。|淋上
+half-empty|半空的|bànkōng de|杯子是半空的。|半空的
+worn-out|磨破的|mópò de|我的运动鞋已经磨破了。|磨破
+moldy|发霉的|fāméi de|这块面包发霉了。|发霉
+stale|不新鲜的|bù xīnxiān de|面包不新鲜了，又干又硬。|不新鲜
+sulky|生闷气的|shēng mènqì de|男孩好像在生闷气。|生闷气
+exhausted|筋疲力尽的|jīnpí-lìjìn de|赛跑结束后，他筋疲力尽了。|筋疲力尽
+startled|受惊的|shòujīng de|受惊的猫跳了起来。|受惊的
+seasick|晕船的|yùnchuán de|他在船上晕船了。|晕船
+cautiously|小心翼翼地|xiǎoxīn-yìyì de|她小心翼翼地走过冰面。|小心翼翼地

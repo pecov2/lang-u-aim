@@ -1898,3 +1898,103 @@ shyly|수줍게|sujupge|그녀는 수줍게 웃었어요.|수줍게
 wildly|열광적으로|yeolgwangjeogeuro|팬들이 열광적으로 응원했어요.|열광적으로
 joyfully|기쁘게|gippeuge|아이들이 기쁘게 뛰어오르고 있어요.|기쁘게
 thirstily|벌컥벌컥|beolkeokbeolkeok|개가 물을 벌컥벌컥 마셨어요.|벌컥벌컥
+detective|탐정|tamjeong|탐정이 돋보기로 들여다보고 있어요.|탐정
+mermaid|인어|ineo|인어가 바위 위에 앉아 있어요.|인어
+wizard|마법사|mabeopsa|마법사가 지팡이를 흔들었어요.|마법사
+wardrobe|장롱|jangnong|코트는 장롱 안에 있어요.|장롱
+highchair|아기 의자|agi uija|아기가 아기 의자에서 먹고 있어요.|아기 의자
+armchair|안락의자|allagwija|할아버지가 안락의자에서 책을 읽고 있어요.|안락의자
+ladle|국자|gukja|그녀는 국자로 수프를 뜨고 있어요.|국자
+spatula|뒤집개|dwijipgae|뒤집개로 팬케이크를 뒤집으세요.|뒤집개
+rolling pin|밀대|mildae|그는 밀대로 반죽을 밀고 있어요.|밀대
+grater|강판|gangpan|강판으로 치즈를 가세요.|강판
+colander|체|che|체에 파스타 물을 빼세요.|체
+thermos|보온병|boonbyeong|보온병에 따뜻한 차가 들어 있어요.|보온병
+lunchbox|도시락통|dosirak-tong|그녀는 도시락통을 열었어요.|도시락통
+cardigan|카디건|kadigeon|그녀는 노란 카디건을 입고 있어요.|카디건
+hoodie|후드티|hudeuti|그는 후드티를 입었어요.|후드티
+beret|베레모|beremo|그 화가는 베레모를 쓰고 있어요.|베레모
+headband|머리띠|meoritti|그녀는 분홍색 머리띠를 하고 있어요.|머리띠
+wig|가발|gabal|광대가 곱슬곱슬한 가발을 쓰고 있어요.|가발
+syrup|시럽|sireop|팬케이크에 시럽을 뿌리세요.|시럽
+burrito|부리토|burito|그는 큰 부리토를 먹고 있어요.|부리토
+ramen|라멘|ramen|저녁으로 라멘을 먹었어요.|라멘
+milkshake|밀크셰이크|milkeusyeikeu|그녀는 딸기 밀크셰이크를 마시고 있어요.|밀크셰이크
+cocoa|코코아|kokoa|겨울에는 따뜻한 코코아를 마셔요.|코코아
+leek|대파|daepa|장바구니에 대파가 들어 있어요.|대파
+lychee|리치|richi|그녀는 리치 껍질을 벗겼어요.|리치
+pistachio|피스타치오|piseutachio|그는 피스타치오 껍질을 까고 있어요.|피스타치오
+cranberry|크랜베리|keuraenberi|그릇에 빨간 크랜베리가 가득해요.|크랜베리
+artichoke|아티초크|atichokeu|아티초크는 초록색 꽃처럼 보여요.|아티초크
+ivy|담쟁이덩굴|damjaengi-deonggul|벽에 담쟁이덩굴이 자라고 있어요.|담쟁이덩굴
+fern|고사리|gosari|그늘진 숲에 고사리가 자라요.|고사리
+tulip|튤립|tyullip|빨간 튤립이 피어 있어요.|튤립
+daisy|데이지|deiji|그녀는 데이지를 땄어요.|데이지
+lotus|연꽃|yeonkkot|연못에 연꽃이 떠 있어요.|연꽃
+dandelion|민들레|mindeulle|그는 민들레 홀씨를 불었어요.|민들레
+clover|클로버|keullobeo|네잎클로버를 찾았어요.|클로버
+pine cone|솔방울|solbang-ul|다람쥐가 솔방울을 들고 있어요.|솔방울
+geyser|간헐천|ganheolcheon|간헐천이 물을 높이 뿜어 올렸어요.|간헐천
+streetlight|가로등|garodeung|밤이 되자 가로등이 켜졌어요.|가로등
+ferris wheel|관람차|gwallamcha|우리는 관람차를 탔어요.|관람차
+roller coaster|롤러코스터|rolleokoseuteo|롤러코스터가 빠르게 내려가고 있어요.|롤러코스터
+merry-go-round|회전목마|hoejeon-mongma|아이들이 회전목마를 타고 있어요.|회전목마
+puppet|손 인형|son inhyeong|그녀는 손 인형을 가지고 놀고 있어요.|손 인형
+kaleidoscope|만화경|manhwagyeong|그는 만화경을 들여다보고 있어요.|만화경
+scooter|킥보드|kikbodeu|그녀는 킥보드를 타고 있어요.|킥보드
+unicycle|외발자전거|oebal-jajeongeo|그는 외발자전거를 탈 수 있어요.|외발자전거
+hot-air balloon|열기구|yeolgigu|열기구가 하늘에 떠 있어요.|열기구
+submarine|잠수함|jamsuham|잠수함이 바닷속 깊은 곳에 있어요.|잠수함
+canoe|카누|kanu|두 사람이 카누를 젓고 있어요.|카누
+lifebuoy|구명 튜브|gumyeong tyubeu|그는 물에 구명 튜브를 던졌어요.|구명 튜브
+goggles|물안경|murangyeong|수영하기 전에 물안경을 쓰세요.|물안경
+surfboard|서핑보드|seopingbodeu|그녀는 서핑보드를 나르고 있어요.|서핑보드
+fishing rod|낚싯대|naksitdae|할아버지가 낚싯대를 들고 있어요.|낚싯대
+cymbal|심벌즈|simbeoljeu|그는 심벌즈를 쳤어요.|심벌즈
+cello|첼로|chello|그녀는 첼로를 켜고 있어요.|첼로
+harp|하프|hapeu|그는 하프를 연주하고 있어요.|하프
+saxophone|색소폰|saeksopon|남자가 색소폰을 불고 있어요.|색소폰
+tuba|튜바|tyuba|튜바는 크고 무거워요.|튜바
+gong|징|jing|그는 징을 쳤어요.|징
+maracas|마라카스|marakaseu|아기가 마라카스를 흔들고 있어요.|마라카스
+easel|이젤|ijel|그림이 이젤에 세워져 있어요.|이젤
+abacus|주판|jupan|그녀는 주판으로 계산하고 있어요.|주판
+blackboard|칠판|chilpan|선생님이 칠판에 쓰고 있어요.|칠판
+paperclip|클립|keullip|클립으로 종이를 묶으세요.|클립
+thumbtack|압정|apjeong|포스터는 압정으로 고정되어 있어요.|압정
+confetti|색종이 조각|saekjongi jogak|신랑 신부에게 색종이 조각이 쏟아졌어요.|색종이 조각
+party hat|고깔모자|gokkalmoja|모두 고깔모자를 쓰고 있어요.|고깔모자
+parasol|양산|yangsan|그녀는 양산을 쓰고 걷고 있어요.|양산
+stethoscope|청진기|cheongjin-gi|의사 선생님이 청진기로 소리를 들었어요.|청진기
+toothpaste|치약|chiyak|칫솔에 치약을 조금 짜세요.|치약
+hairbrush|빗|bit|그녀는 빗으로 머리를 빗고 있어요.|빗으로
+lipstick|립스틱|ripseutik|그녀는 빨간 립스틱을 바르고 있어요.|립스틱
+pliers|펜치|penchi|그는 펜치로 철사를 구부렸어요.|펜치
+saw|톱|top|그는 톱으로 판자를 자르고 있어요.|톱으로
+hose|호스|hoseu|그녀는 호스로 정원에 물을 주고 있어요.|호스
+sprinkler|스프링클러|seupeuringkeulleo|아이들이 스프링클러 물 사이를 뛰어다니고 있어요.|스프링클러
+lawnmower|잔디 깎는 기계|jandi kkangneun gigye|아빠가 잔디 깎는 기계를 밀고 있어요.|잔디 깎는 기계
+pitchfork|쇠스랑|soeseurang|농부가 쇠스랑으로 건초를 들어 올리고 있어요.|쇠스랑
+birdhouse|새집|saejip|새가 새집에서 밖을 내다보고 있어요.|새집
+doghouse|개집|gaejip|개가 개집에서 자고 있어요.|개집
+saddle|안장|anjang|그는 말에 안장을 얹었어요.|안장
+horseshoe|편자|pyeonja|문에 편자가 걸려 있어요.|편자
+foal|망아지|mang-aji|망아지가 엄마 말 옆에 서 있어요.|망아지
+fawn|새끼 사슴|saekki saseum|새끼 사슴이 풀숲에 숨어 있어요.|새끼 사슴
+cartwheel|옆돌기하다|yeopdolgi-hada|그녀는 잔디밭에서 옆돌기를 했어요.|옆돌기
+gobble|게걸스럽게 먹다|gegeolseureopge meokda|개가 먹이를 게걸스럽게 먹었어요.|게걸스럽게
+beckon|손짓하다|sonjit-hada|그녀가 나에게 손짓했어요.|손짓했어요
+curtsy|무릎을 굽혀 인사하다|mureupeul gupyeo insahada|공주가 무릎을 굽혀 인사했어요.|무릎을 굽혀 인사했어요
+squeak|찍찍거리다|jjikjjik-georida|쥐가 찍찍거렸어요.|찍찍거렸어요
+cluck|꼬꼬댁 울다|kkokkodaek ulda|암탉이 꼬꼬댁 울고 있어요.|꼬꼬댁
+baa|매애 울다|maeae ulda|양이 매애 하고 울었어요.|매애
+drizzle|조금씩 뿌리다|jogeumssik ppurida|요구르트에 꿀을 조금씩 뿌리세요.|조금씩 뿌리세요
+half-empty|반쯤 빈|banjjeum bin|컵이 반쯤 비어 있어요.|반쯤 비어
+worn-out|닳아 해진|dara haejin|내 운동화는 닳아 해졌어요.|닳아 해졌어요
+moldy|곰팡이가 핀|gompang-iga pin|이 빵은 곰팡이가 피었어요.|곰팡이가 피었어요
+stale|딱딱하게 굳은|ttakttakage guden|빵이 오래되어 딱딱하게 굳었어요.|딱딱하게 굳었어요
+sulky|토라진|torajin|남자아이가 토라진 것 같아요.|토라진
+exhausted|녹초가 된|nokchoga doen|경주가 끝나고 그는 녹초가 되었어요.|녹초가 되었어요
+startled|깜짝 놀란|kkamjjak nollan|깜짝 놀란 고양이가 펄쩍 뛰었어요.|깜짝 놀란
+seasick|뱃멀미하는|baenmeolmihaneun|그는 배에서 뱃멀미를 했어요.|뱃멀미
+cautiously|조심조심|josimjosim|그녀는 얼음 위를 조심조심 걸었어요.|조심조심

@@ -1898,3 +1898,103 @@ shyly|schüchtern|/ˈʃʏçtɐn/|Sie hat schüchtern gelächelt.|schüchtern
 wildly|wie verrückt|/viː fɛɐ̯ˈʁʏkt/|Die Fans haben wie verrückt gejubelt.|wie verrückt
 joyfully|vor Freude|/foːɐ̯ ˈfʁɔɪ̯də/|Die Kinder hüpfen vor Freude.|vor Freude
 thirstily|durstig|/ˈdʊʁstɪç/|Der Hund hat durstig getrunken.|durstig
+detective|der Detektiv|/detɛkˈtiːf/|Der Detektiv schaut durch eine Lupe.|Detektiv
+mermaid|die Meerjungfrau|/ˈmeːɐ̯ˌjʊŋfʁaʊ̯/|Eine Meerjungfrau sitzt auf einem Felsen.|Meerjungfrau
+wizard|der Magier|/ˈmaːɡi̯ɐ/|Der Magier schwang seinen Zauberstab.|Magier
+wardrobe|der Kleiderschrank|/ˈklaɪ̯dɐˌʃʁaŋk/|Meine Mäntel sind im Kleiderschrank.|Kleiderschrank
+highchair|der Hochstuhl|/ˈhoːxˌʃtuːl/|Das Baby isst im Hochstuhl.|Hochstuhl
+armchair|der Sessel|/ˈzɛsl̩/|Opa liest im Sessel.|Sessel
+ladle|die Schöpfkelle|/ˈʃœp͡fˌkɛlə/|Sie schöpft die Suppe mit einer Schöpfkelle.|Schöpfkelle
+spatula|der Pfannenwender|/ˈp͡fanənˌvɛndɐ/|Wende den Pfannkuchen mit dem Pfannenwender.|Pfannenwender
+rolling pin|das Nudelholz|/ˈnuːdl̩ˌhɔlt͡s/|Er rollt den Teig mit dem Nudelholz aus.|Nudelholz
+grater|die Reibe|/ˈʁaɪ̯bə/|Reib den Käse mit der Reibe.|Reibe
+colander|das Sieb|/ziːp/|Gieß die Nudeln im Sieb ab.|Sieb
+thermos|die Thermoskanne|/ˈtɛʁmɔsˌkanə/|In meiner Thermoskanne ist heißer Tee.|Thermoskanne
+lunchbox|die Brotdose|/ˈbʁoːtˌdoːzə/|Sie hat ihre Brotdose geöffnet.|Brotdose
+cardigan|die Strickjacke|/ˈʃtʁɪkˌjakə/|Sie trägt eine gelbe Strickjacke.|Strickjacke
+hoodie|der Kapuzenpulli|/kaˈpuːt͡sn̩ˌpʊli/|Er hat seinen Kapuzenpulli angezogen.|Kapuzenpulli
+beret|die Baskenmütze|/ˈbaskn̩ˌmʏt͡sə/|Der Maler trägt eine Baskenmütze.|Baskenmütze
+headband|der Haarreif|/ˈhaːɐ̯ˌʁaɪ̯f/|Sie trägt einen rosa Haarreif.|Haarreif
+wig|die Perücke|/peˈʁʏkə/|Der Clown trägt eine lockige Perücke.|Perücke
+syrup|der Sirup|/ˈziːʁʊp/|Gieß Sirup über die Pfannkuchen.|Sirup
+burrito|der Burrito|/bʊˈʁiːto/|Er isst einen großen Burrito.|Burrito
+ramen|die Ramen|/ˈʁaːmən/|Wir haben zum Abendessen Ramen gegessen.|Ramen
+milkshake|der Milchshake|/ˈmɪlçˌʃeːk/|Sie trinkt einen Erdbeer-Milchshake.|Milchshake
+cocoa|der Kakao|/kaˈkaʊ̯/|Im Winter trinke ich heißen Kakao.|Kakao
+leek|der Lauch|/laʊ̯x/|In der Einkaufstasche ist eine Stange Lauch.|Lauch
+lychee|die Litschi|/ˈlɪt͡ʃi/|Sie hat eine Litschi geschält.|Litschi
+pistachio|die Pistazie|/pɪsˈtaːt͡si̯ə/|Er knackt Pistazien.|Pistazien
+cranberry|die Cranberry|/ˈkʁɛnbəʁi/|Die Schüssel ist voller roter Cranberrys.|Cranberrys
+artichoke|die Artischocke|/aʁtiˈʃɔkə/|Die Artischocke sieht aus wie eine grüne Blüte.|Artischocke
+ivy|der Efeu|/ˈeːfɔɪ̯/|An der Mauer wächst Efeu.|Efeu
+fern|der Farn|/faʁn/|Im schattigen Wald wachsen Farne.|Farne
+tulip|die Tulpe|/ˈtʊlpə/|Die roten Tulpen blühen.|Tulpen
+daisy|das Gänseblümchen|/ˈɡɛnzəˌblyːmçən/|Sie hat ein Gänseblümchen gepflückt.|Gänseblümchen
+lotus|der Lotus|/ˈloːtʊs/|Auf dem Teich schwimmt ein Lotus.|Lotus
+dandelion|die Pusteblume|/ˈpuːstəˌbluːmə/|Er hat die Pusteblume angepustet.|Pusteblume
+clover|der Klee|/kleː/|Im Klee habe ich ein vierblättriges Blatt gefunden.|Klee
+pine cone|der Kiefernzapfen|/ˈkiːfɐnˌt͡sap͡fn̩/|Das Eichhörnchen hält einen Kiefernzapfen.|Kiefernzapfen
+geyser|der Geysir|/ˈɡaɪ̯zɪʁ/|Der Geysir hat Wasser hoch in die Luft gespritzt.|Geysir
+streetlight|die Straßenlaterne|/ˈʃtʁaːsn̩laˌtɛʁnə/|Nachts ging die Straßenlaterne an.|Straßenlaterne
+ferris wheel|das Riesenrad|/ˈʁiːzn̩ˌʁaːt/|Wir sind Riesenrad gefahren.|Riesenrad
+roller coaster|die Achterbahn|/ˈaxtɐˌbaːn/|Die Achterbahn fährt schnell nach unten.|Achterbahn
+merry-go-round|das Karussell|/kaʁʊˈsɛl/|Die Kinder fahren Karussell.|Karussell
+puppet|die Handpuppe|/ˈhantˌpʊpə/|Sie spielt mit einer Handpuppe.|Handpuppe
+kaleidoscope|das Kaleidoskop|/kalaɪ̯dosˈkoːp/|Er schaut in ein Kaleidoskop.|Kaleidoskop
+scooter|der Tretroller|/ˈtʁeːtˌʁɔlɐ/|Sie fährt Tretroller.|Tretroller
+unicycle|das Einrad|/ˈaɪ̯nˌʁaːt/|Er kann Einrad fahren.|Einrad
+hot-air balloon|der Heißluftballon|/ˈhaɪ̯sluftbaˌlɔŋ/|Ein Heißluftballon schwebt am Himmel.|Heißluftballon
+submarine|das U-Boot|/ˈuːˌboːt/|Das U-Boot ist tief unter dem Meer.|U-Boot
+canoe|das Kanu|/ˈkaːnu/|Sie paddeln in einem Kanu.|Kanu
+lifebuoy|der Rettungsring|/ˈʁɛtʊŋsˌʁɪŋ/|Er hat einen Rettungsring ins Wasser geworfen.|Rettungsring
+goggles|die Schwimmbrille|/ˈʃvɪmˌbʁɪlə/|Setz die Schwimmbrille auf, bevor du schwimmst.|Schwimmbrille
+surfboard|das Surfbrett|/ˈsœːɐ̯fˌbʁɛt/|Sie trägt ein Surfbrett.|Surfbrett
+fishing rod|die Angel|/ˈaŋl̩/|Opa hält eine Angel.|Angel
+cymbal|das Becken|/ˈbɛkn̩/|Er hat die Becken zusammengeschlagen.|Becken
+cello|das Cello|/ˈt͡ʃɛlo/|Sie spielt Cello.|Cello
+harp|die Harfe|/ˈhaʁfə/|Er spielt Harfe.|Harfe
+saxophone|das Saxofon|/zaksoˈfoːn/|Der Mann spielt Saxofon.|Saxofon
+tuba|die Tuba|/ˈtuːba/|Die Tuba ist groß und schwer.|Tuba
+gong|der Gong|/ɡɔŋ/|Er hat auf den Gong geschlagen.|Gong
+maracas|die Maracas|/maˈʁakas/|Das Baby schüttelt die Maracas.|Maracas
+easel|die Staffelei|/ʃtafəˈlaɪ̯/|Das Bild steht auf der Staffelei.|Staffelei
+abacus|der Abakus|/ˈaːbakʊs/|Sie rechnet mit einem Abakus.|Abakus
+blackboard|die Tafel|/ˈtaːfl̩/|Die Lehrerin schreibt an die Tafel.|Tafel
+paperclip|die Büroklammer|/byˈʁoːˌklamɐ/|Halte die Blätter mit einer Büroklammer zusammen.|Büroklammer
+thumbtack|die Reißzwecke|/ˈʁaɪ̯sˌt͡svɛkə/|Das Poster ist mit Reißzwecken befestigt.|Reißzwecken
+confetti|das Konfetti|/kɔnˈfɛti/|Konfetti fiel auf das Brautpaar.|Konfetti
+party hat|der Partyhut|/ˈpaːɐ̯tiˌhuːt/|Alle tragen einen Partyhut.|Partyhut
+parasol|der Sonnenschirm|/ˈzɔnənˌʃɪʁm/|Sie geht mit einem Sonnenschirm spazieren.|Sonnenschirm
+stethoscope|das Stethoskop|/ʃtetoˈskoːp/|Die Ärztin hat mit dem Stethoskop abgehört.|Stethoskop
+toothpaste|die Zahnpasta|/ˈt͡saːnˌpasta/|Gib etwas Zahnpasta auf die Zahnbürste.|Zahnpasta
+hairbrush|die Haarbürste|/ˈhaːɐ̯ˌbʏʁstə/|Sie bürstet ihr Haar mit einer Haarbürste.|Haarbürste
+lipstick|der Lippenstift|/ˈlɪpn̩ˌʃtɪft/|Sie trägt roten Lippenstift auf.|Lippenstift
+pliers|die Zange|/ˈt͡saŋə/|Er hat den Draht mit einer Zange gebogen.|Zange
+saw|die Säge|/ˈzɛːɡə/|Er schneidet das Brett mit einer Säge.|Säge
+hose|der Gartenschlauch|/ˈɡaʁtn̩ˌʃlaʊ̯x/|Sie gießt den Garten mit dem Gartenschlauch.|Gartenschlauch
+sprinkler|der Rasensprenger|/ˈʁaːzn̩ˌʃpʁɛŋɐ/|Die Kinder laufen durch den Rasensprenger.|Rasensprenger
+lawnmower|der Rasenmäher|/ˈʁaːzn̩ˌmɛːɐ/|Papa schiebt den Rasenmäher.|Rasenmäher
+pitchfork|die Heugabel|/ˈhɔɪ̯ˌɡaːbl̩/|Der Bauer hebt Heu mit einer Heugabel.|Heugabel
+birdhouse|der Nistkasten|/ˈnɪstˌkastn̩/|Ein Vogel schaut aus dem Nistkasten.|Nistkasten
+doghouse|die Hundehütte|/ˈhʊndəˌhʏtə/|Der Hund schläft in seiner Hundehütte.|Hundehütte
+saddle|der Sattel|/ˈzatl̩/|Er hat dem Pferd einen Sattel aufgelegt.|Sattel
+horseshoe|das Hufeisen|/ˈhuːfˌʔaɪ̯zn̩/|An der Tür hängt ein Hufeisen.|Hufeisen
+foal|das Fohlen|/ˈfoːlən/|Das Fohlen steht neben seiner Mutter.|Fohlen
+fawn|das Rehkitz|/ˈʁeːˌkɪt͡s/|Ein Rehkitz versteckt sich im Gras.|Rehkitz
+cartwheel|ein Rad schlagen|/aɪ̯n ʁaːt ˈʃlaːɡn̩/|Sie hat auf dem Rasen ein Rad geschlagen.|Rad
+gobble|hinunterschlingen|/hɪˈnʊntɐˌʃlɪŋən/|Der Hund hat sein Futter hinuntergeschlungen.|hinuntergeschlungen
+beckon|herwinken|/ˈheːɐ̯ˌvɪŋkn̩/|Sie hat mich hergewinkt.|hergewinkt
+curtsy|einen Knicks machen|/ˈaɪ̯nən knɪks ˈmaxn̩/|Die Prinzessin hat einen Knicks gemacht.|Knicks
+squeak|piepsen|/ˈpiːpsn̩/|Die Maus hat gepiepst.|gepiepst
+cluck|gackern|/ˈɡakɐn/|Die Henne gackert.|gackert
+baa|blöken|/ˈbløːkn̩/|Das Schaf hat geblökt.|geblökt
+drizzle|träufeln|/ˈtʁɔɪ̯fl̩n/|Träufle etwas Honig auf den Joghurt.|Träufle
+half-empty|halb leer|/halp leːɐ̯/|Das Glas ist halb leer.|halb leer
+worn-out|abgetragen|/ˈapɡəˌtʁaːɡn̩/|Meine Turnschuhe sind abgetragen.|abgetragen
+moldy|schimmelig|/ˈʃɪməlɪç/|Dieses Brot ist schimmelig.|schimmelig
+stale|altbacken|/ˈaltˌbakn̩/|Das Brot ist altbacken und hart.|altbacken
+sulky|schmollend|/ˈʃmɔlənt/|Der Junge sieht schmollend aus.|schmollend
+exhausted|erschöpft|/ɛɐ̯ˈʃœp͡ft/|Nach dem Rennen war er erschöpft.|erschöpft
+startled|aufgeschreckt|/ˈaʊ̯fɡəˌʃʁɛkt/|Die aufgeschreckte Katze ist hochgesprungen.|aufgeschreckte
+seasick|seekrank|/ˈzeːˌkʁaŋk/|Er wurde auf dem Boot seekrank.|seekrank
+cautiously|behutsam|/bəˈhuːtzaːm/|Sie ging behutsam über das Eis.|behutsam
