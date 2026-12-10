@@ -1798,3 +1798,103 @@ evenly|均匀地|jūnyún de|把黄油均匀地抹开。|均匀地
 inside out|反着|fǎnzhe|你的衬衫穿反了。|穿反了
 hand in hand|手拉手|shǒu lā shǒu|他们手拉手地走着。|手拉手
 side by side|并排|bìngpái|两个男孩并排坐着。|并排
+cowboy|牛仔|niúzǎi|牛仔骑着马。|牛仔
+ballerina|芭蕾舞女演员|bālěiwǔ nǚ yǎnyuán|芭蕾舞女演员踮着脚尖跳舞。|芭蕾舞女演员
+lumberjack|伐木工|fámùgōng|伐木工在砍树。|伐木工
+painter|油漆工|yóuqīgōng|油漆工在刷墙。|油漆工
+zookeeper|饲养员|sìyǎngyuán|饲养员在喂长颈鹿。|饲养员
+electrician|电工|diàngōng|电工在修灯。|电工
+hairdresser|美发师|měifàshī|美发师在帮我吹头发。|美发师
+dimple|酒窝|jiǔwō|她一笑就有酒窝。|酒窝
+mustache|小胡子|xiǎo húzi|叔叔留着大胡子。|胡子
+doorstep|门口|ménkǒu|门口有一个包裹。|门口
+chandelier|枝形吊灯|zhīxíng diàodēng|天花板上挂着枝形吊灯。|枝形吊灯
+rocking chair|摇椅|yáoyǐ|奶奶坐在摇椅上织毛衣。|摇椅
+nightstand|床头柜|chuángtóuguì|床头柜上有一盏台灯。|床头柜
+laundry basket|洗衣篮|xǐyīlán|把脏衣服放进洗衣篮。|洗衣篮
+ironing board|熨衣板|yùnyībǎn|衬衫在熨衣板上。|熨衣板
+clothespin|衣夹|yījiā|用衣夹把袜子夹起来晾。|衣夹
+coat rack|衣帽架|yīmàojià|把帽子挂在衣帽架上。|衣帽架
+bathrobe|浴袍|yùpáo|他洗完澡穿着浴袍。|浴袍
+vest|马甲|mǎjiǎ|他穿着一件红马甲。|马甲
+overalls|背带裤|bēidàikù|农民穿着蓝色的背带裤。|背带裤
+mittens|连指手套|liánzhǐ shǒutào|戴上连指手套吧，天冷。|连指手套
+earmuffs|耳罩|ěrzhào|她戴着粉色的耳罩。|耳罩
+sneakers|运动鞋|yùndòngxié|我买了新运动鞋。|运动鞋
+sandals|凉鞋|liángxié|在海滩上穿凉鞋。|凉鞋
+bow tie|领结|lǐngjié|男孩系着领结。|领结
+taco|墨西哥卷饼|mòxīgē juǎnbǐng|我午饭吃了墨西哥卷饼。|墨西哥卷饼
+hot dog|热狗|règǒu|他在球场吃热狗。|热狗
+meatball|肉丸|ròuwán|意大利面上有肉丸。|肉丸
+seaweed|海苔|hǎitái|饭团用海苔包着。|海苔
+tofu|豆腐|dòufu|味噌汤里有豆腐。|豆腐
+cheesecake|芝士蛋糕|zhīshì dàngāo|能给我一块芝士蛋糕吗？|芝士蛋糕
+pomegranate|石榴|shíliu|石榴里有很多红色的籽。|石榴
+blackberry|黑莓|hēiméi|我们在路边摘了黑莓。|黑莓
+mint|薄荷|bòhe|薄荷叶闻起来很清新。|薄荷
+orca|虎鲸|hǔjīng|一头虎鲸跃出了水面。|虎鲸
+chameleon|变色龙|biànsèlóng|变色龙变了颜色。|变色龙
+goose|鹅|é|一只鹅在追男孩。|鹅
+turkey|火鸡|huǒjī|火鸡的脖子上有红色的皮。|火鸡
+bull|公牛|gōngniú|公牛有一对大角。|公牛
+hyena|鬣狗|liègǒu|鬣狗的叫声听起来像在笑。|鬣狗
+meerkat|狐獴|húměng|狐獴们站起来四处张望。|狐獴
+sea urchin|海胆|hǎidǎn|小心海胆的刺。|海胆
+swamp|沼泽|zhǎozé|沼泽里住着青蛙。|沼泽
+dune|沙丘|shāqiū|我们爬上了一座大沙丘。|沙丘
+boulder|巨石|jùshí|一块巨石挡住了道路。|巨石
+hail|冰雹|bīngbáo|天上在下冰雹。|冰雹
+fog|雾|wù|雾太大，看不见桥。|雾
+tide|潮水|cháoshuǐ|潮水正在退去。|潮水
+domino|多米诺骨牌|duōmǐnuò gǔpái|多米诺骨牌一个接一个地倒下了。|多米诺骨牌
+dart|飞镖|fēibiāo|他朝靶子扔了一支飞镖。|飞镖
+pinwheel|纸风车|zhǐ fēngchē|纸风车在风中转动。|纸风车
+snow globe|水晶球|shuǐjīngqiú|她摇了摇雪花水晶球。|水晶球
+music box|八音盒|bāyīnhé|八音盒奏出好听的曲子。|八音盒
+rubber duck|橡皮鸭|xiàngpíyā|橡皮鸭漂在浴缸里。|橡皮鸭
+harmonica|口琴|kǒuqín|爷爷会吹口琴。|口琴
+salute|敬礼|jìnglǐ|士兵向国旗敬礼。|敬礼
+high-five|击掌|jīzhǎng|进球后他们击了掌。|击了掌
+hoist|升起|shēngqǐ|他们升起了旗子。|升起
+trim|修剪|xiūjiǎn|她修剪了刘海。|修剪
+curl|蜷缩|quánsuō|猫在床上蜷缩成一团。|蜷缩
+dye|染|rǎn|她把头发染成了粉色。|染
+spray|喷|pēn|他在给植物喷水。|喷
+stick|贴|tiē|把邮票贴在信封上。|贴
+clip|夹|jiā|用夹子把文件夹在一起。|夹
+pin|钉|dìng|她把照片钉在板上。|钉
+roll over|打滚|dǎgǔn|小狗在草地上打滚。|打滚
+lie down|躺下|tǎngxià|躺下休息吧。|躺下
+squat|蹲下|dūnxià|他蹲下来看蚂蚁。|蹲下
+trudge|艰难地走|jiānnán de zǒu|我们在深雪里艰难地走着。|艰难地走
+glide|滑行|huáxíng|天鹅在湖面上滑行。|滑行
+soar|翱翔|áoxiáng|老鹰在天空中翱翔。|翱翔
+swoop|俯冲|fǔchōng|猫头鹰俯冲向老鼠。|俯冲
+pant|喘气|chuǎnqì|天太热，小狗在喘气。|喘气
+growl|低吼|dīhǒu|狗对着陌生人低吼。|低吼
+neigh|嘶鸣|sīmíng|马大声嘶鸣。|嘶鸣
+moo|哞哞叫|mōumōu jiào|牛哞哞地叫了。|哞哞
+quack|嘎嘎叫|gāgā jiào|鸭子在嘎嘎叫。|嘎嘎叫
+slam|砰地关上|pēng de guānshang|他砰地关上了门。|砰地关上
+creak|嘎吱响|gāzhī xiǎng|旧楼梯嘎吱作响。|嘎吱
+rustle|沙沙作响|shāshā zuòxiǎng|树叶在风中沙沙作响。|沙沙作响
+sugary|含糖多的|hán táng duō de|别吃太多含糖多的零食。|含糖多的
+buttery|黄油味浓的|huángyóu wèi nóng de|这个牛角面包黄油味很浓。|黄油味很浓
+cheesy|满是芝士的|mǎn shì zhīshì de|我超爱满是芝士的披萨。|满是芝士的
+fruity|带果香的|dài guǒxiāng de|这茶有一股果香。|果香
+woolly|毛线的|máoxiàn de|她戴着一顶毛线帽。|毛线
+crumbly|容易碎的|róngyì suì de|这块饼干很容易碎。|容易碎
+mossy|长满青苔的|zhǎngmǎn qīngtái de|小心长满青苔的石头。|长满青苔的
+thorny|多刺的|duō cì de|那片灌木丛有很多刺。|很多刺
+leafless|光秃秃的|guāngtūtū de|冬天树上光秃秃的。|光秃秃的
+newborn|刚出生的|gāng chūshēng de|刚出生的宝宝在睡觉。|刚出生的
+puzzled|困惑的|kùnhuò de|他一脸困惑。|困惑
+amazed|惊讶的|jīngyà de|烟花让我们惊讶极了。|惊讶
+terrified|吓坏的|xiàhuài de|猫被狗吓坏了。|吓坏了
+delighted|非常高兴的|fēicháng gāoxìng de|她收到礼物非常高兴。|非常高兴
+blindfolded|蒙着眼睛的|méngzhe yǎnjing de|蒙着眼睛的女孩想打西瓜。|蒙着眼睛的
+playfully|闹着玩地|nàozhe wán de|小狗们闹着玩地打来打去。|闹着玩地
+shyly|害羞地|hàixiū de|她害羞地笑了。|害羞地
+wildly|疯狂地|fēngkuáng de|粉丝们疯狂地欢呼。|疯狂地
+joyfully|欢快地|huānkuài de|孩子们欢快地跳着。|欢快地
+thirstily|大口大口地|dàkǒu dàkǒu de|狗大口大口地喝水。|大口大口地

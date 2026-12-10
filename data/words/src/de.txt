@@ -1798,3 +1798,103 @@ evenly|gleichmäßig|/ˈɡlaɪ̯çˌmɛːsɪç/|Streich die Butter gleichmäßig
 inside out|auf links|/aʊ̯f lɪŋks/|Du hast dein T-Shirt auf links an.|auf links
 hand in hand|Hand in Hand|/hant ɪn hant/|Sie gingen Hand in Hand.|Hand in Hand
 side by side|nebeneinander|/neːbn̩ʔaɪ̯ˈnandɐ/|Die zwei Jungen saßen nebeneinander.|nebeneinander
+cowboy|der Cowboy|/ˈkaʊ̯bɔɪ̯/|Der Cowboy reitet auf einem Pferd.|Cowboy
+ballerina|die Ballerina|/baleˈʁiːna/|Die Ballerina tanzt auf den Zehenspitzen.|Ballerina
+lumberjack|der Holzfäller|/ˈhɔlt͡sˌfɛlɐ/|Der Holzfäller fällt einen Baum.|Holzfäller
+painter|der Maler|/ˈmaːlɐ/|Der Maler streicht die Wand.|Maler
+zookeeper|der Tierpfleger|/ˈtiːɐ̯ˌp͡fleːɡɐ/|Der Tierpfleger füttert die Giraffe.|Tierpfleger
+electrician|der Elektriker|/eˈlɛktʁikɐ/|Der Elektriker repariert das Licht.|Elektriker
+hairdresser|die Friseurin|/fʁiˈzøːʁɪn/|Die Friseurin föhnt mir die Haare.|Friseurin
+dimple|das Grübchen|/ˈɡʁyːpçən/|Sie bekommt Grübchen, wenn sie lächelt.|Grübchen
+mustache|der Schnurrbart|/ˈʃnʊʁˌbaːɐ̯t/|Mein Onkel hat einen großen Schnurrbart.|Schnurrbart
+doorstep|die Türschwelle|/ˈtyːɐ̯ˌʃvɛlə/|Auf der Türschwelle liegt ein Paket.|Türschwelle
+chandelier|der Kronleuchter|/ˈkʁoːnˌlɔɪ̯çtɐ/|Von der Decke hängt ein Kronleuchter.|Kronleuchter
+rocking chair|der Schaukelstuhl|/ˈʃaʊ̯kl̩ˌʃtuːl/|Oma strickt im Schaukelstuhl.|Schaukelstuhl
+nightstand|der Nachttisch|/ˈnaxtˌtɪʃ/|Auf dem Nachttisch steht eine Lampe.|Nachttisch
+laundry basket|der Wäschekorb|/ˈvɛʃəˌkɔʁp/|Leg die schmutzigen Sachen in den Wäschekorb.|Wäschekorb
+ironing board|das Bügelbrett|/ˈbyːɡl̩ˌbʁɛt/|Das Hemd liegt auf dem Bügelbrett.|Bügelbrett
+clothespin|die Wäscheklammer|/ˈvɛʃəˌklamɐ/|Häng die Socken mit Wäscheklammern auf.|Wäscheklammern
+coat rack|die Garderobe|/ɡaʁdəˈʁoːbə/|Häng deinen Hut an die Garderobe.|Garderobe
+bathrobe|der Bademantel|/ˈbaːdəˌmantl̩/|Er trägt nach dem Baden einen Bademantel.|Bademantel
+vest|die Weste|/ˈvɛstə/|Er trägt eine rote Weste.|Weste
+overalls|die Latzhose|/ˈlat͡sˌhoːzə/|Der Bauer trägt eine blaue Latzhose.|Latzhose
+mittens|die Fäustlinge|/ˈfɔɪ̯stlɪŋə/|Zieh deine Fäustlinge an. Es ist kalt.|Fäustlinge
+earmuffs|die Ohrenschützer|/ˈoːʁənˌʃʏt͡sɐ/|Sie trägt rosa Ohrenschützer.|Ohrenschützer
+sneakers|die Turnschuhe|/ˈtʊʁnˌʃuːə/|Ich habe neue Turnschuhe gekauft.|Turnschuhe
+sandals|die Sandalen|/zanˈdaːlən/|Trag am Strand Sandalen.|Sandalen
+bow tie|die Fliege|/ˈfliːɡə/|Der Junge trägt eine Fliege.|Fliege
+taco|der Taco|/ˈtako/|Ich habe zu Mittag einen Taco gegessen.|Taco
+hot dog|der Hotdog|/ˈhɔtˌdɔk/|Er isst beim Spiel einen Hotdog.|Hotdog
+meatball|das Fleischbällchen|/ˈflaɪ̯ʃˌbɛlçən/|Auf den Spaghetti liegen Fleischbällchen.|Fleischbällchen
+seaweed|der Seetang|/ˈzeːˌtaŋ/|Der Reisball ist in Seetang eingewickelt.|Seetang
+tofu|der Tofu|/ˈtoːfu/|In der Misosuppe ist Tofu.|Tofu
+cheesecake|der Käsekuchen|/ˈkɛːzəˌkuːxn̩/|Kann ich ein Stück Käsekuchen haben?|Käsekuchen
+pomegranate|der Granatapfel|/ɡʁaˈnaːtˌʔap͡fl̩/|Ein Granatapfel hat viele rote Kerne.|Granatapfel
+blackberry|die Brombeere|/ˈbʁɔmˌbeːʁə/|Wir haben am Weg Brombeeren gepflückt.|Brombeeren
+mint|die Minze|/ˈmɪnt͡sə/|Minzblätter riechen frisch.|Minzblätter
+orca|der Orca|/ˈɔʁka/|Ein Orca ist aus dem Wasser gesprungen.|Orca
+chameleon|das Chamäleon|/kaˈmɛːleɔn/|Das Chamäleon hat seine Farbe gewechselt.|Chamäleon
+goose|die Gans|/ɡans/|Eine Gans jagt den Jungen.|Gans
+turkey|der Truthahn|/ˈtʁuːtˌhaːn/|Der Truthahn hat rote Haut am Hals.|Truthahn
+bull|der Stier|/ʃtiːɐ̯/|Der Stier hat große Hörner.|Stier
+hyena|die Hyäne|/hyˈɛːnə/|Die Hyäne klingt, als würde sie lachen.|Hyäne
+meerkat|das Erdmännchen|/ˈeːɐ̯tˌmɛnçən/|Die Erdmännchen stehen auf und schauen sich um.|Erdmännchen
+sea urchin|der Seeigel|/ˈzeːˌʔiːɡl̩/|Pass auf die Stacheln des Seeigels auf.|Seeigels
+swamp|der Sumpf|/zʊmp͡f/|Im Sumpf leben Frösche.|Sumpf
+dune|die Düne|/ˈdyːnə/|Wir sind auf eine große Düne geklettert.|Düne
+boulder|der Felsbrocken|/ˈfɛlsˌbʁɔkn̩/|Ein riesiger Felsbrocken blockiert die Straße.|Felsbrocken
+hail|der Hagel|/ˈhaːɡl̩/|Hagel fällt vom Himmel.|Hagel
+fog|der Nebel|/ˈneːbl̩/|Im Nebel kann ich die Brücke nicht sehen.|Nebel
+tide|die Ebbe|/ˈɛbə/|Es ist Ebbe, das Wasser geht zurück.|Ebbe
+domino|der Dominostein|/ˈdoːminoˌʃtaɪ̯n/|Die Dominosteine sind einer nach dem anderen umgefallen.|Dominosteine
+dart|der Dartpfeil|/ˈdaːɐ̯tˌp͡faɪ̯l/|Er hat einen Dartpfeil auf die Scheibe geworfen.|Dartpfeil
+pinwheel|das Windrad|/ˈvɪntˌʁaːt/|Das Windrad dreht sich im Wind.|Windrad
+snow globe|die Schneekugel|/ˈʃneːˌkuːɡl̩/|Sie hat die Schneekugel geschüttelt.|Schneekugel
+music box|die Spieluhr|/ˈʃpiːlˌʔuːɐ̯/|Die Spieluhr spielt eine hübsche Melodie.|Spieluhr
+rubber duck|die Quietscheente|/ˈkviːt͡ʃəˌʔɛntə/|Eine Quietscheente schwimmt in der Badewanne.|Quietscheente
+harmonica|die Mundharmonika|/ˈmʊnthaʁˌmoːnika/|Opa spielt Mundharmonika.|Mundharmonika
+salute|salutieren|/zaluˈtiːʁən/|Der Soldat hat vor der Flagge salutiert.|salutiert
+high-five|abklatschen|/ˈapˌklat͡ʃn̩/|Nach dem Tor haben sie abgeklatscht.|abgeklatscht
+hoist|hissen|/ˈhɪsn̩/|Sie haben die Flagge gehisst.|gehisst
+trim|nachschneiden|/ˈnaːxˌʃnaɪ̯dn̩/|Sie hat sich den Pony nachgeschnitten.|nachgeschnitten
+curl|sich zusammenrollen|/zɪç t͡suˈzamənˌʁɔlən/|Die Katze hat sich auf dem Bett zusammengerollt.|zusammengerollt
+dye|färben|/ˈfɛʁbn̩/|Sie hat sich die Haare rosa gefärbt.|gefärbt
+spray|besprühen|/bəˈʃpʁyːən/|Er besprüht die Pflanzen mit Wasser.|besprüht
+stick|kleben|/ˈkleːbn̩/|Kleb die Briefmarke auf den Umschlag.|Kleb
+clip|zusammenklammern|/t͡suˈzamənˌklamɐn/|Klammer die Blätter zusammen.|Klammer
+pin|anpinnen|/ˈanˌpɪnən/|Sie hat ein Foto an die Pinnwand gepinnt.|gepinnt
+roll over|sich wälzen|/zɪç ˈvɛlt͡sn̩/|Der Hund hat sich im Gras gewälzt.|gewälzt
+lie down|sich hinlegen|/zɪç ˈhɪnˌleːɡn̩/|Leg dich hin und ruh dich aus.|Leg dich hin
+squat|in die Hocke gehen|/ɪn diː ˈhɔkə ˈɡeːən/|Er ist in die Hocke gegangen, um die Ameise anzuschauen.|Hocke
+trudge|stapfen|/ˈʃtap͡fn̩/|Wir sind durch den tiefen Schnee gestapft.|gestapft
+glide|gleiten|/ˈɡlaɪ̯tn̩/|Der Schwan ist über den See geglitten.|geglitten
+soar|aufsteigen|/ˈaʊ̯fˌʃtaɪ̯ɡn̩/|Der Adler ist hoch in den Himmel aufgestiegen.|aufgestiegen
+swoop|herabstoßen|/hɛˈʁapˌʃtoːsn̩/|Die Eule ist auf die Maus herabgestoßen.|herabgestoßen
+pant|hecheln|/ˈhɛçl̩n/|Der Hund hechelt in der Hitze.|hechelt
+growl|knurren|/ˈknʊʁən/|Der Hund hat den Fremden angeknurrt.|angeknurrt
+neigh|wiehern|/ˈviːɐn/|Das Pferd hat laut gewiehert.|gewiehert
+moo|muhen|/ˈmuːən/|Die Kuh hat gemuht.|gemuht
+quack|quaken|/ˈkvaːkn̩/|Die Enten quaken.|quaken
+slam|zuknallen|/ˈt͡suːˌknalən/|Er hat die Tür zugeknallt.|zugeknallt
+creak|knarren|/ˈknaʁən/|Die alte Treppe knarrt.|knarrt
+rustle|rascheln|/ˈʁaʃl̩n/|Die Blätter raschelten im Wind.|raschelten
+sugary|zuckrig|/ˈt͡sʊkʁɪç/|Iss nicht zu viele zuckrige Snacks.|zuckrige
+buttery|buttrig|/ˈbʊtʁɪç/|Dieses Croissant ist schön buttrig.|buttrig
+cheesy|käsig|/ˈkɛːzɪç/|Ich liebe käsige Pizza.|käsige
+fruity|fruchtig|/ˈfʁʊxtɪç/|Dieser Tee riecht fruchtig.|fruchtig
+woolly|wollen|/ˈvɔlən/|Sie trägt eine wollene Mütze.|wollene
+crumbly|krümelig|/ˈkʁyːməlɪç/|Dieser Keks ist krümelig.|krümelig
+mossy|bemoost|/bəˈmoːst/|Pass auf die bemoosten Steine auf.|bemoosten
+thorny|dornig|/ˈdɔʁnɪç/|Der Busch ist dornig.|dornig
+leafless|kahl|/kaːl/|Im Winter sind die Bäume kahl.|kahl
+newborn|neugeboren|/ˈnɔɪ̯ɡəˌboːʁən/|Das neugeborene Baby schläft.|neugeborene
+puzzled|ratlos|/ˈʁaːtloːs/|Er sah ratlos aus.|ratlos
+amazed|staunend|/ˈʃtaʊ̯nənt/|Wir haben das Feuerwerk staunend angeschaut.|staunend
+terrified|verängstigt|/fɛɐ̯ˈʔɛŋstɪçt/|Die Katze war vor dem Hund verängstigt.|verängstigt
+delighted|überglücklich|/ˈyːbɐˌɡlʏklɪç/|Sie war überglücklich über das Geschenk.|überglücklich
+blindfolded|mit verbundenen Augen|/mɪt fɛɐ̯ˈbʊndənən ˈaʊ̯ɡn̩/|Das Mädchen mit verbundenen Augen versucht, die Melone zu treffen.|mit verbundenen Augen
+playfully|spielerisch|/ˈʃpiːləʁɪʃ/|Die Welpen raufen spielerisch.|spielerisch
+shyly|schüchtern|/ˈʃʏçtɐn/|Sie hat schüchtern gelächelt.|schüchtern
+wildly|wie verrückt|/viː fɛɐ̯ˈʁʏkt/|Die Fans haben wie verrückt gejubelt.|wie verrückt
+joyfully|vor Freude|/foːɐ̯ ˈfʁɔɪ̯də/|Die Kinder hüpfen vor Freude.|vor Freude
+thirstily|durstig|/ˈdʊʁstɪç/|Der Hund hat durstig getrunken.|durstig

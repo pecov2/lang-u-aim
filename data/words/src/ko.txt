@@ -1798,3 +1798,103 @@ evenly|고르게|goreuge|버터를 고르게 발라.|고르게
 inside out|뒤집어서|dwijibeoseo|셔츠를 뒤집어 입었어.|뒤집어
 hand in hand|손을 잡고|soneul japgo|두 사람은 손을 잡고 걸었어요.|손을 잡고
 side by side|나란히|naranhi|두 남자아이가 나란히 앉았어요.|나란히
+cowboy|카우보이|kaubo-i|카우보이가 말을 타고 있어요.|카우보이
+ballerina|발레리나|ballerina|발레리나가 발끝으로 서서 춤추고 있어요.|발레리나
+lumberjack|나무꾼|namukkun|나무꾼이 나무를 베고 있어요.|나무꾼
+painter|페인트공|peinteugong|페인트공이 벽을 칠하고 있어요.|페인트공
+zookeeper|사육사|sayuksa|사육사가 기린에게 먹이를 주고 있어요.|사육사
+electrician|전기 기사|jeongi gisa|전기 기사가 전등을 고치고 있어요.|전기 기사
+hairdresser|미용사|miyongsa|미용사가 제 머리를 말려 주고 있어요.|미용사
+dimple|보조개|bojogae|그녀는 웃으면 보조개가 생겨요.|보조개
+mustache|콧수염|kossuyeom|삼촌은 큰 콧수염이 있어요.|콧수염
+doorstep|현관 앞|hyeongwan ap|현관 앞에 소포가 있어요.|현관 앞
+chandelier|샹들리에|syangdeullie|천장에 샹들리에가 달려 있어요.|샹들리에
+rocking chair|흔들의자|heundeuruija|할머니가 흔들의자에서 뜨개질을 하고 있어요.|흔들의자
+nightstand|침대 옆 탁자|chimdae yeop takja|침대 옆 탁자에 스탠드가 있어요.|침대 옆 탁자
+laundry basket|빨래 바구니|ppallae baguni|더러운 옷은 빨래 바구니에 넣어.|빨래 바구니
+ironing board|다림질판|darimjilpan|셔츠가 다림질판 위에 있어요.|다림질판
+clothespin|빨래집게|ppallaejipge|양말을 빨래집게로 집어서 널어.|빨래집게
+coat rack|옷걸이대|otgeoridae|모자는 옷걸이대에 걸어.|옷걸이대
+bathrobe|목욕 가운|mogyok gaun|그는 목욕 후에 목욕 가운을 입고 있어요.|목욕 가운
+vest|조끼|jokki|그는 빨간 조끼를 입고 있어요.|조끼
+overalls|멜빵바지|melppangbaji|농부가 파란 멜빵바지를 입고 있어요.|멜빵바지
+mittens|벙어리장갑|beongeorijanggap|벙어리장갑 껴. 추워.|벙어리장갑
+earmuffs|귀마개|gwimagae|그녀는 분홍색 귀마개를 하고 있어요.|귀마개
+sneakers|운동화|undonghwa|새 운동화를 샀어요.|운동화
+sandals|샌들|saendeul|해변에서는 샌들을 신어.|샌들
+bow tie|나비넥타이|nabinektai|남자아이가 나비넥타이를 하고 있어요.|나비넥타이
+taco|타코|tako|점심으로 타코를 먹었어요.|타코
+hot dog|핫도그|hatdogeu|그는 경기장에서 핫도그를 먹고 있어요.|핫도그
+meatball|미트볼|miteubol|스파게티 위에 미트볼이 있어요.|미트볼
+seaweed|김|gim|주먹밥이 김으로 싸여 있어요.|김으로
+tofu|두부|dubu|된장국에 두부가 들어 있어요.|두부
+cheesecake|치즈케이크|chijeukeikeu|치즈케이크 한 조각 주실래요?|치즈케이크
+pomegranate|석류|seongnyu|석류에는 빨간 씨가 많아요.|석류
+blackberry|블랙베리|beullaekberi|길가에서 블랙베리를 땄어요.|블랙베리
+mint|민트|minteu|민트 잎은 상쾌한 향이 나요.|민트
+orca|범고래|beomgorae|범고래가 물 위로 뛰어올랐어요.|범고래
+chameleon|카멜레온|kamelleon|카멜레온이 색을 바꿨어요.|카멜레온
+goose|거위|geowi|거위가 남자아이를 쫓아가고 있어요.|거위
+turkey|칠면조|chilmyeonjo|칠면조는 목에 빨간 피부가 있어요.|칠면조
+bull|황소|hwangso|황소는 큰 뿔이 있어요.|황소
+hyena|하이에나|haiena|하이에나 소리는 웃는 것처럼 들려요.|하이에나
+meerkat|미어캣|mieokaet|미어캣들이 일어서서 주위를 살피고 있어요.|미어캣
+sea urchin|성게|seongge|성게 가시를 조심해.|성게
+swamp|늪|neup|늪에는 개구리가 살아요.|늪
+dune|모래 언덕|morae eondeok|큰 모래 언덕에 올라갔어요.|모래 언덕
+boulder|큰 바위|keun bawi|큰 바위가 길을 막고 있어요.|큰 바위
+hail|우박|ubak|하늘에서 우박이 떨어지고 있어요.|우박
+fog|안개|angae|안개 때문에 다리가 안 보여요.|안개
+tide|조수|josu|물이 빠지고 있어요.|물이 빠지고
+domino|도미노|domino|도미노가 차례로 쓰러졌어요.|도미노
+dart|다트|dateu|그는 과녁에 다트를 던졌어요.|다트
+pinwheel|바람개비|baramgaebi|바람개비가 바람에 돌고 있어요.|바람개비
+snow globe|스노볼|seunobol|그녀는 스노볼을 흔들었어요.|스노볼
+music box|오르골|oreugol|오르골에서 예쁜 노래가 나와요.|오르골
+rubber duck|고무 오리|gomu ori|고무 오리가 욕조에 떠 있어요.|고무 오리
+harmonica|하모니카|hamonika|할아버지는 하모니카를 불어요.|하모니카
+salute|경례하다|gyeongnyehada|군인이 국기에 경례했어요.|경례했어요
+high-five|하이파이브하다|haipaibeuhada|골을 넣고 두 사람은 하이파이브했어요.|하이파이브
+hoist|올리다|ollida|그들은 깃발을 올렸어요.|올렸어요
+trim|다듬다|dadeumda|그녀는 앞머리를 다듬었어요.|다듬었어요
+curl|웅크리다|ungkeurida|고양이가 침대 위에서 몸을 웅크렸어요.|웅크렸어요
+dye|염색하다|yeomsaekhada|그녀는 머리를 분홍색으로 염색했어요.|염색했어요
+spray|뿌리다|ppurida|그는 식물에 물을 뿌리고 있어요.|뿌리고
+stick|붙이다|buchida|봉투에 우표를 붙여.|붙여
+clip|집다|jipda|서류를 클립으로 집어.|클립으로
+pin|핀으로 꽂다|pineuro kkotda|그녀는 게시판에 사진을 핀으로 꽂았어요.|핀으로
+roll over|뒹굴다|dwinggulda|개가 잔디 위에서 뒹굴었어요.|뒹굴었어요
+lie down|눕다|nupda|누워서 쉬어.|누워서
+squat|쪼그려 앉다|jjogeuryeo anda|그는 개미를 보려고 쪼그려 앉았어요.|쪼그려
+trudge|터벅터벅 걷다|teobeokteobeok geotda|깊은 눈 속을 터벅터벅 걸었어요.|터벅터벅
+glide|미끄러지듯 나아가다|mikkeureojideut naagada|백조가 호수를 미끄러지듯 나아갔어요.|미끄러지듯
+soar|높이 날아오르다|nopi naraoreuda|독수리가 하늘 높이 날아올랐어요.|날아올랐어요
+swoop|덮치다|deopchida|부엉이가 쥐를 덮쳤어요.|덮쳤어요
+pant|헐떡이다|heoltteogida|더위에 개가 헐떡이고 있어요.|헐떡이고
+growl|으르렁거리다|eureureonggeorida|개가 낯선 사람에게 으르렁거렸어요.|으르렁거렸어요
+neigh|히힝 울다|hihing ulda|말이 크게 히힝 울었어요.|히힝
+moo|음매 울다|eummae ulda|소가 음매 울었어요.|음매
+quack|꽥꽥 울다|kkwaekkkwaek ulda|오리들이 꽥꽥 울고 있어요.|꽥꽥
+slam|쾅 닫다|kwang datda|그는 문을 쾅 닫았어요.|쾅
+creak|삐걱거리다|ppigeokgeorida|낡은 계단이 삐걱거려요.|삐걱거려요
+rustle|바스락거리다|baseurakgeorida|나뭇잎이 바람에 바스락거렸어요.|바스락거렸어요
+sugary|달달한|daldalhan|달달한 간식을 너무 많이 먹지 마.|달달한
+buttery|버터 향이 가득한|beoteo hyangi gadeukan|이 크루아상은 버터 향이 가득해요.|버터 향이 가득해요
+cheesy|치즈가 듬뿍 든|chijeuga deumppuk deun|치즈가 듬뿍 든 피자를 좋아해요.|치즈가 듬뿍 든
+fruity|과일 향이 나는|gwail hyangi naneun|이 차는 과일 향이 나요.|과일 향이
+woolly|털실로 된|teolsillo doen|그녀는 털실 모자를 쓰고 있어요.|털실
+crumbly|잘 부서지는|jal buseojineun|이 쿠키는 잘 부서져요.|잘 부서져요
+mossy|이끼 낀|ikki kkin|이끼 낀 바위를 조심해.|이끼 낀
+thorny|가시가 있는|gasiga inneun|그 덤불에는 가시가 있어요.|가시가 있어요
+leafless|잎이 다 떨어진|ipi da tteoreojin|겨울에는 나무 잎이 다 떨어져요.|잎이 다 떨어져요
+newborn|갓 태어난|gat taeeonan|갓 태어난 아기가 자고 있어요.|갓 태어난
+puzzled|어리둥절한|eoridungjeolhan|그는 어리둥절한 표정을 지었어요.|어리둥절한
+amazed|놀란|nollan|우리는 불꽃놀이에 깜짝 놀랐어요.|놀랐어요
+terrified|겁에 질린|geobe jillin|고양이는 개를 보고 겁에 질렸어요.|겁에 질렸어요
+delighted|아주 기뻐하는|aju gippeohaneun|그녀는 선물을 받고 아주 기뻐했어요.|기뻐했어요
+blindfolded|눈을 가린|nuneul garin|눈을 가린 여자아이가 수박을 깨려고 해요.|눈을 가린
+playfully|장난스럽게|jangnanseureopge|강아지들이 장난스럽게 뒹굴며 놀고 있어요.|장난스럽게
+shyly|수줍게|sujupge|그녀는 수줍게 웃었어요.|수줍게
+wildly|열광적으로|yeolgwangjeogeuro|팬들이 열광적으로 응원했어요.|열광적으로
+joyfully|기쁘게|gippeuge|아이들이 기쁘게 뛰어오르고 있어요.|기쁘게
+thirstily|벌컥벌컥|beolkeokbeolkeok|개가 물을 벌컥벌컥 마셨어요.|벌컥벌컥

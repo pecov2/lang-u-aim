@@ -1798,3 +1798,103 @@ evenly|in modo uniforme|/in ˈmɔːdo uniˈforme/|Spalma il burro in modo unifor
 inside out|al rovescio|/al roˈvɛʃʃo/|Hai la maglietta al rovescio.|al rovescio
 hand in hand|mano nella mano|/ˈmaːno ˈnella ˈmaːno/|Camminavano mano nella mano.|mano nella mano
 side by side|fianco a fianco|/ˈfjaŋko a ˈfjaŋko/|I due bambini si sono seduti fianco a fianco.|fianco a fianco
+cowboy|il cowboy|/ˈkaubɔi/|Il cowboy va a cavallo.|cowboy
+ballerina|la ballerina|/balleˈriːna/|La ballerina balla sulle punte.|ballerina
+lumberjack|il taglialegna|/taʎʎaˈleɲɲa/|Il taglialegna sta abbattendo un albero.|taglialegna
+painter|l'imbianchino|/imbjaŋˈkiːno/|L'imbianchino sta dipingendo il muro.|imbianchino
+zookeeper|il guardiano dello zoo|/ɡwarˈdjaːno ˈdello ˈdzɔːo/|Il guardiano dello zoo dà da mangiare alla giraffa.|guardiano dello zoo
+electrician|l'elettricista|/elettriˈtʃista/|L'elettricista sta riparando la luce.|elettricista
+hairdresser|la parrucchiera|/parrukˈkjɛːra/|La parrucchiera mi sta asciugando i capelli.|parrucchiera
+dimple|la fossetta|/fosˈsetta/|Quando sorride le vengono le fossette.|fossette
+mustache|i baffi|/ˈbaffi/|Mio zio ha dei baffi grandi.|baffi
+doorstep|la soglia|/ˈsɔʎʎa/|C'è un pacco sulla soglia di casa.|soglia
+chandelier|il lampadario|/lampaˈdaːrjo/|Dal soffitto pende un lampadario.|lampadario
+rocking chair|la sedia a dondolo|/ˈsɛːdja a ˈdondolo/|La nonna lavora a maglia sulla sedia a dondolo.|sedia a dondolo
+nightstand|il comodino|/komoˈdiːno/|Sul comodino c'è una lampada.|comodino
+laundry basket|la cesta della biancheria|/ˈtʃesta ˈdella bjaŋkeˈriːa/|Metti i vestiti sporchi nella cesta della biancheria.|cesta della biancheria
+ironing board|l'asse da stiro|/ˈasse da ˈstiːro/|La camicia è sull'asse da stiro.|asse da stiro
+clothespin|la molletta|/molˈletta/|Stendi i calzini con le mollette.|mollette
+coat rack|l'attaccapanni|/attakkaˈpanni/|Appendi il cappello all'attaccapanni.|attaccapanni
+bathrobe|l'accappatoio|/akkappaˈtoːjo/|Lui indossa l'accappatoio dopo il bagno.|accappatoio
+vest|il gilet|/dʒiˈlɛ/|Lui indossa un gilet rosso.|gilet
+overalls|la salopette|/saloˈpɛt/|Il contadino indossa una salopette blu.|salopette
+mittens|le muffole|/ˈmuffole/|Mettiti le muffole. Fa freddo.|muffole
+earmuffs|i paraorecchie|/paraoˈrekkje/|Lei porta dei paraorecchie rosa.|paraorecchie
+sneakers|le scarpe da ginnastica|/ˈskarpe da dʒinˈnastika/|Ho comprato delle scarpe da ginnastica nuove.|scarpe da ginnastica
+sandals|i sandali|/ˈsandali/|In spiaggia metti i sandali.|sandali
+bow tie|il papillon|/papiˈjɔn/|Il bambino porta il papillon.|papillon
+taco|il taco|/ˈtaːko/|A pranzo ho mangiato un taco.|taco
+hot dog|l'hot dog|/ɔt ˈdɔɡ/|Lui mangia un hot dog alla partita.|hot dog
+meatball|la polpetta|/polˈpetta/|Sugli spaghetti ci sono le polpette.|polpette
+seaweed|l'alga|/ˈalɡa/|La palla di riso è avvolta nell'alga.|alga
+tofu|il tofu|/ˈtoːfu/|Nella zuppa di miso c'è il tofu.|tofu
+cheesecake|la cheesecake|/ˈtʃizkeik/|Posso avere una fetta di cheesecake?|cheesecake
+pomegranate|il melograno|/meloˈɡraːno/|Il melograno ha tanti semi rossi.|melograno
+blackberry|la mora|/ˈmɔːra/|Abbiamo raccolto le more lungo la strada.|more
+mint|la menta|/ˈmenta/|Le foglie di menta profumano di fresco.|menta
+orca|l'orca|/ˈɔrka/|Un'orca è saltata fuori dall'acqua.|orca
+chameleon|il camaleonte|/kamaleˈonte/|Il camaleonte ha cambiato colore.|camaleonte
+goose|l'oca|/ˈɔːka/|Un'oca insegue il bambino.|oca
+turkey|il tacchino|/takˈkiːno/|Il tacchino ha la pelle rossa sul collo.|tacchino
+bull|il toro|/ˈtɔːro/|Il toro ha grandi corna.|toro
+hyena|la iena|/ˈjɛːna/|La iena sembra che rida.|iena
+meerkat|il suricato|/suriˈkaːto/|I suricati stanno in piedi e si guardano intorno.|suricati
+sea urchin|il riccio di mare|/ˈrittʃo di ˈmaːre/|Attenzione alle spine del riccio di mare.|riccio di mare
+swamp|la palude|/paˈluːde/|Nella palude vivono le rane.|palude
+dune|la duna|/ˈduːna/|Siamo saliti su una grande duna.|duna
+boulder|il masso|/ˈmasso/|Un enorme masso blocca la strada.|masso
+hail|la grandine|/ˈɡrandine/|Sta cadendo la grandine.|grandine
+fog|la nebbia|/ˈnebbja/|Con la nebbia non si vede il ponte.|nebbia
+tide|la marea|/maˈrɛːa/|La marea si sta ritirando.|marea
+domino|la tessera del domino|/ˈtɛssera del ˈdɔːmino/|Le tessere del domino sono cadute una dopo l'altra.|tessere del domino
+dart|la freccetta|/fretˈtʃetta/|Lui ha lanciato una freccetta al bersaglio.|freccetta
+pinwheel|la girandola|/dʒiˈrandola/|La girandola gira col vento.|girandola
+snow globe|la palla di neve di vetro|/ˈpalla di ˈneːve di ˈveːtro/|Lei ha scosso la palla di neve di vetro.|palla di neve di vetro
+music box|il carillon|/kariˈjɔn/|Il carillon suona una bella melodia.|carillon
+rubber duck|la paperella di gomma|/papeˈrɛlla di ˈɡomma/|Una paperella di gomma galleggia nella vasca.|paperella di gomma
+harmonica|l'armonica|/arˈmɔːnika/|Il nonno suona l'armonica.|armonica
+salute|fare il saluto|/ˈfaːre il saˈluːto/|Il soldato ha fatto il saluto alla bandiera.|saluto
+high-five|battere il cinque|/ˈbattere il ˈtʃiŋkwe/|Dopo il gol hanno battuto il cinque.|il cinque
+hoist|issare|/isˈsaːre/|Hanno issato la bandiera.|issato
+trim|spuntare|/spunˈtaːre/|Lei si è spuntata la frangia.|spuntata
+curl|acciambellarsi|/attʃambelˈlarsi/|Il gatto si è acciambellato sul letto.|acciambellato
+dye|tingere|/ˈtindʒere/|Lei si è tinta i capelli di rosa.|tinta
+spray|spruzzare|/sprutˈtsaːre/|Lui sta spruzzando acqua sulle piante.|spruzzando
+stick|attaccare|/attakˈkaːre/|Attacca il francobollo sulla busta.|Attacca
+clip|fermare con una graffetta|/ferˈmaːre kon una ɡrafˈfetta/|Ferma i fogli con una graffetta.|graffetta
+pin|appuntare|/appunˈtaːre/|Lei ha appuntato una foto sulla bacheca.|appuntato
+roll over|rotolarsi|/rotoˈlarsi/|Il cane si è rotolato sul prato.|rotolato
+lie down|sdraiarsi|/zdraˈjarsi/|Sdraiati e riposati.|Sdraiati
+squat|accovacciarsi|/akkovatˈtʃarsi/|Si è accovacciato per guardare la formica.|accovacciato
+trudge|arrancare|/arraŋˈkaːre/|Abbiamo arrancato nella neve alta.|arrancato
+glide|scivolare|/ʃivoˈlaːre/|Il cigno è scivolato sul lago.|scivolato
+soar|librarsi|/liˈbrarsi/|L'aquila si è librata alta nel cielo.|librata
+swoop|piombare|/pjomˈbaːre/|Il gufo è piombato sul topo.|piombato
+pant|ansimare|/ansiˈmaːre/|Il cane ansima per il caldo.|ansima
+growl|ringhiare|/riŋˈɡjaːre/|Il cane ha ringhiato contro lo sconosciuto.|ringhiato
+neigh|nitrire|/niˈtriːre/|Il cavallo ha nitrito forte.|nitrito
+moo|muggire|/mudˈdʒiːre/|La mucca ha muggito.|muggito
+quack|starnazzare|/starnatˈtsaːre/|Le anatre stanno starnazzando.|starnazzando
+slam|sbattere|/ˈzbattere/|Lui ha sbattuto la porta.|sbattuto
+creak|scricchiolare|/skrikkjoˈlaːre/|La vecchia scala scricchiola.|scricchiola
+rustle|frusciare|/fruʃˈʃaːre/|Le foglie frusciavano nel vento.|frusciavano
+sugary|zuccheroso|/tsukkeˈroːso/|Non mangiare troppi snack zuccherosi.|zuccherosi
+buttery|burroso|/burˈroːso/|Questo cornetto è burroso.|burroso
+cheesy|pieno di formaggio|/ˈpjɛːno di forˈmaddʒo/|Adoro la pizza piena di formaggio.|piena di formaggio
+fruity|fruttato|/frutˈtaːto/|Questo tè ha un profumo fruttato.|fruttato
+woolly|di lana|/di ˈlaːna/|Lei porta un cappello di lana.|di lana
+crumbly|friabile|/friˈaːbile/|Questo biscotto è friabile.|friabile
+mossy|coperto di muschio|/koˈpɛrto di ˈmuskjo/|Attenzione alle rocce coperte di muschio.|coperte di muschio
+thorny|spinoso|/spiˈnoːso/|Quel cespuglio è spinoso.|spinoso
+leafless|spoglio|/ˈspɔʎʎo/|D'inverno gli alberi sono spogli.|spogli
+newborn|neonato|/neoˈnaːto/|Il bambino neonato sta dormendo.|neonato
+puzzled|perplesso|/perˈplɛsso/|Lui sembrava perplesso.|perplesso
+amazed|stupito|/stuˈpiːto/|Siamo rimasti stupiti dai fuochi d'artificio.|stupiti
+terrified|terrorizzato|/terroridˈdzaːto/|Il gatto era terrorizzato dal cane.|terrorizzato
+delighted|felicissimo|/feliˈtʃissimo/|Lei era felicissima del regalo.|felicissima
+blindfolded|bendato|/benˈdaːto/|La bambina bendata cerca di rompere l'anguria.|bendata
+playfully|per gioco|/per ˈdʒɔːko/|I cuccioli lottano per gioco.|per gioco
+shyly|timidamente|/timidaˈmente/|Lei ha sorriso timidamente.|timidamente
+wildly|come matti|/ˈkoːme ˈmatti/|I tifosi hanno esultato come matti.|come matti
+joyfully|con gioia|/kon ˈdʒɔːja/|I bambini saltano con gioia.|con gioia
+thirstily|assetato|/asseˈtaːto/|Il cane ha bevuto assetato.|assetato

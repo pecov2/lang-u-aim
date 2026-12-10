@@ -1798,3 +1798,103 @@ evenly|de manera uniforme|/de maˈneɾa uniˈfoɾme/|Unta la mantequilla de mane
 inside out|del revés|/del reˈβes/|Llevas la camiseta del revés.|del revés
 hand in hand|de la mano|/de la ˈmano/|Caminaban de la mano.|de la mano
 side by side|uno al lado del otro|/ˈuno al ˈlaðo del ˈotɾo/|Los dos niños se sentaron uno al lado del otro.|uno al lado del otro
+cowboy|el vaquero|/baˈkeɾo/|El vaquero va montado a caballo.|vaquero
+ballerina|la bailarina de ballet|/bajlaˈɾina de baˈle/|La bailarina de ballet baila de puntillas.|bailarina de ballet
+lumberjack|el leñador|/leɲaˈðoɾ/|El leñador está talando un árbol.|leñador
+painter|el pintor|/pinˈtoɾ/|El pintor está pintando la pared.|pintor
+zookeeper|el cuidador del zoo|/kwiðaˈðoɾ del θo/|El cuidador del zoo da de comer a la jirafa.|cuidador del zoo
+electrician|el electricista|/elektɾiˈθista/|El electricista está arreglando la luz.|electricista
+hairdresser|la peluquera|/peluˈkeɾa/|La peluquera me está secando el pelo.|peluquera
+dimple|el hoyuelo|/oˈʝwelo/|A ella le salen hoyuelos al sonreír.|hoyuelos
+mustache|el bigote|/biˈɣote/|Mi tío tiene un bigote grande.|bigote
+doorstep|la entrada|/enˈtɾaða/|Hay un paquete en la entrada.|entrada
+chandelier|la lámpara de araña|/ˈlampaɾa de aˈɾaɲa/|Del techo cuelga una lámpara de araña.|lámpara de araña
+rocking chair|la mecedora|/meθeˈðoɾa/|La abuela teje en la mecedora.|mecedora
+nightstand|la mesilla de noche|/meˈsiʎa de ˈnotʃe/|Hay una lámpara en la mesilla de noche.|mesilla de noche
+laundry basket|el cesto de la ropa|/ˈθesto de la ˈropa/|Pon la ropa sucia en el cesto de la ropa.|cesto de la ropa
+ironing board|la tabla de planchar|/ˈtaβla de planˈtʃaɾ/|La camisa está en la tabla de planchar.|tabla de planchar
+clothespin|la pinza de la ropa|/ˈpinθa de la ˈropa/|Tiende los calcetines con pinzas de la ropa.|pinzas de la ropa
+coat rack|el perchero|/peɾˈtʃeɾo/|Cuelga el sombrero en el perchero.|perchero
+bathrobe|el albornoz|/alβoɾˈnoθ/|Él lleva un albornoz después del baño.|albornoz
+vest|el chaleco|/tʃaˈleko/|Él lleva un chaleco rojo.|chaleco
+overalls|el peto|/ˈpeto/|El granjero lleva un peto azul.|peto
+mittens|las manoplas|/maˈnoplas/|Ponte las manoplas. Hace frío.|manoplas
+earmuffs|las orejeras|/oɾeˈxeɾas/|Ella lleva unas orejeras rosas.|orejeras
+sneakers|las zapatillas de deporte|/θapaˈtiʎas de deˈpoɾte/|Me compré unas zapatillas de deporte nuevas.|zapatillas de deporte
+sandals|las sandalias|/sanˈdaljas/|Ponte sandalias en la playa.|sandalias
+bow tie|la pajarita|/paxaˈɾita/|El niño lleva una pajarita.|pajarita
+taco|el taco|/ˈtako/|Comí un taco a mediodía.|taco
+hot dog|el perrito caliente|/peˈrito kaˈljente/|Él se come un perrito caliente en el partido.|perrito caliente
+meatball|la albóndiga|/alˈβondiɣa/|Hay albóndigas sobre los espaguetis.|albóndigas
+seaweed|el alga|/ˈalɣa/|La bola de arroz está envuelta en alga.|alga
+tofu|el tofu|/ˈtofu/|Hay tofu en la sopa de miso.|tofu
+cheesecake|la tarta de queso|/ˈtaɾta de ˈkeso/|¿Me das un trozo de tarta de queso?|tarta de queso
+pomegranate|la granada|/ɡɾaˈnaða/|La granada tiene muchas semillas rojas.|granada
+blackberry|la mora|/ˈmoɾa/|Cogimos moras junto al camino.|moras
+mint|la menta|/ˈmenta/|Las hojas de menta huelen a fresco.|menta
+orca|la orca|/ˈoɾka/|Una orca saltó fuera del agua.|orca
+chameleon|el camaleón|/kamaleˈon/|El camaleón cambió de color.|camaleón
+goose|el ganso|/ˈɡanso/|Un ganso persigue al niño.|ganso
+turkey|el pavo|/ˈpaβo/|El pavo tiene piel roja en el cuello.|pavo
+bull|el toro|/ˈtoɾo/|El toro tiene unos cuernos grandes.|toro
+hyena|la hiena|/ˈʝena/|La hiena suena como si se riera.|hiena
+meerkat|el suricato|/suɾiˈkato/|Los suricatos se ponen de pie y miran alrededor.|suricatos
+sea urchin|el erizo de mar|/eˈɾiθo de maɾ/|Cuidado con las púas del erizo de mar.|erizo de mar
+swamp|el pantano|/panˈtano/|En el pantano viven ranas.|pantano
+dune|la duna|/ˈduna/|Subimos a una gran duna.|duna
+boulder|la roca grande|/ˈroka ˈɡɾande/|Una roca grande bloquea el camino.|roca grande
+hail|el granizo|/ɡɾaˈniθo/|Está cayendo granizo.|granizo
+fog|la niebla|/ˈnjeβla/|No se ve el puente por la niebla.|niebla
+tide|la marea|/maˈɾea/|La marea está bajando.|marea
+domino|la ficha de dominó|/ˈfitʃa de domiˈno/|Las fichas de dominó cayeron una tras otra.|fichas de dominó
+dart|el dardo|/ˈdaɾðo/|Él lanzó un dardo a la diana.|dardo
+pinwheel|el molinillo de viento|/moliˈniʎo de ˈβjento/|El molinillo de viento gira con el aire.|molinillo de viento
+snow globe|la bola de nieve|/ˈbola de ˈnjeβe/|Ella agitó la bola de nieve.|bola de nieve
+music box|la caja de música|/ˈkaxa de ˈmusika/|La caja de música toca una canción bonita.|caja de música
+rubber duck|el patito de goma|/paˈtito de ˈɡoma/|Un patito de goma flota en la bañera.|patito de goma
+harmonica|la armónica|/aɾˈmonika/|El abuelo toca la armónica.|armónica
+salute|saludar|/saluˈðaɾ/|El soldado saludó a la bandera.|saludó
+high-five|chocar los cinco|/tʃoˈkaɾ los ˈθiŋko/|Chocaron los cinco después del gol.|los cinco
+hoist|izar|/iˈθaɾ/|Izaron la bandera.|Izaron
+trim|recortar|/rekoɾˈtaɾ/|Ella se recortó el flequillo.|recortó
+curl|acurrucarse|/akuruˈkaɾse/|El gato se acurrucó en la cama.|acurrucó
+dye|teñir|/teˈɲiɾ/|Ella se tiñó el pelo de rosa.|tiñó
+spray|rociar|/roˈθjaɾ/|Él está rociando agua sobre las plantas.|rociando
+stick|pegar|/peˈɣaɾ/|Pega el sello en el sobre.|Pega
+clip|sujetar con un clip|/suxeˈtaɾ kon un klip/|Sujeta los papeles con un clip.|clip
+pin|clavar con una chincheta|/klaˈβaɾ kon una tʃinˈtʃeta/|Ella clavó una foto en el tablón con una chincheta.|chincheta
+roll over|revolcarse|/reβolˈkaɾse/|El perro se revolcó en el césped.|revolcó
+lie down|tumbarse|/tumˈbaɾse/|Túmbate y descansa.|Túmbate
+squat|ponerse en cuclillas|/poˈneɾse en kuˈkliʎas/|Él se puso en cuclillas para ver la hormiga.|cuclillas
+trudge|caminar con dificultad|/kamiˈnaɾ kon difikulˈtað/|Caminamos con dificultad por la nieve profunda.|con dificultad
+glide|deslizarse|/desliˈθaɾse/|El cisne se deslizó por el lago.|deslizó
+soar|planear|/planeˈaɾ/|El águila planeó alto en el cielo.|planeó
+swoop|lanzarse en picado|/lanˈθaɾse en piˈkaðo/|El búho se lanzó en picado sobre el ratón.|en picado
+pant|jadear|/xaðeˈaɾ/|El perro jadea por el calor.|jadea
+growl|gruñir|/ɡɾuˈɲiɾ/|El perro le gruñó al desconocido.|gruñó
+neigh|relinchar|/relinˈtʃaɾ/|El caballo relinchó fuerte.|relinchó
+moo|mugir|/muˈxiɾ/|La vaca mugió.|mugió
+quack|graznar|/ɡɾaθˈnaɾ/|Los patos están graznando.|graznando
+slam|dar un portazo|/daɾ un poɾˈtaθo/|Él dio un portazo.|portazo
+creak|crujir|/kɾuˈxiɾ/|La vieja escalera cruje.|cruje
+rustle|susurrar|/susuˈraɾ/|Las hojas susurraban con el viento.|susurraban
+sugary|azucarado|/aθukaˈɾaðo/|No comas tantos dulces azucarados.|azucarados
+buttery|mantecoso|/manteˈkoso/|Este cruasán es muy mantecoso.|mantecoso
+cheesy|con mucho queso|/kon ˈmutʃo ˈkeso/|Me encanta la pizza con mucho queso.|con mucho queso
+fruity|afrutado|/afɾuˈtaðo/|Este té tiene un olor afrutado.|afrutado
+woolly|de lana|/de ˈlana/|Ella lleva un gorro de lana.|de lana
+crumbly|que se desmigaja|/ke se desmiˈɣaxa/|Esta galleta se desmigaja.|desmigaja
+mossy|cubierto de musgo|/kuˈβjeɾto de ˈmusɣo/|Cuidado con las rocas cubiertas de musgo.|cubiertas de musgo
+thorny|espinoso|/espiˈnoso/|Ese arbusto es espinoso.|espinoso
+leafless|sin hojas|/sin ˈoxas/|En invierno los árboles están sin hojas.|sin hojas
+newborn|recién nacido|/reˈθjen naˈθiðo/|El bebé recién nacido está durmiendo.|recién nacido
+puzzled|desconcertado|/deskonθeɾˈtaðo/|Él parecía desconcertado.|desconcertado
+amazed|asombrado|/asomˈbɾaðo/|Nos quedamos asombrados con los fuegos artificiales.|asombrados
+terrified|aterrorizado|/ateroɾiˈθaðo/|El gato estaba aterrorizado por el perro.|aterrorizado
+delighted|encantado|/eŋkanˈtaðo/|Ella estaba encantada con el regalo.|encantada
+blindfolded|con los ojos vendados|/kon los ˈoxos benˈdaðos/|La niña con los ojos vendados intenta romper la sandía.|con los ojos vendados
+playfully|jugando|/xuˈɣando/|Los cachorros se pelean jugando.|jugando
+shyly|con timidez|/kon timiˈðeθ/|Ella sonrió con timidez.|con timidez
+wildly|como locos|/ˈkomo ˈlokos/|Los aficionados animaban como locos.|como locos
+joyfully|con alegría|/kon aleˈɣɾia/|Los niños saltan con alegría.|con alegría
+thirstily|con sed|/kon seð/|El perro bebió con mucha sed.|sed

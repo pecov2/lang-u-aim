@@ -1798,3 +1798,103 @@ evenly|uniformément|/y.ni.fɔʁ.me.mɑ̃/|Étale le beurre uniformément.|unifo
 inside out|à l'envers|/a lɑ̃.vɛʁ/|Tu as mis ton t-shirt à l'envers.|à l'envers
 hand in hand|main dans la main|/mɛ̃ dɑ̃ la mɛ̃/|Ils marchaient main dans la main.|main dans la main
 side by side|côte à côte|/kot a kot/|Les deux garçons se sont assis côte à côte.|côte à côte
+cowboy|le cow-boy|/ko.bɔj/|Le cow-boy est à cheval.|cow-boy
+ballerina|la ballerine|/bal.ʁin/|La ballerine danse sur les pointes.|ballerine
+lumberjack|le bûcheron|/byʃ.ʁɔ̃/|Le bûcheron abat un arbre.|bûcheron
+painter|le peintre|/pɛ̃tʁ/|Le peintre peint le mur.|peintre
+zookeeper|le soigneur|/swa.ɲœʁ/|Le soigneur nourrit la girafe.|soigneur
+electrician|l'électricien|/e.lɛk.tʁi.sjɛ̃/|L'électricien répare la lumière.|électricien
+hairdresser|la coiffeuse|/kwa.føz/|La coiffeuse me sèche les cheveux.|coiffeuse
+dimple|la fossette|/fɔ.sɛt/|Elle a des fossettes quand elle sourit.|fossettes
+mustache|la moustache|/mus.taʃ/|Mon oncle a une grosse moustache.|moustache
+doorstep|le pas de la porte|/pa də la pɔʁt/|Il y a un colis sur le pas de la porte.|pas de la porte
+chandelier|le lustre|/lystʁ/|Un lustre pend du plafond.|lustre
+rocking chair|le fauteuil à bascule|/fo.tœj a bas.kyl/|Grand-mère tricote dans le fauteuil à bascule.|fauteuil à bascule
+nightstand|la table de chevet|/tabl də ʃə.vɛ/|Il y a une lampe sur la table de chevet.|table de chevet
+laundry basket|le panier à linge|/pa.nje a lɛ̃ʒ/|Mets tes vêtements sales dans le panier à linge.|panier à linge
+ironing board|la planche à repasser|/plɑ̃ʃ a ʁə.pa.se/|La chemise est sur la planche à repasser.|planche à repasser
+clothespin|la pince à linge|/pɛ̃s a lɛ̃ʒ/|Étends les chaussettes avec des pinces à linge.|pinces à linge
+coat rack|le portemanteau|/pɔʁt.mɑ̃.to/|Accroche ton chapeau au portemanteau.|portemanteau
+bathrobe|le peignoir|/pɛ.ɲwaʁ/|Il porte un peignoir après son bain.|peignoir
+vest|le gilet|/ʒi.lɛ/|Il porte un gilet rouge.|gilet
+overalls|la salopette|/sa.lɔ.pɛt/|Le fermier porte une salopette bleue.|salopette
+mittens|les moufles|/mufl/|Mets tes moufles. Il fait froid.|moufles
+earmuffs|le cache-oreilles|/kaʃ.ɔ.ʁɛj/|Elle porte un cache-oreilles rose.|cache-oreilles
+sneakers|les baskets|/bas.kɛt/|J'ai acheté de nouvelles baskets.|baskets
+sandals|les sandales|/sɑ̃.dal/|Mets des sandales à la plage.|sandales
+bow tie|le nœud papillon|/nø pa.pi.jɔ̃/|Le garçon porte un nœud papillon.|nœud papillon
+taco|le taco|/ta.ko/|J'ai mangé un taco à midi.|taco
+hot dog|le hot-dog|/ɔt.dɔɡ/|Il mange un hot-dog au match.|hot-dog
+meatball|la boulette de viande|/bu.lɛt də vjɑ̃d/|Il y a des boulettes de viande sur les spaghettis.|boulettes de viande
+seaweed|l'algue|/alɡ/|La boulette de riz est enveloppée dans une algue.|algue
+tofu|le tofu|/tɔ.fu/|Il y a du tofu dans la soupe miso.|tofu
+cheesecake|le cheesecake|/tʃiz.kɛk/|Je peux avoir une part de cheesecake ?|cheesecake
+pomegranate|la grenade|/ɡʁə.nad/|La grenade a beaucoup de graines rouges.|grenade
+blackberry|la mûre|/myʁ/|On a cueilli des mûres au bord du chemin.|mûres
+mint|la menthe|/mɑ̃t/|Les feuilles de menthe sentent le frais.|menthe
+orca|l'orque|/ɔʁk/|Une orque a sauté hors de l'eau.|orque
+chameleon|le caméléon|/ka.me.le.ɔ̃/|Le caméléon a changé de couleur.|caméléon
+goose|l'oie|/wa/|Une oie poursuit le garçon.|oie
+turkey|la dinde|/dɛ̃d/|La dinde a de la peau rouge sur le cou.|dinde
+bull|le taureau|/tɔ.ʁo/|Le taureau a de grandes cornes.|taureau
+hyena|la hyène|/jɛn/|La hyène a l'air de rire.|hyène
+meerkat|le suricate|/sy.ʁi.kat/|Les suricates se dressent et regardent autour d'eux.|suricates
+sea urchin|l'oursin|/uʁ.sɛ̃/|Attention aux piquants de l'oursin.|oursin
+swamp|le marais|/ma.ʁɛ/|Des grenouilles vivent dans le marais.|marais
+dune|la dune|/dyn/|On a escaladé une grande dune.|dune
+boulder|le rocher|/ʁɔ.ʃe/|Un énorme rocher bloque la route.|rocher
+hail|la grêle|/ɡʁɛl/|La grêle tombe du ciel.|grêle
+fog|le brouillard|/bʁu.jaʁ/|On ne voit pas le pont à cause du brouillard.|brouillard
+tide|la marée|/ma.ʁe/|La marée descend.|marée
+domino|le domino|/dɔ.mi.no/|Les dominos sont tombés les uns après les autres.|dominos
+dart|la fléchette|/fle.ʃɛt/|Il a lancé une fléchette sur la cible.|fléchette
+pinwheel|le moulin à vent en papier|/mu.lɛ̃ a vɑ̃ ɑ̃ pa.pje/|Le petit moulin à vent en papier tourne dans le vent.|moulin à vent en papier
+snow globe|la boule à neige|/bul a nɛʒ/|Elle a secoué la boule à neige.|boule à neige
+music box|la boîte à musique|/bwat a my.zik/|La boîte à musique joue une jolie mélodie.|boîte à musique
+rubber duck|le canard en plastique|/ka.naʁ ɑ̃ plas.tik/|Un canard en plastique flotte dans le bain.|canard en plastique
+harmonica|l'harmonica|/aʁ.mɔ.ni.ka/|Grand-père joue de l'harmonica.|harmonica
+salute|saluer|/sa.lɥe/|Le soldat a salué le drapeau.|salué
+high-five|taper dans la main|/ta.pe dɑ̃ la mɛ̃/|Ils se sont tapé dans la main après le but.|tapé dans la main
+hoist|hisser|/i.se/|Ils ont hissé le drapeau.|hissé
+trim|couper|/ku.pe/|Elle s'est coupé la frange.|coupé
+curl|se pelotonner|/sə pə.lɔ.tɔ.ne/|Le chat s'est pelotonné sur le lit.|pelotonné
+dye|teindre|/tɛ̃dʁ/|Elle s'est teint les cheveux en rose.|teint
+spray|vaporiser|/va.pɔ.ʁi.ze/|Il vaporise de l'eau sur les plantes.|vaporise
+stick|coller|/kɔ.le/|Colle le timbre sur l'enveloppe.|Colle
+clip|attacher avec un trombone|/a.ta.ʃe a.vɛk œ̃ tʁɔ̃.bɔn/|Attache les feuilles avec un trombone.|trombone
+pin|punaiser|/py.nɛ.ze/|Elle a punaisé une photo sur le tableau.|punaisé
+roll over|se rouler|/sə ʁu.le/|Le chien s'est roulé dans l'herbe.|roulé
+lie down|s'allonger|/sa.lɔ̃.ʒe/|Allonge-toi et repose-toi.|Allonge
+squat|s'accroupir|/sa.kʁu.piʁ/|Il s'est accroupi pour regarder la fourmi.|accroupi
+trudge|marcher péniblement|/maʁ.ʃe pe.nibl.mɑ̃/|Nous avons marché péniblement dans la neige épaisse.|péniblement
+glide|glisser|/ɡli.se/|Le cygne a glissé sur le lac.|glissé
+soar|planer|/pla.ne/|L'aigle a plané haut dans le ciel.|plané
+swoop|fondre sur|/fɔ̃dʁ syʁ/|Le hibou a fondu sur la souris.|fondu sur
+pant|haleter|/al.te/|Le chien halète à cause de la chaleur.|halète
+growl|grogner|/ɡʁɔ.ɲe/|Le chien a grogné contre l'inconnu.|grogné
+neigh|hennir|/e.niʁ/|Le cheval a henni bruyamment.|henni
+moo|meugler|/mø.ɡle/|La vache a meuglé.|meuglé
+quack|cancaner|/kɑ̃.ka.ne/|Les canards cancanent.|cancanent
+slam|claquer|/kla.ke/|Il a claqué la porte.|claqué
+creak|grincer|/ɡʁɛ̃.se/|Le vieil escalier grince.|grince
+rustle|bruisser|/bʁɥi.se/|Les feuilles bruissaient dans le vent.|bruissaient
+sugary|sucré|/sy.kʁe/|Ne mange pas trop de goûters sucrés.|sucrés
+buttery|beurré|/bœ.ʁe/|Ce croissant est bien beurré.|beurré
+cheesy|plein de fromage|/plɛ̃ də fʁɔ.maʒ/|J'adore la pizza pleine de fromage.|pleine de fromage
+fruity|fruité|/fʁɥi.te/|Ce thé a une odeur fruitée.|fruitée
+woolly|en laine|/ɑ̃ lɛn/|Elle porte un bonnet en laine.|en laine
+crumbly|friable|/fʁi.jabl/|Ce biscuit est friable.|friable
+mossy|moussu|/mu.sy/|Attention aux rochers moussus.|moussus
+thorny|épineux|/e.pi.nø/|Ce buisson est épineux.|épineux
+leafless|dénudé|/de.ny.de/|En hiver, les arbres sont dénudés.|dénudés
+newborn|nouveau-né|/nu.vo.ne/|Le bébé nouveau-né dort.|nouveau-né
+puzzled|perplexe|/pɛʁ.plɛks/|Il avait l'air perplexe.|perplexe
+amazed|émerveillé|/e.mɛʁ.vɛ.je/|Nous étions émerveillés par le feu d'artifice.|émerveillés
+terrified|terrifié|/tɛ.ʁi.fje/|Le chat était terrifié par le chien.|terrifié
+delighted|ravi|/ʁa.vi/|Elle était ravie de son cadeau.|ravie
+blindfolded|les yeux bandés|/le.z‿jø bɑ̃.de/|La fille aux yeux bandés essaie de casser la pastèque.|yeux bandés
+playfully|en jouant|/ɑ̃ ʒu.ɑ̃/|Les chiots se battent en jouant.|en jouant
+shyly|timidement|/ti.mid.mɑ̃/|Elle a souri timidement.|timidement
+wildly|comme des fous|/kɔm de fu/|Les supporters ont applaudi comme des fous.|comme des fous
+joyfully|avec joie|/a.vɛk ʒwa/|Les enfants sautent avec joie.|avec joie
+thirstily|avidement|/a.vid.mɑ̃/|Le chien a bu avidement.|avidement
