@@ -607,7 +607,7 @@ ${st.rev.length?`<p class="q-lbl">復習した習得済みの単語</p><ul class
 <button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">1回の学習で一度もまちがえなかった単語は、2回そろうと「習得済み」になります(✓「覚えた」を押した単語はすぐに)。習得済みの単語もときどき復習で出て、まちがえると「まだ覚えていない単語」に戻ります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
 const a=$('#again');if(a)a.onclick=()=>start([...st.words,...st.rev].filter(w=>st.miss[w.id]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
 function renderList(){const box=document.getElementById('qlist');if(!box)return;
-const row=w=>`<li data-w="${esc(w.id)}" tabindex="0" role="button" aria-label="${esc(w.w)} のカードを開く"><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p>${w.e?`<p class="ql-e" lang="${D.tts}">${esc(w.e)}</p><p class="ql-t">${esc(w.t)}</p>`:''}</div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
+const row=w=>`<li data-w="${esc(w.id)}" tabindex="0" role="button" aria-label="${esc(w.w)} のカードを開く"><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p></div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
 const a=W.filter(w=>!isDone(w)),d=W.filter(isDone),op=box.dataset.open||'todo';
 box.innerHTML=`<div class="ql-tabs"><button type="button" data-t="todo" class="${op==='todo'?'on':''}">まだ覚えていない単語 <b>${a.length}</b></button><button type="button" data-t="done" class="${op==='done'?'on':''}">習得済み <b>${d.length}</b></button></div>
 <ul class="ql">${(op==='todo'?a:d).map(row).join('')||`<li class="ql-empty">${op==='todo'?'すべて習得済みです！':'まだありません。クイズで覚えるか、「習得済みにする」を押すとここに入ります。'}</li>`}</ul>`;
@@ -643,7 +643,7 @@ def word_app_page(key, words):
     name = WORD_APP_TITLE[key]
     data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS, "ps": POS_S}, ensure_ascii=False).replace("</", "<\\/")
     title = f"{name}{len(words)}の四択クイズ"
-    lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}<span class="v-ex" lang="{code}">{esc(w.get("e", ""))}</span><span class="v-ext">{esc(w.get("t", ""))}</span></td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
 <p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。</p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
@@ -653,11 +653,17 @@ def word_app_page(key, words):
 
 
 def apps_index(sets):
-    cards = "".join(f'<a class="app-card" href="/apps/words-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
-                    f'<span class="app-t">{WORD_APP_TITLE[k]}{len(w)}の四択クイズ</span><span class="app-d">基本の単語を、音声つきの四択で。</span></a>' for k, w in sorted(sets.items(), key=lambda kv: list(LANGS).index(kv[0])))
+    ks = sorted(sets, key=lambda k: list(LANGS).index(k))
+    n = max(len(sets[k]) for k in ks)
+    langs = "".join(f'<a class="app-lang" href="/apps/words-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
+                    f'<span class="app-ln"><b>{esc(LANGS[k][1])}</b><small>{len(sets[k])}語</small></span><span class="app-go" aria-hidden="true">→</span></a>' for k in ks)
+    pics = "".join(f'<img src="/img/words/ex/{w}.svg" alt="" width="120" height="90" loading="lazy">' for w in ("apple", "dog", "swim", "rainbow") if os.path.exists(os.path.join(ROOT, "img", "words", "ex", w + ".svg")))
+    card = (f'<details class="app-card app-pick" style="--c:#3D6AE0"><summary><span class="app-pics" aria-hidden="true">{pics}</span>'
+            f'<span class="app-t">単語イラスト4択クイズ</span><span class="app-d">{len(ks)}言語・各{n}語。イラストと音声つきの四択で、基本の単語を覚えます。</span>'
+            f'<span class="app-open">言語を選ぶ</span></summary><div class="app-langs">{langs}</div></details>')
     body = f"""<section class="l-head"><div class="in"><p class="kicker">APPS</p><h1>アプリ</h1><p>記事で読んだことばを、手を動かして覚えるための無料アプリです。登録はいりません。</p></div></section>
-<section class="sec in"><div class="app-grid">{cards}</div></section>"""
-    return page("アプリ", body, "ことばラボの無料学習アプリ。単語の四択クイズなど。", "/apps/")
+<section class="sec in"><div class="app-grid">{card}</div></section>"""
+    return page("アプリ", body, "ことばラボの無料学習アプリ。単語イラスト4択クイズ(英語・韓国語・中国語・スペイン語・フランス語・ドイツ語・イタリア語)。", "/apps/")
 
 
 def app_cta(lang, sets):
