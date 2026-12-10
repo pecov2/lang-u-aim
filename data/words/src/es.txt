@@ -1998,3 +1998,103 @@ exhausted|agotado|/a.ɣoˈta.ðo/|Después de la carrera, estaba agotado.|agotad
 startled|sobresaltado|/so.βɾe.salˈta.ðo/|El gato sobresaltado dio un salto.|sobresaltado
 seasick|mareado (en barco)|/ma.ɾeˈa.ðo/|Él se mareó en el barco.|mareó
 cautiously|con cautela|/kon kawˈte.la/|Ella cruzó el hielo con cautela.|con cautela
+skylight|el tragaluz|/tɾa.ɣaˈluθ/|La luz del sol entra por el tragaluz.|tragaluz
+shutter|la contraventana|/kon.tɾa.βenˈta.na/|Ella abrió las contraventanas por la mañana.|contraventanas
+placemat|el mantel individual|/manˈtel in.di.βiˈðwal/|Pon el plato sobre el mantel individual.|mantel individual
+peeler|el pelador|/pe.laˈðoɾ/|Él pela una zanahoria con el pelador.|pelador
+cooler|la nevera portátil|/neˈβe.ɾa poɾˈta.til/|Las bebidas están en la nevera portátil.|nevera portátil
+picnic basket|la cesta de pícnic|/ˈθes.ta ðe ˈpik.nik/|La cesta de pícnic está llena de sándwiches.|cesta de pícnic
+tank top|la camiseta de tirantes|/ka.miˈse.ta ðe tiˈɾan.tes/|Él lleva una camiseta de tirantes por el calor.|camiseta de tirantes
+leggings|las mallas|/ˈma.ʎas/|Ella usa mallas para hacer yoga.|mallas
+beanie|el gorro de lana|/ˈɡo.ro ðe ˈla.na/|Él lleva un gorro de lana calentito.|gorro de lana
+bandana|el pañuelo|/paˈɲwe.lo/|El pirata lleva un pañuelo rojo en la cabeza.|pañuelo
+hairpin|la horquilla|/oɾˈki.ʎa/|Ella se puso una horquilla en el pelo.|horquilla
+locket|el guardapelo|/ɡwaɾ.ðaˈpe.lo/|Dentro de su guardapelo hay una foto.|guardapelo
+wristband|la muñequera|/mu.ɲeˈke.ɾa/|El tenista lleva una muñequera.|muñequera
+gravy|la salsa de carne|/ˈsal.sa ðe ˈkaɾ.ne/|Echa salsa de carne sobre el puré de patatas.|salsa de carne
+gummy bear|el osito de goma|/oˈsi.to ðe ˈɡo.ma/|Ella está comiendo ositos de goma.|ositos de goma
+leash|la correa|/koˈre.a/|Él pasea al perro con la correa.|correa
+scone|el scone|/esˈkon/|Ella le puso mermelada a su scone.|scone
+kale|la col rizada|/kol riˈθa.ða/|La col rizada es una verdura verde oscuro.|col rizada
+guava|la guayaba|/ɡwaˈʝa.βa/|Por dentro, la guayaba es rosa.|guayaba
+cashew|el anacardo|/a.naˈkaɾ.ðo/|Los anacardos tienen forma curva.|anacardos
+coop|el gallinero|/ɡa.ʎiˈne.ɾo/|Las gallinas están en el gallinero.|gallinero
+hedge|el seto|/ˈse.to/|Él está recortando el seto.|seto
+moss|el musgo|/ˈmus.ɣo/|Hay musgo creciendo en la roca.|musgo
+reed|el junco|/ˈxuŋ.ko/|Los juncos crecen en la orilla del estanque.|juncos
+lily|el lirio|/ˈli.ɾjo/|Hay un lirio blanco en el florero.|lirio
+orchid|la orquídea|/oɾˈki.ðe.a/|Ella cultiva orquídeas moradas.|orquídeas
+whirlpool|el remolino|/re.moˈli.no/|Una hoja gira en el remolino.|remolino
+lagoon|la laguna|/laˈɣu.na/|El agua de la laguna está tranquila y azul.|laguna
+vineyard|el viñedo|/biˈɲe.ðo/|Están recogiendo uvas en el viñedo.|viñedo
+pasture|el prado|/ˈpɾa.ðo/|Las vacas comen hierba en el prado.|prado
+canal|el canal|/kaˈnal/|Un barco avanza por el canal.|canal
+alley|el callejón|/ka.ʎeˈxon/|Un gato camina por el callejón estrecho.|callejón
+egg carton|la huevera de cartón|/weˈβe.ɾa ðe kaɾˈton/|Hay seis huevos en la huevera de cartón.|huevera de cartón
+billboard|la valla publicitaria|/ˈba.ʎa pu.βli.θiˈta.ɾja/|Hay una gran valla publicitaria junto a la carretera.|valla publicitaria
+gas station|la gasolinera|/ɡa.so.liˈne.ɾa/|Paramos en una gasolinera.|gasolinera
+pogo stick|el saltador|/sal.taˈðoɾ/|Él está botando con un saltador.|saltador
+sparkler|la bengala|/beŋˈɡa.la/|Los niños agitan bengalas.|bengalas
+blimp|el dirigible|/di.ɾiˈxi.βle/|Un dirigible vuela sobre el estadio.|dirigible
+kayak|el kayak|/kaˈʝak/|Ella rema en un kayak.|kayak
+raft|la balsa|/ˈbal.sa/|Construyeron una balsa con troncos.|balsa
+gosling|el ansarino|/an.saˈɾi.no/|Los ansarinos siguen a su madre.|ansarinos
+flippers|las aletas|/aˈle.tas/|El buceador lleva aletas.|aletas
+wetsuit|el traje de neopreno|/ˈtɾa.xe ðe ne.oˈpɾe.no/|El surfista lleva un traje de neopreno negro.|traje de neopreno
+banjo|el banjo|/ˈban.xo/|Él toca el banjo.|banjo
+bagpipes|la gaita|/ˈɡaj.ta/|El hombre toca la gaita.|gaita
+metronome|el metrónomo|/meˈtɾo.no.mo/|El metrónomo hace tic tac sobre el piano.|metrónomo
+palette|la paleta|/paˈle.ta/|El pintor mezcla colores en la paleta.|paleta
+quill|la pluma de ave|/ˈplu.ma ðe ˈa.βe/|Él escribe con una pluma de ave.|pluma de ave
+sharpener|el sacapuntas|/sa.kaˈpun.tas/|Afila el lápiz con el sacapuntas.|sacapuntas
+calculator|la calculadora|/kal.ku.laˈðo.ɾa/|Ella suma con una calculadora.|calculadora
+rubber band|la goma elástica|/ˈɡo.ma eˈlas.ti.ka/|Junta los lápices con una goma elástica.|goma elástica
+parcel|el paquete|/paˈke.te/|El cartero trajo un paquete.|paquete
+firecracker|el petardo|/peˈtaɾ.ðo/|Los petardos hicieron ¡pum!|petardos
+folding fan|el abanico|/a.βaˈni.ko/|Ella se da aire con un abanico.|abanico
+crutch|la muleta|/muˈle.ta/|Él camina con muletas.|muletas
+wheelchair|la silla de ruedas|/ˈsi.ʎa ðe ˈrwe.ðas/|Ella empuja la silla de ruedas de su abuela.|silla de ruedas
+perfume|el perfume|/peɾˈfu.me/|Ella se echó un poco de perfume.|perfume
+nail polish|el esmalte de uñas|/esˈmal.te ðe ˈu.ɲas/|Ella se pinta las uñas con esmalte de uñas rosa.|esmalte de uñas
+tweezers|las pinzas|/ˈpin.θas/|Él cogió la cuenta diminuta con unas pinzas.|pinzas
+feather duster|el plumero|/pluˈme.ɾo/|Ella quita el polvo del estante con un plumero.|plumero
+joey|la cría de canguro|/ˈkɾi.a ðe kaŋˈɡu.ɾo/|Una cría de canguro asoma de la bolsa de su madre.|cría de canguro
+gnaw|roer|/roˈeɾ/|El castor está royendo un árbol.|royendo
+nuzzle|hocicar|/o.θiˈkaɾ/|El caballo hocicó a la niña.|hocicó
+pounce|abalanzarse|/a.βa.lanˈθaɾ.se/|El gato se abalanzó sobre el juguete.|abalanzó
+prowl|merodear|/me.ɾo.ðeˈaɾ/|Un tigre merodea por la hierba.|merodea
+scurry|corretear|/ko.re.teˈaɾ/|Los ratones corretearon hasta el agujero.|corretearon
+hopscotch|la rayuela|/raˈʝwe.la/|Las niñas juegan a la rayuela.|rayuela
+topple|venirse abajo|/beˈniɾ.se aˈβa.xo/|La torre de bloques se vino abajo.|se vino abajo
+teeter|bambolearse|/bam.bo.leˈaɾ.se/|El florero se bambolea en el borde de la mesa.|bambolea
+stagger|trastabillar|/tɾas.ta.βiˈʎaɾ/|Él trastabilló con la caja pesada.|trastabilló
+rear|encabritarse|/eŋ.ka.βɾiˈtaɾ.se/|El caballo se encabritó.|encabritó
+mow|cortar el césped|/koɾˈtaɾ el ˈθes.peð/|Papá corta el césped los domingos.|corta el césped
+sow|sembrar|/semˈbɾaɾ/|El granjero está sembrando semillas.|sembrando
+herd|arrear|/a.reˈaɾ/|El perro está arreando las ovejas.|arreando
+shred|hacer tiras|/aˈθeɾ ˈti.ɾas/|Él hizo tiras el papel.|tiras
+snip|cortar de un tijeretazo|/koɾˈtaɾ ðe un ti.xe.ɾeˈta.θo/|Ella cortó la cinta de un tijeretazo.|tijeretazo
+lather|hacer espuma|/aˈθeɾ esˈpu.ma/|Haz espuma con el jabón en las manos.|espuma
+gasp|quedarse sin aliento|/keˈðaɾ.se sin aˈljen.to/|Ella se quedó sin aliento al ver la tarta enorme.|sin aliento
+glare|fulminar con la mirada|/ful.miˈnaɾ kon la miˈɾa.ða/|El gato fulminó al perro con la mirada.|fulminó
+wriggle|retorcerse|/re.toɾˈθeɾ.se/|El gusano se retorció en el suelo.|retorció
+wrestle|forcejear|/foɾ.θe.xeˈaɾ/|Los cachorros forcejean en el suelo.|forcejean
+hibernate|hibernar|/i.βeɾˈnaɾ/|Los osos hibernan en invierno.|hibernan
+trot|trotar|/tɾoˈtaɾ/|El poni trota por el campo.|trota
+freckled|pecoso|/peˈko.so/|El niño pecoso sonríe.|pecoso
+rosy|sonrosado|/son.roˈsa.ðo/|Sus mejillas están sonrosadas por el frío.|sonrosadas
+scruffy|desaliñado|/de.sa.liˈɲa.ðo/|Un perro desaliñado está sentado junto a la puerta.|desaliñado
+grimy|mugriento|/muˈɣɾjen.to/|Después del trabajo, tiene las manos mugrientas.|mugrientas
+leapfrog|la pídola|/ˈpi.ðo.la/|Los niños juegan a la pídola.|pídola
+overripe|demasiado maduro|/de.maˈsja.ðo maˈðu.ɾo/|El plátano está demasiado maduro.|demasiado maduro
+unripe|verde (sin madurar)|/ˈbeɾ.ðe/|Los tomates todavía están verdes.|verdes
+lukewarm|tibio|/ˈti.βjo/|El agua del baño está tibia.|tibia
+steaming|humeante|/u.meˈan.te/|Hay un plato de sopa humeante.|humeante
+gusty|racheado|/ra.t͡ʃeˈa.ðo/|Hoy hace un viento racheado.|racheado
+overcast|encapotado|/eŋ.ka.poˈta.ðo/|Hoy el cielo está encapotado.|encapotado
+sleek|lustroso|/lusˈtɾo.so/|La foca tiene un cuerpo lustroso.|lustroso
+graceful|grácil|/ˈɡɾa.θil/|El cisne es grácil.|grácil
+greedily|con avaricia|/kon a.βaˈɾi.θja/|Agarró todos los caramelos con avaricia.|con avaricia
+reluctantly|a regañadientes|/a re.ɣa.ɲaˈðjen.tes/|El niño se comió las zanahorias a regañadientes.|a regañadientes
+messily|desordenadamente|/de.soɾ.ðe.na.ðaˈmen.te/|El bebé comió desordenadamente.|desordenadamente
+roughly|bruscamente|/bɾus.kaˈmen.te/|No juegues bruscamente con el gatito.|bruscamente

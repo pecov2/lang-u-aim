@@ -1998,3 +1998,103 @@ exhausted|sfinito|/sfiˈniːto/|Dopo la corsa era sfinito.|sfinito
 startled|spaventato|/spavenˈtaːto/|Il gatto spaventato è saltato su.|spaventato
 seasick|che ha il mal di mare|/ke a il mal di ˈmaːre/|Sulla barca gli è venuto il mal di mare.|mal di mare
 cautiously|con cautela|/kon kauˈtɛːla/|Lei ha attraversato il ghiaccio con cautela.|con cautela
+skylight|il lucernario|/lutʃerˈnaːrjo/|La luce del sole entra dal lucernario.|lucernario
+shutter|la persiana|/perˈsjaːna/|Lei ha aperto le persiane al mattino.|persiane
+placemat|la tovaglietta|/tovaʎˈʎetta/|Metti il piatto sulla tovaglietta.|tovaglietta
+peeler|il pelapatate|/pelapaˈtaːte/|Lui pela una carota con il pelapatate.|pelapatate
+cooler|la borsa frigo|/ˈborsa ˈfriːɡo/|Le bibite sono nella borsa frigo.|borsa frigo
+picnic basket|il cestino da picnic|/tʃesˈtiːno da ˈpiknik/|Il cestino da picnic è pieno di panini.|cestino da picnic
+tank top|la canottiera|/kanotˈtjɛːra/|Lui porta una canottiera per il caldo.|canottiera
+leggings|i leggings|/ˈleɡɡinɡs/|Lei indossa i leggings per lo yoga.|leggings
+beanie|il berretto di lana|/berˈretto di ˈlaːna/|Lui porta un caldo berretto di lana.|berretto di lana
+bandana|la bandana|/banˈdaːna/|Il pirata ha una bandana rossa in testa.|bandana
+hairpin|la forcina|/forˈtʃiːna/|Lei si è messa una forcina nei capelli.|forcina
+locket|il medaglione|/medaʎˈʎoːne/|Nel suo medaglione c'è una foto.|medaglione
+wristband|il polsino|/polˈsiːno/|Il tennista porta un polsino.|polsino
+gravy|il sugo d'arrosto|/ˈsuːɡo darˈrɔsto/|Versa il sugo d'arrosto sul purè.|sugo d'arrosto
+gummy bear|l'orsetto gommoso|/orˈsetto ɡomˈmoːzo/|Lei mangia degli orsetti gommosi.|orsetti gommosi
+leash|il guinzaglio|/ɡwinˈtsaʎʎo/|Lui porta a spasso il cane al guinzaglio.|guinzaglio
+scone|lo scone|/skoun/|Lei ha messo la marmellata sullo scone.|scone
+kale|il cavolo riccio|/ˈkaːvolo ˈrittʃo/|Il cavolo riccio è una verdura verde scuro.|cavolo riccio
+guava|la guava|/ˈɡwaːva/|Dentro, la guava è rosa.|guava
+cashew|l'anacardo|/anaˈkardo/|Gli anacardi hanno una forma curva.|anacardi
+coop|il pollaio|/polˈlaːjo/|Le galline sono nel pollaio.|pollaio
+hedge|la siepe|/ˈsjɛːpe/|Lui sta potando la siepe.|siepe
+moss|il muschio|/ˈmuskjo/|Sulla roccia cresce il muschio.|muschio
+reed|la canna palustre|/ˈkanna paˈlustre/|Sulla riva dello stagno crescono le canne palustri.|canne palustri
+lily|il giglio|/ˈdʒiʎʎo/|Nel vaso c'è un giglio bianco.|giglio
+orchid|l'orchidea|/orkiˈdɛːa/|Lei coltiva orchidee viola.|orchidee
+whirlpool|il vortice|/ˈvɔrtitʃe/|Una foglia gira nel vortice.|vortice
+lagoon|la laguna|/laˈɡuːna/|L'acqua della laguna è calma e azzurra.|laguna
+vineyard|il vigneto|/viɲˈɲeːto/|Nel vigneto stanno raccogliendo l'uva.|vigneto
+pasture|il pascolo|/ˈpaskolo/|Le mucche mangiano l'erba nel pascolo.|pascolo
+canal|il canale|/kaˈnaːle/|Una barca percorre il canale.|canale
+alley|il vicolo|/ˈviːkolo/|Un gatto cammina nel vicolo stretto.|vicolo
+egg carton|il cartone delle uova|/karˈtoːne ˈdelle ˈwɔːva/|Nel cartone delle uova ci sono sei uova.|cartone delle uova
+billboard|il cartellone pubblicitario|/kartelˈloːne pubblitʃiˈtaːrjo/|Accanto alla strada c'è un grande cartellone pubblicitario.|cartellone pubblicitario
+gas station|il distributore di benzina|/distribuˈtoːre di benˈdziːna/|Ci siamo fermati a un distributore di benzina.|distributore di benzina
+pogo stick|il pogo|/ˈpɔːɡo/|Lui salta sul pogo.|pogo
+sparkler|la stellina|/stelˈliːna/|I bambini agitano le stelline.|stelline
+blimp|il dirigibile|/diriˈdʒiːbile/|Un dirigibile vola sopra lo stadio.|dirigibile
+kayak|il kayak|/ˈkaːjak/|Lei pagaia in un kayak.|kayak
+raft|la zattera|/ˈdzattera/|Hanno costruito una zattera con dei tronchi.|zattera
+gosling|il paperotto|/papeˈrɔtto/|I paperotti seguono la mamma oca.|paperotti
+flippers|le pinne|/ˈpinne/|Il sub porta le pinne.|pinne
+wetsuit|la muta|/ˈmuːta/|Il surfista indossa una muta nera.|muta
+banjo|il banjo|/ˈbɛndʒo/|Lui suona il banjo.|banjo
+bagpipes|la cornamusa|/kornaˈmuːza/|L'uomo suona la cornamusa.|cornamusa
+metronome|il metronomo|/meˈtrɔːnomo/|Il metronomo fa tic tac sul pianoforte.|metronomo
+palette|la tavolozza|/tavoˈlɔttsa/|Il pittore mescola i colori sulla tavolozza.|tavolozza
+quill|la penna d'oca|/ˈpenna ˈdɔːka/|Lui scrive con una penna d'oca.|penna d'oca
+sharpener|il temperamatite|/temperamaˈtiːte/|Tempera la matita con il temperamatite.|temperamatite
+calculator|la calcolatrice|/kalkolaˈtriːtʃe/|Lei fa le somme con la calcolatrice.|calcolatrice
+rubber band|l'elastico|/eˈlastiko/|Tieni insieme le matite con un elastico.|elastico
+parcel|il pacco|/ˈpakko/|Il postino ha portato un pacco.|pacco
+firecracker|il petardo|/peˈtardo/|I petardi hanno fatto bum.|petardi
+folding fan|il ventaglio|/venˈtaʎʎo/|Lei si fa aria con il ventaglio.|ventaglio
+crutch|la stampella|/stamˈpɛlla/|Lui cammina con le stampelle.|stampelle
+wheelchair|la sedia a rotelle|/ˈsɛːdja a roˈtɛlle/|Lei spinge la sedia a rotelle della nonna.|sedia a rotelle
+perfume|il profumo|/proˈfuːmo/|Lei si è spruzzata un po' di profumo.|profumo
+nail polish|lo smalto per unghie|/ˈzmalto per ˈuŋɡje/|Lei si mette lo smalto per unghie rosa.|smalto per unghie
+tweezers|le pinzette|/pinˈtsette/|Lui ha preso la perlina con le pinzette.|pinzette
+feather duster|il piumino per la polvere|/pjuˈmiːno per la ˈpolvere/|Lei spolvera lo scaffale con il piumino per la polvere.|piumino per la polvere
+joey|il cucciolo di canguro|/ˈkuttʃolo di kanˈɡuːro/|Un cucciolo di canguro sbuca dal marsupio della mamma.|cucciolo di canguro
+gnaw|rosicchiare|/rozikˈkjaːre/|Il castoro sta rosicchiando un albero.|rosicchiando
+nuzzle|strofinare il muso|/strofiˈnaːre il ˈmuːzo/|Il cavallo ha strofinato il muso contro la bambina.|strofinato il muso
+pounce|balzare|/balˈtsaːre/|Il gatto è balzato sul giocattolo.|balzato
+prowl|aggirarsi furtivo|/addʒiˈrarsi furˈtiːvo/|Una tigre si aggira furtiva nell'erba.|aggira furtiva
+scurry|sgattaiolare|/zɡattajoˈlaːre/|I topi sono sgattaiolati nel buco.|sgattaiolati
+hopscotch|il gioco della campana|/ˈdʒɔːko ˈdella kamˈpaːna/|Le bambine fanno il gioco della campana.|gioco della campana
+topple|crollare|/krolˈlaːre/|La torre di cubi è crollata.|crollata
+teeter|vacillare|/vatʃilˈlaːre/|Il vaso vacilla sul bordo del tavolo.|vacilla
+stagger|barcollare|/barkolˈlaːre/|Lui barcollava sotto la scatola pesante.|barcollava
+rear|impennarsi|/impenˈnarsi/|Il cavallo si è impennato.|impennato
+mow|tosare (il prato)|/toˈzaːre/|Papà tosa il prato la domenica.|tosa
+sow|seminare|/semiˈnaːre/|Il contadino sta seminando.|seminando
+herd|radunare (il gregge)|/raduˈnaːre/|Il cane sta radunando le pecore.|radunando
+shred|sminuzzare|/zminutˈtsaːre/|Lui ha sminuzzato la carta a strisce.|sminuzzato
+snip|tagliare con un colpo di forbici|/taʎˈʎaːre kon un ˈkolpo di ˈforbitʃi/|Lei ha tagliato il nastro con un colpo di forbici.|colpo di forbici
+lather|insaponare|/insapoˈnaːre/|Insaponati bene le mani.|Insaponati
+gasp|restare senza fiato|/resˈtaːre ˈsɛntsa ˈfjaːto/|Davanti alla torta enorme è rimasta senza fiato.|senza fiato
+glare|fulminare con lo sguardo|/fulmiˈnaːre kon lo ˈzɡwardo/|Il gatto ha fulminato il cane con lo sguardo.|fulminato
+wriggle|dimenarsi|/dimeˈnarsi/|Il verme si dimenava per terra.|dimenava
+wrestle|azzuffarsi|/addzufˈfarsi/|I cuccioli si azzuffano sul pavimento.|azzuffano
+hibernate|andare in letargo|/anˈdaːre in leˈtarɡo/|Gli orsi vanno in letargo d'inverno.|letargo
+trot|trottare|/trotˈtaːre/|Il pony trotta nel campo.|trotta
+freckled|lentigginoso|/lentiddʒiˈnoːzo/|Il bambino lentigginoso sorride.|lentigginoso
+rosy|roseo|/ˈrɔːzeo/|Le sue guance sono rosee per il freddo.|rosee
+scruffy|trasandato|/trazanˈdaːto/|Un cane trasandato è seduto vicino alla porta.|trasandato
+grimy|sudicio|/ˈsuːditʃo/|Dopo il lavoro ha le mani sudicie.|sudicie
+leapfrog|la cavallina|/kavalˈliːna/|I bambini giocano alla cavallina.|cavallina
+overripe|troppo maturo|/ˈtrɔppo maˈtuːro/|La banana è troppo matura.|troppo matura
+unripe|acerbo|/aˈtʃɛrbo/|I pomodori sono ancora acerbi.|acerbi
+lukewarm|tiepido|/ˈtjɛːpido/|L'acqua del bagno è tiepida.|tiepida
+steaming|fumante|/fuˈmante/|C'è una scodella di zuppa fumante.|fumante
+gusty|a raffiche|/a ˈraffike/|Oggi il vento soffia a raffiche.|a raffiche
+overcast|coperto|/koˈpɛrto/|Oggi il cielo è coperto.|coperto
+sleek|liscio e lucido|/ˈliʃʃo e ˈluːtʃido/|La foca ha un corpo liscio e lucido.|liscio e lucido
+graceful|aggraziato|/aɡɡratˈtsjaːto/|Il cigno è aggraziato.|aggraziato
+greedily|ingordamente|/inɡordaˈmente/|Lui ha preso ingordamente tutte le caramelle.|ingordamente
+reluctantly|controvoglia|/kontroˈvɔʎʎa/|Il bambino ha mangiato le carote controvoglia.|controvoglia
+messily|pasticciando|/pastitˈtʃando/|Il bambino ha mangiato pasticciando.|pasticciando
+roughly|bruscamente|/bruskaˈmente/|Non giocare bruscamente con il gattino.|bruscamente

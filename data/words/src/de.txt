@@ -1998,3 +1998,103 @@ exhausted|erschöpft|/ɛɐ̯ˈʃœp͡ft/|Nach dem Rennen war er erschöpft.|ersc
 startled|aufgeschreckt|/ˈaʊ̯fɡəˌʃʁɛkt/|Die aufgeschreckte Katze ist hochgesprungen.|aufgeschreckte
 seasick|seekrank|/ˈzeːˌkʁaŋk/|Er wurde auf dem Boot seekrank.|seekrank
 cautiously|behutsam|/bəˈhuːtzaːm/|Sie ging behutsam über das Eis.|behutsam
+skylight|das Dachfenster|/ˈdaxˌfɛnstɐ/|Sonnenlicht fällt durch das Dachfenster.|Dachfenster
+shutter|der Fensterladen|/ˈfɛnstɐˌlaːdn̩/|Sie hat morgens die Fensterläden geöffnet.|Fensterläden
+placemat|das Platzset|/ˈplat͡sˌzɛt/|Stell den Teller auf das Platzset.|Platzset
+peeler|der Sparschäler|/ˈʃpaːɐ̯ˌʃɛːlɐ/|Er schält eine Karotte mit dem Sparschäler.|Sparschäler
+cooler|die Kühlbox|/ˈkyːlˌbɔks/|Die Getränke sind in der Kühlbox.|Kühlbox
+picnic basket|der Picknickkorb|/ˈpɪknɪkˌkɔʁp/|Der Picknickkorb ist voller Sandwiches.|Picknickkorb
+tank top|das Trägershirt|/ˈtʁɛːɡɐˌʃœʁt/|Er trägt wegen der Hitze ein Trägershirt.|Trägershirt
+leggings|die Leggings|/ˈlɛɡɪŋs/|Sie trägt Leggings beim Yoga.|Leggings
+beanie|die Strickmütze|/ˈʃtʁɪkˌmʏt͡sə/|Er trägt eine warme Strickmütze.|Strickmütze
+bandana|das Bandana|/banˈdaːna/|Der Pirat trägt ein rotes Bandana auf dem Kopf.|Bandana
+hairpin|die Haarspange|/ˈhaːɐ̯ˌʃpaŋə/|Sie hat sich eine Haarspange ins Haar gesteckt.|Haarspange
+locket|das Medaillon|/medalˈjɔ̃ː/|In ihrem Medaillon ist ein Foto.|Medaillon
+wristband|das Schweißband|/ˈʃvaɪ̯sˌbant/|Der Tennisspieler trägt ein Schweißband.|Schweißband
+gravy|die Bratensoße|/ˈbʁaːtn̩ˌzoːsə/|Gieß Bratensoße über das Kartoffelpüree.|Bratensoße
+gummy bear|das Gummibärchen|/ˈɡʊmiˌbɛːɐ̯çən/|Sie isst Gummibärchen.|Gummibärchen
+leash|die Hundeleine|/ˈhʊndəˌlaɪ̯nə/|Er führt den Hund an der Hundeleine aus.|Hundeleine
+scone|der Scone|/skoʊ̯n/|Sie hat Marmelade auf ihren Scone gestrichen.|Scone
+kale|der Grünkohl|/ˈɡʁyːnˌkoːl/|Grünkohl ist ein dunkelgrünes Gemüse.|Grünkohl
+guava|die Guave|/ɡuˈaːvə/|Innen ist die Guave rosa.|Guave
+cashew|die Cashewnuss|/ˈkɛʃuˌnʊs/|Cashewnüsse sind gebogen.|Cashewnüsse
+coop|der Hühnerstall|/ˈhyːnɐˌʃtal/|Die Hennen sind im Hühnerstall.|Hühnerstall
+hedge|die Hecke|/ˈhɛkə/|Er schneidet die Hecke.|Hecke
+moss|das Moos|/moːs/|Auf dem Felsen wächst Moos.|Moos
+reed|das Schilf|/ʃɪlf/|Am Rand des Teiches wächst Schilf.|Schilf
+lily|die Lilie|/ˈliːli̯ə/|In der Vase steht eine weiße Lilie.|Lilie
+orchid|die Orchidee|/ɔʁçiˈdeːə/|Sie züchtet lila Orchideen.|Orchideen
+whirlpool|der Strudel|/ˈʃtʁuːdl̩/|Ein Blatt dreht sich im Strudel.|Strudel
+lagoon|die Lagune|/laˈɡuːnə/|Das Wasser der Lagune ist ruhig und blau.|Lagune
+vineyard|der Weinberg|/ˈvaɪ̯nˌbɛʁk/|Im Weinberg werden Trauben gepflückt.|Weinberg
+pasture|die Weide|/ˈvaɪ̯də/|Die Kühe fressen Gras auf der Weide.|Weide
+canal|der Kanal|/kaˈnaːl/|Ein Boot fährt den Kanal entlang.|Kanal
+alley|die Gasse|/ˈɡasə/|Eine Katze läuft durch die enge Gasse.|Gasse
+egg carton|der Eierkarton|/ˈaɪ̯ɐkaʁˌtɔŋ/|Im Eierkarton sind sechs Eier.|Eierkarton
+billboard|die Plakatwand|/plaˈkaːtˌvant/|An der Straße steht eine große Plakatwand.|Plakatwand
+gas station|die Tankstelle|/ˈtaŋkˌʃtɛlə/|Wir haben an einer Tankstelle angehalten.|Tankstelle
+pogo stick|der Springstock|/ˈʃpʁɪŋˌʃtɔk/|Er hüpft auf einem Springstock.|Springstock
+sparkler|die Wunderkerze|/ˈvʊndɐˌkɛʁt͡sə/|Die Kinder schwenken Wunderkerzen.|Wunderkerzen
+blimp|das Luftschiff|/ˈlʊftˌʃɪf/|Ein Luftschiff fliegt über das Stadion.|Luftschiff
+kayak|das Kajak|/ˈkaːjak/|Sie paddelt in einem Kajak.|Kajak
+raft|das Floß|/floːs/|Sie haben aus Baumstämmen ein Floß gebaut.|Floß
+gosling|das Gänseküken|/ˈɡɛnzəˌkyːkn̩/|Die Gänseküken folgen ihrer Mutter.|Gänseküken
+flippers|die Flossen|/ˈflɔsn̩/|Der Taucher trägt Flossen.|Flossen
+wetsuit|der Neoprenanzug|/neoˈpʁeːnˌʔant͡suːk/|Der Surfer trägt einen schwarzen Neoprenanzug.|Neoprenanzug
+banjo|das Banjo|/ˈbɛnd͡ʒo/|Er spielt Banjo.|Banjo
+bagpipes|der Dudelsack|/ˈduːdl̩ˌzak/|Der Mann spielt Dudelsack.|Dudelsack
+metronome|das Metronom|/metʁoˈnoːm/|Das Metronom tickt auf dem Klavier.|Metronom
+palette|die Palette|/paˈlɛtə/|Der Maler mischt die Farben auf der Palette.|Palette
+quill|die Feder (Schreibfeder)|/ˈfeːdɐ/|Er schreibt mit einer Feder.|Feder
+sharpener|der Anspitzer|/ˈanˌʃpɪt͡sɐ/|Spitz deinen Bleistift mit dem Anspitzer.|Anspitzer
+calculator|der Taschenrechner|/ˈtaʃn̩ˌʁɛçnɐ/|Sie rechnet mit einem Taschenrechner.|Taschenrechner
+rubber band|das Gummiband|/ˈɡʊmiˌbant/|Halte die Stifte mit einem Gummiband zusammen.|Gummiband
+parcel|das Paket|/paˈkeːt/|Der Briefträger hat ein Paket gebracht.|Paket
+firecracker|der Böller|/ˈbœlɐ/|Die Böller haben laut geknallt.|Böller
+folding fan|der Fächer|/ˈfɛçɐ/|Sie fächelt sich mit einem Fächer Luft zu.|Fächer
+crutch|die Krücke|/ˈkʁʏkə/|Er geht an Krücken.|Krücken
+wheelchair|der Rollstuhl|/ˈʁɔlˌʃtuːl/|Sie schiebt den Rollstuhl ihrer Oma.|Rollstuhl
+perfume|das Parfüm|/paʁˈfyːm/|Sie hat etwas Parfüm aufgesprüht.|Parfüm
+nail polish|der Nagellack|/ˈnaːɡl̩ˌlak/|Sie lackiert sich die Nägel mit rosa Nagellack.|Nagellack
+tweezers|die Pinzette|/pɪnˈt͡sɛtə/|Er hat die winzige Perle mit einer Pinzette aufgehoben.|Pinzette
+feather duster|der Staubwedel|/ˈʃtaʊ̯pˌveːdl̩/|Sie staubt das Regal mit einem Staubwedel ab.|Staubwedel
+joey|das Kängurujunge|/ˈkɛŋɡuʁuˌjʊŋə/|Ein Kängurujunges schaut aus dem Beutel seiner Mutter.|Kängurujunges
+gnaw|nagen|/ˈnaːɡn̩/|Der Biber nagt an einem Baum.|nagt
+nuzzle|sich schmiegen|/zɪç ˈʃmiːɡn̩/|Das Pferd hat sich an das Mädchen geschmiegt.|geschmiegt
+pounce|sich stürzen auf|/zɪç ˈʃtʏʁt͡sn̩ aʊ̯f/|Die Katze hat sich auf das Spielzeug gestürzt.|gestürzt
+prowl|umherschleichen|/ʊmˈheːɐ̯ˌʃlaɪ̯çn̩/|Ein Tiger schleicht durch das Gras.|schleicht
+scurry|huschen|/ˈhʊʃn̩/|Die Mäuse sind ins Loch gehuscht.|gehuscht
+hopscotch|das Hüpfkästchen|/ˈhʏp͡fˌkɛstçən/|Die Mädchen spielen Hüpfkästchen.|Hüpfkästchen
+topple|umkippen|/ˈʊmˌkɪpn̩/|Der Turm aus Bauklötzen ist umgekippt.|umgekippt
+teeter|auf der Kippe stehen|/aʊ̯f deːɐ̯ ˈkɪpə ˈʃteːən/|Die Vase steht am Tischrand auf der Kippe.|auf der Kippe
+stagger|taumeln|/ˈtaʊ̯məln/|Er taumelte unter der schweren Kiste.|taumelte
+rear|sich aufbäumen|/zɪç ˈaʊ̯fˌbɔɪ̯mən/|Das Pferd hat sich aufgebäumt.|aufgebäumt
+mow|mähen|/ˈmɛːən/|Papa mäht sonntags den Rasen.|mäht
+sow|säen|/ˈzɛːən/|Der Bauer sät Samen.|sät
+herd|treiben (Herde)|/ˈtʁaɪ̯bn̩/|Der Hund treibt die Schafe zusammen.|treibt
+shred|zerfetzen|/t͡sɛɐ̯ˈfɛt͡sn̩/|Er hat das Papier in Streifen zerfetzt.|zerfetzt
+snip|abschnippeln|/ˈapˌʃnɪpl̩n/|Sie hat das Band mit der Schere abgeschnippelt.|abgeschnippelt
+lather|einschäumen|/ˈaɪ̯nˌʃɔɪ̯mən/|Schäum die Seife in den Händen ein.|Schäum
+gasp|nach Luft schnappen|/naːx lʊft ˈʃnapn̩/|Beim Anblick der riesigen Torte schnappte sie nach Luft.|nach Luft
+glare|anfunkeln|/ˈanˌfʊŋkl̩n/|Die Katze hat den Hund wütend angefunkelt.|angefunkelt
+wriggle|sich winden|/zɪç ˈvɪndn̩/|Der Wurm wand sich auf dem Boden.|wand sich
+wrestle|raufen|/ˈʁaʊ̯fn̩/|Die Welpen raufen auf dem Boden.|raufen auf dem Boden
+hibernate|Winterschlaf halten|/ˈvɪntɐˌʃlaːf ˈhaltn̩/|Bären halten im Winter Winterschlaf.|Winterschlaf
+trot|traben|/ˈtʁaːbn̩/|Das Pony trabt über die Wiese.|trabt
+freckled|sommersprossig|/ˈzɔmɐˌʃpʁɔsɪç/|Der sommersprossige Junge lächelt.|sommersprossige
+rosy|rosig|/ˈʁoːzɪç/|Ihre Wangen sind rosig von der Kälte.|rosig
+scruffy|struppig|/ˈʃtʁʊpɪç/|Ein struppiger Hund sitzt neben der Tür.|struppiger
+grimy|schmutzverkrustet|/ˈʃmʊt͡sfɛɐ̯ˌkʁʊstət/|Nach der Arbeit sind seine Hände schmutzverkrustet.|schmutzverkrustet
+leapfrog|das Bockspringen|/ˈbɔkˌʃpʁɪŋən/|Die Jungen machen Bockspringen.|Bockspringen
+overripe|überreif|/ˈyːbɐˌʁaɪ̯f/|Die Banane ist überreif.|überreif
+unripe|unreif|/ˈʊnˌʁaɪ̯f/|Die Tomaten sind noch unreif.|unreif
+lukewarm|lauwarm|/ˈlaʊ̯ˌvaʁm/|Das Badewasser ist lauwarm.|lauwarm
+steaming|dampfend|/ˈdamp͡fn̩t/|Da steht ein dampfender Teller Suppe.|dampfender
+gusty|böig|/ˈbøːɪç/|Heute ist ein böiger Tag.|böiger
+overcast|bedeckt|/bəˈdɛkt/|Der Himmel ist heute bedeckt.|bedeckt
+sleek|glatt glänzend|/ɡlat ˈɡlɛnt͡sn̩t/|Die Robbe hat einen glatt glänzenden Körper.|glatt glänzenden
+graceful|grazil|/ɡʁaˈt͡siːl/|Der Schwan ist grazil.|grazil
+greedily|habgierig|/ˈhaːpˌɡiːʁɪç/|Er hat habgierig alle Bonbons genommen.|habgierig
+reluctantly|widerwillig|/ˈviːdɐˌvɪlɪç/|Der Junge aß widerwillig seine Karotten.|widerwillig
+messily|kleckernd|/ˈklɛkɐnt/|Das Baby hat kleckernd gegessen.|kleckernd
+roughly|grob|/ɡʁoːp/|Spiel nicht so grob mit dem Kätzchen.|grob

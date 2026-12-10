@@ -1998,3 +1998,103 @@ exhausted|épuisé|/e.pɥi.ze/|Après la course, il était épuisé.|épuisé
 startled|effarouché|/e.fa.ʁu.ʃe/|Le chat effarouché a sauté en l'air.|effarouché
 seasick|qui a le mal de mer|/ki a lə mal də mɛʁ/|Il a eu le mal de mer sur le bateau.|mal de mer
 cautiously|prudemment|/pʁy.da.mɑ̃/|Elle a traversé la glace prudemment.|prudemment
+skylight|la lucarne|/ly.kaʁn/|La lumière du soleil entre par la lucarne.|lucarne
+shutter|le volet|/vɔ.lɛ/|Elle a ouvert les volets le matin.|volets
+placemat|le set de table|/sɛt də tabl/|Pose l'assiette sur le set de table.|set de table
+peeler|l'éplucheur|/e.ply.ʃœʁ/|Il épluche une carotte avec un éplucheur.|éplucheur
+cooler|la glacière|/ɡla.sjɛʁ/|Les boissons sont dans la glacière.|glacière
+picnic basket|le panier de pique-nique|/pa.nje də pik.nik/|Le panier de pique-nique est plein de sandwichs.|panier de pique-nique
+tank top|le débardeur|/de.baʁ.dœʁ/|Il porte un débardeur à cause de la chaleur.|débardeur
+leggings|le legging|/le.ɡiŋ/|Elle porte un legging pour le yoga.|legging
+beanie|le bonnet|/bɔ.nɛ/|Il porte un bonnet bien chaud.|bonnet
+bandana|le bandana|/bɑ̃.da.na/|Le pirate a un bandana rouge sur la tête.|bandana
+hairpin|la barrette|/ba.ʁɛt/|Elle a mis une barrette dans ses cheveux.|barrette
+locket|le médaillon|/me.da.jɔ̃/|Il y a une photo dans son médaillon.|médaillon
+wristband|le poignet éponge|/pwa.ɲɛ e.pɔ̃ʒ/|Le joueur de tennis porte un poignet éponge.|poignet éponge
+gravy|la sauce au jus de viande|/sos o ʒy də vjɑ̃d/|Verse la sauce au jus de viande sur la purée.|sauce au jus de viande
+gummy bear|l'ourson en gélatine|/uʁ.sɔ̃ ɑ̃ ʒe.la.tin/|Elle mange des oursons en gélatine.|oursons en gélatine
+leash|la laisse|/lɛs/|Il promène le chien en laisse.|laisse
+scone|le scone|/skon/|Elle a mis de la confiture sur son scone.|scone
+kale|le chou kale|/ʃu kal/|Le chou kale est un légume vert foncé.|chou kale
+guava|la goyave|/ɡɔ.jav/|L'intérieur de la goyave est rose.|goyave
+cashew|la noix de cajou|/nwa də ka.ʒu/|Les noix de cajou ont une forme courbée.|noix de cajou
+coop|le poulailler|/pu.la.je/|Les poules sont dans le poulailler.|poulailler
+hedge|la haie|/ɛ/|Il taille la haie.|haie
+moss|la mousse|/mus/|De la mousse pousse sur le rocher.|mousse
+reed|le roseau|/ʁo.zo/|Des roseaux poussent au bord de l'étang.|roseaux
+lily|le lys|/lis/|Il y a un lys blanc dans le vase.|lys
+orchid|l'orchidée|/ɔʁ.ki.de/|Elle cultive des orchidées violettes.|orchidées
+whirlpool|le tourbillon|/tuʁ.bi.jɔ̃/|Une feuille tourne dans le tourbillon.|tourbillon
+lagoon|le lagon|/la.ɡɔ̃/|L'eau du lagon est calme et bleue.|lagon
+vineyard|le vignoble|/vi.ɲɔbl/|On cueille du raisin dans le vignoble.|vignoble
+pasture|le pâturage|/pɑ.ty.ʁaʒ/|Les vaches broutent dans le pâturage.|pâturage
+canal|le canal|/ka.nal/|Un bateau avance le long du canal.|canal
+alley|la ruelle|/ʁɥɛl/|Un chat marche dans la ruelle étroite.|ruelle
+egg carton|la boîte à œufs|/bwat a ø/|Il y a six œufs dans la boîte à œufs.|boîte à œufs
+billboard|le panneau publicitaire|/pa.no py.bli.si.tɛʁ/|Il y a un grand panneau publicitaire au bord de la route.|panneau publicitaire
+gas station|la station-service|/sta.sjɔ̃ sɛʁ.vis/|Nous nous sommes arrêtés à une station-service.|station-service
+pogo stick|le bâton sauteur|/bɑ.tɔ̃ so.tœʁ/|Il saute sur un bâton sauteur.|bâton sauteur
+sparkler|le cierge magique|/sjɛʁʒ ma.ʒik/|Les enfants agitent des cierges magiques.|cierges magiques
+blimp|le dirigeable|/di.ʁi.ʒabl/|Un dirigeable vole au-dessus du stade.|dirigeable
+kayak|le kayak|/ka.jak/|Elle pagaie dans un kayak.|kayak
+raft|le radeau|/ʁa.do/|Ils ont construit un radeau avec des rondins.|radeau
+gosling|l'oison|/wa.zɔ̃/|Les oisons suivent leur mère.|oisons
+flippers|les palmes|/palm/|Le plongeur porte des palmes.|palmes
+wetsuit|la combinaison de plongée|/kɔ̃.bi.nɛ.zɔ̃ də plɔ̃.ʒe/|Le surfeur porte une combinaison de plongée noire.|combinaison de plongée
+banjo|le banjo|/bɑ̃.dʒo/|Il joue du banjo.|banjo
+bagpipes|la cornemuse|/kɔʁ.nə.myz/|L'homme joue de la cornemuse.|cornemuse
+metronome|le métronome|/me.tʁɔ.nɔm/|Le métronome fait tic-tac sur le piano.|métronome
+palette|la palette|/pa.lɛt/|Le peintre mélange les couleurs sur sa palette.|palette
+quill|la plume d'oie|/plym dwa/|Il écrit avec une plume d'oie.|plume d'oie
+sharpener|le taille-crayon|/taj.kʁɛ.jɔ̃/|Taille ton crayon avec le taille-crayon.|taille-crayon
+calculator|la calculatrice|/kal.ky.la.tʁis/|Elle fait une addition avec une calculatrice.|calculatrice
+rubber band|l'élastique|/e.las.tik/|Attache les crayons avec un élastique.|élastique
+parcel|le colis|/kɔ.li/|Le facteur a apporté un colis.|colis
+firecracker|le pétard|/pe.taʁ/|Les pétards ont fait boum.|pétards
+folding fan|l'éventail|/e.vɑ̃.taj/|Elle s'évente avec un éventail.|éventail
+crutch|la béquille|/be.kij/|Il marche avec des béquilles.|béquilles
+wheelchair|le fauteuil roulant|/fo.tœj ʁu.lɑ̃/|Elle pousse le fauteuil roulant de sa grand-mère.|fauteuil roulant
+perfume|le parfum|/paʁ.fœ̃/|Elle a mis un peu de parfum.|parfum
+nail polish|le vernis à ongles|/vɛʁ.ni a ɔ̃ɡl/|Elle se met du vernis à ongles rose.|vernis à ongles
+tweezers|la pince à épiler|/pɛ̃s a e.pi.le/|Il a pris la petite perle avec une pince à épiler.|pince à épiler
+feather duster|le plumeau|/ply.mo/|Elle dépoussière l'étagère avec un plumeau.|plumeau
+joey|le bébé kangourou|/be.be kɑ̃.ɡu.ʁu/|Un bébé kangourou sort la tête de la poche de sa mère.|bébé kangourou
+gnaw|ronger|/ʁɔ̃.ʒe/|Le castor ronge un arbre.|ronge
+nuzzle|frotter son museau|/fʁɔ.te sɔ̃ my.zo/|Le cheval a frotté son museau contre la fille.|frotté son museau
+pounce|bondir sur|/bɔ̃.diʁ syʁ/|Le chat a bondi sur le jouet.|bondi sur
+prowl|rôder|/ʁo.de/|Un tigre rôde dans les herbes.|rôde
+scurry|détaler|/de.ta.le/|Les souris ont détalé dans le trou.|détalé
+hopscotch|la marelle|/ma.ʁɛl/|Les filles jouent à la marelle.|marelle
+topple|basculer|/bas.ky.le/|La tour de cubes a basculé.|basculé
+teeter|vaciller|/va.si.je/|Le vase vacille au bord de la table.|vacille
+stagger|chanceler|/ʃɑ̃s.le/|Il a chancelé sous la lourde boîte.|chancelé
+rear|se cabrer|/sə ka.bʁe/|Le cheval s'est cabré.|cabré
+mow|tondre la pelouse|/tɔ̃dʁ la pə.luz/|Papa tond la pelouse le dimanche.|tond la pelouse
+sow|semer|/sə.me/|Le fermier sème des graines.|sème
+herd|rassembler (un troupeau)|/ʁa.sɑ̃.ble/|Le chien rassemble les moutons.|rassemble
+shred|déchiqueter|/de.ʃik.te/|Il a déchiqueté le papier en lanières.|déchiqueté
+snip|couper d'un coup de ciseaux|/ku.pe dœ̃ ku də si.zo/|Elle a coupé le ruban d'un coup de ciseaux.|coup de ciseaux
+lather|faire mousser|/fɛʁ mu.se/|Fais mousser le savon dans tes mains.|mousser
+gasp|avoir le souffle coupé|/a.vwaʁ lə sufl ku.pe/|Elle a eu le souffle coupé devant l'énorme gâteau.|souffle coupé
+glare|foudroyer du regard|/fu.dʁwa.je dy ʁə.ɡaʁ/|Le chat a foudroyé le chien du regard.|foudroyé
+wriggle|se tortiller|/sə tɔʁ.ti.je/|Le ver s'est tortillé par terre.|tortillé
+wrestle|se bagarrer|/sə ba.ɡa.ʁe/|Les chiots se bagarrent par terre.|bagarrent
+hibernate|hiberner|/i.bɛʁ.ne/|Les ours hibernent en hiver.|hibernent
+trot|trotter|/tʁɔ.te/|Le poney trotte dans le champ.|trotte
+freckled|plein de taches de rousseur|/plɛ̃ də taʃ də ʁu.sœʁ/|Le garçon plein de taches de rousseur sourit.|plein de taches de rousseur
+rosy|vermeil|/vɛʁ.mɛj/|Ses joues sont vermeilles à cause du froid.|vermeilles
+scruffy|négligé|/ne.ɡli.ʒe/|Un chien à l'air négligé est assis près de la porte.|négligé
+grimy|crasseux|/kʁa.sø/|Après le travail, il a les mains crasseuses.|crasseuses
+leapfrog|le saute-mouton|/sot.mu.tɔ̃/|Les garçons jouent à saute-mouton.|saute-mouton
+overripe|trop mûr|/tʁo myʁ/|La banane est trop mûre.|trop mûre
+unripe|pas mûr|/pa myʁ/|Les tomates ne sont pas encore mûres.|pas encore mûres
+lukewarm|tiède|/tjɛd/|L'eau du bain est tiède.|tiède
+steaming|fumant|/fy.mɑ̃/|Il y a un bol de soupe fumant.|fumant
+gusty|en rafales|/ɑ̃ ʁa.fal/|Aujourd'hui, le vent souffle en rafales.|en rafales
+overcast|couvert|/ku.vɛʁ/|Le ciel est couvert aujourd'hui.|couvert
+sleek|lisse et brillant|/lis e bʁi.jɑ̃/|Le phoque a un corps lisse et brillant.|lisse et brillant
+graceful|gracieux|/ɡʁa.sjø/|Le cygne est gracieux.|gracieux
+greedily|goulûment|/ɡu.ly.mɑ̃/|Il a dévoré goulûment tous les bonbons.|goulûment
+reluctantly|à contrecœur|/a kɔ̃.tʁə.kœʁ/|Le garçon a mangé ses carottes à contrecœur.|à contrecœur
+messily|salement|/sal.mɑ̃/|Le bébé a mangé salement.|salement
+roughly|brutalement|/bʁy.tal.mɑ̃/|Ne joue pas brutalement avec le chaton.|brutalement

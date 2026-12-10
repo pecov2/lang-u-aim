@@ -1998,3 +1998,103 @@ exhausted|筋疲力尽的|jīnpí-lìjìn de|赛跑结束后，他筋疲力尽�
 startled|受惊的|shòujīng de|受惊的猫跳了起来。|受惊的
 seasick|晕船的|yùnchuán de|他在船上晕船了。|晕船
 cautiously|小心翼翼地|xiǎoxīn-yìyì de|她小心翼翼地走过冰面。|小心翼翼地
+skylight|天窗|tiānchuāng|阳光从天窗照进来。|天窗
+shutter|百叶窗|bǎiyèchuāng|她早上打开了百叶窗。|百叶窗
+placemat|餐垫|cāndiàn|把盘子放在餐垫上。|餐垫
+peeler|削皮器|xiāopíqì|他正在用削皮器削胡萝卜皮。|削皮器
+cooler|冷藏箱|lěngcángxiāng|饮料在冷藏箱里。|冷藏箱
+picnic basket|野餐篮|yěcānlán|野餐篮里装满了三明治。|野餐篮
+tank top|背心|bèixīn|天气很热，他穿着背心。|背心
+leggings|打底裤|dǎdǐkù|她做瑜伽时穿打底裤。|打底裤
+beanie|毛线帽|máoxiànmào|他戴着一顶暖和的毛线帽。|毛线帽
+bandana|头巾|tóujīn|海盗头上系着红色的头巾。|头巾
+hairpin|发夹|fàjiā|她在头发上别了一个发夹。|发夹
+locket|相片吊坠|xiàngpiàn diàozhuì|她的相片吊坠里有一张照片。|相片吊坠
+wristband|护腕|hùwàn|网球运动员戴着护腕。|护腕
+gravy|肉汁|ròuzhī|在土豆泥上浇上肉汁。|肉汁
+gummy bear|小熊软糖|xiǎoxióng ruǎntáng|她正在吃小熊软糖。|小熊软糖
+leash|狗绳|gǒushéng|他用狗绳牵着狗散步。|狗绳
+scone|司康饼|sīkāngbǐng|她在司康饼上抹了果酱。|司康饼
+kale|羽衣甘蓝|yǔyī gānlán|羽衣甘蓝是深绿色的蔬菜。|羽衣甘蓝
+guava|番石榴|fānshíliu|番石榴里面是粉红色的。|番石榴
+cashew|腰果|yāoguǒ|腰果是弯弯的形状。|腰果
+coop|鸡舍|jīshè|母鸡们在鸡舍里。|鸡舍
+hedge|树篱|shùlí|他正在修剪树篱。|树篱
+moss|苔藓|táixiǎn|石头上长着苔藓。|苔藓
+reed|芦苇|lúwěi|池塘边长着芦苇。|芦苇
+lily|百合|bǎihé|花瓶里插着一枝白百合。|百合
+orchid|兰花|lánhuā|她养着紫色的兰花。|兰花
+whirlpool|漩涡|xuánwō|一片叶子在漩涡里打转。|漩涡
+lagoon|潟湖|xìhú|潟湖的水平静又蓝。|潟湖
+vineyard|葡萄园|pútaoyuán|大家在葡萄园里摘葡萄。|葡萄园
+pasture|牧场|mùchǎng|牛在牧场上吃草。|牧场
+canal|运河|yùnhé|一条船沿着运河前进。|运河
+alley|小巷|xiǎoxiàng|一只猫走在窄窄的小巷里。|小巷
+egg carton|蛋盒|dànhé|蛋盒里有六个鸡蛋。|蛋盒
+billboard|广告牌|guǎnggàopái|路边有一块大广告牌。|广告牌
+gas station|加油站|jiāyóuzhàn|我们在加油站停了一下。|加油站
+pogo stick|弹跳杆|tántiàogān|他正在玩弹跳杆，一蹦一跳的。|弹跳杆
+sparkler|手持烟花|shǒuchí yānhuā|孩子们在挥舞手持烟花。|手持烟花
+blimp|飞艇|fēitǐng|一艘飞艇在体育场上空飞。|飞艇
+kayak|皮划艇|píhuátǐng|她正在划皮划艇。|皮划艇
+raft|木筏|mùfá|他们用圆木做了一个木筏。|木筏
+gosling|小鹅|xiǎo'é|小鹅们跟着妈妈走。|小鹅
+flippers|脚蹼|jiǎopǔ|潜水员穿着脚蹼。|脚蹼
+wetsuit|潜水衣|qiánshuǐyī|冲浪的人穿着黑色的潜水衣。|潜水衣
+banjo|班卓琴|bānzhuóqín|他正在弹班卓琴。|班卓琴
+bagpipes|风笛|fēngdí|那个男人正在吹风笛。|风笛
+metronome|节拍器|jiépāiqì|钢琴上的节拍器嘀嗒嘀嗒地响。|节拍器
+palette|调色板|tiáosèbǎn|画家在调色板上调颜色。|调色板
+quill|羽毛笔|yǔmáobǐ|他正在用羽毛笔写字。|羽毛笔
+sharpener|卷笔刀|juǎnbǐdāo|用卷笔刀削铅笔。|卷笔刀
+calculator|计算器|jìsuànqì|她正在用计算器做加法。|计算器
+rubber band|橡皮筋|xiàngpíjīn|用橡皮筋把铅笔捆在一起。|橡皮筋
+parcel|包裹|bāoguǒ|邮递员送来了一个包裹。|包裹
+firecracker|鞭炮|biānpào|鞭炮砰地响了。|鞭炮
+folding fan|折扇|zhéshàn|她正在用折扇扇风。|折扇
+crutch|拐杖|guǎizhàng|他拄着拐杖走路。|拐杖
+wheelchair|轮椅|lúnyǐ|她正在推奶奶的轮椅。|轮椅
+perfume|香水|xiāngshuǐ|她喷了一点香水。|香水
+nail polish|指甲油|zhǐjiayóu|她正在涂粉色的指甲油。|指甲油
+tweezers|镊子|nièzi|他用镊子夹起了小珠子。|镊子
+feather duster|鸡毛掸子|jīmáo dǎnzi|她正在用鸡毛掸子掸书架上的灰。|鸡毛掸子
+joey|小袋鼠|xiǎo dàishǔ|小袋鼠从妈妈的育儿袋里探出头来。|小袋鼠
+gnaw|啃|kěn|河狸正在啃树。|啃
+nuzzle|用鼻子蹭|yòng bízi cèng|马用鼻子蹭了蹭女孩。|用鼻子蹭
+pounce|猛扑|měngpū|猫猛扑向玩具。|猛扑
+prowl|徘徊觅食|páihuái mìshí|老虎在草丛里徘徊觅食。|徘徊觅食
+scurry|急匆匆地跑|jícōngcōng de pǎo|老鼠们急匆匆地跑进了洞里。|急匆匆地跑
+hopscotch|跳房子|tiào fángzi|女孩们在玩跳房子。|跳房子
+topple|倒塌|dǎotā|积木塔倒塌了。|倒塌
+teeter|摇摇欲坠|yáoyáo-yùzhuì|花瓶在桌子边上摇摇欲坠。|摇摇欲坠
+stagger|踉跄|liàngqiàng|他搬着重箱子，踉跄了一下。|踉跄
+rear|用后腿直立|yòng hòutuǐ zhílì|马用后腿直立了起来。|用后腿直立
+mow|割（草）|gē (cǎo)|爸爸每个星期天割草坪。|割草
+sow|播种|bōzhǒng|农民正在播种。|播种
+herd|赶（牲畜）|gǎn (shēngchù)|狗正在赶羊群。|赶羊群
+shred|撕碎|sīsuì|他把纸撕碎成细条。|撕碎
+snip|剪断|jiǎnduàn|她咔嚓一下剪断了丝带。|剪断
+lather|打出泡沫|dǎchū pàomò|在手里把肥皂打出泡沫。|打出泡沫
+gasp|倒吸一口气|dàoxī yì kǒu qì|看到大蛋糕，她倒吸了一口气。|倒吸了一口气
+glare|怒视|nùshì|猫怒视着狗。|怒视
+wriggle|扭动|niǔdòng|蚯蚓在地上扭动。|扭动
+wrestle|扭打|niǔdǎ|小狗们在地板上扭打在一起。|扭打
+hibernate|冬眠|dōngmián|熊在冬天冬眠。|冬眠
+trot|小跑|xiǎopǎo|小马在田野上小跑。|小跑
+freckled|有雀斑的|yǒu quèbān de|有雀斑的男孩在微笑。|有雀斑的
+rosy|红润的|hóngrùn de|因为天冷，她的脸颊红润。|红润
+scruffy|邋遢的|lāta de|一只邋遢的狗坐在门边。|邋遢的
+grimy|脏兮兮的|zāngxīxī de|干完活，他的手脏兮兮的。|脏兮兮的
+leapfrog|跳山羊|tiào shānyáng|男孩们在玩跳山羊。|跳山羊
+overripe|熟过头的|shú guòtóu de|这根香蕉熟过头了。|熟过头
+unripe|没熟的|méi shú de|番茄还没熟。|没熟
+lukewarm|温吞的|wēntūn de|洗澡水温吞吞的。|温吞
+steaming|冒着热气的|màozhe rèqì de|有一碗冒着热气的汤。|冒着热气的
+gusty|阵风很大的|zhènfēng hěn dà de|今天是阵风很大的一天。|阵风很大的
+overcast|阴沉沉的|yīnchénchén de|今天天空阴沉沉的。|阴沉沉的
+sleek|光滑的|guānghuá de|海豹有光滑的身体。|光滑的
+graceful|优雅的|yōuyǎ de|天鹅很优雅。|优雅
+greedily|贪心地|tānxīn de|他贪心地把糖果全抓走了。|贪心地
+reluctantly|不情愿地|bù qíngyuàn de|男孩不情愿地吃了胡萝卜。|不情愿地
+messily|乱七八糟地|luànqībāzāo de|宝宝吃得乱七八糟的。|乱七八糟
+roughly|粗暴地|cūbào de|别粗暴地和小猫玩。|粗暴地

@@ -1998,3 +1998,103 @@ exhausted|녹초가 된|nokchoga doen|경주가 끝나고 그는 녹초가 되�
 startled|깜짝 놀란|kkamjjak nollan|깜짝 놀란 고양이가 펄쩍 뛰었어요.|깜짝 놀란
 seasick|뱃멀미하는|baenmeolmihaneun|그는 배에서 뱃멀미를 했어요.|뱃멀미
 cautiously|조심조심|josimjosim|그녀는 얼음 위를 조심조심 걸었어요.|조심조심
+skylight|천창|cheonchang|천창으로 햇빛이 들어와요.|천창
+shutter|덧문|deonmun|그녀는 아침에 덧문을 열었어요.|덧문
+placemat|테이블 매트|teibeul maeteu|테이블 매트 위에 접시를 놓으세요.|테이블 매트
+peeler|필러|pilleo|그는 필러로 당근 껍질을 벗기고 있어요.|필러
+cooler|아이스박스|aiseubakseu|음료수는 아이스박스에 들어 있어요.|아이스박스
+picnic basket|소풍 바구니|sopung baguni|소풍 바구니에 샌드위치가 가득해요.|소풍 바구니
+tank top|민소매 티|minsomae ti|더워서 그는 민소매 티를 입고 있어요.|민소매 티
+leggings|레깅스|regingseu|그녀는 요가할 때 레깅스를 입어요.|레깅스
+beanie|비니|bini|그는 따뜻한 비니를 쓰고 있어요.|비니
+bandana|두건|dugeon|해적은 머리에 빨간 두건을 쓰고 있어요.|두건
+hairpin|머리핀|meoripin|그녀는 머리에 머리핀을 꽂았어요.|머리핀
+locket|로켓 목걸이|roket mokgeori|그녀의 로켓 목걸이 안에는 사진이 있어요.|로켓 목걸이
+wristband|손목 밴드|sonmok baendeu|테니스 선수는 손목 밴드를 하고 있어요.|손목 밴드
+gravy|그레이비|geureibi|으깬 감자에 그레이비를 부으세요.|그레이비
+gummy bear|곰 젤리|gom jelli|그녀는 곰 젤리를 먹고 있어요.|곰 젤리
+leash|목줄|mokjul|그는 목줄을 매고 개를 산책시키고 있어요.|목줄
+scone|스콘|seukon|그녀는 스콘에 잼을 발랐어요.|스콘
+kale|케일|keil|케일은 진한 초록색 채소예요.|케일
+guava|구아바|guaba|구아바 속은 분홍색이에요.|구아바
+cashew|캐슈너트|kaesyuneoteu|캐슈너트는 휘어진 모양이에요.|캐슈너트
+coop|닭장|dakjang|암탉들이 닭장 안에 있어요.|닭장
+hedge|산울타리|sanultari|그는 산울타리를 다듬고 있어요.|산울타리
+moss|이끼|ikki|바위에 이끼가 자라고 있어요.|이끼
+reed|갈대|galdae|연못 가장자리에 갈대가 자라요.|갈대
+lily|백합|baekhap|꽃병에 하얀 백합이 꽂혀 있어요.|백합
+orchid|난초|nancho|그녀는 보라색 난초를 키워요.|난초
+whirlpool|소용돌이|soyongdori|나뭇잎이 소용돌이 속에서 돌고 있어요.|소용돌이
+lagoon|석호|seokho|석호의 물은 잔잔하고 파래요.|석호
+vineyard|포도밭|podobat|포도밭에서 포도를 따고 있어요.|포도밭
+pasture|목초지|mokchoji|소들이 목초지에서 풀을 먹고 있어요.|목초지
+canal|운하|unha|배가 운하를 따라 가고 있어요.|운하
+alley|골목|golmok|고양이가 좁은 골목을 걸어가고 있어요.|골목
+egg carton|달걀판|dalgyalpan|달걀판에 달걀이 여섯 개 있어요.|달걀판
+billboard|광고판|gwanggopan|길가에 큰 광고판이 있어요.|광고판
+gas station|주유소|juyuso|우리는 주유소에 들렀어요.|주유소
+pogo stick|스카이 콩콩|seukai kongkong|그는 스카이 콩콩을 타고 뛰고 있어요.|스카이 콩콩
+sparkler|막대 불꽃|makdae bulkkot|아이들이 막대 불꽃을 흔들고 있어요.|막대 불꽃
+blimp|비행선|bihaengseon|비행선이 경기장 위를 날고 있어요.|비행선
+kayak|카약|kayak|그녀는 카약을 젓고 있어요.|카약
+raft|뗏목|ttenmok|그들은 통나무로 뗏목을 만들었어요.|뗏목
+gosling|새끼 거위|saekki geowi|새끼 거위들이 엄마를 따라가요.|새끼 거위
+flippers|오리발|oribal|잠수부가 오리발을 신고 있어요.|오리발
+wetsuit|잠수복|jamsubok|서퍼가 검은 잠수복을 입고 있어요.|잠수복
+banjo|밴조|baenjo|그는 밴조를 연주하고 있어요.|밴조
+bagpipes|백파이프|baekpaipeu|남자가 백파이프를 연주하고 있어요.|백파이프
+metronome|메트로놈|meteuronom|피아노 위에서 메트로놈이 똑딱거려요.|메트로놈
+palette|팔레트|palleteu|화가가 팔레트에서 색을 섞고 있어요.|팔레트
+quill|깃펜|gitpen|그는 깃펜으로 글을 쓰고 있어요.|깃펜
+sharpener|연필깎이|yeonpilkkakki|연필깎이로 연필을 깎으세요.|연필깎이
+calculator|계산기|gyesangi|그녀는 계산기로 덧셈을 하고 있어요.|계산기
+rubber band|고무줄|gomujul|고무줄로 연필을 묶으세요.|고무줄
+parcel|소포|sopo|집배원이 소포를 가져왔어요.|소포
+firecracker|폭죽|pokjuk|폭죽이 펑 하고 터졌어요.|폭죽
+folding fan|부채|buchae|그녀는 부채로 부치고 있어요.|부채
+crutch|목발|mokbal|그는 목발을 짚고 걷고 있어요.|목발
+wheelchair|휠체어|hwilcheeo|그녀는 할머니의 휠체어를 밀고 있어요.|휠체어
+perfume|향수|hyangsu|그녀는 향수를 뿌렸어요.|향수
+nail polish|매니큐어|maenikyueo|그녀는 분홍색 매니큐어를 바르고 있어요.|매니큐어
+tweezers|핀셋|pinset|그는 핀셋으로 작은 구슬을 집었어요.|핀셋
+feather duster|먼지떨이|meonjitteori|그녀는 먼지떨이로 선반의 먼지를 털고 있어요.|먼지떨이
+joey|새끼 캥거루|saekki kaenggeoru|새끼 캥거루가 엄마 주머니에서 얼굴을 내밀고 있어요.|새끼 캥거루
+gnaw|갉아 먹다|galga meokda|비버가 나무를 갉아 먹고 있어요.|갉아 먹고
+nuzzle|코를 비비다|koreul bibida|말이 여자아이에게 코를 비볐어요.|코를 비볐어요
+pounce|달려들다|dallyeodeulda|고양이가 장난감에 달려들었어요.|달려들었어요
+prowl|어슬렁거리다|eoseulleong-georida|호랑이가 풀숲을 어슬렁거리고 있어요.|어슬렁거리고
+scurry|종종걸음으로 달아나다|jongjonggeoreumeuro daranada|쥐들이 종종걸음으로 구멍에 달아났어요.|종종걸음으로
+hopscotch|사방치기|sabangchigi|여자아이들이 사방치기를 하고 있어요.|사방치기
+topple|와르르 무너지다|wareureu muneojida|블록 탑이 와르르 무너졌어요.|와르르 무너졌어요
+teeter|위태롭게 흔들리다|witaeropge heundeullida|꽃병이 탁자 끝에서 위태롭게 흔들리고 있어요.|위태롭게 흔들리고
+stagger|비틀거리다|biteulgeorida|그는 무거운 상자 때문에 비틀거렸어요.|비틀거렸어요
+rear|뒷다리로 서다|dwitdariro seoda|말이 뒷다리로 일어섰어요.|뒷다리로
+mow|(잔디를) 깎다|(jandireul) kkakda|아빠는 일요일마다 잔디를 깎아요.|잔디를 깎아요
+sow|(씨를) 뿌리다|(ssireul) ppurida|농부가 씨를 뿌리고 있어요.|씨를 뿌리고
+herd|몰다|molda|개가 양들을 몰고 있어요.|몰고
+shred|잘게 찢다|jalge jjitda|그는 종이를 잘게 찢었어요.|잘게 찢었어요
+snip|싹둑 자르다|ssakduk jareuda|그녀는 리본을 싹둑 잘랐어요.|싹둑
+lather|거품을 내다|geopumeul naeda|손으로 비누 거품을 내세요.|거품을 내세요
+gasp|헉 하고 놀라다|heok hago nollada|그녀는 커다란 케이크를 보고 헉 하고 놀랐어요.|헉 하고
+glare|노려보다|noryeoboda|고양이가 개를 노려봤어요.|노려봤어요
+wriggle|꿈틀거리다|kkumteulgeorida|지렁이가 땅에서 꿈틀거렸어요.|꿈틀거렸어요
+wrestle|뒤엉켜 싸우다|dwieongkyeo ssauda|강아지들이 바닥에서 뒤엉켜 싸우고 있어요.|뒤엉켜
+hibernate|겨울잠을 자다|gyeouljameul jada|곰은 겨울에 겨울잠을 자요.|겨울잠
+trot|경쾌하게 달리다|gyeongkwaehage dallida|조랑말이 들판을 경쾌하게 달리고 있어요.|경쾌하게 달리고
+freckled|주근깨가 있는|jugeunkkaega inneun|주근깨가 있는 남자아이가 웃고 있어요.|주근깨가 있는
+rosy|발그레한|balgeurehan|추위 때문에 그녀의 볼이 발그레해요.|발그레해요
+scruffy|꾀죄죄한|kkoejoejoehan|꾀죄죄한 개가 문 옆에 앉아 있어요.|꾀죄죄한
+grimy|때가 낀|ttaega kkin|일을 마치고 나니 그의 손에 때가 꼈어요.|때가 꼈어요
+leapfrog|등 넘기|deung neomgi|남자아이들이 등 넘기 놀이를 하고 있어요.|등 넘기
+overripe|너무 익은|neomu igeun|그 바나나는 너무 익었어요.|너무 익었어요
+unripe|덜 익은|deol igeun|토마토가 아직 덜 익었어요.|덜 익었어요
+lukewarm|미지근한|mijigeunhan|목욕물이 미지근해요.|미지근해요
+steaming|김이 나는|gimi naneun|김이 나는 수프가 있어요.|김이 나는
+gusty|돌풍이 부는|dolpung-i buneun|오늘은 돌풍이 부는 날이에요.|돌풍이 부는
+overcast|잔뜩 흐린|jantteuk heurin|오늘 하늘은 잔뜩 흐려요.|잔뜩 흐려요
+sleek|매끈한|maekkeunhan|물개는 매끈한 몸을 가지고 있어요.|매끈한
+graceful|우아한|uahan|백조는 우아해요.|우아해요
+greedily|욕심껏|yoksimkkeot|그는 사탕을 욕심껏 다 움켜쥐었어요.|욕심껏
+reluctantly|마지못해|majimotae|남자아이는 마지못해 당근을 먹었어요.|마지못해
+messily|지저분하게|jijeobunhage|아기가 지저분하게 먹었어요.|지저분하게
+roughly|거칠게|geochilge|새끼 고양이와 거칠게 놀지 마세요.|거칠게
