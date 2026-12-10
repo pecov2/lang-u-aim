@@ -3798,3 +3798,103 @@ vinegar|식초|sikcho|샐러드에 식초를 조금 넣어.|식초를
 reclaim|되찾다|doechatda|카운터에서 가방을 되찾을 수 있어요.|되찾을
 soy sauce|간장|ganjang|초밥을 간장에 찍어.|간장에
 bell pepper|파프리카|papeurika|샐러드에 빨간 파프리카를 넣었어요.|파프리카를
+revive|되살리다|doesallida|물을 주면 식물이 되살아날 거야.|되살아날
+revolving door|회전문|hoejeonmun|그 호텔에는 회전문이 있어.|회전문이
+stimulate|자극하다|jageukhada|밝은 색은 아기를 자극해.|자극해
+suspend|매달다|maedalda|그들은 천장에 램프를 매달아.|매달아
+transplant|옮겨 심다|omgyeo simda|5월에 토마토를 옮겨 심어.|옮겨 심어
+vital|필수적인|pilsujeogin|물은 생명에 필수적이야.|필수적이야
+spiral staircase|나선형 계단|naseonhyeong gyedan|등대에는 나선형 계단이 있어.|나선형 계단이
+fire escape|비상계단|bisanggyedan|비상계단은 건물 밖에 있어.|비상계단은
+classic|고전적인|gojeonjeogin|이건 고전적인 자동차야.|고전적인
+road work|도로 공사|doro gongsa|큰길에서 도로 공사를 하고 있어.|도로 공사를
+speed limit|제한 속도|jehan sokdo|여기 제한 속도는 30이야.|제한 속도는
+guide dog|안내견|annaegyeon|안내견이 시각 장애인을 도와.|안내견이
+enthusiastic|열광적인|yeolgwangjeogin|팬들은 열광적이었어.|열광적이었어
+dead end|막다른 길|makdareun gil|이 길은 막다른 길이야.|막다른 길이야
+hasty|성급한|seonggeuphan|성급한 결정은 하지 마.|성급한
+hermit crab|소라게|soragae|소라게는 껍데기 안에 살아.|소라게는
+inspiring|감동적인|gamdongjeogin|그녀의 연설은 감동적이었어.|감동적이었어
+crossroads|사거리|sageori|사거리에서 왼쪽으로 돌아.|사거리에서
+magnetic|자석이 붙는|jaseogi butneun|그 보드는 자석이 붙어.|자석이 붙어
+mental|정신적인|jeongsinjeogin|잠은 정신 건강에 좋아.|정신
+obedient|순종적인|sunjongjeogin|우리 개는 아주 순종적이야.|순종적이야
+pessimistic|비관적인|bigwanjeogin|그는 경기에 대해 비관적이야.|비관적이야
+protective|보호용|bohoyong|보호용 장갑을 껴.|보호용
+resistant|방수의|bangsuui|이 시계는 방수가 돼.|방수가
+separate|각자의|gakjaui|그들은 각자의 침대에서 자.|각자의
+emergency exit|비상구|bisanggu|비상구를 확인해.|비상구를
+traffic jam|교통 체증|gyotong chejeung|우리는 교통 체증에 갇혔어.|교통 체증에
+visual|시각적인|sigakjeogin|그 수업은 시각 자료를 써.|시각
+dresser|서랍장|seorapjang|양말은 서랍장에 있어.|서랍장에
+account|계좌|gyejwa|은행 계좌를 만들었어.|계좌를
+spring onion|파|pa|수프에 파를 올려.|파를
+bird bath|새 물통|sae multong|참새가 새 물통에 앉아 있어.|새 물통에
+connection|연결|yeongyeol|인터넷 연결이 느려.|연결이
+currency|통화|tonghwa|엔은 일본의 통화야.|통화야
+footbridge|육교|yukgyo|육교로 건너.|육교로
+efficiency|효율|hyoyul|이 차는 연비 효율이 좋아.|효율이
+explosion|폭발|pokbal|큰 폭발 소리가 들렸어.|폭발
+brick wall|벽돌담|byeokdoldam|벽돌담에 담쟁이가 자라.|벽돌담에
+gender|성별|seongbyeol|이름과 성별을 써.|성별을
+taxi driver|택시 기사|taeksi gisa|택시 기사는 길을 알아.|택시 기사는
+concert hall|콘서트홀|konseoteuhol|콘서트홀은 만석이었어.|콘서트홀은
+art museum|미술 박물관|misul bangmulgwan|미술 박물관에서 그림을 봤어.|미술 박물관에서
+leadership|리더십|rideosip|그녀는 뛰어난 리더십을 보였어.|리더십을
+picnic table|피크닉 테이블|pikeunik teibeul|피크닉 테이블에서 점심을 먹었어.|피크닉 테이블에서
+minister|장관|janggwan|장관이 연설을 했어.|장관이
+nutrition|영양|yeongyang|좋은 영양은 아이의 성장을 도와.|영양은
+panel|패널|paeneol|지붕에 태양광 패널이 있어.|패널이
+pitch|음높이|eumnopi|그녀의 목소리는 음높이가 높아.|음높이가
+water park|워터파크|woteopakeu|워터파크에서 하루를 보냈어.|워터파크에서
+proposal|청혼|cheonghon|그녀는 그의 청혼을 받아들였어.|청혼을
+fish market|수산 시장|susan sijang|수산 시장은 아침 일찍 열어.|수산 시장은
+romance|로맨스|romaenseu|그건 한여름의 로맨스였어.|로맨스였어
+flea market|벼룩시장|byeoruksijang|벼룩시장에서 램프를 샀어.|벼룩시장에서
+bean sprout|숙주나물|sukjunamul|국수에 숙주나물을 넣어.|숙주나물을
+studio|스튜디오|seutyudio|밴드는 스튜디오에서 녹음해.|스튜디오에서
+thread|실|sil|바늘과 실이 필요해.|실이
+voyage|항해|hanghae|배가 긴 항해를 시작했어.|항해를
+critic|평론가|pyeongnonga|평론가가 그 영화를 극찬했어.|평론가가
+performer|공연자|gongyeonja|공연자가 공 다섯 개로 저글링을 했어.|공연자가
+veteran|참전 용사|chamjeon yongsa|할아버지는 참전 용사야.|참전 용사야
+shopping mall|쇼핑몰|syopingmol|쇼핑몰에서 만나자.|쇼핑몰에서
+cork|코르크 마개|koreukeu magae|그는 병에서 코르크 마개를 뽑았어.|코르크 마개를
+city hall|시청|sicheong|서류를 받으러 시청에 갔어.|시청에
+megaphone|확성기|hwakseonggi|코치는 확성기로 소리쳤어.|확성기로
+rag|걸레|geolle|걸레로 탁자를 닦아.|걸레로
+stretcher|들것|deulgeot|그는 들것에 실려 갔어.|들것에
+scrambled eggs|스크램블드에그|seukeuraembeuldeuegeu|아침으로 스크램블드에그를 먹었어.|스크램블드에그를
+fried rice|볶음밥|bokkeumbap|오늘 밤엔 아빠가 볶음밥을 만들었어.|볶음밥을
+hemisphere|반구|bangu|호주는 남반구에 있어.|남반구에
+adopt|입양하다|ibyanghada|그들은 아이를 입양하고 싶어 해.|입양하고
+scratching post|스크래처|seukeuraecheo|우리 고양이는 스크래처를 써.|스크래처를
+boost|북돋우다|bukdoduda|음악은 기분을 북돋워 줘.|북돋워
+fly swatter|파리채|parichae|할아버지가 파리채를 집었어.|파리채를
+conquer|극복하다|geukbokada|그녀는 고소공포증을 극복하고 싶어 해.|극복하고
+cooperate|협력하다|hyeomnyeokada|이기려면 협력해야 해.|협력해야
+overpass|고가도로|gogadoro|기차가 고가도로를 건넜어.|고가도로를
+differ|차이가 나다|chaiga nada|그 쌍둥이는 키가 차이가 나.|차이가 나
+rope bridge|출렁다리|chulleongdari|강 위의 출렁다리를 건넜어.|출렁다리를
+pet shop|펫숍|pessyop|펫숍에서 햄스터를 샀어.|펫숍에서
+equip|갖추다|gatchuda|모든 방에 화재경보기를 갖춰.|갖춰
+expose|노출하다|nochulhada|피부를 햇빛에 너무 오래 노출하지 마.|노출하지
+treetop|나무 꼭대기|namu kkokdaegi|나무 꼭대기에서 새가 노래해.|나무 꼭대기에서
+immigrate|이민 가다|imin gada|그녀의 가족은 캐나다로 이민 가고 싶어 해.|이민 가고
+inspire|영감을 주다|yeonggameul juda|자연은 많은 화가에게 영감을 줘.|영감을
+isolate|격리하다|gyeongnihada|수의사가 아픈 고양이를 격리할 거야.|격리할
+toy store|장난감 가게|jangnangam gage|장난감 가게에 새 로봇이 있어.|장난감 가게에
+truck driver|트럭 운전사|teureok unjeonsa|트럭 운전사는 밤새 운전해.|트럭 운전사는
+owe|빚지다|bitjida|너한테 10달러 빚졌어.|빚졌어
+rag doll|헝겊 인형|heonggeop inhyeong|그녀는 헝겊 인형과 함께 자.|헝겊 인형과
+recruit|모집하다|mojiphada|팀은 새 선수를 모집할 거야.|모집할
+relieve|완화하다|wanhwahada|이 약이 통증을 완화해 줄 거야.|완화해
+resign|사임하다|saimhada|감독은 사임하기로 했어.|사임하기로
+candy store|사탕 가게|satang gage|아이들은 사탕 가게를 정말 좋아해.|사탕 가게를
+skim|훑어보다|hulteoboda|매일 아침 신문을 훑어봐.|훑어봐
+stray dog|떠돌이 개|tteodori gae|떠돌이 개가 집까지 따라왔어.|떠돌이 개가
+swear|맹세하다|maengsehada|진실만을 말할 것을 맹세합니다.|맹세합니다
+sea lion|바다사자|badasaja|바다사자가 코 위에 공을 올렸어.|바다사자가
+academic|학업의|hageobui|그녀의 학업 성적은 훌륭해.|학업
+amateur|아마추어|amachueo|그는 아마추어 사진가야.|아마추어
+biological|생물학적|saengmulhakjeok|그녀가 그의 생물학적 어머니야.|생물학적

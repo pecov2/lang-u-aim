@@ -3798,3 +3798,103 @@ vinegar|le vinaigre|/vi.nɛɡʁ/|Ajoute un peu de vinaigre à la salade.|vinaigr
 reclaim|récupérer|/ʁe.ky.pe.ʁe/|Tu peux récupérer ton sac au comptoir.|récupérer
 soy sauce|la sauce soja|/sos sɔ.ʒa/|Trempe le sushi dans la sauce soja.|sauce soja
 bell pepper|le poivron|/pwa.vʁɔ̃/|J'ai mis un poivron rouge dans la salade.|poivron
+revive|ranimer|/ʁa.ni.me/|L'eau va ranimer la plante.|ranimer
+revolving door|la porte tambour|/pɔʁt tɑ̃.buʁ/|L'hôtel a une porte tambour.|porte tambour
+stimulate|stimuler|/sti.my.le/|Les couleurs vives stimulent les bébés.|stimulent
+suspend|suspendre|/sys.pɑ̃dʁ/|Ils suspendent une lampe au plafond.|suspendent
+transplant|repiquer|/ʁə.pi.ke/|Nous repiquons les tomates en mai.|repiquons
+vital|vital|/vi.tal/|L'eau est vitale pour la vie.|vitale
+spiral staircase|l'escalier en colimaçon|/ɛs.ka.lje ɑ̃ kɔ.li.ma.sɔ̃/|Le phare a un escalier en colimaçon.|escalier en colimaçon
+fire escape|l'escalier de secours|/ɛs.ka.lje də sə.kuʁ/|L'escalier de secours est à l'extérieur.|escalier de secours
+classic|classique|/kla.sik/|C'est une voiture classique.|classique
+road work|les travaux routiers|/tʁa.vo ʁu.tje/|Il y a des travaux routiers sur la rue principale.|travaux routiers
+speed limit|la limitation de vitesse|/li.mi.ta.sjɔ̃ də vi.tɛs/|Ici, la limitation de vitesse est de 30.|limitation de vitesse
+guide dog|le chien guide|/ʃjɛ̃ ɡid/|Le chien guide aide l'homme aveugle.|chien guide
+enthusiastic|enthousiaste|/ɑ̃.tu.zjast/|Les fans étaient enthousiastes.|enthousiastes
+dead end|l'impasse|/ɛ̃.pas/|Cette rue est une impasse.|impasse
+hasty|hâtif|/ɑ.tif/|Ne prends pas de décision hâtive.|hâtive
+hermit crab|le bernard-l'ermite|/bɛʁ.naʁ lɛʁ.mit/|Le bernard-l'ermite vit dans une coquille.|bernard-l'ermite
+inspiring|inspirant|/ɛ̃s.pi.ʁɑ̃/|Son discours était inspirant.|inspirant
+crossroads|le carrefour|/kaʁ.fuʁ/|Tourne à gauche au carrefour.|carrefour
+magnetic|magnétique|/ma.ɲe.tik/|Le tableau est magnétique.|magnétique
+mental|mental|/mɑ̃.tal/|Le sommeil est bon pour la santé mentale.|mentale
+obedient|obéissant|/ɔ.be.i.sɑ̃/|Mon chien est très obéissant.|obéissant
+pessimistic|pessimiste|/pe.si.mist/|Il est pessimiste pour le match.|pessimiste
+protective|de protection|/də pʁɔ.tɛk.sjɔ̃/|Mets des gants de protection.|de protection
+resistant|résistant|/ʁe.zis.tɑ̃/|Cette montre est résistante à l'eau.|résistante
+separate|séparé|/se.pa.ʁe/|Ils dorment dans des lits séparés.|séparés
+emergency exit|la sortie de secours|/sɔʁ.ti də sə.kuʁ/|Repère la sortie de secours.|sortie de secours
+traffic jam|l'embouteillage|/ɑ̃.bu.tɛ.jaʒ/|Nous étions coincés dans un embouteillage.|embouteillage
+visual|visuel|/vi.zɥɛl/|Le cours utilise des supports visuels.|visuels
+dresser|le chiffonnier|/ʃi.fɔ.nje/|Mes chaussettes sont dans le chiffonnier.|chiffonnier
+account|le compte|/kɔ̃t/|J'ai ouvert un compte bancaire.|compte
+spring onion|la ciboule|/si.bul/|Mets de la ciboule sur la soupe.|ciboule
+bird bath|la vasque à oiseaux|/vask a wa.zo/|Un moineau est dans la vasque à oiseaux.|vasque à oiseaux
+connection|la connexion|/kɔ.nɛk.sjɔ̃/|La connexion internet est lente.|connexion
+currency|la devise|/də.viz/|Le yen est la devise du Japon.|devise
+footbridge|la passerelle|/pas.ʁɛl/|Prends la passerelle pour traverser.|passerelle
+efficiency|l'efficacité|/e.fi.ka.si.te/|Cette voiture a une bonne efficacité énergétique.|efficacité
+explosion|l'explosion|/ɛks.plo.zjɔ̃/|Nous avons entendu une forte explosion.|explosion
+brick wall|le mur de briques|/myʁ də bʁik/|Le lierre pousse sur le mur de briques.|mur de briques
+gender|le sexe|/sɛks/|Écris ton nom et ton sexe.|sexe
+taxi driver|le chauffeur de taxi|/ʃo.fœʁ də tak.si/|Le chauffeur de taxi connaît le chemin.|chauffeur de taxi
+concert hall|la salle de concert|/sal də kɔ̃.sɛʁ/|La salle de concert était pleine.|salle de concert
+art museum|le musée d'art|/my.ze daʁ/|Nous avons vu des tableaux au musée d'art.|musée d'art
+leadership|le leadership|/li.dœʁ.ʃip/|Elle a montré un grand leadership.|leadership
+picnic table|la table de pique-nique|/tabl də pik.nik/|Nous avons mangé à une table de pique-nique.|table de pique-nique
+minister|le ministre|/mi.nistʁ/|Le ministre a fait un discours.|ministre
+nutrition|la nutrition|/ny.tʁi.sjɔ̃/|Une bonne nutrition aide les enfants à grandir.|nutrition
+panel|le panneau solaire|/pa.no sɔ.lɛʁ/|Il y a des panneaux solaires sur le toit.|panneaux solaires
+pitch|la hauteur du son|/o.tœʁ dy sɔ̃/|Sa voix a une hauteur du son élevée.|hauteur du son
+water park|le parc aquatique|/paʁk a.kwa.tik/|Nous avons passé la journée au parc aquatique.|parc aquatique
+proposal|la demande en mariage|/də.mɑ̃d ɑ̃ ma.ʁjaʒ/|Elle a accepté sa demande en mariage.|demande en mariage
+fish market|le marché aux poissons|/maʁ.ʃe o pwa.sɔ̃/|Le marché aux poissons ouvre tôt.|marché aux poissons
+romance|l'idylle|/i.dil/|C'était une idylle d'été.|idylle
+flea market|le marché aux puces|/maʁ.ʃe o pys/|J'ai acheté une lampe au marché aux puces.|marché aux puces
+bean sprout|la pousse de soja|/pus də sɔ.ʒa/|Ajoute des pousses de soja aux nouilles.|pousses de soja
+studio|le studio|/sty.djo/|Le groupe enregistre en studio.|studio
+thread|le fil|/fil/|J'ai besoin d'une aiguille et de fil.|fil
+voyage|le voyage en mer|/vwa.jaʒ ɑ̃ mɛʁ/|Le bateau a commencé son long voyage en mer.|voyage en mer
+critic|le critique de cinéma|/kʁi.tik də si.ne.ma/|Le critique de cinéma a adoré le film.|critique de cinéma
+performer|l'artiste|/aʁ.tist/|L'artiste a jonglé avec cinq balles.|artiste
+veteran|l'ancien combattant|/ɑ̃.sjɛ̃ kɔ̃.ba.tɑ̃/|Mon grand-père est un ancien combattant.|ancien combattant
+shopping mall|le centre commercial|/sɑ̃tʁ kɔ.mɛʁ.sjal/|Retrouvons-nous au centre commercial.|centre commercial
+cork|le bouchon|/bu.ʃɔ̃/|Il a retiré le bouchon de la bouteille.|bouchon
+city hall|la mairie|/mɛ.ʁi/|Je suis allé à la mairie pour un formulaire.|mairie
+megaphone|le mégaphone|/me.ɡa.fɔn/|L'entraîneur a crié dans un mégaphone.|mégaphone
+rag|le chiffon|/ʃi.fɔ̃/|Essuie la table avec un chiffon.|chiffon
+stretcher|le brancard|/bʁɑ̃.kaʁ/|Ils l'ont porté sur un brancard.|brancard
+scrambled eggs|les œufs brouillés|/ø bʁu.je/|J'ai mangé des œufs brouillés au petit-déjeuner.|œufs brouillés
+fried rice|le riz frit|/ʁi fʁi/|Papa a fait du riz frit ce soir.|riz frit
+hemisphere|l'hémisphère|/e.mi.sfɛʁ/|L'Australie est dans l'hémisphère sud.|hémisphère
+adopt|adopter|/a.dɔp.te/|Ils veulent adopter un enfant.|adopter
+scratching post|le griffoir|/ɡʁi.fwaʁ/|Mon chat utilise le griffoir.|griffoir
+boost|booster|/bu.ste/|La musique peut booster le moral.|booster
+fly swatter|la tapette à mouches|/ta.pɛt a muʃ/|Papi a attrapé la tapette à mouches.|tapette à mouches
+conquer|vaincre|/vɛ̃kʁ/|Elle veut vaincre sa peur du vide.|vaincre
+cooperate|coopérer|/kɔ.ɔ.pe.ʁe/|Nous devons coopérer pour gagner.|coopérer
+overpass|le pont routier|/pɔ̃ ʁu.tje/|Un train a franchi le pont routier.|pont routier
+differ|différer|/di.fe.ʁe/|Les jumeaux diffèrent par la taille.|diffèrent
+rope bridge|le pont de corde|/pɔ̃ də kɔʁd/|Nous avons traversé un pont de corde au-dessus de la rivière.|pont de corde
+pet shop|l'animalerie|/a.ni.mal.ʁi/|Nous avons acheté un hamster à l'animalerie.|animalerie
+equip|équiper|/e.ki.pe/|Nous équipons chaque pièce d'un détecteur de fumée.|équipons
+expose|exposer|/ɛks.po.ze/|N'expose pas ta peau au soleil trop longtemps.|expose
+treetop|la cime de l'arbre|/sim də laʁbʁ/|Un oiseau chante à la cime de l'arbre.|cime de l'arbre
+immigrate|immigrer|/i.mi.ɡʁe/|Sa famille veut immigrer au Canada.|immigrer
+inspire|inspirer|/ɛ̃s.pi.ʁe/|La nature inspire beaucoup d'artistes.|inspire
+isolate|isoler|/i.zɔ.le/|Le vétérinaire va isoler le chat malade.|isoler
+toy store|le magasin de jouets|/ma.ɡa.zɛ̃ də ʒwɛ/|Le magasin de jouets a de nouveaux robots.|magasin de jouets
+truck driver|le routier|/ʁu.tje/|Le routier conduit toute la nuit.|routier
+owe|devoir de l'argent|/də.vwaʁ/|Je te dois dix dollars.|dois
+rag doll|la poupée de chiffon|/pu.pe də ʃi.fɔ̃/|Elle dort avec sa poupée de chiffon.|poupée de chiffon
+recruit|recruter|/ʁə.kʁy.te/|L'équipe va recruter de nouveaux joueurs.|recruter
+relieve|soulager|/su.la.ʒe/|Ce médicament va soulager la douleur.|soulager
+resign|quitter ses fonctions|/ki.te se fɔ̃k.sjɔ̃/|L'entraîneur a décidé de quitter ses fonctions.|quitter ses fonctions
+candy store|la confiserie|/kɔ̃.fiz.ʁi/|Les enfants adorent la confiserie.|confiserie
+skim|parcourir|/paʁ.ku.ʁiʁ/|Je parcours le journal chaque matin.|parcours
+stray dog|le chien errant|/ʃjɛ̃ e.ʁɑ̃/|Un chien errant m'a suivi jusqu'à la maison.|chien errant
+swear|jurer|/ʒy.ʁe/|Je jure de dire la vérité.|jure
+sea lion|l'otarie|/ɔ.ta.ʁi/|L'otarie a tenu un ballon sur son nez.|otarie
+academic|scolaire|/skɔ.lɛʁ/|Son dossier scolaire est excellent.|scolaire
+amateur|amateur|/a.ma.tœʁ/|C'est un photographe amateur.|amateur
+biological|biologique|/bjɔ.lɔ.ʒik/|C'est sa mère biologique.|biologique

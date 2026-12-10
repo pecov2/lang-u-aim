@@ -3798,3 +3798,103 @@ vinegar|l'aceto|/aˈtʃeto/|Aggiungi un po' di aceto all'insalata.|aceto
 reclaim|ritirare|/ritiˈrare/|Puoi ritirare la borsa al banco.|ritirare
 soy sauce|la salsa di soia|/ˈsalsa di ˈsɔja/|Intingi il sushi nella salsa di soia.|salsa di soia
 bell pepper|il peperone|/pepeˈrone/|Ho messo un peperone rosso nell'insalata.|peperone
+revive|rianimare|/rianiˈmare/|L'acqua rianimerà la pianta.|rianimerà
+revolving door|la porta girevole|/ˈpɔrta dʒiˈrevole/|L'hotel ha una porta girevole.|porta girevole
+stimulate|stimolare|/stimoˈlare/|I colori vivaci stimolano i neonati.|stimolano
+suspend|sospendere|/sosˈpɛndere/|Sospendono una lampada al soffitto.|Sospendono
+transplant|trapiantare|/trapjanˈtare/|Trapiantiamo i pomodori a maggio.|Trapiantiamo
+vital|vitale|/viˈtale/|L'acqua è vitale per la vita.|vitale
+spiral staircase|la scala a chiocciola|/ˈskala a ˈkjɔttʃola/|Il faro ha una scala a chiocciola.|scala a chiocciola
+fire escape|la scala antincendio|/ˈskala antinˈtʃɛndjo/|La scala antincendio è fuori dall'edificio.|scala antincendio
+classic|classico|/ˈklassiko/|Questa è un'auto classica.|classica
+road work|i lavori stradali|/laˈvori straˈdali/|Ci sono lavori stradali sulla via principale.|lavori stradali
+speed limit|il limite di velocità|/ˈlimite di velotʃiˈta/|Qui il limite di velocità è 30.|limite di velocità
+guide dog|il cane guida|/ˈkane ˈɡwida/|Il cane guida aiuta l'uomo cieco.|cane guida
+enthusiastic|appassionato|/appassjoˈnato/|I tifosi erano appassionati.|appassionati
+dead end|il vicolo cieco|/ˈvikolo ˈtʃɛko/|Questa strada è un vicolo cieco.|vicolo cieco
+hasty|affrettato|/affretˈtato/|Non prendere una decisione affrettata.|affrettata
+hermit crab|il paguro|/ˈpaɡuro/|Il paguro vive in una conchiglia.|paguro
+inspiring|stimolante|/stimoˈlante/|Il suo discorso è stato stimolante.|stimolante
+crossroads|l'incrocio|/inˈkrottʃo/|Gira a sinistra all'incrocio.|incrocio
+magnetic|magnetico|/maɲˈɲɛtiko/|La lavagna è magnetica.|magnetica
+mental|mentale|/menˈtale/|Il sonno fa bene alla salute mentale.|mentale
+obedient|obbediente|/obbeˈdjɛnte/|Il mio cane è molto obbediente.|obbediente
+pessimistic|pessimista|/pessiˈmista/|È pessimista sulla partita.|pessimista
+protective|protettivo|/protetˈtivo/|Indossa guanti protettivi.|protettivi
+resistant|resistente|/resisˈtɛnte/|Questo orologio è resistente all'acqua.|resistente
+separate|separato|/sepaˈrato/|Dormono in letti separati.|separati
+emergency exit|l'uscita di emergenza|/uʃˈʃita di emerˈdʒɛntsa/|Trova l'uscita di emergenza.|uscita di emergenza
+traffic jam|l'ingorgo|/inˈɡorɡo/|Eravamo bloccati in un ingorgo.|ingorgo
+visual|visivo|/viˈzivo/|La lezione usa sussidi visivi.|visivi
+dresser|il comò|/koˈmɔ/|I miei calzini sono nel comò.|comò
+account|il conto in banca|/ˈkonto in ˈbaŋka/|Ho aperto un conto in banca.|conto in banca
+spring onion|il cipollotto|/tʃipolˈlɔtto/|Metti il cipollotto sulla zuppa.|cipollotto
+bird bath|la vasca per uccelli|/ˈvaska per utˈtʃɛlli/|Un passero è nella vasca per uccelli.|vasca per uccelli
+connection|la connessione|/konnesˈsjone/|La connessione internet è lenta.|connessione
+currency|la valuta|/vaˈluta/|Lo yen è la valuta del Giappone.|valuta
+footbridge|la passerella|/passeˈrɛlla/|Usa la passerella per attraversare.|passerella
+efficiency|l'efficienza|/effiˈtʃɛntsa/|Quest'auto ha una buona efficienza.|efficienza
+explosion|l'esplosione|/esploˈzjone/|Abbiamo sentito una forte esplosione.|esplosione
+brick wall|il muro di mattoni|/ˈmuro di matˈtoni/|L'edera cresce sul muro di mattoni.|muro di mattoni
+gender|il sesso|/ˈsɛsso/|Scrivi il tuo nome e il sesso.|sesso
+taxi driver|il tassista|/tasˈsista/|Il tassista conosce la strada.|tassista
+concert hall|la sala da concerto|/ˈsala da konˈtʃɛrto/|La sala da concerto era piena.|sala da concerto
+art museum|il museo d'arte|/muˈzɛo ˈdarte/|Abbiamo visto quadri al museo d'arte.|museo d'arte
+leadership|la leadership|/ˈliderʃip/|Ha mostrato una grande leadership.|leadership
+picnic table|il tavolo da picnic|/ˈtavolo da ˈpiknik/|Abbiamo pranzato a un tavolo da picnic.|tavolo da picnic
+minister|il ministro|/miˈnistro/|Il ministro ha tenuto un discorso.|ministro
+nutrition|la nutrizione|/nutritˈtsjone/|Una buona nutrizione aiuta i bambini a crescere.|nutrizione
+panel|il pannello|/panˈnɛllo/|Ci sono pannelli solari sul tetto.|pannelli
+pitch|l'altezza del suono|/alˈtettsa del ˈswɔno/|La sua voce ha un'altezza del suono elevata.|altezza del suono
+water park|il parco acquatico|/ˈparko akˈkwatiko/|Abbiamo passato la giornata al parco acquatico.|parco acquatico
+proposal|la proposta di matrimonio|/proˈposta di matriˈmɔnjo/|Ha accettato la sua proposta di matrimonio.|proposta di matrimonio
+fish market|il mercato del pesce|/merˈkato del ˈpeʃʃe/|Il mercato del pesce apre presto.|mercato del pesce
+romance|la storia d'amore|/ˈstɔrja daˈmore/|È stata una storia d'amore estiva.|storia d'amore
+flea market|il mercatino delle pulci|/merkaˈtino ˈdelle ˈpultʃi/|Ho comprato una lampada al mercatino delle pulci.|mercatino delle pulci
+bean sprout|il germoglio di soia|/dʒerˈmɔʎʎo di ˈsɔja/|Aggiungi germogli di soia ai noodles.|germogli di soia
+studio|lo studio di registrazione|/ˈstudjo di redʒistratˈtsjone/|La band registra in uno studio di registrazione.|studio di registrazione
+thread|il filo da cucire|/ˈfilo da kuˈtʃire/|Mi servono ago e filo da cucire.|filo da cucire
+voyage|il viaggio per mare|/ˈvjaddʒo per ˈmare/|La nave iniziò il suo lungo viaggio per mare.|viaggio per mare
+critic|il critico|/ˈkritiko/|Il critico ha adorato il film.|critico
+performer|l'artista|/arˈtista/|L'artista ha fatto il giocoliere con cinque palle.|artista
+veteran|il veterano|/veteˈrano/|Mio nonno è un veterano.|veterano
+shopping mall|il centro commerciale|/ˈtʃɛntro kommerˈtʃale/|Vediamoci al centro commerciale.|centro commerciale
+cork|il tappo di sughero|/ˈtappo di ˈsuɡero/|Ha tolto il tappo di sughero dalla bottiglia.|tappo di sughero
+city hall|il municipio|/muniˈtʃipjo/|Sono andato in municipio per un modulo.|municipio
+megaphone|il megafono|/meˈɡafono/|L'allenatore ha gridato con un megafono.|megafono
+rag|lo straccio|/ˈstrattʃo/|Pulisci il tavolo con uno straccio.|straccio
+stretcher|la barella|/baˈrɛlla/|Lo hanno portato su una barella.|barella
+scrambled eggs|le uova strapazzate|/ˈwɔva strapatˈtsate/|Ho mangiato uova strapazzate a colazione.|uova strapazzate
+fried rice|il riso fritto|/ˈriso ˈfritto/|Papà ha fatto il riso fritto stasera.|riso fritto
+hemisphere|l'emisfero|/emisˈfɛro/|L'Australia è nell'emisfero australe.|emisfero
+adopt|adottare|/adotˈtare/|Vogliono adottare un bambino.|adottare
+scratching post|il tiragraffi|/tiraˈɡraffi/|Il mio gatto usa il tiragraffi.|tiragraffi
+boost|tirare su|/tiˈrare su/|La musica può tirare su il morale.|tirare su
+fly swatter|lo scacciamosche|/skattʃaˈmoske/|Il nonno ha preso lo scacciamosche.|scacciamosche
+conquer|superare|/supeˈrare/|Vuole superare la paura dell'altezza.|superare
+cooperate|collaborare|/kollaboˈrare/|Dobbiamo collaborare per vincere.|collaborare
+overpass|il cavalcavia|/kavalkaˈvia/|Un treno ha attraversato il cavalcavia.|cavalcavia
+differ|differire|/diffeˈrire/|I gemelli differiscono per l'altezza.|differiscono
+rope bridge|il ponte di corda|/ˈponte di ˈkɔrda/|Abbiamo attraversato un ponte di corda sul fiume.|ponte di corda
+pet shop|il negozio di animali|/neˈɡɔttsjo di aniˈmali/|Abbiamo comprato un criceto al negozio di animali.|negozio di animali
+equip|dotare|/doˈtare/|Dotiamo ogni stanza di un rilevatore di fumo.|Dotiamo
+expose|esporre|/esˈporre/|Non esporre la pelle al sole troppo a lungo.|esporre
+treetop|la cima dell'albero|/ˈtʃima delˈlalbero/|Un uccello canta sulla cima dell'albero.|cima dell'albero
+immigrate|emigrare|/emiˈɡrare/|La sua famiglia vuole emigrare in Canada.|emigrare
+inspire|ispirare|/ispiˈrare/|La natura ispira molti artisti.|ispira
+isolate|isolare|/izoˈlare/|Il veterinario isolerà il gatto malato.|isolerà
+toy store|il negozio di giocattoli|/neˈɡɔttsjo di dʒokatˈtɔli/|Il negozio di giocattoli ha nuovi robot.|negozio di giocattoli
+truck driver|il camionista|/kamjoˈnista/|Il camionista guida tutta la notte.|camionista
+owe|dovere soldi|/doˈvere/|Ti devo dieci dollari.|devo
+rag doll|la bambola di pezza|/ˈbambola di ˈpɛttsa/|Dorme con la sua bambola di pezza.|bambola di pezza
+recruit|reclutare|/rekluˈtare/|La squadra recluterà nuovi giocatori.|recluterà
+relieve|alleviare|/alleˈvjare/|Questa medicina allevierà il dolore.|allevierà
+resign|dimettersi|/diˈmettersi/|L'allenatore ha deciso di dimettersi.|dimettersi
+candy store|il negozio di caramelle|/neˈɡɔttsjo di karaˈmɛlle/|I bambini adorano il negozio di caramelle.|negozio di caramelle
+skim|sfogliare|/sfoʎˈʎare/|Sfoglio il giornale ogni mattina.|Sfoglio
+stray dog|il cane randagio|/ˈkane ranˈdadʒo/|Un cane randagio mi ha seguito a casa.|cane randagio
+swear|giurare|/dʒuˈrare/|Giuro di dire la verità.|Giuro
+sea lion|il leone marino|/leˈone maˈrino/|Il leone marino ha tenuto una palla sul naso.|leone marino
+academic|scolastico|/skoˈlastiko/|Il suo rendimento scolastico è eccellente.|scolastico
+amateur|dilettante|/dilettˈtante/|È un fotografo dilettante.|dilettante
+biological|biologico|/bjoˈlɔdʒiko/|Lei è la sua madre biologica.|biologica

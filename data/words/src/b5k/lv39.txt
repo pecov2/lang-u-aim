@@ -1,0 +1,100 @@
+revive|4|vb
+revolving door|3|pc
+stimulate|4|vb
+suspend|4|vb
+transplant|4|vb
+vital|4|ad
+spiral staircase|3|hm
+fire escape|3|pc
+classic|3|ad
+road work|3|tr
+speed limit|3|tr
+guide dog|3|an
+enthusiastic|4|ad
+dead end|3|tr
+hasty|4|ad
+hermit crab|3|an
+inspiring|4|ad
+crossroads|3|tr
+magnetic|4|ad
+mental|4|ad
+obedient|4|ad
+pessimistic|4|ad
+protective|4|ad
+resistant|4|ad
+separate|4|ad
+emergency exit|3|pc
+traffic jam|3|tr
+visual|4|ad
+dresser|3|hm
+account|4|ab
+spring onion|3|fd
+bird bath|3|pl
+connection|4|ab
+currency|4|ab
+footbridge|3|tr
+efficiency|4|ab
+explosion|4|ab
+brick wall|3|pc
+gender|4|ab
+taxi driver|3|pp
+concert hall|3|pc
+art museum|3|pc
+leadership|4|ab
+picnic table|3|hm
+minister|4|pp
+nutrition|4|bd
+panel|4|hm
+pitch|4|ar
+water park|3|pc
+proposal|4|ab
+fish market|3|pc
+romance|4|ab
+flea market|3|pc
+bean sprout|3|fd
+studio|3|ar
+thread|3|cl
+voyage|4|tr
+critic|4|pp
+performer|4|ar
+veteran|4|pp
+shopping mall|3|pc
+cork|3|hm
+city hall|3|pc
+megaphone|3|sc
+rag|3|hm
+stretcher|4|bd
+scrambled eggs|3|fd
+fried rice|3|fd
+hemisphere|4|ps
+adopt|4|vb
+scratching post|3|hm
+boost|4|vb
+fly swatter|3|hm
+conquer|4|vb
+cooperate|4|vb
+overpass|3|tr
+differ|4|vb
+rope bridge|3|tr
+pet shop|3|pc
+equip|4|vb
+expose|4|vb
+treetop|3|pl
+immigrate|4|vb
+inspire|4|vb
+isolate|4|vb
+toy store|3|pc
+truck driver|3|pp
+owe|4|vb
+rag doll|3|hm
+recruit|4|vb
+relieve|4|vb
+resign|4|vb
+candy store|3|pc
+skim|4|vb
+stray dog|3|an
+swear|4|vb
+sea lion|3|an
+academic|4|sc
+amateur|4|ad
+biological|4|ad

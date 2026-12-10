@@ -3798,3 +3798,103 @@ vinegar|o vinagre|/viˈnaɡɾi/|Coloque um pouco de vinagre na salada.|vinagre
 reclaim|recuperar|/ʁekupeˈɾaʁ/|Você pode recuperar sua bolsa no balcão.|recuperar
 soy sauce|o molho de soja|/ˈmoʎu dʒi ˈsɔʒɐ/|Molhe o sushi no molho de soja.|molho de soja
 bell pepper|o pimentão|/pĩmẽˈtɐ̃w̃/|Coloquei um pimentão vermelho na salada.|pimentão
+revive|reviver|/ʁeviˈveɾ/|A água vai fazer a planta reviver.|reviver
+revolving door|a porta giratória|/ˈpɔɾtɐ ʒiɾaˈtɔɾjɐ/|O hotel tem uma porta giratória.|porta giratória
+stimulate|estimular|/istʃimuˈlaɾ/|Cores vivas estimulam os bebês.|estimulam
+suspend|suspender|/suspẽˈdeɾ/|Eles suspendem uma lâmpada do teto.|suspendem
+transplant|transplantar|/tɾɐ̃splɐ̃ˈtaɾ/|Transplantamos os tomates em maio.|Transplantamos
+vital|vital|/viˈtaw/|A água é vital para a vida.|vital
+spiral staircase|a escada em caracol|/isˈkadɐ ẽj kaɾaˈkɔw/|O farol tem uma escada em caracol.|escada em caracol
+fire escape|a escada de incêndio|/isˈkadɐ dʒi ĩˈsẽdʒju/|A escada de incêndio fica fora do prédio.|escada de incêndio
+classic|clássico|/ˈklasiku/|Este é um carro clássico.|clássico
+road work|as obras na rua|/ˈɔbɾɐz nɐ ˈʁuɐ/|Há obras na rua principal.|obras na rua
+speed limit|o limite de velocidade|/liˈmitʃi dʒi velosiˈdadʒi/|Aqui o limite de velocidade é 30.|limite de velocidade
+guide dog|o cão-guia|/ˈkɐ̃w ˈɡiɐ/|O cão-guia ajuda o homem cego.|cão-guia
+enthusiastic|entusiasmado|/ẽtuziazˈmadu/|Os fãs estavam entusiasmados.|entusiasmados
+dead end|o beco sem saída|/ˈbeku sẽj saˈidɐ/|Esta rua é um beco sem saída.|beco sem saída
+hasty|precipitado|/pɾesipiˈtadu/|Não tome uma decisão precipitada.|precipitada
+hermit crab|o caranguejo-eremita|/kaɾɐ̃ˈɡeʒu eɾeˈmitɐ/|O caranguejo-eremita vive numa concha.|caranguejo-eremita
+inspiring|inspirador|/ĩspiɾaˈdoɾ/|O discurso dela foi inspirador.|inspirador
+crossroads|o cruzamento|/kɾuzɐˈmẽtu/|Vire à esquerda no cruzamento.|cruzamento
+magnetic|magnético|/maɡˈnɛtʃiku/|O quadro é magnético.|magnético
+mental|mental|/mẽˈtaw/|Dormir faz bem à saúde mental.|mental
+obedient|obediente|/obediˈẽtʃi/|Meu cachorro é muito obediente.|obediente
+pessimistic|pessimista|/pesiˈmistɐ/|Ele está pessimista com o jogo.|pessimista
+protective|protetor|/pɾoteˈtoɾ/|Use luvas protetoras.|protetoras
+resistant|resistente|/ʁezisˈtẽtʃi/|Este relógio é resistente à água.|resistente
+separate|separado|/sepaˈɾadu/|Eles dormem em camas separadas.|separadas
+emergency exit|a saída de emergência|/saˈidɐ dʒi emeɾˈʒẽsjɐ/|Encontre a saída de emergência.|saída de emergência
+traffic jam|o engarrafamento|/ẽɡaʁafɐˈmẽtu/|Ficamos presos num engarrafamento.|engarrafamento
+visual|visual|/viziˈaw/|A aula usa recursos visuais.|visuais
+dresser|a cômoda|/ˈkomodɐ/|Minhas meias estão na cômoda.|cômoda
+account|a conta bancária|/ˈkõtɐ bɐ̃ˈkaɾjɐ/|Abri uma conta bancária.|conta bancária
+spring onion|a cebolinha|/seboˈʎĩɲɐ/|Coloque cebolinha na sopa.|cebolinha
+bird bath|o bebedouro de pássaros|/bebeˈdowɾu dʒi ˈpasaɾus/|Um pardal está no bebedouro de pássaros.|bebedouro de pássaros
+connection|a conexão|/koneˈksɐ̃w/|A conexão com a internet está lenta.|conexão
+currency|a moeda corrente|/moˈedɐ koˈʁẽtʃi/|O iene é a moeda corrente do Japão.|moeda corrente
+footbridge|a passarela|/pasaˈɾɛlɐ/|Use a passarela para atravessar.|passarela
+efficiency|a eficiência|/efisiˈẽsjɐ/|Este carro tem boa eficiência.|eficiência
+explosion|a explosão|/ispluˈzɐ̃w/|Ouvimos uma grande explosão.|explosão
+brick wall|o muro de tijolos|/ˈmuɾu dʒi tʃiˈʒɔlus/|A hera cresce no muro de tijolos.|muro de tijolos
+gender|o sexo|/ˈsɛksu/|Escreva seu nome e sexo.|sexo
+taxi driver|o taxista|/takˈsistɐ/|O taxista conhece o caminho.|taxista
+concert hall|a sala de concertos|/ˈsalɐ dʒi kõˈseʁtus/|A sala de concertos estava cheia.|sala de concertos
+art museum|o museu de arte|/muˈzew dʒi ˈaʁtʃi/|Vimos quadros no museu de arte.|museu de arte
+leadership|a liderança|/lideˈɾɐ̃sɐ/|Ela mostrou grande liderança.|liderança
+picnic table|a mesa de piquenique|/ˈmezɐ dʒi pikiˈniki/|Almoçamos numa mesa de piquenique.|mesa de piquenique
+minister|o ministro|/miˈnistɾu/|O ministro fez um discurso.|ministro
+nutrition|a nutrição|/nutɾiˈsɐ̃w/|Uma boa nutrição ajuda as crianças a crescer.|nutrição
+panel|o painel|/pajˈnɛw/|Há painéis solares no telhado.|painéis
+pitch|a altura do som|/awˈtuɾɐ du sõ/|A voz dela tem uma altura do som elevada.|altura do som
+water park|o parque aquático|/ˈpaʁki aˈkwatʃiku/|Passamos o dia no parque aquático.|parque aquático
+proposal|o pedido de casamento|/peˈdʒidu dʒi kazɐˈmẽtu/|Ela aceitou o pedido de casamento.|pedido de casamento
+fish market|o mercado de peixe|/meʁˈkadu dʒi ˈpejʃi/|O mercado de peixe abre cedo.|mercado de peixe
+romance|o namoro|/naˈmoɾu/|Foi um namoro de verão.|namoro
+flea market|a feira de usados|/ˈfejɾɐ dʒi uˈzadus/|Comprei uma luminária na feira de usados.|feira de usados
+bean sprout|o broto de feijão|/ˈbɾotu dʒi fejˈʒɐ̃w/|Adicione brotos de feijão ao macarrão.|brotos de feijão
+studio|o estúdio|/isˈtudʒju/|A banda grava em um estúdio.|estúdio
+thread|a linha|/ˈʎĩɲɐ/|Preciso de agulha e linha.|linha
+voyage|a travessia|/tɾaveˈsiɐ/|O navio começou sua longa travessia.|travessia
+critic|o crítico|/ˈkɾitʃiku/|O crítico adorou o filme.|crítico
+performer|o artista de rua|/aʁˈtʃistɐ dʒi ˈʁuɐ/|O artista de rua fez malabarismo com cinco bolas.|artista de rua
+veteran|o veterano|/veteˈɾɐnu/|Meu avô é veterano de guerra.|veterano
+shopping mall|o shopping|/ˈʃɔpĩɡ/|Vamos nos encontrar no shopping.|shopping
+cork|a rolha|/ˈʁoʎɐ/|Ele tirou a rolha da garrafa.|rolha
+city hall|a prefeitura|/pɾefejˈtuɾɐ/|Fui à prefeitura buscar um formulário.|prefeitura
+megaphone|o megafone|/meɡaˈfoni/|O treinador gritou no megafone.|megafone
+rag|o pano|/ˈpɐnu/|Limpe a mesa com um pano.|pano
+stretcher|a maca|/ˈmakɐ/|Levaram-no numa maca.|maca
+scrambled eggs|os ovos mexidos|/ˈɔvuz meˈʃidus/|Comi ovos mexidos no café da manhã.|ovos mexidos
+fried rice|o arroz frito|/aˈʁoz ˈfɾitu/|O papai fez arroz frito hoje à noite.|arroz frito
+hemisphere|o hemisfério|/emisˈfɛɾju/|A Austrália fica no hemisfério sul.|hemisfério
+adopt|adotar|/adoˈtaɾ/|Eles querem adotar uma criança.|adotar
+scratching post|o arranhador|/aʁɐ̃ɲaˈdoɾ/|Meu gato usa o arranhador.|arranhador
+boost|elevar|/eleˈvaɾ/|A música pode elevar o ânimo.|elevar
+fly swatter|o mata-moscas|/ˈmatɐ ˈmoskɐs/|O vovô pegou o mata-moscas.|mata-moscas
+conquer|vencer|/vẽˈseɾ/|Ela quer vencer o medo de altura.|vencer
+cooperate|cooperar|/kooperaɾ/|Precisamos cooperar para vencer.|cooperar
+overpass|o viaduto|/viaˈdutu/|Um trem atravessou o viaduto.|viaduto
+differ|diferir|/difeˈɾiɾ/|Os gêmeos diferem na altura.|diferem
+rope bridge|a ponte de corda|/ˈpõtʃi dʒi ˈkɔɾdɐ/|Atravessamos uma ponte de corda sobre o rio.|ponte de corda
+pet shop|o pet shop|/pɛtʃ ˈʃɔpi/|Compramos um hamster no pet shop.|pet shop
+equip|equipar|/ekiˈpaɾ/|Equipamos cada quarto com um detector de fumaça.|Equipamos
+expose|expor|/isˈpoɾ/|Não exponha a pele ao sol por muito tempo.|exponha
+treetop|a copa da árvore|/ˈkɔpɐ dɐ ˈaʁvoɾi/|Um pássaro canta na copa da árvore.|copa da árvore
+immigrate|imigrar|/imiˈɡɾaɾ/|A família dela quer imigrar para o Canadá.|imigrar
+inspire|inspirar|/ĩspiˈɾaɾ/|A natureza inspira muitos artistas.|inspira
+isolate|isolar|/izoˈlaɾ/|O veterinário vai isolar o gato doente.|isolar
+toy store|a loja de brinquedos|/ˈlɔʒɐ dʒi bɾĩˈkedus/|A loja de brinquedos tem robôs novos.|loja de brinquedos
+truck driver|o caminhoneiro|/kamiɲoˈnejɾu/|O caminhoneiro dirige a noite toda.|caminhoneiro
+owe|dever dinheiro|/deˈveɾ/|Eu te devo dez dólares.|devo
+rag doll|a boneca de pano|/boˈnɛkɐ dʒi ˈpɐnu/|Ela dorme com sua boneca de pano.|boneca de pano
+recruit|recrutar|/ʁekɾuˈtaɾ/|O time vai recrutar novos jogadores.|recrutar
+relieve|aliviar|/aliviˈaɾ/|Este remédio vai aliviar a dor.|aliviar
+resign|renunciar|/ʁenũsiˈaɾ/|O técnico decidiu renunciar.|renunciar
+candy store|a loja de doces|/ˈlɔʒɐ dʒi ˈdosis/|As crianças adoram a loja de doces.|loja de doces
+skim|folhear|/foʎeˈaɾ/|Eu folheio o jornal toda manhã.|folheio
+stray dog|o cachorro de rua|/kaˈʃoʁu dʒi ˈʁuɐ/|Um cachorro de rua me seguiu até em casa.|cachorro de rua
+swear|jurar|/ʒuˈɾaɾ/|Juro dizer a verdade.|Juro
+sea lion|o leão-marinho|/leˈɐ̃w maˈɾiɲu/|O leão-marinho equilibrou uma bola no nariz.|leão-marinho
+academic|acadêmico|/akaˈdemiku/|O histórico acadêmico dela é excelente.|acadêmico
+amateur|amador|/amaˈdoɾ/|Ele é um fotógrafo amador.|amador
+biological|biológico|/bioˈlɔʒiku/|Ela é a mãe biológica dele.|biológica

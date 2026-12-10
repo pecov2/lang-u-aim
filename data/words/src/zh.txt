@@ -3798,3 +3798,103 @@ vinegar|醋|cù|在沙拉里加点醋。|醋
 reclaim|领回|lǐnghuí|你可以在柜台领回你的包。|领回
 soy sauce|酱油|jiàngyóu|把寿司蘸一下酱油。|酱油
 bell pepper|甜椒|tiánjiāo|我在沙拉里放了红甜椒。|甜椒
+revive|使复活|shǐ fùhuó|浇水会使植物复活。|使植物复活
+revolving door|旋转门|xuánzhuǎnmén|那家酒店有旋转门。|旋转门
+stimulate|刺激|cìjī|鲜艳的颜色会刺激婴儿。|刺激
+suspend|悬挂|xuánguà|他们把灯悬挂在天花板上。|悬挂
+transplant|移栽|yízāi|我们五月移栽番茄。|移栽
+vital|至关重要的|zhìguān zhòngyào de|水对生命至关重要。|至关重要
+spiral staircase|螺旋楼梯|luóxuán lóutī|灯塔里有螺旋楼梯。|螺旋楼梯
+fire escape|消防梯|xiāofángtī|消防梯在大楼外面。|消防梯
+classic|经典的|jīngdiǎn de|这是一辆经典的老爷车。|经典的
+road work|道路施工|dàolù shīgōng|大街上在进行道路施工。|道路施工
+speed limit|限速|xiànsù|这里限速三十。|限速
+guide dog|导盲犬|dǎomángquǎn|导盲犬帮助盲人。|导盲犬
+enthusiastic|热情的|rèqíng de|粉丝们非常热情。|热情
+dead end|死胡同|sǐhútòng|这条街是死胡同。|死胡同
+hasty|草率的|cǎoshuài de|不要做草率的决定。|草率的
+hermit crab|寄居蟹|jìjūxiè|寄居蟹住在贝壳里。|寄居蟹
+inspiring|鼓舞人心的|gǔwǔ rénxīn de|她的演讲鼓舞人心。|鼓舞人心
+crossroads|十字路口|shízì lùkǒu|在十字路口向左转。|十字路口
+magnetic|有磁性的|yǒu cíxìng de|这块板有磁性。|磁性
+mental|心理的|xīnlǐ de|睡眠对心理健康有益。|心理
+obedient|听话的|tīnghuà de|我的狗很听话。|听话
+pessimistic|悲观的|bēiguān de|他对比赛很悲观。|悲观
+protective|防护的|fánghù de|戴上防护手套。|防护
+resistant|防水的|fángshuǐ de|这块表是防水的。|防水
+separate|分开的|fēnkāi de|他们睡在分开的床上。|分开的
+emergency exit|紧急出口|jǐnjí chūkǒu|找到紧急出口。|紧急出口
+traffic jam|堵车|dǔchē|我们遇上了堵车。|堵车
+visual|视觉的|shìjué de|这节课使用视觉教具。|视觉
+dresser|五斗柜|wǔdǒuguì|我的袜子在五斗柜里。|五斗柜
+account|账户|zhànghù|我开了一个银行账户。|账户
+spring onion|葱|cōng|在汤上放点葱。|葱
+bird bath|鸟浴盆|niǎoyùpén|一只麻雀在鸟浴盆里。|鸟浴盆
+connection|网络连接|wǎngluò liánjiē|网络连接很慢。|网络连接
+currency|货币|huòbì|日元是日本的货币。|货币
+footbridge|天桥|tiānqiáo|走天桥过马路。|天桥
+efficiency|效率|xiàolǜ|这辆车燃油效率很高。|效率
+explosion|爆炸声|bàozhàshēng|我们听到一声巨大的爆炸声。|爆炸声
+brick wall|砖墙|zhuānqiáng|砖墙上长着常春藤。|砖墙
+gender|性别|xìngbié|写下你的名字和性别。|性别
+taxi driver|出租车司机|chūzūchē sījī|出租车司机认识路。|出租车司机
+concert hall|音乐厅|yīnyuètīng|音乐厅座无虚席。|音乐厅
+art museum|艺术博物馆|yìshù bówùguǎn|我们在艺术博物馆看了画。|艺术博物馆
+leadership|领导能力|lǐngdǎo nénglì|她展现了出色的领导能力。|领导能力
+picnic table|野餐桌|yěcānzhuō|我们在野餐桌上吃了午饭。|野餐桌
+minister|部长|bùzhǎng|部长发表了演讲。|部长
+nutrition|营养|yíngyǎng|良好的营养有助于孩子成长。|营养
+panel|板|bǎn|屋顶上有太阳能板。|太阳能板
+pitch|音高|yīngāo|她的声音音高很高。|音高
+water park|水上乐园|shuǐshàng lèyuán|我们在水上乐园玩了一天。|水上乐园
+proposal|求婚|qiúhūn|她接受了他的求婚。|求婚
+fish market|鱼市|yúshì|鱼市一大早就开门。|鱼市
+romance|恋情|liànqíng|那是一段夏日恋情。|恋情
+flea market|跳蚤市场|tiàozao shìchǎng|我在跳蚤市场买了一盏灯。|跳蚤市场
+bean sprout|豆芽|dòuyá|往面里加豆芽。|豆芽
+studio|录音室|lùyīnshì|乐队在录音室录音。|录音室
+thread|线|xiàn|我需要针和线。|线
+voyage|远航|yuǎnháng|船开始了漫长的远航。|远航
+critic|评论家|pínglùnjiā|评论家盛赞那部电影。|评论家
+performer|表演者|biǎoyǎnzhě|表演者用五个球玩杂耍。|表演者
+veteran|老兵|lǎobīng|我爷爷是一名老兵。|老兵
+shopping mall|购物中心|gòuwù zhōngxīn|我们在购物中心见吧。|购物中心
+cork|软木塞|ruǎnmùsāi|他把软木塞从瓶子里拔了出来。|软木塞
+city hall|市政府|shìzhèngfǔ|我去市政府领表格。|市政府
+megaphone|扩音器|kuòyīnqì|教练用扩音器大喊。|扩音器
+rag|抹布|mābù|用抹布擦桌子。|抹布
+stretcher|担架|dānjià|他被用担架抬走了。|担架
+scrambled eggs|炒鸡蛋|chǎo jīdàn|我早餐吃了炒鸡蛋。|炒鸡蛋
+fried rice|炒饭|chǎofàn|今晚爸爸做了炒饭。|炒饭
+hemisphere|半球|bànqiú|澳大利亚在南半球。|南半球
+adopt|收养|shōuyǎng|他们想收养一个孩子。|收养
+scratching post|猫抓板|māozhuābǎn|我的猫用猫抓板。|猫抓板
+boost|提振|tízhèn|音乐能提振心情。|提振
+fly swatter|苍蝇拍|cāngyingpāi|爷爷抓起了苍蝇拍。|苍蝇拍
+conquer|克服|kèfú|她想克服恐高症。|克服
+cooperate|合作|hézuò|要赢就必须合作。|合作
+overpass|高架桥|gāojiàqiáo|火车驶过了高架桥。|高架桥
+differ|有差异|yǒu chāyì|那对双胞胎身高有差异。|有差异
+rope bridge|绳桥|shéngqiáo|我们走过了河上的绳桥。|绳桥
+pet shop|宠物店|chǒngwùdiàn|我们在宠物店买了一只仓鼠。|宠物店
+equip|配备|pèibèi|我们给每个房间配备烟雾报警器。|配备
+expose|暴露|bàolù|不要让皮肤长时间暴露在阳光下。|暴露
+treetop|树梢|shùshāo|一只鸟在树梢上唱歌。|树梢
+immigrate|移民|yímín|她的家人想移民到加拿大。|移民
+inspire|启发|qǐfā|大自然启发了许多画家。|启发
+isolate|隔离|gélí|兽医会隔离那只生病的猫。|隔离
+toy store|玩具店|wánjùdiàn|玩具店有新的机器人。|玩具店
+truck driver|卡车司机|kǎchē sījī|卡车司机开了一整夜的车。|卡车司机
+owe|欠|qiàn|我欠你十美元。|欠
+rag doll|布娃娃|bùwáwa|她抱着布娃娃睡觉。|布娃娃
+recruit|招募|zhāomù|球队将招募新球员。|招募
+relieve|缓解|huǎnjiě|这种药会缓解疼痛。|缓解
+resign|卸任|xièrèn|教练决定卸任。|卸任
+candy store|糖果店|tángguǒdiàn|孩子们很喜欢糖果店。|糖果店
+skim|浏览|liúlǎn|我每天早上浏览报纸。|浏览
+stray dog|流浪狗|liúlànggǒu|一只流浪狗跟着我回了家。|流浪狗
+swear|发誓|fāshì|我发誓说实话。|发誓
+sea lion|海狮|hǎishī|海狮用鼻子顶住了球。|海狮
+academic|学业的|xuéyè de|她的学业成绩很优秀。|学业
+amateur|业余的|yèyú de|他是一名业余摄影师。|业余
+biological|亲生的|qīnshēng de|她是他的亲生母亲。|亲生
