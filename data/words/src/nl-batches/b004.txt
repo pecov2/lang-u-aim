@@ -1,0 +1,100 @@
+face ¦ चेहरा|chehrā|अपना चेहरा धोइए।|चेहरा ¦ وجه|wajh|اغسل وجهك.|وجهك ¦ лицо|litsó|Умой лицо.|лицо ¦ o rosto|/ˈʁostu/|Lave o rosto.|rosto
+mouth ¦ मुँह|mũh|कृपया अपना मुँह खोलिए।|मुँह ¦ فم|fam|افتح فمك من فضلك.|فمك ¦ рот|rot|Откройте, пожалуйста, рот.|рот ¦ a boca|/ˈbokɐ/|Abra a boca, por favor.|boca
+ear ¦ कान|kān|कुत्ते के कान बड़े हैं।|कान ¦ أذن|udhun|للكلب أذنان كبيرتان.|أذنان ¦ ухо|úkho|У собаки большие уши.|уши ¦ a orelha|/oˈɾeʎɐ/|O cachorro tem orelhas grandes.|orelhas
+nose ¦ नाक|nāk|मेरी नाक ठंडी है।|नाक ¦ أنف|anf|أنفي بارد.|أنفي ¦ нос|nos|У меня замёрз нос.|нос ¦ o nariz|/naˈɾis/|Meu nariz está gelado.|nariz
+hair ¦ बाल|bāl|उसके बाल लंबे हैं।|बाल ¦ شعر|shaʿr|لها شعر طويل.|شعر ¦ волосы|vólosy|У неё длинные волосы.|волосы ¦ o cabelo|/kaˈbelu/|Ela tem cabelo comprido.|cabelo
+foot ¦ पैर|pair|मेरे पैर में दर्द है।|पैर ¦ قدم|qadam|قدمي تؤلمني.|قدمي ¦ нога|nogá|У меня болит нога.|нога ¦ o pé|/ˈpɛ/|Meu pé está doendo.|pé
+arm ¦ बाँह|bā̃h|उसकी बाँह टूट गई।|बाँह ¦ ذراع|dhirāʿ|كسر ذراعه.|ذراعه ¦ рука (до плеча)|ruká|Он сломал руку.|руку ¦ o braço|/ˈbɾasu/|Ele quebrou o braço.|braço
+tooth ¦ दाँत|dā̃t|सोने से पहले दाँत ब्रश कीजिए।|दाँत ¦ سن|sinn|اغسل أسنانك قبل النوم.|أسنانك ¦ зуб|zub|Почисти зубы перед сном.|зубы ¦ o dente|/ˈdẽtʃi/|Escove os dentes antes de dormir.|dentes
+body ¦ शरीर|sharīr|व्यायाम शरीर के लिए अच्छा है।|शरीर ¦ جسم|jism|الرياضة مفيدة للجسم.|للجسم ¦ тело|télo|Спорт полезен для тела.|тела ¦ o corpo|/ˈkoʁpu/|Exercício faz bem para o corpo.|corpo
+spring ¦ वसंत|vasant|वसंत में चेरी के फूल खिलते हैं।|वसंत ¦ ربيع|rabīʿ|تتفتح أزهار الكرز في الربيع.|الربيع ¦ весна|vesná|Весной цветёт сакура.|Весной ¦ a primavera|/pɾimaˈvɛɾɐ/|As cerejeiras florescem na primavera.|primavera
+summer ¦ गर्मियाँ|garmiyā̃|मुझे गर्मियाँ बहुत पसंद हैं।|गर्मियाँ ¦ صيف|ṣayf|أحب الصيف كثيرا.|الصيف ¦ лето|léto|Я люблю лето.|лето ¦ o verão|/veˈɾɐ̃w̃/|Eu adoro o verão.|verão
+autumn ¦ पतझड़|patjhaṛ|पतझड़ में पत्ते लाल हो जाते हैं।|पतझड़ ¦ خريف|kharīf|تحمر الأوراق في الخريف.|الخريف ¦ осень|ósen'|Осенью листья краснеют.|Осенью ¦ o outono|/owˈtonu/|As folhas ficam vermelhas no outono.|outono
+winter ¦ सर्दी|sardī|सर्दियों में बहुत बर्फ़ गिरती है।|सर्दियों ¦ شتاء|shitāʾ|يتساقط الثلج كثيرا في الشتاء.|الشتاء ¦ зима|zimá|Зимой идёт много снега.|Зимой ¦ o inverno|/ĩˈvɛʁnu/|Neva muito no inverno.|inverno
+year ¦ साल|sāl|नया साल मुबारक!|साल ¦ سنة|sana|سنة جديدة سعيدة!|سنة ¦ год|god|С Новым годом!|годом ¦ o ano|/ˈɐnu/|Feliz Ano Novo!|Ano
+month ¦ महीना|mahīnā|मैं महीने में एक बार ओसाका जाता हूँ।|महीने ¦ شهر|shahr|أذهب إلى أوساكا مرة في الشهر.|الشهر ¦ месяц|mésyats|Я езжу в Осаку раз в месяц.|месяц ¦ o mês|/ˈmes/|Eu vou a Osaka uma vez por mês.|mês
+hour ¦ घंटा|ghanṭā|यह फ़िल्म दो घंटे लंबी है।|घंटे ¦ ساعة (مدة)|sāʿa|مدة الفيلم ساعتان.|ساعتان ¦ час|chas|Фильм идёт два часа.|часа ¦ hora (duração)|/ˈɔɾɐ/|O filme tem duas horas.|horas
+color ¦ रंग|raṅg|आपको कौन-सा रंग पसंद है?|रंग ¦ لون|lawn|أي لون تحب؟|لون ¦ цвет|tsvet|Какой цвет тебе нравится?|цвет ¦ a cor|/ˈkoʁ/|De que cor você gosta?|cor
+number ¦ नंबर|nambar|आपका फ़ोन नंबर क्या है?|नंबर ¦ رقم|raqm|ما رقم هاتفك؟|رقم ¦ номер|nómer|Какой у тебя номер телефона?|номер ¦ o número|/ˈnumeɾu/|Qual é o seu número de telefone?|número
+question ¦ सवाल|savāl|क्या आपके कोई सवाल हैं?|सवाल ¦ سؤال|suʾāl|هل لديك أي سؤال؟|سؤال ¦ вопрос|voprós|У вас есть вопросы?|вопросы ¦ a pergunta|/peʁˈɡũtɐ/|Você tem alguma pergunta?|pergunta
+idea ¦ विचार|vichār|यह अच्छा विचार है!|विचार ¦ فكرة|fikra|هذه فكرة جيدة!|فكرة ¦ идея|idéya|Хорошая идея!|идея ¦ a ideia|/iˈdɛjɐ/|Que boa ideia!|ideia
+problem ¦ समस्या|samasyā|कोई समस्या नहीं!|समस्या ¦ مشكلة|mushkila|لا مشكلة!|مشكلة ¦ проблема|probléma|Без проблем!|проблем ¦ o problema|/pɾoˈblemɐ/|Sem problema!|problema
+story ¦ कहानी|kahānī|मुझे एक कहानी सुनाइए।|कहानी ¦ قصة|qiṣṣa|احك لي قصة.|قصة ¦ история (рассказ)|istóriya|Расскажи мне историю.|историю ¦ a história|/isˈtɔɾjɐ/|Me conte uma história.|história
+song ¦ गीत|gīt|यह गीत बहुत लोकप्रिय है।|गीत ¦ أغنية|ughniya|هذه الأغنية مشهورة جدا.|الأغنية ¦ песня|pésnya|Эта песня очень популярная.|песня ¦ a canção|/kɐ̃ˈsɐ̃w̃/|Esta canção é muito popular.|canção
+shirt ¦ कमीज़|kamīz|मैंने एक सफ़ेद कमीज़ ख़रीदी।|कमीज़ ¦ قميص|qamīṣ|اشتريت قميصا أبيض.|قميصا ¦ рубашка|rubáshka|Я купил белую рубашку.|рубашку ¦ a camisa|/kaˈmizɐ/|Eu comprei uma camisa branca.|camisa
+coat ¦ कोट|koṭ|कोट पहन लो। ठंड है।|कोट ¦ معطف|miʿṭaf|البس معطفك. الجو بارد.|معطفك ¦ пальто|pal'tó|Надень пальто. Холодно.|пальто ¦ o casaco|/kaˈzaku/|Vista o casaco. Está frio.|casaco
+cup ¦ कप|kap|मुझे एक कप चाय चाहिए।|कप ¦ كوب|kūb|أريد كوبا من الشاي.|كوبا ¦ чашка|cháshka|Мне, пожалуйста, чашку чая.|чашку ¦ a xícara|/ˈʃikaɾɐ/|Eu queria uma xícara de chá.|xícara
+bottle ¦ बोतल|botal|मैंने पानी की एक बोतल ख़रीदी।|बोतल ¦ زجاجة|zujāja|اشتريت زجاجة ماء.|زجاجة ¦ бутылка|butýlka|Я купил бутылку воды.|бутылку ¦ a garrafa|/ɡaˈʁafɐ/|Eu comprei uma garrafa de água.|garrafa
+box ¦ डिब्बा|ḍibbā|डिब्बे में क्या है?|डिब्बे ¦ صندوق|ṣundūq|ماذا يوجد في الصندوق؟|الصندوق ¦ коробка|koróbka|Что в коробке?|коробке ¦ a caixa|/ˈkajʃɐ/|O que tem na caixa?|caixa
+desk ¦ डेस्क|ḍesk|मेरी डेस्क बहुत बिखरी हुई है।|डेस्क ¦ طاولة المكتب|ṭāwilat al-maktab|طاولة مكتبي مبعثرة جدا.|طاولة مكتبي ¦ письменный стол|pís'mennyy stol|Мой письменный стол в беспорядке.|письменный стол ¦ a escrivaninha|/iskɾivɐˈɲiɲɐ/|Minha escrivaninha está muito bagunçada.|escrivaninha
+wall ¦ दीवार|dīvār|दीवार पर एक तस्वीर है।|दीवार ¦ جدار|jidār|توجد صورة على الجدار.|الجدار ¦ стена|stená|На стене висит картина.|стене ¦ a parede|/paˈɾedʒi/|Há um quadro na parede.|parede
+floor ¦ फ़र्श|farsh|बिल्ली फ़र्श पर सो रही है।|फ़र्श ¦ أرضية|arḍiyya|القطة نائمة على الأرضية.|الأرضية ¦ пол|pol|Кошка спит на полу.|полу ¦ o chão|/ˈʃɐ̃w̃/|O gato está dormindo no chão.|chão
+fire ¦ आग|āg|आग से सावधान रहिए।|आग ¦ نار|nār|احذر من النار.|النار ¦ огонь|ogón'|Осторожно с огнём.|огнём ¦ o fogo|/ˈfoɡu/|Cuidado com o fogo.|fogo
+wind ¦ हवा|havā|आज हवा तेज़ है।|हवा ¦ ريح|rīḥ|الريح قوية اليوم.|الريح ¦ ветер|véter|Сегодня сильный ветер.|ветер ¦ o vento|/ˈvẽtu/|O vento está forte hoje.|vento
+cloud ¦ बादल|bādal|आसमान में कोई बादल नहीं है।|बादल ¦ غيمة|ghayma|لا توجد غيوم في السماء.|غيوم ¦ облако|óblako|На небе нет облаков.|облаков ¦ a nuvem|/ˈnuvẽj̃/|Não há nuvens no céu.|nuvens
+leaf ¦ पत्ता|pattā|पेड़ से एक पत्ता गिरा।|पत्ता ¦ ورقة شجر|waraqat shajar|سقطت ورقة من الشجرة.|ورقة ¦ лист|list|С дерева упал лист.|лист ¦ a folha|/ˈfoʎɐ/|Uma folha caiu da árvore.|folha
+grass ¦ घास|ghās|चलो घास पर बैठते हैं।|घास ¦ عشب|ʿushb|لنجلس على العشب.|العشب ¦ трава|travá|Давай сядем на траву.|траву ¦ a grama|/ˈɡɾɐmɐ/|Vamos sentar na grama.|grama
+stone ¦ पत्थर|patthar|यह पत्थर बहुत भारी है।|पत्थर ¦ حجر|ḥajar|هذا الحجر ثقيل جدا.|الحجر ¦ камень|kámen'|Этот камень очень тяжёлый.|камень ¦ a pedra|/ˈpɛdɾɐ/|Esta pedra é muito pesada.|pedra
+gift ¦ तोहफ़ा|tohfā|तोहफ़े के लिए धन्यवाद!|तोहफ़े ¦ هدية|hadiyya|شكرا على الهدية!|الهدية ¦ подарок|podárok|Спасибо за подарок!|подарок ¦ o presente|/pɾeˈzẽtʃi/|Obrigado pelo presente!|presente
+holiday ¦ छुट्टी|chhuṭṭī|कल छुट्टी है।|छुट्टी ¦ عطلة|ʿuṭla|غدا عطلة.|عطلة ¦ праздник|prázdnik|Завтра праздник.|праздник ¦ o feriado|/feɾiˈadu/|Amanhã é feriado.|feriado
+party ¦ पार्टी|pārṭī|कल रात हमने पार्टी की।|पार्टी ¦ حفلة|ḥafla|أقمنا حفلة الليلة الماضية.|حفلة ¦ вечеринка|vecherínka|Вчера вечером у нас была вечеринка.|вечеринка ¦ a festa|/ˈfɛstɐ/|Nós fizemos uma festa ontem à noite.|festa
+want ¦ चाहना|chāhnā|मुझे एक नई साइकिल चाहिए।|चाहिए ¦ أراد|arāda|أريد دراجة جديدة.|أريد ¦ хотеть|khotét'|Я хочу новый велосипед.|хочу ¦ querer|/keˈɾeʁ/|Eu quero uma bicicleta nova.|quero
+need ¦ ज़रूरत होना|zarūrat honā|मुझे आपकी मदद की ज़रूरत है।|ज़रूरत ¦ احتاج|iḥtāja|أحتاج إلى مساعدتك.|أحتاج ¦ нужен|núzhen|Мне нужна твоя помощь.|нужна ¦ precisar|/pɾesiˈzaʁ/|Eu preciso da sua ajuda.|preciso
+hope ¦ उम्मीद करना|ummīd karnā|मुझे उम्मीद है कि आपको यह पसंद आएगा।|उम्मीद ¦ تمنى|tamannā|أتمنى أن يعجبك.|أتمنى ¦ надеяться|nadéyat'sya|Надеюсь, тебе понравится.|Надеюсь ¦ esperar (ter esperança)|/ispeˈɾaʁ/|Espero que você goste.|Espero
+enjoy ¦ आनंद लेना|ānand lenā|अपनी यात्रा का आनंद लीजिए!|आनंद ¦ استمتع|istamtaʿa|استمتع برحلتك!|استمتع ¦ наслаждаться|naslazhdát'sya|Наслаждайся поездкой!|Наслаждайся ¦ aproveitar|/apɾovejˈtaʁ/|Aproveite a viagem!|Aproveite
+say ¦ कहना|kahnā|आपने क्या कहा?|कहा ¦ قال|qāla|ماذا قلت؟|قلت ¦ сказать|skazát'|Что ты сказал?|сказал ¦ dizer|/dʒiˈzeʁ/|O que você disse?|disse
+tell ¦ बताना|batānā|कृपया मुझे अपना नाम बताइए।|बताइए ¦ أخبر|akhbara|من فضلك أخبرني باسمك.|أخبرني ¦ сообщить|soobshchít'|Сообщите, пожалуйста, ваше имя.|Сообщите ¦ informar|/ĩfoʁˈmaʁ/|Por favor, informe o seu nome.|informe
+show ¦ दिखाना|dikhānā|कृपया अपना टिकट दिखाइए।|दिखाइए ¦ عرض|ʿaraḍa|اعرض علي تذكرتك من فضلك.|اعرض ¦ показать|pokazát'|Покажите, пожалуйста, билет.|Покажите ¦ mostrar|/mosˈtɾaʁ/|Mostre o seu bilhete, por favor.|Mostre
+put ¦ रखना|rakhnā|अपना बैग यहाँ रखिए।|रखिए ¦ وضع|waḍaʿa|ضع حقيبتك هنا.|ضع ¦ положить|polozhít'|Положи сумку сюда.|Положи ¦ colocar|/koloˈkaʁ/|Coloque a sua bolsa aqui.|Coloque
+turn ¦ मुड़ना|muṛnā|कोने पर बाएँ मुड़िए।|मुड़िए ¦ انعطف|inʿaṭafa|انعطف يسارا عند الزاوية.|انعطف ¦ повернуть|povernút'|На углу поверните налево.|поверните ¦ virar|/viˈɾaʁ/|Vire à esquerda na esquina.|Vire
+get ¦ प्राप्त करना|prāpt karnā|मुझे अपने दोस्त से एक चिट्ठी प्राप्त हुई।|प्राप्त ¦ تلقى|talaqqā|تلقيت رسالة من صديقي.|تلقيت ¦ получить|poluchít'|Я получил письмо от друга.|получил ¦ receber|/ʁeseˈbeʁ/|Eu recebi uma carta do meu amigo.|recebi
+keep ¦ अपने पास रखना|apne pās rakhnā|आप इसे अपने पास रख सकते हैं।|अपने पास रख ¦ احتفظ|iḥtafaẓa|يمكنك أن تحتفظ به.|تحتفظ ¦ оставить себе|ostávit' sebé|Можешь оставить это себе.|оставить ¦ ficar com|/fiˈkaʁ kõ/|Você pode ficar com ele.|ficar com
+borrow ¦ उधार लेना|udhār lenā|क्या मैं आपका छाता उधार ले सकता हूँ?|उधार ले ¦ استعار|istaʿāra|هل يمكنني أن أستعير مظلتك؟|أستعير ¦ взять на время|vzyat' na vrémya|Можно взять на время твой зонт?|взять на время ¦ pegar emprestado|/peˈɡaʁ ẽpɾesˈtadu/|Posso pegar emprestado o seu guarda-chuva?|pegar emprestado
+lend ¦ उधार देना|udhār denā|क्या आप मुझे कुछ पैसे उधार दे सकते हैं?|उधार दे ¦ أقرض|aqraḍa|هل يمكنك أن تقرضني بعض المال؟|تقرضني ¦ одолжить|odolzhít'|Ты можешь одолжить мне денег?|одолжить ¦ emprestar|/ẽpɾesˈtaʁ/|Você pode me emprestar um dinheiro?|emprestar
+return ¦ लौटाना|lauṭānā|कृपया शुक्रवार तक किताब लौटाइए।|लौटाइए ¦ أعاد|aʿāda|من فضلك أعد الكتاب قبل يوم الجمعة.|أعد ¦ вернуть|vernút'|Пожалуйста, верните книгу до пятницы.|верните ¦ devolver|/devowˈveʁ/|Por favor, devolva o livro até sexta.|devolva
+rest ¦ आराम करना|ārām karnā|चलो थोड़ी देर आराम करते हैं।|आराम ¦ استراح|istarāḥa|لنسترح قليلا.|لنسترح ¦ отдыхать|otdykhát'|Давай немного отдохнём.|отдохнём ¦ descansar|/deskɐ̃ˈsaʁ/|Vamos descansar um pouco.|descansar
+practice ¦ अभ्यास करना|abhyās karnā|मैं हर दिन पियानो का अभ्यास करता हूँ।|अभ्यास ¦ تمرن|tamarrana|أتمرن على البيانو كل يوم.|أتمرن ¦ заниматься|zanimát'sya|Я каждый день занимаюсь на пианино.|занимаюсь ¦ praticar|/pɾatʃiˈkaʁ/|Eu pratico piano todo dia.|pratico
+check ¦ जाँचना|jā̃chnā|कृपया अपने जवाब जाँचिए।|जाँचिए ¦ راجع|rājaʿa|راجع إجاباتك من فضلك.|راجع ¦ проверить|provérit'|Пожалуйста, проверьте свои ответы.|проверьте ¦ conferir|/kõfeˈɾiʁ/|Por favor, confira as suas respostas.|confira
+explain ¦ समझाना|samjhānā|क्या आप इसे फिर से समझा सकते हैं?|समझा सकते ¦ شرح|sharaḥa|هل يمكنك أن تشرحه مرة أخرى؟|تشرحه ¦ объяснить|ob'yasnít'|Можешь объяснить это ещё раз?|объяснить ¦ explicar|/ispliˈkaʁ/|Você pode explicar de novo?|explicar
+decide ¦ तय करना|tay karnā|मैं तय नहीं कर पा रहा।|तय ¦ قرر|qarrara|لا أستطيع أن أقرر.|أقرر ¦ решить|reshít'|Я не могу решить.|решить ¦ decidir|/desiˈdʒiʁ/|Eu não consigo decidir.|decidir
+feel ¦ महसूस करना|mahsūs karnā|मैं आज ख़ुशी महसूस कर रहा हूँ।|महसूस ¦ أحسّ|aḥassa|أحس بالسعادة اليوم.|أحس ¦ чувствовать|chúvstvovat'|Сегодня я чувствую себя счастливым.|чувствую ¦ sentir|/sẽˈtʃiʁ/|Eu me sinto feliz hoje.|sinto
+hear ¦ सुनाई देना|sunāī denā|क्या आपको मेरी आवाज़ सुनाई दे रही है?|सुनाई ¦ سمع|samiʿa|هل تسمعني؟|تسمعني ¦ слышать|slýshat'|Ты меня слышишь?|слышишь ¦ ouvir|/owˈviʁ/|Você consegue me ouvir?|ouvir
+look ¦ ग़ौर से देखना|ghaur se dekhnā|उस चिड़िया को ग़ौर से देखो!|ग़ौर से देखो ¦ نظر|naẓara|انظر إلى ذلك الطائر!|انظر ¦ посмотреть|posmotrét'|Посмотри на ту птицу!|Посмотри ¦ olhar|/oˈʎaʁ/|Olhe aquele pássaro!|Olhe
+worry ¦ चिंता करना|chintā karnā|चिंता मत कीजिए।|चिंता ¦ قلق|qaliqa|لا تقلق.|تقلق ¦ волноваться|volnovát'sya|Не волнуйся.|волнуйся ¦ preocupar-se|/pɾeokuˈpaʁsi/|Não se preocupe.|preocupe
+thank ¦ धन्यवाद देना|dhanyavād denā|आपका बहुत-बहुत धन्यवाद।|धन्यवाद ¦ شكر|shakara|أشكرك كثيرا.|أشكرك ¦ благодарить|blagodarít'|Благодарю вас!|Благодарю ¦ agradecer|/aɡɾadeˈseʁ/|Agradeço muito!|Agradeço
+invite ¦ बुलाना|bulānā|उसने मुझे अपनी पार्टी में बुलाया।|बुलाया ¦ دعا|daʿā|دعتني إلى حفلتها.|دعتني ¦ пригласить|priglasít'|Она пригласила меня на свою вечеринку.|пригласила ¦ convidar|/kõviˈdaʁ/|Ela me convidou para a festa dela.|convidou
+join ¦ शामिल होना|shāmil honā|क्या मैं आपके साथ शामिल हो सकता हूँ?|शामिल ¦ انضم|inḍamma|هل يمكنني أن أنضم إليكم؟|أنضم ¦ присоединиться|prisoyedinít'sya|Можно к вам присоединиться?|присоединиться ¦ juntar-se|/ʒũˈtaʁsi/|Posso me juntar a vocês?|juntar
+win ¦ जीतना|jītnā|हमारी टीम मैच जीत गई।|जीत ¦ فاز|fāza|فاز فريقنا بالمباراة.|فاز ¦ выиграть|výigrat'|Наша команда выиграла матч.|выиграла ¦ ganhar|/ɡɐˈɲaʁ/|Nosso time ganhou o jogo.|ganhou
+count ¦ गिनना|ginnā|चलो दस तक गिनते हैं।|गिनते ¦ عد|ʿadda|لنعد إلى عشرة.|لنعد ¦ считать|schitát'|Давай посчитаем до десяти.|посчитаем ¦ contar|/kõˈtaʁ/|Vamos contar até dez.|contar
+kick ¦ किक मारना|kik mārnā|गेंद को किक मारो!|किक मारो ¦ ركل|rakala|اركل الكرة!|اركل ¦ пнуть|pnut'|Пни мяч!|Пни ¦ chutar|/ʃuˈtaʁ/|Chute a bola!|Chute
+move ¦ शिफ़्ट होना|shifṭ honā|हम एक नए घर में शिफ़्ट हो गए।|शिफ़्ट ¦ انتقل|intaqala|انتقلنا إلى بيت جديد.|انتقلنا ¦ переехать|pereyékhat'|Мы переехали в новый дом.|переехали ¦ mudar-se|/muˈdaʁsi/|Nós nos mudamos para uma casa nova.|mudamos
+same ¦ एक जैसा|ek jaisā|हमारे बैग एक जैसे हैं।|एक जैसे ¦ نفس|nafs|لدينا نفس الحقيبة.|نفس ¦ одинаковый|odinákovyy|У нас одинаковые сумки.|одинаковые ¦ mesmo|/ˈmezmu/|Nós temos a mesma bolsa.|mesma
+different ¦ अलग|alag|ये दोनों कप अलग हैं।|अलग ¦ مختلف|mukhtalif|هذان الكوبان مختلفان.|مختلفان ¦ разный|ráznyy|Эти две чашки разные.|разные ¦ diferente|/dʒifeˈɾẽtʃi/|Estas duas xícaras são diferentes.|diferentes
+important ¦ ज़रूरी|zarūrī|नींद बहुत ज़रूरी है।|ज़रूरी ¦ مهم|muhimm|النوم مهم جدا.|مهم ¦ важный|vázhnyy|Сон очень важен.|важен ¦ importante|/ĩpoʁˈtɐ̃tʃi/|O sono é muito importante.|importante
+right ¦ सही|sahī|यह सही है!|सही ¦ صحيح|ṣaḥīḥ|هذا صحيح!|صحيح ¦ правильный|právil'nyy|Это правильно!|правильно ¦ certo|/ˈsɛʁtu/|Está certo!|certo
+wrong ¦ ग़लत|ghalat|यह जवाब ग़लत है।|ग़लत ¦ خطأ|khaṭaʾ|هذه الإجابة خطأ.|خطأ ¦ неправильный|neprávil'nyy|Этот ответ неправильный.|неправильный ¦ errado|/eˈʁadu/|Esta resposta está errada.|errada
+true ¦ सच|sach|क्या यह सच है?|सच ¦ حقيقي|ḥaqīqī|هل هذا حقيقي؟|حقيقي ¦ правда|právda|Это правда?|правда ¦ verdade|/veʁˈdadʒi/|Isso é verdade?|verdade
+special ¦ ख़ास|khās|आज एक ख़ास दिन है।|ख़ास ¦ خاص|khāṣṣ|اليوم يوم خاص.|خاص ¦ особенный|osóbennyy|Сегодня особенный день.|особенный ¦ especial|/ispesiˈaw/|Hoje é um dia especial.|especial
+bored ¦ ऊबा हुआ|ūbā huā|मैं ऊबा हुआ हूँ।|ऊबा हुआ ¦ ملل|malal|أشعر بالملل.|بالملل ¦ скучно|skúchno|Мне скучно.|скучно ¦ entediado|/ẽtediˈadu/|Estou entediado.|entediado
+excited ¦ उत्साहित|utsāhit|बच्चे उत्साहित हैं।|उत्साहित ¦ متحمس|mutaḥammis|الأطفال متحمسون.|متحمسون ¦ в восторге|v vostórge|Дети в восторге.|в восторге ¦ animado|/aniˈmadu/|As crianças estão animadas.|animadas
+surprised ¦ हैरान|hairān|ख़बर सुनकर मैं हैरान रह गया।|हैरान ¦ مندهش|mundahish|كنت مندهشا من الخبر.|مندهشا ¦ удивлённый|udivlyónnyy|Я был удивлён этой новостью.|удивлён ¦ surpreso|/suʁˈpɾezu/|Eu fiquei surpreso com a notícia.|surpreso
+afraid ¦ डर लगना|ḍar lagnā|मुझे कुत्तों से डर लगता है।|डर ¦ خائف|khāʾif|أنا خائف من الكلاب.|خائف ¦ бояться|boyát'sya|Я боюсь собак.|боюсь ¦ ter medo|/teʁ ˈmedu/|Eu tenho medo de cachorros.|medo
+nervous ¦ घबराया हुआ|ghabrāyā huā|परीक्षा से पहले मैं घबराया हुआ हूँ।|घबराया हुआ ¦ متوتر|mutawattir|أنا متوتر قبل الاختبار.|متوتر ¦ нервничать|nérvnichat'|Я нервничаю перед экзаменом.|нервничаю ¦ nervoso|/neʁˈvozu/|Estou nervoso antes da prova.|nervoso
+careful ¦ सावधान|sāvdhān|सावधान रहिए!|सावधान ¦ حذر|ḥadhir|كن حذرا!|حذرا ¦ осторожный|ostorózhnyy|Будь осторожен!|осторожен ¦ cuidadoso|/kujdaˈdozu/|Seja cuidadoso!|cuidadoso
+healthy ¦ सेहतमंद|sehatmand|सब्ज़ियाँ सेहतमंद होती हैं।|सेहतमंद ¦ صحي|ṣiḥḥī|الخضار صحية.|صحية ¦ полезный|poléznyy|Овощи полезны.|полезны ¦ saudável|/sawˈdavew/|Os legumes são saudáveis.|saudáveis
+fresh ¦ ताज़ा|tāzā|ये अंडे ताज़े हैं।|ताज़े ¦ طازج|ṭāzaj|هذا البيض طازج.|طازج ¦ свежий|svézhiy|Эти яйца свежие.|свежие ¦ fresco (novo)|/ˈfɾesku/|Estes ovos são frescos.|frescos
+ready ¦ तैयार|taiyār|क्या आप तैयार हैं?|तैयार ¦ مستعد|mustaʿidd|هل أنت مستعد؟|مستعد ¦ готовый|gotóvyy|Ты готов?|готов ¦ pronto|/ˈpɾõtu/|Você está pronto?|pronto
+perfect ¦ बेहतरीन|behtarīn|आपकी अंग्रेज़ी बेहतरीन है!|बेहतरीन ¦ ممتاز|mumtāz|لغتك الإنجليزية ممتازة!|ممتازة ¦ отличный|otlíchnyy|У тебя отличный английский!|отличный ¦ perfeito|/peʁˈfejtu/|Seu inglês é perfeito!|perfeito
+round ¦ गोल|gol|मेज़ गोल है।|गोल ¦ مستدير|mustadīr|الطاولة مستديرة.|مستديرة ¦ круглый|krúglyy|Стол круглый.|круглый ¦ redondo|/ʁeˈdõdu/|A mesa é redonda.|redonda
+loud ¦ ज़ोर से|zor se|संगीत बहुत ज़ोर से बज रहा है।|ज़ोर से ¦ مرتفع (صوت)|murtafiʿ|صوت الموسيقى مرتفع جدا.|مرتفع ¦ громкий|grómkiy|Музыка слишком громкая.|громкая ¦ alto (som)|/ˈawtu/|A música está alta demais.|alta
+lonely ¦ अकेला|akelā|मैं अकेला महसूस करता हूँ।|अकेला ¦ وحيد|waḥīd|أشعر أنني وحيد.|وحيد ¦ одинокий|odinókiy|Мне одиноко.|одиноко ¦ solitário|/soliˈtaɾju/|Eu me sinto solitário.|solitário
+almost ¦ लगभग|lagbhag|मैं लगभग तैयार हूँ।|लगभग ¦ تقريبا|taqrīban|أنا جاهز تقريبا.|تقريبا ¦ почти|pochtí|Я почти готов.|почти ¦ quase|/ˈkwazi/|Estou quase pronto.|quase
+only ¦ सिर्फ़|sirf|मेरा सिर्फ़ एक भाई है।|सिर्फ़ ¦ فقط|faqaṭ|لدي أخ واحد فقط.|فقط ¦ только|tól'ko|У меня только один брат.|только ¦ só|/ˈsɔ/|Eu tenho só um irmão.|só
+really ¦ सच में|sach mẽ|मुझे यह फ़िल्म सच में पसंद है।|सच में ¦ حقا|ḥaqqan|أحب هذا الفيلم حقا.|حقا ¦ действительно|deystvítel'no|Мне действительно нравится этот фильм.|действительно ¦ realmente|/ʁeawˈmẽtʃi/|Eu realmente gosto deste filme.|realmente
+too ¦ बहुत ज़्यादा|bahut zyādā|यह कॉफ़ी बहुत ज़्यादा गर्म है।|बहुत ज़्यादा ¦ أكثر من اللازم|akthar min al-lāzim|هذه القهوة ساخنة أكثر من اللازم.|أكثر من اللازم ¦ слишком|slíshkom|Этот кофе слишком горячий.|слишком ¦ demais|/dʒiˈmajs/|Este café está quente demais.|demais
+enough ¦ काफ़ी|kāfī|मेरे पास काफ़ी समय है।|काफ़ी ¦ كاف|kāfin|لدي وقت كاف.|كاف ¦ достаточно|dostátochno|У меня достаточно времени.|достаточно ¦ suficiente|/sufisiˈẽtʃi/|Eu tenho tempo suficiente.|suficiente
+outside ¦ बाहर|bāhar|चलो बाहर खेलते हैं।|बाहर ¦ في الخارج|fī al-khārij|لنلعب في الخارج.|في الخارج ¦ на улице|na úlitse|Давай поиграем на улице.|на улице ¦ lá fora|/la ˈfɔɾɐ/|Vamos brincar lá fora.|lá fora
+inside ¦ अंदर|andar|बारिश हो रही है। चलो अंदर रहते हैं।|अंदर ¦ في الداخل|fī ad-dākhil|إنها تمطر. لنبق في الداخل.|في الداخل ¦ внутри|vnutrí|Идёт дождь. Давай останемся внутри.|внутри ¦ dentro|/ˈdẽtɾu/|Está chovendo. Vamos ficar dentro de casa.|dentro
+everywhere ¦ हर जगह|har jagah|मैंने हर जगह ढूँढ़ा।|हर जगह ¦ في كل مكان|fī kull makān|بحثت في كل مكان.|في كل مكان ¦ везде|vezdé|Я искал везде.|везде ¦ em todo lugar|/ẽj̃ ˈtodu luˈɡaʁ/|Eu procurei em todo lugar.|em todo lugar
+someday ¦ किसी दिन|kisī din|मैं किसी दिन इटली जाना चाहता हूँ।|किसी दिन ¦ يوما ما|yawman mā|أريد أن أذهب إلى إيطاليا يوما ما.|يوما ما ¦ когда-нибудь|kogdá-nibud'|Я хочу когда-нибудь поехать в Италию.|когда-нибудь ¦ um dia|/ũ ˈdʒiɐ/|Eu quero ir à Itália um dia.|um dia
+finally ¦ आख़िरकार|ākhirkār|आख़िरकार हम पहुँच गए।|आख़िरकार ¦ أخيرا|akhīran|وصلنا أخيرا.|أخيرا ¦ наконец|nakonéts|Мы наконец приехали.|наконец ¦ finalmente|/finawˈmẽtʃi/|Finalmente nós chegamos.|Finalmente

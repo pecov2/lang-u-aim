@@ -1,0 +1,500 @@
+apple|a maçã|/maˈsɐ̃/|Eu como uma maçã toda manhã.|maçã
+book|o livro|/ˈlivɾu/|Este livro é muito interessante.|livro
+car|o carro|/ˈkaʁu/|Meu pai dirige um carro vermelho.|carro
+dog|o cachorro|/kaˈʃoʁu/|Eu passeio com meu cachorro no parque.|cachorro
+cat|o gato|/ˈɡatu/|O gato está dormindo no sofá.|gato
+house|a casa|/ˈkazɐ/|A casa deles fica perto do mar.|casa
+water|a água|/ˈaɡwɐ/|Pode me dar um copo de água?|água
+friend|o amigo|/aˈmiɡu/|Ela é minha melhor amiga.|amiga
+family|a família|/faˈmiljɐ/|Eu moro com minha família.|família
+school|a escola|/isˈkɔlɐ/|Meu filho vai para a escola de ônibus.|escola
+teacher|o professor|/pɾofeˈsoʁ/|Nosso professor de inglês é do Canadá.|professor
+money|o dinheiro|/dʒiˈɲejɾu/|Agora eu não tenho muito dinheiro.|dinheiro
+time|a hora|/ˈɔɾɐ/|Que horas são agora?|horas
+day|o dia|/ˈdʒiɐ/|Tenha um bom dia!|dia
+night|a noite|/ˈnojtʃi/|Eu estudo inglês à noite.|noite
+morning|a manhã|/maˈɲɐ̃/|Eu tomo café de manhã.|manhã
+food|a comida|/koˈmidɐ/|A comida japonesa é muito saudável.|comida
+city|a cidade|/siˈdadʒi/|Tóquio é uma cidade muito grande.|cidade
+country|o país|/paˈis/|De que país você é?|país
+room|o quarto|/ˈkwaʁtu/|Meu quarto fica no segundo andar.|quarto
+door|a porta|/ˈpɔʁtɐ/|Por favor, feche a porta.|porta
+window|a janela|/ʒaˈnɛlɐ/|Posso abrir a janela?|janela
+table|a mesa|/ˈmezɐ/|As chaves estão na mesa.|mesa
+chair|a cadeira|/kaˈdejɾɐ/|Sente-se nesta cadeira, por favor.|cadeira
+bag|a bolsa|/ˈbowsɐ/|Esta bolsa é pesada demais.|bolsa
+shoe|o sapato|/saˈpatu/|Preciso de sapatos novos para correr.|sapatos
+hand|a mão|/ˈmɐ̃w̃/|Lave as mãos antes do jantar.|mãos
+eye|o olho|/ˈoʎu/|Ela tem olhos castanhos grandes.|olhos
+head|a cabeça|/kaˈbesɐ/|Estou com dor de cabeça.|cabeça
+child|a criança|/kɾiˈɐ̃sɐ/|A criança está brincando com uma bola.|criança
+name|o nome|/ˈnomi/|Qual é o seu nome?|nome
+job|o emprego|/ẽˈpɾeɡu/|Eu gosto do meu novo emprego.|emprego
+train|o trem|/ˈtɾẽj̃/|Eu pego o trem para o trabalho.|trem
+station|a estação|/istaˈsɐ̃w̃/|Onde fica a estação mais próxima?|estação
+shop|a loja|/ˈlɔʒɐ/|Esta loja abre às dez.|loja
+river|o rio|/ˈʁiu/|Nós caminhamos ao longo do rio.|rio
+mountain|a montanha|/mõˈtɐɲɐ/|O monte Fuji é uma montanha famosa.|montanha
+flower|a flor|/ˈfloʁ/|Ela me deu algumas flores.|flores
+weather|o tempo|/ˈtẽpu/|O tempo está bom hoje.|tempo
+word|a palavra|/paˈlavɾɐ/|Eu não conheço esta palavra.|palavra
+eat|comer|/koˈmeʁ/|O que você quer comer?|comer
+drink|beber|/beˈbeʁ/|Eu bebo chá todo dia.|bebo
+go|ir|/ˈiʁ/|Vamos à praia.|Vamos
+come|vir|/ˈviʁ/|Você pode vir à festa?|vir
+see|ver|/ˈveʁ/|Daqui eu consigo ver a montanha.|ver
+listen|escutar|/eskuˈtaʁ/|Eu escuto música no trem.|escuto
+speak|falar|/faˈlaʁ/|Você fala inglês?|fala
+read|ler|/ˈleʁ/|Eu leio as notícias toda manhã.|leio
+write|escrever|/iskɾeˈveʁ/|Por favor, escreva seu nome aqui.|escreva
+buy|comprar|/kõˈpɾaʁ/|Eu quero comprar um celular novo.|comprar
+sell|vender|/vẽˈdeʁ/|Eles vendem peixe fresco aqui.|vendem
+open|abrir|/aˈbɾiʁ/|Por favor, abra o seu livro.|abra
+close|fechar|/feˈʃaʁ/|Você pode fechar a janela?|fechar
+walk|andar|/ɐ̃ˈdaʁ/|Eu ando até o trabalho todo dia.|ando
+run|correr|/koˈʁeʁ/|Ele corre no parque toda manhã.|corre
+sleep|dormir|/doʁˈmiʁ/|Eu normalmente durmo sete horas.|durmo
+swim|nadar|/naˈdaʁ/|Você sabe nadar?|nadar
+sing|cantar|/kɐ̃ˈtaʁ/|Ela canta muito bem.|canta
+cook|cozinhar|/koziˈɲaʁ/|Eu cozinho o jantar para minha família.|cozinho
+wait|esperar|/ispeˈɾaʁ/|Espere um minuto, por favor.|Espere
+help|ajudar|/aʒuˈdaʁ/|Você pode me ajudar?|ajudar
+learn|aprender|/apɾẽˈdeʁ/|Eu quero aprender coreano.|aprender
+teach|ensinar|/ẽsiˈnaʁ/|Minha mãe ensina piano.|ensina
+give|dar|/ˈdaʁ/|Eu dei um presente de aniversário para ela.|dei
+take|levar|/leˈvaʁ/|Leve o seu guarda-chuva.|Leve
+make|fazer|/faˈzeʁ/|Vamos fazer um bolo juntos.|fazer
+know|conhecer|/koɲeˈseʁ/|Eu conheço um bom restaurante.|conheço
+think|achar|/aˈʃaʁ/|Eu acho que vai chover amanhã.|acho
+live|morar|/moˈɾaʁ/|Eu moro em Osaka.|moro
+forget|esquecer|/iskeˈseʁ/|Não esqueça o seu passaporte.|esqueça
+big|grande|/ˈɡɾɐ̃dʒi/|Aquele é um cachorro grande.|grande
+small|pequeno|/peˈkenu/|Eu moro em uma cidade pequena.|pequena
+hot|quente|/ˈkẽtʃi/|Hoje está muito quente.|quente
+cold|frio|/ˈfɾiu/|Esta água está fria.|fria
+new|novo|/ˈnovu/|Eu comprei uma bolsa nova.|nova
+old|antigo|/ɐ̃ˈtʃiɡu/|Este templo é muito antigo.|antigo
+good|bom|/ˈbõ/|Este café é muito bom.|bom
+bad|ruim|/ʁuˈĩ/|Eu tenho uma notícia ruim.|ruim
+happy|feliz|/feˈlis/|Estou feliz em ver você.|feliz
+sad|triste|/ˈtɾistʃi/|Aquele filme foi muito triste.|triste
+easy|fácil|/ˈfasiw/|Esta prova foi fácil.|fácil
+difficult|difícil|/dʒiˈfisiw/|A pronúncia do inglês é difícil.|difícil
+fast|rápido|/ˈʁapidu/|Este trem é muito rápido.|rápido
+slow|lento|/ˈlẽtu/|A internet está lenta hoje.|lenta
+long|longo|/ˈlõɡu/|Foi um dia longo.|longo
+short|curto|/ˈkuʁtu/|Ela tem cabelo curto.|curto
+high|alto|/ˈawtu/|Aquela montanha é muito alta.|alta
+cheap|barato|/baˈɾatu/|Esta camisa foi muito barata.|barata
+expensive|caro|/ˈkaɾu/|Os hotéis em Tóquio são caros.|caros
+beautiful|bonito|/boˈnitu/|Que vista bonita!|bonita
+busy|ocupado|/okuˈpadu/|Estou ocupado esta semana.|ocupado
+hungry|com fome|/kõ ˈfomi/|Estou com fome. Vamos almoçar.|com fome
+tired|cansado|/kɐ̃ˈsadu/|Estou cansado depois do trabalho.|cansado
+young|jovem|/ˈʒɔvẽj̃/|Ela é jovem e cheia de energia.|jovem
+kind|gentil|/ʒẽˈtʃiw/|Obrigado. Você é muito gentil.|gentil
+always|sempre|/ˈsẽpɾi/|Eu sempre acordo às seis.|sempre
+often|com frequência|/kõ fɾeˈkwẽsjɐ/|Eu como fora com frequência nos fins de semana.|com frequência
+today|hoje|/ˈoʒi/|Hoje é meu aniversário.|Hoje
+tomorrow|amanhã|/amɐˈɲɐ̃/|Até amanhã!|amanhã
+yesterday|ontem|/ˈõtẽj̃/|Ontem eu estava muito ocupado.|Ontem
+bread|o pão|/ˈpɐ̃w̃/|Eu como pão no café da manhã.|pão
+egg|o ovo|/ˈovu/|Este ovo é muito grande.|ovo
+milk|o leite|/ˈlejtʃi/|Meu filho bebe leite todo dia.|leite
+rice|o arroz|/aˈʁos/|Nós comemos arroz todo dia.|arroz
+fish|o peixe|/ˈpejʃi/|Meu gato adora peixe.|peixe
+meat|a carne|/ˈkaʁni/|Eu não como muita carne.|carne
+fruit|a fruta|/ˈfɾutɐ/|Eu compro frutas na feira.|frutas
+vegetable|o legume|/leˈɡumi/|Coma os seus legumes!|legumes
+tea|o chá|/ˈʃa/|Você aceita um chá?|chá
+coffee|o café|/kaˈfɛ/|Eu preciso de uma xícara de café.|café
+bird|o pássaro|/ˈpasaɾu/|Um pássaro está cantando na árvore.|pássaro
+tree|a árvore|/ˈaʁvoɾi/|Há uma árvore grande no jardim.|árvore
+sea|o mar|/ˈmaʁ/|Nós nadamos no mar.|mar
+sky|o céu|/ˈsɛw/|O céu está azul hoje.|céu
+rain|a chuva|/ˈʃuvɐ/|Vai cair chuva hoje à tarde.|chuva
+snow|a neve|/ˈnɛvi/|As montanhas estão brancas de neve.|neve
+sun|o sol|/ˈsɔw/|O sol está muito forte hoje.|sol
+moon|a lua|/ˈluɐ/|A lua está linda hoje à noite.|lua
+star|a estrela|/isˈtɾelɐ/|Eu consigo ver muitas estrelas.|estrelas
+park|o parque|/ˈpaʁki/|Vamos almoçar no parque.|parque
+hospital|o hospital|/ospiˈtaw/|Minha avó está no hospital.|hospital
+doctor|o médico|/ˈmɛdʒiku/|Você deveria ir ao médico.|médico
+bus|o ônibus|/ˈonibus/|O ônibus está atrasado de novo.|ônibus
+bike|a bicicleta|/bisiˈklɛtɐ/|Eu vou para a escola de bicicleta.|bicicleta
+plane|o avião|/aviˈɐ̃w̃/|O avião sai às dez.|avião
+ticket|o ingresso|/ĩˈɡɾɛsu/|Dois ingressos, por favor.|ingressos
+phone|o celular|/seluˈlaʁ/|Meu celular está tocando.|celular
+computer|o computador|/kõputaˈdoʁ/|Eu uso o computador no trabalho.|computador
+picture|a foto|/ˈfɔtu/|Você pode tirar uma foto nossa?|foto
+letter|a carta|/ˈkaʁtɐ/|Eu escrevi uma carta para o meu avô.|carta
+music|a música|/ˈmuzikɐ/|Eu gosto de música coreana.|música
+movie|o filme|/ˈfiwmi/|Vamos ver um filme hoje à noite.|filme
+game|o jogo|/ˈʒoɡu/|As crianças estão jogando um jogo.|jogo
+ball|a bola|/ˈbɔlɐ/|Jogue a bola para mim!|bola
+hat|o chapéu|/ʃaˈpɛw/|Ele está usando um chapéu preto.|chapéu
+clothes|a roupa|/ˈʁowpɐ/|Eu preciso de roupas novas para o trabalho.|roupas
+key|a chave|/ˈʃavi/|Eu não consigo achar a minha chave.|chave
+umbrella|o guarda-chuva|/ˌɡwaʁdɐˈʃuvɐ/|Não esqueça o guarda-chuva.|guarda-chuva
+week|a semana|/seˈmɐnɐ/|Eu vou à academia duas vezes por semana.|semana
+birthday|o aniversário|/anivehˈsaɾju/|Feliz aniversário!|aniversário
+play|brincar|/bɾĩˈkaʁ/|As crianças estão brincando no parque.|brincando
+watch|assistir|/asisˈtʃiʁ/|Eu assisto TV depois do jantar.|assisto
+study|estudar|/istuˈdaʁ/|Eu estudo inglês todo dia.|estudo
+work|trabalhar|/tɾabaˈʎaʁ/|Meu pai trabalha em um banco.|trabalha
+call|ligar|/liˈɡaʁ/|Eu te ligo hoje à noite.|ligo
+send|enviar|/ẽviˈaʁ/|Por favor, me envie um e-mail.|envie
+use|usar|/uˈzaʁ/|Posso usar a sua caneta?|usar
+find|encontrar|/ẽkõˈtɾaʁ/|Eu encontrei uma moeda na rua.|encontrei
+lose|perder|/peʁˈdeʁ/|Eu perdi minha carteira.|perdi
+carry|carregar|/kaʁeˈɡaʁ/|Você pode carregar esta caixa?|carregar
+wash|lavar|/laˈvaʁ/|Eu lavo a louça depois do jantar.|lavo
+clean|limpar|/lĩˈpaʁ/|Eu limpo o meu quarto aos domingos.|limpo
+dance|dançar|/dɐ̃ˈsaʁ/|Vamos dançar juntos!|dançar
+draw|desenhar|/dezeˈɲaʁ/|Minha filha gosta de desenhar animais.|desenhar
+laugh|rir|/ˈʁiʁ/|Todos riram da piada dele.|riram
+cry|chorar|/ʃoˈɾaʁ/|O bebê está chorando.|chorando
+sit|sentar|/sẽˈtaʁ/|Sente-se, por favor.|Sente
+stand|levantar-se|/levɐ̃ˈtaʁsi/|Levante-se, por favor.|Levante-se
+jump|pular|/puˈlaʁ/|O gato pulou na mesa.|pulou
+fly|voar|/voˈaʁ/|Os pássaros voam para o sul no inverno.|voam
+ride|andar de|/ɐ̃ˈdaʁ dʒi/|Eu vou trabalhar andando de bicicleta.|andando de
+drive|dirigir|/dʒiɾiˈʒiʁ/|Minha mãe vai dirigindo para o trabalho.|dirigindo
+travel|viajar|/viaˈʒaʁ/|Eu quero viajar para a Espanha.|viajar
+visit|visitar|/viziˈtaʁ/|Eu visitei meus avós na semana passada.|visitei
+meet|conhecer (pessoa)|/koɲeˈseʁ/|Prazer em conhecer você.|conhecer
+love|amar|/aˈmaʁ/|Eu amo esta música.|amo
+like|gostar|/ɡosˈtaʁ/|Você gosta de gatos?|gosta
+start|começar|/komeˈsaʁ/|O filme começa às sete.|começa
+finish|terminar|/teʁmiˈnaʁ/|Eu terminei a lição de casa.|terminei
+choose|escolher|/iskoˈʎeʁ/|Escolha uma carta.|Escolha
+light|leve|/ˈlɛvi/|Esta bolsa é muito leve.|leve
+heavy|pesado|/peˈzadu/|Esta caixa é pesada demais.|pesada
+dark|escuro|/isˈkuɾu/|Está ficando escuro.|escuro
+bright|claro|/ˈklaɾu/|Este quarto é muito claro.|claro
+dirty|sujo|/ˈsuʒu/|Meus sapatos estão sujos.|sujos
+full|satisfeito|/satʃisˈfejtu/|Estou satisfeito.|satisfeito
+empty|vazio|/vaˈziu/|A caixa está vazia.|vazia
+quiet|quieto|/kiˈɛtu/|Fique quieto na biblioteca, por favor.|quieto
+noisy|barulhento|/baɾuˈʎẽtu/|Esta rua é muito barulhenta.|barulhenta
+strong|forte|/ˈfɔʁtʃi/|Ele é muito forte.|forte
+weak|fraco|/ˈfɾaku/|O sinal está fraco aqui.|fraco
+tall|alto (de estatura)|/ˈawtu/|Meu irmão é muito alto.|alto
+sick|doente|/doˈẽtʃi/|Estou me sentindo doente hoje.|doente
+warm|ameno|/aˈmenu/|Hoje o tempo está ameno.|ameno
+cool|fresco|/ˈfɾesku/|O ar da noite está fresco.|fresco
+sweet|doce|/ˈdosi/|Este bolo está doce demais.|doce
+delicious|delicioso|/deliˈsjozu/|Esta sopa está deliciosa!|deliciosa
+interesting|interessante|/ĩteɾeˈsɐ̃tʃi/|Essa é uma ideia interessante.|interessante
+angry|bravo|/ˈbɾavu/|Meu chefe está bravo.|bravo
+sleepy|com sono|/kõ ˈsonu/|Estou com sono.|com sono
+never|nunca|/ˈnũkɐ/|Eu nunca fui a Paris.|nunca
+sometimes|às vezes|/as ˈvezis/|Às vezes eu faço o jantar.|Às vezes
+usually|normalmente|/noʁmawˈmẽtʃi/|Normalmente eu vou a pé para o trabalho.|Normalmente
+early|cedo|/ˈsedu/|Eu acordo cedo.|cedo
+late|atrasado|/atɾaˈzadu/|Desculpe, estou atrasado.|atrasado
+here|aqui|/aˈki/|Venha aqui!|aqui
+there|ali|/aˈli/|Coloque isso ali.|ali
+now|agora|/aˈɡɔɾɐ/|Estou ocupado agora.|agora
+soon|em breve|/ẽj̃ ˈbɾɛvi/|Nos vemos em breve!|em breve
+together|juntos|/ˈʒũtus/|Vamos comer juntos.|juntos
+breakfast|o café da manhã|/kaˌfɛ da maˈɲɐ̃/|Eu tomo o café da manhã às sete.|café da manhã
+lunch|o almoço|/awˈmosu/|Que tal um almoço juntos?|almoço
+dinner|o jantar|/ʒɐ̃ˈtaʁ/|O jantar está pronto!|jantar
+kitchen|a cozinha|/koˈziɲɐ/|Minha mãe está na cozinha.|cozinha
+bathroom|o banheiro|/bɐ̃ˈɲejɾu/|Onde fica o banheiro?|banheiro
+bed|a cama|/ˈkɐ̃mɐ/|Eu vou para a cama às onze.|cama
+garden|o jardim|/ʒaʁˈdʒĩ/|Temos flores no nosso jardim.|jardim
+street|a rua|/ˈʁuɐ/|Há muitas lojas nesta rua.|rua
+bridge|a ponte|/ˈpõtʃi/|Vamos atravessar a ponte.|ponte
+airport|o aeroporto|/aeɾoˈpoʁtu/|Como eu chego ao aeroporto?|aeroporto
+hotel|o hotel|/oˈtɛw/|Nosso hotel fica perto da estação.|hotel
+restaurant|o restaurante|/ʁestawˈɾɐ̃tʃi/|Este restaurante é muito popular.|restaurante
+library|a biblioteca|/bibljoˈtɛkɐ/|Eu peguei um livro emprestado na biblioteca.|biblioteca
+office|o escritório|/iskɾiˈtɔɾju/|Meu escritório fica no décimo andar.|escritório
+bank|o banco|/ˈbɐ̃ku/|O banco fecha às três.|banco
+market|o mercado|/meʁˈkadu/|O mercado abre aos domingos.|mercado
+beach|a praia|/ˈpɾajɐ/|Nós brincamos na praia o dia todo.|praia
+island|a ilha|/ˈiʎɐ/|O Japão tem muitas ilhas.|ilhas
+lake|o lago|/ˈlaɡu/|Há um barco no lago.|lago
+forest|a floresta|/floˈɾɛstɐ/|Nós caminhamos na floresta.|floresta
+animal|o animal|/aniˈmaw/|Qual é o seu animal favorito?|animal
+horse|o cavalo|/kaˈvalu/|O cavalo está correndo rápido.|cavalo
+cow|a vaca|/ˈvakɐ/|As vacas nos dão leite.|vacas
+pig|o porco|/ˈpoʁku/|O porco está dormindo na lama.|porco
+rabbit|o coelho|/koˈeʎu/|O coelho tem orelhas compridas.|coelho
+baby|o bebê|/beˈbe/|O bebê está dormindo.|bebê
+boy|o menino|/meˈninu/|Aquele menino é meu filho.|menino
+girl|a menina|/meˈninɐ/|A menina está lendo um livro.|menina
+man|o homem|/ˈɔmẽj̃/|Quem é aquele homem?|homem
+woman|a mulher|/muˈʎɛʁ/|Aquela mulher é médica.|mulher
+brother|o irmão|/iʁˈmɐ̃w̃/|Eu tenho um irmão.|irmão
+sister|a irmã|/iʁˈmɐ̃/|Minha irmã mora em Tóquio.|irmã
+mother|a mãe|/ˈmɐ̃j̃/|Minha mãe é enfermeira.|mãe
+father|o pai|/ˈpaj/|Meu pai gosta de pescar.|pai
+son|o filho|/ˈfiʎu/|Nosso filho tem cinco anos.|filho
+daughter|a filha|/ˈfiʎɐ/|A filha deles é estudante.|filha
+glasses|os óculos|/ˈɔkulus/|Eu não consigo ler sem os meus óculos.|óculos
+pen|a caneta|/kaˈnetɐ/|Posso pegar a sua caneta emprestada?|caneta
+cake|o bolo|/ˈbolu/|Eu fiz um bolo de chocolate.|bolo
+chocolate|o chocolate|/ʃokoˈlatʃi/|Você gosta de chocolate?|chocolate
+understand|entender|/ẽtẽˈdeʁ/|Eu não entendo.|entendo
+answer|responder|/ʁespõˈdeʁ/|Por favor, responda à pergunta.|responda
+ask|perguntar|/peʁɡũˈtaʁ/|Posso te perguntar uma coisa?|perguntar
+smile|sorrir|/soˈʁiʁ/|Ela sempre sorri.|sorri
+throw|atirar|/atʃiˈɾaʁ/|Não atire pedras.|atire
+catch|pegar|/peˈɡaʁ/|Pegue a bola!|Pegue
+push|apertar|/apeʁˈtaʁ/|Aperte o botão.|Aperte
+pull|puxar|/puˈʃaʁ/|Puxe a porta para abrir.|Puxe
+cut|cortar|/koʁˈtaʁ/|Corte o bolo em seis pedaços.|Corte
+break|quebrar|/keˈbɾaʁ/|Eu quebrei um copo.|quebrei
+fix|consertar|/kõseʁˈtaʁ/|Você pode consertar a minha bicicleta?|consertar
+build|construir|/kõstɾuˈiʁ/|Eles estão construindo uma casa nova.|construindo
+grow|cultivar|/kuwtʃiˈvaʁ/|Eu cultivo tomates no meu jardim.|cultivo
+hold|segurar|/seɡuˈɾaʁ/|Você pode segurar a minha bolsa?|segurar
+bring|trazer|/tɾaˈzeʁ/|Por favor, traga o seu almoço.|traga
+pay|pagar|/paˈɡaʁ/|Posso pagar com cartão?|pagar
+wake|acordar (alguém)|/akoʁˈdaʁ/|Por favor, me acorde às seis.|acorde
+wear|vestir|/vesˈtʃiʁ/|Eu visto terno para trabalhar.|visto
+climb|subir|/suˈbiʁ/|Vamos subir aquela montanha.|subir
+fall|cair|/kaˈiʁ/|Cuidado, não vá cair!|cair
+hug|abraçar|/abɾaˈsaʁ/|Ela abraçou o filho.|abraçou
+shout|gritar|/ɡɾiˈtaʁ/|Por favor, não grite.|grite
+smell|cheirar|/ʃejˈɾaʁ/|Esta flor cheira bem.|cheira
+taste|o gosto|/ˈɡostu/|Esta sopa tem um gosto bom.|gosto
+try|tentar|/tẽˈtaʁ/|Vamos tentar de novo.|tentar
+remember|lembrar|/lẽˈbɾaʁ/|Você se lembra de mim?|lembra
+believe|acreditar|/akɾedʒiˈtaʁ/|Não consigo acreditar!|acreditar
+change|mudar|/muˈdaʁ/|Eu quero mudar o meu cabelo.|mudar
+arrive|chegar|/ʃeˈɡaʁ/|O trem chega às nove.|chega
+leave|sair|/saˈiʁ/|Eu saio de casa às oito.|saio
+soft|macio|/maˈsiu/|Este travesseiro é muito macio.|macio
+hard|duro|/ˈduɾu/|Este pão está duro.|duro
+wet|molhado|/moˈʎadu/|Meus sapatos estão molhados.|molhados
+dry|seco|/ˈseku/|A toalha já está seca.|seca
+thick|grosso|/ˈɡɾosu/|Este livro é muito grosso.|grosso
+thin|fino|/ˈfinu/|Este caderno é fino.|fino
+wide|largo|/ˈlaʁɡu/|Esta estrada é muito larga.|larga
+narrow|estreito|/isˈtɾejtu/|Esta rua é estreita.|estreita
+deep|fundo|/ˈfũdu/|O lago é muito fundo.|fundo
+famous|famoso|/faˈmozu/|Ele é um cantor famoso.|famoso
+popular|popular|/popuˈlaʁ/|Este jogo é popular entre as crianças.|popular
+dangerous|perigoso|/peɾiˈɡozu/|Nadar aqui é perigoso.|perigoso
+safe|seguro|/seˈɡuɾu/|Esta cidade é muito segura.|segura
+free|grátis|/ˈɡɾatʃis/|O museu está grátis hoje.|grátis
+rich|rico|/ˈʁiku/|Ele ficou rico.|rico
+poor|pobre|/ˈpɔbɾi/|Eles eram pobres, mas felizes.|pobres
+lucky|sortudo|/soʁˈtudu/|Você é muito sortudo!|sortudo
+sour|azedo|/aˈzedu/|Este limão é muito azedo.|azedo
+spicy|apimentado|/apimẽˈtadu/|Este curry está apimentado demais.|apimentado
+cute|fofo|/ˈfofu/|Que cachorrinho fofo!|fofo
+again|de novo|/dʒi ˈnovu/|Por favor, diga de novo.|de novo
+already|já|/ˈʒa/|Eu já almocei.|já
+still|ainda|/aˈĩdɐ/|Ainda está chovendo.|Ainda
+very|muito|/ˈmũjtu/|Hoje está muito frio.|muito
+maybe|talvez|/tawˈves/|Talvez neve amanhã.|Talvez
+quickly|depressa|/deˈpɾɛsɐ/|Venha depressa, por favor!|depressa
+slowly|devagar|/dʒivaˈɡaʁ/|Fale devagar, por favor.|devagar
+before|antes|/ˈɐ̃tʃis/|Lave as mãos antes de comer.|antes
+after|depois|/deˈpojs/|Vamos dar uma volta depois do jantar.|depois
+also|também|/tɐ̃ˈbẽj̃/|Eu também gosto de cachorros.|também
+face|o rosto|/ˈʁostu/|Lave o rosto.|rosto
+mouth|a boca|/ˈbokɐ/|Abra a boca, por favor.|boca
+ear|a orelha|/oˈɾeʎɐ/|O cachorro tem orelhas grandes.|orelhas
+nose|o nariz|/naˈɾis/|Meu nariz está gelado.|nariz
+hair|o cabelo|/kaˈbelu/|Ela tem cabelo comprido.|cabelo
+foot|o pé|/ˈpɛ/|Meu pé está doendo.|pé
+arm|o braço|/ˈbɾasu/|Ele quebrou o braço.|braço
+tooth|o dente|/ˈdẽtʃi/|Escove os dentes antes de dormir.|dentes
+body|o corpo|/ˈkoʁpu/|Exercício faz bem para o corpo.|corpo
+spring|a primavera|/pɾimaˈvɛɾɐ/|As cerejeiras florescem na primavera.|primavera
+summer|o verão|/veˈɾɐ̃w̃/|Eu adoro o verão.|verão
+autumn|o outono|/owˈtonu/|As folhas ficam vermelhas no outono.|outono
+winter|o inverno|/ĩˈvɛʁnu/|Neva muito no inverno.|inverno
+year|o ano|/ˈɐnu/|Feliz Ano Novo!|Ano
+month|o mês|/ˈmes/|Eu vou a Osaka uma vez por mês.|mês
+hour|hora (duração)|/ˈɔɾɐ/|O filme tem duas horas.|horas
+color|a cor|/ˈkoʁ/|De que cor você gosta?|cor
+number|o número|/ˈnumeɾu/|Qual é o seu número de telefone?|número
+question|a pergunta|/peʁˈɡũtɐ/|Você tem alguma pergunta?|pergunta
+idea|a ideia|/iˈdɛjɐ/|Que boa ideia!|ideia
+problem|o problema|/pɾoˈblemɐ/|Sem problema!|problema
+story|a história|/isˈtɔɾjɐ/|Me conte uma história.|história
+song|a canção|/kɐ̃ˈsɐ̃w̃/|Esta canção é muito popular.|canção
+shirt|a camisa|/kaˈmizɐ/|Eu comprei uma camisa branca.|camisa
+coat|o casaco|/kaˈzaku/|Vista o casaco. Está frio.|casaco
+cup|a xícara|/ˈʃikaɾɐ/|Eu queria uma xícara de chá.|xícara
+bottle|a garrafa|/ɡaˈʁafɐ/|Eu comprei uma garrafa de água.|garrafa
+box|a caixa|/ˈkajʃɐ/|O que tem na caixa?|caixa
+desk|a escrivaninha|/iskɾivɐˈɲiɲɐ/|Minha escrivaninha está muito bagunçada.|escrivaninha
+wall|a parede|/paˈɾedʒi/|Há um quadro na parede.|parede
+floor|o chão|/ˈʃɐ̃w̃/|O gato está dormindo no chão.|chão
+fire|o fogo|/ˈfoɡu/|Cuidado com o fogo.|fogo
+wind|o vento|/ˈvẽtu/|O vento está forte hoje.|vento
+cloud|a nuvem|/ˈnuvẽj̃/|Não há nuvens no céu.|nuvens
+leaf|a folha|/ˈfoʎɐ/|Uma folha caiu da árvore.|folha
+grass|a grama|/ˈɡɾɐmɐ/|Vamos sentar na grama.|grama
+stone|a pedra|/ˈpɛdɾɐ/|Esta pedra é muito pesada.|pedra
+gift|o presente|/pɾeˈzẽtʃi/|Obrigado pelo presente!|presente
+holiday|o feriado|/feɾiˈadu/|Amanhã é feriado.|feriado
+party|a festa|/ˈfɛstɐ/|Nós fizemos uma festa ontem à noite.|festa
+want|querer|/keˈɾeʁ/|Eu quero uma bicicleta nova.|quero
+need|precisar|/pɾesiˈzaʁ/|Eu preciso da sua ajuda.|preciso
+hope|esperar (ter esperança)|/ispeˈɾaʁ/|Espero que você goste.|Espero
+enjoy|aproveitar|/apɾovejˈtaʁ/|Aproveite a viagem!|Aproveite
+say|dizer|/dʒiˈzeʁ/|O que você disse?|disse
+tell|informar|/ĩfoʁˈmaʁ/|Por favor, informe o seu nome.|informe
+show|mostrar|/mosˈtɾaʁ/|Mostre o seu bilhete, por favor.|Mostre
+put|colocar|/koloˈkaʁ/|Coloque a sua bolsa aqui.|Coloque
+turn|virar|/viˈɾaʁ/|Vire à esquerda na esquina.|Vire
+get|receber|/ʁeseˈbeʁ/|Eu recebi uma carta do meu amigo.|recebi
+keep|ficar com|/fiˈkaʁ kõ/|Você pode ficar com ele.|ficar com
+borrow|pegar emprestado|/peˈɡaʁ ẽpɾesˈtadu/|Posso pegar emprestado o seu guarda-chuva?|pegar emprestado
+lend|emprestar|/ẽpɾesˈtaʁ/|Você pode me emprestar um dinheiro?|emprestar
+return|devolver|/devowˈveʁ/|Por favor, devolva o livro até sexta.|devolva
+rest|descansar|/deskɐ̃ˈsaʁ/|Vamos descansar um pouco.|descansar
+practice|praticar|/pɾatʃiˈkaʁ/|Eu pratico piano todo dia.|pratico
+check|conferir|/kõfeˈɾiʁ/|Por favor, confira as suas respostas.|confira
+explain|explicar|/ispliˈkaʁ/|Você pode explicar de novo?|explicar
+decide|decidir|/desiˈdʒiʁ/|Eu não consigo decidir.|decidir
+feel|sentir|/sẽˈtʃiʁ/|Eu me sinto feliz hoje.|sinto
+hear|ouvir|/owˈviʁ/|Você consegue me ouvir?|ouvir
+look|olhar|/oˈʎaʁ/|Olhe aquele pássaro!|Olhe
+worry|preocupar-se|/pɾeokuˈpaʁsi/|Não se preocupe.|preocupe
+thank|agradecer|/aɡɾadeˈseʁ/|Agradeço muito!|Agradeço
+invite|convidar|/kõviˈdaʁ/|Ela me convidou para a festa dela.|convidou
+join|juntar-se|/ʒũˈtaʁsi/|Posso me juntar a vocês?|juntar
+win|ganhar|/ɡɐˈɲaʁ/|Nosso time ganhou o jogo.|ganhou
+count|contar|/kõˈtaʁ/|Vamos contar até dez.|contar
+kick|chutar|/ʃuˈtaʁ/|Chute a bola!|Chute
+move|mudar-se|/muˈdaʁsi/|Nós nos mudamos para uma casa nova.|mudamos
+same|mesmo|/ˈmezmu/|Nós temos a mesma bolsa.|mesma
+different|diferente|/dʒifeˈɾẽtʃi/|Estas duas xícaras são diferentes.|diferentes
+important|importante|/ĩpoʁˈtɐ̃tʃi/|O sono é muito importante.|importante
+right|certo|/ˈsɛʁtu/|Está certo!|certo
+wrong|errado|/eˈʁadu/|Esta resposta está errada.|errada
+true|verdade|/veʁˈdadʒi/|Isso é verdade?|verdade
+special|especial|/ispesiˈaw/|Hoje é um dia especial.|especial
+bored|entediado|/ẽtediˈadu/|Estou entediado.|entediado
+excited|animado|/aniˈmadu/|As crianças estão animadas.|animadas
+surprised|surpreso|/suʁˈpɾezu/|Eu fiquei surpreso com a notícia.|surpreso
+afraid|ter medo|/teʁ ˈmedu/|Eu tenho medo de cachorros.|medo
+nervous|nervoso|/neʁˈvozu/|Estou nervoso antes da prova.|nervoso
+careful|cuidadoso|/kujdaˈdozu/|Seja cuidadoso!|cuidadoso
+healthy|saudável|/sawˈdavew/|Os legumes são saudáveis.|saudáveis
+fresh|fresco (novo)|/ˈfɾesku/|Estes ovos são frescos.|frescos
+ready|pronto|/ˈpɾõtu/|Você está pronto?|pronto
+perfect|perfeito|/peʁˈfejtu/|Seu inglês é perfeito!|perfeito
+round|redondo|/ʁeˈdõdu/|A mesa é redonda.|redonda
+loud|alto (som)|/ˈawtu/|A música está alta demais.|alta
+lonely|solitário|/soliˈtaɾju/|Eu me sinto solitário.|solitário
+almost|quase|/ˈkwazi/|Estou quase pronto.|quase
+only|só|/ˈsɔ/|Eu tenho só um irmão.|só
+really|realmente|/ʁeawˈmẽtʃi/|Eu realmente gosto deste filme.|realmente
+too|demais|/dʒiˈmajs/|Este café está quente demais.|demais
+enough|suficiente|/sufisiˈẽtʃi/|Eu tenho tempo suficiente.|suficiente
+outside|lá fora|/la ˈfɔɾɐ/|Vamos brincar lá fora.|lá fora
+inside|dentro|/ˈdẽtɾu/|Está chovendo. Vamos ficar dentro de casa.|dentro
+everywhere|em todo lugar|/ẽj̃ ˈtodu luˈɡaʁ/|Eu procurei em todo lugar.|em todo lugar
+someday|um dia|/ũ ˈdʒiɐ/|Eu quero ir à Itália um dia.|um dia
+finally|finalmente|/finawˈmẽtʃi/|Finalmente nós chegamos.|Finalmente
+finger|o dedo|/ˈdedu/|Eu cortei o dedo.|dedo
+knee|o joelho|/ʒoˈeʎu/|Meu joelho dói quando eu ando.|joelho
+neck|o pescoço|/pesˈkosu/|As girafas têm o pescoço comprido.|pescoço
+voice|a voz|/ˈvɔs/|Ela tem uma voz bonita.|voz
+dream|o sonho|/ˈsoɲu/|Eu tive um sonho estranho ontem à noite.|sonho
+plan|o plano|/ˈplɐnu/|Quais são os seus planos para o fim de semana?|planos
+trip|a viagem|/viˈaʒẽj̃/|Nós fizemos uma viagem a Quioto.|viagem
+weekend|o fim de semana|/fĩ dʒi seˈmɐnɐ/|Eu jogo tênis no fim de semana.|fim de semana
+season|a estação do ano|/istaˈsɐ̃w̃ du ˈɐnu/|Qual estação do ano você prefere?|estação do ano
+minute|o minuto|/miˈnutu/|Espere cinco minutos, por favor.|minutos
+future|o futuro|/fuˈtuɾu/|No futuro, eu quero ser médico.|futuro
+map|o mapa|/ˈmapɐ/|Vamos olhar o mapa.|mapa
+newspaper|o jornal|/ʒoʁˈnaw/|Meu pai lê o jornal toda manhã.|jornal
+magazine|a revista|/ʁeˈvistɐ/|Eu comprei uma revista de moda.|revista
+camera|a câmera|/ˈkɐmeɾɐ/|Esta câmera é muito antiga.|câmera
+clock|o relógio|/ʁeˈlɔʒju/|O relógio da parede está atrasado.|relógio
+calendar|o calendário|/kalẽˈdaɾju/|Eu anotei no calendário.|calendário
+toy|o brinquedo|/bɾĩˈkedu/|O bebê está brincando com um brinquedo.|brinquedo
+sofa|o sofá|/soˈfa/|Meu gato dorme no sofá.|sofá
+mirror|o espelho|/isˈpeʎu/|Ela se olhou no espelho.|espelho
+student|o estudante|/istuˈdɐ̃tʃi/|Eu sou estudante universitário.|estudante
+soap|o sabonete|/saboˈnetʃi/|Lave as mãos com sabonete.|sabonete
+neighbor|o vizinho|/viˈziɲu/|O nosso vizinho é muito gentil.|vizinho
+lamp|a luminária|/luminaˈɾiɐ/|Acenda a luminária, por favor.|luminária
+sugar|o açúcar|/aˈsukaʁ/|Você põe açúcar no café?|açúcar
+salt|o sal|/ˈsaw/|Me passe o sal, por favor.|sal
+soup|a sopa|/ˈsopɐ/|Esta sopa está muito quente.|sopa
+sandwich|o sanduíche|/sɐ̃duˈiʃi/|Eu fiz um sanduíche para o almoço.|sanduíche
+ice cream|o sorvete|/soʁˈvetʃi/|Vamos tomar sorvete!|sorvete
+juice|o suco|/ˈsuku/|Eu queria um suco de laranja.|suco
+banana|a banana|/bɐˈnɐnɐ/|Os macacos adoram banana.|banana
+potato|a batata|/baˈtatɐ/|Descasque as batatas, por favor.|batatas
+cheese|o queijo|/ˈkejʒu/|Eu gosto muito de queijo.|queijo
+bear|o urso|/ˈuʁsu/|Há um urso na floresta.|urso
+monkey|o macaco|/maˈkaku/|O macaco está comendo uma banana.|macaco
+elephant|o elefante|/eleˈfɐ̃tʃi/|Os elefantes têm orelhas grandes.|elefantes
+lion|o leão|/leˈɐ̃w̃/|O leão está dormindo.|leão
+duck|o pato|/ˈpatu/|Há patos no lago.|patos
+frog|o sapo|/ˈsapu/|Um sapo pulou no lago.|sapo
+police officer|o policial|/polisiˈaw/|Pergunte ao policial.|policial
+pick|recolher|/ʁekoˈʎeʁ/|Ela recolheu o lixo.|recolheu
+drop|deixar cair|/dejˈʃaʁ kaˈiʁ/|Eu deixei cair o celular.|deixei cair
+hide|esconder-se|/iskõˈdeʁsi/|O gato está se escondendo debaixo da cama.|escondendo
+share|dividir|/dʒiviˈdʒiʁ/|Vamos dividir este bolo.|dividir
+paint|pintar|/pĩˈtaʁ/|Nós pintamos a parede de branco.|pintamos
+pour|despejar|/dʒispeˈʒaʁ/|Despeje o leite no copo.|Despeje
+bake|assar|/aˈsaʁ/|Minha mãe assa pão aos domingos.|assa
+plant|plantar|/plɐ̃ˈtaʁ/|Vamos plantar algumas flores.|plantar
+feed|alimentar|/alimẽˈtaʁ/|Não alimente os pássaros.|alimente
+cross|atravessar|/atɾaveˈsaʁ/|Atravesse a rua com cuidado.|Atravesse
+follow|seguir|/seˈɡiʁ/|Me siga, por favor.|siga
+save|economizar|/ekonomiˈzaʁ/|Estou economizando dinheiro para uma viagem.|economizando
+spend|gastar|/ɡasˈtaʁ/|Eu gastei todo o meu dinheiro.|gastei
+order|pedir|/peˈdʒiʁ/|Vocês já querem pedir?|pedir
+wrap|embrulhar|/ẽbɾuˈʎaʁ/|Você pode embrulhar isto, por favor?|embrulhar
+tie|amarrar|/amaˈʁaʁ/|Amarre os sapatos.|Amarre
+fold|dobrar|/doˈbɾaʁ/|Dobre as toalhas, por favor.|Dobre
+knock|bater|/baˈteʁ/|Alguém está batendo na porta.|batendo
+ring|tocar|/toˈkaʁ/|O telefone está tocando.|tocando
+shine|brilhar|/bɾiˈʎaʁ/|O sol está brilhando.|brilhando
+blow|soprar|/soˈpɾaʁ/|Sopre as velinhas!|Sopre
+melt|derreter|/deʁeˈteʁ/|A neve derreteu.|derreteu
+float|boiar|/bojˈaʁ/|As folhas estão boiando na água.|boiando
+shake|agitar|/aʒiˈtaʁ/|Agite bem a garrafa.|Agite
+point|apontar|/apõˈtaʁ/|Não aponte para as pessoas.|aponte
+wave|acenar|/aseˈnaʁ/|As crianças acenaram dando tchau.|acenaram
+whisper|sussurrar|/susuˈʁaʁ/|Ela sussurrou no meu ouvido.|sussurrou
+stay|ficar (hospedar-se)|/fiˈkaʁ/|Nós ficamos em um hotel pequeno.|ficamos
+hurry|apressar-se|/apɾeˈsaʁsi/|Apresse-se! O ônibus está chegando.|Apresse-se
+relax|relaxar|/ʁelaˈʃaʁ/|Eu relaxo no banho.|relaxo
+thirsty|com sede|/kõ ˈsedʒi/|Estou com sede.|com sede
+shy|tímido|/ˈtʃimidu/|Meu filho é muito tímido.|tímido
+brave|corajoso|/koɾaˈʒozu/|O bombeiro foi muito corajoso.|corajoso
+proud|orgulhoso|/oʁɡuˈʎozu/|Estou orgulhoso de você.|orgulhoso
+funny|engraçado|/ẽɡɾaˈsadu/|Essa é uma história engraçada.|engraçada
+smart|inteligente|/ĩteliˈʒẽtʃi/|Os golfinhos são muito inteligentes.|inteligentes
+lazy|preguiçoso|/pɾeɡiˈsozu/|Estou preguiçoso hoje.|preguiçoso
+polite|educado|/eduˈkadu/|Os funcionários foram muito educados.|educados
+strange|estranho|/isˈtɾɐɲu/|Eu ouvi um barulho estranho.|estranho
+square|quadrado|/kwaˈdɾadu/|A caixa é quadrada.|quadrada
+sharp|afiado|/afiˈadu/|Esta faca está muito afiada.|afiada
+crowded|lotado|/loˈtadu/|O trem estava muito lotado.|lotado
+comfortable|confortável|/kõfoʁˈtavew/|Esta cadeira é confortável.|confortável
+colorful|colorido|/koloˈɾidu/|O jardim está cheio de flores coloridas.|coloridas
+messy|bagunçado|/baɡũˈsadu/|Meu quarto está bagunçado.|bagunçado
+favorite|favorito|/favoˈɾitu/|Azul é a minha cor favorita.|favorita
+awake|acordado|/akoʁˈdadu/|Você ainda está acordado?|acordado
+alone|sozinho|/soˈziɲu/|Ela mora sozinha.|sozinha
+broken|quebrado|/keˈbɾadu/|Meu relógio está quebrado.|quebrado
+sunny|ensolarado|/ẽsolaˈɾadu/|Hoje está ensolarado.|ensolarado
+later|mais tarde|/majs ˈtaʁdʒi/|Até mais tarde!|mais tarde
+once|uma vez|/ˈumɐ ˈves/|Eu fui a Paris uma vez.|uma vez
+twice|duas vezes|/ˈduɐz ˈvezis/|Eu escovo os dentes duas vezes por dia.|duas vezes
+probably|provavelmente|/pɾovavewˈmẽtʃi/|Provavelmente vai chover amanhã.|Provavelmente
+suddenly|de repente|/dʒi ʁeˈpẽtʃi/|De repente, as luzes se apagaram.|De repente
+carefully|com atenção|/kõ ateˈsɐ̃w̃/|Ouça com atenção, por favor.|com atenção
+abroad|no exterior|/nu esteɾiˈoʁ/|Eu quero estudar no exterior.|no exterior
+upstairs|lá em cima|/la ẽj̃ ˈsimɐ/|Meu quarto fica lá em cima.|lá em cima
+tonight|hoje à noite|/ˈoʒi a ˈnojtʃi/|O que você vai fazer hoje à noite?|hoje à noite
+ago|atrás|/aˈtɾas/|Eu vim para o Japão dois anos atrás.|atrás

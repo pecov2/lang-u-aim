@@ -1,0 +1,100 @@
+breakfast ¦ नाश्ता|nāshtā|मैं सात बजे नाश्ता करता हूँ।|नाश्ता ¦ فطور|fuṭūr|أتناول الفطور في السابعة.|الفطور ¦ завтрак|závtrak|Завтрак у меня в семь.|Завтрак ¦ o café da manhã|/kaˌfɛ da maˈɲɐ̃/|Eu tomo o café da manhã às sete.|café da manhã
+lunch ¦ दोपहर का खाना|dopahar kā khānā|चलो साथ में दोपहर का खाना खाते हैं।|दोपहर का खाना ¦ غداء|ghadāʾ|لنتناول الغداء معا.|الغداء ¦ обед|obéd|Давай вместе пойдём на обед.|обед ¦ o almoço|/awˈmosu/|Que tal um almoço juntos?|almoço
+dinner ¦ रात का खाना|rāt kā khānā|रात का खाना तैयार है!|रात का खाना ¦ عشاء|ʿashāʾ|العشاء جاهز!|العشاء ¦ ужин|úzhin|Ужин готов!|Ужин ¦ o jantar|/ʒɐ̃ˈtaʁ/|O jantar está pronto!|jantar
+kitchen ¦ रसोई|rasoī|मेरी माँ रसोई में हैं।|रसोई ¦ مطبخ|maṭbakh|أمي في المطبخ.|المطبخ ¦ кухня|kúkhnya|Мама на кухне.|кухне ¦ a cozinha|/koˈziɲɐ/|Minha mãe está na cozinha.|cozinha
+bathroom ¦ शौचालय|shauchālay|शौचालय कहाँ है?|शौचालय ¦ حمام|ḥammām|أين الحمام؟|الحمام ¦ туалет|tualét|Где туалет?|туалет ¦ o banheiro|/bɐ̃ˈɲejɾu/|Onde fica o banheiro?|banheiro
+bed ¦ बिस्तर|bistar|मैं ग्यारह बजे बिस्तर पर जाता हूँ।|बिस्तर ¦ سرير|sarīr|أذهب إلى السرير في الحادية عشرة.|السرير ¦ кровать|krovát'|Я ложусь в кровать в одиннадцать.|кровать ¦ a cama|/ˈkɐ̃mɐ/|Eu vou para a cama às onze.|cama
+garden ¦ बगीचा|bagīchā|हमारे बगीचे में फूल हैं।|बगीचे ¦ حديقة|ḥadīqa|عندنا زهور في حديقتنا.|حديقتنا ¦ сад|sad|В нашем саду есть цветы.|саду ¦ o jardim|/ʒaʁˈdʒĩ/|Temos flores no nosso jardim.|jardim
+street ¦ सड़क|saṛak|इस सड़क पर बहुत सारी दुकानें हैं।|सड़क ¦ شارع|shāriʿ|يوجد كثير من المتاجر في هذا الشارع.|الشارع ¦ улица|úlitsa|На этой улице много магазинов.|улице ¦ a rua|/ˈʁuɐ/|Há muitas lojas nesta rua.|rua
+bridge ¦ पुल|pul|चलो पुल पार करते हैं।|पुल ¦ جسر|jisr|لنعبر الجسر.|الجسر ¦ мост|most|Давай перейдём через мост.|мост ¦ a ponte|/ˈpõtʃi/|Vamos atravessar a ponte.|ponte
+airport ¦ हवाई अड्डा|havāī aḍḍā|हवाई अड्डे कैसे पहुँचें?|हवाई अड्डे ¦ مطار|maṭār|كيف أصل إلى المطار؟|المطار ¦ аэропорт|aeropórt|Как доехать до аэропорта?|аэропорта ¦ o aeroporto|/aeɾoˈpoʁtu/|Como eu chego ao aeroporto?|aeroporto
+hotel ¦ होटल|hoṭal|हमारा होटल स्टेशन के पास है।|होटल ¦ فندق|funduq|فندقنا قريب من المحطة.|فندقنا ¦ гостиница|gostínitsa|Наша гостиница рядом со станцией.|гостиница ¦ o hotel|/oˈtɛw/|Nosso hotel fica perto da estação.|hotel
+restaurant ¦ रेस्टोरेंट|resṭoranṭ|यह रेस्टोरेंट बहुत लोकप्रिय है।|रेस्टोरेंट ¦ مطعم|maṭʿam|هذا المطعم مشهور جدا.|المطعم ¦ ресторан|restorán|Этот ресторан очень популярный.|ресторан ¦ o restaurante|/ʁestawˈɾɐ̃tʃi/|Este restaurante é muito popular.|restaurante
+library ¦ पुस्तकालय|pustakālay|मैंने पुस्तकालय से एक किताब ली।|पुस्तकालय ¦ مكتبة|maktaba|استعرت كتابا من المكتبة.|المكتبة ¦ библиотека|bibliotéka|Я взял книгу в библиотеке.|библиотеке ¦ a biblioteca|/bibljoˈtɛkɐ/|Eu peguei um livro emprestado na biblioteca.|biblioteca
+office ¦ दफ़्तर|daftar|मेरा दफ़्तर दसवीं मंज़िल पर है।|दफ़्तर ¦ مكتب|maktab|مكتبي في الطابق العاشر.|مكتبي ¦ офис|ófis|Мой офис на десятом этаже.|офис ¦ o escritório|/iskɾiˈtɔɾju/|Meu escritório fica no décimo andar.|escritório
+bank ¦ बैंक|baiṅk|बैंक तीन बजे बंद होता है।|बैंक ¦ بنك|bank|يغلق البنك في الثالثة.|البنك ¦ банк|bank|Банк закрывается в три.|Банк ¦ o banco|/ˈbɐ̃ku/|O banco fecha às três.|banco
+market ¦ बाज़ार|bāzār|बाज़ार रविवार को खुला रहता है।|बाज़ार ¦ سوق|sūq|السوق مفتوح يوم الأحد.|السوق ¦ рынок|rýnok|Рынок работает по воскресеньям.|Рынок ¦ o mercado|/meʁˈkadu/|O mercado abre aos domingos.|mercado
+beach ¦ समुद्र तट|samudra taṭ|हम पूरे दिन समुद्र तट पर खेले।|समुद्र तट ¦ شاطئ|shāṭiʾ|لعبنا على الشاطئ طوال اليوم.|الشاطئ ¦ пляж|plyazh|Мы весь день играли на пляже.|пляже ¦ a praia|/ˈpɾajɐ/|Nós brincamos na praia o dia todo.|praia
+island ¦ द्वीप|dvīp|जापान में बहुत सारे द्वीप हैं।|द्वीप ¦ جزيرة|jazīra|في اليابان جزر كثيرة.|جزر ¦ остров|óstrov|В Японии много островов.|островов ¦ a ilha|/ˈiʎɐ/|O Japão tem muitas ilhas.|ilhas
+lake ¦ झील|jhīl|झील पर एक नाव है।|झील ¦ بحيرة|buḥayra|يوجد قارب في البحيرة.|البحيرة ¦ озеро|ózero|На озере лодка.|озере ¦ o lago|/ˈlaɡu/|Há um barco no lago.|lago
+forest ¦ जंगल|jaṅgal|हम जंगल में घूमे।|जंगल ¦ غابة|ghāba|مشينا في الغابة.|الغابة ¦ лес|les|Мы гуляли в лесу.|лесу ¦ a floresta|/floˈɾɛstɐ/|Nós caminhamos na floresta.|floresta
+animal ¦ जानवर|jānvar|आपका पसंदीदा जानवर कौन-सा है?|जानवर ¦ حيوان|ḥayawān|ما حيوانك المفضل؟|حيوانك ¦ животное|zhivótnoye|Какое твоё любимое животное?|животное ¦ o animal|/aniˈmaw/|Qual é o seu animal favorito?|animal
+horse ¦ घोड़ा|ghoṛā|घोड़ा तेज़ दौड़ रहा है।|घोड़ा ¦ حصان|ḥiṣān|الحصان يركض بسرعة.|الحصان ¦ лошадь|lóshad'|Лошадь быстро бежит.|Лошадь ¦ o cavalo|/kaˈvalu/|O cavalo está correndo rápido.|cavalo
+cow ¦ गाय|gāy|गाय हमें दूध देती है।|गाय ¦ بقرة|baqara|البقرة تعطينا الحليب.|البقرة ¦ корова|koróva|Корова даёт нам молоко.|Корова ¦ a vaca|/ˈvakɐ/|As vacas nos dão leite.|vacas
+pig ¦ सूअर|sūar|सूअर कीचड़ में सो रहा है।|सूअर ¦ خنزير|khinzīr|الخنزير نائم في الطين.|الخنزير ¦ свинья|svin'yá|Свинья спит в грязи.|Свинья ¦ o porco|/ˈpoʁku/|O porco está dormindo na lama.|porco
+rabbit ¦ ख़रगोश|khargosh|ख़रगोश के कान लंबे होते हैं।|ख़रगोश ¦ أرنب|arnab|للأرنب أذنان طويلتان.|للأرنب ¦ кролик|królik|У кролика длинные уши.|кролика ¦ o coelho|/koˈeʎu/|O coelho tem orelhas compridas.|coelho
+baby ¦ शिशु|shishu|शिशु सो रहा है।|शिशु ¦ رضيع|raḍīʿ|الرضيع نائم.|الرضيع ¦ малыш|malýsh|Малыш спит.|Малыш ¦ o bebê|/beˈbe/|O bebê está dormindo.|bebê
+boy ¦ लड़का|laṛkā|वह लड़का मेरा बेटा है।|लड़का ¦ ولد|walad|ذلك الولد ابني.|الولد ¦ мальчик|mál'chik|Тот мальчик — мой сын.|мальчик ¦ o menino|/meˈninu/|Aquele menino é meu filho.|menino
+girl ¦ लड़की|laṛkī|लड़की किताब पढ़ रही है।|लड़की ¦ بنت|bint|البنت تقرأ كتابا.|البنت ¦ девочка|dévochka|Девочка читает книгу.|Девочка ¦ a menina|/meˈninɐ/|A menina está lendo um livro.|menina
+man ¦ आदमी|ādmī|वह आदमी कौन है?|आदमी ¦ رجل|rajul|من ذلك الرجل؟|الرجل ¦ мужчина|mushchína|Кто этот мужчина?|мужчина ¦ o homem|/ˈɔmẽj̃/|Quem é aquele homem?|homem
+woman ¦ औरत|aurat|वह औरत डॉक्टर है।|औरत ¦ امرأة|imraʾa|تلك المرأة طبيبة.|المرأة ¦ женщина|zhénshchina|Эта женщина — врач.|женщина ¦ a mulher|/muˈʎɛʁ/|Aquela mulher é médica.|mulher
+brother ¦ भाई|bhāī|मेरा एक भाई है।|भाई ¦ أخ|akh|لدي أخ واحد.|أخ ¦ брат|brat|У меня есть брат.|брат ¦ o irmão|/iʁˈmɐ̃w̃/|Eu tenho um irmão.|irmão
+sister ¦ बहन|bahan|मेरी बहन टोक्यो में रहती है।|बहन ¦ أخت|ukht|أختي تعيش في طوكيو.|أختي ¦ сестра|sestrá|Моя сестра живёт в Токио.|сестра ¦ a irmã|/iʁˈmɐ̃/|Minha irmã mora em Tóquio.|irmã
+mother ¦ माँ|mā̃|मेरी माँ नर्स हैं।|माँ ¦ أم|umm|أمي ممرضة.|أمي ¦ мама|máma|Моя мама — медсестра.|мама ¦ a mãe|/ˈmɐ̃j̃/|Minha mãe é enfermeira.|mãe
+father ¦ पिता|pitā|मेरे पिता को मछली पकड़ना पसंद है।|पिता ¦ أب|ab|أبي يحب صيد السمك.|أبي ¦ папа|pápa|Мой папа любит рыбалку.|папа ¦ o pai|/ˈpaj/|Meu pai gosta de pescar.|pai
+son ¦ बेटा|beṭā|हमारा बेटा पाँच साल का है।|बेटा ¦ ابن|ibn|ابننا عمره خمس سنوات.|ابننا ¦ сын|syn|Нашему сыну пять лет.|сыну ¦ o filho|/ˈfiʎu/|Nosso filho tem cinco anos.|filho
+daughter ¦ बेटी|beṭī|उनकी बेटी छात्रा है।|बेटी ¦ ابنة|ibna|ابنتهم طالبة.|ابنتهم ¦ дочь|doch'|Их дочь — студентка.|дочь ¦ a filha|/ˈfiʎɐ/|A filha deles é estudante.|filha
+glasses ¦ चश्मा|chashmā|मैं चश्मे के बिना पढ़ नहीं सकता।|चश्मे ¦ نظارة|naẓẓāra|لا أستطيع القراءة بدون نظارتي.|نظارتي ¦ очки|ochkí|Я не могу читать без очков.|очков ¦ os óculos|/ˈɔkulus/|Eu não consigo ler sem os meus óculos.|óculos
+pen ¦ पेन|pen|क्या मैं आपका पेन ले सकता हूँ?|पेन ¦ قلم|qalam|هل يمكنني أن أستعير قلمك؟|قلمك ¦ ручка|rúchka|Можно взять твою ручку?|ручку ¦ a caneta|/kaˈnetɐ/|Posso pegar a sua caneta emprestada?|caneta
+cake ¦ केक|kek|मैंने चॉकलेट केक बनाया।|केक ¦ كعكة|kaʿka|صنعت كعكة بالشوكولاتة.|كعكة ¦ торт|tort|Я испекла шоколадный торт.|торт ¦ o bolo|/ˈbolu/|Eu fiz um bolo de chocolate.|bolo
+chocolate ¦ चॉकलेट|chôkleṭ|क्या आपको चॉकलेट पसंद है?|चॉकलेट ¦ شوكولاتة|shūkūlāta|هل تحب الشوكولاتة؟|الشوكولاتة ¦ шоколад|shokolád|Ты любишь шоколад?|шоколад ¦ o chocolate|/ʃokoˈlatʃi/|Você gosta de chocolate?|chocolate
+understand ¦ समझना|samajhnā|मैं नहीं समझा।|समझा ¦ فهم|fahima|لا أفهم.|أفهم ¦ понимать|ponimát'|Я не понимаю.|понимаю ¦ entender|/ẽtẽˈdeʁ/|Eu não entendo.|entendo
+answer ¦ जवाब देना|javāb denā|कृपया सवाल का जवाब दीजिए।|जवाब ¦ أجاب|ajāba|من فضلك أجب عن السؤال.|أجب ¦ отвечать|otvechát'|Пожалуйста, ответьте на вопрос.|ответьте ¦ responder|/ʁespõˈdeʁ/|Por favor, responda à pergunta.|responda
+ask ¦ पूछना|pūchhnā|क्या मैं आपसे कुछ पूछ सकता हूँ?|पूछ ¦ سأل|saʾala|هل يمكنني أن أسألك شيئا؟|أسألك ¦ спросить|sprosít'|Можно тебя кое о чём спросить?|спросить ¦ perguntar|/peʁɡũˈtaʁ/|Posso te perguntar uma coisa?|perguntar
+smile ¦ मुस्कुराना|muskurānā|वह हमेशा मुस्कुराती है।|मुस्कुराती ¦ ابتسم|ibtasama|هي تبتسم دائما.|تبتسم ¦ улыбаться|ulybát'sya|Она всегда улыбается.|улыбается ¦ sorrir|/soˈʁiʁ/|Ela sempre sorri.|sorri
+throw ¦ फेंकना|phẽknā|पत्थर मत फेंको।|फेंको ¦ رمى|ramā|لا ترم الحجارة.|ترم ¦ бросать|brosát'|Не бросай камни.|бросай ¦ atirar|/atʃiˈɾaʁ/|Não atire pedras.|atire
+catch ¦ पकड़ना|pakaṛnā|गेंद पकड़ो!|पकड़ो ¦ التقط|iltaqaṭa|التقط الكرة!|التقط ¦ ловить|lovít'|Лови мяч!|Лови ¦ pegar|/peˈɡaʁ/|Pegue a bola!|Pegue
+push ¦ दबाना|dabānā|बटन दबाइए।|दबाइए ¦ ضغط|ḍaghaṭa|اضغط على الزر.|اضغط ¦ нажать|nazhát'|Нажмите на кнопку.|Нажмите ¦ apertar|/apeʁˈtaʁ/|Aperte o botão.|Aperte
+pull ¦ खींचना|khī̃chnā|दरवाज़ा खोलने के लिए उसे खींचिए।|खींचिए ¦ سحب|saḥaba|اسحب الباب لتفتحه.|اسحب ¦ тянуть|tyanút'|Чтобы открыть дверь, тяните её на себя.|тяните ¦ puxar|/puˈʃaʁ/|Puxe a porta para abrir.|Puxe
+cut ¦ काटना|kāṭnā|केक को छह टुकड़ों में काटिए।|काटिए ¦ قطع|qaṭaʿa|قطع الكعكة إلى ست قطع.|قطع ¦ резать|rézat'|Разрежь торт на шесть кусков.|Разрежь ¦ cortar|/koʁˈtaʁ/|Corte o bolo em seis pedaços.|Corte
+break ¦ तोड़ना|toṛnā|मैंने एक गिलास तोड़ दिया।|तोड़ ¦ كسر|kasara|كسرت كوبا.|كسرت ¦ разбить|razbít'|Я разбил стакан.|разбил ¦ quebrar|/keˈbɾaʁ/|Eu quebrei um copo.|quebrei
+fix ¦ ठीक करना|ṭhīk karnā|क्या आप मेरी साइकिल ठीक कर सकते हैं?|ठीक कर ¦ أصلح|aṣlaḥa|هل يمكنك أن تصلح دراجتي؟|تصلح ¦ починить|pochinít'|Ты можешь починить мой велосипед?|починить ¦ consertar|/kõseʁˈtaʁ/|Você pode consertar a minha bicicleta?|consertar
+build ¦ निर्माण करना|nirmāṇ karnā|वे एक नए घर का निर्माण कर रहे हैं।|निर्माण ¦ بنى|banā|إنهم يبنون بيتا جديدا.|يبنون ¦ строить|stróit'|Они строят новый дом.|строят ¦ construir|/kõstɾuˈiʁ/|Eles estão construindo uma casa nova.|construindo
+grow ¦ उगाना|ugānā|मैं अपने बगीचे में टमाटर उगाता हूँ।|उगाता ¦ زرع|zaraʿa|أزرع الطماطم في حديقتي.|أزرع ¦ выращивать|vyráshchivat'|Я выращиваю помидоры в саду.|выращиваю ¦ cultivar|/kuwtʃiˈvaʁ/|Eu cultivo tomates no meu jardim.|cultivo
+hold ¦ थामना|thāmnā|क्या आप मेरा बैग थाम सकते हैं?|थाम ¦ أمسك|amsaka|هل يمكنك أن تمسك حقيبتي؟|تمسك ¦ подержать|poderzhát'|Можешь подержать мою сумку?|подержать ¦ segurar|/seɡuˈɾaʁ/|Você pode segurar a minha bolsa?|segurar
+bring ¦ लाना|lānā|कृपया अपना दोपहर का खाना लाइए।|लाइए ¦ أحضر|aḥḍara|من فضلك أحضر غداءك.|أحضر ¦ принести|prinestí|Пожалуйста, принесите с собой обед.|принесите ¦ trazer|/tɾaˈzeʁ/|Por favor, traga o seu almoço.|traga
+pay ¦ भुगतान करना|bhugtān karnā|क्या मैं कार्ड से भुगतान कर सकता हूँ?|भुगतान ¦ دفع|dafaʿa|هل يمكنني الدفع بالبطاقة؟|الدفع ¦ платить|platít'|Можно заплатить картой?|заплатить ¦ pagar|/paˈɡaʁ/|Posso pagar com cartão?|pagar
+wake ¦ जगाना|jagānā|कृपया मुझे छह बजे जगा दीजिए।|जगा ¦ أيقظ|ayqaẓa|من فضلك أيقظني في السادسة.|أيقظني ¦ разбудить|razbudít'|Разбуди меня, пожалуйста, в шесть.|Разбуди ¦ acordar (alguém)|/akoʁˈdaʁ/|Por favor, me acorde às seis.|acorde
+wear ¦ पहनना|pahannā|मैं काम पर सूट पहनता हूँ।|पहनता ¦ لبس|labisa|ألبس بدلة في العمل.|ألبس ¦ носить|nosít'|На работу я ношу костюм.|ношу ¦ vestir|/vesˈtʃiʁ/|Eu visto terno para trabalhar.|visto
+climb ¦ चढ़ना|chaṛhnā|चलो उस पहाड़ पर चढ़ते हैं।|चढ़ते ¦ تسلق|tasallaqa|لنتسلق ذلك الجبل.|لنتسلق ¦ подняться|podnyát'sya|Давай поднимемся на ту гору.|поднимемся ¦ subir|/suˈbiʁ/|Vamos subir aquela montanha.|subir
+fall ¦ गिरना|girnā|सावधान, गिरना मत!|गिरना ¦ سقط|saqaṭa|انتبه، لا تسقط!|تسقط ¦ упасть|upást'|Осторожно, не упади!|упади ¦ cair|/kaˈiʁ/|Cuidado, não vá cair!|cair
+hug ¦ गले लगाना|gale lagānā|उसने अपने बेटे को गले लगाया।|गले लगाया ¦ عانق|ʿānaqa|عانقت ابنها.|عانقت ¦ обнять|obnyát'|Она обняла сына.|обняла ¦ abraçar|/abɾaˈsaʁ/|Ela abraçou o filho.|abraçou
+shout ¦ चिल्लाना|chillānā|कृपया चिल्लाइए मत।|चिल्लाइए ¦ صرخ|ṣarakha|من فضلك لا تصرخ.|تصرخ ¦ кричать|krichát'|Пожалуйста, не кричи.|кричи ¦ gritar|/ɡɾiˈtaʁ/|Por favor, não grite.|grite
+smell ¦ महकना|mahaknā|यह फूल अच्छा महकता है।|महकता ¦ رائحة|rāʾiḥa|رائحة هذه الزهرة جميلة.|رائحة ¦ пахнуть|pákhnut'|Этот цветок приятно пахнет.|пахнет ¦ cheirar|/ʃejˈɾaʁ/|Esta flor cheira bem.|cheira
+taste ¦ स्वाद|svād|इस सूप का स्वाद अच्छा है।|स्वाद ¦ طعم|ṭaʿm|طعم هذا الحساء جيد.|طعم ¦ вкус|vkus|У этого супа хороший вкус.|вкус ¦ o gosto|/ˈɡostu/|Esta sopa tem um gosto bom.|gosto
+try ¦ कोशिश करना|koshish karnā|चलो फिर से कोशिश करते हैं।|कोशिश ¦ حاول|ḥāwala|لنحاول مرة أخرى.|لنحاول ¦ попробовать|poprobovát'|Давай попробуем ещё раз.|попробуем ¦ tentar|/tẽˈtaʁ/|Vamos tentar de novo.|tentar
+remember ¦ याद होना|yād honā|क्या आपको मैं याद हूँ?|याद ¦ تذكر|tadhakkara|هل تتذكرني؟|تتذكرني ¦ помнить|pómnit'|Ты меня помнишь?|помнишь ¦ lembrar|/lẽˈbɾaʁ/|Você se lembra de mim?|lembra
+believe ¦ यक़ीन करना|yaqīn karnā|मुझे यक़ीन नहीं हो रहा!|यक़ीन ¦ صدّق|ṣaddaqa|لا أستطيع أن أصدق ذلك!|أصدق ¦ верить|vérit'|Не могу в это поверить!|поверить ¦ acreditar|/akɾedʒiˈtaʁ/|Não consigo acreditar!|acreditar
+change ¦ बदलना|badalnā|मैं अपना हेयरस्टाइल बदलना चाहती हूँ।|बदलना ¦ غيّر|ghayyara|أريد أن أغيّر تسريحة شعري.|أغيّر ¦ поменять|pomenyát'|Я хочу поменять причёску.|поменять ¦ mudar|/muˈdaʁ/|Eu quero mudar o meu cabelo.|mudar
+arrive ¦ पहुँचना|pahũchnā|ट्रेन नौ बजे पहुँचती है।|पहुँचती ¦ وصل|waṣala|يصل القطار في التاسعة.|يصل ¦ прибывать|pribyvát'|Поезд прибывает в девять.|прибывает ¦ chegar|/ʃeˈɡaʁ/|O trem chega às nove.|chega
+leave ¦ निकलना|nikalnā|मैं आठ बजे घर से निकलता हूँ।|निकलता ¦ غادر|ghādara|أغادر البيت في الثامنة.|أغادر ¦ уходить|ukhodít'|Я ухожу из дома в восемь.|ухожу ¦ sair|/saˈiʁ/|Eu saio de casa às oito.|saio
+soft ¦ नरम|naram|यह तकिया बहुत नरम है।|नरम ¦ ناعم|nāʿim|هذه الوسادة ناعمة جدا.|ناعمة ¦ мягкий|myákhkiy|Эта подушка очень мягкая.|мягкая ¦ macio|/maˈsiu/|Este travesseiro é muito macio.|macio
+hard ¦ सख़्त|sakht|यह रोटी सख़्त है।|सख़्त ¦ قاس|qāsin|هذا الخبز قاس.|قاس ¦ твёрдый|tvyórdyy|Этот хлеб твёрдый.|твёрдый ¦ duro|/ˈduɾu/|Este pão está duro.|duro
+wet ¦ गीला|gīlā|मेरे जूते गीले हैं।|गीले ¦ مبلل|muballal|حذائي مبلل.|مبلل ¦ мокрый|mókryy|Мои ботинки мокрые.|мокрые ¦ molhado|/moˈʎadu/|Meus sapatos estão molhados.|molhados
+dry ¦ सूखा|sūkhā|तौलिया अब सूखा है।|सूखा ¦ جاف|jāff|المنشفة جافة الآن.|جافة ¦ сухой|sukhóy|Полотенце уже сухое.|сухое ¦ seco|/ˈseku/|A toalha já está seca.|seca
+thick ¦ मोटा|moṭā|यह किताब बहुत मोटी है।|मोटी ¦ سميك|samīk|هذا الكتاب سميك جدا.|سميك ¦ толстый|tólstyy|Эта книга очень толстая.|толстая ¦ grosso|/ˈɡɾosu/|Este livro é muito grosso.|grosso
+thin ¦ पतला|patlā|यह नोटबुक पतली है।|पतली ¦ رقيق|raqīq|هذا الدفتر رقيق.|رقيق ¦ тонкий|tónkiy|Эта тетрадь тонкая.|тонкая ¦ fino|/ˈfinu/|Este caderno é fino.|fino
+wide ¦ चौड़ा|chauṛā|यह सड़क बहुत चौड़ी है।|चौड़ी ¦ عريض|ʿarīḍ|هذا الطريق عريض جدا.|عريض ¦ широкий|shirókiy|Эта дорога очень широкая.|широкая ¦ largo|/ˈlaʁɡu/|Esta estrada é muito larga.|larga
+narrow ¦ सँकरा|sãkrā|यह गली सँकरी है।|सँकरी ¦ ضيق|ḍayyiq|هذا الشارع ضيق.|ضيق ¦ узкий|úzkiy|Эта улица узкая.|узкая ¦ estreito|/isˈtɾejtu/|Esta rua é estreita.|estreita
+deep ¦ गहरा|gahrā|झील बहुत गहरी है।|गहरी ¦ عميق|ʿamīq|البحيرة عميقة جدا.|عميقة ¦ глубокий|glubókiy|Озеро очень глубокое.|глубокое ¦ fundo|/ˈfũdu/|O lago é muito fundo.|fundo
+famous ¦ मशहूर|mashhūr|वह एक मशहूर गायक है।|मशहूर ¦ مشهور|mashhūr|هو مغن مشهور.|مشهور ¦ знаменитый|znamenítyy|Он знаменитый певец.|знаменитый ¦ famoso|/faˈmozu/|Ele é um cantor famoso.|famoso
+popular ¦ लोकप्रिय|lokpriya|यह खेल बच्चों में लोकप्रिय है।|लोकप्रिय ¦ محبوب|maḥbūb|هذه اللعبة محبوبة لدى الأطفال.|محبوبة ¦ популярный|populyárnyy|Эта игра популярна у детей.|популярна ¦ popular|/popuˈlaʁ/|Este jogo é popular entre as crianças.|popular
+dangerous ¦ ख़तरनाक|khatarnāk|यहाँ तैरना ख़तरनाक है।|ख़तरनाक ¦ خطير|khaṭīr|السباحة هنا خطيرة.|خطيرة ¦ опасный|opásnyy|Купаться здесь опасно.|опасно ¦ perigoso|/peɾiˈɡozu/|Nadar aqui é perigoso.|perigoso
+safe ¦ सुरक्षित|surakṣit|यह शहर बहुत सुरक्षित है।|सुरक्षित ¦ آمن|āmin|هذه البلدة آمنة جدا.|آمنة ¦ безопасный|bezopásnyy|Это очень безопасный город.|безопасный ¦ seguro|/seˈɡuɾu/|Esta cidade é muito segura.|segura
+free ¦ मुफ़्त|muft|आज संग्रहालय मुफ़्त है।|मुफ़्त ¦ مجاني|majjānī|المتحف مجاني اليوم.|مجاني ¦ бесплатный|besplátnyy|Сегодня музей бесплатный.|бесплатный ¦ grátis|/ˈɡɾatʃis/|O museu está grátis hoje.|grátis
+rich ¦ अमीर|amīr|वह अमीर बन गया।|अमीर ¦ غني|ghaniyy|أصبح غنيا.|غنيا ¦ богатый|bogátyy|Он стал богатым.|богатым ¦ rico|/ˈʁiku/|Ele ficou rico.|rico
+poor ¦ ग़रीब|gharīb|वे ग़रीब थे लेकिन ख़ुश थे।|ग़रीब ¦ فقير|faqīr|كانوا فقراء لكنهم سعداء.|فقراء ¦ бедный|bédnyy|Они были бедными, но счастливыми.|бедными ¦ pobre|/ˈpɔbɾi/|Eles eram pobres, mas felizes.|pobres
+lucky ¦ भाग्यशाली|bhāgyashālī|आप बहुत भाग्यशाली हैं!|भाग्यशाली ¦ محظوظ|maḥẓūẓ|أنت محظوظ جدا!|محظوظ ¦ везучий|vezúchiy|Ты такой везучий!|везучий ¦ sortudo|/soʁˈtudu/|Você é muito sortudo!|sortudo
+sour ¦ खट्टा|khaṭṭā|यह नींबू बहुत खट्टा है।|खट्टा ¦ حامض|ḥāmiḍ|هذا الليمون حامض جدا.|حامض ¦ кислый|kíslyy|Этот лимон очень кислый.|кислый ¦ azedo|/aˈzedu/|Este limão é muito azedo.|azedo
+spicy ¦ तीखा|tīkhā|यह करी बहुत तीखी है।|तीखी ¦ لاذع|lādhiʿ|هذا الكاري لاذع جدا.|لاذع ¦ острый|óstryy|Это карри слишком острое.|острое ¦ apimentado|/apimẽˈtadu/|Este curry está apimentado demais.|apimentado
+cute ¦ प्यारा|pyārā|कितना प्यारा पिल्ला!|प्यारा ¦ ظريف|ẓarīf|يا له من جرو ظريف!|ظريف ¦ милый|mílyy|Какой милый щенок!|милый ¦ fofo|/ˈfofu/|Que cachorrinho fofo!|fofo
+again ¦ फिर से|phir se|कृपया फिर से कहिए।|फिर से ¦ مرة أخرى|marra ukhrā|من فضلك قلها مرة أخرى.|مرة أخرى ¦ ещё раз|yeshchó raz|Повторите, пожалуйста, ещё раз.|ещё раз ¦ de novo|/dʒi ˈnovu/|Por favor, diga de novo.|de novo
+already ¦ पहले ही|pahle hī|मैं पहले ही दोपहर का खाना खा चुका हूँ।|पहले ही ¦ بالفعل|bi-l-fiʿl|لقد تناولت الغداء بالفعل.|بالفعل ¦ уже|uzhé|Я уже пообедал.|уже ¦ já|/ˈʒa/|Eu já almocei.|já
+still ¦ अभी भी|abhī bhī|अभी भी बारिश हो रही है।|अभी भी ¦ لا يزال|lā yazāl|لا يزال المطر ينزل.|لا يزال ¦ всё ещё|vsyo yeshchó|Всё ещё идёт дождь.|Всё ещё ¦ ainda|/aˈĩdɐ/|Ainda está chovendo.|Ainda
+very ¦ बहुत|bahut|आज बहुत ठंड है।|बहुत ¦ جدا|jiddan|الجو بارد جدا اليوم.|جدا ¦ очень|óchen'|Сегодня очень холодно.|очень ¦ muito|/ˈmũjtu/|Hoje está muito frio.|muito
+maybe ¦ शायद|shāyad|शायद कल बर्फ़ गिरेगी।|शायद ¦ ربما|rubbamā|ربما يتساقط الثلج غدا.|ربما ¦ может быть|mózhet byt'|Может быть, завтра пойдёт снег.|Может быть ¦ talvez|/tawˈves/|Talvez neve amanhã.|Talvez
+quickly ¦ जल्दी से|jaldī se|कृपया जल्दी से आइए!|जल्दी से ¦ بسرعة|bi-surʿa|تعال بسرعة من فضلك!|بسرعة ¦ быстро|býstro|Иди сюда быстро!|быстро ¦ depressa|/deˈpɾɛsɐ/|Venha depressa, por favor!|depressa
+slowly ¦ धीरे|dhīre|कृपया धीरे बोलिए।|धीरे ¦ ببطء|bi-buṭʾ|من فضلك تكلم ببطء.|ببطء ¦ медленно|médlenno|Говорите, пожалуйста, медленно.|медленно ¦ devagar|/dʒivaˈɡaʁ/|Fale devagar, por favor.|devagar
+before ¦ पहले|pahle|खाने से पहले हाथ धोइए।|पहले ¦ قبل|qabla|اغسل يديك قبل الأكل.|قبل ¦ перед|péred|Мой руки перед едой.|перед ¦ antes|/ˈɐ̃tʃis/|Lave as mãos antes de comer.|antes
+after ¦ बाद|bād|रात के खाने के बाद टहलने चलते हैं।|बाद ¦ بعد|baʿda|لنتمش بعد العشاء.|بعد ¦ после|póslye|Давай погуляем после ужина.|после ¦ depois|/deˈpojs/|Vamos dar uma volta depois do jantar.|depois
+also ¦ भी|bhī|मुझे कुत्ते भी पसंद हैं।|भी ¦ أيضا|ayḍan|أحب الكلاب أيضا.|أيضا ¦ тоже|tózhe|Я тоже люблю собак.|тоже ¦ também|/tɐ̃ˈbẽj̃/|Eu também gosto de cachorros.|também
