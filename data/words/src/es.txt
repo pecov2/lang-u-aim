@@ -1598,3 +1598,103 @@ gracefully|con elegancia|/kon eleˈɣanθja/|El cisne nadó con elegancia.|con e
 eagerly|con ganas|/kon ˈɡanas/|Los niños esperaban la tarta con ganas.|con ganas
 carelessly|sin cuidado|/sin kwiˈðaðo/|Él dejó caer el móvil sin cuidado.|sin cuidado
 steadily|sin parar|/sim paˈɾaɾ/|La nieve cayó sin parar toda la noche.|sin parar
+hiker|el excursionista|/ekskuɾsjoˈnista/|Los excursionistas suben la montaña.|excursionistas
+swimmer|el nadador|/naðaˈðoɾ/|El nadador se tiró a la piscina.|nadador
+skier|el esquiador|/eskjaˈðoɾ/|El esquiador baja por la pendiente.|esquiador
+surfer|el surfista|/suɾˈfista/|El surfista está montando una ola grande.|surfista
+bride|la novia|/ˈnoβja/|La novia lleva flores.|novia
+audience|el público|/ˈpuβliko/|El público aplaudió con fuerza.|público
+crowd|la multitud|/multiˈtuð/|Hay una gran multitud en la estación.|multitud
+babysitter|la niñera|/niˈɲeɾa/|La niñera les lee un cuento a los niños.|niñera
+jaw|la mandíbula|/manˈdiβula/|El tiburón tiene una mandíbula fuerte.|mandíbula
+throat|la garganta|/ɡaɾˈɣanta/|Me duele la garganta.|garganta
+fingernail|la uña|/ˈuɲa/|Ella se pintó las uñas de rojo.|uñas
+ponytail|la coleta|/koˈleta/|Ella lleva el pelo recogido en una coleta.|coleta
+braid|la trenza|/ˈtɾenθa/|Mi hermana lleva dos trenzas.|trenzas
+hallway|el pasillo|/paˈsiʎo/|Los niños corren por el pasillo.|pasillo
+porch|el porche|/ˈpoɾtʃe/|El abuelo está sentado en el porche.|porche
+garage|el garaje|/ɡaˈɾaxe/|El coche está en el garaje.|garaje
+mattress|el colchón|/kolˈtʃon/|Este colchón es muy blando.|colchón
+vacuum cleaner|la aspiradora|/aspiɾaˈðoɾa/|La aspiradora hace mucho ruido.|aspiradora
+remote control|el mando a distancia|/ˈmando a disˈtanθja/|¿Dónde está el mando a distancia?|mando a distancia
+plug|el enchufe|/enˈtʃufe/|Mete el enchufe en la toma.|enchufe
+trash can|el cubo de basura|/ˈkuβo de βaˈsuɾa/|Tíralo al cubo de basura.|cubo de basura
+dustpan|el recogedor|/rekoxeˈðoɾ/|Barre la suciedad hacia el recogedor.|recogedor
+lime|la lima|/ˈlima/|Exprime un poco de lima sobre el pescado.|lima
+papaya|la papaya|/paˈpaʝa/|La papaya es naranja por dentro.|papaya
+celery|el apio|/ˈapjo/|No me gusta el apio.|apio
+zucchini|el calabacín|/kalaβaˈθin/|Mamá cortó el calabacín en rodajas.|calabacín
+asparagus|el espárrago|/esˈparaɣo/|Asamos unos espárragos.|espárragos
+almond|la almendra|/alˈmendɾa/|Como unas almendras cada día.|almendras
+walnut|la nuez|/nweθ/|La ardilla partió una nuez.|nuez
+brownie|el brownie|/ˈbɾawni/|Ella horneó brownies de chocolate.|brownies
+flour|la harina|/aˈɾina/|Mezcla la harina y los huevos.|harina
+dough|la masa|/ˈmasa/|Él está estirando la masa.|masa
+chipmunk|la ardilla listada|/aɾˈðiʎa lisˈtaða/|La ardilla listada se llena los mofletes de nueces.|ardilla listada
+reindeer|el reno|/ˈreno/|El reno tira de un trineo.|reno
+cheetah|el guepardo|/ɡeˈpaɾðo/|El guepardo es el animal terrestre más rápido.|guepardo
+toucan|el tucán|/tuˈkan/|El tucán tiene un pico de colores.|tucán
+stork|la cigüeña|/θiˈɣweɲa/|Una cigüeña está de pie sobre una pata.|cigüeña
+sloth|el perezoso|/peɾeˈθoso/|El perezoso cuelga de un árbol.|perezoso
+lobster|la langosta|/laŋˈɡosta/|La langosta tiene pinzas grandes.|langosta
+squid|el calamar|/kalaˈmaɾ/|El calamar tiene diez brazos.|calamar
+oyster|la ostra|/ˈostɾa/|Hay una perla en la ostra.|ostra
+puffin|el frailecillo|/fɾajleˈθiʎo/|El frailecillo lleva peces en el pico.|frailecillo
+cocoon|el capullo|/kaˈpuʎo/|Una mariposa salió del capullo.|capullo
+jungle|la selva|/ˈselβa/|En la selva viven muchos animales.|selva
+oasis|el oasis|/oˈasis/|Encontramos un oasis en el desierto.|oasis
+glacier|el glaciar|/ɡlaˈθjaɾ/|El glaciar se está derritiendo poco a poco.|glaciar
+canyon|el cañón|/kaˈɲon/|Miramos hacia abajo al cañón.|cañón
+riverbank|la orilla del río|/oˈɾiʎa del ˈrio/|Hicimos un pícnic en la orilla del río.|orilla del río
+toolbox|la caja de herramientas|/ˈkaxa de eraˈmjentas/|Tráeme la caja de herramientas.|caja de herramientas
+screwdriver|el destornillador|/destoɾniʎaˈðoɾ/|Necesito un destornillador para arreglar esto.|destornillador
+wrench|la llave inglesa|/ˈʎaβe iŋˈɡlesa/|Él apretó el tornillo con una llave inglesa.|llave inglesa
+padlock|el candado|/kanˈdaðo/|La verja está cerrada con un candado.|candado
+chain|la cadena|/kaˈðena/|Se salió la cadena de la bici.|cadena
+tape measure|la cinta métrica|/ˈθinta ˈmetɾika/|Usa la cinta métrica para ver el tamaño.|cinta métrica
+thermometer|el termómetro|/teɾˈmometɾo/|El termómetro marca treinta grados.|termómetro
+zip|subir la cremallera|/suˈβiɾ la kɾemaˈʎeɾa/|Súbete la cremallera de la chaqueta.|cremallera
+buckle|abrocharse|/aβɾoˈtʃaɾse/|Abróchate el cinturón.|Abróchate
+shovel|quitar con la pala|/kiˈtaɾ kon la ˈpala/|Quitamos la nieve con la pala.|pala
+shear|esquilar|/eskiˈlaɾ/|El granjero está esquilando una oveja.|esquilando
+somersault|dar volteretas|/daɾ βolteˈɾetas/|Los niños dan volteretas en el césped.|volteretas
+sprint|esprintar|/espɾinˈtaɾ/|Él esprintó hasta la meta.|esprintó
+drool|babear|/baβeˈaɾ/|El perro babea mirando el filete.|babea
+gargle|hacer gárgaras|/aˈθeɾ ˈɡaɾɣaɾas/|Haz gárgaras al llegar a casa.|gárgaras
+floss|usar hilo dental|/uˈsaɾ ˈilo denˈtal/|Uso hilo dental todas las noches.|hilo dental
+shampoo|lavarse el pelo|/laˈβaɾse el ˈpelo/|Ella se está lavando el pelo.|lavando el pelo
+blow-dry|secar con secador|/seˈkaɾ kon sekaˈðoɾ/|Él se secó el pelo con el secador.|secador
+tuck|meter|/meˈteɾ/|Métete la camisa por dentro.|Métete
+squint|entrecerrar los ojos|/entɾeθeˈraɾ los ˈoxos/|Ella entrecerró los ojos por el sol.|entrecerró
+gaze|contemplar|/kontemˈplaɾ/|Contemplamos las estrellas.|Contemplamos
+glance|echar un vistazo|/eˈtʃaɾ un bisˈtaθo/|Él echó un vistazo a su reloj.|vistazo
+limp|cojear|/koxeˈaɾ/|Está cojeando porque se hizo daño en el pie.|cojeando
+stomp|patalear|/pataleˈaɾ/|El niño pataleó de rabia.|pataleó
+label|etiquetar|/etikeˈtaɾ/|Etiqueta cada caja con tu nombre.|Etiqueta
+click|hacer clic|/aˈθeɾ klik/|Haz clic en el botón azul.|clic
+scroll|deslizar|/desliˈθaɾ/|Ella está deslizando la pantalla del móvil.|deslizando
+film|grabar|/ɡɾaˈβaɾ/|Papá está grabando la función del colegio.|grabando
+flick|lanzar con el dedo|/lanˈθaɾ kon el ˈdeðo/|Él lanzó la moneda al aire con el dedo.|con el dedo
+huddle|apiñarse|/apiˈɲaɾse/|Los pingüinos se apiñaron por el frío.|apiñaron
+cuddle|abrazar|/aβɾaˈθaɾ/|Ella está abrazando a su osito de peluche.|abrazando
+rummage|rebuscar|/reβusˈkaɾ/|Él rebuscó en su bolsa para encontrar las llaves.|rebuscó
+sunburned|quemado por el sol|/keˈmaðo poɾ el sol/|Tengo los hombros quemados por el sol.|quemados por el sol
+hairy|peludo|/peˈluðo/|La araña tiene las patas peludas.|peludas
+toothless|desdentado|/desðenˈtaðo/|El bebé sonrió con su boca desdentada.|desdentada
+wobbly|flojo|/ˈfloxo/|Tengo un diente flojo.|flojo
+prickly|espinoso|/espiˈnoso/|El cactus es espinoso.|espinoso
+silky|sedoso|/seˈðoso/|El gato tiene el pelo sedoso.|sedoso
+scratchy|que pica|/ke ˈpika/|Este jersey pica.|pica
+squishy|blandito|/blanˈdito/|Este juguete es blandito.|blandito
+stretchy|elástico|/eˈlastiko/|Estos pantalones son elásticos.|elásticos
+bouncy|que bota mucho|/ke ˈβota ˈmutʃo/|Esta pelota bota mucho.|bota mucho
+rectangular|rectangular|/rektaŋɡuˈlaɾ/|La mesa es rectangular.|rectangular
+circular|circular|/θiɾkuˈlaɾ/|Nos sentamos a una mesa circular.|circular
+glowing|resplandeciente|/resplandeˈθjente/|Vi una luz resplandeciente en el bosque.|resplandeciente
+minty|con sabor a menta|/kon saˈβoɾ a ˈmenta/|Este chicle tiene sabor a menta.|sabor a menta
+smoky|lleno de humo|/ˈʎeno de ˈumo/|La cocina se llenó de humo.|humo
+brightly|con fuerza|/kon ˈfweɾθa/|El sol brilla con fuerza.|con fuerza
+kindly|amablemente|/amaβleˈmente/|El hombre nos indicó el camino amablemente.|amablemente
+rudely|con mala educación|/kon ˈmala eðukaˈθjon/|Él se coló delante de mí con mala educación.|mala educación
+underwater|bajo el agua|/ˈbaxo el ˈaɣwa/|Sé nadar bajo el agua.|bajo el agua
+overhead|por encima|/poɾ enˈθima/|Un avión pasó por encima de nosotros.|por encima

@@ -1598,3 +1598,103 @@ gracefully|우아하게|uahage|백조가 우아하게 헤엄쳤어요.|우아하
 eagerly|간절히|ganjeolhi|아이들은 케이크를 간절히 기다렸어요.|간절히
 carelessly|부주의하게|bujuuihage|그는 부주의하게 휴대폰을 떨어뜨렸어요.|부주의하게
 steadily|꾸준히|kkujunhi|눈이 밤새 꾸준히 내렸어요.|꾸준히
+hiker|등산객|deungsangaek|등산객들이 산을 오르고 있어요.|등산객
+swimmer|수영하는 사람|suyeonghaneun saram|수영하는 사람이 수영장에 뛰어들었어요.|수영하는 사람
+skier|스키 타는 사람|seuki taneun saram|스키 타는 사람이 비탈을 내려가고 있어요.|스키 타는 사람
+surfer|서퍼|seopeo|서퍼가 큰 파도를 타고 있어요.|서퍼
+bride|신부|sinbu|신부가 꽃을 들고 있어요.|신부
+audience|관객|gwangaek|관객들이 크게 박수를 쳤어요.|관객
+crowd|인파|inpa|역에 인파가 많아요.|인파
+babysitter|베이비시터|beibisiteo|베이비시터가 아이들에게 이야기를 읽어 주고 있어요.|베이비시터
+jaw|턱|teok|상어는 턱이 강해요.|턱이
+throat|목|mok|목이 아파요.|목이
+fingernail|손톱|sontop|그녀는 손톱을 빨갛게 칠했어요.|손톱
+ponytail|포니테일|ponitei-l|그녀는 머리를 포니테일로 묶었어요.|포니테일
+braid|땋은 머리|ttaeun meori|여동생은 땋은 머리를 두 갈래로 하고 있어요.|땋은 머리
+hallway|복도|bokdo|아이들이 복도에서 뛰고 있어요.|복도
+porch|현관 앞|hyeongwan ap|할아버지가 현관 앞에 앉아 있어요.|현관 앞
+garage|차고|chago|차는 차고에 있어요.|차고
+mattress|매트리스|maeteuriseu|이 매트리스는 아주 푹신해요.|매트리스
+vacuum cleaner|청소기|cheongsogi|청소기 소리가 아주 커요.|청소기
+remote control|리모컨|rimokeon|리모컨 어디 있어?|리모컨
+plug|플러그|peulleogeu|플러그를 콘센트에 꽂아.|플러그
+trash can|쓰레기통|sseuregitong|그건 쓰레기통에 버려.|쓰레기통
+dustpan|쓰레받기|sseurebatgi|먼지를 쓰레받기에 쓸어 담아.|쓰레받기
+lime|라임|raim|생선에 라임을 짜.|라임
+papaya|파파야|papaya|파파야는 속이 주황색이에요.|파파야
+celery|셀러리|selleori|저는 셀러리를 좋아하지 않아요.|셀러리
+zucchini|애호박|aehobak|엄마가 애호박을 동그랗게 썰었어요.|애호박
+asparagus|아스파라거스|aseuparageoseu|아스파라거스를 구웠어요.|아스파라거스
+almond|아몬드|amondeu|매일 아몬드를 조금씩 먹어요.|아몬드
+walnut|호두|hodu|다람쥐가 호두를 깼어요.|호두
+brownie|브라우니|beuraunii|그녀는 초콜릿 브라우니를 구웠어요.|브라우니
+flour|밀가루|milgaru|밀가루와 달걀을 섞어.|밀가루
+dough|반죽|banjuk|그는 반죽을 밀고 있어요.|반죽
+chipmunk|줄다람쥐|juldaramjwi|줄다람쥐가 볼에 도토리를 가득 넣고 있어요.|줄다람쥐
+reindeer|순록|sullok|순록이 썰매를 끌고 있어요.|순록
+cheetah|치타|chita|치타는 육지에서 가장 빠른 동물이에요.|치타
+toucan|큰부리새|keunburisae|큰부리새는 부리가 알록달록해요.|큰부리새
+stork|황새|hwangsae|황새가 한 다리로 서 있어요.|황새
+sloth|나무늘보|namuneulbo|나무늘보가 나무에 매달려 있어요.|나무늘보
+lobster|바닷가재|badatgajae|바닷가재는 큰 집게발이 있어요.|바닷가재
+squid|오징어|ojingeo|오징어는 다리가 열 개예요.|오징어
+oyster|굴|gul|굴 속에 진주가 있어요.|굴 속
+puffin|퍼핀|peopin|퍼핀이 부리에 물고기를 물고 있어요.|퍼핀
+cocoon|고치|gochi|고치에서 나비가 나왔어요.|고치
+jungle|정글|jeonggeul|정글에는 많은 동물이 살아요.|정글
+oasis|오아시스|oasiseu|사막에서 오아시스를 발견했어요.|오아시스
+glacier|빙하|bingha|빙하가 천천히 녹고 있어요.|빙하
+canyon|협곡|hyeopgok|협곡을 내려다봤어요.|협곡
+riverbank|강둑|gangdduk|강둑에서 소풍을 했어요.|강둑
+toolbox|공구함|gongguham|공구함 좀 가져다줘.|공구함
+screwdriver|드라이버|deuraibeo|이걸 고치려면 드라이버가 필요해요.|드라이버
+wrench|스패너|seupaeneo|그는 스패너로 볼트를 조였어요.|스패너
+padlock|자물쇠|jamulsoe|문이 자물쇠로 잠겨 있어요.|자물쇠
+chain|체인|chein|자전거 체인이 빠졌어요.|체인
+tape measure|줄자|julja|줄자로 크기를 재 봐.|줄자
+thermometer|온도계|ondogye|온도계가 30도를 가리키고 있어요.|온도계
+zip|지퍼를 올리다|jipeoreul ollida|겉옷 지퍼를 올려.|지퍼를 올려
+buckle|안전벨트를 매다|anjeonbelteureul maeda|안전벨트를 매.|안전벨트를 매
+shovel|삽으로 퍼내다|sabeuro peonaeda|삽으로 눈을 치웠어요.|삽으로
+shear|털을 깎다|teoreul kkakda|농부가 양털을 깎고 있어요.|깎고
+somersault|구르기하다|gureugihada|아이들이 잔디밭에서 앞구르기를 하고 있어요.|앞구르기
+sprint|전력 질주하다|jeollyeok jiljuhada|그는 결승선까지 전력 질주했어요.|전력 질주했어요
+drool|침을 흘리다|chimeul heullida|개가 스테이크를 보고 침을 흘리고 있어요.|침을 흘리고
+gargle|가글하다|gageulhada|집에 오면 가글해.|가글해
+floss|치실질하다|chisiljilhada|매일 밤 치실질을 해요.|치실질
+shampoo|머리를 감다|meorireul gamda|그녀는 머리를 감고 있어요.|감고
+blow-dry|드라이하다|deuraihada|그는 머리를 드라이로 말렸어요.|드라이로
+tuck|넣다|neota|셔츠를 바지 안에 넣어.|넣어
+squint|눈을 찡그리다|nuneul jjinggeurida|그녀는 눈부신 햇살에 눈을 찡그렸어요.|찡그렸어요
+gaze|바라보다|barabooda|우리는 별을 가만히 바라봤어요.|바라봤어요
+glance|힐끗 보다|hilkkeut boda|그는 시계를 힐끗 봤어요.|힐끗
+limp|절뚝거리다|jeolttukgeorida|그는 발을 다쳐서 절뚝거리고 있어요.|절뚝거리고
+stomp|쿵쿵 구르다|kungkung gureuda|남자아이는 화가 나서 발을 쿵쿵 굴렀어요.|쿵쿵
+label|라벨을 붙이다|rabereul buchida|상자마다 이름 라벨을 붙여.|라벨을 붙여
+click|클릭하다|keullikhada|파란 버튼을 클릭해.|클릭해
+scroll|스크롤하다|seukeurolhada|그녀는 휴대폰을 스크롤하고 있어요.|스크롤하고
+film|촬영하다|chwaryeonghada|아빠가 학예회를 촬영하고 있어요.|촬영하고
+flick|튕기다|twinggida|그는 동전을 공중으로 튕겼어요.|튕겼어요
+huddle|옹기종기 모이다|onggijonggi moida|펭귄들이 추위 속에 옹기종기 모였어요.|옹기종기
+cuddle|꼭 껴안다|kkok kkyeoanda|그녀는 곰 인형을 꼭 껴안고 있어요.|꼭 껴안고
+rummage|뒤지다|dwijida|그는 열쇠를 찾으려고 가방을 뒤졌어요.|뒤졌어요
+sunburned|햇볕에 탄|haetbyeote tan|어깨가 햇볕에 타서 따가워요.|햇볕에 타서
+hairy|털이 많은|teori maneun|그 거미는 다리에 털이 많아요.|털이 많아요
+toothless|이가 없는|iga eomneun|아기가 이가 없는 웃음을 지었어요.|이가 없는
+wobbly|흔들거리는|heundeulgeorineun|이가 흔들거려요.|흔들거려요
+prickly|가시투성이의|gasituseongiui|선인장은 가시투성이예요.|가시투성이
+silky|비단결 같은|bidangyeol gateun|그 고양이는 털이 비단결 같아요.|비단결
+scratchy|까끌까끌한|kkakkeulkkakkeulhan|이 스웨터는 까끌까끌해요.|까끌까끌해요
+squishy|말랑말랑한|mallangmallanghan|이 장난감은 말랑말랑해요.|말랑말랑해요
+stretchy|잘 늘어나는|jal neureonaneun|이 바지는 잘 늘어나요.|잘 늘어나요
+bouncy|잘 튀는|jal twineun|이 공은 아주 잘 튀어요.|잘 튀어요
+rectangular|직사각형의|jiksagakhyeongui|그 테이블은 직사각형이에요.|직사각형
+circular|원형의|wonhyeongui|우리는 원형 테이블에 앉았어요.|원형
+glowing|빛나는|binnaneun|숲속에서 빛나는 불빛을 봤어요.|빛나는
+minty|박하 맛이 나는|baka masi naneun|이 껌은 박하 맛이 나요.|박하 맛
+smoky|연기가 자욱한|yeongiga jaukan|부엌에 연기가 자욱해졌어요.|연기가 자욱해졌어요
+brightly|밝게|balkke|해가 밝게 빛나고 있어요.|밝게
+kindly|친절하게|chinjeolhage|그 남자는 친절하게 길을 알려 줬어요.|친절하게
+rudely|무례하게|muryehage|그는 무례하게 제 앞에 끼어들었어요.|무례하게
+underwater|물속에서|mulsogeseo|저는 물속에서 헤엄칠 수 있어요.|물속에서
+overhead|머리 위로|meori wiro|비행기가 머리 위로 날아갔어요.|머리 위로

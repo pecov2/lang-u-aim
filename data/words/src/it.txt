@@ -1598,3 +1598,103 @@ gracefully|con grazia|/kon ˈɡrattsja/|Il cigno nuotava con grazia.|con grazia
 eagerly|con impazienza|/kon impatˈtsjɛntsa/|I bambini aspettavano la torta con impazienza.|con impazienza
 carelessly|per distrazione|/per distratˈtsjoːne/|Lui ha fatto cadere il telefono per distrazione.|per distrazione
 steadily|senza sosta|/ˈsɛntsa ˈsɔsta/|La neve è caduta senza sosta tutta la notte.|senza sosta
+hiker|l'escursionista|/eskursjoˈnista/|Gli escursionisti salgono la montagna.|escursionisti
+swimmer|il nuotatore|/nwotaˈtoːre/|Il nuotatore si è tuffato in piscina.|nuotatore
+skier|lo sciatore|/ʃʃaˈtoːre/|Lo sciatore scende lungo la pista.|sciatore
+surfer|il surfista|/surˈfista/|Il surfista cavalca un'onda grande.|surfista
+bride|la sposa|/ˈspɔːza/|La sposa tiene dei fiori.|sposa
+audience|il pubblico|/ˈpubbliko/|Il pubblico ha applaudito forte.|pubblico
+crowd|la folla|/ˈfɔlla/|In stazione c'è una gran folla.|folla
+babysitter|la babysitter|/beibiˈsitter/|La babysitter legge una storia ai bambini.|babysitter
+jaw|la mascella|/maʃˈʃɛlla/|Lo squalo ha una mascella forte.|mascella
+throat|la gola|/ˈɡoːla/|Ho mal di gola.|gola
+fingernail|l'unghia|/ˈuŋɡja/|Lei si è dipinta le unghie di rosso.|unghie
+ponytail|la coda di cavallo|/ˈkoːda di kaˈvallo/|Lei ha i capelli raccolti in una coda di cavallo.|coda di cavallo
+braid|la treccia|/ˈtrettʃa/|Mia sorella ha due trecce.|trecce
+hallway|il corridoio|/korriˈdoːjo/|I bambini corrono nel corridoio.|corridoio
+porch|il portico|/ˈpɔrtiko/|Il nonno è seduto sotto il portico.|portico
+garage|il garage|/ɡaˈraːʒ/|La macchina è in garage.|garage
+mattress|il materasso|/mateˈrasso/|Questo materasso è molto morbido.|materasso
+vacuum cleaner|l'aspirapolvere|/aspiraˈpolvere/|L'aspirapolvere fa molto rumore.|aspirapolvere
+remote control|il telecomando|/telekoˈmando/|Dov'è il telecomando?|telecomando
+plug|la spina|/ˈspiːna/|Infila la spina nella presa.|spina
+trash can|il bidone della spazzatura|/biˈdoːne ˈdella spattsaˈtuːra/|Buttalo nel bidone della spazzatura.|bidone della spazzatura
+dustpan|la paletta|/paˈletta/|Spazza lo sporco nella paletta.|paletta
+lime|il lime|/ˈlaim/|Spremi un po' di lime sul pesce.|lime
+papaya|la papaia|/paˈpaːja/|La papaia è arancione dentro.|papaia
+celery|il sedano|/ˈsɛːdano/|Il sedano non mi piace.|sedano
+zucchini|la zucchina|/dzukˈkiːna/|La mamma ha tagliato la zucchina a rondelle.|zucchina
+asparagus|l'asparago|/asˈpaːraɡo/|Abbiamo grigliato degli asparagi.|asparagi
+almond|la mandorla|/ˈmandorla/|Mangio qualche mandorla ogni giorno.|mandorla
+walnut|la noce|/ˈnoːtʃe/|Lo scoiattolo ha rotto una noce.|noce
+brownie|il brownie|/ˈbrauni/|Lei ha fatto dei brownie al cioccolato.|brownie
+flour|la farina|/faˈriːna/|Mescola la farina e le uova.|farina
+dough|l'impasto|/imˈpasto/|Lui sta stendendo l'impasto.|impasto
+chipmunk|lo scoiattolo striato|/skoˈjattolo striˈaːto/|Lo scoiattolo striato si riempie le guance di noci.|scoiattolo striato
+reindeer|la renna|/ˈrenna/|La renna tira una slitta.|renna
+cheetah|il ghepardo|/ɡeˈpardo/|Il ghepardo è l'animale terrestre più veloce.|ghepardo
+toucan|il tucano|/tuˈkaːno/|Il tucano ha un becco colorato.|tucano
+stork|la cicogna|/tʃiˈkoɲɲa/|Una cicogna sta su una zampa sola.|cicogna
+sloth|il bradipo|/ˈbraːdipo/|Il bradipo è appeso a un albero.|bradipo
+lobster|l'aragosta|/araˈɡosta/|L'aragosta ha grandi chele.|aragosta
+squid|il calamaro|/kalaˈmaːro/|Il calamaro ha dieci braccia.|calamaro
+oyster|l'ostrica|/ˈɔstrika/|Nell'ostrica c'è una perla.|ostrica
+puffin|la pulcinella di mare|/pultʃiˈnɛlla di ˈmaːre/|La pulcinella di mare ha dei pesci nel becco.|pulcinella di mare
+cocoon|il bozzolo|/ˈbɔttsolo/|Una farfalla è uscita dal bozzolo.|bozzolo
+jungle|la giungla|/ˈdʒuŋɡla/|Nella giungla vivono tanti animali.|giungla
+oasis|l'oasi|/ˈɔːazi/|Abbiamo trovato un'oasi nel deserto.|oasi
+glacier|il ghiacciaio|/ɡjatˈtʃaːjo/|Il ghiacciaio si sta sciogliendo lentamente.|ghiacciaio
+canyon|il canyon|/ˈkɛnjon/|Abbiamo guardato giù nel canyon.|canyon
+riverbank|la riva del fiume|/ˈriːva del ˈfjuːme/|Abbiamo fatto un picnic sulla riva del fiume.|riva del fiume
+toolbox|la cassetta degli attrezzi|/kasˈsetta ˈdeʎʎi atˈtrettsi/|Portami la cassetta degli attrezzi.|cassetta degli attrezzi
+screwdriver|il cacciavite|/kattʃaˈviːte/|Mi serve un cacciavite per aggiustarlo.|cacciavite
+wrench|la chiave inglese|/ˈkjaːve iŋˈɡleːze/|Lui ha stretto il bullone con la chiave inglese.|chiave inglese
+padlock|il lucchetto|/lukˈketto/|Il cancello è chiuso con un lucchetto.|lucchetto
+chain|la catena|/kaˈteːna/|È saltata la catena della bici.|catena
+tape measure|il metro a nastro|/ˈmɛːtro a ˈnastro/|Usa il metro a nastro per controllare la misura.|metro a nastro
+thermometer|il termometro|/terˈmɔːmetro/|Il termometro segna trenta gradi.|termometro
+zip|chiudere la zip|/ˈkjuːdere la dzip/|Chiudi la zip della giacca.|zip
+buckle|allacciare|/allatˈtʃaːre/|Allaccia la cintura.|Allaccia
+shovel|spalare|/spaˈlaːre/|Abbiamo spalato la neve.|spalato
+shear|tosare|/toˈzaːre/|Il contadino sta tosando una pecora.|tosando
+somersault|fare le capriole|/ˈfaːre le kapriˈɔːle/|I bambini fanno le capriole sul prato.|capriole
+sprint|scattare|/skatˈtaːre/|Lui è scattato fino al traguardo.|scattato
+drool|sbavare|/zbaˈvaːre/|Il cane sbava guardando la bistecca.|sbava
+gargle|fare i gargarismi|/ˈfaːre i ɡarɡaˈrizmi/|Fai i gargarismi quando torni a casa.|gargarismi
+floss|usare il filo interdentale|/uˈzaːre il ˈfiːlo interdenˈtaːle/|Uso il filo interdentale ogni sera.|filo interdentale
+shampoo|lavarsi i capelli|/laˈvarsi i kaˈpelli/|Lei si sta lavando i capelli.|lavando i capelli
+blow-dry|asciugare col phon|/aʃʃuˈɡaːre kol fɔn/|Lui si è asciugato i capelli col phon.|phon
+tuck|infilare|/infiˈlaːre/|Infila la camicia nei pantaloni.|Infila
+squint|strizzare gli occhi|/stritˈtsaːre ʎi ˈɔkki/|Lei ha strizzato gli occhi per il sole.|strizzato gli occhi
+gaze|contemplare|/kontemˈplaːre/|Abbiamo contemplato le stelle.|contemplato
+glance|dare un'occhiata|/ˈdaːre unokˈkjaːta/|Lui ha dato un'occhiata all'orologio.|dato un'occhiata
+limp|zoppicare|/tsoppiˈkaːre/|Lui zoppica perché si è fatto male al piede.|zoppica
+stomp|pestare i piedi|/pesˈtaːre i ˈpjɛːdi/|Il bambino ha pestato i piedi per la rabbia.|pestato i piedi
+label|etichettare|/etiketˈtaːre/|Etichetta ogni scatola con il tuo nome.|Etichetta
+click|cliccare|/klikˈkaːre/|Clicca sul pulsante blu.|Clicca
+scroll|scorrere|/ˈskorrere/|Lei sta scorrendo il telefono.|scorrendo
+film|filmare|/filˈmaːre/|Papà sta filmando la recita della scuola.|filmando
+flick|lanciare con un colpetto|/lanˈtʃaːre kon un kolˈpetto/|Lui ha lanciato la moneta in aria con un colpetto.|colpetto
+huddle|stringersi|/ˈstrindʒersi/|I pinguini si stringono insieme per il freddo.|stringono
+cuddle|coccolare|/kokkoˈlaːre/|Lei sta coccolando il suo orsacchiotto.|coccolando
+rummage|frugare|/fruˈɡaːre/|Lui ha frugato nella borsa per cercare le chiavi.|frugato
+sunburned|scottato dal sole|/skotˈtaːto dal ˈsoːle/|Ho le spalle scottate dal sole.|scottate dal sole
+hairy|peloso|/peˈloːso/|Il ragno ha le zampe pelose.|pelose
+toothless|sdentato|/zdenˈtaːto/|Il bambino ha fatto un sorriso sdentato.|sdentato
+wobbly|traballante|/trabalˈlante/|Ho un dente che traballa.|traballa
+prickly|spinoso|/spiˈnoːso/|Il cactus è spinoso.|spinoso
+silky|setoso|/seˈtoːso/|Il gatto ha il pelo setoso.|setoso
+scratchy|che punge|/ke ˈpundʒe/|Questo maglione punge.|punge
+squishy|morbidoso|/morbiˈdoːzo/|Questo giocattolo è morbidoso.|morbidoso
+stretchy|elastico|/eˈlastiko/|Questi pantaloni sono elastici.|elastici
+bouncy|che rimbalza|/ke rimˈbaltsa/|Questa palla rimbalza tantissimo.|rimbalza
+rectangular|rettangolare|/rettaŋɡoˈlaːre/|Il tavolo è rettangolare.|rettangolare
+circular|circolare|/tʃirkoˈlaːre/|Ci siamo seduti a un tavolo circolare.|circolare
+glowing|luminoso|/lumiˈnoːso/|Ho visto un punto luminoso nel bosco.|luminoso
+minty|alla menta|/ˈalla ˈmenta/|Questa gomma è alla menta.|alla menta
+smoky|pieno di fumo|/ˈpjɛːno di ˈfuːmo/|La cucina si è riempita di fumo.|fumo
+brightly|intensamente|/intensaˈmente/|Il sole splende intensamente.|intensamente
+kindly|gentilmente|/dʒentilˈmente/|Quell'uomo ci ha gentilmente indicato la strada.|gentilmente
+rudely|maleducatamente|/maledukataˈmente/|Mi è passato davanti maleducatamente.|maleducatamente
+underwater|sott'acqua|/sotˈtakkwa/|So nuotare sott'acqua.|sott'acqua
+overhead|sopra la testa|/ˈsoːpra la ˈtɛsta/|Un aereo è passato sopra le nostre teste.|sopra le nostre teste

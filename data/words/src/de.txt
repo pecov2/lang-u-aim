@@ -1598,3 +1598,103 @@ gracefully|anmutig|/ˈanˌmuːtɪç/|Der Schwan schwamm anmutig.|anmutig
 eagerly|gespannt|/ɡəˈʃpant/|Die Kinder warteten gespannt auf den Kuchen.|gespannt
 carelessly|aus Versehen|/aʊ̯s fɛɐ̯ˈzeːən/|Er hat aus Versehen sein Handy fallen lassen.|aus Versehen
 steadily|ununterbrochen|/ˈʊnʔʊntɐˌbʁɔxn̩/|Es hat die ganze Nacht ununterbrochen geschneit.|ununterbrochen
+hiker|der Wanderer|/ˈvandəʁɐ/|Die Wanderer steigen auf den Berg.|Wanderer
+swimmer|der Schwimmer|/ˈʃvɪmɐ/|Der Schwimmer ist ins Becken gesprungen.|Schwimmer
+skier|der Skifahrer|/ˈʃiːˌfaːʁɐ/|Der Skifahrer fährt den Hang hinunter.|Skifahrer
+surfer|der Surfer|/ˈsœʁfɐ/|Der Surfer reitet auf einer großen Welle.|Surfer
+bride|die Braut|/bʁaʊ̯t/|Die Braut hält Blumen.|Braut
+audience|das Publikum|/ˈpuːblikʊm/|Das Publikum hat laut geklatscht.|Publikum
+crowd|die Menschenmenge|/ˈmɛnʃn̩ˌmɛŋə/|Am Bahnhof ist eine große Menschenmenge.|Menschenmenge
+babysitter|der Babysitter|/ˈbeːbiˌzɪtɐ/|Der Babysitter liest den Kindern eine Geschichte vor.|Babysitter
+jaw|der Kiefer|/ˈkiːfɐ/|Der Hai hat einen starken Kiefer.|Kiefer
+throat|der Hals|/hals/|Mir tut der Hals weh.|Hals
+fingernail|der Fingernagel|/ˈfɪŋɐˌnaːɡl̩/|Sie hat sich die Fingernägel rot lackiert.|Fingernägel
+ponytail|der Pferdeschwanz|/ˈp͡feːɐ̯dəˌʃvant͡s/|Sie trägt einen Pferdeschwanz.|Pferdeschwanz
+braid|der Zopf|/t͡sɔp͡f/|Meine Schwester hat zwei Zöpfe.|Zöpfe
+hallway|der Flur|/fluːɐ̯/|Die Kinder rennen im Flur.|Flur
+porch|die Veranda|/veˈʁanda/|Opa sitzt auf der Veranda.|Veranda
+garage|die Garage|/ɡaˈʁaːʒə/|Das Auto steht in der Garage.|Garage
+mattress|die Matratze|/maˈtʁat͡sə/|Diese Matratze ist sehr weich.|Matratze
+vacuum cleaner|der Staubsauger|/ˈʃtaʊ̯pˌzaʊ̯ɡɐ/|Der Staubsauger ist sehr laut.|Staubsauger
+remote control|die Fernbedienung|/ˈfɛʁnbəˌdiːnʊŋ/|Wo ist die Fernbedienung?|Fernbedienung
+plug|der Stecker|/ˈʃtɛkɐ/|Steck den Stecker in die Steckdose.|Stecker
+trash can|der Mülleimer|/ˈmʏlˌʔaɪ̯mɐ/|Wirf das in den Mülleimer.|Mülleimer
+dustpan|die Kehrschaufel|/ˈkeːɐ̯ˌʃaʊ̯fl̩/|Feg den Schmutz auf die Kehrschaufel.|Kehrschaufel
+lime|die Limette|/liˈmɛtə/|Drück etwas Limette über den Fisch.|Limette
+papaya|die Papaya|/paˈpaːja/|Die Papaya ist innen orange.|Papaya
+celery|der Sellerie|/ˈzɛləʁi/|Ich mag keinen Sellerie.|Sellerie
+zucchini|die Zucchini|/t͡sʊˈkiːni/|Mama hat die Zucchini in Scheiben geschnitten.|Zucchini
+asparagus|der Spargel|/ˈʃpaʁɡl̩/|Wir haben Spargel gegrillt.|Spargel
+almond|die Mandel|/ˈmandl̩/|Ich esse jeden Tag ein paar Mandeln.|Mandeln
+walnut|die Walnuss|/ˈvalˌnʊs/|Das Eichhörnchen hat eine Walnuss geknackt.|Walnuss
+brownie|der Brownie|/ˈbʁaʊ̯ni/|Sie hat Schokoladen-Brownies gebacken.|Brownies
+flour|das Mehl|/meːl/|Misch das Mehl und die Eier.|Mehl
+dough|der Teig|/taɪ̯k/|Er rollt den Teig aus.|Teig
+chipmunk|das Streifenhörnchen|/ˈʃtʁaɪ̯fn̩ˌhœʁnçən/|Das Streifenhörnchen stopft sich Nüsse in die Backen.|Streifenhörnchen
+reindeer|das Rentier|/ˈʁɛnˌtiːɐ̯/|Das Rentier zieht einen Schlitten.|Rentier
+cheetah|der Gepard|/ˈɡeːpaʁt/|Der Gepard ist das schnellste Landtier.|Gepard
+toucan|der Tukan|/ˈtuːkaːn/|Der Tukan hat einen bunten Schnabel.|Tukan
+stork|der Storch|/ʃtɔʁç/|Ein Storch steht auf einem Bein.|Storch
+sloth|das Faultier|/ˈfaʊ̯lˌtiːɐ̯/|Das Faultier hängt an einem Baum.|Faultier
+lobster|der Hummer|/ˈhʊmɐ/|Der Hummer hat große Scheren.|Hummer
+squid|der Tintenfisch|/ˈtɪntn̩ˌfɪʃ/|Der Tintenfisch hat zehn Arme.|Tintenfisch
+oyster|die Auster|/ˈaʊ̯stɐ/|In der Auster ist eine Perle.|Auster
+puffin|der Papageitaucher|/papaˈɡaɪ̯ˌtaʊ̯xɐ/|Der Papageitaucher hat Fische im Schnabel.|Papageitaucher
+cocoon|der Kokon|/koˈkɔ̃ː/|Ein Schmetterling ist aus dem Kokon geschlüpft.|Kokon
+jungle|der Dschungel|/ˈd͡ʒʊŋl̩/|Im Dschungel leben viele Tiere.|Dschungel
+oasis|die Oase|/oˈaːzə/|Wir haben in der Wüste eine Oase gefunden.|Oase
+glacier|der Gletscher|/ˈɡlɛt͡ʃɐ/|Der Gletscher schmilzt langsam.|Gletscher
+canyon|die Schlucht|/ʃlʊxt/|Wir haben in die Schlucht hinuntergeschaut.|Schlucht
+riverbank|das Flussufer|/ˈflʊsˌʔuːfɐ/|Wir haben am Flussufer ein Picknick gemacht.|Flussufer
+toolbox|der Werkzeugkasten|/ˈvɛʁkt͡sɔɪ̯kˌkastn̩/|Bring mir den Werkzeugkasten.|Werkzeugkasten
+screwdriver|der Schraubenzieher|/ˈʃʁaʊ̯bn̩ˌt͡siːɐ/|Ich brauche einen Schraubenzieher, um das zu reparieren.|Schraubenzieher
+wrench|der Schraubenschlüssel|/ˈʃʁaʊ̯bn̩ˌʃlʏsl̩/|Er hat die Schraube mit einem Schraubenschlüssel angezogen.|Schraubenschlüssel
+padlock|das Vorhängeschloss|/ˈfoːɐ̯hɛŋəˌʃlɔs/|Das Tor ist mit einem Vorhängeschloss verschlossen.|Vorhängeschloss
+chain|die Kette|/ˈkɛtə/|Die Fahrradkette ist abgesprungen.|Fahrradkette
+tape measure|das Maßband|/ˈmaːsˌbant/|Miss die Größe mit dem Maßband.|Maßband
+thermometer|das Thermometer|/tɛʁmoˈmeːtɐ/|Das Thermometer zeigt dreißig Grad.|Thermometer
+zip|zumachen|/ˈt͡suːˌmaxn̩/|Mach deine Jacke zu.|Mach
+buckle|anschnallen|/ˈanˌʃnalən/|Schnall dich an.|Schnall
+shovel|schaufeln|/ˈʃaʊ̯fl̩n/|Wir haben Schnee geschaufelt.|geschaufelt
+shear|scheren|/ˈʃeːʁən/|Der Bauer schert ein Schaf.|schert
+somersault|Purzelbäume schlagen|/ˈpʊʁt͡sl̩ˌbɔɪ̯mə ˈʃlaːɡn̩/|Die Kinder schlagen Purzelbäume auf dem Rasen.|Purzelbäume
+sprint|sprinten|/ˈʃpʁɪntn̩/|Er ist bis zur Ziellinie gesprintet.|gesprintet
+drool|sabbern|/ˈzabɐn/|Der Hund sabbert beim Anblick des Steaks.|sabbert
+gargle|gurgeln|/ˈɡʊʁɡl̩n/|Gurgle, wenn du nach Hause kommst.|Gurgle
+floss|Zahnseide benutzen|/ˈt͡saːnˌzaɪ̯də bəˈnʊt͡sn̩/|Ich benutze jeden Abend Zahnseide.|Zahnseide
+shampoo|sich die Haare waschen|/zɪç diː ˈhaːʁə ˈvaʃn̩/|Sie wäscht sich die Haare.|Haare
+blow-dry|föhnen|/ˈføːnən/|Er hat sich die Haare geföhnt.|geföhnt
+tuck|reinstecken|/ˈʁaɪ̯nˌʃtɛkn̩/|Steck dein Hemd rein.|Steck
+squint|blinzeln|/ˈblɪnt͡sl̩n/|Sie hat in der Sonne geblinzelt.|geblinzelt
+gaze|betrachten|/bəˈtʁaxtn̩/|Wir haben die Sterne betrachtet.|betrachtet
+glance|einen Blick werfen|/ˈaɪ̯nən blɪk ˈvɛʁfn̩/|Er hat einen Blick auf seine Uhr geworfen.|Blick
+limp|humpeln|/ˈhʊmpl̩n/|Er humpelt, weil er sich am Fuß verletzt hat.|humpelt
+stomp|stampfen|/ˈʃtamp͡fn̩/|Der Junge hat wütend mit dem Fuß gestampft.|gestampft
+label|beschriften|/bəˈʃʁɪftn̩/|Beschrifte jede Kiste mit deinem Namen.|Beschrifte
+click|klicken|/ˈklɪkn̩/|Klick auf den blauen Knopf.|Klick
+scroll|scrollen|/ˈskʁɔlən/|Sie scrollt durch ihr Handy.|scrollt
+film|filmen|/ˈfɪlmən/|Papa filmt die Schulaufführung.|filmt
+flick|schnipsen|/ˈʃnɪpsn̩/|Er hat die Münze in die Luft geschnipst.|geschnipst
+huddle|sich aneinanderdrängen|/zɪç anʔaɪ̯ˈnandɐˌdʁɛŋən/|Die Pinguine drängen sich in der Kälte aneinander.|drängen
+cuddle|knuddeln|/ˈknʊdl̩n/|Sie knuddelt ihren Teddybären.|knuddelt
+rummage|kramen|/ˈkʁaːmən/|Er hat in seiner Tasche nach den Schlüsseln gekramt.|gekramt
+sunburned|sonnenverbrannt|/ˈzɔnənfɛɐ̯ˌbʁant/|Meine Schultern sind sonnenverbrannt.|sonnenverbrannt
+hairy|haarig|/ˈhaːʁɪç/|Die Spinne hat haarige Beine.|haarige
+toothless|zahnlos|/ˈt͡saːnloːs/|Das Baby hat zahnlos gelächelt.|zahnlos
+wobbly|wackelig|/ˈvakəlɪç/|Mein Zahn ist wackelig.|wackelig
+prickly|stachelig|/ˈʃtaxəlɪç/|Der Kaktus ist stachelig.|stachelig
+silky|seidig|/ˈzaɪ̯dɪç/|Die Katze hat seidiges Fell.|seidiges
+scratchy|kratzig|/ˈkʁat͡sɪç/|Dieser Pullover ist kratzig.|kratzig
+squishy|quetschig|/ˈkvɛt͡ʃɪç/|Dieses Spielzeug ist weich und quetschig.|quetschig
+stretchy|dehnbar|/ˈdeːnbaːɐ̯/|Diese Hose ist dehnbar.|dehnbar
+bouncy|sprungkräftig|/ˈʃpʁʊŋˌkʁɛftɪç/|Dieser Ball ist sehr sprungkräftig.|sprungkräftig
+rectangular|rechteckig|/ˈʁɛçtˌʔɛkɪç/|Der Tisch ist rechteckig.|rechteckig
+circular|kreisrund|/ˈkʁaɪ̯sˌʁʊnt/|Wir saßen an einem kreisrunden Tisch.|kreisrunden
+glowing|leuchtend|/ˈlɔɪ̯çtn̩t/|Ich habe im Wald ein leuchtendes Licht gesehen.|leuchtendes
+minty|minzig|/ˈmɪnt͡sɪç/|Dieser Kaugummi schmeckt minzig.|minzig
+smoky|verraucht|/fɛɐ̯ˈʁaʊ̯xt/|Die Küche ist ganz verraucht.|verraucht
+brightly|hell|/hɛl/|Die Sonne scheint hell.|hell
+kindly|freundlicherweise|/ˈfʁɔɪ̯ntlɪçɐˌvaɪ̯zə/|Der Mann hat uns freundlicherweise den Weg gezeigt.|freundlicherweise
+rudely|unhöflich|/ˈʊnhøːflɪç/|Er hat sich unhöflich vorgedrängelt.|unhöflich
+underwater|unter Wasser|/ˈʊntɐ ˈvasɐ/|Ich kann unter Wasser schwimmen.|unter Wasser
+overhead|über uns|/ˈyːbɐ ʊns/|Ein Flugzeug ist über uns hinweggeflogen.|über uns

@@ -1598,3 +1598,103 @@ gracefully|优雅地|yōuyǎ de|天鹅优雅地游着。|优雅地
 eagerly|急切地|jíqiè de|孩子们急切地等着蛋糕。|急切地
 carelessly|不小心|bù xiǎoxīn|他不小心把手机掉了。|不小心
 steadily|不停地|bùtíng de|雪一整夜不停地下着。|不停地
+hiker|徒步者|túbùzhě|徒步者们在爬山。|徒步者
+swimmer|游泳者|yóuyǒngzhě|游泳者跳进了游泳池。|游泳者
+skier|滑雪者|huáxuězhě|滑雪者正从坡上滑下来。|滑雪者
+surfer|冲浪者|chōnglàngzhě|冲浪者正在乘一个大浪。|冲浪者
+bride|新娘|xīnniáng|新娘拿着花。|新娘
+audience|观众|guānzhòng|观众热烈地鼓掌。|观众
+crowd|人群|rénqún|车站里人群拥挤。|人群
+babysitter|保姆|bǎomǔ|保姆在给孩子们读故事。|保姆
+jaw|颚|è|鲨鱼的颚很有力。|颚
+throat|喉咙|hóulóng|我喉咙疼。|喉咙
+fingernail|指甲|zhǐjia|她把指甲涂成了红色。|指甲
+ponytail|马尾辫|mǎwěibiàn|她扎着马尾辫。|马尾辫
+braid|辫子|biànzi|妹妹扎了两条辫子。|辫子
+hallway|走廊|zǒuláng|孩子们在走廊里跑。|走廊
+porch|门廊|ménláng|爷爷坐在门廊上。|门廊
+garage|车库|chēkù|车在车库里。|车库
+mattress|床垫|chuángdiàn|这个床垫很软。|床垫
+vacuum cleaner|吸尘器|xīchénqì|吸尘器的声音很大。|吸尘器
+remote control|遥控器|yáokòngqì|遥控器在哪儿？|遥控器
+plug|插头|chātóu|把插头插进插座。|插头
+trash can|垃圾桶|lājītǒng|把它扔进垃圾桶。|垃圾桶
+dustpan|簸箕|bòji|把垃圾扫进簸箕里。|簸箕
+lime|青柠|qīngníng|往鱼上挤点青柠汁。|青柠
+papaya|木瓜|mùguā|木瓜里面是橙色的。|木瓜
+celery|芹菜|qíncài|我不喜欢芹菜。|芹菜
+zucchini|西葫芦|xīhúlu|妈妈把西葫芦切成了片。|西葫芦
+asparagus|芦笋|lúsǔn|我们烤了芦笋。|芦笋
+almond|杏仁|xìngrén|我每天吃几颗杏仁。|杏仁
+walnut|核桃|hétao|松鼠敲开了一个核桃。|核桃
+brownie|布朗尼|bùlǎngní|她烤了巧克力布朗尼。|布朗尼
+flour|面粉|miànfěn|把面粉和鸡蛋混在一起。|面粉
+dough|面团|miàntuán|他在擀面团。|面团
+chipmunk|花栗鼠|huālìshǔ|花栗鼠往腮帮子里塞坚果。|花栗鼠
+reindeer|驯鹿|xùnlù|驯鹿在拉雪橇。|驯鹿
+cheetah|猎豹|lièbào|猎豹是陆地上跑得最快的动物。|猎豹
+toucan|巨嘴鸟|jùzuǐniǎo|巨嘴鸟的嘴五颜六色。|巨嘴鸟
+stork|鹳|guàn|一只鹳单腿站着。|鹳
+sloth|树懒|shùlǎn|树懒挂在树上。|树懒
+lobster|龙虾|lóngxiā|龙虾有一对大钳子。|龙虾
+squid|鱿鱼|yóuyú|鱿鱼有十条腕。|鱿鱼
+oyster|牡蛎|mǔlì|牡蛎里有一颗珍珠。|牡蛎
+puffin|海鹦|hǎiyīng|海鹦嘴里叼着鱼。|海鹦
+cocoon|茧|jiǎn|一只蝴蝶从茧里出来了。|茧
+jungle|丛林|cónglín|丛林里住着很多动物。|丛林
+oasis|绿洲|lǜzhōu|我们在沙漠里发现了一片绿洲。|绿洲
+glacier|冰川|bīngchuān|冰川在慢慢融化。|冰川
+canyon|峡谷|xiágǔ|我们俯视着峡谷。|峡谷
+riverbank|河岸|hé'àn|我们在河岸上野餐。|河岸
+toolbox|工具箱|gōngjùxiāng|把工具箱拿给我。|工具箱
+screwdriver|螺丝刀|luósīdāo|修这个需要螺丝刀。|螺丝刀
+wrench|扳手|bānshou|他用扳手拧紧了螺栓。|扳手
+padlock|挂锁|guàsuǒ|大门上挂着锁。|挂着锁
+chain|链条|liàntiáo|自行车的链条掉了。|链条
+tape measure|卷尺|juǎnchǐ|用卷尺量一下尺寸。|卷尺
+thermometer|温度计|wēndùjì|温度计显示三十度。|温度计
+zip|拉上拉链|lāshang lāliàn|把外套的拉链拉上。|拉链拉上
+buckle|系好|jìhǎo|系好安全带。|系好
+shovel|铲|chǎn|我们铲了雪。|铲
+shear|剪毛|jiǎn máo|农民在给羊剪毛。|剪毛
+somersault|翻跟头|fān gēntou|孩子们在草地上翻跟头。|翻跟头
+sprint|冲刺|chōngcì|他冲刺到了终点线。|冲刺
+drool|流口水|liú kǒushuǐ|小狗看着牛排流口水。|流口水
+gargle|漱口|shùkǒu|回家后要漱口。|漱口
+floss|用牙线|yòng yáxiàn|我每晚都用牙线清洁牙齿。|用牙线
+shampoo|洗头|xǐtóu|她在洗头。|洗头
+blow-dry|吹干|chuīgān|他用吹风机吹干了头发。|吹干
+tuck|塞进|sāijìn|把衬衫塞进裤子里。|塞进
+squint|眯眼|mī yǎn|她在刺眼的阳光下眯起了眼睛。|眯起了眼睛
+gaze|凝视|níngshì|我们凝视着星星。|凝视
+glance|瞥|piē|他瞥了一眼手表。|瞥
+limp|一瘸一拐|yì qué yì guǎi|他脚受伤了，走路一瘸一拐的。|一瘸一拐
+stomp|跺脚|duòjiǎo|男孩气得直跺脚。|跺脚
+label|贴标签|tiē biāoqiān|在每个箱子上贴上写有名字的标签。|标签
+click|点击|diǎnjī|点击蓝色的按钮。|点击
+scroll|滑动|huádòng|她在滑动手机屏幕。|滑动
+film|拍摄|pāishè|爸爸在拍摄学校的表演。|拍摄
+flick|弹|tán|他把硬币弹向空中。|弹
+huddle|挤在一起|jǐ zài yìqǐ|企鹅们在寒冷中挤在一起。|挤在一起
+cuddle|抱紧|bàojǐn|她紧紧抱着她的泰迪熊。|紧紧抱着
+rummage|翻找|fānzhǎo|他在包里翻找钥匙。|翻找
+sunburned|晒伤的|shàishāng de|我的肩膀晒伤了。|晒伤
+hairy|毛茸茸的|máoróngróng de|那只蜘蛛的腿毛茸茸的。|毛茸茸
+toothless|没有牙的|méiyǒu yá de|宝宝露出没有牙的笑容。|没有牙的
+wobbly|摇晃的|yáohuàng de|我的牙齿在摇晃。|摇晃
+prickly|多刺的|duō cì de|仙人掌浑身是刺。|是刺
+silky|丝滑的|sīhuá de|那只猫的毛像丝一样滑。|丝一样滑
+scratchy|扎人的|zhā rén de|这件毛衣很扎人。|扎人
+squishy|软乎乎的|ruǎnhūhū de|这个玩具软乎乎的。|软乎乎的
+stretchy|有弹性的|yǒu tánxìng de|这条裤子很有弹性。|弹性
+bouncy|弹性好的|tánxìng hǎo de|这个球弹得很高。|弹得很高
+rectangular|长方形的|chángfāngxíng de|那张桌子是长方形的。|长方形的
+circular|圆形的|yuánxíng de|我们坐在一张圆形的桌子旁。|圆形的
+glowing|发光的|fāguāng de|我在森林里看到了发光的东西。|发光的
+minty|薄荷味的|bòhe wèi de|这块口香糖是薄荷味的。|薄荷味的
+smoky|烟雾弥漫的|yānwù mímàn de|厨房里烟雾弥漫。|烟雾弥漫
+brightly|明亮地|míngliàng de|太阳明亮地照耀着。|明亮地
+kindly|亲切地|qīnqiè de|那位男士亲切地给我们指了路。|亲切地
+rudely|粗鲁地|cūlǔ de|他粗鲁地插到我前面。|粗鲁地
+underwater|在水下|zài shuǐxià|我能在水下游泳。|在水下
+overhead|从头顶|cóng tóudǐng|一架飞机从头顶飞过。|从头顶

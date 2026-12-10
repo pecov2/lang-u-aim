@@ -1,0 +1,100 @@
+hiker|/ˈhaɪkər/|ハイカー・登山者|n|The hikers are climbing the mountain.|ハイカーたちが山を登っています。|hikers
+swimmer|/ˈswɪmər/|泳ぐ人・水泳選手|n|The swimmer dived into the pool.|泳ぐ人がプールに飛びこみました。|
+skier|/ˈskiːər/|スキーをする人|n|The skier is going down the slope.|スキーヤーが坂をすべり下りています。|
+surfer|/ˈsɜːrfər/|サーファー|n|The surfer is riding a big wave.|サーファーが大きな波に乗っています。|
+bride|/braɪd/|花嫁|n|The bride is holding flowers.|花嫁が花を持っています。|
+audience|/ˈɔːdiəns/|観客・聴衆|n|The audience clapped loudly.|観客は大きな拍手をしました。|
+crowd|/kraʊd/|人ごみ・群衆|n|There is a big crowd at the station.|駅はすごい人ごみです。|
+babysitter|/ˈbeɪbisɪtər/|ベビーシッター|n|The babysitter is reading a story to the kids.|ベビーシッターが子どもたちにお話を読んでいます。|
+jaw|/dʒɔː/|あご(上下の骨)|n|The shark has strong jaws.|サメのあごは強いです。|jaws
+throat|/θroʊt/|のど|n|I have a sore throat.|のどが痛いです。|
+fingernail|/ˈfɪŋɡərneɪl/|(手の)爪|n|She painted her fingernails red.|彼女は爪を赤くぬりました。|fingernails
+ponytail|/ˈpoʊniteɪl/|ポニーテール|n|She has her hair in a ponytail.|彼女は髪をポニーテールにしています。|
+braid|/breɪd/|三つ編み|n|My sister has two braids.|妹は三つ編みを2本しています。|braids
+hallway|/ˈhɔːlweɪ/|廊下|n|The children are running in the hallway.|子どもたちが廊下を走っています。|
+porch|/pɔːrtʃ/|ポーチ・玄関先|n|Grandpa is sitting on the porch.|祖父がポーチに座っています。|
+garage|/ɡəˈrɑːʒ/|車庫・ガレージ|n|The car is in the garage.|車は車庫に入っています。|
+mattress|/ˈmætrəs/|マットレス|n|This mattress is very soft.|このマットレスはとてもやわらかいです。|
+vacuum cleaner|/ˈvækjuːm ˌkliːnər/|掃除機|n|The vacuum cleaner is very loud.|掃除機の音がとても大きいです。|
+remote control|/rɪˌmoʊt kənˈtroʊl/|(テレビの)リモコン|n|Where is the remote control?|リモコンはどこ？|
+plug|/plʌɡ/|(電気の)プラグ|n|Put the plug into the socket.|プラグをコンセントにさして。|
+trash can|/ˈtræʃ kæn/|ゴミ箱|n|Throw it in the trash can.|それはゴミ箱に捨てて。|
+dustpan|/ˈdʌstpæn/|ちりとり|n|Sweep the dirt into the dustpan.|ゴミをちりとりにはき入れて。|
+lime|/laɪm/|ライム|n|Squeeze some lime on the fish.|魚にライムをしぼって。|
+papaya|/pəˈpaɪə/|パパイヤ|n|The papaya is orange inside.|パパイヤは中がオレンジ色です。|
+celery|/ˈsɛləri/|セロリ|n|I don't like celery.|セロリは好きではありません。|
+zucchini|/zuˈkiːni/|ズッキーニ|n|Mom cut the zucchini into slices.|母がズッキーニを輪切りにしました。|
+asparagus|/əˈspærəɡəs/|アスパラガス|n|We grilled some asparagus.|アスパラガスを焼きました。|
+almond|/ˈɑːmənd/|アーモンド|n|I eat a few almonds every day.|毎日アーモンドを少し食べます。|almonds
+walnut|/ˈwɔːlnʌt/|クルミ|n|The squirrel cracked a walnut.|リスがクルミを割りました。|
+brownie|/ˈbraʊni/|ブラウニー|n|She baked chocolate brownies.|彼女はチョコレートのブラウニーを焼きました。|brownies
+flour|/flaʊər/|小麦粉|n|Mix the flour and the eggs.|小麦粉と卵を混ぜて。|
+dough|/doʊ/|(パンなどの)生地|n|He is rolling out the dough.|彼は生地をのばしています。|
+chipmunk|/ˈtʃɪpmʌŋk/|シマリス|n|A chipmunk is stuffing nuts in its cheeks.|シマリスがほっぺに木の実をつめこんでいます。|
+reindeer|/ˈreɪndɪər/|トナカイ|n|The reindeer is pulling a sleigh.|トナカイがそりを引いています。|
+cheetah|/ˈtʃiːtə/|チーター|n|The cheetah is the fastest animal on land.|チーターは陸上でいちばん速い動物です。|
+toucan|/ˈtuːkæn/|オオハシ|n|The toucan has a colorful beak.|オオハシはカラフルなくちばしをしています。|
+stork|/stɔːrk/|コウノトリ|n|A stork is standing on one leg.|コウノトリが片足で立っています。|
+sloth|/sloʊθ/|ナマケモノ|n|The sloth is hanging from a tree.|ナマケモノが木にぶら下がっています。|
+lobster|/ˈlɒbstər/|ロブスター・イセエビ|n|The lobster has big claws.|ロブスターは大きなはさみを持っています。|
+squid|/skwɪd/|イカ|n|A squid has ten arms.|イカには10本の腕があります。|
+oyster|/ˈɔɪstər/|カキ(貝)|n|There is a pearl in the oyster.|カキの中に真珠があります。|
+puffin|/ˈpʌfɪn/|ニシツノメドリ(パフィン)|n|The puffin has fish in its beak.|パフィンがくちばしに魚をくわえています。|
+cocoon|/kəˈkuːn/|まゆ|n|A butterfly came out of the cocoon.|まゆからチョウが出てきました。|
+jungle|/ˈdʒʌŋɡəl/|ジャングル|n|Many animals live in the jungle.|ジャングルにはたくさんの動物が住んでいます。|
+oasis|/oʊˈeɪsɪs/|オアシス|n|We found an oasis in the desert.|砂漠でオアシスを見つけました。|
+glacier|/ˈɡleɪʃər/|氷河|n|The glacier is melting slowly.|氷河がゆっくりとけています。|
+canyon|/ˈkænjən/|峡谷|n|We looked down into the canyon.|峡谷を見下ろしました。|
+riverbank|/ˈrɪvərbæŋk/|川岸・土手|n|We had a picnic on the riverbank.|川岸でピクニックをしました。|
+toolbox|/ˈtuːlbɒks/|工具箱|n|Bring me the toolbox.|工具箱を持ってきて。|
+screwdriver|/ˈskruːdraɪvər/|ドライバー(ねじ回し)|n|I need a screwdriver to fix this.|これを直すのにドライバーが必要です。|
+wrench|/rɛntʃ/|スパナ・レンチ|n|He tightened the bolt with a wrench.|彼はスパナでボルトをしめました。|
+padlock|/ˈpædlɒk/|南京錠|n|The gate is locked with a padlock.|門は南京錠でかぎがかかっています。|
+chain|/tʃeɪn/|くさり・チェーン|n|The bike's chain came off.|自転車のチェーンが外れました。|
+tape measure|/ˈteɪp ˌmɛʒər/|巻き尺・メジャー|n|Use a tape measure to check the size.|巻き尺でサイズを測って。|
+thermometer|/θərˈmɒmɪtər/|温度計・体温計|n|The thermometer shows 30 degrees.|温度計は30度を示しています。|
+zip|/zɪp/|ファスナーをしめる|v|Zip up your jacket.|上着のファスナーをしめて。|Zip
+buckle|/ˈbʌkəl/|(ベルトの)バックルをしめる|v|Buckle your seat belt.|シートベルトをしめて。|Buckle
+shovel|/ˈʃʌvəl/|シャベルですくう|v|We shoveled the snow.|シャベルで雪かきをしました。|shoveled
+shear|/ʃɪər/|(羊の)毛を刈る|v|The farmer is shearing a sheep.|農家の人が羊の毛を刈っています。|shearing
+somersault|/ˈsʌmərsɔːlt/|でんぐり返しをする|v|The kids are doing somersaults on the grass.|子どもたちが芝生ででんぐり返しをしています。|somersaults
+sprint|/sprɪnt/|全力で走る|v|He sprinted to the finish line.|彼はゴールまで全力で走りました。|sprinted
+drool|/druːl/|よだれをたらす|v|The dog is drooling over the steak.|犬がステーキを見てよだれをたらしています。|drooling
+gargle|/ˈɡɑːrɡəl/|うがいをする|v|Gargle after you come home.|帰ったらうがいをして。|Gargle
+floss|/flɒs/|(歯を)フロスでそうじする|v|I floss my teeth every night.|毎晩歯をフロスでそうじします。|
+shampoo|/ʃæmˈpuː/|シャンプーする|v|She is shampooing her hair.|彼女は髪をシャンプーしています。|shampooing
+blow-dry|/ˈbloʊ draɪ/|ドライヤーでかわかす|v|He blow-dried his hair.|彼はドライヤーで髪をかわかしました。|blow-dried
+tuck|/tʌk/|(シャツなどを)しまいこむ|v|Tuck your shirt in.|シャツをズボンに入れて。|Tuck
+squint|/skwɪnt/|目を細める|v|She squinted in the bright sun.|彼女はまぶしい日ざしに目を細めました。|squinted
+gaze|/ɡeɪz/|じっと見つめる|v|We gazed at the stars.|私たちは星をじっと見つめました。|gazed
+glance|/ɡlæns/|ちらっと見る|v|He glanced at his watch.|彼は腕時計をちらっと見ました。|glanced
+limp|/lɪmp/|足を引きずって歩く|v|He is limping because he hurt his foot.|彼は足をけがして、引きずって歩いています。|limping
+stomp|/stɒmp/|ドンドン踏み鳴らす|v|The boy stomped his feet in anger.|男の子は怒って足を踏み鳴らしました。|stomped
+label|/ˈleɪbəl/|ラベルをはる|v|Label each box with your name.|箱ひとつひとつに名前のラベルをはって。|Label
+click|/klɪk/|クリックする|v|Click the blue button.|青いボタンをクリックして。|
+scroll|/skroʊl/|スクロールする|v|She is scrolling through her phone.|彼女はスマホをスクロールしています。|scrolling
+film|/fɪlm/|撮影する|v|Dad is filming the school play.|父が学芸会を撮影しています。|filming
+flick|/flɪk/|ピンとはじく|v|He flicked the coin into the air.|彼はコインをピンと空中にはじきました。|flicked
+huddle|/ˈhʌdəl/|身を寄せ合う|v|The penguins huddled together in the cold.|ペンギンたちは寒さの中で身を寄せ合いました。|huddled
+cuddle|/ˈkʌdəl/|ぎゅっと抱きしめる|v|She is cuddling her teddy bear.|彼女はクマのぬいぐるみをぎゅっと抱いています。|cuddling
+rummage|/ˈrʌmɪdʒ/|ひっかき回して探す|v|He rummaged through his bag for his keys.|彼はかばんの中をひっかき回して鍵を探しました。|rummaged
+sunburned|/ˈsʌnbɜːrnd/|日焼けした(ヒリヒリ)|a|My shoulders are sunburned.|肩が日焼けでヒリヒリします。|
+hairy|/ˈhɛəri/|毛深い|a|The spider has hairy legs.|そのクモは毛深い足をしています。|
+toothless|/ˈtuːθləs/|歯のない|a|The baby gave a toothless smile.|赤ちゃんが歯のない笑顔を見せました。|
+wobbly|/ˈwɒbli/|ぐらぐらする|a|My tooth is wobbly.|歯がぐらぐらしています。|
+prickly|/ˈprɪkli/|とげとげの・チクチクする|a|The cactus is prickly.|サボテンはとげとげです。|
+silky|/ˈsɪlki/|絹のようにすべすべの|a|The cat has silky fur.|そのねこは絹のような毛をしています。|
+scratchy|/ˈskrætʃi/|チクチクする|a|This sweater is scratchy.|このセーターはチクチクします。|
+squishy|/ˈskwɪʃi/|ぐにゃぐにゃの・ぷにぷにの|a|This toy is soft and squishy.|このおもちゃはやわらかくてぷにぷにです。|
+stretchy|/ˈstrɛtʃi/|よく伸びる|a|These pants are stretchy.|このズボンはよく伸びます。|
+bouncy|/ˈbaʊnsi/|よくはずむ|a|This ball is very bouncy.|このボールはよくはずみます。|
+rectangular|/rɛkˈtæŋɡjələr/|長方形の|a|The table is rectangular.|そのテーブルは長方形です。|
+circular|/ˈsɜːrkjələr/|円形の|a|We sat at a circular table.|私たちは丸いテーブルに座りました。|
+glowing|/ˈɡloʊɪŋ/|光っている|a|I saw a glowing light in the forest.|森の中で光るあかりを見ました。|
+minty|/ˈmɪnti/|ミントの味がする・スーッとする|a|This gum is minty.|このガムはミントの味がします。|
+smoky|/ˈsmoʊki/|煙たい|a|The kitchen got smoky.|台所が煙たくなりました。|
+brightly|/ˈbraɪtli/|明るく・きらきらと|d|The sun is shining brightly.|太陽が明るく輝いています。|
+kindly|/ˈkaɪndli/|親切に|d|The man kindly showed us the way.|その男の人は親切に道を教えてくれました。|
+rudely|/ˈruːdli/|失礼に・乱暴に|d|He rudely pushed in front of me.|彼は失礼にも私の前に割りこみました。|
+underwater|/ˌʌndərˈwɔːtər/|水中で|d|I can swim underwater.|私は水中を泳げます。|
+overhead|/ˌoʊvərˈhɛd/|頭上を|d|A plane flew overhead.|飛行機が頭上を飛んでいきました。|

@@ -1598,3 +1598,103 @@ gracefully|gracieusement|/ɡʁa.sjøz.mɑ̃/|Le cygne nageait gracieusement.|gra
 eagerly|avec impatience|/a.vɛk ɛ̃.pa.sjɑ̃s/|Les enfants attendaient le gâteau avec impatience.|avec impatience
 carelessly|par négligence|/paʁ ne.ɡli.ʒɑ̃s/|Il a fait tomber son téléphone par négligence.|par négligence
 steadily|sans arrêt|/sɑ̃.z‿a.ʁɛ/|Il a neigé sans arrêt toute la nuit.|sans arrêt
+hiker|le randonneur|/ʁɑ̃.dɔ.nœʁ/|Les randonneurs montent la montagne.|randonneurs
+swimmer|le nageur|/na.ʒœʁ/|Le nageur a plongé dans la piscine.|nageur
+skier|le skieur|/ski.œʁ/|Le skieur descend la pente.|skieur
+surfer|le surfeur|/sœʁ.fœʁ/|Le surfeur glisse sur une grosse vague.|surfeur
+bride|la mariée|/ma.ʁje/|La mariée tient des fleurs.|mariée
+audience|le public|/py.blik/|Le public a applaudi très fort.|public
+crowd|la foule|/ful/|Il y a une grande foule à la gare.|foule
+babysitter|la baby-sitter|/be.bi.si.tœʁ/|La baby-sitter lit une histoire aux enfants.|baby-sitter
+jaw|la mâchoire|/mɑ.ʃwaʁ/|Le requin a une mâchoire puissante.|mâchoire
+throat|la gorge|/ɡɔʁʒ/|J'ai mal à la gorge.|gorge
+fingernail|l'ongle|/ɔ̃ɡl/|Elle s'est peint les ongles en rouge.|ongles
+ponytail|la queue de cheval|/kø də ʃə.val/|Elle s'est fait une queue de cheval.|queue de cheval
+braid|la tresse|/tʁɛs/|Ma sœur a deux tresses.|tresses
+hallway|le couloir|/ku.lwaʁ/|Les enfants courent dans le couloir.|couloir
+porch|le perron|/pɛ.ʁɔ̃/|Grand-père est assis sur le perron.|perron
+garage|le garage|/ɡa.ʁaʒ/|La voiture est dans le garage.|garage
+mattress|le matelas|/mat.la/|Ce matelas est très moelleux.|matelas
+vacuum cleaner|l'aspirateur|/as.pi.ʁa.tœʁ/|L'aspirateur fait beaucoup de bruit.|aspirateur
+remote control|la télécommande|/te.le.kɔ.mɑ̃d/|Où est la télécommande ?|télécommande
+plug|la fiche|/fiʃ/|Branche la fiche dans la prise.|fiche
+trash can|la poubelle|/pu.bɛl/|Jette-le à la poubelle.|poubelle
+dustpan|la pelle à poussière|/pɛl a pu.sjɛʁ/|Balaie la saleté dans la pelle à poussière.|pelle à poussière
+lime|le citron vert|/si.tʁɔ̃ vɛʁ/|Presse un peu de citron vert sur le poisson.|citron vert
+papaya|la papaye|/pa.paj/|La papaye est orange à l'intérieur.|papaye
+celery|le céleri|/sel.ʁi/|Je n'aime pas le céleri.|céleri
+zucchini|la courgette|/kuʁ.ʒɛt/|Maman a coupé la courgette en rondelles.|courgette
+asparagus|l'asperge|/as.pɛʁʒ/|On a grillé des asperges.|asperges
+almond|l'amande|/a.mɑ̃d/|Je mange quelques amandes chaque jour.|amandes
+walnut|la noix|/nwa/|L'écureuil a cassé une noix.|noix
+brownie|le brownie|/bʁa.wni/|Elle a fait des brownies au chocolat.|brownies
+flour|la farine|/fa.ʁin/|Mélange la farine et les œufs.|farine
+dough|la pâte|/pɑt/|Il étale la pâte.|pâte
+chipmunk|le tamia|/ta.mja/|Le tamia remplit ses joues de noisettes.|tamia
+reindeer|le renne|/ʁɛn/|Le renne tire un traîneau.|renne
+cheetah|le guépard|/ɡe.paʁ/|Le guépard est l'animal terrestre le plus rapide.|guépard
+toucan|le toucan|/tu.kɑ̃/|Le toucan a un bec coloré.|toucan
+stork|la cigogne|/si.ɡɔɲ/|Une cigogne se tient sur une patte.|cigogne
+sloth|le paresseux|/pa.ʁɛ.sø/|Le paresseux est suspendu à un arbre.|paresseux
+lobster|le homard|/ɔ.maʁ/|Le homard a de grosses pinces.|homard
+squid|le calmar|/kal.maʁ/|Le calmar a dix bras.|calmar
+oyster|l'huître|/ɥitʁ/|Il y a une perle dans l'huître.|huître
+puffin|le macareux|/ma.ka.ʁø/|Le macareux a des poissons dans le bec.|macareux
+cocoon|le cocon|/kɔ.kɔ̃/|Un papillon est sorti du cocon.|cocon
+jungle|la jungle|/ʒœ̃ɡl/|Beaucoup d'animaux vivent dans la jungle.|jungle
+oasis|l'oasis|/ɔ.a.zis/|On a trouvé une oasis dans le désert.|oasis
+glacier|le glacier|/ɡla.sje/|Le glacier fond lentement.|glacier
+canyon|le canyon|/ka.njɔ̃/|On a regardé le fond du canyon.|canyon
+riverbank|la berge|/bɛʁʒ/|On a pique-niqué sur la berge.|berge
+toolbox|la boîte à outils|/bwat a u.ti/|Apporte-moi la boîte à outils.|boîte à outils
+screwdriver|le tournevis|/tuʁ.nə.vis/|J'ai besoin d'un tournevis pour réparer ça.|tournevis
+wrench|la clé à molette|/kle a mɔ.lɛt/|Il a serré le boulon avec une clé à molette.|clé à molette
+padlock|le cadenas|/kad.na/|Le portail est fermé par un cadenas.|cadenas
+chain|la chaîne|/ʃɛn/|La chaîne du vélo a sauté.|chaîne
+tape measure|le mètre ruban|/mɛtʁ ʁy.bɑ̃/|Utilise le mètre ruban pour vérifier la taille.|mètre ruban
+thermometer|le thermomètre|/tɛʁ.mɔ.mɛtʁ/|Le thermomètre indique trente degrés.|thermomètre
+zip|fermer la fermeture éclair|/fɛʁ.me la fɛʁ.mə.tyʁ e.klɛʁ/|Ferme la fermeture éclair de ta veste.|Ferme
+buckle|attacher|/a.ta.ʃe/|Attache ta ceinture.|Attache
+shovel|pelleter|/pɛl.te/|On a pelleté la neige.|pelleté
+shear|tondre|/tɔ̃dʁ/|Le fermier tond un mouton.|tond
+somersault|faire des roulades|/fɛʁ de ʁu.lad/|Les enfants font des roulades sur l'herbe.|roulades
+sprint|sprinter|/spʁin.te/|Il a sprinté jusqu'à la ligne d'arrivée.|sprinté
+drool|baver|/ba.ve/|Le chien bave devant le steak.|bave
+gargle|se gargariser|/sə ɡaʁ.ɡa.ʁi.ze/|Gargarise-toi en rentrant à la maison.|Gargarise
+floss|passer le fil dentaire|/pa.se lə fil dɑ̃.tɛʁ/|Je passe le fil dentaire tous les soirs.|fil dentaire
+shampoo|se laver les cheveux|/sə la.ve le ʃə.vø/|Elle se lave les cheveux.|lave les cheveux
+blow-dry|sécher au sèche-cheveux|/se.ʃe o sɛʃ.ʃə.vø/|Il s'est séché les cheveux au sèche-cheveux.|sèche-cheveux
+tuck|rentrer|/ʁɑ̃.tʁe/|Rentre ta chemise.|Rentre
+squint|plisser les yeux|/pli.se le.z‿jø/|Elle a plissé les yeux au soleil.|plissé les yeux
+gaze|contempler|/kɔ̃.tɑ̃.ple/|Nous avons contemplé les étoiles.|contemplé
+glance|jeter un coup d'œil|/ʒə.te œ̃ ku dœj/|Il a jeté un coup d'œil à sa montre.|coup d'œil
+limp|boiter|/bwa.te/|Il boite parce qu'il s'est fait mal au pied.|boite
+stomp|taper du pied|/ta.pe dy pje/|Le garçon a tapé du pied de colère.|tapé du pied
+label|étiqueter|/e.tik.te/|Étiquette chaque boîte à ton nom.|Étiquette
+click|cliquer|/kli.ke/|Clique sur le bouton bleu.|Clique
+scroll|faire défiler|/fɛʁ de.fi.le/|Elle fait défiler son téléphone.|défiler
+film|filmer|/fil.me/|Papa filme le spectacle de l'école.|filme
+flick|lancer d'une pichenette|/lɑ̃.se dyn piʃ.nɛt/|Il a lancé la pièce en l'air d'une pichenette.|pichenette
+huddle|se blottir les uns contre les autres|/sə blɔ.tiʁ le.z‿œ̃ kɔ̃tʁ le.z‿otʁ/|Les manchots se blottissent les uns contre les autres dans le froid.|blottissent
+cuddle|câliner|/ka.li.ne/|Elle câline son ours en peluche.|câline
+rummage|fouiller|/fu.je/|Il a fouillé dans son sac pour trouver ses clés.|fouillé
+sunburned|brûlé par le soleil|/bʁy.le paʁ lə sɔ.lɛj/|J'ai les épaules brûlées par le soleil.|brûlées par le soleil
+hairy|poilu|/pwa.ly/|L'araignée a des pattes poilues.|poilues
+toothless|édenté|/e.dɑ̃.te/|Le bébé a fait un sourire édenté.|édenté
+wobbly|branlant|/bʁɑ̃.lɑ̃/|J'ai une dent qui branle.|branle
+prickly|piquant|/pi.kɑ̃/|Le cactus est piquant.|piquant
+silky|soyeux|/swa.jø/|Le chat a un poil soyeux.|soyeux
+scratchy|qui gratte|/ki ɡʁat/|Ce pull gratte.|gratte
+squishy|tout mou|/tu mu/|Ce jouet est tout mou.|tout mou
+stretchy|extensible|/ɛks.tɑ̃.sibl/|Ce pantalon est extensible.|extensible
+bouncy|qui rebondit|/ki ʁə.bɔ̃.di/|Cette balle rebondit beaucoup.|rebondit
+rectangular|rectangulaire|/ʁɛk.tɑ̃.ɡy.lɛʁ/|La table est rectangulaire.|rectangulaire
+circular|circulaire|/siʁ.ky.lɛʁ/|On s'est assis à une table circulaire.|circulaire
+glowing|lumineux|/ly.mi.nø/|J'ai vu un point lumineux dans la forêt.|lumineux
+minty|mentholé|/mɑ̃.tɔ.le/|Ce chewing-gum est mentholé.|mentholé
+smoky|enfumé|/ɑ̃.fy.me/|La cuisine est devenue enfumée.|enfumée
+brightly|vivement|/viv.mɑ̃/|Le soleil brille vivement.|vivement
+kindly|gentiment|/ʒɑ̃.ti.mɑ̃/|L'homme nous a gentiment montré le chemin.|gentiment
+rudely|impoliment|/ɛ̃.pɔ.li.mɑ̃/|Il est passé devant moi impoliment.|impoliment
+underwater|sous l'eau|/su lo/|Je sais nager sous l'eau.|sous l'eau
+overhead|au-dessus|/o.d(ə).sy/|Un avion est passé au-dessus de nous.|au-dessus
