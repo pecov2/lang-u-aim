@@ -1698,3 +1698,103 @@ kindly|亲切地|qīnqiè de|那位男士亲切地给我们指了路。|亲切�
 rudely|粗鲁地|cūlǔ de|他粗鲁地插到我前面。|粗鲁地
 underwater|在水下|zài shuǐxià|我能在水下游泳。|在水下
 overhead|从头顶|cóng tóudǐng|一架飞机从头顶飞过。|从头顶
+diver|潜水员|qiánshuǐyuán|潜水员和鱼一起游泳。|潜水员
+climber|登山者|dēngshānzhě|登山者到达了山顶。|登山者
+skater|滑冰的人|huábīng de rén|滑冰的人在冰上旋转。|滑冰的人
+runner|赛跑者|sàipǎozhě|赛跑者们站在起跑线上。|赛跑者
+winner|获胜者|huòshèngzhě|获胜者得到了金牌。|获胜者
+coach|教练|jiàoliàn|教练在吹哨子。|教练
+pirate|海盗|hǎidào|海盗找到了一个宝箱。|海盗
+knight|骑士|qíshì|骑士骑着马。|骑士
+skin|皮肤|pífū|涂上防晒霜保护皮肤。|皮肤
+bone|骨头|gǔtou|小狗在啃骨头。|骨头
+muscle|肌肉|jīròu|他在展示肌肉。|肌肉
+pillowcase|枕套|zhěntào|我换了枕套。|枕套
+blender|搅拌机|jiǎobànjī|把水果放进搅拌机。|搅拌机
+napkin|餐巾|cānjīn|用餐巾擦擦嘴。|餐巾
+tablecloth|桌布|zhuōbù|她在桌上铺了一块白桌布。|桌布
+picture frame|相框|xiàngkuàng|相框里有一张全家福。|相框
+wallpaper|墙纸|qiángzhǐ|墙纸上有花朵图案。|墙纸
+air conditioner|空调|kōngtiáo|把空调打开。|空调
+socket|插座|chāzuò|别用湿手碰插座。|插座
+mug|马克杯|mǎkèbēi|他在用一个大马克杯喝咖啡。|马克杯
+fries|薯条|shǔtiáo|我可以吃点薯条吗？|薯条
+popsicle|冰棍|bīnggùn|孩子们在吃冰棍。|冰棍
+chips|薯片|shǔpiàn|他打开了一袋薯片。|薯片
+gum|口香糖|kǒuxiāngtáng|她在用口香糖吹泡泡。|口香糖
+jelly|果冻|guǒdòng|果冻在盘子上晃来晃去。|果冻
+tangerine|橘子|júzi|我剥了一个橘子。|橘子
+grapefruit|西柚|xīyòu|这个西柚有点苦。|西柚
+raspberry|树莓|shùméi|我在花园里摘了树莓。|树莓
+beet|甜菜|tiáncài|甜菜是深红色的。|甜菜
+turnip|芜菁|wújīng|我们从地里拔了一个芜菁。|芜菁
+calf|小牛|xiǎoniú|小牛在吃妈妈的奶。|小牛
+robin|知更鸟|zhīgēngniǎo|知更鸟在树上唱歌。|知更鸟
+sparrow|麻雀|máquè|麻雀在吃面包屑。|麻雀
+woodpecker|啄木鸟|zhuómùniǎo|啄木鸟在啄树。|啄木鸟
+porcupine|豪猪|háozhū|豪猪身上有又长又尖的刺。|豪猪
+moose|驼鹿|tuólù|一头驼鹿站在湖边。|驼鹿
+eel|鳗鱼|mányú|一条鳗鱼在河里游。|鳗鱼
+clam|蛤蜊|géli|我们在海滩上挖蛤蜊。|蛤蜊
+shrimp|虾|xiā|我喜欢炸虾。|虾
+tadpole|蝌蚪|kēdǒu|池塘里有蝌蚪。|蝌蚪
+bamboo|竹子|zhúzi|熊猫在吃竹子。|竹子
+vine|藤蔓|téngmàn|藤蔓沿着墙往上爬。|藤蔓
+log|圆木|yuánmù|我们坐在河边的圆木上。|圆木
+stump|树桩|shùzhuāng|一只松鼠坐在树桩上。|树桩
+twig|细枝|xìzhī|鸟儿在衔细枝。|细枝
+thorn|刺|cì|玫瑰有刺。|刺
+petal|花瓣|huābàn|花瓣在飘落。|花瓣
+root|根|gēn|那棵树的根很长。|根
+rattle|拨浪鼓|bōlanggǔ|宝宝在摇拨浪鼓。|拨浪鼓
+stroller|婴儿车|yīng'érchē|她推着婴儿车。|婴儿车
+cradle|摇篮|yáolán|宝宝在摇篮里睡觉。|摇篮
+tricycle|三轮车|sānlúnchē|弟弟骑三轮车。|三轮车
+jump rope|跳绳|tiàoshéng|她在跳绳。|跳绳
+trampoline|蹦床|bèngchuáng|孩子们在蹦床上跳。|蹦床
+frisbee|飞盘|fēipán|小狗接住了飞盘。|飞盘
+grate|擦|cā|在意大利面上擦点奶酪。|擦
+mash|捣碎|dǎosuì|她在把土豆捣碎。|捣碎
+dribble|运球|yùnqiú|他在运球。|运球
+tackle|铲抢|chǎnqiǎng|他对那名球员进行了铲抢。|铲抢
+tidy up|收拾|shōushi|把你的房间收拾好。|收拾
+load|装|zhuāng|他们在往卡车上装箱子。|装
+unload|卸下|xièxià|我们从车上卸下了行李。|卸下
+beep|哔哔响|bìbì xiǎng|微波炉哔哔响了。|哔哔响
+tick|滴答作响|dīdā zuòxiǎng|钟在滴答作响。|滴答作响
+flash|闪|shǎn|闪电闪了一下。|闪
+twinkle|一闪一闪|yì shǎn yì shǎn|星星一闪一闪的。|一闪一闪
+leak|漏|lòu|屋顶在漏雨。|漏
+thaw|融化|rónghuà|雪在融化。|融化
+steam|冒热气|mào rèqì|热汤在冒热气。|冒热气
+sizzle|滋滋作响|zīzī zuòxiǎng|肉在锅里滋滋作响。|滋滋作响
+burst|破|pò|泡泡破了。|破
+inflate|吹气|chuī qì|他在给沙滩球吹气。|吹气
+deflate|瘪|biě|气球瘪了。|瘪
+shrink|缩水|suōshuǐ|我的毛衣洗缩水了。|缩水
+dunk|蘸|zhàn|他把饼干蘸进牛奶里。|蘸
+twirl|转圈|zhuànquān|女孩穿着新裙子转圈。|转圈
+creep|悄悄靠近|qiāoqiāo kàojìn|猫悄悄靠近了小鸟。|悄悄靠近
+weave|编|biān|她在编篮子。|编
+lace|系鞋带|jì xiédài|把鞋带系好。|鞋带
+hoot|呜呜叫|wūwū jiào|夜里猫头鹰呜呜地叫。|呜呜地叫
+soapy|满是肥皂泡的|mǎn shì féizàopào de|盘子泡在肥皂水里。|肥皂水
+grassy|长满草的|zhǎngmǎn cǎo de|我们在长满草的山坡上吃了午饭。|长满草的
+cloudless|万里无云的|wànlǐ wú yún de|今天万里无云。|万里无云
+chipped|有缺口的|yǒu quēkǒu de|这个杯子有个缺口。|缺口
+scratched|有划痕的|yǒu huáhén de|车门上有划痕。|划痕
+patched|打了补丁的|dǎle bǔding de|他穿着打了补丁的牛仔裤。|打了补丁的
+polka-dotted|圆点花纹的|yuándiǎn huāwén de|她有一把圆点花纹的伞。|圆点花纹的
+plaid|格子花纹的|gézi huāwén de|他穿着一件格子衬衫。|格子
+flowery|碎花的|suìhuā de|她穿着碎花连衣裙。|碎花
+feathery|毛茸茸的|máoróngróng de|小鸡的翅膀毛茸茸的。|毛茸茸的
+scaly|有鳞的|yǒu lín de|蜥蜴的皮肤上有鳞。|有鳞
+hoarse|嘶哑的|sīyǎ de|唱歌唱得我嗓子都哑了。|哑
+breathless|上气不接下气的|shàngqì bù jiē xiàqì de|跑完步我上气不接下气。|上气不接下气
+glittery|亮闪闪的|liàngshǎnshǎn de|她做了一张亮闪闪的卡片。|亮闪闪的
+toasty|暖烘烘的|nuǎnhōnghōng de|壁炉旁暖烘烘的。|暖烘烘的
+heavily|大|dà|雨下得很大。|很大
+evenly|均匀地|jūnyún de|把黄油均匀地抹开。|均匀地
+inside out|反着|fǎnzhe|你的衬衫穿反了。|穿反了
+hand in hand|手拉手|shǒu lā shǒu|他们手拉手地走着。|手拉手
+side by side|并排|bìngpái|两个男孩并排坐着。|并排

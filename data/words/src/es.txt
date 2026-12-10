@@ -1698,3 +1698,103 @@ kindly|amablemente|/amaβleˈmente/|El hombre nos indicó el camino amablemente.
 rudely|con mala educación|/kon ˈmala eðukaˈθjon/|Él se coló delante de mí con mala educación.|mala educación
 underwater|bajo el agua|/ˈbaxo el ˈaɣwa/|Sé nadar bajo el agua.|bajo el agua
 overhead|por encima|/poɾ enˈθima/|Un avión pasó por encima de nosotros.|por encima
+diver|el buzo|/ˈbuθo/|El buzo nada con los peces.|buzo
+climber|el escalador|/eskalaˈðoɾ/|El escalador llegó a la cima.|escalador
+skater|el patinador|/patinaˈðoɾ/|La patinadora gira sobre el hielo.|patinadora
+runner|el corredor|/koreˈðoɾ/|Los corredores están en la línea de salida.|corredores
+winner|el ganador|/ɡanaˈðoɾ/|El ganador recibió una medalla de oro.|ganador
+coach|el entrenador|/entɾenaˈðoɾ/|El entrenador está tocando el silbato.|entrenador
+pirate|el pirata|/piˈɾata/|El pirata encontró un cofre del tesoro.|pirata
+knight|el caballero|/kaβaˈʎeɾo/|El caballero va montado a caballo.|caballero
+skin|la piel|/pjel/|Ponte crema solar para proteger la piel.|piel
+bone|el hueso|/ˈweso/|El perro está mordiendo un hueso.|hueso
+muscle|el músculo|/ˈmuskulo/|Él está enseñando los músculos.|músculos
+pillowcase|la funda de almohada|/ˈfunda de alˈmoaða/|Cambié la funda de almohada.|funda de almohada
+blender|la batidora|/batiˈðoɾa/|Pon la fruta en la batidora.|batidora
+napkin|la servilleta|/seɾβiˈʎeta/|Límpiate la boca con la servilleta.|servilleta
+tablecloth|el mantel|/manˈtel/|Ella puso un mantel blanco en la mesa.|mantel
+picture frame|el marco de fotos|/ˈmaɾko de ˈfotos/|En el marco de fotos hay una foto familiar.|marco de fotos
+wallpaper|el papel pintado|/paˈpel pinˈtaðo/|El papel pintado tiene flores.|papel pintado
+air conditioner|el aire acondicionado|/ˈajɾe akondiθjoˈnaðo/|Enciende el aire acondicionado.|aire acondicionado
+socket|el enchufe de la pared|/enˈtʃufe de la paˈɾeð/|No toques el enchufe de la pared con las manos mojadas.|enchufe de la pared
+mug|la taza grande|/ˈtaθa ˈɡɾande/|Él bebe café en una taza grande.|taza grande
+fries|las patatas fritas|/paˈtatas ˈfɾitas/|¿Me das unas patatas fritas?|patatas fritas
+popsicle|el polo|/ˈpolo/|Los niños comen polos.|polos
+chips|las patatas de bolsa|/paˈtatas de ˈβolsa/|Él abrió una bolsa de patatas.|bolsa de patatas
+gum|el chicle|/ˈtʃikle/|Ella hace un globo con el chicle.|chicle
+jelly|la gelatina|/xelaˈtina/|La gelatina tiembla en el plato.|gelatina
+tangerine|la mandarina|/mandaˈɾina/|Pelé una mandarina.|mandarina
+grapefruit|el pomelo|/poˈmelo/|Este pomelo está un poco amargo.|pomelo
+raspberry|la frambuesa|/fɾamˈbwesa/|Cogí frambuesas en el jardín.|frambuesas
+beet|la remolacha|/remoˈlatʃa/|La remolacha es de color rojo oscuro.|remolacha
+turnip|el nabo|/ˈnaβo/|Sacamos un nabo del campo.|nabo
+calf|el ternero|/teɾˈneɾo/|El ternero está mamando de su madre.|ternero
+robin|el petirrojo|/petiˈroxo/|Un petirrojo canta en el árbol.|petirrojo
+sparrow|el gorrión|/ɡoˈrjon/|Los gorriones comen migas de pan.|gorriones
+woodpecker|el pájaro carpintero|/ˈpaxaɾo kaɾpinˈteɾo/|Un pájaro carpintero picotea el árbol.|pájaro carpintero
+porcupine|el puercoespín|/pweɾkoesˈpin/|El puercoespín tiene púas largas y afiladas.|puercoespín
+moose|el alce|/ˈalθe/|Un alce está junto al lago.|alce
+eel|la anguila|/aŋˈɡila/|Una anguila nada en el río.|anguila
+clam|la almeja|/alˈmexa/|Buscamos almejas en la playa.|almejas
+shrimp|la gamba|/ˈɡamba/|Me gustan las gambas fritas.|gambas
+tadpole|el renacuajo|/renaˈkwaxo/|Hay renacuajos en el estanque.|renacuajos
+bamboo|el bambú|/bamˈbu/|El panda está comiendo bambú.|bambú
+vine|la enredadera|/enreðaˈðeɾa/|Una enredadera sube por la pared.|enredadera
+log|el tronco|/ˈtɾoŋko/|Nos sentamos en un tronco junto al río.|tronco
+stump|el tocón|/toˈkon/|Una ardilla está sentada en el tocón.|tocón
+twig|la ramita|/raˈmita/|El pájaro lleva una ramita.|ramita
+thorn|la espina|/esˈpina/|Las rosas tienen espinas.|espinas
+petal|el pétalo|/ˈpetalo/|Los pétalos están cayendo.|pétalos
+root|la raíz|/raˈiθ/|El árbol tiene raíces largas.|raíces
+rattle|el sonajero|/sonaˈxeɾo/|El bebé agita un sonajero.|sonajero
+stroller|el carrito de bebé|/kaˈrito de βeˈβe/|Ella empuja un carrito de bebé.|carrito de bebé
+cradle|la cuna|/ˈkuna/|El bebé duerme en la cuna.|cuna
+tricycle|el triciclo|/tɾiˈθiklo/|Mi hermanito monta en triciclo.|triciclo
+jump rope|la comba|/ˈkomba/|Ella está saltando a la comba.|comba
+trampoline|la cama elástica|/ˈkama eˈlastika/|Los niños saltan en la cama elástica.|cama elástica
+frisbee|el frisbi|/ˈfɾisβi/|El perro atrapó el frisbi.|frisbi
+grate|rallar|/raˈʎaɾ/|Ralla un poco de queso sobre la pasta.|Ralla
+mash|machacar|/matʃaˈkaɾ/|Ella está machacando patatas.|machacando
+dribble|regatear|/reɣateˈaɾ/|Él está regateando con el balón.|regateando
+tackle|hacer una entrada|/aˈθeɾ una enˈtɾaða/|Él le hizo una entrada al jugador.|entrada
+tidy up|ordenar|/oɾðeˈnaɾ/|Ordena tu habitación.|Ordena
+load|cargar|/kaɾˈɣaɾ/|Están cargando cajas en el camión.|cargando
+unload|descargar|/deskaɾˈɣaɾ/|Descargamos el coche.|Descargamos
+beep|pitar|/piˈtaɾ/|El microondas pitó.|pitó
+tick|hacer tictac|/aˈθeɾ tikˈtak/|El reloj hace tictac.|tictac
+flash|destellar|/desteˈʎaɾ/|El relámpago destelló.|destelló
+twinkle|titilar|/titiˈlaɾ/|Las estrellas titilan.|titilan
+leak|tener goteras|/teˈneɾ ɡoˈteɾas/|El tejado tiene goteras.|goteras
+thaw|derretirse|/deretiɾˈse/|La nieve se está derritiendo.|derritiendo
+steam|humear|/umeˈaɾ/|La sopa caliente está humeando.|humeando
+sizzle|chisporrotear|/tʃisporoteˈaɾ/|La carne chisporrotea en la sartén.|chisporrotea
+burst|estallar|/estaˈʎaɾ/|La burbuja estalló.|estalló
+inflate|inflar|/imˈflaɾ/|Él está inflando una pelota de playa.|inflando
+deflate|desinflarse|/desimˈflaɾse/|El globo se desinfló.|desinfló
+shrink|encoger|/eŋkoˈxeɾ/|Mi jersey encogió al lavarlo.|encogió
+dunk|mojar|/moˈxaɾ/|Él mojó la galleta en la leche.|mojó
+twirl|dar vueltas|/daɾ ˈβweltas/|La niña dio vueltas con su vestido nuevo.|vueltas
+creep|acercarse sigilosamente|/aθeɾˈkaɾse sixilosaˈmente/|El gato se acercó sigilosamente al pájaro.|sigilosamente
+weave|tejer|/teˈxeɾ/|Ella está tejiendo una cesta.|tejiendo
+lace|atar los cordones|/aˈtaɾ los koɾˈðones/|Átate los cordones.|cordones
+hoot|ulular|/uluˈlaɾ/|Un búho ululó por la noche.|ululó
+soapy|jabonoso|/xaβoˈnoso/|Los platos están en agua jabonosa.|jabonosa
+grassy|cubierto de hierba|/kuˈβjeɾto de ˈʝeɾβa/|Comimos en una colina cubierta de hierba.|cubierta de hierba
+cloudless|despejado|/despeˈxaðo/|Es un día despejado.|despejado
+chipped|desportillado|/despoɾtiˈʎaðo/|Esta taza está desportillada.|desportillada
+scratched|rayado|/raˈʝaðo/|La puerta del coche está rayada.|rayada
+patched|remendado|/remenˈdaðo/|Él lleva unos vaqueros remendados.|remendados
+polka-dotted|de lunares|/de luˈnaɾes/|Ella tiene un paraguas de lunares.|de lunares
+plaid|de cuadros escoceses|/de ˈkwaðɾos eskoˈθeses/|Él lleva una camisa de cuadros escoceses.|cuadros escoceses
+flowery|de flores|/de ˈfloɾes/|Ella lleva un vestido de flores.|de flores
+feathery|plumoso|/pluˈmoso/|El pollito tiene alas plumosas.|plumosas
+scaly|escamoso|/eskaˈmoso/|El lagarto tiene la piel escamosa.|escamosa
+hoarse|ronco|/ˈroŋko/|Estoy ronco de tanto cantar.|ronco
+breathless|sin aliento|/sin aˈljento/|Me quedé sin aliento después de la carrera.|sin aliento
+glittery|con purpurina|/kon puɾpuˈɾina/|Ella hizo una tarjeta con purpurina.|purpurina
+toasty|calentito|/kalenˈtito/|Junto al fuego se está calentito.|calentito
+heavily|a cántaros|/a ˈkantaɾos/|Está lloviendo a cántaros.|a cántaros
+evenly|de manera uniforme|/de maˈneɾa uniˈfoɾme/|Unta la mantequilla de manera uniforme.|uniforme
+inside out|del revés|/del reˈβes/|Llevas la camiseta del revés.|del revés
+hand in hand|de la mano|/de la ˈmano/|Caminaban de la mano.|de la mano
+side by side|uno al lado del otro|/ˈuno al ˈlaðo del ˈotɾo/|Los dos niños se sentaron uno al lado del otro.|uno al lado del otro

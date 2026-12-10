@@ -1698,3 +1698,103 @@ kindly|gentilmente|/dʒentilˈmente/|Quell'uomo ci ha gentilmente indicato la st
 rudely|maleducatamente|/maledukataˈmente/|Mi è passato davanti maleducatamente.|maleducatamente
 underwater|sott'acqua|/sotˈtakkwa/|So nuotare sott'acqua.|sott'acqua
 overhead|sopra la testa|/ˈsoːpra la ˈtɛsta/|Un aereo è passato sopra le nostre teste.|sopra le nostre teste
+diver|il sub|/sub/|Il sub nuota con i pesci.|sub
+climber|lo scalatore|/skalaˈtoːre/|Lo scalatore ha raggiunto la vetta.|scalatore
+skater|la pattinatrice|/pattinaˈtriːtʃe/|La pattinatrice gira sul ghiaccio.|pattinatrice
+runner|il corridore|/korriˈdoːre/|I corridori sono sulla linea di partenza.|corridori
+winner|il vincitore|/vintʃiˈtoːre/|Il vincitore ha ricevuto una medaglia d'oro.|vincitore
+coach|l'allenatore|/allenaˈtoːre/|L'allenatore sta fischiando.|allenatore
+pirate|il pirata|/piˈraːta/|Il pirata ha trovato un forziere.|pirata
+knight|il cavaliere|/kavaˈljɛːre/|Il cavaliere va a cavallo.|cavaliere
+skin|la pelle|/ˈpɛlle/|Metti la crema solare per proteggere la pelle.|pelle
+bone|l'osso|/ˈɔsso/|Il cane rosicchia un osso.|osso
+muscle|il muscolo|/ˈmuskolo/|Lui mostra i muscoli.|muscoli
+pillowcase|la federa|/ˈfɛːdera/|Ho cambiato la federa.|federa
+blender|il frullatore|/frullaˈtoːre/|Metti la frutta nel frullatore.|frullatore
+napkin|il tovagliolo|/tovaʎˈʎɔːlo/|Pulisciti la bocca con il tovagliolo.|tovagliolo
+tablecloth|la tovaglia|/toˈvaʎʎa/|Lei ha messo una tovaglia bianca sul tavolo.|tovaglia
+picture frame|la cornice|/korˈniːtʃe/|Nella cornice c'è una foto di famiglia.|cornice
+wallpaper|la carta da parati|/ˈkarta da paˈraːti/|La carta da parati ha dei fiori.|carta da parati
+air conditioner|il condizionatore|/kondittsjonaˈtoːre/|Accendi il condizionatore.|condizionatore
+socket|la presa|/ˈpreːza/|Non toccare la presa con le mani bagnate.|presa
+mug|la tazza grande|/ˈtattsa ˈɡrande/|Lui beve il caffè in una tazza grande.|tazza grande
+fries|le patatine fritte|/pataˈtiːne ˈfritte/|Posso avere delle patatine fritte?|patatine fritte
+popsicle|il ghiacciolo|/ɡjatˈtʃɔːlo/|I bambini mangiano i ghiaccioli.|ghiaccioli
+chips|le patatine in busta|/pataˈtiːne in ˈbusta/|Lui ha aperto un sacchetto di patatine.|patatine
+gum|la gomma da masticare|/ˈɡomma da mastiˈkaːre/|Lei fa una bolla con la gomma da masticare.|gomma da masticare
+jelly|la gelatina|/dʒelaˈtiːna/|La gelatina trema nel piatto.|gelatina
+tangerine|il mandarino|/mandaˈriːno/|Ho sbucciato un mandarino.|mandarino
+grapefruit|il pompelmo|/pomˈpɛlmo/|Questo pompelmo è un po' amaro.|pompelmo
+raspberry|il lampone|/lamˈpoːne/|Ho raccolto i lamponi in giardino.|lamponi
+beet|la barbabietola|/barbaˈbjɛːtola/|La barbabietola è rosso scuro.|barbabietola
+turnip|la rapa|/ˈraːpa/|Abbiamo tirato fuori una rapa dal campo.|rapa
+calf|il vitello|/viˈtɛllo/|Il vitello beve il latte della mamma.|vitello
+robin|il pettirosso|/pettiˈrosso/|Un pettirosso canta sull'albero.|pettirosso
+sparrow|il passero|/ˈpassero/|I passeri mangiano le briciole di pane.|passeri
+woodpecker|il picchio|/ˈpikkjo/|Un picchio becca l'albero.|picchio
+porcupine|il porcospino|/porkoˈspiːno/|Il porcospino ha aculei lunghi e appuntiti.|porcospino
+moose|l'alce|/ˈaltʃe/|Un alce sta vicino al lago.|alce
+eel|l'anguilla|/aŋˈɡwilla/|Un'anguilla nuota nel fiume.|anguilla
+clam|la vongola|/ˈvoŋɡola/|Abbiamo cercato vongole sulla spiaggia.|vongole
+shrimp|il gambero|/ˈɡambero/|Mi piacciono i gamberi fritti.|gamberi
+tadpole|il girino|/dʒiˈriːno/|Nello stagno ci sono i girini.|girini
+bamboo|il bambù|/bamˈbu/|Il panda mangia il bambù.|bambù
+vine|il rampicante|/rampiˈkante/|Un rampicante sale lungo il muro.|rampicante
+log|il tronco|/ˈtronko/|Ci siamo seduti su un tronco vicino al fiume.|tronco
+stump|il ceppo|/ˈtʃeppo/|Uno scoiattolo è seduto sul ceppo.|ceppo
+twig|il rametto|/raˈmetto/|L'uccello porta un rametto.|rametto
+thorn|la spina|/ˈspiːna/|Le rose hanno le spine.|spine
+petal|il petalo|/ˈpɛːtalo/|I petali cadono.|petali
+root|la radice|/raˈdiːtʃe/|L'albero ha radici lunghe.|radici
+rattle|il sonaglio|/soˈnaʎʎo/|Il bambino scuote un sonaglio.|sonaglio
+stroller|il passeggino|/passedˈdʒiːno/|Lei spinge un passeggino.|passeggino
+cradle|la culla|/ˈkulla/|Il bambino dorme nella culla.|culla
+tricycle|il triciclo|/triˈtʃiːklo/|Il mio fratellino va sul triciclo.|triciclo
+jump rope|la corda per saltare|/ˈkɔrda per salˈtaːre/|Lei salta con la corda per saltare.|corda per saltare
+trampoline|il tappeto elastico|/tapˈpeːto eˈlastiko/|I bambini saltano sul tappeto elastico.|tappeto elastico
+frisbee|il frisbee|/ˈfrizbi/|Il cane ha preso il frisbee.|frisbee
+grate|grattugiare|/ɡrattuˈdʒaːre/|Grattugia un po' di formaggio sulla pasta.|Grattugia
+mash|schiacciare|/skjatˈtʃaːre/|Lei sta schiacciando le patate.|schiacciando
+dribble|dribblare|/dribˈblaːre/|Lui sta dribblando con la palla.|dribblando
+tackle|contrastare|/kontrasˈtaːre/|Lui ha contrastato il giocatore.|contrastato
+tidy up|mettere in ordine|/ˈmettere in ˈordine/|Metti in ordine la tua camera.|in ordine
+load|caricare|/kariˈkaːre/|Stanno caricando le scatole sul camion.|caricando
+unload|scaricare|/skariˈkaːre/|Abbiamo scaricato la macchina.|scaricato
+beep|fare bip|/ˈfaːre bip/|Il microonde ha fatto bip.|bip
+tick|ticchettare|/tikketˈtaːre/|L'orologio ticchetta.|ticchetta
+flash|lampeggiare|/lampedˈdʒaːre/|Il lampo ha lampeggiato nel cielo.|lampeggiato
+twinkle|brillare|/brilˈlaːre/|Le stelle brillano.|brillano
+leak|perdere acqua|/ˈpɛrdere ˈakkwa/|Il tetto perde acqua.|perde acqua
+thaw|sciogliersi|/ˈʃɔʎʎersi/|La neve si sta sciogliendo.|sciogliendo
+steam|fumare|/fuˈmaːre/|La zuppa calda fuma.|fuma
+sizzle|sfrigolare|/sfriɡoˈlaːre/|La carne sfrigola nella padella.|sfrigola
+burst|scoppiare|/skopˈpjaːre/|La bolla è scoppiata.|scoppiata
+inflate|gonfiare|/ɡonˈfjaːre/|Lui sta gonfiando un pallone da spiaggia.|gonfiando
+deflate|sgonfiarsi|/zɡonˈfjarsi/|Il palloncino si è sgonfiato.|sgonfiato
+shrink|restringersi|/resˈtrindʒersi/|Il mio maglione si è ristretto in lavatrice.|ristretto
+dunk|inzuppare|/intsupˈpaːre/|Lui ha inzuppato il biscotto nel latte.|inzuppato
+twirl|piroettare|/piroetˈtaːre/|La bambina ha piroettato con il vestito nuovo.|piroettato
+creep|avvicinarsi di soppiatto|/avvitʃiˈnarsi di sopˈpjatto/|Il gatto si è avvicinato all'uccello di soppiatto.|di soppiatto
+weave|intrecciare|/intretˈtʃaːre/|Lei sta intrecciando un cestino.|intrecciando
+lace|allacciare|/allatˈtʃaːre/|Allacciati le scarpe.|Allacciati
+hoot|bubolare|/buboˈlaːre/|Un gufo ha bubolato nella notte.|bubolato
+soapy|insaponato|/insapoˈnaːto/|I piatti sono nell'acqua insaponata.|insaponata
+grassy|erboso|/erˈboːso/|Abbiamo pranzato su una collina erbosa.|erbosa
+cloudless|senza nuvole|/ˈsɛntsa ˈnuːvole/|È una giornata senza nuvole.|senza nuvole
+chipped|scheggiato|/skedˈdʒaːto/|Questa tazza è scheggiata.|scheggiata
+scratched|graffiato|/ɡrafˈfjaːto/|La portiera della macchina è graffiata.|graffiata
+patched|rattoppato|/rattopˈpaːto/|Lui porta dei jeans rattoppati.|rattoppati
+polka-dotted|a pois|/a ˈpwa/|Lei ha un ombrello a pois.|a pois
+plaid|scozzese|/skotˈtseːze/|Lui indossa una camicia scozzese.|scozzese
+flowery|a fiori|/a ˈfjoːri/|Lei indossa un vestito a fiori.|a fiori
+feathery|piumato|/pjuˈmaːto/|Il pulcino ha ali piumate.|piumate
+scaly|squamoso|/skwaˈmoːso/|La lucertola ha la pelle squamosa.|squamosa
+hoarse|rauco|/ˈrauko/|Ho la voce rauca a forza di cantare.|rauca
+breathless|senza fiato|/ˈsɛntsa ˈfjaːto/|Ero senza fiato dopo la corsa.|senza fiato
+glittery|brillantinato|/brillantiˈnaːto/|Lei ha fatto un biglietto brillantinato.|brillantinato
+toasty|caldo caldo|/ˈkaldo ˈkaldo/|Vicino al fuoco si sta caldi caldi.|caldi caldi
+heavily|a dirotto|/a diˈrotto/|Piove a dirotto.|a dirotto
+evenly|in modo uniforme|/in ˈmɔːdo uniˈforme/|Spalma il burro in modo uniforme.|uniforme
+inside out|al rovescio|/al roˈvɛʃʃo/|Hai la maglietta al rovescio.|al rovescio
+hand in hand|mano nella mano|/ˈmaːno ˈnella ˈmaːno/|Camminavano mano nella mano.|mano nella mano
+side by side|fianco a fianco|/ˈfjaŋko a ˈfjaŋko/|I due bambini si sono seduti fianco a fianco.|fianco a fianco

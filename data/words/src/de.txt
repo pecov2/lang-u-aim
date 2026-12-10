@@ -1698,3 +1698,103 @@ kindly|freundlicherweise|/ˈfʁɔɪ̯ntlɪçɐˌvaɪ̯zə/|Der Mann hat uns freu
 rudely|unhöflich|/ˈʊnhøːflɪç/|Er hat sich unhöflich vorgedrängelt.|unhöflich
 underwater|unter Wasser|/ˈʊntɐ ˈvasɐ/|Ich kann unter Wasser schwimmen.|unter Wasser
 overhead|über uns|/ˈyːbɐ ʊns/|Ein Flugzeug ist über uns hinweggeflogen.|über uns
+diver|der Taucher|/ˈtaʊ̯xɐ/|Der Taucher schwimmt mit den Fischen.|Taucher
+climber|der Bergsteiger|/ˈbɛʁkˌʃtaɪ̯ɡɐ/|Der Bergsteiger hat den Gipfel erreicht.|Bergsteiger
+skater|die Eisläuferin|/ˈaɪ̯sˌlɔɪ̯fəʁɪn/|Die Eisläuferin dreht sich auf dem Eis.|Eisläuferin
+runner|der Läufer|/ˈlɔɪ̯fɐ/|Die Läufer stehen an der Startlinie.|Läufer
+winner|der Sieger|/ˈziːɡɐ/|Der Sieger hat eine Goldmedaille bekommen.|Sieger
+coach|der Trainer|/ˈtʁɛːnɐ/|Der Trainer pfeift.|Trainer
+pirate|der Pirat|/piˈʁaːt/|Der Pirat hat eine Schatztruhe gefunden.|Pirat
+knight|der Ritter|/ˈʁɪtɐ/|Der Ritter reitet auf einem Pferd.|Ritter
+skin|die Haut|/haʊ̯t/|Creme dich ein, um deine Haut zu schützen.|Haut
+bone|der Knochen|/ˈknɔxn̩/|Der Hund nagt an einem Knochen.|Knochen
+muscle|der Muskel|/ˈmʊskl̩/|Er zeigt seine Muskeln.|Muskeln
+pillowcase|der Kissenbezug|/ˈkɪsn̩bəˌt͡suːk/|Ich habe den Kissenbezug gewechselt.|Kissenbezug
+blender|der Mixer|/ˈmɪksɐ/|Tu das Obst in den Mixer.|Mixer
+napkin|die Serviette|/zɛʁˈvi̯ɛtə/|Wisch dir den Mund mit der Serviette ab.|Serviette
+tablecloth|die Tischdecke|/ˈtɪʃˌdɛkə/|Sie hat eine weiße Tischdecke auf den Tisch gelegt.|Tischdecke
+picture frame|der Bilderrahmen|/ˈbɪldɐˌʁaːmən/|Im Bilderrahmen ist ein Familienfoto.|Bilderrahmen
+wallpaper|die Tapete|/taˈpeːtə/|Die Tapete hat ein Blumenmuster.|Tapete
+air conditioner|die Klimaanlage|/ˈkliːmaˌʔanlaːɡə/|Mach die Klimaanlage an.|Klimaanlage
+socket|die Steckdose|/ˈʃtɛkˌdoːzə/|Fass die Steckdose nicht mit nassen Händen an.|Steckdose
+mug|der Becher|/ˈbɛçɐ/|Er trinkt Kaffee aus einem großen Becher.|Becher
+fries|die Pommes|/ˈpɔməs/|Kann ich ein paar Pommes haben?|Pommes
+popsicle|das Eis am Stiel|/aɪ̯s am ʃtiːl/|Die Kinder essen Eis am Stiel.|Eis am Stiel
+chips|die Chips|/t͡ʃɪps/|Er hat eine Tüte Chips aufgemacht.|Chips
+gum|der Kaugummi|/ˈkaʊ̯ˌɡʊmi/|Sie macht eine Blase mit ihrem Kaugummi.|Kaugummi
+jelly|der Wackelpudding|/ˈvakl̩ˌpʊdɪŋ/|Der Wackelpudding wackelt auf dem Teller.|Wackelpudding
+tangerine|die Mandarine|/mandaˈʁiːnə/|Ich habe eine Mandarine geschält.|Mandarine
+grapefruit|die Grapefruit|/ˈɡʁeːpˌfʁuːt/|Diese Grapefruit ist ein bisschen bitter.|Grapefruit
+raspberry|die Himbeere|/ˈhɪmˌbeːʁə/|Ich habe im Garten Himbeeren gepflückt.|Himbeeren
+beet|die Rote Bete|/ˈʁoːtə ˈbeːtə/|Rote Bete ist dunkelrot.|Rote Bete
+turnip|die Rübe|/ˈʁyːbə/|Wir haben eine Rübe aus dem Feld gezogen.|Rübe
+calf|das Kalb|/kalp/|Das Kalb trinkt Milch bei seiner Mutter.|Kalb
+robin|das Rotkehlchen|/ˈʁoːtˌkeːlçən/|Ein Rotkehlchen singt im Baum.|Rotkehlchen
+sparrow|der Spatz|/ʃpat͡s/|Die Spatzen fressen Brotkrümel.|Spatzen
+woodpecker|der Specht|/ʃpɛçt/|Ein Specht klopft an den Baum.|Specht
+porcupine|das Stachelschwein|/ˈʃtaxl̩ˌʃvaɪ̯n/|Das Stachelschwein hat lange, spitze Stacheln.|Stachelschwein
+moose|der Elch|/ɛlç/|Ein Elch steht am See.|Elch
+eel|der Aal|/aːl/|Ein Aal schwimmt im Fluss.|Aal
+clam|die Muschel|/ˈmʊʃl̩/|Wir haben am Strand nach Muscheln gegraben.|Muscheln
+shrimp|die Garnele|/ɡaʁˈneːlə/|Ich mag frittierte Garnelen.|Garnelen
+tadpole|die Kaulquappe|/ˈkaʊ̯lˌkvapə/|Im Teich sind Kaulquappen.|Kaulquappen
+bamboo|der Bambus|/ˈbambʊs/|Der Panda frisst Bambus.|Bambus
+vine|die Ranke|/ˈʁaŋkə/|Eine Ranke wächst die Wand hinauf.|Ranke
+log|der Baumstamm|/ˈbaʊ̯mˌʃtam/|Wir saßen auf einem Baumstamm am Fluss.|Baumstamm
+stump|der Baumstumpf|/ˈbaʊ̯mˌʃtʊmp͡f/|Ein Eichhörnchen sitzt auf dem Baumstumpf.|Baumstumpf
+twig|der Zweig|/t͡svaɪ̯k/|Der Vogel trägt einen Zweig.|Zweig
+thorn|der Dorn|/dɔʁn/|Rosen haben Dornen.|Dornen
+petal|das Blütenblatt|/ˈblyːtn̩ˌblat/|Die Blütenblätter fallen.|Blütenblätter
+root|die Wurzel|/ˈvʊʁt͡sl̩/|Der Baum hat lange Wurzeln.|Wurzeln
+rattle|die Rassel|/ˈʁasl̩/|Das Baby schüttelt eine Rassel.|Rassel
+stroller|der Kinderwagen|/ˈkɪndɐˌvaːɡn̩/|Sie schiebt einen Kinderwagen.|Kinderwagen
+cradle|die Wiege|/ˈviːɡə/|Das Baby schläft in der Wiege.|Wiege
+tricycle|das Dreirad|/ˈdʁaɪ̯ˌʁaːt/|Mein kleiner Bruder fährt Dreirad.|Dreirad
+jump rope|das Springseil|/ˈʃpʁɪŋˌzaɪ̯l/|Sie springt mit dem Springseil.|Springseil
+trampoline|das Trampolin|/ˈtʁampoliːn/|Die Kinder springen auf dem Trampolin.|Trampolin
+frisbee|die Frisbeescheibe|/ˈfʁɪsbiˌʃaɪ̯bə/|Der Hund hat die Frisbeescheibe gefangen.|Frisbeescheibe
+grate|reiben|/ˈʁaɪ̯bn̩/|Reib etwas Käse über die Nudeln.|Reib
+mash|zerstampfen|/t͡sɛɐ̯ˈʃtamp͡fn̩/|Sie zerstampft Kartoffeln.|zerstampft
+dribble|dribbeln|/ˈdʁɪbl̩n/|Er dribbelt mit dem Ball.|dribbelt
+tackle|foulen|/ˈfaʊ̯lən/|Er hat den Spieler gefoult.|gefoult
+tidy up|aufräumen|/ˈaʊ̯fˌʁɔɪ̯mən/|Räum dein Zimmer auf.|Räum
+load|einladen|/ˈaɪ̯nˌlaːdn̩/|Sie laden Kisten in den Lastwagen ein.|laden
+unload|ausladen|/ˈaʊ̯sˌlaːdn̩/|Wir haben das Auto ausgeladen.|ausgeladen
+beep|piepen|/ˈpiːpn̩/|Die Mikrowelle hat gepiept.|gepiept
+tick|ticken|/ˈtɪkn̩/|Die Uhr tickt.|tickt
+flash|aufblitzen|/ˈaʊ̯fˌblɪt͡sn̩/|Ein Blitz ist aufgeblitzt.|aufgeblitzt
+twinkle|funkeln|/ˈfʊŋkl̩n/|Die Sterne funkeln.|funkeln
+leak|undicht sein|/ˈʊndɪçt zaɪ̯n/|Das Dach ist undicht.|undicht
+thaw|tauen|/ˈtaʊ̯ən/|Der Schnee taut.|taut
+steam|dampfen|/ˈdamp͡fn̩/|Die heiße Suppe dampft.|dampft
+sizzle|brutzeln|/ˈbʁʊt͡sl̩n/|Das Fleisch brutzelt in der Pfanne.|brutzelt
+burst|zerplatzen|/t͡sɛɐ̯ˈplat͡sn̩/|Die Seifenblase ist zerplatzt.|zerplatzt
+inflate|aufblasen|/ˈaʊ̯fˌblaːzn̩/|Er bläst einen Wasserball auf.|bläst
+deflate|Luft verlieren|/lʊft fɛɐ̯ˈliːʁən/|Der Luftballon hat Luft verloren.|Luft verloren
+shrink|einlaufen|/ˈaɪ̯nˌlaʊ̯fn̩/|Mein Pullover ist in der Wäsche eingelaufen.|eingelaufen
+dunk|eintunken|/ˈaɪ̯nˌtʊŋkn̩/|Er hat seinen Keks in die Milch getunkt.|getunkt
+twirl|sich drehen|/zɪç ˈdʁeːən/|Das Mädchen hat sich in ihrem neuen Kleid gedreht.|gedreht
+creep|schleichen|/ˈʃlaɪ̯çn̩/|Die Katze hat sich an den Vogel herangeschlichen.|herangeschlichen
+weave|flechten|/ˈflɛçtn̩/|Sie flechtet einen Korb.|flechtet
+lace|schnüren|/ˈʃnyːʁən/|Schnür deine Schuhe zu.|Schnür
+hoot|rufen|/ˈʁuːfn̩/|Eine Eule hat in der Nacht gerufen.|gerufen
+soapy|seifig|/ˈzaɪ̯fɪç/|Das Geschirr liegt im seifigen Wasser.|seifigen
+grassy|grasbewachsen|/ˈɡʁaːsbəˌvaksn̩/|Wir haben auf einem grasbewachsenen Hügel gegessen.|grasbewachsenen
+cloudless|wolkenlos|/ˈvɔlkn̩loːs/|Es ist ein wolkenloser Tag.|wolkenloser
+chipped|angeschlagen|/ˈanɡəˌʃlaːɡn̩/|Diese Tasse ist angeschlagen.|angeschlagen
+scratched|zerkratzt|/t͡sɛɐ̯ˈkʁat͡st/|Die Autotür ist zerkratzt.|zerkratzt
+patched|geflickt|/ɡəˈflɪkt/|Er trägt eine geflickte Jeans.|geflickte
+polka-dotted|gepunktet|/ɡəˈpʊŋktət/|Sie hat einen gepunkteten Regenschirm.|gepunkteten
+plaid|kariert|/kaˈʁiːɐ̯t/|Er trägt ein kariertes Hemd.|kariertes
+flowery|geblümt|/ɡəˈblyːmt/|Sie trägt ein geblümtes Kleid.|geblümtes
+feathery|federig|/ˈfeːdəʁɪç/|Das Küken hat federige Flügel.|federige
+scaly|schuppig|/ˈʃʊpɪç/|Die Eidechse hat schuppige Haut.|schuppige
+hoarse|heiser|/ˈhaɪ̯zɐ/|Vom Singen bin ich ganz heiser.|heiser
+breathless|außer Atem|/ˈaʊ̯sɐ ˈaːtəm/|Nach dem Rennen war ich außer Atem.|außer Atem
+glittery|glitzernd|/ˈɡlɪt͡sɐnt/|Sie hat eine glitzernde Karte gebastelt.|glitzernde
+toasty|mollig warm|/ˈmɔlɪç vaʁm/|Am Feuer ist es mollig warm.|mollig warm
+heavily|in Strömen|/ɪn ˈʃtʁøːmən/|Es regnet in Strömen.|in Strömen
+evenly|gleichmäßig|/ˈɡlaɪ̯çˌmɛːsɪç/|Streich die Butter gleichmäßig.|gleichmäßig
+inside out|auf links|/aʊ̯f lɪŋks/|Du hast dein T-Shirt auf links an.|auf links
+hand in hand|Hand in Hand|/hant ɪn hant/|Sie gingen Hand in Hand.|Hand in Hand
+side by side|nebeneinander|/neːbn̩ʔaɪ̯ˈnandɐ/|Die zwei Jungen saßen nebeneinander.|nebeneinander

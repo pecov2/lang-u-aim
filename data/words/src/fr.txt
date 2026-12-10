@@ -1698,3 +1698,103 @@ kindly|gentiment|/ʒɑ̃.ti.mɑ̃/|L'homme nous a gentiment montré le chemin.|g
 rudely|impoliment|/ɛ̃.pɔ.li.mɑ̃/|Il est passé devant moi impoliment.|impoliment
 underwater|sous l'eau|/su lo/|Je sais nager sous l'eau.|sous l'eau
 overhead|au-dessus|/o.d(ə).sy/|Un avion est passé au-dessus de nous.|au-dessus
+diver|le plongeur|/plɔ̃.ʒœʁ/|Le plongeur nage avec les poissons.|plongeur
+climber|le grimpeur|/ɡʁɛ̃.pœʁ/|Le grimpeur a atteint le sommet.|grimpeur
+skater|le patineur|/pa.ti.nœʁ/|La patineuse tourne sur la glace.|patineuse
+runner|le coureur|/ku.ʁœʁ/|Les coureurs sont sur la ligne de départ.|coureurs
+winner|le gagnant|/ɡa.ɲɑ̃/|Le gagnant a reçu une médaille d'or.|gagnant
+coach|l'entraîneur|/ɑ̃.tʁɛ.nœʁ/|L'entraîneur donne un coup de sifflet.|entraîneur
+pirate|le pirate|/pi.ʁat/|Le pirate a trouvé un coffre au trésor.|pirate
+knight|le chevalier|/ʃə.va.lje/|Le chevalier est à cheval.|chevalier
+skin|la peau|/po/|Mets de la crème solaire pour protéger ta peau.|peau
+bone|l'os|/ɔs/|Le chien ronge un os.|os
+muscle|le muscle|/myskl/|Il montre ses muscles.|muscles
+pillowcase|la taie d'oreiller|/tɛ dɔ.ʁɛ.je/|J'ai changé la taie d'oreiller.|taie d'oreiller
+blender|le mixeur|/mik.sœʁ/|Mets les fruits dans le mixeur.|mixeur
+napkin|la serviette|/sɛʁ.vjɛt/|Essuie-toi la bouche avec ta serviette.|serviette
+tablecloth|la nappe|/nap/|Elle a mis une nappe blanche sur la table.|nappe
+picture frame|le cadre photo|/kadʁ fɔ.to/|Il y a une photo de famille dans le cadre photo.|cadre photo
+wallpaper|le papier peint|/pa.pje pɛ̃/|Le papier peint a des fleurs.|papier peint
+air conditioner|le climatiseur|/kli.ma.ti.zœʁ/|Allume le climatiseur.|climatiseur
+socket|la prise électrique|/pʁiz e.lɛk.tʁik/|Ne touche pas la prise électrique avec les mains mouillées.|prise électrique
+mug|le mug|/mœɡ/|Il boit du café dans un grand mug.|mug
+fries|les frites|/fʁit/|Je peux avoir des frites ?|frites
+popsicle|l'esquimau|/ɛs.ki.mo/|Les enfants mangent des esquimaux.|esquimaux
+chips|les chips|/ʃips/|Il a ouvert un paquet de chips.|chips
+gum|le chewing-gum|/ʃwiŋ.ɡɔm/|Elle fait une bulle avec son chewing-gum.|chewing-gum
+jelly|la gelée|/ʒə.le/|La gelée tremble dans l'assiette.|gelée
+tangerine|la mandarine|/mɑ̃.da.ʁin/|J'ai épluché une mandarine.|mandarine
+grapefruit|le pamplemousse|/pɑ̃.plə.mus/|Ce pamplemousse est un peu amer.|pamplemousse
+raspberry|la framboise|/fʁɑ̃.bwaz/|J'ai cueilli des framboises dans le jardin.|framboises
+beet|la betterave|/bɛt.ʁav/|La betterave est rouge foncé.|betterave
+turnip|le navet|/na.vɛ/|On a arraché un navet du champ.|navet
+calf|le veau|/vo/|Le veau tète sa mère.|veau
+robin|le rouge-gorge|/ʁuʒ.ɡɔʁʒ/|Un rouge-gorge chante dans l'arbre.|rouge-gorge
+sparrow|le moineau|/mwa.no/|Les moineaux mangent des miettes de pain.|moineaux
+woodpecker|le pic|/pik/|Un pic frappe l'arbre avec son bec.|pic
+porcupine|le porc-épic|/pɔʁ.ke.pik/|Le porc-épic a de longs piquants pointus.|porc-épic
+moose|l'élan|/e.lɑ̃/|Un élan se tient près du lac.|élan
+eel|l'anguille|/ɑ̃.ɡij/|Une anguille nage dans la rivière.|anguille
+clam|la palourde|/pa.luʁd/|On a ramassé des palourdes sur la plage.|palourdes
+shrimp|la crevette|/kʁə.vɛt/|J'aime les crevettes frites.|crevettes
+tadpole|le têtard|/tɛ.taʁ/|Il y a des têtards dans la mare.|têtards
+bamboo|le bambou|/bɑ̃.bu/|Le panda mange du bambou.|bambou
+vine|la plante grimpante|/plɑ̃t ɡʁɛ̃.pɑ̃t/|Une plante grimpante monte le long du mur.|plante grimpante
+log|la bûche|/byʃ/|On s'est assis sur une bûche au bord de la rivière.|bûche
+stump|la souche|/suʃ/|Un écureuil est assis sur la souche.|souche
+twig|la brindille|/bʁɛ̃.dij/|L'oiseau transporte une brindille.|brindille
+thorn|l'épine|/e.pin/|Les roses ont des épines.|épines
+petal|le pétale|/pe.tal/|Les pétales tombent.|pétales
+root|la racine|/ʁa.sin/|L'arbre a de longues racines.|racines
+rattle|le hochet|/ɔ.ʃɛ/|Le bébé secoue un hochet.|hochet
+stroller|la poussette|/pu.sɛt/|Elle pousse une poussette.|poussette
+cradle|le berceau|/bɛʁ.so/|Le bébé dort dans le berceau.|berceau
+tricycle|le tricycle|/tʁi.sikl/|Mon petit frère fait du tricycle.|tricycle
+jump rope|la corde à sauter|/kɔʁd a so.te/|Elle saute à la corde à sauter.|corde à sauter
+trampoline|le trampoline|/tʁɑ̃.pɔ.lin/|Les enfants sautent sur le trampoline.|trampoline
+frisbee|le frisbee|/fʁiz.bi/|Le chien a attrapé le frisbee.|frisbee
+grate|râper|/ʁɑ.pe/|Râpe un peu de fromage sur les pâtes.|Râpe
+mash|écraser|/e.kʁa.ze/|Elle écrase des pommes de terre.|écrase
+dribble|dribbler|/dʁi.ble/|Il dribble avec le ballon.|dribble
+tackle|tacler|/ta.kle/|Il a taclé le joueur.|taclé
+tidy up|ranger|/ʁɑ̃.ʒe/|Range ta chambre.|Range
+load|charger|/ʃaʁ.ʒe/|Ils chargent des cartons dans le camion.|chargent
+unload|décharger|/de.ʃaʁ.ʒe/|On a déchargé la voiture.|déchargé
+beep|biper|/bi.pe/|Le micro-ondes a bipé.|bipé
+tick|faire tic-tac|/fɛʁ tik.tak/|L'horloge fait tic-tac.|tic-tac
+flash|jaillir|/ʒa.jiʁ/|Un éclair a jailli.|jailli
+twinkle|scintiller|/sɛ̃.ti.je/|Les étoiles scintillent.|scintillent
+leak|fuir|/fɥiʁ/|Le toit fuit.|fuit
+thaw|fondre|/fɔ̃dʁ/|La neige fond.|fond
+steam|fumer|/fy.me/|La soupe chaude fume.|fume
+sizzle|grésiller|/ɡʁe.zi.je/|La viande grésille dans la poêle.|grésille
+burst|éclater|/e.kla.te/|La bulle a éclaté.|éclaté
+inflate|gonfler|/ɡɔ̃.fle/|Il gonfle un ballon de plage.|gonfle
+deflate|se dégonfler|/sə de.ɡɔ̃.fle/|Le ballon s'est dégonflé.|dégonflé
+shrink|rétrécir|/ʁe.tʁe.siʁ/|Mon pull a rétréci au lavage.|rétréci
+dunk|tremper|/tʁɑ̃.pe/|Il a trempé son biscuit dans le lait.|trempé
+twirl|tournoyer|/tuʁ.nwa.je/|La fille a tournoyé dans sa nouvelle robe.|tournoyé
+creep|s'approcher à pas de loup|/sa.pʁɔ.ʃe a pa də lu/|Le chat s'est approché de l'oiseau à pas de loup.|à pas de loup
+weave|tresser|/tʁɛ.se/|Elle tresse un panier.|tresse
+lace|lacer|/la.se/|Lace tes chaussures.|Lace
+hoot|hululer|/y.y.le/|Un hibou a hululé dans la nuit.|hululé
+soapy|savonneux|/sa.vɔ.nø/|Les assiettes sont dans l'eau savonneuse.|savonneuse
+grassy|herbeux|/ɛʁ.bø/|On a déjeuné sur une colline herbeuse.|herbeuse
+cloudless|sans nuages|/sɑ̃ nɥaʒ/|C'est une journée sans nuages.|sans nuages
+chipped|ébréché|/e.bʁe.ʃe/|Cette tasse est ébréchée.|ébréchée
+scratched|rayé|/ʁɛ.je/|La portière de la voiture est rayée.|rayée
+patched|rapiécé|/ʁa.pje.se/|Il porte un jean rapiécé.|rapiécé
+polka-dotted|à pois|/a pwa/|Elle a un parapluie à pois.|à pois
+plaid|écossais|/e.kɔ.sɛ/|Il porte une chemise écossaise.|écossaise
+flowery|à fleurs|/a flœʁ/|Elle porte une robe à fleurs.|à fleurs
+feathery|duveteux|/dyv.tø/|Le poussin a des ailes duveteuses.|duveteuses
+scaly|écailleux|/e.ka.jø/|Le lézard a une peau écailleuse.|écailleuse
+hoarse|enroué|/ɑ̃.ʁwe/|J'ai la voix enrouée à force de chanter.|enrouée
+breathless|essoufflé|/e.su.fle/|J'étais essoufflé après la course.|essoufflé
+glittery|pailleté|/pa.je.te/|Elle a fait une carte pailletée.|pailletée
+toasty|bien au chaud|/bjɛ̃ o ʃo/|On est bien au chaud près du feu.|bien au chaud
+heavily|à verse|/a vɛʁs/|Il pleut à verse.|à verse
+evenly|uniformément|/y.ni.fɔʁ.me.mɑ̃/|Étale le beurre uniformément.|uniformément
+inside out|à l'envers|/a lɑ̃.vɛʁ/|Tu as mis ton t-shirt à l'envers.|à l'envers
+hand in hand|main dans la main|/mɛ̃ dɑ̃ la mɛ̃/|Ils marchaient main dans la main.|main dans la main
+side by side|côte à côte|/kot a kot/|Les deux garçons se sont assis côte à côte.|côte à côte
