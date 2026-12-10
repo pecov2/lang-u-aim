@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=8699b295">
+<link rel="stylesheet" href="/assets/style.css?v=6cfea8c3">
 </head>
 <body>
 <header class="site"><div class="in">
@@ -138,12 +138,31 @@ ${st.rev.length?`<p class="q-lbl">復習した習得済みの単語</p><ul class
 <button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">1回の学習で一度もまちがえなかった単語は、2回そろうと「習得済み」になります(✓「覚えた」を押した単語はすぐに)。習得済みの単語もときどき復習で出て、まちがえると「まだ覚えていない単語」に戻ります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
 const a=$('#again');if(a)a.onclick=()=>start([...st.words,...st.rev].filter(w=>st.miss[w.id]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
 function renderList(){const box=document.getElementById('qlist');if(!box)return;
-const row=w=>`<li><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p>${w.e?`<p class="ql-e" lang="${D.tts}">${esc(w.e)}</p><p class="ql-t">${esc(w.t)}</p>`:''}</div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
+const row=w=>`<li data-w="${esc(w.id)}" tabindex="0" role="button" aria-label="${esc(w.w)} のカードを開く"><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p>${w.e?`<p class="ql-e" lang="${D.tts}">${esc(w.e)}</p><p class="ql-t">${esc(w.t)}</p>`:''}</div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
 const a=W.filter(w=>!isDone(w)),d=W.filter(isDone),op=box.dataset.open||'todo';
 box.innerHTML=`<div class="ql-tabs"><button type="button" data-t="todo" class="${op==='todo'?'on':''}">まだ覚えていない単語 <b>${a.length}</b></button><button type="button" data-t="done" class="${op==='done'?'on':''}">習得済み <b>${d.length}</b></button></div>
 <ul class="ql">${(op==='todo'?a:d).map(row).join('')||`<li class="ql-empty">${op==='todo'?'すべて習得済みです！':'まだありません。クイズで覚えるか、「習得済みにする」を押すとここに入ります。'}</li>`}</ul>`;
 box.querySelectorAll('.ql-tabs button').forEach(t=>t.onclick=()=>{box.dataset.open=t.dataset.t;renderList()});
-box.querySelectorAll('.ql-mv').forEach(m=>m.onclick=()=>{const w=W.find(x=>x.id===m.dataset.w);mem[w.id]=isDone(w)?0:2;save(mem);renderList();if(document.querySelector('.q-home'))home()})}
+box.querySelectorAll('.ql-mv').forEach(m=>m.onclick=e=>{e.stopPropagation();const w=W.find(x=>x.id===m.dataset.w);mem[w.id]=isDone(w)?0:2;save(mem);renderList();if(document.querySelector('.q-home'))home()});
+const list=op==='todo'?a:d;
+box.querySelectorAll('.ql li[data-w]').forEach(li=>{const go=()=>wcard(list,list.findIndex(x=>x.id===li.dataset.w));li.onclick=e=>{if(e.target.closest('.say,.ql-mv'))return;go()};li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})}
+/* 単語カード(一覧からタップで開く) */
+let wcEl=null,wcBack=null;
+function wcClose(){if(!wcEl)return;wcEl.remove();wcEl=null;document.body.classList.remove('wc-open');document.removeEventListener('keydown',wcKey);if(wcBack)try{wcBack.focus({preventScroll:true})}catch(_){}}
+function wcKey(e){if(!wcEl)return;if(e.key==='Escape')wcClose();else if(e.key==='ArrowRight')wcEl.querySelector('.wc-nx')?.click();else if(e.key==='ArrowLeft')wcEl.querySelector('.wc-pv')?.click()}
+function wcard(list,i){if(i<0||!list[i])return;const w=list[i];if(!wcEl){wcBack=document.activeElement;wcEl=document.createElement('div');wcEl.className='wc';wcEl.setAttribute('role','dialog');wcEl.setAttribute('aria-modal','true');document.body.appendChild(wcEl);document.body.classList.add('wc-open');document.addEventListener('keydown',wcKey)}
+wcEl.innerHTML=`<div class="wc-bg"></div><div class="wc-card"><button type="button" class="wc-x" aria-label="閉じる">×</button>
+${w.xi?`<img class="wc-img" src="${w.xi}" alt="">`:''}
+<div class="wc-body"><p class="wc-w"><b lang="${D.tts}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>
+${w.ipa?`<p class="wc-ipa">${esc(w.ipa)}</p>`:''}<p class="wc-m"><span>${D.ps[w.p]}</span>${esc(w.m)}</p>
+${w.e?`<div class="wc-ex"><p lang="${D.tts}"><span>${hl(w)}</span><button class="say sm" type="button" data-say="${esc(w.e)}" data-lang="${D.tts}" aria-label="例文を読み上げる">▶</button></p><p class="wc-t">${esc(w.t)}</p></div>`:''}
+<button type="button" class="wc-mv">${isDone(w)?'未習得に戻す':'✓ 習得済みにする'}</button></div>
+<div class="wc-nav"><button type="button" class="wc-pv" ${i?'':'disabled'} aria-label="前の単語">‹</button><span>${i+1} / ${list.length}</span><button type="button" class="wc-nx" ${i<list.length-1?'':'disabled'} aria-label="次の単語">›</button></div></div>`;
+wcEl.querySelector('.wc-bg').onclick=wcClose;wcEl.querySelector('.wc-x').onclick=wcClose;
+wcEl.querySelector('.wc-pv').onclick=()=>wcard(list,i-1);wcEl.querySelector('.wc-nx').onclick=()=>wcard(list,i+1);
+wcEl.querySelector('.wc-mv').onclick=()=>{mem[w.id]=isDone(w)?0:2;save(mem);const b=wcEl.querySelector('.wc-mv');b.textContent=isDone(w)?'未習得に戻す':'✓ 習得済みにする';b.classList.toggle('on',isDone(w));renderList();if(document.querySelector('.q-home'))home()};
+let sx=null;const c=wcEl.querySelector('.wc-card');c.ontouchstart=e=>{sx=e.touches[0].clientX};c.ontouchend=e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)wcard(list,dx<0?i+1:i-1)};
+try{wcEl.querySelector('.wc-x').focus({preventScroll:true})}catch(_){};say(w.w)}
 renderList();
 home()})();
 </script>
