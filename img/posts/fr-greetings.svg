@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#3C4FA0"/><circle cx="95" cy="455" r="8" fill="#fff" opacity=".25"/><circle cx="311" cy="407" r="8" fill="#fff" opacity=".25"/><circle cx="1088" cy="308" r="8" fill="#fff" opacity=".25"/><circle cx="736" cy="49" r="8" fill="#fff" opacity=".25"/><circle cx="392" cy="611" r="8" fill="#fff" opacity=".25"/><circle cx="1099" cy="117" r="8" fill="#fff" opacity=".25"/><circle cx="887" cy="161" r="5" fill="#fff" opacity=".25"/><circle cx="1160" cy="359" r="7" fill="#fff" opacity=".25"/><circle cx="1195" cy="365" r="5" fill="#fff" opacity=".25"/><circle cx="1049" cy="542" r="7" fill="#fff" opacity=".25"/><circle cx="1181" cy="135" r="5" fill="#fff" opacity=".25"/><circle cx="1197" cy="457" r="7" fill="#fff" opacity=".25"/><circle cx="1049" cy="545" r="5" fill="#fff" opacity=".25"/><circle cx="431" cy="607" r="7" fill="#fff" opacity=".25"/>
+<circle cx="1025" cy="155" r="190" fill="#fff" opacity=".08"/>
+<path d="M105 182h850a40 40 0 0 1 40 40v220a40 40 0 0 1-40 40H295l-70 70v-70h-80a40 40 0 0 1-40-40V222a40 40 0 0 1 40-40z" fill="#FBF7EE"/>
+<text x="600" y="347" text-anchor="middle" dominant-baseline="middle" font-family="'Fraunces','Noto Serif CJK JP','Noto Serif CJK KR','Noto Serif CJK SC',Georgia,serif" font-weight="700" font-size="92" fill="#1E2433">Bonjour !</text>
+<text x="1130" y="585" text-anchor="end" font-family="Georgia,serif" font-size="30" letter-spacing="6" fill="#fff" opacity=".9">FRENCH</text>
+<text x="70" y="585" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#fff" opacity=".9">Kotoba Lab</text>
+</svg>
