@@ -47,11 +47,11 @@ def main(lang, src):
         seen.add(key)   # 同じ綴りの単語(例: alto=高い/背が高い)は、英語のキーで区別する
         d = dict(en[key]); d.update(ALL.get(key, {})); d.update(OVERRIDE.get(lang, {}).get(key, {}))
         out.append("\t".join([word, pron, d["m"], d["p"], ex, d["t"], form, key]) + "\n")
-    if len(out) - 1 != len(en):
+    if len(out) - 1 != len(en) and "--partial" not in sys.argv:
         sys.exit(f"{len(out)-1}語しかありません({len(en)}語必要)")
     open(os.path.join(ROOT, "data", "words", f"{lang}.tsv"), "w", encoding="utf-8").writelines(out)
     print(f"data/words/{lang}.tsv: {len(out)-1}語")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2])   # 作りかけのときは --partial をつけると、そこまでの語数で書き出す

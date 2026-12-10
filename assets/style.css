@@ -486,3 +486,7 @@ body.wc-open{overflow:hidden}
 .bk2-bar{height:5px;border-radius:3px;background:#EEF0F4;overflow:hidden;margin-top:2px}.bk2-bar i{display:block;height:100%;background:var(--bc)}
 .bk2-c{flex:none;font-size:12px;color:var(--sub);white-space:nowrap}.bk2-c b{font-size:15px;color:var(--bc)}
 .bk-note{margin-top:22px}
+
+/* アラビア語は右から左へ */
+[lang^="ar"]{direction:rtl;unicode-bidi:isolate}
+[lang^="ar"] .v-ipa,[lang^="ar"] .say{direction:ltr;unicode-bidi:isolate}
