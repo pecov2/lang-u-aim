@@ -2098,3 +2098,103 @@ greedily|habgierig|/ˈhaːpˌɡiːʁɪç/|Er hat habgierig alle Bonbons genommen
 reluctantly|widerwillig|/ˈviːdɐˌvɪlɪç/|Der Junge aß widerwillig seine Karotten.|widerwillig
 messily|kleckernd|/ˈklɛkɐnt/|Das Baby hat kleckernd gegessen.|kleckernd
 roughly|grob|/ɡʁoːp/|Spiel nicht so grob mit dem Kätzchen.|grob
+tractor|der Traktor|/ˈtʁaktoːɐ̯/|Der Bauer fährt einen Traktor.|Traktor
+bulldozer|die Planierraupe|/plaˈniːɐ̯ˌʁaʊ̯pə/|Die Planierraupe schiebt Erde.|Planierraupe
+dump truck|der Kipper|/ˈkɪpɐ/|Der Kipper hat einen Haufen Sand abgeladen.|Kipper
+fire truck|das Feuerwehrauto|/ˈfɔɪ̯ɐveːɐ̯ˌʔaʊ̯to/|Das Feuerwehrauto hat eine lange Leiter.|Feuerwehrauto
+ambulance|der Krankenwagen|/ˈkʁaŋkn̩ˌvaːɡn̩/|Der Krankenwagen fährt ins Krankenhaus.|Krankenwagen
+police car|das Polizeiauto|/poliˈt͡saɪ̯ˌʔaʊ̯to/|Ein Polizeiauto hielt an der Ecke.|Polizeiauto
+tow truck|der Abschleppwagen|/ˈapʃlɛpˌvaːɡn̩/|Der Abschleppwagen zieht ein kaputtes Auto.|Abschleppwagen
+garbage truck|das Müllauto|/ˈmʏlˌʔaʊ̯to/|Das Müllauto kommt montags.|Müllauto
+motorcycle|das Motorrad|/ˈmoːtoːɐ̯ˌʁaːt/|Er fährt Motorrad.|Motorrad
+helicopter|der Hubschrauber|/ˈhuːpˌʃʁaʊ̯bɐ/|Ein Hubschrauber fliegt über die Stadt.|Hubschrauber
+ferry|die Fähre|/ˈfɛːʁə/|Wir sind mit der Fähre über die Bucht gefahren.|Fähre
+tugboat|der Schlepper|/ˈʃlɛpɐ/|Ein Schlepper zieht ein großes Schiff.|Schlepper
+yacht|die Segeljacht|/ˈzeːɡl̩ˌjaxt/|Eine weiße Segeljacht segelt auf dem Meer.|Segeljacht
+tram|die Straßenbahn|/ˈʃtʁaːsn̩ˌbaːn/|Die Straßenbahn fährt mitten auf der Straße.|Straßenbahn
+cable car|die Seilbahn|/ˈzaɪ̯lˌbaːn/|Wir sind mit der Seilbahn auf den Berg gefahren.|Seilbahn
+sleigh|der Pferdeschlitten|/ˈp͡feːɐ̯dəˌʃlɪtn̩/|Pferde ziehen den Pferdeschlitten durch den Schnee.|Pferdeschlitten
+carriage|die Kutsche|/ˈkʊt͡ʃə/|Die Prinzessin ist in die Kutsche gestiegen.|Kutsche
+snowmobile|der Motorschlitten|/ˈmoːtoːɐ̯ˌʃlɪtn̩/|Er fährt einen Motorschlitten.|Motorschlitten
+unicorn|das Einhorn|/ˈaɪ̯nˌhɔʁn/|Das Einhorn hat nur ein Horn.|Einhorn
+dragon|der Drache|/ˈdʁaxə/|Der Drache spuckte Feuer.|Drache
+fairy|die Fee|/feː/|Eine winzige Fee sitzt auf einer Blume.|Fee
+elf|der Elf|/ɛlf/|Der Elf hat spitze Ohren.|Elf
+genie|der Flaschengeist|/ˈflaʃn̩ˌɡaɪ̯st/|Ein Flaschengeist kam aus der Lampe.|Flaschengeist
+treasure chest|die Schatztruhe|/ˈʃat͡sˌtʁuːə/|Die Schatztruhe ist voller Goldmünzen.|Schatztruhe
+treasure map|die Schatzkarte|/ˈʃat͡sˌkaʁtə/|Auf der Schatzkarte markiert das X die Stelle.|Schatzkarte
+sword|das Schwert|/ʃveːɐ̯t/|Der Ritter hält ein Schwert.|Schwert
+shield|der Schild|/ʃɪlt/|Er hält einen Schild hoch.|Schild
+cannon|die Kanone|/kaˈnoːnə/|Die Kanone steht auf dem Piratenschiff.|Kanone
+catapult|das Katapult|/kataˈpʊlt/|Das Katapult hat einen großen Stein geworfen.|Katapult
+drawbridge|die Zugbrücke|/ˈt͡suːkˌbʁʏkə/|Die Zugbrücke der Burg wird heruntergelassen.|Zugbrücke
+moat|der Burggraben|/ˈbʊʁkˌɡʁaːbn̩/|Im Burggraben rund um die Burg ist Wasser.|Burggraben
+throne|der Thron|/tʁoːn/|Der König sitzt auf seinem Thron.|Thron
+tiara|das Diadem|/diaˈdeːm/|Die Prinzessin trägt ein Diadem.|Diadem
+jester|der Hofnarr|/ˈhoːfˌnaʁ/|Der Hofnarr brachte den König zum Lachen.|Hofnarr
+cauldron|der Hexenkessel|/ˈhɛksn̩ˌkɛsl̩/|Die Hexe rührt im Hexenkessel.|Hexenkessel
+broomstick|der Hexenbesen|/ˈhɛksn̩ˌbeːzn̩/|Die Hexe fliegt auf einem Hexenbesen.|Hexenbesen
+crystal ball|die Kristallkugel|/kʁɪsˈtalˌkuːɡl̩/|Sie schaut in die Kristallkugel.|Kristallkugel
+cape|der Umhang|/ˈʊmˌhaŋ/|Der rote Umhang des Helden flattert im Wind.|Umhang
+skeleton|das Skelett|/skeˈlɛt/|Im Biologieraum steht ein Skelett.|Skelett
+mummy|die Mumie|/ˈmuːmi̯ə/|Die Mumie ist in Binden gewickelt.|Mumie
+witch|die Hexe|/ˈhɛksə/|Die Hexe trägt einen hohen schwarzen Hut.|Hexe
+gravestone|der Grabstein|/ˈɡʁaːpˌʃtaɪ̯n/|Vor dem Grabstein liegen Blumen.|Grabstein
+sundial|die Sonnenuhr|/ˈzɔnənˌʔuːɐ̯/|Die Sonnenuhr zeigt die Zeit mit dem Schatten.|Sonnenuhr
+weathervane|die Wetterfahne|/ˈvɛtɐˌfaːnə/|Die Wetterfahne auf dem Dach ist ein Hahn.|Wetterfahne
+gazebo|der Pavillon|/ˈpavɪljɔŋ/|Sie ruhen sich im Pavillon aus.|Pavillon
+tepee|das Tipi|/ˈtiːpi/|Das Tipi hat die Form eines Kegels.|Tipi
+rickshaw|die Rikscha|/ˈʁɪkʃa/|Ein Mann zieht eine Rikscha.|Rikscha
+shed|der Geräteschuppen|/ɡəˈʁɛːtəˌʃʊpn̩/|Die Werkzeuge sind im Geräteschuppen.|Geräteschuppen
+silo|das Silo|/ˈziːlo/|Das Silo steht neben der Scheune.|Silo
+well|der Ziehbrunnen|/ˈt͡siːˌbʁʊnən/|Sie hat Wasser aus dem Ziehbrunnen geschöpft.|Ziehbrunnen
+dam|der Staudamm|/ˈʃtaʊ̯ˌdam/|Der Staudamm hält den Fluss zurück.|Staudamm
+judge|der Richter|/ˈʁɪçtɐ/|Der Richter schlug mit dem Hammer.|Richter
+pharmacist|der Apotheker|/apoˈteːkɐ/|Der Apotheker gab mir meine Medizin.|Apotheker
+coaster|der Untersetzer|/ˈʊntɐˌzɛt͡sɐ/|Stell dein Glas auf einen Untersetzer.|Untersetzer
+tights|die Strumpfhose|/ˈʃtʁʊmp͡fˌhoːzə/|Das Mädchen trägt eine rote Strumpfhose.|Strumpfhose
+visor|der Sonnenschild|/ˈzɔnənˌʃɪlt/|Beim Golfspielen trägt sie einen Sonnenschild.|Sonnenschild
+brooch|die Brosche|/ˈbʁɔʃə/|Sie hat eine Blumenbrosche am Mantel.|Blumenbrosche
+toffee|das Toffee|/ˈtɔfi/|Dieses Toffee ist klebrig und süß.|Toffee
+passion fruit|die Passionsfrucht|/paˈsi̯oːnsˌfʁʊxt/|Sie hat eine Passionsfrucht halbiert.|Passionsfrucht
+gravel|der Kies|/kiːs/|Der Weg ist mit Kies bedeckt.|Kies
+roundabout|der Kreisverkehr|/ˈkʁaɪ̯sfɛɐ̯ˌkeːɐ̯/|Die Autos fahren um den Kreisverkehr.|Kreisverkehr
+signpost|der Wegweiser|/ˈveːkˌvaɪ̯zɐ/|Der Wegweiser zeigt zum Dorf.|Wegweiser
+buoy|die Boje|/ˈboːjə/|Eine rote Boje schwimmt im Meer.|Boje
+net|der Kescher|/ˈkɛʃɐ/|Er hat einen Schmetterling mit dem Kescher gefangen.|Kescher
+hook|der Haken|/ˈhaːkn̩/|Häng deinen Mantel an den Haken.|Haken
+whiteboard|das Whiteboard|/ˈvaɪ̯tˌbɔːɐ̯t/|Sie malt auf das Whiteboard.|Whiteboard
+wrapping paper|das Geschenkpapier|/ɡəˈʃɛŋkpaˌpiːɐ̯/|Er packt das Geschenk in Geschenkpapier.|Geschenkpapier
+recycling bin|die Wertstofftonne|/ˈveːɐ̯tʃtɔfˌtɔnə/|Wirf die Flaschen in die Wertstofftonne.|Wertstofftonne
+screw|die Schraube|/ˈʃʁaʊ̯bə/|Er dreht eine Schraube mit dem Schraubenzieher.|Schraube
+knot|der Knoten|/ˈknoːtn̩/|Im Seil ist ein Knoten.|Knoten
+fidget|zappeln|/ˈt͡sapl̩n/|Der Junge zappelt auf seinem Stuhl.|zappelt
+flinch|zusammenzucken|/t͡suˈzamənˌt͡sʊkn̩/|Bei dem lauten Knall ist sie zusammengezuckt.|zusammengezuckt
+armor|die Rüstung|/ˈʁʏstʊŋ/|Der Ritter trägt eine glänzende Rüstung.|Rüstung
+smirk|grinsen (spöttisch)|/ˈɡʁɪnzn̩/|Nach dem Streich grinste er.|grinste
+gape|mit offenem Mund staunen|/mɪt ˈɔfənəm mʊnt ˈʃtaʊ̯nən/|Die Kinder staunten den riesigen Wal mit offenem Mund an.|mit offenem Mund
+tightrope|das Hochseil|/ˈhoːxˌzaɪ̯l/|Der Akrobat läuft auf dem Hochseil.|Hochseil
+chant|im Chor rufen|/ɪm koːɐ̯ ˈʁuːfn̩/|Die Fans rufen im Chor den Namen der Mannschaft.|im Chor
+boo|ausbuhen|/ˈaʊ̯sˌbuːən/|Das Publikum hat den Schiedsrichter ausgebuht.|ausgebuht
+forage|nach Futter suchen|/naːx ˈfʊtɐ ˈzuːxn̩/|Der Bär sucht nach Futter.|nach Futter
+molt|sich häuten|/zɪç ˈhɔɪ̯tn̩/|Die Schlange hat sich gehäutet.|gehäutet
+tuck in|zudecken|/ˈt͡suːˌdɛkn̩/|Mama hat mich zum Schlafen zugedeckt.|zugedeckt
+towel off|sich abtrocknen|/zɪç ˈapˌtʁɔknən/|Nach dem Schwimmen hat er sich abgetrocknet.|abgetrocknet
+trapeze|das Trapez|/tʁaˈpeːt͡s/|Sie schwingt am Trapez.|Trapez
+ashamed|beschämt|/bəˈʃɛːmt/|Er war beschämt über die Unordnung.|beschämt
+bland|fade|/ˈfaːdə/|Diese Suppe ist fade.|fade
+cramped|beengt|/bəˈʔɛŋt/|Im Zelt ist es beengt.|beengt
+roomy|geräumig|/ɡəˈʁɔɪ̯mɪç/|Das neue Auto ist geräumig.|geräumig
+dewy|taufeucht|/ˈtaʊ̯ˌfɔɪ̯çt/|Am Morgen ist das Gras taufeucht.|taufeucht
+tanned|braun gebrannt|/bʁaʊ̯n ɡəˈbʁant/|Er kam braun gebrannt vom Strand zurück.|braun gebrannt
+sturdy|stabil|/ʃtaˈbiːl/|Das ist ein stabiler Tisch.|stabiler
+antique|antik|/anˈtiːk/|Oma hat eine antike Uhr.|antike
+slushy|schneematschig|/ˈʃneːˌmat͡ʃɪç/|Nach dem Schnee ist die Straße schneematschig.|schneematschig
+peppery|pfeffrig|/ˈp͡fɛfʁɪç/|Die Suppe ist zu pfeffrig.|pfeffrig
+goofy|ulkig|/ˈʊlkɪç/|Er hat ein ulkiges Gesicht gemacht.|ulkiges
+nosy|neugierig (aufdringlich)|/ˈnɔɪ̯ˌɡiːʁɪç/|Eine neugierige Nachbarin späht über den Zaun.|neugierige
+guilty|schuldbewusst|/ˈʃʊltbəˌvʊst/|Der Hund sieht schuldbewusst aus.|schuldbewusst
+sluggish|träge|/ˈtʁɛːɡə/|Morgens fühle ich mich träge.|träge
+clumsily|tollpatschig|/ˈtɔlˌpat͡ʃɪç/|Er hat den Teller tollpatschig fallen lassen.|tollpatschig
+generously|freigebig|/ˈfʁaɪ̯ˌɡeːbɪç/|Sie hat ihre Kekse freigebig geteilt.|freigebig
+anxiously|bang|/baŋ/|Sie warteten bang auf die Nachricht.|bang

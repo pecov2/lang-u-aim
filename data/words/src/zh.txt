@@ -2098,3 +2098,103 @@ greedily|贪心地|tānxīn de|他贪心地把糖果全抓走了。|贪心地
 reluctantly|不情愿地|bù qíngyuàn de|男孩不情愿地吃了胡萝卜。|不情愿地
 messily|乱七八糟地|luànqībāzāo de|宝宝吃得乱七八糟的。|乱七八糟
 roughly|粗暴地|cūbào de|别粗暴地和小猫玩。|粗暴地
+tractor|拖拉机|tuōlājī|农民正在开拖拉机。|拖拉机
+bulldozer|推土机|tuītǔjī|推土机正在推土。|推土机
+dump truck|自卸车|zìxièchē|自卸车倒下了一大堆沙子。|自卸车
+fire truck|消防车|xiāofángchē|消防车上有长长的梯子。|消防车
+ambulance|救护车|jiùhùchē|救护车正开往医院。|救护车
+police car|警车|jǐngchē|一辆警车停在了拐角。|警车
+tow truck|拖车|tuōchē|拖车正拖着一辆坏了的车。|拖车
+garbage truck|垃圾车|lājīchē|垃圾车星期一来。|垃圾车
+motorcycle|摩托车|mótuōchē|他正在骑摩托车。|摩托车
+helicopter|直升机|zhíshēngjī|一架直升机在城市上空飞。|直升机
+ferry|渡轮|dùlún|我们坐渡轮过了海湾。|渡轮
+tugboat|拖船|tuōchuán|拖船正拉着一艘大船。|拖船
+yacht|帆船|fānchuán|一艘白色的帆船在海上航行。|帆船
+tram|有轨电车|yǒuguǐ diànchē|有轨电车在街道中间行驶。|有轨电车
+cable car|缆车|lǎnchē|我们坐缆车上了山。|缆车
+sleigh|雪橇车|xuěqiāochē|马拉着雪橇车在雪中前进。|雪橇车
+carriage|马车|mǎchē|公主坐上了马车。|马车
+snowmobile|雪地摩托|xuědì mótuō|他正在骑雪地摩托。|雪地摩托
+unicorn|独角兽|dújiǎoshòu|独角兽只有一只角。|独角兽
+dragon|龙|lóng|龙喷出了火。|龙
+fairy|仙子|xiānzǐ|一个小小的仙子坐在花上。|仙子
+elf|精灵|jīnglíng|精灵有尖尖的耳朵。|精灵
+genie|灯神|dēngshén|灯神从神灯里出来了。|灯神
+treasure chest|宝箱|bǎoxiāng|宝箱里装满了金币。|宝箱
+treasure map|藏宝图|cángbǎotú|藏宝图上的叉号就是宝藏的位置。|藏宝图
+sword|剑|jiàn|骑士拿着一把剑。|剑
+shield|盾牌|dùnpái|他举着盾牌。|盾牌
+cannon|大炮|dàpào|大炮在海盗船上。|大炮
+catapult|投石机|tóushíjī|投石机抛出了一块大石头。|投石机
+drawbridge|吊桥|diàoqiáo|城堡的吊桥正在放下来。|吊桥
+moat|护城河|hùchénghé|城堡周围的护城河里有水。|护城河
+throne|王座|wángzuò|国王坐在王座上。|王座
+tiara|小皇冠|xiǎo huángguān|公主戴着小皇冠。|小皇冠
+jester|小丑弄臣|xiǎochǒu nòngchén|小丑弄臣逗得国王哈哈大笑。|小丑弄臣
+cauldron|大锅|dàguō|女巫正在搅大锅。|大锅
+broomstick|魔法扫帚|mófǎ sàozhou|女巫骑着魔法扫帚飞。|魔法扫帚
+crystal ball|占卜水晶球|zhānbǔ shuǐjīngqiú|她正在看占卜水晶球。|占卜水晶球
+cape|斗篷|dǒupeng|英雄的红斗篷在风中飘动。|斗篷
+skeleton|骷髅|kūlóu|理科教室里有一副骷髅模型。|骷髅
+mummy|木乃伊|mùnǎiyī|木乃伊身上缠着绷带。|木乃伊
+witch|女巫|nǚwū|女巫戴着又高又黑的帽子。|女巫
+gravestone|墓碑|mùbēi|墓碑前有鲜花。|墓碑
+sundial|日晷|rìguǐ|日晷用影子显示时间。|日晷
+weathervane|风向标|fēngxiàngbiāo|屋顶上的风向标是公鸡的形状。|风向标
+gazebo|凉亭|liángtíng|他们在凉亭里休息。|凉亭
+tepee|圆锥帐篷|yuánzhuī zhàngpeng|圆锥帐篷是圆锥形的。|圆锥帐篷
+rickshaw|人力车|rénlìchē|一个男人正拉着人力车。|人力车
+shed|工具棚|gōngjùpéng|工具放在工具棚里。|工具棚
+silo|筒仓|tǒngcāng|筒仓立在谷仓旁边。|筒仓
+well|水井|shuǐjǐng|她从水井里打了水。|水井
+dam|水坝|shuǐbà|水坝拦住了河水。|水坝
+judge|法官|fǎguān|法官敲了一下法槌。|法官
+pharmacist|药剂师|yàojìshī|药剂师把药给了我。|药剂师
+coaster|杯垫|bēidiàn|把杯子放在杯垫上。|杯垫
+tights|连裤袜|liánkùwà|女孩穿着红色的连裤袜。|连裤袜
+visor|遮阳帽|zhēyángmào|她打高尔夫时戴遮阳帽。|遮阳帽
+brooch|胸针|xiōngzhēn|她的外套上别着一枚花朵胸针。|胸针
+toffee|太妃糖|tàifēitáng|这块太妃糖又黏又甜。|太妃糖
+passion fruit|百香果|bǎixiāngguǒ|她把百香果切成了两半。|百香果
+gravel|碎石|suìshí|小路上铺着碎石。|碎石
+roundabout|环岛|huándǎo|汽车绕着环岛行驶。|环岛
+signpost|路标|lùbiāo|路标指向村子。|路标
+buoy|浮标|fúbiāo|一个红色的浮标漂在海上。|浮标
+net|网兜|wǎngdōu|他用网兜抓到了一只蝴蝶。|网兜
+hook|挂钩|guàgōu|把外套挂在挂钩上。|挂钩
+whiteboard|白板|báibǎn|她正在白板上画画。|白板
+wrapping paper|包装纸|bāozhuāngzhǐ|他正在用包装纸包礼物。|包装纸
+recycling bin|回收箱|huíshōuxiāng|把瓶子放进回收箱。|回收箱
+screw|螺丝|luósī|他正在用螺丝刀拧螺丝。|拧螺丝
+knot|结|jié|绳子上打了一个结。|结
+fidget|坐立不安|zuòlì-bù'ān|男孩在椅子上坐立不安。|坐立不安
+flinch|吓一跳|xià yí tiào|她被巨响吓了一跳。|吓了一跳
+armor|盔甲|kuījiǎ|骑士穿着闪亮的盔甲。|盔甲
+smirk|得意地笑|déyì de xiào|恶作剧后，他得意地笑了。|得意地笑
+gape|目瞪口呆地看|mùdèng-kǒudāi de kàn|孩子们目瞪口呆地看着巨大的鲸鱼。|目瞪口呆地看
+tightrope|钢丝|gāngsī|杂技演员正在钢丝上走。|钢丝
+chant|齐声喊|qíshēng hǎn|球迷们齐声喊着球队的名字。|齐声喊
+boo|喝倒彩|hè dàocǎi|观众对裁判喝倒彩。|喝倒彩
+forage|觅食|mìshí|熊正在找浆果觅食。|觅食
+molt|蜕皮|tuìpí|蛇蜕皮了。|蜕皮
+tuck in|掖好被子|yēhǎo bèizi|睡觉时妈妈给我掖好被子。|掖好被子
+towel off|用毛巾擦干|yòng máojīn cāgān|游完泳后，他用毛巾擦干了身体。|用毛巾擦干
+trapeze|空中秋千|kōngzhōng qiūqiān|她正在荡空中秋千。|空中秋千
+ashamed|惭愧的|cánkuì de|他为弄得一团糟感到惭愧。|惭愧
+bland|淡而无味的|dàn ér wúwèi de|这汤淡而无味。|淡而无味
+cramped|狭窄的|xiázhǎi de|帐篷里很狭窄。|狭窄
+roomy|宽敞的|kuānchang de|新车很宽敞。|宽敞
+dewy|带露水的|dài lùshui de|早上，草上带着露水。|带着露水
+tanned|晒黑的|shàihēi de|他从海边回来，晒黑了。|晒黑
+sturdy|结实的|jiēshi de|这是一张结实的桌子。|结实的
+antique|古董的|gǔdǒng de|奶奶有一个古董钟。|古董
+slushy|泥泞的（雪水）|nínìng de|下雪后路上一片泥泞。|泥泞
+peppery|胡椒味重的|hújiāo wèi zhòng de|这汤胡椒味太重了。|胡椒味太重
+goofy|滑稽的|huájī de|他做了个滑稽的鬼脸。|滑稽的
+nosy|爱管闲事的|ài guǎn xiánshì de|爱管闲事的邻居从篱笆上偷看。|爱管闲事的
+guilty|内疚的|nèijiù de|狗看起来很内疚。|内疚
+sluggish|懒洋洋的|lǎnyángyáng de|早上我总是懒洋洋的。|懒洋洋的
+clumsily|笨手笨脚地|bènshǒu-bènjiǎo de|他笨手笨脚地把盘子摔了。|笨手笨脚地
+generously|大方地|dàfang de|她大方地分给大家饼干。|大方地
+anxiously|焦急地|jiāojí de|他们焦急地等待消息。|焦急地

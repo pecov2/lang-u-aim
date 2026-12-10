@@ -2098,3 +2098,103 @@ greedily|ingordamente|/inɡordaˈmente/|Lui ha preso ingordamente tutte le caram
 reluctantly|controvoglia|/kontroˈvɔʎʎa/|Il bambino ha mangiato le carote controvoglia.|controvoglia
 messily|pasticciando|/pastitˈtʃando/|Il bambino ha mangiato pasticciando.|pasticciando
 roughly|bruscamente|/bruskaˈmente/|Non giocare bruscamente con il gattino.|bruscamente
+tractor|il trattore|/tratˈtoːre/|Il contadino guida un trattore.|trattore
+bulldozer|la ruspa|/ˈruspa/|La ruspa spinge la terra.|ruspa
+dump truck|il camion ribaltabile|/ˈkaːmjon ribalˈtaːbile/|Il camion ribaltabile ha scaricato un mucchio di sabbia.|camion ribaltabile
+fire truck|il camion dei pompieri|/ˈkaːmjon dei pomˈpjɛːri/|Il camion dei pompieri ha una scala lunga.|camion dei pompieri
+ambulance|l'ambulanza|/ambuˈlantsa/|L'ambulanza va all'ospedale.|ambulanza
+police car|l'auto della polizia|/ˈauto ˈdella poliˈtsiːa/|Un'auto della polizia si è fermata all'angolo.|auto della polizia
+tow truck|il carro attrezzi|/ˈkarro atˈtrettsi/|Il carro attrezzi traina un'auto guasta.|carro attrezzi
+garbage truck|il camion della spazzatura|/ˈkaːmjon ˈdella spattsaˈtuːra/|Il camion della spazzatura passa il lunedì.|camion della spazzatura
+motorcycle|la moto|/ˈmɔːto/|Lui va in moto.|moto
+helicopter|l'elicottero|/eliˈkɔttero/|Un elicottero vola sopra la città.|elicottero
+ferry|il traghetto|/traˈɡetto/|Abbiamo attraversato la baia in traghetto.|traghetto
+tugboat|il rimorchiatore|/rimorkjaˈtoːre/|Un rimorchiatore traina una grande nave.|rimorchiatore
+yacht|la barca a vela|/ˈbarka a ˈveːla/|Una barca a vela bianca naviga sul mare.|barca a vela
+tram|il tram|/tram/|Il tram passa in mezzo alla strada.|tram
+cable car|la funivia|/funiˈviːa/|Siamo saliti sulla montagna in funivia.|funivia
+sleigh|la slitta trainata|/ˈzlitta traiˈnaːta/|I cavalli tirano la slitta trainata sulla neve.|slitta trainata
+carriage|la carrozza|/karˈrɔttsa/|La principessa è salita sulla carrozza.|carrozza
+snowmobile|la motoslitta|/motoˈzlitta/|Lui guida una motoslitta.|motoslitta
+unicorn|l'unicorno|/uniˈkɔrno/|L'unicorno ha un solo corno.|unicorno
+dragon|il drago|/ˈdraːɡo/|Il drago ha sputato fuoco.|drago
+fairy|la fata|/ˈfaːta/|Una piccola fata è seduta su un fiore.|fata
+elf|l'elfo|/ˈɛlfo/|L'elfo ha le orecchie a punta.|elfo
+genie|il genio della lampada|/ˈdʒɛːnjo ˈdella ˈlampada/|Il genio della lampada è uscito fuori.|genio della lampada
+treasure chest|lo scrigno del tesoro|/ˈskriɲɲo del teˈzɔːro/|Lo scrigno del tesoro è pieno di monete d'oro.|scrigno del tesoro
+treasure map|la mappa del tesoro|/ˈmappa del teˈzɔːro/|Sulla mappa del tesoro la X segna il punto.|mappa del tesoro
+sword|la spada|/ˈspaːda/|Il cavaliere tiene una spada.|spada
+shield|lo scudo|/ˈskuːdo/|Lui solleva uno scudo.|scudo
+cannon|il cannone|/kanˈnoːne/|Il cannone è sulla nave pirata.|cannone
+catapult|la catapulta|/kataˈpulta/|La catapulta ha lanciato una grossa pietra.|catapulta
+drawbridge|il ponte levatoio|/ˈponte levaˈtoːjo/|Il ponte levatoio del castello si sta abbassando.|ponte levatoio
+moat|il fossato|/fosˈsaːto/|Nel fossato intorno al castello c'è l'acqua.|fossato
+throne|il trono|/ˈtrɔːno/|Il re è seduto sul trono.|trono
+tiara|il diadema|/diaˈdɛːma/|La principessa porta un diadema.|diadema
+jester|il giullare|/dʒulˈlaːre/|Il giullare ha fatto ridere il re.|giullare
+cauldron|il calderone|/kaldeˈroːne/|La strega mescola il calderone.|calderone
+broomstick|la scopa della strega|/ˈskoːpa ˈdella ˈstreːɡa/|La strega vola sulla scopa della strega.|scopa della strega
+crystal ball|la sfera di cristallo|/ˈsfɛːra di krisˈtallo/|Lei guarda nella sfera di cristallo.|sfera di cristallo
+cape|il mantello|/manˈtɛllo/|Il mantello rosso dell'eroe sventola al vento.|mantello
+skeleton|lo scheletro|/ˈskɛːletro/|Nell'aula di scienze c'è uno scheletro.|scheletro
+mummy|la mummia|/ˈmummja/|La mummia è avvolta nelle bende.|mummia
+witch|la strega|/ˈstreːɡa/|La strega porta un cappello nero e alto.|strega
+gravestone|la lapide|/ˈlaːpide/|Davanti alla lapide ci sono dei fiori.|lapide
+sundial|la meridiana|/meriˈdjaːna/|La meridiana segna l'ora con l'ombra.|meridiana
+weathervane|la banderuola|/bandeˈrwɔːla/|La banderuola sul tetto ha la forma di un gallo.|banderuola
+gazebo|il gazebo|/ɡadˈdzɛːbo/|Si riposano nel gazebo.|gazebo
+tepee|il tepee|/ˈtiːpi/|Il tepee ha la forma di un cono.|tepee
+rickshaw|il risciò|/riʃˈʃɔ/|Un uomo tira un risciò.|risciò
+shed|il capanno degli attrezzi|/kaˈpanno ˈdeʎʎi atˈtrettsi/|Gli strumenti sono nel capanno degli attrezzi.|capanno degli attrezzi
+silo|il silo|/ˈsiːlo/|Il silo si trova accanto al fienile.|silo
+well|il pozzo|/ˈpottso/|Lei ha tirato su l'acqua dal pozzo.|pozzo
+dam|la diga|/ˈdiːɡa/|La diga trattiene il fiume.|diga
+judge|il giudice|/ˈdʒuːditʃe/|Il giudice ha battuto il martelletto.|giudice
+pharmacist|il farmacista|/farmaˈtʃista/|Il farmacista mi ha dato la medicina.|farmacista
+coaster|il sottobicchiere|/sottobikˈkjɛːre/|Metti il bicchiere sul sottobicchiere.|sottobicchiere
+tights|i collant|/kolˈlan/|La bambina porta i collant rossi.|collant
+visor|la visiera|/viˈzjɛːra/|Lei porta la visiera quando gioca a golf.|visiera
+brooch|la spilla|/ˈspilla/|Sul cappotto ha una spilla a forma di fiore.|spilla
+toffee|la caramella mou|/karaˈmɛlla mu/|Questa caramella mou è appiccicosa e dolce.|caramella mou
+passion fruit|il frutto della passione|/ˈfrutto ˈdella pasˈsjoːne/|Lei ha tagliato a metà un frutto della passione.|frutto della passione
+gravel|la ghiaia|/ˈɡjaːja/|Il sentiero è coperto di ghiaia.|ghiaia
+roundabout|la rotonda|/roˈtonda/|Le auto girano intorno alla rotonda.|rotonda
+signpost|il cartello indicatore|/karˈtɛllo indikaˈtoːre/|Il cartello indicatore punta verso il paese.|cartello indicatore
+buoy|la boa|/ˈbɔːa/|Una boa rossa galleggia nel mare.|boa
+net|il retino|/reˈtiːno/|Lui ha preso una farfalla con il retino.|retino
+hook|il gancio|/ˈɡantʃo/|Appendi il cappotto al gancio.|gancio
+whiteboard|la lavagna bianca|/laˈvaɲɲa ˈbjanka/|Lei disegna sulla lavagna bianca.|lavagna bianca
+wrapping paper|la carta da regalo|/ˈkarta da reˈɡaːlo/|Lui incarta il regalo con la carta da regalo.|carta da regalo
+recycling bin|il bidone della differenziata|/biˈdoːne ˈdella differenˈtsjaːta/|Metti le bottiglie nel bidone della differenziata.|bidone della differenziata
+screw|la vite|/ˈviːte/|Lui gira una vite con il cacciavite.|una vite
+knot|il nodo|/ˈnɔːdo/|Nella corda c'è un nodo.|nodo
+fidget|agitarsi|/adʒiˈtarsi/|Il bambino si agita sulla sedia.|agita
+flinch|sobbalzare|/sobbalˈtsaːre/|Lei è sobbalzata al rumore forte.|sobbalzata
+armor|l'armatura|/armaˈtuːra/|Il cavaliere indossa un'armatura lucente.|armatura
+smirk|sogghignare|/soɡɡiɲˈɲaːre/|Dopo lo scherzo ha sogghignato.|sogghignato
+gape|guardare a bocca aperta|/ɡwarˈdaːre a ˈbokka aˈpɛrta/|I bambini guardavano la balena gigante a bocca aperta.|a bocca aperta
+tightrope|il filo del funambolo|/ˈfiːlo del fuˈnambolo/|L'acrobata cammina sul filo del funambolo.|filo del funambolo
+chant|scandire in coro|/skanˈdiːre in ˈkɔːro/|I tifosi scandiscono in coro il nome della squadra.|in coro
+boo|fischiare|/fisˈkjaːre/|Il pubblico ha fischiato l'arbitro.|fischiato
+forage|cercare cibo|/tʃerˈkaːre ˈtʃiːbo/|L'orso cerca cibo tra i cespugli.|cerca cibo
+molt|fare la muta|/ˈfaːre la ˈmuːta/|Il serpente ha fatto la muta.|fatto la muta
+tuck in|rimboccare le coperte|/rimbokˈkaːre le koˈpɛrte/|La mamma mi ha rimboccato le coperte.|rimboccato le coperte
+towel off|asciugarsi con l'asciugamano|/aʃʃuˈɡarsi kon laʃʃuɡaˈmaːno/|Dopo il bagno si è asciugato con l'asciugamano.|con l'asciugamano
+trapeze|il trapezio|/traˈpɛttsjo/|Lei si dondola sul trapezio.|trapezio
+ashamed|vergognoso|/verɡoɲˈɲoːzo/|Si vergognava del disordine.|vergognava
+bland|insipido|/inˈsiːpido/|Questa zuppa è insipida.|insipida
+cramped|stretto (senza spazio)|/ˈstretto/|Nella tenda si sta stretti.|stretti
+roomy|spazioso|/spatˈtsjoːzo/|La macchina nuova è spaziosa.|spaziosa
+dewy|coperto di rugiada|/koˈpɛrto di ruˈdʒaːda/|Al mattino l'erba è coperta di rugiada.|coperta di rugiada
+tanned|abbronzato|/abbronˈdzaːto/|È tornato dal mare abbronzato.|abbronzato
+sturdy|robusto|/roˈbusto/|Questo è un tavolo robusto.|robusto
+antique|d'epoca|/ˈdɛːpoka/|La nonna ha un orologio d'epoca.|d'epoca
+slushy|fangoso di neve|/faŋˈɡoːzo di ˈneːve/|Dopo la neve la strada è piena di poltiglia.|poltiglia
+peppery|pepato|/peˈpaːto/|La zuppa è troppo pepata.|pepata
+goofy|comico|/ˈkɔːmiko/|Ha fatto una faccia comica.|comica
+nosy|ficcanaso|/fikkaˈnaːzo/|Una vicina ficcanaso sbircia oltre lo steccato.|ficcanaso
+guilty|colpevole|/kolˈpeːvole/|Il cane ha l'aria colpevole.|colpevole
+sluggish|fiacco|/ˈfjakko/|Al mattino mi sento fiacco.|fiacco
+clumsily|goffamente|/ɡoffaˈmente/|Ha fatto cadere il piatto goffamente.|goffamente
+generously|generosamente|/dʒenerozaˈmente/|Lei ha diviso i biscotti generosamente.|generosamente
+anxiously|con ansia|/kon ˈansja/|Aspettavano la notizia con ansia.|con ansia

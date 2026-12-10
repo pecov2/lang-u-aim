@@ -2098,3 +2098,103 @@ greedily|욕심껏|yoksimkkeot|그는 사탕을 욕심껏 다 움켜쥐었어요
 reluctantly|마지못해|majimotae|남자아이는 마지못해 당근을 먹었어요.|마지못해
 messily|지저분하게|jijeobunhage|아기가 지저분하게 먹었어요.|지저분하게
 roughly|거칠게|geochilge|새끼 고양이와 거칠게 놀지 마세요.|거칠게
+tractor|트랙터|teuraekteo|농부가 트랙터를 운전하고 있어요.|트랙터
+bulldozer|불도저|buldojeo|불도저가 흙을 밀고 있어요.|불도저
+dump truck|덤프트럭|deompeuteureok|덤프트럭이 모래를 잔뜩 쏟았어요.|덤프트럭
+fire truck|소방차|sobangcha|소방차에는 긴 사다리가 있어요.|소방차
+ambulance|구급차|gugeupcha|구급차가 병원으로 가고 있어요.|구급차
+police car|경찰차|gyeongchalcha|경찰차가 모퉁이에 멈췄어요.|경찰차
+tow truck|견인차|gyeonincha|견인차가 고장 난 차를 끌고 있어요.|견인차
+garbage truck|쓰레기차|sseuregicha|쓰레기차는 월요일에 와요.|쓰레기차
+motorcycle|오토바이|otobai|그는 오토바이를 타고 있어요.|오토바이
+helicopter|헬리콥터|hellikopteo|헬리콥터가 도시 위를 날고 있어요.|헬리콥터
+ferry|여객선|yeogaekseon|우리는 여객선을 타고 만을 건넜어요.|여객선
+tugboat|예인선|yeinseon|예인선이 큰 배를 끌고 있어요.|예인선
+yacht|요트|yoteu|하얀 요트가 바다를 달리고 있어요.|요트
+tram|노면 전차|nomyeon jeoncha|노면 전차가 길 한가운데를 달려요.|노면 전차
+cable car|케이블카|keibeulka|우리는 케이블카를 타고 산에 올라갔어요.|케이블카
+sleigh|말썰매|malsseolmae|말들이 눈 속에서 말썰매를 끌고 있어요.|말썰매
+carriage|마차|macha|공주는 마차를 탔어요.|마차
+snowmobile|스노모빌|seunomobil|그는 스노모빌을 타고 있어요.|스노모빌
+unicorn|유니콘|yunikon|유니콘은 뿔이 하나 있어요.|유니콘
+dragon|용|yong|용이 불을 뿜었어요.|용이
+fairy|요정|yojeong|작은 요정이 꽃 위에 앉아 있어요.|요정
+elf|엘프|elpeu|엘프는 뾰족한 귀를 가지고 있어요.|엘프
+genie|램프의 요정|raempeuui yojeong|램프에서 램프의 요정이 나왔어요.|램프의 요정이
+treasure chest|보물 상자|bomul sangja|보물 상자에 금화가 가득해요.|보물 상자
+treasure map|보물 지도|bomul jido|보물 지도에서 X 표시가 보물이 있는 곳이에요.|보물 지도
+sword|검|geom|기사가 검을 들고 있어요.|검을
+shield|방패|bangpae|그는 방패를 들어 올리고 있어요.|방패
+cannon|대포|daepo|대포가 해적선 위에 있어요.|대포
+catapult|투석기|tuseokgi|투석기가 큰 돌을 던졌어요.|투석기
+drawbridge|도개교|dogaegyo|성의 도개교가 내려오고 있어요.|도개교
+moat|해자|haeja|성 주위의 해자에는 물이 있어요.|해자
+throne|왕좌|wangjwa|왕이 왕좌에 앉아 있어요.|왕좌
+tiara|티아라|tiara|공주가 티아라를 쓰고 있어요.|티아라
+jester|어릿광대|eoritgwangdae|어릿광대가 왕을 웃게 했어요.|어릿광대
+cauldron|가마솥|gamasot|마녀가 가마솥을 젓고 있어요.|가마솥
+broomstick|마법 빗자루|mabeop bitjaru|마녀가 마법 빗자루를 타고 날고 있어요.|마법 빗자루
+crystal ball|수정 구슬|sujeong guseul|그녀는 수정 구슬을 들여다보고 있어요.|수정 구슬
+cape|망토|mangto|영웅의 빨간 망토가 바람에 펄럭이고 있어요.|망토
+skeleton|해골|haegol|과학실에 해골 모형이 있어요.|해골
+mummy|미라|mira|미라는 붕대로 감겨 있어요.|미라
+witch|마녀|manyeo|마녀는 높고 검은 모자를 쓰고 있어요.|마녀
+gravestone|묘비|myobi|묘비 앞에 꽃이 있어요.|묘비
+sundial|해시계|haesigye|해시계는 그림자로 시간을 알려 줘요.|해시계
+weathervane|풍향계|punghyanggye|지붕 위의 풍향계는 닭 모양이에요.|풍향계
+gazebo|정자|jeongja|그들은 정자에서 쉬고 있어요.|정자
+tepee|티피|tipi|티피는 원뿔 모양이에요.|티피
+rickshaw|인력거|illyeokgeo|남자가 인력거를 끌고 있어요.|인력거
+shed|창고|changgo|도구는 창고에 있어요.|창고
+silo|사일로|sailo|사일로가 헛간 옆에 서 있어요.|사일로
+well|우물|umul|그녀는 우물에서 물을 길어 올렸어요.|우물
+dam|댐|daem|댐이 강물을 막고 있어요.|댐
+judge|판사|pansa|판사가 의사봉을 두드렸어요.|판사
+pharmacist|약사|yaksa|약사님이 약을 주셨어요.|약사
+coaster|컵받침|keopbatchim|컵은 컵받침 위에 놓으세요.|컵받침
+tights|타이츠|taicheu|여자아이는 빨간 타이츠를 신고 있어요.|타이츠
+visor|선캡|seonkaep|그녀는 골프를 칠 때 선캡을 써요.|선캡
+brooch|브로치|beurochi|그녀의 코트에는 꽃 브로치가 달려 있어요.|브로치
+toffee|토피 사탕|topi satang|이 토피 사탕은 끈적하고 달아요.|토피 사탕
+passion fruit|패션프루트|paesyeonpeuruteu|그녀는 패션프루트를 반으로 잘랐어요.|패션프루트
+gravel|자갈|jagal|오솔길에 자갈이 깔려 있어요.|자갈
+roundabout|로터리|roteori|차들이 로터리를 빙 돌고 있어요.|로터리
+signpost|이정표|ijeongpyo|이정표가 마을 쪽을 가리키고 있어요.|이정표
+buoy|부표|bupyo|빨간 부표가 바다에 떠 있어요.|부표
+net|그물채|geumulchae|그는 그물채로 나비를 잡았어요.|그물채
+hook|고리|gori|코트를 고리에 거세요.|고리
+whiteboard|화이트보드|hwaiteubodeu|그녀는 화이트보드에 그림을 그리고 있어요.|화이트보드
+wrapping paper|포장지|pojangji|그는 선물을 포장지로 싸고 있어요.|포장지
+recycling bin|재활용 쓰레기통|jaehwaryong sseuregitong|병은 재활용 쓰레기통에 넣으세요.|재활용 쓰레기통
+screw|나사|nasa|그는 드라이버로 나사를 돌리고 있어요.|나사
+knot|매듭|maedeup|밧줄에 매듭이 있어요.|매듭
+fidget|안절부절못하다|anjeolbujeolmotada|남자아이가 의자에서 안절부절못하고 있어요.|안절부절못하고
+flinch|움찔하다|umjjilhada|그녀는 큰 소리에 움찔했어요.|움찔했어요
+armor|갑옷|gabot|기사가 반짝이는 갑옷을 입고 있어요.|갑옷
+smirk|히죽 웃다|hijuk utda|장난을 친 뒤 그는 히죽 웃었어요.|히죽
+gape|입을 떡 벌리고 보다|ibeul tteok beolligo boda|아이들은 거대한 고래를 입을 떡 벌리고 봤어요.|입을 떡 벌리고
+tightrope|외줄|oejul|곡예사가 외줄 위를 걷고 있어요.|외줄
+chant|구호를 외치다|guhoreul oechida|팬들이 팀 이름을 구호로 외치고 있어요.|외치고
+boo|야유하다|yayuhada|관중들이 심판에게 야유했어요.|야유했어요
+forage|먹이를 찾아다니다|meogireul chajadanida|곰이 열매를 찾아다니고 있어요.|찾아다니고
+molt|허물을 벗다|heomureul beotda|뱀이 허물을 벗었어요.|허물을 벗었어요
+tuck in|이불을 덮어 주다|ibureul deopeo juda|잘 때 엄마가 이불을 덮어 주셨어요.|이불을 덮어 주셨어요
+towel off|수건으로 닦다|sugeoneuro dakda|그는 수영 후 수건으로 몸을 닦았어요.|수건으로
+trapeze|공중그네|gongjunggeune|그녀는 공중그네를 타고 흔들리고 있어요.|공중그네
+ashamed|부끄러워하는|bukkeureowohaneun|그는 어지른 것을 부끄러워했어요.|부끄러워했어요
+bland|싱거운|singgeoun|이 수프는 싱거워요.|싱거워요
+cramped|비좁은|bijobeun|텐트가 비좁아요.|비좁아요
+roomy|널찍한|neoljjikan|새 차는 널찍해요.|널찍해요
+dewy|이슬 맺힌|iseul maechin|아침에는 풀에 이슬이 맺혀 있어요.|이슬이 맺혀
+tanned|까무잡잡하게 탄|kkamujapjapage tan|그는 바다에서 까무잡잡하게 타서 돌아왔어요.|까무잡잡하게
+sturdy|튼튼한|teunteunhan|이것은 튼튼한 탁자예요.|튼튼한
+antique|골동품인|goldongpumin|할머니는 골동품 시계를 가지고 있어요.|골동품
+slushy|질척한|jilcheokan|눈이 온 뒤 길이 질척해요.|질척해요
+peppery|후추 맛이 강한|huchu masi ganghan|수프에 후추 맛이 너무 강해요.|후추 맛이 너무 강해요
+goofy|우스꽝스러운|useukkwangseureoun|그는 우스꽝스러운 표정을 지었어요.|우스꽝스러운
+nosy|참견하기 좋아하는|chamgyeonhagi joahaneun|참견하기 좋아하는 이웃이 울타리 너머로 엿보고 있어요.|참견하기 좋아하는
+guilty|죄책감을 느끼는|joechaekgameul neukkineun|개가 죄책감을 느끼는 얼굴을 하고 있어요.|죄책감을 느끼는
+sluggish|나른한|nareunhan|아침에는 몸이 나른해요.|나른해요
+clumsily|서투르게|seotureuge|그는 서투르게 접시를 떨어뜨렸어요.|서투르게
+generously|아낌없이|akkimeopsi|그녀는 쿠키를 아낌없이 나눠 주었어요.|아낌없이
+anxiously|초조하게|chojohage|그들은 초조하게 소식을 기다렸어요.|초조하게

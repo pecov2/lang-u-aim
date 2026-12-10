@@ -2098,3 +2098,103 @@ greedily|con avaricia|/kon a.βaˈɾi.θja/|Agarró todos los caramelos con avar
 reluctantly|a regañadientes|/a re.ɣa.ɲaˈðjen.tes/|El niño se comió las zanahorias a regañadientes.|a regañadientes
 messily|desordenadamente|/de.soɾ.ðe.na.ðaˈmen.te/|El bebé comió desordenadamente.|desordenadamente
 roughly|bruscamente|/bɾus.kaˈmen.te/|No juegues bruscamente con el gatito.|bruscamente
+tractor|el tractor|/tɾakˈtoɾ/|El granjero conduce un tractor.|tractor
+bulldozer|la excavadora de oruga|/eks.ka.βaˈðo.ɾa ðe oˈɾu.ɣa/|La excavadora de oruga empuja la tierra.|excavadora de oruga
+dump truck|el volquete|/bolˈke.te/|El volquete descargó un montón de arena.|volquete
+fire truck|el camión de bomberos|/kaˈmjon de bomˈbe.ɾos/|El camión de bomberos tiene una escalera larga.|camión de bomberos
+ambulance|la ambulancia|/am.buˈlan.θja/|La ambulancia va al hospital.|ambulancia
+police car|el coche de policía|/ˈko.t͡ʃe ðe po.liˈθi.a/|Un coche de policía se paró en la esquina.|coche de policía
+tow truck|la grúa|/ˈɡɾu.a/|La grúa remolca un coche averiado.|grúa
+garbage truck|el camión de la basura|/kaˈmjon de la βaˈsu.ɾa/|El camión de la basura viene los lunes.|camión de la basura
+motorcycle|la moto|/ˈmo.to/|Él va en moto.|moto
+helicopter|el helicóptero|/e.liˈkop.te.ɾo/|Un helicóptero vuela sobre la ciudad.|helicóptero
+ferry|el ferry|/ˈfe.ri/|Cruzamos la bahía en ferry.|ferry
+tugboat|el remolcador|/re.mol.kaˈðoɾ/|Un remolcador arrastra un barco grande.|remolcador
+yacht|el velero|/beˈle.ɾo/|Un velero blanco navega por el mar.|velero
+tram|el tranvía|/tɾamˈbi.a/|El tranvía circula por el centro de la calle.|tranvía
+cable car|el teleférico|/te.leˈfe.ɾi.ko/|Subimos a la montaña en teleférico.|teleférico
+sleigh|el trineo de caballos|/tɾiˈne.o ðe kaˈβa.ʎos/|Los caballos tiran del trineo de caballos por la nieve.|trineo de caballos
+carriage|el carruaje|/ka.ruˈa.xe/|La princesa subió al carruaje.|carruaje
+snowmobile|la moto de nieve|/ˈmo.to ðe ˈnje.βe/|Él conduce una moto de nieve.|moto de nieve
+unicorn|el unicornio|/u.niˈkoɾ.njo/|El unicornio tiene un solo cuerno.|unicornio
+dragon|el dragón|/dɾaˈɣon/|El dragón echó fuego.|dragón
+fairy|el hada|/ˈa.ða/|Un hada diminuta está sentada en una flor.|hada
+elf|el elfo|/ˈel.fo/|El elfo tiene las orejas puntiagudas.|elfo
+genie|el genio|/ˈxe.njo/|Un genio salió de la lámpara.|genio
+treasure chest|el cofre del tesoro|/ˈko.fɾe ðel teˈso.ɾo/|El cofre del tesoro está lleno de monedas de oro.|cofre del tesoro
+treasure map|el mapa del tesoro|/ˈma.pa ðel teˈso.ɾo/|En el mapa del tesoro, la X marca el lugar.|mapa del tesoro
+sword|la espada|/esˈpa.ða/|El caballero sostiene una espada.|espada
+shield|el escudo|/esˈku.ðo/|Él levanta un escudo.|escudo
+cannon|el cañón|/kaˈɲon/|El cañón está en el barco pirata.|cañón
+catapult|la catapulta|/ka.taˈpul.ta/|La catapulta lanzó una piedra grande.|catapulta
+drawbridge|el puente levadizo|/ˈpwen.te le.βaˈði.θo/|El puente levadizo del castillo está bajando.|puente levadizo
+moat|el foso|/ˈfo.so/|Hay agua en el foso alrededor del castillo.|foso
+throne|el trono|/ˈtɾo.no/|El rey está sentado en su trono.|trono
+tiara|la tiara|/ˈtja.ɾa/|La princesa lleva una tiara.|tiara
+jester|el bufón|/buˈfon/|El bufón hizo reír al rey.|bufón
+cauldron|el caldero|/kalˈde.ɾo/|La bruja remueve el caldero.|caldero
+broomstick|la escoba de bruja|/esˈko.βa ðe ˈβɾu.xa/|La bruja vuela en su escoba de bruja.|escoba de bruja
+crystal ball|la bola de cristal|/ˈbo.la ðe kɾisˈtal/|Ella mira la bola de cristal.|bola de cristal
+cape|la capa|/ˈka.pa/|La capa roja del héroe ondea al viento.|capa
+skeleton|el esqueleto|/es.keˈle.to/|Hay un esqueleto en el aula de ciencias.|esqueleto
+mummy|la momia|/ˈmo.mja/|La momia está envuelta en vendas.|momia
+witch|la bruja|/ˈbɾu.xa/|La bruja lleva un sombrero negro y alto.|bruja
+gravestone|la lápida|/ˈla.pi.ða/|Hay flores delante de la lápida.|lápida
+sundial|el reloj de sol|/reˈlox ðe sol/|El reloj de sol marca la hora con la sombra.|reloj de sol
+weathervane|la veleta|/beˈle.ta/|La veleta del tejado tiene forma de gallo.|veleta
+gazebo|el cenador|/θe.naˈðoɾ/|Están descansando en el cenador.|cenador
+tepee|el tipi|/ˈti.pi/|El tipi tiene forma de cono.|tipi
+rickshaw|el rickshaw|/ˈrik.ʃo/|Un hombre tira de un rickshaw.|rickshaw
+shed|el cobertizo|/ko.βeɾˈti.θo/|Las herramientas están en el cobertizo.|cobertizo
+silo|el silo|/ˈsi.lo/|El silo está junto al granero.|silo
+well|el pozo|/ˈpo.θo/|Ella sacó agua del pozo.|pozo
+dam|la presa|/ˈpɾe.sa/|La presa contiene el agua del río.|presa
+judge|el juez|/xweθ/|El juez dio un golpe con el mazo.|juez
+pharmacist|el farmacéutico|/faɾ.maˈθew.ti.ko/|El farmacéutico me dio la medicina.|farmacéutico
+coaster|el posavasos|/po.saˈβa.sos/|Pon el vaso sobre un posavasos.|posavasos
+tights|las medias|/ˈme.ðjas/|La niña lleva medias rojas.|medias
+visor|la visera|/biˈse.ɾa/|Ella usa visera cuando juega al golf.|visera
+brooch|el broche|/ˈbɾo.t͡ʃe/|Ella lleva un broche de flor en el abrigo.|broche
+toffee|el tofe|/ˈto.fe/|Este tofe es pegajoso y dulce.|tofe
+passion fruit|la maracuyá|/ma.ɾa.kuˈʝa/|Ella cortó una maracuyá por la mitad.|maracuyá
+gravel|la grava|/ˈɡɾa.βa/|El camino está cubierto de grava.|grava
+roundabout|la rotonda|/roˈton.da/|Los coches dan la vuelta a la rotonda.|rotonda
+signpost|el poste indicador|/ˈpos.te in.di.kaˈðoɾ/|El poste indicador señala hacia el pueblo.|poste indicador
+buoy|la boya|/ˈbo.ʝa/|Una boya roja flota en el mar.|boya
+net|la red|/reð/|Él atrapó una mariposa con una red.|red
+hook|el gancho|/ˈɡan.t͡ʃo/|Cuelga el abrigo en el gancho.|gancho
+whiteboard|la pizarra blanca|/piˈθa.ra ˈβlaŋ.ka/|Ella dibuja en la pizarra blanca.|pizarra blanca
+wrapping paper|el papel de regalo|/paˈpel de reˈɣa.lo/|Él envuelve el regalo en papel de regalo.|papel de regalo
+recycling bin|el contenedor de reciclaje|/kon.te.neˈðoɾ ðe re.θiˈkla.xe/|Echa las botellas en el contenedor de reciclaje.|contenedor de reciclaje
+screw|el tornillo|/toɾˈni.ʎo/|Él gira un tornillo con el destornillador.|tornillo
+knot|el nudo|/ˈnu.ðo/|Hay un nudo en la cuerda.|nudo
+fidget|moverse inquieto|/moˈβeɾ.se iŋˈkje.to/|El niño se mueve inquieto en la silla.|inquieto
+flinch|estremecerse|/es.tɾe.meˈθeɾ.se/|Ella se estremeció con el ruido fuerte.|estremeció
+armor|la armadura|/aɾ.maˈðu.ɾa/|El caballero lleva una armadura brillante.|armadura
+smirk|sonreír con sorna|/son.reˈiɾ kon ˈsoɾ.na/|Después de la broma, sonrió con sorna.|con sorna
+gape|mirar boquiabierto|/miˈɾaɾ bo.kja.ˈβjeɾ.to/|Los niños miraron boquiabiertos la ballena gigante.|boquiabiertos
+tightrope|la cuerda floja|/ˈkweɾ.ða ˈflo.xa/|El acróbata camina por la cuerda floja.|cuerda floja
+chant|corear|/ko.ɾeˈaɾ/|Los aficionados corean el nombre del equipo.|corean
+boo|abuchear|/a.βu.t͡ʃeˈaɾ/|El público abucheó al árbitro.|abucheó
+forage|buscar comida|/busˈkaɾ koˈmi.ða/|El oso busca comida entre las bayas.|busca comida
+molt|mudar la piel|/muˈðaɾ la pjel/|La serpiente mudó la piel.|mudó la piel
+tuck in|arropar|/a.roˈpaɾ/|Mamá me arropó al acostarme.|arropó
+towel off|secarse con la toalla|/seˈkaɾ.se kon la toˈa.ʎa/|Él se secó con la toalla después de nadar.|con la toalla
+trapeze|el trapecio|/tɾaˈpe.θjo/|Ella se balancea en el trapecio.|trapecio
+ashamed|lleno de vergüenza|/ˈʎe.no ðe βeɾˈɣwen.θa/|Él se sintió lleno de vergüenza por el desorden.|lleno de vergüenza
+bland|soso|/ˈso.so/|Esta sopa está sosa.|sosa
+cramped|abarrotado|/a.βa.roˈta.ðo/|La tienda de campaña está abarrotada.|abarrotada
+roomy|espacioso|/es.paˈθjo.so/|El coche nuevo es espacioso.|espacioso
+dewy|cubierto de rocío|/kuˈβjeɾ.to ðe roˈθi.o/|Por la mañana la hierba está cubierta de rocío.|cubierta de rocío
+tanned|bronceado|/bɾon.θeˈa.ðo/|Volvió de la playa bronceado.|bronceado
+sturdy|robusto|/roˈβus.to/|Esta es una mesa robusta.|robusta
+antique|de anticuario|/de an.tiˈkwa.ɾjo/|La abuela tiene un reloj de anticuario.|de anticuario
+slushy|con nieve derretida|/kon ˈnje.βe ðe.reˈti.ða/|La calle está llena de nieve derretida.|nieve derretida
+peppery|con mucha pimienta|/kon ˈmu.t͡ʃa piˈmjen.ta/|La sopa tiene demasiada pimienta.|pimienta
+goofy|payaso (gracioso)|/paˈʝa.so/|Él puso una cara de payaso.|payaso
+nosy|cotilla|/koˈti.ʎa/|Una vecina cotilla espía por encima de la valla.|cotilla
+guilty|culpable|/kulˈpa.βle/|El perro parece culpable.|culpable
+sluggish|aletargado|/a.le.taɾˈɣa.ðo/|Por la mañana me siento aletargado.|aletargado
+clumsily|torpemente|/toɾ.peˈmen.te/|Él dejó caer el plato torpemente.|torpemente
+generously|generosamente|/xe.ne.ɾo.saˈmen.te/|Ella compartió sus galletas generosamente.|generosamente
+anxiously|con ansiedad|/kon an.sjeˈðað/|Esperaron las noticias con ansiedad.|con ansiedad

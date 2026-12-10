@@ -2098,3 +2098,103 @@ greedily|goulûment|/ɡu.ly.mɑ̃/|Il a dévoré goulûment tous les bonbons.|go
 reluctantly|à contrecœur|/a kɔ̃.tʁə.kœʁ/|Le garçon a mangé ses carottes à contrecœur.|à contrecœur
 messily|salement|/sal.mɑ̃/|Le bébé a mangé salement.|salement
 roughly|brutalement|/bʁy.tal.mɑ̃/|Ne joue pas brutalement avec le chaton.|brutalement
+tractor|le tracteur|/tʁak.tœʁ/|Le fermier conduit un tracteur.|tracteur
+bulldozer|le bulldozer|/byl.dɔ.zɛʁ/|Le bulldozer pousse la terre.|bulldozer
+dump truck|le camion-benne|/ka.mjɔ̃ bɛn/|Le camion-benne a déversé un tas de sable.|camion-benne
+fire truck|le camion de pompiers|/ka.mjɔ̃ də pɔ̃.pje/|Le camion de pompiers a une longue échelle.|camion de pompiers
+ambulance|l'ambulance|/ɑ̃.by.lɑ̃s/|L'ambulance va à l'hôpital.|ambulance
+police car|la voiture de police|/vwa.tyʁ də pɔ.lis/|Une voiture de police s'est arrêtée au coin.|voiture de police
+tow truck|la dépanneuse|/de.pa.nøz/|La dépanneuse remorque une voiture en panne.|dépanneuse
+garbage truck|le camion-poubelle|/ka.mjɔ̃ pu.bɛl/|Le camion-poubelle passe le lundi.|camion-poubelle
+motorcycle|la moto|/mɔ.to/|Il roule à moto.|moto
+helicopter|l'hélicoptère|/e.li.kɔp.tɛʁ/|Un hélicoptère survole la ville.|hélicoptère
+ferry|le ferry|/fe.ʁi/|Nous avons traversé la baie en ferry.|ferry
+tugboat|le remorqueur|/ʁə.mɔʁ.kœʁ/|Un remorqueur tire un grand navire.|remorqueur
+yacht|le voilier|/vwa.lje/|Un voilier blanc navigue sur la mer.|voilier
+tram|le tramway|/tʁam.wɛ/|Le tramway roule au milieu de la rue.|tramway
+cable car|le téléphérique|/te.le.fe.ʁik/|Nous sommes montés en téléphérique.|téléphérique
+sleigh|le traîneau|/tʁɛ.no/|Des chevaux tirent un traîneau dans la neige.|traîneau
+carriage|le carrosse|/ka.ʁɔs/|La princesse est montée dans le carrosse.|carrosse
+snowmobile|la motoneige|/mɔ.to.nɛʒ/|Il conduit une motoneige.|motoneige
+unicorn|la licorne|/li.kɔʁn/|La licorne a une seule corne.|licorne
+dragon|le dragon|/dʁa.ɡɔ̃/|Le dragon a craché du feu.|dragon
+fairy|la fée|/fe/|Une petite fée est assise sur une fleur.|fée
+elf|le lutin|/ly.tɛ̃/|Le lutin a des oreilles pointues.|lutin
+genie|le génie|/ʒe.ni/|Un génie est sorti de la lampe.|génie
+treasure chest|le coffre au trésor|/kɔfʁ o tʁe.zɔʁ/|Le coffre au trésor est plein de pièces d'or.|coffre au trésor
+treasure map|la carte au trésor|/kaʁt o tʁe.zɔʁ/|Sur la carte au trésor, la croix marque l'endroit.|carte au trésor
+sword|l'épée|/e.pe/|Le chevalier tient une épée.|épée
+shield|le bouclier|/bu.kli.je/|Il lève un bouclier.|bouclier
+cannon|le canon|/ka.nɔ̃/|Le canon est sur le bateau pirate.|canon
+catapult|la catapulte|/ka.ta.pylt/|La catapulte a lancé une grosse pierre.|catapulte
+drawbridge|le pont-levis|/pɔ̃.lə.vi/|Le pont-levis du château s'abaisse.|pont-levis
+moat|les douves|/duv/|Il y a de l'eau dans les douves autour du château.|douves
+throne|le trône|/tʁon/|Le roi est assis sur son trône.|trône
+tiara|le diadème|/dja.dɛm/|La princesse porte un diadème.|diadème
+jester|le bouffon|/bu.fɔ̃/|Le bouffon a fait rire le roi.|bouffon
+cauldron|le chaudron|/ʃo.dʁɔ̃/|La sorcière remue le chaudron.|chaudron
+broomstick|le balai de sorcière|/ba.lɛ də sɔʁ.sjɛʁ/|La sorcière vole sur un balai de sorcière.|balai de sorcière
+crystal ball|la boule de cristal|/bul də kʁis.tal/|Elle regarde dans la boule de cristal.|boule de cristal
+cape|la cape|/kap/|La cape rouge du héros flotte au vent.|cape
+skeleton|le squelette|/skə.lɛt/|Il y a un squelette dans la salle de sciences.|squelette
+mummy|la momie|/mɔ.mi/|La momie est enveloppée de bandelettes.|momie
+witch|la sorcière|/sɔʁ.sjɛʁ/|La sorcière porte un grand chapeau noir.|sorcière
+gravestone|la pierre tombale|/pjɛʁ tɔ̃.bal/|Il y a des fleurs devant la pierre tombale.|pierre tombale
+sundial|le cadran solaire|/ka.dʁɑ̃ sɔ.lɛʁ/|Le cadran solaire indique l'heure avec l'ombre.|cadran solaire
+weathervane|la girouette|/ʒi.ʁwɛt/|La girouette sur le toit a la forme d'un coq.|girouette
+gazebo|le kiosque de jardin|/kjɔsk də ʒaʁ.dɛ̃/|Ils se reposent dans le kiosque de jardin.|kiosque de jardin
+tepee|le tipi|/ti.pi/|Le tipi a la forme d'un cône.|tipi
+rickshaw|le pousse-pousse|/pus.pus/|Un homme tire un pousse-pousse.|pousse-pousse
+shed|l'abri de jardin|/a.bʁi də ʒaʁ.dɛ̃/|Les outils sont dans l'abri de jardin.|abri de jardin
+silo|le silo|/si.lo/|Le silo se dresse à côté de la grange.|silo
+well|le puits|/pɥi/|Elle a tiré de l'eau du puits.|puits
+dam|le barrage|/ba.ʁaʒ/|Le barrage retient la rivière.|barrage
+judge|le juge|/ʒyʒ/|Le juge a frappé avec son marteau.|juge
+pharmacist|le pharmacien|/faʁ.ma.sjɛ̃/|Le pharmacien m'a donné mon médicament.|pharmacien
+coaster|le sous-verre|/su.vɛʁ/|Pose ton verre sur un sous-verre.|sous-verre
+tights|le collant|/kɔ.lɑ̃/|La fille porte un collant rouge.|collant
+visor|la visière|/vi.zjɛʁ/|Elle porte une visière quand elle joue au golf.|visière
+brooch|la broche|/bʁɔʃ/|Elle a une broche en forme de fleur sur son manteau.|broche
+toffee|le caramel mou|/ka.ʁa.mɛl mu/|Ce caramel mou colle et il est sucré.|caramel mou
+passion fruit|le fruit de la passion|/fʁɥi də la pa.sjɔ̃/|Elle a coupé un fruit de la passion en deux.|fruit de la passion
+gravel|le gravier|/ɡʁa.vje/|Le chemin est couvert de gravier.|gravier
+roundabout|le rond-point|/ʁɔ̃.pwɛ̃/|Les voitures font le tour du rond-point.|rond-point
+signpost|le poteau indicateur|/pɔ.to ɛ̃.di.ka.tœʁ/|Le poteau indicateur montre la direction du village.|poteau indicateur
+buoy|la bouée|/bwe/|Une bouée rouge flotte sur la mer.|bouée
+net|le filet|/fi.lɛ/|Il a attrapé un papillon avec un filet.|filet
+hook|le crochet|/kʁɔ.ʃɛ/|Accroche ton manteau au crochet.|crochet
+whiteboard|le tableau blanc|/ta.blo blɑ̃/|Elle dessine sur le tableau blanc.|tableau blanc
+wrapping paper|le papier cadeau|/pa.pje ka.do/|Il emballe le cadeau dans du papier cadeau.|papier cadeau
+recycling bin|la poubelle de recyclage|/pu.bɛl də ʁə.si.klaʒ/|Mets les bouteilles dans la poubelle de recyclage.|poubelle de recyclage
+screw|la vis|/vis/|Il tourne une vis avec un tournevis.|une vis
+knot|le nœud|/nø/|Il y a un nœud dans la corde.|nœud
+fidget|gigoter|/ʒi.ɡɔ.te/|Le garçon gigote sur sa chaise.|gigote
+flinch|sursauter|/syʁ.so.te/|Elle a sursauté au bruit fort.|sursauté
+armor|l'armure|/aʁ.myʁ/|Le chevalier porte une armure brillante.|armure
+smirk|sourire d'un air narquois|/su.ʁiʁ dœ̃ nɛʁ naʁ.kwa/|Après sa farce, il a souri d'un air narquois.|air narquois
+gape|regarder bouche bée|/ʁə.ɡaʁ.de buʃ be/|Les enfants ont regardé la baleine géante bouche bée.|bouche bée
+tightrope|la corde raide|/kɔʁd ʁɛd/|L'acrobate marche sur la corde raide.|corde raide
+chant|scander|/skɑ̃.de/|Les supporters scandent le nom de l'équipe.|scandent
+boo|huer|/ɥe/|La foule a hué l'arbitre.|hué
+forage|chercher de la nourriture|/ʃɛʁ.ʃe də la nu.ʁi.tyʁ/|L'ours cherche de la nourriture dans les buissons.|cherche de la nourriture
+molt|muer|/mɥe/|Le serpent a mué.|mué
+tuck in|border (au lit)|/bɔʁ.de/|Maman m'a bordé au moment du coucher.|bordé
+towel off|se sécher avec une serviette|/sə se.ʃe a.vɛk yn sɛʁ.vjɛt/|Il s'est séché avec une serviette après la baignade.|avec une serviette
+trapeze|le trapèze|/tʁa.pɛz/|Elle se balance sur le trapèze.|trapèze
+ashamed|honteux|/ɔ̃.tø/|Il avait honte du désordre.|honte
+bland|fade|/fad/|Cette soupe est fade.|fade
+cramped|à l'étroit|/a le.tʁwa/|On est à l'étroit dans la tente.|à l'étroit
+roomy|spacieux|/spa.sjø/|La nouvelle voiture est spacieuse.|spacieuse
+dewy|couvert de rosée|/ku.vɛʁ də ʁo.ze/|Le matin, l'herbe est couverte de rosée.|couverte de rosée
+tanned|bronzé|/bʁɔ̃.ze/|Il est revenu de la plage tout bronzé.|bronzé
+sturdy|solide|/sɔ.lid/|C'est une table solide.|solide
+antique|ancien|/ɑ̃.sjɛ̃/|Grand-mère a une horloge ancienne.|ancienne
+slushy|plein de neige fondue|/plɛ̃ də nɛʒ fɔ̃.dy/|La route est pleine de neige fondue.|neige fondue
+peppery|poivré|/pwa.vʁe/|La soupe est trop poivrée.|poivrée
+goofy|loufoque|/lu.fɔk/|Il a fait une grimace loufoque.|loufoque
+nosy|curieux (indiscret)|/ky.ʁjø/|Une voisine curieuse regarde par-dessus la clôture.|curieuse
+guilty|coupable|/ku.pabl/|Le chien a l'air coupable.|coupable
+sluggish|mou (sans énergie)|/mu/|Le matin, je me sens tout mou.|mou
+clumsily|maladroitement|/ma.la.dʁwat.mɑ̃/|Il a fait tomber l'assiette maladroitement.|maladroitement
+generously|généreusement|/ʒe.ne.ʁøz.mɑ̃/|Elle a partagé ses biscuits généreusement.|généreusement
+anxiously|anxieusement|/ɑ̃k.sjøz.mɑ̃/|Ils ont attendu les nouvelles anxieusement.|anxieusement
