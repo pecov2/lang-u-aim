@@ -2998,3 +2998,103 @@ chapter|章|zhāng|作业是读第三章。|第三章
 concert|音乐会|yīnyuèhuì|我们昨晚去听了音乐会。|音乐会
 design|设计|shèjì|我喜欢这把椅子的设计。|设计
 election|选举|xuǎnjǔ|选举在下个月。|选举
+fee|费用|fèiyòng|入场费用是五美元。|费用
+guard|警卫|jǐngwèi|门口站着一个警卫。|警卫
+interest|兴趣|xìngqù|他对太空很感兴趣。|兴趣
+marriage|婚姻|hūnyīn|他们的婚姻很幸福。|婚姻
+occasion|场合|chǎnghé|她在特别的场合穿这条裙子。|场合
+performance|演出|yǎnchū|舞者们的演出很精彩。|演出
+powder|粉末|fěnmò|把粉末和水混合。|粉末
+radio|收音机|shōuyīnjī|爸爸在车里听收音机。|收音机
+sauce|酱汁|jiàngzhī|在意大利面上浇点酱汁。|酱汁
+situation|处境|chǔjìng|我们处境很困难。|处境
+statement|声明|shēngmíng|警方发表了声明。|声明
+target|靶子|bǎzi|箭射中了靶子。|靶子
+topic|题目|tímù|你演讲的题目是什么？|题目
+universe|宇宙|yǔzhòu|宇宙里满是星星。|宇宙
+workshop|工作间|gōngzuòjiān|爷爷在工作间里做椅子。|工作间
+journalist|记者|jìzhě|记者正在采访歌手。|记者
+traveler|旅客|lǚkè|旅客在看地图。|旅客
+briefcase|公文包|gōngwénbāo|他拿着一个黑色公文包。|公文包
+crossword|填字游戏|tiánzì yóuxì|奶奶每天早上玩填字游戏。|填字游戏
+headlight|车头灯|chētóudēng|打开车头灯，天快黑了。|车头灯
+railing|扶手|fúshou|请抓住扶手。|扶手
+toilet|马桶|mǎtǒng|请冲马桶。|马桶
+deodorant|止汗剂|zhǐhànjì|他洗完澡后涂止汗剂。|止汗剂
+allergy|过敏|guòmǐn|我对猫过敏。|过敏
+folder|文件夹|wénjiànjiā|把文件放进蓝色文件夹里。|文件夹
+leftovers|剩菜|shèngcài|我们午饭吃了剩菜。|剩菜
+groom|新郎|xīnláng|新郎在圣坛前等着。|新郎
+cleaner|清洁工|qīngjiégōng|清洁工在拖地。|清洁工
+emoji|表情符号|biǎoqíng fúhào|她给我发了一个爱心表情符号。|表情符号
+east|东方|dōngfāng|太阳从东方升起。|东方
+haircut|理发|lǐfà|我该理发了。|理发
+avoid|避开|bìkāi|避开水坑。|避开
+contain|装有|zhuāngyǒu|这个箱子里装有旧玩具。|装有
+disappear|消失|xiāoshī|兔子消失在帽子里了。|消失
+hire|雇用|gùyòng|那家店雇用了一个新店员。|雇用
+organize|归置|guīzhi|她归置了书架。|归置
+raise|举|jǔ|知道答案的话请举手。|举手
+remove|撕掉|sīdiào|把箱子上的贴纸撕掉。|撕掉
+shock|震撼|zhènhàn|这个消息震撼了所有人。|震撼
+suspect|怀疑|huáiyí|我怀疑狗吃了我的三明治。|怀疑
+arrest|逮捕|dàibǔ|警察逮捕了小偷。|逮捕
+embarrass|让…难堪|ràng nánkān|别在我朋友面前让我难堪。|难堪
+update|更新|gēngxīn|我得更新一下手机。|更新
+set up|搭|dā|我们在这里搭帐篷吧。|搭
+work out|健身|jiànshēn|她在健身房健身。|健身
+get along|相处|xiāngchǔ|我家的猫和狗相处得很好。|相处
+get rid of|处理掉|chǔlǐ diào|我们处理掉了旧沙发。|处理掉
+drop off|开车送|kāichē sòng|妈妈开车送我到学校。|开车送
+speed up|加速|jiāsù|火车正在加速。|加速
+fill up|灌满|guànmǎn|把瓶子灌满水。|灌满
+clever|机灵的|jīling de|机灵的乌鸦用了一根棍子。|机灵
+national|国家的|guójiā de|这是我们的国旗。|国旗
+certain|确定的|quèdìng de|我确定我锁了门。|确定
+false|错误的|cuòwù de|这句话是对的还是错误的？|错误
+ideal|理想的|lǐxiǎng de|这里是野餐的理想地点。|理想
+nice|和蔼的|hé'ǎi de|新老师非常和蔼。|和蔼
+recent|最近的|zuìjìn de|这是我家狗最近的照片。|最近
+super|超棒的|chāobàng de|派对超棒的！|超棒
+various|各种各样的|gèzhǒng gèyàng de|那家店卖各种各样的面包。|各种各样
+awkward|尴尬的|gāngà de|出现了尴尬的沉默。|尴尬
+current|当前的|dāngqián de|当前的气温是多少？|当前
+fabulous|好极了的|hǎo jíle de|你穿那条裙子好极了！|好极了
+hilarious|爆笑的|bàoxiào de|那个小丑太爆笑了。|爆笑
+lively|热闹的|rènao de|那个市场非常热闹。|热闹
+neat|整齐的|zhěngqí de|他的房间总是很整齐。|整齐
+edible|可食用的|kě shíyòng de|这种蘑菇可食用吗？|可食用
+scientific|科学的|kēxué de|他们做了一个科学实验。|科学
+successful|成功的|chénggōng de|火箭发射是成功的。|成功
+unexpected|意外的|yìwài de|来了一位意外的客人。|意外
+weird|怪怪的|guàiguài de|那条鱼长得怪怪的。|怪怪
+directly|直接|zhíjiē|放学后直接回家。|直接
+hopefully|但愿|dànyuàn|但愿明天是晴天。|但愿
+similarly|相似地|xiāngsì de|双胞胎穿得很相似。|相似
+bracelet|手镯|shǒuzhuó|她戴着一只银手镯。|银手镯
+website|网站|wǎngzhàn|我们学校有了一个新网站。|网站
+receipt|收据|shōujù|可以给我收据吗？|收据
+souvenir|纪念品|jìniànpǐn|我在巴黎买了纪念品。|纪念品
+gallery|美术馆|měishùguǎn|我们参观了美术馆。|美术馆
+chili|辣椒|làjiāo|这汤里放了很多辣椒。|辣椒
+platform|站台|zhàntái|火车从二号站台出发。|站台
+tire|轮胎|lúntāi|汽车的轮胎瘪了。|轮胎
+keyhole|钥匙孔|yàoshikǒng|猫正从钥匙孔往里看。|钥匙孔
+battle|战斗|zhàndòu|骑士赢得了战斗。|战斗
+college|大学|dàxué|我姐姐在上大学。|大学
+direction|方向|fāngxiàng|车站在哪个方向？|方向
+fashion|时尚|shíshàng|她非常喜欢时尚。|时尚
+lesson|课|kè|我今天有钢琴课。|钢琴课
+pair|双|shuāng|我需要一双新鞋。|一双
+step|一步|yī bù|宝宝迈出了第一步。|第一步
+agreement|协议|xiéyì|他们达成协议后握了手。|协议
+bottom|底部|dǐbù|硬币沉到了泳池底部。|底部
+charity|慈善机构|císhàn jīgòu|我们给慈善机构捐了钱。|慈善机构
+confidence|自信|zìxìn|她充满自信地唱歌。|充满自信
+destination|目的地|mùdìdì|我们终于到达了目的地。|目的地
+emotion|情感|qínggǎn|快乐和愤怒都是情感。|情感
+figure|数字|shùzì|把那个数字写在框里。|数字
+height|高度|gāodù|这座塔的高度是多少？|高度
+invention|发明物|fāmíngwù|电话是伟大的发明物。|发明物
+material|材料|cáiliào|这个包是用什么材料做的？|材料
+officer|军官|jūnguān|军官向士兵们下达了命令。|军官

@@ -2998,3 +2998,103 @@ chapter|il capitolo|/kaˈpitolo/|Leggete il capitolo tre per compito.|capitolo
 concert|il concerto|/konˈtʃɛrto/|Ieri sera siamo andati a un concerto.|concerto
 design|il design|/diˈzain/|Mi piace il design di questa sedia.|design
 election|le elezioni|/eletˈtsjoni/|Le elezioni sono il mese prossimo.|elezioni
+fee|la tariffa|/taˈriffa/|La tariffa d'ingresso è di cinque dollari.|tariffa
+guard|la guardia|/ˈɡwardja/|Una guardia è al cancello.|guardia
+interest|l'interesse|/inteˈrɛsse/|Ha un grande interesse per lo spazio.|interesse
+marriage|la vita coniugale|/ˈvita konjuˈɡale/|Hanno una vita coniugale felice.|vita coniugale
+occasion|la circostanza|/tʃirkoˈstantsa/|Indossa questo vestito nelle circostanze speciali.|circostanze
+performance|l'esibizione|/ezibitˈtsjone/|I ballerini hanno fatto una grande esibizione.|esibizione
+powder|il preparato in polvere|/prepaˈrato in ˈpolvere/|Mescola il preparato in polvere con l'acqua.|preparato in polvere
+radio|la radio|/ˈradjo/|Papà ascolta la radio in macchina.|radio
+sauce|il sugo|/ˈsuɡo/|Versa un po' di sugo sulla pasta.|sugo
+situation|la situazione|/situatˈtsjone/|Siamo in una situazione difficile.|situazione
+statement|la dichiarazione|/dikjaratˈtsjone/|La polizia ha rilasciato una dichiarazione.|dichiarazione
+target|il bersaglio|/berˈsaʎʎo/|La freccia ha colpito il bersaglio.|bersaglio
+topic|l'argomento|/arɡoˈmento/|Qual è l'argomento del tuo discorso?|argomento
+universe|l'universo|/uniˈvɛrso/|L'universo è pieno di stelle.|universo
+workshop|l'officina|/offiˈtʃina/|Il nonno fa sedie nella sua officina.|officina
+journalist|il giornalista|/dʒornaˈlista/|Il giornalista intervista il cantante.|giornalista
+traveler|il viaggiatore|/viaddʒaˈtore/|Il viaggiatore guarda una mappa.|viaggiatore
+briefcase|la valigetta|/valiˈdʒetta/|Porta una valigetta nera.|valigetta
+crossword|il cruciverba|/krutʃiˈvɛrba/|La nonna fa un cruciverba ogni mattina.|cruciverba
+headlight|il faro anteriore|/ˈfaro anteˈrjore/|Accendi i fari anteriori. Sta facendo buio.|fari anteriori
+railing|la ringhiera|/rinˈɡjɛra/|Tieniti alla ringhiera.|ringhiera
+toilet|il water|/ˈvater/|Per favore, tira lo sciacquone del water.|water
+deodorant|il deodorante|/deodoˈrante/|Si mette il deodorante dopo la doccia.|deodorante
+allergy|l'allergia|/allerˈdʒia/|Ho un'allergia ai gatti.|allergia
+folder|la cartellina|/kartelˈlina/|Metti i fogli nella cartellina blu.|cartellina
+leftovers|gli avanzi|/aˈvantsi/|A pranzo abbiamo mangiato gli avanzi.|avanzi
+groom|lo sposo|/ˈspɔzo/|Lo sposo aspetta all'altare.|sposo
+cleaner|l'addetto alle pulizie|/adˈdetto alle puˈlittsje/|L'addetto alle pulizie lava il pavimento.|addetto alle pulizie
+emoji|l'emoji|/eˈmɔdʒi/|Mi ha mandato un emoji a forma di cuore.|emoji
+east|l'est|/ɛst/|Il sole sorge a est.|est
+haircut|il taglio di capelli|/ˈtaʎʎo di kaˈpelli/|Ho bisogno di un taglio di capelli.|taglio di capelli
+avoid|evitare|/eviˈtare/|Evita le pozzanghere.|Evita
+contain|contenere|/konteˈnere/|Questa scatola contiene vecchi giocattoli.|contiene
+disappear|scomparire|/skompaˈrire/|Il coniglio è scomparso nel cappello.|scomparso
+hire|assumere|/asˈsumere/|Il negozio ha assunto un nuovo commesso.|assunto
+organize|riordinare|/riordiˈnare/|Ha riordinato la sua libreria.|riordinato
+raise|alzare la mano|/alˈtsare la ˈmano/|Alza la mano se sai la risposta.|Alza la mano
+remove|rimuovere|/riˈmwɔvere/|Rimuovi gli adesivi dalla scatola.|Rimuovi
+shock|sconvolgere|/skonˈvɔldʒere/|La notizia ha sconvolto tutti.|sconvolto
+suspect|sospettare|/sospetˈtare/|Sospetto che il cane abbia mangiato il mio panino.|Sospetto
+arrest|arrestare|/arresˈtare/|La polizia ha arrestato il ladro.|arrestato
+embarrass|mettere in imbarazzo|/ˈmettere in imbaˈrattso/|Non mettermi in imbarazzo davanti ai miei amici.|in imbarazzo
+update|aggiornare|/addʒorˈnare/|Devo aggiornare il telefono.|aggiornare
+set up|piantare la tenda|/pjanˈtare la ˈtɛnda/|Piantiamo la tenda qui.|Piantiamo la tenda
+work out|allenarsi|/alleˈnarsi/|Si allena in palestra.|allena
+get along|andare d'accordo|/anˈdare dakˈkɔrdo/|Il mio gatto e il mio cane vanno d'accordo.|vanno d'accordo
+get rid of|sbarazzarsi di|/zbaratˈtsarsi di/|Ci siamo sbarazzati del vecchio divano.|sbarazzati
+drop off|accompagnare (lasciare)|/laʃˈʃare/|La mamma mi lascia a scuola.|lascia
+speed up|accelerare|/attʃeleˈrare/|Il treno sta accelerando.|accelerando
+fill up|rabboccare|/rabbokˈkare/|Rabbocca la bottiglia con l'acqua.|Rabbocca
+clever|furbo|/ˈfurbo/|Il corvo furbo ha usato un bastoncino.|furbo
+national|nazionale|/nattsjoˈnale/|Questa è la nostra bandiera nazionale.|nazionale
+certain|convinto|/konˈvinto/|Sono convinto di aver chiuso la porta.|convinto
+false|errato|/erˈrato/|Questa frase è vera o errata?|errata
+ideal|ideale|/ideˈale/|Questo è un posto ideale per un picnic.|ideale
+nice|alla mano|/ˈalla ˈmano/|La nuova maestra è molto alla mano.|alla mano
+recent|recente|/reˈtʃɛnte/|Questa è una foto recente del mio cane.|recente
+super|super (fantastico)|/fanˈtastiko/|La festa è stata fantastica!|fantastica
+various|vario|/ˈvarjo/|Il negozio vende vari tipi di pane.|vari
+awkward|imbarazzante|/imbaratˈtsante/|C'è stato un silenzio imbarazzante.|imbarazzante
+current|attuale|/attuˈale/|Qual è la temperatura attuale?|attuale
+fabulous|favoloso|/favoˈlozo/|Stai favolosa con quel vestito!|favolosa
+hilarious|esilarante|/ezilaˈrante/|Il pagliaccio era esilarante.|esilarante
+lively|animato|/aniˈmato/|Il mercato è molto animato.|animato
+neat|in ordine|/in ˈordine/|La sua camera è sempre in ordine.|in ordine
+edible|commestibile|/kommesˈtibile/|Questo fungo è commestibile?|commestibile
+scientific|scientifico|/ʃenˈtifiko/|Hanno fatto un esperimento scientifico.|scientifico
+successful|riuscito|/riuʃˈʃito/|Il lancio del razzo è riuscito.|riuscito
+unexpected|inaspettato|/inaspetˈtato/|Abbiamo avuto un visitatore inaspettato.|inaspettato
+weird|strambo|/ˈstrambo/|Quel pesce ha un aspetto strambo.|strambo
+directly|direttamente|/direttaˈmente/|Vai direttamente a casa dopo la scuola.|direttamente
+hopefully|speriamo|/speˈrjamo/|Speriamo che domani ci sia il sole.|Speriamo
+similarly|in modo simile|/in ˈmɔdo ˈsimile/|I gemelli sono vestiti in modo simile.|in modo simile
+bracelet|il braccialetto|/brattʃaˈletto/|Porta un braccialetto d'argento.|braccialetto
+website|il sito web|/ˈsito wɛb/|La nostra scuola ha un nuovo sito web.|sito web
+receipt|lo scontrino|/skonˈtrino/|Posso avere lo scontrino, per favore?|scontrino
+souvenir|il souvenir|/suveˈnir/|Ho comprato un souvenir a Parigi.|souvenir
+gallery|la galleria d'arte|/ɡalleˈria ˈdarte/|Abbiamo visitato una galleria d'arte.|galleria d'arte
+chili|il peperoncino|/peperonˈtʃino/|Questa zuppa ha molto peperoncino.|peperoncino
+platform|il binario|/biˈnarjo/|Il treno parte dal binario due.|binario
+tire|lo pneumatico|/pneuˈmatiko/|La macchina ha uno pneumatico bucato.|pneumatico
+keyhole|il buco della serratura|/ˈbuko della serraˈtura/|Il gatto guarda dal buco della serratura.|buco della serratura
+battle|la battaglia|/batˈtaʎʎa/|Il cavaliere ha vinto la battaglia.|battaglia
+college|l'università|/universiˈta/|Mia sorella va all'università.|università
+direction|la direzione|/diretˈtsjone/|In che direzione è la stazione?|direzione
+fashion|la moda|/ˈmɔda/|Adora la moda.|moda
+lesson|il corso|/ˈkorso/|Oggi ho il corso di pianoforte.|corso
+pair|il paio|/ˈpajo/|Mi serve un paio di scarpe nuove.|paio
+step|il passo|/ˈpasso/|La bambina ha fatto il primo passo.|passo
+agreement|l'accordo|/akˈkɔrdo/|Si sono stretti la mano sull'accordo.|accordo
+bottom|il fondo|/ˈfondo/|La moneta è affondata sul fondo della piscina.|fondo
+charity|la beneficenza|/benefiˈtʃɛntsa/|Abbiamo dato dei soldi in beneficenza.|beneficenza
+confidence|la fiducia in sé|/ˈfidutʃa in ˈse/|Ha cantato con fiducia in sé.|fiducia in sé
+destination|la destinazione|/destinatˈtsjone/|Finalmente siamo arrivati a destinazione.|destinazione
+emotion|l'emozione|/emotˈtsjone/|La gioia e la rabbia sono emozioni.|emozioni
+figure|la cifra|/ˈtʃifra/|Scrivi la cifra nella casella.|cifra
+height|l'altezza|/alˈtettsa/|Qual è l'altezza di questa torre?|altezza
+invention|l'invenzione|/invenˈtsjone/|Il telefono è stato una grande invenzione.|invenzione
+material|il materiale|/mateˈrjale/|Di che materiale è questa borsa?|materiale
+officer|l'ufficiale|/uffiˈtʃale/|L'ufficiale ha dato ordini ai soldati.|ufficiale

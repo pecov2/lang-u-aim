@@ -2998,3 +2998,103 @@ chapter|le chapitre|/ʃa.pitʁ/|Lisez le chapitre trois pour les devoirs.|chapit
 concert|le concert|/kɔ̃.sɛʁ/|Nous sommes allés à un concert hier soir.|concert
 design|le design|/di.zajn/|J'aime le design de cette chaise.|design
 election|l'élection|/e.lɛk.sjɔ̃/|L'élection a lieu le mois prochain.|élection
+fee|les frais|/fʁɛ/|Les frais d'entrée sont de cinq dollars.|frais
+guard|le gardien|/ɡaʁ.djɛ̃/|Un gardien se tient à l'entrée.|gardien
+interest|l'intérêt|/ɛ̃.te.ʁɛ/|Il a un grand intérêt pour l'espace.|intérêt
+marriage|la vie de couple|/vi də kupl/|Ils ont une vie de couple heureuse.|vie de couple
+occasion|l'occasion|/ɔ.ka.zjɔ̃/|Elle porte cette robe pour les grandes occasions.|occasions
+performance|la représentation|/ʁə.pʁe.zɑ̃.ta.sjɔ̃/|Les danseurs ont donné une belle représentation.|représentation
+powder|la poudre|/pudʁ/|Mélange la poudre avec de l'eau.|poudre
+radio|la radio|/ʁa.djo/|Papa écoute la radio dans la voiture.|radio
+sauce|la sauce|/sos/|Verse de la sauce sur les pâtes.|sauce
+situation|la situation|/si.tɥa.sjɔ̃/|Nous sommes dans une situation difficile.|situation
+statement|la déclaration|/de.kla.ʁa.sjɔ̃/|La police a fait une déclaration.|déclaration
+target|la cible|/sibl/|La flèche a touché la cible.|cible
+topic|le sujet|/sy.ʒɛ/|Quel est le sujet de ton discours ?|sujet
+universe|l'univers|/y.ni.vɛʁ/|L'univers est plein d'étoiles.|univers
+workshop|l'atelier|/a.tə.lje/|Papi fabrique des chaises dans son atelier.|atelier
+journalist|le journaliste|/ʒuʁ.na.list/|Le journaliste interviewe le chanteur.|journaliste
+traveler|le voyageur|/vwa.ja.ʒœʁ/|Le voyageur regarde une carte.|voyageur
+briefcase|la mallette|/ma.lɛt/|Il porte une mallette noire.|mallette
+crossword|les mots croisés|/mo kʁwa.ze/|Mamie fait des mots croisés chaque matin.|mots croisés
+headlight|les phares|/faʁ/|Allume les phares. Il commence à faire nuit.|phares
+railing|la rampe|/ʁɑ̃p/|Tiens-toi à la rampe.|rampe
+toilet|les W.-C.|/ve.se/|Tire la chasse des W.-C., s'il te plaît.|W.-C.
+deodorant|le déodorant|/de.ɔ.dɔ.ʁɑ̃/|Il met du déodorant après la douche.|déodorant
+allergy|l'allergie|/a.lɛʁ.ʒi/|J'ai une allergie aux chats.|allergie
+folder|le classeur|/kla.sœʁ/|Range les papiers dans le classeur bleu.|classeur
+leftovers|les restes|/ʁɛst/|Nous avons mangé les restes à midi.|restes
+groom|le marié|/ma.ʁje/|Le marié attend à l'autel.|marié
+cleaner|l'agent d'entretien|/a.ʒɑ̃ dɑ̃.tʁə.tjɛ̃/|L'agent d'entretien passe la serpillière.|agent d'entretien
+emoji|l'émoji|/e.mɔ.dʒi/|Elle m'a envoyé un émoji cœur.|émoji
+east|l'est|/ɛst/|Le soleil se lève à l'est.|est
+haircut|la coupe de cheveux|/kup də ʃə.vø/|J'ai besoin d'une coupe de cheveux.|coupe de cheveux
+avoid|éviter|/e.vi.te/|Évite les flaques.|Évite
+contain|contenir|/kɔ̃t.niʁ/|Cette boîte contient de vieux jouets.|contient
+disappear|disparaître|/dis.pa.ʁɛtʁ/|Le lapin a disparu dans le chapeau.|disparu
+hire|embaucher|/ɑ̃.bo.ʃe/|Le magasin a embauché un nouvel employé.|embauché
+organize|organiser|/ɔʁ.ɡa.ni.ze/|Elle a organisé sa bibliothèque.|organisé
+raise|lever la main|/lə.ve la mɛ̃/|Lève la main si tu connais la réponse.|Lève la main
+remove|retirer|/ʁə.ti.ʁe/|Retire les autocollants de la boîte.|Retire
+shock|choquer|/ʃɔ.ke/|La nouvelle a choqué tout le monde.|choqué
+suspect|soupçonner|/sup.sɔ.ne/|Je soupçonne le chien d'avoir mangé mon sandwich.|soupçonne
+arrest|arrêter|/a.ʁɛ.te/|La police a arrêté le voleur.|arrêté
+embarrass|faire honte|/fɛʁ ɔ̃t/|Ne me fais pas honte devant mes amis.|fais pas honte
+update|mettre à jour|/mɛtʁ a ʒuʁ/|Je dois mettre à jour mon téléphone.|mettre à jour
+set up|dresser|/dʁe.se/|Dressons la tente ici.|Dressons
+work out|s'entraîner|/sɑ̃.tʁɛ.ne/|Elle s'entraîne à la salle de sport.|entraîne
+get along|bien s'entendre|/bjɛ̃ sɑ̃.tɑ̃dʁ/|Mon chat et mon chien s'entendent bien.|entendent bien
+get rid of|se débarrasser de|/sə de.ba.ʁa.se də/|Nous nous sommes débarrassés du vieux canapé.|débarrassés
+drop off|déposer|/de.po.ze/|Maman me dépose à l'école.|dépose
+speed up|accélérer|/ak.se.le.ʁe/|Le train accélère.|accélère
+fill up|remplir à ras bord|/ʁɑ̃.pliʁ a ʁa bɔʁ/|Remplis la bouteille d'eau à ras bord.|Remplis
+clever|astucieux|/as.ty.sjø/|Le corbeau astucieux a utilisé un bâton.|astucieux
+national|national|/na.sjɔ.nal/|C'est notre drapeau national.|national
+certain|certain|/sɛʁ.tɛ̃/|Je suis certain d'avoir fermé la porte à clé.|certain
+false|erroné|/ɛ.ʁɔ.ne/|Cette phrase est-elle vraie ou erronée ?|erronée
+ideal|idéal|/i.de.al/|C'est un endroit idéal pour un pique-nique.|idéal
+nice|sympa|/sɛ̃.pa/|La nouvelle maîtresse est très sympa.|sympa
+recent|récent|/ʁe.sɑ̃/|C'est une photo récente de mon chien.|récente
+super|super|/sy.pɛʁ/|La fête était super !|super
+various|divers|/di.vɛʁ/|Le magasin vend divers types de pain.|divers
+awkward|gênant|/ʒɛ.nɑ̃/|Il y a eu un silence gênant.|gênant
+current|actuel|/ak.tɥɛl/|Quelle est la température actuelle ?|actuelle
+fabulous|fabuleux|/fa.by.lø/|Tu es fabuleuse dans cette robe !|fabuleuse
+hilarious|hilarant|/i.la.ʁɑ̃/|Le clown était hilarant.|hilarant
+lively|animé|/a.ni.me/|Le marché est très animé.|animé
+neat|bien tenu|/bjɛ̃ tə.ny/|Sa chambre est toujours bien tenue.|bien tenue
+edible|comestible|/kɔ.mɛs.tibl/|Ce champignon est-il comestible ?|comestible
+scientific|de sciences|/də sjɑ̃s/|Ils ont fait une expérience de sciences.|de sciences
+successful|réussi|/ʁe.y.si/|Le lancement de la fusée a été réussi.|réussi
+unexpected|inattendu|/i.na.tɑ̃.dy/|Nous avons eu un visiteur inattendu.|inattendu
+weird|bizarre|/bi.zaʁ/|Ce poisson a l'air bizarre.|bizarre
+directly|directement|/di.ʁɛk.tə.mɑ̃/|Rentre directement à la maison après l'école.|directement
+hopefully|avec un peu de chance|/a.vɛk œ̃ pø də ʃɑ̃s/|Avec un peu de chance, il fera beau demain.|Avec un peu de chance
+similarly|de façon semblable|/də fa.sɔ̃ sɑ̃.blabl/|Les jumeaux sont habillés de façon semblable.|de façon semblable
+bracelet|le bracelet|/bʁas.lɛ/|Elle porte un bracelet en argent.|bracelet
+website|le site web|/sit wɛb/|Notre école a un nouveau site web.|site web
+receipt|le ticket de caisse|/ti.kɛ də kɛs/|Je peux avoir le ticket de caisse ?|ticket de caisse
+souvenir|le souvenir|/suv.niʁ/|J'ai acheté un souvenir à Paris.|souvenir
+gallery|la galerie d'art|/ɡal.ʁi daʁ/|Nous avons visité une galerie d'art.|galerie d'art
+chili|le piment|/pi.mɑ̃/|Cette soupe contient beaucoup de piment.|piment
+platform|le quai|/ke/|Le train part du quai numéro deux.|quai
+tire|le pneu|/pnø/|La voiture a un pneu crevé.|pneu
+keyhole|le trou de serrure|/tʁu də sɛ.ʁyʁ/|Le chat regarde par le trou de la serrure.|trou de la serrure
+battle|la bataille|/ba.taj/|Le chevalier a gagné la bataille.|bataille
+college|la fac (l'université)|/y.ni.vɛʁ.si.te/|Ma sœur va à l'université.|université
+direction|la direction|/di.ʁɛk.sjɔ̃/|La gare est dans quelle direction ?|direction
+fashion|la mode|/mɔd/|Elle adore la mode.|mode
+lesson|le cours|/kuʁ/|J'ai cours de piano aujourd'hui.|cours
+pair|la paire|/pɛʁ/|J'ai besoin d'une nouvelle paire de chaussures.|paire
+step|le pas|/pa/|Le bébé a fait son premier pas.|pas
+agreement|l'accord|/a.kɔʁ/|Ils se sont serré la main pour sceller l'accord.|accord
+bottom|le fond|/fɔ̃/|La pièce a coulé au fond de la piscine.|fond
+charity|l'association caritative|/ka.ʁi.ta.tiv/|Nous avons donné de l'argent à une association caritative.|association caritative
+confidence|l'assurance|/a.sy.ʁɑ̃s/|Elle a chanté avec assurance.|assurance
+destination|la destination|/dɛs.ti.na.sjɔ̃/|Nous sommes enfin arrivés à destination.|destination
+emotion|l'émotion|/e.mo.sjɔ̃/|La joie et la colère sont des émotions.|émotions
+figure|le chiffre|/ʃifʁ/|Écris le chiffre dans la case.|chiffre
+height|la hauteur|/o.tœʁ/|Quelle est la hauteur de cette tour ?|hauteur
+invention|l'invention|/ɛ̃.vɑ̃.sjɔ̃/|Le téléphone a été une grande invention.|invention
+material|la matière|/ma.tjɛʁ/|En quelle matière est ce sac ?|matière
+officer|l'officier|/ɔ.fi.sje/|L'officier a donné des ordres aux soldats.|officier

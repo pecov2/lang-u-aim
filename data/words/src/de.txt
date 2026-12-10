@@ -2998,3 +2998,103 @@ chapter|das Kapitel|/kaˈpɪtl̩/|Lest Kapitel drei als Hausaufgabe.|Kapitel
 concert|das Konzert|/kɔnˈt͡sɛʁt/|Wir waren gestern Abend auf einem Konzert.|Konzert
 design|das Design|/diˈzaɪ̯n/|Mir gefällt das Design dieses Stuhls.|Design
 election|die Wahl|/vaːl/|Die Wahl ist nächsten Monat.|Wahl
+fee|die Gebühr|/ɡəˈbyːɐ̯/|Die Eintrittsgebühr beträgt fünf Dollar.|Eintrittsgebühr
+guard|der Wachmann|/ˈvaxˌman/|Ein Wachmann steht am Tor.|Wachmann
+interest|das Interesse|/ɪntəˈʁɛsə/|Er hat großes Interesse am Weltall.|Interesse
+marriage|die Ehe|/ˈeːə/|Sie führen eine glückliche Ehe.|Ehe
+occasion|der Anlass|/ˈanlas/|Sie trägt dieses Kleid zu besonderen Anlässen.|Anlässen
+performance|die Aufführung|/ˈaʊ̯fˌfyːʁʊŋ/|Die Tänzer haben eine tolle Aufführung gezeigt.|Aufführung
+powder|das Pulver|/ˈpʊlfɐ/|Misch das Pulver mit Wasser.|Pulver
+radio|das Radio|/ˈʁaːdio/|Papa hört im Auto Radio.|Radio
+sauce|die Soße|/ˈzoːsə/|Gieß etwas Soße über die Nudeln.|Soße
+situation|die Lage|/ˈlaːɡə/|Wir sind in einer schwierigen Lage.|Lage
+statement|die Stellungnahme|/ˈʃtɛlʊŋsˌnaːmə/|Die Polizei hat eine Stellungnahme abgegeben.|Stellungnahme
+target|die Zielscheibe|/ˈt͡siːlˌʃaɪ̯bə/|Der Pfeil hat die Zielscheibe getroffen.|Zielscheibe
+topic|das Thema|/ˈteːma/|Was ist das Thema deiner Rede?|Thema
+universe|das Universum|/uniˈvɛʁzʊm/|Das Universum ist voller Sterne.|Universum
+workshop|die Werkstatt|/ˈvɛʁkˌʃtat/|Opa baut in seiner Werkstatt Stühle.|Werkstatt
+journalist|der Journalist|/ʒʊʁnaˈlɪst/|Der Journalist interviewt den Sänger.|Journalist
+traveler|der Reisende|/ˈʁaɪ̯zn̩də/|Der Reisende schaut auf eine Karte.|Reisende
+briefcase|die Aktentasche|/ˈaktn̩ˌtaʃə/|Er trägt eine schwarze Aktentasche.|Aktentasche
+crossword|das Kreuzworträtsel|/ˈkʁɔɪ̯t͡svɔʁtˌʁɛːt͡sl̩/|Oma löst jeden Morgen ein Kreuzworträtsel.|Kreuzworträtsel
+headlight|der Scheinwerfer|/ˈʃaɪ̯nˌvɛʁfɐ/|Mach die Scheinwerfer an. Es wird dunkel.|Scheinwerfer
+railing|das Geländer|/ɡəˈlɛndɐ/|Halt dich am Geländer fest.|Geländer
+toilet|das Klo|/kloː/|Bitte spül das Klo.|Klo
+deodorant|das Deo|/ˈdeːo/|Er benutzt nach dem Duschen Deo.|Deo
+allergy|die Allergie|/alɛʁˈɡiː/|Ich habe eine Katzenallergie.|Katzenallergie
+folder|die Mappe|/ˈmapə/|Leg die Blätter in die blaue Mappe.|Mappe
+leftovers|die Reste|/ˈʁɛstə/|Wir haben mittags die Reste gegessen.|Reste
+groom|der Bräutigam|/ˈbʁɔɪ̯tɪɡam/|Der Bräutigam wartet am Altar.|Bräutigam
+cleaner|die Reinigungskraft|/ˈʁaɪ̯nɪɡʊŋsˌkʁaft/|Die Reinigungskraft wischt den Boden.|Reinigungskraft
+emoji|das Emoji|/eˈmoːdʒi/|Sie hat mir ein Herz-Emoji geschickt.|Herz-Emoji
+east|der Osten|/ˈɔstn̩/|Die Sonne geht im Osten auf.|Osten
+haircut|der Haarschnitt|/ˈhaːɐ̯ˌʃnɪt/|Ich brauche einen Haarschnitt.|Haarschnitt
+avoid|meiden|/ˈmaɪ̯dn̩/|Meide die Pfützen.|Meide
+contain|enthalten|/ɛntˈhaltn̩/|Diese Kiste enthält altes Spielzeug.|enthält
+disappear|verschwinden|/fɛɐ̯ˈʃvɪndn̩/|Das Kaninchen ist im Hut verschwunden.|verschwunden
+hire|einstellen|/ˈaɪ̯nˌʃtɛlən/|Der Laden hat einen neuen Mitarbeiter eingestellt.|eingestellt
+organize|ordnen|/ˈɔʁdnən/|Sie hat ihr Bücherregal geordnet.|geordnet
+raise|heben|/ˈheːbn̩/|Heb die Hand, wenn du die Antwort weißt.|Heb
+remove|entfernen|/ɛntˈfɛʁnən/|Entferne die Aufkleber von der Kiste.|Entferne
+shock|schockieren|/ʃɔˈkiːʁən/|Die Nachricht hat alle schockiert.|schockiert
+suspect|verdächtigen|/fɛɐ̯ˈdɛçtɪɡn̩/|Ich verdächtige den Hund, mein Sandwich gegessen zu haben.|verdächtige
+arrest|verhaften|/fɛɐ̯ˈhaftn̩/|Die Polizei hat den Dieb verhaftet.|verhaftet
+embarrass|blamieren|/blaˈmiːʁən/|Bitte blamier mich nicht vor meinen Freunden.|blamier
+update|aktualisieren|/aktualiˈziːʁən/|Ich muss mein Handy aktualisieren.|aktualisieren
+set up|aufbauen|/ˈaʊ̯fˌbaʊ̯ən/|Lass uns das Zelt hier aufbauen.|aufbauen
+work out|trainieren|/tʁɛˈniːʁən/|Sie trainiert im Fitnessstudio.|trainiert
+get along|sich verstehen|/zɪç fɛɐ̯ˈʃteːən/|Meine Katze und mein Hund verstehen sich gut.|verstehen sich
+get rid of|loswerden|/ˈloːsˌveːɐ̯dn̩/|Wir sind das alte Sofa losgeworden.|losgeworden
+drop off|absetzen|/ˈapˌzɛt͡sn̩/|Mama setzt mich an der Schule ab.|setzt
+speed up|beschleunigen|/bəˈʃlɔɪ̯nɪɡn̩/|Der Zug beschleunigt.|beschleunigt
+fill up|auffüllen|/ˈaʊ̯fˌfʏlən/|Füll die Flasche mit Wasser auf.|Füll
+clever|schlau|/ʃlaʊ̯/|Die schlaue Krähe hat einen Stock benutzt.|schlaue
+national|national (National-)|/natsi̯oˈnaːl/|Das ist unsere Nationalflagge.|Nationalflagge
+certain|gewiss (sicher)|/ɡəˈvɪs/|Ich bin mir gewiss, dass ich abgeschlossen habe.|gewiss
+false|unwahr|/ˈʊnvaːɐ̯/|Ist dieser Satz wahr oder unwahr?|unwahr
+ideal|ideal|/ideˈaːl/|Das ist ein idealer Ort für ein Picknick.|idealer
+nice|sympathisch|/zʏmˈpaːtɪʃ/|Die neue Lehrerin ist sehr sympathisch.|sympathisch
+recent|aktuell|/aktuˈɛl/|Das ist ein aktuelles Foto von meinem Hund.|aktuelles
+super|super|/ˈzuːpɐ/|Die Party war super!|super
+various|divers|/diˈvɛʁs/|Der Laden verkauft diverse Brotsorten.|diverse
+awkward|betreten|/bəˈtʁeːtn̩/|Es gab ein betretenes Schweigen.|betretenes
+current|derzeitig|/ˈdeːɐ̯t͡saɪ̯tɪç/|Wie ist die derzeitige Temperatur?|derzeitige
+fabulous|fabelhaft|/ˈfaːbl̩haft/|Du siehst in dem Kleid fabelhaft aus!|fabelhaft
+hilarious|urkomisch|/ˈuːɐ̯ˌkoːmɪʃ/|Der Clown war urkomisch.|urkomisch
+lively|belebt|/bəˈleːpt/|Der Markt ist sehr belebt.|belebt
+neat|aufgeräumt|/ˈaʊ̯fɡəˌʁɔɪ̯mt/|Sein Zimmer ist immer aufgeräumt.|aufgeräumt
+edible|essbar|/ˈɛsbaːɐ̯/|Ist dieser Pilz essbar?|essbar
+scientific|wissenschaftlich|/ˈvɪsn̩ʃaftlɪç/|Sie haben ein wissenschaftliches Experiment gemacht.|wissenschaftliches
+successful|erfolgreich|/ɛɐ̯ˈfɔlkʁaɪ̯ç/|Der Raketenstart war erfolgreich.|erfolgreich
+unexpected|unvorhergesehen|/ˈʊnfoːɐ̯heːɐ̯ɡəˌzeːən/|Wir hatten einen unvorhergesehenen Besuch.|unvorhergesehenen
+weird|merkwürdig|/ˈmɛʁkˌvʏʁdɪç/|Der Fisch sieht merkwürdig aus.|merkwürdig
+directly|geradewegs|/ɡəˈʁaːdəˌveːks/|Geh nach der Schule geradewegs nach Hause.|geradewegs
+hopefully|hoffentlich|/ˈhɔfn̩tlɪç/|Hoffentlich ist es morgen sonnig.|Hoffentlich
+similarly|ähnlich|/ˈɛːnlɪç/|Die Zwillinge sind ähnlich angezogen.|ähnlich
+bracelet|das Armband|/ˈaʁmˌbant/|Sie trägt ein silbernes Armband.|Armband
+website|die Webseite|/ˈvɛpˌzaɪ̯tə/|Unsere Schule hat eine neue Webseite.|Webseite
+receipt|der Kassenbon|/ˈkasn̩ˌbɔŋ/|Kann ich bitte den Kassenbon haben?|Kassenbon
+souvenir|das Andenken|/ˈanˌdɛŋkn̩/|Ich habe in Paris ein Andenken gekauft.|Andenken
+gallery|die Galerie|/ɡaləˈʁiː/|Wir haben eine Kunstgalerie besucht.|Kunstgalerie
+chili|die Chili|/ˈtʃɪli/|In dieser Suppe ist viel Chili.|Chili
+platform|der Bahnsteig|/ˈbaːnˌʃtaɪ̯k/|Der Zug fährt von Bahnsteig zwei ab.|Bahnsteig
+tire|der Autoreifen|/ˈaʊ̯toˌʁaɪ̯fn̩/|Der Autoreifen ist platt.|Autoreifen
+keyhole|das Schlüsselloch|/ˈʃlʏsl̩ˌlɔx/|Die Katze schaut durchs Schlüsselloch.|Schlüsselloch
+battle|die Schlacht|/ʃlaxt/|Der Ritter hat die Schlacht gewonnen.|Schlacht
+college|die Hochschule|/ˈhoːxˌʃuːlə/|Meine Schwester geht auf die Hochschule.|Hochschule
+direction|die Richtung|/ˈʁɪçtʊŋ/|In welcher Richtung ist der Bahnhof?|Richtung
+fashion|die Mode|/ˈmoːdə/|Sie liebt Mode.|Mode
+lesson|der Unterricht|/ˈʊntɐˌʁɪçt/|Ich habe heute Klavierunterricht.|Klavierunterricht
+pair|das Paar|/paːɐ̯/|Ich brauche ein neues Paar Schuhe.|Paar
+step|der Schritt|/ʃʁɪt/|Das Baby hat seinen ersten Schritt gemacht.|Schritt
+agreement|die Vereinbarung|/fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/|Sie haben die Vereinbarung per Handschlag besiegelt.|Vereinbarung
+bottom|der Beckengrund|/ˈbɛkn̩ˌɡʁʊnt/|Die Münze ist auf den Beckengrund gesunken.|Beckengrund
+charity|die Wohltätigkeitsorganisation|/ˈvoːltɛːtɪçkaɪ̯ts/|Wir haben Geld an eine Wohltätigkeitsorganisation gespendet.|Wohltätigkeitsorganisation
+confidence|das Selbstvertrauen|/ˈzɛlpstfɛɐ̯ˌtʁaʊ̯ən/|Sie hat mit Selbstvertrauen gesungen.|Selbstvertrauen
+destination|das Reiseziel|/ˈʁaɪ̯zəˌt͡siːl/|Wir haben endlich unser Reiseziel erreicht.|Reiseziel
+emotion|das Gefühl (die Emotion)|/emoˈt͡sjoːn/|Freude und Wut sind Emotionen.|Emotionen
+figure|die Ziffer|/ˈt͡sɪfɐ/|Schreib die Ziffer in das Kästchen.|Ziffer
+height|die Höhe|/ˈhøːə/|Wie groß ist die Höhe dieses Turms?|Höhe
+invention|die Erfindung|/ɛɐ̯ˈfɪndʊŋ/|Das Telefon war eine große Erfindung.|Erfindung
+material|das Material|/mateˈʁi̯aːl/|Aus welchem Material ist diese Tasche?|Material
+officer|der Offizier|/ɔfiˈt͡siːɐ̯/|Der Offizier gab den Soldaten Befehle.|Offizier

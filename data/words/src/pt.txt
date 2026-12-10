@@ -2998,3 +2998,103 @@ chapter|o capítulo|/kaˈpitulu/|Leiam o capítulo três de lição de casa.|cap
 concert|o show|/ˈʃow/|Nós fomos a um show ontem à noite.|show
 design|o design|/dʒiˈzajn/|Eu gosto do design desta cadeira.|design
 election|a eleição|/eleiˈsɐ̃w̃/|A eleição é no mês que vem.|eleição
+fee|a taxa|/ˈtaʃɐ/|A taxa de entrada é de cinco dólares.|taxa
+guard|o guarda|/ˈɡwaʁdɐ/|Tem um guarda no portão.|guarda
+interest|o interesse|/ĩteˈɾesi/|Ele tem um grande interesse pelo espaço.|interesse
+marriage|o matrimônio|/matɾiˈmonju/|Eles têm um matrimônio feliz.|matrimônio
+occasion|a ocasião|/okaziˈɐ̃w̃/|Ela usa este vestido em ocasiões especiais.|ocasiões
+performance|a apresentação|/apɾezẽtaˈsɐ̃w̃/|Os dançarinos fizeram uma ótima apresentação.|apresentação
+powder|o pó|/ˈpɔ/|Misture o pó com água.|pó
+radio|o rádio|/ˈʁadʒju/|O papai ouve rádio no carro.|rádio
+sauce|o molho|/ˈmoʎu/|Coloque um pouco de molho no macarrão.|molho
+situation|a situação|/situaˈsɐ̃w̃/|Estamos numa situação difícil.|situação
+statement|a declaração|/deklaɾaˈsɐ̃w̃/|A polícia fez uma declaração.|declaração
+target|o alvo|/ˈawvu/|A flecha acertou o alvo.|alvo
+topic|o tema|/ˈtemɐ/|Qual é o tema do seu discurso?|tema
+universe|o universo|/uniˈveʁsu/|O universo está cheio de estrelas.|universo
+workshop|a oficina|/ofiˈsinɐ/|O vovô faz cadeiras na oficina dele.|oficina
+journalist|o jornalista|/ʒoʁnaˈlistɐ/|O jornalista está entrevistando o cantor.|jornalista
+traveler|o viajante|/viaˈʒɐ̃tʃi/|O viajante está olhando um mapa.|viajante
+briefcase|a pasta executiva|/ˈpastɐ ezekuˈtʃivɐ/|Ele carrega uma pasta executiva preta.|pasta executiva
+crossword|as palavras cruzadas|/paˈlavɾɐs kɾuˈzadɐs/|A vovó faz palavras cruzadas toda manhã.|palavras cruzadas
+headlight|o farol do carro|/faˈɾɔw du ˈkaʁu/|Acenda os faróis do carro. Está escurecendo.|faróis do carro
+railing|o corrimão|/koʁiˈmɐ̃w̃/|Segure no corrimão.|corrimão
+toilet|o vaso sanitário|/ˈvazu saniˈtaɾju/|Por favor, dê descarga no vaso sanitário.|vaso sanitário
+deodorant|o desodorante|/dezodoˈɾɐ̃tʃi/|Ele passa desodorante depois do banho.|desodorante
+allergy|a alergia|/aleʁˈʒiɐ/|Eu tenho alergia a gatos.|alergia
+folder|a pasta (de papéis)|/ˈpastɐ/|Coloque os papéis na pasta azul.|pasta
+leftovers|as sobras|/ˈsɔbɾɐs/|Nós comemos as sobras no almoço.|sobras
+groom|o noivo|/ˈnojvu/|O noivo está esperando no altar.|noivo
+cleaner|o faxineiro|/faʃiˈnejɾu/|O faxineiro está passando pano no chão.|faxineiro
+emoji|o emoji|/eˈmɔʒi/|Ela me mandou um emoji de coração.|emoji
+east|o leste|/ˈlɛstʃi/|O sol nasce no leste.|leste
+haircut|o corte de cabelo|/ˈkɔʁtʃi dʒi kaˈbelu/|Eu preciso de um corte de cabelo.|corte de cabelo
+avoid|evitar|/eviˈtaʁ/|Evite as poças.|Evite
+contain|conter|/kõˈteʁ/|Esta caixa contém brinquedos velhos.|contém
+disappear|desaparecer|/dezapaɾeˈseʁ/|O coelho desapareceu dentro do chapéu.|desapareceu
+hire|contratar|/kõtɾaˈtaʁ/|A loja contratou um novo funcionário.|contratou
+organize|ordenar|/oʁdeˈnaʁ/|Ela ordenou a estante.|ordenou
+raise|levantar a mão|/levɐ̃ˈtaʁ a ˈmɐ̃w̃/|Levante a mão se souber a resposta.|Levante a mão
+remove|remover|/ʁemoˈveʁ/|Remova os adesivos da caixa.|Remova
+shock|chocar|/ʃoˈkaʁ/|A notícia chocou todo mundo.|chocou
+suspect|suspeitar|/suspejˈtaʁ/|Eu suspeito que o cachorro comeu o meu sanduíche.|suspeito
+arrest|prender|/pɾẽˈdeʁ/|A polícia prendeu o ladrão.|prendeu
+embarrass|envergonhar|/ẽveʁɡoˈɲaʁ/|Não me envergonhe na frente dos meus amigos.|envergonhe
+update|atualizar|/atualiˈzaʁ/|Eu preciso atualizar o meu celular.|atualizar
+set up|montar|/mõˈtaʁ/|Vamos montar a barraca aqui.|montar
+work out|malhar|/maˈʎaʁ/|Ela malha na academia.|malha
+get along|se dar bem|/si daʁ ˈbẽj̃/|O meu gato e o meu cachorro se dão bem.|se dão bem
+get rid of|se livrar de|/si liˈvɾaʁ dʒi/|Nós nos livramos do sofá velho.|livramos
+drop off|deixar|/dejˈʃaʁ/|A mamãe me deixa na escola.|deixa
+speed up|acelerar|/aseleˈɾaʁ/|O trem está acelerando.|acelerando
+fill up|completar|/kõpleˈtaʁ/|Complete a garrafa com água.|Complete
+clever|espertalhão (sabido)|/saˈbidu/|O corvo sabido usou um graveto.|sabido
+national|nacional|/nasjoˈnaw/|Esta é a nossa bandeira nacional.|nacional
+certain|convencido|/kõvẽˈsidu/|Estou convencido de que tranquei a porta.|convencido
+false|incorreto|/ĩkoˈʁɛtu/|Esta frase é correta ou incorreta?|incorreta
+ideal|ideal|/ideˈaw/|Este é um lugar ideal para um piquenique.|ideal
+nice|gente boa|/ˈʒẽtʃi ˈboɐ/|A nova professora é muito gente boa.|gente boa
+recent|recente|/ʁeˈsẽtʃi/|Esta é uma foto recente do meu cachorro.|recente
+super|show de bola|/ˈʃow dʒi ˈbɔlɐ/|A festa foi show de bola!|show de bola
+various|vários|/ˈvaɾjus/|A loja vende vários tipos de pão.|vários
+awkward|constrangedor|/kõstɾɐ̃ʒeˈdoʁ/|Houve um silêncio constrangedor.|constrangedor
+current|atual|/atuˈaw/|Qual é a temperatura atual?|atual
+fabulous|fabuloso|/fabuˈlozu/|Você está fabulosa com esse vestido!|fabulosa
+hilarious|hilário|/iˈlaɾju/|O palhaço foi hilário.|hilário
+lively|movimentado|/movimẽˈtadu/|O mercado está muito movimentado.|movimentado
+neat|bem-arrumado|/bẽj̃ aʁuˈmadu/|O quarto dele está sempre bem-arrumado.|bem-arrumado
+edible|comestível|/komesˈtʃivew/|Este cogumelo é comestível?|comestível
+scientific|científico|/siẽˈtʃifiku/|Eles fizeram um experimento científico.|científico
+successful|bem-sucedido|/bẽj̃ suseˈdʒidu/|O lançamento do foguete foi bem-sucedido.|bem-sucedido
+unexpected|inesperado|/inespeˈɾadu/|Nós tivemos uma visita inesperada.|inesperada
+weird|esquisito|/iskiˈzitu/|Aquele peixe tem uma cara esquisita.|esquisita
+directly|diretamente|/dʒiɾɛtɐˈmẽtʃi/|Vá diretamente para casa depois da escola.|diretamente
+hopefully|tomara|/toˈmaɾɐ/|Tomara que amanhã faça sol.|Tomara
+similarly|de modo parecido|/dʒi ˈmɔdu paɾeˈsidu/|Os gêmeos estão vestidos de modo parecido.|de modo parecido
+bracelet|a pulseira|/puwˈsejɾɐ/|Ela está usando uma pulseira de prata.|pulseira
+website|o site|/ˈsajtʃi/|A nossa escola tem um site novo.|site
+receipt|o recibo|/ʁeˈsibu/|Pode me dar o recibo, por favor?|recibo
+souvenir|a lembrancinha|/lẽbɾɐ̃ˈsiɲɐ/|Eu comprei uma lembrancinha em Paris.|lembrancinha
+gallery|a galeria de arte|/ɡaleˈɾiɐ dʒi ˈaʁtʃi/|Nós visitamos uma galeria de arte.|galeria de arte
+chili|a pimenta-malagueta|/piˈmẽtɐ malaˈɡetɐ/|Esta sopa tem muita pimenta-malagueta.|pimenta-malagueta
+platform|a plataforma|/platafɔʁmɐ/|O trem sai da plataforma dois.|plataforma
+tire|o pneu|/ˈpnew/|O carro está com um pneu furado.|pneu
+keyhole|o buraco da fechadura|/buˈɾaku da feʃaˈduɾɐ/|O gato está olhando pelo buraco da fechadura.|buraco da fechadura
+battle|a batalha|/baˈtaʎɐ/|O cavaleiro venceu a batalha.|batalha
+college|a faculdade|/fakuwˈdadʒi/|A minha irmã faz faculdade.|faculdade
+direction|a direção|/dʒiɾeˈsɐ̃w̃/|Em que direção fica a estação?|direção
+fashion|a moda|/ˈmɔdɐ/|Ela adora moda.|moda
+lesson|a aula|/ˈawlɐ/|Hoje eu tenho aula de piano.|aula
+pair|o par de sapatos|/paʁ dʒi saˈpatus/|Eu preciso de um par de sapatos novos.|par de sapatos
+step|o passo|/ˈpasu/|A bebê deu o primeiro passo.|passo
+agreement|o acordo|/aˈkoʁdu/|Eles apertaram as mãos para fechar o acordo.|acordo
+bottom|o fundo da piscina|/ˈfũdu da piˈsinɐ/|A moeda afundou até o fundo da piscina.|fundo da piscina
+charity|a instituição de caridade|/kaɾiˈdadʒi/|Nós doamos dinheiro para uma instituição de caridade.|instituição de caridade
+confidence|a confiança|/kõfiˈɐ̃sɐ/|Ela cantou com confiança.|confiança
+destination|o destino|/desˈtʃinu/|Finalmente chegamos ao nosso destino.|destino
+emotion|a emoção|/emoˈsɐ̃w̃/|A alegria e a raiva são emoções.|emoções
+figure|o algarismo|/awɡaˈɾizmu/|Escreva o algarismo no quadrado.|algarismo
+height|a altura|/awˈtuɾɐ/|Qual é a altura desta torre?|altura
+invention|a invenção|/ĩvẽˈsɐ̃w̃/|O telefone foi uma grande invenção.|invenção
+material|o material|/mateɾiˈaw/|De que material é esta bolsa?|material
+officer|o oficial|/ofisiˈaw/|O oficial deu ordens aos soldados.|oficial

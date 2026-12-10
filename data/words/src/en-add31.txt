@@ -1,0 +1,100 @@
+fee|/fiː/|料金・手数料|n|The entrance fee is five dollars.|入場料は5ドルです。|
+guard|/ɡɑːrd/|警備員・番人|n|A guard is standing at the gate.|門に警備員が立っています。|
+interest|/ˈɪntrəst/|興味・関心|n|He has a strong interest in space.|彼は宇宙にとても興味があります。|
+marriage|/ˈmærɪdʒ/|結婚(生活)|n|They have a happy marriage.|二人は幸せな結婚生活を送っています。|
+occasion|/əˈkeɪʒən/|場合・特別な機会|n|She wears this dress on special occasions.|彼女は特別な時にこのドレスを着ます。|occasions
+performance|/pərˈfɔːrməns/|演技・公演|n|The dancers gave a great performance.|ダンサーたちはすばらしい公演をしました。|
+powder|/ˈpaʊdər/|粉|n|Mix the powder with water.|粉を水と混ぜてください。|
+radio|/ˈreɪdioʊ/|ラジオ|n|Dad listens to the radio in the car.|父は車でラジオを聞きます。|
+sauce|/sɔːs/|ソース|n|Pour some sauce on the pasta.|パスタにソースをかけて。|
+situation|/ˌsɪtʃuˈeɪʃən/|状況|n|We are in a difficult situation.|私たちは難しい状況にいます。|
+statement|/ˈsteɪtmənt/|声明・発言|n|The police made a statement.|警察が声明を出しました。|
+target|/ˈtɑːrɡɪt/|的・目標|n|The arrow hit the target.|矢が的に当たりました。|
+topic|/ˈtɑːpɪk/|話題・テーマ|n|What is the topic of your speech?|あなたのスピーチのテーマは何ですか。|
+universe|/ˈjuːnɪvɜːrs/|宇宙|n|The universe is full of stars.|宇宙は星でいっぱいです。|
+workshop|/ˈwɜːrkʃɑːp/|作業場・研修会|n|Grandpa makes chairs in his workshop.|おじいちゃんは作業場でいすを作ります。|
+journalist|/ˈdʒɜːrnəlɪst/|記者|n|The journalist is interviewing the singer.|記者が歌手にインタビューしています。|
+traveler|/ˈtrævələr/|旅行者|n|The traveler is looking at a map.|旅行者が地図を見ています。|
+briefcase|/ˈbriːfkeɪs/|書類かばん|n|He carries a black briefcase.|彼は黒い書類かばんを持っています。|
+crossword|/ˈkrɔːswɜːrd/|クロスワードパズル|n|Grandma does a crossword every morning.|おばあちゃんは毎朝クロスワードを解きます。|
+headlight|/ˈhedlaɪt/|ヘッドライト|n|Turn on the headlights. It's getting dark.|ヘッドライトをつけて。暗くなってきたよ。|headlights
+railing|/ˈreɪlɪŋ/|手すり|n|Hold on to the railing.|手すりにつかまってください。|
+toilet|/ˈtɔɪlət/|トイレ・便器|n|Please flush the toilet.|トイレの水を流してください。|
+deodorant|/diˈoʊdərənt/|制汗剤|n|He puts on deodorant after his shower.|彼はシャワーのあとに制汗剤をつけます。|
+allergy|/ˈælərdʒi/|アレルギー|n|I have an allergy to cats.|私は猫アレルギーです。|
+folder|/ˈfoʊldər/|フォルダー|n|Put the papers in the blue folder.|書類を青いフォルダーに入れて。|
+leftovers|/ˈleftˌoʊvərz/|残り物|n|We had leftovers for lunch.|昼ごはんは残り物を食べました。|
+groom|/ɡruːm/|花婿|n|The groom is waiting at the altar.|花婿は祭壇で待っています。|
+cleaner|/ˈkliːnər/|清掃員|n|The cleaner is mopping the floor.|清掃員が床をモップでふいています。|
+emoji|/ɪˈmoʊdʒi/|絵文字|n|She sent me a heart emoji.|彼女はハートの絵文字を送ってくれました。|
+east|/iːst/|東|n|The sun rises in the east.|太陽は東からのぼります。|
+haircut|/ˈherkʌt/|散髪|n|I need a haircut.|髪を切らなくちゃ。|
+avoid|/əˈvɔɪd/|避ける|v|Avoid the puddles.|水たまりをよけて。|Avoid
+contain|/kənˈteɪn/|含む・入っている|v|This box contains old toys.|この箱には古いおもちゃが入っています。|contains
+disappear|/ˌdɪsəˈpɪr/|消える|v|The rabbit disappeared into the hat.|ウサギは帽子の中に消えました。|disappeared
+hire|/haɪər/|雇う|v|The store hired a new worker.|その店は新しい店員を雇いました。|hired
+organize|/ˈɔːrɡənaɪz/|整理する・計画する|v|She organized her bookshelf.|彼女は本棚を整理しました。|organized
+raise|/reɪz/|上げる|v|Raise your hand if you know the answer.|答えがわかったら手を上げて。|Raise
+remove|/rɪˈmuːv/|取り除く|v|Remove the stickers from the box.|箱からシールをはがしてください。|Remove
+shock|/ʃɑːk/|ショックを与える|v|The news shocked everyone.|その知らせはみんなに衝撃を与えました。|shocked
+suspect|/səˈspekt/|疑う|v|I suspect the dog ate my sandwich.|犬が私のサンドイッチを食べたんじゃないかと思う。|
+arrest|/əˈrest/|逮捕する|v|The police arrested the thief.|警察はどろぼうを逮捕しました。|arrested
+embarrass|/ɪmˈbærəs/|恥ずかしい思いをさせる|v|Please don't embarrass me in front of my friends.|友だちの前で恥をかかせないで。|
+update|/ʌpˈdeɪt/|更新する|v|I need to update my phone.|スマホを更新しなくちゃ。|
+set up|/ˌset ˈʌp/|設置する・組み立てる|v|Let's set up the tent here.|ここにテントを張ろう。|
+work out|/ˌwɜːrk ˈaʊt/|運動する・トレーニングする|v|She works out at the gym.|彼女はジムでトレーニングをします。|works out
+get along|/ˌɡet əˈlɔːŋ/|仲よくやる|v|My cat and dog get along well.|うちの猫と犬は仲がいいです。|
+get rid of|/ˌɡet ˈrɪd əv/|処分する・取り除く|v|We got rid of the old sofa.|古いソファを処分しました。|got rid of
+drop off|/ˌdrɑːp ˈɔːf/|(車で)降ろす・届ける|v|Mom drops me off at school.|母は私を学校で降ろしてくれます。|drops me off
+speed up|/ˌspiːd ˈʌp/|速度を上げる|v|The train is speeding up.|電車がスピードを上げています。|speeding up
+fill up|/ˌfɪl ˈʌp/|満たす・いっぱいにする|v|Fill up the bottle with water.|ボトルを水でいっぱいにして。|Fill up
+clever|/ˈklevər/|賢い・利口な|a|The clever crow used a stick.|賢いカラスは棒を使いました。|
+national|/ˈnæʃənəl/|国の・国民の|a|This is our national flag.|これが私たちの国旗です。|
+certain|/ˈsɜːrtən/|確信している|a|I'm certain I locked the door.|ドアに鍵をかけたのは確かです。|
+false|/fɔːls/|誤った・うその|a|Is this sentence true or false?|この文は正しいですか、まちがっていますか。|
+ideal|/aɪˈdiːəl/|理想的な|a|This is an ideal place for a picnic.|ここはピクニックに理想的な場所です。|
+nice|/naɪs/|感じのいい・すてきな|a|The new teacher is very nice.|新しい先生はとても感じがいいです。|
+recent|/ˈriːsənt/|最近の|a|This is a recent photo of my dog.|これはうちの犬の最近の写真です。|
+super|/ˈsuːpər/|すごい・最高の|a|The party was super!|パーティーは最高だった!|
+various|/ˈveriəs/|さまざまな|a|The shop sells various kinds of bread.|その店はさまざまな種類のパンを売っています。|
+awkward|/ˈɔːkwərd/|気まずい・ぎこちない|a|There was an awkward silence.|気まずい沈黙が流れました。|
+current|/ˈkɜːrənt/|現在の|a|What is the current temperature?|現在の気温は何度ですか。|
+fabulous|/ˈfæbjələs/|すばらしい|a|You look fabulous in that dress!|そのドレス、すばらしく似合ってるよ!|
+hilarious|/hɪˈleriəs/|とてもおかしい|a|The clown was hilarious.|そのピエロはとてもおかしかった。|
+lively|/ˈlaɪvli/|にぎやかな・元気な|a|The market is very lively.|その市場はとてもにぎやかです。|
+neat|/niːt/|きちんとした|a|His room is always neat.|彼の部屋はいつもきちんとしています。|
+edible|/ˈedəbəl/|食べられる|a|Is this mushroom edible?|このきのこは食べられますか。|
+scientific|/ˌsaɪənˈtɪfɪk/|科学的な|a|They did a scientific experiment.|彼らは科学的な実験をしました。|
+successful|/səkˈsesfəl/|成功した|a|The rocket launch was successful.|ロケットの打ち上げは成功しました。|
+unexpected|/ˌʌnɪkˈspektɪd/|思いがけない|a|We had an unexpected visitor.|思いがけない訪問者がありました。|
+weird|/wɪrd/|変な・奇妙な|a|That fish looks weird.|あの魚は変な見た目だね。|
+directly|/dəˈrektli/|まっすぐに・直接|d|Go directly home after school.|放課後はまっすぐ家に帰りなさい。|
+hopefully|/ˈhoʊpfəli/|うまくいけば|d|Hopefully, it will be sunny tomorrow.|うまくいけば明日は晴れるでしょう。|Hopefully
+similarly|/ˈsɪmələrli/|同じように|d|The twins are dressed similarly.|双子は同じような服を着ています。|
+bracelet|/ˈbreɪslət/|ブレスレット|n|She is wearing a silver bracelet.|彼女は銀のブレスレットをしています。|
+website|/ˈwebsaɪt/|ウェブサイト|n|Our school has a new website.|私たちの学校に新しいウェブサイトができました。|
+receipt|/rɪˈsiːt/|レシート・領収書|n|Can I have a receipt, please?|レシートをもらえますか。|
+souvenir|/ˌsuːvəˈnɪr/|お土産・記念品|n|I bought a souvenir in Paris.|パリでお土産を買いました。|
+gallery|/ˈɡæləri/|美術館・画廊|n|We visited an art gallery.|私たちは美術館を訪れました。|
+chili|/ˈtʃɪli/|唐辛子|n|This soup has a lot of chili.|このスープには唐辛子がたくさん入っています。|
+platform|/ˈplætfɔːrm/|(駅の)ホーム|n|The train leaves from platform two.|電車は2番ホームから出ます。|
+tire|/taɪər/|タイヤ|n|The car has a flat tire.|車のタイヤがパンクしています。|
+keyhole|/ˈkiːhoʊl/|鍵穴|n|The cat is looking through the keyhole.|猫が鍵穴からのぞいています。|
+battle|/ˈbætəl/|戦い|n|The knight won the battle.|騎士は戦いに勝ちました。|
+college|/ˈkɑːlɪdʒ/|大学|n|My sister goes to college.|姉は大学に通っています。|
+direction|/dəˈrekʃən/|方向|n|Which direction is the station?|駅はどちらの方向ですか。|
+fashion|/ˈfæʃən/|ファッション・流行|n|She loves fashion.|彼女はファッションが大好きです。|
+lesson|/ˈlesən/|レッスン・授業|n|I have a piano lesson today.|今日はピアノのレッスンがあります。|
+pair|/per/|1組・1足|n|I need a new pair of shoes.|新しい靴が1足ほしいです。|
+step|/step/|一歩・段|n|The baby took her first step.|赤ちゃんが初めての一歩をふみ出しました。|
+agreement|/əˈɡriːmənt/|合意・協定|n|They shook hands on the agreement.|二人は合意して握手しました。|
+bottom|/ˈbɑːtəm/|底・下|n|The coin sank to the bottom of the pool.|コインはプールの底に沈みました。|
+charity|/ˈtʃærəti/|慈善(団体)|n|We gave money to a charity.|私たちは慈善団体にお金を寄付しました。|
+confidence|/ˈkɑːnfɪdəns/|自信|n|She sang with confidence.|彼女は自信を持って歌いました。|
+destination|/ˌdestɪˈneɪʃən/|目的地|n|We finally reached our destination.|私たちはついに目的地に着きました。|
+emotion|/ɪˈmoʊʃən/|感情|n|Happiness and anger are emotions.|喜びや怒りは感情です。|emotions
+figure|/ˈfɪɡjər/|数字・人影|n|Write the figure in the box.|その数字を枠に書いてください。|
+height|/haɪt/|高さ・身長|n|What is the height of this tower?|このタワーの高さはどのくらいですか。|
+invention|/ɪnˈvenʃən/|発明(品)|n|The telephone was a great invention.|電話はすばらしい発明でした。|
+material|/məˈtɪriəl/|材料・生地|n|What material is this bag made of?|このかばんは何の素材でできていますか。|
+officer|/ˈɔːfɪsər/|将校・役人|n|The officer gave orders to the soldiers.|将校は兵士たちに命令を出しました。|

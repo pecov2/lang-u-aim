@@ -2890,7 +2890,7 @@ pork|la carne de cerdo|/ˈkaɾ.ne ðe ˈθeɾ.ðo/|No como carne de cerdo.|carne
 brick|el ladrillo|/laˈðɾi.ʎo/|La casa es de ladrillos rojos.|ladrillos
 engine|la locomotora|/lo.ko.moˈto.ɾa/|La locomotora arrastró diez vagones.|locomotora
 bulb|la bombilla|/bomˈbi.ʎa/|La bombilla se fundió.|bombilla
-background|el fondo|/ˈfon.do/|Hay montañas al fondo.|fondo
+background|el segundo plano|/seˈɣun.do ˈpla.no/|Hay montañas en segundo plano.|segundo plano
 circle|el círculo|/ˈθiɾ.ku.lo/|Dibuja un círculo en el papel.|círculo
 diet|la dieta (alimentación)|/a.li.men.taˈθjon/|Una alimentación sana incluye verduras.|alimentación
 experience|la experiencia|/eks.peˈɾjen.θja/|Acampar fue una experiencia divertida.|experiencia
@@ -2998,3 +2998,103 @@ chapter|el capítulo|/kaˈpi.tu.lo/|Leed el capítulo tres de tarea.|capítulo
 concert|el concierto|/konˈθjeɾ.to/|Fuimos a un concierto anoche.|concierto
 design|el diseño|/diˈse.ɲo/|Me gusta el diseño de esta silla.|diseño
 election|las elecciones|/e.lekˈθjo.nes/|Las elecciones son el mes que viene.|elecciones
+fee|la tarifa|/taˈɾi.fa/|La tarifa de entrada es de cinco dólares.|tarifa
+guard|el guardia|/ˈɡwaɾ.ðja/|Hay un guardia en la puerta.|guardia
+interest|el interés|/in.teˈɾes/|Tiene mucho interés por el espacio.|interés
+marriage|el matrimonio|/ma.tɾiˈmo.njo/|Tienen un matrimonio feliz.|matrimonio
+occasion|la ocasión|/o.kaˈsjon/|Lleva este vestido en ocasiones especiales.|ocasiones
+performance|la actuación|/ak.twaˈθjon/|Los bailarines hicieron una gran actuación.|actuación
+powder|los polvos|/ˈpol.βos/|Mezcla los polvos con agua.|polvos
+radio|la radio|/ˈra.ðjo/|Papá escucha la radio en el coche.|radio
+sauce|la salsa|/ˈsal.sa/|Echa un poco de salsa a la pasta.|salsa
+situation|la situación|/si.twaˈθjon/|Estamos en una situación difícil.|situación
+statement|el comunicado|/ko.mu.niˈka.ðo/|La policía emitió un comunicado.|comunicado
+target|la diana|/ˈdja.na/|La flecha dio en la diana.|diana
+topic|el tema|/ˈte.ma/|¿Cuál es el tema de tu discurso?|tema
+universe|el universo|/u.niˈβeɾ.so/|El universo está lleno de estrellas.|universo
+workshop|el taller|/taˈʎeɾ/|El abuelo hace sillas en su taller.|taller
+journalist|la periodista|/pe.ɾjoˈðis.ta/|La periodista entrevista al cantante.|periodista
+traveler|el viajero|/bjaˈxe.ɾo/|El viajero está mirando un mapa.|viajero
+briefcase|el maletín|/ma.leˈtin/|Lleva un maletín negro.|maletín
+crossword|el crucigrama|/kɾu.θiˈɣɾa.ma/|La abuela hace un crucigrama cada mañana.|crucigrama
+headlight|el faro delantero|/ˈfa.ɾo ðe.lanˈte.ɾo/|Enciende los faros delanteros. Está oscureciendo.|faros delanteros
+railing|la barandilla|/ba.ɾanˈdi.ʎa/|Agárrate a la barandilla.|barandilla
+toilet|el inodoro|/i.noˈðo.ɾo/|Por favor, tira de la cadena del inodoro.|inodoro
+deodorant|el desodorante|/de.so.ðoˈɾan.te/|Se pone desodorante después de la ducha.|desodorante
+allergy|la alergia|/aˈleɾ.xja/|Tengo alergia a los gatos.|alergia
+folder|la carpeta|/kaɾˈpe.ta/|Mete los papeles en la carpeta azul.|carpeta
+leftovers|las sobras|/ˈso.βɾas/|Comimos las sobras en el almuerzo.|sobras
+groom|el novio|/ˈno.βjo/|El novio espera en el altar.|novio
+cleaner|el limpiador (la limpiadora)|/lim.pja.ðoˈɾa/|La limpiadora está fregando el suelo.|limpiadora
+emoji|el emoji|/eˈmo.xi/|Me envió un emoji de corazón.|emoji
+east|el este|/ˈes.te/|El sol sale por el este.|este
+haircut|el corte de pelo|/ˈkoɾ.te ðe ˈpe.lo/|Necesito un corte de pelo.|corte de pelo
+avoid|evitar|/e.βiˈtaɾ/|Evita los charcos.|Evita
+contain|contener|/kon.teˈneɾ/|Esta caja contiene juguetes viejos.|contiene
+disappear|desaparecer|/de.sa.pa.ɾeˈθeɾ/|El conejo desapareció dentro del sombrero.|desapareció
+hire|contratar|/kon.tɾaˈtaɾ/|La tienda contrató a un nuevo empleado.|contrató
+organize|organizar|/oɾ.ɣa.niˈθaɾ/|Organizó su estantería.|Organizó
+raise|alzar|/alˈθaɾ/|Alza la mano si sabes la respuesta.|Alza
+remove|quitar|/kiˈtaɾ/|Quita las pegatinas de la caja.|Quita
+shock|conmocionar|/kom.mo.θjoˈnaɾ/|La noticia conmocionó a todos.|conmocionó
+suspect|sospechar|/sos.peˈtʃaɾ/|Sospecho que el perro se comió mi sándwich.|Sospecho
+arrest|detener (arrestar)|/a.resˈtaɾ/|La policía arrestó al ladrón.|arrestó
+embarrass|avergonzar|/a.βeɾ.ɣonˈθaɾ/|No me avergüences delante de mis amigos.|avergüences
+update|actualizar|/ak.twa.liˈθaɾ/|Tengo que actualizar mi teléfono.|actualizar
+set up|armar|/aɾˈmaɾ/|Armemos la tienda aquí.|Armemos
+work out|entrenar|/en.tɾeˈnaɾ/|Ella entrena en el gimnasio.|entrena
+get along|llevarse bien|/ʎeˈβaɾ.se ˈβjen/|Mi gato y mi perro se llevan bien.|llevan bien
+get rid of|deshacerse de|/des.aˈθeɾ.se ðe/|Nos deshicimos del sofá viejo.|deshicimos
+drop off|dejar (en un lugar)|/deˈxaɾ/|Mamá me deja en la escuela.|deja
+speed up|acelerar|/a.θe.leˈɾaɾ/|El tren está acelerando.|acelerando
+fill up|llenar hasta arriba|/ʎeˈnaɾ ˈas.ta aˈri.βa/|Llena la botella de agua hasta arriba.|Llena
+clever|astuto|/asˈtu.to/|El cuervo astuto usó un palo.|astuto
+national|nacional|/na.θjoˈnal/|Esta es nuestra bandera nacional.|nacional
+certain|convencido|/kom.benˈθi.ðo/|Estoy convencido de que cerré la puerta.|convencido
+false|erróneo|/eˈro.ne.o/|¿Esta oración es correcta o errónea?|errónea
+ideal|ideal|/i.ðeˈal/|Este es un lugar ideal para un pícnic.|ideal
+nice|majo|/ˈma.xo/|La nueva maestra es muy maja.|maja
+recent|reciente|/reˈθjen.te/|Esta es una foto reciente de mi perro.|reciente
+super|súper|/ˈsu.peɾ/|¡La fiesta estuvo súper!|súper
+various|variado (diversos)|/diˈβeɾ.sos/|La tienda vende diversos tipos de pan.|diversos
+awkward|incómodo|/iŋˈko.mo.ðo/|Hubo un silencio incómodo.|incómodo
+current|actual|/akˈtwal/|¿Cuál es la temperatura actual?|actual
+fabulous|fabuloso|/fa.βuˈlo.so/|¡Te ves fabulosa con ese vestido!|fabulosa
+hilarious|divertidísimo|/di.βeɾ.tiˈði.si.mo/|El payaso fue divertidísimo.|divertidísimo
+lively|animado|/a.niˈma.ðo/|El mercado está muy animado.|animado
+neat|pulcro|/ˈpul.kɾo/|Su habitación siempre está pulcra.|pulcra
+edible|comestible|/ko.mesˈti.βle/|¿Esta seta es comestible?|comestible
+scientific|de ciencias|/de ˈθjen.θjas/|Hicieron un experimento de ciencias.|de ciencias
+successful|exitoso|/ek.siˈto.so/|El lanzamiento del cohete fue exitoso.|exitoso
+unexpected|inesperado|/i.nes.peˈɾa.ðo/|Tuvimos una visita inesperada.|inesperada
+weird|extraño|/eksˈtɾa.ɲo/|Ese pez se ve extraño.|extraño
+directly|directamente|/di.ɾek.taˈmen.te/|Ve directamente a casa después de clase.|directamente
+hopefully|ojalá|/o.xaˈla/|Ojalá mañana haga sol.|Ojalá
+similarly|de forma parecida|/de ˈfoɾ.ma pa.ɾeˈθi.ða/|Los gemelos van vestidos de forma parecida.|de forma parecida
+bracelet|la pulsera|/pulˈse.ɾa/|Lleva una pulsera de plata.|pulsera
+website|el sitio web|/ˈsi.tjo ˈweβ/|Nuestra escuela tiene un sitio web nuevo.|sitio web
+receipt|el recibo (ticket)|/reˈθi.βo/|¿Me da el recibo, por favor?|recibo
+souvenir|el recuerdo (souvenir)|/reˈkweɾ.ðo/|Compré un recuerdo en París.|recuerdo
+gallery|la galería de arte|/ɡa.leˈɾi.a ðe ˈaɾ.te/|Visitamos una galería de arte.|galería de arte
+chili|el chile|/ˈtʃi.le/|Esta sopa lleva mucho chile.|chile
+platform|el andén|/anˈden/|El tren sale del andén dos.|andén
+tire|el neumático|/new.ˈma.ti.ko/|El coche tiene un neumático pinchado.|neumático
+keyhole|el ojo de la cerradura|/ˈo.xo ðe la θe.raˈðu.ɾa/|El gato mira por el ojo de la cerradura.|ojo de la cerradura
+battle|la batalla|/baˈta.ʎa/|El caballero ganó la batalla.|batalla
+college|la universidad|/u.ni.βeɾ.siˈðað/|Mi hermana va a la universidad.|universidad
+direction|el sentido|/senˈti.ðo/|¿En qué sentido queda la estación?|sentido
+fashion|la moda|/ˈmo.ða/|Le encanta la moda.|moda
+lesson|la lección|/lekˈθjon/|Hoy tengo lección de piano.|lección
+pair|el par|/paɾ/|Necesito un par de zapatos nuevos.|par
+step|el paso|/ˈpa.so/|La bebé dio su primer paso.|paso
+agreement|el acuerdo|/aˈkweɾ.ðo/|Se dieron la mano para cerrar el acuerdo.|acuerdo
+bottom|el fondo|/ˈfon.do/|La moneda se hundió hasta el fondo de la piscina.|fondo
+charity|la organización benéfica|/be.ˈne.fi.ka/|Donamos dinero a una organización benéfica.|organización benéfica
+confidence|la confianza|/komˈfjan.θa/|Cantó con confianza.|confianza
+destination|el destino|/desˈti.no/|Por fin llegamos a nuestro destino.|destino
+emotion|la emoción|/e.moˈθjon/|La alegría y el enfado son emociones.|emociones
+figure|la cifra|/ˈθi.fɾa/|Escribe la cifra en la casilla.|cifra
+height|la altura|/alˈtu.ɾa/|¿Cuál es la altura de esta torre?|altura
+invention|el invento|/imˈben.to/|El teléfono fue un gran invento.|invento
+material|el material|/ma.teˈɾjal/|¿De qué material es esta bolsa?|material
+officer|el oficial|/o.fiˈθjal/|El oficial dio órdenes a los soldados.|oficial

@@ -2998,3 +2998,103 @@ chapter|장|jang|숙제로 3장을 읽으세요.|3장을
 concert|콘서트|konseoteu|어젯밤에 콘서트에 갔어요.|콘서트에
 design|디자인|dijain|이 의자 디자인이 좋아요.|디자인이
 election|선거|seongeo|선거는 다음 달이에요.|선거는
+fee|요금|yogeum|입장료는 5달러예요.|입장료는
+guard|경비원|gyeongbiwon|문 앞에 경비원이 서 있어요.|경비원이
+interest|관심|gwansim|그는 우주에 관심이 많아요.|관심이
+marriage|결혼 생활|gyeolhon saenghwal|두 사람은 행복한 결혼 생활을 하고 있어요.|결혼 생활을
+occasion|특별한 때|teukbyeolhan ttae|그녀는 특별한 때에 이 드레스를 입어요.|특별한 때에
+performance|공연|gongyeon|무용수들이 멋진 공연을 했어요.|공연을
+powder|가루|garu|가루를 물에 섞으세요.|가루를
+radio|라디오|radio|아빠는 차에서 라디오를 들어요.|라디오를
+sauce|소스|soseu|파스타에 소스를 좀 부어.|소스를
+situation|상황|sanghwang|우리는 어려운 상황에 있어요.|상황에
+statement|성명|seongmyeong|경찰이 성명을 발표했어요.|성명을
+target|과녁|gwanyeok|화살이 과녁에 맞았어요.|과녁에
+topic|주제|juje|네 연설 주제는 뭐야?|주제는
+universe|온 우주|on uju|온 우주는 별로 가득해요.|온 우주는
+workshop|작업실|jageopsil|할아버지는 작업실에서 의자를 만드세요.|작업실에서
+journalist|기자|gija|기자가 가수를 인터뷰하고 있어요.|기자가
+traveler|여행자|yeohaengja|여행자가 지도를 보고 있어요.|여행자가
+briefcase|서류 가방|seoryu gabang|그는 검은 서류 가방을 들고 다녀요.|서류 가방을
+crossword|십자말풀이|sipjamalpuri|할머니는 매일 아침 십자말풀이를 해요.|십자말풀이를
+headlight|전조등|jeonjodeung|전조등을 켜. 어두워지고 있어.|전조등을
+railing|난간|nangan|난간을 꽉 잡으세요.|난간을
+toilet|변기|byeongi|변기 물을 내려 주세요.|변기
+deodorant|데오도란트|deodoranteu|그는 샤워 후에 데오도란트를 발라요.|데오도란트를
+allergy|알레르기|allereugi|저는 고양이 알레르기가 있어요.|알레르기가
+folder|서류철|seoryucheol|서류를 파란 서류철에 넣어.|서류철에
+leftovers|남은 음식|nameun eumsik|점심으로 남은 음식을 먹었어요.|남은 음식을
+groom|신랑|sillang|신랑이 제단에서 기다리고 있어요.|신랑이
+cleaner|청소부|cheongsobu|청소부가 바닥을 대걸레로 닦고 있어요.|청소부가
+emoji|이모지|imoji|그녀가 하트 이모지를 보냈어요.|이모지를
+east|동쪽|dongjjok|해는 동쪽에서 떠요.|동쪽에서
+haircut|이발|ibal|이발해야겠어.|이발해야겠어
+avoid|비켜 가다|bikyeo gada|물웅덩이를 비켜 가.|비켜 가
+contain|들어 있다|deureo itda|이 상자에는 오래된 장난감이 들어 있어요.|들어 있어요
+disappear|사라지다|sarajida|토끼가 모자 속으로 사라졌어요.|사라졌어요
+hire|고용하다|goyonghada|그 가게는 새 직원을 고용했어요.|고용했어요
+organize|정돈하다|jeongdonhada|그녀는 책장을 정돈했어요.|정돈했어요
+raise|손을 들다|soneul deulda|답을 알면 손을 드세요.|손을 드세요
+remove|떼다|tteda|상자에서 스티커를 떼 주세요.|떼
+shock|충격을 주다|chunggyeogeul juda|그 소식은 모두에게 충격을 주었어요.|충격을
+suspect|의심하다|uisimhada|개가 내 샌드위치를 먹은 것 같아 의심스러워.|의심스러워
+arrest|체포하다|chepohada|경찰이 도둑을 체포했어요.|체포했어요
+embarrass|창피하게 하다|changpihage hada|친구들 앞에서 나 창피하게 하지 마.|창피하게
+update|업데이트하다|eopdeiteuhada|휴대폰을 업데이트해야 해요.|업데이트해야
+set up|설치하다|seolchihada|여기에 텐트를 설치하자.|설치하자
+work out|운동하다|undonghada|그녀는 헬스장에서 운동해요.|운동해요
+get along|사이좋게 지내다|saijoke jinaeda|우리 고양이와 개는 사이좋게 지내요.|사이좋게
+get rid of|처분하다|cheobunhada|낡은 소파를 처분했어요.|처분했어요
+drop off|내려 주다|naeryeo juda|엄마가 학교에 저를 내려 줘요.|내려 줘요
+speed up|속도를 높이다|sokdoreul nopida|기차가 속도를 높이고 있어요.|속도를 높이고
+fill up|가득 채우다|gadeuk chaeuda|병에 물을 가득 채워.|가득 채워
+clever|꾀 많은|kkoe maneun|꾀 많은 까마귀가 막대기를 썼어요.|꾀 많은
+national|국가의|gukgaui|이게 우리나라 국기예요.|국기예요
+certain|확실한|hwaksilhan|문을 잠근 게 확실해요.|확실해요
+false|틀린|teullin|이 문장은 맞나요, 틀리나요?|틀리나요
+ideal|이상적인|isangjeogin|여기는 소풍하기에 이상적인 곳이에요.|이상적인
+nice|상냥한|sangnyanghan|새 선생님은 아주 상냥해요.|상냥해요
+recent|최근의|choegeunui|이건 우리 개의 최근 사진이에요.|최근
+super|최고의|choegoui|파티는 최고였어!|최고였어
+various|여러 가지의|yeoreo gajiui|그 가게는 여러 가지 빵을 팔아요.|여러 가지
+awkward|어색한|eosaekan|어색한 침묵이 흘렀어요.|어색한
+current|현재의|hyeonjaeui|현재 기온이 몇 도예요?|현재
+fabulous|멋진|meotjin|그 드레스 입으니 정말 멋지다!|멋지다
+hilarious|아주 웃긴|aju utgin|그 광대는 아주 웃겼어요.|아주 웃겼어요
+lively|활기찬|hwalgichan|그 시장은 아주 활기차요.|활기차요
+neat|깔끔한|kkalkkeuman|그의 방은 항상 깔끔해요.|깔끔해요
+edible|먹을 수 있는|meogeul su inneun|이 버섯은 먹을 수 있어요?|먹을 수 있어요
+scientific|과학적인|gwahakjeogin|그들은 과학 실험을 했어요.|과학
+successful|성공적인|seonggongjeogin|로켓 발사는 성공적이었어요.|성공적이었어요
+unexpected|뜻밖의|tteutbakkui|뜻밖의 손님이 왔어요.|뜻밖의
+weird|이상한 (기묘한)|gimyohan|저 물고기는 기묘하게 생겼네.|기묘하게
+directly|곧장|gotjang|방과 후에 곧장 집에 가.|곧장
+hopefully|바라건대|baragеondae|바라건대 내일은 맑았으면 좋겠어요.|바라건대
+similarly|비슷하게|biseutage|쌍둥이는 비슷하게 옷을 입었어요.|비슷하게
+bracelet|팔찌|paljji|그녀는 은 팔찌를 하고 있어요.|팔찌를
+website|웹사이트|wepsaiteu|우리 학교에 새 웹사이트가 생겼어요.|웹사이트가
+receipt|영수증|yeongsujeung|영수증 주시겠어요?|영수증
+souvenir|기념품|ginyeompum|파리에서 기념품을 샀어요.|기념품을
+gallery|미술관|misulgwan|우리는 미술관에 갔어요.|미술관에
+chili|고추|gochu|이 수프에는 고추가 많이 들어 있어요.|고추가
+platform|승강장|seunggangjang|기차는 2번 승강장에서 출발해요.|승강장에서
+tire|타이어|taieo|차 타이어가 펑크 났어요.|타이어가
+keyhole|열쇠 구멍|yeolsoe gumeong|고양이가 열쇠 구멍으로 들여다보고 있어요.|열쇠 구멍으로
+battle|전투|jeontu|기사가 전투에서 이겼어요.|전투에서
+college|대학|daehak|언니는 대학에 다녀요.|대학에
+direction|방향|banghyang|역은 어느 방향이에요?|방향이에요
+fashion|패션|paesyeon|그녀는 패션을 정말 좋아해요.|패션을
+lesson|레슨|reseun|오늘 피아노 레슨이 있어요.|레슨이
+pair|켤레|kyeolle|새 신발 한 켤레가 필요해요.|켤레가
+step|걸음|georeum|아기가 첫걸음을 뗐어요.|첫걸음을
+agreement|합의|habui|두 사람은 합의하고 악수했어요.|합의하고
+bottom|밑바닥|mitbadak|동전이 수영장 밑바닥으로 가라앉았어요.|밑바닥으로
+charity|자선 단체|jaseon danche|우리는 자선 단체에 돈을 기부했어요.|자선 단체에
+confidence|자신감|jasingam|그녀는 자신감 있게 노래했어요.|자신감
+destination|목적지|mokjeokji|우리는 마침내 목적지에 도착했어요.|목적지에
+emotion|감정|gamjeong|기쁨과 분노는 감정이에요.|감정이에요
+figure|숫자|sutja|그 숫자를 칸에 쓰세요.|숫자를
+height|높이|nopi|이 탑의 높이는 얼마예요?|높이는
+invention|발명|balmyeong|전화는 대단한 발명이었어요.|발명이었어요
+material|소재|soje|이 가방은 무슨 소재로 만들었어요?|소재로
+officer|장교|janggyo|장교가 병사들에게 명령을 내렸어요.|장교가
