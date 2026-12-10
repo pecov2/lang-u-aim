@@ -1498,3 +1498,103 @@ sleepily|verschlafen|/fɛɐ̯ˈʃlaːfn̩/|Sie hat sich verschlafen die Augen ge
 cheerfully|fröhlich|/ˈfʁøːlɪç/|Er hat fröhlich gewinkt.|fröhlich
 nervously|nervös|/nɛʁˈvøːs/|Sie hat nervös auf ihren Einsatz gewartet.|nervös
 curiously|neugierig|/ˈnɔɪ̯ˌɡiːʁɪç/|Die Katze hat neugierig die Kiste angeschaut.|neugierig
+juggler|der Jongleur|/ʒɔŋˈløːɐ̯/|Der Jongleur jongliert mit fünf Bällen.|Jongleur
+acrobat|der Akrobat|/akʁoˈbaːt/|Der Akrobat läuft auf einem Seil.|Akrobat
+conductor|der Dirigent|/diʁiˈɡɛnt/|Der Dirigent schwingt den Taktstock.|Dirigent
+barber|der Friseur|/fʁiˈzøːɐ̯/|Der Friseur schneidet mir die Haare.|Friseur
+tailor|der Schneider|/ˈʃnaɪ̯dɐ/|Der Schneider misst meinen Arm.|Schneider
+fisherman|der Angler|/ˈaŋlɐ/|Der Angler hat einen großen Fisch gefangen.|Angler
+beekeeper|der Imker|/ˈɪmkɐ/|Der Imker hält eine Honigwabe.|Imker
+goalkeeper|der Torwart|/ˈtoːɐ̯ˌvaʁt/|Der Torwart hat den Ball gefangen.|Torwart
+eyelash|die Wimper|/ˈvɪmpɐ/|Sie hat lange Wimpern.|Wimpern
+palm|die Handfläche|/ˈhantˌflɛçə/|Ich habe mir eine Notiz auf die Handfläche geschrieben.|Handfläche
+wrinkle|die Falte|/ˈfaltə/|Meine Oma hat Falten um die Augen.|Falten
+freckle|die Sommersprosse|/ˈzɔmɐˌʃpʁɔsə/|Der Junge hat Sommersprossen auf der Nase.|Sommersprossen
+faucet|der Wasserhahn|/ˈvasɐˌhaːn/|Dreh den Wasserhahn zu.|Wasserhahn
+doormat|die Fußmatte|/ˈfuːsˌmatə/|Putz dir die Füße auf der Fußmatte ab.|Fußmatte
+dishwasher|die Spülmaschine|/ˈʃpyːlmaˌʃiːnə/|Stell die Teller in die Spülmaschine.|Spülmaschine
+washing machine|die Waschmaschine|/ˈvaʃmaˌʃiːnə/|Die Waschmaschine schleudert.|Waschmaschine
+fireplace|der Kamin|/kaˈmiːn/|Wir saßen am Kamin.|Kamin
+bookshelf|das Bücherregal|/ˈbyːçɐʁeˌɡaːl/|Das Bücherregal ist voller Bücher.|Bücherregal
+quilt|die Steppdecke|/ˈʃtɛpˌdɛkə/|Meine Oma hat diese Steppdecke genäht.|Steppdecke
+lid|der Deckel|/ˈdɛkl̩/|Leg den Deckel auf den Topf.|Deckel
+jug|der Krug|/kʁuːk/|Im Krug ist Milch.|Krug
+croissant|das Croissant|/kʁoaˈsɑ̃ː/|Zum Frühstück hatte ich ein Croissant.|Croissant
+bagel|der Bagel|/ˈbeːɡl̩/|Sie hat Frischkäse auf ihren Bagel gestrichen.|Bagel
+kiwi|die Kiwi|/ˈkiːvi/|Schneide die Kiwi in zwei Hälften.|Kiwi
+apricot|die Aprikose|/apʁiˈkoːzə/|Aprikosen sind klein und orange.|Aprikosen
+raisin|die Rosine|/ʁoˈziːnə/|In diesem Brot sind Rosinen.|Rosinen
+pickle|die Essiggurke|/ˈɛsɪçˌɡʊʁkə/|Ich mag Essiggurken in meinem Sandwich.|Essiggurken
+stew|der Eintopf|/ˈaɪ̯nˌtɔp͡f/|Mama hat einen Rindfleischeintopf gekocht.|Rindfleischeintopf
+ice cube|der Eiswürfel|/ˈaɪ̯sˌvʏʁfl̩/|Tu ein paar Eiswürfel in mein Getränk.|Eiswürfel
+marshmallow|das Marshmallow|/ˈmaːɐ̯ʃmɛlo/|Wir haben Marshmallows über dem Feuer geröstet.|Marshmallows
+ginger|der Ingwer|/ˈɪŋvɐ/|Ingwertee wärmt dich auf.|Ingwertee
+chick|das Küken|/ˈkyːkn̩/|Das Küken ist aus dem Ei geschlüpft.|Küken
+duckling|das Entenküken|/ˈɛntn̩ˌkyːkn̩/|Die Entenküken folgen ihrer Mutter.|Entenküken
+piglet|das Ferkel|/ˈfɛʁkl̩/|Das Ferkel spielt im Schlamm.|Ferkel
+pony|das Pony|/ˈpɔni/|Meine Schwester ist auf einem Pony geritten.|Pony
+mole|der Maulwurf|/ˈmaʊ̯lˌvʊʁf/|Ein Maulwurf hat den Kopf aus der Erde gesteckt.|Maulwurf
+hawk|der Habicht|/ˈhaːbɪçt/|Ein Habicht fliegt hoch am Himmel.|Habicht
+toad|die Kröte|/ˈkʁøːtə/|Eine Kröte sitzt unter dem Blatt.|Kröte
+walrus|das Walross|/ˈvalˌʁɔs/|Das Walross hat lange Stoßzähne.|Walross
+crow|die Krähe|/ˈkʁɛːə/|Eine Krähe sitzt auf dem Zaun.|Krähe
+hummingbird|der Kolibri|/ˈkoːlibʁi/|Ein Kolibri trinkt aus einer Blüte.|Kolibri
+stream|der Bach|/bax/|Wir haben einen kleinen Bach überquert.|Bach
+meadow|die Wiese|/ˈviːzə/|Auf der Wiese blühen viele Blumen.|Wiese
+pier|der Steg|/ʃteːk/|Wir sind bis zum Ende des Stegs gegangen.|Stegs
+icicle|der Eiszapfen|/ˈaɪ̯sˌt͡sap͡fn̩/|Am Dach hängen Eiszapfen.|Eiszapfen
+haystack|der Heuhaufen|/ˈhɔɪ̯ˌhaʊ̯fn̩/|Die Kinder sind in den Heuhaufen gesprungen.|Heuhaufen
+scarecrow|die Vogelscheuche|/ˈfoːɡl̩ˌʃɔɪ̯çə/|Auf dem Feld steht eine Vogelscheuche.|Vogelscheuche
+magnifying glass|die Lupe|/ˈluːpə/|Ich habe die Ameise mit einer Lupe angeschaut.|Lupe
+watering can|die Gießkanne|/ˈɡiːsˌkanə/|Sie gießt die Blumen mit der Gießkanne.|Gießkanne
+paintbrush|der Pinsel|/ˈpɪnzl̩/|Wasch den Pinsel nach dem Malen aus.|Pinsel
+crayon|der Wachsmalstift|/ˈvaksmaːlˌʃtɪft/|Das Kind malt mit Wachsmalstiften.|Wachsmalstiften
+chalk|die Kreide|/ˈkʁaɪ̯də/|Wir haben mit Kreide auf den Boden gemalt.|Kreide
+marble|die Murmel|/ˈmʊʁml̩/|Die Murmeln sind über den Boden gerollt.|Murmeln
+stapler|der Tacker|/ˈtakɐ/|Kannst du mir deinen Tacker leihen?|Tacker
+bandage|das Pflaster|/ˈp͡flastɐ/|Die Krankenschwester hat mir ein Pflaster aufs Knie geklebt.|Pflaster
+tug|zerren|/ˈt͡sɛʁən/|Der Hund hat am Seil gezerrt.|gezerrt
+swat|erschlagen|/ɛɐ̯ˈʃlaːɡn̩/|Er hat die Fliege erschlagen.|erschlagen
+squash|zerquetschen|/t͡sɛɐ̯ˈkvɛt͡ʃn̩/|Mein Sandwich ist in der Tasche zerquetscht.|zerquetscht
+crumple|zerknüllen|/t͡sɛɐ̯ˈknʏlən/|Sie hat das Papier zerknüllt.|zerknüllt
+wring|auswringen|/ˈaʊ̯sˌvʁɪŋən/|Wring das Handtuch aus.|Wring
+mend|stopfen|/ˈʃtɔp͡fn̩/|Oma stopft meine Socke.|stopft
+trace|nachfahren|/ˈnaːxˌfaːʁən/|Fahr die Buchstaben mit dem Finger nach.|Fahr
+doodle|kritzeln|/ˈkʁɪt͡sl̩n/|Er hat in sein Heft gekritzelt.|gekritzelt
+scribble|schmieren|/ˈʃmiːʁən/|Das Baby hat an die Wand geschmiert.|geschmiert
+weed|Unkraut jäten|/ˈʊnkʁaʊ̯t ˈjɛːtn̩/|Wir haben im Garten Unkraut gejätet.|Unkraut
+prune|beschneiden|/bəˈʃnaɪ̯dn̩/|Papa beschneidet den Baum.|beschneidet
+roast|rösten|/ˈʁøːstn̩/|Wir haben Süßkartoffeln im Feuer geröstet.|geröstet
+simmer|köcheln|/ˈkœçl̩n/|Lass die Suppe eine Stunde köcheln.|köcheln
+slurp|schlürfen|/ˈʃlʏʁfn̩/|Er hat seine Nudeln geschlürft.|geschlürft
+munch|mampfen|/ˈmamp͡fn̩/|Das Kaninchen mampft Salat.|mampft
+hiccup|Schluckauf haben|/ˈʃlʊkˌʔaʊ̯f ˈhaːbn̩/|Mein Schluckauf hört nicht auf.|Schluckauf
+blush|erröten|/ɛɐ̯ˈʁøːtn̩/|Sie ist errötet, als er sie angelächelt hat.|errötet
+pout|schmollen|/ˈʃmɔlən/|Das Mädchen schmollt, weil es wütend ist.|schmollt
+grin|grinsen|/ˈɡʁɪnzn̩/|Er hat mich angegrinst.|angegrinst
+sob|schluchzen|/ˈʃlʊxt͡sn̩/|Das Kind hat in der Ecke geschluchzt.|geschluchzt
+chuckle|schmunzeln|/ˈʃmʊnt͡sl̩n/|Opa hat über den Witz geschmunzelt.|geschmunzelt
+nudge|anstupsen|/ˈanˌʃtʊpsn̩/|Sie hat mich mit dem Ellbogen angestupst.|angestupst
+unfold|auseinanderfalten|/aʊ̯sʔaɪ̯ˈnandɐˌfaltn̩/|Er hat die Karte auseinandergefaltet.|auseinandergefaltet
+perch|sich setzen|/zɪç ˈzɛt͡sn̩/|Ein Vogel hat sich auf den Ast gesetzt.|gesetzt
+hover|schweben|/ˈʃveːbn̩/|Der Hubschrauber schwebt über dem Gebäude.|schwebt
+frizzy|kraus|/kʁaʊ̯s/|Wenn es regnet, werden meine Haare kraus.|kraus
+glossy|glänzend|/ˈɡlɛnt͡sn̩t/|Das Pferd hat glänzendes Fell.|glänzendes
+lopsided|schief|/ʃiːf/|Der Kuchen ist schief.|schief
+speckled|gesprenkelt|/ɡəˈʃpʁɛŋkl̩t/|Der Vogel hat gesprenkelte Eier gelegt.|gesprenkelte
+transparent|durchsichtig|/ˈdʊʁçˌzɪçtɪç/|Das Glas ist durchsichtig.|durchsichtig
+blank|leer|/leːɐ̯/|Schreib deinen Namen auf das leere Blatt.|leere
+deserted|menschenleer|/ˈmɛnʃn̩ˌleːɐ̯/|Im Winter war der Strand menschenleer.|menschenleer
+moonlit|mondbeschienen|/ˈmoːntbəˌʃiːnən/|Wir sind den mondbeschienenen Weg entlanggegangen.|mondbeschienenen
+stuffed|pappsatt|/ˈpapˌzat/|Nach dem Abendessen bin ich pappsatt.|pappsatt
+teary|tränenfeucht|/ˈtʁɛːnənˌfɔɪ̯çt/|Nach dem Film waren ihre Augen tränenfeucht.|tränenfeucht
+upright|aufrecht|/ˈaʊ̯fʁɛçt/|Sitz aufrecht auf dem Stuhl.|aufrecht
+torn|zerrissen|/t͡sɛɐ̯ˈʁɪsn̩/|Meine Jeans ist am Knie zerrissen.|zerrissen
+bent|verbogen|/fɛɐ̯ˈboːɡn̩/|Die Gabel ist verbogen.|verbogen
+knotted|verknotet|/fɛɐ̯ˈknoːtət/|Das Seil ist verknotet.|verknotet
+melted|geschmolzen|/ɡəˈʃmɔlt͡sn̩/|Das Eis ist geschmolzen.|geschmolzen
+silently|lautlos|/ˈlaʊ̯tloːs/|Die Katze ist lautlos gegangen.|lautlos
+gracefully|anmutig|/ˈanˌmuːtɪç/|Der Schwan schwamm anmutig.|anmutig
+eagerly|gespannt|/ɡəˈʃpant/|Die Kinder warteten gespannt auf den Kuchen.|gespannt
+carelessly|aus Versehen|/aʊ̯s fɛɐ̯ˈzeːən/|Er hat aus Versehen sein Handy fallen lassen.|aus Versehen
+steadily|ununterbrochen|/ˈʊnʔʊntɐˌbʁɔxn̩/|Es hat die ganze Nacht ununterbrochen geschneit.|ununterbrochen

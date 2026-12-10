@@ -569,7 +569,7 @@ rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.le
 for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
 st={words,rev,qs,i:0,ok:0,miss:{},revBack:[],done:false,prev:null};q()}
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;st.k=k;st.hint=0;
-const same=W.filter(x=>x.p===w.p&&x.id!==w.id&&(k==='txt'||k==='ear'||x.xi));const pool=same.length>=3?same:W.filter(x=>x.id!==w.id&&(k==='txt'||k==='ear'||x.xi));
+const ok_=x=>x.id!==w.id&&x.w.toLowerCase()!==w.w.toLowerCase()&&x.m!==w.m&&(k==='txt'||k==='ear'||x.xi);const same=W.filter(x=>x.p===w.p&&ok_(x));const pool=same.length>=3?same:W.filter(ok_);
 const opts=shuf([w,...shuf(pool).slice(0,3)]);
 const pv=st.prev?`<div class="qz-prev ${st.prev.ok?'g':'b'}"><span class="qz-mk">${st.prev.ok?'○':'×'}</span><span><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>(${D.ps[st.prev.w.p]}) ${esc(st.prev.w.m)}</small></span></div>`:'<div class="qz-prev"></div>';
 const prompt=k==='ex'?`<p class="qz-sent" lang="${D.tts}">${hl(w)}</p>`

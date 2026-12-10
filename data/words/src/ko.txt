@@ -1498,3 +1498,103 @@ sleepily|졸린 듯이|jollin deusi|그녀는 졸린 듯이 눈을 비볐어요.
 cheerfully|활기차게|hwalgichage|그는 활기차게 손을 흔들었어요.|활기차게
 nervously|긴장한 채|ginjanghan chae|그녀는 긴장한 채 차례를 기다렸어요.|긴장한 채
 curiously|호기심 가득히|hogisim gadeuki|고양이가 호기심 가득히 상자를 봤어요.|호기심 가득히
+juggler|저글러|jeogeulleo|저글러가 공 다섯 개로 저글링을 하고 있어요.|저글러
+acrobat|곡예사|gogyesa|곡예사가 줄 위를 걷고 있어요.|곡예사
+conductor|지휘자|jihwija|지휘자가 지휘봉을 흔들고 있어요.|지휘자
+barber|이발사|ibalsa|이발사가 제 머리를 자르고 있어요.|이발사
+tailor|재단사|jaedansa|재단사가 제 팔 길이를 재고 있어요.|재단사
+fisherman|낚시꾼|naksikkun|낚시꾼이 큰 물고기를 잡았어요.|낚시꾼
+beekeeper|양봉가|yangbongga|양봉가가 벌집을 들고 있어요.|양봉가
+goalkeeper|골키퍼|golkipeo|골키퍼가 공을 잡았어요.|골키퍼
+eyelash|속눈썹|songnunsseop|그녀는 속눈썹이 길어요.|속눈썹
+palm|손바닥|sonbadak|손바닥에 메모를 썼어요.|손바닥
+wrinkle|주름|jureum|할머니는 눈가에 주름이 있어요.|주름
+freckle|주근깨|jugeunkkae|남자아이는 코에 주근깨가 있어요.|주근깨
+faucet|수도꼭지|sudokkokji|수도꼭지를 잠가.|수도꼭지
+doormat|현관 매트|hyeongwan maeteu|현관 매트에 발을 닦아.|현관 매트
+dishwasher|식기세척기|sikgisecheokgi|접시를 식기세척기에 넣어.|식기세척기
+washing machine|세탁기|setakgi|세탁기가 돌아가고 있어요.|세탁기
+fireplace|벽난로|byeongnanro|우리는 벽난로 옆에 앉았어요.|벽난로
+bookshelf|책장|chaekjang|책장이 책으로 가득해요.|책장
+quilt|퀼트 이불|kwilteu ibul|이 퀼트 이불은 할머니가 만들었어요.|퀼트 이불
+lid|뚜껑|ttukkeong|냄비에 뚜껑을 덮어.|뚜껑
+jug|물주전자|muljujeonja|물주전자에 우유가 들어 있어요.|물주전자
+croissant|크루아상|keuruasang|아침으로 크루아상을 먹었어요.|크루아상
+bagel|베이글|beigeul|그녀는 베이글에 크림치즈를 발랐어요.|베이글
+kiwi|키위|kiwi|키위를 반으로 잘라.|키위
+apricot|살구|salgu|살구는 작고 주황색이에요.|살구
+raisin|건포도|geonpodo|이 빵에는 건포도가 들어 있어요.|건포도
+pickle|피클|pikeul|샌드위치에 피클이 들어간 게 좋아요.|피클
+stew|스튜|seutyu|엄마가 비프 스튜를 만들었어요.|스튜
+ice cube|얼음|eoreum|음료에 얼음을 넣어 줘.|얼음
+marshmallow|마시멜로|masimello|불에 마시멜로를 구웠어요.|마시멜로
+ginger|생강|saenggang|생강차는 몸을 따뜻하게 해 줘요.|생강
+chick|병아리|byeongari|병아리가 알에서 나왔어요.|병아리
+duckling|새끼 오리|saekki ori|새끼 오리들이 엄마를 따라가요.|새끼 오리
+piglet|새끼 돼지|saekki dwaeji|새끼 돼지가 진흙에서 놀고 있어요.|새끼 돼지
+pony|조랑말|jorangmal|여동생이 조랑말을 탔어요.|조랑말
+mole|두더지|dudeoji|두더지가 땅에서 얼굴을 내밀었어요.|두더지
+hawk|매|mae|매가 하늘 높이 날고 있어요.|매가
+toad|두꺼비|dukkeobi|두꺼비가 잎 아래에 있어요.|두꺼비
+walrus|바다코끼리|badakokkiri|바다코끼리는 긴 엄니가 있어요.|바다코끼리
+crow|까마귀|kkamagwi|까마귀가 울타리 위에 앉아 있어요.|까마귀
+hummingbird|벌새|beolsae|벌새가 꽃의 꿀을 빨고 있어요.|벌새
+stream|시냇물|sinaenmul|작은 시냇물을 건넜어요.|시냇물
+meadow|초원|chowon|초원에 꽃이 많이 피어 있어요.|초원
+pier|부두|budu|부두 끝까지 걸어갔어요.|부두
+icicle|고드름|godeureum|지붕에 고드름이 매달려 있어요.|고드름
+haystack|건초 더미|geoncho deomi|아이들이 건초 더미로 뛰어들었어요.|건초 더미
+scarecrow|허수아비|heosuabi|밭에 허수아비가 서 있어요.|허수아비
+magnifying glass|돋보기|dotbogi|돋보기로 개미를 봤어요.|돋보기
+watering can|물뿌리개|mulppurigae|그녀는 물뿌리개로 꽃에 물을 주고 있어요.|물뿌리개
+paintbrush|붓|but|그림을 그린 뒤에는 붓을 씻어.|붓을
+crayon|크레용|keureyong|아이가 크레용으로 그림을 그리고 있어요.|크레용
+chalk|분필|bunpil|땅에 분필로 그림을 그렸어요.|분필
+marble|구슬|guseul|구슬이 바닥을 굴러갔어요.|구슬
+stapler|스테이플러|seuteipeulleo|스테이플러 좀 빌려줄래?|스테이플러
+bandage|반창고|banchanggo|간호사가 무릎에 반창고를 붙여 줬어요.|반창고
+tug|확 잡아당기다|hwak jabadanggida|개가 밧줄을 확 잡아당겼어요.|잡아당겼어요
+swat|철썩 때리다|cheolsseok ttaerida|그는 파리를 철썩 때렸어요.|때렸어요
+squash|짓눌리다|jinnullida|가방 안에서 샌드위치가 짓눌렸어요.|짓눌렸어요
+crumple|구기다|gugida|그녀는 종이를 구겼어요.|구겼어요
+wring|짜다|jjada|수건을 짜.|짜
+mend|꿰매다|kkwemaeda|할머니가 제 양말을 꿰매고 있어요.|꿰매고
+trace|따라 그리다|ttara geurida|손가락으로 글자를 따라 그려.|따라 그려
+doodle|낙서하다|nakseohada|그는 공책에 낙서했어요.|낙서했어요
+scribble|휘갈겨 쓰다|hwigalgyeo sseuda|아기가 벽에 휘갈겨 그렸어요.|휘갈겨
+weed|잡초를 뽑다|japchoreul ppopda|정원의 잡초를 뽑았어요.|잡초를 뽑았어요
+prune|가지치기하다|gajichigihada|아빠가 나무를 가지치기하고 있어요.|가지치기하고
+roast|굽다|gupda|모닥불에 고구마를 구웠어요.|구웠어요
+simmer|뭉근히 끓이다|munggeunhi kkeurida|수프를 한 시간 동안 뭉근히 끓여.|뭉근히
+slurp|후루룩 먹다|hururuk meokda|그는 면을 후루룩 먹었어요.|후루룩
+munch|우적우적 먹다|ujeogujeok meokda|토끼가 상추를 우적우적 먹고 있어요.|우적우적
+hiccup|딸꾹질하다|ttalkkukjilhada|딸꾹질이 멈추지 않아요.|딸꾹질
+blush|얼굴이 빨개지다|eolguri ppalgaejida|그가 웃어 주자 그녀는 얼굴이 빨개졌어요.|빨개졌어요
+pout|입을 삐죽 내밀다|ibeul ppijuk naemilda|여자아이는 화가 나서 입을 삐죽 내밀었어요.|삐죽
+grin|활짝 웃다|hwaljjak utda|그는 저를 보고 활짝 웃었어요.|활짝 웃었어요
+sob|흐느끼다|heuneukkida|아이가 구석에서 흐느끼고 있었어요.|흐느끼고
+chuckle|킥킥 웃다|kikkik utda|할아버지는 농담에 킥킥 웃었어요.|킥킥
+nudge|팔꿈치로 쿡 찌르다|palkkumchiro kuk jjireuda|그녀가 팔꿈치로 저를 쿡 찔렀어요.|팔꿈치로
+unfold|펼치다|pyeolchida|그는 지도를 펼쳤어요.|펼쳤어요
+perch|앉다|anda|새가 나뭇가지에 앉았어요.|앉았어요
+hover|공중에 떠 있다|gongjunge tteo itda|헬리콥터가 건물 위에 떠 있어요.|떠 있어요
+frizzy|부스스한|buseuseuhan|비가 오면 머리가 부스스해져요.|부스스해져요
+glossy|윤기 나는|yungi naneun|그 말은 털에 윤기가 나요.|윤기가 나요
+lopsided|한쪽으로 기운|hanjjogeuro giun|케이크가 한쪽으로 기울었어요.|한쪽으로 기울었어요
+speckled|얼룩덜룩한|eollukdeollukan|새가 얼룩덜룩한 알을 낳았어요.|얼룩덜룩한
+transparent|투명한|tumyeonghan|그 유리는 투명해요.|투명해요
+blank|빈|bin|빈 종이에 이름을 써.|빈
+deserted|인적이 없는|injeogi eomneun|겨울 해변은 인적이 없었어요.|인적이 없었어요
+moonlit|달빛이 비치는|dalbichi bichineun|달빛이 비치는 길을 걸었어요.|달빛이 비치는
+stuffed|배부른|baebureun|저녁을 먹고 나니 배불러요.|배불러요
+teary|눈물 어린|nunmul eorin|영화를 보고 나서 그녀의 눈은 눈물이 어려 있었어요.|눈물이 어려
+upright|똑바로 선|ttokbaro seon|의자에 똑바로 앉아.|똑바로
+torn|찢어진|jjijeojin|청바지 무릎이 찢어졌어요.|찢어졌어요
+bent|구부러진|gubureojin|포크가 구부러졌어요.|구부러졌어요
+knotted|매듭이 진|maedeubi jin|밧줄에 매듭이 졌어요.|매듭이
+melted|녹은|nogeun|아이스크림이 녹았어요.|녹았어요
+silently|조용히|joyonghi|고양이는 조용히 걸었어요.|조용히
+gracefully|우아하게|uahage|백조가 우아하게 헤엄쳤어요.|우아하게
+eagerly|간절히|ganjeolhi|아이들은 케이크를 간절히 기다렸어요.|간절히
+carelessly|부주의하게|bujuuihage|그는 부주의하게 휴대폰을 떨어뜨렸어요.|부주의하게
+steadily|꾸준히|kkujunhi|눈이 밤새 꾸준히 내렸어요.|꾸준히

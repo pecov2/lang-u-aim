@@ -1498,3 +1498,103 @@ sleepily|d'un air endormi|/dœ̃.n‿ɛʁ ɑ̃.dɔʁ.mi/|Elle s'est frotté les 
 cheerfully|joyeusement|/ʒwa.jøz.mɑ̃/|Il a fait un signe joyeusement.|joyeusement
 nervously|nerveusement|/nɛʁ.vøz.mɑ̃/|Elle attendait nerveusement son tour.|nerveusement
 curiously|avec curiosité|/a.vɛk ky.ʁjo.zi.te/|Le chat a regardé la boîte avec curiosité.|avec curiosité
+juggler|le jongleur|/ʒɔ̃.ɡlœʁ/|Le jongleur jongle avec cinq balles.|jongleur
+acrobat|l'acrobate|/a.kʁɔ.bat/|L'acrobate marche sur une corde.|acrobate
+conductor|le chef d'orchestre|/ʃɛf dɔʁ.kɛstʁ/|Le chef d'orchestre agite sa baguette.|chef d'orchestre
+barber|le coiffeur|/kwa.fœʁ/|Le coiffeur me coupe les cheveux.|coiffeur
+tailor|le tailleur|/ta.jœʁ/|Le tailleur mesure mon bras.|tailleur
+fisherman|le pêcheur|/pɛ.ʃœʁ/|Le pêcheur a attrapé un gros poisson.|pêcheur
+beekeeper|l'apiculteur|/a.pi.kyl.tœʁ/|L'apiculteur tient un rayon de miel.|apiculteur
+goalkeeper|le gardien de but|/ɡaʁ.djɛ̃ də byt/|Le gardien de but a attrapé le ballon.|gardien de but
+eyelash|le cil|/sil/|Elle a de longs cils.|cils
+palm|la paume|/pom/|J'ai écrit un mot dans la paume de ma main.|paume
+wrinkle|la ride|/ʁid/|Ma grand-mère a des rides autour des yeux.|rides
+freckle|la tache de rousseur|/taʃ də ʁu.sœʁ/|Le garçon a des taches de rousseur sur le nez.|taches de rousseur
+faucet|le robinet|/ʁɔ.bi.nɛ/|Ferme le robinet.|robinet
+doormat|le paillasson|/pa.ja.sɔ̃/|Essuie tes pieds sur le paillasson.|paillasson
+dishwasher|le lave-vaisselle|/lav.vɛ.sɛl/|Mets les assiettes dans le lave-vaisselle.|lave-vaisselle
+washing machine|la machine à laver|/ma.ʃin a la.ve/|La machine à laver tourne.|machine à laver
+fireplace|la cheminée|/ʃə.mi.ne/|On s'est assis près de la cheminée.|cheminée
+bookshelf|l'étagère|/e.ta.ʒɛʁ/|L'étagère est pleine de livres.|étagère
+quilt|le patchwork|/patʃ.wœʁk/|Ma grand-mère a fait ce patchwork.|patchwork
+lid|le couvercle|/ku.vɛʁkl/|Mets le couvercle sur la casserole.|couvercle
+jug|la cruche|/kʁyʃ/|Il y a du lait dans la cruche.|cruche
+croissant|le croissant|/kʁwa.sɑ̃/|J'ai mangé un croissant au petit-déjeuner.|croissant
+bagel|le bagel|/be.ɡœl/|Elle a mis du fromage frais sur son bagel.|bagel
+kiwi|le kiwi|/ki.wi/|Coupe le kiwi en deux.|kiwi
+apricot|l'abricot|/a.bʁi.ko/|Les abricots sont petits et orange.|abricots
+raisin|le raisin sec|/ʁɛ.zɛ̃ sɛk/|Il y a des raisins secs dans ce pain.|raisins secs
+pickle|le cornichon|/kɔʁ.ni.ʃɔ̃/|J'aime les cornichons dans mon sandwich.|cornichons
+stew|le ragoût|/ʁa.ɡu/|Maman a fait un ragoût de bœuf.|ragoût
+ice cube|le glaçon|/ɡla.sɔ̃/|Mets des glaçons dans ma boisson.|glaçons
+marshmallow|la guimauve|/ɡi.mov/|On a fait griller des guimauves sur le feu.|guimauves
+ginger|le gingembre|/ʒɛ̃.ʒɑ̃bʁ/|Le thé au gingembre réchauffe.|gingembre
+chick|le poussin|/pu.sɛ̃/|Le poussin est sorti de l'œuf.|poussin
+duckling|le caneton|/kan.tɔ̃/|Les canetons suivent leur mère.|canetons
+piglet|le porcelet|/pɔʁ.sə.lɛ/|Le porcelet joue dans la boue.|porcelet
+pony|le poney|/pɔ.nɛ/|Ma sœur est montée sur un poney.|poney
+mole|la taupe|/top/|Une taupe a sorti la tête de la terre.|taupe
+hawk|le faucon|/fo.kɔ̃/|Un faucon vole haut dans le ciel.|faucon
+toad|le crapaud|/kʁa.po/|Un crapaud est sous la feuille.|crapaud
+walrus|le morse|/mɔʁs/|Le morse a de longues défenses.|morse
+crow|le corbeau|/kɔʁ.bo/|Un corbeau est perché sur la clôture.|corbeau
+hummingbird|le colibri|/kɔ.li.bʁi/|Un colibri boit dans une fleur.|colibri
+stream|le ruisseau|/ʁɥi.so/|On a traversé un petit ruisseau.|ruisseau
+meadow|la prairie|/pʁe.ʁi/|Il y a beaucoup de fleurs dans la prairie.|prairie
+pier|la jetée|/ʒə.te/|On a marché jusqu'au bout de la jetée.|jetée
+icicle|la stalactite de glace|/sta.lak.tit də ɡlas/|Des stalactites de glace pendent du toit.|stalactites de glace
+haystack|la meule de foin|/møl də fwɛ̃/|Les enfants ont sauté dans la meule de foin.|meule de foin
+scarecrow|l'épouvantail|/e.pu.vɑ̃.taj/|Il y a un épouvantail dans le champ.|épouvantail
+magnifying glass|la loupe|/lup/|J'ai regardé la fourmi avec une loupe.|loupe
+watering can|l'arrosoir|/a.ʁo.zwaʁ/|Elle arrose les fleurs avec un arrosoir.|arrosoir
+paintbrush|le pinceau|/pɛ̃.so/|Lave ton pinceau après avoir peint.|pinceau
+crayon|le crayon de cire|/kʁɛ.jɔ̃ də siʁ/|L'enfant dessine avec des crayons de cire.|crayons de cire
+chalk|la craie|/kʁɛ/|On a dessiné par terre avec de la craie.|craie
+marble|la bille|/bij/|Les billes ont roulé sur le sol.|billes
+stapler|l'agrafeuse|/a.ɡʁa.føz/|Tu peux me prêter ton agrafeuse ?|agrafeuse
+bandage|le pansement|/pɑ̃s.mɑ̃/|L'infirmière m'a mis un pansement au genou.|pansement
+tug|tirer|/ti.ʁe/|Le chien a tiré sur la corde.|tiré
+swat|écraser|/e.kʁa.ze/|Il a écrasé la mouche d'un coup.|écrasé
+squash|s'écraser|/se.kʁa.ze/|Mon sandwich s'est écrasé dans mon sac.|écrasé
+crumple|froisser|/fʁwa.se/|Elle a froissé le papier.|froissé
+wring|essorer|/e.sɔ.ʁe/|Essore la serviette.|Essore
+mend|repriser|/ʁə.pʁi.ze/|Grand-mère reprise ma chaussette.|reprise
+trace|suivre du doigt|/sɥivʁ dy dwa/|Suis les lettres du doigt.|du doigt
+doodle|gribouiller|/ɡʁi.bu.je/|Il a gribouillé dans son cahier.|gribouillé
+scribble|griffonner|/ɡʁi.fɔ.ne/|Le bébé a griffonné sur le mur.|griffonné
+weed|désherber|/de.zɛʁ.be/|On a désherbé le jardin.|désherbé
+prune|tailler|/ta.je/|Papa taille l'arbre.|taille
+roast|faire griller|/fɛʁ ɡʁi.je/|On a fait griller des patates douces dans le feu.|griller
+simmer|mijoter|/mi.ʒɔ.te/|Laisse mijoter la soupe une heure.|mijoter
+slurp|aspirer bruyamment|/as.pi.ʁe bʁɥi.ja.mɑ̃/|Il a aspiré ses nouilles bruyamment.|aspiré
+munch|grignoter|/ɡʁi.ɲɔ.te/|Le lapin grignote de la laitue.|grignote
+hiccup|avoir le hoquet|/a.vwaʁ lə ɔ.kɛ/|Je n'arrive pas à arrêter le hoquet.|hoquet
+blush|rougir|/ʁu.ʒiʁ/|Elle a rougi quand il lui a souri.|rougi
+pout|bouder|/bu.de/|La fille boude parce qu'elle est fâchée.|boude
+grin|sourire jusqu'aux oreilles|/su.ʁiʁ ʒys.k‿o.zɔ.ʁɛj/|Il m'a souri jusqu'aux oreilles.|souri
+sob|sangloter|/sɑ̃.ɡlɔ.te/|L'enfant sanglotait dans un coin.|sanglotait
+chuckle|glousser|/ɡlu.se/|Grand-père a gloussé en entendant la blague.|gloussé
+nudge|donner un coup de coude|/dɔ.ne œ̃ ku də kud/|Elle m'a donné un coup de coude.|coup de coude
+unfold|déplier|/de.pli.je/|Il a déplié la carte.|déplié
+perch|se percher|/sə pɛʁ.ʃe/|Un oiseau s'est perché sur la branche.|perché
+hover|faire du surplace|/fɛʁ dy syʁ.plas/|L'hélicoptère fait du surplace au-dessus de l'immeuble.|surplace
+frizzy|crépu|/kʁe.py/|Mes cheveux deviennent crépus quand il pleut.|crépus
+glossy|luisant|/lɥi.zɑ̃/|Le cheval a le poil luisant.|luisant
+lopsided|de travers|/də tʁa.vɛʁ/|Le gâteau est de travers.|de travers
+speckled|tacheté|/taʃ.te/|L'oiseau a pondu des œufs tachetés.|tachetés
+transparent|transparent|/tʁɑ̃s.pa.ʁɑ̃/|Le verre est transparent.|transparent
+blank|blanc|/blɑ̃/|Écris ton nom sur la feuille blanche.|blanche
+deserted|désert|/de.zɛʁ/|La plage était déserte en hiver.|déserte
+moonlit|éclairé par la lune|/e.klɛ.ʁe paʁ la lyn/|On a marché sur le chemin éclairé par la lune.|éclairé par la lune
+stuffed|repu|/ʁə.py/|Je suis repu après le dîner.|repu
+teary|embué de larmes|/ɑ̃.bɥe də laʁm/|Ses yeux étaient embués de larmes après le film.|embués de larmes
+upright|droit|/dʁwa/|Tiens-toi droit sur ta chaise.|droit
+torn|déchiré|/de.ʃi.ʁe/|Mon jean est déchiré au genou.|déchiré
+bent|tordu|/tɔʁ.dy/|La fourchette est tordue.|tordue
+knotted|noué|/nwe/|La corde est nouée.|nouée
+melted|fondu|/fɔ̃.dy/|La glace est fondue.|fondue
+silently|silencieusement|/si.lɑ̃.sjøz.mɑ̃/|Le chat a marché silencieusement.|silencieusement
+gracefully|gracieusement|/ɡʁa.sjøz.mɑ̃/|Le cygne nageait gracieusement.|gracieusement
+eagerly|avec impatience|/a.vɛk ɛ̃.pa.sjɑ̃s/|Les enfants attendaient le gâteau avec impatience.|avec impatience
+carelessly|par négligence|/paʁ ne.ɡli.ʒɑ̃s/|Il a fait tomber son téléphone par négligence.|par négligence
+steadily|sans arrêt|/sɑ̃.z‿a.ʁɛ/|Il a neigé sans arrêt toute la nuit.|sans arrêt

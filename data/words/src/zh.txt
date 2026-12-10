@@ -1498,3 +1498,103 @@ sleepily|睡眼惺忪地|shuìyǎn xīngsōng de|她睡眼惺忪地揉着眼睛�
 cheerfully|高兴地|gāoxìng de|他高兴地挥了挥手。|高兴地
 nervously|紧张地|jǐnzhāng de|她紧张地等着轮到自己。|紧张地
 curiously|好奇地|hàoqí de|猫好奇地看着箱子。|好奇地
+juggler|杂耍演员|záshuǎ yǎnyuán|杂耍演员在抛接五个球。|杂耍演员
+acrobat|杂技演员|zájì yǎnyuán|杂技演员在走钢丝。|杂技演员
+conductor|指挥|zhǐhuī|指挥在挥动指挥棒。|指挥在
+barber|理发师|lǐfàshī|理发师在给我剪头发。|理发师
+tailor|裁缝|cáifeng|裁缝在量我的手臂。|裁缝
+fisherman|渔夫|yúfū|渔夫钓到了一条大鱼。|渔夫
+beekeeper|养蜂人|yǎngfēngrén|养蜂人拿着蜂巢。|养蜂人
+goalkeeper|守门员|shǒuményuán|守门员接住了球。|守门员
+eyelash|睫毛|jiémáo|她的睫毛很长。|睫毛
+palm|手掌|shǒuzhǎng|我在手掌上写了备忘。|手掌
+wrinkle|皱纹|zhòuwén|奶奶的眼角有皱纹。|皱纹
+freckle|雀斑|quèbān|男孩的鼻子上有雀斑。|雀斑
+faucet|水龙头|shuǐlóngtóu|把水龙头关上。|水龙头
+doormat|门垫|méndiàn|在门垫上擦擦脚。|门垫
+dishwasher|洗碗机|xǐwǎnjī|把盘子放进洗碗机。|洗碗机
+washing machine|洗衣机|xǐyījī|洗衣机正在转。|洗衣机
+fireplace|壁炉|bìlú|我们坐在壁炉旁边。|壁炉
+bookshelf|书架|shūjià|书架上摆满了书。|书架
+quilt|拼布被|pīnbù bèi|这条拼布被是奶奶做的。|拼布被
+lid|盖子|gàizi|把锅盖上盖子。|盖子
+jug|壶|hú|壶里装着牛奶。|壶
+croissant|牛角面包|niújiǎo miànbāo|我早饭吃了牛角面包。|牛角面包
+bagel|贝果|bèiguǒ|她在贝果上抹了奶油奶酪。|贝果
+kiwi|猕猴桃|míhóutáo|把猕猴桃切成两半。|猕猴桃
+apricot|杏|xìng|杏又小又是橙色的。|杏
+raisin|葡萄干|pútaogān|这个面包里有葡萄干。|葡萄干
+pickle|酸黄瓜|suān huángguā|我喜欢三明治里夹酸黄瓜。|酸黄瓜
+stew|炖菜|dùncài|妈妈做了炖牛肉。|炖牛肉
+ice cube|冰块|bīngkuài|在我的饮料里放些冰块。|冰块
+marshmallow|棉花糖|miánhuatáng|我们在火上烤了棉花糖。|棉花糖
+ginger|姜|jiāng|姜茶能让身体暖和起来。|姜
+chick|小鸡|xiǎojī|小鸡从蛋里出来了。|小鸡
+duckling|小鸭子|xiǎo yāzi|小鸭子们跟着妈妈走。|小鸭子
+piglet|小猪|xiǎozhū|小猪在泥里玩。|小猪
+pony|小马|xiǎomǎ|妹妹骑了小马。|小马
+mole|鼹鼠|yǎnshǔ|一只鼹鼠从地里探出了头。|鼹鼠
+hawk|鹰|yīng|一只鹰在高空飞翔。|鹰
+toad|癞蛤蟆|làiháma|一只癞蛤蟆待在叶子下面。|癞蛤蟆
+walrus|海象|hǎixiàng|海象有长长的獠牙。|海象
+crow|乌鸦|wūyā|一只乌鸦停在栅栏上。|乌鸦
+hummingbird|蜂鸟|fēngniǎo|蜂鸟在吸花蜜。|蜂鸟
+stream|小溪|xiǎoxī|我们过了一条小溪。|小溪
+meadow|草地|cǎodì|草地上开着很多花。|草地
+pier|码头|mǎtóu|我们走到了码头的尽头。|码头
+icicle|冰柱|bīngzhù|屋檐上挂着冰柱。|冰柱
+haystack|干草堆|gāncǎo duī|孩子们跳进了干草堆。|干草堆
+scarecrow|稻草人|dàocǎorén|田里立着一个稻草人。|稻草人
+magnifying glass|放大镜|fàngdàjìng|我用放大镜看蚂蚁。|放大镜
+watering can|喷壶|pēnhú|她在用喷壶给花浇水。|喷壶
+paintbrush|画笔|huàbǐ|画完画要洗画笔。|画笔
+crayon|蜡笔|làbǐ|孩子在用蜡笔画画。|蜡笔
+chalk|粉笔|fěnbǐ|我们用粉笔在地上画了画。|粉笔
+marble|弹珠|dànzhū|弹珠在地板上滚了过去。|弹珠
+stapler|订书机|dìngshūjī|能借我用一下订书机吗？|订书机
+bandage|创可贴|chuāngkětiē|护士在我的膝盖上贴了创可贴。|创可贴
+tug|使劲拉|shǐjìn lā|小狗使劲拉绳子。|使劲拉
+swat|拍|pāi|他啪地拍死了苍蝇。|拍
+squash|压扁|yābiǎn|三明治在包里被压扁了。|压扁
+crumple|揉成一团|róuchéng yì tuán|她把纸揉成了一团。|揉成了一团
+wring|拧|nǐng|把毛巾拧干。|拧
+mend|缝补|féngbǔ|奶奶在缝补我的袜子。|缝补
+trace|描|miáo|用手指描这些字母。|描
+doodle|乱画|luàn huà|他在笔记本上乱画。|乱画
+scribble|涂鸦|túyā|宝宝在墙上涂鸦。|涂鸦
+weed|除草|chúcǎo|我们给花园除了草。|除了草
+prune|修剪|xiūjiǎn|爸爸在修剪树枝。|修剪
+roast|烤|kǎo|我们在篝火里烤了红薯。|烤
+simmer|慢炖|màndùn|把汤慢炖一个小时。|慢炖
+slurp|吸溜|xīliu|他吸溜吸溜地吃面条。|吸溜
+munch|大嚼|dàjiáo|兔子在大嚼生菜。|大嚼
+hiccup|打嗝|dǎgé|我打嗝停不下来。|打嗝
+blush|脸红|liǎnhóng|他对她一笑，她就脸红了。|脸红
+pout|撅嘴|juē zuǐ|女孩生气地撅起了嘴。|撅起了嘴
+grin|咧嘴笑|liězuǐ xiào|他对我咧嘴一笑。|咧嘴一笑
+sob|抽泣|chōuqì|孩子在角落里抽泣。|抽泣
+chuckle|轻声笑|qīngshēng xiào|爷爷听了笑话轻声笑了。|轻声笑
+nudge|用胳膊肘碰|yòng gēbozhǒu pèng|她用胳膊肘碰了碰我。|胳膊肘
+unfold|展开|zhǎnkāi|他展开了地图。|展开
+perch|栖息|qīxī|一只鸟栖息在树枝上。|栖息
+hover|盘旋|pánxuán|直升机在大楼上空盘旋。|盘旋
+frizzy|毛躁的|máozao de|下雨天我的头发会变得毛躁。|毛躁
+glossy|有光泽的|yǒu guāngzé de|那匹马的毛很有光泽。|光泽
+lopsided|歪的|wāi de|蛋糕歪了。|歪
+speckled|带斑点的|dài bāndiǎn de|鸟下了带斑点的蛋。|带斑点的
+transparent|透明的|tòumíng de|那块玻璃是透明的。|透明的
+blank|空白的|kòngbái de|在空白的纸上写上你的名字。|空白的
+deserted|空无一人的|kōng wú yì rén de|冬天的海滩空无一人。|空无一人
+moonlit|月光下的|yuèguāng xià de|我们走在月光下的小路上。|月光下的
+stuffed|吃撑了的|chīchēng le de|吃完晚饭我吃撑了。|吃撑了
+teary|含泪的|hánlèi de|看完电影她眼里含着泪。|含着泪
+upright|直|zhí|在椅子上坐直。|直
+torn|破的|pò de|我的牛仔裤膝盖破了。|破
+bent|弯的|wān de|叉子弯了。|弯
+knotted|打了结的|dǎle jié de|绳子打了结。|打了结
+melted|化了的|huàle de|冰淇淋化了。|化了
+silently|悄悄地|qiāoqiāo de|猫悄悄地走着。|悄悄地
+gracefully|优雅地|yōuyǎ de|天鹅优雅地游着。|优雅地
+eagerly|急切地|jíqiè de|孩子们急切地等着蛋糕。|急切地
+carelessly|不小心|bù xiǎoxīn|他不小心把手机掉了。|不小心
+steadily|不停地|bùtíng de|雪一整夜不停地下着。|不停地

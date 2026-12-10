@@ -1498,3 +1498,103 @@ sleepily|con aria assonnata|/kon ˈaːrja assonˈnaːta/|Lei si è stropicciata 
 cheerfully|allegramente|/alleɡraˈmente/|Lui ha salutato allegramente.|allegramente
 nervously|nervosamente|/nervozaˈmente/|Lei aspettava nervosamente il suo turno.|nervosamente
 curiously|con curiosità|/kon kurjoziˈta/|Il gatto ha guardato la scatola con curiosità.|con curiosità
+juggler|il giocoliere|/dʒokoˈljɛːre/|Il giocoliere fa roteare cinque palline.|giocoliere
+acrobat|l'acrobata|/aˈkrɔːbata/|L'acrobata cammina su una corda.|acrobata
+conductor|il direttore d'orchestra|/diretˈtoːre dorˈkɛstra/|Il direttore d'orchestra muove la bacchetta.|direttore d'orchestra
+barber|il barbiere|/barˈbjɛːre/|Il barbiere mi sta tagliando i capelli.|barbiere
+tailor|il sarto|/ˈsarto/|Il sarto mi sta misurando il braccio.|sarto
+fisherman|il pescatore|/peskaˈtoːre/|Il pescatore ha preso un pesce grosso.|pescatore
+beekeeper|l'apicoltore|/apikolˈtoːre/|L'apicoltore tiene in mano un favo.|apicoltore
+goalkeeper|il portiere|/porˈtjɛːre/|Il portiere ha preso la palla.|portiere
+eyelash|il ciglio|/ˈtʃiʎʎo/|Lei ha le ciglia lunghe.|ciglia
+palm|il palmo|/ˈpalmo/|Ho scritto un appunto sul palmo della mano.|palmo
+wrinkle|la ruga|/ˈruːɡa/|Mia nonna ha le rughe intorno agli occhi.|rughe
+freckle|la lentiggine|/lenˈtiddʒine/|Il bambino ha le lentiggini sul naso.|lentiggini
+faucet|il rubinetto|/rubiˈnetto/|Chiudi il rubinetto.|rubinetto
+doormat|lo zerbino|/dzerˈbiːno/|Pulisciti i piedi sullo zerbino.|zerbino
+dishwasher|la lavastoviglie|/lavastoˈviʎʎe/|Metti i piatti nella lavastoviglie.|lavastoviglie
+washing machine|la lavatrice|/lavaˈtriːtʃe/|La lavatrice sta centrifugando.|lavatrice
+fireplace|il camino|/kaˈmiːno/|Ci siamo seduti vicino al camino.|camino
+bookshelf|la libreria|/libreˈriːa/|La libreria è piena di libri.|libreria
+quilt|la trapunta|/traˈpunta/|Questa trapunta l'ha fatta mia nonna.|trapunta
+lid|il coperchio|/koˈpɛrkjo/|Metti il coperchio sulla pentola.|coperchio
+jug|la brocca|/ˈbrɔkka/|Nella brocca c'è del latte.|brocca
+croissant|il cornetto|/korˈnetto/|A colazione ho mangiato un cornetto.|cornetto
+bagel|il bagel|/ˈbeiɡel/|Lei ha spalmato il formaggio sul bagel.|bagel
+kiwi|il kiwi|/ˈkiːwi/|Taglia il kiwi a metà.|kiwi
+apricot|l'albicocca|/albiˈkɔkka/|Le albicocche sono piccole e arancioni.|albicocche
+raisin|l'uvetta|/uˈvetta/|In questo pane c'è l'uvetta.|uvetta
+pickle|il cetriolino|/tʃetrioˈliːno/|Mi piacciono i cetriolini nel panino.|cetriolini
+stew|lo spezzatino|/spettsaˈtiːno/|La mamma ha fatto lo spezzatino di manzo.|spezzatino
+ice cube|il cubetto di ghiaccio|/kuˈbetto di ˈɡjattʃo/|Mettimi dei cubetti di ghiaccio nella bibita.|cubetti di ghiaccio
+marshmallow|il marshmallow|/ˈmarʃmallou/|Abbiamo abbrustolito i marshmallow sul fuoco.|marshmallow
+ginger|lo zenzero|/ˈdzɛndzero/|La tisana allo zenzero ti scalda.|zenzero
+chick|il pulcino|/pulˈtʃiːno/|Il pulcino è uscito dall'uovo.|pulcino
+duckling|l'anatroccolo|/anaˈtrɔkkolo/|Gli anatroccoli seguono la mamma.|anatroccoli
+piglet|il maialino|/majaˈliːno/|Il maialino gioca nel fango.|maialino
+pony|il pony|/ˈpɔːni/|Mia sorella è andata sul pony.|pony
+mole|la talpa|/ˈtalpa/|Una talpa ha messo fuori la testa dal terreno.|talpa
+hawk|il falco|/ˈfalko/|Un falco vola alto nel cielo.|falco
+toad|il rospo|/ˈrɔspo/|Un rospo sta sotto la foglia.|rospo
+walrus|il tricheco|/triˈkɛːko/|Il tricheco ha zanne lunghe.|tricheco
+crow|il corvo|/ˈkɔrvo/|Un corvo è posato sulla staccionata.|corvo
+hummingbird|il colibrì|/koliˈbri/|Un colibrì beve da un fiore.|colibrì
+stream|il ruscello|/ruʃˈʃɛllo/|Abbiamo attraversato un piccolo ruscello.|ruscello
+meadow|il prato|/ˈpraːto/|Nel prato ci sono tanti fiori.|prato
+pier|il molo|/ˈmɔːlo/|Abbiamo camminato fino in fondo al molo.|molo
+icicle|il ghiacciolo|/ɡjatˈtʃɔːlo/|Dal tetto pendono i ghiaccioli.|ghiaccioli
+haystack|il pagliaio|/paʎˈʎaːjo/|I bambini sono saltati nel pagliaio.|pagliaio
+scarecrow|lo spaventapasseri|/spaventaˈpasseri/|Nel campo c'è uno spaventapasseri.|spaventapasseri
+magnifying glass|la lente d'ingrandimento|/ˈlɛnte diŋɡrandiˈmento/|Ho guardato la formica con la lente d'ingrandimento.|lente d'ingrandimento
+watering can|l'annaffiatoio|/annaffjaˈtoːjo/|Lei annaffia i fiori con l'annaffiatoio.|annaffiatoio
+paintbrush|il pennello|/penˈnɛllo/|Lava il pennello dopo aver dipinto.|pennello
+crayon|il pastello a cera|/pasˈtɛllo a ˈtʃeːra/|Il bambino disegna con i pastelli a cera.|pastelli a cera
+chalk|il gesso|/ˈdʒesso/|Abbiamo disegnato per terra con il gesso.|gesso
+marble|la biglia|/ˈbiʎʎa/|Le biglie sono rotolate sul pavimento.|biglie
+stapler|la pinzatrice|/pintsaˈtriːtʃe/|Mi presti la pinzatrice?|pinzatrice
+bandage|il cerotto|/tʃeˈrɔtto/|L'infermiera mi ha messo un cerotto sul ginocchio.|cerotto
+tug|tirare|/tiˈraːre/|Il cane ha tirato la corda.|tirato
+swat|schiacciare|/skjatˈtʃaːre/|Lui ha schiacciato la mosca.|schiacciato
+squash|schiacciarsi|/skjatˈtʃarsi/|Il panino si è schiacciato nello zaino.|schiacciato
+crumple|accartocciare|/akkartotˈtʃaːre/|Lei ha accartocciato il foglio.|accartocciato
+wring|strizzare|/stritˈtsaːre/|Strizza l'asciugamano.|Strizza
+mend|rammendare|/rammenˈdaːre/|La nonna sta rammendando il mio calzino.|rammendando
+trace|ripassare|/ripasˈsaːre/|Ripassa le lettere con il dito.|Ripassa
+doodle|scarabocchiare|/skarabokˈkjaːre/|Lui ha scarabocchiato sul quaderno.|scarabocchiato
+scribble|fare scarabocchi|/ˈfaːre skaraˈbɔkki/|Il bambino ha fatto scarabocchi sul muro.|scarabocchi
+weed|togliere le erbacce|/ˈtɔʎʎere le erˈbattʃe/|Abbiamo tolto le erbacce dal giardino.|erbacce
+prune|potare|/poˈtaːre/|Papà sta potando l'albero.|potando
+roast|arrostire|/arrosˈtiːre/|Abbiamo arrostito le patate dolci nel falò.|arrostito
+simmer|cuocere a fuoco lento|/ˈkwɔːtʃere a ˈfwɔːko ˈlɛnto/|Fai cuocere la zuppa a fuoco lento per un'ora.|a fuoco lento
+slurp|risucchiare|/risukˈkjaːre/|Lui ha risucchiato gli spaghetti rumorosamente.|risucchiato
+munch|sgranocchiare|/zɡranokˈkjaːre/|Il coniglio sgranocchia la lattuga.|sgranocchia
+hiccup|avere il singhiozzo|/aˈveːre il siŋˈɡjottso/|Non mi passa il singhiozzo.|singhiozzo
+blush|arrossire|/arrosˈsiːre/|Lei è arrossita quando lui le ha sorriso.|arrossita
+pout|fare il broncio|/ˈfaːre il ˈbrontʃo/|La bambina fa il broncio perché è arrabbiata.|broncio
+grin|sorridere a trentadue denti|/sorˈriːdere a trentaˈduːe ˈdɛnti/|Lui mi ha sorriso a trentadue denti.|sorriso
+sob|singhiozzare|/siŋɡjotˈtsaːre/|Il bambino singhiozzava in un angolo.|singhiozzava
+chuckle|ridacchiare|/ridakˈkjaːre/|Il nonno ha ridacchiato alla battuta.|ridacchiato
+nudge|dare una gomitata|/ˈdaːre una ɡomiˈtaːta/|Lei mi ha dato una gomitata.|gomitata
+unfold|aprire|/aˈpriːre/|Lui ha aperto la cartina.|aperto
+perch|posarsi|/poˈzarsi/|Un uccello si è posato sul ramo.|posato
+hover|restare sospeso|/resˈtaːre soˈspeːzo/|L'elicottero resta sospeso sopra l'edificio.|sospeso
+frizzy|crespo|/ˈkrespo/|Quando piove i miei capelli diventano crespi.|crespi
+glossy|lucido|/ˈluːtʃido/|Il cavallo ha il pelo lucido.|lucido
+lopsided|storto|/ˈstɔrto/|La torta è storta.|storta
+speckled|maculato|/makuˈlaːto/|L'uccello ha deposto uova maculate.|maculate
+transparent|trasparente|/traspaˈrɛnte/|Il vetro è trasparente.|trasparente
+blank|bianco|/ˈbjaŋko/|Scrivi il tuo nome sul foglio bianco.|bianco
+deserted|deserto|/deˈzɛrto/|D'inverno la spiaggia era deserta.|deserta
+moonlit|illuminato dalla luna|/illumiˈnaːto ˈdalla ˈluːna/|Abbiamo camminato sul sentiero illuminato dalla luna.|illuminato dalla luna
+stuffed|pieno|/ˈpjɛːno/|Dopo cena sono pieno.|pieno
+teary|lucido di lacrime|/ˈluːtʃido di ˈlaːkrime/|Dopo il film aveva gli occhi lucidi di lacrime.|lacrime
+upright|dritto|/ˈdritto/|Stai seduto dritto sulla sedia.|dritto
+torn|strappato|/strapˈpaːto/|I miei jeans sono strappati sul ginocchio.|strappati
+bent|piegato|/pjeˈɡaːto/|La forchetta è piegata.|piegata
+knotted|annodato|/annoˈdaːto/|La corda è annodata.|annodata
+melted|sciolto|/ˈʃɔlto/|Il gelato è sciolto.|sciolto
+silently|in silenzio|/in siˈlɛntsjo/|Il gatto ha camminato in silenzio.|in silenzio
+gracefully|con grazia|/kon ˈɡrattsja/|Il cigno nuotava con grazia.|con grazia
+eagerly|con impazienza|/kon impatˈtsjɛntsa/|I bambini aspettavano la torta con impazienza.|con impazienza
+carelessly|per distrazione|/per distratˈtsjoːne/|Lui ha fatto cadere il telefono per distrazione.|per distrazione
+steadily|senza sosta|/ˈsɛntsa ˈsɔsta/|La neve è caduta senza sosta tutta la notte.|senza sosta
