@@ -3097,7 +3097,7 @@ figure|o algarismo|/awɡaˈɾizmu/|Escreva o algarismo no quadrado.|algarismo
 height|a altura|/awˈtuɾɐ/|Qual é a altura desta torre?|altura
 invention|a invenção|/ĩvẽˈsɐ̃w̃/|O telefone foi uma grande invenção.|invenção
 material|o material|/mateɾiˈaw/|De que material é esta bolsa?|material
-officer|o oficial|/ofisiˈaw/|O oficial deu ordens aos soldados.|oficial
+officer|o oficial do exército|/ofisiˈaw/|O oficial deu ordens aos soldados.|oficial
 permission|a permissão|/peʁmiˈsɐ̃w̃/|Você precisa de permissão para entrar nesta sala.|permissão
 prayer|a oração|/oɾaˈsɐ̃w̃/|Ela fez uma oração antes do jantar.|oração
 rank|a patente|/paˈtẽtʃi/|Ele tem a patente de capitão.|patente
@@ -3198,3 +3198,103 @@ prediction|a previsão|/pɾeviˈzɐ̃w̃/|A minha previsão estava certa.|previs
 reaction|a reação|/ʁeaˈsɐ̃w̃/|A reação dele foi engraçada.|reação
 section|a seção|/seˈsɐ̃w̃/|A seção infantil fica lá em cima.|seção
 software|o software|/ˈsɔftwɛʁ/|Instale o software novo.|software
+stress|o estresse|/isˈtɾɛsi/|As provas causam muito estresse.|estresse
+tax|o imposto|/ĩˈpostu/|Nós pagamos imposto em tudo o que compramos.|imposto
+track|a pista de corrida|/ˈpistɐ dʒi koˈʁidɐ/|Os corredores estão na pista de corrida.|pista de corrida
+variety|a variedade|/vaɾjeˈdadʒi/|A loja tem uma grande variedade de chás.|variedade
+zone|a zona|/ˈzonɐ/|Esta é uma zona de proibido estacionar.|zona
+novelist|o romancista|/ʁomɐ̃ˈsistɐ/|O romancista está escrevendo um livro novo.|romancista
+aisle|o corredor do mercado|/koʁeˈdoʁ du meʁˈkadu/|O cereal está no corredor cinco.|corredor
+buffet|o bufê|/buˈfe/|O hotel tem um bufê de café da manhã.|bufê
+deck|o convés|/kõˈvɛs/|Nós ficamos no convés do navio.|convés
+keychain|o chaveiro|/ʃaˈvejɾu/|Eu comprei um chaveiro de panda.|chaveiro
+razor|o barbeador|/baʁbeaˈdoʁ/|O papai faz a barba com o barbeador.|barbeador
+treadmill|a esteira|/isˈtejɾɐ/|Ela corre na esteira.|esteira
+makeup|a maquiagem|/makiˈaʒẽj̃/|A atriz está passando maquiagem.|maquiagem
+vaccine|a vacina|/vaˈsinɐ/|A enfermeira me deu a vacina.|vacina
+underwear|a roupa íntima|/ˈʁowpɐ ˈĩtʃimɐ/|Leve roupa íntima suficiente para a viagem.|roupa íntima
+handful|o punhado|/puˈɲadu/|Ela comeu um punhado de castanhas.|punhado
+stranger|a pessoa desconhecida|/peˈsoɐ dʒiskoɲeˈsidɐ/|Não fale com pessoas desconhecidas.|pessoas desconhecidas
+compost|o adubo orgânico|/aˈdubu oʁˈɡɐniku/|Nós fazemos adubo orgânico com restos de comida.|adubo orgânico
+coupon|o cupom|/kuˈpõ/|Eu usei um cupom para ganhar desconto.|cupom
+bay|a baía|/baˈiɐ/|Os barcos estão navegando na baía.|baía
+repair|o conserto|/kõˈseʁtu/|O telhado precisa de conserto.|conserto
+behave|comportar-se|/kõpoʁˈtaʁsi/|Comporte-se no museu.|Comporte-se
+correct|corrigir|/koʁiˈʒiʁ/|A professora corrigiu os meus erros.|corrigiu
+doubt|duvidar|/duviˈdaʁ/|Eu duvido que chova hoje.|duvido
+improve|aprimorar-se|/apɾimoˈɾaʁsi/|O desenho dele se aprimorou muito.|aprimorou
+perform|apresentar-se|/apɾezẽˈtaʁsi/|A banda se apresentou no palco.|apresentou
+react|reagir|/ʁeaˈʒiʁ/|Como ela reagiu à notícia?|reagiu
+request|solicitar|/solisiˈtaʁ/|Ela solicitou um assento na janela.|solicitou
+split|rachar|/ʁaˈʃaʁ/|Vamos rachar a pizza.|rachar
+unite|unir-se|/uˈniʁsi/|Os moradores se uniram para consertar a ponte.|uniram
+bully|intimidar|/ĩtʃimiˈdaʁ/|Nunca intimide outras crianças.|intimide
+explode|explodir|/esploˈdʒiʁ/|Os fogos explodiram no céu.|explodiram
+give up|desistir|/dezisˈtʃiʁ/|Não desista!|desista
+carry on|prosseguir|/pɾoseˈɡiʁ/|Prossiga com o seu trabalho.|Prossiga
+grow up|crescer (ser criado)|/kɾiˈadu/|Eu fui criado numa cidade pequena.|criado
+quit|pedir demissão|/peˈdʒiʁ demiˈsɐ̃w̃/|Ele pediu demissão do trabalho.|pediu demissão
+let down|decepcionar|/desepsjoˈnaʁ/|Não me decepcione.|decepcione
+get off|descer|/deˈseʁ/|Desça do ônibus no próximo ponto.|Desça
+take after|puxar a|/puˈʃaʁ a/|Ela puxou à mãe.|puxou
+line up|fazer fila|/faˈzeʁ ˈfilɐ/|Façam fila na porta, por favor.|Façam fila
+possible|possível|/poˈsivew/|É possível nadar aqui?|possível
+digital|digital|/dʒiʒiˈtaw/|Eu tenho um relógio digital.|digital
+common|corriqueiro|/koʁiˈkejɾu/|Os pardais são pássaros corriqueiros.|corriqueiros
+final|final|/fiˈnaw/|Este é o jogo final da temporada.|final
+innocent|inocente|/inoˈsẽtʃi/|O homem disse que era inocente.|inocente
+official|oficial|/ofisiˈaw/|Este é o site oficial.|oficial
+responsible|responsável|/ʁespõˈsavew/|Eu sou responsável por alimentar os peixes.|responsável
+tender|tenro|/ˈtẽʁu/|O bife está bem tenro.|tenro
+visible|visível|/viˈzivew/|A lua está visível esta noite.|visível
+brief|breve|/ˈbɾɛvi/|Ele deu uma resposta breve.|breve
+elegant|elegante|/eleˈɡɐ̃tʃi/|Ela usava um vestido elegante.|elegante
+festive|festivo|/fesˈtʃivu/|As ruas estão com um clima festivo.|festivo
+hopeless|negado|/neˈɡadu/|Eu sou negado para desenho... uma negação.|negado
+marvelous|esplêndido|/isˈplẽdʒidu/|Que vista esplêndida!|esplêndida
+obvious|óbvio|/ˈɔbvju/|A resposta é óbvia.|óbvia
+portable|portátil|/poʁˈtatʃiw/|Esta é uma caixa de som portátil.|portátil
+sensible|sensato|/sẽˈsatu/|Vestir o casaco foi uma escolha sensata.|sensata
+superb|soberbo|/soˈbeʁbu/|O chef preparou uma refeição soberba.|soberba
+unfamiliar|desconhecido para mim|/dʒiskoɲeˈsidɐ/|Esta rua me é estranha, pouco familiar.|pouco familiar
+willing|disposto|/disˈpostu/|Ele está disposto a ajudar.|disposto
+equally|igualmente|/iɡwawˈmẽtʃi/|Divida as balas igualmente.|igualmente
+literally|literalmente|/liteɾawˈmẽtʃi/|O bolo era literalmente do tamanho de uma mesa.|literalmente
+somehow|de alguma forma|/dʒi awˈɡumɐ ˈfɔʁmɐ/|De alguma forma terminamos a tempo.|De alguma forma
+purse|o porta-moedas|/ˌpɔʁtɐˈmwɛdɐs/|Ela tirou uma moeda do porta-moedas.|porta-moedas
+screen|a tela|/ˈtɛlɐ/|A tela do celular está trincada.|tela
+pill|o comprimido|/kõpɾiˈmidu/|Tome um comprimido por dia.|comprimido
+ingredient|o ingrediente|/ĩɡɾediˈẽtʃi/|A farinha é o ingrediente principal do pão.|ingrediente
+shrine|o santuário|/sɐ̃tuˈaɾju/|Nós visitamos um santuário em Quioto.|santuário
+cauliflower|a couve-flor|/ˈkovi ˈfloʁ/|Eu não gosto de couve-flor.|couve-flor
+court|a quadra|/ˈkwadɾɐ/|Eles estão jogando na quadra de tênis.|quadra
+seatbelt|o cinto de segurança|/ˈsĩtu dʒi seɡuˈɾɐ̃sɐ/|Coloque o cinto de segurança.|cinto de segurança
+activity|a atividade|/atʃiviˈdadʒi/|Nadar é a minha atividade favorita.|atividade
+blood|o sangue|/ˈsɐ̃ɡi/|A enfermeira tirou sangue do meu braço.|sangue
+condition|o estado|/isˈtadu/|O carro velho está em bom estado.|estado
+duty|o dever|/deˈveʁ/|Passear com o cachorro é o meu dever.|dever
+goal|o gol|/ˈɡɔw/|Ele marcou um gol.|gol
+luck|a sorte|/ˈsɔʁtʃi/|Boa sorte na prova!|sorte
+person|a pessoa|/peˈsoɐ/|Ela é uma pessoa muito gentil.|pessoa
+talent|o talento|/taˈlẽtu/|Ela tem talento para a música.|talento
+apology|o pedido de desculpas|/peˈdʒidu dʒi disˈkuwpɐs/|Ele fez um pedido de desculpas ao amigo.|pedido de desculpas
+breeze|a brisa|/ˈbɾizɐ/|Está soprando uma brisa fresca.|brisa
+prince|o príncipe|/ˈpɾĩsipi/|O príncipe mora num castelo.|príncipe
+course|o curso|/ˈkuʁsu/|Eu estou fazendo um curso de culinária.|curso
+discount|o desconto|/disˈkõtu/|Estes sapatos estão com desconto.|desconto
+equipment|o equipamento|/ekipaˈmẽtu/|Nós precisamos de equipamento de acampamento.|equipamento
+form|o formulário|/foʁmuˈlaɾju/|Preencha este formulário, por favor.|formulário
+hint|a dica|/ˈdʒikɐ/|Você me dá uma dica?|dica
+item|o item|/ˈitẽj̃/|Cada item custa um dólar.|item
+method|o método|/ˈmɛtodu/|Este é um método fácil de fazer pão.|método
+option|a opção|/opˈsɐ̃w̃/|Você tem duas opções.|opções
+phrase|a expressão|/ispɾeˈsɐ̃w̃/|Aprenda esta expressão útil.|expressão
+preparation|a preparação|/pɾepaɾaˈsɐ̃w̃/|A festa precisa de muita preparação.|preparação
+relationship|o relacionamento|/ʁelasjonɐˈmẽtu/|Eles têm um bom relacionamento.|relacionamento
+sentence|a frase|/ˈfɾazi/|Escreva uma frase com esta palavra.|frase
+soil|a terra vegetal|/ˈtɛʁɐ veʒeˈtaw/|Coloque um pouco de terra vegetal no vaso.|terra vegetal
+stripe|a listra|/ˈlistɾɐ/|A zebra tem listras pretas e brancas.|listras
+teenager|o adolescente|/adoleˈsẽtʃi/|O meu irmão é adolescente.|adolescente
+trap|a armadilha|/aʁmaˈdʒiʎɐ/|O rato está na armadilha.|armadilha
+vehicle|o veículo|/veˈikulu/|Não são permitidos veículos no parque.|veículos
+actress|a atriz|/aˈtɾis/|A atriz ganhou um prêmio.|atriz

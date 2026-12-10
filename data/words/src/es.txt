@@ -3097,7 +3097,7 @@ figure|la cifra|/ˈθi.fɾa/|Escribe la cifra en la casilla.|cifra
 height|la altura|/alˈtu.ɾa/|¿Cuál es la altura de esta torre?|altura
 invention|el invento|/imˈben.to/|El teléfono fue un gran invento.|invento
 material|el material|/ma.teˈɾjal/|¿De qué material es esta bolsa?|material
-officer|el oficial|/o.fiˈθjal/|El oficial dio órdenes a los soldados.|oficial
+officer|el oficial del ejército|/o.fiˈθjal/|El oficial dio órdenes a los soldados.|oficial
 permission|el permiso|/peɾˈmi.so/|Necesitas permiso para entrar en esta sala.|permiso
 prayer|la oración (rezo)|/o.ɾaˈθjon/|Dijo una oración antes de cenar.|oración
 rank|el rango|/ˈraŋ.ɡo/|Tiene el rango de capitán.|rango
@@ -3198,3 +3198,103 @@ prediction|la predicción|/pɾe.ðikˈθjon/|Mi predicción fue correcta.|predic
 reaction|la reacción|/re.akˈθjon/|Su reacción fue graciosa.|reacción
 section|el área|/ˈa.ɾe.a/|El área infantil está arriba.|área
 software|el software (programa)|/ˈsof.weɾ/|Instala el software nuevo.|software
+stress|el estrés|/esˈtɾes/|Los exámenes causan mucho estrés.|estrés
+tax|el impuesto|/imˈpwes.to/|Pagamos impuestos por todo lo que compramos.|impuestos
+track|la pista de atletismo|/ˈpis.ta ðe a.tleˈtis.mo/|Los corredores están en la pista de atletismo.|pista de atletismo
+variety|la variedad|/ba.ɾjeˈðað/|La tienda tiene una gran variedad de tés.|variedad
+zone|el sector|/sekˈtoɾ/|Este es un sector de no estacionar.|sector
+novelist|el novelista|/no.βeˈlis.ta/|El novelista está escribiendo un libro nuevo.|novelista
+aisle|el pasillo del súper|/paˈsi.ʎo/|Los cereales están en el pasillo cinco.|pasillo
+buffet|el bufé|/buˈfe/|El hotel tiene un bufé de desayuno.|bufé
+deck|la cubierta|/kuˈβjeɾ.ta/|Estábamos en la cubierta del barco.|cubierta
+keychain|el llavero|/ʎaˈβe.ɾo/|Compré un llavero de panda.|llavero
+razor|la cuchilla de afeitar|/kuˈtʃi.ʎa ðe a.fejˈtaɾ/|Papá se afeita con una cuchilla de afeitar.|cuchilla de afeitar
+treadmill|la cinta de correr|/ˈθin.ta ðe koˈreɾ/|Corre en la cinta de correr.|cinta de correr
+makeup|el maquillaje|/ma.kiˈʎa.xe/|La actriz se está poniendo maquillaje.|maquillaje
+vaccine|la vacuna|/baˈku.na/|La enfermera me puso una vacuna.|vacuna
+underwear|la ropa interior|/ˈro.pa in.teˈɾjoɾ/|Lleva suficiente ropa interior para el viaje.|ropa interior
+handful|el puñado|/puˈɲa.ðo/|Se comió un puñado de nueces.|puñado
+stranger|el forastero|/fo.ɾasˈte.ɾo/|No hables con forasteros.|forasteros
+compost|el compost|/komˈpost/|Hacemos compost con restos de comida.|compost
+coupon|el cupón|/kuˈpon/|Usé un cupón para tener un descuento.|cupón
+bay|la bahía|/baˈi.a/|Hay barcos navegando en la bahía.|bahía
+repair|la reparación|/re.pa.ɾaˈθjon/|El tejado necesita una reparación.|reparación
+behave|portarse bien|/poɾˈtaɾ.se ˈβjen/|Pórtate bien en el museo.|Pórtate bien
+correct|corregir|/ko.reˈxiɾ/|La maestra corrigió mis errores.|corrigió
+doubt|dudar|/duˈðaɾ/|Dudo que llueva hoy.|Dudo
+improve|progresar|/pɾo.ɣɾeˈsaɾ/|Su dibujo ha progresado mucho.|progresado
+perform|actuar|/akˈtwaɾ/|La banda actuó en el escenario.|actuó
+react|reaccionar|/re.ak.θjoˈnaɾ/|¿Cómo reaccionó ante la noticia?|reaccionó
+request|hacer una petición|/aˈθeɾ ˈu.na pe.tiˈθjon/|Hizo la petición de un asiento junto a la ventana.|petición
+split|partir|/paɾˈtiɾ/|Partamos la pizza.|Partamos
+unite|aunar fuerzas|/awˈnaɾ ˈfweɾ.θas/|Los vecinos aunaron fuerzas para arreglar el puente.|aunaron fuerzas
+bully|acosar|/a.koˈsaɾ/|Nunca acoses a otros niños.|acoses
+explode|explotar|/eks.ploˈtaɾ/|Los fuegos artificiales explotaron en el cielo.|explotaron
+give up|rendirse|/renˈdiɾ.se/|¡No te rindas!|rindas
+carry on|proseguir|/pɾo.seˈɣiɾ/|Prosigue con tu trabajo.|Prosigue
+grow up|criarse|/kɾiˈaɾ.se/|Me crié en un pueblo pequeño.|crié
+quit|renunciar|/re.nunˈθjaɾ/|Renunció a su trabajo.|Renunció
+let down|decepcionar|/de.θep.θjoˈnaɾ/|No me decepciones.|decepciones
+get off|bajarse|/baˈxaɾ.se/|Bájate del autobús en la próxima parada.|Bájate
+take after|salir a|/saˈliɾ a/|Ha salido a su madre.|salido a
+line up|hacer fila|/aˈθeɾ ˈfi.la/|Hagan fila en la puerta, por favor.|Hagan fila
+possible|posible|/poˈsi.βle/|¿Es posible nadar aquí?|posible
+digital|digital|/di.xiˈtal/|Tengo un reloj digital.|digital
+common|común|/koˈmun/|Los gorriones son pájaros comunes.|comunes
+final|final|/fiˈnal/|Este es el partido final de la temporada.|final
+innocent|inocente|/i.noˈθen.te/|El hombre dijo que era inocente.|inocente
+official|oficial|/o.fiˈθjal/|Este es el sitio web oficial.|oficial
+responsible|encargado|/eŋ.kaɾˈɣa.ðo/|Soy el encargado de dar de comer a los peces.|encargado
+tender|tierno|/ˈtjeɾ.no/|El filete está muy tierno.|tierno
+visible|visible|/biˈsi.βle/|La luna es visible esta noche.|visible
+brief|breve|/ˈbɾe.βe/|Dio una respuesta breve.|breve
+elegant|refinado|/re.fiˈna.ðo/|Llevaba un vestido refinado.|refinado
+festive|festivo|/fesˈti.βo/|Las calles tienen un aire festivo.|festivo
+hopeless|negado|/neˈɣa.ðo/|Soy negado para el dibujo.|negado
+marvelous|espléndido|/esˈplen.di.ðo/|¡Qué vista tan espléndida!|espléndida
+obvious|obvio|/ˈoβ.βjo/|La respuesta es obvia.|obvia
+portable|portátil|/poɾˈta.til/|Este es un altavoz portátil.|portátil
+sensible|sensato|/senˈsa.to/|Ponerse el abrigo fue una decisión sensata.|sensata
+superb|soberbio|/soˈβeɾ.βjo/|El chef preparó una comida soberbia.|soberbia
+unfamiliar|desconocido para|/des.ko.noˈθi.ða/|Esta calle me es desconocida, poco familiar.|poco familiar
+willing|dispuesto|/disˈpwes.to/|Está dispuesto a ayudar.|dispuesto
+equally|a partes iguales|/a ˈpaɾ.tes iˈɣwa.les/|Reparte los caramelos a partes iguales.|a partes iguales
+literally|literalmente|/li.te.ɾalˈmen.te/|El pastel era literalmente tan grande como una mesa.|literalmente
+somehow|de alguna manera|/de alˈɣu.na maˈne.ɾa/|De alguna manera terminamos a tiempo.|De alguna manera
+purse|el monedero|/mo.neˈðe.ɾo/|Sacó una moneda del monedero.|monedero
+screen|la pantalla|/panˈta.ʎa/|La pantalla del móvil está rota.|pantalla
+pill|la pastilla|/pasˈti.ʎa/|Tómate una pastilla al día.|pastilla
+ingredient|el ingrediente|/iŋ.ɡɾeˈðjen.te/|La harina es el ingrediente principal del pan.|ingrediente
+shrine|el santuario|/san.tuˈa.ɾjo/|Visitamos un santuario en Kioto.|santuario
+cauliflower|la coliflor|/ko.liˈfloɾ/|No me gusta la coliflor.|coliflor
+court|la cancha|/ˈkan.tʃa/|Están jugando en la cancha de tenis.|cancha
+seatbelt|el cinturón de seguridad|/θin.tuˈɾon de se.ɣu.ɾiˈðað/|Abróchate el cinturón de seguridad.|cinturón de seguridad
+activity|la actividad|/ak.ti.βiˈðað/|Nadar es mi actividad favorita.|actividad
+blood|la sangre|/ˈsaŋ.ɡɾe/|La enfermera me sacó sangre del brazo.|sangre
+condition|el estado|/esˈta.ðo/|El coche viejo está en buen estado.|estado
+duty|el deber|/deˈβeɾ/|Pasear al perro es mi deber.|deber
+goal|el gol|/ɡol/|Marcó un gol.|gol
+luck|la suerte|/ˈsweɾ.te/|¡Buena suerte en el examen!|suerte
+person|la persona|/peɾˈso.na/|Es una persona muy amable.|persona
+talent|el talento|/taˈlen.to/|Tiene talento para la música.|talento
+apology|la disculpa|/disˈkul.pa/|Le pidió disculpas a su amigo.|disculpas
+breeze|la brisa|/ˈbɾi.sa/|Sopla una brisa fresca.|brisa
+prince|el príncipe|/ˈpɾin.θi.pe/|El príncipe vive en un castillo.|príncipe
+course|el curso|/ˈkuɾ.so/|Estoy haciendo un curso de cocina.|curso
+discount|el descuento|/desˈkwen.to/|Estos zapatos tienen descuento.|descuento
+equipment|el equipamiento|/e.ki.pa.ˈmjen.to/|Necesitamos equipamiento de acampada.|equipamiento
+form|el formulario|/foɾ.muˈla.ɾjo/|Rellene este formulario, por favor.|formulario
+hint|la pista (sugerencia)|/ˈpis.ta/|¿Me das una pista?|pista
+item|el producto|/pɾoˈðuk.to/|Cada producto cuesta un dólar.|producto
+method|el método|/ˈme.to.ðo/|Este es un método fácil para hacer pan.|método
+option|la opción|/opˈθjon/|Tienes dos opciones.|opciones
+phrase|la frase hecha|/ˈfɾa.se ˈe.tʃa/|Aprende esta frase hecha tan útil.|frase hecha
+preparation|la preparación|/pɾe.pa.ɾaˈθjon/|La fiesta necesita mucha preparación.|preparación
+relationship|la relación|/re.laˈθjon/|Tienen una buena relación.|relación
+sentence|la frase|/ˈfɾa.se/|Escribe una frase con esta palabra.|frase
+soil|el sustrato|/susˈtɾa.to/|Pon un poco de sustrato en la maceta.|sustrato
+stripe|la franja|/ˈfɾaŋ.xa/|La cebra tiene franjas blancas y negras.|franjas
+teenager|el adolescente|/a.ðo.leˈsen.te/|Mi hermano es un adolescente.|adolescente
+trap|la trampa|/ˈtɾam.pa/|El ratón está en la trampa.|trampa
+vehicle|el vehículo|/beˈi.ku.lo/|No se permiten vehículos en el parque.|vehículos
+actress|la actriz|/akˈtɾiθ/|La actriz ganó un premio.|actriz

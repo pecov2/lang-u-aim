@@ -3097,7 +3097,7 @@ figure|la cifra|/ˈtʃifra/|Scrivi la cifra nella casella.|cifra
 height|l'altezza|/alˈtettsa/|Qual è l'altezza di questa torre?|altezza
 invention|l'invenzione|/invenˈtsjone/|Il telefono è stato una grande invenzione.|invenzione
 material|il materiale|/mateˈrjale/|Di che materiale è questa borsa?|materiale
-officer|l'ufficiale|/uffiˈtʃale/|L'ufficiale ha dato ordini ai soldati.|ufficiale
+officer|l'ufficiale dell'esercito|/uffiˈtʃale/|L'ufficiale ha dato ordini ai soldati.|ufficiale
 permission|il permesso|/perˈmesso/|Serve il permesso per entrare in questa stanza.|permesso
 prayer|la preghiera|/preˈɡjɛra/|Ha detto una preghiera prima di cena.|preghiera
 rank|il rango|/ˈraŋɡo/|Ha il rango di capitano.|rango
@@ -3198,3 +3198,103 @@ prediction|la previsione|/previˈzjone/|La mia previsione era giusta.|previsione
 reaction|la reazione|/reatˈtsjone/|La sua reazione è stata divertente.|reazione
 section|la sezione|/setˈtsjone/|La sezione per bambini è al piano di sopra.|sezione
 software|il software|/ˈsɔftwer/|Installa il nuovo software.|software
+stress|lo stress|/strɛs/|Gli esami causano molto stress.|stress
+tax|la tassa|/ˈtassa/|Paghiamo la tassa su tutto ciò che compriamo.|tassa
+track|la pista|/ˈpista/|I corridori sono sulla pista.|pista
+variety|la varietà|/varjeˈta/|Il negozio ha una grande varietà di tè.|varietà
+zone|il settore|/setˈtore/|Questo è un settore di divieto di sosta.|settore
+novelist|il romanziere|/romanˈdzjɛre/|Il romanziere sta scrivendo un nuovo libro.|romanziere
+aisle|la corsia|/korˈsia/|I cereali sono nella corsia cinque.|corsia
+buffet|il buffet|/bufˈfɛ/|L'albergo ha un buffet per la colazione.|buffet
+deck|il ponte della nave|/ˈponte ˈdella ˈnave/|Eravamo sul ponte della nave.|ponte della nave
+keychain|il portachiavi|/portaˈkjavi/|Ho comprato un portachiavi a forma di panda.|portachiavi
+razor|il rasoio|/raˈzojo/|Papà si fa la barba con il rasoio.|rasoio
+treadmill|il tapis roulant|/taˈpi ruˈlan/|Corre sul tapis roulant.|tapis roulant
+makeup|il make-up|/meˈkap/|L'attrice si sta mettendo il make-up.|make-up
+vaccine|il vaccino|/vatˈtʃino/|L'infermiera mi ha fatto il vaccino.|vaccino
+underwear|la biancheria intima|/bjankeˈria ˈintima/|Porta abbastanza biancheria intima per il viaggio.|biancheria intima
+handful|la manciata|/manˈtʃata/|Ha mangiato una manciata di noci.|manciata
+stranger|l'estraneo|/esˈtraneo/|Non parlare con gli estranei.|estranei
+compost|il compost|/ˈkɔmpost/|Facciamo il compost con gli avanzi di cibo.|compost
+coupon|il buono sconto|/ˈbwɔno ˈskonto/|Ho usato un buono sconto.|buono sconto
+bay|la baia|/ˈbaja/|Ci sono barche che navigano nella baia.|baia
+repair|la riparazione|/riparatˈtsjone/|Il tetto ha bisogno di una riparazione.|riparazione
+behave|comportarsi bene|/komporˈtarsi ˈbɛne/|Comportati bene al museo.|Comportati bene
+correct|correggere|/korˈrɛddʒere/|La maestra ha corretto i miei errori.|corretto
+doubt|dubitare|/dubiˈtare/|Dubito che oggi piova.|Dubito
+improve|migliorare|/miʎʎoˈrare/|Il suo disegno è migliorato molto.|migliorato
+perform|esibirsi|/eziˈbirsi/|La band si è esibita sul palco.|esibita
+react|reagire|/reaˈdʒire/|Come ha reagito alla notizia?|reagito
+request|richiedere|/riˈkjɛdere/|Ha richiesto un posto vicino al finestrino.|richiesto
+split|dividersi|/diˈvidersi/|Dividiamoci la pizza.|Dividiamoci
+unite|unire le forze|/uˈnire le ˈfɔrtse/|Gli abitanti hanno unito le forze per riparare il ponte.|unito le forze
+bully|fare il bullo|/ˈfare il ˈbullo/|Non fare mai il bullo con gli altri bambini.|fare mai il bullo
+explode|esplodere|/esˈplɔdere/|I fuochi d'artificio sono esplosi nel cielo.|esplosi
+give up|arrendersi|/arˈrɛndersi/|Non arrenderti!|arrenderti
+carry on|proseguire|/proseˈɡwire/|Prosegui con il tuo lavoro.|Prosegui
+grow up|diventare grande|/divenˈtare ˈɡrande/|Sono diventato grande in un paesino.|diventato grande
+quit|licenziarsi|/litʃenˈtsjarsi/|Si è licenziato dal lavoro.|licenziato
+let down|deludere|/deˈludere/|Non deludermi.|deludermi
+get off|scendere|/ˈʃendere/|Scendi dall'autobus alla prossima fermata.|Scendi
+take after|somigliare|/somiʎˈʎare/|Somiglia a sua madre.|Somiglia
+line up|mettersi in fila|/ˈmettersi in ˈfila/|Mettetevi in fila davanti alla porta.|in fila
+possible|possibile|/posˈsibile/|È possibile nuotare qui?|possibile
+digital|digitale|/didʒiˈtale/|Ho un orologio digitale.|digitale
+common|comune|/koˈmune/|I passeri sono uccelli comuni.|comuni
+final|finale|/fiˈnale/|Questa è la partita finale della stagione.|finale
+innocent|innocente|/innoˈtʃɛnte/|L'uomo ha detto di essere innocente.|innocente
+official|ufficiale|/uffiˈtʃale/|Questo è il sito ufficiale.|ufficiale
+responsible|responsabile|/responˈsabile/|Sono responsabile di dare da mangiare ai pesci.|responsabile
+tender|tenero|/ˈtenero/|La bistecca è molto tenera.|tenera
+visible|visibile|/viˈzibile/|Stasera la luna è visibile.|visibile
+brief|breve|/ˈbrɛve/|Ha dato una risposta breve.|breve
+elegant|raffinato|/raffiˈnato/|Indossava un vestito raffinato.|raffinato
+festive|festoso|/fesˈtozo/|Le strade hanno un'aria festosa.|festosa
+hopeless|negato|/neˈɡato/|Sono negato per il disegno.|negato
+marvelous|splendido|/ˈsplɛndido/|Che vista splendida!|splendida
+obvious|ovvio|/ˈɔvvjo/|La risposta è ovvia.|ovvia
+portable|portatile|/porˈtatile/|Questa è una cassa portatile.|portatile
+sensible|assennato|/assenˈnato/|Mettere il cappotto è stata una scelta assennata.|assennata
+superb|superbo|/suˈpɛrbo/|Lo chef ha cucinato un pasto superbo.|superbo
+unfamiliar|poco familiare|/ˈpɔko famiˈljare/|Questa strada mi è poco familiare.|poco familiare
+willing|disposto|/disˈposto/|È disposto ad aiutare.|disposto
+equally|in parti uguali|/in ˈparti uˈɡwali/|Dividi le caramelle in parti uguali.|in parti uguali
+literally|letteralmente|/letteralˈmente/|La torta era letteralmente grande come un tavolo.|letteralmente
+somehow|in qualche modo|/in ˈkwalke ˈmɔdo/|In qualche modo abbiamo finito in tempo.|In qualche modo
+purse|il borsellino|/borselˈlino/|Ha preso una moneta dal borsellino.|borsellino
+screen|lo schermo|/ˈskermo/|Lo schermo del telefono è rotto.|schermo
+pill|la pillola|/ˈpillola/|Prendi una pillola al giorno.|pillola
+ingredient|l'ingrediente|/inɡreˈdjɛnte/|La farina è l'ingrediente principale del pane.|ingrediente
+shrine|il santuario|/santuˈarjo/|Abbiamo visitato un santuario a Kyoto.|santuario
+cauliflower|il cavolfiore|/kavolˈfjore/|Non mi piace il cavolfiore.|cavolfiore
+court|il campo da tennis|/ˈkampo da ˈtɛnnis/|Stanno giocando sul campo da tennis.|campo da tennis
+seatbelt|la cintura di sicurezza|/tʃinˈtura di sikuˈrettsa/|Allaccia la cintura di sicurezza.|cintura di sicurezza
+activity|l'attività|/attiviˈta/|Il nuoto è la mia attività preferita.|attività
+blood|il sangue|/ˈsaŋɡwe/|L'infermiera mi ha preso il sangue dal braccio.|sangue
+condition|le condizioni|/kondiˈtsjoni/|La vecchia auto è in buone condizioni.|condizioni
+duty|il dovere|/doˈvere/|Portare fuori il cane è il mio dovere.|dovere
+goal|il gol|/ɡɔl/|Ha segnato un gol.|gol
+luck|la fortuna|/forˈtuna/|Buona fortuna per l'esame!|fortuna
+person|la persona|/perˈsona/|È una persona molto gentile.|persona
+talent|il talento|/taˈlɛnto/|Ha talento per la musica.|talento
+apology|le scuse|/ˈskuze/|Ha chiesto scusa all'amico, ha fatto le scuse.|scuse
+breeze|la brezza|/ˈbreddza/|Soffia una brezza fresca.|brezza
+prince|il principe|/ˈprintʃipe/|Il principe vive in un castello.|principe
+course|il corso di cucina|/ˈkorso di kuˈtʃina/|Sto facendo un corso di cucina.|corso di cucina
+discount|lo sconto|/ˈskonto/|Queste scarpe sono in sconto.|sconto
+equipment|l'attrezzatura|/attrettsaˈtura/|Ci serve l'attrezzatura da campeggio.|attrezzatura
+form|il modulo|/ˈmɔdulo/|Compili questo modulo, per favore.|modulo
+hint|l'indizio|/inˈdittsjo/|Mi dai un indizio?|indizio
+item|il pezzo|/ˈpɛttso/|Ogni pezzo costa un dollaro.|pezzo
+method|il metodo|/ˈmɛtodo/|Questo è un metodo facile per fare il pane.|metodo
+option|l'opzione|/opˈtsjone/|Hai due opzioni.|opzioni
+phrase|l'espressione|/espresˈsjone/|Impara questa espressione utile.|espressione
+preparation|la preparazione|/preparatˈtsjone/|La festa richiede molta preparazione.|preparazione
+relationship|il rapporto|/rapˈpɔrto/|Hanno un buon rapporto.|rapporto
+sentence|la frase|/ˈfraze/|Scrivi una frase con questa parola.|frase
+soil|il terriccio|/terˈrittʃo/|Metti un po' di terriccio nel vaso.|terriccio
+stripe|la striscia|/ˈstriʃʃa/|La zebra ha strisce bianche e nere.|strisce
+teenager|l'adolescente|/adoleʃˈʃɛnte/|Mio fratello è un adolescente.|adolescente
+trap|la trappola|/ˈtrappola/|Il topo è nella trappola.|trappola
+vehicle|il veicolo|/veˈikolo/|Nel parco non sono ammessi veicoli.|veicoli
+actress|l'attrice|/atˈtritʃe/|L'attrice ha vinto un premio.|attrice

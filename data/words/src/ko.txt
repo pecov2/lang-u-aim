@@ -3198,3 +3198,103 @@ prediction|예측|yecheuk|내 예측이 맞았어요.|예측이
 reaction|반응|baneung|그의 반응이 웃겼어요.|반응이
 section|코너|koneo|어린이 코너는 위층에 있어요.|코너는
 software|소프트웨어|sopeuteuweeo|새 소프트웨어를 설치해.|소프트웨어를
+stress|스트레스|seuteureseu|시험은 큰 스트레스가 돼요.|스트레스가
+tax|세금|segeum|우리는 사는 모든 것에 세금을 내요.|세금을
+track|트랙|teuraek|선수들이 트랙 위에 있어요.|트랙
+variety|다양함|dayangham|그 가게에는 다양한 종류의 차가 있어요.|다양한
+zone|구역|guyeok|여기는 주차 금지 구역이에요.|구역이에요
+novelist|소설가|soseolga|그 소설가는 새 책을 쓰고 있어요.|소설가는
+aisle|통로|tongno|시리얼은 5번 통로에 있어요.|통로에
+buffet|뷔페|bwipe|그 호텔에는 아침 뷔페가 있어요.|뷔페가
+deck|갑판|gappan|우리는 배의 갑판에 서 있었어요.|갑판에
+keychain|열쇠고리|yeolsoegori|판다 열쇠고리를 샀어요.|열쇠고리를
+razor|면도기|myeondogi|아빠는 면도기로 수염을 깎아요.|면도기로
+treadmill|러닝머신|reoningmeosin|그녀는 러닝머신에서 달려요.|러닝머신에서
+makeup|화장|hwajang|여배우가 화장을 하고 있어요.|화장을
+vaccine|백신|baeksin|간호사가 백신을 놓아 줬어요.|백신을
+underwear|속옷|sogot|여행에는 속옷을 넉넉히 챙겨.|속옷을
+handful|한 줌|han jum|그녀는 견과류를 한 줌 먹었어요.|한 줌
+stranger|낯선 사람|nasseon saram|낯선 사람과 이야기하면 안 돼요.|낯선 사람과
+compost|퇴비|toebi|우리는 음식물 쓰레기로 퇴비를 만들어요.|퇴비를
+coupon|쿠폰|kupon|쿠폰을 써서 할인받았어요.|쿠폰을
+bay|만|man|보트들이 만에서 항해하고 있어요.|만에서
+repair|수리|suri|지붕은 수리가 필요해요.|수리가
+behave|얌전히 굴다|yamjeonhi gulda|박물관에서는 얌전히 굴어.|얌전히
+correct|바로잡다|barojapda|선생님이 내 실수를 바로잡아 주셨어요.|바로잡아
+doubt|의심스럽다|uisimseureopda|오늘 비가 올지 의심스러워요.|의심스러워요
+improve|향상되다|hyangsangdoeda|그의 그림 실력이 많이 향상되었어요.|향상되었어요
+perform|공연하다|gongyeonhada|밴드가 무대에서 공연했어요.|공연했어요
+react|반응하다|baneunghada|그녀는 그 소식에 어떻게 반응했어요?|반응했어요
+request|요청하다|yocheonghada|그녀는 창가 자리를 요청했어요.|요청했어요
+split|나눠 먹다|nanwo meokda|피자를 나눠 먹자.|나눠 먹자
+unite|단결하다|dangyeolhada|마을 사람들은 단결해서 다리를 고쳤어요.|단결해서
+bully|괴롭히다|goerophida|다른 아이들을 절대 괴롭히지 마.|괴롭히지
+explode|폭발하다|pokbalhada|불꽃이 하늘에서 폭발했어요.|폭발했어요
+give up|포기하다|pogihada|포기하지 마!|포기하지
+carry on|이어서 하다|ieoseo hada|하던 일을 이어서 하세요.|이어서 하세요
+grow up|자라다|jarada|저는 작은 마을에서 자랐어요.|자랐어요
+quit|그만두다|geumanduda|그는 일을 그만뒀어요.|그만뒀어요
+let down|실망시키다|silmangsikida|나를 실망시키지 마.|실망시키지
+get off|하차하다|hachahada|다음 정류장에서 버스에서 하차해.|하차해
+take after|닮다|damda|그녀는 엄마를 닮았어요.|닮았어요
+line up|줄을 서다|jureul seoda|문 앞에 줄을 서세요.|줄을 서세요
+possible|가능한|ganeunghan|여기서 수영하는 게 가능해요?|가능해요
+digital|디지털|dijiteol|저는 디지털시계를 가지고 있어요.|디지털시계를
+common|흔한|heunhan|참새는 흔한 새예요.|흔한
+final|마지막의|majimagui|이게 이번 시즌 마지막 경기예요.|마지막
+innocent|결백한|gyeolbaekan|그 남자는 자기가 결백하다고 했어요.|결백하다고
+official|공식적인|gongsikjeogin|이게 공식 웹사이트예요.|공식
+responsible|담당하는|damdanghaneun|저는 물고기 밥 주는 걸 담당해요.|담당해요
+tender|연한|yeonhan|이 스테이크는 아주 연해요.|연해요
+visible|보이는|boineun|오늘 밤에는 달이 보여요.|보여요
+brief|짧은|jjalbeun|그는 짧게 대답했어요.|짧게
+elegant|기품 있는|gipum inneun|그녀는 기품 있는 드레스를 입었어요.|기품 있는
+festive|축제 분위기의|chukje bunwigiui|거리가 축제 분위기예요.|축제 분위기예요
+hopeless|형편없는|hyeongpyeoneomneun|저는 그림에 형편없어요.|형편없어요
+marvelous|경이로운|gyeongiroun|정말 경이로운 경치다!|경이로운
+obvious|뻔한|ppeonhan|답은 뻔해요.|뻔해요
+portable|휴대용의|hyudaeyongui|이건 휴대용 스피커예요.|휴대용
+sensible|현명한|hyeonmyeonghan|코트를 입은 건 현명한 선택이었어요.|현명한
+superb|훌륭한 (일품인)|ilpumin|요리사가 일품인 요리를 만들었어요.|일품인
+unfamiliar|낯선|nasseon|이 거리는 나에게 낯설어요.|낯설어요
+willing|기꺼이 하는|gikkeoi haneun|그는 기꺼이 도와줘요.|기꺼이
+equally|똑같이|ttokgachi|사탕을 똑같이 나눠.|똑같이
+literally|말 그대로|mal geudaero|케이크는 말 그대로 식탁만큼 컸어요.|말 그대로
+somehow|어떻게든|eotteokedeun|우리는 어떻게든 제시간에 끝냈어요.|어떻게든
+purse|동전 지갑|dongjeon jigap|그녀는 동전 지갑에서 동전을 꺼냈어요.|동전 지갑에서
+screen|화면|hwamyeon|휴대폰 화면이 깨졌어요.|화면이
+pill|알약|allyak|하루에 한 알씩 드세요.|한 알씩
+ingredient|재료|jaeryo|밀가루는 빵의 주재료예요.|주재료예요
+shrine|신사|sinsa|우리는 교토에 있는 신사를 방문했어요.|신사를
+cauliflower|콜리플라워|kollipeullawo|저는 콜리플라워를 안 좋아해요.|콜리플라워를
+court|테니스장|teniseujang|그들은 테니스장에서 경기하고 있어요.|테니스장에서
+seatbelt|안전벨트|anjeonbelteu|안전벨트를 매.|안전벨트를
+activity|활동|hwaldong|수영은 내가 제일 좋아하는 활동이에요.|활동이에요
+blood|피|pi|간호사가 내 팔에서 피를 뽑았어요.|피를
+condition|상태|sangtae|그 오래된 차는 상태가 좋아요.|상태가
+duty|의무|uimu|개 산책시키기는 내 의무예요.|의무예요
+goal|골|gol|그가 골을 넣었어요.|골을
+luck|행운|haengun|시험 잘 봐, 행운을 빌어!|행운을
+person|사람|saram|그녀는 아주 친절한 사람이에요.|사람이에요
+talent|재능|jaeneung|그녀에게는 음악적 재능이 있어요.|재능이
+apology|사죄|sajoe|그는 친구에게 사죄했어요.|사죄했어요
+breeze|산들바람|sandeulbaram|시원한 산들바람이 불어요.|산들바람이
+prince|왕자|wangja|왕자는 성에 살아요.|왕자는
+course|강좌|gangjwa|저는 요리 강좌를 듣고 있어요.|강좌를
+discount|할인|harin|이 신발은 할인 중이에요.|할인
+equipment|장비|jangbi|캠핑 장비가 필요해요.|장비가
+form|서식 (신청서)|sincheongseo|이 신청서를 작성해 주세요.|신청서를
+hint|힌트|hinteu|힌트 좀 줄래?|힌트
+item|물건|mulgeon|모든 물건이 1달러예요.|물건이
+method|방법|bangbeop|이건 빵을 만드는 쉬운 방법이에요.|방법이에요
+option|선택지|seontaekji|선택지가 두 개 있어요.|선택지가
+phrase|표현|pyohyeon|이 유용한 표현을 외워 두자.|표현을
+preparation|준비|junbi|파티에는 준비가 많이 필요해요.|준비가
+relationship|관계|gwangye|두 사람은 관계가 좋아요.|관계가
+sentence|문장|munjang|이 단어로 문장을 쓰세요.|문장을
+soil|흙|heuk|화분에 흙을 좀 넣어.|흙을
+stripe|스트라이프|seuteuraipeu|얼룩말에게는 흑백 스트라이프가 있어요.|스트라이프가
+teenager|십 대|sip dae|우리 형은 십 대예요.|십 대예요
+trap|덫|deot|쥐가 덫에 걸렸어요.|덫에
+vehicle|차량|charyang|공원에는 차량이 들어갈 수 없어요.|차량이
+actress|여배우|yeobaeu|그 여배우는 상을 받았어요.|여배우는

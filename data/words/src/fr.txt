@@ -3198,3 +3198,103 @@ prediction|la prédiction|/pʁe.dik.sjɔ̃/|Ma prédiction était juste.|prédic
 reaction|la réaction|/ʁe.ak.sjɔ̃/|Sa réaction était drôle.|réaction
 section|la section|/sɛk.sjɔ̃/|La section enfants est à l'étage.|section
 software|le logiciel|/lɔ.ʒi.sjɛl/|Installe le nouveau logiciel.|logiciel
+stress|le stress|/stʁɛs/|Les examens causent beaucoup de stress.|stress
+tax|l'impôt|/ɛ̃.po/|Nous payons des taxes, l'impôt, sur tout ce que nous achetons.|impôt
+track|la piste|/pist/|Les coureurs sont sur la piste.|piste
+variety|la variété|/va.ʁje.te/|Le magasin a une grande variété de thés.|variété
+zone|la zone|/zon/|C'est une zone de stationnement interdit.|zone
+novelist|le romancier|/ʁɔ.mɑ̃.sje/|Le romancier écrit un nouveau livre.|romancier
+aisle|l'allée|/a.le/|Les céréales sont dans l'allée numéro cinq.|allée
+buffet|le buffet|/by.fɛ/|L'hôtel propose un buffet au petit-déjeuner.|buffet
+deck|le pont du bateau|/pɔ̃ dy ba.to/|Nous étions sur le pont du bateau.|pont du bateau
+keychain|le porte-clés|/pɔʁt.kle/|J'ai acheté un porte-clés panda.|porte-clés
+razor|le rasoir|/ʁa.zwaʁ/|Papa se rase avec un rasoir.|rasoir
+treadmill|le tapis de course|/ta.pi də kuʁs/|Elle court sur un tapis de course.|tapis de course
+makeup|le maquillage|/ma.ki.jaʒ/|L'actrice se met du maquillage.|maquillage
+vaccine|le vaccin|/vak.sɛ̃/|L'infirmière m'a fait un vaccin.|vaccin
+underwear|les sous-vêtements|/su.vɛt.mɑ̃/|Prends assez de sous-vêtements pour le voyage.|sous-vêtements
+handful|la poignée|/pwa.ɲe/|Elle a mangé une poignée de noix.|poignée
+stranger|la personne inconnue|/pɛʁ.sɔn ɛ̃.kɔ.ny/|Ne parle pas aux personnes inconnues.|personnes inconnues
+compost|le compost|/kɔ̃.pɔst/|Nous faisons du compost avec les restes de repas.|compost
+coupon|le bon de réduction|/bɔ̃ də ʁe.dyk.sjɔ̃/|J'ai utilisé un bon de réduction.|bon de réduction
+bay|la baie|/bɛ/|Des bateaux naviguent dans la baie.|baie
+repair|la réparation|/ʁe.pa.ʁa.sjɔ̃/|Le toit a besoin d'une réparation.|réparation
+behave|être sage|/ɛtʁ saʒ/|Sois sage au musée, s'il te plaît.|Sois sage
+correct|corriger|/kɔ.ʁi.ʒe/|La maîtresse a corrigé mes erreurs.|corrigé
+doubt|douter|/du.te/|Je doute qu'il pleuve aujourd'hui.|doute
+improve|s'améliorer|/sa.me.ljɔ.ʁe/|Ses dessins se sont beaucoup améliorés.|améliorés
+perform|se produire|/sə pʁɔ.dɥiʁ/|Le groupe s'est produit sur scène.|produit
+react|réagir|/ʁe.a.ʒiʁ/|Comment a-t-elle réagi à la nouvelle ?|réagi
+request|solliciter|/sɔ.li.si.te/|Elle a sollicité une place côté fenêtre.|sollicité
+split|partager en parts|/paʁ.ta.ʒe/|Coupons la pizza en parts.|parts
+unite|s'unir|/sy.niʁ/|Les villageois se sont unis pour réparer le pont.|unis
+bully|harceler|/aʁ.sə.le/|Ne harcèle jamais les autres enfants.|harcèle
+explode|exploser|/ɛks.plo.ze/|Les feux d'artifice ont explosé dans le ciel.|explosé
+give up|abandonner|/a.bɑ̃.dɔ.ne/|N'abandonne pas !|abandonne
+carry on|poursuivre|/puʁ.sɥivʁ/|Poursuis ton travail.|Poursuis
+grow up|grandir|/ɡʁɑ̃.diʁ/|J'ai grandi dans une petite ville.|grandi
+quit|démissionner|/de.mi.sjɔ.ne/|Il a démissionné.|démissionné
+let down|décevoir|/de.sə.vwaʁ/|Ne me déçois pas.|déçois
+get off|descendre du bus|/de.sɑ̃dʁ dy bys/|Descends du bus au prochain arrêt.|Descends du bus
+take after|tenir de|/tə.niʁ də/|Elle tient de sa mère.|tient de
+line up|se mettre en rang|/sə mɛtʁ ɑ̃ ʁɑ̃/|Mettez-vous en rang devant la porte.|en rang
+possible|possible|/pɔ.sibl/|Est-ce possible de nager ici ?|possible
+digital|numérique|/ny.me.ʁik/|J'ai une montre numérique.|numérique
+common|commun|/kɔ.mœ̃/|Les moineaux sont des oiseaux communs.|communs
+final|final|/fi.nal/|C'est le match final de la saison.|final
+innocent|innocent|/i.nɔ.sɑ̃/|L'homme a dit qu'il était innocent.|innocent
+official|officiel|/ɔ.fi.sjɛl/|C'est le site officiel.|officiel
+responsible|responsable|/ʁɛs.pɔ̃.sabl/|Je suis responsable de nourrir les poissons.|responsable
+tender|tendre|/tɑ̃dʁ/|Le steak est très tendre.|tendre
+visible|visible|/vi.zibl/|La lune est visible ce soir.|visible
+brief|bref|/bʁɛf/|Il a donné une réponse brève.|brève
+elegant|élégant|/e.le.ɡɑ̃/|Elle portait une robe élégante.|élégante
+festive|festif|/fɛs.tif/|Les rues ont un air festif.|festif
+hopeless|nul|/nyl/|Je suis nul en dessin.|nul
+marvelous|merveilleux|/mɛʁ.vɛ.jø/|Quelle vue merveilleuse !|merveilleuse
+obvious|évident|/e.vi.dɑ̃/|La réponse est évidente.|évidente
+portable|portable|/pɔʁ.tabl/|C'est une enceinte portable.|portable
+sensible|judicieux|/ʒy.di.sjø/|Mettre un manteau était un choix judicieux.|judicieux
+superb|superbe|/sy.pɛʁb/|Le chef a préparé un repas superbe.|superbe
+unfamiliar|peu familier|/pø fa.mi.lje/|Cette rue m'est peu familière.|peu familière
+willing|prêt à|/pʁɛ a/|Il est prêt à aider.|prêt à
+equally|équitablement|/e.ki.ta.blə.mɑ̃/|Partage les bonbons équitablement.|équitablement
+literally|littéralement|/li.te.ʁal.mɑ̃/|Le gâteau était littéralement aussi grand qu'une table.|littéralement
+somehow|tant bien que mal|/tɑ̃ bjɛ̃ kə mal/|Nous avons fini à temps, tant bien que mal.|tant bien que mal
+purse|le porte-monnaie|/pɔʁt.mɔ.nɛ/|Elle a sorti une pièce de son porte-monnaie.|porte-monnaie
+screen|l'écran|/e.kʁɑ̃/|L'écran du téléphone est fissuré.|écran
+pill|le comprimé|/kɔ̃.pʁi.me/|Prends un comprimé par jour.|comprimé
+ingredient|l'ingrédient|/ɛ̃.ɡʁe.djɑ̃/|La farine est l'ingrédient principal du pain.|ingrédient
+shrine|le sanctuaire|/sɑ̃k.tɥɛʁ/|Nous avons visité un sanctuaire à Kyoto.|sanctuaire
+cauliflower|le chou-fleur|/ʃu.flœʁ/|Je n'aime pas le chou-fleur.|chou-fleur
+court|le court de tennis|/kuʁ də te.nis/|Ils jouent sur le court de tennis.|court de tennis
+seatbelt|la ceinture de sécurité|/sɛ̃.tyʁ də se.ky.ʁi.te/|Attache ta ceinture de sécurité.|ceinture de sécurité
+activity|l'activité|/ak.ti.vi.te/|La natation est mon activité préférée.|activité
+blood|le sang|/sɑ̃/|L'infirmière m'a pris du sang au bras.|sang
+condition|l'état|/e.ta/|La vieille voiture est en bon état.|état
+duty|le devoir (tâche)|/də.vwaʁ/|Promener le chien, c'est mon devoir.|devoir
+goal|le but au football|/byt o fut.bɔl/|Il a marqué un but.|but
+luck|la bonne chance|/bɔn ʃɑ̃s/|Bonne chance pour ton contrôle !|chance
+person|la personne|/pɛʁ.sɔn/|C'est une personne très gentille.|personne
+talent|le talent|/ta.lɑ̃/|Elle a du talent pour la musique.|talent
+apology|les excuses|/ɛks.kyz/|Il a présenté ses excuses à son ami.|excuses
+breeze|la brise|/bʁiz/|Une brise fraîche souffle.|brise
+prince|le prince|/pʁɛ̃s/|Le prince vit dans un château.|prince
+course|le stage (de cuisine)|/staʒ/|Je fais un stage de cuisine.|stage
+discount|la réduction|/ʁe.dyk.sjɔ̃/|Ces chaussures sont en réduction.|réduction
+equipment|le matériel|/ma.te.ʁjɛl/|Nous avons besoin de matériel de camping.|matériel
+form|le formulaire|/fɔʁ.my.lɛʁ/|Remplissez ce formulaire, s'il vous plaît.|formulaire
+hint|l'indice|/ɛ̃.dis/|Tu peux me donner un indice ?|indice
+item|le produit|/pʁɔ.dɥi/|Chaque produit coûte un dollar.|produit
+method|la méthode|/me.tɔd/|C'est une méthode facile pour faire du pain.|méthode
+option|l'option|/ɔp.sjɔ̃/|Tu as deux options.|options
+phrase|l'expression|/ɛks.pʁɛ.sjɔ̃/|Apprends cette expression utile.|expression
+preparation|la préparation|/pʁe.pa.ʁa.sjɔ̃/|La fête demande beaucoup de préparation.|préparation
+relationship|la relation|/ʁə.la.sjɔ̃/|Ils ont une bonne relation.|relation
+sentence|la phrase|/fʁaz/|Écris une phrase avec ce mot.|phrase
+soil|le terreau|/tɛ.ʁo/|Mets du terreau dans le pot.|terreau
+stripe|la rayure|/ʁɛ.jyʁ/|Le zèbre a des rayures noires et blanches.|rayures
+teenager|l'adolescent|/a.dɔ.le.sɑ̃/|Mon frère est un adolescent.|adolescent
+trap|le piège|/pjɛʒ/|La souris est dans le piège.|piège
+vehicle|le véhicule|/ve.i.kyl/|Les véhicules sont interdits dans le parc.|véhicules
+actress|l'actrice|/ak.tʁis/|L'actrice a gagné un prix.|actrice

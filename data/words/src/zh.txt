@@ -3198,3 +3198,103 @@ prediction|预言|yùyán|我的预言成真了。|预言
 reaction|反应|fǎnyìng|他的反应很好笑。|反应
 section|区|qū|儿童区在楼上。|儿童区
 software|软件|ruǎnjiàn|安装新软件吧。|软件
+stress|压力|yālì|考试带来很大的压力。|压力
+tax|税|shuì|我们买的东西都要交税。|税
+track|跑道|pǎodào|运动员们在跑道上。|跑道
+variety|种类|zhǒnglèi|那家店的茶种类很多。|种类
+zone|区域|qūyù|这里是禁止停车区域。|区域
+novelist|小说家|xiǎoshuōjiā|那位小说家正在写新书。|小说家
+aisle|货架通道|huòjià tōngdào|麦片在五号货架通道。|货架通道
+buffet|自助餐|zìzhùcān|那家酒店有自助早餐。|自助
+deck|甲板|jiǎbǎn|我们站在船的甲板上。|甲板
+keychain|钥匙扣|yàoshikòu|我买了一个熊猫钥匙扣。|钥匙扣
+razor|剃须刀|tìxūdāo|爸爸用剃须刀刮胡子。|剃须刀
+treadmill|跑步机|pǎobùjī|她在跑步机上跑步。|跑步机
+makeup|化妆|huàzhuāng|女演员正在化妆。|化妆
+vaccine|疫苗|yìmiáo|护士给我打了疫苗。|疫苗
+underwear|内衣|nèiyī|旅行要带够内衣。|内衣
+handful|一把|yī bǎ|她吃了一把坚果。|一把
+stranger|陌生人|mòshēngrén|不要跟陌生人说话。|陌生人
+compost|堆肥|duīféi|我们用厨余垃圾做堆肥。|堆肥
+coupon|优惠券|yōuhuìquàn|我用优惠券打了折。|优惠券
+bay|海湾|hǎiwān|小船在海湾里航行。|海湾
+repair|修理|xiūlǐ|屋顶需要修理。|修理
+behave|守规矩|shǒu guīju|在博物馆里要守规矩。|守规矩
+correct|批改|pīgǎi|老师批改了我的错误。|批改
+doubt|不太相信|bù tài xiāngxìn|我不太相信今天会下雨。|不太相信
+improve|长进|zhǎngjìn|他的画长进了很多。|长进
+perform|表演|biǎoyǎn|乐队在舞台上表演了。|表演
+react|作出反应|zuòchū fǎnyìng|她对这个消息作出了什么反应？|反应
+request|要求|yāoqiú|她要求坐靠窗的位子。|要求
+split|平分|píngfēn|我们把比萨平分吧。|平分
+unite|团结|tuánjié|村民们团结起来修好了桥。|团结
+bully|欺负|qīfu|绝对不要欺负别的孩子。|欺负
+explode|爆炸|bàozhà|烟花在空中爆炸了。|爆炸
+give up|放弃|fàngqì|不要放弃！|放弃
+carry on|接着做|jiēzhe zuò|接着做你的工作吧。|接着做
+grow up|长大|zhǎngdà|我在一个小镇长大。|长大
+quit|辞职|cízhí|他辞职了。|辞职
+let down|让…失望|ràng shīwàng|别让我失望。|失望
+get off|下车|xià chē|在下一站下车。|下车
+take after|像|xiàng|她长得像她妈妈。|像
+line up|排队|páiduì|请在门口排队。|排队
+possible|可能的|kěnéng de|这里可以游泳吗？有可能吗？|可能
+digital|数字的|shùzì de|我有一块电子表，数字的。|数字
+common|常见的|chángjiàn de|麻雀是常见的鸟。|常见
+final|最后的|zuìhòu de|这是本赛季最后的比赛。|最后
+innocent|无辜的|wúgū de|那个男人说他是无辜的。|无辜
+official|官方的|guānfāng de|这是官方网站。|官方
+responsible|负责的|fùzé de|我负责喂鱼。|负责
+tender|嫩的|nèn de|这块牛排很嫩。|嫩
+visible|看得见的|kàndejiàn de|今晚看得见月亮。|看得见
+brief|简短的|jiǎnduǎn de|他回答得很简短。|简短
+elegant|典雅的|diǎnyǎ de|她穿了一条典雅的裙子。|典雅
+festive|喜庆的|xǐqìng de|街道看起来很喜庆。|喜庆
+hopeless|没救的|méijiù de|我画画真是没救了。|没救
+marvelous|奇妙的|qímiào de|多么奇妙的景色！|奇妙
+obvious|明显的|míngxiǎn de|答案很明显。|明显
+portable|便携式的|biànxiéshì de|这是一个便携式音箱。|便携式
+sensible|明智的|míngzhì de|穿外套是明智的选择。|明智
+superb|绝佳的|juéjiā de|厨师做了一顿绝佳的饭菜。|绝佳
+unfamiliar|陌生的|mòshēng de|这条街对我来说很陌生。|陌生
+willing|乐意的|lèyì de|他很乐意帮忙。|乐意
+equally|平均地|píngjūn de|把糖平均分。|平均
+literally|简直|jiǎnzhí|那个蛋糕简直和桌子一样大。|简直
+somehow|总算|zǒngsuàn|我们总算按时完成了。|总算
+purse|零钱包|língqiánbāo|她从零钱包里拿出一枚硬币。|零钱包
+screen|屏幕|píngmù|手机屏幕裂了。|屏幕
+pill|药片|yàopiàn|一天吃一片药片。|药片
+ingredient|原料|yuánliào|面粉是面包的主要原料。|原料
+shrine|神社|shénshè|我们参观了京都的一座神社。|神社
+cauliflower|菜花|càihuā|我不喜欢菜花。|菜花
+court|球场|qiúchǎng|他们在网球场上打球。|球场
+seatbelt|座椅安全带|zuòyǐ ānquándài|系好座椅安全带。|座椅安全带
+activity|活动项目|huódòng xiàngmù|游泳是我最喜欢的活动项目。|活动项目
+blood|血|xuè|护士从我胳膊上抽了血。|血
+condition|状况|zhuàngkuàng|那辆旧车状况很好。|状况
+duty|职责|zhízé|遛狗是我的职责。|职责
+goal|破门|pòmén|他破门得分了。|破门
+luck|好运|hǎoyùn|祝你考试好运！|好运
+person|人|rén|她是一个非常好心的人。|人
+talent|天赋|tiānfù|她有音乐天赋。|天赋
+apology|歉意|qiànyì|他向朋友表达了歉意。|歉意
+breeze|和风|héfēng|凉爽的和风吹来。|和风
+prince|王子|wángzǐ|王子住在城堡里。|王子
+course|课程|kèchéng|我在上烹饪课程。|课程
+discount|折扣|zhékòu|这双鞋在打折扣。|折扣
+equipment|装备|zhuāngbèi|我们需要露营装备。|装备
+form|表格|biǎogé|请填写这张表格。|表格
+hint|提示|tíshì|能给我个提示吗？|提示
+item|商品|shāngpǐn|每件商品一美元。|商品
+method|方法|fāngfǎ|这是做面包的简单方法。|方法
+option|选项|xuǎnxiàng|你有两个选项。|选项
+phrase|短语|duǎnyǔ|记住这个有用的短语吧。|短语
+preparation|准备工作|zhǔnbèi gōngzuò|聚会需要很多准备工作。|准备工作
+relationship|关系|guānxi|他们关系很好。|关系
+sentence|句子|jùzi|用这个词写一个句子。|句子
+soil|土|tǔ|往花盆里放点土。|土
+stripe|斑纹|bānwén|斑马身上有黑白斑纹。|斑纹
+teenager|青少年|qīngshàonián|我哥哥是个青少年。|青少年
+trap|陷阱|xiànjǐng|老鼠掉进了陷阱。|陷阱
+vehicle|车辆|chēliàng|公园里禁止车辆进入。|车辆
+actress|女演员|nǚ yǎnyuán|那位女演员获奖了。|女演员

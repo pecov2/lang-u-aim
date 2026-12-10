@@ -476,7 +476,7 @@ n	charity
 n	chemistry
 n	citizen
 n	claim
-n	client
+n	prince
 n	clue
 n	collection
 n	colleague
@@ -2328,7 +2328,7 @@ p	watch out
 p	write down
 p	get along
 p	get over
-p	give back
+v	quit
 p	go on
 p	look forward to
 p	put away
@@ -2467,7 +2467,7 @@ n	accountant
 n	cleaner
 n	counselor
 n	recycling
-n	garbage
+n	compost
 n	litter
 n	solar
 n	inbox
