@@ -1198,3 +1198,103 @@ barely|勉强|miǎnqiǎng|我勉强赶上了火车。|勉强
 frequently|经常|jīngcháng|六月经常下雨。|经常
 eventually|最后|zuìhòu|我们最后找到了酒店。|最后
 lightly|轻轻|qīngqīng|轻轻按一下按钮。|轻轻
+magician|魔术师|móshùshī|魔术师从帽子里变出一只兔子。|魔术师
+clown|小丑|xiǎochǒu|小丑在抛接球。|小丑
+astronaut|宇航员|yǔhángyuán|宇航员在太空中漂浮。|宇航员
+mechanic|修车师傅|xiūchē shīfu|修车师傅在修我的车。|修车师傅
+librarian|图书管理员|túshū guǎnlǐyuán|图书管理员帮我找到了书。|图书管理员
+photographer|摄影师|shèyǐngshī|摄影师给我们拍了照。|摄影师
+wrist|手腕|shǒuwàn|她手腕上戴着手表。|手腕
+ankle|脚踝|jiǎohuái|我的脚踝受伤了。|脚踝
+chin|下巴|xiàba|他下巴上留着胡子。|下巴
+cushion|靠垫|kàodiàn|沙发上有两个靠垫。|靠垫
+hammock|吊床|diàochuáng|爸爸在吊床上睡觉。|吊床
+sleeve|袖子|xiùzi|这件衬衫是短袖子的。|袖子
+zipper|拉链|lāliàn|我包上的拉链坏了。|拉链
+helmet|头盔|tóukuī|骑自行车时要戴头盔。|头盔
+mask|面具|miànjù|孩子戴着老虎面具。|面具
+apron|围裙|wéiqún|妈妈系着围裙。|围裙
+sunglasses|太阳镜|tàiyángjìng|他在海滩上戴着太阳镜。|太阳镜
+raincoat|雨衣|yǔyī|穿上雨衣。|雨衣
+slippers|拖鞋|tuōxié|请穿这双拖鞋。|拖鞋
+bench|长椅|chángyǐ|我们坐那张长椅吧。|长椅
+cucumber|黄瓜|huánggua|我在沙拉里放了黄瓜。|黄瓜
+tomato|西红柿|xīhóngshì|这些西红柿很红。|西红柿
+avocado|牛油果|niúyóuguǒ|把牛油果切成两半。|牛油果
+sausage|香肠|xiāngcháng|我们在烧烤时烤了香肠。|香肠
+bacon|培根|péigēn|我早饭吃了培根和鸡蛋。|培根
+waffle|华夫饼|huáfūbǐng|这个华夫饼上面有草莓。|华夫饼
+donut|甜甜圈|tiántiánquān|可以给我一个巧克力甜甜圈吗？|甜甜圈
+pear|梨|lí|这个梨又甜又多汁。|梨
+coconut|椰子|yēzi|树上结着椰子。|椰子
+lollipop|棒棒糖|bàngbàngtáng|女孩在舔棒棒糖。|棒棒糖
+hedgehog|刺猬|cìwei|一只刺猬在落叶里睡觉。|刺猬
+beaver|河狸|hélí|河狸在筑水坝。|河狸
+raccoon|浣熊|huànxióng|浣熊在洗食物。|浣熊
+gorilla|大猩猩|dàxīngxing|大猩猩在拍打胸口。|大猩猩
+hippo|河马|hémǎ|河马张开了大嘴。|河马
+rhino|犀牛|xīniú|犀牛的鼻子上有角。|犀牛
+ostrich|鸵鸟|tuóniǎo|鸵鸟能跑得非常快。|鸵鸟
+puppy|小狗|xiǎogǒu|小狗在摇尾巴。|小狗
+kitten|小猫|xiǎomāo|小猫在玩毛线。|小猫
+ladybug|瓢虫|piáochóng|叶子上有一只瓢虫。|瓢虫
+spider|蜘蛛|zhīzhū|蜘蛛在结网。|蜘蛛
+mosquito|蚊子|wénzi|蚊子咬了我的胳膊。|蚊子
+cafe|咖啡馆|kāfēiguǎn|我们在咖啡馆见吧。|咖啡馆
+bookstore|书店|shūdiàn|这是我在书店买的。|书店
+aquarium|水族馆|shuǐzúguǎn|我们在水族馆看到了鲨鱼。|水族馆
+cliff|悬崖|xuányá|别靠近悬崖。|悬崖
+compass|指南针|zhǐnánzhēn|指南针指向北方。|指南针
+telescope|望远镜|wàngyuǎnjìng|我用望远镜看了月亮。|望远镜
+microscope|显微镜|xiǎnwēijìng|我们在科学课上用了显微镜。|显微镜
+magnet|磁铁|cítiě|磁铁吸起了回形针。|磁铁
+flashlight|手电筒|shǒudiàntǒng|带上手电筒。|手电筒
+drum|鼓|gǔ|我哥哥会打鼓。|鼓
+violin|小提琴|xiǎotíqín|她小提琴拉得很好听。|小提琴
+trumpet|小号|xiǎohào|他在大声吹小号。|小号
+flute|长笛|chángdí|我在学吹长笛。|长笛
+rake|耙|pá|我们把院子里的落叶耙到一起。|耙
+mop|拖|tuō|他在拖地。|拖
+stack|摞|luò|把盘子摞在桌子上。|摞
+paddle|划|huá|我们划着独木舟过了湖。|划
+roar|吼叫|hǒujiào|狮子大声吼叫。|吼叫
+buzz|嗡嗡叫|wēngwēng jiào|蜜蜂在花朵周围嗡嗡叫。|嗡嗡叫
+chirp|叽叽喳喳地叫|jījizhāzhā de jiào|早上小鸟在叽叽喳喳地叫。|叽叽喳喳
+drip|滴|dī|水龙头在滴水。|滴
+glow|发光|fāguāng|萤火虫在夜里发光。|发光
+flow|流|liú|河流流向大海。|流向
+pop|爆|bào|气球“砰”地一声爆了。|爆
+tilt|歪|wāi|小狗歪了歪头。|歪了歪
+nibble|一点一点地啃|yìdiǎn yìdiǎn de kěn|兔子在一点一点地啃胡萝卜。|啃
+sip|小口喝|xiǎokǒu hē|她小口喝着热茶。|小口喝
+gulp|大口喝|dàkǒu hē|他大口喝完了水。|大口喝
+mumble|嘟囔|dūnang|他在睡梦中嘟囔了些什么。|嘟囔
+dash|冲|chōng|男孩冲向门口。|冲
+stroll|散步|sànbù|我们沿着海滩散步。|散步
+fetch|叼回来|diāo huílai|小狗把球叼回来了。|叼回来
+unwrap|拆开|chāikāi|她拆开了礼物。|拆开
+erase|擦|cā|请把黑板擦干净。|擦
+underline|画线|huà xiàn|在生词下面画线。|画线
+doze|打盹儿|dǎdǔnr|爷爷在沙发上打盹儿。|打盹儿
+flap|拍打|pāida|鸟儿拍打着翅膀。|拍打
+drag|拖|tuō|他拖着那个重箱子。|拖着
+spiky|尖尖的|jiānjiān de|刺猬身上有尖尖的刺。|尖尖的
+soggy|泡软的|pàoruǎn de|我的麦片泡软了。|泡软
+greasy|油腻的|yóunì de|这些薯条太油腻了。|油腻
+tangled|缠在一起的|chán zài yìqǐ de|电线全缠在一起了。|缠在一起
+wrinkled|皱巴巴的|zhòubābā de|我的衬衫皱巴巴的。|皱巴巴的
+checkered|格子的|gézi de|她有一条格子裙。|格子
+bald|秃头的|tūtóu de|我爷爷是秃头。|秃头
+muscular|肌肉发达的|jīròu fādá de|他的胳膊肌肉发达。|肌肉发达
+pale|苍白的|cāngbái de|你脸色很苍白。|苍白
+itchy|痒的|yǎng de|我的背很痒。|痒
+sweaty|满身是汗的|mǎnshēn shì hàn de|跑完步后我满身是汗。|满身是汗
+misty|有雾的|yǒu wù de|这是一个有雾的早晨。|有雾的
+starry|满天星星的|mǎntiān xīngxing de|看那满天星星的夜空。|满天星星
+wavy|波浪形的|bōlàngxíng de|她留着长长的波浪卷发。|波浪
+shaggy|毛蓬蓬的|máopéngpéng de|那是一只毛蓬蓬的大狗。|毛蓬蓬的
+upward|向上|xiàngshàng|气球向上飘去。|向上
+downward|向下|xiàngxià|这条路向下通往大海。|向下
+patiently|耐心地|nàixīn de|猫耐心地等着。|耐心地
+bravely|勇敢地|yǒnggǎn de|消防员勇敢地救出了孩子。|勇敢地
+calmly|冷静地|lěngjìng de|请冷静地听。|冷静地

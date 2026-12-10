@@ -1198,3 +1198,103 @@ barely|겨우|gyeou|겨우 기차를 탔어요.|겨우
 frequently|자주|jaju|6월에는 비가 자주 와요.|자주
 eventually|결국|gyeolguk|결국 호텔을 찾았어요.|결국
 lightly|살짝|saljjak|버튼을 살짝 눌러 주세요.|살짝
+magician|마술사|masulsa|마술사가 모자에서 토끼를 꺼냈어요.|마술사
+clown|광대|gwangdae|광대가 공으로 저글링을 하고 있어요.|광대
+astronaut|우주 비행사|uju bihaengsa|우주 비행사가 우주에 떠 있어요.|우주 비행사
+mechanic|정비사|jeongbisa|정비사가 제 차를 고치고 있어요.|정비사
+librarian|사서|saseo|사서가 책 찾는 것을 도와줬어요.|사서
+photographer|사진작가|sajinjakga|사진작가가 우리 사진을 찍었어요.|사진작가
+wrist|손목|sonmok|그녀는 손목에 시계를 차고 있어요.|손목
+ankle|발목|balmok|발목을 다쳤어요.|발목
+chin|턱|teok|그는 턱에 수염이 있어요.|턱
+cushion|쿠션|kusyeon|소파에 쿠션이 두 개 있어요.|쿠션
+hammock|해먹|haemeok|아빠가 해먹에서 자고 있어요.|해먹
+sleeve|소매|somae|이 셔츠는 소매가 짧아요.|소매
+zipper|지퍼|jipeo|가방 지퍼가 고장 났어요.|지퍼
+helmet|헬멧|helmet|자전거를 탈 때는 헬멧을 써.|헬멧
+mask|가면|gamyeon|아이가 호랑이 가면을 쓰고 있어요.|가면
+apron|앞치마|apchima|엄마가 앞치마를 하고 있어요.|앞치마
+sunglasses|선글라스|seongeullaseu|그는 해변에서 선글라스를 쓰고 있어요.|선글라스
+raincoat|비옷|biot|비옷을 입어.|비옷
+slippers|슬리퍼|seullipeo|이 슬리퍼를 신으세요.|슬리퍼
+bench|벤치|benchi|저 벤치에 앉자.|벤치
+cucumber|오이|oi|샐러드에 오이를 넣었어요.|오이
+tomato|토마토|tomato|이 토마토는 아주 빨개요.|토마토
+avocado|아보카도|abokado|아보카도를 반으로 잘라 주세요.|아보카도
+sausage|소시지|sosiji|바비큐에서 소시지를 구웠어요.|소시지
+bacon|베이컨|beikeon|아침으로 베이컨과 달걀을 먹었어요.|베이컨
+waffle|와플|wapeul|이 와플 위에는 딸기가 있어요.|와플
+donut|도넛|doneot|초코 도넛 하나 주실래요?|도넛
+pear|배|bae|이 배는 달고 즙이 많아요.|배
+coconut|코코넛|kokoneot|나무에 코코넛이 열려 있어요.|코코넛
+lollipop|막대사탕|makdaesatang|여자아이가 막대사탕을 핥고 있어요.|막대사탕
+hedgehog|고슴도치|goseumdochi|고슴도치가 낙엽 속에서 자고 있어요.|고슴도치
+beaver|비버|bibeo|비버가 댐을 만들고 있어요.|비버
+raccoon|너구리|neoguri|너구리가 먹이를 씻고 있어요.|너구리
+gorilla|고릴라|gorilla|고릴라가 가슴을 두드리고 있어요.|고릴라
+hippo|하마|hama|하마가 큰 입을 벌렸어요.|하마
+rhino|코뿔소|koppulso|코뿔소는 코 위에 뿔이 있어요.|코뿔소
+ostrich|타조|tajo|타조는 아주 빨리 달릴 수 있어요.|타조
+puppy|강아지|gangaji|강아지가 꼬리를 흔들고 있어요.|강아지
+kitten|새끼 고양이|saekki goyangi|새끼 고양이가 털실을 가지고 놀고 있어요.|새끼 고양이
+ladybug|무당벌레|mudangbeolle|잎 위에 무당벌레가 있어요.|무당벌레
+spider|거미|geomi|거미가 거미줄을 치고 있어요.|거미가
+mosquito|모기|mogi|모기가 제 팔을 물었어요.|모기
+cafe|카페|kape|카페에서 만나자.|카페
+bookstore|서점|seojeom|이건 서점에서 샀어요.|서점
+aquarium|수족관|sujokgwan|수족관에서 상어를 봤어요.|수족관
+cliff|절벽|jeolbyeok|절벽 가까이 가지 마.|절벽
+compass|나침반|nachimban|나침반이 북쪽을 가리키고 있어요.|나침반
+telescope|망원경|mangwongyeong|망원경으로 달을 봤어요.|망원경
+microscope|현미경|hyeonmigyeong|과학 시간에 현미경을 사용했어요.|현미경
+magnet|자석|jaseok|자석이 클립을 끌어당겼어요.|자석
+flashlight|손전등|sonjeondeung|손전등을 가지고 가.|손전등
+drum|드럼|deureom|형은 드럼을 쳐요.|드럼
+violin|바이올린|baiollin|그녀는 바이올린을 아름답게 켜요.|바이올린
+trumpet|트럼펫|teureompet|그는 트럼펫을 크게 불고 있어요.|트럼펫
+flute|플루트|peulluteu|플루트를 배우고 있어요.|플루트
+rake|갈퀴로 긁어모으다|galkwiro geulgeomoeuda|마당의 낙엽을 갈퀴로 긁어모았어요.|긁어모았어요
+mop|대걸레로 닦다|daegeolle-ro dakda|그는 대걸레로 바닥을 닦고 있어요.|대걸레로
+stack|쌓다|ssata|접시를 테이블 위에 쌓아.|쌓아
+paddle|노를 젓다|noreul jeotda|노를 저어서 호수를 건넜어요.|노를 저어서
+roar|으르렁거리다|eureureonggeorida|사자가 크게 으르렁거렸어요.|으르렁거렸어요
+buzz|윙윙거리다|wingwinggeorida|벌들이 꽃 주위에서 윙윙거리고 있어요.|윙윙거리고
+chirp|지저귀다|jijeogwida|아침에 새들이 지저귀고 있어요.|지저귀고
+drip|뚝뚝 떨어지다|ttukttuk tteoreojida|수도꼭지에서 물이 뚝뚝 떨어지고 있어요.|뚝뚝
+glow|빛나다|binnada|반딧불이는 밤에 빛나요.|빛나요
+flow|흐르다|heureuda|강은 바다로 흘러가요.|흘러가요
+pop|펑 터지다|peong teojida|풍선이 펑 터졌어요.|터졌어요
+tilt|갸웃하다|gyautada|개가 고개를 갸웃했어요.|갸웃했어요
+nibble|조금씩 갉아 먹다|jogeumssik galga meokda|토끼가 당근을 조금씩 갉아 먹고 있어요.|갉아
+sip|홀짝이다|holjjagida|그녀는 뜨거운 차를 홀짝였어요.|홀짝였어요
+gulp|벌컥벌컥 마시다|beolkeokbeolkeok masida|그는 물을 벌컥벌컥 마셨어요.|벌컥벌컥
+mumble|중얼거리다|jungeolgeorida|그는 자면서 뭔가 중얼거렸어요.|중얼거렸어요
+dash|돌진하다|doljinhada|남자아이가 문으로 돌진했어요.|돌진했어요
+stroll|거닐다|geonilda|우리는 해변을 거닐었어요.|거닐었어요
+fetch|가져오다|gajyeooda|개가 공을 가져왔어요.|가져왔어요
+unwrap|포장을 풀다|pojangeul pulda|그녀는 선물 포장을 풀었어요.|풀었어요
+erase|지우다|jiuda|칠판을 지워 주세요.|지워
+underline|밑줄을 긋다|mitjureul geutda|새 단어에 밑줄을 그으세요.|밑줄을
+doze|꾸벅꾸벅 졸다|kkubeokkkubeok jolda|할아버지가 소파에서 꾸벅꾸벅 졸았어요.|졸았어요
+flap|퍼덕이다|peodeogida|새가 날개를 퍼덕였어요.|퍼덕였어요
+drag|끌다|kkeulda|그는 무거운 상자를 끌었어요.|끌었어요
+spiky|뾰족뾰족한|ppyojokppyojokan|고슴도치는 뾰족뾰족한 털이 있어요.|뾰족뾰족한
+soggy|눅눅한|nungnukan|시리얼이 눅눅해졌어요.|눅눅해졌어요
+greasy|기름진|gireumjin|이 감자튀김은 너무 기름져요.|기름져요
+tangled|엉킨|eongkin|전선이 다 엉켜 있어요.|엉켜
+wrinkled|구겨진|gugyeojin|셔츠가 구겨졌어요.|구겨졌어요
+checkered|체크무늬의|chekeumunui|그녀는 체크무늬 치마가 있어요.|체크무늬
+bald|대머리인|daemeori-in|할아버지는 대머리예요.|대머리예요
+muscular|근육질의|geunyukjirui|그는 팔이 근육질이에요.|근육질이에요
+pale|창백한|changbaekan|얼굴이 창백해 보여.|창백해
+itchy|가려운|garyeoun|등이 가려워요.|가려워요
+sweaty|땀투성이의|ttamtuseong-iui|달린 후라 땀투성이예요.|땀투성이예요
+misty|안개 낀|angae kkin|안개 낀 아침이에요.|안개 낀
+starry|별이 가득한|byeori gadeukan|별이 가득한 하늘을 봐.|별이 가득한
+wavy|웨이브가 있는|weibeuga inneun|그녀는 긴 웨이브 머리예요.|웨이브
+shaggy|털이 덥수룩한|teori deopsurukan|저건 크고 털이 덥수룩한 개예요.|털이 덥수룩한
+upward|위로|wiro|풍선이 위로 떠올랐어요.|위로
+downward|아래로|araero|길이 바다 쪽 아래로 이어져요.|아래로
+patiently|참을성 있게|chameulseong itge|고양이는 참을성 있게 기다렸어요.|참을성 있게
+bravely|용감하게|yonggamhage|소방관은 용감하게 아이를 구했어요.|용감하게
+calmly|침착하게|chimchakage|침착하게 들어 주세요.|침착하게

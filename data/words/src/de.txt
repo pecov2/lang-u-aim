@@ -1198,3 +1198,103 @@ barely|gerade noch|/ɡəˈʁaːdə nɔx/|Ich habe den Zug gerade noch erwischt.|
 frequently|häufig|/ˈhɔɪ̯fɪç/|Im Juni regnet es häufig.|häufig
 eventually|schließlich|/ˈʃliːslɪç/|Schließlich haben wir das Hotel gefunden.|Schließlich
 lightly|leicht|/laɪ̯çt/|Drück leicht auf den Knopf.|leicht
+magician|der Zauberer|/ˈt͡saʊ̯bəʁɐ/|Der Zauberer zog ein Kaninchen aus seinem Hut.|Zauberer
+clown|der Clown|/klaʊ̯n/|Der Clown jongliert mit Bällen.|Clown
+astronaut|der Astronaut|/astʁoˈnaʊ̯t/|Der Astronaut schwebt im Weltraum.|Astronaut
+mechanic|der Mechaniker|/meˈçaːnɪkɐ/|Der Mechaniker repariert mein Auto.|Mechaniker
+librarian|der Bibliothekar|/biblioteˈkaːɐ̯/|Der Bibliothekar hat mir geholfen, ein Buch zu finden.|Bibliothekar
+photographer|der Fotograf|/fotoˈɡʁaːf/|Der Fotograf hat ein Foto von uns gemacht.|Fotograf
+wrist|das Handgelenk|/ˈhantɡəlɛŋk/|Sie trägt eine Uhr am Handgelenk.|Handgelenk
+ankle|der Knöchel|/ˈknœçl̩/|Ich habe mir den Knöchel verletzt.|Knöchel
+chin|das Kinn|/kɪn/|Er hat einen Bart am Kinn.|Kinn
+cushion|das Kissen|/ˈkɪsn̩/|Auf dem Sofa liegen zwei Kissen.|Kissen
+hammock|die Hängematte|/ˈhɛŋəˌmatə/|Mein Papa schläft in der Hängematte.|Hängematte
+sleeve|der Ärmel|/ˈɛʁml̩/|Dieses Hemd hat kurze Ärmel.|Ärmel
+zipper|der Reißverschluss|/ˈʁaɪ̯sfɛɐ̯ʃlʊs/|Der Reißverschluss meiner Tasche ist kaputt.|Reißverschluss
+helmet|der Helm|/hɛlm/|Trag einen Helm, wenn du Rad fährst.|Helm
+mask|die Maske|/ˈmaskə/|Das Kind trägt eine Tigermaske.|Tigermaske
+apron|die Schürze|/ˈʃʏʁt͡sə/|Meine Mama trägt eine Schürze.|Schürze
+sunglasses|die Sonnenbrille|/ˈzɔnənˌbʁɪlə/|Er trägt am Strand eine Sonnenbrille.|Sonnenbrille
+raincoat|der Regenmantel|/ˈʁeːɡn̩ˌmantl̩/|Zieh deinen Regenmantel an.|Regenmantel
+slippers|die Hausschuhe|/ˈhaʊ̯sˌʃuːə/|Bitte zieh diese Hausschuhe an.|Hausschuhe
+bench|die Bank|/baŋk/|Setzen wir uns auf die Bank dort.|Bank
+cucumber|die Gurke|/ˈɡʊʁkə/|Ich habe Gurke in den Salat getan.|Gurke
+tomato|die Tomate|/toˈmaːtə/|Diese Tomaten sind sehr rot.|Tomaten
+avocado|die Avocado|/avoˈkaːdo/|Schneide die Avocado in zwei Hälften.|Avocado
+sausage|die Wurst|/vʊʁst/|Wir haben beim Grillen Würstchen gegrillt.|Würstchen
+bacon|der Speck|/ʃpɛk/|Zum Frühstück hatte ich Eier mit Speck.|Speck
+waffle|die Waffel|/ˈvafl̩/|Auf dieser Waffel liegen Erdbeeren.|Waffel
+donut|der Donut|/ˈdoːnat/|Kann ich einen Schokodonut haben?|Schokodonut
+pear|die Birne|/ˈbɪʁnə/|Diese Birne ist süß und saftig.|Birne
+coconut|die Kokosnuss|/ˈkoːkɔsˌnʊs/|Am Baum hängen Kokosnüsse.|Kokosnüsse
+lollipop|der Lutscher|/ˈlʊt͡ʃɐ/|Das Mädchen schleckt einen Lutscher.|Lutscher
+hedgehog|der Igel|/ˈiːɡl̩/|Ein Igel schläft im Laub.|Igel
+beaver|der Biber|/ˈbiːbɐ/|Der Biber baut einen Damm.|Biber
+raccoon|der Waschbär|/ˈvaʃbɛːɐ̯/|Ein Waschbär wäscht sein Futter.|Waschbär
+gorilla|der Gorilla|/ɡoˈʁɪla/|Der Gorilla trommelt auf seine Brust.|Gorilla
+hippo|das Nilpferd|/ˈniːlˌp͡feːɐ̯t/|Das Nilpferd hat sein großes Maul geöffnet.|Nilpferd
+rhino|das Nashorn|/ˈnaːsˌhɔʁn/|Das Nashorn hat ein Horn auf der Nase.|Nashorn
+ostrich|der Strauß|/ʃtʁaʊ̯s/|Der Strauß kann sehr schnell laufen.|Strauß
+puppy|der Welpe|/ˈvɛlpə/|Der Welpe wedelt mit dem Schwanz.|Welpe
+kitten|das Kätzchen|/ˈkɛt͡sçən/|Das Kätzchen spielt mit Wolle.|Kätzchen
+ladybug|der Marienkäfer|/maˈʁiːənˌkɛːfɐ/|Auf dem Blatt sitzt ein Marienkäfer.|Marienkäfer
+spider|die Spinne|/ˈʃpɪnə/|Eine Spinne spinnt ihr Netz.|Spinne
+mosquito|die Mücke|/ˈmʏkə/|Eine Mücke hat mich in den Arm gestochen.|Mücke
+cafe|das Café|/kaˈfeː/|Treffen wir uns im Café.|Café
+bookstore|die Buchhandlung|/ˈbuːxˌhandlʊŋ/|Das habe ich in der Buchhandlung gekauft.|Buchhandlung
+aquarium|das Aquarium|/aˈkvaːʁiʊm/|Wir haben im Aquarium Haie gesehen.|Aquarium
+cliff|die Klippe|/ˈklɪpə/|Geh nicht zu nah an die Klippe.|Klippe
+compass|der Kompass|/ˈkɔmpas/|Der Kompass zeigt nach Norden.|Kompass
+telescope|das Teleskop|/teleˈskoːp/|Ich habe den Mond durch ein Teleskop angeschaut.|Teleskop
+microscope|das Mikroskop|/mikʁoˈskoːp/|Im Biologieunterricht haben wir ein Mikroskop benutzt.|Mikroskop
+magnet|der Magnet|/maˈɡneːt/|Der Magnet hat die Büroklammern angezogen.|Magnet
+flashlight|die Taschenlampe|/ˈtaʃn̩ˌlampə/|Nimm eine Taschenlampe mit.|Taschenlampe
+drum|das Schlagzeug|/ˈʃlaːkˌt͡sɔɪ̯k/|Mein Bruder spielt Schlagzeug.|Schlagzeug
+violin|die Geige|/ˈɡaɪ̯ɡə/|Sie spielt wunderschön Geige.|Geige
+trumpet|die Trompete|/tʁɔmˈpeːtə/|Er spielt laut Trompete.|Trompete
+flute|die Flöte|/ˈfløːtə/|Ich lerne Flöte spielen.|Flöte
+rake|harken|/ˈhaʁkn̩/|Wir haben das Laub im Garten geharkt.|geharkt
+mop|wischen|/ˈvɪʃn̩/|Er wischt den Boden.|wischt
+stack|stapeln|/ˈʃtaːpl̩n/|Stapel die Teller auf den Tisch.|Stapel
+paddle|paddeln|/ˈpadl̩n/|Wir sind mit dem Kanu über den See gepaddelt.|gepaddelt
+roar|brüllen|/ˈbʁʏlən/|Der Löwe hat laut gebrüllt.|gebrüllt
+buzz|summen|/ˈzʊmən/|Die Bienen summen um die Blumen.|summen
+chirp|zwitschern|/ˈt͡svɪt͡ʃɐn/|Die Vögel zwitschern am Morgen.|zwitschern
+drip|tropfen|/ˈtʁɔp͡fn̩/|Der Wasserhahn tropft.|tropft
+glow|leuchten|/ˈlɔɪ̯çtn̩/|Glühwürmchen leuchten in der Nacht.|leuchten
+flow|fließen|/ˈfliːsn̩/|Der Fluss fließt ins Meer.|fließt
+pop|platzen|/ˈplat͡sn̩/|Der Luftballon ist geplatzt.|geplatzt
+tilt|neigen|/ˈnaɪ̯ɡn̩/|Der Hund hat den Kopf geneigt.|geneigt
+nibble|knabbern|/ˈknabɐn/|Das Kaninchen knabbert an einer Karotte.|knabbert
+sip|nippen|/ˈnɪpn̩/|Sie hat an ihrem heißen Tee genippt.|genippt
+gulp|hinunterstürzen|/hɪˈnʊntɐˌʃtʏʁt͡sn̩/|Er hat das Wasser hinuntergestürzt.|hinuntergestürzt
+mumble|murmeln|/ˈmʊʁml̩n/|Er hat im Schlaf etwas gemurmelt.|gemurmelt
+dash|stürmen|/ˈʃtʏʁmən/|Der Junge ist zur Tür gestürmt.|gestürmt
+stroll|schlendern|/ˈʃlɛndɐn/|Wir sind am Strand entlanggeschlendert.|entlanggeschlendert
+fetch|holen|/ˈhoːlən/|Der Hund hat den Ball geholt.|geholt
+unwrap|auspacken|/ˈaʊ̯sˌpakn̩/|Sie hat ihr Geschenk ausgepackt.|ausgepackt
+erase|wischen|/ˈvɪʃn̩/|Wisch bitte die Tafel.|Wisch
+underline|unterstreichen|/ʊntɐˈʃtʁaɪ̯çn̩/|Unterstreicht die neuen Wörter.|Unterstreicht
+doze|dösen|/ˈdøːzn̩/|Opa hat auf dem Sofa gedöst.|gedöst
+flap|flattern|/ˈflatɐn/|Der Vogel hat mit den Flügeln geflattert.|geflattert
+drag|schleppen|/ˈʃlɛpn̩/|Er hat die schwere Kiste geschleppt.|geschleppt
+spiky|stachelig|/ˈʃtaxəlɪç/|Ein Igel hat ein stacheliges Fell.|stacheliges
+soggy|matschig|/ˈmat͡ʃɪç/|Meine Cornflakes sind matschig geworden.|matschig
+greasy|fettig|/ˈfɛtɪç/|Diese Pommes sind zu fettig.|fettig
+tangled|verheddert|/fɛɐ̯ˈhɛdɐt/|Die Kabel sind total verheddert.|verheddert
+wrinkled|zerknittert|/t͡sɛɐ̯ˈknɪtɐt/|Mein Hemd ist zerknittert.|zerknittert
+checkered|kariert|/kaˈʁiːɐ̯t/|Sie hat einen karierten Rock.|karierten
+bald|glatzköpfig|/ˈɡlat͡sˌkœp͡fɪç/|Mein Opa ist glatzköpfig.|glatzköpfig
+muscular|muskulös|/mʊskuˈløːs/|Er hat muskulöse Arme.|muskulöse
+pale|blass|/blas/|Du siehst blass aus.|blass
+itchy|jucken|/ˈjʊkn̩/|Mein Rücken juckt.|juckt
+sweaty|verschwitzt|/fɛɐ̯ˈʃvɪt͡st/|Nach dem Laufen bin ich verschwitzt.|verschwitzt
+misty|neblig|/ˈneːblɪç/|Es ist ein nebliger Morgen.|nebliger
+starry|sternenklar|/ˈʃtɛʁnənˌklaːɐ̯/|Schau dir den sternenklaren Himmel an.|sternenklaren
+wavy|gewellt|/ɡəˈvɛlt/|Sie hat lange, gewellte Haare.|gewellte
+shaggy|zottelig|/ˈt͡sɔtəlɪç/|Das ist ein großer, zotteliger Hund.|zotteliger
+upward|nach oben|/naːx ˈoːbn̩/|Der Luftballon schwebte nach oben.|nach oben
+downward|nach unten|/naːx ˈʊntn̩/|Die Straße führt nach unten zum Meer.|nach unten
+patiently|geduldig|/ɡəˈdʊldɪç/|Die Katze hat geduldig gewartet.|geduldig
+bravely|mutig|/ˈmuːtɪç/|Der Feuerwehrmann hat das Kind mutig gerettet.|mutig
+calmly|ruhig|/ˈʁuːɪç/|Hör bitte ruhig zu.|ruhig

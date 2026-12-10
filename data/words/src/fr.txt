@@ -1198,3 +1198,103 @@ barely|de justesse|/də ʒys.tɛs/|J'ai attrapé le train de justesse.|de justes
 frequently|souvent|/su.vɑ̃/|Il pleut souvent en juin.|souvent
 eventually|finalement|/fi.nal.mɑ̃/|Nous avons finalement trouvé l'hôtel.|finalement
 lightly|légèrement|/le.ʒɛʁ.mɑ̃/|Appuie légèrement sur le bouton.|légèrement
+magician|le magicien|/ma.ʒi.sjɛ̃/|Le magicien a sorti un lapin de son chapeau.|magicien
+clown|le clown|/klun/|Le clown jongle avec des balles.|clown
+astronaut|l'astronaute|/as.tʁo.not/|L'astronaute flotte dans l'espace.|astronaute
+mechanic|le mécanicien|/me.ka.ni.sjɛ̃/|Le mécanicien répare ma voiture.|mécanicien
+librarian|le bibliothécaire|/bi.bli.jɔ.te.kɛʁ/|Le bibliothécaire m'a aidé à trouver un livre.|bibliothécaire
+photographer|le photographe|/fɔ.tɔ.ɡʁaf/|Le photographe nous a pris en photo.|photographe
+wrist|le poignet|/pwa.ɲɛ/|Elle porte une montre au poignet.|poignet
+ankle|la cheville|/ʃə.vij/|Je me suis fait mal à la cheville.|cheville
+chin|le menton|/mɑ̃.tɔ̃/|Il a une barbe au menton.|menton
+cushion|le coussin|/ku.sɛ̃/|Il y a deux coussins sur le canapé.|coussins
+hammock|le hamac|/a.mak/|Mon père dort dans un hamac.|hamac
+sleeve|la manche|/mɑ̃ʃ/|Cette chemise a des manches courtes.|manches
+zipper|la fermeture éclair|/fɛʁ.mə.tyʁ e.klɛʁ/|La fermeture éclair de mon sac est cassée.|fermeture éclair
+helmet|le casque|/kask/|Mets un casque quand tu fais du vélo.|casque
+mask|le masque|/mask/|L'enfant porte un masque de tigre.|masque
+apron|le tablier|/ta.bli.je/|Ma mère porte un tablier.|tablier
+sunglasses|les lunettes de soleil|/ly.nɛt də sɔ.lɛj/|Il porte des lunettes de soleil à la plage.|lunettes de soleil
+raincoat|l'imperméable|/ɛ̃.pɛʁ.me.abl/|Mets ton imperméable.|imperméable
+slippers|les chaussons|/ʃo.sɔ̃/|Mets ces chaussons, s'il te plaît.|chaussons
+bench|le banc|/bɑ̃/|Asseyons-nous sur ce banc.|banc
+cucumber|le concombre|/kɔ̃.kɔ̃bʁ/|J'ai mis du concombre dans la salade.|concombre
+tomato|la tomate|/tɔ.mat/|Ces tomates sont très rouges.|tomates
+avocado|l'avocat|/a.vɔ.ka/|Coupe l'avocat en deux.|avocat
+sausage|la saucisse|/so.sis/|On a grillé des saucisses au barbecue.|saucisses
+bacon|le bacon|/be.kɔn/|J'ai mangé des œufs au bacon au petit-déjeuner.|bacon
+waffle|la gaufre|/ɡofʁ/|Cette gaufre a des fraises dessus.|gaufre
+donut|le beignet|/bɛ.ɲɛ/|Je peux avoir un beignet au chocolat ?|beignet
+pear|la poire|/pwaʁ/|Cette poire est sucrée et juteuse.|poire
+coconut|la noix de coco|/nwa də ko.ko/|Il y a des noix de coco dans l'arbre.|noix de coco
+lollipop|la sucette|/sy.sɛt/|La fille lèche une sucette.|sucette
+hedgehog|le hérisson|/e.ʁi.sɔ̃/|Un hérisson dort dans les feuilles.|hérisson
+beaver|le castor|/kas.tɔʁ/|Le castor construit un barrage.|castor
+raccoon|le raton laveur|/ʁa.tɔ̃ la.vœʁ/|Un raton laveur lave sa nourriture.|raton laveur
+gorilla|le gorille|/ɡɔ.ʁij/|Le gorille se frappe la poitrine.|gorille
+hippo|l'hippopotame|/i.pɔ.pɔ.tam/|L'hippopotame a ouvert sa grande bouche.|hippopotame
+rhino|le rhinocéros|/ʁi.nɔ.se.ʁɔs/|Le rhinocéros a une corne sur le nez.|rhinocéros
+ostrich|l'autruche|/o.tʁyʃ/|L'autruche peut courir très vite.|autruche
+puppy|le chiot|/ʃjo/|Le chiot remue la queue.|chiot
+kitten|le chaton|/ʃa.tɔ̃/|Le chaton joue avec une pelote de laine.|chaton
+ladybug|la coccinelle|/kɔk.si.nɛl/|Il y a une coccinelle sur la feuille.|coccinelle
+spider|l'araignée|/a.ʁɛ.ɲe/|Une araignée tisse sa toile.|araignée
+mosquito|le moustique|/mus.tik/|Un moustique m'a piqué au bras.|moustique
+cafe|le café|/ka.fe/|On se retrouve au café.|café
+bookstore|la librairie|/li.bʁɛ.ʁi/|J'ai acheté ça à la librairie.|librairie
+aquarium|l'aquarium|/a.kwa.ʁjɔm/|On a vu des requins à l'aquarium.|aquarium
+cliff|la falaise|/fa.lɛz/|Ne t'approche pas de la falaise.|falaise
+compass|la boussole|/bu.sɔl/|La boussole indique le nord.|boussole
+telescope|le télescope|/te.lɛs.kɔp/|J'ai regardé la lune avec un télescope.|télescope
+microscope|le microscope|/mi.kʁɔs.kɔp/|On a utilisé un microscope en cours de sciences.|microscope
+magnet|l'aimant|/ɛ.mɑ̃/|L'aimant a attiré les trombones.|aimant
+flashlight|la lampe de poche|/lɑ̃p də pɔʃ/|Prends une lampe de poche.|lampe de poche
+drum|la batterie|/bat.ʁi/|Mon frère joue de la batterie.|batterie
+violin|le violon|/vjɔ.lɔ̃/|Elle joue très bien du violon.|violon
+trumpet|la trompette|/tʁɔ̃.pɛt/|Il joue fort de la trompette.|trompette
+flute|la flûte|/flyt/|J'apprends à jouer de la flûte.|flûte
+rake|ratisser|/ʁa.ti.se/|On a ratissé les feuilles dans le jardin.|ratissé
+mop|passer la serpillière|/pa.se la sɛʁ.pi.jɛʁ/|Il passe la serpillière.|serpillière
+stack|empiler|/ɑ̃.pi.le/|Empile les assiettes sur la table.|Empile
+paddle|pagayer|/pa.ɡɛ.je/|On a pagayé pour traverser le lac.|pagayé
+roar|rugir|/ʁy.ʒiʁ/|Le lion a rugi très fort.|rugi
+buzz|bourdonner|/buʁ.dɔ.ne/|Les abeilles bourdonnent autour des fleurs.|bourdonnent
+chirp|gazouiller|/ɡa.zu.je/|Les oiseaux gazouillent le matin.|gazouillent
+drip|goutter|/ɡu.te/|Le robinet goutte.|goutte
+glow|briller|/bʁi.je/|Les lucioles brillent la nuit.|brillent
+flow|couler|/ku.le/|La rivière coule vers la mer.|coule
+pop|éclater|/e.kla.te/|Le ballon a éclaté.|éclaté
+tilt|pencher|/pɑ̃.ʃe/|Le chien a penché la tête.|penché
+nibble|grignoter|/ɡʁi.ɲɔ.te/|Le lapin grignote une carotte.|grignote
+sip|siroter|/si.ʁɔ.te/|Elle a siroté son thé chaud.|siroté
+gulp|avaler d'un trait|/a.va.le dœ̃ tʁɛ/|Il a avalé l'eau d'un trait.|avalé
+mumble|marmonner|/maʁ.mɔ.ne/|Il a marmonné quelque chose en dormant.|marmonné
+dash|se précipiter|/sə pʁe.si.pi.te/|Le garçon s'est précipité vers la porte.|précipité
+stroll|se promener|/sə pʁɔm.ne/|Nous nous sommes promenés sur la plage.|promenés
+fetch|rapporter|/ʁa.pɔʁ.te/|Le chien a rapporté la balle.|rapporté
+unwrap|déballer|/de.ba.le/|Elle a déballé son cadeau.|déballé
+erase|effacer|/e.fa.se/|Efface le tableau, s'il te plaît.|Efface
+underline|souligner|/su.li.ɲe/|Soulignez les nouveaux mots.|Soulignez
+doze|somnoler|/sɔm.nɔ.le/|Grand-père a somnolé sur le canapé.|somnolé
+flap|battre des ailes|/batʁ dez‿ɛl/|L'oiseau a battu des ailes.|battu des ailes
+drag|traîner|/tʁɛ.ne/|Il a traîné la lourde boîte.|traîné
+spiky|piquant|/pi.kɑ̃/|Le hérisson a des piquants.|piquants
+soggy|ramolli|/ʁa.mɔ.li/|Mes céréales sont toutes ramollies.|ramollies
+greasy|gras|/ɡʁa/|Ces frites sont trop grasses.|grasses
+tangled|emmêlé|/ɑ̃.me.le/|Les câbles sont tout emmêlés.|emmêlés
+wrinkled|froissé|/fʁwa.se/|Ma chemise est froissée.|froissée
+checkered|à carreaux|/a ka.ʁo/|Elle a une jupe à carreaux.|à carreaux
+bald|chauve|/ʃov/|Mon grand-père est chauve.|chauve
+muscular|musclé|/mys.kle/|Il a les bras musclés.|musclés
+pale|pâle|/pɑl/|Tu as l'air pâle.|pâle
+itchy|qui gratte|/ki ɡʁat/|J'ai le dos qui gratte.|gratte
+sweaty|en sueur|/ɑ̃ sɥœʁ/|Je suis en sueur après la course.|en sueur
+misty|brumeux|/bʁy.mø/|C'est un matin brumeux.|brumeux
+starry|étoilé|/e.twa.le/|Regarde le ciel étoilé.|étoilé
+wavy|ondulé|/ɔ̃.dy.le/|Elle a de longs cheveux ondulés.|ondulés
+shaggy|hirsute|/i.ʁsyt/|C'est un grand chien hirsute.|hirsute
+upward|vers le haut|/vɛʁ lə o/|Le ballon est monté vers le haut.|vers le haut
+downward|vers le bas|/vɛʁ lə bɑ/|La route descend vers le bas jusqu'à la mer.|vers le bas
+patiently|patiemment|/pa.sja.mɑ̃/|Le chat a attendu patiemment.|patiemment
+bravely|courageusement|/ku.ʁa.ʒøz.mɑ̃/|Le pompier a courageusement sauvé l'enfant.|courageusement
+calmly|calmement|/kal.mə.mɑ̃/|Écoute calmement, s'il te plaît.|calmement

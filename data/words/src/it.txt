@@ -1198,3 +1198,103 @@ barely|per un pelo|/per un ˈpeːlo/|Ho preso il treno per un pelo.|per un pelo
 frequently|spesso|/ˈspesso/|A giugno piove spesso.|spesso
 eventually|alla fine|/ˈalla ˈfiːne/|Alla fine abbiamo trovato l'albergo.|Alla fine
 lightly|leggermente|/leddʒerˈmente/|Premi leggermente il pulsante.|leggermente
+magician|il mago|/ˈmaːɡo/|Il mago ha tirato fuori un coniglio dal cappello.|mago
+clown|il pagliaccio|/paʎˈʎattʃo/|Il pagliaccio fa il giocoliere con le palline.|pagliaccio
+astronaut|l'astronauta|/astroˈnauta/|L'astronauta galleggia nello spazio.|astronauta
+mechanic|il meccanico|/mekˈkaːniko/|Il meccanico sta riparando la mia macchina.|meccanico
+librarian|il bibliotecario|/bibljoteˈkaːrjo/|Il bibliotecario mi ha aiutato a trovare un libro.|bibliotecario
+photographer|il fotografo|/foˈtɔːɡrafo/|Il fotografo ci ha fatto una foto.|fotografo
+wrist|il polso|/ˈpolso/|Lei porta un orologio al polso.|polso
+ankle|la caviglia|/kaˈviʎʎa/|Mi sono fatto male alla caviglia.|caviglia
+chin|il mento|/ˈmento/|Lui ha la barba sul mento.|mento
+cushion|il cuscino|/kuʃˈʃiːno/|Ci sono due cuscini sul divano.|cuscini
+hammock|l'amaca|/aˈmaːka/|Mio papà dorme sull'amaca.|amaca
+sleeve|la manica|/ˈmaːnika/|Questa camicia ha le maniche corte.|maniche
+zipper|la cerniera|/tʃerˈnjɛːra/|La cerniera della mia borsa è rotta.|cerniera
+helmet|il casco|/ˈkasko/|Metti il casco quando vai in bici.|casco
+mask|la maschera|/ˈmaskera/|Il bambino indossa una maschera da tigre.|maschera
+apron|il grembiule|/ɡremˈbjuːle/|La mamma porta il grembiule.|grembiule
+sunglasses|gli occhiali da sole|/okˈkjaːli da ˈsoːle/|Lui porta gli occhiali da sole in spiaggia.|occhiali da sole
+raincoat|l'impermeabile|/impermeˈaːbile/|Mettiti l'impermeabile.|impermeabile
+slippers|le pantofole|/panˈtɔːfole/|Metti queste pantofole, per favore.|pantofole
+bench|la panchina|/paŋˈkiːna/|Sediamoci su quella panchina.|panchina
+cucumber|il cetriolo|/tʃetriˈɔːlo/|Ho messo il cetriolo nell'insalata.|cetriolo
+tomato|il pomodoro|/pomoˈdɔːro/|Questi pomodori sono molto rossi.|pomodori
+avocado|l'avocado|/avoˈkaːdo/|Taglia l'avocado a metà.|avocado
+sausage|la salsiccia|/salˈsittʃa/|Abbiamo grigliato le salsicce al barbecue.|salsicce
+bacon|la pancetta|/panˈtʃetta/|A colazione ho mangiato uova e pancetta.|pancetta
+waffle|il waffle|/ˈwɔfol/|Questo waffle ha le fragole sopra.|waffle
+donut|la ciambella|/tʃamˈbɛlla/|Posso avere una ciambella al cioccolato?|ciambella
+pear|la pera|/ˈpeːra/|Questa pera è dolce e succosa.|pera
+coconut|la noce di cocco|/ˈnoːtʃe di ˈkɔkko/|Ci sono noci di cocco sull'albero.|noci di cocco
+lollipop|il lecca-lecca|/ˌlekkaˈlekka/|La bambina sta leccando un lecca-lecca.|lecca-lecca
+hedgehog|il riccio|/ˈrittʃo/|Un riccio dorme tra le foglie.|riccio
+beaver|il castoro|/kasˈtɔːro/|Il castoro sta costruendo una diga.|castoro
+raccoon|il procione|/proˈtʃoːne/|Un procione sta lavando il suo cibo.|procione
+gorilla|il gorilla|/ɡoˈrilla/|Il gorilla si batte il petto.|gorilla
+hippo|l'ippopotamo|/ippoˈpɔːtamo/|L'ippopotamo ha aperto la sua grande bocca.|ippopotamo
+rhino|il rinoceronte|/rinotʃeˈronte/|Il rinoceronte ha un corno sul naso.|rinoceronte
+ostrich|lo struzzo|/ˈstruttso/|Lo struzzo può correre velocissimo.|struzzo
+puppy|il cucciolo|/ˈkuttʃolo/|Il cucciolo scodinzola.|cucciolo
+kitten|il gattino|/ɡatˈtiːno/|Il gattino gioca con un gomitolo di lana.|gattino
+ladybug|la coccinella|/kottʃiˈnɛlla/|C'è una coccinella sulla foglia.|coccinella
+spider|il ragno|/ˈraɲɲo/|Un ragno sta tessendo la sua tela.|ragno
+mosquito|la zanzara|/dzanˈdzaːra/|Una zanzara mi ha punto il braccio.|zanzara
+cafe|il bar|/bar/|Ci vediamo al bar.|bar
+bookstore|la libreria|/libreˈriːa/|L'ho comprato in libreria.|libreria
+aquarium|l'acquario|/akˈkwaːrjo/|Abbiamo visto gli squali all'acquario.|acquario
+cliff|la scogliera|/skoʎˈʎɛːra/|Non avvicinarti alla scogliera.|scogliera
+compass|la bussola|/ˈbussola/|La bussola indica il nord.|bussola
+telescope|il telescopio|/teleˈskɔːpjo/|Ho guardato la luna con il telescopio.|telescopio
+microscope|il microscopio|/mikroˈskɔːpjo/|Abbiamo usato il microscopio a lezione di scienze.|microscopio
+magnet|la calamita|/kalaˈmiːta/|La calamita ha attirato le graffette.|calamita
+flashlight|la torcia|/ˈtɔrtʃa/|Porta con te una torcia.|torcia
+drum|la batteria|/batteˈriːa/|Mio fratello suona la batteria.|batteria
+violin|il violino|/vjoˈliːno/|Lei suona il violino benissimo.|violino
+trumpet|la tromba|/ˈtromba/|Lui suona la tromba a tutto volume.|tromba
+flute|il flauto|/ˈflaːuto/|Sto imparando a suonare il flauto.|flauto
+rake|rastrellare|/rastrelˈlaːre/|Abbiamo rastrellato le foglie in giardino.|rastrellato
+mop|lavare il pavimento|/laˈvaːre il pavimento/|Lui sta lavando il pavimento.|lavando
+stack|impilare|/impiˈlaːre/|Impila i piatti sul tavolo.|Impila
+paddle|pagaiare|/paɡaˈjaːre/|Abbiamo pagaiato con la canoa attraverso il lago.|pagaiato
+roar|ruggire|/rudˈdʒiːre/|Il leone ha ruggito forte.|ruggito
+buzz|ronzare|/ronˈdzaːre/|Le api ronzano intorno ai fiori.|ronzano
+chirp|cinguettare|/tʃiŋɡwetˈtaːre/|Gli uccellini cinguettano al mattino.|cinguettano
+drip|gocciolare|/ɡottʃoˈlaːre/|Il rubinetto sta gocciolando.|gocciolando
+glow|brillare|/brilˈlaːre/|Le lucciole brillano di notte.|brillano
+flow|scorrere|/ˈskorrere/|Il fiume scorre verso il mare.|scorre
+pop|scoppiare|/skopˈpjaːre/|Il palloncino è scoppiato.|scoppiato
+tilt|inclinare|/iŋkliˈnaːre/|Il cane ha inclinato la testa.|inclinato
+nibble|sgranocchiare|/zɡranokˈkjaːre/|Il coniglio sta sgranocchiando una carota.|sgranocchiando
+sip|sorseggiare|/sorsedˈdʒaːre/|Lei ha sorseggiato il suo tè caldo.|sorseggiato
+gulp|tracannare|/trakanˈnaːre/|Lui ha tracannato l'acqua.|tracannato
+mumble|borbottare|/borbotˈtaːre/|Ha borbottato qualcosa nel sonno.|borbottato
+dash|precipitarsi|/pretʃipiˈtarsi/|Il bambino si è precipitato verso la porta.|precipitato
+stroll|passeggiare|/passedˈdʒaːre/|Abbiamo passeggiato lungo la spiaggia.|passeggiato
+fetch|riportare|/riporˈtaːre/|Il cane ha riportato la palla.|riportato
+unwrap|scartare|/skarˈtaːre/|Lei ha scartato il suo regalo.|scartato
+erase|cancellare|/kantʃelˈlaːre/|Cancella la lavagna, per favore.|Cancella
+underline|sottolineare|/sottolineˈaːre/|Sottolinea le parole nuove.|Sottolinea
+doze|sonnecchiare|/sonnekˈkjaːre/|Il nonno ha sonnecchiato sul divano.|sonnecchiato
+flap|sbattere le ali|/ˈzbattere le ˈaːli/|L'uccello ha sbattuto le ali.|sbattuto le ali
+drag|trascinare|/traʃʃiˈnaːre/|Lui ha trascinato la scatola pesante.|trascinato
+spiky|spinoso|/spiˈnoːso/|Il riccio ha il dorso spinoso.|spinoso
+soggy|molle|/ˈmɔlle/|I miei cereali sono diventati molli.|molli
+greasy|unto|/ˈunto/|Queste patatine sono troppo unte.|unte
+tangled|aggrovigliato|/aɡɡroviʎˈʎaːto/|I cavi sono tutti aggrovigliati.|aggrovigliati
+wrinkled|stropicciato|/stropitˈtʃaːto/|La mia camicia è stropicciata.|stropicciata
+checkered|a quadri|/a ˈkwaːdri/|Lei ha una gonna a quadri.|a quadri
+bald|calvo|/ˈkalvo/|Mio nonno è calvo.|calvo
+muscular|muscoloso|/muskoˈloːso/|Lui ha le braccia muscolose.|muscolose
+pale|pallido|/ˈpallido/|Sei pallido.|pallido
+itchy|prudere|/ˈpruːdere/|Mi prude la schiena.|prude
+sweaty|sudato|/suˈdaːto/|Sono sudato dopo la corsa.|sudato
+misty|nebbioso|/nebˈbjoːso/|È una mattina nebbiosa.|nebbiosa
+starry|stellato|/stelˈlaːto/|Guarda il cielo stellato.|stellato
+wavy|mosso|/ˈmɔsso/|Lei ha i capelli lunghi e mossi.|mossi
+shaggy|arruffato|/arrufˈfaːto/|Quello è un grosso cane dal pelo arruffato.|arruffato
+upward|verso l'alto|/ˈvɛrso ˈlalto/|Il palloncino è volato verso l'alto.|verso l'alto
+downward|verso il basso|/ˈvɛrso il ˈbasso/|La strada scende verso il basso fino al mare.|verso il basso
+patiently|pazientemente|/pattsjenteˈmente/|Il gatto ha aspettato pazientemente.|pazientemente
+bravely|coraggiosamente|/koraddʒosaˈmente/|Il pompiere ha salvato coraggiosamente il bambino.|coraggiosamente
+calmly|con calma|/kon ˈkalma/|Ascolta con calma, per favore.|con calma
