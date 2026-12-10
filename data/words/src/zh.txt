@@ -1098,3 +1098,103 @@ backward|往后|wǎng hòu|往后退一步。|往后
 forward|往前|wǎng qián|请往前走。|往前
 sideways|横着|héngzhe|螃蟹横着走。|横着
 halfway|半山腰|bàn shānyāo|我们已经到了半山腰。|半山腰
+captain|船长|chuánzhǎng|船长正在驾驶轮船。|船长
+actor|演员|yǎnyuán|他是一位有名的演员。|演员
+author|作者|zuòzhě|这本书的作者是谁？|作者
+hero|英雄|yīngxióng|爸爸是我的英雄。|英雄
+passenger|乘客|chéngkè|公交车上挤满了乘客。|乘客
+visitor|游客|yóukè|很多游客来京都。|游客
+nephew|侄子|zhízi|我侄子五岁了。|侄子
+niece|侄女|zhínǚ|我给侄女买了礼物。|侄女
+forehead|额头|étóu|宝宝发烧了，摸摸她的额头。|额头
+chest|胸口|xiōngkǒu|我胸口疼。|胸口
+eyebrow|眉毛|méimao|他扬起了眉毛。|眉毛
+chimney|烟囱|yāncōng|圣诞老人从烟囱里下来。|烟囱
+gate|大门|dàmén|请把大门关上。|大门
+mailbox|信箱|xìnxiāng|信箱里有一封信。|信箱
+doorbell|门铃|ménlíng|门铃响了。|门铃
+ceiling|天花板|tiānhuābǎn|天花板上有一只蜘蛛。|天花板
+statue|雕像|diāoxiàng|公园里有一座雕像。|雕像
+fountain|喷泉|pēnquán|孩子们在喷泉旁边玩。|喷泉
+traffic light|红绿灯|hónglǜdēng|红绿灯变绿了。|红绿灯
+crosswalk|人行横道|rénxíng héngdào|走人行横道过马路。|人行横道
+lighthouse|灯塔|dēngtǎ|山上有一座灯塔。|灯塔
+valley|山谷|shāngǔ|一条河流过山谷。|山谷
+ocean|海洋|hǎiyáng|海洋覆盖了地球的大部分。|海洋
+iceberg|冰山|bīngshān|船撞上了冰山。|冰山
+footprint|脚印|jiǎoyìn|雪地上有脚印。|脚印
+steak|牛排|niúpái|我的牛排要全熟。|牛排
+dumpling|饺子|jiǎozi|我们一起包了饺子。|饺子
+muffin|玛芬|mǎfēn|我吃了一个蓝莓玛芬。|玛芬
+peanut|花生|huāshēng|大象在吃花生。|花生
+olive|橄榄|gǎnlǎn|我不喜欢橄榄。|橄榄
+spinach|菠菜|bōcài|菠菜对身体好。|菠菜
+broccoli|西兰花|xīlánhuā|我儿子不吃西兰花。|西兰花
+lettuce|生菜|shēngcài|把生菜洗一下。|生菜
+hamster|仓鼠|cāngshǔ|我的仓鼠在跑轮上跑。|仓鼠
+peacock|孔雀|kǒngquè|孔雀开屏了。|孔雀
+flamingo|火烈鸟|huǒlièniǎo|火烈鸟用一条腿站着。|火烈鸟
+seal|海豹|hǎibào|一只海豹躺在岩石上。|海豹
+polar bear|北极熊|běijíxióng|北极熊生活在北极。|北极熊
+dinosaur|恐龙|kǒnglóng|我儿子很喜欢恐龙。|恐龙
+worm|虫子|chóngzi|鸟抓到了一条虫子。|虫子
+dip|蘸|zhàn|把面包蘸一下汤。|蘸
+scoop|舀|yǎo|把冰淇淋舀到碗里。|舀
+knead|揉|róu|把面团揉十分钟。|揉
+flip|翻|fān|把松饼翻过来。|翻
+crack|打|dǎ|往碗里打两个鸡蛋。|打
+whisk|打发|dǎfā|把奶油打发到浓稠。|打发
+heat|热|rè|用锅把牛奶热一下。|热
+rinse|淘|táo|把米淘三遍。|淘
+polish|擦|cā|他在擦皮鞋。|擦
+vacuum|用吸尘器打扫|yòng xīchénqì dǎsǎo|我每个星期天用吸尘器打扫房间。|吸尘器
+scrub|刷|shuā|用刷子刷浴缸。|刷
+slide|滑滑梯|huá huátī|孩子们在滑滑梯。|滑滑梯
+balance|保持平衡|bǎochí pínghéng|你能单脚保持平衡吗？|保持平衡
+juggle|抛球|pāo qiú|小丑在玩抛球。|抛球
+march|游行|yóuxíng|乐队沿着街道游行。|游行
+tiptoe|踮着脚走|diǎnzhe jiǎo zǒu|她踮着脚从睡着的宝宝身边走过。|踮着脚
+stumble|绊|bàn|我被石头绊了一下。|绊
+congratulate|祝贺|zhùhè|我们祝贺她找到了新工作。|祝贺
+remind|提醒|tíxǐng|请提醒我给他打电话。|提醒
+warn|警告|jǐnggào|我警告他小心路上的冰。|警告
+tease|逗|dòu|别再逗你妹妹了。|逗
+interrupt|打断|dǎduàn|不好意思打断你一下。|打断
+blame|怪|guài|别怪我！|怪
+encourage|鼓励|gǔlì|教练总是鼓励我。|鼓励
+praise|表扬|biǎoyáng|老师表扬了她的画。|表扬
+scold|骂|mà|我迟到了，被妈妈骂了。|骂
+comfort|安慰|ānwèi|她安慰了那个哭着的孩子。|安慰
+chat|聊天|liáotiān|我们边喝咖啡边聊天。|聊天
+trade|交换|jiāohuàn|我们交换贴纸吧！|交换
+sneak|溜|liū|猫溜进了厨房。|溜
+gloomy|阴沉|yīnchén|今天天气阴沉沉的。|阴沉
+breezy|微风|wēifēng|这是一个微风习习的下午。|微风
+frosty|下霜|xià shuāng|那是一个下霜的早晨。|下霜
+icy|结冰|jiébīng|路面结冰了。|结冰了
+sandy|沙滩|shātān|我们沿着沙滩散步。|沙滩
+rocky|石头多|shítou duō|这条小路石头很多。|石头很多
+hilly|坡多|pō duō|这个城市坡很多。|坡很多
+fierce|凶猛|xiōngměng|那只老虎看起来很凶猛。|凶猛
+tame|温顺|wēnshùn|这只鸟很温顺。|温顺
+loyal|忠诚|zhōngchéng|狗是忠诚的动物。|忠诚
+selfish|自私|zìsī|别那么自私。|自私
+bossy|爱指挥人|ài zhǐhuī rén|我姐姐很爱指挥人。|爱指挥人
+adorable|可爱|kě'ài|多可爱的小狗啊！|可爱
+gorgeous|美极了|měi jí le|这景色美极了。|美极了
+giant|巨大|jùdà|公园里有一棵巨大的树。|巨大
+furry|毛茸茸|máoróngróng|我家的猫毛茸茸的。|毛茸茸
+brand-new|全新|quánxīn|我买了一辆全新的自行车。|全新
+secondhand|二手|èrshǒu|这是一本二手书。|二手
+waterproof|防水|fángshuǐ|这块手表是防水的。|防水
+dusty|满是灰尘|mǎn shì huīchén|那个旧箱子满是灰尘。|满是灰尘
+briefly|简单地|jiǎndān de|我简单地解释一下。|简单地
+gradually|渐渐|jiànjiàn|天气渐渐暖和起来了。|渐渐
+instantly|立刻|lìkè|宝宝立刻不哭了。|立刻
+softly|轻声|qīngshēng|她轻声给宝宝唱歌。|轻声
+warmly|热情地|rèqíng de|他们热情地欢迎了我们。|热情地
+firmly|用力|yònglì|握手时要用力一点。|用力
+barely|勉强|miǎnqiǎng|我勉强赶上了火车。|勉强
+frequently|经常|jīngcháng|六月经常下雨。|经常
+eventually|最后|zuìhòu|我们最后找到了酒店。|最后
+lightly|轻轻|qīngqīng|轻轻按一下按钮。|轻轻

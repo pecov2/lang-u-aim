@@ -1098,3 +1098,103 @@ backward|rückwärts|/ˈʁʏkvɛʁt͡s/|Geh einen Schritt rückwärts.|rückwär
 forward|vorwärts|/ˈfoːɐ̯vɛʁt͡s/|Bitte geht vorwärts.|vorwärts
 sideways|seitwärts|/ˈzaɪ̯tvɛʁt͡s/|Krabben laufen seitwärts.|seitwärts
 halfway|auf halbem Weg|/aʊ̯f ˈhalbəm veːk/|Wir sind auf halbem Weg zum Gipfel.|auf halbem Weg
+captain|der Kapitän|/kapiˈtɛːn/|Der Kapitän steuert das Schiff.|Kapitän
+actor|der Schauspieler|/ˈʃaʊ̯ʃpiːlɐ/|Er ist ein berühmter Schauspieler.|Schauspieler
+author|der Autor|/ˈaʊ̯toːɐ̯/|Wer ist der Autor dieses Buches?|Autor
+hero|der Held|/hɛlt/|Mein Vater ist mein Held.|Held
+passenger|der Fahrgast|/ˈfaːɐ̯ɡast/|Der Bus war voller Fahrgäste.|Fahrgäste
+visitor|der Besucher|/bəˈzuːxɐ/|Viele Besucher kommen nach Kyoto.|Besucher
+nephew|der Neffe|/ˈnɛfə/|Mein Neffe ist fünf Jahre alt.|Neffe
+niece|die Nichte|/ˈnɪçtə/|Ich habe ein Geschenk für meine Nichte gekauft.|Nichte
+forehead|die Stirn|/ʃtɪʁn/|Das Baby hat Fieber. Fühl mal ihre Stirn.|Stirn
+chest|die Brust|/bʁʊst/|Ich habe Schmerzen in der Brust.|Brust
+eyebrow|die Augenbraue|/ˈaʊ̯ɡn̩ˌbʁaʊ̯ə/|Er hat die Augenbrauen hochgezogen.|Augenbrauen
+chimney|der Schornstein|/ˈʃɔʁnʃtaɪ̯n/|Der Weihnachtsmann kommt durch den Schornstein.|Schornstein
+gate|das Tor|/toːɐ̯/|Mach bitte das Tor zu.|Tor
+mailbox|der Briefkasten|/ˈbʁiːfˌkastn̩/|Im Briefkasten ist ein Brief.|Briefkasten
+doorbell|die Türklingel|/ˈtyːɐ̯ˌklɪŋl̩/|Die Türklingel hat geläutet.|Türklingel
+ceiling|die Decke|/ˈdɛkə/|An der Decke ist eine Spinne.|Decke
+statue|die Statue|/ˈʃtaːtu̯ə/|Im Park steht eine Statue.|Statue
+fountain|der Brunnen|/ˈbʁʊnən/|Die Kinder spielen am Brunnen.|Brunnen
+traffic light|die Ampel|/ˈampl̩/|Die Ampel ist grün geworden.|Ampel
+crosswalk|der Zebrastreifen|/ˈt͡seːbʁaˌʃtʁaɪ̯fn̩/|Geh über den Zebrastreifen.|Zebrastreifen
+lighthouse|der Leuchtturm|/ˈlɔɪ̯çtˌtʊʁm/|Auf dem Hügel steht ein Leuchtturm.|Leuchtturm
+valley|das Tal|/taːl/|Ein Fluss fließt durch das Tal.|Tal
+ocean|der Ozean|/ˈoːt͡seaːn/|Der Pazifische Ozean ist sehr groß.|Ozean
+iceberg|der Eisberg|/ˈaɪ̯sbɛʁk/|Das Schiff ist gegen einen Eisberg gestoßen.|Eisberg
+footprint|der Fußabdruck|/ˈfuːsʔapdʁʊk/|Im Schnee sind Fußabdrücke.|Fußabdrücke
+steak|das Steak|/steːk/|Ich möchte mein Steak gut durch.|Steak
+dumpling|die Teigtasche|/ˈtaɪ̯kˌtaʃə/|Wir haben zusammen Teigtaschen gemacht.|Teigtaschen
+muffin|der Muffin|/ˈmafɪn/|Ich habe einen Blaubeermuffin gegessen.|Blaubeermuffin
+peanut|die Erdnuss|/ˈeːɐ̯tnʊs/|Der Elefant frisst Erdnüsse.|Erdnüsse
+olive|die Olive|/oˈliːvə/|Ich mag keine Oliven.|Oliven
+spinach|der Spinat|/ʃpiˈnaːt/|Spinat ist gesund.|Spinat
+broccoli|der Brokkoli|/ˈbʁɔkoli/|Mein Sohn isst keinen Brokkoli.|Brokkoli
+lettuce|der Kopfsalat|/zaˈlaːt/|Wasch den Kopfsalat.|Kopfsalat
+hamster|der Hamster|/ˈhamstɐ/|Mein Hamster läuft in seinem Laufrad.|Hamster
+peacock|der Pfau|/p͡faʊ̯/|Der Pfau hat ein Rad geschlagen.|Pfau
+flamingo|der Flamingo|/flaˈmɪŋɡo/|Flamingos stehen auf einem Bein.|Flamingos
+seal|die Robbe|/ˈʁɔbə/|Eine Robbe liegt auf dem Felsen.|Robbe
+polar bear|der Eisbär|/ˈaɪ̯sbɛːɐ̯/|Eisbären leben in der Arktis.|Eisbären
+dinosaur|der Dinosaurier|/dinoˈzaʊ̯ʁi̯ɐ/|Mein Sohn liebt Dinosaurier.|Dinosaurier
+worm|der Wurm|/vʊʁm/|Der Vogel hat einen Wurm gefangen.|Wurm
+dip|tunken|/ˈtʊŋkn̩/|Tunk das Brot in die Suppe.|Tunk
+scoop|schöpfen|/ˈʃœp͡fn̩/|Schöpf das Eis in die Schüssel.|Schöpf
+knead|kneten|/ˈkneːtn̩/|Knete den Teig zehn Minuten lang.|Knete
+flip|wenden|/ˈvɛndn̩/|Wende den Pfannkuchen.|Wende
+crack|aufschlagen|/ˈaʊ̯fʃlaːɡn̩/|Schlag zwei Eier in die Schüssel.|Schlag
+whisk|steif schlagen|/ʃtaɪ̯f ˈʃlaːɡn̩/|Schlag die Sahne steif.|steif
+heat|erhitzen|/ɛɐ̯ˈhɪt͡sn̩/|Erhitz die Milch in einem Topf.|Erhitz
+rinse|spülen|/ˈʃpyːlən/|Spül den Reis dreimal.|Spül
+polish|polieren|/poˈliːʁən/|Er poliert seine Schuhe.|poliert
+vacuum|staubsaugen|/ˈʃtaʊ̯pˌzaʊ̯ɡn̩/|Ich sauge jeden Sonntag Staub.|sauge
+scrub|schrubben|/ˈʃʁʊbn̩/|Schrubb die Badewanne mit einer Bürste.|Schrubb
+slide|rutschen|/ˈʁʊt͡ʃn̩/|Die Kinder rutschen die Rutsche hinunter.|rutschen
+balance|balancieren|/balɑ̃ˈsiːʁən/|Kannst du auf einem Bein balancieren?|balancieren
+juggle|jonglieren|/ʒɔŋˈliːʁən/|Der Clown jongliert mit Bällen.|jongliert
+march|marschieren|/maʁˈʃiːʁən/|Die Kapelle ist durch die Straße marschiert.|marschiert
+tiptoe|auf Zehenspitzen gehen|/ˈt͡seːənˌʃpɪt͡sn̩/|Sie ging auf Zehenspitzen am schlafenden Baby vorbei.|auf Zehenspitzen
+stumble|stolpern|/ˈʃtɔlpɐn/|Ich bin über einen Stein gestolpert.|gestolpert
+congratulate|gratulieren|/ɡʁatuˈliːʁən/|Wir haben ihr zum neuen Job gratuliert.|gratuliert
+remind|erinnern|/ɛɐ̯ˈʔɪnɐn/|Erinnere mich bitte daran, ihn anzurufen.|Erinnere
+warn|warnen|/ˈvaʁnən/|Ich habe ihn vor dem Glatteis gewarnt.|gewarnt
+tease|ärgern|/ˈɛʁɡɐn/|Hör auf, deine Schwester zu ärgern.|ärgern
+interrupt|unterbrechen|/ʊntɐˈbʁɛçn̩/|Entschuldige, dass ich dich unterbreche.|unterbreche
+blame|die Schuld geben|/ʃʊlt ˈɡeːbn̩/|Gib mir nicht die Schuld!|Schuld
+encourage|ermutigen|/ɛɐ̯ˈmuːtɪɡn̩/|Mein Trainer ermutigt mich immer.|ermutigt
+praise|loben|/ˈloːbn̩/|Die Lehrerin hat ihr Bild gelobt.|gelobt
+scold|schimpfen|/ˈʃɪmp͡fn̩/|Meine Mutter hat mit mir geschimpft, weil ich zu spät war.|geschimpft
+comfort|trösten|/ˈtʁøːstn̩/|Sie hat das weinende Kind getröstet.|getröstet
+chat|plaudern|/ˈplaʊ̯dɐn/|Wir haben bei einem Kaffee geplaudert.|geplaudert
+trade|tauschen|/ˈtaʊ̯ʃn̩/|Lass uns Sticker tauschen!|tauschen
+sneak|schleichen|/ˈʃlaɪ̯çn̩/|Die Katze hat sich in die Küche geschlichen.|geschlichen
+gloomy|trüb|/tʁyːp/|Es ist ein trüber Tag.|trüber
+breezy|luftig|/ˈlʊftɪç/|Es ist ein luftiger Nachmittag.|luftiger
+frosty|frostig|/ˈfʁɔstɪç/|Es war ein frostiger Morgen.|frostiger
+icy|glatt|/ɡlat/|Die Straße ist glatt.|glatt
+sandy|sandig|/ˈzandɪç/|Wir sind am Sandstrand spazieren gegangen.|Sandstrand
+rocky|felsig|/ˈfɛlzɪç/|Der Weg ist felsig.|felsig
+hilly|hügelig|/ˈhyːɡəlɪç/|Diese Stadt ist sehr hügelig.|hügelig
+fierce|gefährlich|/ɡəˈfɛːɐ̯lɪç/|Der Tiger sah gefährlich aus.|gefährlich
+tame|zahm|/t͡saːm/|Dieser Vogel ist zahm.|zahm
+loyal|treu|/tʁɔɪ̯/|Hunde sind treue Tiere.|treue
+selfish|egoistisch|/eɡoˈɪstɪʃ/|Sei nicht so egoistisch.|egoistisch
+bossy|herrisch|/ˈhɛʁɪʃ/|Meine große Schwester ist herrisch.|herrisch
+adorable|zuckersüß|/ˈt͡sʊkɐˌzyːs/|Was für ein zuckersüßer Welpe!|zuckersüßer
+gorgeous|traumhaft|/ˈtʁaʊ̯mhaft/|Die Aussicht ist traumhaft.|traumhaft
+giant|Riesen-|/ˈʁiːzn̩/|Im Park steht ein Riesenbaum.|Riesenbaum
+furry|ein dickes Fell haben|/fɛl/|Meine Katze hat ein dickes Fell.|dickes Fell
+brand-new|brandneu|/ˈbʁantˈnɔɪ̯/|Ich habe ein brandneues Fahrrad gekauft.|brandneues
+secondhand|gebraucht|/ɡəˈbʁaʊ̯xt/|Das ist ein gebrauchtes Buch.|gebrauchtes
+waterproof|wasserdicht|/ˈvasɐˌdɪçt/|Diese Uhr ist wasserdicht.|wasserdicht
+dusty|staubig|/ˈʃtaʊ̯bɪç/|Die alte Kiste war staubig.|staubig
+briefly|kurz|/kʊʁt͡s/|Ich erkläre es kurz.|kurz
+gradually|allmählich|/alˈmɛːlɪç/|Es wird allmählich wärmer.|allmählich
+instantly|sofort|/zoˈfɔʁt/|Das Baby hat sofort aufgehört zu weinen.|sofort
+softly|leise|/ˈlaɪ̯zə/|Sie hat dem Baby leise etwas vorgesungen.|leise
+warmly|herzlich|/ˈhɛʁt͡slɪç/|Sie haben uns herzlich empfangen.|herzlich
+firmly|fest|/fɛst/|Gib die Hand fest.|fest
+barely|gerade noch|/ɡəˈʁaːdə nɔx/|Ich habe den Zug gerade noch erwischt.|gerade noch
+frequently|häufig|/ˈhɔɪ̯fɪç/|Im Juni regnet es häufig.|häufig
+eventually|schließlich|/ˈʃliːslɪç/|Schließlich haben wir das Hotel gefunden.|Schließlich
+lightly|leicht|/laɪ̯çt/|Drück leicht auf den Knopf.|leicht

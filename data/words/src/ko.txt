@@ -1098,3 +1098,103 @@ backward|뒤로|dwiro|한 걸음 뒤로 물러나.|뒤로
 forward|앞으로|apeuro|앞으로 가 주세요.|앞으로
 sideways|옆으로|yeopeuro|게는 옆으로 걸어요.|옆으로
 halfway|중간|junggan|우리는 산 중간까지 왔어요.|중간
+captain|선장|seonjang|선장이 배를 조종하고 있어요.|선장
+actor|배우|baeu|그는 유명한 배우예요.|배우
+author|작가|jakga|이 책의 작가는 누구예요?|작가
+hero|영웅|yeongung|아버지는 나의 영웅이에요.|영웅
+passenger|승객|seunggaek|버스는 승객으로 가득했어요.|승객
+visitor|관광객|gwangwanggaek|교토에는 관광객이 많이 와요.|관광객
+nephew|조카|joka|제 조카는 다섯 살이에요.|조카는
+niece|조카딸|jokattal|조카딸에게 선물을 샀어요.|조카딸
+forehead|이마|ima|아기가 열이 나. 이마 좀 만져 봐.|이마
+chest|가슴|gaseum|가슴이 아파요.|가슴
+eyebrow|눈썹|nunsseop|그는 눈썹을 치켜올렸어요.|눈썹
+chimney|굴뚝|gulttuk|산타는 굴뚝으로 내려와요.|굴뚝
+gate|대문|daemun|대문 좀 닫아 주세요.|대문
+mailbox|우편함|upyeonham|우편함에 편지가 있어요.|우편함
+doorbell|초인종|choinjong|초인종이 울렸어요.|초인종
+ceiling|천장|cheonjang|천장에 거미가 있어요.|천장
+statue|동상|dongsang|공원에 동상이 있어요.|동상
+fountain|분수|bunsu|아이들이 분수 근처에서 놀고 있어요.|분수
+traffic light|신호등|sinhodeung|신호등이 초록불로 바뀌었어요.|신호등
+crosswalk|횡단보도|hoengdanbodo|횡단보도로 길을 건너세요.|횡단보도
+lighthouse|등대|deungdae|언덕 위에 등대가 있어요.|등대
+valley|골짜기|goljjagi|골짜기를 따라 강이 흘러요.|골짜기
+ocean|대양|daeyang|태평양은 세계에서 가장 큰 대양이에요.|대양
+iceberg|빙산|bingsan|배가 빙산에 부딪쳤어요.|빙산
+footprint|발자국|baljaguk|눈 위에 발자국이 있어요.|발자국
+steak|스테이크|seuteikeu|스테이크는 바싹 익혀 주세요.|스테이크
+dumpling|만두|mandu|다 같이 만두를 빚었어요.|만두
+muffin|머핀|meopin|블루베리 머핀을 먹었어요.|머핀
+peanut|땅콩|ttangkong|코끼리가 땅콩을 먹고 있어요.|땅콩
+olive|올리브|ollibeu|저는 올리브를 안 좋아해요.|올리브
+spinach|시금치|sigeumchi|시금치는 몸에 좋아요.|시금치
+broccoli|브로콜리|beurokolli|아들은 브로콜리를 안 먹어요.|브로콜리
+lettuce|상추|sangchu|상추를 씻어.|상추
+hamster|햄스터|haemseuteo|햄스터가 쳇바퀴를 돌고 있어요.|햄스터
+peacock|공작|gongjak|공작이 날개를 펼쳤어요.|공작이
+flamingo|플라밍고|peullamingo|플라밍고는 한 발로 서요.|플라밍고
+seal|물개|mulgae|물개가 바위 위에 누워 있어요.|물개
+polar bear|북극곰|bukgeukgom|북극곰은 북극에 살아요.|북극곰
+dinosaur|공룡|gongnyong|아들은 공룡을 정말 좋아해요.|공룡
+worm|지렁이|jireongi|새가 지렁이를 잡았어요.|지렁이
+dip|찍다|jjikda|빵을 수프에 찍어 먹어.|찍어
+scoop|뜨다|tteuda|아이스크림을 떠서 그릇에 담아.|떠서
+knead|치대다|chidaeda|반죽을 10분 동안 치대세요.|치대세요
+flip|뒤집다|dwijipda|팬케이크를 뒤집어.|뒤집어
+crack|깨다|kkaeda|달걀 두 개를 그릇에 깨 넣어.|깨
+whisk|휘젓다|hwijeotda|크림을 걸쭉해질 때까지 휘저어.|휘저어
+heat|데우다|deuda|냄비에 우유를 데워.|데워
+rinse|헹구다|henggda|쌀을 세 번 헹구세요.|헹구세요
+polish|닦다|dakda|그는 구두를 닦고 있어요.|닦고
+vacuum|청소기를 돌리다|cheongsogireul dollida|일요일마다 방에 청소기를 돌려요.|청소기를
+scrub|문지르다|munjireuda|솔로 욕조를 박박 문질러.|문질러
+slide|미끄럼틀을 타다|mikkeureomteureul tada|아이들이 미끄럼틀을 타고 있어요.|미끄럼틀을
+balance|균형을 잡다|gyunhyeongeul japda|한 발로 균형을 잡을 수 있어?|균형을
+juggle|저글링하다|jeogeullinghada|광대가 공으로 저글링하고 있어요.|저글링하고
+march|행진하다|haengjinhada|악대가 거리를 행진했어요.|행진했어요
+tiptoe|발끝으로 걷다|balkkeuteuro geotda|그녀는 자는 아기 옆을 발끝으로 걸어갔어요.|발끝으로
+stumble|걸려 넘어지다|geollyeo neomeojida|돌에 걸려 넘어질 뻔했어요.|걸려
+congratulate|축하하다|chukahada|우리는 그녀의 취직을 축하했어요.|축하했어요
+remind|알려 주다|allyeo juda|그에게 전화하는 거 잊으면 알려 줘.|알려
+warn|주의를 주다|juuireul juda|그에게 길이 얼었다고 주의를 줬어요.|주의를
+tease|놀리다|nollida|동생 좀 그만 놀려.|놀려
+interrupt|끼어들다|kkieodeulda|말씀 중에 끼어들어서 죄송해요.|끼어들어서
+blame|탓하다|tatada|내 탓 하지 마!|탓
+encourage|격려하다|gyeongnyeohada|코치님은 항상 저를 격려해 주세요.|격려해
+praise|칭찬하다|chingchanhada|선생님이 그녀의 그림을 칭찬했어요.|칭찬했어요
+scold|혼내다|honnaeda|늦어서 엄마한테 혼났어요.|혼났어요
+comfort|달래다|dallaeda|그녀는 우는 아이를 달랬어요.|달랬어요
+chat|수다를 떨다|sudareul tteolda|커피를 마시며 수다를 떨었어요.|수다를
+trade|바꾸다|bakkuda|스티커 바꾸자!|바꾸자
+sneak|몰래 들어가다|mollae deureogada|고양이가 몰래 부엌에 들어갔어요.|몰래
+gloomy|우중충하다|ujungchunghada|우중충한 날이에요.|우중충한
+breezy|산들바람이 불다|sandeulbarami bulda|산들바람이 부는 오후예요.|산들바람이
+frosty|서리가 내리다|seoriga naerida|서리가 내린 아침이었어요.|서리가
+icy|얼어붙다|eoreobutda|길이 얼어붙었어요.|얼어붙었어요
+sandy|모래의|moraeui|모래사장을 걸었어요.|모래사장
+rocky|바위투성이|bawituseongi|그 길은 바위투성이예요.|바위투성이
+hilly|언덕이 많다|eondeogi manta|이 마을은 언덕이 많아요.|언덕이 많아요
+fierce|사납다|sanapda|그 호랑이는 사나워 보였어요.|사나워
+tame|길들여지다|gildeuryeojida|이 새는 사람에게 길들여져 있어요.|길들여져
+loyal|충성스럽다|chungseongseureopda|개는 충성스러운 동물이에요.|충성스러운
+selfish|이기적이다|igijeogida|너무 이기적으로 굴지 마.|이기적으로
+bossy|대장 노릇을 하다|daejang noreuseul hada|언니는 늘 대장 노릇을 해요.|대장 노릇
+adorable|너무 귀엽다|neomu gwiyeopda|강아지가 너무 귀여워요!|너무 귀여워요
+gorgeous|아름답다|areumdapda|경치가 정말 아름다워요.|아름다워요
+giant|거대하다|geodaehada|공원에 거대한 나무가 있어요.|거대한
+furry|털이 복슬복슬하다|teori bokseulbokseulhada|우리 고양이는 털이 복슬복슬해요.|털이
+brand-new|새|sae|새 자전거를 샀어요.|새 자전거
+secondhand|중고|junggo|이건 중고 책이에요.|중고
+waterproof|방수|bangsu|이 시계는 방수예요.|방수
+dusty|먼지투성이|meonjituseongi|그 낡은 상자는 먼지투성이였어요.|먼지투성이
+briefly|간단히|gandanhi|간단히 설명할게요.|간단히
+gradually|점점|jeomjeom|점점 따뜻해지고 있어요.|점점
+instantly|금세|geumse|아기가 금세 울음을 그쳤어요.|금세
+softly|나지막이|najimagi|그녀는 아기에게 나지막이 노래를 불러 줬어요.|나지막이
+warmly|따뜻하게|ttatteutage|그들은 우리를 따뜻하게 맞아 주었어요.|따뜻하게
+firmly|꽉|kkwak|악수는 꽉 잡고 하세요.|꽉
+barely|겨우|gyeou|겨우 기차를 탔어요.|겨우
+frequently|자주|jaju|6월에는 비가 자주 와요.|자주
+eventually|결국|gyeolguk|결국 호텔을 찾았어요.|결국
+lightly|살짝|saljjak|버튼을 살짝 눌러 주세요.|살짝

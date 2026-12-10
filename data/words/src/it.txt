@@ -1098,3 +1098,103 @@ backward|indietro|/inˈdjɛːtro/|Fai un passo indietro.|indietro
 forward|avanti|/aˈvanti/|Andate avanti, per favore.|avanti
 sideways|di lato|/di ˈlaːto/|I granchi camminano di lato.|di lato
 halfway|a metà|/a meˈta/|Siamo a metà della salita.|a metà
+captain|il capitano|/kapiˈtaːno/|Il capitano guida la nave.|capitano
+actor|l'attore|/atˈtoːre/|È un attore famoso.|attore
+author|l'autore|/auˈtoːre/|Chi è l'autore di questo libro?|autore
+hero|l'eroe|/eˈrɔːe/|Mio padre è il mio eroe.|eroe
+passenger|il passeggero|/passedˈdʒɛːro/|L'autobus era pieno di passeggeri.|passeggeri
+visitor|il visitatore|/vizitaˈtoːre/|Molti visitatori vengono a Kyoto.|visitatori
+nephew|il nipote|/niˈpoːte/|Mio nipote ha cinque anni.|nipote
+niece|la nipote|/niˈpoːte/|Ho comprato un regalo per mia nipote.|nipote
+forehead|la fronte|/ˈfronte/|La bambina ha la febbre. Toccale la fronte.|fronte
+chest|il petto|/ˈpɛtto/|Ho un dolore al petto.|petto
+eyebrow|il sopracciglio|/sopratˈtʃiʎʎo/|Ha alzato le sopracciglia.|sopracciglia
+chimney|il camino|/kaˈmiːno/|Babbo Natale scende dal camino.|camino
+gate|il cancello|/kanˈtʃɛllo/|Chiudi il cancello, per favore.|cancello
+mailbox|la cassetta delle lettere|/kasˈsetta ˈdelle ˈlɛttere/|C'è una lettera nella cassetta delle lettere.|cassetta delle lettere
+doorbell|il campanello|/kampaˈnɛllo/|Ha suonato il campanello.|campanello
+ceiling|il soffitto|/sofˈfitto/|C'è un ragno sul soffitto.|soffitto
+statue|la statua|/ˈstaːtua/|Nel parco c'è una statua.|statua
+fountain|la fontana|/fonˈtaːna/|I bambini giocano vicino alla fontana.|fontana
+traffic light|il semaforo|/seˈmaːforo/|Il semaforo è diventato verde.|semaforo
+crosswalk|le strisce pedonali|/ˈstriʃʃe pedoˈnaːli/|Attraversa sulle strisce pedonali.|strisce pedonali
+lighthouse|il faro|/ˈfaːro/|Sulla collina c'è un faro.|faro
+valley|la valle|/ˈvalle/|Un fiume scorre nella valle.|valle
+ocean|l'oceano|/oˈtʃɛːano/|L'oceano Pacifico è molto grande.|oceano
+iceberg|l'iceberg|/ˈaizberɡ/|La nave ha urtato un iceberg.|iceberg
+footprint|l'impronta|/imˈpronta/|Ci sono delle impronte nella neve.|impronte
+steak|la bistecca|/bisˈtekka/|Vorrei la bistecca ben cotta.|bistecca
+dumpling|il raviolo|/raˈvjɔːlo/|Abbiamo fatto i ravioli insieme.|ravioli
+muffin|il muffin|/ˈmaffin/|Ho mangiato un muffin ai mirtilli.|muffin
+peanut|la nocciolina|/nottʃoˈliːna/|L'elefante mangia le noccioline.|noccioline
+olive|l'oliva|/oˈliːva/|Non mi piacciono le olive.|olive
+spinach|gli spinaci|/spiˈnaːtʃi/|Gli spinaci fanno bene.|spinaci
+broccoli|i broccoli|/ˈbrɔkkoli/|Mio figlio non mangia i broccoli.|broccoli
+lettuce|la lattuga|/latˈtuːɡa/|Lava la lattuga.|lattuga
+hamster|il criceto|/kriˈtʃɛːto/|Il mio criceto corre sulla ruota.|criceto
+peacock|il pavone|/paˈvoːne/|Il pavone ha fatto la ruota.|pavone
+flamingo|il fenicottero|/feniˈkɔttero/|I fenicotteri stanno su una zampa.|fenicotteri
+seal|la foca|/ˈfɔːka/|Una foca è sdraiata sullo scoglio.|foca
+polar bear|l'orso polare|/ˈorso poˈlaːre/|Gli orsi polari vivono nell'Artico.|orsi polari
+dinosaur|il dinosauro|/dinoˈsauro/|Mio figlio adora i dinosauri.|dinosauri
+worm|il verme|/ˈvɛrme/|L'uccello ha preso un verme.|verme
+dip|intingere|/inˈtindʒere/|Intingi il pane nella zuppa.|Intingi
+scoop|prendere con il cucchiaio|/ˈprɛndere/|Prendi il gelato con il cucchiaio e mettilo nella ciotola.|con il cucchiaio
+knead|impastare|/impasˈtaːre/|Impasta l'impasto per dieci minuti.|Impasta
+flip|girare|/dʒiˈraːre/|Gira il pancake.|Gira
+crack|rompere|/ˈrompere/|Rompi due uova nella ciotola.|Rompi
+whisk|montare|/monˈtaːre/|Monta la panna finché diventa densa.|Monta
+heat|scaldare|/skalˈdaːre/|Scalda il latte in un pentolino.|Scalda
+rinse|sciacquare|/ʃakˈkwaːre/|Sciacqua il riso tre volte.|Sciacqua
+polish|lucidare|/lutʃiˈdaːre/|Sta lucidando le scarpe.|lucidando
+vacuum|passare l'aspirapolvere|/pasˈsaːre laspiraˈpolvere/|Passo l'aspirapolvere ogni domenica.|aspirapolvere
+scrub|strofinare|/strofiˈnaːre/|Strofina la vasca con una spazzola.|Strofina
+slide|scivolare|/ʃivoˈlaːre/|I bambini scivolano giù dallo scivolo.|scivolano
+balance|stare in equilibrio|/ˈstaːre in ekwiˈlibrjo/|Riesci a stare in equilibrio su un piede?|in equilibrio
+juggle|fare il giocoliere|/dʒokoˈljɛːre/|Il clown fa il giocoliere con le palline.|giocoliere
+march|sfilare|/sfiˈlaːre/|La banda ha sfilato per la strada.|sfilato
+tiptoe|camminare in punta di piedi|/in ˈpunta di ˈpjɛːdi/|È passata in punta di piedi vicino al bambino che dormiva.|in punta di piedi
+stumble|inciampare|/intʃamˈpaːre/|Sono inciampato in un sasso.|inciampato
+congratulate|congratularsi|/koŋɡratuˈlarsi/|Ci siamo congratulati con lei per il nuovo lavoro.|congratulati
+remind|ricordare|/rikorˈdaːre/|Ricordami di chiamarlo, per favore.|Ricordami
+warn|avvertire|/avverˈtiːre/|L'ho avvertito del ghiaccio.|avvertito
+tease|prendere in giro|/ˈprɛndere in ˈdʒiːro/|Smettila di prendere in giro tua sorella.|prendere in giro
+interrupt|interrompere|/interˈrompere/|Scusa se ti interrompo.|interrompo
+blame|dare la colpa|/ˈdaːre la ˈkolpa/|Non dare la colpa a me!|colpa
+encourage|incoraggiare|/inkoradˈdʒaːre/|Il mio allenatore mi incoraggia sempre.|incoraggia
+praise|lodare|/loˈdaːre/|La maestra ha lodato il suo disegno.|lodato
+scold|sgridare|/zɡriˈdaːre/|La mamma mi ha sgridato perché ero in ritardo.|sgridato
+comfort|consolare|/konsoˈlaːre/|Ha consolato il bambino che piangeva.|consolato
+chat|chiacchierare|/kjakkjeˈraːre/|Abbiamo chiacchierato davanti a un caffè.|chiacchierato
+trade|scambiare|/skamˈbjaːre/|Scambiamoci gli adesivi!|Scambiamoci
+sneak|intrufolarsi|/intrufoˈlarsi/|Il gatto si è intrufolato in cucina.|intrufolato
+gloomy|cupo|/ˈkuːpo/|È una giornata cupa.|cupa
+breezy|con una leggera brezza|/ˈbreddza/|È un pomeriggio con una leggera brezza.|brezza
+frosty|di brina|/di ˈbriːna/|Era una mattina di brina.|brina
+icy|ghiacciato|/ɡjatˈtʃaːto/|La strada è ghiacciata.|ghiacciata
+sandy|sabbioso|/sabˈbjoːzo/|Abbiamo camminato sulla spiaggia sabbiosa.|sabbiosa
+rocky|roccioso|/rotˈtʃoːzo/|Il sentiero è roccioso.|roccioso
+hilly|pieno di salite|/saˈliːte/|Questa città è piena di salite.|salite
+fierce|feroce|/feˈroːtʃe/|La tigre sembrava feroce.|feroce
+tame|addomesticato|/addomestiˈkaːto/|Questo uccello è addomesticato.|addomesticato
+loyal|fedele|/feˈdeːle/|I cani sono animali fedeli.|fedeli
+selfish|egoista|/eɡoˈista/|Non essere così egoista.|egoista
+bossy|prepotente|/prepoˈtɛnte/|Mia sorella maggiore è prepotente.|prepotente
+adorable|adorabile|/adoˈraːbile/|Che cucciolo adorabile!|adorabile
+gorgeous|stupendo|/stuˈpɛndo/|La vista è stupenda.|stupenda
+giant|gigante|/dʒiˈɡante/|Nel parco c'è un albero gigante.|gigante
+furry|peloso|/peˈloːzo/|Il mio gatto è molto peloso.|peloso
+brand-new|nuovo di zecca|/ˈnwɔːvo di ˈdzekka/|Ho comprato una bici nuova di zecca.|nuova di zecca
+secondhand|usato|/uˈzaːto/|Questo è un libro usato.|usato
+waterproof|impermeabile|/impermeˈaːbile/|Questo orologio è impermeabile.|impermeabile
+dusty|polveroso|/polveˈroːzo/|La vecchia scatola era polverosa.|polverosa
+briefly|brevemente|/brevemˈente/|Lo spiego brevemente.|brevemente
+gradually|piano piano|/ˈpjaːno ˈpjaːno/|Piano piano fa più caldo.|Piano piano
+instantly|subito|/ˈsuːbito/|Il bambino ha smesso subito di piangere.|subito
+softly|piano|/ˈpjaːno/|Ha cantato piano per il bambino.|piano
+warmly|calorosamente|/kalorozaˈmente/|Ci hanno accolto calorosamente.|calorosamente
+firmly|con decisione|/kon detʃiˈzjoːne/|Stringi la mano con decisione.|con decisione
+barely|per un pelo|/per un ˈpeːlo/|Ho preso il treno per un pelo.|per un pelo
+frequently|spesso|/ˈspesso/|A giugno piove spesso.|spesso
+eventually|alla fine|/ˈalla ˈfiːne/|Alla fine abbiamo trovato l'albergo.|Alla fine
+lightly|leggermente|/leddʒerˈmente/|Premi leggermente il pulsante.|leggermente

@@ -1098,3 +1098,103 @@ backward|hacia atrás|/ˈaθja aˈtɾas/|Da un paso hacia atrás.|hacia atrás
 forward|hacia delante|/ˈaθja ðeˈlante/|Avancen hacia delante, por favor.|hacia delante
 sideways|de lado|/de ˈlaðo/|Los cangrejos caminan de lado.|de lado
 halfway|a mitad de|/a miˈtað de/|Estamos a mitad de la montaña.|a mitad de
+captain|el capitán|/kapiˈtan/|El capitán está pilotando el barco.|capitán
+actor|el actor|/akˈtoɾ/|Él es un actor famoso.|actor
+author|el autor|/awˈtoɾ/|¿Quién es el autor de este libro?|autor
+hero|el héroe|/ˈeɾoe/|Mi padre es mi héroe.|héroe
+passenger|el pasajero|/pasaˈxeɾo/|El autobús estaba lleno de pasajeros.|pasajeros
+visitor|el visitante|/bisiˈtante/|Muchos visitantes vienen a Kioto.|visitantes
+nephew|el sobrino|/soˈβɾino/|Mi sobrino tiene cinco años.|sobrino
+niece|la sobrina|/soˈβɾina/|Le compré un regalo a mi sobrina.|sobrina
+forehead|la frente|/ˈfɾente/|La niña tiene fiebre. Tócale la frente.|frente
+chest|el pecho|/ˈpetʃo/|Me duele el pecho.|pecho
+eyebrow|la ceja|/ˈθexa/|Él levantó las cejas.|cejas
+chimney|la chimenea|/tʃimeˈnea/|Papá Noel baja por la chimenea.|chimenea
+gate|la puerta (del jardín)|/ˈpweɾta/|Cierra la puerta del jardín, por favor.|puerta del jardín
+mailbox|el buzón|/buˈθon/|Hay una carta en el buzón.|buzón
+doorbell|el timbre|/ˈtimbɾe/|Sonó el timbre.|timbre
+ceiling|el techo|/ˈtetʃo/|Hay una araña en el techo.|techo
+statue|la estatua|/esˈtatwa/|Hay una estatua en el parque.|estatua
+fountain|la fuente|/ˈfwente/|Los niños juegan cerca de la fuente.|fuente
+traffic light|el semáforo|/seˈmafoɾo/|El semáforo se puso en verde.|semáforo
+crosswalk|el paso de cebra|/ˈpaso de ˈθeβɾa/|Cruza la calle por el paso de cebra.|paso de cebra
+lighthouse|el faro|/ˈfaɾo/|Hay un faro en la colina.|faro
+valley|el valle|/ˈbaʎe/|Un río atraviesa el valle.|valle
+ocean|el océano|/oˈθeano/|El océano Pacífico es muy grande.|océano
+iceberg|el iceberg|/ajsˈβeɾɣ/|El barco chocó contra un iceberg.|iceberg
+footprint|la huella|/ˈweʎa/|Hay huellas en la nieve.|huellas
+steak|el filete|/fiˈlete/|Quiero el filete muy hecho.|filete
+dumpling|la empanadilla|/empanaˈðiʎa/|Hicimos empanadillas juntos.|empanadillas
+muffin|la magdalena|/maɣðaˈlena/|Me comí una magdalena de arándanos.|magdalena
+peanut|el cacahuete|/kakaˈwete/|El elefante está comiendo cacahuetes.|cacahuetes
+olive|la aceituna|/aθejˈtuna/|No me gustan las aceitunas.|aceitunas
+spinach|las espinacas|/espiˈnakas/|Las espinacas son buenas para la salud.|espinacas
+broccoli|el brócoli|/ˈbɾokoli/|Mi hijo no come brócoli.|brócoli
+lettuce|la lechuga|/leˈtʃuɣa/|Lava la lechuga.|lechuga
+hamster|el hámster|/ˈxamsteɾ/|Mi hámster corre en su rueda.|hámster
+peacock|el pavo real|/ˈpaβo reˈal/|El pavo real abrió las plumas.|pavo real
+flamingo|el flamenco|/flaˈmeŋko/|Los flamencos se sostienen sobre una pata.|flamencos
+seal|la foca|/ˈfoka/|Una foca está tumbada en la roca.|foca
+polar bear|el oso polar|/ˈoso poˈlaɾ/|Los osos polares viven en el Ártico.|osos polares
+dinosaur|el dinosaurio|/dinoˈsawɾjo/|A mi hijo le encantan los dinosaurios.|dinosaurios
+worm|el gusano|/ɡuˈsano/|El pájaro atrapó un gusano.|gusano
+dip|mojar|/moˈxaɾ/|Moja el pan en la sopa.|Moja
+scoop|sacar con cuchara|/saˈkaɾ kon kuˈtʃaɾa/|Saca el helado con la cuchara y ponlo en el cuenco.|Saca
+knead|amasar|/amaˈsaɾ/|Amasa la masa durante diez minutos.|Amasa
+flip|dar la vuelta|/daɾ la ˈβwelta/|Dale la vuelta a la tortita.|vuelta
+crack|cascar|/kasˈkaɾ/|Casca dos huevos en el cuenco.|Casca
+whisk|batir|/baˈtiɾ/|Bate la nata hasta que espese.|Bate
+heat|calentar|/kalenˈtaɾ/|Calienta la leche en un cazo.|Calienta
+rinse|enjuagar|/eŋxwaˈɣaɾ/|Enjuaga el arroz tres veces.|Enjuaga
+polish|sacar brillo|/saˈkaɾ ˈβɾiʎo/|Él está sacando brillo a los zapatos.|brillo
+vacuum|pasar la aspiradora|/paˈsaɾ la aspiɾaˈðoɾa/|Paso la aspiradora todos los domingos.|aspiradora
+scrub|frotar|/fɾoˈtaɾ/|Frota la bañera con un cepillo.|Frota
+slide|tirarse por el tobogán|/tiˈɾaɾse poɾ el toβoˈɣan/|Los niños se tiran por el tobogán.|tobogán
+balance|mantener el equilibrio|/manteˈneɾ el ekiˈliβɾjo/|¿Puedes mantener el equilibrio a la pata coja?|equilibrio
+juggle|hacer malabares|/aˈθeɾ malaˈβaɾes/|El payaso está haciendo malabares con pelotas.|malabares
+march|desfilar|/desfiˈlaɾ/|La banda desfiló por la calle.|desfiló
+tiptoe|andar de puntillas|/anˈdaɾ de punˈtiʎas/|Pasó de puntillas junto al bebé dormido.|de puntillas
+stumble|tropezar|/tɾopeˈθaɾ/|Tropecé con una piedra.|Tropecé
+congratulate|felicitar|/feliθiˈtaɾ/|La felicitamos por su nuevo trabajo.|felicitamos
+remind|recordar|/rekoɾˈðaɾ/|Recuérdame que lo llame, por favor.|Recuérdame
+warn|advertir|/aðβeɾˈtiɾ/|Le advertí del hielo.|advertí
+tease|tomar el pelo|/toˈmaɾ el ˈpelo/|Deja de tomarle el pelo a tu hermana.|tomarle el pelo
+interrupt|interrumpir|/inteɾumˈpiɾ/|Perdona que te interrumpa.|interrumpa
+blame|echar la culpa|/eˈtʃaɾ la ˈkulpa/|¡No me eches la culpa!|culpa
+encourage|animar|/aniˈmaɾ/|Mi entrenador siempre me anima.|anima
+praise|elogiar|/eloˈxjaɾ/|La profesora elogió su dibujo.|elogió
+scold|regañar|/reɣaˈɲaɾ/|Mi madre me regañó por llegar tarde.|regañó
+comfort|consolar|/konsoˈlaɾ/|Ella consoló al niño que lloraba.|consoló
+chat|charlar|/tʃaɾˈlaɾ/|Charlamos tomando un café.|Charlamos
+trade|cambiar|/kamˈbjaɾ/|¡Cambiemos pegatinas!|Cambiemos
+sneak|colarse|/koˈlaɾse/|El gato se coló en la cocina.|coló
+gloomy|triste y gris|/ˈtɾiste i ɡɾis/|Es un día triste y gris.|triste y gris
+breezy|con brisa|/kon ˈbɾisa/|Es una tarde con brisa.|con brisa
+frosty|de escarcha|/de esˈkaɾtʃa/|Fue una mañana de escarcha.|escarcha
+icy|helado|/eˈlaðo/|La carretera está helada.|helada
+sandy|de arena|/de aˈɾena/|Caminamos por la playa de arena.|de arena
+rocky|rocoso|/roˈkoso/|El camino es rocoso.|rocoso
+hilly|con muchas cuestas|/kon ˈmutʃas ˈkwestas/|Este pueblo tiene muchas cuestas.|muchas cuestas
+fierce|feroz|/feˈɾoθ/|El tigre parecía feroz.|feroz
+tame|manso|/ˈmanso/|Este pájaro es manso.|manso
+loyal|leal|/leˈal/|Los perros son animales leales.|leales
+selfish|egoísta|/eɣoˈista/|No seas tan egoísta.|egoísta
+bossy|mandón|/manˈdon/|Mi hermana mayor es mandona.|mandona
+adorable|adorable|/aðoˈɾaβle/|¡Qué cachorro tan adorable!|adorable
+gorgeous|precioso|/pɾeˈθjoso/|La vista es preciosa.|preciosa
+giant|gigante|/xiˈɣante/|Hay un árbol gigante en el parque.|gigante
+furry|peludo|/peˈluðo/|Mi gato es muy peludo.|peludo
+brand-new|completamente nuevo|/komˌpletaˈmente ˈnweβo/|Me compré una bici completamente nueva.|completamente nueva
+secondhand|de segunda mano|/de seˈɣunda ˈmano/|Este libro es de segunda mano.|de segunda mano
+waterproof|sumergible|/sumeɾˈxiβle/|Este reloj es sumergible.|sumergible
+dusty|polvoriento|/polβoˈɾjento/|La caja vieja estaba polvorienta.|polvorienta
+briefly|brevemente|/ˌbɾeβeˈmente/|Te lo explico brevemente.|brevemente
+gradually|poco a poco|/ˈpoko a ˈpoko/|Poco a poco hace más calor.|Poco a poco
+instantly|al instante|/al insˈtante/|El bebé dejó de llorar al instante.|al instante
+softly|suavemente|/ˌswaβeˈmente/|Le cantó suavemente al bebé.|suavemente
+warmly|cálidamente|/ˌkaliðaˈmente/|Nos recibieron cálidamente.|cálidamente
+firmly|con firmeza|/kon fiɾˈmeθa/|Da la mano con firmeza.|con firmeza
+barely|por los pelos|/poɾ los ˈpelos/|Cogí el tren por los pelos.|por los pelos
+frequently|con frecuencia|/kon fɾeˈkwenθja/|En junio llueve con frecuencia.|con frecuencia
+eventually|al final|/al fiˈnal/|Al final encontramos el hotel.|Al final
+lightly|ligeramente|/liˌxeɾaˈmente/|Pulsa el botón ligeramente.|ligeramente

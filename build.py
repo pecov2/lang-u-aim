@@ -688,7 +688,7 @@ def build():
     for k, w in WORDSETS.items():
         for x in w:
             key = x.pop("k")
-            if not x.get("e") or not re.fullmatch(r"[a-z]+( [a-z]+)*", key):
+            if not x.get("e") or not re.fullmatch(r"[a-z]+([ -][a-z]+)*", key):
                 continue
             fn = key.replace(" ", "-")   # 2語のキー(ice cream など)はハイフンでつなぐ
             if key not in made:

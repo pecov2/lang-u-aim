@@ -1098,3 +1098,103 @@ backward|en arrière|/ɑ̃.n‿a.ʁjɛʁ/|Fais un pas en arrière.|en arrière
 forward|en avant|/ɑ̃.n‿a.vɑ̃/|Faites un pas en avant, s'il vous plaît.|en avant
 sideways|de côté|/də ko.te/|Les crabes marchent de côté.|de côté
 halfway|à mi-chemin|/a mi.ʃə.mɛ̃/|Nous sommes à mi-chemin du sommet.|à mi-chemin
+captain|le capitaine|/ka.pi.tɛn/|Le capitaine dirige le bateau.|capitaine
+actor|l'acteur|/ak.tœʁ/|C'est un acteur célèbre.|acteur
+author|l'auteur|/o.tœʁ/|Qui est l'auteur de ce livre ?|auteur
+hero|le héros|/e.ʁo/|Mon père est mon héros.|héros
+passenger|le passager|/pa.sa.ʒe/|Le bus était plein de passagers.|passagers
+visitor|le visiteur|/vi.zi.tœʁ/|Beaucoup de visiteurs viennent à Kyoto.|visiteurs
+nephew|le neveu|/nə.vø/|Mon neveu a cinq ans.|neveu
+niece|la nièce|/njɛs/|J'ai acheté un cadeau pour ma nièce.|nièce
+forehead|le front|/fʁɔ̃/|Le bébé a de la fièvre. Touche-lui le front.|front
+chest|la poitrine|/pwa.tʁin/|J'ai mal à la poitrine.|poitrine
+eyebrow|le sourcil|/suʁ.si/|Il a haussé les sourcils.|sourcils
+chimney|la cheminée|/ʃə.mi.ne/|Le père Noël descend par la cheminée.|cheminée
+gate|le portail|/pɔʁ.taj/|Ferme le portail, s'il te plaît.|portail
+mailbox|la boîte aux lettres|/bwat o lɛtʁ/|Il y a une lettre dans la boîte aux lettres.|boîte aux lettres
+doorbell|la sonnette|/sɔ.nɛt/|La sonnette a sonné.|sonnette
+ceiling|le plafond|/pla.fɔ̃/|Il y a une araignée au plafond.|plafond
+statue|la statue|/sta.ty/|Il y a une statue dans le parc.|statue
+fountain|la fontaine|/fɔ̃.tɛn/|Les enfants jouent près de la fontaine.|fontaine
+traffic light|le feu|/fø/|Le feu est passé au vert.|feu
+crosswalk|le passage piéton|/pa.saʒ pje.tɔ̃/|Traverse la rue au passage piéton.|passage piéton
+lighthouse|le phare|/faʁ/|Il y a un phare sur la colline.|phare
+valley|la vallée|/va.le/|Une rivière traverse la vallée.|vallée
+ocean|l'océan|/ɔ.se.ɑ̃/|L'océan Pacifique est très grand.|océan
+iceberg|l'iceberg|/is.bɛʁɡ/|Le bateau a heurté un iceberg.|iceberg
+footprint|l'empreinte de pas|/ɑ̃.pʁɛ̃t də pa/|Il y a des empreintes de pas dans la neige.|empreintes de pas
+steak|le steak|/stɛk/|Je voudrais mon steak bien cuit.|steak
+dumpling|le ravioli|/ʁa.vjɔ.li/|Nous avons fait des raviolis ensemble.|raviolis
+muffin|le muffin|/mœ.fin/|J'ai mangé un muffin aux myrtilles.|muffin
+peanut|la cacahuète|/ka.ka.wɛt/|L'éléphant mange des cacahuètes.|cacahuètes
+olive|l'olive|/ɔ.liv/|Je n'aime pas les olives.|olives
+spinach|les épinards|/e.pi.naʁ/|Les épinards sont bons pour la santé.|épinards
+broccoli|le brocoli|/bʁɔ.kɔ.li/|Mon fils ne mange pas de brocoli.|brocoli
+lettuce|la laitue|/le.ty/|Lave la laitue.|laitue
+hamster|le hamster|/am.stɛʁ/|Mon hamster court dans sa roue.|hamster
+peacock|le paon|/pɑ̃/|Le paon a fait la roue.|paon
+flamingo|le flamant rose|/fla.mɑ̃ ʁoz/|Les flamants roses se tiennent sur une patte.|flamants roses
+seal|le phoque|/fɔk/|Un phoque est allongé sur le rocher.|phoque
+polar bear|l'ours polaire|/uʁs pɔ.lɛʁ/|Les ours polaires vivent en Arctique.|ours polaires
+dinosaur|le dinosaure|/di.no.zɔʁ/|Mon fils adore les dinosaures.|dinosaures
+worm|le ver de terre|/vɛʁ də tɛʁ/|L'oiseau a attrapé un ver de terre.|ver de terre
+dip|tremper|/tʁɑ̃.pe/|Trempe le pain dans la soupe.|Trempe
+scoop|prendre à la cuillère|/pʁɑ̃dʁ a la kɥi.jɛʁ/|Prends la glace à la cuillère et mets-la dans le bol.|à la cuillère
+knead|pétrir|/pe.tʁiʁ/|Pétris la pâte pendant dix minutes.|Pétris
+flip|retourner|/ʁə.tuʁ.ne/|Retourne la crêpe.|Retourne
+crack|casser|/ka.se/|Casse deux œufs dans le bol.|Casse
+whisk|fouetter|/fwɛ.te/|Fouette la crème jusqu'à ce qu'elle épaississe.|Fouette
+heat|faire chauffer|/fɛʁ ʃo.fe/|Fais chauffer le lait dans une casserole.|chauffer
+rinse|rincer|/ʁɛ̃.se/|Rince le riz trois fois.|Rince
+polish|cirer|/si.ʁe/|Il cire ses chaussures.|cire
+vacuum|passer l'aspirateur|/pa.se las.pi.ʁa.tœʁ/|Je passe l'aspirateur tous les dimanches.|aspirateur
+scrub|frotter|/fʁɔ.te/|Frotte la baignoire avec une brosse.|Frotte
+slide|glisser sur le toboggan|/ɡli.se syʁ lə tɔ.bɔ.ɡɑ̃/|Les enfants glissent sur le toboggan.|toboggan
+balance|tenir en équilibre|/tə.niʁ ɑ̃.n‿e.ki.libʁ/|Tu peux tenir en équilibre sur un pied ?|en équilibre
+juggle|jongler|/ʒɔ̃.ɡle/|Le clown jongle avec des balles.|jongle
+march|défiler|/de.fi.le/|La fanfare a défilé dans la rue.|défilé
+tiptoe|marcher sur la pointe des pieds|/maʁ.ʃe syʁ la pwɛ̃t de pje/|Elle est passée sur la pointe des pieds devant le bébé endormi.|sur la pointe des pieds
+stumble|trébucher|/tʁe.by.ʃe/|J'ai trébuché sur une pierre.|trébuché
+congratulate|féliciter|/fe.li.si.te/|Nous l'avons félicitée pour son nouveau travail.|félicitée
+remind|rappeler|/ʁa.ple/|Rappelle-moi de l'appeler, s'il te plaît.|Rappelle
+warn|prévenir|/pʁe.v(ə).niʁ/|Je l'ai prévenu à propos du verglas.|prévenu
+tease|taquiner|/ta.ki.ne/|Arrête de taquiner ta sœur.|taquiner
+interrupt|interrompre|/ɛ̃.te.ʁɔ̃pʁ/|Désolé de vous interrompre.|interrompre
+blame|accuser|/a.ky.ze/|Ne m'accuse pas !|accuse
+encourage|encourager|/ɑ̃.ku.ʁa.ʒe/|Mon entraîneur m'encourage toujours.|encourage
+praise|complimenter|/kɔ̃.pli.mɑ̃.te/|La maîtresse a complimenté son dessin.|complimenté
+scold|gronder|/ɡʁɔ̃.de/|Ma mère m'a grondé parce que j'étais en retard.|grondé
+comfort|consoler|/kɔ̃.sɔ.le/|Elle a consolé l'enfant qui pleurait.|consolé
+chat|bavarder|/ba.vaʁ.de/|Nous avons bavardé autour d'un café.|bavardé
+trade|échanger|/e.ʃɑ̃.ʒe/|Échangeons des autocollants !|Échangeons
+sneak|se faufiler|/sə fo.fi.le/|Le chat s'est faufilé dans la cuisine.|faufilé
+gloomy|maussade|/mo.sad/|C'est une journée maussade.|maussade
+breezy|avec une petite brise|/pə.tit bʁiz/|C'est un après-midi avec une petite brise.|petite brise
+frosty|de gelée blanche|/ʒə.le blɑ̃ʃ/|C'était un matin de gelée blanche.|gelée blanche
+icy|verglacé|/vɛʁ.ɡla.se/|La route est verglacée.|verglacée
+sandy|de sable|/də sabl/|Nous avons marché sur la plage de sable.|de sable
+rocky|rocailleux|/ʁɔ.ka.jø/|Le chemin est rocailleux.|rocailleux
+hilly|vallonné|/va.lɔ.ne/|Cette ville est très vallonnée.|vallonnée
+fierce|féroce|/fe.ʁɔs/|Le tigre avait l'air féroce.|féroce
+tame|apprivoisé|/a.pʁi.vwa.ze/|Cet oiseau est apprivoisé.|apprivoisé
+loyal|fidèle|/fi.dɛl/|Les chiens sont des animaux fidèles.|fidèles
+selfish|égoïste|/e.ɡɔ.ist/|Ne sois pas si égoïste.|égoïste
+bossy|autoritaire|/o.tɔ.ʁi.tɛʁ/|Ma grande sœur est autoritaire.|autoritaire
+adorable|adorable|/a.dɔ.ʁabl/|Quel chiot adorable !|adorable
+gorgeous|splendide|/splɑ̃.did/|La vue est splendide.|splendide
+giant|géant|/ʒe.ɑ̃/|Il y a un arbre géant dans le parc.|géant
+furry|poilu|/pwa.ly/|Mon chat est très poilu.|poilu
+brand-new|tout neuf|/tu nœf/|J'ai acheté un vélo tout neuf.|tout neuf
+secondhand|d'occasion|/dɔ.ka.zjɔ̃/|C'est un livre d'occasion.|d'occasion
+waterproof|étanche|/e.tɑ̃ʃ/|Cette montre est étanche.|étanche
+dusty|poussiéreux|/pu.sje.ʁø/|La vieille boîte était poussiéreuse.|poussiéreuse
+briefly|brièvement|/bʁi.jɛv.mɑ̃/|Je vais expliquer brièvement.|brièvement
+gradually|peu à peu|/pø a pø/|Il fait peu à peu plus chaud.|peu à peu
+instantly|aussitôt|/o.si.to/|Le bébé a aussitôt arrêté de pleurer.|aussitôt
+softly|doucement|/dus.mɑ̃/|Elle a chanté doucement pour le bébé.|doucement
+warmly|chaleureusement|/ʃa.lœ.ʁøz.mɑ̃/|Ils nous ont accueillis chaleureusement.|chaleureusement
+firmly|fermement|/fɛʁ.mə.mɑ̃/|Serrez la main fermement.|fermement
+barely|de justesse|/də ʒys.tɛs/|J'ai attrapé le train de justesse.|de justesse
+frequently|souvent|/su.vɑ̃/|Il pleut souvent en juin.|souvent
+eventually|finalement|/fi.nal.mɑ̃/|Nous avons finalement trouvé l'hôtel.|finalement
+lightly|légèrement|/le.ʒɛʁ.mɑ̃/|Appuie légèrement sur le bouton.|légèrement
