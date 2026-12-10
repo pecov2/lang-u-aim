@@ -2298,3 +2298,103 @@ goblet|le gobelet (à pied)|/ɡɔ.blɛ/|Le roi boit dans un gobelet en or.|gobel
 potion|la potion|/pɔ.sjɔ̃/|La sorcière a fait une potion verte.|potion
 costume|le déguisement|/de.ɡiz.mɑ̃/|Elle porte un déguisement de chat.|déguisement
 haunted house|la maison hantée|/mɛ.zɔ̃ ɑ̃.te/|Un fantôme vit dans la maison hantée.|maison hantée
+on|sur|/syʁ/|Le livre est sur le bureau.|sur
+in|dans|/dɑ̃/|Le chat est dans la boîte.|dans
+under|sous|/su/|Le chien est sous la table.|sous
+behind|derrière|/dɛ.ʁjɛʁ/|Le garçon se cache derrière l'arbre.|derrière
+between|entre|/ɑ̃tʁ/|Le ballon est entre les deux boîtes.|entre
+near|près de|/pʁɛ də/|Il y a un banc près de l'étang.|près de
+above|au-dessus de|/o.də.sy də/|L'avion vole au-dessus des nuages.|au-dessus des
+below|au-dessous de|/o.də.su də/|Des poissons nagent au-dessous du bateau.|au-dessous du
+across|de l'autre côté de|/də lotʁ ko.te də/|Allons de l'autre côté de la rue.|de l'autre côté de
+along|le long de|/lə lɔ̃ də/|Nous avons marché le long de la rivière.|le long de
+around|autour de|/o.tuʁ də/|Nous sommes assis autour de la table.|autour de
+into|dans (vers l'intérieur)|/dɑ̃/|Il a sauté dans la piscine.|a sauté dans
+through|à travers|/a tʁa.vɛʁ/|Le train passe à travers le tunnel.|à travers
+zero|zéro|/ze.ʁo/|Le score est de zéro à zéro.|zéro à zéro
+one|un|/œ̃/|J'ai une pomme.|une
+two|deux|/dø/|Elle a deux chats.|deux
+three|trois|/tʁwa/|Il y a trois oiseaux sur le fil.|trois
+four|quatre|/katʁ/|Une table a quatre pieds.|quatre
+five|cinq|/sɛ̃k/|J'ai cinq doigts à chaque main.|cinq
+six|six|/sis/|Il y a six œufs dans la boîte.|six
+seven|sept|/sɛt/|L'arc-en-ciel a sept couleurs.|sept
+eight|huit|/ɥit/|Une araignée a huit pattes.|huit
+nine|neuf|/nœf/|Une équipe de baseball a neuf joueurs.|neuf
+ten|dix|/dis/|Je sais compter jusqu'à dix.|dix
+eleven|onze|/ɔ̃z/|Une équipe de foot a onze joueurs.|onze
+twelve|douze|/duz/|Il y a douze mois dans une année.|douze
+twenty|vingt|/vɛ̃/|Il y a vingt élèves dans ma classe.|vingt
+hundred|cent|/sɑ̃/|Ce livre a cent pages.|cent
+thousand|mille|/mil/|Ce puzzle a mille pièces.|mille
+first|premier|/pʁə.mje/|Elle est arrivée première à la course.|première
+second|deuxième|/dø.zjɛm/|Il est arrivé deuxième.|deuxième
+third|troisième|/tʁwa.zjɛm/|Je suis arrivé troisième.|troisième
+last|dernier|/dɛʁ.nje/|Il était le dernier coureur.|dernier
+next|suivant|/sɥi.vɑ̃/|Tu es le suivant dans la file.|suivant
+half|la moitié|/mwa.tje/|Elle a coupé la pomme en deux moitiés.|moitiés
+o'clock|heures (pile)|/œʁ/|Il est trois heures.|trois heures
+noon|midi|/mi.di/|Nous déjeunons à midi.|midi
+afternoon|l'après-midi|/a.pʁɛ.mi.di/|Nous jouons au parc l'après-midi.|après-midi
+evening|le soir|/swaʁ/|Le soir, le ciel est orange.|soir
+hello|bonjour|/bɔ̃.ʒuʁ/|Elle a dit bonjour à son amie.|bonjour
+sorry|pardon (désolé)|/de.zɔ.le/|Je suis désolé d'avoir cassé ton jouet.|désolé
+welcome|bienvenue|/bjɛ̃v.ny/|Bienvenue chez nous !|Bienvenue
+baseball|le baseball|/bɛz.bol/|Ils jouent au baseball.|baseball
+basketball|le basket|/bas.kɛt/|Il est fort au basket.|basket
+soccer|le football|/fut.bol/|Nous jouons au football après l'école.|football
+tennis|le tennis|/te.nis/|Elle joue au tennis le dimanche.|tennis
+volleyball|le volley|/vɔ.lɛ/|Ils jouent au volley sur la plage.|volley
+sport|le sport|/spɔʁ/|La natation est mon sport préféré.|sport
+team|l'équipe|/e.kip/|Notre équipe a gagné le match.|équipe
+member|le membre|/mɑ̃bʁ/|Il est membre de l'équipe.|membre
+club|le club|/klœb/|Je suis au club d'arts plastiques.|club
+math|les maths|/mat/|Nous étudions les maths.|maths
+science|les sciences|/sjɑ̃s/|Nous faisons des expériences en cours de sciences.|sciences
+history|l'histoire|/is.twaʁ/|J'aime apprendre l'histoire.|histoire
+English|l'anglais|/ɑ̃.ɡlɛ/|Nous apprenons l'anglais à l'école.|anglais
+art|les arts plastiques|/aʁ plas.tik/|Les arts plastiques, c'est mon cours préféré.|arts plastiques
+language|la langue|/lɑ̃ɡ/|Elle parle trois langues.|langues
+class|la classe|/klas/|Notre classe part en sortie.|classe
+classmate|le camarade de classe|/ka.ma.ʁad də klas/|C'est ma camarade de classe.|camarade de classe
+dictionary|le dictionnaire|/dik.sjɔ.nɛʁ/|Cherche le mot dans le dictionnaire.|dictionnaire
+page|la page|/paʒ/|Tourne la page.|page
+uniform|l'uniforme|/y.ni.fɔʁm/|Nous portons un uniforme à l'école.|uniforme
+group|le groupe|/ɡʁup/|Nous travaillons en groupe.|groupe
+people|les gens|/ʒɑ̃/|Beaucoup de gens attendent le bus.|gens
+parent|les parents|/pa.ʁɑ̃/|L'enfant marche avec ses parents.|parents
+police|la police|/pɔ.lis/|Le policier aide un enfant.|policier
+news|les informations|/ɛ̃.fɔʁ.ma.sjɔ̃/|Papa regarde les informations à la télé.|informations
+television|la télévision|/te.le.vi.zjɔ̃/|La famille regarde la télévision.|télévision
+email|l'e-mail|/i.mɛl/|J'ai envoyé un e-mail à mon ami.|e-mail
+internet|internet|/ɛ̃.tɛʁ.nɛt/|Il cherche des informations sur internet.|internet
+cap|la casquette|/kas.kɛt/|Il porte une casquette de baseball.|casquette
+dress|la robe|/ʁɔb/|Elle porte une robe rouge.|robe
+sweater|le pull|/pyl/|Ce pull est chaud.|pull
+size|la taille|/taj/|Ces chaussures ne sont pas à ma taille.|taille
+card|la carte|/kaʁt/|J'ai fait une carte d'anniversaire pour maman.|carte
+glass|le verre|/vɛʁ/|Elle a bu un verre de lait.|verre
+bath|le bain|/bɛ̃/|Je prends un bain tous les soirs.|bain
+bedroom|la chambre à coucher|/ʃɑ̃bʁ a ku.ʃe/|Ma chambre à coucher est à l'étage.|chambre à coucher
+living room|le salon|/sa.lɔ̃/|Nous regardons la télé dans le salon.|salon
+building|le bâtiment|/bɑ.ti.mɑ̃/|Ce bâtiment est très haut.|bâtiment
+town|la petite ville|/pə.tit vil/|J'habite dans une petite ville.|petite ville
+convenience store|la supérette|/sy.pe.ʁɛt/|J'ai acheté une boisson à la supérette.|supérette
+amusement park|le parc d'attractions|/paʁk da.tʁak.sjɔ̃/|Nous sommes allés au parc d'attractions.|parc d'attractions
+cafeteria|la cantine|/kɑ̃.tin/|Nous déjeunons à la cantine.|cantine
+festival|la fête (festival)|/fɛt/|Nous sommes allés à la fête d'été.|fête
+hobby|le passe-temps|/pas.tɑ̃/|Mon passe-temps, c'est la photo.|passe-temps
+health|la santé|/sɑ̃.te/|Les légumes sont bons pour la santé.|santé
+life|le cycle de vie|/sikl də vi/|Voici le cycle de vie d'un papillon.|cycle de vie
+air|l'air|/ɛʁ/|Allons prendre l'air frais.|air
+leg|la jambe (patte)|/ʒɑ̃b/|La girafe a de longues pattes.|pattes
+orange|l'orange|/ɔ.ʁɑ̃ʒ/|Elle épluche une orange.|orange
+rice ball|la boulette de riz|/bu.lɛt də ʁi/|J'ai mangé une boulette de riz à midi.|boulette de riz
+sign|le panneau|/pa.no/|Le panneau indique qu'il faut s'arrêter.|panneau
+far|loin|/lwɛ̃/|La montagne est loin.|loin
+happen|arriver (se passer)|/a.ʁi.ve/|Qu'est-il arrivé au vase ?|arrivé
+hurt|avoir mal|/a.vwaʁ mal/|J'ai mal au genou.|mal au genou
+pass|faire une passe|/fɛʁ yn pas/|Fais-moi une passe !|passe
+left|la gauche|/ɡoʃ/|Tourne à gauche au coin de la rue.|gauche
+up|monter (vers le haut)|/mɔ̃.te/|L'ascenseur monte.|monte
+down|descendre (vers le bas)|/de.sɑ̃dʁ/|Elle descend l'escalier.|descend

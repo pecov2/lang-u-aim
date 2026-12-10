@@ -2298,3 +2298,103 @@ goblet|高脚杯|gāojiǎobēi|国王用金色的高脚杯喝东西。|高脚杯
 potion|魔药|móyào|女巫做了绿色的魔药。|魔药
 costume|装扮服|zhuāngbànfú|她穿着猫咪装扮服。|装扮服
 haunted house|鬼屋|guǐwū|鬼屋里住着幽灵。|鬼屋
+on|在…上|zài…shàng|书在桌子上。|上
+in|在…里|zài…lǐ|猫在箱子里。|里
+under|在…下面|zài…xiàmian|狗在桌子下面。|下面
+behind|在…后面|zài…hòumian|男孩躲在树后面。|后面
+between|在…之间|zài…zhījiān|球在两个箱子之间。|之间
+near|在…附近|zài…fùjìn|池塘附近有一张长椅。|附近
+above|在…上方|zài…shàngfāng|飞机在云的上方飞。|上方
+below|在…下方|zài…xiàfāng|船的下方有鱼在游。|下方
+across|横穿|héngchuān|我们横穿马路吧。|横穿
+along|沿着|yánzhe|我们沿着河走了。|沿着
+around|在…周围|zài…zhōuwéi|我们坐在桌子周围。|周围
+into|进（…里）|jìn|他跳进了游泳池。|进
+through|穿过|chuānguò|火车正穿过隧道。|穿过
+zero|零|líng|比分是零比零。|零比零
+one|一|yī|我有一个苹果。|一个
+two|二（两）|èr (liǎng)|她养了两只猫。|两只
+three|三|sān|电线上有三只鸟。|三只
+four|四|sì|桌子有四条腿。|四条
+five|五|wǔ|一只手有五根手指。|五根
+six|六|liù|盒子里有六个鸡蛋。|六个
+seven|七|qī|彩虹有七种颜色。|七种
+eight|八|bā|蜘蛛有八条腿。|八条
+nine|九|jiǔ|一支棒球队有九名队员。|九名
+ten|十|shí|我能数到十。|数到十
+eleven|十一|shíyī|一支足球队有十一名队员。|十一
+twelve|十二|shí'èr|一年有十二个月。|十二
+twenty|二十|èrshí|我们班有二十个学生。|二十
+hundred|百|bǎi|这本书有一百页。|一百
+thousand|千|qiān|这个拼图有一千片。|一千
+first|第一|dì yī|她在赛跑中得了第一。|第一
+second|第二|dì èr|他得了第二。|第二
+third|第三|dì sān|我得了第三。|第三
+last|最后一名|zuìhòu yì míng|他是最后一名。|最后一名
+next|下一个|xià yí ge|下一个就是你了。|下一个
+half|一半|yíbàn|她把苹果切成了两半。|两半
+o'clock|…点（整）|…diǎn|现在三点。|三点
+noon|中午|zhōngwǔ|我们中午吃午饭。|中午
+afternoon|下午|xiàwǔ|我们下午在公园玩。|下午
+evening|傍晚|bàngwǎn|傍晚天空是橙色的。|傍晚
+hello|你好|nǐ hǎo|她对朋友说了你好。|你好
+sorry|对不起|duìbuqǐ|对不起，我弄坏了你的玩具。|对不起
+welcome|欢迎|huānyíng|欢迎来我们家！|欢迎
+baseball|棒球|bàngqiú|他们在打棒球。|棒球
+basketball|篮球|lánqiú|他篮球打得很好。|篮球
+soccer|足球|zúqiú|我们放学后踢足球。|足球
+tennis|网球|wǎngqiú|她星期天打网球。|网球
+volleyball|排球|páiqiú|他们在海滩上打排球。|排球
+sport|运动|yùndòng|游泳是我最喜欢的运动。|运动
+team|队|duì|我们队赢了比赛。|我们队
+member|成员|chéngyuán|他是队里的一名成员。|成员
+club|社团|shètuán|我参加了美术社团。|社团
+math|数学|shùxué|我们在学数学。|数学
+science|科学|kēxué|我们在科学课上做实验。|科学
+history|历史|lìshǐ|我喜欢学习历史。|历史
+English|英语|Yīngyǔ|我们在学校学习英语。|英语
+art|美术|měishù|美术是我最喜欢的课。|美术
+language|语言|yǔyán|她会说三种语言。|语言
+class|班级|bānjí|我们班级要去郊游。|班级
+classmate|同学|tóngxué|她是我的同学。|同学
+dictionary|词典|cídiǎn|在词典里查一下这个词。|词典
+page|页|yè|翻到下一页。|页
+uniform|制服|zhìfú|我们在学校穿制服。|制服
+group|小组|xiǎozǔ|我们在小组里一起做。|小组
+people|人们|rénmen|人们在排队等公交车。|人们
+parent|父母|fùmǔ|那个孩子和父母一起走着。|父母
+police|警察（总称）|jǐngchá|警察在帮助一个孩子。|警察
+news|新闻|xīnwén|爸爸在看电视新闻。|新闻
+television|电视|diànshì|一家人在看电视。|电视
+email|电子邮件|diànzǐ yóujiàn|我给朋友发了一封电子邮件。|电子邮件
+internet|互联网|hùliánwǎng|他在互联网上查资料。|互联网
+cap|棒球帽|bàngqiúmào|他戴着一顶棒球帽。|棒球帽
+dress|连衣裙|liányīqún|她穿着红色的连衣裙。|连衣裙
+sweater|毛衣|máoyī|这件毛衣很暖和。|毛衣
+size|尺码|chǐmǎ|这双鞋尺码不对。|尺码
+card|卡片|kǎpiàn|我给妈妈做了一张生日卡片。|卡片
+glass|玻璃杯|bōlibēi|她喝了一玻璃杯牛奶。|玻璃杯
+bath|洗澡|xǐzǎo|我每天晚上洗澡。|洗澡
+bedroom|卧室|wòshì|我的卧室在楼上。|卧室
+living room|客厅|kètīng|我们在客厅看电视。|客厅
+building|大楼|dàlóu|那栋大楼很高。|大楼
+town|小镇|xiǎozhèn|我住在一个小镇上。|小镇
+convenience store|便利店|biànlìdiàn|我在便利店买了饮料。|便利店
+amusement park|游乐园|yóulèyuán|我们去了游乐园。|游乐园
+cafeteria|食堂|shítáng|我们在食堂吃午饭。|食堂
+festival|节日庙会|jiérì miàohuì|我们去了夏天的节日庙会。|节日庙会
+hobby|爱好|àihào|我的爱好是拍照。|爱好
+health|身体健康|shēntǐ jiànkāng|蔬菜对身体健康有好处。|身体健康
+life|一生|yìshēng|这是蝴蝶的一生。|一生
+air|空气|kōngqì|我们去呼吸新鲜空气吧。|空气
+leg|腿|tuǐ|长颈鹿的腿很长。|腿
+orange|橙子|chéngzi|她正在剥橙子。|橙子
+rice ball|饭团|fàntuán|我午饭吃了一个饭团。|饭团
+sign|标志|biāozhì|这个标志的意思是停下。|标志
+far|远|yuǎn|山离这里很远。|很远
+happen|发生|fāshēng|花瓶发生了什么事？|发生
+hurt|疼|téng|我的膝盖疼。|疼
+pass|传（球）|chuán|把球传给我！|传给
+left|左|zuǒ|在拐角处向左转。|向左
+up|上|shàng|电梯正在往上走。|往上
+down|下|xià|她正走下楼梯。|走下

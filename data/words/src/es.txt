@@ -2298,3 +2298,103 @@ goblet|la copa (de pie)|/ˈko.pa/|El rey bebe de una copa de oro.|copa
 potion|la poción|/poˈθjon/|La bruja hizo una poción verde.|poción
 costume|el disfraz|/disˈfɾaθ/|Ella lleva un disfraz de gato.|disfraz
 haunted house|la casa encantada|/ˈka.sa eŋ.kanˈta.ða/|En la casa encantada vive un fantasma.|casa encantada
+on|sobre|/ˈso.βɾe/|El libro está sobre el escritorio.|sobre
+in|dentro de|/ˈden.tɾo ðe/|El gato está dentro de la caja.|dentro de
+under|debajo de|/deˈβa.xo ðe/|El perro está debajo de la mesa.|debajo de
+behind|detrás de|/deˈtɾas ðe/|El niño se esconde detrás del árbol.|detrás del
+between|entre|/ˈen.tɾe/|La pelota está entre las dos cajas.|entre
+near|cerca de|/ˈθeɾ.ka ðe/|Hay un banco cerca del estanque.|cerca del
+above|por encima de|/poɾ enˈθi.ma ðe/|El avión vuela por encima de las nubes.|por encima de
+below|por debajo de|/poɾ ðeˈβa.xo ðe/|Los peces nadan por debajo del barco.|por debajo del
+across|al otro lado de|/al ˈo.tɾo ˈla.ðo ðe/|Vamos a cruzar al otro lado de la calle.|al otro lado de
+along|a lo largo de|/a lo ˈlaɾ.ɣo ðe/|Caminamos a lo largo del río.|a lo largo del
+around|alrededor de|/al.re.ðeˈðoɾ ðe/|Estamos sentados alrededor de la mesa.|alrededor de
+into|adentro de|/aˈðen.tɾo ðe/|Él saltó adentro de la piscina.|adentro de
+through|a través de|/a tɾaˈβes ðe/|El tren pasa a través del túnel.|a través del
+zero|cero|/ˈθe.ɾo/|El marcador es cero a cero.|cero a cero
+one|uno|/ˈu.no/|Tengo una manzana.|una
+two|dos|/dos/|Ella tiene dos gatos.|dos
+three|tres|/tɾes/|Hay tres pájaros en el cable.|tres
+four|cuatro|/ˈkwa.tɾo/|Una mesa tiene cuatro patas.|cuatro
+five|cinco|/ˈθiŋ.ko/|Tengo cinco dedos en cada mano.|cinco
+six|seis|/sejs/|Hay seis huevos en la caja.|seis
+seven|siete|/ˈsje.te/|El arcoíris tiene siete colores.|siete
+eight|ocho|/ˈo.t͡ʃo/|Una araña tiene ocho patas.|ocho
+nine|nueve|/ˈnwe.βe/|Un equipo de béisbol tiene nueve jugadores.|nueve
+ten|diez|/djeθ/|Sé contar hasta diez.|diez
+eleven|once|/ˈon.θe/|Un equipo de fútbol tiene once jugadores.|once
+twelve|doce|/ˈdo.θe/|Un año tiene doce meses.|doce
+twenty|veinte|/ˈbejn.te/|En mi clase hay veinte alumnos.|veinte
+hundred|cien|/θjen/|Este libro tiene cien páginas.|cien
+thousand|mil|/mil/|Este puzle tiene mil piezas.|mil
+first|primero|/pɾiˈme.ɾo/|Ella llegó primera en la carrera.|primera
+second|segundo|/seˈɣun.do/|Él llegó segundo.|segundo
+third|tercero|/teɾˈθe.ɾo/|Yo llegué tercero.|tercero
+last|último|/ˈul.ti.mo/|Él fue el último corredor.|último
+next|siguiente|/siˈɣjen.te/|Tú eres el siguiente de la fila.|siguiente
+half|la mitad|/miˈtað/|Ella cortó la manzana por la mitad.|mitad
+o'clock|(las …) en punto|/em ˈpun.to/|Son las tres en punto.|las tres en punto
+noon|el mediodía|/me.ðjoˈði.a/|Comemos a mediodía.|mediodía
+afternoon|la tarde|/ˈtaɾ.ðe/|Jugamos en el parque por la tarde.|tarde
+evening|el atardecer|/a.taɾ.ðeˈθeɾ/|Al atardecer el cielo es naranja.|atardecer
+hello|hola|/ˈo.la/|Ella le dijo hola a su amiga.|hola
+sorry|perdón (lo siento)|/peɾˈðon/|Lo siento, rompí tu juguete.|Lo siento
+welcome|bienvenido|/bjem.beˈni.ðo/|¡Bienvenido a nuestra casa!|Bienvenido
+baseball|el béisbol|/ˈbejs.βol/|Están jugando al béisbol.|béisbol
+basketball|el baloncesto|/ba.lonˈθes.to/|Él juega bien al baloncesto.|baloncesto
+soccer|el fútbol|/ˈfut.βol/|Jugamos al fútbol después de clase.|fútbol
+tennis|el tenis|/ˈte.nis/|Ella juega al tenis los domingos.|tenis
+volleyball|el voleibol|/bo.lejˈβol/|Juegan al voleibol en la playa.|voleibol
+sport|el deporte|/deˈpoɾ.te/|La natación es mi deporte favorito.|deporte
+team|el equipo|/eˈki.po/|Nuestro equipo ganó el partido.|equipo
+member|el miembro|/ˈmjem.bɾo/|Él es miembro del equipo.|miembro
+club|el club|/klub/|Estoy en el club de arte.|club
+math|las matemáticas|/ma.teˈma.ti.kas/|Estamos estudiando matemáticas.|matemáticas
+science|las ciencias|/ˈθjen.θjas/|Hacemos experimentos en la clase de ciencias.|ciencias
+history|la historia|/isˈto.ɾja/|Me gusta aprender historia.|historia
+English|el inglés|/iŋˈɡles/|Estudiamos inglés en la escuela.|inglés
+art|el arte|/ˈaɾ.te/|El arte es mi clase favorita.|arte
+language|el idioma|/iˈðjo.ma/|Ella habla tres idiomas.|idiomas
+class|la clase|/ˈkla.se/|Nuestra clase va de excursión.|clase
+classmate|el compañero de clase|/kom.paˈɲe.ɾo ðe ˈkla.se/|Ella es mi compañera de clase.|compañera de clase
+dictionary|el diccionario|/dik.θjoˈna.ɾjo/|Busca la palabra en el diccionario.|diccionario
+page|la página|/ˈpa.xi.na/|Pasa la página.|página
+uniform|el uniforme|/u.niˈfoɾ.me/|En la escuela llevamos uniforme.|uniforme
+group|el grupo|/ˈɡɾu.po/|Trabajamos en grupo.|grupo
+people|la gente|/ˈxen.te/|Mucha gente espera el autobús.|gente
+parent|los padres|/ˈpa.ðɾes/|La niña camina con sus padres.|padres
+police|la policía|/po.liˈθi.a/|El policía ayuda a un niño.|policía
+news|las noticias|/noˈti.θjas/|Papá ve las noticias en la tele.|noticias
+television|la televisión|/te.le.βiˈsjon/|La familia ve la televisión.|televisión
+email|el correo electrónico|/koˈre.o e.lekˈtɾo.ni.ko/|Le mandé un correo electrónico a mi amigo.|correo electrónico
+internet|internet|/in.teɾˈnet/|Él busca información en internet.|internet
+cap|la gorra|/ˈɡo.ra/|Él lleva una gorra de béisbol.|gorra
+dress|el vestido|/besˈti.ðo/|Ella lleva un vestido rojo.|vestido
+sweater|el suéter|/ˈswe.teɾ/|Este suéter es calentito.|suéter
+size|la talla|/ˈta.ʎa/|Estos zapatos no son de mi talla.|talla
+card|la tarjeta|/taɾˈxe.ta/|Hice una tarjeta de cumpleaños para mamá.|tarjeta
+glass|el vaso|/ˈba.so/|Ella se bebió un vaso de leche.|vaso
+bath|bañarse|/baˈɲaɾ.se/|Me baño todas las noches.|Me baño
+bedroom|el dormitorio|/doɾ.miˈto.ɾjo/|Mi dormitorio está arriba.|dormitorio
+living room|el salón|/saˈlon/|Vemos la tele en el salón.|salón
+building|el edificio|/e.ðiˈfi.θjo/|Ese edificio es muy alto.|edificio
+town|la ciudad pequeña|/θjuˈðað peˈke.ɲa/|Vivo en una ciudad pequeña.|ciudad pequeña
+convenience store|la tienda de conveniencia|/ˈtjen.da ðe kom.beˈnjen.θja/|Compré una bebida en la tienda de conveniencia.|tienda de conveniencia
+amusement park|el parque de atracciones|/ˈpaɾ.ke ðe a.tɾakˈθjo.nes/|Fuimos al parque de atracciones.|parque de atracciones
+cafeteria|el comedor|/ko.meˈðoɾ/|Almorzamos en el comedor.|comedor
+festival|la fiesta (festival)|/ˈfjes.ta/|Fuimos a la fiesta de verano.|fiesta
+hobby|el pasatiempo|/pa.saˈtjem.po/|Mi pasatiempo es sacar fotos.|pasatiempo
+health|la salud|/saˈluð/|Las verduras son buenas para la salud.|salud
+life|el ciclo de vida|/ˈθi.klo ðe ˈβi.ða/|Este es el ciclo de vida de una mariposa.|ciclo de vida
+air|el aire|/ˈaj.ɾe/|Vamos a tomar aire fresco.|aire
+leg|la pierna (pata)|/ˈpjeɾ.na/|La jirafa tiene las patas largas.|patas
+orange|la naranja|/naˈɾaŋ.xa/|Ella pela una naranja.|naranja
+rice ball|la bola de arroz|/ˈbo.la ðe aˈroθ/|Comí una bola de arroz en el almuerzo.|bola de arroz
+sign|la señal|/seˈɲal/|La señal dice que hay que parar.|señal
+far|lejano|/leˈxa.no/|La montaña está muy lejana.|lejana
+happen|pasar (ocurrir)|/paˈsaɾ/|¿Qué le pasó al florero?|pasó
+hurt|doler|/doˈleɾ/|Me duele la rodilla.|duele
+pass|pasar (la pelota)|/paˈsaɾ/|¡Pásame la pelota!|Pásame
+left|la izquierda|/iθˈkjeɾ.ða/|Gira a la izquierda en la esquina.|izquierda
+up|para arriba|/ˈpa.ɾa aˈri.βa/|El ascensor va para arriba.|para arriba
+down|para abajo|/ˈpa.ɾa aˈβa.xo/|Ella va para abajo por las escaleras.|para abajo

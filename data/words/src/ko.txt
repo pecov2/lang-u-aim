@@ -2298,3 +2298,103 @@ goblet|술잔(굽 달린)|sulgan|왕이 금 술잔으로 마시고 있어요.|�
 potion|물약|mullyak|마녀가 초록색 물약을 만들었어요.|물약
 costume|코스튬|koseutyum|그녀는 고양이 코스튬을 입고 있어요.|코스튬
 haunted house|유령의 집|yuryeong-ui jip|유령의 집에는 유령이 살아요.|유령의 집
+on|위에|wie|책은 책상 위에 있어요.|위에
+in|안에|ane|고양이는 상자 안에 있어요.|안에
+under|밑에|mite|개가 탁자 밑에 있어요.|밑에
+behind|뒤에|dwie|남자아이가 나무 뒤에 숨어 있어요.|뒤에
+between|사이에|saie|공이 두 상자 사이에 있어요.|사이에
+near|근처에|geuncheoe|연못 근처에 벤치가 있어요.|근처에
+above|~보다 높이|~boda nopi|비행기가 구름보다 높이 날고 있어요.|보다 높이
+below|아래쪽에|araejjoge|보트 아래쪽에서 물고기가 헤엄치고 있어요.|아래쪽에서
+across|건너서|geonneoseo|길을 건너서 가요.|건너서
+along|~을 따라|~eul ttara|우리는 강을 따라 걸었어요.|따라
+around|둘레에|dullee|우리는 탁자 둘레에 앉아 있어요.|둘레에
+into|~ 속으로|~ sogeuro|그는 수영장 속으로 뛰어들었어요.|속으로
+through|통과해서|tonggwahaeseo|기차가 터널을 통과해서 달리고 있어요.|통과해서
+zero|영|yeong|점수는 영 대 영이에요.|영 대 영
+one|하나(한)|hana|나는 사과를 한 개 가지고 있어요.|한 개
+two|둘(두)|dul|그녀는 고양이를 두 마리 키워요.|두 마리
+three|셋(세)|set|전깃줄에 새가 세 마리 있어요.|세 마리
+four|넷(네)|net|탁자는 다리가 네 개 있어요.|네 개
+five|다섯|daseot|한 손에 손가락이 다섯 개 있어요.|다섯
+six|여섯|yeoseot|상자 안에 달걀이 여섯 개 있어요.|여섯
+seven|일곱|ilgop|무지개는 일곱 가지 색이 있어요.|일곱
+eight|여덟|yeodeol|거미는 다리가 여덟 개예요.|여덟
+nine|아홉|ahop|야구 팀에는 선수가 아홉 명 있어요.|아홉
+ten|열|yeol|나는 열까지 셀 수 있어요.|열까지
+eleven|열하나(열한)|yeolhana|축구 팀에는 선수가 열한 명 있어요.|열한
+twelve|열둘(열두)|yeoldul|일 년은 열두 달이에요.|열두
+twenty|스물(스무)|seumul|우리 반에는 학생이 스무 명 있어요.|스무
+hundred|백|baek|이 책은 백 쪽이에요.|백 쪽
+thousand|천|cheon|이 퍼즐은 천 조각이에요.|천 조각
+first|일등|ildeung|그녀는 달리기에서 일등을 했어요.|일등
+second|이등|ideung|그는 이등을 했어요.|이등
+third|삼등|samdeung|나는 삼등이었어요.|삼등
+last|꼴찌|kkoljji|그는 꼴찌로 달렸어요.|꼴찌
+next|다음|da-eum|다음은 당신 차례예요.|다음
+half|반|ban|그녀는 사과를 반으로 잘랐어요.|반으로
+o'clock|~시(정각)|~si|세 시예요.|세 시
+noon|정오|jeong-o|우리는 정오에 점심을 먹어요.|정오
+afternoon|오후|ohu|우리는 오후에 공원에서 놀아요.|오후
+evening|저녁|jeonyeok|저녁에는 하늘이 주황색이에요.|저녁
+hello|안녕|annyeong|그녀는 친구에게 안녕이라고 말했어요.|안녕
+sorry|미안해|mianhae|장난감을 망가뜨려서 미안해.|미안해
+welcome|환영해요|hwanyeonghaeyo|우리 집에 온 걸 환영해요!|환영해요
+baseball|야구|yagu|그들은 야구를 하고 있어요.|야구
+basketball|농구|nonggu|그는 농구를 잘해요.|농구
+soccer|축구|chukgu|우리는 방과 후에 축구를 해요.|축구
+tennis|테니스|teniseu|그녀는 일요일에 테니스를 쳐요.|테니스
+volleyball|배구|baegu|그들은 해변에서 배구를 하고 있어요.|배구
+sport|스포츠|seupocheu|수영은 내가 가장 좋아하는 스포츠예요.|스포츠
+team|팀|tim|우리 팀이 경기에서 이겼어요.|팀이
+member|구성원|guseong-won|그는 팀의 구성원이에요.|구성원
+club|동아리|dongari|나는 미술 동아리에 들어 있어요.|동아리
+math|수학|suhak|우리는 수학을 공부하고 있어요.|수학
+science|과학|gwahak|과학 시간에 실험을 해요.|과학
+history|역사|yeoksa|나는 역사를 배우는 것을 좋아해요.|역사
+English|영어|yeong-eo|우리는 학교에서 영어를 공부해요.|영어
+art|미술|misul|미술은 내가 가장 좋아하는 수업이에요.|미술
+language|언어|eoneo|그녀는 세 가지 언어를 할 수 있어요.|언어
+class|학급|hakgeup|우리 학급은 견학을 가요.|학급
+classmate|반 친구|ban chingu|그녀는 내 반 친구예요.|반 친구
+dictionary|사전|sajeon|그 단어를 사전에서 찾아봐.|사전
+page|쪽(페이지)|jjok|페이지를 넘겨.|페이지
+uniform|교복|gyobok|학교에서는 교복을 입어요.|교복
+group|모둠|modum|우리는 모둠으로 활동하고 있어요.|모둠
+people|사람들|saramdeul|많은 사람들이 버스를 기다리고 있어요.|사람들
+parent|부모|bumo|그 아이는 부모님과 걷고 있어요.|부모
+police|경찰|gyeongchal|경찰관이 아이를 도와주고 있어요.|경찰
+news|뉴스|nyuseu|아빠는 텔레비전으로 뉴스를 보고 있어요.|뉴스
+television|텔레비전|tellebijeon|가족이 텔레비전을 보고 있어요.|텔레비전
+email|이메일|imeil|친구에게 이메일을 보냈어요.|이메일
+internet|인터넷|inteonet|그는 인터넷에서 정보를 찾고 있어요.|인터넷
+cap|야구 모자|yagu moja|그는 야구 모자를 쓰고 있어요.|야구 모자
+dress|원피스|wonpiseu|그녀는 빨간 원피스를 입고 있어요.|원피스
+sweater|스웨터|seuweteo|이 스웨터는 따뜻해요.|스웨터
+size|크기(사이즈)|keugi|이 신발은 사이즈가 안 맞아요.|사이즈
+card|카드|kadeu|엄마에게 생일 카드를 만들었어요.|카드
+glass|유리잔|yurijan|그녀는 우유를 한 유리잔 마셨어요.|유리잔
+bath|목욕|mogyok|나는 매일 밤 목욕을 해요.|목욕
+bedroom|침실|chimsil|내 침실은 이 층에 있어요.|침실
+living room|거실|geosil|우리는 거실에서 텔레비전을 봐요.|거실
+building|건물|geonmul|저 건물은 아주 높아요.|건물
+town|동네|dongne|나는 작은 동네에 살아요.|동네
+convenience store|편의점|pyeonuijeom|편의점에서 음료수를 샀어요.|편의점
+amusement park|놀이공원|norigongwon|우리는 놀이공원에 갔어요.|놀이공원
+cafeteria|급식실|geupsiksil|우리는 급식실에서 점심을 먹어요.|급식실
+festival|축제|chukje|우리는 여름 축제에 갔어요.|축제
+hobby|취미|chwimi|내 취미는 사진 찍기예요.|취미
+health|건강|geongang|채소는 건강에 좋아요.|건강
+life|일생|ilsaeng|이것이 나비의 일생이에요.|일생
+air|공기|gonggi|신선한 공기를 마셔요.|공기
+leg|다리|dari|기린은 다리가 길어요.|다리가
+orange|오렌지|orenji|그녀는 오렌지 껍질을 벗기고 있어요.|오렌지
+rice ball|주먹밥|jumeokbap|점심으로 주먹밥을 먹었어요.|주먹밥
+sign|표지판|pyojipan|표지판에 멈추라고 쓰여 있어요.|표지판
+far|멀다|meolda|산은 먼 곳에 있어요.|먼 곳
+happen|일어나다|ireonada|꽃병에 무슨 일이 일어났어?|일어났어
+hurt|아프다(통증)|apeuda|무릎이 아파요.|아파요
+pass|패스하다|paeseuhada|나한테 공을 패스해!|패스해
+left|왼쪽|oenjjok|모퉁이에서 왼쪽으로 도세요.|왼쪽
+up|위(쪽으로)|wi|엘리베이터가 위로 가요.|위로 가요
+down|아래(쪽으로)|arae|그녀는 계단을 걸어 내려가고 있어요.|내려가고

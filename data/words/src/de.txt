@@ -2298,3 +2298,103 @@ goblet|der Kelch|/kɛlç/|Der König trinkt aus einem goldenen Kelch.|Kelch
 potion|der Zaubertrank|/ˈt͡saʊ̯bɐˌtʁaŋk/|Die Hexe hat einen grünen Zaubertrank gebraut.|Zaubertrank
 costume|das Kostüm|/kɔsˈtyːm/|Sie trägt ein Katzenkostüm.|Katzenkostüm
 haunted house|das Spukhaus|/ˈʃpuːkˌhaʊ̯s/|Im Spukhaus wohnt ein Gespenst.|Spukhaus
+on|auf|/aʊ̯f/|Das Buch liegt auf dem Schreibtisch.|auf
+in|in|/ɪn/|Die Katze ist in der Kiste.|in der
+under|unter|/ˈʊntɐ/|Der Hund ist unter dem Tisch.|unter
+behind|hinter|/ˈhɪntɐ/|Der Junge versteckt sich hinter dem Baum.|hinter
+between|zwischen|/ˈt͡svɪʃn̩/|Der Ball liegt zwischen den zwei Kisten.|zwischen
+near|in der Nähe von|/ɪn deːɐ̯ ˈnɛːə fɔn/|In der Nähe vom Teich steht eine Bank.|In der Nähe vom
+above|über (oberhalb)|/ˈyːbɐ/|Das Flugzeug fliegt über den Wolken.|über
+below|unterhalb|/ˈʊntɐhalp/|Fische schwimmen unterhalb des Bootes.|unterhalb
+across|über (hinüber)|/hiˈnyːbɐ/|Lass uns über die Straße gehen.|über die Straße
+along|entlang|/ɛntˈlaŋ/|Wir sind den Fluss entlang gegangen.|entlang
+around|um … herum|/ʊm … hɛˈʁʊm/|Wir sitzen um den Tisch herum.|herum
+into|in … hinein|/ɪn … hiˈnaɪ̯n/|Er ist in den Pool hineingesprungen.|hineingesprungen
+through|durch|/dʊʁç/|Der Zug fährt durch den Tunnel.|durch
+zero|null|/nʊl/|Es steht null zu null.|null zu null
+one|eins|/aɪ̯ns/|Ich habe einen Apfel.|einen
+two|zwei|/t͡svaɪ̯/|Sie hat zwei Katzen.|zwei
+three|drei|/dʁaɪ̯/|Auf der Leitung sitzen drei Vögel.|drei
+four|vier|/fiːɐ̯/|Ein Tisch hat vier Beine.|vier
+five|fünf|/fʏnf/|Ich habe an jeder Hand fünf Finger.|fünf
+six|sechs|/zɛks/|In der Schachtel sind sechs Eier.|sechs
+seven|sieben|/ˈziːbn̩/|Ein Regenbogen hat sieben Farben.|sieben
+eight|acht|/axt/|Eine Spinne hat acht Beine.|acht
+nine|neun|/nɔɪ̯n/|Eine Baseballmannschaft hat neun Spieler.|neun
+ten|zehn|/t͡seːn/|Ich kann bis zehn zählen.|zehn
+eleven|elf|/ɛlf/|Eine Fußballmannschaft hat elf Spieler.|elf
+twelve|zwölf|/t͡svœlf/|Ein Jahr hat zwölf Monate.|zwölf
+twenty|zwanzig|/ˈt͡svant͡sɪç/|In meiner Klasse sind zwanzig Schüler.|zwanzig
+hundred|hundert|/ˈhʊndɐt/|Dieses Buch hat hundert Seiten.|hundert
+thousand|tausend|/ˈtaʊ̯zn̩t/|Dieses Puzzle hat tausend Teile.|tausend
+first|erster|/ˈeːɐ̯stɐ/|Sie ist beim Rennen Erste geworden.|Erste
+second|zweiter|/ˈt͡svaɪ̯tɐ/|Er ist Zweiter geworden.|Zweiter
+third|dritter|/ˈdʁɪtɐ/|Ich bin Dritter geworden.|Dritter
+last|letzter|/ˈlɛt͡stɐ/|Er war der letzte Läufer.|letzte
+next|nächster|/ˈnɛːçstɐ/|Du bist als Nächster dran.|Nächster
+half|die Hälfte|/ˈhɛlftə/|Sie hat den Apfel in zwei Hälften geschnitten.|Hälften
+o'clock|Uhr (volle Stunde)|/uːɐ̯/|Es ist drei Uhr.|drei Uhr
+noon|der Mittag|/ˈmɪtaːk/|Wir essen zu Mittag um zwölf.|Mittag
+afternoon|der Nachmittag|/ˈnaːxmɪtaːk/|Am Nachmittag spielen wir im Park.|Nachmittag
+evening|der Abend|/ˈaːbn̩t/|Am Abend ist der Himmel orange.|Abend
+hello|hallo|/haˈloː/|Sie hat ihrer Freundin hallo gesagt.|hallo
+sorry|Entschuldigung (es tut mir leid)|/ɛs tuːt miːɐ̯ laɪ̯t/|Es tut mir leid, dass ich dein Spielzeug kaputt gemacht habe.|Es tut mir leid
+welcome|willkommen|/vɪlˈkɔmən/|Willkommen bei uns!|Willkommen
+baseball|der Baseball|/ˈbeːsbɔːl/|Sie spielen Baseball.|Baseball
+basketball|der Basketball|/ˈbaːskətbal/|Er ist gut im Basketball.|Basketball
+soccer|der Fußball|/ˈfuːsbal/|Wir spielen nach der Schule Fußball.|Fußball
+tennis|das Tennis|/ˈtɛnɪs/|Sie spielt sonntags Tennis.|Tennis
+volleyball|der Volleyball|/ˈvɔlibal/|Sie spielen am Strand Volleyball.|Volleyball
+sport|der Sport|/ʃpɔʁt/|Schwimmen ist mein Lieblingssport.|Lieblingssport
+team|die Mannschaft|/ˈmanʃaft/|Unsere Mannschaft hat das Spiel gewonnen.|Mannschaft
+member|das Mitglied|/ˈmɪtɡliːt/|Er ist Mitglied der Mannschaft.|Mitglied
+club|die AG (Schulklub)|/aːˈɡeː/|Ich bin in der Kunst-AG.|Kunst-AG
+math|die Mathe|/ˈmatə/|Wir lernen Mathe.|Mathe
+science|die Naturwissenschaften|/naˈtuːɐ̯vɪsənʃaftn̩/|In Naturwissenschaften machen wir Experimente.|Naturwissenschaften
+history|die Geschichte|/ɡəˈʃɪçtə/|Ich lerne gern Geschichte.|Geschichte
+English|das Englisch|/ˈɛŋlɪʃ/|Wir lernen in der Schule Englisch.|Englisch
+art|die Kunst|/kʊnst/|Kunst ist mein Lieblingsfach.|Kunst
+language|die Sprache|/ˈʃpʁaːxə/|Sie spricht drei Sprachen.|Sprachen
+class|die Klasse|/ˈklasə/|Unsere Klasse macht einen Ausflug.|Klasse
+classmate|der Klassenkamerad|/ˈklasn̩kaməˌʁaːt/|Er ist mein Klassenkamerad.|Klassenkamerad
+dictionary|das Wörterbuch|/ˈvœʁtɐˌbuːx/|Schlag das Wort im Wörterbuch nach.|Wörterbuch
+page|die Seite|/ˈzaɪ̯tə/|Blättere die Seite um.|Seite
+uniform|die Uniform|/uniˈfɔʁm/|In der Schule tragen wir eine Uniform.|Uniform
+group|die Gruppe|/ˈɡʁʊpə/|Wir arbeiten in einer Gruppe.|Gruppe
+people|die Leute|/ˈlɔɪ̯tə/|Viele Leute warten auf den Bus.|Leute
+parent|die Eltern|/ˈɛltɐn/|Das Kind geht mit seinen Eltern spazieren.|Eltern
+police|die Polizei|/poliˈt͡saɪ̯/|Der Polizist hilft einem Kind.|Polizist
+news|die Nachrichten|/ˈnaːxʁɪçtn̩/|Papa sieht die Nachrichten im Fernsehen.|Nachrichten
+television|der Fernseher|/ˈfɛʁnˌzeːɐ/|Die Familie schaut auf den Fernseher.|Fernseher
+email|die E-Mail|/ˈiːmeɪ̯l/|Ich habe meinem Freund eine E-Mail geschickt.|E-Mail
+internet|das Internet|/ˈɪntɐnɛt/|Er sucht Informationen im Internet.|Internet
+cap|die Schirmmütze|/ˈʃɪʁmˌmʏt͡sə/|Er trägt eine Schirmmütze.|Schirmmütze
+dress|das Kleid|/klaɪ̯t/|Sie trägt ein rotes Kleid.|Kleid
+sweater|der Pullover|/pʊˈloːvɐ/|Dieser Pullover ist warm.|Pullover
+size|die Größe|/ˈɡʁøːsə/|Diese Schuhe haben die falsche Größe.|Größe
+card|die Karte|/ˈkaʁtə/|Ich habe Mama eine Geburtstagskarte gemacht.|Geburtstagskarte
+glass|das Glas|/ɡlaːs/|Sie hat ein Glas Milch getrunken.|Glas
+bath|das Bad|/baːt/|Ich nehme jeden Abend ein Bad.|Bad
+bedroom|das Schlafzimmer|/ˈʃlaːfˌt͡sɪmɐ/|Mein Schlafzimmer ist oben.|Schlafzimmer
+living room|das Wohnzimmer|/ˈvoːnˌt͡sɪmɐ/|Wir sehen im Wohnzimmer fern.|Wohnzimmer
+building|das Gebäude|/ɡəˈbɔɪ̯də/|Das Gebäude ist sehr hoch.|Gebäude
+town|die Kleinstadt|/ˈklaɪ̯nˌʃtat/|Ich wohne in einer Kleinstadt.|Kleinstadt
+convenience store|der Späti|/ˈʃpɛːti/|Ich habe im Späti ein Getränk gekauft.|Späti
+amusement park|der Freizeitpark|/ˈfʁaɪ̯t͡saɪ̯tˌpaʁk/|Wir waren im Freizeitpark.|Freizeitpark
+cafeteria|die Mensa|/ˈmɛnza/|Wir essen in der Mensa zu Mittag.|Mensa
+festival|das Fest|/fɛst/|Wir waren auf dem Sommerfest.|Sommerfest
+hobby|das Hobby|/ˈhɔbi/|Mein Hobby ist Fotografieren.|Hobby
+health|die Gesundheit|/ɡəˈzʊnthaɪ̯t/|Gemüse ist gut für die Gesundheit.|Gesundheit
+life|das Leben (Lebenszyklus)|/ˈleːbn̩/|Das ist das Leben eines Schmetterlings.|Leben
+air|die Luft|/lʊft/|Lass uns frische Luft schnappen.|Luft
+leg|das Bein|/baɪ̯n/|Die Giraffe hat lange Beine.|Beine
+orange|die Orange|/oˈʁãːʒə/|Sie schält eine Orange.|Orange
+rice ball|der Reisball|/ˈʁaɪ̯sˌbal/|Ich habe mittags einen Reisball gegessen.|Reisball
+sign|das Schild|/ʃɪlt/|Das Schild bedeutet „Stopp“.|Schild
+far|weit (weg)|/vaɪ̯t/|Der Berg ist weit weg.|weit weg
+happen|passieren|/paˈsiːʁən/|Was ist mit der Vase passiert?|passiert
+hurt|wehtun|/ˈveːˌtuːn/|Mein Knie tut weh.|tut weh
+pass|passen (Ball)|/ˈpasn̩/|Pass mir den Ball zu!|Pass
+left|links|/lɪŋks/|Bieg an der Ecke links ab.|links
+up|hoch (aufwärts)|/hoːx/|Der Aufzug fährt hoch.|hoch
+down|runter|/ˈʁʊntɐ/|Sie geht die Treppe runter.|runter

@@ -1,0 +1,100 @@
+on|/ɑːn/|〜の上に|d|The book is on the desk.|本は机の上にあります。|
+in|/ɪn/|〜の中に|d|The cat is in the box.|ネコは箱の中にいます。|
+under|/ˈʌndər/|〜の下に|d|The dog is under the table.|犬はテーブルの下にいます。|
+behind|/bɪˈhaɪnd/|〜の後ろに|d|The boy is hiding behind the tree.|男の子は木の後ろにかくれています。|
+between|/bɪˈtwiːn/|〜の間に|d|The ball is between the two boxes.|ボールは2つの箱の間にあります。|
+near|/nɪr/|〜の近くに|d|There is a bench near the pond.|池の近くにベンチがあります。|
+above|/əˈbʌv/|〜の上方に|d|The plane is flying above the clouds.|飛行機が雲の上を飛んでいます。|
+below|/bɪˈloʊ/|〜の下方に|d|Fish are swimming below the boat.|ボートの下で魚が泳いでいます。|
+across|/əˈkrɔːs/|〜を横切って|d|Let's walk across the street.|通りを渡りましょう。|
+along|/əˈlɔːŋ/|〜に沿って|d|We walked along the river.|わたしたちは川に沿って歩きました。|
+around|/əˈraʊnd/|〜のまわりに|d|We are sitting around the table.|わたしたちはテーブルのまわりにすわっています。|
+into|/ˈɪntuː/|〜の中へ|d|He jumped into the pool.|彼はプールの中へ飛びこみました。|
+through|/θruː/|〜を通り抜けて|d|The train is going through the tunnel.|電車がトンネルを通り抜けています。|
+zero|/ˈzɪroʊ/|ゼロ・0|n|The score is zero to zero.|得点は0対0です。|
+one|/wʌn/|1・1つ|n|I have one apple.|わたしはりんごを1個持っています。|
+two|/tuː/|2・2つ|n|She has two cats.|彼女はネコを2ひき飼っています。|
+three|/θriː/|3・3つ|n|There are three birds on the wire.|電線に鳥が3羽います。|
+four|/fɔːr/|4・4つ|n|A table has four legs.|テーブルには脚が4本あります。|
+five|/faɪv/|5・5つ|n|I have five fingers on each hand.|片手に指が5本あります。|
+six|/sɪks/|6・6つ|n|There are six eggs in the box.|箱の中に卵が6個あります。|
+seven|/ˈsevn/|7・7つ|n|A rainbow has seven colors.|にじには7つの色があります。|
+eight|/eɪt/|8・8つ|n|A spider has eight legs.|クモには脚が8本あります。|
+nine|/naɪn/|9・9つ|n|There are nine players on a baseball team.|野球のチームには9人の選手がいます。|
+ten|/ten/|10・10個|n|I can count to ten.|わたしは10まで数えられます。|
+eleven|/ɪˈlevn/|11|n|There are eleven players on a soccer team.|サッカーのチームには11人の選手がいます。|
+twelve|/twelv/|12|n|There are twelve months in a year.|1年は12か月です。|
+twenty|/ˈtwenti/|20|n|There are twenty students in my class.|わたしのクラスには生徒が20人います。|
+hundred|/ˈhʌndrəd/|100|n|This book has a hundred pages.|この本は100ページあります。|
+thousand|/ˈθaʊznd/|1000|n|This puzzle has a thousand pieces.|このパズルは1000ピースあります。|
+first|/fɜːrst/|1番目の・最初の|a|She came in first in the race.|彼女はかけっこで1位になりました。|
+second|/ˈsekənd/|2番目の|a|He came in second.|彼は2位になりました。|
+third|/θɜːrd/|3番目の|a|I came in third.|わたしは3位でした。|
+last|/læst/|最後の|a|He was the last runner.|彼は最後のランナーでした。|
+next|/nekst/|次の|a|You are next in line.|次はあなたの番です。|
+half|/hæf/|半分|n|She cut the apple in half.|彼女はりんごを半分に切りました。|
+o'clock|/əˈklɑːk/|〜時(ちょうど)|d|It is three o'clock.|3時です。|
+noon|/nuːn/|正午|n|We eat lunch at noon.|わたしたちは正午に昼ごはんを食べます。|
+afternoon|/ˌæftərˈnuːn/|午後|n|We play in the park in the afternoon.|わたしたちは午後に公園で遊びます。|
+evening|/ˈiːvnɪŋ/|夕方・晩|n|The sky is orange in the evening.|夕方は空がオレンジ色です。|
+hello|/həˈloʊ/|こんにちは|d|She said hello to her friend.|彼女は友だちにこんにちはと言いました。|
+sorry|/ˈsɑːri/|ごめんなさい・すまなく思って|a|I'm sorry I broke your toy.|おもちゃをこわしてごめんなさい。|
+welcome|/ˈwelkəm/|ようこそ・歓迎する|v|Welcome to our home!|わが家へようこそ!|Welcome
+baseball|/ˈbeɪsbɔːl/|野球|n|They are playing baseball.|彼らは野球をしています。|
+basketball|/ˈbæskɪtbɔːl/|バスケットボール|n|He is good at basketball.|彼はバスケットボールが得意です。|
+soccer|/ˈsɑːkər/|サッカー|n|We play soccer after school.|わたしたちは放課後にサッカーをします。|
+tennis|/ˈtenɪs/|テニス|n|She plays tennis on Sundays.|彼女は日曜日にテニスをします。|
+volleyball|/ˈvɑːlibɔːl/|バレーボール|n|They are playing volleyball on the beach.|彼らは浜辺でバレーボールをしています。|
+sport|/spɔːrt/|スポーツ|n|Swimming is my favorite sport.|水泳はわたしのいちばん好きなスポーツです。|
+team|/tiːm/|チーム|n|Our team won the game.|わたしたちのチームが試合に勝ちました。|
+member|/ˈmembər/|メンバー・一員|n|He is a member of the team.|彼はチームの一員です。|
+club|/klʌb/|部活・クラブ|n|I am in the art club.|わたしは美術部に入っています。|
+math|/mæθ/|数学・算数|n|We are studying math.|わたしたちは算数を勉強しています。|
+science|/ˈsaɪəns/|理科・科学|n|We do experiments in science class.|理科の授業で実験をします。|
+history|/ˈhɪstri/|歴史|n|I like learning about history.|わたしは歴史を学ぶのが好きです。|
+English|/ˈɪŋɡlɪʃ/|英語|n|We study English at school.|わたしたちは学校で英語を勉強します。|
+art|/ɑːrt/|美術・芸術|n|Art is my favorite class.|美術はいちばん好きな授業です。|Art
+language|/ˈlæŋɡwɪdʒ/|言語・ことば|n|She can speak three languages.|彼女は3つの言語を話せます。|languages
+class|/klæs/|クラス・授業|n|Our class is going on a trip.|わたしたちのクラスは遠足に行きます。|
+classmate|/ˈklæsmeɪt/|クラスメート|n|She is my classmate.|彼女はわたしのクラスメートです。|
+dictionary|/ˈdɪkʃəneri/|辞書|n|Look up the word in the dictionary.|その単語を辞書で調べて。|
+page|/peɪdʒ/|ページ|n|Turn the page.|ページをめくって。|
+uniform|/ˈjuːnɪfɔːrm/|制服・ユニフォーム|n|We wear a uniform at school.|学校では制服を着ます。|
+group|/ɡruːp/|グループ|n|We are working in a group.|わたしたちはグループで作業しています。|
+people|/ˈpiːpl/|人々|n|Many people are waiting for the bus.|たくさんの人がバスを待っています。|
+parent|/ˈperənt/|親|n|The child is walking with her parents.|その子は両親と歩いています。|parents
+police|/pəˈliːs/|警察・警察官|n|The police officer is helping a child.|警察官が子どもを助けています。|
+news|/nuːz/|ニュース|n|Dad is watching the news on TV.|お父さんはテレビでニュースを見ています。|
+television|/ˈtelɪvɪʒn/|テレビ|n|The family is watching television.|家族がテレビを見ています。|
+email|/ˈiːmeɪl/|Eメール|n|I sent an email to my friend.|友だちにEメールを送りました。|
+internet|/ˈɪntərnet/|インターネット|n|He is looking for information on the internet.|彼はインターネットで情報をさがしています。|
+cap|/kæp/|(つばのある)ぼうし・キャップ|n|He is wearing a baseball cap.|彼は野球ぼうをかぶっています。|
+dress|/dres/|ワンピース・ドレス|n|She is wearing a red dress.|彼女は赤いワンピースを着ています。|
+sweater|/ˈswetər/|セーター|n|This sweater is warm.|このセーターは暖かいです。|
+size|/saɪz/|サイズ・大きさ|n|These shoes are the wrong size.|このくつはサイズが合いません。|
+card|/kɑːrd/|カード|n|I made a birthday card for Mom.|お母さんに誕生日カードを作りました。|
+glass|/ɡlæs/|グラス・コップ|n|She drank a glass of milk.|彼女は牛乳をコップ1杯飲みました。|
+bath|/bæθ/|ふろ・入浴|n|I take a bath every night.|わたしは毎晩おふろに入ります。|
+bedroom|/ˈbedruːm/|寝室|n|My bedroom is upstairs.|わたしの寝室は2階にあります。|
+living room|/ˈlɪvɪŋ ruːm/|居間・リビング|n|We watch TV in the living room.|わたしたちは居間でテレビを見ます。|
+building|/ˈbɪldɪŋ/|建物・ビル|n|That building is very tall.|あの建物はとても高いです。|
+town|/taʊn/|町|n|I live in a small town.|わたしは小さな町に住んでいます。|
+convenience store|/kənˈviːniəns stɔːr/|コンビニ|n|I bought a drink at the convenience store.|コンビニで飲み物を買いました。|
+amusement park|/əˈmjuːzmənt pɑːrk/|遊園地|n|We went to an amusement park.|わたしたちは遊園地に行きました。|
+cafeteria|/ˌkæfəˈtɪriə/|食堂・カフェテリア|n|We eat lunch in the cafeteria.|わたしたちは食堂で昼ごはんを食べます。|
+festival|/ˈfestɪvl/|祭り|n|We went to the summer festival.|わたしたちは夏祭りに行きました。|
+hobby|/ˈhɑːbi/|趣味|n|My hobby is taking pictures.|わたしの趣味は写真をとることです。|
+health|/helθ/|健康|n|Vegetables are good for your health.|野菜は健康によいです。|
+life|/laɪf/|一生・生活|n|This is the life of a butterfly.|これがチョウの一生です。|
+air|/er/|空気|n|Let's get some fresh air.|新鮮な空気を吸いましょう。|
+leg|/leɡ/|脚(あし)|n|The giraffe has long legs.|キリンは長い脚をしています。|legs
+orange|/ˈɔːrɪndʒ/|オレンジ|n|She is peeling an orange.|彼女はオレンジの皮をむいています。|
+rice ball|/ˈraɪs bɔːl/|おにぎり|n|I ate a rice ball for lunch.|お昼におにぎりを食べました。|
+sign|/saɪn/|標識・看板|n|The sign says stop.|標識は止まれと示しています。|
+far|/fɑːr/|遠い・遠くに|a|The mountain is far away.|山は遠くにあります。|
+happen|/ˈhæpən/|起こる|v|What happened to the vase?|花びんに何が起きたの?|happened
+hurt|/hɜːrt/|痛む・けがをする|v|My knee hurts.|ひざが痛いです。|hurts
+pass|/pæs/|(ボールなどを)渡す・パスする|v|Pass the ball to me!|ボールをこっちにパスして!|Pass
+left|/left/|左・左に|n|Turn left at the corner.|角を左に曲がってください。|
+up|/ʌp/|上へ|d|The elevator is going up.|エレベーターが上に行きます。|
+down|/daʊn/|下へ|d|She is walking down the stairs.|彼女は階段を下りています。|

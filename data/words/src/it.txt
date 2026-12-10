@@ -2298,3 +2298,103 @@ goblet|il calice|/ˈkaːlitʃe/|Il re beve da un calice d'oro.|calice
 potion|la pozione|/potˈtsjoːne/|La strega ha preparato una pozione verde.|pozione
 costume|il costume|/kosˈtuːme/|Lei indossa un costume da gatto.|costume
 haunted house|la casa stregata|/ˈkaːza streˈɡaːta/|Nella casa stregata vive un fantasma.|casa stregata
+on|sopra|/ˈsopra/|Il libro è sopra la scrivania.|sopra
+in|in (nel, nella)|/in/|Il gatto è nella scatola.|nella
+under|sotto|/ˈsotto/|Il cane è sotto il tavolo.|sotto
+behind|dietro|/ˈdjɛːtro/|Il bambino si nasconde dietro l'albero.|dietro
+between|tra|/tra/|La palla è tra le due scatole.|tra
+near|vicino a|/viˈtʃiːno a/|C'è una panchina vicino allo stagno.|vicino
+above|al di sopra di|/al di ˈsopra di/|L'aereo vola al di sopra delle nuvole.|al di sopra
+below|al di sotto di|/al di ˈsotto di/|I pesci nuotano al di sotto della barca.|al di sotto
+across|dall'altra parte di|/dalˈlaltra ˈparte di/|Andiamo dall'altra parte della strada.|dall'altra parte
+along|lungo|/ˈluŋɡo/|Abbiamo camminato lungo il fiume.|lungo
+around|intorno a|/inˈtorno a/|Siamo seduti intorno al tavolo.|intorno al
+into|dentro (verso l'interno)|/ˈdentro/|Si è tuffato dentro la piscina.|tuffato dentro
+through|attraverso|/attraˈvɛrso/|Il treno passa attraverso la galleria.|attraverso
+zero|zero|/ˈdzɛːro/|Il punteggio è zero a zero.|zero a zero
+one|uno|/ˈuːno/|Ho una mela.|una
+two|due|/ˈduːe/|Lei ha due gatti.|due
+three|tre|/tre/|Sul filo ci sono tre uccelli.|tre
+four|quattro|/ˈkwattro/|Un tavolo ha quattro gambe.|quattro
+five|cinque|/ˈtʃiŋkwe/|Ho cinque dita in ogni mano.|cinque
+six|sei|/ˈsɛːi/|Nella scatola ci sono sei uova.|sei
+seven|sette|/ˈsɛtte/|L'arcobaleno ha sette colori.|sette
+eight|otto|/ˈɔtto/|Un ragno ha otto zampe.|otto
+nine|nove|/ˈnɔːve/|Una squadra di baseball ha nove giocatori.|nove
+ten|dieci|/ˈdjɛːtʃi/|So contare fino a dieci.|dieci
+eleven|undici|/ˈunditʃi/|Una squadra di calcio ha undici giocatori.|undici
+twelve|dodici|/ˈdoːditʃi/|Un anno ha dodici mesi.|dodici
+twenty|venti|/ˈventi/|Nella mia classe ci sono venti alunni.|venti
+hundred|cento|/ˈtʃɛnto/|Questo libro ha cento pagine.|cento
+thousand|mille|/ˈmille/|Questo puzzle ha mille pezzi.|mille
+first|primo|/ˈpriːmo/|Lei è arrivata prima nella corsa.|prima
+second|secondo|/seˈkondo/|Lui è arrivato secondo.|secondo
+third|terzo|/ˈtɛrtso/|Io sono arrivato terzo.|terzo
+last|ultimo|/ˈultimo/|Lui era l'ultimo corridore.|ultimo
+next|prossimo|/ˈprɔssimo/|Tocca a te, sei il prossimo.|prossimo
+half|la metà|/meˈta/|Lei ha tagliato la mela a metà.|metà
+o'clock|(le …) in punto|/in ˈpunto/|Sono le tre in punto.|le tre in punto
+noon|mezzogiorno|/meddzoˈdʒorno/|Pranziamo a mezzogiorno.|mezzogiorno
+afternoon|il pomeriggio|/pomeˈriddʒo/|Di pomeriggio giochiamo al parco.|pomeriggio
+evening|la sera|/ˈseːra/|La sera il cielo è arancione.|sera
+hello|ciao|/ˈtʃaːo/|Lei ha detto ciao alla sua amica.|ciao
+sorry|scusa|/ˈskuːza/|Scusa, ho rotto il tuo giocattolo.|Scusa
+welcome|benvenuto|/benveˈnuːto/|Benvenuto a casa nostra!|Benvenuto
+baseball|il baseball|/ˈbeizbol/|Stanno giocando a baseball.|baseball
+basketball|la pallacanestro|/pallakaˈnɛstro/|Lui è bravo a pallacanestro.|pallacanestro
+soccer|il calcio|/ˈkaltʃo/|Giochiamo a calcio dopo la scuola.|calcio
+tennis|il tennis|/ˈtɛnnis/|Lei gioca a tennis la domenica.|tennis
+volleyball|la pallavolo|/pallaˈvoːlo/|Giocano a pallavolo sulla spiaggia.|pallavolo
+sport|lo sport|/spɔrt/|Il nuoto è il mio sport preferito.|sport
+team|la squadra|/ˈskwaːdra/|La nostra squadra ha vinto la partita.|squadra
+member|il membro|/ˈmɛmbro/|Lui è un membro della squadra.|membro
+club|il club|/klab/|Faccio parte del club di arte.|club
+math|la matematica|/mateˈmaːtika/|Stiamo studiando matematica.|matematica
+science|le scienze|/ˈʃɛntse/|Nell'ora di scienze facciamo esperimenti.|scienze
+history|la storia|/ˈstɔːrja/|Mi piace studiare la storia.|storia
+English|l'inglese|/inˈɡleːze/|A scuola studiamo l'inglese.|inglese
+art|l'arte|/ˈarte/|L'arte è la mia materia preferita.|arte
+language|la lingua|/ˈliŋɡwa/|Lei parla tre lingue.|lingue
+class|la classe|/ˈklasse/|La nostra classe va in gita.|classe
+classmate|il compagno di classe|/komˈpaɲɲo di ˈklasse/|Lei è la mia compagna di classe.|compagna di classe
+dictionary|il dizionario|/dittsjoˈnaːrjo/|Cerca la parola nel dizionario.|dizionario
+page|la pagina|/ˈpaːdʒina/|Gira la pagina.|pagina
+uniform|la divisa|/diˈviːza/|A scuola portiamo la divisa.|divisa
+group|il gruppo|/ˈɡruppo/|Lavoriamo in gruppo.|gruppo
+people|la gente|/ˈdʒɛnte/|Molta gente aspetta l'autobus.|gente
+parent|i genitori|/dʒeniˈtoːri/|La bambina cammina con i genitori.|genitori
+police|la polizia|/politˈtsiːa/|Il poliziotto aiuta un bambino.|poliziotto
+news|il telegiornale|/teledʒorˈnaːle/|Papà guarda il telegiornale.|telegiornale
+television|la televisione|/televiˈzjoːne/|La famiglia guarda la televisione.|televisione
+email|l'e-mail|/iˈmeil/|Ho mandato un'e-mail al mio amico.|e-mail
+internet|internet|/ˈinternet/|Lui cerca informazioni su internet.|internet
+cap|il cappellino|/kappelˈliːno/|Lui porta un cappellino da baseball.|cappellino
+dress|il vestito|/vesˈtiːto/|Lei indossa un vestito rosso.|vestito
+sweater|il maglione|/maʎˈʎoːne/|Questo maglione è caldo.|maglione
+size|la taglia|/ˈtaʎʎa/|Queste scarpe sono della taglia sbagliata.|taglia
+card|il biglietto (di auguri)|/biʎˈʎetto/|Ho fatto un biglietto di compleanno per la mamma.|biglietto
+glass|il bicchiere|/bikˈkjɛːre/|Lei ha bevuto un bicchiere di latte.|bicchiere
+bath|il bagnetto|/baɲˈɲetto/|Faccio il bagnetto ogni sera.|bagnetto
+bedroom|la camera da letto|/ˈkaːmera da ˈlɛtto/|La mia camera da letto è al piano di sopra.|camera da letto
+living room|il soggiorno|/sodˈdʒorno/|Guardiamo la TV in soggiorno.|soggiorno
+building|l'edificio|/ediˈfiːtʃo/|Quell'edificio è altissimo.|edificio
+town|la cittadina|/tʃittaˈdiːna/|Abito in una piccola cittadina.|cittadina
+convenience store|il minimarket|/miniˈmarket/|Ho comprato una bibita al minimarket.|minimarket
+amusement park|il luna park|/luna ˈpark/|Siamo andati al luna park.|luna park
+cafeteria|la mensa|/ˈmensa/|Pranziamo in mensa.|mensa
+festival|la festa (sagra)|/ˈfɛsta/|Siamo andati alla festa d'estate.|festa
+hobby|l'hobby|/ˈɔbbi/|Il mio hobby è fare foto.|hobby
+health|la salute|/saˈluːte/|La verdura fa bene alla salute.|salute
+life|il ciclo di vita|/ˈtʃiːklo di ˈviːta/|Questo è il ciclo di vita di una farfalla.|ciclo di vita
+air|l'aria|/ˈaːrja/|Prendiamo un po' d'aria fresca.|aria
+leg|la gamba (zampa)|/ˈɡamba/|La giraffa ha le zampe lunghe.|zampe
+orange|l'arancia|/aˈrantʃa/|Lei sbuccia un'arancia.|arancia
+rice ball|la polpetta di riso|/polˈpetta di ˈriːzo/|A pranzo ho mangiato una polpetta di riso.|polpetta di riso
+sign|il cartello|/karˈtɛllo/|Il cartello dice di fermarsi.|cartello
+far|distante|/disˈtante/|La montagna è distante.|distante
+happen|succedere|/sutˈtʃɛːdere/|Cosa è successo al vaso?|successo
+hurt|fare male|/ˈfaːre ˈmaːle/|Mi fa male il ginocchio.|fa male
+pass|passare (la palla)|/pasˈsaːre/|Passami la palla!|Passami
+left|la sinistra|/siˈnistra/|Gira a sinistra all'angolo.|sinistra
+up|su|/su/|L'ascensore va su.|su
+down|giù|/dʒu/|Lei scende giù per le scale.|giù
