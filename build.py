@@ -32,6 +32,7 @@ SITE = {
     "author": "ことばラボ編集部",
     "per_page": 12,
     "sns": [],   # 例: [("X", "https://x.com/...")]
+    "adsense": "ca-pub-8050823753741478",   # Google AdSense(自動広告。AIM UNIVERSITY・u-aim.com と同じアカウント)。空にすると広告を出さない
     # アフィリエイト(本・教材の紹介ボックス)。Myon と同じ ID
     "aff": {
         "amazon_tag": "aim01-22",
@@ -303,6 +304,8 @@ const h=document.querySelector('header.site');addEventListener('scroll',()=>h.cl
 def page(title, body, desc="", path="/", og_type="website", extra_head="", img=None):
     full = f"{title}｜{SITE['name']}" if title != SITE["name"] else f"{SITE['name']}｜{SITE['catch']}"
     url, d = SITE["url"] + path, desc or SITE["tagline"]
+    ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={SITE["adsense"]}" crossorigin="anonymous"></script>\n'
+           if SITE["adsense"] else "")
     og_img = f'<meta property="og:image" content="{esc(SITE["url"] + img)}">\n<meta name="twitter:card" content="summary_large_image">' if img else '<meta name="twitter:card" content="summary">'
     return f"""<!DOCTYPE html>
 <html lang="ja">
@@ -326,7 +329,7 @@ def page(title, body, desc="", path="/", og_type="website", extra_head="", img=N
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={css_v()}">
-{extra_head}</head>
+{ads}{extra_head}</head>
 <body>
 {header()}
 <main>
@@ -454,6 +457,7 @@ ABOUT = """<p>ことばラボは、大人になってから外国語を学び直
 <p class="small">記事の一部に、本や教材を紹介するアフィリエイトリンク(PR)を含みます。</p>"""
 
 PRIVACY = """<h2>アクセス解析・広告について</h2><p>当サイトでは、サイトの改善のためにアクセス解析ツールを使うことがあります。これらは Cookie を使って匿名のデータを集めることがあり、個人を特定するものではありません。Cookie はブラウザの設定で無効にできます。</p>
+<p>当サイトは、第三者配信の広告サービス(Google AdSense)を利用しています。広告配信事業者は、ユーザーの興味に応じた広告を表示するために Cookie を使うことがあります。パーソナライズ広告は <a href="https://www.google.com/settings/ads" rel="noopener" target="_blank">広告設定</a> で無効にできます。</p>
 <h2>アフィリエイトについて</h2><p>当サイトは、Amazonアソシエイト、楽天アフィリエイト、バリューコマースなどのアフィリエイトプログラムに参加しています。紹介リンク経由で商品が購入されると、当サイトに紹介料が入ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
 <h2>学習の記録について</h2><p>単語アプリの習得の記録は、お使いのブラウザの中(localStorage)だけに保存され、当サイトのサーバーには送られません。「ほかの端末に引き継ぐ」で作るリンクには記録が入っていますが、これもリンクを開いたブラウザの中だけで読み込まれます。リンクを他人に送ると記録を見られるので、ご自身の端末どうしで使ってください。</p><h2>読み上げ機能について</h2><p>例文の音声は、お使いのブラウザに入っている読み上げ機能(Web Speech API)で再生しています。読み上げる文字が当サイトのサーバーに送られることはありません(ブラウザや OS によっては、その提供元の音声サービスを使う場合があります)。</p>
 <h2>免責事項</h2><p>記事の内容はできるかぎり正確になるよう確かめていますが、その正確さを保証するものではありません。試験の制度や料金などは、必ず公式の情報をご確認ください。</p>"""
