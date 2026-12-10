@@ -2398,3 +2398,103 @@ pass|passen (Ball)|/ˈpasn̩/|Pass mir den Ball zu!|Pass
 left|links|/lɪŋks/|Bieg an der Ecke links ab.|links
 up|hoch (aufwärts)|/hoːx/|Der Aufzug fährt hoch.|hoch
 down|runter|/ˈʁʊntɐ/|Sie geht die Treppe runter.|runter
+experiment|das Experiment|/ɛkspeʁiˈmɛnt/|Die Schüler machen ein Experiment.|Experiment
+laboratory|das Labor|/laˈboːɐ̯/|Sie arbeitet in einem Labor.|Labor
+research|die Forschung|/ˈfɔʁʃʊŋ/|Er betreibt Forschung über Wale.|Forschung
+theory|die Theorie|/teoˈʁiː/|Die Wissenschaftlerin erklärt ihre Theorie.|Theorie
+evidence|der Beweis|/bəˈvaɪ̯s/|Der Detektiv hat einen Beweis gefunden.|Beweis
+data|die Daten|/ˈdaːtn̩/|Der Computer zeigt die Daten an.|Daten
+chart|das Diagramm|/diaˈɡʁam/|Dieses Diagramm zeigt die Verkäufe.|Diagramm
+survey|die Umfrage|/ˈʊmˌfʁaːɡə/|Bitte füll diese Umfrage aus.|Umfrage
+sample|die Probe|/ˈpʁoːbə/|Sie schaut sich die Probe unter dem Mikroskop an.|Probe
+statistics|die Statistik|/ʃtaˈtɪstɪk/|Wir lernen Statistik im Matheunterricht.|Statistik
+conclusion|die Schlussfolgerung|/ˈʃlʊsˌfɔlɡəʁʊŋ/|Was ist deine Schlussfolgerung?|Schlussfolgerung
+lecture|die Vorlesung|/ˈfoːɐ̯ˌleːzʊŋ/|Die Vorlesung beginnt um neun Uhr.|Vorlesung
+professor|der Professor|/pʁoˈfɛsoːɐ̯/|Der Professor hält eine Vorlesung.|Professor
+campus|der Campus|/ˈkampʊs/|Die Universität hat einen großen Campus.|Campus
+scholarship|das Stipendium|/ʃtiˈpɛndiʊm/|Sie hat ein Stipendium bekommen.|Stipendium
+semester|das Semester|/zeˈmɛstɐ/|Das neue Semester beginnt im April.|Semester
+graduation|die Abschlussfeier|/ˈapʃlʊsˌfaɪ̯ɐ/|Bei der Abschlussfeier haben wir unsere Hüte geworfen.|Abschlussfeier
+deadline|die Frist|/fʁɪst/|Die Frist endet am Freitag.|Frist
+essay|der Aufsatz|/ˈaʊ̯fˌzat͡s/|Ich schreibe einen Aufsatz.|Aufsatz
+analyze|analysieren|/analyˈziːʁən/|Sie analysiert die Daten.|analysiert
+observe|beobachten|/bəˈʔoːbaxtn̩/|Wir beobachten jeden Morgen die Vögel.|beobachten
+predict|vorhersagen|/foːɐ̯ˈheːɐ̯zaːɡn̩/|Kannst du das Wetter für morgen vorhersagen?|vorhersagen
+estimate|schätzen|/ˈʃɛt͡sn̩/|Schätz mal, wie viele Bohnen im Glas sind.|Schätz
+investigate|ermitteln|/ɛɐ̯ˈmɪtl̩n/|Die Polizei ermittelt zu dem Unfall.|ermittelt
+examine|untersuchen|/ʊntɐˈzuːxn̩/|Der Arzt hat meinen Hals untersucht.|untersucht
+summarize|zusammenfassen|/t͡suˈzamənˌfasn̩/|Kannst du die Geschichte in drei Zeilen zusammenfassen?|zusammenfassen
+classify|klassifizieren|/klasifiˈt͡siːʁən/|Klassifiziere die Tiere in zwei Gruppen.|Klassifiziere
+fossil|das Fossil|/fɔˈsiːl/|Wir haben ein Fossil im Stein gefunden.|Fossil
+species|die Art|/aːɐ̯t/|Hier gibt es viele Arten von Vögeln.|Arten
+mammal|das Säugetier|/ˈzɔɪ̯ɡəˌtiːɐ̯/|Der Wal ist ein Säugetier.|Säugetier
+ecosystem|das Ökosystem|/ˈøːkozʏsˌteːm/|Der Wald ist ein reiches Ökosystem.|Ökosystem
+habitat|der Lebensraum|/ˈleːbn̩sˌʁaʊ̯m/|Der Teich ist der Lebensraum der Frösche.|Lebensraum
+predator|das Raubtier|/ˈʁaʊ̯pˌtiːɐ̯/|Der Löwe ist ein Raubtier.|Raubtier
+prey|die Beute|/ˈbɔɪ̯tə/|Die Eule hat ihre Beute gefangen.|Beute
+camouflage|die Tarnung|/ˈtaʁnʊŋ/|Das Insekt versteckt sich durch Tarnung.|Tarnung
+population|die Bevölkerung|/bəˈfœlkəʁʊŋ/|Die Bevölkerung der Stadt wächst.|Bevölkerung
+survive|überleben|/yːbɐˈleːbn̩/|Kakteen können in der Wüste überleben.|überleben
+evolve|sich entwickeln|/zɪç ɛntˈvɪkl̩n/|Vögel haben sich aus Dinosauriern entwickelt.|entwickelt
+adapt|sich anpassen|/zɪç ˈanˌpasn̩/|Eisbären haben sich an die Kälte angepasst.|angepasst
+photosynthesis|die Photosynthese|/fotozʏnˈteːzə/|Blätter stellen durch Photosynthese Nährstoffe her.|Photosynthese
+pollinate|bestäuben|/bəˈʃtɔɪ̯bn̩/|Bienen bestäuben die Blumen.|bestäuben
+bacteria|die Bakterie|/bakˈteːʁi̯ə/|Wasch dir die Hände, um Bakterien zu entfernen.|Bakterien
+cell|die Zelle|/ˈt͡sɛlə/|Unser Körper besteht aus Zellen.|Zellen
+molecule|das Molekül|/moleˈkyːl/|Ein Wassermolekül hat drei Atome.|Wassermolekül
+oxygen|der Sauerstoff|/ˈzaʊ̯ɐˌʃtɔf/|Pflanzen produzieren Sauerstoff.|Sauerstoff
+climate|das Klima|/ˈkliːma/|Diese Insel hat ein warmes Klima.|Klima
+temperature|die Temperatur|/tɛmpəʁaˈtuːɐ̯/|Die Temperatur ist heute sehr hoch.|Temperatur
+atmosphere|die Atmosphäre|/atmoˈsfɛːʁə/|Die Atmosphäre umgibt die Erde.|Atmosphäre
+drought|die Dürre|/ˈdʏʁə/|Während der Dürre hat es nicht geregnet.|Dürre
+flood|die Überschwemmung|/yːbɐˈʃvɛmʊŋ/|Die Überschwemmung hat die Straßen bedeckt.|Überschwemmung
+erosion|die Erosion|/eʁoˈzi̯oːn/|Die Wellen verursachen die Erosion der Klippe.|Erosion
+earthquake|das Erdbeben|/ˈeːɐ̯tˌbeːbn̩/|Das Erdbeben hat das Haus erschüttert.|Erdbeben
+lava|die Lava|/ˈlaːva/|Heiße Lava fließt den Berg hinunter.|Lava
+erupt|ausbrechen|/ˈaʊ̯sˌbʁɛçn̩/|Der Vulkan ist gestern Nacht ausgebrochen.|ausgebrochen
+continent|der Kontinent|/ˈkɔntinɛnt/|Afrika ist ein großer Kontinent.|Kontinent
+orbit|die Umlaufbahn|/ˈʊmlaʊ̯fˌbaːn/|Der Mond bewegt sich auf einer Umlaufbahn um die Erde.|Umlaufbahn
+gravity|die Schwerkraft|/ˈʃveːɐ̯ˌkʁaft/|Die Schwerkraft lässt den Apfel fallen.|Schwerkraft
+satellite|der Satellit|/zatɛˈliːt/|Ein Satellit kreist um die Erde.|Satellit
+vibrate|vibrieren|/viˈbʁiːʁən/|Die Gitarrensaiten vibrieren.|vibrieren
+reflect|reflektieren|/ʁeflɛkˈtiːʁən/|Der Spiegel reflektiert das Licht.|reflektiert
+absorb|aufsaugen|/ˈaʊ̯fˌzaʊ̯ɡn̩/|Der Schwamm kann das Wasser aufsaugen.|aufsaugen
+evaporate|verdunsten|/fɛɐ̯ˈdʊnstn̩/|Das Wasser verdunstet in der Sonne.|verdunstet
+dissolve|sich auflösen|/zɪç ˈaʊ̯fˌløːzn̩/|Zucker löst sich im Wasser auf.|löst sich
+mineral|das Mineral|/mineˈʁaːl/|Quarz ist ein häufiges Mineral.|Mineral
+crystal|der Kristall|/kʁɪsˈtal/|Sie hat in der Höhle einen lila Kristall gefunden.|Kristall
+layer|die Schicht|/ʃɪçt/|An der Klippe sieht man viele Schichten.|Schichten
+surface|die Oberfläche|/ˈoːbɐˌflɛçə/|Blätter schwimmen auf der Oberfläche des Wassers.|Oberfläche
+cycle|der Kreislauf|/ˈkʁaɪ̯sˌlaʊ̯f/|Dieses Bild zeigt den Kreislauf des Wassers.|Kreislauf
+electricity|der Strom|/ʃtʁoːm/|Solarzellen erzeugen Strom.|Strom
+fuel|der Treibstoff|/ˈtʁaɪ̯pˌʃtɔf/|Das Auto hat fast keinen Treibstoff mehr.|Treibstoff
+pollution|die Verschmutzung|/fɛɐ̯ˈʃmʊt͡sʊŋ/|Die Fabrik verursacht Luftverschmutzung.|Luftverschmutzung
+renewable|erneuerbar|/ɛɐ̯ˈnɔɪ̯ɐbaːɐ̯/|Wind ist eine erneuerbare Energiequelle.|erneuerbare
+toxic|toxisch|/ˈtɔksɪʃ/|Dieser Pilz ist toxisch.|toxisch
+agriculture|die Landwirtschaft|/ˈlantˌvɪʁtʃaft/|Die Landwirtschaft ist in dieser Gegend wichtig.|Landwirtschaft
+reservoir|der Stausee|/ˈʃtaʊ̯ˌzeː/|Nach dem Regen ist der Stausee voll.|Stausee
+fertile|fruchtbar|/ˈfʁʊxtbaːɐ̯/|Gemüse wächst gut in fruchtbarer Erde.|fruchtbarer
+rural|ländlich|/ˈlɛntlɪç/|Sie wohnen in einer ländlichen Gegend.|ländlichen
+urban|städtisch|/ˈʃtɛtɪʃ/|Viele Menschen leben in städtischen Gebieten.|städtischen
+coastal|Küsten-|/ˈkʏstn̩/|Wir haben eine Küstenstadt besucht.|Küstenstadt
+tropical|tropisch|/ˈtʁoːpɪʃ/|Papageien leben in tropischen Wäldern.|tropischen
+arctic|arktisch|/ˈaʁktɪʃ/|Der arktische Wind ist sehr kalt.|arktische
+dense|dicht|/dɪçt/|Wir sind durch einen dichten Wald gegangen.|dichten
+rare|rar|/ʁaːɐ̯/|Dieser Vogel ist sehr rar.|rar
+abundant|reichlich|/ˈʁaɪ̯çlɪç/|In diesem Fluss gibt es reichlich Fische.|reichlich
+solid|fester Zustand|/ˈfɛstɐ ˈt͡suːˌʃtant/|Eis ist Wasser im festen Zustand.|festen Zustand
+liquid|flüssig|/ˈflʏsɪç/|Wasser ist bei Zimmertemperatur flüssig.|flüssig
+vertical|senkrecht|/ˈzɛŋkʁɛçt/|Die Kletterin hängt an einer senkrechten Wand.|senkrechten
+accurate|präzise|/pʁɛˈt͡siːzə/|Diese Waage ist sehr präzise.|präzise
+industry|die Industrie|/ɪndʊsˈtʁiː/|Die Autoindustrie ist in Japan groß.|Autoindustrie
+economy|die Wirtschaft|/ˈvɪʁtʃaft/|Die Wirtschaft wächst.|Wirtschaft
+export|exportieren|/ɛkspɔʁˈtiːʁən/|Japan exportiert viele Autos.|exportiert
+transport|transportieren|/tʁanspɔʁˈtiːʁən/|Lastwagen transportieren Waren.|transportieren
+manufacture|herstellen|/ˈheːɐ̯ˌʃtɛlən/|In dieser Fabrik werden Spielzeuge hergestellt.|hergestellt
+profit|der Gewinn|/ɡəˈvɪn/|Der Laden hat einen großen Gewinn gemacht.|Gewinn
+income|das Einkommen|/ˈaɪ̯nˌkɔmən/|Sein Einkommen ist dieses Jahr gestiegen.|Einkommen
+employee|der Angestellte|/ˈanɡəˌʃtɛltə/|Die Firma hat fünfzig Angestellte.|Angestellte
+budget|das Budget|/byˈd͡ʒeː/|Wir haben ein kleines Budget für die Reise.|Budget
+increase|zunehmen|/ˈt͡suːˌneːmən/|Der Umsatz hat diesen Monat zugenommen.|zugenommen
+decrease|zurückgehen|/t͡suˈʁʏkˌɡeːən/|Die Zahl der Fische ist zurückgegangen.|zurückgegangen
+expand|sich ausdehnen|/zɪç ˈaʊ̯sˌdeːnən/|Die Stadt dehnt sich schnell aus.|dehnt sich

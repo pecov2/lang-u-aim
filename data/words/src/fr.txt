@@ -2398,3 +2398,103 @@ pass|faire une passe|/fɛʁ yn pas/|Fais-moi une passe !|passe
 left|la gauche|/ɡoʃ/|Tourne à gauche au coin de la rue.|gauche
 up|monter (vers le haut)|/mɔ̃.te/|L'ascenseur monte.|monte
 down|descendre (vers le bas)|/de.sɑ̃dʁ/|Elle descend l'escalier.|descend
+experiment|l'expérience|/ɛk.spe.ʁjɑ̃s/|Les élèves font une expérience.|expérience
+laboratory|le laboratoire|/la.bɔ.ʁa.twaʁ/|Elle travaille dans un laboratoire.|laboratoire
+research|la recherche|/ʁə.ʃɛʁʃ/|Il fait de la recherche sur les baleines.|recherche
+theory|la théorie|/te.ɔ.ʁi/|La scientifique explique sa théorie.|théorie
+evidence|la preuve|/pʁœv/|Le détective a trouvé une preuve.|preuve
+data|les données|/dɔ.ne/|L'ordinateur affiche les données.|données
+chart|le graphique|/ɡʁa.fik/|Ce graphique montre les ventes.|graphique
+survey|le sondage|/sɔ̃.daʒ/|Remplis ce sondage, s'il te plaît.|sondage
+sample|l'échantillon|/e.ʃɑ̃.ti.jɔ̃/|Elle regarde l'échantillon au microscope.|échantillon
+statistics|les statistiques|/sta.tis.tik/|Nous apprenons les statistiques en cours de maths.|statistiques
+conclusion|la conclusion|/kɔ̃.kly.zjɔ̃/|Quelle est ta conclusion ?|conclusion
+lecture|le cours magistral|/kuʁ ma.ʒis.tʁal/|Le cours magistral commence à neuf heures.|cours magistral
+professor|le professeur d'université|/pʁɔ.fe.sœʁ dy.ni.vɛʁ.si.te/|Le professeur d'université donne un cours.|professeur d'université
+campus|le campus|/kɑ̃.pys/|L'université a un grand campus.|campus
+scholarship|la bourse|/buʁs/|Elle a obtenu une bourse.|bourse
+semester|le semestre|/sə.mɛstʁ/|Le nouveau semestre commence en avril.|semestre
+graduation|la remise des diplômes|/ʁə.miz de di.plom/|Nous avons lancé nos chapeaux à la remise des diplômes.|remise des diplômes
+deadline|la date limite|/dat li.mit/|La date limite est vendredi.|date limite
+essay|la dissertation|/di.sɛʁ.ta.sjɔ̃/|J'écris une dissertation.|dissertation
+analyze|analyser|/a.na.li.ze/|Elle analyse les données.|analyse
+observe|observer|/ɔp.sɛʁ.ve/|Nous observons les oiseaux chaque matin.|observons
+predict|prévoir|/pʁe.vwaʁ/|Peux-tu prévoir le temps de demain ?|prévoir
+estimate|estimer|/ɛs.ti.me/|Estime combien de haricots il y a dans le bocal.|Estime
+investigate|enquêter|/ɑ̃.ke.te/|La police enquête sur l'accident.|enquête
+examine|examiner|/ɛɡ.za.mi.ne/|Le médecin a examiné ma gorge.|examiné
+summarize|résumer|/ʁe.zy.me/|Résume l'histoire en trois lignes, s'il te plaît.|Résume
+classify|classifier|/kla.si.fje/|Classifie les animaux en deux groupes.|Classifie
+fossil|le fossile|/fɔ.sil/|Nous avons trouvé un fossile dans la roche.|fossile
+species|l'espèce|/ɛs.pɛs/|Il y a beaucoup d'espèces d'oiseaux ici.|espèces
+mammal|le mammifère|/ma.mi.fɛʁ/|La baleine est un mammifère.|mammifère
+ecosystem|l'écosystème|/e.ko.sis.tɛm/|La forêt est un écosystème riche.|écosystème
+habitat|l'habitat|/a.bi.ta/|L'étang est l'habitat des grenouilles.|habitat
+predator|le prédateur|/pʁe.da.tœʁ/|Le lion est un prédateur.|prédateur
+prey|la proie|/pʁwa/|Le hibou a attrapé sa proie.|proie
+camouflage|le camouflage|/ka.mu.flaʒ/|L'insecte utilise le camouflage pour se cacher.|camouflage
+population|la population|/pɔ.py.la.sjɔ̃/|La population de la ville augmente.|population
+survive|survivre|/syʁ.vivʁ/|Les cactus peuvent survivre dans le désert.|survivre
+evolve|évoluer|/e.vɔ.lɥe/|Les oiseaux ont évolué à partir des dinosaures.|évolué
+adapt|s'adapter|/sa.dap.te/|Les ours polaires se sont adaptés au froid.|adaptés
+photosynthesis|la photosynthèse|/fɔ.to.sɛ̃.tɛz/|Les feuilles fabriquent leur nourriture grâce à la photosynthèse.|photosynthèse
+pollinate|polliniser|/pɔ.li.ni.ze/|Les abeilles pollinisent les fleurs.|pollinisent
+bacteria|la bactérie|/bak.te.ʁi/|Lave-toi les mains pour enlever les bactéries.|bactéries
+cell|la cellule|/se.lyl/|Notre corps est fait de cellules.|cellules
+molecule|la molécule|/mɔ.le.kyl/|Une molécule d'eau a trois atomes.|molécule
+oxygen|l'oxygène|/ɔk.si.ʒɛn/|Les plantes produisent de l'oxygène.|oxygène
+climate|le climat|/kli.ma/|Cette île a un climat chaud.|climat
+temperature|la température|/tɑ̃.pe.ʁa.tyʁ/|La température est très élevée aujourd'hui.|température
+atmosphere|l'atmosphère|/at.mɔs.fɛʁ/|L'atmosphère entoure la Terre.|atmosphère
+drought|la sécheresse|/seʃ.ʁɛs/|Il n'a pas plu pendant la sécheresse.|sécheresse
+flood|l'inondation|/i.nɔ̃.da.sjɔ̃/|L'inondation a recouvert les rues.|inondation
+erosion|l'érosion|/e.ʁo.zjɔ̃/|Les vagues provoquent l'érosion de la falaise.|érosion
+earthquake|le tremblement de terre|/tʁɑ̃.blə.mɑ̃ də tɛʁ/|Le tremblement de terre a secoué la maison.|tremblement de terre
+lava|la lave|/lav/|La lave chaude descend la montagne.|lave
+erupt|entrer en éruption|/ɑ̃.tʁe ɑ̃.n‿e.ʁyp.sjɔ̃/|Le volcan est entré en éruption hier soir.|entré en éruption
+continent|le continent|/kɔ̃.ti.nɑ̃/|L'Afrique est un grand continent.|continent
+orbit|l'orbite|/ɔʁ.bit/|La lune se déplace sur une orbite autour de la Terre.|orbite
+gravity|la gravité|/ɡʁa.vi.te/|La gravité fait tomber la pomme.|gravité
+satellite|le satellite|/sa.te.lit/|Un satellite tourne autour de la Terre.|satellite
+vibrate|vibrer|/vi.bʁe/|Les cordes de la guitare vibrent.|vibrent
+reflect|refléter|/ʁə.fle.te/|Le miroir reflète la lumière.|reflète
+absorb|absorber|/ap.sɔʁ.be/|L'éponge absorbe l'eau.|absorbe
+evaporate|s'évaporer|/se.va.pɔ.ʁe/|L'eau s'évapore au soleil.|s'évapore
+dissolve|se dissoudre|/sə di.sudʁ/|Le sucre se dissout dans l'eau.|se dissout
+mineral|le minéral|/mi.ne.ʁal/|Le quartz est un minéral courant.|minéral
+crystal|le cristal|/kʁis.tal/|Elle a trouvé un cristal violet dans la grotte.|cristal
+layer|la couche|/kuʃ/|On voit beaucoup de couches dans la falaise.|couches
+surface|la surface|/syʁ.fas/|Les feuilles flottent à la surface de l'eau.|surface
+cycle|le cycle|/sikl/|Ce dessin montre le cycle de l'eau.|cycle
+electricity|l'électricité|/e.lɛk.tʁi.si.te/|Les panneaux solaires produisent de l'électricité.|électricité
+fuel|le carburant|/kaʁ.by.ʁɑ̃/|La voiture n'a presque plus de carburant.|carburant
+pollution|la pollution|/pɔ.ly.sjɔ̃/|L'usine cause de la pollution de l'air.|pollution
+renewable|renouvelable|/ʁə.nu.vlabl/|Le vent est une énergie renouvelable.|renouvelable
+toxic|toxique|/tɔk.sik/|Ce champignon est toxique.|toxique
+agriculture|l'agriculture|/a.ɡʁi.kyl.tyʁ/|L'agriculture est importante dans cette région.|agriculture
+reservoir|le réservoir|/ʁe.zɛʁ.vwaʁ/|Le réservoir est plein après la pluie.|réservoir
+fertile|fertile|/fɛʁ.til/|Les légumes poussent bien dans une terre fertile.|fertile
+rural|rural|/ʁy.ʁal/|Ils vivent dans une zone rurale.|rurale
+urban|urbain|/yʁ.bɛ̃/|Beaucoup de gens vivent dans des zones urbaines.|urbaines
+coastal|côtier|/ko.tje/|Nous avons visité une ville côtière.|côtière
+tropical|tropical|/tʁɔ.pi.kal/|Les perroquets vivent dans les forêts tropicales.|tropicales
+arctic|arctique|/aʁk.tik/|Le vent arctique est très froid.|arctique
+dense|dense|/dɑ̃s/|Nous avons marché dans une forêt dense.|dense
+rare|rare|/ʁaʁ/|C'est un oiseau rare.|rare
+abundant|abondant|/a.bɔ̃.dɑ̃/|Les poissons sont abondants dans cette rivière.|abondants
+solid|à l'état solide|/a le.ta sɔ.lid/|La glace, c'est de l'eau à l'état solide.|à l'état solide
+liquid|liquide|/li.kid/|L'eau est liquide à température ambiante.|liquide
+vertical|vertical|/vɛʁ.ti.kal/|La grimpeuse est sur un mur vertical.|vertical
+accurate|précis|/pʁe.si/|Cette balance est très précise.|précise
+industry|l'industrie|/ɛ̃.dys.tʁi/|L'industrie automobile est importante au Japon.|industrie
+economy|l'économie|/e.kɔ.nɔ.mi/|L'économie est en croissance.|économie
+export|exporter|/ɛks.pɔʁ.te/|Le Japon exporte beaucoup de voitures.|exporte
+transport|transporter|/tʁɑ̃s.pɔʁ.te/|Les camions transportent des marchandises.|transportent
+manufacture|fabriquer|/fa.bʁi.ke/|Cette usine fabrique des jouets.|fabrique
+profit|le bénéfice|/be.ne.fis/|Le magasin a fait un gros bénéfice.|bénéfice
+income|le revenu|/ʁəv.ny/|Son revenu a augmenté cette année.|revenu
+employee|l'employé|/ɑ̃.plwa.je/|L'entreprise a cinquante employés.|employés
+budget|le budget|/byd.ʒɛ/|Nous avons un petit budget pour le voyage.|budget
+increase|augmenter|/oɡ.mɑ̃.te/|Les ventes ont augmenté ce mois-ci.|augmenté
+decrease|diminuer|/di.mi.nɥe/|Le nombre de poissons a diminué.|diminué
+expand|s'agrandir|/sa.ɡʁɑ̃.diʁ/|La ville s'agrandit rapidement.|s'agrandit

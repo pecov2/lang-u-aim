@@ -2398,3 +2398,103 @@ pass|passare (la palla)|/pasˈsaːre/|Passami la palla!|Passami
 left|la sinistra|/siˈnistra/|Gira a sinistra all'angolo.|sinistra
 up|su|/su/|L'ascensore va su.|su
 down|giù|/dʒu/|Lei scende giù per le scale.|giù
+experiment|l'esperimento|/esperiˈmento/|Gli studenti stanno facendo un esperimento.|esperimento
+laboratory|il laboratorio|/laboraˈtɔːrjo/|Lei lavora in un laboratorio.|laboratorio
+research|la ricerca|/riˈtʃerka/|Lui fa ricerca sulle balene.|ricerca
+theory|la teoria|/teoˈriːa/|La scienziata spiega la sua teoria.|teoria
+evidence|la prova|/ˈprɔːva/|Il detective ha trovato una prova.|prova
+data|i dati|/ˈdaːti/|Il computer mostra i dati.|dati
+chart|il grafico|/ˈɡraːfiko/|Questo grafico mostra le vendite.|grafico
+survey|il sondaggio|/sonˈdaddʒo/|Per favore, compila questo sondaggio.|sondaggio
+sample|il campione|/kamˈpjoːne/|Lei guarda il campione al microscopio.|campione
+statistics|la statistica|/staˈtistika/|Impariamo la statistica nell'ora di matematica.|statistica
+conclusion|la conclusione|/konkluˈzjoːne/|Qual è la tua conclusione?|conclusione
+lecture|la lezione|/letˈtsjoːne/|La lezione comincia alle nove.|lezione
+professor|il professore|/profesˈsoːre/|Il professore sta tenendo una lezione.|professore
+campus|il campus|/ˈkampus/|L'università ha un grande campus.|campus
+scholarship|la borsa di studio|/ˈborsa di ˈstuːdjo/|Lei ha vinto una borsa di studio.|borsa di studio
+semester|il semestre|/seˈmɛstre/|Il nuovo semestre comincia ad aprile.|semestre
+graduation|la laurea|/ˈlaurea/|Alla laurea abbiamo lanciato i cappelli.|laurea
+deadline|la scadenza|/skaˈdɛntsa/|La scadenza è venerdì.|scadenza
+essay|il tema|/ˈtɛːma/|Sto scrivendo un tema.|tema
+analyze|analizzare|/analidˈdzaːre/|Lei sta analizzando i dati.|analizzando
+observe|osservare|/osserˈvaːre/|Osserviamo gli uccelli ogni mattina.|Osserviamo
+predict|prevedere|/preveˈdeːre/|Puoi prevedere il tempo di domani?|prevedere
+estimate|stimare|/stiˈmaːre/|Stima quanti fagioli ci sono nel barattolo.|Stima
+investigate|indagare|/indaˈɡaːre/|La polizia sta indagando sull'incidente.|indagando
+examine|esaminare|/ezamiˈnaːre/|Il medico mi ha esaminato la gola.|esaminato
+summarize|riassumere|/riasˈsuːmere/|Riassumi la storia in tre righe, per favore.|Riassumi
+classify|classificare|/klassifiˈkaːre/|Classifica gli animali in due gruppi.|Classifica
+fossil|il fossile|/ˈfɔssile/|Abbiamo trovato un fossile nella roccia.|fossile
+species|la specie|/ˈspɛːtʃe/|Qui ci sono molte specie di uccelli.|specie
+mammal|il mammifero|/mamˈmiːfero/|La balena è un mammifero.|mammifero
+ecosystem|l'ecosistema|/ekosisˈtɛːma/|Il bosco è un ecosistema ricco.|ecosistema
+habitat|l'habitat|/ˈabitat/|Lo stagno è l'habitat delle rane.|habitat
+predator|il predatore|/predaˈtoːre/|Il leone è un predatore.|predatore
+prey|la preda|/ˈprɛːda/|Il gufo ha catturato la sua preda.|preda
+camouflage|il mimetismo|/mimeˈtizmo/|L'insetto usa il mimetismo per nascondersi.|mimetismo
+population|la popolazione|/popolatˈtsjoːne/|La popolazione della città sta crescendo.|popolazione
+survive|sopravvivere|/sopravˈviːvere/|I cactus possono sopravvivere nel deserto.|sopravvivere
+evolve|evolversi|/eˈvɔlversi/|Gli uccelli si sono evoluti dai dinosauri.|evoluti
+adapt|adattarsi|/adatˈtarsi/|Gli orsi polari si sono adattati al freddo.|adattati
+photosynthesis|la fotosintesi|/fotoˈsintezi/|Le foglie producono nutrimento con la fotosintesi.|fotosintesi
+pollinate|impollinare|/impolliˈnaːre/|Le api impollinano i fiori.|impollinano
+bacteria|il batterio|/batˈtɛːrjo/|Lavati le mani per togliere i batteri.|batteri
+cell|la cellula|/ˈtʃɛllula/|Il nostro corpo è fatto di cellule.|cellule
+molecule|la molecola|/moˈlɛːkola/|Una molecola d'acqua ha tre atomi.|molecola
+oxygen|l'ossigeno|/osˈsiːdʒeno/|Le piante producono ossigeno.|ossigeno
+climate|il clima|/ˈkliːma/|Quest'isola ha un clima caldo.|clima
+temperature|la temperatura|/temperaˈtuːra/|Oggi la temperatura è molto alta.|temperatura
+atmosphere|l'atmosfera|/atmosˈfɛːra/|L'atmosfera circonda la Terra.|atmosfera
+drought|la siccità|/sittʃiˈta/|Durante la siccità non è piovuto.|siccità
+flood|l'alluvione|/alluˈvjoːne/|L'alluvione ha coperto le strade.|alluvione
+erosion|l'erosione|/eroˈzjoːne/|Le onde causano l'erosione della scogliera.|erosione
+earthquake|il terremoto|/terreˈmɔːto/|Il terremoto ha scosso la casa.|terremoto
+lava|la lava|/ˈlaːva/|La lava calda scende dalla montagna.|lava
+erupt|eruttare|/erutˈtaːre/|Il vulcano ha eruttato ieri sera.|eruttato
+continent|il continente|/kontiˈnɛnte/|L'Africa è un grande continente.|continente
+orbit|l'orbita|/ˈɔrbita/|La luna si muove in un'orbita intorno alla Terra.|orbita
+gravity|la gravità|/ɡraviˈta/|La gravità fa cadere la mela.|gravità
+satellite|il satellite|/ˈsatellite/|Un satellite gira intorno alla Terra.|satellite
+vibrate|vibrare|/viˈbraːre/|Le corde della chitarra vibrano.|vibrano
+reflect|riflettere|/riˈflɛttere/|Lo specchio riflette la luce.|riflette
+absorb|assorbire|/assorˈbiːre/|La spugna assorbe l'acqua.|assorbe
+evaporate|evaporare|/evapoˈraːre/|L'acqua evapora al sole.|evapora
+dissolve|dissolversi|/disˈsɔlversi/|Lo zucchero si dissolve nell'acqua.|dissolve
+mineral|il minerale|/mineˈraːle/|Il quarzo è un minerale comune.|minerale
+crystal|il cristallo|/krisˈtallo/|Lei ha trovato un cristallo viola nella grotta.|cristallo
+layer|lo strato|/ˈstraːto/|Sulla scogliera si vedono molti strati.|strati
+surface|la superficie|/superˈfiːtʃe/|Le foglie galleggiano sulla superficie dell'acqua.|superficie
+cycle|il ciclo|/ˈtʃiːklo/|Questo disegno mostra il ciclo dell'acqua.|ciclo
+electricity|l'elettricità|/elettritʃiˈta/|I pannelli solari producono elettricità.|elettricità
+fuel|il carburante|/karbuˈrante/|La macchina è quasi senza carburante.|carburante
+pollution|l'inquinamento|/inkwinaˈmento/|La fabbrica causa l'inquinamento dell'aria.|inquinamento
+renewable|rinnovabile|/rinnoˈvaːbile/|Il vento è una fonte di energia rinnovabile.|rinnovabile
+toxic|tossico|/ˈtɔssiko/|Questo fungo è tossico.|tossico
+agriculture|l'agricoltura|/aɡrikolˈtuːra/|L'agricoltura è importante in questa zona.|agricoltura
+reservoir|il bacino idrico|/baˈtʃiːno ˈiːdriko/|Dopo la pioggia il bacino idrico è pieno.|bacino idrico
+fertile|fertile|/ˈfɛrtile/|Le verdure crescono bene nella terra fertile.|fertile
+rural|rurale|/ruˈraːle/|Vivono in una zona rurale.|rurale
+urban|urbano|/urˈbaːno/|Molte persone vivono nelle aree urbane.|urbane
+coastal|costiero|/kosˈtjɛːro/|Abbiamo visitato una città costiera.|costiera
+tropical|tropicale|/tropiˈkaːle/|I pappagalli vivono nelle foreste tropicali.|tropicali
+arctic|artico|/ˈartiko/|Il vento artico è molto freddo.|artico
+dense|fitto|/ˈfitto/|Abbiamo camminato in un bosco fitto.|fitto
+rare|raro|/ˈraːro/|Questo è un uccello raro.|raro
+abundant|abbondante|/abbonˈdante/|In questo fiume i pesci sono abbondanti.|abbondanti
+solid|solido|/ˈsɔːlido/|Il ghiaccio è acqua allo stato solido.|solido
+liquid|liquido|/ˈliːkwido/|L'acqua è liquida a temperatura ambiente.|liquida
+vertical|verticale|/vertiˈkaːle/|La scalatrice è su una parete verticale.|verticale
+accurate|preciso|/preˈtʃiːzo/|Questa bilancia è molto precisa.|precisa
+industry|l'industria|/inˈdustrja/|L'industria automobilistica è grande in Giappone.|industria
+economy|l'economia|/ekonoˈmiːa/|L'economia sta crescendo.|economia
+export|esportare|/esporˈtaːre/|Il Giappone esporta molte automobili.|esporta
+transport|trasportare|/trasporˈtaːre/|I camion trasportano merci.|trasportano
+manufacture|fabbricare|/fabbriˈkaːre/|In questa fabbrica si fabbricano giocattoli.|fabbricano
+profit|il profitto|/proˈfitto/|Il negozio ha fatto un grosso profitto.|profitto
+income|il reddito|/ˈrɛddito/|Quest'anno il suo reddito è aumentato.|reddito
+employee|il dipendente|/dipenˈdɛnte/|L'azienda ha cinquanta dipendenti.|dipendenti
+budget|il budget|/ˈbadʒet/|Abbiamo un budget piccolo per il viaggio.|budget
+increase|aumentare|/aumenˈtaːre/|Le vendite sono aumentate questo mese.|aumentate
+decrease|diminuire|/diminuˈiːre/|Il numero dei pesci è diminuito.|diminuito
+expand|espandersi|/esˈpandersi/|La città si sta espandendo rapidamente.|espandendo

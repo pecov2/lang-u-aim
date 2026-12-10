@@ -230,3 +230,31 @@ def theme_of(key, pos):
     if pos in ("a", "d"):
         return "ad"
     return "ab"
+
+
+# ---- 25回目(アカデミック語)の追加 ----
+THEME_NAMES["ss"] = "科学・社会"
+_ADD_THEME = {
+    "ss": """experiment laboratory research theory evidence data chart survey sample conclusion fossil species mammal ecosystem habitat
+predator prey camouflage population photosynthesis bacteria cell molecule oxygen climate temperature atmosphere drought flood erosion
+earthquake lava continent orbit gravity satellite mineral crystal layer surface cycle electricity fuel pollution agriculture reservoir""",
+    "sc": "statistics lecture professor campus scholarship semester graduation deadline essay",
+    "pp": "industry economy profit income employee budget",
+}
+for _c, _ws in _ADD_THEME.items():
+    for _w in _ws.split():
+        THEME[_w] = _c
+_ADD_LV = {
+    3: """experiment laboratory research data chart survey sample professor campus graduation deadline essay fossil mammal temperature
+climate flood earthquake electricity fuel pollution oxygen continent satellite gravity lava cell bacteria industry employee budget income
+profit economy population surface increase decrease observe predict examine survive export transport rare solid liquid tropical rural
+coastal""",
+    4: """theory evidence statistics conclusion lecture scholarship semester species ecosystem habitat predator prey drought erosion
+atmosphere orbit mineral crystal layer cycle reservoir agriculture molecule analyze estimate investigate summarize classify evolve adapt
+pollinate erupt vibrate reflect absorb evaporate dissolve manufacture expand urban arctic dense abundant vertical accurate renewable
+toxic fertile""",
+    5: "photosynthesis camouflage",
+}
+for _n, _ws in _ADD_LV.items():
+    for _w in _ws.split():
+        LEVEL.setdefault(_w, _n)

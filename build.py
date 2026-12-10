@@ -522,17 +522,18 @@ def load_wordsets():
 
 # ---- 単語帳(試験のレベル別・テーマ別) ----
 # レベルは tools/word_levels.py の目安(CEFR A1〜C1 を 1〜5 とした)。同じ単語が別の試験の単語帳に入ることもある。
-_ACAD = {"an", "pl", "wx", "bd", "ab", "vb", "ad", "pc", "pp", "tm", "tr", "sc", "hm", "ps"}           # TOEFL
+_ACAD = {"an", "pl", "wx", "bd", "ab", "vb", "ad", "pc", "pp", "tm", "tr", "sc", "hm", "ps", "ss"}     # TOEFL
 _IELTS = _ACAD | {"fd", "cl"}                                                                          # IELTS
 _BIZ = {"vb", "ad", "ab", "pp", "pc", "tr", "hm", "sc", "tm", "fd", "cl", "ps", "wx", "bd"}            # TOEIC
 EXAMS = {
+    # 英語は日本で受ける人が多い順(英検→TOEIC→大学受験→TOEFL→IELTS)
     "en": [
-        ("TOEFL", "#1F6FD8", [("TOEFL 3.5〜", "(旧60点目安)", {3}, _ACAD), ("TOEFL 4.5〜", "(旧85点目安)", {4}, _ACAD), ("TOEFL 5.5〜", "(旧105点目安)", {5}, _ACAD)]),
-        ("IELTS", "#E3784C", [("IELTS Level1", "6.0", {3}, _IELTS), ("IELTS Level2", "6.5", {4}, _IELTS), ("IELTS Level3", "7.0", {5}, _IELTS)]),
-        ("TOEIC", "#9B5CC4", [("TOEIC Level1", "600", {2, 3}, _BIZ), ("TOEIC Level2", "730", {4}, _BIZ), ("TOEIC Level3", "860", {5}, _BIZ)]),
-        ("大学受験", "#10B57A", [("大学受験 Level1", "", {2}, None), ("大学受験 Level2", "", {3}, None), ("大学受験 Level3", "", {4, 5}, None)]),
-        ("英検", "#D9465F", [("英検5級", "", "1a", None), ("英検4級", "", "1b", None), ("英検3級", "", {2}, None), ("英検準2級", "", {3}, None),
+        ("英検", "#E0533D", [("英検5級", "", "1a", None), ("英検4級", "", "1b", None), ("英検3級", "", {2}, None), ("英検準2級", "", {3}, None),
                             ("英検2級", "", "4a", None), ("英検準1級", "", "4b", None), ("英検1級", "", {5}, None)]),
+        ("TOEIC L&R", "#7A4FC0", [("TOEIC 600点", "めざせ600点", {2, 3}, _BIZ), ("TOEIC 730点", "めざせ730点", {4}, _BIZ), ("TOEIC 860点", "めざせ860点", {5}, _BIZ)]),
+        ("大学受験", "#13996A", [("大学受験 基礎", "教科書・共通テストレベル", {2}, None), ("大学受験 標準", "中堅大学レベル", {3}, None), ("大学受験 難関", "難関大学レベル", {4, 5}, None)]),
+        ("TOEFL iBT", "#2468C8", [("TOEFL 3.5", "旧スコア60点前後", {3}, _ACAD), ("TOEFL 4.5", "旧スコア85点前後", {4}, _ACAD), ("TOEFL 5.5", "旧スコア105点前後", {5}, _ACAD)]),
+        ("IELTS", "#C9622F", [("IELTS 6.0", "", {3}, _IELTS), ("IELTS 6.5", "", {4}, _IELTS), ("IELTS 7.0", "", {5}, _IELTS)]),
     ],
     "ko": [("TOPIK", "#2F7FD0", [("TOPIK 1級", "", {1}, None), ("TOPIK 2級", "", {2}, None), ("TOPIK 3級", "", {3}, None), ("TOPIK 4級", "", {4}, None), ("TOPIK 5・6級", "", {5}, None)])],
     "zh": [("HSK", "#D9443A", [("HSK 1級", "", {1}, None), ("HSK 2級", "", {2}, None), ("HSK 3級", "", {3}, None), ("HSK 4級", "", {4}, None), ("HSK 5級", "", {5}, None)])],
@@ -541,7 +542,17 @@ EXAMS = {
     "de": [("Goethe-Zertifikat", "#3E8E4E", [("Goethe A1", "", {1}, None), ("Goethe A2", "", {2}, None), ("Goethe B1", "", {3}, None), ("Goethe B2", "", {4}, None), ("Goethe C1", "", {5}, None)])],
     "it": [("CILS", "#1E9A6E", [("CILS A1", "", {1}, None), ("CILS A2", "", {2}, None), ("CILS B1", "UNO", {3}, None), ("CILS B2", "DUE", {4}, None), ("CILS C1", "TRE", {5}, None)])],
 }
-THEME_COLOR = "#E08A2E"
+THEME_COLOR = "#D98324"
+THEME_ICON = {"an": "🐾", "pl": "🌿", "wx": "☀️", "tm": "🕒", "fd": "🍙", "bd": "💪", "pp": "👪", "hm": "🏠", "cl": "👕", "sc": "✏️",
+              "tr": "🚃", "pc": "🏙️", "sp": "⚽", "ar": "🎵", "fa": "🐉", "ab": "💬", "ps": "🧭", "vb": "🏃", "ad": "✨", "ss": "🔬"}
+
+
+def _short(title, group):
+    """一覧の丸い印に入れる短い名前(例: 英検3級→3級、TOEIC 600点→600点)。"""
+    t = title.replace(group, "").strip()
+    if t == title and " " in title:
+        t = title.split(" ", 1)[1]
+    return t or title
 
 
 def make_books(key, words, en_words):
@@ -566,14 +577,14 @@ def make_books(key, words, en_words):
         for j, (t, sub, lv, th) in enumerate(items):
             ids = pick(lv, th)
             if len(ids) >= 4:
-                bs.append({"id": f"x{len(groups)}-{j}", "t": t, "s": sub, "n": j + 1, "ids": ids})
+                bs.append({"id": f"x-{t}", "t": t, "s": sub, "k": _short(t, g.split()[0]), "ids": ids})
         if bs:
             groups.append({"g": g, "c": color, "b": bs})
     tb = []
     for j, (code, name) in enumerate(word_levels.THEME_NAMES.items()):
         ids = [i for i, m in enumerate(meta) if m[1] == code]
         if len(ids) >= 4:
-            tb.append({"id": "t-" + code, "t": name, "s": "", "n": len(tb) + 1, "ids": ids})
+            tb.append({"id": "t-" + code, "t": name, "s": "", "k": THEME_ICON.get(code, "・"), "ids": ids})
     groups.append({"g": "テーマ別", "c": THEME_COLOR, "b": tb})
     return groups
 
@@ -626,14 +637,14 @@ ${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
 const bk=$('#bk');if(bk)bk.onclick=books;bindVol(app);bindSync();$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function books(){const card=(b,g,num)=>{const ws=b?b.ids.map(i=>W[i]).filter(Boolean):W,d=ws.filter(isDone).length,cur=(book?book.id:'')===(b?b.id:'');
- return `<button type="button" class="bk-c" style="--bc:${g?g.c:'#5A6178'}" data-b="${b?esc(b.id):''}">${cur?'<span class="bk-now">学習中</span>':''}<span class="bk-t">${esc(b?b.t:'すべての単語')}</span>${b&&b.s?`<span class="bk-s">${esc(b.s)}</span>`:''}<span class="bk-n" aria-hidden="true">${num}</span><span class="bk-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span><span class="bk-cnt">${d}/${ws.length}</span></button>`};
-app.innerHTML=`<div class="bk"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
-<div class="bk-grid bk-all">${card(null,null,'')}</div>
-${BOOKS.map((g,i)=>`<h3 class="bk-g">${i+1}. ${esc(g.g)}</h3><div class="bk-grid">${g.b.map(b=>card(b,g,b.n)).join('')}</div>`).join('')}
+function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.map(i=>W[i]).filter(Boolean):W,d=ws.filter(isDone).length,on=cur===(b?b.id:''),k=b?b.k:'全';
+ return `<button type="button" class="bk2-r${on?' on':''}" style="--bc:${g?g.c:'#4A5468'}" data-b="${b?esc(b.id):''}" aria-pressed="${on}"><span class="bk2-k${k.length>3?' sm':''}">${esc(k)}</span><span class="bk2-m"><span class="bk2-t">${esc(b?b.t:'すべての単語')}${on?'<em>学習中</em>':''}</span>${b&&b.s?`<span class="bk2-s">${esc(b.s)}</span>`:''}<span class="bk2-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span></span><span class="bk2-c"><b>${d}</b>/${ws.length}語</span></button>`};
+app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
+<div class="bk2-list">${row(null,null)}</div>
+${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
 <p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。同じ単語が別の単語帳に入っていることもあります。習得済みの記録は単語帳どうしで共通です。</p></div>`;
 app.querySelector('.qz-back').onclick=home;
-app.querySelectorAll('.bk-c').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);renderList();home();scrollTo({top:app.getBoundingClientRect().top+scrollY-80})});
+app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);renderList();home();scrollTo({top:app.getBoundingClientRect().top+scrollY-80})});
 scrollTo({top:app.getBoundingClientRect().top+scrollY-80})}
 function pickSet(){const fresh=shuf(WB.filter(w=>!isDone(w))),done_=shuf(WB.filter(isDone));
  // 習得済みの単語は、ときどき(およそ2回に1回、1〜2語)復習として混ぜる。未習得が足りないときは習得済みで埋める

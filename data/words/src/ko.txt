@@ -2398,3 +2398,103 @@ pass|패스하다|paeseuhada|나한테 공을 패스해!|패스해
 left|왼쪽|oenjjok|모퉁이에서 왼쪽으로 도세요.|왼쪽
 up|위(쪽으로)|wi|엘리베이터가 위로 가요.|위로 가요
 down|아래(쪽으로)|arae|그녀는 계단을 걸어 내려가고 있어요.|내려가고
+experiment|실험|silheom|학생들이 실험을 하고 있어요.|실험
+laboratory|연구소|yeonguso|그녀는 연구소에서 일해요.|연구소
+research|연구|yeongu|그는 고래를 연구하고 있어요.|연구
+theory|이론|iron|과학자가 자신의 이론을 설명하고 있어요.|이론
+evidence|증거|jeunggeo|탐정이 증거를 찾았어요.|증거
+data|데이터|deiteo|컴퓨터 화면에 데이터가 나와 있어요.|데이터
+chart|도표|dopyo|이 도표는 매출을 보여 줘요.|도표
+survey|설문 조사|seolmun josa|이 설문 조사에 답해 주세요.|설문 조사
+sample|샘플|saempeul|그녀는 현미경으로 샘플을 보고 있어요.|샘플
+statistics|통계|tonggye|수학 시간에 통계를 배워요.|통계
+conclusion|결론|gyeollon|당신의 결론은 뭐예요?|결론
+lecture|강의|gangui|강의는 9시에 시작해요.|강의
+professor|교수|gyosu|교수님이 강의를 하고 있어요.|교수
+campus|캠퍼스|kaempeoseu|그 대학교는 캠퍼스가 넓어요.|캠퍼스
+scholarship|장학금|janghakgeum|그녀는 장학금을 받았어요.|장학금
+semester|학기|hakgi|새 학기는 4월에 시작해요.|학기
+graduation|졸업식|joreopsik|졸업식에서 모자를 던졌어요.|졸업식
+deadline|마감일|magamil|마감일은 금요일이에요.|마감일
+essay|에세이|esei|저는 에세이를 쓰고 있어요.|에세이
+analyze|분석하다|bunseokada|그녀는 데이터를 분석하고 있어요.|분석하고
+observe|관찰하다|gwanchalhada|매일 아침 새를 관찰해요.|관찰해요
+predict|예측하다|yecheukada|내일 날씨를 예측할 수 있어요?|예측할
+estimate|추정하다|chujeonghada|병 안에 콩이 몇 개 있는지 추정해 보세요.|추정해
+investigate|조사하다|josahada|경찰이 사고를 조사하고 있어요.|조사하고
+examine|진찰하다|jinchalhada|의사가 제 목을 진찰했어요.|진찰했어요
+summarize|요약하다|yoyakada|이야기를 세 줄로 요약해 주세요.|요약해
+classify|분류하다|bullyuhada|동물을 두 그룹으로 분류하세요.|분류하세요
+fossil|화석|hwaseok|바위 속에서 화석을 찾았어요.|화석
+species|종(種)|jong|여기에는 여러 종의 새가 살아요.|종
+mammal|포유류|poyuryu|고래는 포유류예요.|포유류
+ecosystem|생태계|saengtaegye|숲은 풍요로운 생태계예요.|생태계
+habitat|서식지|seosikji|연못은 개구리의 서식지예요.|서식지
+predator|포식자|posikja|사자는 포식자예요.|포식자
+prey|먹잇감|meogitgam|부엉이가 먹잇감을 잡았어요.|먹잇감
+camouflage|위장|wijang|그 곤충은 위장을 해서 숨어요.|위장
+population|인구|ingu|그 도시의 인구가 늘고 있어요.|인구
+survive|살아남다|saranamda|선인장은 사막에서 살아남을 수 있어요.|살아남을
+evolve|진화하다|jinhwahada|새는 공룡에서 진화했어요.|진화했어요
+adapt|적응하다|jeogeunghada|북극곰은 추위에 적응했어요.|적응했어요
+photosynthesis|광합성|gwanghapseong|잎은 광합성으로 양분을 만들어요.|광합성
+pollinate|수분시키다|subunsikida|벌이 꽃을 수분시켜요.|수분시켜요
+bacteria|세균|segyun|손을 씻어서 세균을 없애요.|세균
+cell|세포|sepo|우리 몸은 세포로 이루어져 있어요.|세포
+molecule|분자|bunja|물 분자에는 원자가 세 개 있어요.|분자
+oxygen|산소|sanso|식물은 산소를 만들어요.|산소
+climate|기후|gihu|이 섬은 기후가 따뜻해요.|기후
+temperature|기온|gion|오늘은 기온이 아주 높아요.|기온
+atmosphere|대기|daegi|대기가 지구를 둘러싸고 있어요.|대기
+drought|가뭄|gamum|가뭄 동안 비가 오지 않았어요.|가뭄
+flood|홍수|hongsu|홍수로 거리가 물에 잠겼어요.|홍수
+erosion|침식|chimsik|파도가 절벽의 침식을 일으켜요.|침식
+earthquake|지진|jijin|지진으로 집이 흔들렸어요.|지진
+lava|용암|yongam|뜨거운 용암이 산을 흘러내려요.|용암
+erupt|분화하다|bunhwahada|어젯밤 화산이 분화했어요.|분화했어요
+continent|대륙|daeryuk|아프리카는 큰 대륙이에요.|대륙
+orbit|궤도|gwedo|달은 지구 주위의 궤도를 돌아요.|궤도
+gravity|중력|jungnyeok|중력 때문에 사과가 떨어져요.|중력
+satellite|인공위성|ingongwiseong|인공위성이 지구 주위를 돌고 있어요.|인공위성
+vibrate|진동하다|jindonghada|기타 줄이 진동해요.|진동해요
+reflect|반사하다|bansahada|거울이 빛을 반사해요.|반사해요
+absorb|흡수하다|heupsuhada|스펀지가 물을 흡수해요.|흡수해요
+evaporate|증발하다|jeungbalhada|햇볕에 물이 증발해요.|증발해요
+dissolve|용해되다|yonghaedoeda|설탕은 물에 용해돼요.|용해돼요
+mineral|광물|gwangmul|석영은 흔한 광물이에요.|광물
+crystal|결정|gyeoljeong|그녀는 동굴에서 보라색 결정을 찾았어요.|결정
+layer|지층|jicheung|절벽에 많은 지층이 보여요.|지층
+surface|표면|pyomyeon|나뭇잎이 물 표면에 떠 있어요.|표면
+cycle|순환|sunhwan|이 그림은 물의 순환을 보여 줘요.|순환
+electricity|전기|jeongi|태양광 패널이 전기를 만들어요.|전기
+fuel|연료|yeollyo|차의 연료가 떨어져 가요.|연료
+pollution|오염|oyeom|공장이 공기 오염을 일으켜요.|오염
+renewable|재생 가능한|jaesaeng ganeunghan|바람은 재생 가능한 에너지원이에요.|재생 가능한
+toxic|독이 있다|dogi itda|이 버섯은 독이 있어요.|독이 있어요
+agriculture|농업|nongeop|이 지역에서는 농업이 중요해요.|농업
+reservoir|저수지|jeosuji|비가 온 뒤 저수지가 가득 찼어요.|저수지
+fertile|비옥하다|biokada|채소는 비옥한 흙에서 잘 자라요.|비옥한
+rural|농촌의|nongchonui|그들은 농촌 지역에 살아요.|농촌
+urban|도시의|dosiui|많은 사람들이 도시 지역에 살아요.|도시 지역
+coastal|해안의|haeanui|우리는 해안 마을을 방문했어요.|해안
+tropical|열대의|yeoldaeui|앵무새는 열대 숲에 살아요.|열대
+arctic|북극의|bukgeugui|북극의 바람은 아주 차가워요.|북극의
+dense|울창하다|ulchanghada|울창한 숲속을 걸었어요.|울창한
+rare|희귀하다|huigwihada|이건 희귀한 새예요.|희귀한
+abundant|풍부하다|pungbuhada|이 강에는 물고기가 풍부해요.|풍부해요
+solid|고체|gochae|얼음은 고체 상태의 물이에요.|고체
+liquid|액체|aekche|물은 실온에서 액체예요.|액체
+vertical|수직의|sujigui|등반가가 수직 벽에 매달려 있어요.|수직
+accurate|정확하다|jeonghwakada|이 저울은 아주 정확해요.|정확해요
+industry|산업|saneop|일본은 자동차 산업이 커요.|산업
+economy|경제|gyeongje|경제가 성장하고 있어요.|경제
+export|수출하다|suchulhada|일본은 많은 자동차를 수출해요.|수출해요
+transport|운송하다|unsonghada|트럭이 물건을 운송해요.|운송해요
+manufacture|제조하다|jejohada|이 공장은 장난감을 제조해요.|제조해요
+profit|이익|iik|그 가게는 큰 이익을 냈어요.|이익
+income|수입|suip|올해는 그의 수입이 늘었어요.|수입
+employee|직원|jigwon|그 회사에는 직원이 50명 있어요.|직원
+budget|예산|yesan|여행 예산이 적어요.|예산
+increase|증가하다|jeunggahada|이번 달에 매출이 증가했어요.|증가했어요
+decrease|감소하다|gamsohada|물고기 수가 감소했어요.|감소했어요
+expand|확장되다|hwakjangdoeda|그 도시는 빠르게 확장되고 있어요.|확장되고
