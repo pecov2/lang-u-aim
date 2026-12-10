@@ -1398,3 +1398,103 @@ lazily|pigramente|/piɡraˈmente/|Il gatto si è stiracchiato pigramente.|pigram
 hungrily|avidamente|/avidaˈmente/|Il bambino ha mangiato avidamente.|avidamente
 smoothly|dolcemente|/doltʃeˈmente/|Il pattinatore scivolava dolcemente sul ghiaccio.|dolcemente
 loosely|senza stringere|/ˈsɛntsa ˈstrindʒere/|Lega il nastro senza stringere.|senza stringere
+pianist|il pianista|/pjaˈnista/|Il pianista suona un brano bellissimo.|pianista
+referee|l'arbitro|/ˈarbitro/|L'arbitro ha fischiato.|arbitro
+lifeguard|il bagnino|/baɲˈɲiːno/|Il bagnino sorveglia i nuotatori.|bagnino
+mail carrier|il postino|/posˈtiːno/|Il postino ha portato una lettera.|postino
+florist|la fioraia|/fjoˈraːja/|La fioraia mi ha fatto un mazzo di fiori.|fioraia
+vet|il veterinario|/veteriˈnaːrjo/|Abbiamo portato il cane dal veterinario.|veterinario
+shepherd|il pastore|/pasˈtoːre/|Il pastore sorveglia le sue pecore.|pastore
+belly|la pancia|/ˈpantʃa/|Il cucciolo mi ha mostrato la pancia.|pancia
+waist|la vita|/ˈviːta/|Lei si è messa una cintura in vita.|vita
+shower|la doccia|/ˈdottʃa/|Faccio la doccia ogni mattina.|doccia
+doorknob|la maniglia|/maˈniʎʎa/|Gira la maniglia per aprire la porta.|maniglia
+light switch|l'interruttore|/interrutˈtoːre/|L'interruttore è accanto alla porta.|interruttore
+rug|il tappeto|/tapˈpeːto/|Il gatto è sdraiato sul tappeto.|tappeto
+stool|lo sgabello|/zɡaˈbɛllo/|Lui è seduto su uno sgabello.|sgabello
+cupboard|la credenza|/kreˈdɛntsa/|Le tazze sono nella credenza.|credenza
+bunk bed|il letto a castello|/ˈlɛtto a kasˈtɛllo/|Mio fratello dorme in alto nel letto a castello.|letto a castello
+laundry|il bucato|/buˈkaːto/|La mamma sta stendendo il bucato fuori.|bucato
+teapot|la teiera|/teˈjɛːra/|Versa il tè dalla teiera.|teiera
+pea|il pisello|/piˈzɛllo/|Nel baccello ci sono cinque piselli.|piselli
+eggplant|la melanzana|/melanˈdzaːna/|Ho grigliato una melanzana.|melanzana
+radish|il ravanello|/ravaˈnɛllo/|Abbiamo tirato fuori dalla terra un grosso ravanello.|ravanello
+chestnut|la castagna|/kasˈtaɲɲa/|Abbiamo raccolto castagne nel bosco.|castagne
+cupcake|il cupcake|/ˈkapkeik/|Lei ha messo una ciliegia sul suo cupcake.|cupcake
+pudding|il budino|/buˈdiːno/|Questo budino è tremolante.|budino
+ketchup|il ketchup|/ˈkɛtʃap/|Metti un po' di ketchup sulle patatine.|ketchup
+cotton candy|lo zucchero filato|/ˈtsukkero fiˈlaːto/|I bambini mangiano lo zucchero filato alla festa.|zucchero filato
+smoothie|il frullato|/frulˈlaːto/|Ho fatto un frullato di banana.|frullato
+cracker|il cracker|/ˈkrɛker/|Ho mangiato del formaggio su un cracker.|cracker
+rooster|il gallo|/ˈɡallo/|Il gallo canta al mattino.|gallo
+cub|il cucciolo|/ˈkuttʃolo/|Il cucciolo d'orso gioca con la mamma.|cucciolo
+moth|la falena|/faˈlɛːna/|Una falena vola intorno alla lampada.|falena
+dragonfly|la libellula|/liˈbɛllula/|Una libellula si è posata sul mio dito.|libellula
+firefly|la lucciola|/ˈluttʃola/|Abbiamo visto le lucciole vicino al fiume.|lucciole
+grasshopper|la cavalletta|/kavalˈletta/|Una cavalletta è saltata nell'erba.|cavalletta
+seahorse|il cavalluccio marino|/kavalˈluttʃo maˈriːno/|Un cavalluccio marino nuota lentamente.|cavalluccio marino
+starfish|la stella marina|/ˈstella maˈriːna/|Ho trovato una stella marina sulla spiaggia.|stella marina
+pelican|il pellicano|/pelliˈkaːno/|Il pellicano ha preso un pesce.|pellicano
+llama|il lama|/ˈlaːma/|Il lama ha il pelo lungo e morbido.|lama
+orchard|il frutteto|/frutˈteːto/|Abbiamo raccolto le mele nel frutteto.|frutteto
+greenhouse|la serra|/ˈsɛrra/|I pomodori crescono nella serra.|serra
+windmill|il mulino a vento|/muˈliːno a ˈvɛnto/|Il mulino a vento gira col vento.|mulino a vento
+igloo|l'igloo|/ˈiɡlu/|Hanno costruito un igloo con la neve.|igloo
+treehouse|la casa sull'albero|/ˈkaːza sulˈlalbero/|I bambini giocano nella casa sull'albero.|casa sull'albero
+campfire|il falò|/faˈlɔ/|Ci siamo seduti intorno al falò.|falò
+snowman|il pupazzo di neve|/puˈpattso di ˈneːve/|Facciamo un pupazzo di neve.|pupazzo di neve
+sandcastle|il castello di sabbia|/kasˈtɛllo di ˈsabbja/|Abbiamo fatto un castello di sabbia in spiaggia.|castello di sabbia
+binoculars|il binocolo|/biˈnɔːkolo/|Ho guardato gli uccelli col binocolo.|binocolo
+parachute|il paracadute|/parakaˈduːte/|Il paracadute si è aperto nel cielo.|paracadute
+anchor|l'ancora|/ˈaŋkora/|I marinai hanno gettato l'ancora.|ancora
+lantern|la lanterna|/lanˈtɛrna/|Lei tiene una lanterna al buio.|lanterna
+hourglass|la clessidra|/klesˈsiːdra/|La sabbia della clessidra sta scendendo.|clessidra
+piggy bank|il salvadanaio|/salvadaˈnaːjo/|Ho messo una moneta nel salvadanaio.|salvadanaio
+globe|il mappamondo|/mappaˈmondo/|Lui sta facendo girare il mappamondo.|mappamondo
+wheelbarrow|la carriola|/karriˈɔːla/|Lui spinge una carriola piena di terra.|carriola
+snorkel|il boccaglio|/bokˈkaʎʎo/|Ho usato il boccaglio per guardare i pesci.|boccaglio
+rock|cullare|/kulˈlaːre/|Lei sta cullando il bambino per farlo dormire.|cullando
+bathe|fare il bagno|/ˈfaːre il ˈbaɲɲo/|Abbiamo fatto il bagno al cane in giardino.|bagno
+squirt|spruzzare|/sprutˈtsaːre/|Lui mi ha spruzzato dell'acqua.|spruzzato
+wade|guadare|/ɡwaˈdaːre/|Abbiamo guadato il ruscello.|guadato
+pile|ammucchiare|/ammukˈkjaːre/|Lui ha ammucchiato i libri sulla scrivania.|ammucchiato
+scatter|spargere|/ˈspardʒere/|Lei ha sparso i semi per terra.|sparso
+sprout|germogliare|/dʒermoʎˈʎaːre/|I semi sono germogliati.|germogliati
+wilt|appassire|/appasˈsiːre/|I fiori sono appassiti per il caldo.|appassiti
+ripen|maturare|/matuˈraːre/|I pomodori stanno maturando al sole.|maturando
+graze|pascolare|/paskoˈlaːre/|Le mucche stanno pascolando nel campo.|pascolando
+gallop|galoppare|/ɡalopˈpaːre/|Il cavallo ha galoppato attraverso il campo.|galoppato
+waddle|camminare dondolando|/kammiˈnaːre dondoˈlando/|Le anatre sono andate allo stagno dondolando.|dondolando
+slither|strisciare|/striʃˈʃaːre/|Un serpente ha strisciato sul sentiero.|strisciato
+flutter|svolazzare|/zvolatˈtsaːre/|Una farfalla svolazza sopra i fiori.|svolazza
+dangle|penzolare|/pentsoˈlaːre/|La scimmia penzola da un ramo.|penzola
+drift|andare alla deriva|/anˈdaːre alla deˈriːva/|La barca è andata alla deriva verso il largo.|alla deriva
+zoom|sfrecciare|/sfretˈtʃaːre/|Un'auto sportiva è sfrecciata davanti a noi.|sfrecciata
+skid|slittare|/zlitˈtaːre/|La macchina è slittata sul ghiaccio.|slittata
+tow|rimorchiare|/rimorˈkjaːre/|Il camion sta rimorchiando una macchina.|rimorchiando
+pump|gonfiare|/ɡonˈfjaːre/|Ho gonfiato la gomma della bici.|gonfiato
+snap|schioccare le dita|/skjokˈkaːre le ˈdiːta/|Lui ha schioccato le dita.|schioccato le dita
+beg|chiedere|/ˈkjɛːdere/|Il cane sta chiedendo da mangiare.|chiedendo
+poke|punzecchiare|/puntsekˈkjaːre/|Mi ha punzecchiato con il dito.|punzecchiato
+smash|andare in frantumi|/anˈdaːre in franˈtuːmi/|Il piatto è andato in frantumi sul pavimento.|frantumi
+fan|sventolarsi|/zventoˈlarsi/|Lei si è sventolata con un foglio.|sventolata
+fuzzy|vellutato|/vellutˈaːto/|La pesca ha la buccia vellutata.|vellutata
+sparkly|brillantinato|/brillantiˈnaːto/|Lei indossa scarpe brillantinate.|brillantinate
+lumpy|bitorzoluto|/bitortsoˈluːto/|Questo cuscino è bitorzoluto.|bitorzoluto
+dented|ammaccato|/ammakˈkaːto/|La lattina è ammaccata.|ammaccata
+cracked|incrinato|/iŋkriˈnaːto/|Lo schermo del mio telefono è incrinato.|incrinato
+floppy|penzolante|/pentsoˈlante/|Il coniglio ha le orecchie penzolanti.|penzolanti
+pointy|appuntito|/appunˈtiːto/|La strega ha un cappello appuntito.|appuntito
+zigzag|a zigzag|/a dziɡˈdzaɡ/|Sulla sua maglietta c'è una linea a zigzag.|zigzag
+slimy|viscido|/ˈviʃʃido/|La lumaca ha lasciato una scia viscida.|viscida
+gooey|filante|/fiˈlante/|Il formaggio è caldo e filante.|filante
+cluttered|in disordine|/in diˈzordine/|La mia scrivania è in disordine.|in disordine
+spotless|pulitissimo|/puliˈtissimo/|La cucina è pulitissima.|pulitissima
+faded|scolorito|/skoloˈriːto/|Questi jeans sono scoloriti.|scoloriti
+overflowing|traboccare|/trabokˈkaːre/|La vasca sta traboccando.|traboccando
+drenched|fradicio|/ˈfraːditʃo/|Sono tutto fradicio per la pioggia.|fradicio
+busily|alacremente|/alakreˈmente/|Le formiche lavorano alacremente.|alacremente
+sleepily|con aria assonnata|/kon ˈaːrja assonˈnaːta/|Lei si è stropicciata gli occhi con aria assonnata.|con aria assonnata
+cheerfully|allegramente|/alleɡraˈmente/|Lui ha salutato allegramente.|allegramente
+nervously|nervosamente|/nervozaˈmente/|Lei aspettava nervosamente il suo turno.|nervosamente
+curiously|con curiosità|/kon kurjoziˈta/|Il gatto ha guardato la scatola con curiosità.|con curiosità

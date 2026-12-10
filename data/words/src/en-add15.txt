@@ -1,0 +1,100 @@
+pianist|/ˈpiːənɪst/|ピアニスト|n|The pianist is playing a beautiful song.|ピアニストがきれいな曲をひいています。|
+referee|/ˌrɛfəˈriː/|審判|n|The referee blew the whistle.|審判が笛を吹きました。|
+lifeguard|/ˈlaɪfɡɑːrd/|ライフガード・監視員|n|The lifeguard is watching the swimmers.|監視員が泳いでいる人を見守っています。|
+mail carrier|/ˈmeɪl ˌkæriər/|郵便配達員|n|The mail carrier brought a letter.|郵便屋さんが手紙を持ってきました。|
+florist|/ˈflɒrɪst/|花屋さん(人)|n|The florist made a bouquet for me.|花屋さんが花束を作ってくれました。|
+vet|/vɛt/|獣医|n|We took our dog to the vet.|犬を獣医さんに連れて行きました。|
+shepherd|/ˈʃɛpərd/|羊飼い|n|The shepherd is watching his sheep.|羊飼いが羊の番をしています。|
+belly|/ˈbɛli/|おなか|n|The puppy showed me its belly.|子犬がおなかを見せてきました。|
+waist|/weɪst/|腰・ウエスト|n|She tied a belt around her waist.|彼女は腰にベルトを巻きました。|
+shower|/ˈʃaʊər/|シャワー|n|I take a shower every morning.|毎朝シャワーを浴びます。|
+doorknob|/ˈdɔːrnɒb/|ドアノブ|n|Turn the doorknob to open the door.|ドアノブを回してドアを開けて。|
+light switch|/ˈlaɪt swɪtʃ/|電気のスイッチ|n|The light switch is next to the door.|電気のスイッチはドアの横にあります。|
+rug|/rʌɡ/|じゅうたん・ラグ|n|The cat is lying on the rug.|ねこがラグの上で寝そべっています。|
+stool|/stuːl/|丸いす・スツール|n|He is sitting on a stool.|彼は丸いすに座っています。|
+cupboard|/ˈkʌbərd/|食器棚・戸棚|n|The cups are in the cupboard.|コップは食器棚に入っています。|
+bunk bed|/ˈbʌŋk bɛd/|二段ベッド|n|My brother sleeps on the top of the bunk bed.|兄は二段ベッドの上で寝ます。|
+laundry|/ˈlɔːndri/|洗濯物|n|Mom is hanging the laundry outside.|母が洗濯物を外に干しています。|
+teapot|/ˈtiːpɒt/|ティーポット・きゅうす|n|Pour the tea from the teapot.|ティーポットからお茶をついで。|
+pea|/piː/|エンドウ豆・グリーンピース|n|There are five peas in the pod.|さやの中に豆が5つあります。|peas
+eggplant|/ˈɛɡplænt/|ナス|n|I grilled an eggplant.|ナスを焼きました。|
+radish|/ˈrædɪʃ/|ラディッシュ・大根|n|We pulled a big radish out of the ground.|大きな大根を土から抜きました。|
+chestnut|/ˈtʃɛsnʌt/|栗|n|We picked chestnuts in the forest.|森で栗を拾いました。|chestnuts
+cupcake|/ˈkʌpkeɪk/|カップケーキ|n|She put a cherry on her cupcake.|彼女はカップケーキにサクランボをのせました。|
+pudding|/ˈpʊdɪŋ/|プリン|n|This pudding is wobbly.|このプリンはぷるぷるしています。|
+ketchup|/ˈkɛtʃəp/|ケチャップ|n|Put some ketchup on your fries.|ポテトにケチャップをかけて。|
+cotton candy|/ˈkɒtən ˌkændi/|綿あめ|n|The kids are eating cotton candy at the festival.|子どもたちがお祭りで綿あめを食べています。|
+smoothie|/ˈsmuːði/|スムージー|n|I made a banana smoothie.|バナナのスムージーを作りました。|
+cracker|/ˈkrækər/|クラッカー|n|I had cheese on a cracker.|クラッカーにチーズをのせて食べました。|
+rooster|/ˈruːstər/|おんどり|n|The rooster crows in the morning.|おんどりは朝に鳴きます。|
+cub|/kʌb/|(クマ・ライオンなどの)子ども|n|The bear cub is playing with its mother.|子グマが母グマと遊んでいます。|
+moth|/mɒθ/|ガ(蛾)|n|A moth is flying around the lamp.|ガが電灯のまわりを飛んでいます。|
+dragonfly|/ˈdræɡənflaɪ/|トンボ|n|A dragonfly landed on my finger.|トンボが私の指にとまりました。|
+firefly|/ˈfaɪərflaɪ/|ホタル|n|We saw fireflies by the river.|川べりでホタルを見ました。|fireflies
+grasshopper|/ˈɡrɑːshɒpər/|バッタ|n|A grasshopper jumped into the grass.|バッタが草むらに跳びこみました。|
+seahorse|/ˈsiːhɔːrs/|タツノオトシゴ|n|A seahorse is swimming slowly.|タツノオトシゴがゆっくり泳いでいます。|
+starfish|/ˈstɑːrfɪʃ/|ヒトデ|n|I found a starfish on the beach.|浜辺でヒトデを見つけました。|
+pelican|/ˈpɛlɪkən/|ペリカン|n|The pelican caught a fish.|ペリカンが魚をつかまえました。|
+llama|/ˈlɑːmə/|リャマ|n|The llama has long fluffy fur.|リャマは長くてふわふわの毛をしています。|
+orchard|/ˈɔːrtʃərd/|果樹園|n|We picked apples in the orchard.|果樹園でリンゴをとりました。|
+greenhouse|/ˈɡriːnhaʊs/|温室・ビニールハウス|n|Tomatoes are growing in the greenhouse.|温室でトマトが育っています。|
+windmill|/ˈwɪndmɪl/|風車|n|The windmill is turning in the wind.|風車が風で回っています。|
+igloo|/ˈɪɡluː/|イグルー(氷の家)|n|They built an igloo out of snow.|彼らは雪でイグルーを作りました。|
+treehouse|/ˈtriːhaʊs/|ツリーハウス|n|The kids are playing in the treehouse.|子どもたちがツリーハウスで遊んでいます。|
+campfire|/ˈkæmpfaɪər/|キャンプファイヤー・たき火|n|We sat around the campfire.|みんなでたき火を囲んで座りました。|
+snowman|/ˈsnoʊmæn/|雪だるま|n|Let's build a snowman.|雪だるまを作ろう。|
+sandcastle|/ˈsændkɑːsəl/|砂の城|n|We made a sandcastle on the beach.|浜辺で砂の城を作りました。|
+binoculars|/bɪˈnɒkjələrz/|双眼鏡|n|I watched the birds through binoculars.|双眼鏡で鳥を見ました。|
+parachute|/ˈpærəʃuːt/|パラシュート|n|The parachute opened in the sky.|空でパラシュートが開きました。|
+anchor|/ˈæŋkər/|いかり|n|The sailors dropped the anchor.|船員たちがいかりを下ろしました。|
+lantern|/ˈlæntərn/|ランタン・ちょうちん|n|She is holding a lantern in the dark.|彼女は暗やみでランタンを持っています。|
+hourglass|/ˈaʊərɡlɑːs/|砂時計|n|The sand in the hourglass is falling.|砂時計の砂が落ちています。|
+piggy bank|/ˈpɪɡi bæŋk/|ブタの貯金箱|n|I put a coin in my piggy bank.|ブタの貯金箱に硬貨を入れました。|
+globe|/ɡloʊb/|地球儀|n|He is spinning the globe.|彼は地球儀を回しています。|
+wheelbarrow|/ˈwiːlbæroʊ/|手押し車・一輪車|n|He is pushing a wheelbarrow full of soil.|彼は土でいっぱいの一輪車を押しています。|
+snorkel|/ˈsnɔːrkəl/|シュノーケル|n|I used a snorkel to look at the fish.|シュノーケルをつけて魚を見ました。|
+rock|/rɒk/|(ゆりかごなどを)ゆらす|v|She is rocking the baby to sleep.|彼女は赤ちゃんをゆらして寝かしつけています。|rocking
+bathe|/beɪð/|(動物などを)お風呂に入れる|v|We bathed the dog in the yard.|庭で犬をお風呂に入れました。|bathed
+squirt|/skwɜːrt/|(水を)ピュッと飛ばす|v|He squirted water at me.|彼は私に水をピュッとかけました。|squirted
+wade|/weɪd/|(水の中を)歩いてわたる|v|We waded across the stream.|小川を歩いてわたりました。|waded
+pile|/paɪl/|積み上げる|v|He piled the books on the desk.|彼は机に本を積み上げました。|piled
+scatter|/ˈskætər/|まき散らす|v|She scattered seeds on the ground.|彼女は地面に種をまきました。|scattered
+sprout|/spraʊt/|芽を出す|v|The seeds have sprouted.|種が芽を出しました。|sprouted
+wilt|/wɪlt/|しおれる|v|The flowers wilted in the heat.|暑さで花がしおれました。|wilted
+ripen|/ˈraɪpən/|熟す|v|The tomatoes are ripening in the sun.|トマトが日なたで熟してきています。|ripening
+graze|/ɡreɪz/|草を食べる|v|The cows are grazing in the field.|牛が野原で草を食べています。|grazing
+gallop|/ˈɡæləp/|(馬が)全速力で走る|v|The horse galloped across the field.|馬は野原を全速力でかけていきました。|galloped
+waddle|/ˈwɒdəl/|よちよち歩く|v|The ducks waddled to the pond.|アヒルがよちよちと池へ歩いていきました。|waddled
+slither|/ˈslɪðər/|(ヘビが)にょろにょろ進む|v|A snake slithered across the path.|ヘビが道をにょろにょろと横切りました。|slithered
+flutter|/ˈflʌtər/|ひらひら飛ぶ|v|A butterfly is fluttering over the flowers.|チョウが花の上をひらひら飛んでいます。|fluttering
+dangle|/ˈdæŋɡəl/|ぶら下がる・ぶらぶらさせる|v|The monkey is dangling from a branch.|サルが枝からぶら下がっています。|dangling
+drift|/drɪft/|ただよう|v|The boat drifted out to sea.|ボートは沖へ流されていきました。|drifted
+zoom|/zuːm/|びゅんと走る|v|A sports car zoomed past us.|スポーツカーがびゅんと通り過ぎました。|zoomed
+skid|/skɪd/|(車などが)すべる|v|The car skidded on the ice.|車が氷の上ですべりました。|skidded
+tow|/toʊ/|(車などを)引っぱる|v|The truck is towing a car.|トラックが車を引っぱっています。|towing
+pump|/pʌmp/|(空気を)入れる|v|I pumped up my bike tire.|自転車のタイヤに空気を入れました。|pumped
+snap|/snæp/|(指を)パチンと鳴らす|v|He snapped his fingers.|彼は指をパチンと鳴らしました。|snapped
+beg|/bɛɡ/|ねだる|v|The dog is begging for food.|犬が食べ物をねだっています。|begging
+poke|/poʊk/|つつく|v|He poked me with his finger.|彼は指で私をつつきました。|poked
+smash|/smæʃ/|粉々に割る|v|The plate smashed on the floor.|お皿が床で粉々に割れました。|smashed
+fan|/fæn/|あおぐ|v|She fanned herself with a paper.|彼女は紙で自分をあおぎました。|fanned
+fuzzy|/ˈfʌzi/|うぶ毛の生えた・ふわふわの|a|A peach has fuzzy skin.|モモの皮はうぶ毛でふわふわです。|
+sparkly|/ˈspɑːrkli/|きらきらの|a|She is wearing sparkly shoes.|彼女はきらきらの靴をはいています。|
+lumpy|/ˈlʌmpi/|でこぼこの・だまのある|a|This pillow is lumpy.|この枕はでこぼこしています。|
+dented|/ˈdɛntɪd/|へこんだ|a|The can is dented.|その缶はへこんでいます。|
+cracked|/krækt/|ひびの入った|a|My phone screen is cracked.|スマホの画面にひびが入っています。|
+floppy|/ˈflɒpi/|たれた・ぺたんとした|a|The rabbit has floppy ears.|そのウサギは耳がたれています。|
+pointy|/ˈpɔɪnti/|とがった|a|The witch has a pointy hat.|魔女はとがった帽子をかぶっています。|
+zigzag|/ˈzɪɡzæɡ/|ジグザグの|a|There is a zigzag line on his shirt.|彼のシャツにはジグザグの線があります。|
+slimy|/ˈslaɪmi/|ぬるぬるの|a|The snail left a slimy trail.|カタツムリがぬるぬるの跡を残しました。|
+gooey|/ˈɡuːi/|とろとろの・ねばねばの|a|The cheese is hot and gooey.|チーズが熱くてとろとろです。|
+cluttered|/ˈklʌtərd/|散らかった|a|My desk is cluttered.|私の机は散らかっています。|
+spotless|/ˈspɒtləs/|しみ一つない・ぴかぴかの|a|The kitchen is spotless.|台所はぴかぴかです。|
+faded|/ˈfeɪdɪd/|色あせた|a|These jeans are faded.|このジーンズは色あせています。|
+overflowing|/ˌoʊvərˈfloʊɪŋ/|あふれている|a|The bathtub is overflowing.|お風呂があふれています。|
+drenched|/drɛntʃt/|びしょぬれの|a|I got drenched in the rain.|雨でびしょぬれになりました。|
+busily|/ˈbɪzɪli/|せっせと・忙しそうに|d|The ants are working busily.|アリがせっせと働いています。|
+sleepily|/ˈsliːpɪli/|眠そうに|d|She rubbed her eyes sleepily.|彼女は眠そうに目をこすりました。|
+cheerfully|/ˈtʃɪərfəli/|元気よく・明るく|d|He waved cheerfully.|彼は元気よく手をふりました。|
+nervously|/ˈnɜːrvəsli/|そわそわと・緊張して|d|She waited nervously for her turn.|彼女は緊張して自分の番を待ちました。|
+curiously|/ˈkjʊəriəsli/|興味しんしんで|d|The cat looked at the box curiously.|ねこは興味しんしんで箱を見ました。|

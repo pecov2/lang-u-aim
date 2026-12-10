@@ -1398,3 +1398,103 @@ lazily|느긋하게|neugeutage|고양이가 느긋하게 기지개를 켰어요.
 hungrily|허겁지겁|heogeopjigeop|남자아이는 허겁지겁 먹었어요.|허겁지겁
 smoothly|부드럽게|budeureopge|스케이터가 얼음 위를 부드럽게 미끄러졌어요.|부드럽게
 loosely|느슨하게|neuseunhage|리본은 느슨하게 묶어.|느슨하게
+pianist|피아니스트|pianiseuteu|피아니스트가 아름다운 곡을 연주하고 있어요.|피아니스트
+referee|심판|simpan|심판이 호루라기를 불었어요.|심판
+lifeguard|안전 요원|anjeon yowon|안전 요원이 수영하는 사람들을 지켜보고 있어요.|안전 요원
+mail carrier|집배원|jipbaewon|집배원이 편지를 가져왔어요.|집배원
+florist|플로리스트|peulloriseuteu|플로리스트가 꽃다발을 만들어 줬어요.|플로리스트
+vet|수의사|suuisa|개를 수의사에게 데려갔어요.|수의사
+shepherd|양치기|yangchigi|양치기가 양들을 지키고 있어요.|양치기
+belly|배|bae|강아지가 배를 보여 줬어요.|배를
+waist|허리|heori|그녀는 허리에 벨트를 맸어요.|허리
+shower|샤워|syawo|매일 아침 샤워를 해요.|샤워
+doorknob|문손잡이|munsonjabi|문손잡이를 돌려서 문을 열어.|문손잡이
+light switch|전등 스위치|jeondeung seuwichi|전등 스위치는 문 옆에 있어요.|전등 스위치
+rug|러그|reogeu|고양이가 러그 위에 누워 있어요.|러그
+stool|스툴|seutul|그는 스툴에 앉아 있어요.|스툴
+cupboard|찬장|chanjang|컵은 찬장에 있어요.|찬장
+bunk bed|이층 침대|icheung chimdae|형은 이층 침대 위층에서 자요.|이층 침대
+laundry|빨래|ppallae|엄마가 밖에 빨래를 널고 있어요.|빨래
+teapot|찻주전자|chatjujeonja|찻주전자로 차를 따라.|찻주전자
+pea|완두콩|wandukong|꼬투리 안에 완두콩이 다섯 개 있어요.|완두콩
+eggplant|가지|gaji|가지를 구웠어요.|가지
+radish|무|mu|땅에서 큰 무를 뽑았어요.|무를
+chestnut|밤|bam|숲에서 밤을 주웠어요.|밤을
+cupcake|컵케이크|keopkeikeu|그녀는 컵케이크 위에 체리를 올렸어요.|컵케이크
+pudding|푸딩|puding|이 푸딩은 탱글탱글해요.|푸딩
+ketchup|케첩|kecheop|감자튀김에 케첩을 뿌려.|케첩
+cotton candy|솜사탕|somsatang|아이들이 축제에서 솜사탕을 먹고 있어요.|솜사탕
+smoothie|스무디|seumudi|바나나 스무디를 만들었어요.|스무디
+cracker|크래커|keuraekeo|크래커에 치즈를 올려 먹었어요.|크래커
+rooster|수탉|sutak|수탉은 아침에 울어요.|수탉
+cub|새끼|saekki|새끼 곰이 엄마 곰과 놀고 있어요.|새끼
+moth|나방|nabang|나방이 전등 주위를 날고 있어요.|나방
+dragonfly|잠자리|jamjari|잠자리가 제 손가락에 앉았어요.|잠자리
+firefly|반딧불이|bandinbul-i|강가에서 반딧불이를 봤어요.|반딧불이
+grasshopper|메뚜기|mettugi|메뚜기가 풀숲으로 뛰어들었어요.|메뚜기
+seahorse|해마|haema|해마가 천천히 헤엄치고 있어요.|해마
+starfish|불가사리|bulgasari|해변에서 불가사리를 찾았어요.|불가사리
+pelican|펠리컨|pellikeon|펠리컨이 물고기를 잡았어요.|펠리컨
+llama|라마|rama|라마는 털이 길고 복슬복슬해요.|라마
+orchard|과수원|gwasuwon|과수원에서 사과를 땄어요.|과수원
+greenhouse|온실|onsil|온실에서 토마토가 자라고 있어요.|온실
+windmill|풍차|pungcha|풍차가 바람에 돌고 있어요.|풍차
+igloo|이글루|igeullu|그들은 눈으로 이글루를 만들었어요.|이글루
+treehouse|나무 위 집|namu wi jip|아이들이 나무 위 집에서 놀고 있어요.|나무 위 집
+campfire|모닥불|modakbul|모두 모닥불 주위에 둘러앉았어요.|모닥불
+snowman|눈사람|nunsaram|눈사람 만들자.|눈사람
+sandcastle|모래성|moraeseong|해변에서 모래성을 만들었어요.|모래성
+binoculars|쌍안경|ssanangyeong|쌍안경으로 새를 봤어요.|쌍안경
+parachute|낙하산|nakasan|하늘에서 낙하산이 펴졌어요.|낙하산
+anchor|닻|dat|선원들이 닻을 내렸어요.|닻을
+lantern|랜턴|raenteon|그녀는 어둠 속에서 랜턴을 들고 있어요.|랜턴
+hourglass|모래시계|moraesigye|모래시계의 모래가 떨어지고 있어요.|모래시계
+piggy bank|돼지 저금통|dwaeji jeogeumtong|돼지 저금통에 동전을 넣었어요.|돼지 저금통
+globe|지구본|jigubon|그는 지구본을 돌리고 있어요.|지구본
+wheelbarrow|외바퀴 손수레|oebakwi sonsure|그는 흙이 가득한 손수레를 밀고 있어요.|손수레
+snorkel|스노클|seunokeul|스노클을 끼고 물고기를 봤어요.|스노클
+rock|흔들다|heundeulda|그녀는 아기를 흔들어 재우고 있어요.|흔들어
+bathe|목욕시키다|mogyoksikida|마당에서 개를 목욕시켰어요.|목욕시켰어요
+squirt|물을 뿌리다|mureul ppurida|그가 저에게 물을 찍 뿌렸어요.|뿌렸어요
+wade|걸어서 건너다|georeoseo geonneoda|개울을 걸어서 건넜어요.|걸어서 건넜어요
+pile|쌓아 올리다|ssa-a ollida|그는 책상에 책을 쌓아 올렸어요.|쌓아 올렸어요
+scatter|뿌리다|ppurida|그녀는 땅에 씨앗을 뿌렸어요.|뿌렸어요
+sprout|싹이 트다|ssagi teuda|씨앗에서 싹이 텄어요.|싹이 텄어요
+wilt|시들다|sideulda|더위에 꽃이 시들었어요.|시들었어요
+ripen|익다|ikda|토마토가 햇볕에 익어 가고 있어요.|익어
+graze|풀을 뜯다|pureul tteutda|소들이 들판에서 풀을 뜯고 있어요.|풀을 뜯고
+gallop|질주하다|jiljuhada|말이 들판을 질주했어요.|질주했어요
+waddle|뒤뚱뒤뚱 걷다|dwittungdwittung geotda|오리들이 연못으로 뒤뚱뒤뚱 걸어갔어요.|뒤뚱뒤뚱
+slither|스르르 기어가다|seureureu gieogada|뱀이 길을 스르르 기어갔어요.|스르르
+flutter|팔랑팔랑 날다|pallangpallang nalda|나비가 꽃 위를 팔랑팔랑 날고 있어요.|팔랑팔랑
+dangle|매달리다|maedallida|원숭이가 나뭇가지에 매달려 있어요.|매달려
+drift|떠내려가다|tteonaeryeogada|보트가 바다로 떠내려갔어요.|떠내려갔어요
+zoom|쌩 지나가다|ssaeng jinagada|스포츠카가 쌩 지나갔어요.|쌩
+skid|미끄러지다|mikkeureojida|차가 얼음 위에서 미끄러졌어요.|미끄러졌어요
+tow|견인하다|gyeoninhada|트럭이 차를 견인하고 있어요.|견인하고
+pump|바람을 넣다|barameul neota|자전거 타이어에 바람을 넣었어요.|바람을 넣었어요
+snap|딱 튕기다|ttak twinggida|그는 손가락을 딱 튕겼어요.|튕겼어요
+beg|조르다|joreuda|개가 먹을 것을 조르고 있어요.|조르고
+poke|쿡 찌르다|kuk jjireuda|그가 손가락으로 저를 쿡 찔렀어요.|찔렀어요
+smash|산산조각 나다|sansanjogak nada|접시가 바닥에서 산산조각 났어요.|산산조각
+fan|부채질하다|buchaejilhada|그녀는 종이로 부채질했어요.|부채질했어요
+fuzzy|보송보송한|bosongbosonghan|복숭아 껍질은 보송보송해요.|보송보송해요
+sparkly|반짝반짝한|banjjakbanjjakan|그녀는 반짝반짝한 신발을 신고 있어요.|반짝반짝한
+lumpy|울퉁불퉁한|ultungbultunghan|이 베개는 울퉁불퉁해요.|울퉁불퉁해요
+dented|찌그러진|jjigeureojin|그 캔은 찌그러져 있어요.|찌그러져
+cracked|금이 간|geumi gan|휴대폰 화면에 금이 갔어요.|금이 갔어요
+floppy|축 늘어진|chuk neureojin|그 토끼는 귀가 축 늘어져 있어요.|축 늘어져
+pointy|뾰족한|ppyojokan|마녀는 뾰족한 모자를 쓰고 있어요.|뾰족한
+zigzag|지그재그의|jigeujaegeuui|그의 셔츠에는 지그재그 선이 있어요.|지그재그
+slimy|끈적끈적한|kkeunjeokkkeunjeokan|달팽이가 끈적끈적한 자국을 남겼어요.|끈적끈적한
+gooey|쭉 늘어나는|jjuk neureonaneun|치즈가 뜨겁고 쭉 늘어나요.|쭉 늘어나요
+cluttered|어수선한|eosuseonhan|제 책상은 어수선해요.|어수선해요
+spotless|티 없이 깨끗한|ti eopsi kkaekkeutan|부엌이 티 없이 깨끗해요.|티 없이 깨끗해요
+faded|색이 바랜|saegi baraen|이 청바지는 색이 바랬어요.|색이 바랬어요
+overflowing|넘치는|neomchineun|욕조가 넘치고 있어요.|넘치고
+drenched|흠뻑 젖은|heumppeok jeojeun|비에 흠뻑 젖었어요.|흠뻑 젖었어요
+busily|부지런히|bujireonhi|개미들이 부지런히 일하고 있어요.|부지런히
+sleepily|졸린 듯이|jollin deusi|그녀는 졸린 듯이 눈을 비볐어요.|졸린 듯이
+cheerfully|활기차게|hwalgichage|그는 활기차게 손을 흔들었어요.|활기차게
+nervously|긴장한 채|ginjanghan chae|그녀는 긴장한 채 차례를 기다렸어요.|긴장한 채
+curiously|호기심 가득히|hogisim gadeuki|고양이가 호기심 가득히 상자를 봤어요.|호기심 가득히

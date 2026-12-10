@@ -1398,3 +1398,103 @@ lazily|faul|/faʊ̯l/|Die Katze hat sich faul gestreckt.|faul
 hungrily|gierig|/ˈɡiːʁɪç/|Der Junge hat gierig gegessen.|gierig
 smoothly|geschmeidig|/ɡəˈʃmaɪ̯dɪç/|Der Eisläufer glitt geschmeidig über das Eis.|geschmeidig
 loosely|locker|/ˈlɔkɐ/|Bind das Band locker.|locker
+pianist|der Pianist|/piaˈnɪst/|Der Pianist spielt ein wunderschönes Stück.|Pianist
+referee|der Schiedsrichter|/ˈʃiːt͡sˌʁɪçtɐ/|Der Schiedsrichter hat gepfiffen.|Schiedsrichter
+lifeguard|der Rettungsschwimmer|/ˈʁɛtʊŋsˌʃvɪmɐ/|Der Rettungsschwimmer passt auf die Schwimmer auf.|Rettungsschwimmer
+mail carrier|der Briefträger|/ˈbʁiːfˌtʁɛːɡɐ/|Der Briefträger hat einen Brief gebracht.|Briefträger
+florist|die Floristin|/floˈʁɪstɪn/|Die Floristin hat mir einen Strauß gebunden.|Floristin
+vet|der Tierarzt|/ˈtiːɐ̯ˌʔaʁt͡st/|Wir haben den Hund zum Tierarzt gebracht.|Tierarzt
+shepherd|der Schäfer|/ˈʃɛːfɐ/|Der Schäfer passt auf seine Schafe auf.|Schäfer
+belly|der Bauch|/baʊ̯x/|Der Welpe hat mir seinen Bauch gezeigt.|Bauch
+waist|die Taille|/ˈtaljə/|Sie hat sich einen Gürtel um die Taille gebunden.|Taille
+shower|die Dusche|/ˈduːʃə/|Ich gehe jeden Morgen unter die Dusche.|Dusche
+doorknob|der Türknauf|/ˈtyːɐ̯ˌknaʊ̯f/|Dreh den Türknauf, um die Tür zu öffnen.|Türknauf
+light switch|der Lichtschalter|/ˈlɪçtˌʃaltɐ/|Der Lichtschalter ist neben der Tür.|Lichtschalter
+rug|der Teppich|/ˈtɛpɪç/|Die Katze liegt auf dem Teppich.|Teppich
+stool|der Hocker|/ˈhɔkɐ/|Er sitzt auf einem Hocker.|Hocker
+cupboard|der Küchenschrank|/ˈkʏçn̩ˌʃʁaŋk/|Die Tassen sind im Küchenschrank.|Küchenschrank
+bunk bed|das Etagenbett|/eˈtaːʒn̩ˌbɛt/|Mein Bruder schläft oben im Etagenbett.|Etagenbett
+laundry|die Wäsche|/ˈvɛʃə/|Mama hängt die Wäsche draußen auf.|Wäsche
+teapot|die Teekanne|/ˈteːˌkanə/|Gieß den Tee aus der Teekanne.|Teekanne
+pea|die Erbse|/ˈɛʁpsə/|In der Schote sind fünf Erbsen.|Erbsen
+eggplant|die Aubergine|/obɛʁˈʒiːnə/|Ich habe eine Aubergine gegrillt.|Aubergine
+radish|der Rettich|/ˈʁɛtɪç/|Wir haben einen großen Rettich aus der Erde gezogen.|Rettich
+chestnut|die Kastanie|/kasˈtaːni̯ə/|Wir haben im Wald Kastanien gesammelt.|Kastanien
+cupcake|der Cupcake|/ˈkapkeɪ̯k/|Sie hat eine Kirsche auf ihren Cupcake gelegt.|Cupcake
+pudding|der Pudding|/ˈpʊdɪŋ/|Dieser Pudding wackelt.|Pudding
+ketchup|der Ketchup|/ˈkɛt͡ʃap/|Mach etwas Ketchup auf deine Pommes.|Ketchup
+cotton candy|die Zuckerwatte|/ˈt͡sʊkɐˌvatə/|Die Kinder essen auf dem Fest Zuckerwatte.|Zuckerwatte
+smoothie|der Smoothie|/ˈsmuːði/|Ich habe einen Bananen-Smoothie gemacht.|Smoothie
+cracker|der Cracker|/ˈkʁɛkɐ/|Ich habe Käse auf einem Cracker gegessen.|Cracker
+rooster|der Hahn|/haːn/|Der Hahn kräht am Morgen.|Hahn
+cub|das Junge|/ˈjʊŋə/|Das Bärenjunge spielt mit seiner Mutter.|Bärenjunge
+moth|die Motte|/ˈmɔtə/|Eine Motte fliegt um die Lampe.|Motte
+dragonfly|die Libelle|/liˈbɛlə/|Eine Libelle hat sich auf meinen Finger gesetzt.|Libelle
+firefly|das Glühwürmchen|/ˈɡlyːˌvʏʁmçən/|Wir haben am Fluss Glühwürmchen gesehen.|Glühwürmchen
+grasshopper|die Heuschrecke|/ˈhɔɪ̯ˌʃʁɛkə/|Eine Heuschrecke ist ins Gras gesprungen.|Heuschrecke
+seahorse|das Seepferdchen|/ˈzeːˌp͡feːɐ̯tçən/|Ein Seepferdchen schwimmt langsam.|Seepferdchen
+starfish|der Seestern|/ˈzeːˌʃtɛʁn/|Ich habe am Strand einen Seestern gefunden.|Seestern
+pelican|der Pelikan|/ˈpeːlikaːn/|Der Pelikan hat einen Fisch gefangen.|Pelikan
+llama|das Lama|/ˈlaːma/|Das Lama hat langes, weiches Fell.|Lama
+orchard|der Obstgarten|/ˈoːpstˌɡaʁtn̩/|Wir haben im Obstgarten Äpfel gepflückt.|Obstgarten
+greenhouse|das Gewächshaus|/ɡəˈvɛksˌhaʊ̯s/|Im Gewächshaus wachsen Tomaten.|Gewächshaus
+windmill|die Windmühle|/ˈvɪntˌmyːlə/|Die Windmühle dreht sich im Wind.|Windmühle
+igloo|der Iglu|/ˈiːɡlu/|Sie haben einen Iglu aus Schnee gebaut.|Iglu
+treehouse|das Baumhaus|/ˈbaʊ̯mˌhaʊ̯s/|Die Kinder spielen im Baumhaus.|Baumhaus
+campfire|das Lagerfeuer|/ˈlaːɡɐˌfɔɪ̯ɐ/|Wir saßen um das Lagerfeuer.|Lagerfeuer
+snowman|der Schneemann|/ˈʃneːˌman/|Lass uns einen Schneemann bauen.|Schneemann
+sandcastle|die Sandburg|/ˈzantˌbʊʁk/|Wir haben am Strand eine Sandburg gebaut.|Sandburg
+binoculars|das Fernglas|/ˈfɛʁnˌɡlaːs/|Ich habe die Vögel durchs Fernglas beobachtet.|Fernglas
+parachute|der Fallschirm|/ˈfalˌʃɪʁm/|Der Fallschirm hat sich am Himmel geöffnet.|Fallschirm
+anchor|der Anker|/ˈaŋkɐ/|Die Seeleute haben den Anker geworfen.|Anker
+lantern|die Laterne|/laˈtɛʁnə/|Sie hält im Dunkeln eine Laterne.|Laterne
+hourglass|die Sanduhr|/ˈzantˌʔuːɐ̯/|Der Sand in der Sanduhr rieselt.|Sanduhr
+piggy bank|das Sparschwein|/ˈʃpaːɐ̯ˌʃvaɪ̯n/|Ich habe eine Münze in mein Sparschwein gesteckt.|Sparschwein
+globe|der Globus|/ˈɡloːbʊs/|Er dreht den Globus.|Globus
+wheelbarrow|die Schubkarre|/ˈʃuːpˌkaʁə/|Er schiebt eine Schubkarre voller Erde.|Schubkarre
+snorkel|der Schnorchel|/ˈʃnɔʁçl̩/|Ich habe mit einem Schnorchel die Fische angeschaut.|Schnorchel
+rock|wiegen|/ˈviːɡn̩/|Sie wiegt das Baby in den Schlaf.|wiegt
+bathe|baden|/ˈbaːdn̩/|Wir haben den Hund im Garten gebadet.|gebadet
+squirt|spritzen|/ˈʃpʁɪt͡sn̩/|Er hat mich mit Wasser bespritzt.|bespritzt
+wade|waten|/ˈvaːtn̩/|Wir sind durch den Bach gewatet.|gewatet
+pile|stapeln|/ˈʃtaːpl̩n/|Er hat die Bücher auf dem Schreibtisch gestapelt.|gestapelt
+scatter|streuen|/ˈʃtʁɔɪ̯ən/|Sie hat Samen auf den Boden gestreut.|gestreut
+sprout|keimen|/ˈkaɪ̯mən/|Die Samen haben gekeimt.|gekeimt
+wilt|welken|/ˈvɛlkn̩/|Die Blumen sind in der Hitze verwelkt.|verwelkt
+ripen|reifen|/ˈʁaɪ̯fn̩/|Die Tomaten reifen in der Sonne.|reifen
+graze|grasen|/ˈɡʁaːzn̩/|Die Kühe grasen auf der Weide.|grasen
+gallop|galoppieren|/ɡaloˈpiːʁən/|Das Pferd ist über das Feld galoppiert.|galoppiert
+waddle|watscheln|/ˈvaːt͡ʃl̩n/|Die Enten sind zum Teich gewatschelt.|gewatschelt
+slither|schlängeln|/ˈʃlɛŋl̩n/|Eine Schlange hat sich über den Weg geschlängelt.|geschlängelt
+flutter|flattern|/ˈflatɐn/|Ein Schmetterling flattert über den Blumen.|flattert
+dangle|baumeln|/ˈbaʊ̯ml̩n/|Der Affe baumelt an einem Ast.|baumelt
+drift|treiben|/ˈtʁaɪ̯bn̩/|Das Boot ist aufs Meer hinausgetrieben.|hinausgetrieben
+zoom|flitzen|/ˈflɪt͡sn̩/|Ein Sportwagen ist an uns vorbeigeflitzt.|vorbeigeflitzt
+skid|schleudern|/ˈʃlɔɪ̯dɐn/|Das Auto ist auf dem Eis ins Schleudern gekommen.|Schleudern
+tow|abschleppen|/ˈapˌʃlɛpn̩/|Der Lastwagen schleppt ein Auto ab.|schleppt
+pump|aufpumpen|/ˈaʊ̯fˌpʊmpn̩/|Ich habe meinen Fahrradreifen aufgepumpt.|aufgepumpt
+snap|schnipsen|/ˈʃnɪpsn̩/|Er hat mit den Fingern geschnipst.|geschnipst
+beg|betteln|/ˈbɛtl̩n/|Der Hund bettelt um Futter.|bettelt
+poke|stupsen|/ˈʃtʊpsn̩/|Er hat mich mit dem Finger gestupst.|gestupst
+smash|zerspringen|/t͡sɛɐ̯ˈʃpʁɪŋən/|Der Teller ist auf dem Boden zersprungen.|zersprungen
+fan|fächeln|/ˈfɛçl̩n/|Sie hat sich mit einem Blatt Luft zugefächelt.|zugefächelt
+fuzzy|flaumig|/ˈflaʊ̯mɪç/|Ein Pfirsich hat eine flaumige Haut.|flaumige
+sparkly|glitzernd|/ˈɡlɪt͡sɐnt/|Sie trägt glitzernde Schuhe.|glitzernde
+lumpy|klumpig|/ˈklʊmpɪç/|Dieses Kissen ist klumpig.|klumpig
+dented|verbeult|/fɛɐ̯ˈbɔɪ̯lt/|Die Dose ist verbeult.|verbeult
+cracked|gesprungen|/ɡəˈʃpʁʊŋən/|Mein Handydisplay ist gesprungen.|gesprungen
+floppy|schlapp|/ʃlap/|Das Kaninchen hat Schlappohren.|Schlappohren
+pointy|spitz|/ʃpɪt͡s/|Die Hexe trägt einen spitzen Hut.|spitzen
+zigzag|im Zickzack|/ɪm ˈt͡sɪkt͡sak/|Auf seinem Hemd ist eine Linie im Zickzack.|Zickzack
+slimy|schleimig|/ˈʃlaɪ̯mɪç/|Die Schnecke hat eine schleimige Spur hinterlassen.|schleimige
+gooey|zerlaufen|/t͡sɛɐ̯ˈlaʊ̯fn̩/|Der Käse ist heiß und zerlaufen.|zerlaufen
+cluttered|vollgestellt|/ˈfɔlɡəˌʃtɛlt/|Mein Schreibtisch ist vollgestellt.|vollgestellt
+spotless|blitzsauber|/ˈblɪt͡sˌzaʊ̯bɐ/|Die Küche ist blitzsauber.|blitzsauber
+faded|verblichen|/fɛɐ̯ˈblɪçn̩/|Diese Jeans ist verblichen.|verblichen
+overflowing|überlaufen|/ˈyːbɐˌlaʊ̯fn̩/|Die Badewanne läuft über.|läuft über
+drenched|klatschnass|/ˈklat͡ʃˌnas/|Ich bin im Regen klatschnass geworden.|klatschnass
+busily|fleißig|/ˈflaɪ̯sɪç/|Die Ameisen arbeiten fleißig.|fleißig
+sleepily|verschlafen|/fɛɐ̯ˈʃlaːfn̩/|Sie hat sich verschlafen die Augen gerieben.|verschlafen
+cheerfully|fröhlich|/ˈfʁøːlɪç/|Er hat fröhlich gewinkt.|fröhlich
+nervously|nervös|/nɛʁˈvøːs/|Sie hat nervös auf ihren Einsatz gewartet.|nervös
+curiously|neugierig|/ˈnɔɪ̯ˌɡiːʁɪç/|Die Katze hat neugierig die Kiste angeschaut.|neugierig

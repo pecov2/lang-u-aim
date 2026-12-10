@@ -1398,3 +1398,103 @@ lazily|懒洋洋地|lǎnyángyáng de|猫懒洋洋地伸了个懒腰。|懒洋�
 hungrily|狼吞虎咽地|lángtūn hǔyàn de|男孩狼吞虎咽地吃着。|狼吞虎咽地
 smoothly|顺滑地|shùnhuá de|滑冰的人在冰上顺滑地滑行。|顺滑地
 loosely|松松地|sōngsōng de|把丝带松松地系上。|松松地
+pianist|钢琴家|gāngqínjiā|钢琴家在弹一首好听的曲子。|钢琴家
+referee|裁判|cáipàn|裁判吹响了哨子。|裁判
+lifeguard|救生员|jiùshēngyuán|救生员在看着游泳的人。|救生员
+mail carrier|邮递员|yóudìyuán|邮递员送来了一封信。|邮递员
+florist|花店店员|huādiàn diànyuán|花店店员给我包了一束花。|花店店员
+vet|兽医|shòuyī|我们带狗去看了兽医。|兽医
+shepherd|牧羊人|mùyángrén|牧羊人在看着他的羊。|牧羊人
+belly|肚子|dùzi|小狗把肚子露给我看。|肚子
+waist|腰|yāo|她在腰上系了一条腰带。|腰上
+shower|淋浴|línyù|我每天早上洗淋浴。|淋浴
+doorknob|门把手|mén bǎshou|转一下门把手就能开门。|门把手
+light switch|电灯开关|diàndēng kāiguān|电灯开关在门旁边。|电灯开关
+rug|地毯|dìtǎn|猫躺在地毯上。|地毯
+stool|凳子|dèngzi|他坐在凳子上。|凳子
+cupboard|橱柜|chúguì|杯子在橱柜里。|橱柜
+bunk bed|双层床|shuāngcéng chuáng|哥哥睡在双层床的上铺。|双层床
+laundry|洗好的衣服|xǐhǎo de yīfu|妈妈在外面晾洗好的衣服。|洗好的衣服
+teapot|茶壶|cháhú|从茶壶里倒茶吧。|茶壶
+pea|豌豆|wāndòu|豆荚里有五颗豌豆。|豌豆
+eggplant|茄子|qiézi|我烤了一个茄子。|茄子
+radish|萝卜|luóbo|我们从地里拔出了一个大萝卜。|萝卜
+chestnut|栗子|lìzi|我们在树林里捡了栗子。|栗子
+cupcake|纸杯蛋糕|zhǐbēi dàngāo|她在纸杯蛋糕上放了一颗樱桃。|纸杯蛋糕
+pudding|布丁|bùdīng|这个布丁颤巍巍的。|布丁
+ketchup|番茄酱|fānqiéjiàng|在薯条上挤点番茄酱吧。|番茄酱
+cotton candy|棉花糖|miánhuatáng|孩子们在庙会上吃棉花糖。|棉花糖
+smoothie|奶昔|nǎixī|我做了香蕉奶昔。|奶昔
+cracker|饼干|bǐnggān|我把奶酪放在饼干上吃。|饼干
+rooster|公鸡|gōngjī|公鸡早上会打鸣。|公鸡
+cub|幼崽|yòuzǎi|小熊幼崽在和妈妈玩。|幼崽
+moth|飞蛾|fēi'é|飞蛾在灯周围飞。|飞蛾
+dragonfly|蜻蜓|qīngtíng|蜻蜓停在了我的手指上。|蜻蜓
+firefly|萤火虫|yínghuǒchóng|我们在河边看到了萤火虫。|萤火虫
+grasshopper|蚂蚱|màzha|蚂蚱跳进了草丛里。|蚂蚱
+seahorse|海马|hǎimǎ|海马在慢慢地游。|海马
+starfish|海星|hǎixīng|我在海滩上发现了一只海星。|海星
+pelican|鹈鹕|tíhú|鹈鹕抓住了一条鱼。|鹈鹕
+llama|羊驼|yángtuó|羊驼的毛又长又蓬松。|羊驼
+orchard|果园|guǒyuán|我们在果园里摘了苹果。|果园
+greenhouse|温室|wēnshì|西红柿在温室里生长。|温室
+windmill|风车|fēngchē|风车在风中转动。|风车
+igloo|冰屋|bīngwū|他们用雪建了一座冰屋。|冰屋
+treehouse|树屋|shùwū|孩子们在树屋里玩。|树屋
+campfire|篝火|gōuhuǒ|我们围着篝火坐下。|篝火
+snowman|雪人|xuěrén|我们来堆雪人吧。|雪人
+sandcastle|沙堡|shābǎo|我们在海滩上堆了沙堡。|沙堡
+binoculars|双筒望远镜|shuāngtǒng wàngyuǎnjìng|我用双筒望远镜看鸟。|双筒望远镜
+parachute|降落伞|jiàngluòsǎn|降落伞在空中打开了。|降落伞
+anchor|锚|máo|水手们抛下了锚。|锚
+lantern|提灯|tídēng|她在黑暗中提着提灯。|提灯
+hourglass|沙漏|shālòu|沙漏里的沙子在往下落。|沙漏
+piggy bank|小猪存钱罐|xiǎozhū cúnqiánguàn|我往小猪存钱罐里投了一枚硬币。|小猪存钱罐
+globe|地球仪|dìqiúyí|他在转动地球仪。|地球仪
+wheelbarrow|手推车|shǒutuīchē|他推着装满土的手推车。|手推车
+snorkel|呼吸管|hūxīguǎn|我戴着呼吸管看鱼。|呼吸管
+rock|摇|yáo|她在摇着宝宝哄他睡觉。|摇着
+bathe|给……洗澡|gěi…xǐzǎo|我们在院子里给狗洗了澡。|洗了澡
+squirt|喷|pēn|他朝我喷了水。|喷
+wade|蹚水过|tāngshuǐ guò|我们蹚水过了小溪。|蹚水过
+pile|堆|duī|他把书堆在桌子上。|堆
+scatter|撒|sǎ|她在地上撒了种子。|撒
+sprout|发芽|fāyá|种子发芽了。|发芽
+wilt|枯萎|kūwěi|花在高温下枯萎了。|枯萎
+ripen|成熟|chéngshú|西红柿在阳光下渐渐成熟。|成熟
+graze|吃草|chī cǎo|牛在田野里吃草。|吃草
+gallop|飞奔|fēibēn|马在田野上飞奔。|飞奔
+waddle|摇摇摆摆地走|yáoyáobǎibǎi de zǒu|鸭子们摇摇摆摆地走向池塘。|摇摇摆摆
+slither|蜿蜒爬行|wānyán páxíng|一条蛇蜿蜒爬过小路。|蜿蜒爬
+flutter|翩翩飞舞|piānpiān fēiwǔ|蝴蝶在花丛上翩翩飞舞。|翩翩飞舞
+dangle|吊着|diàozhe|猴子吊在树枝上。|吊
+drift|漂|piāo|小船漂向了大海。|漂
+zoom|飞驰|fēichí|一辆跑车从我们身边飞驰而过。|飞驰
+skid|打滑|dǎhuá|汽车在冰上打滑了。|打滑
+tow|拖|tuō|卡车正在拖一辆汽车。|拖
+pump|打气|dǎqì|我给自行车轮胎打了气。|打了气
+snap|打响指|dǎ xiǎngzhǐ|他打了个响指。|响指
+beg|讨|tǎo|小狗在讨吃的。|讨
+poke|戳|chuō|他用手指戳了我一下。|戳
+smash|摔得粉碎|shuāi de fěnsuì|盘子摔在地上，摔得粉碎。|粉碎
+fan|扇|shān|她用纸给自己扇风。|扇
+fuzzy|毛茸茸的|máoróngróng de|桃子的皮毛茸茸的。|毛茸茸的
+sparkly|亮晶晶的|liàngjīngjīng de|她穿着一双亮晶晶的鞋。|亮晶晶的
+lumpy|疙疙瘩瘩的|gēgedādā de|这个枕头疙疙瘩瘩的。|疙疙瘩瘩的
+dented|凹陷的|āoxiàn de|那个罐子凹进去了。|凹进去
+cracked|有裂纹的|yǒu lièwén de|我的手机屏幕裂了。|裂
+floppy|耷拉着的|dāla zhe de|那只兔子的耳朵耷拉着。|耷拉着
+pointy|尖的|jiān de|巫婆戴着一顶尖帽子。|尖
+zigzag|锯齿形的|jùchǐxíng de|他的衬衫上有一条锯齿形的线。|锯齿形
+slimy|黏糊糊的|niánhūhū de|蜗牛留下了黏糊糊的痕迹。|黏糊糊的
+gooey|软糯拉丝的|ruǎnnuò lāsī de|奶酪热乎乎的，还会拉丝。|拉丝
+cluttered|乱七八糟的|luànqībāzāo de|我的桌子乱七八糟的。|乱七八糟
+spotless|一尘不染的|yìchén bùrǎn de|厨房一尘不染。|一尘不染
+faded|褪色的|tuìsè de|这条牛仔裤褪色了。|褪色
+overflowing|溢出来的|yì chūlai de|浴缸里的水溢出来了。|溢出来
+drenched|湿透的|shītòu de|我被雨淋湿透了。|湿透
+busily|忙碌地|mánglù de|蚂蚁们在忙碌地工作。|忙碌地
+sleepily|睡眼惺忪地|shuìyǎn xīngsōng de|她睡眼惺忪地揉着眼睛。|睡眼惺忪地
+cheerfully|高兴地|gāoxìng de|他高兴地挥了挥手。|高兴地
+nervously|紧张地|jǐnzhāng de|她紧张地等着轮到自己。|紧张地
+curiously|好奇地|hàoqí de|猫好奇地看着箱子。|好奇地

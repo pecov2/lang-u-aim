@@ -1398,3 +1398,103 @@ lazily|perezosamente|/peɾeθosaˈmente/|El gato se estiró perezosamente.|perez
 hungrily|con hambre|/kon ˈambɾe/|El niño comió con mucha hambre.|hambre
 smoothly|suavemente|/swaβeˈmente/|El patinador se deslizó suavemente sobre el hielo.|suavemente
 loosely|sin apretar|/sin apɾeˈtaɾ/|Ata la cinta sin apretar.|sin apretar
+pianist|el pianista|/pjaˈnista/|El pianista está tocando una canción preciosa.|pianista
+referee|el árbitro|/ˈaɾβitɾo/|El árbitro tocó el silbato.|árbitro
+lifeguard|el socorrista|/sokoˈrista/|El socorrista vigila a los bañistas.|socorrista
+mail carrier|el cartero|/kaɾˈteɾo/|El cartero trajo una carta.|cartero
+florist|la florista|/floˈɾista/|La florista me hizo un ramo.|florista
+vet|el veterinario|/beteɾiˈnaɾjo/|Llevamos al perro al veterinario.|veterinario
+shepherd|el pastor|/pasˈtoɾ/|El pastor cuida de sus ovejas.|pastor
+belly|la barriga|/baˈriɣa/|El cachorro me enseñó la barriga.|barriga
+waist|la cintura|/θinˈtuɾa/|Ella se puso un cinturón en la cintura.|cintura
+shower|la ducha|/ˈdutʃa/|Me doy una ducha cada mañana.|ducha
+doorknob|el pomo|/ˈpomo/|Gira el pomo para abrir la puerta.|pomo
+light switch|el interruptor|/inteɾupˈtoɾ/|El interruptor está al lado de la puerta.|interruptor
+rug|la alfombra|/alˈfombɾa/|El gato está tumbado en la alfombra.|alfombra
+stool|el taburete|/taβuˈɾete/|Él está sentado en un taburete.|taburete
+cupboard|el armario de la cocina|/aɾˈmaɾjo de la koˈθina/|Las tazas están en el armario de la cocina.|armario de la cocina
+bunk bed|la litera|/liˈteɾa/|Mi hermano duerme arriba en la litera.|litera
+laundry|la ropa tendida|/ˈropa tenˈdiða/|Mamá está tendiendo la ropa fuera.|ropa
+teapot|la tetera|/teˈteɾa/|Sirve el té de la tetera.|tetera
+pea|el guisante|/ɡiˈsante/|Hay cinco guisantes en la vaina.|guisantes
+eggplant|la berenjena|/beɾenˈxena/|Asé una berenjena.|berenjena
+radish|el rábano|/ˈraβano/|Sacamos un rábano grande de la tierra.|rábano
+chestnut|la castaña|/kasˈtaɲa/|Recogimos castañas en el bosque.|castañas
+cupcake|la magdalena|/maɣðaˈlena/|Ella puso una cereza sobre su magdalena.|magdalena
+pudding|el flan|/flan/|Este flan tiembla.|flan
+ketchup|el kétchup|/ˈketʃup/|Échale kétchup a las patatas.|kétchup
+cotton candy|el algodón de azúcar|/alɣoˈðon de aˈθukaɾ/|Los niños comen algodón de azúcar en la feria.|algodón de azúcar
+smoothie|el batido|/baˈtiðo/|Hice un batido de plátano.|batido
+cracker|la galleta salada|/ɡaˈʎeta saˈlaða/|Comí queso sobre una galleta salada.|galleta salada
+rooster|el gallo|/ˈɡaʎo/|El gallo canta por la mañana.|gallo
+cub|el cachorro|/kaˈtʃoro/|El cachorro de oso juega con su madre.|cachorro
+moth|la polilla|/poˈliʎa/|Una polilla vuela alrededor de la lámpara.|polilla
+dragonfly|la libélula|/liˈβelula/|Una libélula se posó en mi dedo.|libélula
+firefly|la luciérnaga|/luˈθjeɾnaɣa/|Vimos luciérnagas junto al río.|luciérnagas
+grasshopper|el saltamontes|/saltaˈmontes/|Un saltamontes saltó a la hierba.|saltamontes
+seahorse|el caballito de mar|/kaβaˈʎito de maɾ/|Un caballito de mar nada despacio.|caballito de mar
+starfish|la estrella de mar|/esˈtɾeʎa de maɾ/|Encontré una estrella de mar en la playa.|estrella de mar
+pelican|el pelícano|/peˈlikano/|El pelícano atrapó un pez.|pelícano
+llama|la llama|/ˈʎama/|La llama tiene el pelo largo y suave.|llama
+orchard|el huerto de frutales|/ˈweɾto de fɾuˈtales/|Cogimos manzanas en el huerto de frutales.|huerto de frutales
+greenhouse|el invernadero|/imbeɾnaˈðeɾo/|Los tomates crecen en el invernadero.|invernadero
+windmill|el molino de viento|/moˈlino de ˈbjento/|El molino de viento gira con el viento.|molino de viento
+igloo|el iglú|/iˈɣlu/|Construyeron un iglú de nieve.|iglú
+treehouse|la casa del árbol|/ˈkasa del ˈaɾβol/|Los niños juegan en la casa del árbol.|casa del árbol
+campfire|la hoguera|/oˈɣeɾa/|Nos sentamos alrededor de la hoguera.|hoguera
+snowman|el muñeco de nieve|/muˈɲeko de ˈnjeβe/|Vamos a hacer un muñeco de nieve.|muñeco de nieve
+sandcastle|el castillo de arena|/kasˈtiʎo de aˈɾena/|Hicimos un castillo de arena en la playa.|castillo de arena
+binoculars|los prismáticos|/pɾisˈmatikos/|Miré los pájaros con prismáticos.|prismáticos
+parachute|el paracaídas|/paɾakaˈiðas/|El paracaídas se abrió en el cielo.|paracaídas
+anchor|el ancla|/ˈaŋkla/|Los marineros echaron el ancla.|ancla
+lantern|el farol|/faˈɾol/|Ella lleva un farol en la oscuridad.|farol
+hourglass|el reloj de arena|/reˈlox de aˈɾena/|La arena del reloj de arena está cayendo.|reloj de arena
+piggy bank|la hucha|/ˈutʃa/|Metí una moneda en mi hucha.|hucha
+globe|el globo terráqueo|/ˈɡloβo teˈrakeo/|Él está girando el globo terráqueo.|globo terráqueo
+wheelbarrow|la carretilla|/kareˈtiʎa/|Él empuja una carretilla llena de tierra.|carretilla
+snorkel|el tubo de buceo|/ˈtuβo de βuˈθeo/|Usé un tubo de buceo para ver los peces.|tubo de buceo
+rock|mecer|/meˈθeɾ/|Ella está meciendo al bebé para que se duerma.|meciendo
+bathe|bañar|/baˈɲaɾ/|Bañamos al perro en el jardín.|Bañamos
+squirt|echar un chorro|/eˈtʃaɾ un ˈtʃoro/|Él me echó un chorro de agua.|chorro
+wade|vadear|/baðeˈaɾ/|Vadeamos el arroyo.|Vadeamos
+pile|amontonar|/amontoˈnaɾ/|Él amontonó los libros en el escritorio.|amontonó
+scatter|esparcir|/espaɾˈθiɾ/|Ella esparció semillas por el suelo.|esparció
+sprout|brotar|/bɾoˈtaɾ/|Las semillas han brotado.|brotado
+wilt|marchitarse|/maɾtʃiˈtaɾse/|Las flores se marchitaron con el calor.|marchitaron
+ripen|madurar|/maðuˈɾaɾ/|Los tomates están madurando al sol.|madurando
+graze|pastar|/pasˈtaɾ/|Las vacas están pastando en el campo.|pastando
+gallop|galopar|/ɡaloˈpaɾ/|El caballo galopó por el campo.|galopó
+waddle|anadear|/anaðeˈaɾ/|Los patos fueron anadeando hasta el estanque.|anadeando
+slither|deslizarse|/desliˈθaɾse/|Una serpiente se deslizó por el camino.|deslizó
+flutter|revolotear|/reβoloteˈaɾ/|Una mariposa revolotea sobre las flores.|revolotea
+dangle|colgar|/kolˈɣaɾ/|El mono está colgando de una rama.|colgando
+drift|ir a la deriva|/iɾ a la deˈɾiβa/|La barca se fue a la deriva mar adentro.|a la deriva
+zoom|pasar zumbando|/paˈsaɾ θumˈbando/|Un deportivo pasó zumbando.|zumbando
+skid|derrapar|/deraˈpaɾ/|El coche derrapó en el hielo.|derrapó
+tow|remolcar|/remolˈkaɾ/|El camión está remolcando un coche.|remolcando
+pump|inflar|/imˈflaɾ/|Inflé la rueda de mi bici.|Inflé
+snap|chasquear|/tʃaskeˈaɾ/|Él chasqueó los dedos.|chasqueó
+beg|pedir|/peˈðiɾ/|El perro está pidiendo comida.|pidiendo
+poke|dar un toque|/daɾ un ˈtoke/|Me dio un toque con el dedo.|toque
+smash|hacerse añicos|/aˈθeɾse aˈɲikos/|El plato se hizo añicos en el suelo.|añicos
+fan|abanicarse|/aβaniˈkaɾse/|Ella se abanicó con un papel.|abanicó
+fuzzy|aterciopelado|/ateɾθjopeˈlaðo/|El melocotón tiene la piel aterciopelada.|aterciopelada
+sparkly|brillante|/bɾiˈʎante/|Ella lleva unos zapatos brillantes.|brillantes
+lumpy|lleno de bultos|/ˈʎeno de ˈβultos/|Esta almohada está llena de bultos.|bultos
+dented|abollado|/aβoˈʎaðo/|La lata está abollada.|abollada
+cracked|agrietado|/aɣɾjeˈtaðo/|La pantalla de mi móvil está agrietada.|agrietada
+floppy|caído|/kaˈiðo/|El conejo tiene las orejas caídas.|caídas
+pointy|puntiagudo|/puntjaˈɣuðo/|La bruja lleva un sombrero puntiagudo.|puntiagudo
+zigzag|en zigzag|/en θiɣˈθaɣ/|Su camiseta tiene una línea en zigzag.|zigzag
+slimy|viscoso|/bisˈkoso/|El caracol dejó un rastro viscoso.|viscoso
+gooey|fundido|/funˈdiðo/|El queso está caliente y fundido.|fundido
+cluttered|desordenado|/desoɾðeˈnaðo/|Mi escritorio está desordenado.|desordenado
+spotless|impecable|/impeˈkaβle/|La cocina está impecable.|impecable
+faded|desteñido|/desteˈɲiðo/|Estos vaqueros están desteñidos.|desteñidos
+overflowing|desbordarse|/desβoɾˈðaɾse/|La bañera se está desbordando.|desbordando
+drenched|empapado|/empaˈpaðo/|Me quedé empapado con la lluvia.|empapado
+busily|afanosamente|/afanosaˈmente/|Las hormigas trabajan afanosamente.|afanosamente
+sleepily|con sueño|/kon ˈsweɲo/|Ella se frotó los ojos con sueño.|con sueño
+cheerfully|alegremente|/aleɣɾeˈmente/|Él saludó alegremente con la mano.|alegremente
+nervously|nerviosamente|/neɾβjosaˈmente/|Ella esperó su turno nerviosamente.|nerviosamente
+curiously|con curiosidad|/kon kuɾjosiˈðað/|El gato miró la caja con curiosidad.|con curiosidad

@@ -1398,3 +1398,103 @@ lazily|paresseusement|/pa.ʁɛ.søz.mɑ̃/|Le chat s'est étiré paresseusement.
 hungrily|avec appétit|/a.vɛk a.pe.ti/|Le garçon a mangé avec appétit.|avec appétit
 smoothly|en douceur|/ɑ̃ du.sœʁ/|Le patineur glisse en douceur sur la glace.|en douceur
 loosely|sans serrer|/sɑ̃ se.ʁe/|Noue le ruban sans serrer.|sans serrer
+pianist|le pianiste|/pja.nist/|Le pianiste joue un beau morceau.|pianiste
+referee|l'arbitre|/aʁ.bitʁ/|L'arbitre a sifflé.|arbitre
+lifeguard|le maître-nageur|/mɛtʁ.na.ʒœʁ/|Le maître-nageur surveille les nageurs.|maître-nageur
+mail carrier|le facteur|/fak.tœʁ/|Le facteur a apporté une lettre.|facteur
+florist|la fleuriste|/flœ.ʁist/|La fleuriste m'a fait un bouquet.|fleuriste
+vet|le vétérinaire|/ve.te.ʁi.nɛʁ/|On a emmené le chien chez le vétérinaire.|vétérinaire
+shepherd|le berger|/bɛʁ.ʒe/|Le berger surveille ses moutons.|berger
+belly|le ventre|/vɑ̃tʁ/|Le chiot m'a montré son ventre.|ventre
+waist|la taille|/taj/|Elle a mis une ceinture à la taille.|taille
+shower|la douche|/duʃ/|Je prends une douche tous les matins.|douche
+doorknob|la poignée de porte|/pwa.ɲe də pɔʁt/|Tourne la poignée de porte pour ouvrir.|poignée de porte
+light switch|l'interrupteur|/ɛ̃.te.ʁyp.tœʁ/|L'interrupteur est à côté de la porte.|interrupteur
+rug|le tapis|/ta.pi/|Le chat est allongé sur le tapis.|tapis
+stool|le tabouret|/ta.bu.ʁɛ/|Il est assis sur un tabouret.|tabouret
+cupboard|le placard|/pla.kaʁ/|Les tasses sont dans le placard.|placard
+bunk bed|les lits superposés|/li sy.pɛʁ.po.ze/|Mon frère dort en haut des lits superposés.|lits superposés
+laundry|le linge|/lɛ̃ʒ/|Maman étend le linge dehors.|linge
+teapot|la théière|/te.jɛʁ/|Verse le thé de la théière.|théière
+pea|le petit pois|/pə.ti pwa/|Il y a cinq petits pois dans la cosse.|petits pois
+eggplant|l'aubergine|/o.bɛʁ.ʒin/|J'ai grillé une aubergine.|aubergine
+radish|le radis|/ʁa.di/|On a arraché un gros radis de la terre.|radis
+chestnut|la châtaigne|/ʃɑ.tɛɲ/|On a ramassé des châtaignes dans la forêt.|châtaignes
+cupcake|le cupcake|/kœp.kɛk/|Elle a mis une cerise sur son cupcake.|cupcake
+pudding|le flan|/flɑ̃/|Ce flan est tout tremblotant.|flan
+ketchup|le ketchup|/kɛt.ʃœp/|Mets du ketchup sur tes frites.|ketchup
+cotton candy|la barbe à papa|/baʁb a pa.pa/|Les enfants mangent de la barbe à papa à la fête.|barbe à papa
+smoothie|le smoothie|/smu.zi/|J'ai fait un smoothie à la banane.|smoothie
+cracker|le biscuit salé|/bis.kɥi sa.le/|J'ai mangé du fromage sur un biscuit salé.|biscuit salé
+rooster|le coq|/kɔk/|Le coq chante le matin.|coq
+cub|le petit|/pə.ti/|Le petit ours joue avec sa mère.|petit
+moth|le papillon de nuit|/pa.pi.jɔ̃ də nɥi/|Un papillon de nuit vole autour de la lampe.|papillon de nuit
+dragonfly|la libellule|/li.be.lyl/|Une libellule s'est posée sur mon doigt.|libellule
+firefly|la luciole|/ly.sjɔl/|On a vu des lucioles près de la rivière.|lucioles
+grasshopper|la sauterelle|/so.tʁɛl/|Une sauterelle a sauté dans l'herbe.|sauterelle
+seahorse|l'hippocampe|/i.pɔ.kɑ̃p/|Un hippocampe nage lentement.|hippocampe
+starfish|l'étoile de mer|/e.twal də mɛʁ/|J'ai trouvé une étoile de mer sur la plage.|étoile de mer
+pelican|le pélican|/pe.li.kɑ̃/|Le pélican a attrapé un poisson.|pélican
+llama|le lama|/la.ma/|Le lama a de longs poils doux.|lama
+orchard|le verger|/vɛʁ.ʒe/|On a cueilli des pommes dans le verger.|verger
+greenhouse|la serre|/sɛʁ/|Les tomates poussent dans la serre.|serre
+windmill|le moulin à vent|/mu.lɛ̃ a vɑ̃/|Le moulin à vent tourne avec le vent.|moulin à vent
+igloo|l'igloo|/i.ɡlu/|Ils ont construit un igloo avec de la neige.|igloo
+treehouse|la cabane dans les arbres|/ka.ban dɑ̃ le.z‿aʁbʁ/|Les enfants jouent dans la cabane dans les arbres.|cabane dans les arbres
+campfire|le feu de camp|/fø də kɑ̃/|On s'est assis autour du feu de camp.|feu de camp
+snowman|le bonhomme de neige|/bɔ.nɔm də nɛʒ/|Faisons un bonhomme de neige.|bonhomme de neige
+sandcastle|le château de sable|/ʃɑ.to də sabl/|On a fait un château de sable sur la plage.|château de sable
+binoculars|les jumelles|/ʒy.mɛl/|J'ai regardé les oiseaux avec des jumelles.|jumelles
+parachute|le parachute|/pa.ʁa.ʃyt/|Le parachute s'est ouvert dans le ciel.|parachute
+anchor|l'ancre|/ɑ̃kʁ/|Les marins ont jeté l'ancre.|ancre
+lantern|la lanterne|/lɑ̃.tɛʁn/|Elle tient une lanterne dans le noir.|lanterne
+hourglass|le sablier|/sa.bli.je/|Le sable du sablier coule.|sablier
+piggy bank|la tirelire|/tiʁ.liʁ/|J'ai mis une pièce dans ma tirelire.|tirelire
+globe|le globe terrestre|/ɡlɔb tɛ.ʁɛstʁ/|Il fait tourner le globe terrestre.|globe terrestre
+wheelbarrow|la brouette|/bʁu.ɛt/|Il pousse une brouette pleine de terre.|brouette
+snorkel|le tuba|/ty.ba/|J'ai utilisé un tuba pour regarder les poissons.|tuba
+rock|bercer|/bɛʁ.se/|Elle berce le bébé pour l'endormir.|berce
+bathe|laver|/la.ve/|On a lavé le chien dans le jardin.|lavé
+squirt|arroser|/a.ʁo.ze/|Il m'a arrosé avec de l'eau.|arrosé
+wade|patauger|/pa.to.ʒe/|On a traversé le ruisseau en pataugeant.|pataugeant
+pile|empiler|/ɑ̃.pi.le/|Il a empilé les livres sur le bureau.|empilé
+scatter|éparpiller|/e.paʁ.pi.je/|Elle a éparpillé des graines sur le sol.|éparpillé
+sprout|germer|/ʒɛʁ.me/|Les graines ont germé.|germé
+wilt|se faner|/sə fa.ne/|Les fleurs se sont fanées à cause de la chaleur.|fanées
+ripen|mûrir|/my.ʁiʁ/|Les tomates mûrissent au soleil.|mûrissent
+graze|brouter|/bʁu.te/|Les vaches broutent dans le pré.|broutent
+gallop|galoper|/ɡa.lɔ.pe/|Le cheval a galopé à travers le champ.|galopé
+waddle|se dandiner|/sə dɑ̃.di.ne/|Les canards sont allés à la mare en se dandinant.|dandinant
+slither|ramper|/ʁɑ̃.pe/|Un serpent a rampé sur le chemin.|rampé
+flutter|voleter|/vɔl.te/|Un papillon volette au-dessus des fleurs.|volette
+dangle|pendre|/pɑ̃dʁ/|Le singe pend à une branche.|pend
+drift|dériver|/de.ʁi.ve/|Le bateau a dérivé vers le large.|dérivé
+zoom|filer|/fi.le/|Une voiture de sport est passée en filant.|filant
+skid|déraper|/de.ʁa.pe/|La voiture a dérapé sur la glace.|dérapé
+tow|remorquer|/ʁə.mɔʁ.ke/|Le camion remorque une voiture.|remorque
+pump|gonfler|/ɡɔ̃.fle/|J'ai gonflé le pneu de mon vélo.|gonflé
+snap|claquer des doigts|/kla.ke de dwa/|Il a claqué des doigts.|claqué des doigts
+beg|réclamer|/ʁe.kla.me/|Le chien réclame à manger.|réclame
+poke|donner un petit coup|/dɔ.ne œ̃ pə.ti ku/|Il m'a donné un petit coup avec le doigt.|petit coup
+smash|se briser|/sə bʁi.ze/|L'assiette s'est brisée par terre.|brisée
+fan|s'éventer|/se.vɑ̃.te/|Elle s'est éventée avec une feuille.|éventée
+fuzzy|duveteux|/dyv.tø/|La pêche a une peau duveteuse.|duveteuse
+sparkly|pailleté|/pa.je.te/|Elle porte des chaussures pailletées.|pailletées
+lumpy|plein de bosses|/plɛ̃ də bɔs/|Cet oreiller est plein de bosses.|plein de bosses
+dented|cabossé|/ka.bɔ.se/|La canette est cabossée.|cabossée
+cracked|fissuré|/fi.sy.ʁe/|L'écran de mon téléphone est fissuré.|fissuré
+floppy|tombant|/tɔ̃.bɑ̃/|Le lapin a les oreilles tombantes.|tombantes
+pointy|pointu|/pwɛ̃.ty/|La sorcière porte un chapeau pointu.|pointu
+zigzag|en zigzag|/ɑ̃ ziɡ.zaɡ/|Il y a une ligne en zigzag sur sa chemise.|zigzag
+slimy|gluant|/ɡly.ɑ̃/|L'escargot a laissé une trace gluante.|gluante
+gooey|fondant|/fɔ̃.dɑ̃/|Le fromage est chaud et fondant.|fondant
+cluttered|encombré|/ɑ̃.kɔ̃.bʁe/|Mon bureau est encombré.|encombré
+spotless|impeccable|/ɛ̃.pe.kabl/|La cuisine est impeccable.|impeccable
+faded|délavé|/de.la.ve/|Ce jean est délavé.|délavé
+overflowing|déborder|/de.bɔʁ.de/|La baignoire déborde.|déborde
+drenched|trempé|/tʁɑ̃.pe/|J'ai été trempé par la pluie.|trempé
+busily|activement|/ak.tiv.mɑ̃/|Les fourmis travaillent activement.|activement
+sleepily|d'un air endormi|/dœ̃.n‿ɛʁ ɑ̃.dɔʁ.mi/|Elle s'est frotté les yeux d'un air endormi.|air endormi
+cheerfully|joyeusement|/ʒwa.jøz.mɑ̃/|Il a fait un signe joyeusement.|joyeusement
+nervously|nerveusement|/nɛʁ.vøz.mɑ̃/|Elle attendait nerveusement son tour.|nerveusement
+curiously|avec curiosité|/a.vɛk ky.ʁjo.zi.te/|Le chat a regardé la boîte avec curiosité.|avec curiosité
