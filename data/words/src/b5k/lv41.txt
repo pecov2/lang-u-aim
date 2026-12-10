@@ -1,0 +1,100 @@
+dog tag|3|an
+legal|4|ad
+manual|4|ad
+moderate|4|ad
+oral|4|ad
+political|4|ad
+rebellious|4|ad
+restless|4|ad
+board game|3|sp
+supportive|4|ad
+underground|4|ad
+widespread|4|ad
+trailer|3|tr
+card game|3|sp
+authority|4|ab
+capital|3|ps
+contact|4|vb
+video game|3|sp
+hula hoop|3|sp
+empire|4|ab
+roller skates|3|sp
+skateboard ramp|3|sp
+helipad|3|tr
+bike helmet|3|sp
+impression|4|ab
+shin guards|3|sp
+beach umbrella|3|sp
+deck chair|3|hm
+mission|4|ab
+full moon|3|ps
+paragraph|4|sc
+shooting star|3|ps
+privacy|4|ab
+straw hat|3|cl
+winter coat|3|cl
+rumor|4|ab
+session|4|ab
+spectator|4|sp
+survival|4|ab
+tourism|4|ab
+ski jacket|3|cl
+guardian|4|pp
+suspenders|3|cl
+shoe box|3|hm
+canvas|3|ar
+crate|3|hm
+funnel|3|hm
+space suit|3|ps
+space station|3|ps
+trowel|3|pl
+tuxedo|3|cl
+shoe rack|3|hm
+reef|4|ps
+coat hook|3|hm
+window seat|3|tr
+flight attendant|3|pp
+compensate|4|vb
+consist|4|vb
+umbrella stand|3|hm
+deny|4|vb
+night light|3|hm
+drain|4|vb
+floor lamp|3|hm
+candle holder|3|hm
+fade|4|vb
+cuckoo clock|3|hm
+imprison|4|vb
+grandfather clock|3|hm
+address book|3|hm
+sticky note|3|sc
+control tower|3|tr
+notepad|3|sc
+qualify|4|vb
+reform|4|vb
+renew|4|vb
+stamp album|3|hm
+satisfy|4|vb
+price list|3|pc
+shopping list|3|hm
+sympathize|4|vb
+urge|4|vb
+accidental|4|ad
+grocery bag|3|hm
+credit card|3|pc
+gift card|3|pc
+corporate|4|ad
+detailed|4|ad
+bus pass|3|tr
+experimental|4|ad
+ticket machine|3|tr
+historic|4|ad
+indirect|4|ad
+interactive|4|ad
+turnstile|3|tr
+marine|4|ad
+train track|3|tr
+organic|4|ad
+level crossing|3|tr
+waiting room|3|pc
+luggage cart|3|tr

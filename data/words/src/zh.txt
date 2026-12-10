@@ -3998,3 +3998,103 @@ library card|借书证|jièshūzhèng|借书时请出示借书证。|借书证
 book report|读书报告|dúshū bàogào|我写了那本小说的读书报告。|读书报告
 hesitant|犹豫的|yóuyù de|小狗犹豫着不敢下水。|犹豫
 spelling test|拼写测验|pīnxiě cèyàn|我在拼写测验中得了满分。|拼写测验
+dog tag|狗牌|gǒupái|狗牌上有我的电话号码。|狗牌
+legal|合法的|héfǎ de|在这里停车合法吗?|合法
+manual|手动的|shǒudòng de|这是手动开罐器。|手动
+moderate|适度的|shìdù de|每天做适度的运动。|适度
+oral|口头的|kǒutóu de|我们有英语口头考试。|口头
+political|政治的|zhèngzhì de|他们谈论了政治新闻。|政治
+rebellious|叛逆的|pànnì de|那个青少年很叛逆。|叛逆
+restless|坐立不安的|zuòlì bù'ān de|孩子们在车里坐立不安。|坐立不安
+board game|棋盘游戏|qípán yóuxì|我们星期天玩棋盘游戏。|棋盘游戏
+supportive|支持的|zhīchí de|我的父母很支持我。|支持
+underground|地下的|dìxià de|停车场在地下。|地下
+widespread|广泛的|guǎngfàn de|今年冬天流感很广泛。|广泛
+trailer|挂车|guàchē|汽车拉着一辆挂车。|挂车
+card game|纸牌游戏|zhǐpái yóuxì|我们来玩纸牌游戏吧。|纸牌游戏
+authority|权限|quánxiàn|校长有权限关闭学校。|权限
+capital|首都|shǒudū|巴黎是法国的首都。|首都
+contact|联系|liánxì|请用电子邮件联系我。|联系
+video game|电子游戏|diànzǐ yóuxì|他放学后玩电子游戏。|电子游戏
+hula hoop|呼啦圈|hūlāquān|她能转很久的呼啦圈。|呼啦圈
+empire|帝国|dìguó|罗马帝国非常大。|帝国
+roller skates|旱冰鞋|hànbīngxié|她穿了粉色的旱冰鞋。|旱冰鞋
+skateboard ramp|滑板坡道|huábǎn pōdào|他从滑板坡道上跳了起来。|滑板坡道
+helipad|直升机停机坪|zhíshēngjī tíngjīpíng|直升机降落在直升机停机坪上。|直升机停机坪
+bike helmet|自行车头盔|zìxíngchē tóukuī|骑车时一定要戴自行车头盔。|自行车头盔
+impression|印象|yìnxiàng|他给人的第一印象很好。|印象
+shin guards|护腿板|hùtuǐbǎn|足球运动员戴护腿板。|护腿板
+beach umbrella|沙滩伞|shātānsǎn|我们坐在沙滩伞下。|沙滩伞
+deck chair|躺椅|tǎngyǐ|爷爷在躺椅上午睡。|躺椅
+mission|太空任务|tàikōng rènwu|宇航员们完成了太空任务。|太空任务
+full moon|满月|mǎnyuè|今晚是满月。|满月
+paragraph|段落|duànluò|读第一段落。|段落
+shooting star|流星|liúxīng|对着流星许个愿吧。|流星
+privacy|隐私|yǐnsī|为了尊重我的隐私，请先敲门。|隐私
+straw hat|草帽|cǎomào|农民戴着草帽。|草帽
+winter coat|冬衣|dōngyī|穿上冬衣。|冬衣
+rumor|传闻|chuánwén|我听到了关于新老师的传闻。|传闻
+session|训练课|xùnliànkè|训练课持续一个小时。|训练课
+spectator|观赛者|guānsàizhě|观赛者大声欢呼。|观赛者
+survival|存活|cúnhuó|水是存活所必需的。|存活
+tourism|旅游业|lǚyóuyè|旅游业对这个岛很重要。|旅游业
+ski jacket|滑雪服|huáxuěfú|我的滑雪服又暖和又防水。|滑雪服
+guardian|监护人|jiānhùrén|父母或监护人必须签字。|监护人
+suspenders|背带|bēidài|爷爷系着红色的背带。|背带
+shoe box|鞋盒|xiéhé|我把信放在鞋盒里。|鞋盒
+canvas|画布|huàbù|画家在一块大画布上作画。|画布
+crate|板条箱|bǎntiáoxiāng|苹果装在木制板条箱里。|板条箱
+funnel|漏斗|lòudǒu|用漏斗倒油。|漏斗
+space suit|宇航服|yǔhángfú|宇航员穿上了宇航服。|宇航服
+space station|空间站|kōngjiānzhàn|空间站绕着地球运行。|空间站
+trowel|小铲子|xiǎo chǎnzi|用小铲子挖个小坑。|小铲子
+tuxedo|燕尾服|yànwěifú|新郎穿着黑色燕尾服。|燕尾服
+shoe rack|鞋架|xiéjià|把运动鞋放在鞋架上。|鞋架
+reef|礁石|jiāoshí|五颜六色的鱼生活在礁石上。|礁石
+coat hook|衣钩|yīgōu|把外套挂在衣钩上。|衣钩
+window seat|靠窗座位|kàochuāng zuòwèi|在飞机上我想要靠窗座位。|靠窗座位
+flight attendant|空乘人员|kōngchéng rényuán|空乘人员送来了饮料。|空乘人员
+compensate|赔偿|péicháng|公司会赔偿你的损失。|赔偿
+consist|由…组成|yóu… zǔchéng|水由氢和氧组成。|组成
+umbrella stand|伞架|sǎnjià|把伞放在伞架里。|伞架
+deny|否认|fǒurèn|他否认吃了蛋糕。|否认
+night light|小夜灯|xiǎoyèdēng|婴儿房里亮着小夜灯。|小夜灯
+drain|沥干|lìgān|在水槽里把意面沥干。|沥干
+floor lamp|落地灯|luòdìdēng|沙发旁有一盏落地灯。|落地灯
+candle holder|烛台|zhútái|把蜡烛插在烛台上。|烛台
+fade|褪色|tuìsè|晒太阳颜色会褪色。|褪色
+cuckoo clock|布谷鸟钟|bùgǔniǎo zhōng|布谷鸟钟每小时叫一次。|布谷鸟钟
+imprison|监禁|jiānjìn|国王把小偷监禁了。|监禁
+grandfather clock|落地钟|luòdìzhōng|那座落地钟比我还高。|落地钟
+address book|通讯录|tōngxùnlù|把她的号码写进通讯录。|通讯录
+sticky note|便利贴|biànlìtiē|我在冰箱上贴了一张便利贴。|便利贴
+control tower|控制塔|kòngzhìtǎ|控制塔引导飞机。|控制塔
+notepad|便笺本|biànjiānběn|把它记在便笺本上。|便笺本
+qualify|晋级|jìnjí|我们队晋级决赛了。|晋级
+reform|改革|gǎigé|政府想改革学校。|改革
+renew|换发|huànfā|我得换发护照。|换发
+stamp album|集邮册|jíyóucè|他把旧邮票放在集邮册里。|集邮册
+satisfy|使…满意|shǐ… mǎnyì|那顿饭让大家都很满意。|满意
+price list|价目表|jiàmùbiǎo|看看墙上的价目表。|价目表
+shopping list|购物清单|gòuwù qīngdān|牛奶在购物清单上。|购物清单
+sympathize|同情|tóngqíng|我很同情你的问题。|同情
+urge|敦促|dūncù|医生敦促他休息。|敦促
+accidental|偶然的|ǒurán de|那是一个偶然的发现。|偶然
+grocery bag|购物袋|gòuwùdài|购物袋里装满了蔬菜。|购物袋
+credit card|信用卡|xìnyòngkǎ|可以用信用卡付款吗?|信用卡
+gift card|礼品卡|lǐpǐnkǎ|我生日收到了一张礼品卡。|礼品卡
+corporate|公司的|gōngsī de|她在公司总部上班。|公司总部
+detailed|详细的|xiángxì de|他画了一张详细的地图。|详细
+bus pass|公交月票|gōngjiāo yuèpiào|把公交月票给司机看。|公交月票
+experimental|实验性的|shíyànxìng de|这是一辆实验性汽车。|实验性
+ticket machine|售票机|shòupiàojī|在售票机买票。|售票机
+historic|历史悠久的|lìshǐ yōujiǔ de|我们参观了一座历史悠久的城堡。|历史悠久
+indirect|间接的|jiànjiē de|那株植物接受间接光照。|间接
+interactive|互动的|hùdòng de|那个博物馆有互动展览。|互动
+turnstile|旋转闸门|xuánzhuǎn zhámén|推开旋转闸门通过。|旋转闸门
+marine|海洋的|hǎiyáng de|她研究海洋动物。|海洋
+train track|铁轨|tiěguǐ|千万不要在铁轨上走。|铁轨
+organic|有机的|yǒujī de|我们买有机蔬菜。|有机
+level crossing|铁路道口|tiělù dàokǒu|在铁路道口停下。|铁路道口
+waiting room|候诊室|hòuzhěnshì|我们坐在候诊室里。|候诊室
+luggage cart|行李推车|xíngli tuīchē|把行李箱放到行李推车上。|行李推车

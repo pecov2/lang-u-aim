@@ -3998,3 +3998,103 @@ library card|a carteirinha da biblioteca|/kaʁtejˈɾĩɲɐ dɐ biblioˈtɛkɐ/|
 book report|o resumo do livro|/ʁeˈzumu du ˈlivɾu/|Escrevi o resumo do livro sobre o romance.|resumo do livro
 hesitant|hesitante|/eziˈtɐ̃tʃi/|O filhote estava hesitante em entrar na água.|hesitante
 spelling test|o ditado|/dʒiˈtadu/|Tirei dez de dez no ditado.|ditado
+dog tag|a plaquinha da coleira|/plaˈkĩɲɐ dɐ koˈlejɾɐ/|A plaquinha da coleira tem meu número.|plaquinha da coleira
+legal|legal|/leˈɡaw/|É legal estacionar aqui?|legal
+manual|manual|/manuˈaw/|É um abridor de latas manual.|manual
+moderate|moderado|/modeˈɾadu/|Faça exercício moderado todos os dias.|moderado
+oral|oral|/oˈɾaw/|Temos uma prova oral de inglês.|oral
+political|político|/poˈlitʃiku/|Eles falaram de notícias políticas.|políticas
+rebellious|rebelde|/ʁeˈbɛwdʒi/|O adolescente era rebelde.|rebelde
+restless|inquieto|/ĩkiˈɛtu/|As crianças ficaram inquietas no carro.|inquietas
+board game|o jogo de tabuleiro|/ˈʒoɡu dʒi tabuˈlejɾu/|Jogamos um jogo de tabuleiro aos domingos.|jogo de tabuleiro
+supportive|solidário|/soliˈdaɾju/|Meus pais são muito solidários.|solidários
+underground|subterrâneo|/subteˈʁɐnju/|O estacionamento é subterrâneo.|subterrâneo
+widespread|generalizado|/ʒeneɾaliˈzadu/|A gripe está generalizada neste inverno.|generalizada
+trailer|o reboque|/ʁeˈbɔki/|O carro puxava um reboque.|reboque
+card game|o jogo de cartas|/ˈʒoɡu dʒi ˈkaʁtɐs/|Vamos jogar um jogo de cartas.|jogo de cartas
+authority|a autoridade|/awtoɾiˈdadʒi/|O diretor tem autoridade para fechar a escola.|autoridade
+capital|a capital|/kapiˈtaw/|Paris é a capital da França.|capital
+contact|contatar|/kõtaˈtaɾ/|Por favor, me contate por e-mail.|contate
+video game|o videogame|/vidʒjuˈɡejmi/|Ele joga videogame depois da escola.|videogame
+hula hoop|o bambolê|/bɐ̃boˈle/|Ela consegue girar o bambolê por muito tempo.|bambolê
+empire|o império|/ĩˈpɛɾju/|O Império Romano era muito grande.|Império
+roller skates|os patins de rodas|/paˈtʃĩz dʒi ˈʁɔdɐs/|Ela calçou patins de rodas cor-de-rosa.|patins de rodas
+skateboard ramp|a rampa de skate|/ˈʁɐ̃pɐ dʒi ˈskejtʃi/|Ele pulou da rampa de skate.|rampa de skate
+helipad|o heliponto|/eliˈpõtu/|O helicóptero pousou no heliponto.|heliponto
+bike helmet|o capacete de bicicleta|/kapaˈsetʃi dʒi bisiˈklɛtɐ/|Use sempre o capacete de bicicleta.|capacete de bicicleta
+impression|a impressão|/ĩpɾeˈsɐ̃w/|Ele causou uma boa primeira impressão.|impressão
+shin guards|as caneleiras|/kaneˈlejɾɐs/|Os jogadores usam caneleiras.|caneleiras
+beach umbrella|o guarda-sol|/ˈɡwaʁdɐ ˈsɔw/|Sentamos debaixo do guarda-sol.|guarda-sol
+deck chair|a espreguiçadeira|/ispɾeɡisaˈdejɾɐ/|O vovô cochila na espreguiçadeira.|espreguiçadeira
+mission|a missão|/miˈsɐ̃w/|Os astronautas concluíram a missão.|missão
+full moon|a lua cheia|/ˈluɐ ˈʃejɐ/|Hoje à noite tem lua cheia.|lua cheia
+paragraph|o parágrafo|/paˈɾaɡɾafu/|Leia o primeiro parágrafo.|parágrafo
+shooting star|a estrela cadente|/isˈtɾelɐ kaˈdẽtʃi/|Faça um pedido a uma estrela cadente.|estrela cadente
+privacy|a privacidade|/pɾivasiˈdadʒi/|Bata primeiro para respeitar minha privacidade.|privacidade
+straw hat|o chapéu de palha|/ʃaˈpɛw dʒi ˈpaʎɐ/|O fazendeiro usa chapéu de palha.|chapéu de palha
+winter coat|o casaco de inverno|/kaˈzaku dʒi ĩˈvɛʁnu/|Vista o casaco de inverno.|casaco de inverno
+rumor|o boato|/boˈatu/|Ouvi um boato sobre o professor novo.|boato
+session|a sessão|/seˈsɐ̃w/|A sessão de treino dura uma hora.|sessão
+spectator|o espectador|/ispektaˈdoɾ/|Os espectadores aplaudiram alto.|espectadores
+survival|a sobrevivência|/sobɾeviˈvẽsjɐ/|A água é necessária para a sobrevivência.|sobrevivência
+tourism|o turismo|/tuˈɾizmu/|O turismo é importante para esta ilha.|turismo
+ski jacket|a jaqueta de esqui|/ʒaˈketɐ dʒi isˈki/|Minha jaqueta de esqui é quente e impermeável.|jaqueta de esqui
+guardian|o tutor legal|/tuˈtoɾ leˈɡaw/|Um dos pais ou o tutor legal deve assinar.|tutor legal
+suspenders|os suspensórios|/suspẽˈsɔɾjus/|O vovô usa suspensórios vermelhos.|suspensórios
+shoe box|a caixa de sapatos|/ˈkajʃɐ dʒi saˈpatus/|Guardo minhas cartas numa caixa de sapatos.|caixa de sapatos
+canvas|a tela de pintura|/ˈtɛlɐ dʒi pĩˈtuɾɐ/|O pintor pintou numa grande tela de pintura.|tela de pintura
+crate|o engradado|/ẽɡɾaˈdadu/|As maçãs estão num engradado de madeira.|engradado
+funnel|o funil|/fuˈniw/|Use um funil para pôr o óleo.|funil
+space suit|o traje espacial|/ˈtɾaʒi ispasiˈaw/|A astronauta vestiu o traje espacial.|traje espacial
+space station|a estação espacial|/istaˈsɐ̃w ispasiˈaw/|A estação espacial orbita a Terra.|estação espacial
+trowel|a pazinha de jardim|/paˈzĩɲɐ dʒi ʒaʁˈdʒĩ/|Cave um buraco com a pazinha de jardim.|pazinha de jardim
+tuxedo|o smoking|/izˈmokĩ/|O noivo usava um smoking preto.|smoking
+shoe rack|a sapateira|/sapaˈtejɾɐ/|Coloque os tênis na sapateira.|sapateira
+reef|o recife|/ʁeˈsifi/|Peixes coloridos vivem no recife.|recife
+coat hook|o gancho de casaco|/ˈɡɐ̃ʃu dʒi kaˈzaku/|Pendure o casaco no gancho de casaco.|gancho de casaco
+window seat|a janela do avião|/ʒaˈnɛlɐ du aviˈɐ̃w/|Eu quero sentar na janela do avião.|janela do avião
+flight attendant|o comissário de bordo|/komiˈsaɾju dʒi ˈbɔʁdu/|O comissário de bordo serviu bebidas.|comissário de bordo
+compensate|indenizar|/ĩdeniˈzaɾ/|A empresa vai te indenizar pelo dano.|indenizar
+consist|consistir|/kõsisˈtʃiɾ/|A água consiste em hidrogênio e oxigênio.|consiste
+umbrella stand|o porta-guarda-chuva|/ˈpɔʁtɐ ˈɡwaʁdɐ ˈʃuvɐ/|Deixe o guarda-chuva no porta-guarda-chuva.|porta-guarda-chuva
+deny|negar|/neˈɡaɾ/|Ele negou ter comido o bolo.|negou
+night light|a luz noturna|/ˈluz noˈtuʁnɐ/|Uma luz noturna brilha no quarto do bebê.|luz noturna
+drain|escorrer|/iskoˈʁeɾ/|Escorra o macarrão na pia.|Escorra
+floor lamp|o abajur de pé|/abaˈʒuɾ dʒi ˈpɛ/|Há um abajur de pé ao lado do sofá.|abajur de pé
+candle holder|o castiçal|/kastʃiˈsaw/|Coloque a vela no castiçal.|castiçal
+fade|desbotar|/dezboˈtaɾ/|As cores desbotam no sol.|desbotam
+cuckoo clock|o relógio cuco|/ʁeˈlɔʒju ˈkuku/|O relógio cuco canta toda hora.|relógio cuco
+imprison|aprisionar|/apɾizjoˈnaɾ/|O rei aprisionou o ladrão.|aprisionou
+grandfather clock|o relógio de pêndulo|/ʁeˈlɔʒju dʒi ˈpẽdulu/|O relógio de pêndulo é mais alto que eu.|relógio de pêndulo
+address book|a agenda de endereços|/aˈʒẽdɐ dʒi ẽdeˈɾesus/|Anote o número dela na agenda de endereços.|agenda de endereços
+sticky note|o post-it|/pɔsˈtʃitʃi/|Deixei um post-it na geladeira.|post-it
+control tower|a torre de controle|/ˈtoʁi dʒi kõˈtɾoli/|A torre de controle orienta os aviões.|torre de controle
+notepad|o bloco de notas|/ˈblɔku dʒi ˈnɔtɐs/|Anote no bloco de notas.|bloco de notas
+qualify|classificar-se|/klasifiˈkaʁsi/|Nosso time se classificou para a final.|classificou
+reform|reformar|/ʁefoʁˈmaɾ/|O governo quer reformar as escolas.|reformar
+renew|renovar|/ʁenoˈvaɾ/|Preciso renovar o passaporte.|renovar
+stamp album|o álbum de selos|/ˈawbũ dʒi ˈselus/|Ele guarda selos antigos num álbum de selos.|álbum de selos
+satisfy|satisfazer|/satʃisfaˈzeɾ/|A refeição satisfez a todos.|satisfez
+price list|a tabela de preços|/taˈbɛlɐ dʒi ˈpɾesus/|Confira a tabela de preços na parede.|tabela de preços
+shopping list|a lista de compras|/ˈlistɐ dʒi ˈkõpɾɐs/|O leite está na lista de compras.|lista de compras
+sympathize|simpatizar|/sĩpatʃiˈzaɾ/|Eu simpatizo com o seu problema.|simpatizo
+urge|exortar|/ezoʁˈtaɾ/|O médico exortou-o a descansar.|exortou
+accidental|acidental|/asidẽˈtaw/|Foi uma descoberta acidental.|acidental
+grocery bag|a sacola de compras|/saˈkɔlɐ dʒi ˈkõpɾɐs/|A sacola de compras está cheia de legumes.|sacola de compras
+credit card|o cartão de crédito|/kaʁˈtɐ̃w dʒi ˈkɾɛdʒitu/|Posso pagar com cartão de crédito?|cartão de crédito
+gift card|o vale-presente|/ˈvali pɾeˈzẽtʃi/|Ganhei um vale-presente de aniversário.|vale-presente
+corporate|corporativo|/koʁpoɾaˈtʃivu/|Ela trabalha no escritório corporativo.|corporativo
+detailed|detalhado|/detaˈʎadu/|Ele desenhou um mapa detalhado.|detalhado
+bus pass|o passe de ônibus|/ˈpasi dʒi ˈonibus/|Mostre o passe de ônibus ao motorista.|passe de ônibus
+experimental|experimental|/ispeɾimẽˈtaw/|Este é um carro experimental.|experimental
+ticket machine|a máquina de bilhetes|/ˈmakinɐ dʒi biˈʎetʃis/|Compre a passagem na máquina de bilhetes.|máquina de bilhetes
+historic|histórico|/isˈtɔɾiku/|Visitamos um castelo histórico.|histórico
+indirect|indireto|/ĩdʒiˈɾɛtu/|A planta recebe luz indireta.|indireta
+interactive|interativo|/ĩteɾaˈtʃivu/|O museu tem exposições interativas.|interativas
+turnstile|a catraca|/kaˈtɾakɐ/|Passe pela catraca.|catraca
+marine|marinho|/maˈɾĩɲu/|Ela estuda animais marinhos.|marinhos
+train track|os trilhos|/ˈtɾiʎus/|Nunca ande nos trilhos.|trilhos
+organic|orgânico|/oʁˈɡɐniku/|Compramos legumes orgânicos.|orgânicos
+level crossing|a passagem de nível|/paˈsaʒẽj dʒi ˈnivew/|Pare na passagem de nível.|passagem de nível
+waiting room|a sala de espera|/ˈsalɐ dʒi isˈpɛɾɐ/|Ficamos sentados na sala de espera.|sala de espera
+luggage cart|o carrinho de bagagem|/kaˈʁĩɲu dʒi baˈɡaʒẽj/|Coloque as malas no carrinho de bagagem.|carrinho de bagagem

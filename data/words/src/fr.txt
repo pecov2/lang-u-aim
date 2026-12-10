@@ -3998,3 +3998,103 @@ library card|la carte de bibliothèque|/kaʁt də bi.bli.jɔ.tɛk/|Montre ta car
 book report|la fiche de lecture|/fiʃ də lɛk.tyʁ/|J'ai écrit une fiche de lecture sur le roman.|fiche de lecture
 hesitant|hésitant|/e.zi.tɑ̃/|Le chiot était hésitant à entrer dans l'eau.|hésitant
 spelling test|la dictée|/dik.te/|J'ai eu dix sur dix à la dictée.|dictée
+dog tag|la médaille du chien|/me.daj dy ʃjɛ̃/|La médaille du chien porte mon numéro.|médaille du chien
+legal|légal|/le.ɡal/|Est-ce légal de se garer ici ?|légal
+manual|non électrique|/nɔ̃ e.lɛk.tʁik/|C'est un ouvre-boîte non électrique.|non électrique
+moderate|modéré|/mɔ.de.ʁe/|Fais de l'exercice modéré chaque jour.|modéré
+oral|oral|/ɔ.ʁal/|Nous avons un examen oral d'anglais.|oral
+political|politique|/pɔ.li.tik/|Ils ont parlé de l'actualité politique.|politique
+rebellious|rebelle|/ʁə.bɛl/|L'adolescent était rebelle.|rebelle
+restless|agité|/a.ʒi.te/|Les enfants se sont agités dans la voiture.|agités
+board game|le jeu de société|/ʒø də sɔ.sje.te/|Nous jouons à un jeu de société le dimanche.|jeu de société
+supportive|encourageant|/ɑ̃.ku.ʁa.ʒɑ̃/|Mes parents sont très encourageants.|encourageants
+underground|souterrain|/su.tɛ.ʁɛ̃/|Le parking est souterrain.|souterrain
+widespread|répandu|/ʁe.pɑ̃.dy/|La grippe est très répandue cet hiver.|répandue
+trailer|la remorque|/ʁə.mɔʁk/|La voiture tirait une remorque.|remorque
+card game|le jeu de cartes|/ʒø də kaʁt/|Jouons à un jeu de cartes.|jeu de cartes
+authority|l'autorité|/o.tɔ.ʁi.te/|Le directeur a l'autorité pour fermer l'école.|autorité
+capital|la capitale|/ka.pi.tal/|Paris est la capitale de la France.|capitale
+contact|contacter|/kɔ̃.tak.te/|Contactez-moi par e-mail, s'il vous plaît.|Contactez-moi
+video game|le jeu vidéo|/ʒø vi.de.o/|Il joue à un jeu vidéo après l'école.|jeu vidéo
+hula hoop|le cerceau|/sɛʁ.so/|Elle peut faire tourner le cerceau longtemps.|cerceau
+empire|l'empire|/ɑ̃.piʁ/|L'Empire romain était très grand.|Empire
+roller skates|les patins à roulettes|/pa.tɛ̃ a ʁu.lɛt/|Elle a mis des patins à roulettes roses.|patins à roulettes
+skateboard ramp|la rampe de skate|/ʁɑ̃p də skɛt/|Il a sauté de la rampe de skate.|rampe de skate
+helipad|l'héliport|/e.li.pɔʁ/|L'hélicoptère s'est posé sur l'héliport.|héliport
+bike helmet|le casque de vélo|/kask də ve.lo/|Mets toujours ton casque de vélo.|casque de vélo
+impression|l'impression|/ɛ̃.pʁɛ.sjɔ̃/|Il a fait une bonne première impression.|impression
+shin guards|les protège-tibias|/pʁɔ.tɛʒ.ti.bja/|Les footballeurs portent des protège-tibias.|protège-tibias
+beach umbrella|le parasol de plage|/pa.ʁa.sɔl də plaʒ/|Nous nous sommes assis sous un parasol de plage.|parasol de plage
+deck chair|la chaise longue|/ʃɛz lɔ̃ɡ/|Papi fait la sieste dans la chaise longue.|chaise longue
+mission|la mission|/mi.sjɔ̃/|Les astronautes ont terminé leur mission.|mission
+full moon|la pleine lune|/plɛn lyn/|Ce soir, c'est la pleine lune.|pleine lune
+paragraph|le paragraphe|/pa.ʁa.ɡʁaf/|Lis le premier paragraphe.|paragraphe
+shooting star|l'étoile filante|/e.twal fi.lɑ̃t/|Fais un vœu sur une étoile filante.|étoile filante
+privacy|l'intimité|/ɛ̃.ti.mi.te/|Frappe d'abord pour respecter mon intimité.|intimité
+straw hat|le chapeau de paille|/ʃa.po də paj/|Le fermier porte un chapeau de paille.|chapeau de paille
+winter coat|le manteau d'hiver|/mɑ̃.to di.vɛʁ/|Mets ton manteau d'hiver.|manteau d'hiver
+rumor|la rumeur|/ʁy.mœʁ/|J'ai entendu une rumeur sur le nouveau prof.|rumeur
+session|la séance|/se.ɑ̃s/|La séance d'entraînement dure une heure.|séance
+spectator|le spectateur|/spɛk.ta.tœʁ/|Les spectateurs ont applaudi fort.|spectateurs
+survival|la survie|/syʁ.vi/|L'eau est nécessaire à la survie.|survie
+tourism|le tourisme|/tu.ʁism/|Le tourisme est important pour cette île.|tourisme
+ski jacket|la veste de ski|/vɛst də ski/|Ma veste de ski est chaude et imperméable.|veste de ski
+guardian|le tuteur|/ty.tœʁ/|Un parent ou un tuteur doit signer.|tuteur
+suspenders|les bretelles|/bʁə.tɛl/|Papi porte des bretelles rouges.|bretelles
+shoe box|la boîte à chaussures|/bwat a ʃo.syʁ/|Je garde mes lettres dans une boîte à chaussures.|boîte à chaussures
+canvas|la toile|/twal/|Le peintre a peint sur une grande toile.|toile
+crate|la cagette|/ka.ʒɛt/|Les pommes sont dans une cagette en bois.|cagette
+funnel|l'entonnoir|/ɑ̃.tɔ.nwaʁ/|Utilise un entonnoir pour verser l'huile.|entonnoir
+space suit|la combinaison spatiale|/kɔ̃.bi.nɛ.zɔ̃ spa.sjal/|L'astronaute a mis sa combinaison spatiale.|combinaison spatiale
+space station|la station spatiale|/sta.sjɔ̃ spa.sjal/|La station spatiale tourne autour de la Terre.|station spatiale
+trowel|le transplantoir|/tʁɑ̃s.plɑ̃.twaʁ/|Creuse un petit trou avec le transplantoir.|transplantoir
+tuxedo|le smoking|/smɔ.kiŋ/|Le marié portait un smoking noir.|smoking
+shoe rack|l'étagère à chaussures|/e.ta.ʒɛʁ a ʃo.syʁ/|Mets tes baskets sur l'étagère à chaussures.|étagère à chaussures
+reef|le récif|/ʁe.sif/|Des poissons colorés vivent sur le récif.|récif
+coat hook|la patère|/pa.tɛʁ/|Accroche ton manteau à la patère.|patère
+window seat|la place côté hublot|/plas ko.te y.blo/|Je veux une place côté hublot dans l'avion.|place côté hublot
+flight attendant|l'hôtesse de l'air|/o.tɛs də lɛʁ/|L'hôtesse de l'air a servi des boissons.|hôtesse de l'air
+compensate|indemniser|/ɛ̃.dɛm.ni.ze/|L'entreprise va t'indemniser pour les dégâts.|indemniser
+consist|se composer|/sə kɔ̃.po.ze/|L'eau se compose d'hydrogène et d'oxygène.|se compose
+umbrella stand|le porte-parapluie|/pɔʁt.pa.ʁa.plɥi/|Laisse ton parapluie dans le porte-parapluie.|porte-parapluie
+deny|nier|/nje/|Il a nié avoir mangé le gâteau.|nié
+night light|la veilleuse|/vɛ.jøz/|Une veilleuse brille dans la chambre du bébé.|veilleuse
+drain|égoutter|/e.ɡu.te/|Égoutte les pâtes dans l'évier.|Égoutte
+floor lamp|le lampadaire|/lɑ̃.pa.dɛʁ/|Il y a un lampadaire à côté du canapé.|lampadaire
+candle holder|le bougeoir|/bu.ʒwaʁ/|Mets la bougie dans le bougeoir.|bougeoir
+fade|se décolorer|/sə de.kɔ.lɔ.ʁe/|Les couleurs se décolorent au soleil.|décolorent
+cuckoo clock|le coucou|/ku.ku/|Le coucou chante toutes les heures.|coucou
+imprison|emprisonner|/ɑ̃.pʁi.zɔ.ne/|Le roi a emprisonné le voleur.|emprisonné
+grandfather clock|l'horloge comtoise|/ɔʁ.lɔʒ kɔ̃.twaz/|L'horloge comtoise est plus grande que moi.|horloge comtoise
+address book|le carnet d'adresses|/kaʁ.nɛ da.dʁɛs/|Note son numéro dans ton carnet d'adresses.|carnet d'adresses
+sticky note|le post-it|/pɔst.it/|J'ai laissé un post-it sur le frigo.|post-it
+control tower|la tour de contrôle|/tuʁ də kɔ̃.tʁol/|La tour de contrôle guide les avions.|tour de contrôle
+notepad|le bloc-notes|/blɔk.nɔt/|Note-le sur le bloc-notes.|bloc-notes
+qualify|se qualifier|/sə ka.li.fje/|Notre équipe s'est qualifiée pour la finale.|qualifiée
+reform|réformer|/ʁe.fɔʁ.me/|Le gouvernement veut réformer les écoles.|réformer
+renew|renouveler|/ʁə.nuv.le/|Je dois renouveler mon passeport.|renouveler
+stamp album|l'album de timbres|/al.bɔm də tɛ̃bʁ/|Il garde de vieux timbres dans un album de timbres.|album de timbres
+satisfy|satisfaire|/sa.tis.fɛʁ/|Le repas a satisfait tout le monde.|satisfait
+price list|la liste des prix|/list de pʁi/|Regarde la liste des prix au mur.|liste des prix
+shopping list|la liste de courses|/list də kuʁs/|Le lait est sur la liste de courses.|liste de courses
+sympathize|compatir|/kɔ̃.pa.tiʁ/|Je compatis à ton problème.|compatis
+urge|exhorter|/ɛɡ.zɔʁ.te/|Le médecin l'a exhorté à se reposer.|exhorté
+accidental|accidentel|/ak.si.dɑ̃.tɛl/|C'était une découverte accidentelle.|accidentelle
+grocery bag|le sac de courses|/sak də kuʁs/|Le sac de courses est plein de légumes.|sac de courses
+credit card|la carte de crédit|/kaʁt də kʁe.di/|Je peux payer par carte de crédit ?|carte de crédit
+gift card|la carte cadeau|/kaʁt ka.do/|J'ai reçu une carte cadeau pour mon anniversaire.|carte cadeau
+corporate|d'entreprise|/dɑ̃.tʁə.pʁiz/|Elle travaille au siège d'entreprise.|d'entreprise
+detailed|détaillé|/de.ta.je/|Il a dessiné une carte détaillée.|détaillée
+bus pass|la carte de bus|/kaʁt də bys/|Montre ta carte de bus au chauffeur.|carte de bus
+experimental|expérimental|/ɛks.pe.ʁi.mɑ̃.tal/|C'est une voiture expérimentale.|expérimentale
+ticket machine|le distributeur de billets|/dis.tʁi.by.tœʁ də bi.jɛ/|Achète ton ticket au distributeur de billets.|distributeur de billets
+historic|historique|/is.tɔ.ʁik/|Nous avons visité un château historique.|historique
+indirect|indirect|/ɛ̃.di.ʁɛkt/|La plante reçoit une lumière indirecte.|indirecte
+interactive|interactif|/ɛ̃.tɛ.ʁak.tif/|Le musée a des expositions interactives.|interactives
+turnstile|le tourniquet|/tuʁ.ni.kɛ/|Passe par le tourniquet.|tourniquet
+marine|de la mer|/də la mɛʁ/|Elle étudie les animaux de la mer.|de la mer
+train track|la voie ferrée|/vwa fɛ.ʁe/|Ne marche jamais sur la voie ferrée.|voie ferrée
+organic|bio|/bjo/|Nous achetons des légumes bio.|bio
+level crossing|le passage à niveau|/pa.saʒ a ni.vo/|Arrête-toi au passage à niveau.|passage à niveau
+waiting room|la salle d'attente|/sal da.tɑ̃t/|Nous étions assis dans la salle d'attente.|salle d'attente
+luggage cart|le chariot à bagages|/ʃa.ʁjo a ba.ɡaʒ/|Mets les valises sur le chariot à bagages.|chariot à bagages

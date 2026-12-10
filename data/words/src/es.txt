@@ -3998,3 +3998,103 @@ library card|el carné de biblioteca|/kaɾˈne ðe bi.βljoˈte.ka/|Enseña tu c
 book report|la reseña de un libro|/reˈse.ɲa ðe un ˈli.βɾo/|Escribí la reseña de un libro sobre la novela.|reseña de un libro
 hesitant|vacilante|/ba.θiˈlan.te/|El cachorro estaba vacilante ante el agua.|vacilante
 spelling test|el dictado|/dikˈta.ðo/|Saqué diez sobre diez en el dictado.|dictado
+dog tag|la placa del perro|/ˈpla.ka ðel ˈpe.ro/|La placa del perro tiene mi número.|placa del perro
+legal|legal|/leˈɣal/|¿Es legal aparcar aquí?|legal
+manual|manual|/maˈnwal/|Es un abrelatas manual.|manual
+moderate|moderado|/mo.ðeˈɾa.ðo/|Haz ejercicio moderado cada día.|moderado
+oral|oral|/oˈɾal/|Tenemos un examen oral de inglés.|oral
+political|político|/poˈli.ti.ko/|Hablaron de noticias políticas.|políticas
+rebellious|rebelde|/reˈβel.de/|El adolescente era rebelde.|rebelde
+restless|inquieto|/iŋˈkje.to/|Los niños se pusieron inquietos en el coche.|inquietos
+board game|el juego de mesa|/ˈxwe.ɣo ðe ˈme.sa/|Jugamos a un juego de mesa los domingos.|juego de mesa
+supportive|comprensivo|/kom.pɾenˈsi.βo/|Mis padres son muy comprensivos.|comprensivos
+underground|subterráneo|/suβ.teˈra.ne.o/|El aparcamiento es subterráneo.|subterráneo
+widespread|generalizado|/xe.ne.ɾa.liˈθa.ðo/|La gripe está generalizada este invierno.|generalizada
+trailer|el remolque|/reˈmol.ke/|El coche tiraba de un remolque.|remolque
+card game|el juego de cartas|/ˈxwe.ɣo ðe ˈkaɾ.tas/|Juguemos a un juego de cartas.|juego de cartas
+authority|la autoridad|/aw.to.ɾiˈðað/|El director tiene la autoridad para cerrar la escuela.|autoridad
+capital|la capital|/ka.piˈtal/|París es la capital de Francia.|capital
+contact|contactar|/kon.takˈtaɾ/|Por favor, contáctame por correo.|contáctame
+video game|el videojuego|/bi.ðeoˈxwe.ɣo/|Juega a un videojuego después de clase.|videojuego
+hula hoop|el hula hoop|/ˈxu.la ˈxup/|Ella puede girar el hula hoop mucho tiempo.|hula hoop
+empire|el imperio|/imˈpe.ɾjo/|El Imperio romano era muy grande.|Imperio
+roller skates|los patines de ruedas|/paˈti.nes ðe ˈrwe.ðas/|Se puso unos patines de ruedas rosas.|patines de ruedas
+skateboard ramp|la rampa de skate|/ˈram.pa ðe esˈkejt/|Saltó desde la rampa de skate.|rampa de skate
+helipad|el helipuerto|/e.liˈpweɾ.to/|El helicóptero aterrizó en el helipuerto.|helipuerto
+bike helmet|el casco de bici|/ˈkas.ko ðe ˈβi.θi/|Ponte siempre el casco de bici.|casco de bici
+impression|la impresión|/im.pɾeˈsjon/|Causó una buena primera impresión.|impresión
+shin guards|las espinilleras|/es.pi.niˈʎe.ɾas/|Los futbolistas llevan espinilleras.|espinilleras
+beach umbrella|la sombrilla de playa|/somˈbɾi.ʎa ðe ˈpla.ʝa/|Nos sentamos bajo una sombrilla de playa.|sombrilla de playa
+deck chair|la tumbona|/tumˈbo.na/|El abuelo duerme la siesta en la tumbona.|tumbona
+mission|la misión|/miˈsjon/|Los astronautas terminaron su misión.|misión
+full moon|la luna llena|/ˈlu.na ˈʎe.na/|Esta noche hay luna llena.|luna llena
+paragraph|el párrafo|/ˈpa.ra.fo/|Lee el primer párrafo.|párrafo
+shooting star|la estrella fugaz|/esˈtɾe.ʎa fuˈɣaθ/|Pide un deseo a una estrella fugaz.|estrella fugaz
+privacy|la privacidad|/pɾi.βa.θiˈðað/|Llama primero para respetar mi privacidad.|privacidad
+straw hat|el sombrero de paja|/somˈbɾe.ɾo ðe ˈpa.xa/|El granjero lleva un sombrero de paja.|sombrero de paja
+winter coat|el abrigo de invierno|/aˈβɾi.ɣo ðe imˈbjeɾ.no/|Ponte el abrigo de invierno.|abrigo de invierno
+rumor|el rumor|/ruˈmoɾ/|Oí un rumor sobre el nuevo profesor.|rumor
+session|la sesión|/seˈsjon/|La sesión de entrenamiento dura una hora.|sesión
+spectator|el espectador|/es.pek.taˈðoɾ/|Los espectadores aplaudieron fuerte.|espectadores
+survival|la supervivencia|/su.peɾ.βiˈβen.θja/|El agua es necesaria para la supervivencia.|supervivencia
+tourism|el turismo|/tuˈɾis.mo/|El turismo es importante para esta isla.|turismo
+ski jacket|la chaqueta de esquí|/tʃaˈke.ta ðe esˈki/|Mi chaqueta de esquí es cálida e impermeable.|chaqueta de esquí
+guardian|el tutor|/tuˈtoɾ/|Un padre o tutor debe firmar esto.|tutor
+suspenders|los tirantes|/tiˈɾan.tes/|El abuelo lleva tirantes rojos.|tirantes
+shoe box|la caja de zapatos|/ˈka.xa ðe θaˈpa.tos/|Guardo mis cartas en una caja de zapatos.|caja de zapatos
+canvas|el lienzo|/ˈljen.θo/|El pintor pintó en un gran lienzo.|lienzo
+crate|la caja de madera|/ˈka.xa ðe maˈðe.ɾa/|Las manzanas están en una caja de madera.|caja de madera
+funnel|el embudo|/emˈbu.ðo/|Usa un embudo para echar el aceite.|embudo
+space suit|el traje espacial|/ˈtɾa.xe es.paˈθjal/|La astronauta se puso el traje espacial.|traje espacial
+space station|la estación espacial|/es.taˈθjon es.paˈθjal/|La estación espacial orbita la Tierra.|estación espacial
+trowel|el desplantador|/des.plan.taˈðoɾ/|Cava un hoyo pequeño con el desplantador.|desplantador
+tuxedo|el esmoquin|/esˈmo.kin/|El novio llevaba un esmoquin negro.|esmoquin
+shoe rack|el zapatero|/θa.paˈte.ɾo/|Pon las zapatillas en el zapatero.|zapatero
+reef|el arrecife|/a.reˈθi.fe/|Peces de colores viven en el arrecife.|arrecife
+coat hook|el perchero de pared|/peɾˈtʃe.ɾo ðe paˈɾeð/|Cuelga el abrigo en el perchero de pared.|perchero de pared
+window seat|el asiento de ventanilla|/aˈsjen.to ðe ben.taˈni.ʎa/|Quiero un asiento de ventanilla en el avión.|asiento de ventanilla
+flight attendant|el auxiliar de vuelo|/aw.ksiˈljaɾ ðe ˈβwe.lo/|El auxiliar de vuelo sirvió bebidas.|auxiliar de vuelo
+compensate|compensar|/kom.penˈsaɾ/|La empresa te compensará por los daños.|compensará
+consist|consistir|/kon.sisˈtiɾ/|El agua consiste en hidrógeno y oxígeno.|consiste
+umbrella stand|el paragüero|/pa.ɾaˈɣwe.ɾo/|Deja el paraguas en el paragüero.|paragüero
+deny|negar|/neˈɣaɾ/|Negó haberse comido el pastel.|Negó
+night light|la lucecita de noche|/lu.θeˈθi.ta ðe ˈno.tʃe/|Una lucecita de noche brilla en el cuarto del bebé.|lucecita de noche
+drain|colar|/koˈlaɾ/|Cuela la pasta en el fregadero.|Cuela
+floor lamp|la lámpara de pie|/ˈlam.pa.ɾa ðe pje/|Hay una lámpara de pie junto al sofá.|lámpara de pie
+candle holder|el candelero|/kan.deˈle.ɾo/|Pon la vela en el candelero.|candelero
+fade|desteñirse|/des.teˈɲiɾ.se/|Los colores se destiñen al sol.|destiñen
+cuckoo clock|el reloj de cuco|/reˈlox ðe ˈku.ko/|El reloj de cuco canta cada hora.|reloj de cuco
+imprison|encarcelar|/eŋ.kaɾ.θeˈlaɾ/|El rey encarceló al ladrón.|encarceló
+grandfather clock|el reloj de pie|/reˈlox ðe pje/|El reloj de pie es más alto que yo.|reloj de pie
+address book|la agenda de direcciones|/aˈxen.da ðe ði.ɾekˈθjo.nes/|Apunta su número en la agenda de direcciones.|agenda de direcciones
+sticky note|la nota adhesiva|/ˈno.ta a.ðeˈsi.βa/|Dejé una nota adhesiva en la nevera.|nota adhesiva
+control tower|la torre de control|/ˈto.re ðe konˈtɾol/|La torre de control guía a los aviones.|torre de control
+notepad|el bloc de notas|/blok de ˈno.tas/|Apúntalo en el bloc de notas.|bloc de notas
+qualify|clasificarse|/kla.si.fiˈkaɾ.se/|Nuestro equipo se clasificó para la final.|clasificó
+reform|reformar|/re.foɾˈmaɾ/|El gobierno quiere reformar las escuelas.|reformar
+renew|renovar|/re.noˈβaɾ/|Tengo que renovar el pasaporte.|renovar
+stamp album|el álbum de sellos|/ˈal.βum de ˈse.ʎos/|Guarda sellos viejos en un álbum de sellos.|álbum de sellos
+satisfy|satisfacer|/sa.tis.faˈθeɾ/|La comida satisfizo a todos.|satisfizo
+price list|la lista de precios|/ˈlis.ta ðe ˈpɾe.θjos/|Mira la lista de precios en la pared.|lista de precios
+shopping list|la lista de la compra|/ˈlis.ta ðe la ˈkom.pɾa/|La leche está en la lista de la compra.|lista de la compra
+sympathize|compadecerse|/kom.pa.ðeˈθeɾ.se/|Me compadezco de tu problema.|compadezco
+urge|instar|/insˈtaɾ/|El médico lo instó a descansar.|instó
+accidental|accidental|/ak.θi.ðenˈtal/|Fue un descubrimiento accidental.|accidental
+grocery bag|la bolsa de la compra|/ˈbol.sa ðe la ˈkom.pɾa/|La bolsa de la compra está llena de verduras.|bolsa de la compra
+credit card|la tarjeta de crédito|/taɾˈxe.ta ðe ˈkɾe.ði.to/|¿Puedo pagar con tarjeta de crédito?|tarjeta de crédito
+gift card|la tarjeta regalo|/taɾˈxe.ta reˈɣa.lo/|Me regalaron una tarjeta regalo por mi cumpleaños.|tarjeta regalo
+corporate|corporativo|/koɾ.po.ɾaˈti.βo/|Trabaja en la oficina corporativa.|corporativa
+detailed|detallado|/de.taˈʎa.ðo/|Dibujó un mapa detallado.|detallado
+bus pass|el abono de autobús|/aˈβo.no ðe aw.toˈβus/|Enséñale el abono de autobús al conductor.|abono de autobús
+experimental|experimental|/eks.pe.ɾi.menˈtal/|Este es un coche experimental.|experimental
+ticket machine|la máquina de billetes|/ˈma.ki.na ðe βiˈʎe.tes/|Compra el billete en la máquina de billetes.|máquina de billetes
+historic|histórico|/isˈto.ɾi.ko/|Visitamos un castillo histórico.|histórico
+indirect|indirecto|/in.diˈɾek.to/|La planta recibe luz indirecta.|indirecta
+interactive|interactivo|/in.te.ɾakˈti.βo/|El museo tiene exposiciones interactivas.|interactivas
+turnstile|el torniquete|/toɾ.niˈke.te/|Pasa por el torniquete.|torniquete
+marine|marino|/maˈɾi.no/|Ella estudia animales marinos.|marinos
+train track|la vía del tren|/ˈbi.a ðel tɾen/|Nunca camines por la vía del tren.|vía del tren
+organic|ecológico|/e.koˈlo.xi.ko/|Compramos verduras ecológicas.|ecológicas
+level crossing|el paso a nivel|/ˈpa.so a niˈβel/|Para en el paso a nivel.|paso a nivel
+waiting room|la sala de espera|/ˈsa.la ðe esˈpe.ɾa/|Estábamos sentados en la sala de espera.|sala de espera
+luggage cart|el carrito de equipaje|/kaˈri.to ðe e.kiˈpa.xe/|Pon las maletas en el carrito de equipaje.|carrito de equipaje

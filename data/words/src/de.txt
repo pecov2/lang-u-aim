@@ -3998,3 +3998,103 @@ library card|der Bibliotheksausweis|/bibli̯oˈteːksˌʔaʊ̯svaɪ̯s/|Zeig dei
 book report|die Buchbesprechung|/ˈbuːxbəˌʃpʁɛçʊŋ/|Ich schrieb eine Buchbesprechung über den Roman.|Buchbesprechung
 hesitant|zögerlich|/ˈt͡søːɡɐlɪç/|Der Welpe war zögerlich, ins Wasser zu gehen.|zögerlich
 spelling test|der Rechtschreibtest|/ˈʁɛçtʃʁaɪ̯pˌtɛst/|Ich hatte zehn von zehn im Rechtschreibtest.|Rechtschreibtest
+dog tag|die Hundemarke|/ˈhʊndəˌmaʁkə/|Auf der Hundemarke steht meine Nummer.|Hundemarke
+legal|legal|/leˈɡaːl/|Ist es legal, hier zu parken?|legal
+manual|manuell|/maˈnu̯ɛl/|Das ist ein manueller Dosenöffner.|manueller
+moderate|mäßig|/ˈmɛːsɪç/|Treib jeden Tag mäßig Sport.|mäßig
+oral|mündlich|/ˈmʏntlɪç/|Wir haben eine mündliche Englischprüfung.|mündliche
+political|politisch|/poˈliːtɪʃ/|Sie sprachen über politische Nachrichten.|politische
+rebellious|rebellisch|/ʁeˈbɛlɪʃ/|Der Teenager war rebellisch.|rebellisch
+restless|unruhig|/ˈʊnˌʁuːɪç/|Die Kinder wurden im Auto unruhig.|unruhig
+board game|das Brettspiel|/ˈbʁɛtˌʃpiːl/|Sonntags spielen wir ein Brettspiel.|Brettspiel
+supportive|unterstützend|/ʊntɐˈʃtʏt͡sn̩t/|Meine Eltern sind sehr unterstützend.|unterstützend
+underground|unterirdisch|/ˈʊntɐˌʔɪʁdɪʃ/|Der Parkplatz ist unterirdisch.|unterirdisch
+widespread|stark verbreitet|/ʃtaʁk fɛɐ̯ˈbʁaɪ̯tət/|Die Grippe ist diesen Winter stark verbreitet.|stark verbreitet
+trailer|der Anhänger|/ˈanˌhɛŋɐ/|Das Auto zog einen Anhänger.|Anhänger
+card game|das Kartenspiel|/ˈkaʁtn̩ˌʃpiːl/|Lass uns ein Kartenspiel spielen.|Kartenspiel
+authority|die Befugnis|/bəˈfuːknɪs/|Der Rektor hat die Befugnis, die Schule zu schließen.|Befugnis
+capital|die Hauptstadt|/ˈhaʊ̯ptˌʃtat/|Paris ist die Hauptstadt Frankreichs.|Hauptstadt
+contact|kontaktieren|/kɔntakˈtiːʁən/|Bitte kontaktieren Sie mich per E-Mail.|kontaktieren
+video game|das Videospiel|/ˈviːdeoˌʃpiːl/|Er spielt nach der Schule ein Videospiel.|Videospiel
+hula hoop|der Hula-Hoop-Reifen|/ˈhuːlaˌhuːpˌʁaɪ̯fn̩/|Sie kann den Hula-Hoop-Reifen lange drehen.|Hula-Hoop-Reifen
+empire|das Imperium|/ɪmˈpeːʁiʊm/|Das Römische Imperium war sehr groß.|Imperium
+roller skates|die Rollschuhe|/ˈʁɔlˌʃuːə/|Sie zog rosa Rollschuhe an.|Rollschuhe
+skateboard ramp|die Skateboardrampe|/ˈskeɪ̯tbɔːɐ̯tˌʁampə/|Er sprang von der Skateboardrampe.|Skateboardrampe
+helipad|der Hubschrauberlandeplatz|/ˈhuːpʃʁaʊ̯bɐˌlandəplat͡s/|Der Hubschrauber landete auf dem Hubschrauberlandeplatz.|Hubschrauberlandeplatz
+bike helmet|der Fahrradhelm|/ˈfaːʁaːtˌhɛlm/|Trag immer einen Fahrradhelm.|Fahrradhelm
+impression|der Eindruck|/ˈaɪ̯nˌdʁʊk/|Er machte einen guten ersten Eindruck.|Eindruck
+shin guards|die Schienbeinschoner|/ˈʃiːnbaɪ̯nˌʃoːnɐ/|Fußballspieler tragen Schienbeinschoner.|Schienbeinschoner
+beach umbrella|der Strandschirm|/ˈʃtʁantˌʃɪʁm/|Wir saßen unter einem Strandschirm.|Strandschirm
+deck chair|der Liegestuhl|/ˈliːɡəˌʃtuːl/|Opa macht ein Nickerchen im Liegestuhl.|Liegestuhl
+mission|die Mission|/mɪˈsi̯oːn/|Die Astronauten beendeten ihre Mission.|Mission
+full moon|der Vollmond|/ˈfɔlˌmoːnt/|Heute Nacht ist Vollmond.|Vollmond
+paragraph|der Absatz|/ˈapˌzat͡s/|Lies den ersten Absatz.|Absatz
+shooting star|die Sternschnuppe|/ˈʃtɛʁnˌʃnʊpə/|Wünsch dir etwas bei einer Sternschnuppe.|Sternschnuppe
+privacy|die Privatsphäre|/pʁiˈvaːtˌsfɛːʁə/|Klopf zuerst, um meine Privatsphäre zu respektieren.|Privatsphäre
+straw hat|der Strohhut|/ˈʃtʁoːˌhuːt/|Der Bauer trägt einen Strohhut.|Strohhut
+winter coat|der Wintermantel|/ˈvɪntɐˌmantl̩/|Zieh deinen Wintermantel an.|Wintermantel
+rumor|das Gerücht|/ɡəˈʁʏçt/|Ich hörte ein Gerücht über den neuen Lehrer.|Gerücht
+session|die Sitzung|/ˈzɪt͡sʊŋ/|Die Trainingssitzung dauert eine Stunde.|Trainingssitzung
+spectator|der Zuschauer|/ˈt͡suːˌʃaʊ̯ɐ/|Die Zuschauer jubelten laut.|Zuschauer
+survival|die Lebenserhaltung|/ˈleːbn̩s.ʔɛɐ̯ˌhaltʊŋ/|Wasser ist für die Lebenserhaltung nötig.|Lebenserhaltung
+tourism|der Tourismus|/tuˈʁɪsmʊs/|Der Tourismus ist wichtig für diese Insel.|Tourismus
+ski jacket|die Skijacke|/ˈʃiːˌjakə/|Meine Skijacke ist warm und wasserdicht.|Skijacke
+guardian|der Erziehungsberechtigte|/ɛɐ̯ˈt͡siːʊŋsbəˌʁɛçtɪçtə/|Ein Elternteil oder Erziehungsberechtigter muss unterschreiben.|Erziehungsberechtigter
+suspenders|die Hosenträger|/ˈhoːzn̩ˌtʁɛːɡɐ/|Opa trägt rote Hosenträger.|Hosenträger
+shoe box|der Schuhkarton|/ˈʃuːkaʁˌtɔŋ/|Ich bewahre meine Briefe in einem Schuhkarton auf.|Schuhkarton
+canvas|die Leinwand|/ˈlaɪ̯nˌvant/|Der Maler malte auf einer großen Leinwand.|Leinwand
+crate|die Holzkiste|/ˈhɔlt͡sˌkɪstə/|Die Äpfel sind in einer Holzkiste.|Holzkiste
+funnel|der Trichter|/ˈtʁɪçtɐ/|Benutz einen Trichter für das Öl.|Trichter
+space suit|der Raumanzug|/ˈʁaʊ̯mˌʔant͡suːk/|Die Astronautin zog ihren Raumanzug an.|Raumanzug
+space station|die Raumstation|/ˈʁaʊ̯mʃtaˌt͡si̯oːn/|Die Raumstation umkreist die Erde.|Raumstation
+trowel|die Pflanzkelle|/ˈpflant͡sˌkɛlə/|Grab ein kleines Loch mit der Pflanzkelle.|Pflanzkelle
+tuxedo|der Smoking|/ˈsmoːkɪŋ/|Der Bräutigam trug einen schwarzen Smoking.|Smoking
+shoe rack|das Schuhregal|/ˈʃuːʁeˌɡaːl/|Stell die Turnschuhe ins Schuhregal.|Schuhregal
+reef|das Riff|/ʁɪf/|Bunte Fische leben am Riff.|Riff
+coat hook|der Kleiderhaken|/ˈklaɪ̯dɐˌhaːkn̩/|Häng deinen Mantel an den Kleiderhaken.|Kleiderhaken
+window seat|der Fensterplatz|/ˈfɛnstɐˌplat͡s/|Ich möchte im Flugzeug einen Fensterplatz.|Fensterplatz
+flight attendant|der Flugbegleiter|/ˈfluːkbəˌɡlaɪ̯tɐ/|Der Flugbegleiter servierte Getränke.|Flugbegleiter
+compensate|entschädigen|/ɛntˈʃɛːdɪɡn̩/|Die Firma wird dich für den Schaden entschädigen.|entschädigen
+consist|bestehen aus|/bəˈʃteːən aʊ̯s/|Wasser besteht aus Wasserstoff und Sauerstoff.|besteht aus
+umbrella stand|der Schirmständer|/ˈʃɪʁmˌʃtɛndɐ/|Stell deinen Schirm in den Schirmständer.|Schirmständer
+deny|leugnen|/ˈlɔɪ̯ɡnən/|Er leugnete, den Kuchen gegessen zu haben.|leugnete
+night light|das Nachtlicht|/ˈnaxtˌlɪçt/|Im Babyzimmer leuchtet ein Nachtlicht.|Nachtlicht
+drain|abgießen|/ˈapˌɡiːsn̩/|Gieß die Nudeln in der Spüle ab.|Gieß
+floor lamp|die Stehlampe|/ˈʃteːˌlampə/|Neben dem Sofa steht eine Stehlampe.|Stehlampe
+candle holder|der Kerzenhalter|/ˈkɛʁt͡sn̩ˌhaltɐ/|Steck die Kerze in den Kerzenhalter.|Kerzenhalter
+fade|verblassen|/fɛɐ̯ˈblasn̩/|Die Farben verblassen in der Sonne.|verblassen
+cuckoo clock|die Kuckucksuhr|/ˈkʊkʊksˌʔuːɐ̯/|Die Kuckucksuhr ruft jede Stunde.|Kuckucksuhr
+imprison|einsperren|/ˈaɪ̯nˌʃpɛʁən/|Der König sperrte den Dieb ein.|sperrte
+grandfather clock|die Standuhr|/ˈʃtantˌʔuːɐ̯/|Die Standuhr ist größer als ich.|Standuhr
+address book|das Adressbuch|/aˈdʁɛsˌbuːx/|Schreib ihre Nummer in dein Adressbuch.|Adressbuch
+sticky note|der Haftzettel|/ˈhaftˌt͡sɛtl̩/|Ich habe einen Haftzettel an den Kühlschrank geklebt.|Haftzettel
+control tower|der Kontrollturm|/kɔnˈtʁɔlˌtʊʁm/|Der Kontrollturm leitet die Flugzeuge.|Kontrollturm
+notepad|der Notizblock|/noˈtiːt͡sˌblɔk/|Schreib es auf den Notizblock.|Notizblock
+qualify|sich qualifizieren|/zɪç kvalifiˈt͡siːʁən/|Unser Team hat sich für das Finale qualifiziert.|qualifiziert
+reform|reformieren|/ʁefɔʁˈmiːʁən/|Die Regierung will die Schulen reformieren.|reformieren
+renew|verlängern|/fɛɐ̯ˈlɛŋɐn/|Ich muss meinen Pass verlängern.|verlängern
+stamp album|das Briefmarkenalbum|/ˈbʁiːfmaʁkn̩ʔalˌbʊm/|Er bewahrt alte Marken in einem Briefmarkenalbum auf.|Briefmarkenalbum
+satisfy|zufriedenstellen|/t͡suˈfʁiːdn̩ˌʃtɛlən/|Das Essen stellte alle zufrieden.|zufrieden
+price list|die Preisliste|/ˈpʁaɪ̯sˌlɪstə/|Sieh dir die Preisliste an der Wand an.|Preisliste
+shopping list|der Einkaufszettel|/ˈaɪ̯nkaʊ̯fsˌt͡sɛtl̩/|Milch steht auf dem Einkaufszettel.|Einkaufszettel
+sympathize|mitfühlen|/ˈmɪtˌfyːlən/|Ich fühle mit dir wegen deines Problems.|fühle
+urge|drängen|/ˈdʁɛŋən/|Der Arzt drängte ihn, sich auszuruhen.|drängte
+accidental|unbeabsichtigt|/ˈʊnbəˌʔapzɪçtɪçt/|Es war eine unbeabsichtigte Entdeckung.|unbeabsichtigte
+grocery bag|die Einkaufstüte|/ˈaɪ̯nkaʊ̯fsˌtyːtə/|Die Einkaufstüte ist voller Gemüse.|Einkaufstüte
+credit card|die Kreditkarte|/kʁeˈdiːtˌkaʁtə/|Kann ich mit Kreditkarte zahlen?|Kreditkarte
+gift card|der Geschenkgutschein|/ɡəˈʃɛŋkˌɡuːtʃaɪ̯n/|Ich bekam einen Geschenkgutschein zum Geburtstag.|Geschenkgutschein
+corporate|Firmen-|/ˈfɪʁmən/|Sie arbeitet in der Firmenzentrale.|Firmenzentrale
+detailed|detailliert|/detaˈjiːɐ̯t/|Er zeichnete eine detaillierte Karte.|detaillierte
+bus pass|die Buskarte|/ˈbʊsˌkaʁtə/|Zeig dem Fahrer deine Buskarte.|Buskarte
+experimental|experimentell|/ɛkspeʁimɛnˈtɛl/|Das ist ein experimentelles Auto.|experimentelles
+ticket machine|der Fahrkartenautomat|/ˈfaːɐ̯kaʁtn̩ʔaʊ̯toˌmaːt/|Kauf die Fahrkarte am Fahrkartenautomaten.|Fahrkartenautomaten
+historic|historisch|/hɪsˈtoːʁɪʃ/|Wir besuchten eine historische Burg.|historische
+indirect|indirekt|/ˈɪndiʁɛkt/|Die Pflanze bekommt indirektes Licht.|indirektes
+interactive|interaktiv|/ɪntɐʔakˈtiːf/|Das Museum hat interaktive Ausstellungen.|interaktive
+turnstile|das Drehkreuz|/ˈdʁeːˌkʁɔɪ̯t͡s/|Geh durch das Drehkreuz.|Drehkreuz
+marine|Meeres-|/ˈmeːʁəs/|Sie erforscht Meerestiere.|Meerestiere
+train track|die Bahngleise|/ˈbaːnˌɡlaɪ̯zə/|Lauf nie auf den Bahngleisen.|Bahngleisen
+organic|Bio-|/ˈbiːo/|Wir kaufen Biogemüse.|Biogemüse
+level crossing|der Bahnübergang|/ˈbaːnˌʔyːbɐɡaŋ/|Halt am Bahnübergang an.|Bahnübergang
+waiting room|das Wartezimmer|/ˈvaʁtəˌt͡sɪmɐ/|Wir saßen im Wartezimmer.|Wartezimmer
+luggage cart|der Gepäckwagen|/ɡəˈpɛkˌvaːɡn̩/|Leg die Koffer auf den Gepäckwagen.|Gepäckwagen

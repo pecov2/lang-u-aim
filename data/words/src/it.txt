@@ -3998,3 +3998,103 @@ library card|la tessera della biblioteca|/ˈtɛssera ˈdella bibljoˈtɛka/|Most
 book report|la relazione sul libro|/relatˈtsjone sul ˈlibro/|Ho scritto una relazione sul libro.|relazione sul libro
 hesitant|esitante|/eziˈtante/|Il cucciolo era esitante a entrare in acqua.|esitante
 spelling test|il dettato|/detˈtato/|Ho preso dieci su dieci nel dettato.|dettato
+dog tag|la medaglietta del cane|/medaʎˈʎetta del ˈkane/|La medaglietta del cane ha il mio numero.|medaglietta del cane
+legal|legale|/leˈɡale/|È legale parcheggiare qui?|legale
+manual|manuale|/manuˈale/|È un apriscatole manuale.|manuale
+moderate|moderato|/modeˈrato/|Fai esercizio moderato ogni giorno.|moderato
+oral|orale|/oˈrale/|Abbiamo un esame orale d'inglese.|orale
+political|politico|/poˈlitiko/|Hanno parlato di notizie politiche.|politiche
+rebellious|ribelle|/riˈbɛlle/|L'adolescente era ribelle.|ribelle
+restless|irrequieto|/irreˈkwjɛto/|I bambini sono diventati irrequieti in macchina.|irrequieti
+board game|il gioco da tavolo|/ˈdʒɔko da ˈtavolo/|La domenica facciamo un gioco da tavolo.|gioco da tavolo
+supportive|di sostegno|/di sosˈteɲɲo/|I miei genitori sono di grande sostegno.|di grande sostegno
+underground|sotterraneo|/sotterˈraneo/|Il parcheggio è sotterraneo.|sotterraneo
+widespread|diffuso|/difˈfuzo/|L'influenza è diffusa quest'inverno.|diffusa
+trailer|il rimorchio|/riˈmɔrkjo/|L'auto trainava un rimorchio.|rimorchio
+card game|il gioco di carte|/ˈdʒɔko di ˈkarte/|Facciamo un gioco di carte.|gioco di carte
+authority|l'autorità|/autoriˈta/|Il preside ha l'autorità di chiudere la scuola.|autorità
+capital|la capitale|/kapiˈtale/|Parigi è la capitale della Francia.|capitale
+contact|contattare|/kontatˈtare/|Per favore, contattami via email.|contattami
+video game|il videogioco|/videoˈdʒɔko/|Gioca a un videogioco dopo la scuola.|videogioco
+hula hoop|l'hula hoop|/ˈula ˈup/|Sa far girare l'hula hoop a lungo.|hula hoop
+empire|l'impero|/imˈpɛro/|L'Impero romano era molto grande.|Impero
+roller skates|i pattini a rotelle|/ˈpattini a roˈtɛlle/|Ha messo dei pattini a rotelle rosa.|pattini a rotelle
+skateboard ramp|la rampa da skate|/ˈrampa da ˈskeit/|È saltato dalla rampa da skate.|rampa da skate
+helipad|l'eliporto|/eliˈpɔrto/|L'elicottero è atterrato sull'eliporto.|eliporto
+bike helmet|il casco da bici|/ˈkasko da ˈbitʃi/|Metti sempre il casco da bici.|casco da bici
+impression|l'impressione|/impresˈsjone/|Ha fatto una buona prima impressione.|impressione
+shin guards|i parastinchi|/paraˈstiŋki/|I calciatori indossano i parastinchi.|parastinchi
+beach umbrella|l'ombrellone|/ombrelˈlone/|Ci siamo seduti sotto l'ombrellone.|ombrellone
+deck chair|la sdraio|/ˈzdrajo/|Il nonno fa un pisolino sulla sdraio.|sdraio
+mission|la missione|/misˈsjone/|Gli astronauti hanno completato la missione.|missione
+full moon|la luna piena|/ˈluna ˈpjɛna/|Stanotte c'è la luna piena.|luna piena
+paragraph|il paragrafo|/paˈraɡrafo/|Leggi il primo paragrafo.|paragrafo
+shooting star|la stella cadente|/ˈstella kaˈdɛnte/|Esprimi un desiderio a una stella cadente.|stella cadente
+privacy|la privacy|/ˈprivasi/|Bussa prima per rispettare la mia privacy.|privacy
+straw hat|il cappello di paglia|/kapˈpɛllo di ˈpaʎʎa/|Il contadino porta un cappello di paglia.|cappello di paglia
+winter coat|il cappotto invernale|/kapˈpɔtto inverˈnale/|Mettiti il cappotto invernale.|cappotto invernale
+rumor|il pettegolezzo|/petteɡoˈleddzo/|Ho sentito un pettegolezzo sul nuovo insegnante.|pettegolezzo
+session|la sessione|/sesˈsjone/|La sessione di allenamento dura un'ora.|sessione
+spectator|lo spettatore|/spettaˈtore/|Gli spettatori hanno applaudito forte.|spettatori
+survival|la sopravvivenza|/sopravviˈvɛntsa/|L'acqua è necessaria per la sopravvivenza.|sopravvivenza
+tourism|il turismo|/tuˈrizmo/|Il turismo è importante per quest'isola.|turismo
+ski jacket|la giacca da sci|/ˈdʒakka da ʃi/|La mia giacca da sci è calda e impermeabile.|giacca da sci
+guardian|il tutore|/tuˈtore/|Un genitore o tutore deve firmare.|tutore
+suspenders|le bretelle|/breˈtɛlle/|Il nonno porta bretelle rosse.|bretelle
+shoe box|la scatola delle scarpe|/ˈskatola ˈdelle ˈskarpe/|Tengo le lettere in una scatola delle scarpe.|scatola delle scarpe
+canvas|la tela|/ˈtɛːla/|Il pittore ha dipinto su una grande tela.|tela
+crate|la cassetta|/kasˈsetta/|Le mele sono in una cassetta di legno.|cassetta
+funnel|l'imbuto|/imˈbuto/|Usa un imbuto per versare l'olio.|imbuto
+space suit|la tuta spaziale|/ˈtuta spatˈtsjale/|L'astronauta ha indossato la tuta spaziale.|tuta spaziale
+space station|la stazione spaziale|/statˈtsjone spatˈtsjale/|La stazione spaziale orbita intorno alla Terra.|stazione spaziale
+trowel|la paletta da giardino|/paˈletta da dʒarˈdino/|Scava una piccola buca con la paletta da giardino.|paletta da giardino
+tuxedo|lo smoking|/ˈzmɔkin/|Lo sposo indossava uno smoking nero.|smoking
+shoe rack|la scarpiera|/skarˈpjɛra/|Metti le scarpe da ginnastica nella scarpiera.|scarpiera
+reef|lo scoglio|/ˈskɔʎʎo/|Pesci colorati vivono vicino allo scoglio.|scoglio
+coat hook|il gancio appendiabiti|/ˈɡantʃo appendjaˈbiti/|Appendi il cappotto al gancio appendiabiti.|gancio appendiabiti
+window seat|il posto al finestrino|/ˈpɔsto al fineˈstrino/|Voglio il posto al finestrino in aereo.|posto al finestrino
+flight attendant|l'assistente di volo|/assisˈtɛnte di ˈvolo/|L'assistente di volo ha servito le bevande.|assistente di volo
+compensate|risarcire|/rizarˈtʃire/|L'azienda ti risarcirà per il danno.|risarcirà
+consist|consistere|/konˈsistere/|L'acqua consiste di idrogeno e ossigeno.|consiste
+umbrella stand|il portaombrelli|/portaomˈbrɛlli/|Lascia l'ombrello nel portaombrelli.|portaombrelli
+deny|negare|/neˈɡare/|Ha negato di aver mangiato la torta.|negato
+night light|la lucina notturna|/luˈtʃina notˈturna/|Una lucina notturna brilla nella cameretta.|lucina notturna
+drain|scolare|/skoˈlare/|Scola la pasta nel lavandino.|Scola
+floor lamp|la lampada da terra|/ˈlampada da ˈtɛrra/|Accanto al divano c'è una lampada da terra.|lampada da terra
+candle holder|il portacandele|/portakanˈdele/|Metti la candela nel portacandele.|portacandele
+fade|sbiadire|/zbjaˈdire/|I colori sbiadiscono al sole.|sbiadiscono
+cuckoo clock|l'orologio a cucù|/oroˈlɔdʒo a kuˈku/|L'orologio a cucù canta ogni ora.|orologio a cucù
+imprison|imprigionare|/impridʒoˈnare/|Il re ha imprigionato il ladro.|imprigionato
+grandfather clock|l'orologio a pendolo|/oroˈlɔdʒo a ˈpɛndolo/|L'orologio a pendolo è più alto di me.|orologio a pendolo
+address book|la rubrica|/ˈrubrika/|Scrivi il suo numero nella rubrica.|rubrica
+sticky note|il post-it|/pɔst ˈit/|Ho lasciato un post-it sul frigo.|post-it
+control tower|la torre di controllo|/ˈtorre di konˈtrɔllo/|La torre di controllo guida gli aerei.|torre di controllo
+notepad|il blocchetto|/blokˈketto/|Scrivilo sul blocchetto.|blocchetto
+qualify|qualificarsi|/kwalifiˈkarsi/|La nostra squadra si è qualificata per la finale.|qualificata
+reform|riformare|/riforˈmare/|Il governo vuole riformare le scuole.|riformare
+renew|rinnovare|/rinnoˈvare/|Devo rinnovare il passaporto.|rinnovare
+stamp album|l'album di francobolli|/ˈalbum di frankoˈbolli/|Tiene vecchi francobolli in un album di francobolli.|album di francobolli
+satisfy|soddisfare|/soddisˈfare/|Il pasto ha soddisfatto tutti.|soddisfatto
+price list|il listino prezzi|/lisˈtino ˈprɛttsi/|Controlla il listino prezzi sul muro.|listino prezzi
+shopping list|la lista della spesa|/ˈlista ˈdella ˈspesa/|Il latte è sulla lista della spesa.|lista della spesa
+sympathize|comprendere|/komˈprɛndere/|Comprendo il tuo problema.|Comprendo
+urge|esortare|/ezorˈtare/|Il medico lo ha esortato a riposare.|esortato
+accidental|accidentale|/attʃidenˈtale/|È stata una scoperta accidentale.|accidentale
+grocery bag|la busta della spesa|/ˈbusta ˈdella ˈspesa/|La busta della spesa è piena di verdure.|busta della spesa
+credit card|la carta di credito|/ˈkarta di ˈkreːdito/|Posso pagare con la carta di credito?|carta di credito
+gift card|la carta regalo|/ˈkarta reˈɡalo/|Ho ricevuto una carta regalo per il compleanno.|carta regalo
+corporate|aziendale|/addzjenˈdale/|Lavora nella sede aziendale.|aziendale
+detailed|dettagliato|/dettaʎˈʎato/|Ha disegnato una mappa dettagliata.|dettagliata
+bus pass|l'abbonamento dell'autobus|/abbonaˈmento delˈlautobus/|Mostra l'abbonamento dell'autobus all'autista.|abbonamento dell'autobus
+experimental|sperimentale|/sperimenˈtale/|Questa è un'auto sperimentale.|sperimentale
+ticket machine|la biglietteria automatica|/biʎʎetteˈria autoˈmatika/|Compra il biglietto alla biglietteria automatica.|biglietteria automatica
+historic|storico|/ˈstɔriko/|Abbiamo visitato un castello storico.|storico
+indirect|indiretto|/indiˈrɛtto/|La pianta riceve luce indiretta.|indiretta
+interactive|interattivo|/interatˈtivo/|Il museo ha mostre interattive.|interattive
+turnstile|il tornello|/torˈnɛllo/|Passa attraverso il tornello.|tornello
+marine|marino|/maˈrino/|Studia gli animali marini.|marini
+train track|i binari|/biˈnari/|Non camminare mai sui binari.|binari
+organic|bio|/ˈbiːo/|Compriamo verdure bio.|bio
+level crossing|il passaggio a livello|/pasˈsaddʒo a liˈvɛllo/|Fermati al passaggio a livello.|passaggio a livello
+waiting room|la sala d'attesa|/ˈsala datˈtesa/|Eravamo seduti in sala d'attesa.|sala d'attesa
+luggage cart|il carrello portabagagli|/karˈrɛllo portabaˈɡaʎʎi/|Metti le valigie sul carrello portabagagli.|carrello portabagagli

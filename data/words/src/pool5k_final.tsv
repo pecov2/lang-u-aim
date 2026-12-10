@@ -424,7 +424,7 @@ n	access
 n	accident
 n	account
 n	addition
-n	advantage
+n	card game
 n	advertisement
 n	agreement
 n	ambition
@@ -509,7 +509,7 @@ n	snowboard
 n	currency
 n	custom
 n	pet food
-n	debate
+n	video game
 n	debt
 n	decade
 n	decision
@@ -525,7 +525,7 @@ n	footbridge
 n	design
 n	chew toy
 n	destination
-n	device
+n	hula hoop
 n	diary
 n	difficulty
 n	dimension
@@ -572,7 +572,7 @@ n	expression
 n	extent
 n	facility
 n	factor
-n	failure
+n	roller skates
 n	faith
 n	fame
 n	fare
@@ -587,7 +587,7 @@ n	file
 n	cherry blossom
 n	brick wall
 n	toy car
-n	focus
+n	skateboard ramp
 n	force
 n	forecast
 n	form
@@ -604,7 +604,7 @@ n	fund
 n	gap
 n	gender
 n	generation
-n	genius
+n	helipad
 n	gesture
 n	glory
 n	grade
@@ -622,7 +622,7 @@ n	ceiling fan
 n	guilt
 n	taxi driver
 n	harmony
-n	haste
+n	bike helmet
 n	headline
 n	height
 n	heritage
@@ -668,7 +668,7 @@ n	interval
 n	invention
 n	investment
 n	invitation
-n	issue
+n	shin guards
 n	item
 n	jewel
 n	jewelry
@@ -686,7 +686,7 @@ n	lawyer
 n	leader
 n	leadership
 n	league
-n	leisure
+n	beach umbrella
 n	length
 n	liberty
 n	lifestyle
@@ -700,7 +700,7 @@ n	picnic table
 n	loss
 n	loyalty
 n	luxury
-n	machinery
+n	deck chair
 n	majority
 n	margin
 n	marriage
@@ -748,7 +748,7 @@ n	obstacle
 n	occasion
 n	occupation
 n	officer
-n	operation
+n	full moon
 n	opponent
 n	opportunity
 n	option
@@ -792,7 +792,7 @@ n	sled dog
 n	pitch
 n	dollhouse
 n	pleasure
-n	plot
+n	shooting star
 n	poem
 n	poet
 n	poetry
@@ -839,7 +839,7 @@ n	prospect
 n	puppet show
 n	protest
 n	province
-n	purchase
+n	straw hat
 n	purpose
 n	quantity
 n	quarter
@@ -864,7 +864,7 @@ n	relationship
 n	relative
 n	relief
 n	religion
-n	remark
+n	winter coat
 n	reminder
 n	reputation
 n	requirement
@@ -1024,7 +1024,7 @@ n	volume
 n	volunteer
 n	voyage
 n	tug of war
-n	warmth
+n	ski jacket
 n	warning
 n	wealth
 n	wedding
@@ -1048,7 +1048,7 @@ n	safety goggles
 v	adopt
 n	relay race
 v	advocate
-v	affect
+n	coat hook
 v	allocate
 v	alter
 v	amaze
@@ -1068,7 +1068,7 @@ v	ascend
 n	scratching post
 v	assert
 n	sports day
-v	assign
+n	window seat
 v	assist
 v	associate
 v	assume
@@ -1081,7 +1081,7 @@ v	boast
 v	bond
 v	boost
 n	knee pads
-v	broadcast
+n	flight attendant
 v	bully
 v	bump
 v	capture
@@ -1134,7 +1134,7 @@ v	convey
 n	fence post
 v	cooperate
 v	coordinate
-v	cope
+n	umbrella stand
 v	correspond
 v	counsel
 v	criticize
@@ -1163,7 +1163,7 @@ v	diagnose
 v	dictate
 v	differ
 v	digest
-v	dine
+n	night light
 v	disappoint
 v	discard
 v	discharge
@@ -1194,7 +1194,7 @@ n	egg timer
 n	pet shop
 v	enclose
 n	class photo
-v	endanger
+n	floor lamp
 v	endure
 v	enforce
 v	engage
@@ -1208,7 +1208,7 @@ v	envy
 v	equip
 v	erect
 n	yearbook
-v	evacuate
+n	candle holder
 v	evaluate
 v	exaggerate
 v	exceed
@@ -1237,7 +1237,7 @@ v	frustrate
 n	treetop
 v	generate
 v	govern
-v	grasp
+n	cuckoo clock
 v	grind
 v	grip
 v	groan
@@ -1270,7 +1270,7 @@ v	insist
 n	iced tea
 v	inspire
 v	install
-v	instruct
+n	grandfather clock
 v	insult
 v	insure
 v	integrate
@@ -1284,7 +1284,7 @@ n	phone case
 n	soda
 v	isolate
 v	justify
-v	leap
+n	address book
 v	linger
 v	locate
 v	maintain
@@ -1297,7 +1297,7 @@ n	cotton swab
 n	mustard
 n	toy store
 v	monitor
-v	motivate
+n	sticky note
 v	multiply
 v	murmur
 v	navigate
@@ -1310,7 +1310,7 @@ v	occupy
 n	truck driver
 v	offend
 v	omit
-v	operate
+n	control tower
 v	oppose
 v	opt
 v	originate
@@ -1328,7 +1328,7 @@ v	perceive
 v	persist
 v	plead
 v	pledge
-v	plunge
+n	notepad
 v	ponder
 v	pose
 v	possess
@@ -1384,7 +1384,7 @@ n	bell pepper
 v	reside
 v	resign
 v	resist
-v	resolve
+n	stamp album
 v	resort
 v	restore
 v	restrain
@@ -1412,7 +1412,7 @@ n	revolving door
 v	simulate
 v	skim
 n	art class
-v	snatch
+n	price list
 v	soothe
 v	spare
 v	specialize
@@ -1425,7 +1425,7 @@ v	starve
 v	stimulate
 n	stray dog
 n	music room
-v	strengthen
+n	shopping list
 v	strive
 v	struggle
 v	subscribe
@@ -1488,7 +1488,7 @@ a	amateur
 a	ambitious
 a	ample
 a	amused
-a	annual
+n	grocery bag
 a	anonymous
 a	anxious
 a	apparent
@@ -1514,7 +1514,7 @@ a	bold
 a	brief
 a	brilliant
 n	math problem
-a	bulky
+n	credit card
 n	bottle opener
 a	cautious
 a	ceremonial
@@ -1530,7 +1530,7 @@ a	coherent
 a	collective
 a	comic
 a	commercial
-a	compact
+n	gift card
 a	comparable
 a	compatible
 a	competent
@@ -1588,7 +1588,7 @@ a	dominant
 n	guide dog
 n	high tide
 n	chess board
-a	durable
+n	bus pass
 a	dynamic
 a	eager
 a	economic
@@ -1642,7 +1642,7 @@ a	forceful
 a	formal
 n	mosquito net
 n	book report
-a	frank
+n	ticket machine
 n	name tag
 a	functional
 a	fundamental
@@ -1707,7 +1707,7 @@ a	inspiring
 n	blue whale
 a	intellectual
 a	intelligent
-a	intense
+n	dog tag
 a	intensive
 a	intentional
 a	interactive
@@ -1726,7 +1726,7 @@ n	hamster wheel
 n	crossroads
 n	bug spray
 a	legal
-a	legendary
+n	turnstile
 a	legitimate
 a	lengthy
 a	lifelong
@@ -1760,7 +1760,7 @@ a	minimal
 a	miserable
 n	heat wave
 a	moderate
-a	modest
+n	train track
 a	moist
 a	monthly
 a	moral
@@ -1821,7 +1821,7 @@ a	political
 a	portable
 a	practical
 a	precious
-a	precise
+n	level crossing
 a	predictable
 a	pregnant
 a	preliminary
@@ -1849,7 +1849,7 @@ a	rational
 a	realistic
 a	reasonable
 a	rebellious
-a	reckless
+n	waiting room
 a	refined
 a	regional
 a	relevant
@@ -1865,7 +1865,7 @@ a	resistant
 a	respectable
 a	respective
 a	restless
-a	restricted
+n	luggage cart
 a	retired
 a	revolutionary
 a	rewarding
@@ -1888,7 +1888,7 @@ a	sentimental
 a	separate
 n	butterfly net
 a	shameful
-a	significant
+n	board game
 a	similar
 a	sincere
 a	skeptical
@@ -2126,7 +2126,7 @@ n	novelist
 n	operator
 n	performer
 n	philosopher
-n	physician
+n	suspenders
 n	physicist
 n	politician
 n	president
@@ -2149,7 +2149,7 @@ n	veteran
 n	warrior
 n	aisle
 n	antenna
-n	appliance
+n	shoe box
 n	arena
 n	atlas
 n	axe
@@ -2234,7 +2234,7 @@ n	mesh
 n	microphone
 n	mosaic
 n	nozzle
-n	oar
+n	space suit
 n	pamphlet
 n	pantry
 n	peg
@@ -2252,7 +2252,7 @@ n	railing
 n	ramp
 n	razor
 n	receiver
-n	roller
+n	space station
 n	sandbag
 n	sawdust
 n	scaffold
@@ -2459,7 +2459,7 @@ n	boredom
 n	curiosity
 n	confusion
 n	embarrassment
-n	despair
+n	shoe rack
 n	accountant
 n	cleaner
 n	counselor
