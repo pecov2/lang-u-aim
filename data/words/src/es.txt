@@ -2798,3 +2798,103 @@ sheet|la sábana|/ˈsa.βa.na/|Puso una sábana limpia en la cama.|sábana
 award|el galardón|/ɡa.laɾˈðon/|Ganó un galardón por su cuadro.|galardón
 choice|la elección|/e.lekˈθjon/|Tienes a elegir entre tres postres.|elegir
 detail|el detalle|/deˈta.ʎe/|Mira los detalles del cuadro.|detalles
+exam|el examen final|/ekˈsa.men fiˈnal/|Los exámenes finales empiezan la próxima semana.|exámenes finales
+journey|la travesía|/tɾa.βeˈsi.a/|La travesía del desierto duró tres días.|travesía
+nature|la naturaleza|/na.tu.ɾaˈle.θa/|Me encanta caminar en la naturaleza.|naturaleza
+skill|la habilidad|/a.βi.liˈðað/|Hacer malabares requiere mucha habilidad.|habilidad
+view|la vista|/ˈbis.ta/|La vista desde la cima es increíble.|vista
+bill|la cuenta (en el restaurante)|/ˈkwen.ta/|¿Nos trae la cuenta, por favor?|cuenta
+challenge|el reto|/ˈre.to/|Escalar esta pared es un verdadero reto.|reto
+competition|el concurso|/koŋˈkuɾ.so/|Ganó el concurso de canto.|concurso
+department|la sección|/sekˈθjon/|La sección de juguetes está en el tercer piso.|sección
+drama|el drama|/ˈdɾa.ma/|Vimos un drama triste en la tele.|drama
+favor|el favor|/faˈβoɾ/|¿Me puedes hacer un favor?|favor
+ground|el terreno|/teˈre.no/|El terreno está mojado después de la lluvia.|terreno
+instruction|las instrucciones|/ins.tɾukˈθjo.nes/|Lee las instrucciones antes de empezar.|instrucciones
+loss|la derrota|/deˈro.ta/|El equipo estaba triste después de la derrota.|derrota
+novel|la novela|/noˈβe.la/|Está leyendo una novela larga.|novela
+pattern|el estampado|/es.tamˈpa.ðo/|Esta camisa tiene un estampado de rayas.|estampado
+portrait|el retrato|/reˈtɾa.to/|Un retrato del rey cuelga en la pared.|retrato
+purpose|el propósito|/pɾoˈpo.si.to/|¿Cuál es el propósito de su visita?|propósito
+routine|la rutina|/ruˈti.na/|Cepillarme los dientes es parte de mi rutina de la mañana.|rutina
+silence|el silencio|/siˈlen.θjo/|Por favor, guarda silencio en la biblioteca.|silencio
+stage|el escenario|/es.θeˈna.ɾjo/|El cantante está en el escenario.|escenario
+symptom|el síntoma|/ˈsin.to.ma/|La fiebre es un síntoma de la gripe.|síntoma
+title|el título|/ˈti.tu.lo/|¿Cuál es el título de este libro?|título
+union|el sindicato|/sin.diˈka.to/|Los trabajadores formaron un sindicato.|sindicato
+wedding|la boda|/ˈbo.ða/|Nos invitaron a su boda.|boda
+explorer|el explorador|/eks.plo.ɾaˈðoɾ/|El explorador llegó al Polo Norte.|explorador
+technician|el técnico|/ˈtek.ni.ko/|Un técnico arregló nuestro internet.|técnico
+bonfire|la fogata|/foˈɣa.ta/|Cantamos canciones alrededor de la fogata.|fogata
+crane|la grúa de construcción|/ˈɡɾu.a ðe kons.tɾukˈθjon/|Una grúa de construcción está levantando vigas de acero.|grúa de construcción
+freezer|el congelador|/koŋ.xe.laˈðoɾ/|El helado está en el congelador.|congelador
+poster|el póster|/ˈpos.teɾ/|Hay un póster de una película en la pared.|póster
+tile|el azulejo|/a.θuˈle.xo/|El baño tiene azulejos azules.|azulejos
+wrapper|el envoltorio|/em.bolˈto.ɾjo/|Tira el envoltorio del caramelo a la basura.|envoltorio
+prescription|la receta (médica)|/reˈθe.ta ˈme.ði.ka/|El médico me dio una receta médica.|receta médica
+telephone|el teléfono fijo|/teˈle.fo.no ˈfi.xo/|El teléfono fijo del escritorio está sonando.|teléfono fijo
+feast|el banquete|/baŋˈke.te/|El rey celebró un gran banquete.|banquete
+granddaughter|la nieta|/ˈnje.ta/|La abuela le lee a su nieta.|nieta
+embarrassment|la vergüenza|/beɾˈɣwen.θa/|Se puso rojo de vergüenza.|vergüenza
+upload|la subida (de archivos)|/suˈβi.ða/|La subida está casi terminada.|subida
+north|el norte|/ˈnoɾ.te/|En primavera los pájaros vuelan hacia el norte.|norte
+heater|la estufa|/esˈtu.fa/|Enciende la estufa. Hace frío.|estufa
+attend|asistir|/a.sisˈtiɾ/|Mucha gente asistió a la reunión.|asistió
+confuse|confundir|/kom.funˈdiɾ/|El mapa me confundió.|confundió
+develop|desarrollarse|/de.sa.roˈʎaɾ.se/|El pueblo se desarrolló hasta ser una gran ciudad.|desarrolló
+gain|engordar|/eŋ.ɡoɾˈðaɾ/|Mi gato engordó este invierno.|engordó
+obey|obedecer|/o.βe.ðeˈθeɾ/|El perro obedece a su dueño.|obedece
+provide|ofrecer (proporcionar)|/pɾo.poɾ.θjoˈnaɾ/|El hotel proporciona desayuno gratis.|proporciona
+rely|contar con|/konˈtaɾ kon/|Puedes contar conmigo.|contar
+select|seleccionar|/se.lek.θjoˈnaɾ/|Selecciona un color, por favor.|Selecciona
+surprise|sorprender|/soɾ.pɾenˈdeɾ/|Sorprendimos a mamá con un pastel.|Sorprendimos
+applaud|ovacionar|/o.βa.θjoˈnaɾ/|El público ovacionó con fuerza.|ovacionó
+download|descargarse (un archivo)|/des.kaɾˈɣaɾ.se/|Me descargué un juego nuevo.|descargué
+scan|escanear|/es.ka.neˈaɾ/|El cajero escaneó la leche.|escaneó
+get up|levantarse de la cama|/le.βanˈtaɾ.se/|Me levanto de la cama a las seis todos los días.|levanto de la cama
+look up|consultar|/kon.sulˈtaɾ/|Consulta la palabra en el diccionario.|Consulta
+watch out|¡cuidado!|/kwiˈða.ðo/|¡Cuidado! Viene un coche.|Cuidado
+come across|dar con|/daɾ kon/|Di con una foto vieja en una caja.|Di con
+warm up|hacer calentamiento|/aˈθeɾ ka.len.taˈmjen.to/|Los jugadores están haciendo calentamiento antes del partido.|haciendo calentamiento
+sell out|agotarse|/a.ɣoˈtaɾ.se/|Las entradas se agotaron en una hora.|agotaron
+cross out|tachar|/taˈtʃaɾ/|Tacha la respuesta incorrecta.|Tacha
+use up|acabarse|/a.kaˈβaɾ.se/|Se nos acabó toda la leche.|acabó
+public|municipal|/mu.ni.θiˈpal/|Este es un parque municipal.|municipal
+aware|consciente|/konsˈθjen.te/|No era consciente del peligro.|consciente
+exact|exacto|/ekˈsak.to/|¿Cuál es la hora exacta?|exacta
+helpful|servicial|/seɾ.βiˈθjal/|Nuestro vecino es muy servicial.|servicial
+missing|que falta|/ke ˈfal.ta/|Falta una pieza del rompecabezas.|Falta
+pure|puro|/ˈpu.ɾo/|Este anillo es de oro puro.|puro
+stupid|estúpido|/esˈtu.pi.ðo/|Fue un error estúpido.|estúpido
+upper|superior|/su.peˈɾjoɾ/|Las tazas están en el estante superior.|superior
+automatic|automático|/aw.toˈma.ti.ko/|La tienda tiene puertas automáticas.|automáticas
+convenient|conveniente|/kom.beˈnjen.te/|Esta bolsa es muy conveniente.|conveniente
+experienced|experimentado|/eks.pe.ɾi.menˈta.ðo/|Es un piloto experimentado.|experimentado
+handy|práctico|/ˈpɾak.ti.ko/|Una navaja es práctica para acampar.|práctica
+intelligent|inteligente|/in.te.liˈxen.te/|Los delfines son animales inteligentes.|inteligentes
+natural|natural|/na.tuˈɾal/|Este zumo solo tiene azúcar natural.|natural
+playful|juguetón|/xu.ɣeˈton/|El cachorro juguetón persiguió su cola.|juguetón
+risky|arriesgado|/a.rjesˈɣa.ðo/|Escalar sin cuerda es arriesgado.|arriesgado
+stubborn|terco|/ˈteɾ.ko/|El burro terco no se quiere mover.|terco
+traditional|tradicional|/tɾa.ði.θjoˈnal/|Lleva un vestido tradicional.|tradicional
+vivid|intenso|/inˈten.so/|El cuadro tiene colores intensos.|intensos
+constantly|constantemente|/kons.tan.teˈmen.te/|El bebé llora constantemente.|constantemente
+highly|altamente|/al.taˈmen.te/|Este libro es altamente recomendable.|altamente
+properly|bien (correctamente)|/ko.reк.taˈmen.te/|Lávate las manos correctamente.|correctamente
+suit|el traje|/ˈtɾa.xe/|Lleva traje para ir al trabajo.|traje
+album|el álbum|/ˈal.βum/|La abuela me enseñó su álbum de fotos.|álbum
+project|el proyecto|/pɾoˈʝek.to/|El proyecto de nuestra clase trata de volcanes.|proyecto
+luggage|el equipaje|/e.kiˈpa.xe/|No dejes tu equipaje aquí.|equipaje
+downtown|el centro de la ciudad|/ˈθen.tɾo ðe la θjuˈðað/|El centro de la ciudad está animado por la noche.|centro de la ciudad
+pork|la carne de cerdo|/ˈkaɾ.ne ðe ˈθeɾ.ðo/|No como carne de cerdo.|carne de cerdo
+brick|el ladrillo|/laˈðɾi.ʎo/|La casa es de ladrillos rojos.|ladrillos
+engine|la locomotora|/lo.ko.moˈto.ɾa/|La locomotora arrastró diez vagones.|locomotora
+bulb|la bombilla|/bomˈbi.ʎa/|La bombilla se fundió.|bombilla
+background|el fondo|/ˈfon.do/|Hay montañas al fondo.|fondo
+circle|el círculo|/ˈθiɾ.ku.lo/|Dibuja un círculo en el papel.|círculo
+diet|la dieta (alimentación)|/a.li.men.taˈθjon/|Una alimentación sana incluye verduras.|alimentación
+experience|la experiencia|/eks.peˈɾjen.θja/|Acampar fue una experiencia divertida.|experiencia
+knowledge|el conocimiento|/ko.no.θiˈmjen.to/|Los libros nos dan conocimiento.|conocimiento
+opinion|la opinión|/o.piˈnjon/|¿Cuál es tu opinión?|opinión
+space|el espacio|/esˈpa.θjo/|Los astronautas viajan por el espacio.|espacio
+accident|el accidente|/ak.θiˈðen.te/|Hubo un accidente de coche en la carretera.|accidente

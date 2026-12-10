@@ -2798,3 +2798,103 @@ sheet|시트|siteu|그녀는 침대에 깨끗한 시트를 깔았어요.|시트�
 award|표창|pyochang|그는 그림으로 표창을 받았어요.|표창을
 choice|선택|seontaek|디저트는 세 가지 중에서 선택할 수 있어요.|선택할
 detail|세부|sebu|그림의 세부를 보세요.|세부를
+exam|기말시험|gimal siheom|기말시험은 다음 주에 시작해요.|기말시험은
+journey|여정|yeojeong|사막을 건너는 여정은 사흘이 걸렸어요.|여정은
+nature|자연|jayeon|저는 자연 속을 걷는 걸 정말 좋아해요.|자연
+skill|기술|gisul|저글링에는 기술이 많이 필요해요.|기술이
+view|경치|gyeongchi|꼭대기에서 보는 경치가 굉장해요.|경치가
+bill|계산서|gyesanseo|계산서 좀 주시겠어요?|계산서
+challenge|도전|dojeon|이 벽을 오르는 건 정말 도전이에요.|도전이에요
+competition|대회|daehoe|그녀는 노래 대회에서 우승했어요.|대회에서
+department|매장|maejang|장난감 매장은 3층에 있어요.|매장은
+drama|드라마|deurama|우리는 TV에서 슬픈 드라마를 봤어요.|드라마를
+favor|부탁|butak|부탁 하나 들어줄 수 있어?|부탁
+ground|땅바닥|ttangbadak|비가 온 뒤 땅바닥이 젖었어요.|땅바닥이
+instruction|설명서|seolmyeongseo|시작하기 전에 설명서를 읽으세요.|설명서를
+loss|패배|paebae|패배 후에 팀은 슬퍼했어요.|패배
+novel|소설|soseol|그는 긴 소설을 읽고 있어요.|소설을
+pattern|무늬|munui|이 셔츠는 줄무늬예요.|줄무늬예요
+portrait|초상화|chosanghwa|왕의 초상화가 벽에 걸려 있어요.|초상화가
+purpose|목적|mokjeok|방문 목적이 무엇인가요?|목적이
+routine|일과|ilgwa|양치질은 아침 일과의 일부예요.|일과의
+silence|정숙|jeongsuk|도서관에서는 정숙해 주세요.|정숙해
+stage|무대|mudae|가수가 무대 위에 있어요.|무대
+symptom|증상|jeungsang|열은 독감의 증상이에요.|증상이에요
+title|제목|jemok|이 책의 제목이 뭐예요?|제목이
+union|노동조합|nodongjohap|노동자들이 노동조합을 만들었어요.|노동조합을
+wedding|결혼식|gyeolhonsik|우리는 그들의 결혼식에 초대받았어요.|결혼식에
+explorer|탐험가|tamheomga|탐험가가 북극에 도착했어요.|탐험가가
+technician|기술자|gisulja|기술자가 우리 집 인터넷을 고쳐 줬어요.|기술자가
+bonfire|화톳불|hwatotbul|우리는 화톳불 주위에서 노래를 불렀어요.|화톳불
+crane|크레인|keurein|크레인이 철골을 들어 올리고 있어요.|크레인이
+freezer|냉동실|naengdongsil|아이스크림은 냉동실에 있어요.|냉동실에
+poster|포스터|poseuteo|벽에 영화 포스터가 붙어 있어요.|포스터가
+tile|타일|tail|욕실에는 파란 타일이 붙어 있어요.|타일이
+wrapper|사탕 껍질|satang kkeopjil|사탕 껍질은 쓰레기통에 넣어.|사탕 껍질은
+prescription|처방전|cheobangjeon|의사가 저에게 처방전을 줬어요.|처방전을
+telephone|유선 전화|yuseon jeonhwa|책상 위의 유선 전화가 울리고 있어요.|유선 전화가
+feast|잔치|janchi|왕은 성대한 잔치를 열었어요.|잔치를
+granddaughter|손녀|sonnyeo|할머니가 손녀에게 책을 읽어 주고 있어요.|손녀에게
+embarrassment|창피함|changpiham|그는 창피함에 얼굴이 빨개졌어요.|창피함에
+upload|업로드|eobrodeu|업로드가 거의 끝났어요.|업로드가
+north|북쪽|bukjjok|봄이 되면 새들은 북쪽으로 날아가요.|북쪽으로
+heater|히터|hiteo|히터 좀 켜. 추워.|히터
+attend|참석하다|chamseokada|많은 사람들이 회의에 참석했어요.|참석했어요
+confuse|헷갈리게 하다|hetgallige hada|그 지도 때문에 헷갈렸어요.|헷갈렸어요
+develop|발전하다|baljeonhada|그 마을은 큰 도시로 발전했어요.|발전했어요
+gain|늘다 (체중)|neulda|우리 고양이는 이번 겨울에 몸무게가 늘었어요.|늘었어요
+obey|말을 듣다|mareul deutda|그 개는 주인의 말을 잘 들어요.|말을 잘 들어요
+provide|제공하다|jegonghada|그 호텔은 무료 아침 식사를 제공해요.|제공해요
+rely|의지하다|uijihada|나한테 의지해도 돼.|의지해도
+select|선택하다|seontaekada|색을 하나 선택하세요.|선택하세요
+surprise|깜짝 놀라게 하다|kkamjjak nollage hada|우리는 케이크로 엄마를 깜짝 놀라게 했어요.|깜짝 놀라게
+applaud|갈채를 보내다|galchaereul bonaeda|관객들이 크게 갈채를 보냈어요.|갈채를
+download|다운로드하다|daunrodeuhada|새 게임을 다운로드했어요.|다운로드했어요
+scan|스캔하다|seukaenhada|계산원이 우유를 스캔했어요.|스캔했어요
+get up|기상하다|gisanghada|저는 매일 6시에 기상해요.|기상해요
+look up|찾아보다|chajaboda|그 단어를 사전에서 찾아보세요.|찾아보세요
+watch out|주의하다|juuihada|주의해! 차가 와.|주의해
+come across|우연히 발견하다|uyeonhi balgyeonhada|상자에서 오래된 사진을 우연히 발견했어요.|우연히 발견했어요
+warm up|몸을 풀다|momeul pulda|선수들이 경기 전에 몸을 풀고 있어요.|몸을 풀고
+sell out|매진되다|maejindoeda|표가 한 시간 만에 매진됐어요.|매진됐어요
+cross out|줄을 긋다|jureul geutda|틀린 답에 줄을 그으세요.|줄을 그으세요
+use up|다 쓰다|da sseuda|우유를 다 써 버렸어요.|다 써
+public|공공의|gonggongui|여기는 공공 공원이에요.|공공
+aware|알아차린|aracharin|그녀는 위험을 알아차리지 못했어요.|알아차리지
+exact|정확한|jeonghwakan|정확한 시간이 몇 시예요?|정확한
+helpful|도움을 잘 주는|doumeul jal juneun|우리 이웃은 도움을 잘 줘요.|도움을 잘
+missing|없어진|eopseojin|퍼즐 조각 하나가 없어졌어요.|없어졌어요
+pure|순수한|sunsuhan|이 반지는 순금으로 만들어졌어요.|순금으로
+stupid|바보 같은|babo gateun|그건 바보 같은 실수였어요.|바보 같은
+upper|위쪽의|wijjogui|컵은 위쪽 선반에 있어요.|위쪽
+automatic|자동의|jadongui|그 가게는 자동문이에요.|자동문이에요
+convenient|편리한|pyeollihan|이 가방은 아주 편리해요.|편리해요
+experienced|경험 많은|gyeongheom maneun|그는 경험 많은 조종사예요.|경험 많은
+handy|쓸모 있는|sseulmo inneun|주머니칼은 캠핑에 쓸모 있어요.|쓸모 있어요
+intelligent|영리한|yeongnihan|돌고래는 영리한 동물이에요.|영리한
+natural|천연의|cheonyeonui|이 주스에는 천연 당분만 들어 있어요.|천연
+playful|장난기 많은|jangnangi maneun|장난기 많은 강아지가 자기 꼬리를 쫓았어요.|장난기 많은
+risky|위험한 (모험적인)|wiheomhan|밧줄 없이 오르는 건 위험부담이 커요.|위험부담이
+stubborn|고집 센|gojip sen|고집 센 당나귀가 움직이려 하지 않아요.|고집 센
+traditional|전통적인|jeontongjeogin|그녀는 전통 의상을 입고 있어요.|전통
+vivid|선명한|seonmyeonghan|그 그림은 색이 선명해요.|선명해요
+constantly|끊임없이|kkeunimeopsi|그 아기는 끊임없이 울어요.|끊임없이
+highly|강력히|gangnyeoki|이 책은 강력히 추천해요.|강력히
+properly|제대로|jedaero|손을 제대로 씻으세요.|제대로
+suit|정장|jeongjang|그는 정장을 입고 출근해요.|정장을
+album|앨범|aelbeom|할머니가 사진 앨범을 보여 주셨어요.|앨범을
+project|과제 (프로젝트)|peurojekteu|우리 반 프로젝트는 화산에 관한 거예요.|프로젝트는
+luggage|짐|jim|여기에 짐을 두고 가지 마세요.|짐을
+downtown|시내 중심가|sinae jungsimga|시내 중심가는 밤에도 북적여요.|시내 중심가는
+pork|돼지고기|dwaejigogi|저는 돼지고기를 안 먹어요.|돼지고기를
+brick|벽돌|byeokdol|그 집은 빨간 벽돌로 지어졌어요.|벽돌로
+engine|기관차|gigwancha|기관차가 열 량의 객차를 끌었어요.|기관차가
+bulb|전구|jeongu|전구가 나갔어요.|전구가
+background|배경|baegyeong|배경에 산이 보여요.|배경에
+circle|원|won|종이에 원을 그리세요.|원을
+diet|식단|sikdan|건강한 식단에는 채소가 들어가요.|식단에는
+experience|경험|gyeongheom|캠핑은 즐거운 경험이었어요.|경험이었어요
+knowledge|지식|jisik|책은 우리에게 지식을 줘요.|지식을
+opinion|의견|uigyeon|네 의견은 어때?|의견은
+space|우주|uju|우주비행사는 우주를 여행해요.|우주를
+accident|사고|sago|도로에서 자동차 사고가 났어요.|사고가

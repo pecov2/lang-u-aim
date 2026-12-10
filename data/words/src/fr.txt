@@ -2798,3 +2798,103 @@ sheet|le drap|/dʁa/|Elle a mis un drap propre sur le lit.|drap
 award|la récompense (prix)|/ʁe.kɔ̃.pɑ̃s/|Il a reçu une récompense pour son tableau.|récompense
 choice|le choix|/ʃwa/|Tu as le choix entre trois desserts.|choix
 detail|le détail|/de.taj/|Regarde les détails du tableau.|détails
+exam|l'examen|/ɛɡ.za.mɛ̃/|Les examens de fin d'année commencent la semaine prochaine.|examens
+journey|la traversée|/tʁa.vɛʁ.se/|La traversée du désert a duré trois jours.|traversée
+nature|la nature|/na.tyʁ/|J'adore marcher dans la nature.|nature
+skill|l'habileté|/a.bil.te/|Jongler demande beaucoup d'habileté.|habileté
+view|la vue|/vy/|La vue du sommet est incroyable.|vue
+bill|l'addition|/a.di.sjɔ̃/|L'addition, s'il vous plaît.|addition
+challenge|le défi|/de.fi/|Escalader ce mur est un vrai défi.|défi
+competition|le concours|/kɔ̃.kuʁ/|Elle a gagné le concours de chant.|concours
+department|le rayon|/ʁɛ.jɔ̃/|Le rayon des jouets est au troisième étage.|rayon
+drama|le drame|/dʁam/|Nous avons regardé un drame triste à la télé.|drame
+favor|le service|/sɛʁ.vis/|Tu peux me rendre un service ?|service
+ground|le terrain|/tɛ.ʁɛ̃/|Le terrain est mouillé après la pluie.|terrain
+instruction|le mode d'emploi|/mɔd dɑ̃.plwa/|Lis le mode d'emploi avant de commencer.|mode d'emploi
+loss|la défaite|/de.fɛt/|L'équipe était triste après la défaite.|défaite
+novel|le roman|/ʁɔ.mɑ̃/|Il lit un long roman.|roman
+pattern|le motif|/mɔ.tif/|Cette chemise a un motif à rayures.|motif
+portrait|le portrait|/pɔʁ.tʁɛ/|Un portrait du roi est accroché au mur.|portrait
+purpose|le but|/byt/|Quel est le but de votre visite ?|but
+routine|la routine|/ʁu.tin/|Me brosser les dents fait partie de ma routine du matin.|routine
+silence|le silence|/si.lɑ̃s/|Garde le silence à la bibliothèque, s'il te plaît.|silence
+stage|la scène|/sɛn/|Le chanteur est sur la scène.|scène
+symptom|le symptôme|/sɛ̃p.tom/|La fièvre est un symptôme de la grippe.|symptôme
+title|le titre|/titʁ/|Quel est le titre de ce livre ?|titre
+union|le syndicat|/sɛ̃.di.ka/|Les ouvriers ont formé un syndicat.|syndicat
+wedding|le mariage|/ma.ʁjaʒ/|Nous avons été invités à leur mariage.|mariage
+explorer|l'explorateur|/ɛks.plɔ.ʁa.tœʁ/|L'explorateur a atteint le pôle Nord.|explorateur
+technician|le technicien|/tɛk.ni.sjɛ̃/|Un technicien a réparé notre internet.|technicien
+bonfire|le feu de joie|/fø də ʒwa/|Nous avons chanté autour du feu de joie.|feu de joie
+crane|la grue|/ɡʁy/|Une grue soulève des poutres en acier.|grue
+freezer|le congélateur|/kɔ̃.ʒe.la.tœʁ/|La glace est dans le congélateur.|congélateur
+poster|l'affiche|/a.fiʃ/|Il y a une affiche de film sur le mur.|affiche
+tile|le carreau|/ka.ʁo/|La salle de bain a des carreaux bleus.|carreaux
+wrapper|l'emballage|/ɑ̃.ba.laʒ/|Mets l'emballage du bonbon à la poubelle.|emballage
+prescription|l'ordonnance|/ɔʁ.dɔ.nɑ̃s/|Le médecin m'a donné une ordonnance.|ordonnance
+telephone|le téléphone fixe|/te.le.fɔn fiks/|Le téléphone fixe sur le bureau sonne.|téléphone fixe
+feast|le festin|/fɛs.tɛ̃/|Le roi a organisé un grand festin.|festin
+granddaughter|la petite-fille|/pə.tit fij/|Mamie fait la lecture à sa petite-fille.|petite-fille
+embarrassment|la gêne|/ʒɛn/|Il est devenu rouge de gêne.|gêne
+upload|le téléversement|/te.le.vɛʁ.sə.mɑ̃/|Le téléversement est presque terminé.|téléversement
+north|le nord|/nɔʁ/|Au printemps, les oiseaux volent vers le nord.|nord
+heater|le radiateur|/ʁa.dja.tœʁ/|Allume le radiateur. Il fait froid.|radiateur
+attend|assister|/a.sis.te/|Beaucoup de gens ont assisté à la réunion.|assisté
+confuse|embrouiller|/ɑ̃.bʁu.je/|La carte m'a embrouillé.|embrouillé
+develop|se développer|/sə de.vlɔ.pe/|Le village s'est développé en une grande ville.|développé
+gain|grossir|/ɡʁo.siʁ/|Mon chat a grossi cet hiver.|grossi
+obey|obéir|/ɔ.be.iʁ/|Le chien obéit à son maître.|obéit
+provide|fournir|/fuʁ.niʁ/|L'hôtel fournit le petit-déjeuner gratuit.|fournit
+rely|compter sur|/kɔ̃.te syʁ/|Tu peux compter sur moi.|compter sur
+select|sélectionner|/se.lɛk.sjɔ.ne/|Sélectionne une couleur, s'il te plaît.|Sélectionne
+surprise|surprendre|/syʁ.pʁɑ̃dʁ/|Nous avons surpris maman avec un gâteau.|surpris
+applaud|applaudir à tout rompre|/a.plo.diʁ a tu ʁɔ̃pʁ/|Le public a applaudi à tout rompre.|applaudi à tout rompre
+download|télécharger|/te.le.ʃaʁ.ʒe/|J'ai téléchargé un nouveau jeu.|téléchargé
+scan|scanner|/ska.ne/|Le caissier a scanné le lait.|scanné
+get up|sortir du lit|/sɔʁ.tiʁ dy li/|Je sors du lit à six heures tous les jours.|sors du lit
+look up|rechercher|/ʁə.ʃɛʁ.ʃe/|Recherche le mot dans le dictionnaire.|Recherche
+watch out|attention !|/a.tɑ̃.sjɔ̃/|Attention ! Une voiture arrive.|Attention
+come across|trouver par hasard|/tʁu.ve paʁ a.zaʁ/|J'ai trouvé par hasard une vieille photo dans une boîte.|par hasard
+warm up|s'échauffer|/se.ʃo.fe/|Les joueurs s'échauffent avant le match.|échauffent
+sell out|être épuisé|/ɛtʁ e.pɥi.ze/|Les billets ont été épuisés en une heure.|épuisés
+cross out|barrer|/ba.ʁe/|Barre la mauvaise réponse.|Barre
+use up|épuiser|/e.pɥi.ze/|Nous avons épuisé tout le lait.|épuisé
+public|municipal|/my.ni.si.pal/|C'est un parc municipal.|municipal
+aware|conscient|/kɔ̃.sjɑ̃/|Elle n'était pas consciente du danger.|consciente
+exact|juste|/ʒyst/|Quelle est l'heure juste ?|juste
+helpful|serviable|/sɛʁ.vjabl/|Notre voisin est très serviable.|serviable
+missing|manquant|/mɑ̃.kɑ̃/|Il y a une pièce manquante au puzzle.|manquante
+pure|pur|/pyʁ/|Cette bague est en or pur.|pur
+stupid|stupide|/sty.pid/|C'était une erreur stupide.|stupide
+upper|du haut|/dy o/|Les tasses sont sur l'étagère du haut.|du haut
+automatic|automatique|/o.tɔ.ma.tik/|Le magasin a des portes automatiques.|automatiques
+convenient|pratique|/pʁa.tik/|Ce sac est très pratique.|pratique
+experienced|expérimenté|/ɛks.pe.ʁi.mɑ̃.te/|C'est un pilote expérimenté.|expérimenté
+handy|commode|/kɔ.mɔd/|Un canif est commode pour camper.|commode
+intelligent|malin|/ma.lɛ̃/|Les dauphins sont des animaux malins.|malins
+natural|naturel|/na.ty.ʁɛl/|Ce jus ne contient que du sucre naturel.|naturel
+playful|joueur|/ʒwœʁ/|Le chiot joueur a poursuivi sa queue.|joueur
+risky|risqué|/ʁis.ke/|Grimper sans corde est risqué.|risqué
+stubborn|têtu|/te.ty/|L'âne têtu ne veut pas bouger.|têtu
+traditional|traditionnel|/tʁa.di.sjɔ.nɛl/|Elle porte une robe traditionnelle.|traditionnelle
+vivid|vif|/vif/|Le tableau a des couleurs vives.|vives
+constantly|constamment|/kɔ̃s.ta.mɑ̃/|Le bébé pleure constamment.|constamment
+highly|chaudement|/ʃod.mɑ̃/|Ce livre est chaudement recommandé.|chaudement
+properly|correctement|/kɔ.ʁɛk.tə.mɑ̃/|Lave-toi les mains correctement.|correctement
+suit|le costume (de ville)|/kɔs.tym/|Il porte un costume pour aller au travail.|costume
+album|l'album|/al.bɔm/|Mamie m'a montré son album photo.|album
+project|le projet de classe|/pʁɔ.ʒɛ də klas/|Notre projet de classe porte sur les volcans.|projet de classe
+luggage|les bagages|/ba.ɡaʒ/|Ne laisse pas tes bagages ici.|bagages
+downtown|le centre-ville|/sɑ̃tʁ vil/|Le centre-ville est animé le soir.|centre-ville
+pork|le porc|/pɔʁ/|Je ne mange pas de porc.|porc
+brick|la brique|/bʁik/|La maison est en briques rouges.|briques
+engine|la locomotive|/lɔ.kɔ.mɔ.tiv/|La locomotive a tiré dix wagons.|locomotive
+bulb|l'ampoule|/ɑ̃.pul/|L'ampoule a grillé.|ampoule
+background|l'arrière-plan|/a.ʁjɛʁ plɑ̃/|Il y a des montagnes à l'arrière-plan.|arrière-plan
+circle|le cercle|/sɛʁkl/|Dessine un cercle sur la feuille.|cercle
+diet|l'alimentation|/a.li.mɑ̃.ta.sjɔ̃/|Une alimentation saine comprend des légumes.|alimentation
+experience|l'aventure|/a.vɑ̃.tyʁ/|Le camping a été une aventure amusante.|aventure
+knowledge|le savoir|/sa.vwaʁ/|Les livres nous apportent le savoir.|savoir
+opinion|l'avis|/a.vi/|Quel est ton avis ?|avis
+space|l'espace|/ɛs.pas/|Les astronautes voyagent dans l'espace.|espace
+accident|l'accident|/ak.si.dɑ̃/|Il y a eu un accident de voiture sur la route.|accident

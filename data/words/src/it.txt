@@ -2798,3 +2798,103 @@ sheet|il lenzuolo|/lenˈtswɔlo/|Ha messo un lenzuolo pulito sul letto.|lenzuolo
 award|il riconoscimento|/rikonoʃʃiˈmento/|Ha vinto un riconoscimento per il suo quadro.|riconoscimento
 choice|la scelta|/ˈʃelta/|Hai la scelta tra tre dolci.|scelta
 detail|il dettaglio|/detˈtaʎʎo/|Guarda i dettagli del quadro.|dettagli
+exam|l'esame|/eˈzame/|Gli esami finali iniziano la settimana prossima.|esami
+journey|la traversata|/traverˈsata/|La traversata del deserto è durata tre giorni.|traversata
+nature|la natura|/naˈtura/|Adoro camminare nella natura.|natura
+skill|l'abilità|/abiliˈta/|Fare giocoleria richiede molta abilità.|abilità
+view|la vista|/ˈvista/|La vista dalla cima è incredibile.|vista
+bill|il conto|/ˈkonto/|Ci porta il conto, per favore?|conto
+challenge|la sfida|/ˈsfida/|Scalare questo muro è una vera sfida.|sfida
+competition|il concorso|/konˈkorso/|Ha vinto il concorso di canto.|concorso
+department|il reparto|/reˈparto/|Il reparto giocattoli è al terzo piano.|reparto
+drama|il dramma|/ˈdramma/|Abbiamo visto un dramma triste in TV.|dramma
+favor|il favore|/faˈvore/|Mi puoi fare un favore?|favore
+ground|il suolo|/ˈswɔlo/|Il suolo è bagnato dopo la pioggia.|suolo
+instruction|le istruzioni|/istrutˈtsjoni/|Leggi le istruzioni prima di cominciare.|istruzioni
+loss|la sconfitta|/skonˈfitta/|La squadra era triste dopo la sconfitta.|sconfitta
+novel|il romanzo|/roˈmandzo/|Sta leggendo un lungo romanzo.|romanzo
+pattern|la fantasia|/fantaˈzia/|Questa camicia ha una fantasia a righe.|fantasia
+portrait|il ritratto|/riˈtratto/|Un ritratto del re è appeso al muro.|ritratto
+purpose|lo scopo|/ˈskɔpo/|Qual è lo scopo della sua visita?|scopo
+routine|la routine|/ruˈtin/|Lavarmi i denti fa parte della mia routine mattutina.|routine
+silence|il silenzio|/siˈlɛntsjo/|Per favore, fai silenzio in biblioteca.|silenzio
+stage|il palco|/ˈpalko/|Il cantante è sul palco.|palco
+symptom|il sintomo|/ˈsintomo/|La febbre è un sintomo dell'influenza.|sintomo
+title|il titolo|/ˈtitolo/|Qual è il titolo di questo libro?|titolo
+union|il sindacato|/sindaˈkato/|I lavoratori hanno formato un sindacato.|sindacato
+wedding|il matrimonio|/matriˈmɔnjo/|Siamo stati invitati al loro matrimonio.|matrimonio
+explorer|l'esploratore|/esploraˈtore/|L'esploratore ha raggiunto il Polo Nord.|esploratore
+technician|il tecnico|/ˈtɛkniko/|Un tecnico ha riparato la nostra connessione.|tecnico
+bonfire|il grande falò|/il ˈɡrande faˈlɔ/|Abbiamo cantato intorno al grande falò.|grande falò
+crane|la gru|/ɡru/|Una gru sta sollevando travi d'acciaio.|gru
+freezer|il congelatore|/kondʒelaˈtore/|Il gelato è nel congelatore.|congelatore
+poster|il manifesto (poster)|/maniˈfɛsto/|Sul muro c'è il manifesto di un film.|manifesto
+tile|la piastrella|/pjasˈtrɛlla/|Il bagno ha le piastrelle blu.|piastrelle
+wrapper|l'incarto|/inˈkarto/|Butta l'incarto della caramella nel cestino.|incarto
+prescription|la ricetta (medica)|/riˈtʃɛtta ˈmɛdika/|Il medico mi ha dato una ricetta medica.|ricetta medica
+telephone|il telefono fisso|/teˈlɛfono ˈfisso/|Il telefono fisso sulla scrivania sta squillando.|telefono fisso
+feast|il banchetto|/banˈketto/|Il re diede un grande banchetto.|banchetto
+granddaughter|la nipotina|/nipoˈtina/|La nonna legge alla nipotina.|nipotina
+embarrassment|l'imbarazzo|/imbaˈrattso/|È diventato rosso per l'imbarazzo.|imbarazzo
+upload|il caricamento|/karikaˈmento/|Il caricamento è quasi finito.|caricamento
+north|il nord|/nɔrd/|In primavera gli uccelli volano verso nord.|nord
+heater|la stufa|/ˈstufa/|Accendi la stufa. Fa freddo.|stufa
+attend|presenziare|/prezenˈtsjare/|Molte persone hanno presenziato alla riunione.|presenziato
+confuse|confondere|/konˈfondere/|La mappa mi ha confuso.|confuso
+develop|svilupparsi|/zvilupˈparsi/|Il villaggio si è sviluppato in una grande città.|sviluppato
+gain|ingrassare (prendere peso)|/inɡrasˈsare/|Il mio gatto è ingrassato quest'inverno.|ingrassato
+obey|ubbidire|/ubbiˈdire/|Il cane ubbidisce al suo padrone.|ubbidisce
+provide|mettere a disposizione|/ˈmettere a dispoziˈtsjone/|L'albergo mette a disposizione la colazione gratis.|mette a disposizione
+rely|contare su|/konˈtare su/|Puoi contare su di me.|contare su
+select|selezionare|/seletsjoˈnare/|Seleziona un colore, per favore.|Seleziona
+surprise|sorprendere|/sorˈprɛndere/|Abbiamo sorpreso la mamma con una torta.|sorpreso
+applaud|battere le mani|/ˈbattere le ˈmani/|Il pubblico ha battuto le mani forte.|battuto le mani
+download|fare il download|/ˈfare il ˈdaunlod/|Ho fatto il download di un gioco nuovo.|fatto il download
+scan|scansionare|/skansjoˈnare/|Il cassiere ha scansionato il latte.|scansionato
+get up|alzarsi dal letto|/alˈtsarsi dal ˈlɛtto/|Mi alzo dal letto alle sei ogni giorno.|alzo dal letto
+look up|consultare il dizionario|/konsulˈtare il dittsjoˈnarjo/|Consulta il dizionario per quella parola.|Consulta il dizionario
+watch out|attento!|/atˈtɛnto/|Attento! Arriva una macchina.|Attento
+come across|trovare per caso|/troˈvare per ˈkazo/|Ho trovato per caso una vecchia foto in una scatola.|per caso
+warm up|riscaldarsi|/riskalˈdarsi/|I giocatori si stanno riscaldando prima della partita.|riscaldando
+sell out|esaurirsi|/ezauˈrirsi/|I biglietti si sono esauriti in un'ora.|esauriti
+cross out|cancellare con una riga (barrare)|/barˈrare/|Barra la risposta sbagliata.|Barra
+use up|consumare|/konsuˈmare/|Abbiamo consumato tutto il latte.|consumato
+public|comunale|/komuˈnale/|Questo è un parco comunale.|comunale
+aware|consapevole|/konsaˈpevole/|Non era consapevole del pericolo.|consapevole
+exact|esatto|/eˈzatto/|Qual è l'ora esatta?|esatta
+helpful|disponibile|/dispoˈnibile/|Il nostro vicino è molto disponibile.|disponibile
+missing|mancante|/manˈkante/|C'è un pezzo mancante nel puzzle.|mancante
+pure|puro|/ˈpuro/|Questo anello è d'oro puro.|puro
+stupid|stupido|/ˈstupido/|È stato un errore stupido.|stupido
+upper|superiore|/supeˈrjore/|Le tazze sono sul ripiano superiore.|superiore
+automatic|automatico|/autoˈmatiko/|Il negozio ha le porte automatiche.|automatiche
+convenient|pratico|/ˈpratiko/|Questa borsa è molto pratica.|pratica
+experienced|navigato|/naviˈɡato/|È un pilota navigato.|navigato
+handy|maneggevole|/manedˈdʒevole/|Un coltellino è maneggevole in campeggio.|maneggevole
+intelligent|brillante|/brilˈlante/|I delfini sono animali brillanti.|brillanti
+natural|naturale|/natuˈrale/|Questo succo ha solo zucchero naturale.|naturale
+playful|giocherellone|/dʒokerelˈlone/|Il cucciolo giocherellone si rincorreva la coda.|giocherellone
+risky|rischioso|/risˈkjozo/|Arrampicare senza corda è rischioso.|rischioso
+stubborn|testardo|/tesˈtardo/|L'asino testardo non vuole muoversi.|testardo
+traditional|tradizionale|/tradittsjoˈnale/|Indossa un abito tradizionale.|tradizionale
+vivid|vivace|/viˈvatʃe/|Il quadro ha colori vivaci.|vivaci
+constantly|continuamente|/kontinuaˈmente/|Il bambino piange continuamente.|continuamente
+highly|vivamente|/vivaˈmente/|Questo libro è vivamente consigliato.|vivamente
+properly|per bene|/per ˈbɛne/|Lavati le mani per bene.|per bene
+suit|l'abito (completo)|/komˈplɛto/|Indossa un completo per andare al lavoro.|completo
+album|l'album|/ˈalbum/|La nonna mi ha mostrato il suo album di foto.|album
+project|il progetto|/proˈdʒɛtto/|Il progetto della nostra classe parla di vulcani.|progetto
+luggage|il bagaglio|/baˈɡaʎʎo/|Non lasciare qui il tuo bagaglio.|bagaglio
+downtown|il centro città|/ˈtʃɛntro tʃitˈta/|Il centro città è animato di sera.|centro città
+pork|la carne di maiale|/ˈkarne di maˈjale/|Non mangio carne di maiale.|carne di maiale
+brick|il mattone|/matˈtone/|La casa è fatta di mattoni rossi.|mattoni
+engine|la locomotiva|/lokomoˈtiva/|La locomotiva ha trainato dieci vagoni.|locomotiva
+bulb|la lampadina|/lampaˈdina/|La lampadina si è fulminata.|lampadina
+background|lo sfondo|/ˈsfondo/|Sullo sfondo ci sono le montagne.|sfondo
+circle|il cerchio|/ˈtʃerkjo/|Disegna un cerchio sul foglio.|cerchio
+diet|la dieta|/ˈdjɛta/|Una dieta sana comprende le verdure.|dieta
+experience|l'esperienza|/espeˈrjɛntsa/|Il campeggio è stato un'esperienza divertente.|esperienza
+knowledge|la conoscenza|/konoʃˈʃɛntsa/|I libri ci danno conoscenza.|conoscenza
+opinion|l'opinione|/opiˈnjone/|Qual è la tua opinione?|opinione
+space|lo spazio|/ˈspattsjo/|Gli astronauti viaggiano nello spazio.|spazio
+accident|l'incidente|/intʃiˈdɛnte/|C'è stato un incidente stradale.|incidente

@@ -2798,3 +2798,103 @@ sheet|das Laken|/ˈlaːkn̩/|Sie hat ein sauberes Laken aufs Bett gelegt.|Laken
 award|die Auszeichnung|/ˈaʊ̯sˌt͡saɪ̯çnʊŋ/|Er hat eine Auszeichnung für sein Bild bekommen.|Auszeichnung
 choice|die Auswahl|/ˈaʊ̯sˌvaːl/|Du hast die Auswahl zwischen drei Desserts.|Auswahl
 detail|das Detail|/deˈtaɪ̯/|Sieh dir die Details des Bildes an.|Details
+exam|die Klausur|/klaʊ̯ˈzuːɐ̯/|Die Abschlussklausuren beginnen nächste Woche.|Abschlussklausuren
+journey|die Fahrt|/faːɐ̯t/|Die Fahrt durch die Wüste dauerte drei Tage.|Fahrt
+nature|die Natur|/naˈtuːɐ̯/|Ich wandere sehr gern in der Natur.|Natur
+skill|die Geschicklichkeit|/ɡəˈʃɪklɪçkaɪ̯t/|Jonglieren erfordert viel Geschicklichkeit.|Geschicklichkeit
+view|die Aussicht|/ˈaʊ̯sˌzɪçt/|Die Aussicht vom Gipfel ist großartig.|Aussicht
+bill|die Rechnung|/ˈʁɛçnʊŋ/|Können wir bitte die Rechnung haben?|Rechnung
+challenge|die Herausforderung|/hɛˈʁaʊ̯sˌfɔʁdəʁʊŋ/|Diese Wand zu klettern ist eine echte Herausforderung.|Herausforderung
+competition|der Wettbewerb|/ˈvɛtbəˌvɛʁp/|Sie hat den Gesangswettbewerb gewonnen.|Gesangswettbewerb
+department|die Abteilung|/apˈtaɪ̯lʊŋ/|Die Spielzeugabteilung ist im dritten Stock.|Spielzeugabteilung
+drama|das Drama|/ˈdʁaːma/|Wir haben im Fernsehen ein trauriges Drama gesehen.|Drama
+favor|der Gefallen|/ɡəˈfalən/|Kannst du mir einen Gefallen tun?|Gefallen
+ground|der Erdboden|/ˈeːɐ̯tˌboːdn̩/|Der Erdboden ist nach dem Regen nass.|Erdboden
+instruction|die Anleitung|/ˈanˌlaɪ̯tʊŋ/|Lies die Anleitung, bevor du anfängst.|Anleitung
+loss|die Niederlage|/ˈniːdɐˌlaːɡə/|Das Team war nach der Niederlage traurig.|Niederlage
+novel|der Roman|/ʁoˈmaːn/|Er liest einen langen Roman.|Roman
+pattern|das Muster|/ˈmʊstɐ/|Dieses Hemd hat ein Streifenmuster.|Streifenmuster
+portrait|das Porträt|/pɔʁˈtʁɛː/|Ein Porträt des Königs hängt an der Wand.|Porträt
+purpose|der Zweck|/t͡svɛk/|Was ist der Zweck Ihres Besuchs?|Zweck
+routine|die Routine|/ʁuˈtiːnə/|Zähneputzen gehört zu meiner Morgenroutine.|Morgenroutine
+silence|die Stille|/ˈʃtɪlə/|Bitte bewahre Stille in der Bibliothek.|Stille
+stage|die Bühne|/ˈbyːnə/|Der Sänger steht auf der Bühne.|Bühne
+symptom|das Symptom|/zʏmˈptoːm/|Fieber ist ein Symptom der Grippe.|Symptom
+title|der Titel|/ˈtiːtl̩/|Wie lautet der Titel dieses Buches?|Titel
+union|die Gewerkschaft|/ɡəˈvɛʁkʃaft/|Die Arbeiter haben eine Gewerkschaft gegründet.|Gewerkschaft
+wedding|die Hochzeit|/ˈhɔxˌt͡saɪ̯t/|Wir wurden zu ihrer Hochzeit eingeladen.|Hochzeit
+explorer|der Entdecker|/ɛntˈdɛkɐ/|Der Entdecker hat den Nordpol erreicht.|Entdecker
+technician|der Techniker|/ˈtɛçnɪkɐ/|Ein Techniker hat unser Internet repariert.|Techniker
+bonfire|das Freudenfeuer|/ˈfʁɔɪ̯dn̩ˌfɔɪ̯ɐ/|Wir haben um das Freudenfeuer gesungen.|Freudenfeuer
+crane|der Kran|/kʁaːn/|Ein Kran hebt Stahlträger hoch.|Kran
+freezer|das Gefrierfach|/ɡəˈfʁiːɐ̯ˌfax/|Das Eis ist im Gefrierfach.|Gefrierfach
+poster|das Plakat|/plaˈkaːt/|An der Wand hängt ein Filmplakat.|Filmplakat
+tile|die Fliese|/ˈfliːzə/|Das Bad hat blaue Fliesen.|Fliesen
+wrapper|die Verpackung|/fɛɐ̯ˈpakʊŋ/|Wirf die Bonbonverpackung in den Müll.|Bonbonverpackung
+prescription|das Rezept (vom Arzt)|/ʁeˈt͡sɛpt/|Der Arzt hat mir ein Rezept gegeben.|Rezept
+telephone|das Festnetztelefon|/ˈfɛstnɛt͡s.teleˌfoːn/|Das Festnetztelefon auf dem Schreibtisch klingelt.|Festnetztelefon
+feast|das Festmahl|/ˈfɛstˌmaːl/|Der König gab ein großes Festmahl.|Festmahl
+granddaughter|die Enkelin|/ˈɛŋkəlɪn/|Oma liest ihrer Enkelin vor.|Enkelin
+embarrassment|die Verlegenheit|/fɛɐ̯ˈleːɡn̩haɪ̯t/|Er wurde rot vor Verlegenheit.|Verlegenheit
+upload|der Upload|/ˈapˌloːt/|Der Upload ist fast fertig.|Upload
+north|der Norden|/ˈnɔʁdn̩/|Im Frühling fliegen die Vögel nach Norden.|Norden
+heater|die Heizung|/ˈhaɪ̯t͡sʊŋ/|Mach die Heizung an. Es ist kalt.|Heizung
+attend|anwesend sein|/ˈanveːzn̩t zaɪ̯n/|Viele Leute waren bei der Besprechung anwesend.|anwesend
+confuse|verwirren|/fɛɐ̯ˈvɪʁən/|Die Karte hat mich verwirrt.|verwirrt
+develop|heranwachsen|/hɛˈʁanˌvaksn̩/|Das Dorf ist zu einer großen Stadt herangewachsen.|herangewachsen
+gain|zulegen|/ˈt͡suːˌleːɡn̩/|Meine Katze hat diesen Winter zugelegt.|zugelegt
+obey|gehorchen|/ɡəˈhɔʁçn̩/|Der Hund gehorcht seinem Besitzer.|gehorcht
+provide|bereitstellen (bieten)|/ˈbiːtn̩/|Das Hotel bietet kostenloses Frühstück.|bietet
+rely|sich verlassen|/zɪç fɛɐ̯ˈlasn̩/|Du kannst dich auf mich verlassen.|verlassen
+select|auswählen|/ˈaʊ̯sˌvɛːlən/|Bitte wähle eine Farbe aus.|wähle
+surprise|überraschen|/yːbɐˈʁaʃn̩/|Wir haben Mama mit einem Kuchen überrascht.|überrascht
+applaud|applaudieren|/aplaʊ̯ˈdiːʁən/|Das Publikum hat laut applaudiert.|applaudiert
+download|herunterladen|/hɛˈʁʊntɐˌlaːdn̩/|Ich habe ein neues Spiel heruntergeladen.|heruntergeladen
+scan|scannen|/ˈskɛnən/|Der Kassierer hat die Milch gescannt.|gescannt
+get up|aus dem Bett kommen|/aʊ̯s deːm bɛt ˈkɔmən/|Ich komme jeden Tag um sechs aus dem Bett.|aus dem Bett
+look up|nachschlagen|/ˈnaːxˌʃlaːɡn̩/|Schlag das Wort im Wörterbuch nach.|Schlag
+watch out|Pass auf!|/pas ˈaʊ̯f/|Pass auf! Ein Auto kommt.|Pass auf
+come across|stoßen auf|/ˈʃtoːsn̩ aʊ̯f/|Ich bin in einer Kiste auf ein altes Foto gestoßen.|gestoßen
+warm up|sich aufwärmen|/zɪç ˈaʊ̯fˌvɛʁmən/|Die Spieler wärmen sich vor dem Spiel auf.|wärmen
+sell out|ausverkauft sein|/ˈaʊ̯sfɛɐ̯ˌkaʊ̯ft/|Die Karten waren in einer Stunde ausverkauft.|ausverkauft
+cross out|durchstreichen|/ˈdʊʁçˌʃtʁaɪ̯çn̩/|Streich die falsche Antwort durch.|Streich
+use up|aufbrauchen|/ˈaʊ̯fˌbʁaʊ̯xn̩/|Wir haben die ganze Milch aufgebraucht.|aufgebraucht
+public|öffentlich|/ˈœfn̩tlɪç/|Das ist ein öffentlicher Park.|öffentlicher
+aware|bewusst|/bəˈvʊst/|Sie war sich der Gefahr nicht bewusst.|bewusst
+exact|exakt|/ɛˈksakt/|Wie spät ist es exakt?|exakt
+helpful|hilfsbereit|/ˈhɪlfsbəˌʁaɪ̯t/|Unser Nachbar ist sehr hilfsbereit.|hilfsbereit
+missing|fehlend|/ˈfeːlənt/|Ein Puzzleteil ist fehlend, es fehlt.|fehlt
+pure|rein|/ʁaɪ̯n/|Dieser Ring ist aus reinem Gold.|reinem
+stupid|dumm|/dʊm/|Das war ein dummer Fehler.|dummer
+upper|ober|/ˈoːbɐ/|Die Tassen stehen im oberen Regal.|oberen
+automatic|automatisch|/aʊ̯toˈmaːtɪʃ/|Der Laden hat automatische Türen.|automatische
+convenient|praktisch|/ˈpʁaktɪʃ/|Diese Tasche ist sehr praktisch.|praktisch
+experienced|erfahren|/ɛɐ̯ˈfaːʁən/|Er ist ein erfahrener Pilot.|erfahrener
+handy|handlich|/ˈhantlɪç/|Ein Taschenmesser ist beim Zelten handlich.|handlich
+intelligent|intelligent|/ɪntɛliˈɡɛnt/|Delfine sind intelligente Tiere.|intelligente
+natural|natürlich|/naˈtyːɐ̯lɪç/|Dieser Saft hat nur natürlichen Zucker.|natürlichen
+playful|verspielt|/fɛɐ̯ˈʃpiːlt/|Der verspielte Welpe jagte seinen Schwanz.|verspielte
+risky|riskant|/ʁɪsˈkant/|Ohne Seil zu klettern ist riskant.|riskant
+stubborn|stur|/ʃtuːɐ̯/|Der sture Esel will sich nicht bewegen.|sture
+traditional|traditionell|/tʁadit͡sjoˈnɛl/|Sie trägt ein traditionelles Kleid.|traditionelles
+vivid|lebhaft (leuchtend)|/ˈlɔɪ̯çtn̩t/|Das Bild hat leuchtende Farben.|leuchtende
+constantly|ständig|/ˈʃtɛndɪç/|Das Baby weint ständig.|ständig
+highly|wärmstens|/ˈvɛʁmstn̩s/|Dieses Buch ist wärmstens zu empfehlen.|wärmstens
+properly|gründlich|/ˈɡʁʏntlɪç/|Wasch dir die Hände gründlich.|gründlich
+suit|der Anzug|/ˈanˌt͡suːk/|Er trägt einen Anzug zur Arbeit.|Anzug
+album|das Album|/ˈalbʊm/|Oma hat mir ihr Fotoalbum gezeigt.|Fotoalbum
+project|das Projekt|/pʁoˈjɛkt/|Unser Klassenprojekt handelt von Vulkanen.|Klassenprojekt
+luggage|das Gepäck|/ɡəˈpɛk/|Lass dein Gepäck nicht hier stehen.|Gepäck
+downtown|die Innenstadt|/ˈɪnənˌʃtat/|Die Innenstadt ist abends belebt.|Innenstadt
+pork|das Schweinefleisch|/ˈʃvaɪ̯nəˌflaɪ̯ʃ/|Ich esse kein Schweinefleisch.|Schweinefleisch
+brick|der Ziegelstein|/ˈt͡siːɡl̩ˌʃtaɪ̯n/|Das Haus ist aus roten Ziegelsteinen.|Ziegelsteinen
+engine|die Lokomotive|/lokomoˈtiːvə/|Die Lokomotive zog zehn Wagen.|Lokomotive
+bulb|die Glühbirne|/ˈɡlyːˌbɪʁnə/|Die Glühbirne ist durchgebrannt.|Glühbirne
+background|der Hintergrund|/ˈhɪntɐˌɡʁʊnt/|Im Hintergrund sind Berge.|Hintergrund
+circle|der Kreis|/kʁaɪ̯s/|Zeichne einen Kreis auf das Papier.|Kreis
+diet|die Ernährung|/ɛɐ̯ˈnɛːʁʊŋ/|Eine gesunde Ernährung enthält Gemüse.|Ernährung
+experience|die Erfahrung (das Erlebnis)|/ɛɐ̯ˈleːpnɪs/|Das Zelten war ein lustiges Erlebnis.|Erlebnis
+knowledge|das Wissen|/ˈvɪsn̩/|Bücher geben uns Wissen.|Wissen
+opinion|die Meinung|/ˈmaɪ̯nʊŋ/|Was ist deine Meinung?|Meinung
+space|der Weltraum|/ˈvɛltˌʁaʊ̯m/|Astronauten reisen im Weltraum.|Weltraum
+accident|der Unfall|/ˈʊnfal/|Auf der Straße gab es einen Autounfall.|Autounfall

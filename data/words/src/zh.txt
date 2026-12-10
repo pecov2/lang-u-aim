@@ -2798,3 +2798,103 @@ sheet|床单|chuángdān|她在床上铺了干净的床单。|床单
 award|奖项|jiǎngxiàng|他的画获得了奖项。|奖项
 choice|选择|xuǎnzé|甜点有三种可以选择。|选择
 detail|细节|xìjié|看看这幅画的细节。|细节
+exam|期末考试|qīmò kǎoshì|期末考试下周开始。|期末考试
+journey|旅程|lǚchéng|穿越沙漠的旅程花了三天。|旅程
+nature|大自然|dà zìrán|我很喜欢在大自然中散步。|大自然
+skill|技巧|jìqiǎo|抛球杂耍需要很多技巧。|技巧
+view|景色|jǐngsè|山顶的景色太美了。|景色
+bill|账单|zhàngdān|请给我们账单好吗？|账单
+challenge|挑战|tiǎozhàn|爬这面墙真是一个挑战。|挑战
+competition|竞赛|jìngsài|她赢得了歌唱竞赛。|竞赛
+department|专柜|zhuānguì|玩具专柜在三楼。|专柜
+drama|电视剧|diànshìjù|我们在电视上看了一部悲伤的电视剧。|电视剧
+favor|帮忙|bāngmáng|你能帮我一个忙吗？|忙
+ground|地面|dìmiàn|雨后地面湿湿的。|地面
+instruction|说明书|shuōmíngshū|开始之前请先读说明书。|说明书
+loss|输球|shūqiú|输球以后，球队很难过。|输球
+novel|小说|xiǎoshuō|他在读一本很长的小说。|小说
+pattern|图案|tú'àn|这件衬衫是条纹图案的。|图案
+portrait|肖像画|xiàoxiànghuà|墙上挂着国王的肖像画。|肖像画
+purpose|目的|mùdì|您来访的目的是什么？|目的
+routine|日常习惯|rìcháng xíguàn|刷牙是我早上日常习惯的一部分。|日常习惯
+silence|肃静|sùjìng|在图书馆里请保持肃静。|肃静
+stage|舞台|wǔtái|歌手在舞台上。|舞台
+symptom|症状|zhèngzhuàng|发烧是流感的症状。|症状
+title|书名|shūmíng|这本书的书名是什么？|书名
+union|工会|gōnghuì|工人们成立了工会。|工会
+wedding|婚礼|hūnlǐ|我们被邀请参加他们的婚礼。|婚礼
+explorer|探险家|tànxiǎnjiā|探险家到达了北极。|探险家
+technician|技术员|jìshùyuán|技术员修好了我们的网络。|技术员
+bonfire|大火堆|dà huǒduī|我们围着大火堆唱歌。|大火堆
+crane|起重机|qǐzhòngjī|起重机正在吊起钢梁。|起重机
+freezer|冷冻室|lěngdòngshì|冰淇淋在冷冻室里。|冷冻室
+poster|海报|hǎibào|墙上贴着一张电影海报。|海报
+tile|瓷砖|cízhuān|浴室里贴着蓝色的瓷砖。|瓷砖
+wrapper|糖纸|tángzhǐ|把糖纸扔进垃圾桶。|糖纸
+prescription|处方|chǔfāng|医生给了我一张处方。|处方
+telephone|座机|zuòjī|桌子上的座机在响。|座机
+feast|盛宴|shèngyàn|国王举办了一场盛宴。|盛宴
+granddaughter|孙女|sūnnǚ|奶奶在给孙女读书。|孙女
+embarrassment|难为情|nánwéiqíng|他难为情得脸都红了。|难为情
+upload|上传|shàngchuán|上传快要完成了。|上传
+north|北方|běifāng|春天鸟儿飞向北方。|北方
+heater|暖气|nuǎnqì|把暖气打开吧，好冷。|暖气
+attend|出席|chūxí|很多人出席了会议。|出席
+confuse|弄糊涂|nòng hútu|那张地图把我弄糊涂了。|弄糊涂
+develop|发展|fāzhǎn|那个村庄发展成了一座大城市。|发展
+gain|长胖|zhǎngpàng|我的猫这个冬天长胖了。|长胖
+obey|服从|fúcóng|那只狗服从主人。|服从
+provide|提供|tígōng|那家酒店提供免费早餐。|提供
+rely|依靠|yīkào|你可以依靠我。|依靠
+select|挑选|tiāoxuǎn|请挑选一个颜色。|挑选
+surprise|给惊喜|gěi jīngxǐ|我们用蛋糕给了妈妈一个惊喜。|惊喜
+applaud|喝彩|hècǎi|观众热烈地喝彩。|喝彩
+download|下载|xiàzài|我下载了一个新游戏。|下载
+scan|扫描|sǎomiáo|收银员扫描了牛奶。|扫描
+get up|起床|qǐchuáng|我每天六点起床。|起床
+look up|查|chá|在词典里查一下那个词。|查
+watch out|当心|dāngxīn|当心！有车来了。|当心
+come across|偶然发现|ǒurán fāxiàn|我在箱子里偶然发现了一张旧照片。|偶然发现
+warm up|热身|rèshēn|选手们在比赛前热身。|热身
+sell out|卖光|màiguāng|票一个小时就卖光了。|卖光
+cross out|划掉|huàdiào|把错误的答案划掉。|划掉
+use up|用完|yòngwán|我们把牛奶都用完了。|用完
+public|公共的|gōnggòng de|这是一个公共公园。|公共
+aware|意识到|yìshídào|她没有意识到危险。|意识到
+exact|确切的|quèqiè de|确切的时间是几点？|确切
+helpful|乐于助人的|lèyú zhùrén de|我们的邻居很乐于助人。|乐于助人
+missing|缺少的|quēshǎo de|拼图缺少一块。|缺少
+pure|纯的|chún de|这枚戒指是纯金做的。|纯金
+stupid|愚蠢的|yúchǔn de|那是个愚蠢的错误。|愚蠢
+upper|上面的|shàngmiàn de|杯子在上面的架子上。|上面
+automatic|自动的|zìdòng de|那家店有自动门。|自动
+convenient|方便的|fāngbiàn de|这个包很方便。|方便
+experienced|有经验的|yǒu jīngyàn de|他是一位有经验的飞行员。|有经验
+handy|好用的|hǎoyòng de|小刀露营时很好用。|好用
+intelligent|聪明的|cōngmíng de|海豚是聪明的动物。|聪明
+natural|天然的|tiānrán de|这种果汁只含天然糖分。|天然
+playful|爱玩的|ài wán de|爱玩的小狗追着自己的尾巴。|爱玩
+risky|有风险的|yǒu fēngxiǎn de|不用绳子攀爬有风险。|有风险
+stubborn|倔强的|juéjiàng de|倔强的驴子不肯动。|倔强
+traditional|传统的|chuántǒng de|她穿着传统服装。|传统
+vivid|鲜艳的|xiānyàn de|那幅画的颜色很鲜艳。|鲜艳
+constantly|老是|lǎoshì|那个婴儿老是哭。|老是
+highly|高度地|gāodù de|这本书受到高度推荐。|高度
+properly|好好地|hǎohǎo de|好好地洗手。|好好
+suit|西装|xīzhuāng|他穿西装去上班。|西装
+album|相册|xiàngcè|奶奶给我看了她的相册。|相册
+project|课题|kètí|我们班的课题是关于火山的。|课题
+luggage|行李|xíngli|请不要把行李留在这里。|行李
+downtown|市中心|shì zhōngxīn|市中心晚上也很热闹。|市中心
+pork|猪肉|zhūròu|我不吃猪肉。|猪肉
+brick|砖|zhuān|那座房子是用红砖建的。|红砖
+engine|火车头|huǒchētóu|火车头拉着十节车厢。|火车头
+bulb|灯泡|dēngpào|灯泡烧坏了。|灯泡
+background|背景|bèijǐng|背景里有山。|背景
+circle|圆圈|yuánquān|在纸上画一个圆圈。|圆圈
+diet|饮食|yǐnshí|健康的饮食包括蔬菜。|饮食
+experience|经历|jīnglì|露营是一次愉快的经历。|经历
+knowledge|知识|zhīshi|书给我们知识。|知识
+opinion|意见|yìjiàn|你的意见是什么？|意见
+space|太空|tàikōng|宇航员在太空中旅行。|太空
+accident|事故|shìgù|路上发生了一起车祸事故。|事故
