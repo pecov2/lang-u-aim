@@ -2498,3 +2498,103 @@ budget|예산|yesan|여행 예산이 적어요.|예산
 increase|증가하다|jeunggahada|이번 달에 매출이 증가했어요.|증가했어요
 decrease|감소하다|gamsohada|물고기 수가 감소했어요.|감소했어요
 expand|확장되다|hwakjangdoeda|그 도시는 빠르게 확장되고 있어요.|확장되고
+jacket|재킷|jaekit|재킷을 입어. 밖은 추워.|재킷을
+printer|프린터|peurinteo|프린터에 종이가 다 떨어졌어요.|프린터에
+boss|상사|sangsa|상사가 저에게 새 일을 맡겼어요.|상사가
+bruise|멍|meong|그는 무릎에 큰 멍이 있어요.|멍이
+subway|지하철|jihacheol|저는 지하철로 출근해요.|지하철로
+lawn|잔디밭|jandibat|아이들이 잔디밭에서 놀고 있어요.|잔디밭에서
+hall|강당|gangdang|콘서트는 큰 강당에서 열려요.|강당에서
+wire|전선|jeonseon|새 한 마리가 전선에 앉아 있어요.|전선에
+reservation|예약|yeyak|두 사람 예약을 했어요.|예약을
+area|지역|jiyeok|이 지역에는 가게가 많아요.|지역에는
+cash|현금|hyeongeum|현금으로 내도 돼요?|현금으로
+crime|범죄|beomjoe|도둑질은 범죄예요.|범죄예요
+enemy|적|jeok|고양이와 쥐는 서로 적이에요.|적이에요
+human|인간|ingan|인간과 개는 좋은 친구예요.|인간과
+mistake|실수|silsu|시험에서 실수했어요.|실수했어요
+reason|이유|iyu|늦은 이유를 말해 줘.|이유를
+truth|진실|jinsil|진실을 말해 주세요.|진실을
+arrival|도착|dochak|우리는 기차의 도착을 기다리고 있어요.|도착을
+center|중앙|jungang|공원 중앙에 분수가 있어요.|중앙에
+comedy|코미디|komidi|재미있는 코미디를 봤어요.|코미디를
+custom|관습|gwanseup|인사는 일본의 관습이에요.|관습이에요
+display|진열|jinyeol|케이크들이 진열창에 진열되어 있어요.|진열되어
+exhibition|전시회|jeonsihoe|미술 전시회에 갔어요.|전시회에
+grade|성적|seongjeok|그녀는 수학에서 좋은 성적을 받았어요.|성적을
+image|이미지|imiji|화면의 이미지가 아주 선명해요.|이미지가
+lawyer|변호사|byeonhosa|변호사가 판사와 이야기하고 있어요.|변호사가
+nation|국가|gukga|많은 국가가 올림픽에 참가했어요.|국가가
+parade|퍼레이드|peoreideu|거리에서 퍼레이드를 봤어요.|퍼레이드를
+poetry|시|si|그녀는 시 읽는 것을 좋아해요.|시
+priest|사제|saje|사제가 교회에 서 있어요.|사제가
+reminder|메모 (잊지 않게)|memo|냉장고에 잊지 않으려고 메모를 붙였어요.|메모를
+shelter|피할 곳|pihal got|나무 아래에서 비를 피할 곳을 찾았어요.|피할 곳을
+spirit|사기 (기운)|sagi|팀은 이겨서 사기가 높아요.|사기가
+surgeon|외과 의사|oegwa uisa|외과 의사가 손을 씻고 있어요.|외과 의사가
+thief|도둑|doduk|도둑이 가방을 들고 도망쳤어요.|도둑이
+trick|마술|masul|마술사가 카드 마술을 보여 줬어요.|마술을
+vocabulary|어휘|eohwi|책을 읽으면 어휘가 늘어요.|어휘가
+coworker|동료|dongnyo|동료들과 점심을 먹었어요.|동료들과
+researcher|연구자|yeonguja|연구자가 식물을 관찰하고 있어요.|연구자가
+banner|현수막|hyeonsumak|팬들이 큰 현수막을 들고 있어요.|현수막을
+collar|옷깃|otgit|그의 셔츠 옷깃이 더러워요.|옷깃이
+fabric|옷감|otgam|그녀는 원피스를 만들 옷감을 고르고 있어요.|옷감을
+menu|메뉴|menyu|메뉴 좀 볼 수 있을까요?|메뉴
+sunscreen|선크림|seonkeurim|해변에서는 선크림을 바르세요.|선크림을
+windowsill|창턱|changteok|고양이가 창턱에서 자고 있어요.|창턱에서
+commuter|통근자|tonggeunja|기차가 통근자들로 가득해요.|통근자들로
+note|쪽지|jjokji|그녀는 탁자 위에 쪽지를 남겼어요.|쪽지를
+brunch|브런치|beureonchi|일요일에 카페에서 브런치를 먹었어요.|브런치를
+moonlight|달빛|dalbit|호수가 달빛에 빛나고 있어요.|달빛에
+boredom|지루함|jiruham|그는 지루함에 하품을 했어요.|지루함에
+follower|팔로워|pallowo|그녀의 계정에는 팔로워가 많아요.|팔로워가
+takeoff|이륙|iryuk|이륙 전에 안전벨트를 매세요.|이륙
+maze|미로|miro|아이들이 미로에서 길을 잃었어요.|미로에서
+appear|나타나다|natanada|비가 온 뒤에 무지개가 나타났어요.|나타났어요
+cause|일으키다|ireukida|폭풍이 큰 피해를 일으켰어요.|일으켰어요
+delay|지연시키다|jiyeonsikida|눈 때문에 비행기가 지연되었어요.|지연되었어요
+expect|예상하다|yesanghada|내일은 비가 올 거라고 예상해요.|예상해요
+manage|해내다|haenaeda|그는 결국 벽을 다 올라가는 걸 해냈어요.|해냈어요
+prevent|예방하다|yebanghada|손을 씻으면 감기를 예방할 수 있어요.|예방할
+reduce|줄이다|jurida|쓰레기의 양을 줄입시다.|줄입시다
+ruin|망치다|mangchida|비 때문에 소풍을 망쳤어요.|망쳤어요
+supply|공급하다|gonggeuphada|그 농장은 마을에 우유를 공급해요.|공급해요
+amuse|즐겁게 하다|jeulgeopge hada|광대가 아이들을 즐겁게 했어요.|즐겁게
+confirm|재확인하다|jaehwaginhada|좌석 번호를 재확인해 주세요.|재확인해
+recover|회복하다|hoebokhada|그녀는 감기에서 금방 회복했어요.|회복했어요
+turn off|끄다|kkeuda|나갈 때 불을 꺼 줘.|꺼
+check out|체크아웃하다|chekeuautada|10시에 호텔에서 체크아웃했어요.|체크아웃했어요
+sign up|신청하다|sincheonghada|수영 교실에 신청했어요.|신청했어요
+take part|참가하다|chamgahada|많은 선수가 경주에 참가했어요.|참가했어요
+take over|이어받다|ieobatda|언니가 요리를 이어받았어요.|이어받았어요
+move on|넘어가다|neomeogada|다음 페이지로 넘어갑시다.|넘어갑시다
+bring up|키우다|kiuda|할머니가 저를 키워 주셨어요.|키워
+shut down|폐업하다|pyeeopada|그 공장은 작년에 폐업했어요.|폐업했어요
+amazing|놀라운|nollaun|꼭대기에서 보는 경치가 놀라워요.|놀라워요
+able|할 수 있는|hal su inneun|아기는 이제 걸을 수 있어요.|수 있어요
+direct|직항의|jikangui|이건 런던으로 가는 직항편이에요.|직항편이에요
+general|일반적인|ilbanjeogin|이 책은 일반 독자를 위한 책이에요.|일반
+mean|못된|motdoen|동생한테 못되게 굴지 마.|못되게
+powerful|강력한|gangnyeokan|이건 아주 강력한 자석이에요.|강력한
+social|사회적인|sahoejeogin|개미는 사회를 이루는 곤충이에요.|사회를
+ugly|못생긴|motsaenggin|그 아기 오리는 자기가 못생겼다고 생각했어요.|못생겼다고
+anxious|불안한|buranhan|그녀는 시험 전에 불안했어요.|불안했어요
+comic|익살스러운|iksalseureoun|그는 고양이를 익살스럽게 그렸어요.|익살스럽게
+entire|통째로의|tongjjaeroui|그는 피자를 통째로 혼자 먹었어요.|통째로
+gifted|재능 있는|jaeneung inneun|그녀는 재능 있는 피아니스트예요.|재능 있는
+independent|독립한|dongnipan|새끼 고양이는 이제 독립했어요.|독립했어요
+musical|음악적인|eumakjeogin|우리 가족은 모두 음악적 재능이 있어요.|음악적
+painful|아픈|apeun|충치가 너무 아파요.|아파요
+reasonable|적당한|jeokdanghan|이 가방 가격은 적당해요.|적당해요
+spacious|넓은|neolbeun|새 거실은 넓어요.|넓어요
+thrilled|신난|sinnan|아이들은 눈을 보고 신났어요.|신났어요
+unusual|특이한|teugihan|이건 특이한 꽃이에요.|특이한
+accidentally|실수로|silsuro|실수로 컵을 깨뜨렸어요.|실수로
+fully|가득|gadeuk|배터리가 가득 충전됐어요.|가득
+perfectly|완벽하게|wanbyeokage|케이크가 완벽하게 만들어졌어요.|완벽하게
+unexpectedly|뜻밖에|tteutbakke|삼촌이 뜻밖에 우리 집에 왔어요.|뜻밖에
+skirt|치마|chima|그녀는 긴 치마를 입고 있어요.|치마를
+charger|충전기|chungjeongi|휴대폰 충전기를 깜빡했어요.|충전기를
+salary|월급|wolgeup|그는 매달 월급을 받아요.|월급을
+scar|흉터|hyungteo|그는 팔에 흉터가 있어요.|흉터가

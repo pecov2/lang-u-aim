@@ -2498,3 +2498,103 @@ budget|预算|yùsuàn|这次旅行的预算很少。|预算
 increase|增加|zēngjiā|这个月销售额增加了。|增加
 decrease|减少|jiǎnshǎo|鱼的数量减少了。|减少
 expand|扩张|kuòzhāng|这座城市正在迅速扩张。|扩张
+jacket|夹克|jiákè|穿上夹克吧，外面很冷。|夹克
+printer|打印机|dǎyìnjī|打印机没有纸了。|打印机
+boss|老板|lǎobǎn|老板给了我一个新项目。|老板
+bruise|瘀青|yūqīng|他的膝盖上有一大块瘀青。|瘀青
+subway|地铁|dìtiě|我坐地铁上班。|地铁
+lawn|草坪|cǎopíng|孩子们在草坪上玩。|草坪
+hall|大厅|dàtīng|音乐会在一个大厅里举行。|大厅
+wire|电线|diànxiàn|一只鸟停在电线上。|电线
+reservation|预订|yùdìng|我预订了两个人的位子。|预订
+area|地区|dìqū|这个地区有很多商店。|地区
+cash|现金|xiànjīn|我可以用现金付款吗？|现金
+crime|犯罪|fànzuì|偷东西是犯罪。|犯罪
+enemy|敌人|dírén|猫和老鼠是敌人。|敌人
+human|人类|rénlèi|人类和狗是好朋友。|人类
+mistake|错误|cuòwù|我在考试中犯了一个错误。|错误
+reason|原因|yuányīn|告诉我你迟到的原因。|原因
+truth|真相|zhēnxiàng|请告诉我真相。|真相
+arrival|抵达|dǐdá|我们在等火车抵达。|抵达
+center|中央|zhōngyāng|公园中央有一个喷泉。|中央
+comedy|喜剧|xǐjù|我们看了一部好笑的喜剧。|喜剧
+custom|习俗|xísú|鞠躬是日本的习俗。|习俗
+display|陈列|chénliè|蛋糕陈列在橱窗里。|陈列
+exhibition|展览会|zhǎnlǎnhuì|我们去了一个美术展览会。|展览会
+grade|成绩|chéngjì|她数学考了好成绩。|成绩
+image|图像|túxiàng|屏幕上的图像很清晰。|图像
+lawyer|律师|lǜshī|律师在和法官说话。|律师
+nation|各国|gèguó|世界各国参加了奥运会。|各国
+parade|巡游|xúnyóu|我们在街上看了巡游。|巡游
+poetry|诗歌|shīgē|她喜欢读诗歌。|诗歌
+priest|神父|shénfù|神父站在教堂里。|神父
+reminder|提醒的便条|tíxǐng de biàntiáo|我在冰箱上贴了一张提醒的便条。|提醒的便条
+shelter|避雨处|bìyǔchù|我们在树下找到了避雨处。|避雨处
+spirit|士气|shìqì|赢了以后，球队士气高涨。|士气
+surgeon|外科医生|wàikē yīshēng|外科医生在洗手。|外科医生
+thief|小偷|xiǎotōu|小偷拿着包跑了。|小偷
+trick|戏法|xìfǎ|魔术师给我们变了一个扑克牌戏法。|戏法
+vocabulary|词汇|cíhuì|读书能增加你的词汇。|词汇
+coworker|同事|tóngshì|我和同事们一起吃了午饭。|同事
+researcher|研究员|yánjiūyuán|研究员在观察一株植物。|研究员
+banner|横幅|héngfú|球迷们举着一条大横幅。|横幅
+collar|衣领|yīlǐng|他衬衫的衣领脏了。|衣领
+fabric|布料|bùliào|她在挑做裙子的布料。|布料
+menu|菜单|càidān|可以给我看一下菜单吗？|菜单
+sunscreen|防晒霜|fángshàishuāng|在海边要涂防晒霜。|防晒霜
+windowsill|窗台|chuāngtái|一只猫在窗台上睡觉。|窗台
+commuter|通勤者|tōngqínzhě|火车上挤满了通勤者。|通勤者
+note|便条|biàntiáo|她在桌子上留了一张便条。|便条
+brunch|早午餐|zǎowǔcān|星期天我们在咖啡馆吃了早午餐。|早午餐
+moonlight|月光|yuèguāng|湖面在月光下闪闪发光。|月光
+boredom|百无聊赖|bǎi wú liáo lài|他百无聊赖地打了个哈欠。|百无聊赖
+follower|粉丝|fěnsī|她的账号有很多粉丝。|粉丝
+takeoff|起飞|qǐfēi|起飞前请系好安全带。|起飞
+maze|迷宫|mígōng|孩子们在迷宫里迷路了。|迷宫
+appear|出现|chūxiàn|雨后出现了一道彩虹。|出现
+cause|造成|zàochéng|暴风雨造成了很大的损失。|造成
+delay|延误|yánwù|大雪延误了我们的航班。|延误
+expect|预计|yùjì|我预计明天会下雨。|预计
+manage|设法做到|shèfǎ zuòdào|他设法爬上了墙。|设法
+prevent|预防|yùfáng|洗手可以预防感冒。|预防
+reduce|降低|jiàngdī|我们来降低垃圾的量吧。|降低
+ruin|毁了|huǐle|雨毁了我们的野餐。|毁了
+supply|供应|gōngyìng|那个农场给小镇供应牛奶。|供应
+amuse|逗乐|dòulè|小丑把孩子们逗乐了。|逗乐
+confirm|确认|quèrèn|请确认您的座位号。|确认
+recover|康复|kāngfù|她很快从感冒中康复了。|康复
+turn off|关掉|guāndiào|出去的时候把灯关掉。|关掉
+check out|退房|tuìfáng|我们十点从酒店退房了。|退房
+sign up|报名|bàomíng|我报名参加了游泳班。|报名
+take part|参加|cānjiā|很多跑者参加了比赛。|参加
+take over|接手|jiēshǒu|姐姐接手了做饭的事。|接手
+move on|继续下去|jìxù xiàqù|我们继续下去，看下一页。|继续下去
+bring up|抚养|fǔyǎng|奶奶把我抚养长大。|抚养
+shut down|关闭|guānbì|那家工厂去年关闭了。|关闭
+amazing|惊人的|jīngrén de|山顶上的风景太惊人了。|惊人
+able|能够|nénggòu|宝宝现在能够走路了。|能够
+direct|直达的|zhídá de|这是飞往伦敦的直达航班。|直达
+general|一般的|yìbān de|这本书是给一般读者看的。|一般
+mean|刻薄的|kèbó de|别对弟弟那么刻薄。|刻薄
+powerful|强力的|qiánglì de|这是一块非常强力的磁铁。|强力
+social|群居的|qúnjū de|蚂蚁是群居的昆虫。|群居
+ugly|丑的|chǒu de|那只小鸭子觉得自己很丑。|丑
+anxious|焦虑的|jiāolǜ de|她考试前很焦虑。|焦虑
+comic|搞笑的|gǎoxiào de|他画了一张猫的搞笑画。|搞笑
+entire|整个的|zhěnggè de|他一个人吃了整个比萨。|整个
+gifted|有天赋的|yǒu tiānfù de|她是一位有天赋的钢琴家。|有天赋
+independent|独立的|dúlì de|小猫现在独立了。|独立
+musical|有音乐天分的|yǒu yīnyuè tiānfèn de|我们家的人都很有音乐天分。|音乐天分
+painful|疼痛的|téngtòng de|我的蛀牙非常疼。|疼
+reasonable|合理的|hélǐ de|这个包的价格很合理。|合理
+spacious|宽阔的|kuānkuò de|我们的新客厅很宽阔。|宽阔
+thrilled|兴奋极了的|xīngfèn jíle de|孩子们看到雪兴奋极了。|兴奋极了
+unusual|不寻常的|bù xúncháng de|这是一种不寻常的花。|不寻常
+accidentally|无意中|wúyì zhōng|我无意中打碎了杯子。|无意中
+fully|满(充满)|mǎn|电池已经充满了。|满
+perfectly|完美地|wánměi de|蛋糕做得很完美。|完美
+unexpectedly|出乎意料地|chūhū yìliào de|叔叔出乎意料地来看我们了。|出乎意料
+skirt|裙子|qúnzi|她穿着一条长裙子。|裙子
+charger|充电器|chōngdiànqì|我忘带手机充电器了。|充电器
+salary|工资|gōngzī|他每个月领工资。|工资
+scar|伤疤|shāngbā|他的胳膊上有一道伤疤。|伤疤

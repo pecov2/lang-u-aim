@@ -2498,3 +2498,103 @@ budget|le budget|/byd.ʒɛ/|Nous avons un petit budget pour le voyage.|budget
 increase|augmenter|/oɡ.mɑ̃.te/|Les ventes ont augmenté ce mois-ci.|augmenté
 decrease|diminuer|/di.mi.nɥe/|Le nombre de poissons a diminué.|diminué
 expand|s'agrandir|/sa.ɡʁɑ̃.diʁ/|La ville s'agrandit rapidement.|s'agrandit
+jacket|la veste|/vɛst/|Mets ta veste. Il fait froid dehors.|veste
+printer|l'imprimante|/ɛ̃.pʁi.mɑ̃t/|L'imprimante n'a plus de papier.|imprimante
+boss|le patron|/pa.tʁɔ̃/|Mon patron m'a donné un nouveau projet.|patron
+bruise|l'ecchymose|/e.ki.moz/|Il a une grosse ecchymose au genou.|ecchymose
+subway|le métro|/me.tʁo/|Je prends le métro pour aller au travail.|métro
+lawn|la pelouse|/pə.luz/|Les enfants jouent sur la pelouse.|pelouse
+hall|la salle|/sal/|Le concert a lieu dans une grande salle.|salle
+wire|le fil électrique|/fil e.lɛk.tʁik/|Un oiseau est posé sur le fil électrique.|fil électrique
+reservation|la réservation|/ʁe.zɛʁ.va.sjɔ̃/|J'ai fait une réservation pour deux personnes.|réservation
+area|le quartier|/kaʁ.tje/|Ce quartier est plein de magasins.|quartier
+cash|les espèces|/ɛs.pɛs/|Je peux payer en espèces ?|espèces
+crime|le crime (délit)|/kʁim/|Voler est un crime.|crime
+enemy|l'ennemi|/ɛn.mi/|Le chat et la souris sont ennemis.|ennemis
+human|l'être humain|/ɛtʁ y.mɛ̃/|Les êtres humains et les chiens sont de bons amis.|êtres humains
+mistake|l'erreur|/e.ʁœʁ/|J'ai fait une erreur à l'examen.|erreur
+reason|la raison|/ʁɛ.zɔ̃/|Dis-moi la raison de ton retard.|raison
+truth|la vérité|/ve.ʁi.te/|Dis-moi la vérité, s'il te plaît.|vérité
+arrival|l'arrivée|/a.ʁi.ve/|Nous attendons l'arrivée du train.|arrivée
+center|le centre|/sɑ̃tʁ/|Il y a une fontaine au centre du parc.|centre
+comedy|la comédie|/kɔ.me.di/|Nous avons regardé une comédie drôle.|comédie
+custom|la coutume|/ku.tym/|S'incliner est une coutume japonaise.|coutume
+display|l'étalage|/e.ta.laʒ/|Les gâteaux sont à l'étalage dans la vitrine.|étalage
+exhibition|l'exposition|/ɛks.po.zi.sjɔ̃/|Nous sommes allés à une exposition d'art.|exposition
+grade|la note|/nɔt/|Elle a eu une bonne note en maths.|note
+image|l'image|/i.maʒ/|L'image à l'écran est très nette.|image
+lawyer|l'avocate (l'avocat)|/a.vɔ.kat/|L'avocate parle avec le juge.|avocate
+nation|la nation|/na.sjɔ̃/|Beaucoup de nations ont participé aux Jeux olympiques.|nations
+parade|le défilé|/de.fi.le/|Nous avons regardé le défilé dans la rue.|défilé
+poetry|la poésie|/pɔ.e.zi/|Elle aime lire de la poésie.|poésie
+priest|le prêtre|/pʁɛtʁ/|Le prêtre est debout dans l'église.|prêtre
+reminder|le pense-bête|/pɑ̃s.bɛt/|J'ai mis un pense-bête sur le frigo.|pense-bête
+shelter|l'abri|/a.bʁi/|Nous avons trouvé un abri sous un arbre.|abri
+spirit|le moral|/mɔ.ʁal/|L'équipe a le moral après la victoire.|moral
+surgeon|la chirurgienne (le chirurgien)|/ʃi.ʁyʁ.ʒjɛn/|La chirurgienne se lave les mains.|chirurgienne
+thief|le voleur|/vɔ.lœʁ/|Le voleur s'est enfui avec un sac.|voleur
+trick|le tour de magie|/tuʁ də ma.ʒi/|Le magicien nous a montré un tour de magie avec des cartes.|tour de magie
+vocabulary|le vocabulaire|/vɔ.ka.by.lɛʁ/|Lire des livres enrichit le vocabulaire.|vocabulaire
+coworker|le collègue|/kɔ.lɛɡ/|J'ai déjeuné avec mes collègues.|collègues
+researcher|la chercheuse (le chercheur)|/ʃɛʁ.ʃøz/|La chercheuse observe une plante.|chercheuse
+banner|la banderole|/bɑ̃.dʁɔl/|Les supporters tiennent une grande banderole.|banderole
+collar|le col|/kɔl/|Le col de sa chemise est sale.|col
+fabric|le tissu|/ti.sy/|Elle choisit du tissu pour une robe.|tissu
+menu|le menu|/mə.ny/|Je peux voir le menu, s'il vous plaît ?|menu
+sunscreen|la crème solaire|/kʁɛm sɔ.lɛʁ/|Mets de la crème solaire à la plage.|crème solaire
+windowsill|le rebord de fenêtre|/ʁə.bɔʁ də fə.nɛtʁ/|Un chat dort sur le rebord de fenêtre.|rebord de fenêtre
+commuter|le banlieusard|/bɑ̃.ljø.zaʁ/|Le train est plein de banlieusards.|banlieusards
+note|le petit mot|/pə.ti mo/|Elle a laissé un petit mot sur la table.|petit mot
+brunch|le brunch|/bʁœnʃ/|Dimanche, nous avons pris un brunch dans un café.|brunch
+moonlight|le clair de lune|/klɛʁ də lyn/|Le lac brille au clair de lune.|clair de lune
+boredom|l'ennui|/ɑ̃.nɥi/|Il a bâillé d'ennui.|ennui
+follower|l'abonné|/a.bɔ.ne/|Son compte a beaucoup d'abonnés.|abonnés
+takeoff|le décollage|/de.kɔ.laʒ/|Attachez votre ceinture avant le décollage.|décollage
+maze|le labyrinthe|/la.bi.ʁɛ̃t/|Les enfants sont perdus dans le labyrinthe.|labyrinthe
+appear|apparaître|/a.pa.ʁɛtʁ/|Un arc-en-ciel est apparu après la pluie.|apparu
+cause|causer|/ko.ze/|La tempête a causé beaucoup de dégâts.|causé
+delay|retarder|/ʁə.taʁ.de/|La neige a retardé notre vol.|retardé
+expect|s'attendre à|/s‿a.tɑ̃dʁ a/|Je m'attends à ce qu'il pleuve demain.|m'attends
+manage|réussir à|/ʁe.y.siʁ a/|Il a réussi à escalader le mur.|réussi
+prevent|empêcher|/ɑ̃.pe.ʃe/|Se laver les mains empêche d'attraper un rhume.|empêche
+reduce|réduire|/ʁe.dɥiʁ/|Réduisons la quantité de déchets.|Réduisons
+ruin|gâcher|/ɡa.ʃe/|La pluie a gâché notre pique-nique.|gâché
+supply|approvisionner|/a.pʁɔ.vi.zjɔ.ne/|La ferme approvisionne la ville en lait.|approvisionne
+amuse|amuser|/a.my.ze/|Le clown a amusé les enfants.|amusé
+confirm|confirmer|/kɔ̃.fiʁ.me/|Veuillez confirmer votre numéro de place.|confirmer
+recover|se remettre|/sə ʁə.mɛtʁ/|Elle s'est vite remise de son rhume.|remise
+turn off|éteindre|/e.tɛ̃dʁ/|Éteins la lumière quand tu sors.|Éteins
+check out|libérer la chambre|/li.be.ʁe la ʃɑ̃bʁ/|Nous avons libéré la chambre à dix heures.|libéré la chambre
+sign up|s'inscrire|/sɛ̃s.kʁiʁ/|Je me suis inscrit au cours de natation.|inscrit
+take part|participer|/paʁ.ti.si.pe/|Beaucoup de coureurs ont participé à la course.|participé
+take over|prendre le relais|/pʁɑ̃dʁ lə ʁə.lɛ/|Ma sœur a pris le relais pour la cuisine.|pris le relais
+move on|passer à|/pa.se a/|Passons à la page suivante.|Passons
+bring up|élever|/el.ve/|Ma grand-mère m'a élevé.|élevé
+shut down|fermer définitivement|/fɛʁ.me de.fi.ni.tiv.mɑ̃/|L'usine a fermé définitivement l'année dernière.|fermé définitivement
+amazing|incroyable|/ɛ̃.kʁwa.jabl/|La vue du sommet est incroyable.|incroyable
+able|capable|/ka.pabl/|Le bébé est maintenant capable de marcher.|capable
+direct|direct|/di.ʁɛkt/|C'est un vol direct pour Londres.|direct
+general|général|/ʒe.ne.ʁal/|Ce livre s'adresse au lecteur général.|général
+mean|méchant|/me.ʃɑ̃/|Ne sois pas méchant avec ton petit frère.|méchant
+powerful|puissant|/pɥi.sɑ̃/|C'est un aimant très puissant.|puissant
+social|social|/sɔ.sjal/|Les fourmis sont des insectes sociaux.|sociaux
+ugly|laid|/lɛ/|Le caneton pensait qu'il était laid.|laid
+anxious|anxieux|/ɑ̃k.sjø/|Elle était anxieuse avant l'examen.|anxieuse
+comic|comique|/kɔ.mik/|Il a fait un dessin comique du chat.|comique
+entire|en entier|/ɑ̃.n‿ɑ̃.tje/|Il a mangé la pizza en entier tout seul.|en entier
+gifted|doué|/dwe/|C'est une pianiste douée.|douée
+independent|indépendant|/ɛ̃.de.pɑ̃.dɑ̃/|Le chaton est maintenant indépendant.|indépendant
+musical|musicien (doué en musique)|/my.zi.sjɛ̃/|Ma famille est très musicienne.|musicienne
+painful|douloureux|/du.lu.ʁø/|Ma dent cariée est très douloureuse.|douloureuse
+reasonable|raisonnable|/ʁɛ.zɔ.nabl/|Le prix de ce sac est raisonnable.|raisonnable
+spacious|vaste|/vast/|Notre nouveau salon est vaste.|vaste
+thrilled|aux anges|/o.z‿ɑ̃ʒ/|Les enfants étaient aux anges de voir la neige.|aux anges
+unusual|inhabituel|/i.na.bi.tɥɛl/|C'est une fleur inhabituelle.|inhabituelle
+accidentally|par accident|/paʁ ak.si.dɑ̃/|J'ai cassé la tasse par accident.|par accident
+fully|entièrement|/ɑ̃.tjɛʁ.mɑ̃/|La batterie est entièrement chargée.|entièrement
+perfectly|parfaitement|/paʁ.fɛt.mɑ̃/|Le gâteau est parfaitement réussi.|parfaitement
+unexpectedly|à l'improviste|/a lɛ̃.pʁɔ.vist/|Mon oncle est venu nous voir à l'improviste.|à l'improviste
+skirt|la jupe|/ʒyp/|Elle porte une jupe longue.|jupe
+charger|le chargeur|/ʃaʁ.ʒœʁ/|J'ai oublié mon chargeur de téléphone.|chargeur
+salary|le salaire|/sa.lɛʁ/|Il reçoit son salaire tous les mois.|salaire
+scar|la cicatrice|/si.ka.tʁis/|Il a une cicatrice sur le bras.|cicatrice

@@ -2498,3 +2498,103 @@ budget|o orçamento|/oʁsaˈmẽtu/|Nós temos um orçamento pequeno para a viag
 increase|aumentar|/awmẽˈtaʁ/|As vendas aumentaram este mês.|aumentaram
 decrease|diminuir|/dʒiminuˈiʁ/|O número de peixes diminuiu.|diminuiu
 expand|expandir-se|/ispɐ̃ˈdʒiʁsi/|A cidade está se expandindo rápido.|expandindo
+jacket|a jaqueta|/ʒaˈketɐ/|Vista a jaqueta. Está frio lá fora.|jaqueta
+printer|a impressora|/ĩpɾeˈsoɾɐ/|A impressora está sem papel.|impressora
+boss|o chefe|/ˈʃɛfi/|O meu chefe me deu um projeto novo.|chefe
+bruise|o hematoma (roxo)|/emaˈtomɐ/|Ele tem um hematoma grande no joelho.|hematoma
+subway|o metrô|/meˈtɾo/|Eu vou para o trabalho de metrô.|metrô
+lawn|a grama do jardim|/ˈɡɾɐmɐ du ʒaʁˈdʒĩ/|As crianças estão brincando na grama do jardim.|grama do jardim
+hall|o salão|/saˈlɐ̃w̃/|O show é num salão grande.|salão
+wire|o fio|/ˈfiu/|Um pássaro está pousado no fio.|fio
+reservation|a reserva|/ʁeˈzɛʁvɐ/|Eu fiz uma reserva para duas pessoas.|reserva
+area|a área (região)|/ˈaɾjɐ/|Esta área está cheia de lojas.|área
+cash|o dinheiro vivo|/dʒĩˈɲejɾu ˈvivu/|Posso pagar em dinheiro vivo?|dinheiro vivo
+crime|o crime|/ˈkɾimi/|Roubar é crime.|crime
+enemy|o inimigo|/iniˈmiɡu/|O gato e o rato são inimigos.|inimigos
+human|o ser humano|/ˈseʁ uˈmɐnu/|Os seres humanos e os cães são bons amigos.|seres humanos
+mistake|o erro|/ˈeʁu/|Eu cometi um erro na prova.|erro
+reason|o motivo|/moˈtʃivu/|Me diga o motivo do seu atraso.|motivo
+truth|a pura verdade|/ˈpuɾɐ veʁˈdadʒi/|Por favor, me diga a pura verdade.|pura verdade
+arrival|a chegada|/ʃeˈɡadɐ/|Estamos esperando a chegada do trem.|chegada
+center|o centro|/ˈsẽtɾu/|Tem uma fonte no centro do parque.|centro
+comedy|a comédia|/koˈmɛdʒjɐ/|Nós assistimos a uma comédia engraçada.|comédia
+custom|o costume|/kosˈtumi/|Fazer reverência é um costume japonês.|costume
+display|a exposição (vitrine)|/ispoziˈsɐ̃w̃/|Os bolos estão em exposição na vitrine.|exposição
+exhibition|a exposição de arte|/ispoziˈsɐ̃w̃ dʒi ˈaʁtʃi/|Nós fomos a uma exposição de arte.|exposição de arte
+grade|a nota|/ˈnɔtɐ/|Ela tirou uma nota boa em matemática.|nota
+image|a imagem|/iˈmaʒẽj̃/|A imagem na tela está muito nítida.|imagem
+lawyer|o advogado|/adʒivoˈɡadu/|O advogado está falando com o juiz.|advogado
+nation|a nação|/naˈsɐ̃w̃/|Muitas nações participaram das Olimpíadas.|nações
+parade|o desfile|/deˈzfili/|Nós vimos o desfile na rua.|desfile
+poetry|a poesia|/poeˈziɐ/|Ela gosta de ler poesia.|poesia
+priest|o padre|/ˈpadɾi/|O padre está em pé na igreja.|padre
+reminder|o lembrete|/lẽˈbɾetʃi/|Eu coloquei um lembrete na geladeira.|lembrete
+shelter|o abrigo (refúgio)|/aˈbɾiɡu/|Nós encontramos abrigo da chuva debaixo de uma árvore.|abrigo
+spirit|o ânimo|/ˈɐnimu/|O time está com o ânimo lá em cima depois da vitória.|ânimo
+surgeon|a cirurgiã (o cirurgião)|/siɾuʁʒiˈɐ̃/|A cirurgiã está lavando as mãos.|cirurgiã
+thief|o ladrão|/laˈdɾɐ̃w̃/|O ladrão fugiu com uma bolsa.|ladrão
+trick|o truque|/ˈtɾuki/|O mágico mostrou um truque de cartas.|truque
+vocabulary|o vocabulário|/vokabuˈlaɾju/|Ler livros ajuda o vocabulário a crescer.|vocabulário
+coworker|o colega de trabalho|/koˈlɛɡɐ dʒi tɾaˈbaʎu/|Eu almocei com os colegas de trabalho.|colegas de trabalho
+researcher|a pesquisadora (o pesquisador)|/peskizaˈdoɾɐ/|A pesquisadora está observando uma planta.|pesquisadora
+banner|a faixa|/ˈfajʃɐ/|Os torcedores estão segurando uma faixa grande.|faixa
+collar|a gola|/ˈɡɔlɐ/|A gola da camisa dele está suja.|gola
+fabric|o tecido|/teˈsidu/|Ela está escolhendo tecido para um vestido.|tecido
+menu|o cardápio|/kaʁˈdapju/|Posso ver o cardápio, por favor?|cardápio
+sunscreen|o protetor solar|/pɾoteˈtoʁ soˈlaʁ/|Passe protetor solar na praia.|protetor solar
+windowsill|o parapeito da janela|/paɾaˈpejtu da ʒaˈnɛlɐ/|Um gato está dormindo no parapeito da janela.|parapeito da janela
+commuter|o passageiro diário|/pasaˈʒejɾu dʒiˈaɾju/|O trem está cheio de passageiros diários.|passageiros diários
+note|o bilhete|/biˈʎetʃi/|Ela deixou um bilhete na mesa.|bilhete
+brunch|o brunch|/ˈbɾɐ̃ʃi/|No domingo nós comemos um brunch num café.|brunch
+moonlight|o luar|/luˈaʁ/|O lago está brilhando sob o luar.|luar
+boredom|o tédio|/ˈtɛdʒju/|Ele bocejou de tédio.|tédio
+follower|o seguidor|/seɡiˈdoʁ/|A conta dela tem muitos seguidores.|seguidores
+takeoff|a decolagem|/dekoˈlaʒẽj̃/|Aperte o cinto antes da decolagem.|decolagem
+maze|o labirinto|/labiˈɾĩtu/|As crianças se perderam no labirinto.|labirinto
+appear|aparecer|/apaɾeˈseʁ/|Um arco-íris apareceu depois da chuva.|apareceu
+cause|causar|/kawˈzaʁ/|A tempestade causou muitos estragos.|causou
+delay|atrasar|/atɾaˈzaʁ/|A neve atrasou o nosso voo.|atrasou
+expect|achar provável|/aˈʃaʁ pɾoˈvavew/|Eu acho provável que chova amanhã.|acho provável
+manage|conseguir|/kõseˈɡiʁ/|Ele conseguiu subir o muro.|conseguiu
+prevent|prevenir|/pɾeveˈniʁ/|Lavar as mãos previne resfriados.|previne
+reduce|reduzir|/ʁeduˈziʁ/|Vamos reduzir a quantidade de lixo.|reduzir
+ruin|estragar|/istɾaˈɡaʁ/|A chuva estragou o nosso piquenique.|estragou
+supply|abastecer|/abasteˈseʁ/|A fazenda abastece a cidade de leite.|abastece
+amuse|divertir|/dʒiveʁˈtʃiʁ/|O palhaço divertiu as crianças.|divertiu
+confirm|confirmar|/kõfiʁˈmaʁ/|Por favor, confirme o número do seu assento.|confirme
+recover|recuperar-se|/ʁekupeˈɾaʁsi/|Ela se recuperou do resfriado rapidinho.|recuperou
+turn off|desligar|/dʒizliˈɡaʁ/|Desligue a luz quando sair.|Desligue
+check out|fazer o check-out|/faˈzeʁ u ʃɛˈkawtʃi/|Nós fizemos o check-out do hotel às dez.|fizemos o check-out
+sign up|inscrever-se|/ĩskɾeˈveʁsi/|Eu me inscrevi na aula de natação.|inscrevi
+take part|participar|/paʁtʃisiˈpaʁ/|Muitos corredores participaram da corrida.|participaram
+take over|assumir|/asuˈmiʁ/|A minha irmã assumiu a cozinha.|assumiu
+move on|passar para|/paˈsaʁ ˈpaɾɐ/|Vamos passar para a próxima página.|passar para
+bring up|criar|/kɾiˈaʁ/|A minha avó me criou.|criou
+shut down|fechar as portas|/feˈʃaʁ as ˈpɔʁtɐs/|A fábrica fechou as portas no ano passado.|fechou as portas
+amazing|incrível|/ĩˈkɾivew/|A vista lá de cima é incrível.|incrível
+able|capaz|/kaˈpas/|O bebê já é capaz de andar.|capaz
+direct|direto|/dʒiˈɾɛtu/|Este é um voo direto para Londres.|direto
+general|geral|/ʒeˈɾaw/|Este livro é para o público geral.|geral
+mean|malvado (maldoso)|/mawˈdozu/|Não seja maldoso com o seu irmãozinho.|maldoso
+powerful|poderoso|/podeˈɾozu/|Este é um ímã muito poderoso.|poderoso
+social|social|/soˈsjaw/|As formigas são insetos sociais.|sociais
+ugly|feio|/ˈfeju/|O patinho achava que era feio.|feio
+anxious|aflito|/aˈflitu/|Ela ficou aflita antes da prova.|aflita
+comic|cômico|/ˈkomiku/|Ele fez um desenho cômico do gato.|cômico
+entire|todo (inteirinho)|/ˈtodu/|Ele comeu a pizza toda sozinho.|toda
+gifted|talentoso|/talẽˈtozu/|Ela é uma pianista talentosa.|talentosa
+independent|independente|/ĩdepẽˈdẽtʃi/|O gatinho agora é independente.|independente
+musical|musical|/muziˈkaw/|A minha família é muito musical.|musical
+painful|doloroso|/doloˈɾozu/|O meu dente cariado é muito doloroso.|doloroso
+reasonable|razoável|/ʁazoˈavew/|O preço desta bolsa é razoável.|razoável
+spacious|amplo|/ˈɐ̃plu/|A nossa sala nova é ampla.|ampla
+thrilled|empolgado|/ẽpowˈɡadu/|As crianças ficaram empolgadas ao ver a neve.|empolgadas
+unusual|incomum|/ĩkoˈmũ/|Esta é uma flor incomum.|incomum
+accidentally|sem querer|/sẽj̃ keˈɾeʁ/|Eu quebrei a xícara sem querer.|sem querer
+fully|totalmente|/totawˈmẽtʃi/|A bateria está totalmente carregada.|totalmente
+perfectly|perfeitamente|/peʁfejtɐˈmẽtʃi/|O bolo saiu perfeitamente.|perfeitamente
+unexpectedly|inesperadamente|/inespeɾadɐˈmẽtʃi/|O meu tio nos visitou inesperadamente.|inesperadamente
+skirt|a saia|/ˈsajɐ/|Ela está usando uma saia comprida.|saia
+charger|o carregador|/kaʁeɡaˈdoʁ/|Eu esqueci o carregador do celular.|carregador
+salary|o salário|/saˈlaɾju/|Ele recebe o salário todo mês.|salário
+scar|a cicatriz|/sikaˈtɾis/|Ele tem uma cicatriz no braço.|cicatriz

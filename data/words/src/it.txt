@@ -2498,3 +2498,103 @@ budget|il budget|/ˈbadʒet/|Abbiamo un budget piccolo per il viaggio.|budget
 increase|aumentare|/aumenˈtaːre/|Le vendite sono aumentate questo mese.|aumentate
 decrease|diminuire|/diminuˈiːre/|Il numero dei pesci è diminuito.|diminuito
 expand|espandersi|/esˈpandersi/|La città si sta espandendo rapidamente.|espandendo
+jacket|la giacca|/ˈdʒakka/|Mettiti la giacca. Fuori fa freddo.|giacca
+printer|la stampante|/stamˈpante/|La stampante è senza carta.|stampante
+boss|il capo|/ˈkapo/|Il mio capo mi ha dato un nuovo progetto.|capo
+bruise|il livido|/ˈlivido/|Ha un grosso livido sul ginocchio.|livido
+subway|la metropolitana|/metropoliˈtana/|Vado al lavoro con la metropolitana.|metropolitana
+lawn|il prato all'inglese|/ˈprato allinˈɡleze/|I bambini giocano sul prato all'inglese.|prato all'inglese
+hall|la sala (concerti)|/ˈsala/|Il concerto è in una grande sala.|sala
+wire|il filo|/ˈfilo/|Un uccello è posato sul filo.|filo
+reservation|la prenotazione|/prenotatˈtsjone/|Ho fatto una prenotazione per due persone.|prenotazione
+area|la zona|/ˈdzɔna/|Questa zona è piena di negozi.|zona
+cash|i contanti|/konˈtanti/|Posso pagare in contanti?|contanti
+crime|il reato|/reˈato/|Rubare è un reato.|reato
+enemy|il nemico|/ˈnemiko/|Il gatto e il topo sono nemici.|nemici
+human|l'essere umano|/ˈɛssere uˈmano/|Gli esseri umani e i cani sono buoni amici.|esseri umani
+mistake|l'errore|/erˈrore/|Ho fatto un errore nel compito.|errore
+reason|il motivo|/moˈtivo/|Dimmi il motivo del tuo ritardo.|motivo
+truth|la verità|/veriˈta/|Per favore, dimmi la verità.|verità
+arrival|l'arrivo|/arˈrivo/|Aspettiamo l'arrivo del treno.|arrivo
+center|il centro|/ˈtʃɛntro/|C'è una fontana al centro del parco.|centro
+comedy|la commedia|/komˈmɛdja/|Abbiamo visto una commedia divertente.|commedia
+custom|l'usanza|/uˈzantsa/|L'inchino è un'usanza giapponese.|usanza
+display|l'esposizione|/espozitˈtsjone/|Le torte sono in esposizione in vetrina.|esposizione
+exhibition|la mostra|/ˈmostra/|Siamo andati a una mostra d'arte.|mostra
+grade|il voto|/ˈvoto/|Ha preso un bel voto in matematica.|voto
+image|l'immagine|/imˈmadʒine/|L'immagine sullo schermo è molto nitida.|immagine
+lawyer|l'avvocato|/avvoˈkato/|L'avvocato sta parlando con il giudice.|avvocato
+nation|la nazione|/natˈtsjone/|Molte nazioni hanno partecipato alle Olimpiadi.|nazioni
+parade|la sfilata|/sfiˈlata/|Abbiamo guardato la sfilata per strada.|sfilata
+poetry|la poesia|/poeˈzia/|Le piace leggere la poesia.|poesia
+priest|il prete|/ˈprɛte/|Il prete è in piedi nella chiesa.|prete
+reminder|il promemoria|/promeˈmɔrja/|Ho messo un promemoria sul frigo.|promemoria
+shelter|il riparo|/riˈparo/|Abbiamo trovato riparo dalla pioggia sotto un albero.|riparo
+spirit|il morale|/moˈrale/|Dopo la vittoria la squadra ha il morale alto.|morale
+surgeon|la chirurga (il chirurgo)|/kiˈrurɡa/|La chirurga si lava le mani.|chirurga
+thief|il ladro|/ˈladro/|Il ladro è scappato con una borsa.|ladro
+trick|il trucco|/ˈtrukko/|Il mago ci ha mostrato un trucco con le carte.|trucco
+vocabulary|il vocabolario (lessico)|/vokaboˈlarjo/|Leggere libri aiuta il vocabolario a crescere.|vocabolario
+coworker|il collega|/kolˈlɛɡa/|Ho pranzato con i miei colleghi.|colleghi
+researcher|la ricercatrice (il ricercatore)|/ritʃerkaˈtritʃe/|La ricercatrice sta osservando una pianta.|ricercatrice
+banner|lo striscione|/striʃˈʃone/|I tifosi tengono uno striscione grande.|striscione
+collar|il colletto|/kolˈletto/|Il colletto della sua camicia è sporco.|colletto
+fabric|la stoffa|/ˈstɔffa/|Sta scegliendo la stoffa per un vestito.|stoffa
+menu|il menù|/meˈnu/|Posso vedere il menù, per favore?|menù
+sunscreen|la crema solare|/ˈkrɛma soˈlare/|In spiaggia mettiti la crema solare.|crema solare
+windowsill|il davanzale|/davanˈtsale/|Un gatto dorme sul davanzale.|davanzale
+commuter|il pendolare|/pendoˈlare/|Il treno è pieno di pendolari.|pendolari
+note|il bigliettino|/biʎʎetˈtino/|Ha lasciato un bigliettino sul tavolo.|bigliettino
+brunch|il brunch|/branʃ/|Domenica abbiamo fatto il brunch in un bar.|brunch
+moonlight|il chiaro di luna|/ˈkjaro di ˈluna/|Il lago brilla al chiaro di luna.|chiaro di luna
+boredom|la noia|/ˈnɔja/|Ha sbadigliato per la noia.|noia
+follower|il follower|/ˈfɔllower/|Il suo account ha molti follower.|follower
+takeoff|il decollo|/deˈkɔllo/|Allacciate la cintura prima del decollo.|decollo
+maze|il labirinto|/labiˈrinto/|I bambini si sono persi nel labirinto.|labirinto
+appear|apparire|/appaˈrire/|Dopo la pioggia è apparso un arcobaleno.|apparso
+cause|causare|/kauˈzare/|La tempesta ha causato molti danni.|causato
+delay|ritardare|/ritarˈdare/|La neve ha fatto ritardare il nostro volo.|ritardare
+expect|aspettarsi|/aspetˈtarsi/|Mi aspetto che domani piova.|aspetto
+manage|riuscire|/riuʃˈʃire/|È riuscito a scalare il muro.|riuscito
+prevent|prevenire|/preveˈnire/|Lavarsi le mani previene il raffreddore.|previene
+reduce|ridurre|/riˈdurre/|Riduciamo la quantità di rifiuti.|Riduciamo
+ruin|rovinare|/roviˈnare/|La pioggia ha rovinato il nostro picnic.|rovinato
+supply|fornire|/forˈnire/|La fattoria fornisce il latte al paese.|fornisce
+amuse|divertire|/diverˈtire/|Il pagliaccio ha divertito i bambini.|divertito
+confirm|confermare|/konferˈmare/|Per favore, confermi il numero del posto.|confermi
+recover|riprendersi|/riˈprɛndersi/|Si è ripresa presto dal raffreddore.|ripresa
+turn off|spegnere|/ˈspeɲɲere/|Spegni la luce quando esci.|Spegni
+check out|lasciare l'albergo|/laʃˈʃare lalˈbɛrɡo/|Abbiamo lasciato l'albergo alle dieci.|lasciato l'albergo
+sign up|iscriversi|/isˈkriversi/|Mi sono iscritto al corso di nuoto.|iscritto
+take part|partecipare|/partetʃiˈpare/|Molti corridori hanno partecipato alla gara.|partecipato
+take over|subentrare|/subenˈtrare/|Mia sorella è subentrata in cucina.|subentrata
+move on|passare a|/pasˈsare a/|Passiamo alla pagina successiva.|Passiamo
+bring up|crescere (allevare)|/ˈkreʃʃere/|Mia nonna mi ha cresciuto.|cresciuto
+shut down|chiudere i battenti|/ˈkjudere i batˈtɛnti/|La fabbrica ha chiuso i battenti l'anno scorso.|chiuso i battenti
+amazing|incredibile|/inkreˈdibile/|La vista dalla cima è incredibile.|incredibile
+able|capace|/kaˈpatʃe/|Il bambino ora è capace di camminare.|capace
+direct|diretto|/diˈrɛtto/|Questo è un volo diretto per Londra.|diretto
+general|generale|/dʒeneˈrale/|Questo libro è per il pubblico generale.|generale
+mean|dispettoso|/dispetˈtozo/|Non essere dispettoso con il tuo fratellino.|dispettoso
+powerful|potente|/poˈtɛnte/|Questa è una calamita molto potente.|potente
+social|sociale|/soˈtʃale/|Le formiche sono insetti sociali.|sociali
+ugly|brutto|/ˈbrutto/|Il piccolo anatroccolo pensava di essere brutto.|brutto
+anxious|ansioso|/anˈsjozo/|Era ansiosa prima del compito.|ansiosa
+comic|umoristico|/umoˈristiko/|Ha fatto un disegno umoristico del gatto.|umoristico
+entire|per intero|/per inˈtero/|Ha mangiato la pizza per intero da solo.|per intero
+gifted|dotato|/doˈtato/|È una pianista molto dotata.|dotata
+independent|indipendente|/indipenˈdɛnte/|Il gattino ora è indipendente.|indipendente
+musical|musicale|/muziˈkale/|La mia famiglia è molto musicale.|musicale
+painful|doloroso|/doloˈrozo/|Il mio dente cariato è molto doloroso.|doloroso
+reasonable|ragionevole|/radʒoˈnevole/|Il prezzo di questa borsa è ragionevole.|ragionevole
+spacious|ampio|/ˈampjo/|Il nostro nuovo soggiorno è ampio.|ampio
+thrilled|entusiasta|/entuˈzjasta/|I bambini erano entusiasti di vedere la neve.|entusiasti
+unusual|insolito|/inˈsɔlito/|Questo è un fiore insolito.|insolito
+accidentally|per sbaglio|/per ˈzbaʎʎo/|Ho rotto la tazza per sbaglio.|per sbaglio
+fully|interamente|/interaˈmente/|La batteria è interamente carica.|interamente
+perfectly|perfettamente|/perfettaˈmente/|La torta è venuta perfettamente.|perfettamente
+unexpectedly|inaspettatamente|/inaspettataˈmente/|Mio zio è venuto a trovarci inaspettatamente.|inaspettatamente
+skirt|la gonna|/ˈɡonna/|Indossa una gonna lunga.|gonna
+charger|il caricabatterie|/karikabatteˈriːe/|Ho dimenticato il caricabatterie del telefono.|caricabatterie
+salary|lo stipendio|/stiˈpɛndjo/|Riceve lo stipendio ogni mese.|stipendio
+scar|la cicatrice|/tʃikaˈtritʃe/|Ha una cicatrice sul braccio.|cicatrice

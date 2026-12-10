@@ -258,3 +258,17 @@ toxic fertile""",
 for _n, _ws in _ADD_LV.items():
     for _w in _ws.split():
         LEVEL.setdefault(_w, _n)
+
+
+# ---- 2501〜5000語(26回目〜)の追加: data/words/src/b5k/lvNN.txt(キー|レベル|テーマ)----
+import glob as _glob, os as _os
+for _fn in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "data", "words", "src", "b5k", "lv*.txt"))):
+    for _ln in open(_fn, encoding="utf-8"):
+        _p = _ln.rstrip("\n").split("|")
+        if len(_p) != 3:
+            continue
+        THEME[_p[0]] = _p[2]
+        if _p[1] == "-":
+            NONE.add(_p[0])
+        else:
+            LEVEL[_p[0]] = int(_p[1])

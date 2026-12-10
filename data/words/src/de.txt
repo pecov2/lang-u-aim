@@ -2498,3 +2498,103 @@ budget|das Budget|/byˈd͡ʒeː/|Wir haben ein kleines Budget für die Reise.|Bu
 increase|zunehmen|/ˈt͡suːˌneːmən/|Der Umsatz hat diesen Monat zugenommen.|zugenommen
 decrease|zurückgehen|/t͡suˈʁʏkˌɡeːən/|Die Zahl der Fische ist zurückgegangen.|zurückgegangen
 expand|sich ausdehnen|/zɪç ˈaʊ̯sˌdeːnən/|Die Stadt dehnt sich schnell aus.|dehnt sich
+jacket|die Jacke|/ˈjakə/|Zieh deine Jacke an. Draußen ist es kalt.|Jacke
+printer|der Drucker|/ˈdʁʊkɐ/|Der Drucker hat kein Papier mehr.|Drucker
+boss|der Chef|/ʃɛf/|Mein Chef hat mir ein neues Projekt gegeben.|Chef
+bruise|der blaue Fleck|/ˈblaʊ̯ə flɛk/|Er hat einen großen blauen Fleck am Knie.|blauen Fleck
+subway|die U-Bahn|/ˈuːbaːn/|Ich fahre mit der U-Bahn zur Arbeit.|U-Bahn
+lawn|der Rasen|/ˈʁaːzn̩/|Die Kinder spielen auf dem Rasen.|Rasen
+hall|die Halle|/ˈhalə/|Das Konzert ist in einer großen Halle.|Halle
+wire|die Leitung|/ˈlaɪ̯tʊŋ/|Ein Vogel sitzt auf der Leitung.|Leitung
+reservation|die Reservierung|/ʁezɛʁˈviːʁʊŋ/|Ich habe eine Reservierung für zwei Personen gemacht.|Reservierung
+area|die Gegend|/ˈɡeːɡn̩t/|Diese Gegend ist voller Geschäfte.|Gegend
+cash|das Bargeld|/ˈbaːɐ̯ɡɛlt/|Kann ich mit Bargeld bezahlen?|Bargeld
+crime|das Verbrechen|/fɛɐ̯ˈbʁɛçn̩/|Stehlen ist ein Verbrechen.|Verbrechen
+enemy|der Feind|/faɪ̯nt/|Katze und Maus sind Feinde.|Feinde
+human|der Mensch|/mɛnʃ/|Menschen und Hunde sind gute Freunde.|Menschen
+mistake|der Fehler|/ˈfeːlɐ/|Ich habe in der Prüfung einen Fehler gemacht.|Fehler
+reason|der Grund|/ɡʁʊnt/|Sag mir den Grund für deine Verspätung.|Grund
+truth|die Wahrheit|/ˈvaːɐ̯haɪ̯t/|Bitte sag mir die Wahrheit.|Wahrheit
+arrival|die Ankunft|/ˈankʊnft/|Wir warten auf die Ankunft des Zuges.|Ankunft
+center|die Mitte|/ˈmɪtə/|In der Mitte des Parks ist ein Brunnen.|Mitte
+comedy|die Komödie|/koˈmøːdi̯ə/|Wir haben eine lustige Komödie gesehen.|Komödie
+custom|der Brauch|/bʁaʊ̯x/|Sich zu verbeugen ist ein japanischer Brauch.|Brauch
+display|die Auslage|/ˈaʊ̯sˌlaːɡə/|Die Kuchen liegen in der Auslage im Schaufenster.|Auslage
+exhibition|die Ausstellung|/ˈaʊ̯sˌʃtɛlʊŋ/|Wir waren in einer Ausstellung für Kunst.|Ausstellung
+grade|die Note|/ˈnoːtə/|Sie hat in Mathe eine gute Note bekommen.|Note
+image|das Bild|/bɪlt/|Das Bild auf dem Bildschirm ist sehr scharf.|Bild
+lawyer|der Anwalt|/ˈanvalt/|Der Anwalt spricht mit dem Richter.|Anwalt
+nation|die Nation|/naˈt͡si̯oːn/|Viele Nationen haben an den Olympischen Spielen teilgenommen.|Nationen
+parade|die Parade|/paˈʁaːdə/|Wir haben die Parade auf der Straße gesehen.|Parade
+poetry|die Lyrik|/ˈlyːʁɪk/|Sie liest gern Lyrik.|Lyrik
+priest|der Pfarrer|/ˈp͡faʁɐ/|Der Pfarrer steht in der Kirche.|Pfarrer
+reminder|die Erinnerung (Zettel)|/ɛɐ̯ˈʔɪnəʁʊŋ/|Ich habe einen Zettel als Erinnerung an den Kühlschrank geklebt.|Erinnerung
+shelter|der Unterschlupf|/ˈʊntɐˌʃlʊp͡f/|Wir haben unter einem Baum Unterschlupf vor dem Regen gefunden.|Unterschlupf
+spirit|die Stimmung|/ˈʃtɪmʊŋ/|Nach dem Sieg ist die Stimmung im Team super.|Stimmung
+surgeon|die Chirurgin (der Chirurg)|/çiˈʁʊʁɡɪn/|Die Chirurgin wäscht sich die Hände.|Chirurgin
+thief|der Dieb|/diːp/|Der Dieb ist mit einer Tasche weggelaufen.|Dieb
+trick|der Trick|/tʁɪk/|Der Zauberer hat uns einen Trick mit Karten gezeigt.|Trick
+vocabulary|der Wortschatz|/ˈvɔʁtˌʃat͡s/|Bücher lesen erweitert den Wortschatz.|Wortschatz
+coworker|der Kollege|/kɔˈleːɡə/|Ich habe mit meinen Kollegen zu Mittag gegessen.|Kollegen
+researcher|die Forscherin (der Forscher)|/ˈfɔʁʃəʁɪn/|Die Forscherin beobachtet eine Pflanze.|Forscherin
+banner|das Banner|/ˈbanɐ/|Die Fans halten ein großes Banner.|Banner
+collar|der Kragen|/ˈkʁaːɡn̩/|Der Kragen seines Hemdes ist schmutzig.|Kragen
+fabric|der Stoff|/ʃtɔf/|Sie sucht Stoff für ein Kleid aus.|Stoff
+menu|die Speisekarte|/ˈʃpaɪ̯zəˌkaʁtə/|Kann ich bitte die Speisekarte sehen?|Speisekarte
+sunscreen|die Sonnencreme|/ˈzɔnənˌkʁeːm/|Am Strand Sonnencreme auftragen!|Sonnencreme
+windowsill|das Fensterbrett|/ˈfɛnstɐˌbʁɛt/|Eine Katze schläft auf dem Fensterbrett.|Fensterbrett
+commuter|der Pendler|/ˈpɛndlɐ/|Der Zug ist voller Pendler.|Pendler
+note|die Notiz|/noˈtiːt͡s/|Sie hat eine Notiz auf dem Tisch gelassen.|Notiz
+brunch|der Brunch|/bʁanʃ/|Am Sonntag haben wir in einem Café Brunch gegessen.|Brunch
+moonlight|das Mondlicht|/ˈmoːntlɪçt/|Der See glänzt im Mondlicht.|Mondlicht
+boredom|die Langeweile|/ˈlaŋəˌvaɪ̯lə/|Er gähnte vor Langeweile.|Langeweile
+follower|der Follower|/ˈfɔloʊ̯ɐ/|Ihr Konto hat viele Follower.|Follower
+takeoff|der Start (Flugzeug)|/ʃtaʁt/|Schnallen Sie sich vor dem Start an.|Start
+maze|das Labyrinth|/labyˈʁɪnt/|Die Kinder haben sich im Labyrinth verlaufen.|Labyrinth
+appear|erscheinen|/ɛɐ̯ˈʃaɪ̯nən/|Nach dem Regen ist ein Regenbogen erschienen.|erschienen
+cause|verursachen|/fɛɐ̯ˈʔuːɐ̯zaxn̩/|Der Sturm hat große Schäden verursacht.|verursacht
+delay|verzögern|/fɛɐ̯ˈt͡søːɡɐn/|Der Schnee hat unseren Flug verzögert.|verzögert
+expect|erwarten|/ɛɐ̯ˈvaʁtn̩/|Ich erwarte, dass es morgen regnet.|erwarte
+manage|es schaffen|/ɛs ˈʃafn̩/|Er hat es geschafft, die Mauer hochzuklettern.|geschafft
+prevent|vorbeugen|/ˈfoːɐ̯ˌbɔɪ̯ɡn̩/|Händewaschen beugt Erkältungen vor.|beugt
+reduce|verringern|/fɛɐ̯ˈʁɪŋɐn/|Lasst uns die Müllmenge verringern.|verringern
+ruin|verderben (ruinieren)|/fɛɐ̯ˈdɛʁbn̩/|Der Regen hat unser Picknick verdorben.|verdorben
+supply|versorgen|/fɛɐ̯ˈzɔʁɡn̩/|Der Bauernhof versorgt die Stadt mit Milch.|versorgt
+amuse|belustigen|/bəˈlʊstɪɡn̩/|Der Clown hat die Kinder belustigt.|belustigt
+confirm|bestätigen|/bəˈʃtɛːtɪɡn̩/|Bitte bestätigen Sie Ihre Sitznummer.|bestätigen
+recover|sich erholen|/zɪç ɛɐ̯ˈhoːlən/|Sie hat sich schnell von der Erkältung erholt.|erholt
+turn off|ausschalten|/ˈaʊ̯sˌʃaltn̩/|Schalte das Licht aus, wenn du gehst.|Schalte
+check out|auschecken|/ˈaʊ̯sˌt͡ʃɛkn̩/|Wir haben um zehn Uhr im Hotel ausgecheckt.|ausgecheckt
+sign up|sich anmelden|/zɪç ˈanˌmɛldn̩/|Ich habe mich zum Schwimmkurs angemeldet.|angemeldet
+take part|teilnehmen|/ˈtaɪ̯lˌneːmən/|Viele Läufer haben am Rennen teilgenommen.|teilgenommen
+take over|übernehmen|/yːbɐˈneːmən/|Meine Schwester hat das Kochen übernommen.|übernommen
+move on|übergehen zu|/ˈyːbɐˌɡeːən t͡suː/|Lasst uns zur nächsten Seite übergehen.|übergehen
+bring up|großziehen|/ˈɡʁoːsˌt͡siːən/|Meine Großmutter hat mich großgezogen.|großgezogen
+shut down|stilllegen|/ˈʃtɪlˌleːɡn̩/|Die Fabrik wurde letztes Jahr stillgelegt.|stillgelegt
+amazing|erstaunlich|/ɛɐ̯ˈʃtaʊ̯nlɪç/|Die Aussicht vom Gipfel ist erstaunlich.|erstaunlich
+able|fähig|/ˈfɛːɪç/|Das Baby ist jetzt fähig zu laufen.|fähig
+direct|direkt|/diˈʁɛkt/|Das ist ein direkter Flug nach London.|direkter
+general|allgemein|/ˈalɡəˌmaɪ̯n/|Dieses Buch ist für allgemeine Leser.|allgemeine
+mean|gemein|/ɡəˈmaɪ̯n/|Sei nicht gemein zu deinem kleinen Bruder.|gemein
+powerful|leistungsstark|/ˈlaɪ̯stʊŋsˌʃtaʁk/|Das ist ein sehr leistungsstarker Magnet.|leistungsstarker
+social|sozial|/zoˈt͡si̯aːl/|Ameisen sind soziale Insekten.|soziale
+ugly|hässlich|/ˈhɛslɪç/|Das Entlein dachte, es sei hässlich.|hässlich
+anxious|ängstlich (unruhig)|/ˈɛŋstlɪç/|Vor der Prüfung war sie unruhig und ängstlich.|ängstlich
+comic|komisch|/ˈkoːmɪʃ/|Er hat ein komisches Bild von der Katze gemalt.|komisches
+entire|komplett|/kɔmˈplɛt/|Er hat die Pizza komplett allein aufgegessen.|komplett
+gifted|begabt|/bəˈɡaːpt/|Sie ist eine begabte Pianistin.|begabte
+independent|selbstständig|/ˈzɛlpstˌʃtɛndɪç/|Das Kätzchen ist jetzt selbstständig.|selbstständig
+musical|musikalisch|/muziˈkaːlɪʃ/|Meine Familie ist sehr musikalisch.|musikalisch
+painful|schmerzhaft|/ˈʃmɛʁt͡shaft/|Mein kaputter Zahn ist sehr schmerzhaft.|schmerzhaft
+reasonable|angemessen|/ˈanɡəˌmɛsn̩/|Der Preis dieser Tasche ist angemessen.|angemessen
+spacious|weitläufig|/ˈvaɪ̯tˌlɔɪ̯fɪç/|Unser neues Wohnzimmer ist weitläufig.|weitläufig
+thrilled|begeistert|/bəˈɡaɪ̯stɐt/|Die Kinder waren begeistert, Schnee zu sehen.|begeistert
+unusual|ungewöhnlich|/ˈʊnɡəˌvøːnlɪç/|Das ist eine ungewöhnliche Blume.|ungewöhnliche
+accidentally|versehentlich|/fɛɐ̯ˈzeːəntlɪç/|Ich habe die Tasse versehentlich kaputt gemacht.|versehentlich
+fully|vollständig|/ˈfɔlˌʃtɛndɪç/|Der Akku ist vollständig aufgeladen.|vollständig
+perfectly|einwandfrei|/ˈaɪ̯nvantˌfʁaɪ̯/|Der Kuchen ist einwandfrei gelungen.|einwandfrei
+unexpectedly|unerwartet|/ˈʊnʔɛɐ̯ˌvaʁtət/|Mein Onkel hat uns unerwartet besucht.|unerwartet
+skirt|der Rock|/ʁɔk/|Sie trägt einen langen Rock.|Rock
+charger|das Ladegerät|/ˈlaːdəɡəˌʁɛːt/|Ich habe mein Handy-Ladegerät vergessen.|Ladegerät
+salary|das Gehalt|/ɡəˈhalt/|Er bekommt jeden Monat sein Gehalt.|Gehalt
+scar|die Narbe|/ˈnaʁbə/|Er hat eine Narbe am Arm.|Narbe

@@ -2498,3 +2498,103 @@ budget|el presupuesto|/pɾe.suˈpwes.to/|Tenemos un presupuesto pequeño para el
 increase|aumentar|/aw.menˈtaɾ/|Las ventas aumentaron este mes.|aumentaron
 decrease|disminuir|/dis.miˈnwiɾ/|El número de peces disminuyó.|disminuyó
 expand|expandirse|/eks.panˈdiɾ.se/|La ciudad se está expandiendo rápidamente.|expandiendo
+jacket|la chaqueta|/tʃaˈke.ta/|Ponte la chaqueta. Hace frío afuera.|chaqueta
+printer|la impresora|/im.pɾeˈso.ɾa/|La impresora se quedó sin papel.|impresora
+boss|el jefe|/ˈxe.fe/|Mi jefe me dio un proyecto nuevo.|jefe
+bruise|el moretón|/mo.ɾeˈton/|Tiene un moretón grande en la rodilla.|moretón
+subway|el metro|/ˈme.tɾo/|Voy al trabajo en metro.|metro
+lawn|el césped|/ˈθes.peð/|Los niños juegan en el césped.|césped
+hall|la sala|/ˈsa.la/|El concierto es en una sala grande.|sala
+wire|el cable (alambre)|/ˈka.βle/|Un pájaro está posado en el cable.|cable
+reservation|la reserva|/reˈseɾ.βa/|Hice una reserva para dos personas.|reserva
+area|la zona|/ˈθo.na/|Esta zona está llena de tiendas.|zona
+cash|el efectivo|/e.fekˈti.βo/|¿Puedo pagar en efectivo?|efectivo
+crime|el delito|/deˈli.to/|Robar es un delito.|delito
+enemy|el enemigo|/e.neˈmi.ɣo/|El gato y el ratón son enemigos.|enemigos
+human|el ser humano|/ser uˈma.no/|Los seres humanos y los perros son buenos amigos.|seres humanos
+mistake|el error|/eˈror/|Cometí un error en el examen.|error
+reason|la razón|/raˈθon/|Dime la razón de tu retraso.|razón
+truth|la pura verdad|/ˈpu.ɾa beɾˈðað/|Por favor, dime la pura verdad.|pura verdad
+arrival|la llegada|/ʎeˈɣa.ða/|Esperamos la llegada del tren.|llegada
+center|el centro|/ˈθen.tɾo/|Hay una fuente en el centro del parque.|centro
+comedy|la comedia|/koˈme.ðja/|Vimos una comedia muy graciosa.|comedia
+custom|la costumbre|/kosˈtum.bɾe/|Hacer una reverencia es una costumbre japonesa.|costumbre
+display|la exhibición (vitrina)|/ek.si.βiˈθjon/|Los pasteles están en exhibición en el escaparate.|exhibición
+exhibition|la exposición|/eks.po.siˈθjon/|Fuimos a una exposición de arte.|exposición
+grade|la calificación|/ka.li.fi.kaˈθjon/|Sacó una buena calificación en matemáticas.|calificación
+image|la imagen|/iˈma.xen/|La imagen en la pantalla es muy clara.|imagen
+lawyer|el abogado|/a.βoˈɣa.ðo/|El abogado está hablando con el juez.|abogado
+nation|la nación|/naˈθjon/|Muchas naciones participaron en los Juegos Olímpicos.|naciones
+parade|el desfile|/desˈfi.le/|Vimos el desfile en la calle.|desfile
+poetry|la poesía|/po.eˈsi.a/|Le gusta leer poesía.|poesía
+priest|el sacerdote|/sa.θeɾˈðo.te/|El sacerdote está de pie en la iglesia.|sacerdote
+reminder|el recordatorio|/re.koɾ.ðaˈto.ɾjo/|Puse un recordatorio en la nevera.|recordatorio
+shelter|el refugio|/reˈfu.xjo/|Encontramos refugio de la lluvia bajo un árbol.|refugio
+spirit|el ánimo|/ˈa.ni.mo/|El equipo tiene el ánimo muy alto después de ganar.|ánimo
+surgeon|la cirujana (el cirujano)|/θi.ɾuˈxa.na/|La cirujana se está lavando las manos.|cirujana
+thief|el ladrón|/laˈðɾon/|El ladrón huyó con una bolsa.|ladrón
+trick|el truco|/ˈtɾu.ko/|El mago nos enseñó un truco de cartas.|truco
+vocabulary|el vocabulario|/bo.ka.βuˈla.ɾjo/|Leer libros ayuda a ampliar el vocabulario.|vocabulario
+coworker|el compañero de trabajo|/kom.paˈɲe.ɾo/|Almorcé con mis compañeros de trabajo.|compañeros de trabajo
+researcher|la investigadora (el investigador)|/im.bes.ti.ɣaˈðo.ɾa/|La investigadora está observando una planta.|investigadora
+banner|la pancarta|/panˈkaɾ.ta/|Los aficionados sostienen una pancarta grande.|pancarta
+collar|el cuello de la camisa|/ˈkwe.ʎo ðe la kaˈmi.sa/|El cuello de la camisa está sucio.|cuello de la camisa
+fabric|la tela|/ˈte.la/|Está eligiendo tela para un vestido.|tela
+menu|el menú (la carta)|/meˈnu/|¿Me deja ver el menú, por favor?|menú
+sunscreen|el protector solar|/pɾo.tekˈtoɾ soˈlaɾ/|Ponte protector solar en la playa.|protector solar
+windowsill|el alféizar|/alˈfej.θaɾ/|Un gato duerme en el alféizar.|alféizar
+commuter|el viajero diario|/bjaˈxe.ɾo ˈðja.ɾjo/|El tren está lleno de viajeros diarios.|viajeros diarios
+note|la nota|/ˈno.ta/|Dejó una nota en la mesa.|nota
+brunch|el brunch|/brantʃ/|El domingo tomamos un brunch en una cafetería.|brunch
+moonlight|la luz de la luna|/luθ ðe la ˈlu.na/|El lago brilla a la luz de la luna.|luz de la luna
+boredom|el aburrimiento|/a.βu.riˈmjen.to/|Bostezó de aburrimiento.|aburrimiento
+follower|el seguidor|/se.ɣiˈðoɾ/|Su cuenta tiene muchos seguidores.|seguidores
+takeoff|el despegue|/desˈpe.ɣe/|Abróchense el cinturón antes del despegue.|despegue
+maze|el laberinto|/la.βeˈɾin.to/|Los niños se perdieron en el laberinto.|laberinto
+appear|aparecer|/a.pa.ɾeˈθeɾ/|Apareció un arcoíris después de la lluvia.|Apareció
+cause|causar|/kawˈsaɾ/|La tormenta causó muchos daños.|causó
+delay|retrasar|/re.tɾaˈsaɾ/|La nieve retrasó nuestro vuelo.|retrasó
+expect|prever|/pɾeˈβeɾ/|Preveo que lloverá mañana.|Preveo
+manage|lograr|/loˈɣɾaɾ/|Logró escalar el muro.|Logró
+prevent|prevenir|/pɾe.βeˈniɾ/|Lavarse las manos previene los resfriados.|previene
+reduce|reducir|/re.ðuˈθiɾ/|Vamos a reducir la cantidad de basura.|reducir
+ruin|arruinar|/a.rwiˈnaɾ/|La lluvia arruinó nuestro pícnic.|arruinó
+supply|abastecer|/a.βas.teˈθeɾ/|La granja abastece de leche al pueblo.|abastece
+amuse|divertir|/di.βeɾˈtiɾ/|El payaso divirtió a los niños.|divirtió
+confirm|confirmar|/kom.fiɾˈmaɾ/|Por favor, confirme su número de asiento.|confirme
+recover|recuperarse|/re.ku.peˈɾaɾ.se/|Se recuperó rápido del resfriado.|recuperó
+turn off|apagar|/a.paˈɣaɾ/|Apaga la luz cuando salgas.|Apaga
+check out|dejar el hotel (check-out)|/deˈxaɾ el oˈtel/|Dejamos el hotel a las diez.|Dejamos el hotel
+sign up|inscribirse|/ins.kɾiˈβiɾ.se/|Me inscribí en la clase de natación.|inscribí
+take part|participar|/paɾ.ti.θiˈpaɾ/|Muchos corredores participaron en la carrera.|participaron
+take over|encargarse (tomar el relevo)|/en.kaɾˈɣaɾ.se/|Mi hermana se encargó de cocinar.|encargó
+move on|pasar a|/paˈsaɾ a/|Pasemos a la página siguiente.|Pasemos
+bring up|criar|/kɾiˈaɾ/|Mi abuela me crió.|crió
+shut down|cerrar sus puertas|/θeˈraɾ sus ˈpweɾ.tas/|La fábrica cerró sus puertas el año pasado.|cerró sus puertas
+amazing|increíble|/in.kɾeˈi.βle/|La vista desde la cima es increíble.|increíble
+able|capaz|/kaˈpaθ/|El bebé ya es capaz de caminar.|capaz
+direct|directo|/diˈɾek.to/|Este es un vuelo directo a Londres.|directo
+general|general|/xe.neˈɾal/|Este libro es para el público general.|general
+mean|antipático|/an.tiˈpa.ti.ko/|No seas antipático con tu hermanito.|antipático
+powerful|potente|/poˈten.te/|Este es un imán muy potente.|potente
+social|social|/soˈθjal/|Las hormigas son insectos sociales.|sociales
+ugly|feo|/ˈfe.o/|El patito pensaba que era feo.|feo
+anxious|ansioso|/anˈsjo.so/|Se sintió ansiosa antes del examen.|ansiosa
+comic|cómico|/ˈko.mi.ko/|Hizo un dibujo cómico del gato.|cómico
+entire|completo|/komˈple.to/|Se comió la pizza completa él solo.|completa
+gifted|dotado|/doˈta.ðo/|Es una pianista muy dotada.|dotada
+independent|independiente|/in.de.penˈdjen.te/|El gatito ya es independiente.|independiente
+musical|musical (con talento musical)|/mu.siˈkal/|Mi familia es muy musical.|musical
+painful|doloroso|/do.loˈɾo.so/|Mi muela picada es muy dolorosa.|dolorosa
+reasonable|razonable|/ra.θoˈna.βle/|El precio de este bolso es razonable.|razonable
+spacious|amplio|/ˈam.pljo/|Nuestro nuevo salón es amplio.|amplio
+thrilled|entusiasmado|/en.tu.sjasˈma.ðo/|Los niños estaban entusiasmados al ver la nieve.|entusiasmados
+unusual|insólito|/inˈso.li.to/|Esta es una flor insólita.|insólita
+accidentally|sin querer|/sin keˈɾeɾ/|Rompí la taza sin querer.|sin querer
+fully|del todo|/del ˈto.ðo/|La batería está cargada del todo.|del todo
+perfectly|perfectamente|/peɾˌfek.taˈmen.te/|El pastel salió perfectamente.|perfectamente
+unexpectedly|inesperadamente|/i.nes.peˌɾa.ðaˈmen.te/|Mi tío nos visitó inesperadamente.|inesperadamente
+skirt|la falda|/ˈfal.da/|Lleva una falda larga.|falda
+charger|el cargador|/kaɾ.ɣaˈðoɾ/|Olvidé el cargador del móvil.|cargador
+salary|el sueldo|/ˈswel.do/|Cobra su sueldo cada mes.|sueldo
+scar|la cicatriz|/θi.kaˈtɾiθ/|Tiene una cicatriz en el brazo.|cicatriz
