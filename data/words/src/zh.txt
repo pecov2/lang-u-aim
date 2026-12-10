@@ -2898,3 +2898,103 @@ knowledge|知识|zhīshi|书给我们知识。|知识
 opinion|意见|yìjiàn|你的意见是什么？|意见
 space|太空|tàikōng|宇航员在太空中旅行。|太空
 accident|事故|shìgù|路上发生了一起车祸事故。|事故
+birth|出生|chūshēng|宝宝的出生让大家都很开心。|出生
+channel|频道|píndào|请换个频道。|频道
+complaint|投诉|tóusù|顾客投诉了。|投诉
+departure|出发|chūfā|出发时间是九点半。|出发
+education|教育|jiàoyù|教育对孩子很重要。|教育
+feature|功能|gōngnéng|这部手机有一个新功能。|功能
+growth|生长|shēngzhǎng|这张图显示了植物的生长。|生长
+instrument|乐器|yuèqì|你会演奏乐器吗？|乐器
+luxury|奢侈|shēchǐ|泡个长澡对我来说是一种奢侈。|奢侈
+object|物体|wùtǐ|天上那个奇怪的物体是什么？|物体
+payment|付款|fùkuǎn|可以用卡付款。|付款
+position|位置|wèizhì|你踢什么位置？|位置
+quarter|四分之一|sì fēn zhī yī|我吃了四分之一的比萨。|四分之一
+safety|人身安全|rénshēn ānquán|为了人身安全，请戴头盔。|人身安全
+silk|丝绸|sīchóu|这条围巾是丝绸做的。|丝绸
+stain|污渍|wūzì|我的衬衫上有咖啡污渍。|污渍
+tale|童话|tónghuà|她给儿子读童话。|童话
+tone|语气|yǔqì|别用那种语气跟我说话。|语气
+unit|单位|dānwèi|米是长度的单位。|单位
+wildlife|野生动物|yěshēng dòngwù|我们在森林里看到了很多野生动物。|野生动物
+inventor|发明家|fāmíngjiā|发明家给我们看了她的新机器。|发明家
+translator|翻译员|fānyìyuán|那位翻译员会说五种语言。|翻译员
+bouquet|花束|huāshù|他送给她一束玫瑰花束。|花束
+crib|婴儿床|yīng'érchuáng|宝宝在婴儿床里睡觉。|婴儿床
+hairdryer|吹风机|chuīfēngjī|她用吹风机吹干了头发。|吹风机
+projector|投影仪|tóuyǐngyí|老师打开了投影仪。|投影仪
+timer|定时器|dìngshíqì|把定时器设成十分钟。|定时器
+yarn|毛线|máoxiàn|奶奶用红毛线织东西。|红毛线
+vitamin|维生素|wéishēngsù|橙子含有很多维生素C。|维生素
+planner|记事本|jìshìběn|我把计划写在记事本里。|记事本
+picnic|野餐|yěcān|我们在公园里野餐吧。|野餐
+grandparent|祖父母|zǔfùmǔ|我的祖父母住在乡下。|祖父母
+accountant|会计|kuàijì|我阿姨是会计。|会计
+selfie|自拍|zìpāi|我们一起自拍吧。|自拍
+south|南方|nánfāng|企鹅生活在遥远的南方。|南方
+hairstyle|发型|fàxíng|我喜欢你的新发型。|发型
+attract|吸引|xīyǐn|花吸引蜜蜂。|吸引
+consider|考虑|kǎolǜ|我在考虑买一辆自行车。|考虑
+disagree|不同意|bù tóngyì|我不同意你的看法。|不同意
+handle|对待|duìdài|请小心对待那个箱子。|对待
+offer|让(座)|ràng|他给我让了座。|让
+punish|惩罚|chéngfá|妈妈因为他撒谎惩罚了他。|惩罚
+remain|保持|bǎochí|请保持坐姿。|保持
+settle|定居|dìngjū|那家人在一个小镇定居了。|定居
+surround|环绕|huánrào|树木环绕着湖。|环绕
+appreciate|心存感激|xīn cún gǎnjī|对你的帮助我心存感激。|心存感激
+edit|剪辑|jiǎnjí|她在剪辑视频。|剪辑
+swap|调换|diàohuàn|我们调换座位吧。|调换
+look for|找|zhǎo|我在找钥匙。|找
+put off|拖延|tuōyán|别拖延做作业。|拖延
+write down|写下|xiěxià|写下你的名字。|写下
+figure out|弄明白|nòng míngbai|我弄不明白这个谜题。|弄不明白
+cut down|砍倒|kǎndǎo|他们砍倒了那棵老树。|砍倒
+slow down|减速|jiǎnsù|减速！你开得太快了。|减速
+eat out|下馆子|xià guǎnzi|我们每个星期五下馆子。|下馆子
+wash up|洗手|xǐshǒu|吃晚饭前去洗手。|洗手
+private|私人的|sīrén de|这是私人海滩。|私人
+basic|基础的|jīchǔ de|我会基础的西班牙语。|基础
+fair|公平的|gōngpíng de|这不公平！|公平
+helpless|无助的|wúzhù de|小鸟很无助。|无助
+negative|消极的|xiāojí de|别那么消极。|消极
+rapid|湍急的|tuānjí de|那条河水流湍急。|湍急
+sudden|突然的|tūrán de|突然来了一场暴风雨。|突然
+urgent|紧急的|jǐnjí de|这是一条紧急消息。|紧急
+available|空着的|kòngzhe de|这个座位空着吗？|空着
+countless|数不清的|shǔ bu qīng de|天上有数不清的星星。|数不清
+extreme|极端的|jíduān de|沙漠里有极端的高温。|极端
+harmful|有害的|yǒuhài de|吸烟对健康有害。|有害
+joyful|欢乐的|huānlè de|那是一场欢乐的庆祝。|欢乐
+naughty|淘气的|táoqì de|淘气的猫把花瓶碰倒了。|淘气
+pleased|满意的|mǎnyì de|老师对我的作品很满意。|满意
+romantic|浪漫的|làngmàn de|他们吃了一顿浪漫的晚餐。|浪漫
+stunning|惊艳的|jīngyàn de|夕阳美得惊艳。|惊艳
+tragic|悲惨的|bēicǎn de|那部电影的结局很悲惨。|悲惨
+wealthy|富裕的|fùyù de|他出身于富裕的家庭。|富裕
+currently|目前|mùqián|她目前在伦敦。|目前
+honestly|说实话|shuō shíhuà|说实话，我不喜欢它。|说实话
+rapidly|迅速地|xùnsù de|冰在迅速地融化。|迅速
+earrings|耳环|ěrhuán|她戴着金耳环。|金耳环
+video|视频|shìpín|我们看个好笑的视频吧。|视频
+report|报告|bàogào|我写了一篇关于蜜蜂的报告。|报告
+flight|航班|hángbān|我们的航班中午起飞。|航班
+cinema|电影院|diànyǐngyuàn|我们去电影院吧。|电影院
+ham|火腿|huǒtuǐ|我要一个火腿三明治。|火腿
+backyard|后院|hòuyuàn|孩子们在后院玩。|后院
+wheel|轮子|lúnzi|我自行车的前轮子坏了。|轮子
+cable|充电线|chōngdiànxiàn|请把充电线插上。|充电线
+band|乐队|yuèduì|我哥哥在一个摇滚乐队里演奏。|乐队
+coast|海岸|hǎi'àn|我们沿着海岸开车。|海岸
+difference|区别|qūbié|你能看出区别吗？|区别
+fact|事实|shìshí|这里有一个关于鲸鱼的有趣事实。|事实
+law|法律|fǎlǜ|偷窃是违反法律的。|法律
+pain|疼痛|téngtòng|我背上有疼痛。|疼痛
+speech|演讲|yǎnjiǎng|市长发表了演讲。|演讲
+advertisement|广告|guǎnggào|我看到了一个新手机的广告。|广告
+border|边境|biānjìng|我们越过边境进入了法国。|边境
+chapter|章|zhāng|作业是读第三章。|第三章
+concert|音乐会|yīnyuèhuì|我们昨晚去听了音乐会。|音乐会
+design|设计|shèjì|我喜欢这把椅子的设计。|设计
+election|选举|xuǎnjǔ|选举在下个月。|选举

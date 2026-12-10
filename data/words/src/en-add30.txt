@@ -1,0 +1,100 @@
+birth|/bɜːrθ/|誕生・出生|n|The birth of the baby made everyone happy.|赤ちゃんの誕生でみんなが幸せになりました。|
+channel|/ˈtʃænəl/|チャンネル|n|Change the channel, please.|チャンネルを変えてください。|
+complaint|/kəmˈpleɪnt/|苦情・不満|n|The customer made a complaint.|お客さんが苦情を言いました。|
+departure|/dɪˈpɑːrtʃər/|出発|n|The departure time is 9:30.|出発時刻は9時30分です。|
+education|/ˌedʒuˈkeɪʃən/|教育|n|Education is important for children.|教育は子どもにとって大切です。|
+feature|/ˈfiːtʃər/|機能・特徴|n|This phone has a new feature.|この電話には新しい機能があります。|
+growth|/ɡroʊθ/|成長|n|The chart shows the growth of the plant.|その図は植物の成長を示しています。|
+instrument|/ˈɪnstrəmənt/|楽器・器具|n|Can you play an instrument?|何か楽器を演奏できますか。|
+luxury|/ˈlʌkʃəri/|ぜいたく(品)|n|A long bath is a luxury for me.|長風呂は私にとってぜいたくです。|
+object|/ˈɑːbdʒɪkt/|物体・物|n|What is that strange object in the sky?|空にあるあの変な物体は何ですか。|
+payment|/ˈpeɪmənt/|支払い|n|You can make a payment by card.|カードで支払いができます。|
+position|/pəˈzɪʃən/|ポジション・位置|n|What position do you play?|どのポジションでプレーしていますか。|
+quarter|/ˈkwɔːrtər/|4分の1|n|I ate a quarter of the pizza.|ピザの4分の1を食べました。|
+safety|/ˈseɪfti/|安全|n|Wear a helmet for safety.|安全のためにヘルメットをかぶりなさい。|
+silk|/sɪlk/|絹・シルク|n|This scarf is made of silk.|このスカーフは絹でできています。|
+stain|/steɪn/|しみ・汚れ|n|There is a coffee stain on my shirt.|シャツにコーヒーのしみがあります。|
+tale|/teɪl/|お話・物語|n|She reads a fairy tale to her son.|彼女は息子におとぎ話を読んであげます。|
+tone|/toʊn/|口調・音色|n|Don't talk to me in that tone.|そんな口調で話さないで。|
+unit|/ˈjuːnɪt/|単位|n|A meter is a unit of length.|メートルは長さの単位です。|
+wildlife|/ˈwaɪldlaɪf/|野生生物|n|We saw a lot of wildlife in the forest.|森でたくさんの野生生物を見ました。|
+inventor|/ɪnˈventər/|発明家|n|The inventor showed us her new machine.|発明家は私たちに新しい機械を見せてくれました。|
+translator|/trænsˈleɪtər/|翻訳家・通訳|n|The translator speaks five languages.|その翻訳家は5か国語を話します。|
+bouquet|/buˈkeɪ/|花束|n|He gave her a bouquet of roses.|彼は彼女にバラの花束を贈りました。|
+crib|/krɪb/|ベビーベッド|n|The baby is sleeping in the crib.|赤ちゃんはベビーベッドで眠っています。|
+hairdryer|/ˈherˌdraɪər/|ヘアドライヤー|n|She dried her hair with a hairdryer.|彼女はドライヤーで髪をかわかしました。|
+projector|/prəˈdʒektər/|プロジェクター|n|The teacher turned on the projector.|先生はプロジェクターをつけました。|
+timer|/ˈtaɪmər/|タイマー|n|Set the timer for ten minutes.|タイマーを10分にセットして。|
+yarn|/jɑːrn/|毛糸|n|Grandma knits with red yarn.|おばあちゃんは赤い毛糸で編み物をします。|
+vitamin|/ˈvaɪtəmɪn/|ビタミン|n|Oranges have a lot of vitamin C.|オレンジにはビタミンCがたくさんあります。|
+planner|/ˈplænər/|手帳・計画表|n|I write my plans in a planner.|私は予定を手帳に書きます。|
+picnic|/ˈpɪknɪk/|ピクニック|n|Let's have a picnic in the park.|公園でピクニックをしよう。|
+grandparent|/ˈɡrænˌperənt/|祖父母(の一人)|n|My grandparents live in the country.|祖父母はいなかに住んでいます。|grandparents
+accountant|/əˈkaʊntənt/|会計士|n|My aunt is an accountant.|おばは会計士です。|
+selfie|/ˈselfi/|自撮り|n|Let's take a selfie together.|いっしょに自撮りしよう。|
+south|/saʊθ/|南|n|Penguins live in the far south.|ペンギンははるか南に住んでいます。|
+hairstyle|/ˈherstaɪl/|髪型|n|I like your new hairstyle.|新しい髪型、すてきだね。|
+attract|/əˈtrækt/|引きつける|v|Flowers attract bees.|花はハチを引きつけます。|
+consider|/kənˈsɪdər/|よく考える・検討する|v|I'm considering buying a bike.|自転車を買おうかと考えています。|considering
+disagree|/ˌdɪsəˈɡriː/|意見が合わない|v|I disagree with you.|私はあなたと意見が違います。|
+handle|/ˈhændəl/|扱う|v|Handle the box with care.|その箱は注意して扱ってください。|Handle
+offer|/ˈɔːfər/|申し出る・差し出す|v|He offered me a seat.|彼は私に席をゆずってくれました。|offered
+punish|/ˈpʌnɪʃ/|罰する|v|His mother punished him for lying.|お母さんはうそをついた彼を罰しました。|punished
+remain|/rɪˈmeɪn/|〜のままでいる・残る|v|Please remain seated.|座ったままでいてください。|
+settle|/ˈsetəl/|定住する・落ち着く|v|The family settled in a small town.|その家族は小さな町に住みつきました。|settled
+surround|/səˈraʊnd/|囲む|v|Trees surround the lake.|木々が湖を囲んでいます。|
+appreciate|/əˈpriːʃieɪt/|ありがたく思う|v|I appreciate your help.|手伝ってくれて感謝しています。|
+edit|/ˈedɪt/|編集する|v|She is editing a video.|彼女は動画を編集しています。|editing
+swap|/swɑːp/|交換する|v|Let's swap seats.|席を交換しよう。|
+look for|/ˈlʊk fɔːr/|探す|v|I'm looking for my keys.|鍵を探しています。|looking for
+put off|/ˌpʊt ˈɔːf/|先延ばしにする|v|Don't put off your homework.|宿題を先延ばしにしないで。|
+write down|/ˌraɪt ˈdaʊn/|書き留める|v|Write down your name.|名前を書いてください。|Write down
+figure out|/ˌfɪɡjər ˈaʊt/|解き明かす・わかる|v|I can't figure out this puzzle.|このパズルが解けません。|
+cut down|/ˌkʌt ˈdaʊn/|切り倒す・減らす|v|They cut down the old tree.|彼らは古い木を切り倒しました。|
+slow down|/ˌsloʊ ˈdaʊn/|速度を落とす|v|Slow down! You're driving too fast.|スピードを落として!速すぎるよ。|Slow down
+eat out|/ˌiːt ˈaʊt/|外食する|v|We eat out on Fridays.|私たちは金曜日に外食します。|
+wash up|/ˌwɑːʃ ˈʌp/|手や顔を洗う|v|Wash up before dinner.|夕食の前に手を洗いなさい。|Wash up
+private|/ˈpraɪvət/|私有の・個人の|a|This is a private beach.|ここはプライベートビーチです。|
+basic|/ˈbeɪsɪk/|基礎の|a|I know basic Spanish.|私は基礎的なスペイン語がわかります。|
+fair|/fer/|公平な|a|That's not fair!|それは不公平だよ!|
+helpless|/ˈhelpləs/|無力な・自分では何もできない|a|The baby bird is helpless.|ひな鳥は自分では何もできません。|
+negative|/ˈneɡətɪv/|否定的な・後ろ向きな|a|Don't be so negative.|そんなに後ろ向きにならないで。|
+rapid|/ˈræpɪd/|急速な・速い|a|The river has a rapid current.|その川は流れが速いです。|
+sudden|/ˈsʌdən/|突然の|a|There was a sudden storm.|突然の嵐がありました。|
+urgent|/ˈɜːrdʒənt/|緊急の|a|This is an urgent message.|これは緊急のメッセージです。|
+available|/əˈveɪləbəl/|空いている・利用できる|a|Is this seat available?|この席は空いていますか。|
+countless|/ˈkaʊntləs/|数えきれない|a|There are countless stars in the sky.|空には数えきれないほどの星があります。|
+extreme|/ɪkˈstriːm/|極度の|a|The desert has extreme heat.|砂漠はものすごく暑いです。|
+harmful|/ˈhɑːrmfəl/|有害な|a|Smoking is harmful to your health.|たばこは健康に有害です。|
+joyful|/ˈdʒɔɪfəl/|喜びに満ちた|a|It was a joyful celebration.|それは喜びに満ちたお祝いでした。|
+naughty|/ˈnɔːti/|いたずらな|a|The naughty cat knocked over the vase.|いたずらな猫が花びんを倒しました。|
+pleased|/pliːzd/|満足した・喜んだ|a|The teacher was pleased with my work.|先生は私の作品に満足していました。|
+romantic|/roʊˈmæntɪk/|ロマンチックな|a|They had a romantic dinner.|二人はロマンチックな夕食をとりました。|
+stunning|/ˈstʌnɪŋ/|息をのむほど美しい|a|The sunset was stunning.|夕日は息をのむほど美しかった。|
+tragic|/ˈtrædʒɪk/|悲劇的な|a|The movie has a tragic ending.|その映画は悲しい結末です。|
+wealthy|/ˈwelθi/|裕福な|a|He comes from a wealthy family.|彼は裕福な家の出です。|
+currently|/ˈkɜːrəntli/|現在|d|She is currently in London.|彼女は現在ロンドンにいます。|
+honestly|/ˈɑːnɪstli/|正直に言うと|d|Honestly, I don't like it.|正直に言うと、それは好きではありません。|Honestly
+rapidly|/ˈræpɪdli/|急速に|d|The ice is melting rapidly.|氷が急速にとけています。|
+earrings|/ˈɪrɪŋz/|イヤリング・ピアス|n|She is wearing gold earrings.|彼女は金のイヤリングをつけています。|
+video|/ˈvɪdioʊ/|動画・ビデオ|n|Let's watch a funny video.|おもしろい動画を見よう。|
+report|/rɪˈpɔːrt/|レポート・報告|n|I wrote a report about bees.|ミツバチについてのレポートを書きました。|
+flight|/flaɪt/|飛行機の便|n|Our flight leaves at noon.|私たちの便は正午に出発します。|
+cinema|/ˈsɪnəmə/|映画館|n|Let's go to the cinema.|映画館に行こう。|
+ham|/hæm/|ハム|n|I'd like a ham sandwich.|ハムサンドをください。|
+backyard|/ˌbækˈjɑːrd/|裏庭|n|The kids are playing in the backyard.|子どもたちは裏庭で遊んでいます。|
+wheel|/wiːl/|車輪|n|The front wheel of my bike is broken.|自転車の前輪がこわれています。|
+cable|/ˈkeɪbəl/|ケーブル|n|Plug in the charging cable.|充電ケーブルをつないでください。|
+band|/bænd/|バンド|n|My brother plays in a rock band.|兄はロックバンドで演奏しています。|
+coast|/koʊst/|海岸|n|We drove along the coast.|私たちは海岸沿いをドライブしました。|
+difference|/ˈdɪfərəns/|違い|n|Can you see the difference?|違いがわかりますか。|
+fact|/fækt/|事実|n|Here is a fun fact about whales.|クジラについてのおもしろい事実を紹介します。|
+law|/lɔː/|法律|n|Stealing is against the law.|盗みは法律違反です。|
+pain|/peɪn/|痛み|n|I have a pain in my back.|背中に痛みがあります。|
+speech|/spiːtʃ/|スピーチ・演説|n|The mayor gave a speech.|市長が演説をしました。|
+advertisement|/ˌædvərˈtaɪzmənt/|広告|n|I saw an advertisement for a new phone.|新しい電話の広告を見ました。|
+border|/ˈbɔːrdər/|国境・境界|n|We crossed the border into France.|私たちは国境を越えてフランスに入りました。|
+chapter|/ˈtʃæptər/|章|n|Read chapter three for homework.|宿題として第3章を読みなさい。|
+concert|/ˈkɑːnsərt/|コンサート|n|We went to a concert last night.|昨夜コンサートに行きました。|
+design|/dɪˈzaɪn/|デザイン|n|I like the design of this chair.|このいすのデザインが好きです。|
+election|/ɪˈlekʃən/|選挙|n|The election is next month.|選挙は来月です。|

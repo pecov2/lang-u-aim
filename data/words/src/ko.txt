@@ -2898,3 +2898,103 @@ knowledge|지식|jisik|책은 우리에게 지식을 줘요.|지식을
 opinion|의견|uigyeon|네 의견은 어때?|의견은
 space|우주|uju|우주비행사는 우주를 여행해요.|우주를
 accident|사고|sago|도로에서 자동차 사고가 났어요.|사고가
+birth|탄생|tansaeng|아기의 탄생으로 모두가 행복해졌어요.|탄생으로
+channel|채널|chaeneol|채널 좀 바꿔 줘.|채널
+complaint|불만 제기|bulman jegi|손님이 불만을 제기했어요.|불만을
+departure|출발|chulbal|출발 시간은 9시 30분이에요.|출발
+education|교육|gyoyuk|교육은 아이들에게 중요해요.|교육은
+feature|기능|gineung|이 전화기에는 새 기능이 있어요.|기능이
+growth|성장|seongjang|그 그래프는 식물의 성장을 보여 줘요.|성장을
+instrument|악기|akgi|악기를 연주할 수 있어요?|악기를
+luxury|사치|sachi|긴 목욕은 저에게 사치예요.|사치예요
+object|물체|mulche|하늘에 있는 저 이상한 물체는 뭐예요?|물체는
+payment|결제|gyeolje|카드로 결제할 수 있어요.|결제할
+position|포지션|pojisyeon|너는 어느 포지션에서 뛰어?|포지션에서
+quarter|4분의 1|sa bunui il|피자의 4분의 1을 먹었어요.|4분의 1을
+safety|안전|anjeon|안전을 위해 헬멧을 쓰세요.|안전을
+silk|비단|bidan|이 스카프는 비단으로 만들었어요.|비단으로
+stain|얼룩|eolluk|셔츠에 커피 얼룩이 있어요.|얼룩이
+tale|동화|donghwa|그녀는 아들에게 동화를 읽어 줘요.|동화를
+tone|말투|maltu|그런 말투로 말하지 마.|말투로
+unit|단위|danwi|미터는 길이의 단위예요.|단위예요
+wildlife|야생 동물|yasaeng dongmul|숲에서 야생 동물을 많이 봤어요.|야생 동물을
+inventor|발명가|balmyeongga|발명가가 우리에게 새 기계를 보여 줬어요.|발명가가
+translator|번역가|beonyeokga|그 번역가는 5개 국어를 해요.|번역가는
+bouquet|꽃다발|kkotdabal|그는 그녀에게 장미 꽃다발을 줬어요.|꽃다발을
+crib|아기 침대|agi chimdae|아기가 아기 침대에서 자고 있어요.|아기 침대에서
+hairdryer|드라이어|deuraieo|그녀는 드라이어로 머리를 말렸어요.|드라이어로
+projector|프로젝터|peurojekteo|선생님이 프로젝터를 켰어요.|프로젝터를
+timer|타이머|taimeo|타이머를 10분으로 맞춰 줘.|타이머를
+yarn|털실|teolsil|할머니는 빨간 털실로 뜨개질을 해요.|털실로
+vitamin|비타민|bitamin|오렌지에는 비타민 C가 많아요.|비타민
+planner|플래너|peullaeneo|저는 일정을 플래너에 적어요.|플래너에
+picnic|소풍|sopung|공원에서 소풍을 하자.|소풍을
+grandparent|조부모|jobumo|조부모님은 시골에 사세요.|조부모님은
+accountant|회계사|hoegyesa|우리 이모는 회계사예요.|회계사예요
+selfie|셀카|selka|같이 셀카 찍자.|셀카
+south|남쪽|namjjok|펭귄은 아주 먼 남쪽에 살아요.|남쪽에
+hairstyle|헤어스타일|heeoseutail|네 새 헤어스타일 멋지다.|헤어스타일
+attract|끌어들이다|kkeureodeurida|꽃은 벌을 끌어들여요.|끌어들여요
+consider|고려하다|goryeohada|자전거를 살까 고려하고 있어요.|고려하고
+disagree|동의하지 않다|donguihaji anta|저는 당신 의견에 동의하지 않아요.|동의하지 않아요
+handle|다루다|daruda|그 상자는 조심해서 다뤄 주세요.|다뤄
+offer|권하다|gwonhada|그는 저에게 자리를 권했어요.|권했어요
+punish|벌주다|beoljuda|엄마는 거짓말을 한 그를 벌주었어요.|벌주었어요
+remain|그대로 있다|geudaero itda|자리에 그대로 앉아 계세요.|그대로
+settle|정착하다|jeongchakada|그 가족은 작은 마을에 정착했어요.|정착했어요
+surround|둘러싸다|dulleossada|나무들이 호수를 둘러싸고 있어요.|둘러싸고
+appreciate|고맙게 여기다|gomapge yeogida|도와줘서 정말 고맙게 여겨요.|고맙게
+edit|편집하다|pyeonjipada|그녀는 동영상을 편집하고 있어요.|편집하고
+swap|자리를 바꾸다|jarireul bakkuda|우리 자리 바꾸자.|자리 바꾸자
+look for|찾아 헤매다|chaja hemaeda|열쇠를 찾아 헤매고 있어요.|찾아 헤매고
+put off|미루다|miruda|숙제를 미루지 마.|미루지
+write down|적다|jeokda|이름을 적으세요.|적으세요
+figure out|알아내다|aranaeda|이 퍼즐을 못 풀겠어요.|못 풀겠어요
+cut down|베어 넘기다|bee neomgida|그들은 오래된 나무를 베어 넘겼어요.|베어 넘겼어요
+slow down|속도를 줄이다|sokdoreul jurida|속도 좀 줄여! 너무 빨라.|속도 좀 줄여
+eat out|외식하다|oesikada|우리는 금요일마다 외식해요.|외식해요
+wash up|손을 씻다|soneul ssitda|저녁 먹기 전에 손을 씻어.|손을 씻어
+private|사유의|sayuui|여기는 사유지 해변이에요.|사유지
+basic|기초적인|gichojeogin|저는 기초적인 스페인어를 알아요.|기초적인
+fair|공평한|gongpyeonghan|그건 공평하지 않아!|공평하지
+helpless|무력한|muryeokan|아기 새는 스스로 아무것도 못 해요.|아무것도 못
+negative|부정적인|bujeongjeogin|그렇게 부정적으로 생각하지 마.|부정적으로
+rapid|빠른 (물살)|ppareun|그 강은 물살이 빨라요.|물살이 빨라요
+sudden|갑작스러운|gapjakseureoun|갑작스러운 폭풍이 있었어요.|갑작스러운
+urgent|긴급한|gingeupan|이건 긴급한 메시지예요.|긴급한
+available|비어 있는|bieo inneun|이 자리 비어 있어요?|비어 있어요
+countless|셀 수 없이 많은|sel su eopsi maneun|하늘에는 셀 수 없이 많은 별이 있어요.|셀 수 없이
+extreme|극심한|geuksimhan|사막은 더위가 극심해요.|극심해요
+harmful|해로운|haeroun|담배는 건강에 해로워요.|해로워요
+joyful|기쁨에 찬|gippeume chan|그건 기쁨에 찬 축하 자리였어요.|기쁨에 찬
+naughty|장난꾸러기의|jangnankkureogi|장난꾸러기 고양이가 꽃병을 넘어뜨렸어요.|장난꾸러기
+pleased|흡족한|heupjokan|선생님은 제 작품에 흡족해하셨어요.|흡족해하셨어요
+romantic|로맨틱한|romaentikan|두 사람은 로맨틱한 저녁을 먹었어요.|로맨틱한
+stunning|눈부시게 아름다운|nunbusige areumdaun|노을이 눈부시게 아름다웠어요.|눈부시게
+tragic|비극적인|bigeukjeogin|그 영화는 결말이 비극적이에요.|비극적이에요
+wealthy|부유한|buyuhan|그는 부유한 집안 출신이에요.|부유한
+currently|현재|hyeonjae|그녀는 현재 런던에 있어요.|현재
+honestly|솔직히|soljiki|솔직히 그거 별로야.|솔직히
+rapidly|급속히|geupsoki|얼음이 급속히 녹고 있어요.|급속히
+earrings|귀걸이|gwigeori|그녀는 금 귀걸이를 하고 있어요.|귀걸이를
+video|동영상|dongyeongsang|재미있는 동영상 보자.|동영상
+report|보고서|bogoseo|벌에 관한 보고서를 썼어요.|보고서를
+flight|항공편|hanggongpyeon|우리 항공편은 정오에 출발해요.|항공편은
+cinema|영화관|yeonghwagwan|영화관에 가자.|영화관에
+ham|햄|haem|햄 샌드위치 주세요.|햄
+backyard|뒷마당|dwinmadang|아이들이 뒷마당에서 놀고 있어요.|뒷마당에서
+wheel|바퀴|bakwi|내 자전거 앞바퀴가 고장 났어요.|앞바퀴가
+cable|케이블|keibeul|충전 케이블을 꽂아 주세요.|케이블을
+band|밴드|baendeu|우리 형은 록 밴드에서 연주해요.|밴드에서
+coast|해안|haean|우리는 해안을 따라 드라이브했어요.|해안을
+difference|차이|chai|차이를 알겠어요?|차이를
+fact|팩트|paekteu|고래에 관한 재미있는 팩트를 알려 줄게.|팩트를
+law|법|beop|도둑질은 법에 어긋나요.|법에
+pain|통증|tongjeung|허리에 통증이 있어요.|통증이
+speech|연설|yeonseol|시장이 연설을 했어요.|연설을
+advertisement|광고|gwanggo|새 휴대폰 광고를 봤어요.|광고를
+border|국경|gukgyeong|우리는 국경을 넘어 프랑스로 들어갔어요.|국경을
+chapter|장|jang|숙제로 3장을 읽으세요.|3장을
+concert|콘서트|konseoteu|어젯밤에 콘서트에 갔어요.|콘서트에
+design|디자인|dijain|이 의자 디자인이 좋아요.|디자인이
+election|선거|seongeo|선거는 다음 달이에요.|선거는

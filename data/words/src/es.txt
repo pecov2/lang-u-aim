@@ -2898,3 +2898,103 @@ knowledge|el conocimiento|/ko.no.θiˈmjen.to/|Los libros nos dan conocimiento.|
 opinion|la opinión|/o.piˈnjon/|¿Cuál es tu opinión?|opinión
 space|el espacio|/esˈpa.θjo/|Los astronautas viajan por el espacio.|espacio
 accident|el accidente|/ak.θiˈðen.te/|Hubo un accidente de coche en la carretera.|accidente
+birth|el nacimiento|/na.θiˈmjen.to/|El nacimiento del bebé hizo felices a todos.|nacimiento
+channel|el canal de televisión|/kaˈnal de te.le.βiˈsjon/|Cambia de canal, por favor.|canal
+complaint|la queja|/ˈke.xa/|El cliente presentó una queja.|queja
+departure|la partida (salida)|/paɾˈti.ða/|La hora de partida es a las 9:30.|partida
+education|la educación|/e.ðu.kaˈθjon/|La educación es importante para los niños.|educación
+feature|la función|/funˈθjon/|Este teléfono tiene una función nueva.|función
+growth|el crecimiento|/kɾe.θiˈmjen.to/|El gráfico muestra el crecimiento de la planta.|crecimiento
+instrument|el instrumento|/ins.tɾuˈmen.to/|¿Sabes tocar algún instrumento?|instrumento
+luxury|el lujo|/ˈlu.xo/|Un baño largo es un lujo para mí.|lujo
+object|el objeto|/oβˈxe.to/|¿Qué es ese objeto raro en el cielo?|objeto
+payment|el pago|/ˈpa.ɣo/|Puede hacer el pago con tarjeta.|pago
+position|la posición|/po.siˈθjon/|¿En qué posición juegas?|posición
+quarter|el cuarto|/ˈkwaɾ.to/|Me comí un cuarto de la pizza.|cuarto
+safety|la seguridad|/se.ɣu.ɾiˈðað/|Ponte el casco por seguridad.|seguridad
+silk|la seda|/ˈse.ða/|Esta bufanda es de seda.|seda
+stain|la mancha|/ˈman.tʃa/|Hay una mancha de café en mi camisa.|mancha
+tale|el cuento de hadas|/ˈkwen.to ðe ˈa.ðas/|Le lee un cuento de hadas a su hijo.|cuento de hadas
+tone|el tono|/ˈto.no/|No me hables en ese tono.|tono
+unit|la unidad|/u.niˈðað/|El metro es una unidad de longitud.|unidad
+wildlife|la fauna|/ˈfaw.na/|Vimos mucha fauna en el bosque.|fauna
+inventor|la inventora (el inventor)|/im.benˈtoɾ/|La inventora nos mostró su nueva máquina.|inventora
+translator|el traductor|/tɾa.ðukˈtoɾ/|El traductor habla cinco idiomas.|traductor
+bouquet|el ramo|/ˈra.mo/|Le regaló un ramo de rosas.|ramo
+crib|la cuna de barrotes|/ˈku.na ðe βaˈro.tes/|El bebé duerme en la cuna de barrotes.|cuna de barrotes
+hairdryer|el secador de pelo|/se.kaˈðoɾ ðe ˈpe.lo/|Se secó el pelo con el secador de pelo.|secador de pelo
+projector|el proyector|/pɾo.ʝekˈtoɾ/|La maestra encendió el proyector.|proyector
+timer|el temporizador|/tem.po.ɾi.θaˈðoɾ/|Pon el temporizador en diez minutos.|temporizador
+yarn|la lana (para tejer)|/ˈla.na/|La abuela teje con lana roja.|lana
+vitamin|la vitamina|/bi.taˈmi.na/|Las naranjas tienen mucha vitamina C.|vitamina
+planner|el planificador|/pla.ni.fi.kaˈðoɾ/|Escribo mis planes en un planificador.|planificador
+picnic|el pícnic|/ˈpik.nik/|Hagamos un pícnic en el parque.|pícnic
+grandparent|los abuelos|/aˈβwe.los/|Mis abuelos viven en el campo.|abuelos
+accountant|la contadora (el contador)|/kon.taˈðoɾ/|Mi tía es contadora.|contadora
+selfie|el selfi|/ˈsel.fi/|Hagámonos un selfi juntos.|selfi
+south|el sur|/suɾ/|Los pingüinos viven en el extremo sur.|sur
+hairstyle|el peinado|/pejˈna.ðo/|Me gusta tu nuevo peinado.|peinado
+attract|atraer|/a.tɾaˈeɾ/|Las flores atraen a las abejas.|atraen
+consider|considerar|/kon.si.ðeˈɾaɾ/|Estoy considerando comprar una bici.|considerando
+disagree|no estar de acuerdo|/no esˈtaɾ ðe aˈkweɾ.ðo/|No estoy de acuerdo contigo.|no estoy de acuerdo
+handle|manipular|/ma.ni.puˈlaɾ/|Manipula la caja con cuidado.|Manipula
+offer|ceder|/θeˈðeɾ/|Me cedió su asiento.|cedió
+punish|castigar|/kas.tiˈɣaɾ/|Su madre lo castigó por mentir.|castigó
+remain|permanecer|/peɾ.ma.neˈθeɾ/|Por favor, permanezcan sentados.|permanezcan
+settle|establecerse|/es.ta.βleˈθeɾ.se/|La familia se estableció en un pueblo pequeño.|estableció
+surround|rodear|/ro.ðeˈaɾ/|Los árboles rodean el lago.|rodean
+appreciate|valorar|/ba.loˈɾaɾ/|Valoro tu ayuda.|Valoro
+edit|editar|/e.ðiˈtaɾ/|Está editando un video.|editando
+swap|intercambiar|/in.teɾ.kamˈbjaɾ/|Intercambiemos los asientos.|Intercambiemos
+look for|estar buscando|/esˈtaɾ βusˈkan.do/|Estoy buscando mis llaves.|Estoy buscando
+put off|posponer (aplazar)|/a.plaˈθaɾ/|No aplaces los deberes.|aplaces
+write down|anotar|/a.noˈtaɾ/|Anota tu nombre.|Anota
+figure out|resolver (descifrar)|/des.θiˈfɾaɾ/|No logro descifrar este rompecabezas.|descifrar
+cut down|talar|/taˈlaɾ/|Talaron el árbol viejo.|Talaron
+slow down|ir más despacio|/iɾ mas desˈpa.θjo/|¡Ve más despacio! Conduces demasiado rápido.|más despacio
+eat out|comer fuera|/koˈmeɾ ˈfwe.ɾa/|Los viernes comemos fuera.|comemos fuera
+wash up|lavarse las manos|/laˈβaɾ.se las ˈma.nos/|Lávate las manos antes de cenar.|Lávate las manos
+private|privado|/pɾiˈβa.ðo/|Esta es una playa privada.|privada
+basic|básico|/ˈba.si.ko/|Sé español básico.|básico
+fair|justo|/ˈxus.to/|¡Eso no es justo!|justo
+helpless|indefenso|/in.deˈfen.so/|El pajarito está indefenso.|indefenso
+negative|negativo|/ne.ɣaˈti.βo/|No seas tan negativo.|negativo
+rapid|veloz|/beˈloθ/|El río tiene una corriente veloz.|veloz
+sudden|repentino|/re.penˈti.no/|Hubo una tormenta repentina.|repentina
+urgent|urgente|/uɾˈxen.te/|Este es un mensaje urgente.|urgente
+available|libre (disponible)|/dis.poˈni.βle/|¿Está disponible este asiento?|disponible
+countless|incontable|/iŋ.konˈta.βle/|Hay estrellas incontables en el cielo.|incontables
+extreme|extremo|/eksˈtɾe.mo/|El desierto tiene un calor extremo.|extremo
+harmful|perjudicial|/peɾ.xu.ðiˈθjal/|Fumar es perjudicial para la salud.|perjudicial
+joyful|gozoso|/ɡoˈθo.so/|Fue una celebración gozosa.|gozosa
+naughty|travieso|/tɾaˈβje.so/|El gato travieso tiró el jarrón.|travieso
+pleased|satisfecho|/sa.tisˈfe.tʃo/|La maestra estaba satisfecha con mi trabajo.|satisfecha
+romantic|romántico|/roˈman.ti.ko/|Tuvieron una cena romántica.|romántica
+stunning|impresionante|/im.pɾe.sjoˈnan.te/|La puesta de sol fue impresionante.|impresionante
+tragic|trágico|/ˈtɾa.xi.ko/|La película tiene un final trágico.|trágico
+wealthy|adinerado|/a.ði.neˈɾa.ðo/|Viene de una familia adinerada.|adinerada
+currently|actualmente|/ak.twalˈmen.te/|Actualmente está en Londres.|Actualmente
+honestly|sinceramente|/sin.θe.ɾaˈmen.te/|Sinceramente, no me gusta.|Sinceramente
+rapidly|rápidamente|/ˈra.pi.ða.men.te/|El hielo se derrite rápidamente.|rápidamente
+earrings|los pendientes|/penˈdjen.tes/|Lleva pendientes de oro.|pendientes
+video|el video|/ˈbi.ðeo/|Veamos un video divertido.|video
+report|el informe|/imˈfoɾ.me/|Escribí un informe sobre las abejas.|informe
+flight|el vuelo|/ˈbwe.lo/|Nuestro vuelo sale al mediodía.|vuelo
+cinema|el cine|/ˈθi.ne/|Vamos al cine.|cine
+ham|el jamón|/xaˈmon/|Quiero un sándwich de jamón.|jamón
+backyard|el patio trasero|/ˈpa.tjo tɾaˈse.ɾo/|Los niños juegan en el patio trasero.|patio trasero
+wheel|la rueda|/ˈrwe.ða/|La rueda delantera de mi bici está rota.|rueda
+cable|el cable de carga|/ˈka.βle ðe ˈkaɾ.ɣa/|Conecta el cable de carga.|cable de carga
+band|la banda|/ˈban.da/|Mi hermano toca en una banda de rock.|banda
+coast|la costa|/ˈkos.ta/|Manejamos por la costa.|costa
+difference|la diferencia|/di.feˈɾen.θja/|¿Ves la diferencia?|diferencia
+fact|el dato|/ˈda.to/|Aquí hay un dato curioso sobre las ballenas.|dato
+law|la ley|/lej/|Robar va contra la ley.|ley
+pain|el dolor|/doˈloɾ/|Tengo un dolor en la espalda.|dolor
+speech|el discurso|/disˈkuɾ.so/|El alcalde dio un discurso.|discurso
+advertisement|el anuncio|/aˈnun.θjo/|Vi un anuncio de un teléfono nuevo.|anuncio
+border|la frontera|/fɾonˈte.ɾa/|Cruzamos la frontera hacia Francia.|frontera
+chapter|el capítulo|/kaˈpi.tu.lo/|Leed el capítulo tres de tarea.|capítulo
+concert|el concierto|/konˈθjeɾ.to/|Fuimos a un concierto anoche.|concierto
+design|el diseño|/diˈse.ɲo/|Me gusta el diseño de esta silla.|diseño
+election|las elecciones|/e.lekˈθjo.nes/|Las elecciones son el mes que viene.|elecciones
