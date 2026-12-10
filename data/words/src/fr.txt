@@ -3498,3 +3498,103 @@ wagon|la charrette|/ʃa.ʁɛt/|Les enfants tiraient une charrette rouge.|charret
 queue|la file d'attente|/fil da.tɑ̃t/|Nous avons attendu le bus dans la file d'attente.|file d'attente
 sale|les soldes|/sɔld/|Le magasin fait de grandes soldes.|soldes
 leather|le cuir|/kɥiʁ/|Ce sac est en cuir.|cuir
+midnight|minuit|/mi.nɥi/|L'horloge a sonné minuit.|minuit
+loneliness|la solitude|/sɔ.li.tyd/|Le vieil homme ressentait une profonde solitude.|solitude
+attachment|la pièce jointe|/pjɛs ʒwɛ̃t/|J'ai envoyé la photo en pièce jointe.|pièce jointe
+terminal|le terminal|/tɛʁ.mi.nal/|Notre vol part du terminal 2.|terminal
+quiz|l'interro|/ɛ̃.te.ʁo/|On a eu une interro en sciences.|interro
+admit|avouer|/a.vwe/|Il a avoué qu'il avait cassé le vase.|avoué
+burn|brûler|/bʁy.le/|J'ai encore brûlé le pain grillé.|brûlé
+deal|gérer|/ʒe.ʁe/|Comment gères-tu le stress ?|gères
+exercise|faire de l'exercice|/fɛʁ də lɛɡ.zɛʁ.sis/|Ma mère fait de l'exercice chaque matin.|fait de l'exercice
+can opener|l'ouvre-boîte|/u.vʁə.bwat/|J'ai besoin d'un ouvre-boîte pour ouvrir cette boîte.|ouvre-boîte
+pray|prier|/pʁi.je/|Ils ont prié pour qu'il pleuve.|prié
+recognize|reconnaître|/ʁə.kɔ.nɛtʁ/|Je ne t'ai pas reconnu avec tes lunettes !|reconnu
+reveal|révéler|/ʁe.ve.le/|Le magicien a révélé la carte.|révélé
+succeed|réussir|/ʁe.y.siʁ/|Après de nombreux essais, il a réussi.|réussi
+bubble wrap|le papier bulle|/pa.pje byl/|Emballe le verre dans du papier bulle.|papier bulle
+commute|faire la navette|/fɛʁ la na.vɛt/|Mon père fait la navette en train.|fait la navette
+invest|investir|/ɛ̃.vɛs.tiʁ/|Elle a investi son argent dans une petite boutique.|investi
+photo booth|le photomaton|/fɔ.tɔ.ma.tɔ̃/|On a pris des photos rigolotes dans un photomaton.|photomaton
+tea bag|le sachet de thé|/sa.ʃɛ də te/|Mets un sachet de thé dans la tasse.|sachet de thé
+keep up|tenir le rythme|/tə.niʁ lə ʁitm/|Ralentis ! Je n'arrive pas à tenir le rythme.|tenir le rythme
+put away|remettre en place|/ʁə.mɛtʁ ɑ̃ plas/|Remets tes livres en place.|Remets
+put out|éteindre le feu|/e.tɛ̃dʁ lə fø/|Les pompiers ont éteint le feu.|éteint le feu
+go ahead|vas-y|/va.zi/|Je peux m'asseoir ici ? —Vas-y.|Vas-y
+turn around|se retourner|/sə ʁə.tuʁ.ne/|Elle s'est retournée et a souri.|retournée
+put down|poser|/po.ze/|Pose cette boîte lourde.|Pose
+relaxed|détendu|/de.tɑ̃.dy/|Je me sens détendu dans le bain.|détendu
+metal|métallique|/me.ta.lik/|C'est une cuillère métallique.|métallique
+cruel|cruel|/kʁy.ɛl/|C'est cruel de frapper les animaux.|cruel
+price tag|l'étiquette de prix|/e.ti.kɛt də pʁi/|L'étiquette de prix indique dix dollars.|étiquette de prix
+male|mâle|/mɑl/|Le lion mâle a une grande crinière.|mâle
+pleasant|agréable|/a.ɡʁe.abl/|Nous avons fait une promenade agréable au bord de la rivière.|agréable
+single|pas un seul|/pa œ̃ sœl/|Il n'y a pas un seul nuage dans le ciel.|pas un seul
+traffic cone|le cône de signalisation|/kon də si.ɲa.li.za.sjɔ̃/|Un cône de signalisation bloque la route.|cône de signalisation
+alien|l'extraterrestre|/ɛk.stʁa.te.ʁɛstʁ/|Le film parle d'un extraterrestre.|extraterrestre
+charming|charmant|/ʃaʁ.mɑ̃/|Nous avons logé dans un petit village charmant.|charmant
+energetic|énergique|/e.nɛʁ.ʒik/|Le chiot est très énergique.|énergique
+name tag|le badge nominatif|/badʒ nɔ.mi.na.tif/|Tout le monde portait un badge nominatif.|badge nominatif
+impressive|impressionnant|/ɛ̃.pʁɛ.sjɔ.nɑ̃/|Le château est très impressionnant.|impressionnant
+miserable|misérable|/mi.ze.ʁabl/|Je me sentais misérable sous la pluie froide.|misérable
+ice pack|la poche de glace|/pɔʃ də ɡlas/|Mets une poche de glace sur ton genou.|poche de glace
+punctual|ponctuel|/pɔ̃k.tɥɛl/|Notre professeur est toujours ponctuel.|ponctuel
+sincere|sincère|/sɛ̃.sɛʁ/|Veuillez accepter mes sincères remerciements.|sincères
+temporary|provisoire|/pʁɔ.vi.zwaʁ/|C'est un pont provisoire.|provisoire
+unnecessary|superflu|/sy.pɛʁ.fly/|Éteins les lumières superflues.|superflues
+worldwide|dans le monde entier|/dɑ̃ lə mɔ̃d ɑ̃.tje/|Le jeu est populaire dans le monde entier.|dans le monde entier
+flower bed|le parterre de fleurs|/paʁ.tɛʁ də flœʁ/|Des tulipes poussent dans le parterre de fleurs.|parterre de fleurs
+bird feeder|la mangeoire|/mɑ̃.ʒwaʁ/|Les oiseaux viennent à notre mangeoire.|mangeoire
+bus driver|le chauffeur de bus|/ʃo.fœʁ də bys/|Le chauffeur de bus a dit bonjour.|chauffeur de bus
+keyboard|le clavier|/kla.vje/|Le chat a marché sur le clavier.|clavier
+manager|le gérant|/ʒe.ʁɑ̃/|Je voudrais parler au gérant.|gérant
+toothache|le mal de dents|/mal də dɑ̃/|J'ai très mal aux dents.|mal aux dents
+saucer|la soucoupe|/su.kup/|Pose la tasse sur la soucoupe.|soucoupe
+security camera|la caméra de surveillance|/ka.me.ʁa də syʁ.vɛ.jɑ̃s/|Une caméra de surveillance filme la porte.|caméra de surveillance
+tour guide|le guide touristique|/ɡid tu.ʁis.tik/|Le guide touristique a levé un drapeau.|guide touristique
+butcher|le boucher|/bu.ʃe/|Le boucher a coupé la viande.|boucher
+hostel|l'auberge de jeunesse|/o.bɛʁʒ də ʒœ.nɛs/|Nous avons dormi dans une auberge de jeunesse bon marché.|auberge de jeunesse
+age|l'âge|/ɑʒ/|Quel est ton âge ?|âge
+business|le commerce|/kɔ.mɛʁs/|Mon oncle tient un petit commerce.|commerce
+courage|le courage|/ku.ʁaʒ/|Il faut du courage pour parler devant tout le monde.|courage
+energy|l'énergie|/e.nɛʁ.ʒi/|Les enfants ont beaucoup d'énergie.|énergie
+hole|le trou|/tʁu/|Il y a un trou dans ma chaussette.|trou
+middle|le milieu|/mi.ljø/|Le ballon est au milieu du terrain.|milieu
+quality|la qualité|/ka.li.te/|Ces chaussures sont de bonne qualité.|qualité
+trouble|les ennuis|/ɑ̃.nɥi/|Le garçon a des ennuis.|ennuis
+army|l'armée|/aʁ.me/|L'armée a défilé dans la ville.|armée
+celebration|la célébration|/se.le.bʁa.sjɔ̃/|Nous avons fait une grande célébration pour l'anniversaire de mamie.|célébration
+ice skates|les patins à glace|/pa.tɛ̃ a ɡlas/|J'ai eu de nouveaux patins à glace pour l'hiver.|patins à glace
+snowboard|le snowboard|/sno.bɔʁd/|Il descend la colline en snowboard.|snowboard
+vending machine|le distributeur automatique|/dis.tʁi.by.tœʁ o.to.ma.tik/|J'ai acheté une boisson au distributeur automatique.|distributeur automatique
+excitement|l'excitation|/ɛk.si.ta.sjɔ̃/|Les enfants ont crié d'excitation.|excitation
+gesture|le geste|/ʒɛst/|Il a fait un geste pour que je m'approche.|geste
+diving board|le plongeoir|/plɔ̃.ʒwaʁ/|Elle a sauté du plongeoir.|plongeoir
+kingdom|le royaume|/ʁwa.jom/|La princesse vit dans un royaume lointain.|royaume
+mystery|le mystère|/mis.tɛʁ/|Où sont passés les biscuits, c'est un mystère.|mystère
+life jacket|le gilet de sauvetage|/ʒi.lɛ də sov.taʒ/|Mets un gilet de sauvetage sur le bateau.|gilet de sauvetage
+poet|le poète|/pɔ.ɛt/|Le poète a lu sa nouvelle œuvre.|poète
+pride|la fierté|/fjɛʁ.te/|Elle a regardé sa médaille avec fierté.|fierté
+religion|la religion|/ʁə.li.ʒjɔ̃/|Des gens de toutes les religions visitent cette ville.|religions
+shape|la forme|/fɔʁm/|Le nuage a la forme d'un cœur.|forme
+spice|l'épice|/e.pis/|Ce curry contient beaucoup d'épices.|épices
+summary|le résumé|/ʁe.zy.me/|Écris un court résumé de l'histoire.|résumé
+theme|le thème|/tɛm/|Le thème de la fête, c'est les pirates.|thème
+trend|la tendance|/tɑ̃.dɑ̃s/|Les gros pulls sont la nouvelle tendance.|tendance
+vision|l'acuité visuelle|/a.kɥi.te vi.zɥɛl/|Mon grand-père a une faible acuité visuelle.|acuité visuelle
+chemist|le chimiste|/ʃi.mist/|Le chimiste a mélangé deux liquides.|chimiste
+hot spring|la source chaude|/suʁs ʃod/|Nous nous sommes détendus dans une source chaude.|source chaude
+badge|le badge|/badʒ/|Il porte un badge étoile sur sa veste.|badge
+clipboard|le porte-bloc|/pɔʁt.blɔk/|L'entraîneur a écrit sur le porte-bloc.|porte-bloc
+escalator|l'escalator|/ɛs.ka.la.tɔʁ/|Prends l'escalator jusqu'au premier étage.|escalator
+medal|la médaille|/me.daj/|Elle a gagné une médaille d'or.|médaille
+string|la ficelle|/fi.sɛl/|Attache la boîte avec de la ficelle.|ficelle
+wand|la baguette magique|/ba.ɡɛt ma.ʒik/|La fée a agité sa baguette magique.|baguette magique
+rice cooker|le cuiseur à riz|/kɥi.zœʁ a ʁi/|Le riz est dans le cuiseur à riz.|cuiseur à riz
+shopping|faire les courses|/fɛʁ le kuʁs/|Maman est allée faire les courses.|faire les courses
+fur|le pelage|/pə.laʒ/|Le chat a un pelage doux.|pelage
+darkness|l'obscurité|/ɔp.sky.ʁi.te/|Les enfants avaient peur de l'obscurité.|obscurité
+kindness|la gentillesse|/ʒɑ̃.ti.jɛs/|Merci pour votre gentillesse.|gentillesse
+login|l'identifiant|/i.dɑ̃.ti.fjɑ̃/|Saisis ton identifiant et ton mot de passe.|identifiant
+runway|la piste d'atterrissage|/pist da.te.ʁi.saʒ/|L'avion est sur la piste d'atterrissage.|piste d'atterrissage
+riddle|la devinette|/də.vi.nɛt/|Tu peux résoudre cette devinette ?|devinette

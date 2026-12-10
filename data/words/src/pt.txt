@@ -3498,3 +3498,103 @@ wagon|o vagão|/vaˈɡɐ̃w̃/|As crianças puxavam um vagão vermelho.|vagão
 queue|a fila|/ˈfilɐ/|Esperamos o ônibus na fila.|fila
 sale|a liquidação|/likidaˈsɐ̃w̃/|A loja está fazendo uma grande liquidação.|liquidação
 leather|o couro|/ˈkowɾu/|Esta bolsa é de couro.|couro
+midnight|a meia-noite|/ˈmejɐ ˈnojtʃi/|O relógio bateu meia-noite.|meia-noite
+loneliness|a solidão|/soliˈdɐ̃w̃/|O velho sentia uma profunda solidão.|solidão
+attachment|o anexo|/aˈnɛksu/|Enviei a foto como anexo.|anexo
+terminal|o terminal|/teʁmiˈnaw/|Nosso voo sai do terminal 2.|terminal
+quiz|o questionário|/kwestʃoˈnaɾju/|Tivemos um questionário na aula de ciências.|questionário
+admit|admitir|/adʒimiˈtʃiʁ/|Ele admitiu que quebrou o vaso.|admitiu
+burn|queimar|/kejˈmaʁ/|Queimei a torrada de novo.|Queimei
+deal|lidar com|/liˈdaʁ kõ/|Como você lida com o estresse?|lida com
+exercise|fazer exercício|/faˈzeʁ ezeʁˈsisju/|Minha mãe faz exercício toda manhã.|faz exercício
+can opener|o abridor de latas|/abɾiˈdoʁ dʒi ˈlatɐs/|Preciso de um abridor de latas para abrir esta lata.|abridor de latas
+pray|rezar|/ʁeˈzaʁ/|Eles rezaram pela chuva.|rezaram
+recognize|reconhecer|/ʁekoɲeˈseʁ/|Não te reconheci de óculos!|reconheci
+reveal|revelar|/ʁeveˈlaʁ/|O mágico revelou a carta.|revelou
+succeed|ter sucesso|/teʁ suˈsɛsu/|Depois de muitas tentativas, ele teve sucesso.|teve sucesso
+bubble wrap|o plástico-bolha|/ˈplastʃiku ˈboʎɐ/|Embrulhe o copo em plástico-bolha.|plástico-bolha
+commute|ir de trem ao trabalho (deslocar-se)|/dezloˈkaʁsi/|Meu pai se desloca de trem para o trabalho.|desloca
+invest|investir|/ĩvesˈtʃiʁ/|Ela investiu o dinheiro numa pequena loja.|investiu
+photo booth|a cabine de fotos|/kaˈbini dʒi ˈfɔtus/|Tiramos fotos engraçadas na cabine de fotos.|cabine de fotos
+tea bag|o saquinho de chá|/saˈkiɲu dʒi ˈʃa/|Coloque um saquinho de chá na xícara.|saquinho de chá
+keep up|acompanhar|/akõpɐˈɲaʁ/|Mais devagar! Não consigo acompanhar.|acompanhar
+put away|guardar|/ɡwaʁˈdaʁ/|Guarde os seus livros.|Guarde
+put out|apagar o fogo|/apaˈɡaʁ u ˈfoɡu/|Os bombeiros apagaram o fogo.|apagaram o fogo
+go ahead|fique à vontade|/ˈfiki a võˈtadʒi/|Posso me sentar aqui? —Fique à vontade.|Fique à vontade
+turn around|virar-se|/viˈɾaʁsi/|Ela se virou e sorriu.|virou
+put down|pôr no chão|/poʁ nu ˈʃɐ̃w̃/|Ponha essa caixa pesada no chão.|no chão
+relaxed|relaxado|/ʁelaˈʃadu/|Eu me sinto relaxado no banho.|relaxado
+metal|metálico|/meˈtaliku/|Esta é uma colher metálica.|metálica
+cruel|cruel|/kɾuˈɛw/|É cruel bater nos animais.|cruel
+price tag|a etiqueta de preço|/etʃiˈketɐ dʒi ˈpɾesu/|A etiqueta de preço diz dez dólares.|etiqueta de preço
+male|macho|/ˈmaʃu/|O leão macho tem uma grande juba.|macho
+pleasant|agradável|/aɡɾaˈdavew/|Fizemos um passeio agradável à beira do rio.|agradável
+single|nem um sequer|/nẽj̃ ũ seˈkɛʁ/|Não há nem uma nuvem sequer no céu.|sequer
+traffic cone|o cone de trânsito|/ˈkoni dʒi ˈtɾɐ̃zitu/|Um cone de trânsito bloqueia a rua.|cone de trânsito
+alien|o alienígena|/aljeˈniʒenɐ/|O filme é sobre um alienígena.|alienígena
+charming|encantador|/ẽkɐ̃taˈdoʁ/|Ficamos numa aldeia encantadora.|encantadora
+energetic|enérgico|/eˈnɛʁʒiku/|O filhote é muito enérgico.|enérgico
+name tag|o crachá|/kɾaˈʃa/|Todos usavam crachá.|crachá
+impressive|impressionante|/ĩpɾesjoˈnɐ̃tʃi/|O castelo é muito impressionante.|impressionante
+miserable|miserável|/mizeˈɾavew/|Eu me sentia miserável na chuva fria.|miserável
+ice pack|a bolsa de gelo|/ˈbowsɐ dʒi ˈʒelu/|Coloque uma bolsa de gelo no joelho.|bolsa de gelo
+punctual|pontual|/põtuˈaw/|Nosso professor é sempre pontual.|pontual
+sincere|sincero|/sĩˈsɛɾu/|Aceite o meu sincero agradecimento.|sincero
+temporary|provisório|/pɾoviˈzɔɾju/|Esta é uma ponte provisória.|provisória
+unnecessary|desnecessário|/dʒiznesesˈaɾju/|Apague as luzes desnecessárias.|desnecessárias
+worldwide|mundial|/mũdʒiˈaw/|O jogo faz sucesso mundial.|mundial
+flower bed|o canteiro de flores|/kɐ̃ˈtejɾu dʒi ˈfloɾis/|Tulipas crescem no canteiro de flores.|canteiro de flores
+bird feeder|o comedouro de pássaros|/komeˈdowɾu/|Os pássaros vêm ao nosso comedouro.|comedouro
+bus driver|o motorista de ônibus|/motoˈɾistɐ dʒi ˈonibus/|O motorista de ônibus disse bom dia.|motorista de ônibus
+keyboard|o teclado|/tekˈladu/|O gato andou em cima do teclado.|teclado
+manager|o gerente|/ʒeˈɾẽtʃi/|Quero falar com o gerente.|gerente
+toothache|a dor de dente|/doʁ dʒi ˈdẽtʃi/|Estou com uma forte dor de dente.|dor de dente
+saucer|o pires|/ˈpiɾis/|Coloque a xícara no pires.|pires
+security camera|a câmera de segurança|/ˈkɐmeɾɐ dʒi seɡuˈɾɐ̃sɐ/|Uma câmera de segurança vigia a porta.|câmera de segurança
+tour guide|o guia turístico|/ˈɡiɐ tuˈɾistʃiku/|O guia turístico levantou uma bandeira.|guia turístico
+butcher|o açougueiro|/asowˈɡejɾu/|O açougueiro cortou a carne.|açougueiro
+hostel|o albergue|/awˈbɛʁɡi/|Ficamos num albergue barato.|albergue
+age|a idade|/iˈdadʒi/|Qual é a sua idade?|idade
+business|o negócio|/neˈɡɔsju/|Meu tio tem um pequeno negócio.|negócio
+courage|a coragem|/koˈɾaʒẽj̃/|É preciso coragem para falar na frente de todos.|coragem
+energy|a energia|/eneʁˈʒiɐ/|As crianças têm muita energia.|energia
+hole|o buraco|/buˈɾaku/|Tem um buraco na minha meia.|buraco
+middle|o meio|/ˈmeju/|A bola está no meio do campo.|meio
+quality|a qualidade|/kwaliˈdadʒi/|Estes sapatos são de boa qualidade.|qualidade
+trouble|a encrenca|/ẽˈkɾẽkɐ/|O menino está numa encrenca.|encrenca
+army|o exército|/eˈzɛʁsitu/|O exército desfilou pela cidade.|exército
+celebration|a comemoração|/komemoɾaˈsɐ̃w̃/|Fizemos uma grande comemoração pelo aniversário da vovó.|comemoração
+ice skates|os patins de gelo|/paˈtʃĩs dʒi ˈʒelu/|Ganhei patins de gelo novos para o inverno.|patins de gelo
+snowboard|o snowboard|/isnowˈbɔʁdʒi/|Ele desce a colina de snowboard.|snowboard
+vending machine|a máquina de venda automática|/ˈmakinɐ dʒi ˈvẽdɐ/|Comprei uma bebida na máquina de venda automática.|máquina de venda automática
+excitement|a empolgação|/ẽpowɡaˈsɐ̃w̃/|As crianças gritaram de empolgação.|empolgação
+gesture|o gesto|/ˈʒɛstu/|Ele fez um gesto para eu me aproximar.|gesto
+diving board|o trampolim|/tɾɐ̃poˈlĩ/|Ela pulou do trampolim.|trampolim
+kingdom|o reino|/ˈʁejnu/|A princesa vive num reino distante.|reino
+mystery|o mistério|/misˈtɛɾju/|Para onde foram os biscoitos é um mistério.|mistério
+life jacket|o colete salva-vidas|/koˈletʃi ˈsawvɐ ˈvidɐs/|Use o colete salva-vidas no barco.|colete salva-vidas
+poet|o poeta|/poˈɛtɐ/|O poeta leu sua nova obra.|poeta
+pride|o orgulho|/oʁˈɡuʎu/|Ela olhou a medalha com orgulho.|orgulho
+religion|a religião|/ʁeliʒiˈɐ̃w̃/|Pessoas de todas as religiões visitam esta cidade.|religiões
+shape|o formato|/foʁˈmatu/|A nuvem tem formato de coração.|formato
+spice|o tempero|/tẽˈpeɾu/|Este curry tem muito tempero.|tempero
+summary|o resumo|/ʁeˈzumu/|Escreva um breve resumo da história.|resumo
+theme|a temática|/teˈmatʃikɐ/|A temática da festa é piratas.|temática
+trend|a tendência|/tẽˈdẽsjɐ/|Os suéteres grandes são a nova tendência.|tendência
+vision|a visão|/viˈzɐ̃w̃/|Meu avô tem a visão fraca.|visão
+chemist|o químico|/ˈkimiku/|O químico misturou dois líquidos.|químico
+hot spring|a fonte termal|/ˈfõtʃi teʁˈmaw/|Relaxamos numa fonte termal.|fonte termal
+badge|o distintivo|/dʒistʃĩˈtʃivu/|Ele usa um distintivo de estrela na jaqueta.|distintivo
+clipboard|a prancheta|/pɾɐ̃ˈʃetɐ/|O treinador escreveu na prancheta.|prancheta
+escalator|a escada rolante|/isˈkadɐ ʁoˈlɐ̃tʃi/|Pegue a escada rolante até o segundo andar.|escada rolante
+medal|a medalha|/meˈdaʎɐ/|Ela ganhou uma medalha de ouro.|medalha
+string|o barbante|/baʁˈbɐ̃tʃi/|Amarre a caixa com barbante.|barbante
+wand|a varinha mágica|/vaˈɾiɲɐ ˈmaʒikɐ/|A fada balançou a varinha mágica.|varinha mágica
+rice cooker|a panela de arroz|/paˈnɛlɐ dʒi aˈʁos/|O arroz está na panela de arroz.|panela de arroz
+shopping|as compras|/ˈkõpɾɐs/|A mamãe foi fazer compras.|compras
+fur|o pelo (pelagem)|/peˈlaʒẽj̃/|O gato tem uma pelagem macia.|pelagem
+darkness|a escuridão|/iskuɾiˈdɐ̃w̃/|As crianças tinham medo da escuridão.|escuridão
+kindness|a gentileza|/ʒẽtʃiˈlezɐ/|Obrigado pela sua gentileza.|gentileza
+login|o login|/ˈlɔɡĩ/|Digite o seu login e a senha.|login
+runway|a pista de pouso|/ˈpistɐ dʒi ˈpowzu/|O avião está na pista de pouso.|pista de pouso
+riddle|a adivinha|/adʒiˈviɲɐ/|Você consegue resolver esta adivinha?|adivinha

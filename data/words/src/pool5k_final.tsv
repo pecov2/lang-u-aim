@@ -60,7 +60,7 @@ n	shrine
 n	palace
 n	furniture
 n	dresser
-n	cabinet
+n	security camera
 n	lawn
 n	flowerpot
 n	seedling
@@ -74,7 +74,7 @@ n	oatmeal
 n	cauliflower
 n	apartment
 n	basement
-n	corridor
+n	tour guide
 n	hall
 n	entrance
 n	exit
@@ -161,7 +161,7 @@ v	ignore
 v	improve
 v	include
 v	inform
-v	injure
+n	can opener
 v	lead
 v	manage
 v	match
@@ -221,7 +221,7 @@ v	threaten
 v	unite
 v	vote
 v	wonder
-v	yell
+n	bubble wrap
 a	clever
 a	necessary
 a	possible
@@ -263,7 +263,7 @@ a	familiar
 a	final
 a	fine
 a	fit
-a	frequent
+n	price tag
 a	fun
 a	general
 a	glad
@@ -312,7 +312,7 @@ a	chubby
 a	tender
 a	terrific
 a	total
-a	tough
+n	traffic cone
 a	typical
 a	ugly
 a	unique
@@ -479,7 +479,7 @@ n	claim
 n	prince
 n	clue
 n	collection
-n	colleague
+n	ice skates
 n	column
 n	comedy
 n	comment
@@ -505,7 +505,7 @@ n	cover
 n	crew
 n	crisis
 n	criticism
-n	crop
+n	snowboard
 n	currency
 n	custom
 n	dawn
@@ -533,7 +533,7 @@ n	disaster
 n	discount
 n	discovery
 n	discussion
-n	dish
+n	vending machine
 n	display
 n	distance
 n	district
@@ -636,7 +636,7 @@ n	household
 n	housing
 n	hunger
 n	identity
-n	illness
+n	diving board
 n	illusion
 n	image
 n	impact
@@ -762,7 +762,7 @@ n	outline
 n	output
 n	owner
 n	pace
-n	package
+n	life jacket
 n	panel
 n	panic
 n	parade
@@ -1643,7 +1643,7 @@ a	formal
 a	former
 a	fortunate
 a	frank
-a	frightened
+n	name tag
 a	functional
 a	fundamental
 a	furious
@@ -1796,7 +1796,7 @@ a	orderly
 a	outgoing
 a	outstanding
 a	overdue
-a	overseas
+n	ice pack
 a	overweight
 a	painful
 a	parallel
@@ -2024,7 +2024,7 @@ d	explicitly
 d	extremely
 n	police station
 d	formerly
-d	fortunately
+n	flower bed
 d	freely
 d	fully
 d	generally
@@ -2047,7 +2047,7 @@ d	naturally
 d	necessarily
 d	nevertheless
 d	newly
-d	normally
+n	bird feeder
 d	notably
 d	obviously
 d	officially
@@ -2090,7 +2090,7 @@ d	surely
 d	surprisingly
 d	temporarily
 d	thoroughly
-d	totally
+n	bus driver
 d	truly
 d	typically
 d	ultimately
@@ -2134,7 +2134,7 @@ n	producer
 n	programmer
 n	publisher
 n	receptionist
-n	reporter
+n	hot spring
 n	researcher
 n	secretary
 n	soldier
@@ -2292,7 +2292,7 @@ n	yarn
 p	give up
 p	look after
 n	sleeping bag
-p	pick up
+n	photo booth
 p	turn on
 p	turn off
 p	put on
@@ -2304,7 +2304,7 @@ p	run out
 p	carry on
 p	calm down
 n	cutting board
-p	show up
+n	tea bag
 p	check in
 p	check out
 p	fill in
@@ -2390,7 +2390,7 @@ n	makeup
 n	alarm
 n	checkout
 n	queue
-n	timetable
+n	rice cooker
 n	commuter
 n	barbecue
 n	extinguisher

@@ -3498,3 +3498,103 @@ wagon|el carrito de juguete|/kaˈri.to ðe xuˈɣe.te/|Los niños tiraban de un 
 queue|la fila de espera|/ˈfi.la ðe esˈpe.ɾa/|Esperamos el autobús en la fila de espera.|fila de espera
 sale|las rebajas|/reˈβa.xas/|La tienda tiene grandes rebajas.|rebajas
 leather|el cuero|/ˈkwe.ɾo/|Este bolso es de cuero.|cuero
+midnight|la medianoche|/me.ðjaˈno.tʃe/|El reloj dio la medianoche.|medianoche
+loneliness|la soledad|/so.leˈðað/|El anciano sentía una profunda soledad.|soledad
+attachment|el archivo adjunto|/aɾˈtʃi.βo aðˈxun.to/|Envié la foto como archivo adjunto.|archivo adjunto
+terminal|la terminal|/teɾ.miˈnal/|Nuestro vuelo sale de la terminal 2.|terminal
+quiz|el cuestionario|/kwes.tjoˈna.ɾjo/|Hicimos un cuestionario en clase de ciencias.|cuestionario
+admit|admitir|/að.miˈtiɾ/|Admitió que había roto el jarrón.|Admitió
+burn|quemar|/keˈmaɾ/|Volví a quemar la tostada.|quemar
+deal|lidiar con|/liˈðjaɾ kon/|¿Cómo lidias con el estrés?|lidias con
+exercise|hacer ejercicio|/aˈθeɾ e.xeɾˈθi.θjo/|Mi madre hace ejercicio cada mañana.|hace ejercicio
+can opener|el abrelatas|/a.βɾeˈla.tas/|Necesito un abrelatas para abrir esta lata.|abrelatas
+pray|rezar|/reˈθaɾ/|Rezaron para que lloviera.|Rezaron
+recognize|reconocer|/re.ko.noˈθeɾ/|¡No te reconocí con gafas!|reconocí
+reveal|revelar|/re.βeˈlaɾ/|El mago reveló la carta.|reveló
+succeed|tener éxito|/teˈneɾ ˈek.si.to/|Después de muchos intentos, tuvo éxito.|tuvo éxito
+bubble wrap|el plástico de burbujas|/ˈplas.ti.ko ðe βuɾˈβu.xas/|Envuelve el vaso en plástico de burbujas.|plástico de burbujas
+commute|ir al trabajo (desplazarse)|/des.plaˈθaɾ.se/|Mi padre se desplaza al trabajo en tren.|desplaza
+invest|invertir|/im.beɾˈtiɾ/|Invirtió su dinero en una tienda pequeña.|Invirtió
+photo booth|el fotomatón|/fo.to.maˈton/|Nos hicimos fotos graciosas en un fotomatón.|fotomatón
+tea bag|la bolsita de té|/bolˈsi.ta ðe ˈte/|Pon una bolsita de té en la taza.|bolsita de té
+keep up|seguir el ritmo|/seˈɣiɾ el ˈrit.mo/|¡Más despacio! No puedo seguir el ritmo.|seguir el ritmo
+put away|guardar|/ɡwaɾˈðaɾ/|Guarda tus libros.|Guarda
+put out|extinguir|/eks.tiŋˈɡiɾ/|Los bomberos extinguieron el fuego.|extinguieron
+go ahead|pase usted|/ˈpa.se usˈteð/|¿Me puedo sentar aquí? —Pase usted.|Pase usted
+turn around|darse la vuelta|/ˈdaɾ.se la ˈβwel.ta/|Se dio la vuelta y sonrió.|dio la vuelta
+put down|dejar en el suelo|/deˈxaɾ/|Deja esa caja pesada en el suelo.|Deja
+relaxed|relajado|/re.laˈxa.ðo/|Me siento relajado en el baño.|relajado
+metal|metálico|/meˈta.li.ko/|Es una cuchara metálica.|metálica
+cruel|cruel|/kɾuˈel/|Es cruel pegar a los animales.|cruel
+price tag|la etiqueta del precio|/e.tiˈke.ta ðel ˈpɾe.θjo/|La etiqueta del precio dice diez dólares.|etiqueta del precio
+male|macho|/ˈma.tʃo/|El león macho tiene una gran melena.|macho
+pleasant|agradable|/a.ɣɾaˈða.βle/|Dimos un paseo agradable junto al río.|agradable
+single|ni uno solo|/ni ˈu.no ˈso.lo/|No hay ni una sola nube en el cielo.|ni una sola
+traffic cone|el cono de tráfico|/ˈko.no ðe ˈtɾa.fi.ko/|Un cono de tráfico bloquea la calle.|cono de tráfico
+alien|el extraterrestre|/eks.tɾa.teˈres.tɾe/|La película trata de un extraterrestre.|extraterrestre
+charming|encantador|/eŋ.kan.taˈðoɾ/|Nos alojamos en un pueblecito encantador.|encantador
+energetic|enérgico|/eˈneɾ.xi.ko/|El cachorro es muy enérgico.|enérgico
+name tag|la etiqueta con el nombre|/e.tiˈke.ta kon el ˈnom.bɾe/|Todos llevaban una etiqueta con el nombre.|etiqueta con el nombre
+impressive|imponente|/im.poˈnen.te/|El castillo es muy imponente.|imponente
+miserable|desdichado|/des.ðiˈtʃa.ðo/|Me sentía desdichado bajo la lluvia fría.|desdichado
+ice pack|la bolsa de hielo|/ˈbol.sa ðe ˈʝe.lo/|Ponte una bolsa de hielo en la rodilla.|bolsa de hielo
+punctual|puntual|/punˈtwal/|Nuestro profesor siempre es puntual.|puntual
+sincere|de corazón|/de ko.ɾaˈθon/|Acepte mi agradecimiento de corazón.|de corazón
+temporary|provisional|/pɾo.βi.sjoˈnal/|Es un puente provisional.|provisional
+unnecessary|innecesario|/in.ne.θeˈsa.ɾjo/|Apaga las luces innecesarias.|innecesarias
+worldwide|mundial|/munˈdjal/|El juego tiene fama mundial.|mundial
+flower bed|el parterre|/paɾˈte.re/|Hay tulipanes creciendo en el parterre.|parterre
+bird feeder|el comedero para pájaros|/ko.meˈðe.ɾo/|Los pájaros vienen a nuestro comedero.|comedero
+bus driver|el conductor de autobús|/kon.dukˈtoɾ ðe aw.toˈβus/|El conductor de autobús dijo buenos días.|conductor de autobús
+keyboard|el teclado|/teˈkla.ðo/|El gato caminó sobre el teclado.|teclado
+manager|el gerente|/xeˈɾen.te/|Quiero hablar con el gerente.|gerente
+toothache|el dolor de muelas|/doˈloɾ ðe ˈmwe.las/|Tengo un fuerte dolor de muelas.|dolor de muelas
+saucer|el platito|/plaˈti.to/|Pon la taza en el platito.|platito
+security camera|la cámara de seguridad|/ˈka.ma.ɾa ðe se.ɣu.ɾiˈðað/|Una cámara de seguridad vigila la puerta.|cámara de seguridad
+tour guide|el guía turístico|/ˈɡi.a tuˈɾis.ti.ko/|El guía turístico levantó una bandera.|guía turístico
+butcher|el carnicero|/kaɾ.niˈθe.ɾo/|El carnicero cortó la carne.|carnicero
+hostel|el albergue|/alˈβeɾ.ɣe/|Nos alojamos en un albergue barato.|albergue
+age|la edad|/eˈðað/|¿Cuál es tu edad?|edad
+business|el negocio|/neˈɣo.θjo/|Mi tío tiene un pequeño negocio.|negocio
+courage|la valentía|/ba.lenˈti.a/|Hace falta valentía para hablar delante de todos.|valentía
+energy|la energía|/e.neɾˈxi.a/|Los niños tienen muchísima energía.|energía
+hole|el agujero|/a.ɣuˈxe.ɾo/|Tengo un agujero en el calcetín.|agujero
+middle|el medio|/ˈme.ðjo/|La pelota está en medio del campo.|medio
+quality|la calidad|/ka.liˈðað/|Estos zapatos son de buena calidad.|calidad
+trouble|el lío|/ˈli.o/|El niño está metido en un lío.|lío
+army|el ejército|/eˈxeɾ.θi.to/|El ejército desfiló por el pueblo.|ejército
+celebration|la celebración|/θe.le.βɾaˈθjon/|Hicimos una gran celebración por el cumpleaños de la abuela.|celebración
+ice skates|los patines de hielo|/paˈti.nes ðe ˈʝe.lo/|Me regalaron patines de hielo nuevos para el invierno.|patines de hielo
+snowboard|el snowboard|/esˈnow.βoɾð/|Baja la colina en snowboard.|snowboard
+vending machine|la máquina expendedora|/ˈma.ki.na eks.pen.deˈðo.ɾa/|Compré una bebida en la máquina expendedora.|máquina expendedora
+excitement|el entusiasmo|/en.tuˈsjas.mo/|Los niños gritaron de entusiasmo.|entusiasmo
+gesture|el gesto|/ˈxes.to/|Hizo un gesto para que me acercara.|gesto
+diving board|el trampolín (de piscina)|/tɾam.poˈlin/|Saltó del trampolín.|trampolín
+kingdom|el reino|/ˈrej.no/|La princesa vive en un reino lejano.|reino
+mystery|el misterio|/misˈte.ɾjo/|Adónde fueron las galletas es un misterio.|misterio
+life jacket|el chaleco salvavidas|/tʃaˈle.ko sal.βaˈβi.ðas/|Ponte el chaleco salvavidas en el barco.|chaleco salvavidas
+poet|el poeta|/poˈe.ta/|El poeta leyó su nueva obra.|poeta
+pride|el orgullo|/oɾˈɣu.ʎo/|Miró su medalla con orgullo.|orgullo
+religion|la religión|/re.liˈxjon/|Gente de todas las religiones visita esta ciudad.|religiones
+shape|la forma|/ˈfoɾ.ma/|La nube tiene forma de corazón.|forma
+spice|la especia|/esˈpe.θja/|Este curry lleva muchas especias.|especias
+summary|el resumen|/reˈsu.men/|Escribe un breve resumen de la historia.|resumen
+theme|la temática|/teˈma.ti.ka/|La temática de la fiesta son los piratas.|temática
+trend|la tendencia|/tenˈden.θja/|Los jerséis grandes son la nueva tendencia.|tendencia
+vision|la agudeza visual|/a.ɣuˈðe.θa βiˈswal/|Mi abuelo tiene poca agudeza visual.|agudeza visual
+chemist|el químico|/ˈki.mi.ko/|El químico mezcló dos líquidos.|químico
+hot spring|las aguas termales|/ˈa.ɣwas teɾˈma.les/|Nos relajamos en unas aguas termales.|aguas termales
+badge|la chapa|/ˈtʃa.pa/|Lleva una chapa de estrella en la chaqueta.|chapa
+clipboard|la tablilla con pinza|/taˈβli.ʎa kon ˈpin.θa/|El entrenador escribió en la tablilla con pinza.|tablilla con pinza
+escalator|la escalera mecánica|/esˈka.le.ɾa meˈka.ni.ka/|Sube por la escalera mecánica al segundo piso.|escalera mecánica
+medal|la medalla|/meˈða.ʎa/|Ganó una medalla de oro.|medalla
+string|el cordel|/koɾˈðel/|Ata la caja con cordel.|cordel
+wand|la varita mágica|/baˈɾi.ta ˈma.xi.ka/|El hada agitó su varita mágica.|varita mágica
+rice cooker|la arrocera|/a.roˈθe.ɾa/|El arroz está en la arrocera.|arrocera
+shopping|ir de compras|/ir ðe ˈkom.pɾas/|Mamá se fue de compras.|de compras
+fur|el pelaje|/peˈla.xe/|El gato tiene un pelaje suave.|pelaje
+darkness|la oscuridad|/os.ku.ɾiˈðað/|Los niños tenían miedo de la oscuridad.|oscuridad
+kindness|la amabilidad|/a.ma.βi.liˈðað/|Gracias por su amabilidad.|amabilidad
+login|el usuario (inicio de sesión)|/i.ˈni.θjo ðe seˈsjon/|Introduce tu usuario de inicio de sesión y la contraseña.|inicio de sesión
+runway|la pista de aterrizaje|/ˈpis.ta ðe a.te.riˈθa.xe/|El avión está en la pista de aterrizaje.|pista de aterrizaje
+riddle|la adivinanza|/a.ði.βiˈnan.θa/|¿Puedes resolver esta adivinanza?|adivinanza

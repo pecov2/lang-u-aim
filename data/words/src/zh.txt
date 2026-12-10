@@ -3498,3 +3498,103 @@ wagon|小拖车|xiǎo tuōchē|孩子们拉着一辆红色小拖车。|小拖车
 queue|队伍|duìwu|我们排在队伍里等公交车。|队伍
 sale|大减价|dà jiǎnjià|那家店正在大减价。|大减价
 leather|皮革|pígé|这个包是皮革做的。|皮革
+midnight|午夜|wǔyè|时钟敲响了午夜十二点。|午夜
+loneliness|孤独|gūdú|老人感到深深的孤独。|孤独
+attachment|附件|fùjiàn|我把照片作为附件发了过去。|附件
+terminal|航站楼|hángzhànlóu|我们的航班从二号航站楼出发。|航站楼
+quiz|小测验|xiǎo cèyàn|科学课上我们做了小测验。|小测验
+admit|承认|chéngrèn|他承认打碎了花瓶。|承认
+burn|烤焦|kǎojiāo|我又把吐司烤焦了。|烤焦
+deal|应对|yìngduì|你怎么应对压力？|应对
+exercise|锻炼|duànliàn|妈妈每天早上锻炼。|锻炼
+can opener|开罐器|kāiguànqì|我需要开罐器来打开这个罐头。|开罐器
+pray|祈祷|qídǎo|他们祈祷下雨。|祈祷
+recognize|认出|rènchū|你戴着眼镜，我没认出你！|认出
+reveal|揭开|jiēkāi|魔术师揭开了那张牌。|揭开
+succeed|获得成功|huòdé chénggōng|经过多次尝试，他获得了成功。|获得了成功
+bubble wrap|气泡膜|qìpàomó|用气泡膜把玻璃杯包起来。|气泡膜
+commute|通勤|tōngqín|爸爸坐火车通勤。|通勤
+invest|投资|tóuzī|她把钱投资在一家小店上。|投资
+photo booth|自助拍照亭|zìzhù pāizhàotíng|我们在自助拍照亭拍了搞笑照片。|自助拍照亭
+tea bag|茶包|chábāo|把茶包放进杯子里。|茶包
+keep up|跟上|gēnshàng|慢点！我跟不上了。|跟不上
+put away|收起来|shōu qǐlai|把书收起来。|收起来
+put out|扑灭|pūmiè|消防员扑灭了大火。|扑灭
+go ahead|请便|qǐngbiàn|我可以坐这儿吗？——请便。|请便
+turn around|转身|zhuǎnshēn|她转身笑了。|转身
+put down|放下|fàngxià|把那个重箱子放下。|放下
+relaxed|放松的|fàngsōng de|泡澡时我感觉很放松。|放松
+metal|金属的|jīnshǔ de|这是一把金属勺子。|金属
+cruel|残忍的|cánrěn de|打动物是残忍的。|残忍
+price tag|价格标签|jiàgé biāoqiān|价格标签上写着十美元。|价格标签
+male|雄性的|xióngxìng de|雄狮有很大的鬃毛。|雄
+pleasant|惬意的|qièyì de|我们沿着河边惬意地散步。|惬意
+single|单一的(一丝)|yīsī|天上一丝云也没有。|一丝
+traffic cone|交通锥|jiāotōngzhuī|一个交通锥挡住了道路。|交通锥
+alien|外星人|wàixīngrén|那部电影讲的是外星人。|外星人
+charming|迷人的|mírén de|我们住在一个迷人的小村庄。|迷人
+energetic|精力充沛的|jīnglì chōngpèi de|小狗精力充沛。|精力充沛
+name tag|名牌(胸卡)|xiōngkǎ|大家都戴着胸卡。|胸卡
+impressive|令人印象深刻的|lìng rén yìnxiàng shēnkè|那座城堡令人印象深刻。|印象深刻
+miserable|凄惨|qīcǎn|在冷雨中我感觉很凄惨。|凄惨
+ice pack|冰袋|bīngdài|在膝盖上敷个冰袋。|冰袋
+punctual|守时的|shǒushí de|我们老师总是很守时。|守时
+sincere|真诚的|zhēnchéng de|请接受我真诚的感谢。|真诚
+temporary|临时的|línshí de|这是一座临时桥。|临时
+unnecessary|不必要的|bú bìyào de|关掉不必要的灯。|不必要
+worldwide|全世界的|quán shìjiè de|这款游戏在全世界都很受欢迎。|全世界
+flower bed|花坛|huātán|花坛里长着郁金香。|花坛
+bird feeder|喂鸟器|wèiniǎoqì|鸟儿飞到我们的喂鸟器来。|喂鸟器
+bus driver|公交车司机|gōngjiāochē sījī|公交车司机说了声早上好。|公交车司机
+keyboard|键盘|jiànpán|猫从键盘上走过。|键盘
+manager|经理|jīnglǐ|我想和经理谈谈。|经理
+toothache|牙疼|yáténg|我牙疼得厉害。|牙疼
+saucer|茶碟|chádié|把杯子放在茶碟上。|茶碟
+security camera|监控摄像头|jiānkòng shèxiàngtóu|监控摄像头对着门口。|监控摄像头
+tour guide|导游|dǎoyóu|导游举起了一面小旗。|导游
+butcher|屠夫(肉贩)|ròufàn|肉贩把肉切好了。|肉贩
+hostel|青年旅舍|qīngnián lǚshè|我们住在一家便宜的青年旅舍。|青年旅舍
+age|年龄|niánlíng|你的年龄是多少？|年龄
+business|生意|shēngyi|叔叔做着一门小生意。|生意
+courage|勇气|yǒngqì|在大家面前讲话需要勇气。|勇气
+energy|精力|jīnglì|孩子们精力旺盛。|精力
+hole|洞|dòng|我的袜子上有个洞。|洞
+middle|正中间|zhèng zhōngjiān|球在操场的正中间。|正中间
+quality|质量|zhìliàng|这双鞋质量很好。|质量
+trouble|麻烦|máfan|那个男孩遇到了麻烦。|麻烦
+army|军队|jūnduì|军队在镇上行进。|军队
+celebration|庆祝活动|qìngzhù huódòng|我们为奶奶的生日举办了盛大的庆祝活动。|庆祝活动
+ice skates|溜冰鞋|liūbīngxié|我得到了一双冬天穿的新溜冰鞋。|溜冰鞋
+snowboard|滑雪板(单板)|dānbǎn|他踩着单板滑下山坡。|单板
+vending machine|自动售货机|zìdòng shòuhuòjī|我从自动售货机买了饮料。|自动售货机
+excitement|激动|jīdòng|孩子们激动地尖叫起来。|激动
+gesture|手势|shǒushì|他做了个手势让我靠近。|手势
+diving board|跳板|tiàobǎn|她从跳板上跳了下去。|跳板
+kingdom|王国|wángguó|公主住在一个遥远的王国。|王国
+mystery|谜|mí|饼干去哪儿了是个谜。|谜
+life jacket|救生衣|jiùshēngyī|在船上要穿救生衣。|救生衣
+poet|诗人|shīrén|诗人朗读了他的新作品。|诗人
+pride|自豪|zìháo|她自豪地看着奖牌。|自豪
+religion|宗教|zōngjiào|各种宗教的人都来这座城市。|宗教
+shape|形状|xíngzhuàng|那朵云是心形的形状。|形状
+spice|香料|xiāngliào|这道咖喱放了很多香料。|香料
+summary|摘要|zhāiyào|写一篇故事的简短摘要。|摘要
+theme|主题|zhǔtí|派对的主题是海盗。|主题
+trend|潮流|cháoliú|大毛衣是新潮流。|潮流
+vision|视力|shìlì|爷爷的视力不好。|视力
+chemist|化学家|huàxuéjiā|化学家把两种液体混合了。|化学家
+hot spring|温泉|wēnquán|我们在温泉里放松。|温泉
+badge|徽章|huīzhāng|他的夹克上别着一枚星形徽章。|徽章
+clipboard|写字板|xiězìbǎn|教练在写字板上记录。|写字板
+escalator|自动扶梯|zìdòng fútī|坐自动扶梯上二楼。|自动扶梯
+medal|奖牌|jiǎngpái|她获得了金牌。|金牌
+string|细绳|xìshéng|用细绳把箱子捆起来。|细绳
+wand|魔杖|mózhàng|仙女挥动了魔杖。|魔杖
+rice cooker|电饭煲|diànfànbāo|米饭在电饭煲里。|电饭煲
+shopping|购物|gòuwù|妈妈去购物了。|购物
+fur|皮毛|pímáo|那只猫的皮毛很柔软。|皮毛
+darkness|黑暗|hēi'àn|孩子们害怕黑暗。|黑暗
+kindness|好意|hǎoyì|谢谢你的好意。|好意
+login|登录名|dēnglùmíng|输入你的登录名和密码。|登录名
+runway|飞机跑道|fēijī pǎodào|飞机在飞机跑道上。|飞机跑道
+riddle|谜语|míyǔ|你能猜出这个谜语吗？|谜语

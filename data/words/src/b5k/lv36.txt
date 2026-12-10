@@ -1,0 +1,100 @@
+midnight|3|tm
+loneliness|4|ab
+attachment|4|hm
+terminal|4|tr
+quiz|2|sc
+admit|2|vb
+burn|2|vb
+deal|2|vb
+exercise|3|vb
+can opener|3|hm
+pray|2|vb
+recognize|3|vb
+reveal|4|vb
+succeed|3|vb
+bubble wrap|3|hm
+commute|4|vb
+invest|4|vb
+photo booth|3|pc
+tea bag|3|fd
+keep up|3|vb
+put away|3|vb
+put out|3|vb
+go ahead|3|vb
+turn around|3|vb
+put down|3|vb
+relaxed|3|ad
+metal|2|ad
+cruel|2|ad
+price tag|3|pc
+male|2|ad
+pleasant|3|ad
+single|3|ad
+traffic cone|3|pc
+alien|2|fa
+charming|4|ad
+energetic|3|ad
+name tag|3|cl
+impressive|4|ad
+miserable|4|ad
+ice pack|3|bd
+punctual|4|ad
+sincere|4|ad
+temporary|4|ad
+unnecessary|4|ad
+worldwide|4|ad
+flower bed|3|pl
+bird feeder|3|an
+bus driver|3|pp
+keyboard|3|hm
+manager|3|pp
+toothache|3|bd
+saucer|3|hm
+security camera|3|pc
+tour guide|3|pp
+butcher|3|pp
+hostel|4|pc
+age|2|tm
+business|3|ab
+courage|3|ab
+energy|3|ab
+hole|2|ab
+middle|3|ab
+quality|4|ab
+trouble|3|ab
+army|2|pp
+celebration|3|ab
+ice skates|3|sp
+snowboard|3|sp
+vending machine|3|pc
+excitement|3|ab
+gesture|4|ab
+diving board|3|sp
+kingdom|3|fa
+mystery|3|ab
+life jacket|3|cl
+poet|2|pp
+pride|2|ab
+religion|4|ab
+shape|2|ab
+spice|2|fd
+summary|4|ab
+theme|4|ab
+trend|4|ab
+vision|4|bd
+chemist|4|pp
+hot spring|3|pc
+badge|2|cl
+clipboard|3|sc
+escalator|3|pc
+medal|2|sp
+string|3|hm
+wand|2|fa
+rice cooker|3|hm
+shopping|3|pc
+fur|2|an
+darkness|3|ab
+kindness|3|ab
+login|2|hm
+runway|3|tr
+riddle|3|ab

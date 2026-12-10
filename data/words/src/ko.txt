@@ -3498,3 +3498,103 @@ wagon|수레|sure|아이들이 빨간 수레를 끌었어요.|수레를
 queue|줄|jul|우리는 줄을 서서 버스를 기다렸어요.|줄을 서서
 sale|세일|seil|그 가게는 큰 세일을 하고 있어요.|세일을
 leather|가죽|gajuk|이 가방은 가죽으로 만들었어요.|가죽으로
+midnight|자정|jajeong|시계가 자정을 쳤어요.|자정을
+loneliness|외로움|oeroum|노인은 깊은 외로움을 느꼈어요.|외로움을
+attachment|첨부 파일|cheombu pail|사진을 첨부 파일로 보냈어요.|첨부 파일로
+terminal|터미널|teomineol|우리 비행기는 제2터미널에서 출발해요.|터미널에서
+quiz|쪽지 시험|jjokji siheom|과학 시간에 쪽지 시험을 봤어요.|쪽지 시험을
+admit|인정하다|injeonghada|그는 꽃병을 깼다고 인정했어요.|인정했어요
+burn|태우다|taeuda|토스트를 또 태웠어요.|태웠어요
+deal|대처하다|daecheohada|스트레스에 어떻게 대처해요?|대처해요
+exercise|몸을 움직이다|momeul umjigida|엄마는 매일 아침 몸을 움직여요.|몸을 움직여요
+can opener|깡통따개|kkangtongttagae|이 캔을 따려면 깡통따개가 필요해요.|깡통따개가
+pray|기도하다|gidohada|그들은 비가 오기를 기도했어요.|기도했어요
+recognize|알아보다|araboda|안경을 써서 너를 못 알아봤어!|알아봤어
+reveal|드러내다|deureonaeda|마술사가 카드를 드러냈어요.|드러냈어요
+succeed|성공하다|seonggonghada|여러 번 도전한 끝에 그는 성공했어요.|성공했어요
+bubble wrap|뽁뽁이|ppokppogi|유리잔을 뽁뽁이로 싸.|뽁뽁이로
+commute|통근하다|tonggeunhada|아빠는 기차로 통근해요.|통근해요
+invest|투자하다|tujahada|그녀는 작은 가게에 돈을 투자했어요.|투자했어요
+photo booth|즉석 사진 부스|jeukseok sajin buseu|즉석 사진 부스에서 재미있는 사진을 찍었어요.|즉석 사진 부스에서
+tea bag|티백|tibaek|컵에 티백을 넣어.|티백을
+keep up|따라가다|ttaragada|천천히 가! 못 따라가겠어.|따라가겠어
+put away|치우다|chiuda|책 치워.|치워
+put out|불을 끄다|bureul kkeuda|소방관들이 불을 껐어요.|불을 껐어요
+go ahead|그렇게 하세요|geureoke haseyo|여기 앉아도 돼요? — 그렇게 하세요.|그렇게 하세요
+turn around|뒤돌아보다|dwidoraboda|그녀는 뒤돌아보며 미소 지었어요.|뒤돌아보며
+put down|내려놓다|naeryeonota|그 무거운 상자 내려놔.|내려놔
+relaxed|편안한|pyeonanhan|목욕할 때 편안한 기분이 들어요.|편안한
+metal|금속의|geumsogui|이건 금속 숟가락이에요.|금속
+cruel|잔인한|janinhan|동물을 때리는 건 잔인해요.|잔인해요
+price tag|가격표|gagyeokpyo|가격표에 10달러라고 쓰여 있어요.|가격표에
+male|수컷의|sukeosui|수컷 사자는 갈기가 커요.|수컷
+pleasant|상쾌한|sangkwaehan|강가를 따라 상쾌하게 산책했어요.|상쾌하게
+single|단 하나의|dan hanaui|하늘에 구름 한 점 없어요.|한 점
+traffic cone|라바콘|rabakon|라바콘이 길을 막고 있어요.|라바콘이
+alien|외계인|oegyein|그 영화는 외계인 이야기예요.|외계인
+charming|아기자기한|agijagihan|우리는 아기자기한 작은 마을에 묵었어요.|아기자기한
+energetic|기운이 넘치는|giuni neomchineun|강아지는 기운이 넘쳐요.|기운이 넘쳐요
+name tag|이름표|ireumpyo|모두 이름표를 달았어요.|이름표를
+impressive|인상적인|insangjeogin|그 성은 아주 인상적이에요.|인상적이에요
+miserable|비참한|bichamhan|차가운 비를 맞으며 비참한 기분이었어요.|비참한
+ice pack|아이스팩|aiseupaek|무릎에 아이스팩을 대.|아이스팩을
+punctual|시간을 잘 지키는|siganeul jal jikineun|우리 선생님은 항상 시간을 잘 지켜요.|시간을 잘 지켜요
+sincere|진심 어린|jinsim eorin|진심 어린 감사를 받아 주세요.|진심 어린
+temporary|임시의|imsiui|이건 임시 다리예요.|임시
+unnecessary|불필요한|bulpiryohan|불필요한 불은 꺼.|불필요한
+worldwide|전 세계적인|jeon segyejeogin|그 게임은 전 세계적으로 인기가 있어요.|전 세계적으로
+flower bed|화단|hwadan|화단에 튤립이 자라고 있어요.|화단에
+bird feeder|새 모이통|sae moitong|새들이 우리 집 새 모이통에 와요.|새 모이통에
+bus driver|버스 기사|beoseu gisa|버스 기사님이 안녕하세요 하고 인사했어요.|버스 기사님이
+keyboard|키보드|kibodeu|고양이가 키보드 위를 걸었어요.|키보드
+manager|점장|jeomjang|점장님과 이야기하고 싶어요.|점장님과
+toothache|치통|chitong|이가 몹시 아파요, 치통이 있어요.|치통이
+saucer|받침 접시|batchim jeopsi|컵을 받침 접시에 올려.|받침 접시에
+security camera|방범 카메라|bangbeom kamera|방범 카메라가 문을 지켜보고 있어요.|방범 카메라가
+tour guide|관광 가이드|gwangwang gaideu|관광 가이드가 깃발을 들었어요.|관광 가이드가
+butcher|정육점 주인|jeongyukjeom juin|정육점 주인이 고기를 잘랐어요.|정육점 주인이
+hostel|호스텔|hoseutel|우리는 싼 호스텔에 묵었어요.|호스텔에
+age|나이|nai|나이가 몇 살이에요?|나이가
+business|사업|saeop|삼촌은 작은 사업을 해요.|사업을
+courage|담력|damnyeok|모두 앞에서 말하려면 담력이 필요해요.|담력이
+energy|에너지|eneoji|아이들은 에너지가 넘쳐요.|에너지가
+hole|구멍|gumeong|양말에 구멍이 났어요.|구멍이
+middle|한가운데|hangaunde|공이 운동장 한가운데에 있어요.|한가운데에
+quality|품질|pumjil|이 신발은 품질이 좋아요.|품질이
+trouble|곤경|gongyeong|그 소년은 곤경에 처했어요.|곤경에
+army|군대|gundae|군대가 마을을 행진했어요.|군대가
+celebration|축하 행사|chukha haengsa|할머니 생신을 성대하게 축하했어요.|축하했어요
+ice skates|스케이트화|seukeiteuhwa|겨울용 새 스케이트화를 받았어요.|스케이트화를
+snowboard|스노보드|seunobodeu|그는 스노보드를 타고 언덕을 내려가요.|스노보드를
+vending machine|자판기|japangi|자판기에서 음료수를 샀어요.|자판기에서
+excitement|흥분|heungbun|아이들은 흥분해서 소리 질렀어요.|흥분해서
+gesture|손짓|sonjit|그는 가까이 오라고 손짓했어요.|손짓했어요
+diving board|다이빙대|daibingdae|그녀는 다이빙대에서 뛰어내렸어요.|다이빙대에서
+kingdom|왕국|wangguk|공주는 먼 왕국에 살아요.|왕국에
+mystery|미스터리|miseuteori|쿠키가 어디 갔는지는 미스터리예요.|미스터리예요
+life jacket|구명조끼|gumyeongjokki|배에서는 구명조끼를 입어.|구명조끼를
+poet|시인|siin|시인이 새 작품을 낭독했어요.|시인이
+pride|자부심|jabusim|그녀는 자부심을 가지고 메달을 바라봤어요.|자부심을
+religion|종교|jonggyo|모든 종교의 사람들이 이 도시를 찾아요.|종교의
+shape|모양|moyang|그 구름은 하트 모양이에요.|모양이에요
+spice|향신료|hyangsillyo|이 카레에는 향신료가 많이 들어 있어요.|향신료가
+summary|요약|yoyak|이야기의 짧은 요약을 쓰세요.|요약을
+theme|테마|tema|파티의 테마는 해적이에요.|테마는
+trend|유행|yuhaeng|큰 스웨터가 새로운 유행이에요.|유행이에요
+vision|시력|siryeok|할아버지는 시력이 나빠요.|시력이
+chemist|화학자|hwahakja|화학자가 두 액체를 섞었어요.|화학자가
+hot spring|온천|oncheon|우리는 온천에서 쉬었어요.|온천에서
+badge|배지|baeji|그는 재킷에 별 배지를 달고 있어요.|배지를
+clipboard|클립보드|keullipbodeu|코치가 클립보드에 적었어요.|클립보드에
+escalator|에스컬레이터|eseukeolleiteo|에스컬레이터를 타고 2층으로 가.|에스컬레이터를
+medal|메달|medal|그녀는 금메달을 땄어요.|금메달을
+string|끈|kkeun|상자를 끈으로 묶어.|끈으로
+wand|요술 지팡이|yosul jipangi|요정이 요술 지팡이를 흔들었어요.|요술 지팡이를
+rice cooker|밥솥|bapsot|밥은 밥솥 안에 있어요.|밥솥
+shopping|장보기|jangbogi|엄마는 장 보러 가셨어요.|장 보러
+fur|털|teol|그 고양이는 털이 부드러워요.|털이
+darkness|어둠|eodum|아이들은 어둠을 무서워했어요.|어둠을
+kindness|친절|chinjeol|친절에 감사드려요.|친절에
+login|로그인|rogeuin|로그인 아이디와 비밀번호를 입력하세요.|로그인
+runway|활주로|hwaljuro|비행기가 활주로에 있어요.|활주로에
+riddle|수수께끼|susukkekki|이 수수께끼 풀 수 있어?|수수께끼
