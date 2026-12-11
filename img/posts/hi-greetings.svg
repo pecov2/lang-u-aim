@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-<rect width="1200" height="630" fill="#E06A1B"/><circle cx="237" cy="237" r="6" fill="#fff" opacity=".25"/><circle cx="629" cy="7" r="7" fill="#fff" opacity=".25"/><circle cx="678" cy="177" r="8" fill="#fff" opacity=".25"/><circle cx="834" cy="5" r="8" fill="#fff" opacity=".25"/><circle cx="1004" cy="393" r="5" fill="#fff" opacity=".25"/><circle cx="125" cy="31" r="4" fill="#fff" opacity=".25"/><circle cx="15" cy="119" r="3" fill="#fff" opacity=".25"/><circle cx="751" cy="23" r="6" fill="#fff" opacity=".25"/><circle cx="1143" cy="453" r="4" fill="#fff" opacity=".25"/><circle cx="1192" cy="348" r="3" fill="#fff" opacity=".25"/><circle cx="749" cy="30" r="6" fill="#fff" opacity=".25"/><circle cx="693" cy="197" r="7" fill="#fff" opacity=".25"/><circle cx="536" cy="321" r="5" fill="#fff" opacity=".25"/><circle cx="967" cy="49" r="7" fill="#fff" opacity=".25"/>
-<circle cx="963" cy="177" r="190" fill="#fff" opacity=".08"/>
-<path d="M127 179h806a40 40 0 0 1 40 40v220a40 40 0 0 1-40 40H317l-70 70v-70h-80a40 40 0 0 1-40-40V219a40 40 0 0 1 40-40z" fill="#FBF7EE"/>
-<text x="600" y="344" text-anchor="middle" dominant-baseline="middle" font-family="'Fraunces','Noto Serif CJK JP','Noto Serif CJK KR','Noto Serif CJK SC',Georgia,serif" font-weight="700" font-size="112" fill="#1E2433">नमस्ते</text>
-<text x="1130" y="585" text-anchor="end" font-family="Georgia,serif" font-size="30" letter-spacing="6" fill="#fff" opacity=".9">HINDI</text>
-<text x="70" y="585" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#fff" opacity=".9">Kotoba Lab</text>
+<rect width="1200" height="630" fill="#FBF7EE"/><line x1="0" y1="90" x2="1200" y2="90" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="150" x2="1200" y2="150" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="210" x2="1200" y2="210" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="270" x2="1200" y2="270" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="330" x2="1200" y2="330" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="390" x2="1200" y2="390" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="450" x2="1200" y2="450" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="510" x2="1200" y2="510" stroke="#E4DCCB" stroke-width="2"/><line x1="0" y1="570" x2="1200" y2="570" stroke="#E4DCCB" stroke-width="2"/>
+<line x1="150" y1="0" x2="150" y2="630" stroke="#E06A1B" stroke-width="3" opacity=".7"/>
+<rect x="1060" y="0" width="140" height="630" fill="#E06A1B"/>
+<text x="1130" y="315" transform="rotate(90 1130 315)" text-anchor="middle" font-family="'IBM Plex Mono',Menlo,monospace" font-size="34" letter-spacing="10" fill="#fff">HINDI</text>
+<text x="190" y="110" font-family="'IBM Plex Mono',Menlo,monospace" font-size="26" letter-spacing="4" fill="#1E2433" opacity=".7">No.012 — ヒンディー語 / 入門</text>
+<text x="190" y="350" dominant-baseline="middle" font-family="'Fraunces','Noto Serif CJK JP','Noto Serif CJK KR','Noto Serif CJK SC',Georgia,serif" font-weight="700" font-size="150" fill="#1E2433">नमस्ते</text>
+<rect x="190" y="400" width="490" height="18" fill="#E06A1B" opacity="0.45"/>
+<text x="190" y="575" font-family="Georgia,serif" font-style="italic" font-size="32" fill="#1E2433" opacity=".85">Kotoba Lab</text>
 </svg>
