@@ -795,25 +795,167 @@ def word_app_page(key, words, books=None):
     title = f"{name}{len(words)}の四択クイズ"
     lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。</p></div></section>
+<p>基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。</p>
+<p class="app-x"><a href="/apps/flash-{key}/">イラストのフラッシュカードで覚える →</a></p></div></section>
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
 <div id="qlist"><details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>"""
     return page(title, body, f"基本の{name}{len(words)}語を四択クイズで覚える無料アプリ。音声つき、まちがえた単語だけの復習もできます。", f"/apps/words-{key}/") .replace("</body>", QUIZ_JS + "\n</body>")
 
 
+# ---------- アプリ: 単語イラストのフラッシュカード ----------
+# 四択クイズと同じ単語・同じイラスト(img/words/ex/)を使う。記録は kf-<言語> に別に保存(クイズの習得済みとは別)。
+FLASH_JS = r"""<script>
+(()=>{const D=JSON.parse(document.getElementById('fdata').textContent);const W=D.words.filter(w=>w.xi),KEY='kf-'+D.lang;
+const $=s=>document.querySelector(s),app=$('#fa');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+let mem=get(KEY,{});const known=w=>(mem[w.id]||0)>=1,save=()=>put(KEY,mem);
+let opt=Object.assign({dir:'pic',n:20,ord:'rnd'},get('kf-opt',{}));
+/* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
+const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
+let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
+try{const b=findB(localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+/* 読み上げ(音量はクイズと共通) */
+const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
+const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
+let VOL=1;try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}
+const S=window.speechSynthesis;const say=t=>{if(!S||!t)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.9;u.volume=VOL;S.speak(u)};
+const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
+const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
+const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','giu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','giu');
+const hl=w=>esc(w.e).replace(re_(w),m=>`<b class="qz-hl">${m}</b>`);
+const pre=new Set(),preload=w=>{if(!w||pre.has(w.xi))return;pre.add(w.xi);const im=new Image();im.src=w.xi};
+const DIRS=[['pic','絵 → ことば'],['mean','絵と意味 → ことば'],['word','ことば → 意味']],NS=[10,20,50],ORDS=[['rnd','ランダム'],['seq','単語帳の順']];
+const seg=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${String(opt[k])===String(v)?'on':''}" aria-pressed="${String(opt[k])===String(v)}">${t}</button>`).join('')}</div>`;
+let st={on:false};
+function home(){st.on=false;const n=WB.filter(known).length,todo=WB.length-n;
+app.innerHTML=`<div class="q-card q-home fc-home">
+${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
+<p class="q-stat">覚えたカード <b>${n}</b> / ${WB.length}枚<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
+<p class="q-lbl">カードの表に出すもの</p>${seg('dir',DIRS)}
+<p class="q-lbl">1回の枚数</p>${seg('n',NS.map(x=>[x,x+'枚']))}
+<p class="q-lbl">出す順番</p>${seg('ord',ORDS)}
+<p class="q-lbl">読み上げの音量</p>${volUI()}
+${todo?`<button class="q-go" type="button" id="go">はじめる<small>まだ覚えていない${todo}枚から${Math.min(opt.n,todo)}枚</small></button>`:'<p class="fc-all">この単語帳のカードは、すべて覚えました！</p>'}
+${n?`<button class="q-go fc-go2" type="button" id="rv">覚えたカードを見直す<small>${n}枚から${Math.min(opt.n,n)}枚</small></button>`:''}
+<p class="q-how">カードをタップするとめくれます。思い出せたら「覚えた」、あやしければ「まだ」。「まだ」のカードは少しあとにもう一度出ます。めくったあとは右にスワイプで「覚えた」、左で「まだ」。パソコンでは スペースでめくる・→ 覚えた・← まだ。</p>
+<p class="fc-quiz"><a href="/apps/words-${D.lang}/">覚えたら、四択クイズで確かめる →</a></p>
+${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
+const bk=$('#bk');if(bk)bk.onclick=books;
+app.querySelectorAll('.fc-seg button').forEach(b=>b.onclick=()=>{const k=b.parentNode.dataset.k;opt[k]=k==='n'?+b.dataset.v:b.dataset.v;put('kf-opt',opt);home()});
+app.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value);r.onchange=()=>say(WB[0]&&WB[0].w)});
+const unlock=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}};
+const go=$('#go');if(go)go.onclick=()=>{unlock();pick('new')};const rv=$('#rv');if(rv)rv.onclick=()=>{unlock();pick('rev')};
+const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save();home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
+function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W,d=ws.filter(known).length,on=cur===(b?b.id:''),k=b?b.k:'全';
+ return `<button type="button" class="bk2-r${on?' on':''}" style="--bc:${g?g.c:'#4A5468'}" data-b="${b?esc(b.id):''}" aria-pressed="${on}"><span class="bk2-k${k.length>3?' sm':''}">${esc(k)}</span><span class="bk2-m"><span class="bk2-t">${esc(b?b.t:'すべての単語')}${on?'<em>学習中</em>':''}</span>${b&&b.s?`<span class="bk2-s">${esc(b.s)}</span>`:''}<span class="bk2-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span></span><span class="bk2-c"><b>${d}</b>/${ws.length}枚</span></button>`};
+app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
+<div class="bk2-list">${row(null,null)}</div>
+${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
+<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。</p></div>`;
+app.querySelector('.qz-back').onclick=home;
+app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);home();top_()});top_()}
+const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});
+function pick(mode){let ws=mode==='rev'?WB.filter(known):WB.filter(w=>!known(w));
+ if(mode==='rev')ws=shuf(ws).sort((a,b)=>(mem[a.id]||0)-(mem[b.id]||0));else if(opt.ord==='rnd')ws=shuf(ws);
+ if(ws.length)start(ws.slice(0,opt.n),mode)}
+function start(cards,mode){st={on:true,mode,cards,q:cards.slice(),miss:{},flip:false,busy:false};card();top_()}
+function front(w){const img=`<img class="fc-img" src="${w.xi}" alt="" width="400" height="300">`;
+ if(opt.dir==='word')return `<div class="fc-face fc-f"><p class="fc-w" lang="${D.tts}">${esc(w.w)}</p>${w.ipa?`<p class="fc-ipa">${esc(w.ipa)}</p>`:''}<p class="fc-ask">意味は？</p></div>`;
+ if(opt.dir==='mean')return `<div class="fc-face fc-f">${img}<p class="fc-mean"><span>${D.ps[w.p]}</span>${esc(w.m)}</p><p class="fc-ask">${esc(D.name)}で言うと？</p></div>`;
+ return `<div class="fc-face fc-f">${img}<p class="fc-ask">この絵の単語は？</p>${w.t?`<button type="button" class="fc-hint">ヒント</button><p class="fc-h" hidden>${esc(w.t)}</p>`:''}</div>`}
+function back(w){return `<div class="fc-face fc-b"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><div class="fc-bd">
+<p class="wc-w"><b lang="${D.tts}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>
+${w.ipa?`<p class="wc-ipa">${esc(w.ipa)}</p>`:''}<p class="wc-m"><span>${D.ps[w.p]}</span>${esc(w.m)}</p>
+${w.e?`<div class="wc-ex"><p lang="${D.tts}"><span>${hl(w)}</span><button class="say sm" type="button" data-say="${esc(w.e)}" data-lang="${D.tts}" aria-label="例文を読み上げる">▶</button></p><p class="wc-t">${esc(w.t)}</p></div>`:''}</div></div>`}
+function acts(){const a=app.querySelector('.fc-acts');if(!a)return;
+ a.innerHTML=st.flip?`<button type="button" class="fc-ng">まだ<small>←</small></button><button type="button" class="fc-ok">覚えた<small>→</small></button>`:`<button type="button" class="q-go fc-turnb">めくる</button>`;
+ const t=a.querySelector('.fc-turnb');if(t)t.onclick=flip;const ng=a.querySelector('.fc-ng');if(ng)ng.onclick=()=>decide(false);const ok=a.querySelector('.fc-ok');if(ok)ok.onclick=()=>decide(true)}
+function card(){const w=st.q[0];st.flip=false;st.busy=false;const tot=st.cards.length,rem=new Set(st.q.map(x=>x.id)).size;
+app.innerHTML=`<div class="fc">
+<div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button><p class="fc-cnt">のこり <b>${rem}</b> / ${tot}枚</p></div>
+<div class="qz-prog"><i style="width:${(tot-rem)/tot*100}%"></i></div>
+<div class="fc-stage"><span class="fc-tag ng" aria-hidden="true">まだ</span><span class="fc-tag ok" aria-hidden="true">覚えた</span>
+<div class="fc-card${st.miss[w.id]?' again':''}" tabindex="0" role="button" aria-label="カードをめくる">${st.miss[w.id]?'<span class="fc-again">もう一度</span>':''}${front(w)}</div></div>
+<div class="fc-acts"></div></div>`;
+acts();app.querySelector('.qz-back').onclick=home;preload(w);preload(st.q[1]);preload(st.q[2]);
+const c=app.querySelector('.fc-card'),stage=app.querySelector('.fc-stage');
+const h=c.querySelector('.fc-hint');if(h)h.onclick=e=>{e.stopPropagation();h.hidden=true;c.querySelector('.fc-h').hidden=false};
+if(opt.dir==='word')setTimeout(()=>say(w.w),200);
+let sx=null,sy=0,dx=0,drag=false;
+c.onpointerdown=e=>{if(st.busy||e.target.closest('button')||e.button>0)return;sx=e.clientX;sy=e.clientY;dx=0;drag=false};
+c.onpointermove=e=>{if(sx===null)return;dx=e.clientX-sx;if(!drag&&Math.abs(dx)>10&&Math.abs(dx)>Math.abs(e.clientY-sy)){drag=true;try{c.setPointerCapture(e.pointerId)}catch(_){}}
+ if(drag&&st.flip){c.style.transition='none';c.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;stage.classList.toggle('to-ok',dx>50);stage.classList.toggle('to-ng',dx<-50)}};
+const end=()=>{if(sx===null)return;const was=drag;sx=null;c.style.transition='';stage.classList.remove('to-ok','to-ng');
+ if(!was){flip();return}if(st.flip&&Math.abs(dx)>80)decide(dx>0);else c.style.transform=''};
+c.onpointerup=end;c.onpointercancel=()=>{sx=null;c.style.transition='';c.style.transform='';stage.classList.remove('to-ok','to-ng')};
+c.onkeydown=e=>{if(e.target===c&&e.key==='Enter'){e.preventDefault();flip()}};
+try{c.focus({preventScroll:true})}catch(_){}}
+function flip(){if(st.busy)return;const c=app.querySelector('.fc-card');if(!c)return;const w=st.q[0];st.busy=true;c.classList.add('turn');
+ setTimeout(()=>{st.flip=!st.flip;const ag=c.querySelector('.fc-again');c.innerHTML=(ag?ag.outerHTML:'')+(st.flip?back(w):front(w));c.setAttribute('aria-label',st.flip?'カードを表にもどす':'カードをめくる');
+  const h=c.querySelector('.fc-hint');if(h)h.onclick=e=>{e.stopPropagation();h.hidden=true;c.querySelector('.fc-h').hidden=false};
+  c.classList.remove('turn');c.classList.add('turn2');acts();if(st.flip)say(w.w)},140);
+ setTimeout(()=>{c.classList.remove('turn2');st.busy=false},300)}
+function decide(ok){if(st.busy||!st.flip)return;st.busy=true;const c=app.querySelector('.fc-card'),w=st.q[0];
+ c.style.transition='transform .22s ease-in,opacity .22s';c.style.transform=`translateX(${ok?130:-130}%) rotate(${ok?14:-14}deg)`;c.style.opacity='0';
+ st.q.shift();if(ok){mem[w.id]=st.miss[w.id]?1:Math.min(9,(mem[w.id]||0)+1)}else{st.miss[w.id]=(st.miss[w.id]||0)+1;mem[w.id]=0;st.q.splice(Math.min(4,st.q.length),0,w)}save();
+ setTimeout(()=>st.q.length?card():result(),230)}
+function result(){st.on=false;const cs=st.cards,n=cs.length,ok=cs.filter(w=>!st.miss[w.id]).length,miss=cs.filter(w=>st.miss[w.id]);
+const msg=ok===n?'ぜんぶ1回で思い出せました！':ok>=n*.7?'よくできました！':ok>=n*.4?'いい調子です。':'くり返すほど、覚えられます。';
+app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${ok}</b> / ${n}枚</p><p class="q-msg">${msg}</p><p class="small">1回目で「覚えた」にできたカードの数です。</p>
+<ul class="q-miss">${cs.map(w=>`<li class="${st.miss[w.id]?'b':'g'}"><span class="q-mk">${st.miss[w.id]?'△':'○'}</span><img src="${w.xi}" alt="" width="64" height="48"><div class="q-mw"><p><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p>${st.miss[w.id]?`<p class="q-mx">「まだ」${st.miss[w.id]}回</p>`:''}</div></li>`).join('')}</ul>
+${miss.length?'<button class="q-go" type="button" id="again">「まだ」だったカードをもう一度</button>':''}<button class="q-go" type="button" id="next">${st.mode==='rev'?'ほかの覚えたカードを見直す':'次のカードへ'}</button>
+<button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">「覚えた」にしたカードは、次からは「はじめる」に出てきません。「覚えたカードを見直す」でいつでも復習できます。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
+const a=$('#again');if(a)a.onclick=()=>start(shuf(miss),st.mode);
+$('#next').onclick=()=>{const m=st.mode,left=m==='rev'?WB.filter(known).length:WB.filter(w=>!known(w)).length;if(left)pick(m);else home()};$('#back').onclick=home;top_()}
+document.addEventListener('keydown',e=>{if(!st.on||e.altKey||e.ctrlKey||e.metaKey)return;const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
+ if(e.key===' '&&!(t&&t.tagName==='BUTTON')){e.preventDefault();flip()}else if(e.key==='ArrowRight'&&st.flip){e.preventDefault();decide(true)}else if(e.key==='ArrowLeft'&&st.flip){e.preventDefault();decide(false)}});
+if(!W.length){app.innerHTML='<p class="small">カードがありません。</p>';return}
+home()})();
+</script>"""
+
+
+def flash_title(key):
+    return f"{WORD_APP_TITLE[key]}イラストフラッシュカード"
+
+
+def flash_app_page(key, words, books=None):
+    en, ja, hello, code, color, _ = LANGS[key]
+    import json
+    name = WORD_APP_TITLE[key]
+    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "ps": POS_S, "books": books or []}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    title = flash_title(key)
+    n = sum(1 for w in words if w.get("xi"))
+    body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
+<p>基本の{name}{n}語を、イラストのカードで覚えます。絵を見て思い出し、めくって答えを確かめるだけ。発音の音声と例文つきです。</p>
+<p class="app-x"><a href="/apps/words-{key}/">四択クイズで確かめる →</a></p></div></section>
+<section class="sec in quiz-app fc-app" style="--c:{color}"><div id="fa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
+<script type="application/json" id="fdata">{data}</script></section>"""
+    return page(title, body, f"基本の{name}{n}語をイラストのフラッシュカードで覚える無料アプリ。絵→ことば・ことば→意味の両方向、音声と例文つき。覚えた/まだを記録できます。", f"/apps/flash-{key}/").replace("</body>", FLASH_JS + "\n</body>")
+
+
 def apps_index(sets):
     ks = sorted(sets, key=lambda k: list(LANGS).index(k))
     n = max(len(sets[k]) for k in ks)
-    langs = "".join(f'<a class="app-lang" href="/apps/words-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
-                    f'<span class="app-ln"><b>{esc(LANGS[k][1])}</b><small>{len(sets[k])}語</small></span><span class="app-go" aria-hidden="true">→</span></a>' for k in ks)
-    pics = "".join(f'<img src="/img/words/ex/{w}.svg" alt="" width="120" height="90" loading="lazy">' for w in ("apple", "dog", "swim", "rainbow") if os.path.exists(os.path.join(ROOT, "img", "words", "ex", w + ".svg")))
-    card = (f'<details class="app-card app-pick" style="--c:#3D6AE0"><summary><span class="app-pics" aria-hidden="true">{pics}</span>'
-            f'<span class="app-t">単語イラスト4択クイズ</span><span class="app-d">{len(ks)}言語・各{n}語。イラストと音声つきの四択で、基本の単語を覚えます。</span>'
-            f'<span class="app-open">言語を選ぶ</span></summary><div class="app-langs">{langs}</div></details>')
+
+    def pick_card(slug, title, desc, pics, color):
+        langs = "".join(f'<a class="app-lang" href="/apps/{slug}-{k}/" style="--c:{LANGS[k][4]}"><span class="app-ic" lang="{LANGS[k][3]}">{esc(LANGS[k][2])}</span>'
+                        f'<span class="app-ln"><b>{esc(LANGS[k][1])}</b><small>{len(sets[k])}語</small></span><span class="app-go" aria-hidden="true">→</span></a>' for k in ks)
+        imgs = "".join(f'<img src="/img/words/ex/{w}.svg" alt="" width="120" height="90" loading="lazy">' for w in pics if os.path.exists(os.path.join(ROOT, "img", "words", "ex", w + ".svg")))
+        return (f'<details class="app-card app-pick" style="--c:{color}"><summary><span class="app-pics" aria-hidden="true">{imgs}</span>'
+                f'<span class="app-t">{title}</span><span class="app-d">{desc}</span>'
+                f'<span class="app-open">言語を選ぶ</span></summary><div class="app-langs">{langs}</div></details>')
+
+    cards = (pick_card("flash", "単語イラストフラッシュカード", f"{len(ks)}言語・各{n}語。イラストのカードをめくって、絵から単語を思い出す暗記アプリ。覚えた・まだを記録できます。",
+                       ("cat", "bread", "run", "umbrella"), "#D9822B")
+             + pick_card("words", "単語イラスト4択クイズ", f"{len(ks)}言語・各{n}語。イラストと音声つきの四択で、基本の単語を覚えます。",
+                         ("apple", "dog", "swim", "rainbow"), "#3D6AE0"))
     body = f"""<section class="l-head"><div class="in"><p class="kicker">APPS</p><h1>アプリ</h1><p>記事で読んだことばを、手を動かして覚えるための無料アプリです。登録はいりません。</p></div></section>
-<section class="sec in"><div class="app-grid">{card}</div></section>"""
-    return page("アプリ", body, "ことばラボの無料学習アプリ。単語イラスト4択クイズ(英語・韓国語・中国語・スペイン語・フランス語・ドイツ語・イタリア語)。", "/apps/")
+<section class="sec in"><div class="app-grid">{cards}</div></section>"""
+    return page("アプリ", body, f"ことばラボの無料学習アプリ。単語イラストフラッシュカードと単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
 
 
 def app_cta(lang, sets):
@@ -870,8 +1012,10 @@ def build():
                 open(os.path.join(ROOT, "img", "words", "ex", fn + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
                 made.add(key)
             x["xi"] = f"/img/words/ex/{fn}.svg"
-        write(f"/apps/words-{k}/", word_app_page(k, w, make_books(k, w, WORDSETS["en"])))
-        urls.append((f"/apps/words-{k}/", None))
+        books = make_books(k, w, WORDSETS["en"])
+        write(f"/apps/words-{k}/", word_app_page(k, w, books))
+        write(f"/apps/flash-{k}/", flash_app_page(k, w, books))
+        urls += [(f"/apps/words-{k}/", None), (f"/apps/flash-{k}/", None)]
     if WORDSETS:
         write("/apps/", apps_index(WORDSETS))
         urls.append(("/apps/", None))

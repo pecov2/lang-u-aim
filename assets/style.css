@@ -490,3 +490,52 @@ body.wc-open{overflow:hidden}
 /* アラビア語は右から左へ */
 [lang^="ar"]{direction:rtl;unicode-bidi:isolate}
 [lang^="ar"] .v-ipa,[lang^="ar"] .say{direction:ltr;unicode-bidi:isolate}
+
+/* 単語イラストのフラッシュカード */
+.app-x{margin-top:10px!important}
+.app-x a{display:inline-block;color:var(--c);font-weight:800;text-decoration:none;border:1.5px solid var(--c);border-radius:999px;padding:3px 14px;font-size:.88rem;background:#fff}
+.app-x a:hover{background:var(--c);color:#fff}
+.fc-seg{display:flex;flex-wrap:wrap;gap:6px}
+.fc-seg button{flex:1 1 auto;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-weight:700;font-size:.88rem;color:var(--sub)}
+.fc-seg button.on{border-color:var(--c);background:var(--c);color:#fff}
+.q-go small{display:block;font-size:.76rem;font-weight:700;opacity:.85;margin-top:2px}
+.fc-go2{background:#fff!important;color:var(--c)!important;border:2px solid var(--c)!important;margin-top:10px!important}
+.fc-all{margin:22px 0 0;text-align:center;font-weight:900;color:var(--c)}
+.fc-quiz{margin:12px 0 0;text-align:center;font-size:.88rem}
+.fc-quiz a{color:var(--c);font-weight:700}
+.fc{background:#EEF2F8;border-radius:24px;padding:14px 14px 16px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(30,36,51,.5);border:1px solid var(--line)}
+.fc-cnt{margin:0;font-size:.82rem;color:var(--sub)}
+.fc-cnt b{color:var(--c);font-size:1.05rem}
+.fc-stage{position:relative;max-width:440px;margin:0 auto}
+.fc-card{position:relative;background:#fff;border-radius:20px;box-shadow:0 10px 26px -16px rgba(30,36,51,.45);overflow:hidden;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .2s,opacity .2s;outline-offset:3px;min-height:220px}
+.fc-card.turn{animation:fcin .14s ease-in forwards}
+.fc-card.turn2{animation:fcout .16s ease-out}
+@keyframes fcin{to{transform:scaleX(0)}}
+@keyframes fcout{from{transform:scaleX(0)}}
+.fc-face{display:flex;flex-direction:column;align-items:center;text-align:center}
+.fc-img{display:block;width:100%;height:auto;aspect-ratio:4/3;background:var(--paper);pointer-events:none}
+.fc-b .fc-img{width:62%;margin:14px auto 0;border-radius:12px;border:1.5px solid var(--line)}
+.fc-f:not(:has(.fc-img)){min-height:300px;justify-content:center;padding:24px 18px}
+.fc-ask{margin:10px 0 14px;font-size:.84rem;color:var(--sub);font-weight:700}
+.fc-w{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(2.2rem,9vw,3rem);line-height:1.2}
+.fc-w:lang(ko),.fc-w:lang(zh-CN){font-family:var(--sans)}
+.fc-ipa{margin:6px 0 0;color:#9AA1B0;font-size:1.05rem}
+.fc-mean{margin:12px 16px 0;font-weight:900;font-size:1.3rem;line-height:1.5}
+.fc-mean span,.fc-bd .wc-m span{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:6px;font-size:.72rem;padding:1px 7px;margin-right:8px;color:var(--sub);vertical-align:3px;font-weight:700}
+.fc-hint{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:700;color:var(--sub);margin:-4px 0 14px}
+.fc-h{margin:-4px 16px 14px;font-size:.88rem;color:var(--sub);background:var(--paper);border-radius:10px;padding:6px 12px}
+.fc-bd{width:100%;text-align:left;padding:12px 18px 18px}
+.fc-bd .wc-w{justify-content:center}
+.fc-bd .wc-ipa,.fc-bd .wc-m{text-align:center}
+.fc-again{position:absolute;top:10px;left:10px;z-index:2;background:#D9465B;color:#fff;font-size:.72rem;font-weight:800;border-radius:999px;padding:2px 10px}
+.fc-tag{position:absolute;top:18px;z-index:3;font-weight:900;font-size:1.1rem;border:3px solid;border-radius:10px;padding:2px 12px;background:#fff;opacity:0;transition:opacity .12s;pointer-events:none}
+.fc-tag.ok{left:14px;color:#2E8B57;transform:rotate(-12deg)}
+.fc-tag.ng{right:14px;color:#D9465B;transform:rotate(12deg)}
+.fc-stage.to-ok .fc-tag.ok,.fc-stage.to-ng .fc-tag.ng{opacity:1}
+.fc-acts{display:flex;gap:10px;max-width:440px;margin:14px auto 0}
+.fc-acts .q-go{margin-top:0}
+.fc-ng,.fc-ok{flex:1;border:none;border-radius:14px;padding:12px;font-weight:900;font-size:1.05rem;color:#fff}
+.fc-ng{background:#D9465B}.fc-ok{background:#2E8B57}
+.fc-ng small,.fc-ok small{display:block;font-size:.7rem;opacity:.75}
+@media (hover:none){.fc-ng small,.fc-ok small{display:none}}
+@media (max-width:480px){.fc{margin:0 -10px;border-radius:18px}}
