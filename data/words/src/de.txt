@@ -5198,3 +5198,103 @@ broadcast|übertragen|/yːbɐˈtʁaːɡn̩/|Der Sender wird das Spiel live über
 training|die Schulung|/ˈʃuːlʊŋ/|Neue Mitarbeiter erhalten zwei Wochen Schulung.|Schulung
 deduction|der Abzug|/ˈapˌt͡suːk/|Steuern sind ein Abzug vom Lohn.|Abzug
 landmark|das Wahrzeichen|/ˈvaːɐ̯ˌt͡saɪ̯çn̩/|Der Turm ist ein berühmtes Wahrzeichen.|Wahrzeichen
+delivery|die Lieferung|/ˈliːfəʁʊŋ/|Die Lieferung ist ab 50 Dollar kostenlos.|Lieferung
+applicant|der Bewerber|/bəˈvɛʁbɐ/|Jeder Bewerber muss dieses Formular ausfüllen.|Bewerber
+procedure|das Verfahren|/fɛɐ̯ˈfaːʁən/|Folge im Notfall dem Sicherheitsverfahren.|Sicherheitsverfahren
+minimize|minimieren|/miniˈmiːʁən/|Wir wollen Abfall minimieren.|minimieren
+coat check|die Mantelabgabe|/ˈmantl̩ʔapˌɡaːbə/|Geben Sie Ihren Mantel an der Mantelabgabe ab.|Mantelabgabe
+applause|der Beifall|/ˈbaɪ̯ˌfal/|Die Rede endete mit lautem Beifall.|Beifall
+executive|die Führungskraft|/ˈfyːʁʊŋsˌkʁaft/|Die Führungskraft flog zu einem Treffen nach Tokio.|Führungskraft
+outsource|auslagern|/ˈaʊ̯sˌlaːɡɐn/|Wir lagern die Reinigung an eine andere Firma aus.|lagern
+suggestion box|der Ideenbriefkasten|/iˈdeːənˌbʁiːfkastn̩/|Werfen Sie Ihre Ideen in den Ideenbriefkasten.|Ideenbriefkasten
+quotation|der Kostenvoranschlag|/ˈkɔstn̩foːɐ̯ˌʔanʃlaːk/|Der Maler gab uns einen Kostenvoranschlag.|Kostenvoranschlag
+advertise|werben|/ˈvɛʁbn̩/|Sie werben im Radio für ihren Laden.|werben
+letter opener|der Brieföffner|/ˈbʁiːfˌʔœfnɐ/|Er öffnete den Umschlag mit einem Brieföffner.|Brieföffner
+approval|die Genehmigung|/ɡəˈneːmɪɡʊŋ/|Zuerst brauchen wir die Genehmigung des Chefs.|Genehmigung
+terminate|auflösen|/ˈaʊ̯fˌløːzn̩/|Die Firma beschloss, den Vertrag aufzulösen.|aufzulösen
+investor|der Investor|/ɪnˈvɛstoːɐ̯/|Ein Investor steckte Geld in unser Start-up.|Investor
+attendee|der Tagungsteilnehmer|/ˈtaːɡʊŋsˌtaɪ̯lneːmɐ/|Jeder Tagungsteilnehmer bekam ein Namensschild.|Tagungsteilnehmer
+downsize|verkleinern|/fɛɐ̯ˈklaɪ̯nɐn/|Die Firma musste ihr Büro verkleinern.|verkleinern
+publicity|die Publicity|/paˈblɪsɪti/|Das Festival bekam viel Publicity.|Publicity
+moderator|der Moderator|/modeˈʁaːtoːɐ̯/|Der Moderator stellte die erste Frage.|Moderator
+protocol|das Protokoll|/pʁotoˈkɔl/|Befolgen Sie das Besucherprotokoll des Krankenhauses.|Besucherprotokoll
+front desk|die Rezeption|/ʁet͡sɛpˈt͡si̯oːn/|Geben Sie Ihren Schlüssel an der Rezeption ab.|Rezeption
+shipment|die Sendung|/ˈzɛndʊŋ/|Die Sendung kommt am Montag an.|Sendung
+atrium|das Atrium|/ˈaːtʁi̯ʊm/|Im gläsernen Atrium des Hotels wachsen Bäume.|Atrium
+configure|einrichten|/ˈaɪ̯nˌʁɪçtn̩/|Der Techniker wird deinen neuen Laptop einrichten.|einrichten
+relocate|umsiedeln|/ˈʊmˌziːdl̩n/|Unser Büro wird in ein größeres Gebäude umsiedeln.|umsiedeln
+voluntary|freiwillig|/ˈfʁaɪ̯ˌvɪlɪç/|Der Workshop am Wochenende ist freiwillig.|freiwillig
+mortgage|die Hypothek|/hypoˈteːk/|Sie nahmen eine Hypothek auf, um das Haus zu kaufen.|Hypothek
+recovery|die Erholung|/ɛɐ̯ˈhoːlʊŋ/|Die Wirtschaft zeigt Anzeichen von Erholung.|Erholung
+capacity|das Fassungsvermögen|/ˈfasʊŋsfɛɐ̯ˌmøːɡn̩/|Der Saal hat ein Fassungsvermögen von 500 Personen.|Fassungsvermögen
+director|der Direktor|/diˈʁɛktoːɐ̯/|Der Vertriebsdirektor hielt eine kurze Rede.|Vertriebsdirektor
+optimize|optimieren|/ɔptiˈmiːʁən/|Wir optimierten die Lieferrouten, um Zeit zu sparen.|optimierten
+keycard|die Schlüsselkarte|/ˈʃlʏsl̩ˌkaʁtə/|Halte die Schlüsselkarte an, um die Tür zu öffnen.|Schlüsselkarte
+assistant|der Assistent|/asɪsˈtɛnt/|Mein Assistent schickt Ihnen die Dateien.|Assistent
+indicate|anzeigen|/ˈanˌt͡saɪ̯ɡn̩/|Der Pfeil zeigt den Ausgang an.|zeigt
+maximize|maximieren|/maksiˈmiːʁən/|Wir wollen unseren Gewinn maximieren.|maximieren
+interface|die Benutzeroberfläche|/bəˈnʊt͡sɐˌʔoːbɐflɛçə/|Die neue App hat eine einfache Benutzeroberfläche.|Benutzeroberfläche
+concierge|der Concierge|/kɔ̃ˈsi̯ɛʁʃ/|Der Concierge bestellte uns ein Taxi.|Concierge
+luncheon|das Mittagsbankett|/ˈmɪtaːksbaŋˌkɛt/|Der Verein gab ein Mittagsbankett für neue Mitglieder.|Mittagsbankett
+guideline|der Leitfaden|/ˈlaɪ̯tˌfaːdn̩/|Bitte befolgen Sie diesen Leitfaden für Fotos.|Leitfaden
+frequent|häufig wiederkehrend|/ˈhɔɪ̯fɪç ˈviːdɐˌkeːʁənt/|Er ist ein häufig wiederkehrender Besucher dieses Ladens.|häufig wiederkehrender
+guest book|das Gästebuch|/ˈɡɛstəˌbuːx/|Bitte tragen Sie sich am Eingang ins Gästebuch ein.|Gästebuch
+finalize|endgültig festlegen|/ˈɛntɡʏltɪç ˈfɛstˌleːɡn̩/|Wir werden den Plan morgen endgültig festlegen.|endgültig festlegen
+advanced|fortgeschritten|/ˈfɔʁtɡəˌʃʁɪtn̩/|Sie besucht einen Englischkurs für Fortgeschrittene.|Fortgeschrittene
+recession|die Rezession|/ʁet͡sɛˈsi̯oːn/|Während der Rezession schlossen viele Läden.|Rezession
+lost and found|das Fundbüro|/ˈfʊntbyˌʁoː/|Ich fand meinen Schirm im Fundbüro.|Fundbüro
+expertise|die Fachkenntnis|/ˈfaxˌkɛntnɪs/|Wir brauchen jemanden mit Fachkenntnis im Design.|Fachkenntnis
+jet lag|der Jetlag|/ˈd͡ʒɛtlɛk/|Nach dem langen Flug hatte ich starken Jetlag.|Jetlag
+bulletin|das Mitteilungsblatt|/ˈmɪtaɪ̯lʊŋsˌblat/|Das monatliche Mitteilungsblatt nennt alle Termine.|Mitteilungsblatt
+travel agency|das Reisebüro|/ˈʁaɪ̯zəbyˌʁoː/|Wir buchten unsere Reise in einem Reisebüro.|Reisebüro
+reconcile|abgleichen|/ˈapˌɡlaɪ̯çn̩/|Der Buchhalter muss die beiden Listen abgleichen.|abgleichen
+time zone|die Zeitzone|/ˈt͡saɪ̯tˌt͡soːnə/|London liegt in einer anderen Zeitzone.|Zeitzone
+operation|der Betrieb|/bəˈtʁiːp/|Der neue Laden nahm im Mai den Betrieb auf.|Betrieb
+standard|Standard-|/ˈʃtandaʁt/|Der Standardversand dauert fünf Tage.|Standardversand
+preferred|erwünscht|/ɛɐ̯ˈvʏnʃt/|Erfahrung ist erwünscht, aber nicht nötig.|erwünscht
+name plate|das Namensschild an der Tür|/ˈnaːmənsˌʃɪlt an deːɐ̯ tyːɐ̯/|Ihr Namensschild an der Tür ist neu.|Namensschild an der Tür
+versatile|vielseitig|/ˈfiːlˌzaɪ̯tɪç/|Dieses Messer ist sehr vielseitig.|vielseitig
+circulate|in Umlauf bringen|ɪn ˈʊmlaʊ̯f ˈbʁɪŋən|Bitte bringen Sie diese Notiz im Team in Umlauf.|in Umlauf
+coverage|die Berichterstattung|/bəˈʁɪçtʔɛɐ̯ˌʃtatʊŋ/|Die Wahl bekam viel Berichterstattung.|Berichterstattung
+correction tape|der Korrekturroller|/kɔʁɛkˈtuːɐ̯ˌʁɔlɐ/|Ich verbesserte den Fehler mit dem Korrekturroller.|Korrekturroller
+franchise|die Franchisefiliale|/ˈfʁɛnt͡ʃaɪ̯sfiˌli̯aːlə/|Er eröffnete eine Kaffee-Franchisefiliale in der Stadt.|Kaffee-Franchisefiliale
+office supplies|der Bürobedarf|/byˈʁoːbəˌdaʁf/|Wir bestellten Stifte und anderen Bürobedarf.|Bürobedarf
+dedicated|engagiert|/ɑ̃ɡaˈʒiːɐ̯t/|Sie ist eine engagierte Krankenschwester.|engagierte
+farewell|der Abschied|/ˈapˌʃiːt/|Wir feierten den Abschied unseres Chefs.|Abschied
+integrate|integrieren|/ɪnteˈɡʁiːʁən/|Wir werden die beiden Systeme integrieren.|integrieren
+bandwidth|die Bandbreite|/ˈbantˌbʁaɪ̯tə/|Videoanrufe brauchen viel Bandbreite.|Bandbreite
+workload|das Arbeitspensum|/ˈaʁbaɪ̯t͡sˌpɛnzʊm/|Mein Arbeitspensum ist diese Woche groß.|Arbeitspensum
+fluctuate|variieren|/vaʁiˈiːʁən/|Hotelpreise variieren je nach Saison.|variieren
+strategy|die Strategie|/ʃtʁateˈɡiː/|Wir brauchen eine neue Marketingstrategie.|Marketingstrategie
+appraisal|die Leistungsbeurteilung|/ˈlaɪ̯stʊŋsbəˌʔʊʁtaɪ̯lʊŋ/|Meine jährliche Leistungsbeurteilung ist nächste Woche.|Leistungsbeurteilung
+analysis|die Analyse|/anaˈlyːzə/|Die Analyse zeigt, dass die Verkäufe steigen.|Analyse
+customs officer|der Zollbeamte|/ˈt͡sɔlbəˌʔamtə/|Der Zollbeamte kontrollierte meine Tasche.|Zollbeamte
+boutique|die Boutique|/buˈtiːk/|Sie kaufte ein Kleid in einer kleinen Boutique.|Boutique
+catering|das Catering|/ˈkeːtəʁɪŋ/|Wer macht das Catering für die Party?|Catering
+assemble|zusammenbauen|/t͡suˈzamənˌbaʊ̯ən/|Ich brauchte eine Stunde, um den Tisch zusammenzubauen.|zusammenzubauen
+emphasize|betonen|/bəˈtoːnən/|Der Trainer betonte den Teamgeist.|betonte
+delegate|delegieren|/deleˈɡiːʁən/|Ein guter Chef weiß, wie man Aufgaben delegiert.|delegiert
+database|die Datenbank|/ˈdaːtn̩ˌbaŋk/|Alle Kundennamen sind in der Datenbank.|Datenbank
+overtime|die Überstunden|/ˈyːbɐˌʃtʊndn̩/|Gestern machte ich zwei Überstunden.|Überstunden
+optional|optional|/ɔpt͡si̯oˈnaːl/|Das Abendessen nach dem Treffen ist optional.|optional
+quarterly|vierteljährlich|/ˈfɪʁtl̩ˌjɛːɐ̯lɪç/|Der vierteljährliche Bericht ist nächste Woche fällig.|vierteljährliche
+courtesy|die Höflichkeit|/ˈhøːflɪçkaɪ̯t/|Bitte zeigen Sie Höflichkeit gegenüber anderen Fahrgästen.|Höflichkeit
+financial|finanziell|/finanˈt͡si̯ɛl/|Die Bank bietet finanzielle Beratung.|finanzielle
+notary|der Notar|/noˈtaːɐ̯/|Der Notar stempelte das Dokument.|Notar
+loyalty card|die Kundenkarte|/ˈkʊndn̩ˌkaʁtə/|Zeig deine Kundenkarte, um Punkte zu sammeln.|Kundenkarte
+diversify|diversifizieren|/divɛʁzifiˈt͡siːʁən/|Der Hof beschloss, seinen Anbau zu diversifizieren.|diversifizieren
+itinerary|der Reiseplan|/ˈʁaɪ̯zəˌplaːn/|Sieh im Reiseplan nach den Flugzeiten.|Reiseplan
+proofread|Korrektur lesen|/kɔʁɛkˈtuːɐ̯ ˈleːzn̩/|Bitte lies den Brief vor dem Abschicken Korrektur.|Korrektur
+domestic|inländisch|/ˈɪnˌlɛndɪʃ/|Inländische Flüge starten am Terminal 2.|Inländische
+dispatch|versenden|/fɛɐ̯ˈzɛndn̩/|Wir werden Ihre Bestellung heute versenden.|versenden
+validate|entwerten|/ɛntˈveːɐ̯tn̩/|Entwerten Sie Ihre Fahrkarte vor dem Einsteigen.|Entwerten
+reduction|die Senkung|/ˈzɛŋkʊŋ/|Wir sahen eine Senkung der Kosten.|Senkung
+workforce|die Belegschaft|/bəˈleːkʃaft/|Die Hälfte unserer Belegschaft arbeitet von zu Hause.|Belegschaft
+supplier|der Lieferant|/liːfəˈʁant/|Unser Lieferant bringt jede Woche Papier.|Lieferant
+hardware|die Hardware|/ˈhaːɐ̯tvɛːɐ̯/|Die Computer-Hardware ist alt.|Computer-Hardware
+parking permit|der Parkausweis|/ˈpaʁkʔaʊ̯sˌvaɪ̯s/|Leg den Parkausweis aufs Armaturenbrett.|Parkausweis
+defective|defekt|/deˈfɛkt/|Wir schickten den defekten Drucker zurück.|defekten
+inventory|die Inventur|/ɪnvɛnˈtuːɐ̯/|Wir machen jeden Monat Inventur.|Inventur
+swivel chair|der Drehstuhl|/ˈdʁeːˌʃtuːl/|Sie drehte sich auf ihrem Drehstuhl.|Drehstuhl
+reinforce|verstärken|/fɛɐ̯ˈʃtɛʁkn̩/|Arbeiter verstärkten die alte Brücke.|verstärkten
+transfer|versetzen|/fɛɐ̯ˈzɛt͡sn̩/|Die Firma wird ihn nach Osaka versetzen.|versetzen

@@ -5198,3 +5198,103 @@ broadcast|diffuser|/di.fy.ze/|La chaîne va diffuser le match en direct.|diffuse
 training|la formation|/fɔʁ.ma.sjɔ̃/|Les nouveaux reçoivent deux semaines de formation.|formation
 deduction|la retenue|/ʁə.tə.ny/|Les impôts sont une retenue sur le salaire.|retenue
 landmark|le site emblématique|/sit ɑ̃.ble.ma.tik/|La tour est un site emblématique célèbre.|site emblématique
+delivery|la livraison|/li.vʁɛ.zɔ̃/|La livraison est gratuite dès 50 dollars d'achat.|livraison
+applicant|le candidat|/kɑ̃.di.da/|Chaque candidat doit remplir ce formulaire.|candidat
+procedure|la procédure|/pʁɔ.se.dyʁ/|Suivez la procédure de sécurité en cas d'urgence.|procédure
+minimize|minimiser|/mi.ni.mi.ze/|Nous voulons minimiser les déchets.|minimiser
+coat check|la consigne des manteaux|/kɔ̃.siɲ de mɑ̃.to/|Laissez votre manteau à la consigne des manteaux.|consigne des manteaux
+applause|les applaudissements|/a.plo.dis.mɑ̃/|Le discours s'est terminé par de forts applaudissements.|applaudissements
+executive|le cadre dirigeant|/kadʁ di.ʁi.ʒɑ̃/|Le cadre dirigeant a pris l'avion pour Tokyo.|cadre dirigeant
+outsource|sous-traiter|/su.tʁɛ.te/|Nous sous-traitons le ménage à une autre entreprise.|sous-traitons
+suggestion box|la boîte à idées|/bwat a i.de/|Mettez vos idées dans la boîte à idées.|boîte à idées
+quotation|le devis|/də.vi/|Le peintre nous a fait un devis.|devis
+advertise|faire de la publicité|/fɛʁ də la py.bli.si.te/|Ils font de la publicité pour leur boutique à la radio.|font de la publicité
+letter opener|le coupe-papier|/kup.pa.pje/|Il a ouvert l'enveloppe avec un coupe-papier.|coupe-papier
+approval|l'approbation|/a.pʁɔ.ba.sjɔ̃/|Il faut d'abord l'approbation du directeur.|approbation
+terminate|résilier|/ʁe.zi.lje/|L'entreprise a décidé de résilier le contrat.|résilier
+investor|l'investisseur|/ɛ̃.vɛs.ti.sœʁ/|Un investisseur a mis de l'argent dans notre start-up.|investisseur
+attendee|le participant au congrès|/paʁ.ti.si.pɑ̃ o kɔ̃.ɡʁɛ/|Chaque participant au congrès a reçu un badge.|participant au congrès
+downsize|réduire la taille|/ʁe.dɥiʁ la taj/|L'entreprise a dû réduire la taille de ses bureaux.|réduire la taille
+publicity|la médiatisation|/me.dja.ti.za.sjɔ̃/|Le festival a bénéficié d'une grande médiatisation.|médiatisation
+moderator|le modérateur|/mɔ.de.ʁa.tœʁ/|Le modérateur a posé la première question.|modérateur
+protocol|le protocole|/pʁɔ.tɔ.kɔl/|Respectez le protocole de l'hôpital pour les visites.|protocole
+front desk|la réception|/ʁe.sɛp.sjɔ̃/|Laissez votre clé à la réception.|réception
+shipment|l'expédition|/ɛk.spe.di.sjɔ̃/|L'expédition arrivera lundi.|expédition
+atrium|l'atrium|/a.tʁi.jɔm/|Des arbres poussent dans l'atrium vitré de l'hôtel.|atrium
+configure|configurer|/kɔ̃.fi.ɡy.ʁe/|Le technicien va configurer ton nouvel ordinateur.|configurer
+relocate|transférer ses locaux|/tʁɑ̃s.fe.ʁe se lɔ.ko/|Notre entreprise va transférer ses locaux dans un plus grand immeuble.|transférer ses locaux
+voluntary|facultatif|/fa.kyl.ta.tif/|L'atelier du week-end est facultatif.|facultatif
+mortgage|le prêt immobilier|/pʁɛ i.mɔ.bi.lje/|Ils ont pris un prêt immobilier pour acheter la maison.|prêt immobilier
+recovery|la reprise|/ʁə.pʁiz/|L'économie montre des signes de reprise.|reprise
+capacity|la capacité|/ka.pa.si.te/|La salle a une capacité de 500 personnes.|capacité
+director|le directeur|/di.ʁɛk.tœʁ/|Le directeur commercial a fait un court discours.|directeur
+optimize|optimiser|/ɔp.ti.mi.ze/|Nous avons optimisé les tournées pour gagner du temps.|optimisé
+keycard|la carte-clé|/kaʁt.kle/|Passe ta carte-clé pour ouvrir la porte.|carte-clé
+assistant|l'assistant|/a.sis.tɑ̃/|Mon assistant vous enverra les fichiers.|assistant
+indicate|indiquer|/ɛ̃.di.ke/|La flèche indique la sortie.|indique
+maximize|maximiser|/mak.si.mi.ze/|Nous voulons maximiser nos bénéfices.|maximiser
+interface|l'interface|/ɛ̃.tɛʁ.fas/|La nouvelle appli a une interface simple.|interface
+concierge|le concierge|/kɔ̃.sjɛʁʒ/|Le concierge nous a réservé un taxi.|concierge
+luncheon|le déjeuner officiel|/de.ʒœ.ne ɔ.fi.sjɛl/|Le club a organisé un déjeuner officiel pour les nouveaux membres.|déjeuner officiel
+guideline|la directive|/di.ʁɛk.tiv/|Suivez ces directives pour les photos.|directives
+frequent|fréquent|/fʁe.kɑ̃/|C'est un visiteur fréquent de ce magasin.|fréquent
+guest book|le livre d'or|/livʁ dɔʁ/|Merci de signer le livre d'or à l'entrée.|livre d'or
+finalize|finaliser|/fi.na.li.ze/|Nous finaliserons le plan demain.|finaliserons
+advanced|avancé|/a.vɑ̃.se/|Elle suit un cours d'anglais avancé.|avancé
+recession|la récession|/ʁe.se.sjɔ̃/|Beaucoup de magasins ont fermé pendant la récession.|récession
+lost and found|les objets trouvés|/le.z‿ɔb.ʒɛ tʁu.ve/|J'ai retrouvé mon parapluie aux objets trouvés.|objets trouvés
+expertise|l'expertise|/ɛk.spɛʁ.tiz/|Nous cherchons quelqu'un ayant une expertise en design.|expertise
+jet lag|le décalage horaire|/de.ka.laʒ ɔ.ʁɛʁ/|J'avais un gros décalage horaire après ce long vol.|décalage horaire
+bulletin|le bulletin|/byl.tɛ̃/|Le bulletin mensuel liste tous les événements.|bulletin
+travel agency|l'agence de voyages|/a.ʒɑ̃s də vwa.jaʒ/|Nous avons réservé notre voyage dans une agence de voyages.|agence de voyages
+reconcile|rapprocher|/ʁa.pʁɔ.ʃe/|Le comptable doit rapprocher les deux listes.|rapprocher
+time zone|le fuseau horaire|/fy.zo ɔ.ʁɛʁ/|Londres est dans un autre fuseau horaire.|fuseau horaire
+operation|l'exploitation|/ɛk.splwa.ta.sjɔ̃/|Le nouveau magasin est entré en exploitation en mai.|exploitation
+standard|standard|/stɑ̃.daʁ/|La livraison standard prend cinq jours.|standard
+preferred|souhaité|/swe.te/|Une expérience est souhaitée mais pas exigée.|souhaitée
+name plate|la plaque nominative|/plak nɔ.mi.na.tiv/|Sa plaque nominative est sur la porte du bureau.|plaque nominative
+versatile|polyvalent|/pɔ.li.va.lɑ̃/|Ce couteau est très polyvalent.|polyvalent
+circulate|faire circuler|/fɛʁ siʁ.ky.le/|Merci de faire circuler cette note dans l'équipe.|faire circuler
+coverage|la couverture médiatique|/ku.vɛʁ.tyʁ me.dja.tik/|L'élection a eu une large couverture médiatique.|couverture médiatique
+correction tape|le ruban correcteur|/ʁy.bɑ̃ kɔ.ʁɛk.tœʁ/|J'ai corrigé l'erreur avec du ruban correcteur.|ruban correcteur
+franchise|la franchise|/fʁɑ̃.ʃiz/|Il a ouvert une franchise de café en ville.|franchise
+office supplies|les fournitures de bureau|/fuʁ.ni.tyʁ də by.ʁo/|Nous avons commandé des stylos et d'autres fournitures de bureau.|fournitures de bureau
+dedicated|dévoué|/de.vwe/|C'est une infirmière dévouée.|dévouée
+farewell|l'adieu|/a.djø/|Nous avons fait une fête d'adieu pour notre chef.|adieu
+integrate|intégrer|/ɛ̃.te.ɡʁe/|Nous allons intégrer les deux systèmes.|intégrer
+bandwidth|la bande passante|/bɑ̃d pa.sɑ̃t/|Les appels vidéo utilisent beaucoup de bande passante.|bande passante
+workload|la charge de travail|/ʃaʁʒ də tʁa.vaj/|Ma charge de travail est lourde cette semaine.|charge de travail
+fluctuate|fluctuer|/flyk.tɥe/|Les prix des hôtels fluctuent selon la saison.|fluctuent
+strategy|la stratégie|/stʁa.te.ʒi/|Il nous faut une nouvelle stratégie marketing.|stratégie
+appraisal|l'entretien annuel|/ɑ̃.tʁə.tjɛ̃ a.nɥɛl/|Mon entretien annuel est la semaine prochaine.|entretien annuel
+analysis|l'analyse|/a.na.liz/|L'analyse montre que les ventes augmentent.|analyse
+customs officer|le douanier|/dwa.nje/|Le douanier a fouillé mon sac.|douanier
+boutique|la boutique de mode|/bu.tik də mɔd/|Elle a acheté une robe dans une petite boutique de mode.|boutique de mode
+catering|la restauration|/ʁɛs.tɔ.ʁa.sjɔ̃/|Qui s'occupe de la restauration pour la fête ?|restauration
+assemble|assembler|/a.sɑ̃.ble/|Il m'a fallu une heure pour assembler le bureau.|assembler
+emphasize|mettre l'accent sur|/mɛtʁ lak.sɑ̃ syʁ/|L'entraîneur a mis l'accent sur l'esprit d'équipe.|mis l'accent sur
+delegate|déléguer|/de.le.ɡe/|Un bon manager sait déléguer.|déléguer
+database|la base de données|/baz də dɔ.ne/|Tous les noms des clients sont dans la base de données.|base de données
+overtime|les heures supplémentaires|/œʁ sy.ple.mɑ̃.tɛʁ/|Hier, j'ai fait deux heures supplémentaires.|heures supplémentaires
+optional|optionnel|/ɔp.sjɔ.nɛl/|Le dîner après la réunion est optionnel.|optionnel
+quarterly|trimestriel|/tʁi.mɛs.tʁi.jɛl/|Le rapport trimestriel est à rendre la semaine prochaine.|trimestriel
+courtesy|la courtoisie|/kuʁ.twa.zi/|Faites preuve de courtoisie envers les autres passagers.|courtoisie
+financial|financier|/fi.nɑ̃.sje/|La banque donne des conseils financiers.|financiers
+notary|le notaire|/nɔ.tɛʁ/|Le notaire a tamponné le document.|notaire
+loyalty card|la carte de fidélité|/kaʁt də fi.de.li.te/|Montre ta carte de fidélité pour cumuler des points.|carte de fidélité
+diversify|diversifier|/di.vɛʁ.si.fje/|La ferme a décidé de diversifier ses cultures.|diversifier
+itinerary|le programme du voyage|/pʁɔ.ɡʁam dy vwa.jaʒ/|Vérifie le programme du voyage pour les horaires de vol.|programme du voyage
+proofread|relire|/ʁə.liʁ/|Merci de relire la lettre avant de l'envoyer.|relire
+domestic|domestique|/dɔ.mɛs.tik/|Les vols domestiques partent du terminal 2.|domestiques
+dispatch|expédier|/ɛk.spe.dje/|Nous allons expédier votre commande aujourd'hui.|expédier
+validate|composter|/kɔ̃.pɔs.te/|Compostez votre billet avant de monter.|Compostez
+reduction|la diminution|/di.mi.ny.sjɔ̃/|Nous avons constaté une diminution des coûts.|diminution
+workforce|les effectifs|/le.z‿e.fɛk.tif/|La moitié de nos effectifs travaille à domicile.|effectifs
+supplier|le fournisseur|/fuʁ.ni.sœʁ/|Notre fournisseur livre du papier chaque semaine.|fournisseur
+hardware|le matériel informatique|/ma.te.ʁjɛl ɛ̃.fɔʁ.ma.tik/|Le matériel informatique est vieux.|matériel informatique
+parking permit|le permis de stationnement|/pɛʁ.mi də sta.sjɔn.mɑ̃/|Pose ton permis de stationnement sur le tableau de bord.|permis de stationnement
+defective|défectueux|/de.fɛk.tɥø/|Nous avons renvoyé l'imprimante défectueuse.|défectueuse
+inventory|l'inventaire|/ɛ̃.vɑ̃.tɛʁ/|Nous faisons l'inventaire chaque mois.|inventaire
+swivel chair|le fauteuil pivotant|/fo.tœj pi.vɔ.tɑ̃/|Elle a tourné sur son fauteuil pivotant.|fauteuil pivotant
+reinforce|renforcer|/ʁɑ̃.fɔʁ.se/|Les ouvriers ont renforcé le vieux pont.|renforcé
+transfer|muter|/my.te/|L'entreprise va le muter à Osaka.|muter

@@ -5198,3 +5198,103 @@ broadcast|televisionar|/televizjoˈnaɾ/|A emissora vai televisionar o jogo ao v
 training|o treinamento|/tɾejnaˈmẽtu/|Os novos funcionários recebem duas semanas de treinamento.|treinamento
 deduction|a dedução|/deduˈsɐ̃w̃/|Os impostos são uma dedução do salário.|dedução
 landmark|o ponto turístico|/ˈpõtu tuˈɾistʃiku/|A torre é um ponto turístico famoso.|ponto turístico
+delivery|a entrega|/ẽˈtɾeɡɐ/|A entrega é grátis para pedidos acima de 50 dólares.|entrega
+applicant|o candidato|/kɐ̃dʒiˈdatu/|Cada candidato deve preencher este formulário.|candidato
+procedure|o procedimento|/pɾosedʒiˈmẽtu/|Siga o procedimento de segurança numa emergência.|procedimento
+minimize|minimizar|/minimiˈzaɾ/|Queremos minimizar o desperdício.|minimizar
+coat check|a chapelaria|/ʃapelaˈɾiɐ/|Deixe o casaco na chapelaria.|chapelaria
+applause|os aplausos|/aˈplawzus/|O discurso terminou com fortes aplausos.|aplausos
+executive|o executivo|/ezekuˈtʃivu/|O executivo voou para Tóquio para uma reunião.|executivo
+outsource|terceirizar|/teʁsejɾiˈzaɾ/|Nós terceirizamos a limpeza para outra empresa.|terceirizamos
+suggestion box|a caixa de sugestões|/ˈkajʃɐ dʒi suʒesˈtõjs/|Coloque suas ideias na caixa de sugestões.|caixa de sugestões
+quotation|a cotação|/kotaˈsɐ̃w̃/|O pintor nos deu uma cotação do serviço.|cotação
+advertise|fazer propaganda|/faˈzeɾ pɾopaˈɡɐ̃dɐ/|Eles fazem propaganda da loja no rádio.|fazem propaganda
+letter opener|o abridor de cartas|/abɾiˈdoɾ dʒi ˈkaʁtɐs/|Ele abriu o envelope com o abridor de cartas.|abridor de cartas
+approval|a aprovação|/apɾovaˈsɐ̃w̃/|Primeiro precisamos da aprovação do gerente.|aprovação
+terminate|rescindir|/ʁesĩˈdʒiɾ/|A empresa decidiu rescindir o contrato.|rescindir
+investor|o investidor|/ĩvestʃiˈdoɾ/|Um investidor colocou dinheiro na nossa empresa.|investidor
+attendee|o congressista|/kõɡɾeˈsistɐ/|Cada congressista recebeu um crachá.|congressista
+downsize|enxugar|/ẽʃuˈɡaɾ/|A empresa teve que enxugar o escritório.|enxugar
+publicity|a publicidade|/publisiˈdadʒi/|O festival teve muita publicidade.|publicidade
+moderator|o mediador|/medʒiaˈdoɾ/|O mediador fez a primeira pergunta.|mediador
+protocol|o protocolo|/pɾotoˈkɔlu/|Siga o protocolo do hospital para visitas.|protocolo
+front desk|a recepção|/ʁesepˈsɐ̃w̃/|Deixe a chave na recepção.|recepção
+shipment|a remessa|/ʁeˈmɛsɐ/|A remessa chega na segunda-feira.|remessa
+atrium|o átrio|/ˈatɾju/|Árvores crescem no átrio de vidro do hotel.|átrio
+configure|configurar|/kõfiɡuˈɾaɾ/|O técnico vai configurar o seu notebook novo.|configurar
+relocate|transferir-se|/tɾɐ̃sfeˈɾiʁsi/|Nosso escritório vai se transferir para um prédio maior.|transferir
+voluntary|facultativo|/fakuwtaˈtʃivu/|A oficina do fim de semana é facultativa.|facultativa
+mortgage|a hipoteca|/ipoˈtɛkɐ/|Eles fizeram uma hipoteca para comprar a casa.|hipoteca
+recovery|a recuperação|/ʁekupeɾaˈsɐ̃w̃/|A economia mostra sinais de recuperação.|recuperação
+capacity|a capacidade|/kapasiˈdadʒi/|O salão tem capacidade para 500 pessoas.|capacidade
+director|o diretor|/dʒiɾeˈtoɾ/|O diretor de vendas fez uma breve fala.|diretor
+optimize|otimizar|/otʃimiˈzaɾ/|Otimizamos as rotas de entrega para ganhar tempo.|Otimizamos
+keycard|o cartão-chave|/kaʁˈtɐ̃w ˈʃavi/|Encoste o cartão-chave para abrir a porta.|cartão-chave
+assistant|o assistente|/asisˈtẽtʃi/|Meu assistente vai mandar os arquivos.|assistente
+indicate|indicar|/ĩdʒiˈkaɾ/|A seta indica a saída.|indica
+maximize|maximizar|/masimiˈzaɾ/|Queremos maximizar os lucros.|maximizar
+interface|a interface|/ĩteʁˈfasi/|O novo aplicativo tem uma interface simples.|interface
+concierge|o concierge|/kõsiˈeʁʒi/|O concierge chamou um táxi para nós.|concierge
+luncheon|o almoço de confraternização|/awˈmosu dʒi kõfɾateʁnizaˈsɐ̃w̃/|O clube fez um almoço de confraternização para os novos sócios.|almoço de confraternização
+guideline|a diretriz|/dʒiɾeˈtɾis/|Siga estas diretrizes para as fotos.|diretrizes
+frequent|frequente|/fɾeˈkwẽtʃi/|Ele é um cliente frequente desta loja.|frequente
+guest book|o livro de visitas|/ˈlivɾu dʒi viˈzitɐs/|Assine o livro de visitas na entrada.|livro de visitas
+finalize|finalizar|/finaliˈzaɾ/|Vamos finalizar o plano amanhã.|finalizar
+advanced|avançado|/avɐ̃ˈsadu/|Ela está fazendo uma aula de inglês avançado.|avançado
+recession|a recessão|/ʁeseˈsɐ̃w̃/|Muitas lojas fecharam durante a recessão.|recessão
+lost and found|os achados e perdidos|/aˈʃadus i peʁˈdʒidus/|Encontrei meu guarda-chuva nos achados e perdidos.|achados e perdidos
+expertise|a especialização|/espesializaˈsɐ̃w̃/|Precisamos de alguém com especialização em design.|especialização
+jet lag|o jet lag|/dʒɛtʃi ˈlɛɡi/|Tive um jet lag forte depois do voo longo.|jet lag
+bulletin|o informativo|/ĩfoʁmaˈtʃivu/|O informativo mensal lista todos os eventos.|informativo
+travel agency|a agência de viagens|/aˈʒẽsjɐ dʒi viˈaʒẽjs/|Reservamos a viagem numa agência de viagens.|agência de viagens
+reconcile|conciliar|/kõsiliˈaɾ/|O contador precisa conciliar as duas listas.|conciliar
+time zone|o fuso horário|/ˈfuzu oˈɾaɾju/|Londres fica em outro fuso horário.|fuso horário
+operation|o funcionamento|/fũsjonaˈmẽtu/|A nova loja entrou em funcionamento em maio.|funcionamento
+standard|padrão|/paˈdɾɐ̃w̃/|A entrega padrão leva cinco dias.|padrão
+preferred|desejável|/dezeˈʒavew/|Experiência é desejável, mas não obrigatória.|desejável
+name plate|a placa de identificação|/ˈplakɐ dʒi idẽtʃifikaˈsɐ̃w̃/|A placa de identificação dela está na porta.|placa de identificação
+versatile|versátil|/veʁˈsatʃiw/|Esta faca é muito versátil.|versátil
+circulate|fazer circular|/faˈzeɾ siʁkuˈlaɾ/|Por favor, faça circular este aviso na equipe.|faça circular
+coverage|a cobertura|/kobeʁˈtuɾɐ/|A eleição teve muita cobertura da imprensa.|cobertura
+correction tape|a fita corretiva|/ˈfitɐ koʁeˈtʃivɐ/|Corrigi o erro com fita corretiva.|fita corretiva
+franchise|a franquia|/fɾɐ̃ˈkiɐ/|Ele abriu uma franquia de café no centro.|franquia
+office supplies|o material de escritório|/mateɾiˈaw dʒi iskɾiˈtɔɾju/|Pedimos canetas e outros materiais de escritório.|materiais de escritório
+dedicated|dedicado|/dedʒiˈkadu/|Ela é uma enfermeira dedicada.|dedicada
+farewell|a despedida|/despeˈdʒidɐ/|Fizemos uma festa de despedida para o chefe.|despedida
+integrate|integrar|/ĩteˈɡɾaɾ/|Vamos integrar os dois sistemas.|integrar
+bandwidth|a largura de banda|/lɐʁˈɡuɾɐ dʒi ˈbɐ̃dɐ/|Chamadas de vídeo usam muita largura de banda.|largura de banda
+workload|a carga de trabalho|/ˈkaʁɡɐ dʒi tɾaˈbaʎu/|Minha carga de trabalho está pesada esta semana.|carga de trabalho
+fluctuate|variar|/vaɾiˈaɾ/|Os preços dos hotéis variam conforme a estação.|variam
+strategy|a estratégia|/estɾaˈtɛʒjɐ/|Precisamos de uma nova estratégia de marketing.|estratégia
+appraisal|a avaliação de desempenho|/avaljaˈsɐ̃w dʒi dezẽˈpeɲu/|Minha avaliação de desempenho anual é semana que vem.|avaliação de desempenho
+analysis|a análise|/aˈnalizi/|A análise mostra que as vendas estão subindo.|análise
+customs officer|o agente alfandegário|/aˈʒẽtʃi awfɐ̃deˈɡaɾju/|O agente alfandegário revistou minha bolsa.|agente alfandegário
+boutique|a butique|/buˈtʃiki/|Ela comprou um vestido numa pequena butique.|butique
+catering|o catering|/ˈkejteɾĩ/|Quem cuida do catering da festa?|catering
+assemble|armar|/aʁˈmaɾ/|Levei uma hora para armar a escrivaninha.|armar
+emphasize|enfatizar|/ẽfatʃiˈzaɾ/|O técnico enfatizou o trabalho em equipe.|enfatizou
+delegate|delegar|/deleˈɡaɾ/|Um bom gerente sabe delegar tarefas.|delegar
+database|o banco de dados|/ˈbɐ̃ku dʒi ˈdadus/|Todos os nomes de clientes estão no banco de dados.|banco de dados
+overtime|a hora extra|/ˈɔɾɐ ˈɛstɾɐ/|Ontem fiz duas horas extras.|horas extras
+optional|opcional|/opsjoˈnaw/|O jantar depois da reunião é opcional.|opcional
+quarterly|trimestral|/tɾimesˈtɾaw/|O relatório trimestral vence na semana que vem.|trimestral
+courtesy|a cortesia|/koʁteˈziɐ/|Por favor, tenha cortesia com os outros passageiros.|cortesia
+financial|financeiro|/finɐ̃ˈsejɾu/|O banco dá consultoria financeira.|financeira
+notary|o tabelião|/tabeliˈɐ̃w̃/|O tabelião carimbou o documento.|tabelião
+loyalty card|o cartão fidelidade|/kaʁˈtɐ̃w fideliˈdadʒi/|Mostre o cartão fidelidade para juntar pontos.|cartão fidelidade
+diversify|diversificar|/dʒiveʁsifiˈkaɾ/|A fazenda decidiu diversificar as plantações.|diversificar
+itinerary|o itinerário|/itʃineˈɾaɾju/|Confira o itinerário para os horários dos voos.|itinerário
+proofread|revisar o texto|/ʁeviˈzaɾ u ˈtestu/|Por favor, revise o texto da carta antes de enviar.|revise o texto
+domestic|doméstico|/doˈmɛstʃiku/|Os voos domésticos saem do terminal 2.|domésticos
+dispatch|despachar|/despaˈʃaɾ/|Vamos despachar seu pedido hoje.|despachar
+validate|validar|/validaˈɾ/|Valide sua passagem antes de embarcar.|Valide
+reduction|a redução|/ʁeduˈsɐ̃w̃/|Vimos uma redução nos custos.|redução
+workforce|o quadro de funcionários|/ˈkwadɾu dʒi fũsjoˈnaɾjus/|Metade do quadro de funcionários trabalha de casa.|quadro de funcionários
+supplier|o fornecedor|/foʁneseˈdoɾ/|Nosso fornecedor entrega papel toda semana.|fornecedor
+hardware|o hardware|/ˈaʁdʒiweʁ/|O hardware do computador é velho.|hardware
+parking permit|a permissão de estacionamento|/peʁmiˈsɐ̃w dʒi istasjonaˈmẽtu/|Deixe a permissão de estacionamento no painel.|permissão de estacionamento
+defective|defeituoso|/defejtuˈozu/|Devolvemos a impressora defeituosa.|defeituosa
+inventory|o inventário|/ĩvẽˈtaɾju/|Fazemos o inventário todo mês.|inventário
+swivel chair|a cadeira giratória|/kaˈdejɾɐ ʒiɾaˈtɔɾjɐ/|Ela girou na cadeira giratória.|cadeira giratória
+reinforce|reforçar|/ʁefoʁˈsaɾ/|Os operários reforçaram a velha ponte.|reforçaram
+transfer|transferir|/tɾɐ̃sfeˈɾiɾ/|A empresa vai transferi-lo para Osaka.|transferi-lo

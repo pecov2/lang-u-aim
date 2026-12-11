@@ -1,0 +1,100 @@
+delivery|3|tr
+applicant|3|pp
+procedure|4|ab
+minimize|4|vb
+coat check|3|pc
+applause|3|ar
+executive|4|pp
+outsource|5|vb
+suggestion box|3|hm
+quotation|4|ab
+advertise|4|vb
+letter opener|5|hm
+approval|4|ab
+terminate|4|vb
+investor|4|pp
+attendee|4|pp
+downsize|5|vb
+publicity|5|ab
+moderator|5|pp
+protocol|5|ab
+front desk|3|pc
+shipment|3|tr
+atrium|5|pc
+configure|5|vb
+relocate|4|vb
+voluntary|4|ad
+mortgage|5|hm
+recovery|3|ab
+capacity|3|ab
+director|3|pp
+optimize|4|vb
+keycard|3|hm
+assistant|3|pp
+indicate|4|vb
+maximize|4|vb
+interface|4|hm
+concierge|4|pp
+luncheon|4|fd
+guideline|4|ab
+frequent|3|ad
+guest book|4|hm
+finalize|4|vb
+advanced|3|ad
+recession|5|ab
+lost and found|3|pc
+expertise|5|ab
+jet lag|3|tr
+bulletin|4|sc
+travel agency|3|pc
+reconcile|5|vb
+time zone|3|tm
+operation|3|ab
+standard|3|ad
+preferred|4|ad
+name plate|3|hm
+versatile|5|ad
+circulate|5|vb
+coverage|4|ab
+correction tape|3|sc
+franchise|5|pc
+office supplies|3|sc
+dedicated|4|ad
+farewell|3|ab
+integrate|4|vb
+bandwidth|5|ab
+workload|4|ab
+fluctuate|4|vb
+strategy|3|ab
+appraisal|5|ab
+analysis|3|ab
+customs officer|4|pp
+boutique|4|pc
+catering|4|fd
+assemble|3|vb
+emphasize|4|vb
+delegate|4|vb
+database|3|hm
+overtime|3|tm
+optional|3|ad
+quarterly|4|tm
+courtesy|5|ab
+financial|3|ad
+notary|5|pp
+loyalty card|3|hm
+diversify|5|vb
+itinerary|4|tr
+proofread|5|vb
+domestic|3|ad
+dispatch|4|vb
+validate|4|vb
+reduction|4|ab
+workforce|4|pp
+supplier|4|pp
+hardware|4|hm
+parking permit|3|tr
+defective|3|ad
+inventory|4|ab
+swivel chair|3|pc
+reinforce|4|vb
+transfer|3|vb

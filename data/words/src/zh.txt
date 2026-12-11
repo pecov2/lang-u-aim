@@ -5198,3 +5198,103 @@ broadcast|转播|zhuǎnbō|电视台将现场转播比赛。|转播
 training|培训|péixùn|新员工接受两周的培训。|培训
 deduction|扣除|kòuchú|税款是从工资中扣除的。|扣除
 landmark|地标|dìbiāo|那座塔是著名的地标。|地标
+delivery|送货|sònghuò|订单满五十美元免费送货。|送货
+applicant|申请人|shēnqǐngrén|每位申请人都必须填写这张表。|申请人
+procedure|程序|chéngxù|紧急情况下请遵循安全程序。|程序
+minimize|尽量减少|jǐnliàng jiǎnshǎo|我们想尽量减少浪费。|尽量减少
+coat check|衣帽间|yīmàojiān|请把外套存放在衣帽间。|衣帽间
+applause|掌声|zhǎngshēng|演讲在热烈的掌声中结束。|掌声
+executive|高管|gāoguǎn|那位高管飞往东京开会。|高管
+outsource|外包|wàibāo|我们把清洁工作外包给了另一家公司。|外包
+suggestion box|意见箱|yìjiànxiāng|请把你的想法放进意见箱。|意见箱
+quotation|报价|bàojià|油漆工给了我们这项工作的报价。|报价
+advertise|做广告|zuò guǎnggào|他们在电台为店铺做广告。|做广告
+letter opener|拆信刀|chāixìndāo|他用拆信刀打开了信封。|拆信刀
+approval|审批|shěnpī|首先需要经理的审批。|审批
+terminate|终止|zhōngzhǐ|公司决定终止那份合同。|终止
+investor|投资者|tóuzīzhě|一位投资者向我们的公司投了钱。|投资者
+attendee|与会者|yùhuìzhě|每位与会者都拿到了名牌。|与会者
+downsize|缩减规模|suōjiǎn guīmó|公司不得不缩减办公室规模。|缩减
+publicity|宣传|xuānchuán|那个节日得到了大量宣传。|宣传
+moderator|主持人|zhǔchírén|主持人提出了第一个问题。|主持人
+protocol|规程|guīchéng|请遵守医院的探视规程。|规程
+front desk|前台|qiántái|请把钥匙交到前台。|前台
+shipment|货运|huòyùn|这批货运周一到达。|货运
+atrium|中庭大厅|zhōngtíng dàtīng|酒店玻璃中庭大厅里种着树。|中庭大厅
+configure|配置|pèizhì|技术员会配置你的新笔记本电脑。|配置
+relocate|迁址|qiānzhǐ|我们的办公室将迁址到一栋更大的楼。|迁址
+voluntary|自愿的|zìyuàn de|周末的研习班是自愿参加的。|自愿
+mortgage|房贷|fángdài|他们贷了房贷买了房子。|房贷
+recovery|复苏|fùsū|经济正显示出复苏的迹象。|复苏
+capacity|容量|róngliàng|那个大厅的容量是五百人。|容量
+director|总监|zǒngjiān|销售总监做了简短发言。|总监
+optimize|优化|yōuhuà|为了节省时间，我们优化了配送路线。|优化
+keycard|房卡|fángkǎ|刷一下房卡就能开门。|房卡
+assistant|助理|zhùlǐ|我的助理会把文件发给你。|助理
+indicate|指示|zhǐshì|箭头指示着出口。|指示
+maximize|最大化|zuìdàhuà|我们想让利润最大化。|最大化
+interface|界面|jièmiàn|新应用的界面很简单。|界面
+concierge|礼宾员|lǐbīnyuán|礼宾员帮我们叫了出租车。|礼宾员
+luncheon|午宴|wǔyàn|俱乐部为新会员举办了午宴。|午宴
+guideline|指南|zhǐnán|拍照请遵守这些指南。|指南
+frequent|频繁的|pínfán de|他是这家店的频繁光顾者。|频繁
+guest book|来宾签名簿|láibīn qiānmíngbù|请在入口处的来宾签名簿上签名。|来宾签名簿
+finalize|敲定|qiāodìng|我们明天敲定计划。|敲定
+advanced|高级的|gāojí de|她在上高级英语课。|高级
+recession|经济衰退|jīngjì shuāituì|经济衰退期间许多商店倒闭了。|经济衰退
+lost and found|失物招领处|shīwù zhāolǐngchù|我在失物招领处找到了雨伞。|失物招领处
+expertise|专业知识|zhuānyè zhīshi|我们需要有设计专业知识的人。|专业知识
+jet lag|时差反应|shíchā fǎnyìng|长途飞行后我的时差反应很严重。|时差反应
+bulletin|简报|jiǎnbào|月度简报列出了所有活动。|简报
+travel agency|旅行社|lǚxíngshè|我们在旅行社预订了旅行。|旅行社
+reconcile|核对|héduì|会计必须核对两份清单。|核对
+time zone|时区|shíqū|伦敦在另一个时区。|时区
+operation|营业|yíngyè|新店在五月开始营业。|营业
+standard|标准的|biāozhǔn de|标准配送需要五天。|标准
+preferred|优先的|yōuxiān de|有经验者优先，但不是必须的。|优先
+name plate|名字牌|míngzipái|她的名字牌挂在办公室门上。|名字牌
+versatile|多用途的|duō yòngtú de|这把刀用途很多。|用途很多
+circulate|传阅|chuányuè|请把这份通知在团队内传阅。|传阅
+coverage|报道|bàodào|那次选举得到了大量新闻报道。|报道
+correction tape|修正带|xiūzhèngdài|我用修正带改掉了错误。|修正带
+franchise|加盟店|jiāméngdiàn|他在市中心开了一家咖啡加盟店。|加盟店
+office supplies|办公用品|bàngōng yòngpǐn|我们订购了笔等办公用品。|办公用品
+dedicated|敬业的|jìngyè de|她是一位敬业的护士。|敬业
+farewell|欢送|huānsòng|我们为上司开了欢送会。|欢送
+integrate|整合|zhěnghé|我们将整合这两个系统。|整合
+bandwidth|带宽|dàikuān|视频通话占用很多带宽。|带宽
+workload|工作量|gōngzuòliàng|这周我的工作量很大。|工作量
+fluctuate|浮动|fúdòng|酒店价格随季节浮动。|浮动
+strategy|战略|zhànlüè|我们需要新的营销战略。|战略
+appraisal|考核|kǎohé|我的年度考核在下周。|考核
+analysis|分析结果|fēnxī jiéguǒ|分析结果显示销售额在增长。|分析结果
+customs officer|海关官员|hǎiguān guānyuán|海关官员检查了我的包。|海关官员
+boutique|精品店|jīngpǐndiàn|她在一家小精品店买了一条裙子。|精品店
+catering|餐饮服务|cānyǐn fúwù|派对的餐饮服务是谁负责的？|餐饮服务
+assemble|组装|zǔzhuāng|组装这张桌子花了一个小时。|组装
+emphasize|强调|qiángdiào|教练强调了团队合作。|强调
+delegate|委派|wěipài|好的管理者懂得委派任务。|委派
+database|数据库|shùjùkù|所有客户姓名都在数据库里。|数据库
+overtime|加班|jiābān|我昨天加班了两个小时。|加班
+optional|自由参加的|zìyóu cānjiā de|会后的晚餐是自由参加的。|自由参加
+quarterly|季度的|jìdù de|季度报告下周截止。|季度
+courtesy|礼貌|lǐmào|请对其他乘客讲礼貌。|礼貌
+financial|财务的|cáiwù de|那家银行提供财务建议。|财务
+notary|公证人|gōngzhèngrén|公证人在文件上盖了章。|公证人
+loyalty card|积分卡|jīfēnkǎ|出示积分卡就能积分。|积分卡
+diversify|使多样化|shǐ duōyànghuà|那个农场决定使作物多样化。|多样化
+itinerary|行程表|xíngchéngbiǎo|在行程表上查看航班时间。|行程表
+proofread|校对|jiàoduì|寄出前请校对一下信。|校对
+domestic|国内的|guónèi de|国内航班从二号航站楼出发。|国内
+dispatch|发出|fāchū|我们今天就发出您的订单。|发出
+validate|检验|jiǎnyàn|上车前请检验车票。|检验
+reduction|削减|xuējiǎn|我们看到了成本的削减。|削减
+workforce|员工队伍|yuángōng duìwǔ|我们员工队伍中有一半在家办公。|员工队伍
+supplier|供应商|gōngyìngshāng|供应商每周送纸来。|供应商
+hardware|硬件|yìngjiàn|电脑硬件很旧了。|硬件
+parking permit|停车许可证|tíngchē xǔkězhèng|把停车许可证放在仪表盘上。|停车许可证
+defective|有缺陷的|yǒu quēxiàn de|我们退回了有缺陷的打印机。|有缺陷
+inventory|盘点|pándiǎn|我们每个月盘点一次。|盘点
+swivel chair|转椅|zhuànyǐ|她坐在转椅上转了一圈。|转椅
+reinforce|加固|jiāgù|工人们加固了那座旧桥。|加固
+transfer|调任|diàorèn|公司将把他调任到大阪。|调任

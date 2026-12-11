@@ -5198,3 +5198,103 @@ broadcast|trasmettere in diretta|/trazˈmettere in diˈrɛtta/|L'emittente trasm
 training|la formazione|/formatˈtsjoːne/|I nuovi assunti ricevono due settimane di formazione.|formazione
 deduction|la trattenuta|/tratteˈnuːta/|Le tasse sono una trattenuta sullo stipendio.|trattenuta
 landmark|il simbolo della città|/ˈsimbolo ˌdella tʃitˈta/|La torre è il simbolo della città.|simbolo della città
+delivery|la consegna|/konˈseɲɲa/|La consegna è gratuita per ordini sopra i 50 dollari.|consegna
+applicant|il candidato|/kandiˈdaːto/|Ogni candidato deve compilare questo modulo.|candidato
+procedure|la procedura|/proteˈduːra/|In caso di emergenza segui la procedura di sicurezza.|procedura
+minimize|ridurre al minimo|/riˈdurre al ˈmiːnimo/|Vogliamo ridurre al minimo i rifiuti.|ridurre al minimo
+coat check|il deposito cappotti|/deˈpɔːzito kapˈpɔtti/|Lasci il cappotto al deposito cappotti.|deposito cappotti
+applause|l'applauso|/apˈplauzo/|Il discorso è finito con un forte applauso.|applauso
+executive|il dirigente|/diriˈdʒɛnte/|Il dirigente è volato a Tokyo per una riunione.|dirigente
+outsource|esternalizzare|/esternalidˈdzaːre/|Esternalizziamo le pulizie a un'altra azienda.|Esternalizziamo
+suggestion box|la cassetta dei suggerimenti|/kasˈsetta dei suddʒeriˈmenti/|Metti le idee nella cassetta dei suggerimenti.|cassetta dei suggerimenti
+quotation|il preventivo|/prevenˈtiːvo/|L'imbianchino ci ha fatto un preventivo.|preventivo
+advertise|pubblicizzare|/pubblitʃidˈdzaːre/|Pubblicizzano il negozio alla radio.|Pubblicizzano
+letter opener|il tagliacarte|/taʎʎaˈkarte/|Ha aperto la busta con un tagliacarte.|tagliacarte
+approval|l'approvazione|/approvatˈtsjoːne/|Prima ci serve l'approvazione del direttore.|approvazione
+terminate|rescindere|/reʃˈʃindere/|L'azienda ha deciso di rescindere il contratto.|rescindere
+investor|l'investitore|/investiˈtoːre/|Un investitore ha messo soldi nella nostra startup.|investitore
+attendee|il partecipante al convegno|/parteˈtʃipante al konˈveɲɲo/|Ogni partecipante al convegno ha ricevuto un cartellino.|partecipante al convegno
+downsize|ridimensionare|/ridimensjoˈnaːre/|L'azienda ha dovuto ridimensionare l'ufficio.|ridimensionare
+publicity|la risonanza mediatica|/rizoˈnantsa meˈdjaːtika/|Il festival ha avuto molta risonanza mediatica.|risonanza mediatica
+moderator|il moderatore|/moderaˈtoːre/|Il moderatore ha fatto la prima domanda.|moderatore
+protocol|il protocollo|/protoˈkɔllo/|Seguite il protocollo dell'ospedale per le visite.|protocollo
+front desk|la reception|/riˈsɛpʃon/|Lasci la chiave alla reception.|reception
+shipment|la spedizione|/spedidˈtsjoːne/|La spedizione arriverà lunedì.|spedizione
+atrium|l'atrio|/ˈaːtrjo/|Nell'atrio di vetro dell'albergo crescono alberi.|atrio
+configure|configurare|/konfiɡuˈraːre/|Il tecnico configurerà il tuo nuovo portatile.|configurerà
+relocate|trasferirsi|/trasfeˈrirsi/|Il nostro ufficio si trasferirà in un edificio più grande.|trasferirà
+voluntary|facoltativo|/fakoltaˈtiːvo/|Il laboratorio del fine settimana è facoltativo.|facoltativo
+mortgage|il mutuo|/ˈmuːtuo/|Hanno acceso un mutuo per comprare la casa.|mutuo
+recovery|la ripresa|/riˈpreːza/|L'economia mostra segni di ripresa.|ripresa
+capacity|la capienza|/kaˈpjɛntsa/|La sala ha una capienza di 500 persone.|capienza
+director|il direttore commerciale|/diretˈtoːre kommerˈtʃaːle/|Il direttore commerciale ha fatto un breve discorso.|direttore commerciale
+optimize|ottimizzare|/ottimidˈdzaːre/|Abbiamo ottimizzato i percorsi di consegna.|ottimizzato
+keycard|la tessera magnetica|/ˈtɛssera maˈɲɛːtika/|Avvicina la tessera magnetica per aprire la porta.|tessera magnetica
+assistant|l'assistente|/assisˈtɛnte/|Il mio assistente le manderà i file.|assistente
+indicate|segnalare|/seɲˈɲaːlare/|La freccia segnala l'uscita.|segnala
+maximize|massimizzare|/massimidˈdzaːre/|Vogliamo massimizzare i profitti.|massimizzare
+interface|l'interfaccia|/interˈfattʃa/|La nuova app ha un'interfaccia semplice.|interfaccia
+concierge|il concierge|/konˈsjɛrʒ/|Il concierge ci ha prenotato un taxi.|concierge
+luncheon|il pranzo ufficiale|/ˈprandzo uffiˈtʃaːle/|Il club ha organizzato un pranzo ufficiale per i nuovi soci.|pranzo ufficiale
+guideline|la linea guida|/ˈliːnea ˈɡwiːda/|Seguite queste linee guida per le foto.|linee guida
+frequent|frequente|/freˈkwɛnte/|È un cliente frequente di questo negozio.|frequente
+guest book|il libro degli ospiti|/ˈliːbro ˌdeʎʎi ˈɔspiti/|Firmate il libro degli ospiti all'ingresso.|libro degli ospiti
+finalize|definire|/defiˈniːre/|Domani definiremo il piano.|definiremo
+advanced|avanzato|/avanˈtsaːto/|Frequenta un corso di inglese avanzato.|avanzato
+recession|la recessione|/retʃesˈsjoːne/|Durante la recessione molti negozi hanno chiuso.|recessione
+lost and found|l'ufficio oggetti smarriti|/ufˈfiːtʃo odˈdʒɛtti zmarˈriːti/|Ho ritrovato l'ombrello all'ufficio oggetti smarriti.|ufficio oggetti smarriti
+expertise|la competenza|/kompeˈtɛntsa/|Serve qualcuno con competenza nel design.|competenza
+jet lag|il jet lag|/dʒet lɛɡ/|Dopo il lungo volo avevo un forte jet lag.|jet lag
+bulletin|il bollettino|/bolletˈtiːno/|Il bollettino mensile elenca tutti gli eventi.|bollettino
+travel agency|l'agenzia di viaggi|/adʒenˈtsiːa di ˈvjaddʒi/|Abbiamo prenotato il viaggio in un'agenzia di viaggi.|agenzia di viaggi
+reconcile|riconciliare|/rikontʃiˈljaːre/|Il contabile deve riconciliare i due elenchi.|riconciliare
+time zone|il fuso orario|/ˈfuːzo oˈraːrjo/|Londra è in un altro fuso orario.|fuso orario
+operation|l'operatività|/operativiˈta/|Il nuovo negozio ha avviato l'operatività a maggio.|operatività
+standard|standard|/ˈstandard/|La spedizione standard richiede cinque giorni.|standard
+preferred|preferibile|/prefeˈriːbile/|L'esperienza è preferibile ma non richiesta.|preferibile
+name plate|la targhetta|/tarˈɡetta/|La sua targhetta è sulla porta dell'ufficio.|targhetta
+versatile|versatile|/verˈsaːtile/|Questo coltello è molto versatile.|versatile
+circulate|far circolare|/far tʃirkoˈlaːre/|Fate circolare questa nota nel team.|circolare
+coverage|la copertura mediatica|/koperˈtuːra meˈdjaːtika/|Le elezioni hanno avuto molta copertura mediatica.|copertura mediatica
+correction tape|il nastro correttore|/ˈnastro korretˈtoːre/|Ho corretto l'errore con il nastro correttore.|nastro correttore
+franchise|il franchising|/franˈtʃaizinɡ/|Ha aperto un franchising di caffè in centro.|franchising
+office supplies|la cancelleria|/kantʃelleˈriːa/|Abbiamo ordinato penne e altra cancelleria.|cancelleria
+dedicated|dedito|/ˈdɛːdito/|È un'infermiera molto dedita.|dedita
+farewell|l'addio|/adˈdiːo/|Abbiamo fatto una festa d'addio per il capo.|addio
+integrate|integrare|/inteˈɡraːre/|Integreremo i due sistemi.|Integreremo
+bandwidth|la larghezza di banda|/larˈɡettsa di ˈbanda/|Le videochiamate usano molta larghezza di banda.|larghezza di banda
+workload|il carico di lavoro|/ˈkaːriko di laˈvoːro/|Questa settimana ho un carico di lavoro pesante.|carico di lavoro
+fluctuate|fluttuare|/flutˈtwaːre/|I prezzi degli alberghi fluttuano con le stagioni.|fluttuano
+strategy|la strategia|/strateˈdʒiːa/|Ci serve una nuova strategia di marketing.|strategia
+appraisal|la valutazione annuale|/valutatˈtsjoːne annuˈaːle/|La mia valutazione annuale è la settimana prossima.|valutazione annuale
+analysis|l'analisi|/aˈnaːlizi/|L'analisi mostra che le vendite crescono.|analisi
+customs officer|il doganiere|/doɡaˈnjɛːre/|Il doganiere ha controllato la mia borsa.|doganiere
+boutique|la boutique|/buˈtik/|Ha comprato un vestito in una piccola boutique.|boutique
+catering|il catering|/ˈkɛterinɡ/|Chi si occupa del catering per la festa?|catering
+assemble|assemblare|/assemˈblaːre/|Ci ho messo un'ora ad assemblare la scrivania.|assemblare
+emphasize|mettere in risalto|/ˈmettere in riˈsalto/|L'allenatore ha messo in risalto il lavoro di squadra.|messo in risalto
+delegate|delegare|/deleˈɡaːre/|Un buon capo sa delegare i compiti.|delegare
+database|il database|/ˈdeitabeis/|Tutti i nomi dei clienti sono nel database.|database
+overtime|lo straordinario|/straordiˈnaːrjo/|Ieri ho fatto due ore di straordinario.|straordinario
+optional|opzionale|/optsjoˈnaːle/|La cena dopo la riunione è opzionale.|opzionale
+quarterly|trimestrale|/trimesˈtraːle/|La relazione trimestrale scade la settimana prossima.|trimestrale
+courtesy|la cortesia|/korteˈziːa/|Si prega di usare cortesia con gli altri passeggeri.|cortesia
+financial|economico-finanziario|/ekoˈnɔːmiko finanˈtsjaːrjo/|La banca offre consulenza economico-finanziaria.|economico-finanziaria
+notary|il notaio|/noˈtaːjo/|Il notaio ha timbrato il documento.|notaio
+loyalty card|la carta fedeltà|/ˈkarta fedelˈta/|Mostra la carta fedeltà per accumulare punti.|carta fedeltà
+diversify|diversificare|/diversifiˈkaːre/|La fattoria ha deciso di diversificare le colture.|diversificare
+itinerary|l'itinerario|/itineˈraːrjo/|Controlla l'itinerario per gli orari dei voli.|itinerario
+proofread|correggere le bozze|/korˈrɛddʒere le ˈbɔttse/|Correggi le bozze della lettera prima di spedirla.|Correggi le bozze
+domestic|domestico|/doˈmɛstiko/|I voli domestici partono dal terminal 2.|domestici
+dispatch|spedire|/speˈdiːre/|Spediremo il suo ordine oggi.|Spediremo
+validate|convalidare|/konvaliˈdaːre/|Convalidi il biglietto prima di salire.|Convalidi
+reduction|la riduzione|/riduˈtsjoːne/|Abbiamo visto una riduzione dei costi.|riduzione
+workforce|la forza lavoro|/ˈfɔrtsa laˈvoːro/|Metà della nostra forza lavoro lavora da casa.|forza lavoro
+supplier|il fornitore|/forniˈtoːre/|Il nostro fornitore consegna la carta ogni settimana.|fornitore
+hardware|l'hardware|/ˈardwer/|L'hardware del computer è vecchio.|hardware
+parking permit|il permesso di parcheggio|/perˈmesso di parˈkeddʒo/|Metti il permesso di parcheggio sul cruscotto.|permesso di parcheggio
+defective|difettoso|/difetˈtoːzo/|Abbiamo restituito la stampante difettosa.|difettosa
+inventory|l'inventario|/invenˈtaːrjo/|Facciamo l'inventario ogni mese.|inventario
+swivel chair|la sedia girevole|/ˈsɛːdja dʒiˈreːvole/|Ha fatto un giro sulla sedia girevole.|sedia girevole
+reinforce|rinforzare|/rinforˈtsaːre/|Gli operai hanno rinforzato il vecchio ponte.|rinforzato
+transfer|trasferire|/trasfeˈriːre/|L'azienda lo trasferirà a Osaka.|trasferirà

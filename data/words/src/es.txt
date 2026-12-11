@@ -5198,3 +5198,103 @@ broadcast|retransmitir|/re.tɾans.miˈtiɾ/|La cadena retransmitirá el partido 
 training|la formación|/foɾ.maˈθjon/|El personal nuevo recibe dos semanas de formación.|formación
 deduction|la deducción|/de.ðukˈθjon/|Los impuestos son una deducción del sueldo.|deducción
 landmark|el monumento emblemático|/mo.nuˈmen.to em.bleˈma.ti.ko/|La torre es un monumento emblemático famoso.|monumento emblemático
+delivery|el envío|/emˈbi.o/|El envío es gratis en pedidos de más de 50 dólares.|envío
+applicant|el solicitante|/so.li.θiˈtan.te/|Cada solicitante debe rellenar este formulario.|solicitante
+procedure|el procedimiento|/pɾo.θe.ðiˈmjen.to/|Sigue el procedimiento de seguridad en una emergencia.|procedimiento
+minimize|minimizar|/mi.ni.miˈθaɾ/|Queremos minimizar los residuos.|minimizar
+coat check|el guardarropa|/ɡwaɾ.ðaˈro.pa/|Deje su abrigo en el guardarropa.|guardarropa
+applause|los aplausos|/aˈplau̯.sos/|El discurso terminó con fuertes aplausos.|aplausos
+executive|el ejecutivo|/e.xe.kuˈti.βo/|El ejecutivo voló a Tokio para una reunión.|ejecutivo
+outsource|subcontratar|/suβ.kon.tɾaˈtaɾ/|Subcontratamos la limpieza a otra empresa.|Subcontratamos
+suggestion box|el buzón de sugerencias|/buˈθon de su.xeˈɾen.θjas/|Deja tus ideas en el buzón de sugerencias.|buzón de sugerencias
+quotation|la cotización|/ko.ti.θaˈθjon/|El pintor nos dio una cotización del trabajo.|cotización
+advertise|publicitar|/pu.βli.θiˈtaɾ/|Publicitan su tienda en la radio.|Publicitan
+letter opener|el abrecartas|/a.βɾeˈkaɾ.tas/|Abrió el sobre con un abrecartas.|abrecartas
+approval|la aprobación|/a.pɾo.βaˈθjon/|Primero necesitamos la aprobación del gerente.|aprobación
+terminate|rescindir|/res.θinˈdiɾ/|La empresa decidió rescindir el contrato.|rescindir
+investor|el inversor|/im.beɾˈsoɾ/|Un inversor puso dinero en nuestra empresa.|inversor
+attendee|el asistente|/a.sisˈten.te/|Cada asistente recibió una etiqueta con su nombre.|asistente
+downsize|redimensionar|/re.ði.men.sjoˈnaɾ/|La empresa tuvo que redimensionar su oficina.|redimensionar
+publicity|la publicidad|/pu.βli.θiˈðað/|El festival tuvo mucha publicidad.|publicidad
+moderator|el moderador|/mo.ðe.ɾaˈðoɾ/|El moderador hizo la primera pregunta.|moderador
+protocol|el protocolo|/pɾo.toˈko.lo/|Siga el protocolo del hospital para visitas.|protocolo
+front desk|la recepción|/re.θepˈθjon/|Deje la llave en la recepción.|recepción
+shipment|el envío de mercancía|/emˈbi.o ðe meɾ.kanˈθi.a/|El envío de mercancía llegará el lunes.|envío de mercancía
+atrium|el atrio|/ˈa.tɾjo/|En el atrio de cristal del hotel crecen árboles.|atrio
+configure|configurar|/kon.fi.ɣuˈɾaɾ/|El técnico va a configurar tu nuevo portátil.|configurar
+relocate|trasladarse|/tɾas.laˈðaɾ.se/|Nuestra oficina se trasladará a un edificio más grande.|trasladará
+voluntary|de participación libre|/de paɾ.ti.θi.paˈθjon ˈli.βɾe/|El taller del fin de semana es de participación libre.|de participación libre
+mortgage|la hipoteca|/i.poˈte.ka/|Pidieron una hipoteca para comprar la casa.|hipoteca
+recovery|la recuperación|/re.ku.pe.ɾaˈθjon/|La economía muestra señales de recuperación.|recuperación
+capacity|el aforo máximo|/aˈfo.ɾo ˈmak.si.mo/|La sala tiene un aforo máximo de 500 personas.|aforo máximo
+director|el director|/di.ɾekˈtoɾ/|El director de ventas dio una breve charla.|director
+optimize|optimizar|/op.ti.miˈθaɾ/|Optimizamos las rutas de reparto para ahorrar tiempo.|Optimizamos
+keycard|la tarjeta llave|/taɾˈxe.ta ˈʎa.βe/|Pasa la tarjeta llave para abrir la puerta.|tarjeta llave
+assistant|el asistente personal|/a.sisˈten.te peɾ.soˈnal/|Mi asistente personal le enviará los archivos.|asistente personal
+indicate|indicar|/in.diˈkaɾ/|La flecha indica la salida.|indica
+maximize|maximizar|/mak.si.miˈθaɾ/|Queremos maximizar las ganancias.|maximizar
+interface|la interfaz|/in.teɾˈfaθ/|La nueva aplicación tiene una interfaz sencilla.|interfaz
+concierge|el conserje de hotel|/konˈseɾ.xe ðe oˈtel/|El conserje de hotel nos pidió un taxi.|conserje de hotel
+luncheon|el almuerzo formal|/alˈmweɾ.θo foɾˈmal/|El club organizó un almuerzo formal para los nuevos socios.|almuerzo formal
+guideline|la pauta|/ˈpau̯.ta/|Siga estas pautas para las fotos.|pautas
+frequent|asiduo|/aˈsi.ðwo/|Es un cliente asiduo de esta tienda.|asiduo
+guest book|el libro de visitas|/ˈli.βɾo ðe βiˈsi.tas/|Firme en el libro de visitas a la entrada.|libro de visitas
+finalize|ultimar|/ul.tiˈmaɾ/|Mañana ultimaremos el plan.|ultimaremos
+advanced|avanzado|/a.βanˈθa.ðo/|Está tomando una clase de inglés avanzado.|avanzado
+recession|la recesión|/re.θeˈsjon/|Muchas tiendas cerraron durante la recesión.|recesión
+lost and found|la oficina de objetos perdidos|/o.fiˈθi.na ðe oβˈxe.tos peɾˈði.ðos/|Encontré mi paraguas en la oficina de objetos perdidos.|oficina de objetos perdidos
+expertise|la pericia|/peˈɾi.θja/|Necesitamos a alguien con pericia en diseño.|pericia
+jet lag|el desfase horario|/desˈfa.se oˈɾa.ɾjo/|Tuve un fuerte desfase horario tras el vuelo largo.|desfase horario
+bulletin|el boletín|/bo.leˈtin/|El boletín mensual recoge todos los eventos.|boletín
+travel agency|la agencia de viajes|/aˈxen.θja ðe ˈβja.xes/|Reservamos el viaje en una agencia de viajes.|agencia de viajes
+reconcile|cuadrar|/kwaˈðɾaɾ/|El contable tiene que cuadrar las dos listas.|cuadrar
+time zone|el huso horario|/ˈu.so oˈɾa.ɾjo/|Londres está en otro huso horario.|huso horario
+operation|el funcionamiento|/fun.θjo.naˈmjen.to/|La nueva tienda entró en funcionamiento en mayo.|funcionamiento
+standard|estándar|/esˈtan.daɾ/|El envío estándar tarda cinco días.|estándar
+preferred|deseable|/de.seˈa.βle/|La experiencia es deseable pero no obligatoria.|deseable
+name plate|la placa con el nombre|/ˈpla.ka kon el ˈnom.bɾe/|Su placa con el nombre está en la puerta.|placa con el nombre
+versatile|versátil|/beɾˈsa.til/|Este cuchillo es muy versátil.|versátil
+circulate|hacer circular|/aˈθeɾ θiɾ.kuˈlaɾ/|Haga circular este aviso en su equipo.|circular
+coverage|la cobertura|/ko.βeɾˈtu.ɾa/|Las elecciones tuvieron mucha cobertura informativa.|cobertura
+correction tape|el corrector en cinta|/ko.rekˈtoɾ en ˈθin.ta/|Corregí el error con corrector en cinta.|corrector en cinta
+franchise|la franquicia|/fɾaŋˈki.θja/|Abrió una franquicia de café en el centro.|franquicia
+office supplies|el material de oficina|/ma.teˈɾjal de o.fiˈθi.na/|Pedimos bolígrafos y otro material de oficina.|material de oficina
+dedicated|entregado|/en.tɾeˈɣa.ðo/|Es una enfermera muy entregada.|entregada
+farewell|la despedida|/des.peˈði.ða/|Hicimos una fiesta de despedida para el jefe.|despedida
+integrate|integrar|/in.teˈɣɾaɾ/|Vamos a integrar los dos sistemas.|integrar
+bandwidth|el ancho de banda|/ˈan.tʃo ðe ˈβan.da/|Las videollamadas usan mucho ancho de banda.|ancho de banda
+workload|la carga de trabajo|/ˈkaɾ.ɣa ðe tɾaˈβa.xo/|Esta semana tengo mucha carga de trabajo.|carga de trabajo
+fluctuate|fluctuar|/fluk.tuˈaɾ/|Los precios de los hoteles fluctúan según la temporada.|fluctúan
+strategy|la estrategia|/es.tɾaˈte.xja/|Necesitamos una nueva estrategia de marketing.|estrategia
+appraisal|la evaluación de desempeño|/e.βa.lwaˈθjon de de.semˈpe.ɲo/|Mi evaluación de desempeño anual es la semana que viene.|evaluación de desempeño
+analysis|el análisis|/aˈna.li.sis/|El análisis muestra que las ventas suben.|análisis
+customs officer|el agente de aduanas|/aˈxen.te ðe aˈðwa.nas/|El agente de aduanas revisó mi maleta.|agente de aduanas
+boutique|la boutique|/buˈtik/|Compró un vestido en una pequeña boutique.|boutique
+catering|el catering|/ˈka.te.ɾin/|¿Quién se encarga del catering de la fiesta?|catering
+assemble|ensamblar|/en.samˈblaɾ/|Tardé una hora en ensamblar el escritorio.|ensamblar
+emphasize|recalcar|/re.kalˈkaɾ/|El entrenador recalcó el trabajo en equipo.|recalcó
+delegate|delegar|/de.leˈɣaɾ/|Un buen jefe sabe delegar tareas.|delegar
+database|la base de datos|/ˈba.se ðe ˈða.tos/|Todos los nombres de clientes están en la base de datos.|base de datos
+overtime|las horas extra|/ˈo.ɾas ˈeks.tɾa/|Ayer hice dos horas extra.|horas extra
+optional|opcional|/op.θjoˈnal/|La cena después de la reunión es opcional.|opcional
+quarterly|trimestral|/tɾi.mesˈtɾal/|El informe trimestral vence la próxima semana.|trimestral
+courtesy|la cortesía|/koɾ.teˈsi.a/|Por favor, tenga cortesía con los demás pasajeros.|cortesía
+financial|financiero|/fi.nanˈθje.ɾo/|El banco da asesoramiento financiero.|financiero
+notary|el notario|/noˈta.ɾjo/|El notario selló el documento.|notario
+loyalty card|la tarjeta de fidelidad|/taɾˈxe.ta ðe fi.ðe.liˈðað/|Muestra tu tarjeta de fidelidad para sumar puntos.|tarjeta de fidelidad
+diversify|diversificar|/di.βeɾ.si.fiˈkaɾ/|La granja decidió diversificar sus cultivos.|diversificar
+itinerary|el itinerario|/i.ti.neˈɾa.ɾjo/|Mira el itinerario para ver los horarios de vuelo.|itinerario
+proofread|corregir pruebas|/ko.reˈxiɾ ˈpɾwe.βas/|Corrige las pruebas de la carta antes de enviarla.|Corrige las pruebas
+domestic|doméstico|/doˈmes.ti.ko/|Los vuelos domésticos salen de la terminal 2.|domésticos
+dispatch|despachar|/des.paˈtʃaɾ/|Despacharemos su pedido hoy.|Despacharemos
+validate|validar|/ba.liˈðaɾ/|Valide su billete antes de subir.|Valide
+reduction|la reducción|/re.ðukˈθjon/|Vimos una reducción de los costes.|reducción
+workforce|la fuerza laboral|/ˈfweɾ.θa la.βoˈɾal/|La mitad de nuestra fuerza laboral trabaja desde casa.|fuerza laboral
+supplier|el proveedor|/pɾo.βeˈðoɾ/|Nuestro proveedor entrega papel cada semana.|proveedor
+hardware|el hardware|/ˈxaɾ.wer/|El hardware del ordenador es viejo.|hardware
+parking permit|el permiso de aparcamiento|/peɾˈmi.so ðe a.paɾ.kaˈmjen.to/|Deja el permiso de aparcamiento en el salpicadero.|permiso de aparcamiento
+defective|defectuoso|/de.fekˈtwo.so/|Devolvimos la impresora defectuosa.|defectuosa
+inventory|el inventario|/im.benˈta.ɾjo/|Hacemos inventario cada mes.|inventario
+swivel chair|la silla giratoria|/ˈsi.ʎa xi.ɾaˈto.ɾja/|Dio una vuelta en su silla giratoria.|silla giratoria
+reinforce|reforzar|/re.foɾˈθaɾ/|Los obreros reforzaron el viejo puente.|reforzaron
+transfer|trasladar|/tɾas.laˈðaɾ/|La empresa lo va a trasladar a Osaka.|trasladar
