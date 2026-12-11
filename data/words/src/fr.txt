@@ -7398,3 +7398,103 @@ startup cost|les frais de démarrage|/fʁɛ də de.ma.ʁaʒ/|Les frais de démar
 descend|amorcer la descente|/a.mɔʁ.se la de.sɑ̃t/|L'avion a amorcé la descente vers l'aéroport.|amorcé la descente
 bill payment|le paiement des factures|/pɛ.mɑ̃ de fak.tyʁ/|On peut faire le paiement des factures à la supérette.|paiement des factures
 hazard lights|les feux de détresse|/fø də de.tʁɛs/|Allume tes feux de détresse si la voiture tombe en panne.|feux de détresse
+merchandise|les produits dérivés|/pʁɔ.dɥi de.ʁi.ve/|Le magasin vend les produits dérivés officiels de l'équipe.|produits dérivés
+passport holder|le porte-passeport|/pɔʁt.pas.pɔʁ/|Range aussi la carte d'embarquement dans le porte-passeport.|porte-passeport
+hairnet|la charlotte|/ʃaʁ.lɔt/|Le personnel de cuisine doit porter une charlotte.|charlotte
+culminate|culminer|/kyl.mi.ne/|La fête a culminé avec un feu d'artifice.|culminé
+proofreader|le correcteur|/kɔ.ʁɛk.tœʁ/|Le correcteur a trouvé trois erreurs en première page.|correcteur
+screen saver|l'économiseur d'écran|/le.kɔ.nɔ.mi.zœʁ de.kʁɑ̃/|L'économiseur d'écran s'affiche après cinq minutes.|économiseur d'écran
+car sharing|l'autopartage|/lo.to.paʁ.taʒ/|L'autopartage coûte moins cher qu'avoir une voiture.|autopartage
+groundbreaking ceremony|la pose de la première pierre|/poz də la pʁə.mjɛʁ pjɛʁ/|Le maire a assisté à la pose de la première pierre de la nouvelle bibliothèque.|pose de la première pierre
+wet wipes|les lingettes|/lɛ̃.ʒɛt/|Mets des lingettes dans le sac du bébé.|lingettes
+heart rate|la fréquence cardiaque|/fʁe.kɑ̃s kaʁ.djak/|La montre mesure la fréquence cardiaque.|fréquence cardiaque
+imperative|impératif|/ɛ̃.pe.ʁa.tif/|Il est impératif de finir avant vendredi.|impératif
+copywriter|le rédacteur publicitaire|/ʁe.dak.tœʁ py.bli.si.tɛʁ/|Le rédacteur publicitaire a écrit un slogan accrocheur.|rédacteur publicitaire
+cloud storage|le stockage en ligne|/stɔ.kaʒ ɑ̃ liɲ/|Nous gardons toutes nos photos dans le stockage en ligne.|stockage en ligne
+park and ride|le parking relais|/paʁ.kiŋ ʁə.lɛ/|Utilisez le parking relais pour éviter les bouchons du centre.|parking relais
+site visit|la visite de chantier|/vi.zit də ʃɑ̃.tje/|Les ingénieurs ont fait une visite de chantier avant les travaux.|visite de chantier
+dessert fork|la fourchette à dessert|/fuʁ.ʃɛt a de.sɛʁ/|La fourchette à dessert se place au-dessus de l'assiette.|fourchette à dessert
+clean room|la salle blanche|/sal blɑ̃ʃ/|Les ouvriers portent des combinaisons spéciales en salle blanche.|salle blanche
+disburse|débourser|/de.buʁ.se/|Le fonds déboursera des subventions aux petites entreprises.|déboursera
+sales representative|le représentant commercial|/ʁə.pʁe.zɑ̃.tɑ̃ kɔ.mɛʁ.sjal/|Un représentant commercial vous appellera demain.|représentant commercial
+outbox|la boîte d'envoi|/bwat dɑ̃.vwa/|Le mail est encore dans la boîte d'envoi.|boîte d'envoi
+platform screen door|la porte palière|/pɔʁt pa.ljɛʁ/|Les portes palières protègent les voyageurs.|portes palières
+rewards points|les points de fidélité|/pwɛ̃ də fi.de.li.te/|Tu peux utiliser tes points de fidélité pour acheter un café.|points de fidélité
+steak knife|le couteau à steak|/ku.to a stɛk/|Le serveur m'a apporté un couteau à steak.|couteau à steak
+packing peanuts|les chips de calage|/ʃips də ka.laʒ/|Le vase était emballé dans des chips de calage.|chips de calage
+integral|faire partie intégrante|/fɛʁ paʁ.ti ɛ̃.te.ɡʁɑ̃t/|Le service client fait partie intégrante de notre activité.|partie intégrante
+set designer|le décorateur de théâtre|/de.kɔ.ʁa.tœʁ də te.ɑtʁ/|Le décorateur de théâtre a construit une forêt sur scène.|décorateur de théâtre
+e-learning|l'apprentissage en ligne|/la.pʁɑ̃.ti.saʒ ɑ̃ liɲ/|L'entreprise propose des cours d'apprentissage en ligne au personnel.|apprentissage en ligne
+dental floss|le fil dentaire|/fil dɑ̃.tɛʁ/|Utilise du fil dentaire après le brossage.|fil dentaire
+pre-order|la précommande|/pʁe.kɔ.mɑ̃d/|Les précommandes du nouveau jeu commencent aujourd'hui.|précommandes
+booster seat|le rehausseur|/ʁə.o.sœʁ/|Le restaurant a des rehausseurs pour les enfants.|rehausseurs
+emergency stop|l'arrêt d'urgence|/la.ʁɛ dyʁ.ʒɑ̃s/|Appuie sur l'arrêt d'urgence si la machine se bloque.|arrêt d'urgence
+entail|impliquer|/ɛ̃.pli.ke/|Le poste implique de nombreux déplacements.|implique
+manufacturer|le fabricant|/fa.bʁi.kɑ̃/|Contactez le fabricant pour la réparation.|fabricant
+thesis|le mémoire|/me.mwaʁ/|Elle rédige son mémoire sur le changement climatique.|mémoire
+monorail|le monorail|/mɔ.nɔ.ʁaj/|Prends le monorail jusqu'à l'aéroport.|monorail
+out of stock|en rupture de stock|/ɑ̃ ʁyp.tyʁ də stɔk/|Désolé, cette taille est en rupture de stock.|en rupture de stock
+reservation book|le cahier de réservations|/ka.je də ʁe.zɛʁ.va.sjɔ̃/|L'hôte a consulté le cahier de réservations.|cahier de réservations
+shift change|la relève|/ʁə.lɛv/|Les infirmières font le point à chaque relève.|relève
+minimal|minime|/mi.nim/|La réparation a causé un bruit minime.|minime
+repairperson|le réparateur|/ʁe.pa.ʁa.tœʁ/|Un réparateur vient réparer la machine à laver.|réparateur
+book drop|la boîte de retour|/bwat də ʁə.tuʁ/|Après la fermeture, déposez les livres dans la boîte de retour.|boîte de retour
+cash back|la remise en argent|/ʁə.miz ɑ̃.n‿aʁ.ʒɑ̃/|Cette carte offre deux pour cent de remise en argent.|remise en argent
+line cook|le commis de cuisine|/kɔ.mi də kɥi.zin/|Il a commencé comme commis de cuisine dans un restaurant animé.|commis de cuisine
+examination table|la table d'examen|/tabl dɛɡ.za.mɛ̃/|Allongez-vous sur la table d'examen, s'il vous plaît.|table d'examen
+liaise|assurer la liaison|/a.sy.ʁe la ljɛ.zɔ̃/|Elle assure la liaison avec nos fournisseurs en Asie.|assure la liaison
+toll collector|le péagiste|/pe.a.ʒist/|Le péagiste m'a rendu la monnaie.|péagiste
+syllabus|le programme du cours|/pʁɔ.ɡʁam dy kuʁ/|Le programme du cours liste toutes les lectures.|programme du cours
+safety manual|le manuel de sécurité|/ma.nɥɛl də se.ky.ʁi.te/|Lis le manuel de sécurité avant d'utiliser la machine.|manuel de sécurité
+sous chef|le second de cuisine|/sə.ɡɔ̃ də kɥi.zin/|Le second de cuisine dirige quand le chef est absent.|second de cuisine
+ultrasound|l'échographie|/le.kɔ.ɡʁa.fi/|Le médecin a prescrit une échographie.|échographie
+respective|respectif|/ʁɛs.pɛk.tif/|Les invités sont retournés dans leurs chambres respectives.|respectives
+dean|le doyen|/dwa.jɛ̃/|Le doyen a accueilli les nouveaux étudiants.|doyen
+lab report|le compte rendu de TP|/kɔ̃t ʁɑ̃.dy də te.pe/|Je dois finir mon compte rendu de TP ce soir.|compte rendu de TP
+speakerphone|le haut-parleur|/o.paʁ.lœʁ/|Mettons l'appel sur haut-parleur.|haut-parleur
+pastry chef|le chef pâtissier|/ʃɛf pɑ.ti.sje/|Le chef pâtissier a fait un magnifique gâteau.|chef pâtissier
+insurance card|la carte Vitale|/kaʁt vi.tal/|Présentez votre carte Vitale à l'accueil.|carte Vitale
+tabulate|compiler en tableau|/kɔ̃.pi.le ɑ̃ ta.blo/|Nous avons compilé en tableau les résultats du sondage.|compilé en tableau
+archivist|l'archiviste|/laʁ.ʃi.vist/|L'archiviste a retrouvé les vieux plans de la ville.|archiviste
+group project|le projet de groupe|/pʁɔ.ʒɛ də ɡʁup/|Nous avons fait un projet de groupe en classe.|projet de groupe
+screen sharing|le partage d'écran|/paʁ.taʒ de.kʁɑ̃/|Active le partage d'écran pour qu'on voie tes diapos.|partage d'écran
+food critic|le critique culinaire|/kʁi.tik ky.li.nɛʁ/|Un célèbre critique culinaire a salué le nouveau restaurant.|critique culinaire
+pediatrician|le pédiatre|/pe.djatʁ/|Emmène le bébé chez le pédiatre pour un contrôle.|pédiatre
+supplementary|complémentaire|/kɔ̃.ple.mɑ̃.tɛʁ/|Les documents complémentaires sont disponibles en ligne.|complémentaires
+camera operator|le cadreur|/ka.dʁœʁ/|Le cadreur a filmé tout le concert.|cadreur
+adapter|l'adaptateur|/la.dap.ta.tœʁ/|Il te faut un adaptateur pour utiliser cette prise à l'étranger.|adaptateur
+exit row|la rangée de sortie de secours|/ʁɑ̃.ʒe də sɔʁ.ti də sə.kuʁ/|Les passagers de la rangée de sortie de secours doivent accepter d'aider.|rangée de sortie de secours
+to-go cup|le gobelet à emporter|/ɡɔ.blɛ a ɑ̃.pɔʁ.te/|Je peux avoir mon café dans un gobelet à emporter ?|gobelet à emporter
+dermatologist|le dermatologue|/dɛʁ.ma.tɔ.lɔɡ/|Va voir un dermatologue pour cette éruption.|dermatologue
+copay|le ticket modérateur|/ti.kɛ mɔ.de.ʁa.tœʁ/|Le ticket modérateur de la consultation est de vingt dollars.|ticket modérateur
+costume designer|le costumier|/kɔs.ty.mje/|Le costumier a créé les robes de la pièce.|costumier
+docking station|la station d'accueil|/sta.sjɔ̃ da.kœj/|Branche ton portable sur la station d'accueil.|station d'accueil
+cotton pad|le coton démaquillant|/kɔ.tɔ̃ de.ma.ki.jɑ̃/|Retire ton maquillage avec un coton démaquillant.|coton démaquillant
+coffee sleeve|le manchon en carton|/mɑ̃.ʃɔ̃ ɑ̃ kaʁ.tɔ̃/|Mets un manchon en carton sur le gobelet chaud.|manchon en carton
+over-the-counter|en vente libre|/ɑ̃ vɑ̃t libʁ/|Ce médicament est en vente libre.|en vente libre
+fare box|la boîte à monnaie|/bwat a mɔ.nɛ/|Mets les pièces dans la boîte à monnaie du bus.|boîte à monnaie
+water taxi|le bateau-taxi|/ba.to.tak.si/|Nous avons traversé la baie en bateau-taxi.|bateau-taxi
+breakout session|l'atelier en sous-groupe|/la.tə.lje ɑ̃ su.ɡʁup/|L'après-midi, il y a des ateliers en sous-groupe.|ateliers en sous-groupe
+host stand|le pupitre d'accueil|/py.pitʁ da.kœj/|Patientez au pupitre d'accueil avant d'être placé.|pupitre d'accueil
+side effect|l'effet secondaire|/le.fɛ sə.ɡɔ̃.dɛʁ/|Ce médicament peut avoir des effets secondaires.|effets secondaires
+evacuate|évacuer|/e.va.kɥe/|Le personnel a évacué le bâtiment pendant l'exercice.|évacué
+harbor master|le capitaine de port|/ka.pi.tɛn də pɔʁ/|Le capitaine de port a demandé aux bateaux de rester au port.|capitaine de port
+city pass|le city pass|/si.ti pas/|Le city pass donne accès à cinq musées.|city pass
+dosage|la posologie|/pɔ.zɔ.lɔ.ʒi/|Ne dépassez pas la posologie recommandée.|posologie
+pull in|entrer en gare|/ɑ̃.tʁe ɑ̃ ɡaʁ/|Le train est entré en gare à l'heure.|entré en gare
+oxygen tank|la bouteille d'oxygène|/bu.tɛj dɔk.si.ʒɛn/|Le plongeur a vérifié sa bouteille d'oxygène.|bouteille d'oxygène
+do not disturb sign|l'affichette ne pas déranger|/la.fi.ʃɛt nə pa de.ʁɑ̃.ʒe/|Il a accroché l'affichette ne pas déranger à la porte.|affichette ne pas déranger
+cast|le plâtre|/plɑtʁ/|Elle a un plâtre au bras cassé.|plâtre
+turndown service|le service de couverture|/sɛʁ.vis də ku.vɛʁ.tyʁ/|L'hôtel propose un service de couverture chaque soir.|service de couverture
+stitches|les points de suture|/pwɛ̃ də sy.tyʁ/|Il a eu besoin de cinq points de suture à la main.|points de suture
+toiletries|les produits de toilette|/pʁɔ.dɥi də twa.lɛt/|L'hôtel fournit des produits de toilette gratuits.|produits de toilette
+square footage|la superficie|/sy.pɛʁ.fis/|Quelle est la superficie du bureau ?|superficie
+conditioner|l'après-shampooing|/la.pʁɛ.ʃɑ̃.pwɛ̃/|Utilise de l'après-shampooing après le shampooing.|après-shampooing
+maintenance request|la demande d'intervention|/də.mɑ̃d dɛ̃.tɛʁ.vɑ̃.sjɔ̃/|Les locataires peuvent envoyer une demande d'intervention en ligne.|demande d'intervention
+poolside|le bord de piscine|/bɔʁ də pi.sin/|Les boissons sont servies au bord de piscine.|bord de piscine
+garbage chute|le vide-ordures|/vid.ɔʁ.dyʁ/|Jette le sac dans le vide-ordures.|vide-ordures
+hot tub|le jacuzzi|/ʒa.ku.zi/|Après le ski, nous nous sommes détendus dans le jacuzzi.|jacuzzi
+sauna|le sauna|/so.na/|La salle de sport a un sauna et une piscine.|sauna
+penthouse|le penthouse|/pɛnt.haʊs/|Ils vivent dans un penthouse avec une vue superbe.|penthouse
+packing cubes|les cubes de rangement|/kyb də ʁɑ̃ʒ.mɑ̃/|Les cubes de rangement facilitent la valise.|cubes de rangement
+size chart|le guide des tailles|/ɡid de taj/|Consulte le guide des tailles avant de commander.|guide des tailles

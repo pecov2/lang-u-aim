@@ -1,0 +1,100 @@
+merchandise|3|ps
+passport holder|4|tr
+hairnet|4|fd
+culminate|5|vb
+proofreader|4|pc
+screen saver|3|pc
+car sharing|3|tr
+groundbreaking ceremony|5|bd
+wet wipes|3|hm
+heart rate|3|hm
+imperative|5|ad
+copywriter|4|pc
+cloud storage|4|pc
+park and ride|4|tr
+site visit|4|bd
+dessert fork|3|fd
+clean room|5|bd
+disburse|5|vb
+sales representative|4|pc
+outbox|4|pc
+platform screen door|4|tr
+rewards points|4|ps
+steak knife|3|fd
+packing peanuts|5|pc
+integral|5|ad
+set designer|4|pc
+e-learning|4|sc
+dental floss|4|hm
+pre-order|3|ps
+booster seat|4|fd
+emergency stop|4|bd
+entail|5|vb
+manufacturer|4|pc
+thesis|4|sc
+monorail|3|tr
+out of stock|3|ps
+reservation book|4|fd
+shift change|4|pc
+minimal|4|ad
+repairperson|4|hm
+book drop|3|sc
+cash back|3|ps
+line cook|4|fd
+examination table|4|hm
+liaise|5|vb
+toll collector|4|tr
+syllabus|5|sc
+safety manual|4|pc
+sous chef|4|fd
+ultrasound|5|hm
+respective|5|ad
+dean|4|sc
+lab report|3|sc
+speakerphone|3|pc
+pastry chef|4|fd
+insurance card|3|hm
+tabulate|5|vb
+archivist|5|sc
+group project|3|sc
+screen sharing|4|pc
+food critic|4|fd
+pediatrician|5|hm
+supplementary|5|ad
+camera operator|4|pc
+adapter|3|tr
+exit row|4|tr
+to-go cup|3|fd
+dermatologist|5|hm
+copay|5|hm
+costume designer|4|pc
+docking station|4|pc
+cotton pad|4|hm
+coffee sleeve|4|fd
+over-the-counter|4|hm
+fare box|5|tr
+water taxi|3|tr
+breakout session|5|pc
+host stand|4|fd
+side effect|4|hm
+evacuate|5|vb
+harbor master|5|tr
+city pass|4|tr
+dosage|5|hm
+pull in|4|vb
+oxygen tank|4|hm
+do not disturb sign|4|tr
+cast|3|hm
+turndown service|5|tr
+stitches|3|hm
+toiletries|3|tr
+square footage|5|bd
+conditioner|4|hm
+maintenance request|4|hm
+poolside|3|tr
+garbage chute|5|bd
+hot tub|3|tr
+sauna|3|tr
+penthouse|4|bd
+packing cubes|5|tr
+size chart|3|ps

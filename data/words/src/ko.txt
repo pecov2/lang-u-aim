@@ -7398,3 +7398,103 @@ startup cost|창업 비용|changeop biyong|카페 창업 비용은 비싸.|창�
 descend|하강하다|hakanghada|비행기가 공항을 향해 하강하기 시작했어.|하강하기
 bill payment|공과금 납부|gonggwageum napbu|편의점에서 공과금 납부를 할 수 있어.|공과금 납부를
 hazard lights|비상등|bisangdeung|차가 고장 나면 비상등을 켜.|비상등을
+merchandise|굿즈|gutjeu|그 가게는 팀 공식 굿즈를 팔아.|굿즈를
+passport holder|여권 지갑|yeogwon jigap|여권 지갑에 탑승권도 넣어.|여권 지갑에
+hairnet|헤어넷|heeonet|주방 직원은 헤어넷을 써야 해.|헤어넷을
+culminate|절정에 이르다|jeoljeong-e ireuda|축제는 불꽃놀이로 절정에 이르렀어.|절정에 이르렀어
+proofreader|교정자|gyojeongja|교정자가 첫 페이지에서 오류를 세 개 찾았어.|교정자가
+screen saver|화면 보호기|hwamyeon bohogi|5분이 지나면 화면 보호기가 나타나.|화면 보호기가
+car sharing|카셰어링|kasyeeoring|카셰어링이 차를 사는 것보다 싸.|카셰어링이
+groundbreaking ceremony|기공식|gigongsik|시장이 새 도서관 기공식에 참석했어.|기공식에
+wet wipes|물티슈|multisyu|아기 가방에 물티슈를 챙겨.|물티슈를
+heart rate|심박수|simbaksu|그 시계는 심박수를 측정해.|심박수를
+imperative|반드시 필요한|bandeusi piryohan|금요일까지 끝내는 것이 반드시 필요해.|반드시 필요해
+copywriter|카피라이터|kapiraiteo|카피라이터가 기억하기 쉬운 슬로건을 썼어.|카피라이터가
+cloud storage|클라우드 저장소|keullaudeu jeojangso|우리는 사진을 모두 클라우드 저장소에 저장해.|클라우드 저장소에
+park and ride|환승 주차장|hwanseung juchajang|도심 정체를 피하려면 환승 주차장을 이용해.|환승 주차장을
+site visit|현장 답사|hyeonjang dapsa|기술자들은 공사 시작 전에 현장 답사를 했어.|현장 답사를
+dessert fork|디저트 포크|dijeoteu pokeu|디저트 포크는 접시 위쪽에 놓여.|디저트 포크는
+clean room|클린룸|keullinrum|작업자들은 클린룸에서 특수복을 입어.|클린룸에서
+disburse|지급하다|jigeupada|그 기금은 중소기업에 보조금을 지급할 거야.|지급할
+sales representative|영업 담당자|yeongeop damdangja|내일 영업 담당자가 전화드릴 거예요.|영업 담당자가
+outbox|보낸편지함|bonaenpyeonjiham|그 이메일은 아직 보낸편지함에 있어.|보낸편지함에
+platform screen door|스크린도어|seukeurindoeo|스크린도어는 승객의 안전을 지켜 줘.|스크린도어는
+rewards points|적립 포인트|jeongnip pointeu|적립 포인트로 커피를 살 수 있어.|적립 포인트로
+steak knife|스테이크 나이프|seteikeu naipeu|웨이터가 스테이크 나이프를 가져다줬어.|스테이크 나이프를
+packing peanuts|완충재|wanchungjae|꽃병은 스티로폼 완충재에 싸여 있었어.|완충재에
+integral|없어서는 안 될|eopseoseoneun an doel|고객 서비스는 우리 사업에 없어서는 안 될 부분이야.|없어서는 안 될
+set designer|무대 미술가|mudae misulga|무대 미술가가 무대 위에 숲을 만들었어.|무대 미술가가
+e-learning|이러닝|ireoning|그 회사는 직원용 이러닝 강좌를 제공해.|이러닝
+dental floss|치실|chisil|양치 후에 치실을 써.|치실을
+pre-order|사전 예약 주문|sajeon yeyak jumun|새 게임의 사전 예약 주문은 오늘부터야.|사전 예약 주문은
+booster seat|유아용 보조 의자|yuayong bojo uija|그 식당에는 아이용 보조 의자가 있어.|보조 의자가
+emergency stop|비상 정지 버튼|bisang jeongji beoteun|기계가 걸리면 비상 정지 버튼을 눌러.|비상 정지 버튼을
+entail|수반하다|subanhada|그 일은 출장이 많이 수반돼.|수반돼
+manufacturer|제조사|jejosa|수리는 제조사에 문의해.|제조사에
+thesis|졸업 논문|joreop nonmun|그녀는 기후 변화에 관한 졸업 논문을 쓰고 있어.|졸업 논문을
+monorail|모노레일|monoreil|공항까지는 모노레일을 타.|모노레일을
+out of stock|품절된|pumjeoldoen|죄송하지만 그 사이즈는 품절됐어요.|품절됐어요
+reservation book|예약 대장|yeyak daejang|안내 직원이 예약 대장을 확인했어.|예약 대장을
+shift change|교대 시간|gyodae sigan|간호사들은 교대 시간마다 인수인계를 해.|교대 시간마다
+minimal|최소한의|choesohanui|수리 소음은 최소한이었어.|최소한이었어
+repairperson|수리 기사|suri gisa|세탁기를 고치러 수리 기사가 와.|수리 기사가
+book drop|반납함|bannapham|폐관 후에는 책을 반납함에 넣어.|반납함에
+cash back|캐시백|kaesibaek|이 카드는 2퍼센트 캐시백이 있어.|캐시백이
+line cook|조리 담당|jori damdang|그는 바쁜 식당의 조리 담당으로 일을 시작했어.|조리 담당으로
+examination table|진찰대|jinchaldae|진찰대에 누워 주세요.|진찰대에
+liaise|연락을 주고받다|yeollageul jugobatda|그녀는 아시아 공급업체와 연락을 주고받아.|연락을 주고받아
+toll collector|요금 징수원|yogeum jingsuwon|요금 징수원이 거스름돈을 줬어.|요금 징수원이
+syllabus|강의 계획서|gang-ui gyehoekseo|강의 계획서에 읽기 과제가 모두 나와 있어.|강의 계획서에
+safety manual|안전 매뉴얼|anjeon maenyueol|기계를 쓰기 전에 안전 매뉴얼을 읽어.|안전 매뉴얼을
+sous chef|부주방장|bujubangjang|주방장이 없을 때는 부주방장이 주방을 맡아.|부주방장이
+ultrasound|초음파 검사|choeumpa geomsa|의사가 초음파 검사를 지시했어.|초음파 검사를
+respective|저마다의|jeomadaui|손님들은 저마다의 방으로 돌아갔어.|저마다의
+dean|학장|hakjang|학장이 신입생을 환영했어.|학장이
+lab report|실험 보고서|silheom bogoseo|오늘 밤 안에 실험 보고서를 끝내야 해.|실험 보고서를
+speakerphone|스피커폰|seupikeopon|통화를 스피커폰으로 하자.|스피커폰으로
+pastry chef|파티시에|patisie|파티시에가 아름다운 케이크를 만들었어.|파티시에가
+insurance card|건강보험증|geonganghoheomjeung|접수처에서 건강보험증을 보여 주세요.|건강보험증을
+tabulate|표로 정리하다|pyoro jeongnihada|우리는 설문 결과를 표로 정리했어.|표로 정리했어
+archivist|기록 관리인|girok gwalliin|기록 관리인이 오래된 시가지 지도를 찾아냈어.|기록 관리인이
+group project|조별 과제|jobyeol gwaje|우리는 수업에서 조별 과제를 했어.|조별 과제를
+screen sharing|화면 공유|hwamyeon gong-yu|슬라이드가 보이게 화면 공유를 켜 줘.|화면 공유를
+food critic|음식 평론가|eumsik pyeongnonga|유명한 음식 평론가가 새 식당을 칭찬했어.|음식 평론가가
+pediatrician|소아과 의사|soagwa uisa|아기를 소아과 의사에게 데려가 검진받아.|소아과 의사에게
+supplementary|보충의|bochungui|보충 자료는 온라인에서 볼 수 있어.|보충
+camera operator|촬영 기사|chwaryeong gisa|촬영 기사가 콘서트 전체를 찍었어.|촬영 기사가
+adapter|변환 어댑터|byeonhwan eodaepteo|해외에서 이 플러그를 쓰려면 변환 어댑터가 필요해.|변환 어댑터가
+exit row|비상구 좌석|bisanggu jwaseok|비상구 좌석 승객은 도울 의사가 있어야 해.|비상구 좌석
+to-go cup|테이크아웃 컵|teikeuaut keop|커피를 테이크아웃 컵에 담아 주시겠어요?|테이크아웃 컵에
+dermatologist|피부과 의사|pibugwa uisa|발진은 피부과 의사에게 보여 봐.|피부과 의사에게
+copay|본인 부담금|bonin budamgeum|진료비 본인 부담금은 20달러야.|본인 부담금은
+costume designer|의상 디자이너|uisang dijaineo|의상 디자이너가 연극에 쓸 드레스를 만들었어.|의상 디자이너가
+docking station|도킹 스테이션|doking seuteisyeon|노트북을 도킹 스테이션에 연결해.|도킹 스테이션에
+cotton pad|화장솜|hwajangsom|화장솜으로 화장을 지워.|화장솜으로
+coffee sleeve|컵 홀더|keop holdeo|뜨거운 컵에는 컵 홀더를 끼워.|컵 홀더를
+over-the-counter|처방전 없이 살 수 있는|cheobangjeon eopsi sal su inneun|이 약은 처방전 없이 살 수 있어.|처방전 없이
+fare box|요금함|yogeumham|버스 요금함에 동전을 넣어.|요금함에
+water taxi|수상 택시|susang taeksi|우리는 수상 택시를 타고 만을 건넜어.|수상 택시를
+breakout session|분과 세션|bungwa sesyeon|오후에는 소그룹 분과 세션이 있어.|분과 세션이
+host stand|안내 데스크|annae deseukeu|자리 안내 전까지 안내 데스크에서 기다려 주세요.|안내 데스크에서
+side effect|부작용|bujagyong|이 약은 부작용이 있을 수 있어.|부작용이
+evacuate|대피하다|daepihada|소방 훈련 동안 직원들이 건물에서 대피했어.|대피했어
+harbor master|항만 관리자|hangman gwallija|항만 관리자가 배들에게 항구에 머무르라고 했어.|항만 관리자가
+city pass|시티 패스|siti paeseu|시티 패스로 박물관 다섯 곳에 들어갈 수 있어.|시티 패스로
+dosage|복용량|bogyongnyang|권장 복용량보다 많이 먹지 마.|복용량보다
+pull in|들어오다|deureooda|열차가 정시에 들어왔어.|들어왔어
+oxygen tank|산소통|sansotong|잠수부가 산소통을 점검했어.|산소통을
+do not disturb sign|방해 금지 팻말|banghae geumji paenmal|그는 문에 방해 금지 팻말을 걸었어.|방해 금지 팻말을
+cast|깁스|gipseu|그녀는 부러진 팔에 깁스를 하고 있어.|깁스를
+turndown service|턴다운 서비스|teondaun seobiseu|그 호텔은 매일 저녁 턴다운 서비스를 해.|턴다운 서비스를
+stitches|봉합|bonghap|그는 손을 다섯 바늘 꿰매야 했어.|꿰매야
+toiletries|세면도구|semyeondogu|그 호텔은 세면도구를 무료로 제공해.|세면도구를
+square footage|바닥 면적|badak myeonjeok|그 사무실의 바닥 면적은 얼마예요?|바닥 면적은
+conditioner|린스|rinseu|샴푸한 다음에 린스를 써.|린스를
+maintenance request|수리 요청|suri yocheong|입주자는 온라인으로 수리 요청을 보낼 수 있어.|수리 요청을
+poolside|수영장가|suyeongjangga|음료는 수영장가에서 제공돼.|수영장가에서
+garbage chute|쓰레기 투입구|sseuregi tuipgu|쓰레기봉투는 쓰레기 투입구에 버려.|쓰레기 투입구에
+hot tub|온수 욕조|onsu yokjo|스키 탄 후 우리는 온수 욕조에서 쉬었어.|온수 욕조에서
+sauna|사우나|sauna|그 헬스장에는 사우나와 수영장이 있어.|사우나와
+penthouse|펜트하우스|penteuhauseu|그들은 전망 좋은 펜트하우스에 살아.|펜트하우스에
+packing cubes|여행용 파우치|yeohaengyong pauchi|여행용 파우치로 옷을 정리하면 짐 싸기가 쉬워.|여행용 파우치로
+size chart|사이즈표|saijeupyo|주문하기 전에 사이즈표를 확인해.|사이즈표를

@@ -7398,3 +7398,103 @@ startup cost|启动资金|qǐdòng zījīn|开咖啡馆的启动资金很高。|
 descend|降低高度|jiàngdī gāodù|飞机开始朝机场降低高度。|降低高度
 bill payment|缴费|jiǎofèi|可以在便利店缴费。|缴费
 hazard lights|双闪灯|shuāngshǎndēng|车坏了就打开双闪灯。|双闪灯
+merchandise|周边商品|zhōubiān shāngpǐn|那家店出售球队的官方周边商品。|周边商品
+passport holder|护照夹|hùzhàojiā|把登机牌也放进护照夹里。|护照夹
+hairnet|发网|fàwǎng|厨房员工必须戴发网。|发网
+culminate|达到高潮|dádào gāocháo|节日以烟花表演达到高潮。|达到高潮
+proofreader|校对员|jiàoduìyuán|校对员在第一页发现了三处错误。|校对员
+screen saver|屏幕保护程序|píngmù bǎohù chéngxù|五分钟后会出现屏幕保护程序。|屏幕保护程序
+car sharing|共享汽车|gòngxiǎng qìchē|共享汽车比自己买车便宜。|共享汽车
+groundbreaking ceremony|奠基仪式|diànjī yíshì|市长出席了新图书馆的奠基仪式。|奠基仪式
+wet wipes|湿巾|shījīn|在宝宝包里放些湿巾。|湿巾
+heart rate|心率|xīnlǜ|那块手表能测心率。|心率
+imperative|势在必行的|shì zài bì xíng de|周五前完成是势在必行的。|势在必行
+copywriter|文案策划|wén'àn cèhuà|文案策划写了一句朗朗上口的口号。|文案策划
+cloud storage|云存储|yún cúnchǔ|我们把所有照片都存在云存储里。|云存储
+park and ride|停车换乘|tíngchē huànchéng|想避开市中心的拥堵就利用停车换乘吧。|停车换乘
+site visit|现场勘查|xiànchǎng kānchá|工程师们在开工前进行了现场勘查。|现场勘查
+dessert fork|甜点叉|tiándiǎnchā|甜点叉放在盘子的上方。|甜点叉
+clean room|无尘室|wúchénshì|工人在无尘室里穿特殊的衣服。|无尘室
+disburse|拨付|bōfù|该基金将向小企业拨付补助金。|拨付
+sales representative|业务代表|yèwù dàibiǎo|明天业务代表会给您打电话。|业务代表
+outbox|发件箱|fājiànxiāng|那封邮件还在发件箱里。|发件箱
+platform screen door|站台屏蔽门|zhàntái píngbìmén|站台屏蔽门保护乘客的安全。|站台屏蔽门
+rewards points|积分|jīfēn|可以用积分买咖啡。|积分
+steak knife|牛排刀|niúpáidāo|服务员给我拿来了牛排刀。|牛排刀
+packing peanuts|泡沫填充粒|pàomò tiánchōnglì|花瓶用泡沫填充粒包着。|泡沫填充粒
+integral|不可分割的|bùkě fēngē de|客户服务是我们业务中不可分割的一部分。|不可分割
+set designer|舞台设计师|wǔtái shèjìshī|舞台设计师在舞台上搭了一片森林。|舞台设计师
+e-learning|在线学习|zàixiàn xuéxí|那家公司为员工提供在线学习课程。|在线学习
+dental floss|牙线|yáxiàn|刷完牙后用牙线。|牙线
+pre-order|预购|yùgòu|新游戏的预购从今天开始。|预购
+booster seat|儿童增高座椅|értóng zēnggāo zuòyǐ|那家餐厅有儿童增高座椅。|儿童增高座椅
+emergency stop|急停按钮|jítíng ànniǔ|机器卡住时请按急停按钮。|急停按钮
+entail|意味着|yìwèizhe|这份工作意味着要经常出差。|意味着
+manufacturer|制造商|zhìzàoshāng|关于维修请联系制造商。|制造商
+thesis|毕业论文|bìyè lùnwén|她正在写关于气候变化的毕业论文。|毕业论文
+monorail|单轨电车|dānguǐ diànchē|去机场请坐单轨电车。|单轨电车
+out of stock|缺货的|quēhuò de|抱歉，那个尺码缺货了。|缺货
+reservation book|预订登记簿|yùdìng dēngjìbù|领位员查看了预订登记簿。|预订登记簿
+shift change|交接班|jiāojiēbān|护士们每次交接班时都会交代情况。|交接班
+minimal|极少的|jíshǎo de|维修产生的噪音极少。|极少
+repairperson|维修工|wéixiūgōng|维修工要来修洗衣机。|维修工
+book drop|还书箱|huánshūxiāng|闭馆后请把书放进还书箱。|还书箱
+cash back|现金返还|xiànjīn fǎnhuán|这张卡有百分之二的现金返还。|现金返还
+line cook|炉灶厨师|lúzào chúshī|他从一家繁忙小餐馆的炉灶厨师做起。|炉灶厨师
+examination table|检查床|jiǎnchá chuáng|请躺在检查床上。|检查床
+liaise|联络|liánluò|她负责与亚洲的供应商联络。|联络
+toll collector|收费员|shōufèiyuán|收费员找了我零钱。|收费员
+syllabus|教学大纲|jiàoxué dàgāng|教学大纲列出了所有阅读作业。|教学大纲
+safety manual|安全手册|ānquán shǒucè|使用机器前请阅读安全手册。|安全手册
+sous chef|副厨|fùchú|主厨不在时由副厨负责厨房。|副厨
+ultrasound|超声波检查|chāoshēngbō jiǎnchá|医生安排了超声波检查。|超声波检查
+respective|各自的|gèzì de|客人们回到了各自的房间。|各自
+dean|院长|yuànzhǎng|院长欢迎了新生。|院长
+lab report|实验报告|shíyàn bàogào|我今晚必须写完实验报告。|实验报告
+speakerphone|免提|miǎntí|我们开免提通话吧。|免提
+pastry chef|甜点师|tiándiǎnshī|甜点师做了一个漂亮的蛋糕。|甜点师
+insurance card|医保卡|yībǎokǎ|请在挂号处出示医保卡。|医保卡
+tabulate|列表汇总|lièbiǎo huìzǒng|我们把问卷结果列表汇总了。|列表汇总
+archivist|档案管理员|dàng'àn guǎnlǐyuán|档案管理员找到了旧的城市地图。|档案管理员
+group project|小组作业|xiǎozǔ zuòyè|我们在课上做了小组作业。|小组作业
+screen sharing|屏幕共享|píngmù gòngxiǎng|打开屏幕共享，让我们看到你的幻灯片。|屏幕共享
+food critic|美食评论家|měishí pínglùnjiā|一位著名的美食评论家称赞了新餐厅。|美食评论家
+pediatrician|儿科医生|érkē yīshēng|带宝宝去儿科医生那里体检。|儿科医生
+supplementary|补充的|bǔchōng de|补充材料可在网上获取。|补充
+camera operator|摄像师|shèxiàngshī|摄像师拍下了整场音乐会。|摄像师
+adapter|转换插头|zhuǎnhuàn chātóu|在国外用这个插头需要转换插头。|转换插头
+exit row|紧急出口排座位|jǐnjí chūkǒu pái zuòwèi|坐在紧急出口排座位的乘客必须愿意协助。|紧急出口排座位
+to-go cup|外带杯|wàidàibēi|咖啡能用外带杯装吗？|外带杯
+dermatologist|皮肤科医生|pífūkē yīshēng|皮疹的事去看皮肤科医生吧。|皮肤科医生
+copay|自付额|zìfù'é|看病的自付额是二十美元。|自付额
+costume designer|服装设计师|fúzhuāng shèjìshī|服装设计师为这出戏做了礼服。|服装设计师
+docking station|扩展坞|kuòzhǎnwù|把笔记本电脑连到扩展坞上。|扩展坞
+cotton pad|化妆棉|huàzhuāngmián|用化妆棉卸妆。|化妆棉
+coffee sleeve|杯套|bēitào|热杯子要套上杯套。|杯套
+over-the-counter|非处方的|fēi chǔfāng de|这种药是非处方药，可以直接买。|非处方
+fare box|投币箱|tóubìxiāng|把硬币投进公交车的投币箱。|投币箱
+water taxi|水上出租车|shuǐshàng chūzūchē|我们乘水上出租车穿过了海湾。|水上出租车
+breakout session|分组讨论会|fēnzǔ tǎolùnhuì|下午有分组讨论会。|分组讨论会
+host stand|领位台|lǐngwèitái|请在领位台等候入座。|领位台
+side effect|副作用|fùzuòyòng|这种药可能有副作用。|副作用
+evacuate|疏散|shūsàn|消防演习时员工从大楼疏散。|疏散
+harbor master|港务长|gǎngwùzhǎng|港务长让船只留在港内。|港务长
+city pass|城市通票|chéngshì tōngpiào|用城市通票可以进五家博物馆。|城市通票
+dosage|剂量|jìliàng|不要超过推荐剂量服用。|剂量
+pull in|进站|jìnzhàn|火车准时进站了。|进站
+oxygen tank|氧气瓶|yǎngqìpíng|潜水员检查了氧气瓶。|氧气瓶
+do not disturb sign|请勿打扰牌|qǐng wù dǎrǎo pái|他在门上挂了请勿打扰牌。|请勿打扰牌
+cast|石膏|shígāo|她骨折的胳膊打着石膏。|石膏
+turndown service|夜床服务|yèchuáng fúwù|那家酒店每晚提供夜床服务。|夜床服务
+stitches|缝针|féngzhēn|他的手需要缝五针。|缝五针
+toiletries|洗漱用品|xǐshù yòngpǐn|那家酒店免费提供洗漱用品。|洗漱用品
+square footage|建筑面积|jiànzhù miànjī|那间办公室的建筑面积是多少？|建筑面积
+conditioner|护发素|hùfàsù|洗发后用护发素。|护发素
+maintenance request|报修|bàoxiū|住户可以在网上报修。|报修
+poolside|泳池边|yǒngchí biān|饮料在泳池边供应。|泳池边
+garbage chute|垃圾道|lājīdào|把垃圾袋扔进垃圾道。|垃圾道
+hot tub|热水浴池|rèshuǐ yùchí|滑雪后我们在热水浴池里放松。|热水浴池
+sauna|桑拿房|sāngnáfáng|那家健身房有桑拿房和泳池。|桑拿房
+penthouse|顶层豪华公寓|dǐngcéng háohuá gōngyù|他们住在视野很好的顶层豪华公寓里。|顶层豪华公寓
+packing cubes|收纳袋|shōunàdài|用收纳袋整理衣服，打包更轻松。|收纳袋
+size chart|尺码表|chǐmǎbiǎo|下单前请查看尺码表。|尺码表

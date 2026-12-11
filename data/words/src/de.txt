@@ -7398,3 +7398,103 @@ startup cost|die Gründungskosten|/ˈɡʁʏndʊŋsˌkɔstn̩/|Die Gründungskost
 descend|in den Sinkflug gehen|/ɪn deːn ˈzɪŋkˌfluːk ˈɡeːən/|Das Flugzeug ging in den Sinkflug zum Flughafen.|ging in den Sinkflug
 bill payment|die Rechnungszahlung|/ˈʁɛçnʊŋsˌtsaːlʊŋ/|Die Rechnungszahlung ist auch im Kiosk möglich.|Rechnungszahlung
 hazard lights|die Warnblinkanlage|/ˈvaʁnblɪŋkˌʔanlaːɡə/|Schalte die Warnblinkanlage ein, wenn das Auto liegen bleibt.|Warnblinkanlage
+merchandise|die Fanartikel|/ˈfɛnʔaʁˌtɪkl̩/|Der Laden verkauft offizielle Fanartikel des Teams.|Fanartikel
+passport holder|die Passhülle|/ˈpasˌhʏlə/|Steck die Bordkarte auch in die Passhülle.|Passhülle
+hairnet|das Haarnetz|/ˈhaːɐ̯ˌnɛts/|Das Küchenpersonal muss ein Haarnetz tragen.|Haarnetz
+culminate|gipfeln|/ˈɡɪpfl̩n/|Das Fest gipfelte in einem Feuerwerk.|gipfelte
+proofreader|der Korrektor|/kɔˈʁɛktoːɐ̯/|Der Korrektor fand auf der ersten Seite drei Fehler.|Korrektor
+screen saver|der Bildschirmschoner|/ˈbɪltʃɪʁmˌʃoːnɐ/|Nach fünf Minuten erscheint der Bildschirmschoner.|Bildschirmschoner
+car sharing|das Carsharing|/ˈkaːɐ̯ˌʃɛːʁɪŋ/|Carsharing ist günstiger als ein eigenes Auto.|Carsharing
+groundbreaking ceremony|der Spatenstich|/ˈʃpaːtn̩ˌʃtɪç/|Der Bürgermeister nahm am Spatenstich für die neue Bibliothek teil.|Spatenstich
+wet wipes|die Feuchttücher|/ˈfɔɪ̯çtˌtyːçɐ/|Pack Feuchttücher in die Babytasche.|Feuchttücher
+heart rate|die Herzfrequenz|/ˈhɛʁtsfʁeˌkvɛnts/|Die Uhr misst die Herzfrequenz.|Herzfrequenz
+imperative|zwingend erforderlich|/ˈtsvɪŋənt ɛɐ̯ˈfɔʁdɐlɪç/|Es ist zwingend erforderlich, bis Freitag fertig zu werden.|zwingend erforderlich
+copywriter|der Werbetexter|/ˈvɛʁbəˌtɛkstɐ/|Der Werbetexter schrieb einen eingängigen Slogan.|Werbetexter
+cloud storage|der Cloudspeicher|/ˈklaʊ̯tˌʃpaɪ̯çɐ/|Wir speichern alle Fotos im Cloudspeicher.|Cloudspeicher
+park and ride|das Park-and-ride|/paːɐ̯k ɛnt ʁaɪ̯t/|Nutze das Park-and-ride, um den Stau in der Innenstadt zu meiden.|Park-and-ride
+site visit|die Ortsbesichtigung|/ˈɔʁtsbəˌzɪçtɪɡʊŋ/|Die Ingenieure machten vor Baubeginn eine Ortsbesichtigung.|Ortsbesichtigung
+dessert fork|die Kuchengabel|/ˈkuːxn̩ˌɡaːbl̩/|Die Kuchengabel liegt oberhalb des Tellers.|Kuchengabel
+clean room|der Reinraum|/ˈʁaɪ̯nˌʁaʊ̯m/|Im Reinraum tragen die Arbeiter Spezialanzüge.|Reinraum
+disburse|auszahlen|/ˈaʊ̯sˌtsaːlən/|Der Fonds wird kleinen Firmen Zuschüsse auszahlen.|auszahlen
+sales representative|der Vertriebsmitarbeiter|/fɛɐ̯ˈtʁiːpsˌmɪtʔaʁbaɪ̯tɐ/|Morgen ruft Sie ein Vertriebsmitarbeiter an.|Vertriebsmitarbeiter
+outbox|der Postausgang|/ˈpɔstʔaʊ̯sˌɡaŋ/|Die E-Mail liegt noch im Postausgang.|Postausgang
+platform screen door|die Bahnsteigtür|/ˈbaːnʃtaɪ̯kˌtyːɐ̯/|Bahnsteigtüren schützen die Fahrgäste.|Bahnsteigtüren
+rewards points|die Bonuspunkte|/ˈboːnʊsˌpʊŋktə/|Mit deinen Bonuspunkten kannst du Kaffee kaufen.|Bonuspunkten
+steak knife|das Steakmesser|/ˈsteːkˌmɛsɐ/|Der Kellner brachte mir ein Steakmesser.|Steakmesser
+packing peanuts|die Füllflocken|/ˈfʏlˌflɔkn̩/|Die Vase war in Füllflocken verpackt.|Füllflocken
+integral|wesentlich|/ˈveːzn̩tlɪç/|Kundenservice ist ein wesentlicher Teil unseres Geschäfts.|wesentlicher
+set designer|der Bühnenbildner|/ˈbyːnənˌbɪltnɐ/|Der Bühnenbildner baute einen Wald auf der Bühne.|Bühnenbildner
+e-learning|das E-Learning|/ˈiːˌlœːɐ̯nɪŋ/|Die Firma bietet ihren Mitarbeitern E-Learning-Kurse an.|E-Learning
+dental floss|die Zahnseide|/ˈtsaːnˌzaɪ̯də/|Benutze nach dem Zähneputzen Zahnseide.|Zahnseide
+pre-order|die Vorbestellung|/ˈfoːɐ̯bəˌʃtɛlʊŋ/|Die Vorbestellungen für das neue Spiel beginnen heute.|Vorbestellungen
+booster seat|die Sitzerhöhung|/ˈzɪtsʔɛɐ̯ˌhøːʊŋ/|Das Restaurant hat Sitzerhöhungen für Kinder.|Sitzerhöhungen
+emergency stop|der Not-Aus-Schalter|/noːtˈʔaʊ̯sˌʃaltɐ/|Drück den Not-Aus-Schalter, wenn die Maschine klemmt.|Not-Aus-Schalter
+entail|mit sich bringen|/mɪt zɪç ˈbʁɪŋən/|Die Stelle bringt viele Reisen mit sich.|bringt viele Reisen mit sich
+manufacturer|der Hersteller|/ˈheːɐ̯ˌʃtɛlɐ/|Wende dich wegen der Reparatur an den Hersteller.|Hersteller
+thesis|die Abschlussarbeit|/ˈapʃlʊsʔaʁˌbaɪ̯t/|Sie schreibt ihre Abschlussarbeit über den Klimawandel.|Abschlussarbeit
+monorail|die Einschienenbahn|/ˈaɪ̯nʃiːnənˌbaːn/|Nimm die Einschienenbahn zum Flughafen.|Einschienenbahn
+out of stock|ausverkauft|/ˈaʊ̯sfɛɐ̯ˌkaʊ̯ft/|Tut mir leid, diese Größe ist ausverkauft.|ausverkauft
+reservation book|das Reservierungsbuch|/ʁezɛʁˈviːʁʊŋsˌbuːx/|Der Empfang prüfte das Reservierungsbuch.|Reservierungsbuch
+shift change|der Schichtwechsel|/ˈʃɪçtˌvɛksl̩/|Die Pflegekräfte sprechen sich bei jedem Schichtwechsel ab.|Schichtwechsel
+minimal|minimal|/miniˈmaːl/|Die Reparatur verursachte nur minimalen Lärm.|minimalen
+repairperson|der Reparaturdienst|/ʁepaʁaˈtuːɐ̯ˌdiːnst/|Der Reparaturdienst kommt, um die Waschmaschine zu reparieren.|Reparaturdienst
+book drop|der Rückgabekasten|/ˈʁʏkɡaːbəˌkastn̩/|Nach Schließung gib die Bücher in den Rückgabekasten.|Rückgabekasten
+cash back|das Cashback|/ˈkɛʃbɛk/|Diese Karte bietet zwei Prozent Cashback.|Cashback
+line cook|der Beikoch|/ˈbaɪ̯ˌkɔx/|Er fing als Beikoch in einem vollen Lokal an.|Beikoch
+examination table|die Untersuchungsliege|/ʊntɐˈzuːxʊŋsˌliːɡə/|Bitte legen Sie sich auf die Untersuchungsliege.|Untersuchungsliege
+liaise|sich abstimmen|/zɪç ˈapˌʃtɪmən/|Sie stimmt sich mit unseren Lieferanten in Asien ab.|stimmt sich
+toll collector|der Mautkassierer|/ˈmaʊ̯tkaˌsiːʁɐ/|Der Mautkassierer gab mir das Wechselgeld.|Mautkassierer
+syllabus|der Lehrplan des Kurses|/ˈleːɐ̯ˌplaːn dɛs ˈkʊʁzəs/|Der Lehrplan des Kurses nennt alle Lektüren.|Lehrplan des Kurses
+safety manual|das Sicherheitshandbuch|/ˈzɪçɐhaɪ̯tsˌhantbuːx/|Lies vor der Benutzung das Sicherheitshandbuch.|Sicherheitshandbuch
+sous chef|der Souschef|/ˈzuːˌʃɛf/|Der Souschef leitet die Küche, wenn der Chefkoch fehlt.|Souschef
+ultrasound|der Ultraschall|/ˈʊltʁaˌʃal/|Die Ärztin ordnete einen Ultraschall an.|Ultraschall
+respective|jeweilig|/ˈjeːvaɪ̯lɪç/|Die Gäste gingen in ihre jeweiligen Zimmer zurück.|jeweiligen
+dean|der Dekan|/deˈkaːn/|Der Dekan begrüßte die neuen Studierenden.|Dekan
+lab report|das Laborprotokoll|/laˈboːɐ̯pʁotoˌkɔl/|Ich muss heute Abend mein Laborprotokoll fertigstellen.|Laborprotokoll
+speakerphone|die Freisprechfunktion|/ˈfʁaɪ̯ʃpʁɛçfʊŋkˌtsi̯oːn/|Schalten wir die Freisprechfunktion ein.|Freisprechfunktion
+pastry chef|der Konditor|/kɔnˈdiːtoːɐ̯/|Der Konditor machte eine wunderschöne Torte.|Konditor
+insurance card|die Versichertenkarte|/fɛɐ̯ˈzɪçɐtn̩ˌkaʁtə/|Bitte zeigen Sie am Empfang Ihre Versichertenkarte.|Versichertenkarte
+tabulate|tabellarisch erfassen|/tabɛˈlaːʁɪʃ ɛɐ̯ˈfasn̩/|Wir haben die Umfrageergebnisse tabellarisch erfasst.|tabellarisch erfasst
+archivist|der Archivar|/aʁçiˈvaːɐ̯/|Der Archivar fand die alten Stadtpläne.|Archivar
+group project|die Gruppenarbeit|/ˈɡʁʊpn̩ʔaʁˌbaɪ̯t/|Wir haben im Unterricht eine Gruppenarbeit gemacht.|Gruppenarbeit
+screen sharing|die Bildschirmfreigabe|/ˈbɪltʃɪʁmˌfʁaɪ̯ɡaːbə/|Aktiviere die Bildschirmfreigabe, damit wir die Folien sehen.|Bildschirmfreigabe
+food critic|der Restaurantkritiker|/ʁɛstoˈʁãːkʁiːtɪkɐ/|Ein bekannter Restaurantkritiker lobte das neue Lokal.|Restaurantkritiker
+pediatrician|der Kinderarzt|/ˈkɪndɐˌʔaːɐ̯tst/|Bring das Baby zur Untersuchung zum Kinderarzt.|Kinderarzt
+supplementary|ergänzend|/ɛɐ̯ˈɡɛntsn̩t/|Ergänzende Materialien sind online verfügbar.|Ergänzende
+camera operator|der Kameramann|/ˈkaməʁaˌman/|Der Kameramann filmte das ganze Konzert.|Kameramann
+adapter|der Reisestecker|/ˈʁaɪ̯zəˌʃtɛkɐ/|Im Ausland brauchst du für diesen Stecker einen Reisestecker.|Reisestecker
+exit row|die Notausgangsreihe|/noːtˈʔaʊ̯sɡaŋsˌʁaɪ̯ə/|Fluggäste in der Notausgangsreihe müssen bereit sein zu helfen.|Notausgangsreihe
+to-go cup|der Coffee-to-go-Becher|/ˈkɔfiːtuˈɡoːˌbɛçɐ/|Kann ich den Kaffee im Coffee-to-go-Becher haben?|Coffee-to-go-Becher
+dermatologist|der Hautarzt|/ˈhaʊ̯tˌʔaːɐ̯tst/|Geh wegen des Ausschlags zum Hautarzt.|Hautarzt
+copay|die Zuzahlung|/ˈtsuːˌtsaːlʊŋ/|Die Zuzahlung für den Arztbesuch beträgt zwanzig Dollar.|Zuzahlung
+costume designer|der Kostümbildner|/kɔsˈtyːmˌbɪltnɐ/|Der Kostümbildner fertigte die Kleider für das Stück.|Kostümbildner
+docking station|die Dockingstation|/ˈdɔkɪŋʃtaˌtsi̯oːn/|Schließ deinen Laptop an die Dockingstation an.|Dockingstation
+cotton pad|das Wattepad|/ˈvatəˌpɛt/|Entferne das Make-up mit einem Wattepad.|Wattepad
+coffee sleeve|die Papphülse|/ˈpapˌhʏlzə/|Steck eine Papphülse auf den heißen Becher.|Papphülse
+over-the-counter|rezeptfrei|/ʁeˈtsɛptˌfʁaɪ̯/|Dieses Medikament ist rezeptfrei erhältlich.|rezeptfrei
+fare box|der Fahrgeldkasten|/ˈfaːɐ̯ɡɛltˌkastn̩/|Wirf die Münzen in den Fahrgeldkasten im Bus.|Fahrgeldkasten
+water taxi|das Wassertaxi|/ˈvasɐˌtaksi/|Wir überquerten die Bucht mit einem Wassertaxi.|Wassertaxi
+breakout session|die Arbeitsgruppe|/ˈaʁbaɪ̯tsˌɡʁʊpə/|Am Nachmittag gibt es Sitzungen in kleinen Arbeitsgruppen.|Arbeitsgruppen
+host stand|das Empfangspult|/ɛmˈpfaŋsˌpʊlt/|Bitte warten Sie am Empfangspult, bis Sie platziert werden.|Empfangspult
+side effect|die Nebenwirkung|/ˈneːbn̩ˌvɪʁkʊŋ/|Dieses Medikament kann Nebenwirkungen haben.|Nebenwirkungen
+evacuate|evakuieren|/evakuˈiːʁən/|Die Mitarbeiter evakuierten das Gebäude bei der Übung.|evakuierten
+harbor master|der Hafenmeister|/ˈhaːfn̩ˌmaɪ̯stɐ/|Der Hafenmeister wies die Boote an, im Hafen zu bleiben.|Hafenmeister
+city pass|die Stadtkarte für Touristen|/ˈʃtatˌkaʁtə fyːɐ̯ tuˈʁɪstn̩/|Mit der Stadtkarte für Touristen kommt man in fünf Museen.|Stadtkarte für Touristen
+dosage|die Dosierung|/doˈziːʁʊŋ/|Überschreiten Sie nicht die empfohlene Dosierung.|Dosierung
+pull in|einfahren|/ˈaɪ̯nˌfaːʁən/|Der Zug fuhr pünktlich ein.|fuhr pünktlich ein
+oxygen tank|die Sauerstoffflasche|/ˈzaʊ̯ɐʃtɔfˌflaʃə/|Der Taucher überprüfte die Sauerstoffflasche.|Sauerstoffflasche
+do not disturb sign|das Bitte-nicht-stören-Schild|/ˈbɪtə nɪçt ˈʃtøːʁən ʃɪlt/|Er hängte das Bitte-nicht-stören-Schild an die Tür.|Bitte-nicht-stören-Schild
+cast|der Gips|/ɡɪps/|Sie hat einen Gips am gebrochenen Arm.|Gips
+turndown service|der Turndown-Service|/ˈtœːɐ̯ndaʊ̯n ˈzœːɐ̯vɪs/|Das Hotel bietet jeden Abend Turndown-Service.|Turndown-Service
+stitches|die Stiche|/ˈʃtɪçə/|Seine Hand musste mit fünf Stichen genäht werden.|Stichen
+toiletries|die Toilettenartikel|/toaˈlɛtn̩ʔaʁˌtɪkl̩/|Das Hotel stellt kostenlose Toilettenartikel bereit.|Toilettenartikel
+square footage|die Quadratmeterzahl|/kvaˈdʁaːtmeːtɐˌtsaːl/|Wie groß ist die Quadratmeterzahl des Büros?|Quadratmeterzahl
+conditioner|die Haarspülung|/ˈhaːɐ̯ˌʃpyːlʊŋ/|Benutze nach dem Shampoo eine Haarspülung.|Haarspülung
+maintenance request|die Reparaturmeldung|/ʁepaʁaˈtuːɐ̯ˌmɛldʊŋ/|Mieter können online eine Reparaturmeldung schicken.|Reparaturmeldung
+poolside|der Poolbereich|/ˈpuːlbəˌʁaɪ̯ç/|Getränke werden im Poolbereich serviert.|Poolbereich
+garbage chute|der Müllschlucker|/ˈmʏlˌʃlʊkɐ/|Wirf den Müllbeutel in den Müllschlucker.|Müllschlucker
+hot tub|der Whirlpool|/ˈvœːɐ̯lpuːl/|Nach dem Skifahren entspannten wir im Whirlpool.|Whirlpool
+sauna|die Sauna|/ˈzaʊ̯na/|Das Fitnessstudio hat eine Sauna und ein Becken.|Sauna
+penthouse|das Penthouse|/ˈpɛnthaʊ̯s/|Sie wohnen in einem Penthouse mit toller Aussicht.|Penthouse
+packing cubes|die Packwürfel|/ˈpakˌvʏʁfl̩/|Packwürfel machen das Kofferpacken leichter.|Packwürfel
+size chart|die Größentabelle|/ˈɡʁøːsn̩taˌbɛlə/|Prüf vor der Bestellung die Größentabelle.|Größentabelle
