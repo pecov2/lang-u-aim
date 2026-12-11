@@ -7798,3 +7798,103 @@ scoreboard|记分牌|jìfēnpái|看记分牌！|记分牌
 workbook|练习册|liànxícè|做练习册第十到十二页。|练习册
 protractor|量角器|liángjiǎoqì|用量角器量角度。|量角器
 kettlebell|壶铃|húlíng|他每天早上用壶铃锻炼。|壶铃
+barista|咖啡师|kāfēishī|咖啡师给我做了一杯完美的拿铁。|咖啡师
+bartender|调酒师|tiáojiǔshī|调酒师给我们调了两杯酒。|调酒师
+takoyaki|章鱼小丸子|zhāngyú xiǎowánzi|我在祭典上买了章鱼小丸子吃。|章鱼小丸子
+optician|配镜师|pèijìngshī|配镜师帮我挑了新镜框。|配镜师
+physical therapist|理疗师|lǐliáoshī|理疗师教了我几个拉伸动作。|理疗师
+landscaper|园林工|yuánlíngōng|我们请了园林工来重新整理花园。|园林工
+wedding planner|婚礼策划师|hūnlǐ cèhuàshī|婚礼策划师预订了场地。|婚礼策划师
+statistician|统计学家|tǒngjìxuéjiā|统计学家分析了调查数据。|统计学家
+actuary|精算师|jīngsuànshī|精算师计算保险风险。|精算师
+dim sum|点心|diǎnxin|星期天我们去吃点心。|点心
+nail salon|美甲店|měijiǎdiàn|她在美甲店做了指甲。|美甲店
+botanical garden|植物园|zhíwùyuán|我们在植物园看到了珍稀的花。|植物园
+pawn shop|当铺|dàngpù|他把旧吉他卖给了当铺。|当铺
+skate park|滑板公园|huábǎn gōngyuán|孩子们在滑板公园。|滑板公园
+coworking space|共享办公空间|gòngxiǎng bàngōng kōngjiān|她在共享办公空间租了一张桌子。|共享办公空间
+basketball court|篮球场|lánqiúchǎng|他们放学后在篮球场玩。|篮球场
+matcha|抹茶|mǒchá|她点了一杯抹茶拿铁。|抹茶
+karaoke|卡拉OK|kǎlā OK|晚饭后我们去唱了卡拉OK。|卡拉OK
+playing cards|扑克牌|pūkèpái|他洗了洗扑克牌。|扑克牌
+magic trick|魔术|móshù|他用硬币给我们变了个魔术。|魔术
+checkers|国际跳棋|guójì tiàoqí|爷爷教我下国际跳棋。|国际跳棋
+bubble tea|珍珠奶茶|zhēnzhū nǎichá|我们排队买珍珠奶茶。|珍珠奶茶
+origami|折纸|zhézhǐ|她用折纸折了一只鹤。|折纸
+embroidery|刺绣|cìxiù|那个靠垫上有漂亮的刺绣。|刺绣
+watercolor|水彩画|shuǐcǎihuà|她用水彩画了那片湖。|水彩
+iced coffee|冰咖啡|bīng kāfēi|请给我一杯冰咖啡。|冰咖啡
+club sandwich|总汇三明治|zǒnghuì sānmíngzhì|午饭我点了总汇三明治。|总汇三明治
+edamame|毛豆|máodòu|我们点了毛豆配饮料。|毛豆
+garlic bread|蒜香面包|suànxiāng miànbāo|意面配有蒜香面包。|蒜香面包
+baked potato|烤土豆|kǎo tǔdòu|请给我一个配酸奶油的烤土豆。|烤土豆
+caesar salad|凯撒沙拉|kǎisā shālā|她点了凯撒沙拉。|凯撒沙拉
+poached egg|水波蛋|shuǐbōdàn|我吃了放在吐司上的水波蛋。|水波蛋
+frozen yogurt|冻酸奶|dòng suānnǎi|我们去吃冻酸奶吧。|冻酸奶
+cinnamon roll|肉桂卷|ròuguìjuǎn|那家面包店卖热乎乎的肉桂卷。|肉桂卷
+danish pastry|丹麦酥|dānmàisū|我配着咖啡吃了一个丹麦酥。|丹麦酥
+baguette|法棍面包|fǎgùn miànbāo|她在面包店买了一根法棍面包。|法棍面包
+sourdough|酸种面包|suānzhǒng miànbāo|这个酸种面包外皮很脆。|酸种面包
+whole wheat bread|全麦面包|quánmài miànbāo|我更喜欢全麦面包。|全麦面包
+ciabatta|恰巴塔面包|qiàbātǎ miànbāo|那个三明治是用恰巴塔面包做的。|恰巴塔面包
+flatbread|薄饼|báobǐng|我们就着热薄饼吃咖喱。|薄饼
+pita|皮塔饼|pítǎbǐng|把沙拉塞进皮塔饼里。|皮塔饼
+hummus|鹰嘴豆泥|yīngzuǐdòu ní|把胡萝卜蘸鹰嘴豆泥吃。|鹰嘴豆泥
+falafel|炸豆丸子|zhá dòu wánzi|我点了一个炸豆丸子卷饼。|炸豆丸子
+kimchi|韩国泡菜|hánguó pàocài|这个韩国泡菜很辣。|韩国泡菜
+udon|乌冬面|wūdōngmiàn|午饭我吃了热乌冬面。|乌冬面
+soba|荞麦面|qiáomàimiàn|夏天我喜欢吃冷荞麦面。|荞麦面
+lasagna|千层面|qiāncéngmiàn|妈妈晚饭做了千层面。|千层面
+risotto|意式烩饭|yìshì huìfàn|蘑菇意式烩饭很绵滑。|意式烩饭
+paella|西班牙海鲜饭|xībānyá hǎixiānfàn|我们一起分吃了一大锅西班牙海鲜饭。|西班牙海鲜饭
+nachos|玉米片|yùmǐpiàn|我们边看比赛边吃玉米片。|玉米片
+quesadilla|墨西哥芝士饼|mòxīgē zhīshìbǐng|我做了一个墨西哥芝士饼。|墨西哥芝士饼
+crepe|可丽饼|kělìbǐng|她吃了一个草莓可丽饼。|可丽饼
+granola|格兰诺拉麦片|gélánnuòlā màipiàn|我每天早上吃格兰诺拉麦片配牛奶。|格兰诺拉麦片
+trail mix|什锦果仁|shíjǐn guǒrén|带些什锦果仁去远足。|什锦果仁
+protein shake|蛋白奶昔|dànbái nǎixī|他健身后喝蛋白奶昔。|蛋白奶昔
+meatloaf|烤肉卷|kǎo ròujuǎn|我们吃了烤肉卷和土豆泥。|烤肉卷
+chowder|海鲜浓汤|hǎixiān nóngtāng|这里的蛤蜊海鲜浓汤最好喝。|海鲜浓汤
+quiche|法式咸派|fǎshì xiánpài|她烤了一个菠菜法式咸派。|法式咸派
+marmalade|橘子酱|júzijiàng|我在吐司上抹了橘子酱。|橘子酱
+tempura|天妇罗|tiānfùluó|虾天妇罗很酥脆。|天妇罗
+trekking pole|登山杖|dēngshānzhàng|在陡峭的山路上登山杖很有用。|登山杖
+carbon monoxide detector|一氧化碳报警器|yīyǎnghuàtàn bàojǐngqì|每个家庭都应该有一氧化碳报警器。|一氧化碳报警器
+doorbell camera|可视门铃|kěshì ménlíng|我从可视门铃里看到了快递员。|可视门铃
+robot vacuum|扫地机器人|sǎodì jīqìrén|扫地机器人每天打扫地板。|扫地机器人
+cordless drill|无线电钻|wúxiàn diànzuàn|他用无线电钻装了架子。|无线电钻
+electric toothbrush|电动牙刷|diàndòng yáshuā|每晚给电动牙刷充电。|电动牙刷
+electric shaver|电动剃须刀|diàndòng tìxūdāo|他用电动剃须刀刮胡子。|电动剃须刀
+selfie stick|自拍杆|zìpāigān|她用自拍杆拍了合影。|自拍杆
+ring light|环形补光灯|huánxíng bǔguāngdēng|她视频通话时用环形补光灯。|环形补光灯
+memory foam|记忆棉|jìyìmián|这个枕头是记忆棉做的。|记忆棉
+fitted sheet|床笠|chuánglì|把床笠套在床垫上。|床笠
+bay window|凸窗|tūchuāng|猫在凸窗上睡觉。|凸窗
+french door|落地双开门|luòdì shuāngkāimén|落地双开门朝露台打开。|落地双开门
+carport|车棚|chēpéng|把车停在车棚下。|车棚
+gyoza|煎饺|jiānjiǎo|这些煎饺底部很脆。|煎饺
+shingle|屋顶木瓦|wūdǐng mùwǎ|暴风雨把一块屋顶木瓦吹掉了。|屋顶木瓦
+boiler|锅炉|guōlú|锅炉给整栋楼供暖。|锅炉
+radiator|暖气片|nuǎnqìpiàn|把湿手套挂在暖气片上。|暖气片
+pendant light|吊灯|diàodēng|餐桌上方挂着一盏吊灯。|吊灯
+motion sensor|人体感应器|réntǐ gǎnyìngqì|那盏灯装有人体感应器。|人体感应器
+latch|门闩|ménshuān|关上门，把门闩插上。|门闩
+soy milk|豆浆|dòujiāng|我在咖啡里加豆浆。|豆浆
+oat milk|燕麦奶|yànmàinǎi|用燕麦奶做拿铁。|燕麦奶
+discretionary|酌情决定的|zhuóqíng juédìng de|那笔奖金由公司酌情决定。|酌情决定
+finite|有限的|yǒuxiàn de|我们的资源是有限的。|有限
+incremental|逐步的|zhúbù de|我们做了逐步的改进。|逐步
+legitimate|正当的|zhèngdàng de|这是一个正当的问题。|正当
+sports drink|运动饮料|yùndòng yǐnliào|运动后喝运动饮料。|运动饮料
+plausible|似乎可信的|sìhū kěxìn de|他的借口听起来似乎可信。|似乎可信
+tax-deductible|可抵税的|kě dǐshuì de|向那家慈善机构的捐款可抵税。|可抵税
+transferable|可转让的|kě zhuǎnràng de|这张票不可转让。|不可转让
+unclaimed|无人认领的|wúrén rènlǐng de|无人认领的包将被移走。|无人认领
+miso|日本味噌|rìběn wèicēng|把日本味噌化在汤里。|日本味噌
+mitigate|减轻|jiǎnqīng|树木有助于减轻炎热。|减轻
+prorate|按比例计算|àn bǐlì jìsuàn|您第一个月的房租将按比例计算。|按比例计算
+remit|汇付|huìfù|请在三十天内汇付款项。|汇付
+revoke|吊销|diàoxiāo|他的驾照被吊销了。|吊销
+subcontract|分包|fēnbāo|清洁工作我们分包出去。|分包
+transcribe|转写|zhuǎnxiě|请把采访内容转写下来。|转写
+wasabi|芥末|jièmo|我放了太多芥末。|芥末

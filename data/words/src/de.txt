@@ -7798,3 +7798,103 @@ scoreboard|die Anzeigetafel|/ˈanˌtsaɪ̯ɡəˌtaːfl̩/|Schau auf die Anzeiget
 workbook|das Arbeitsheft|/ˈaʁbaɪ̯tsˌhɛft/|Mach die Seiten 10 bis 12 im Arbeitsheft.|Arbeitsheft
 protractor|der Winkelmesser|/ˈvɪŋkl̩ˌmɛsɐ/|Miss den Winkel mit einem Winkelmesser.|Winkelmesser
 kettlebell|die Kettlebell|/ˈkɛtl̩bɛl/|Er trainiert jeden Morgen mit einer Kettlebell.|Kettlebell
+barista|der Barista|/baˈʁɪsta/|Der Barista machte mir einen perfekten Latte.|Barista
+bartender|der Barkeeper|/ˈbaːɐ̯ˌkiːpɐ/|Der Barkeeper mixte uns zwei Drinks.|Barkeeper
+takoyaki|die Takoyaki|/takoˈjaːki/|Wir aßen Takoyaki auf dem Fest.|Takoyaki
+optician|der Optiker|/ˈɔptɪkɐ/|Der Optiker half mir, ein neues Gestell auszusuchen.|Optiker
+physical therapist|der Physiotherapeut|/fyzi̯oteʁaˈpɔɪ̯t/|Der Physiotherapeut zeigte mir einige Dehnübungen.|Physiotherapeut
+landscaper|der Landschaftsgärtner|/ˈlantʃaftsˌɡɛʁtnɐ/|Wir haben einen Landschaftsgärtner für den Garten engagiert.|Landschaftsgärtner
+wedding planner|der Hochzeitsplaner|/ˈhɔxtsaɪ̯tsˌplaːnɐ/|Der Hochzeitsplaner hat den Saal gebucht.|Hochzeitsplaner
+statistician|der Statistiker|/ʃtaˈtɪstɪkɐ/|Der Statistiker analysierte die Umfragedaten.|Statistiker
+actuary|der Versicherungsmathematiker|/fɛɐ̯ˈzɪçəʁʊŋsmateˌmaːtɪkɐ/|Ein Versicherungsmathematiker berechnet Versicherungsrisiken.|Versicherungsmathematiker
+dim sum|die Dim Sum|/dɪm sʊm/|Am Sonntag gingen wir Dim Sum essen.|Dim Sum
+nail salon|das Nagelstudio|/ˈnaːɡl̩ˌʃtuːdi̯o/|Sie hat sich im Nagelstudio die Nägel machen lassen.|Nagelstudio
+botanical garden|der botanische Garten|/boˈtaːnɪʃə ˈɡaʁtn̩/|Im botanischen Garten sahen wir seltene Blumen.|botanischen Garten
+pawn shop|das Pfandhaus|/ˈpfantˌhaʊ̯s/|Er verkaufte seine alte Gitarre im Pfandhaus.|Pfandhaus
+skate park|der Skatepark|/ˈskeːtˌpaʁk/|Die Kinder sind im Skatepark.|Skatepark
+coworking space|der Coworking-Space|/koˈvœːɐ̯kɪŋˌspeːs/|Sie mietet einen Schreibtisch in einem Coworking-Space.|Coworking-Space
+basketball court|der Basketballplatz|/ˈbaːskətbalˌplats/|Sie spielen nach der Schule auf dem Basketballplatz.|Basketballplatz
+matcha|der Matcha|/ˈmatʃa/|Sie bestellte einen Matcha-Latte.|Matcha
+karaoke|das Karaoke|/kaʁaˈoːkə/|Nach dem Essen sangen wir Karaoke.|Karaoke
+playing cards|die Spielkarten|/ˈʃpiːlˌkaʁtn̩/|Er mischte die Spielkarten.|Spielkarten
+magic trick|der Zaubertrick|/ˈtsaʊ̯bɐˌtʁɪk/|Er zeigte uns einen Zaubertrick mit einer Münze.|Zaubertrick
+checkers|das Damespiel|/ˈdaːməˌʃpiːl/|Opa brachte mir das Damespiel bei.|Damespiel
+bubble tea|der Bubble Tea|/ˈbabl̩ tiː/|Wir standen für Bubble Tea an.|Bubble Tea
+origami|das Origami|/oʁiˈɡaːmi/|Sie faltete einen Kranich als Origami.|Origami
+embroidery|die Stickerei|/ʃtɪkəˈʁaɪ̯/|Das Kissen hat eine schöne Stickerei.|Stickerei
+watercolor|das Aquarell|/akvaˈʁɛl/|Sie malte den See als Aquarell.|Aquarell
+iced coffee|der Eiskaffee|/ˈaɪ̯skaˌfeː/|Einen Eiskaffee, bitte.|Eiskaffee
+club sandwich|das Clubsandwich|/ˈklapˌzɛntvɪtʃ/|Ich bestellte ein Clubsandwich zum Mittagessen.|Clubsandwich
+edamame|die Edamame|/edaˈmaːmə/|Wir bestellten Edamame zu den Getränken.|Edamame
+garlic bread|das Knoblauchbrot|/ˈknoːplaʊ̯xˌbʁoːt/|Zur Pasta gibt es Knoblauchbrot.|Knoblauchbrot
+baked potato|die Ofenkartoffel|/ˈoːfn̩kaʁˌtɔfl̩/|Ich hätte gern eine Ofenkartoffel mit Sauerrahm.|Ofenkartoffel
+caesar salad|der Caesar Salad|/ˈsiːzɐ ˈsɛlət/|Sie bestellte einen Caesar Salad.|Caesar Salad
+poached egg|das pochierte Ei|/pɔˈʃiːɐ̯tə aɪ̯/|Ich aß ein pochiertes Ei auf Toast.|pochiertes Ei
+frozen yogurt|der Frozen Yogurt|/ˈfʁoːzn̩ ˈjoːɡʊʁt/|Lass uns Frozen Yogurt essen.|Frozen Yogurt
+cinnamon roll|die Zimtschnecke|/ˈtsɪmtˌʃnɛkə/|Die Bäckerei verkauft warme Zimtschnecken.|Zimtschnecken
+danish pastry|das Plundergebäck|/ˈplʊndɐɡəˌbɛk/|Zum Kaffee aß ich ein Plundergebäck.|Plundergebäck
+baguette|das Baguette|/baˈɡɛt/|Sie kaufte ein Baguette beim Bäcker.|Baguette
+sourdough|das Sauerteigbrot|/ˈzaʊ̯ɐtaɪ̯kˌbʁoːt/|Dieses Sauerteigbrot hat eine knusprige Kruste.|Sauerteigbrot
+whole wheat bread|das Vollkornbrot|/ˈfɔlkɔʁnˌbʁoːt/|Ich mag lieber Vollkornbrot.|Vollkornbrot
+ciabatta|das Ciabatta|/tʃaˈbata/|Das Sandwich ist mit Ciabatta gemacht.|Ciabatta
+flatbread|das Fladenbrot|/ˈflaːdn̩ˌbʁoːt/|Wir aßen Curry mit warmem Fladenbrot.|Fladenbrot
+pita|das Pitabrot|/ˈpiːtaˌbʁoːt/|Füll das Pitabrot mit Salat.|Pitabrot
+hummus|der Hummus|/ˈhʊmʊs/|Tunk die Karotten in den Hummus.|Hummus
+falafel|die Falafel|/faˈlaːfl̩/|Ich bestellte einen Falafel-Wrap.|Falafel
+kimchi|das Kimchi|/ˈkɪmtʃi/|Dieses Kimchi ist sehr scharf.|Kimchi
+udon|die Udon-Nudeln|/ˈuːdɔnˌnuːdl̩n/|Ich aß mittags heiße Udon-Nudeln.|Udon-Nudeln
+soba|die Buchweizennudeln|/ˈbuːxvaɪ̯tsn̩ˌnuːdl̩n/|Im Sommer mag ich kalte Buchweizennudeln.|Buchweizennudeln
+lasagna|die Lasagne|/laˈzanjə/|Mama hat Lasagne zum Abendessen gemacht.|Lasagne
+risotto|das Risotto|/ʁiˈzɔto/|Das Pilzrisotto war cremig.|Pilzrisotto
+paella|die Paella|/paˈɛlja/|Wir teilten uns eine große Paella.|Paella
+nachos|die Nachos|/ˈnatʃos/|Wir aßen Nachos beim Spiel.|Nachos
+quesadilla|die Quesadilla|/kezaˈdɪlja/|Ich habe eine Käse-Quesadilla gemacht.|Käse-Quesadilla
+crepe|der Crêpe|/kʁɛp/|Sie aß einen Erdbeer-Crêpe.|Erdbeer-Crêpe
+granola|das Knuspermüsli|/ˈknʊspɐˌmyːsli/|Ich esse jeden Morgen Knuspermüsli mit Milch.|Knuspermüsli
+trail mix|das Studentenfutter|/ʃtuˈdɛntn̩ˌfʊtɐ/|Pack Studentenfutter für die Wanderung ein.|Studentenfutter
+protein shake|der Proteinshake|/pʁoteˈiːnˌʃeːk/|Er trinkt nach dem Training einen Proteinshake.|Proteinshake
+meatloaf|der Hackbraten|/ˈhakˌbʁaːtn̩/|Wir aßen Hackbraten mit Kartoffelbrei.|Hackbraten
+chowder|die Muschelsuppe|/ˈmʊʃl̩ˌzʊpə/|Hier ist die Muschelsuppe am besten.|Muschelsuppe
+quiche|die Quiche|/kɪʃ/|Sie backte eine Spinat-Quiche.|Spinat-Quiche
+marmalade|die Orangenmarmelade|/oˈʁɑ̃ːʒənmaʁməˌlaːdə/|Ich strich Orangenmarmelade auf den Toast.|Orangenmarmelade
+tempura|das Tempura|/tɛmˈpuːʁa/|Das Garnelen-Tempura war knusprig.|Garnelen-Tempura
+trekking pole|der Wanderstock|/ˈvandɐˌʃtɔk/|Ein Wanderstock hilft auf steilen Wegen.|Wanderstock
+carbon monoxide detector|der Kohlenmonoxidmelder|/ˈkoːlənmonɔˌksiːtˌmɛldɐ/|Jedes Haus sollte einen Kohlenmonoxidmelder haben.|Kohlenmonoxidmelder
+doorbell camera|die Videotürklingel|/ˈviːdeoˌtyːɐ̯klɪŋl̩/|Ich sah den Boten über die Videotürklingel.|Videotürklingel
+robot vacuum|der Saugroboter|/ˈzaʊ̯kʁoˌbɔtɐ/|Der Saugroboter reinigt jeden Tag den Boden.|Saugroboter
+cordless drill|der Akkuschrauber|/ˈakuˌʃʁaʊ̯bɐ/|Er montierte das Regal mit dem Akkuschrauber.|Akkuschrauber
+electric toothbrush|die elektrische Zahnbürste|/eˈlɛktʁɪʃə ˈtsaːnˌbʏʁstə/|Lade die elektrische Zahnbürste jeden Abend.|elektrische Zahnbürste
+electric shaver|der Elektrorasierer|/eˈlɛktʁoʁaˌziːʁɐ/|Er rasiert sich mit einem Elektrorasierer.|Elektrorasierer
+selfie stick|der Selfiestick|/ˈzɛlfiˌstɪk/|Sie machte ein Gruppenfoto mit dem Selfiestick.|Selfiestick
+ring light|das Ringlicht|/ˈʁɪŋˌlɪçt/|Sie benutzt ein Ringlicht für Videoanrufe.|Ringlicht
+memory foam|der Memory-Schaum|/ˈmɛməʁiˌʃaʊ̯m/|Dieses Kissen ist aus Memory-Schaum.|Memory-Schaum
+fitted sheet|das Spannbettlaken|/ˈʃpanbɛtˌlaːkn̩/|Zieh das Spannbettlaken über die Matratze.|Spannbettlaken
+bay window|das Erkerfenster|/ˈɛʁkɐˌfɛnstɐ/|Die Katze schläft im Erkerfenster.|Erkerfenster
+french door|die Flügeltür|/ˈflyːɡl̩ˌtyːɐ̯/|Die Flügeltür führt auf die Terrasse.|Flügeltür
+carport|der Carport|/ˈkaːɐ̯pɔʁt/|Park das Auto unter dem Carport.|Carport
+gyoza|die Gyoza|/ˈɡjoːza/|Diese Gyoza sind unten knusprig.|Gyoza
+shingle|die Dachschindel|/ˈdaxˌʃɪndl̩/|Der Sturm riss eine Dachschindel vom Dach.|Dachschindel
+boiler|der Heizkessel|/ˈhaɪ̯tsˌkɛsl̩/|Der Heizkessel heizt das ganze Gebäude.|Heizkessel
+radiator|der Heizkörper|/ˈhaɪ̯tsˌkœʁpɐ/|Häng die nassen Handschuhe an den Heizkörper.|Heizkörper
+pendant light|die Pendelleuchte|/ˈpɛndl̩ˌlɔɪ̯çtə/|Über dem Tisch hängt eine Pendelleuchte.|Pendelleuchte
+motion sensor|der Bewegungsmelder|/bəˈveːɡʊŋsˌmɛldɐ/|Die Lampe hat einen Bewegungsmelder.|Bewegungsmelder
+latch|die Klinke des Riegels|/ˈklɪŋkə dɛs ˈʁiːɡl̩s/|Schließ das Tor und heb die Klinke des Riegels.|Klinke des Riegels
+soy milk|die Sojamilch|/ˈzoːjaˌmɪlç/|Ich nehme Sojamilch in den Kaffee.|Sojamilch
+oat milk|die Hafermilch|/ˈhaːfɐˌmɪlç/|Mach den Latte mit Hafermilch.|Hafermilch
+discretionary|freiwillig gewährt|/ˈfʁaɪ̯vɪlɪç ɡəˈvɛːɐ̯t/|Der Bonus wird freiwillig gewährt.|freiwillig gewährt
+finite|begrenzt|/bəˈɡʁɛntst/|Unsere Ressourcen sind begrenzt.|begrenzt
+incremental|schrittweise|/ˈʃʁɪtˌvaɪ̯zə/|Wir haben schrittweise Verbesserungen gemacht.|schrittweise
+legitimate|legitim|/leɡiˈtiːm/|Das ist eine legitime Frage.|legitime
+sports drink|das Sportgetränk|/ˈʃpɔʁtɡəˌtʁɛŋk/|Trink nach dem Sport ein Sportgetränk.|Sportgetränk
+plausible|plausibel|/plaʊ̯ˈziːbl̩/|Seine Ausrede klang plausibel.|plausibel
+tax-deductible|steuerlich absetzbar|/ˈʃtɔɪ̯ɐlɪç ˈapzɛtsbaːɐ̯/|Spenden an den Verein sind steuerlich absetzbar.|steuerlich absetzbar
+transferable|übertragbar|/yːbɐˈtʁaːkbaːɐ̯/|Dieses Ticket ist nicht übertragbar.|übertragbar
+unclaimed|nicht abgeholt|/nɪçt ˈapɡəhoːlt/|Nicht abgeholte Taschen werden entfernt.|Nicht abgeholte
+miso|das Miso|/ˈmiːzo/|Rühr das Miso in die Suppe.|Miso
+mitigate|mildern|/ˈmɪldɐn/|Bäume helfen, die Hitze zu mildern.|mildern
+prorate|anteilig berechnen|/ˈantaɪ̯lɪç bəˈʁɛçnən/|Wir werden die erste Monatsmiete anteilig berechnen.|anteilig berechnen
+remit|überweisen|/yːbɐˈvaɪ̯zn̩/|Bitte überweisen Sie den Betrag innerhalb von 30 Tagen.|überweisen
+revoke|entziehen|/ɛntˈtsiːən/|Man hat ihm den Führerschein entzogen.|entzogen
+subcontract|an Subunternehmer vergeben|/an ˈzʊpʔʊntɐˌneːmɐ fɛɐ̯ˈɡeːbn̩/|Wir vergeben die Reinigung an Subunternehmer.|an Subunternehmer
+transcribe|transkribieren|/tʁanskʁiˈbiːʁən/|Bitte transkribieren Sie das Interview.|transkribieren
+wasabi|der Wasabi|/vaˈzaːbi/|Ich habe zu viel Wasabi genommen.|Wasabi

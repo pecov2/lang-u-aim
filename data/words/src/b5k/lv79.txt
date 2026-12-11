@@ -1,0 +1,100 @@
+barista|3|ps
+bartender|3|ps
+takoyaki|4|fd
+optician|5|ps
+physical therapist|4|ps
+landscaper|4|ps
+wedding planner|4|ps
+statistician|5|ps
+actuary|5|ps
+dim sum|4|fd
+nail salon|4|pl
+botanical garden|4|pl
+pawn shop|4|pl
+skate park|4|pl
+coworking space|4|pl
+basketball court|4|sp
+matcha|3|fd
+karaoke|3|sp
+playing cards|3|sp
+magic trick|3|sp
+checkers|4|sp
+bubble tea|3|fd
+origami|3|sp
+embroidery|4|sp
+watercolor|4|sp
+iced coffee|3|fd
+club sandwich|4|fd
+edamame|3|fd
+garlic bread|4|fd
+baked potato|4|fd
+caesar salad|4|fd
+poached egg|4|fd
+frozen yogurt|3|fd
+cinnamon roll|4|fd
+danish pastry|4|fd
+baguette|3|fd
+sourdough|4|fd
+whole wheat bread|4|fd
+ciabatta|5|fd
+flatbread|4|fd
+pita|4|fd
+hummus|4|fd
+falafel|4|fd
+kimchi|3|fd
+udon|3|fd
+soba|4|fd
+lasagna|3|fd
+risotto|4|fd
+paella|4|fd
+nachos|4|fd
+quesadilla|4|fd
+crepe|3|fd
+granola|3|fd
+trail mix|4|fd
+protein shake|4|fd
+meatloaf|4|fd
+chowder|5|fd
+quiche|5|fd
+marmalade|4|fd
+tempura|3|fd
+trekking pole|4|sp
+carbon monoxide detector|5|hm
+doorbell camera|4|hm
+robot vacuum|3|hm
+cordless drill|4|hm
+electric toothbrush|3|hm
+electric shaver|4|hm
+selfie stick|3|pc
+ring light|4|pc
+memory foam|4|hm
+fitted sheet|4|hm
+bay window|4|hm
+french door|4|hm
+carport|4|hm
+gyoza|3|fd
+shingle|5|hm
+boiler|4|hm
+radiator|4|hm
+pendant light|4|hm
+motion sensor|4|hm
+latch|5|hm
+soy milk|3|fd
+oat milk|4|fd
+discretionary|5|ad
+finite|5|ad
+incremental|5|ad
+legitimate|5|ad
+sports drink|3|fd
+plausible|5|ad
+tax-deductible|5|ad
+transferable|5|ad
+unclaimed|5|ad
+miso|4|fd
+mitigate|5|vb
+prorate|5|vb
+remit|5|vb
+revoke|5|vb
+subcontract|5|vb
+transcribe|5|vb
+wasabi|3|fd

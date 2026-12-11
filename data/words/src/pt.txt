@@ -7798,3 +7798,103 @@ scoreboard|o placar|/plaˈkaʁ/|Olha o placar!|placar
 workbook|o caderno de exercícios|/kaˈdeʁnu dʒi ezeʁˈsisjus/|Faça as páginas 10 a 12 do caderno de exercícios.|caderno de exercícios
 protractor|o transferidor|/tɾɐ̃sfeɾiˈdoʁ/|Meça o ângulo com um transferidor.|transferidor
 kettlebell|o kettlebell|/ˈkɛtʃiwbɛw/|Ele treina com kettlebell toda manhã.|kettlebell
+barista|o barista|/baˈɾistɐ/|O barista fez um latte perfeito para mim.|barista
+bartender|o bartender|/baʁˈtẽdeʁ/|O bartender preparou dois drinques para nós.|bartender
+takoyaki|o takoyaki|/takoˈjaki/|Comemos takoyaki no festival.|takoyaki
+optician|o óptico|/ˈɔptʃiku/|O óptico me ajudou a escolher a armação nova.|óptico
+physical therapist|o fisioterapeuta esportivo|/fizjoteɾaˈpewtɐ ispoʁˈtʃivu/|O fisioterapeuta esportivo me mostrou alguns alongamentos.|fisioterapeuta esportivo
+landscaper|o paisagista|/pajzaˈʒistɐ/|Contratamos um paisagista para refazer o jardim.|paisagista
+wedding planner|o organizador de casamentos|/oʁɡɐnizaˈdoʁ dʒi kazaˈmẽtus/|O organizador de casamentos reservou o local.|organizador de casamentos
+statistician|o estatístico|/istaˈtʃistʃiku/|O estatístico analisou os dados da pesquisa.|estatístico
+actuary|o atuário|/atuˈaɾju/|Um atuário calcula riscos de seguros.|atuário
+dim sum|o dim sum|/dʒĩ ˈsũ/|No domingo fomos comer dim sum.|dim sum
+nail salon|o salão de manicure|/saˈlɐ̃w dʒi maniˈkuɾi/|Ela fez as unhas no salão de manicure.|salão de manicure
+botanical garden|o jardim botânico|/ʒaʁˈdʒĩ boˈtɐniku/|Vimos flores raras no jardim botânico.|jardim botânico
+pawn shop|a casa de penhores|/ˈkazɐ dʒi peˈɲɔɾis/|Ele vendeu o violão velho numa casa de penhores.|casa de penhores
+skate park|a pista de skate|/ˈpistɐ dʒi isˈkejtʃi/|As crianças estão na pista de skate.|pista de skate
+coworking space|o espaço de coworking|/isˈpasu dʒi koˈwoʁkĩ/|Ela aluga uma mesa num espaço de coworking.|espaço de coworking
+basketball court|a quadra de basquete|/ˈkwadɾɐ dʒi basˈketʃi/|Eles jogam na quadra de basquete depois da aula.|quadra de basquete
+matcha|o matcha|/ˈmatʃɐ/|Ela pediu um latte de matcha.|matcha
+karaoke|o karaokê|/kaɾaoˈke/|Cantamos no karaokê depois do jantar.|karaokê
+playing cards|o baralho|/baˈɾaʎu/|Ele embaralhou o baralho.|baralho
+magic trick|o truque de mágica|/ˈtɾuki dʒi ˈmaʒikɐ/|Ele mostrou um truque de mágica com uma moeda.|truque de mágica
+checkers|o jogo de damas|/ˈʒoɡu dʒi ˈdɐmɐs/|O vovô me ensinou o jogo de damas.|jogo de damas
+bubble tea|o chá de bolhas|/ʃa dʒi ˈboʎɐs/|Fizemos fila para comprar chá de bolhas.|chá de bolhas
+origami|o origami|/oɾiˈɡɐmi/|Ela dobrou um tsuru em origami.|origami
+embroidery|o bordado|/boʁˈdadu/|A almofada tem um bordado lindo.|bordado
+watercolor|a aquarela|/akwaˈɾɛlɐ/|Ela pintou o lago em aquarela.|aquarela
+iced coffee|o café gelado|/kaˈfɛ ʒeˈladu/|Um café gelado, por favor.|café gelado
+club sandwich|o sanduíche club|/sɐ̃duˈiʃi ˈklabi/|Pedi um sanduíche club no almoço.|sanduíche club
+edamame|o edamame|/edaˈmɐmi/|Pedimos edamame com as bebidas.|edamame
+garlic bread|o pão de alho|/pɐ̃w dʒi ˈaʎu/|A massa vem com pão de alho.|pão de alho
+baked potato|a batata assada|/baˈtatɐ aˈsadɐ/|Quero uma batata assada com creme azedo.|batata assada
+caesar salad|a salada Caesar|/saˈladɐ ˈsezaʁ/|Ela pediu uma salada Caesar.|salada Caesar
+poached egg|o ovo pochê|/ˈovu poˈʃe/|Comi um ovo pochê na torrada.|ovo pochê
+frozen yogurt|o iogurte gelado|/joˈɡuʁtʃi ʒeˈladu/|Vamos tomar iogurte gelado.|iogurte gelado
+cinnamon roll|o rolinho de canela|/ʁoˈliɲu dʒi kaˈnɛlɐ/|A padaria vende rolinhos de canela quentinhos.|rolinhos de canela
+danish pastry|o folhado dinamarquês|/foˈʎadu dʒinamaʁˈkes/|Comi um folhado dinamarquês com o café.|folhado dinamarquês
+baguette|a baguete|/baˈɡɛtʃi/|Ela comprou uma baguete na padaria.|baguete
+sourdough|o pão de fermentação natural|/pɐ̃w dʒi feʁmẽtaˈsɐ̃w natuˈɾaw/|Este pão de fermentação natural tem a casca crocante.|pão de fermentação natural
+whole wheat bread|o pão integral|/pɐ̃w ĩteˈɡɾaw/|Prefiro pão integral.|pão integral
+ciabatta|a ciabatta|/tʃaˈbatɐ/|O sanduíche é feito com ciabatta.|ciabatta
+flatbread|o pão sírio|/pɐ̃w ˈsiɾju/|Comemos curry com pão sírio quentinho.|pão sírio
+pita|o pão pita|/pɐ̃w ˈpitɐ/|Recheie o pão pita com salada.|pão pita
+hummus|o homus|/ˈomus/|Mergulhe as cenouras no homus.|homus
+falafel|o falafel|/falaˈfɛw/|Pedi um wrap de falafel.|falafel
+kimchi|o kimchi|/ˈkĩtʃi/|Este kimchi é muito apimentado.|kimchi
+udon|o udon|/uˈdõ/|Comi udon quente no almoço.|udon
+soba|o macarrão de trigo-sarraceno|/makaˈʁɐ̃w dʒi ˈtɾiɡu saʁaˈsenu/|No verão gosto de macarrão de trigo-sarraceno gelado.|macarrão de trigo-sarraceno
+lasagna|a lasanha|/laˈzɐɲɐ/|A mamãe fez lasanha para o jantar.|lasanha
+risotto|o risoto|/ʁiˈzotu/|O risoto de cogumelos estava cremoso.|risoto
+paella|a paella|/paˈeʎɐ/|Dividimos uma paella grande.|paella
+nachos|os nachos|/ˈnaʃus/|Comemos nachos vendo o jogo.|nachos
+quesadilla|a quesadilla|/kezaˈdʒiʎɐ/|Fiz uma quesadilla de queijo.|quesadilla
+crepe|o crepe|/ˈkɾɛpi/|Ela comeu um crepe de morango.|crepe
+granola|a granola|/ɡɾaˈnɔlɐ/|Como granola com leite toda manhã.|granola
+trail mix|o mix de castanhas|/miks dʒi kasˈtɐɲɐs/|Leve um mix de castanhas para a trilha.|mix de castanhas
+protein shake|o shake de proteína|/ˈʃejki dʒi pɾoteˈinɐ/|Ele toma um shake de proteína depois da academia.|shake de proteína
+meatloaf|o bolo de carne|/ˈbolu dʒi ˈkaʁni/|Comemos bolo de carne com purê.|bolo de carne
+chowder|a sopa cremosa de mariscos|/ˈsopɐ kɾeˈmɔzɐ dʒi maˈɾiskus/|Aqui a sopa cremosa de mariscos é a melhor.|sopa cremosa de mariscos
+quiche|a quiche|/ˈkiʃi/|Ela assou uma quiche de espinafre.|quiche
+marmalade|a geleia de laranja|/ʒeˈlejɐ dʒi laˈɾɐ̃ʒɐ/|Passei geleia de laranja na torrada.|geleia de laranja
+tempura|o tempurá|/tẽpuˈɾa/|O tempurá de camarão estava crocante.|tempurá
+trekking pole|o bastão de caminhada|/basˈtɐ̃w dʒi kamiˈɲadɐ/|O bastão de caminhada ajuda em trilhas íngremes.|bastão de caminhada
+carbon monoxide detector|o detector de monóxido de carbono|/deteˈktoʁ dʒi moˈnɔksidu dʒi kaʁˈbonu/|Toda casa deveria ter um detector de monóxido de carbono.|detector de monóxido de carbono
+doorbell camera|a campainha com câmera|/kɐ̃paˈĩɲɐ kõ ˈkɐmeɾɐ/|Vi o entregador pela campainha com câmera.|campainha com câmera
+robot vacuum|o robô aspirador|/ʁoˈbo aspiɾaˈdoʁ/|O robô aspirador limpa o chão todo dia.|robô aspirador
+cordless drill|a furadeira sem fio|/fuɾaˈdejɾɐ sẽj ˈfiu/|Ele instalou a prateleira com uma furadeira sem fio.|furadeira sem fio
+electric toothbrush|a escova de dentes elétrica|/isˈkovɐ dʒi ˈdẽtʃis eˈlɛtɾikɐ/|Carregue a escova de dentes elétrica toda noite.|escova de dentes elétrica
+electric shaver|o barbeador elétrico|/baʁbjaˈdoʁ eˈlɛtɾiku/|Ele se barbeia com um barbeador elétrico.|barbeador elétrico
+selfie stick|o pau de selfie|/paw dʒi ˈsɛwfi/|Ela tirou uma foto em grupo com o pau de selfie.|pau de selfie
+ring light|o ring light|/ʁĩɡ ˈlajtʃi/|Ela usa um ring light nas videochamadas.|ring light
+memory foam|a espuma viscoelástica|/isˈpumɐ viskoeˈlastʃikɐ/|Este travesseiro é de espuma viscoelástica.|espuma viscoelástica
+fitted sheet|o lençol de elástico|/lẽˈsɔw dʒi eˈlastʃiku/|Coloque o lençol de elástico no colchão.|lençol de elástico
+bay window|a janela saliente|/ʒaˈnɛlɐ saliˈẽtʃi/|O gato dorme na janela saliente.|janela saliente
+french door|a porta-balcão|/ˈpɔʁtɐ bawˈkɐ̃w/|A porta-balcão dá para o pátio.|porta-balcão
+carport|a cobertura para carro|/kobeʁˈtuɾɐ ˈpaɾɐ ˈkaʁu/|Estacione o carro sob a cobertura para carro.|cobertura para carro
+gyoza|o guioza|/ɡjoˈzɐ/|Estes guiozas estão crocantes por baixo.|guiozas
+shingle|a telha de madeira|/ˈteʎɐ dʒi maˈdejɾɐ/|A tempestade arrancou uma telha de madeira do telhado.|telha de madeira
+boiler|a caldeira|/kawˈdejɾɐ/|A caldeira aquece o prédio inteiro.|caldeira
+radiator|o aquecedor de parede|/akeseˈdoʁ dʒi paˈɾedʒi/|Pendure as luvas molhadas no aquecedor de parede.|aquecedor de parede
+pendant light|a luminária pendente|/luminaˈɾiɐ pẽˈdẽtʃi/|Uma luminária pendente fica sobre a mesa.|luminária pendente
+motion sensor|o sensor de movimento|/sẽˈsoʁ dʒi moviˈmẽtu/|A luz tem um sensor de movimento.|sensor de movimento
+latch|o trinco|/ˈtɾĩku/|Feche o portão e levante o trinco.|trinco
+soy milk|o leite de soja|/ˈlejtʃi dʒi ˈsɔʒɐ/|Coloco leite de soja no café.|leite de soja
+oat milk|o leite de aveia|/ˈlejtʃi dʒi aˈvejɐ/|Faça o latte com leite de aveia.|leite de aveia
+discretionary|discricionário|/dʒiskɾisjoˈnaɾju/|O bônus é discricionário.|discricionário
+finite|finito|/fiˈnitu/|Nossos recursos são finitos.|finitos
+incremental|incremental|/ĩkɾemẽˈtaw/|Fizemos melhorias incrementais.|incrementais
+legitimate|legítimo|/leˈʒitʃimu/|É uma pergunta legítima.|legítima
+sports drink|o isotônico|/izoˈtoniku/|Tome um isotônico depois do treino.|isotônico
+plausible|plausível|/plawˈzivew/|A desculpa dele parecia plausível.|plausível
+tax-deductible|dedutível do imposto|/deduˈtʃivew du ĩˈpostu/|As doações à ONG são dedutíveis do imposto.|dedutíveis do imposto
+transferable|transferível|/tɾɐ̃sfeˈɾivew/|Este ingresso não é transferível.|transferível
+unclaimed|não reclamado|/nɐ̃w ʁeklaˈmadu/|As bolsas não reclamadas serão retiradas.|não reclamadas
+miso|o missô|/miˈso/|Dissolva o missô na sopa.|missô
+mitigate|mitigar|/mitʃiˈɡaʁ/|As árvores ajudam a mitigar o calor.|mitigar
+prorate|calcular proporcionalmente|/kawkuˈlaʁ pɾopoʁsjonawˈmẽtʃi/|Vamos calcular proporcionalmente o aluguel do primeiro mês.|calcular proporcionalmente
+remit|remeter|/ʁemeˈteʁ/|Favor remeter o pagamento em 30 dias.|remeter
+revoke|revogar|/ʁevoˈɡaʁ/|Revogaram a carteira de motorista dele.|Revogaram
+subcontract|subcontratar|/subkõtɾaˈtaʁ/|Subcontratamos o serviço de limpeza.|Subcontratamos
+transcribe|transcrever|/tɾɐ̃skɾeˈveʁ/|Por favor, transcreva a entrevista.|transcreva
+wasabi|o wasabi|/waˈzabi/|Coloquei wasabi demais.|wasabi

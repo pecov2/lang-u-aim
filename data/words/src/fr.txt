@@ -7798,3 +7798,103 @@ scoreboard|le tableau de score|/ta.blo də skɔʁ/|Regarde le tableau de score !
 workbook|le cahier d'exercices|/ka.je d‿ɛɡ.zɛʁ.sis/|Fais les pages 10 à 12 du cahier d'exercices.|cahier d'exercices
 protractor|le rapporteur|/ʁa.pɔʁ.tœʁ/|Mesure l'angle avec un rapporteur.|rapporteur
 kettlebell|le kettlebell|/kɛ.tœl.bɛl/|Il s'entraîne avec un kettlebell chaque matin.|kettlebell
+barista|le barista|/ba.ʁis.ta/|Le barista m'a préparé un latte parfait.|barista
+bartender|le barman|/baʁ.man/|Le barman nous a préparé deux verres.|barman
+takoyaki|les takoyaki|/ta.ko.ja.ki/|Nous avons mangé des takoyaki au festival.|takoyaki
+optician|l'opticien|/lɔp.ti.sjɛ̃/|L'opticien m'a aidé à choisir une nouvelle monture.|opticien
+physical therapist|le kiné|/ki.ne/|Le kiné m'a montré des étirements.|kiné
+landscaper|le paysagiste|/pe.i.za.ʒist/|Nous avons engagé un paysagiste pour refaire le jardin.|paysagiste
+wedding planner|l'organisateur de mariage|/lɔʁ.ɡa.ni.za.tœʁ də ma.ʁjaʒ/|L'organisateur de mariage a réservé la salle.|organisateur de mariage
+statistician|le statisticien|/sta.tis.ti.sjɛ̃/|Le statisticien a analysé les données de l'enquête.|statisticien
+actuary|l'actuaire|/lak.tɥɛʁ/|Un actuaire calcule les risques d'assurance.|actuaire
+dim sum|les dim sum|/dim sum/|Dimanche, nous sommes allés manger des dim sum.|dim sum
+nail salon|le bar à ongles|/baʁ a ɔ̃ɡl/|Elle s'est fait faire les ongles au bar à ongles.|bar à ongles
+botanical garden|le jardin botanique|/ʒaʁ.dɛ̃ bɔ.ta.nik/|Nous avons vu des fleurs rares au jardin botanique.|jardin botanique
+pawn shop|le mont-de-piété|/mɔ̃.də.pje.te/|Il a vendu sa vieille guitare au mont-de-piété.|mont-de-piété
+skate park|le skatepark|/skɛt.paʁk/|Les enfants sont au skatepark.|skatepark
+coworking space|l'espace de coworking|/lɛs.pas də kɔ.wœʁ.kiŋ/|Elle loue un bureau dans un espace de coworking.|espace de coworking
+basketball court|le terrain de basket|/tɛ.ʁɛ̃ də bas.kɛt/|Ils jouent sur le terrain de basket après l'école.|terrain de basket
+matcha|le matcha|/ma.tʃa/|Elle a commandé un latte au matcha.|matcha
+karaoke|le karaoké|/ka.ʁa.o.ke/|Nous avons chanté au karaoké après le dîner.|karaoké
+playing cards|les cartes à jouer|/kaʁt a ʒwe/|Il a mélangé les cartes à jouer.|cartes à jouer
+magic trick|le tour de prestidigitation|/tuʁ də pʁɛs.ti.di.ʒi.ta.sjɔ̃/|Il nous a fait un tour de prestidigitation avec une pièce.|tour de prestidigitation
+checkers|le jeu de dames|/ʒø də dam/|Papi m'a appris le jeu de dames.|jeu de dames
+bubble tea|le bubble tea|/bœ.bœl ti/|Nous avons fait la queue pour un bubble tea.|bubble tea
+origami|l'origami|/lɔ.ʁi.ɡa.mi/|Elle a plié une grue en origami.|origami
+embroidery|la broderie|/bʁɔ.dʁi/|Le coussin a une belle broderie.|broderie
+watercolor|l'aquarelle|/la.kwa.ʁɛl/|Elle a peint le lac à l'aquarelle.|aquarelle
+iced coffee|le café glacé|/ka.fe ɡla.se/|Un café glacé, s'il vous plaît.|café glacé
+club sandwich|le club sandwich|/klœb sɑ̃d.witʃ/|J'ai commandé un club sandwich pour le déjeuner.|club sandwich
+edamame|les edamames|/e.da.mam/|Nous avons pris des edamames avec les boissons.|edamames
+garlic bread|le pain à l'ail|/pɛ̃ a laj/|Les pâtes sont servies avec du pain à l'ail.|pain à l'ail
+baked potato|la pomme de terre au four|/pɔm də tɛʁ o fuʁ/|Je voudrais une pomme de terre au four avec de la crème.|pomme de terre au four
+caesar salad|la salade César|/sa.lad se.zaʁ/|Elle a commandé une salade César.|salade César
+poached egg|l'œuf poché|/lœf pɔ.ʃe/|J'ai mangé un œuf poché sur du pain grillé.|œuf poché
+frozen yogurt|le yaourt glacé|/ja.uʁt ɡla.se/|Allons manger un yaourt glacé.|yaourt glacé
+cinnamon roll|le roulé à la cannelle|/ʁu.le a la ka.nɛl/|La boulangerie vend des roulés à la cannelle tout chauds.|roulés à la cannelle
+danish pastry|la viennoiserie danoise|/vjɛ.nwaz.ʁi da.nwaz/|J'ai mangé une viennoiserie danoise avec mon café.|viennoiserie danoise
+baguette|la baguette|/ba.ɡɛt/|Elle a acheté une baguette à la boulangerie.|baguette
+sourdough|le pain au levain|/pɛ̃ o lə.vɛ̃/|Ce pain au levain a une croûte croustillante.|pain au levain
+whole wheat bread|le pain complet|/pɛ̃ kɔ̃.plɛ/|Je préfère le pain complet.|pain complet
+ciabatta|la ciabatta|/tʃa.ba.ta/|Le sandwich est fait avec de la ciabatta.|ciabatta
+flatbread|la galette de pain|/ɡa.lɛt də pɛ̃/|Nous avons mangé le curry avec une galette de pain chaude.|galette de pain
+pita|le pain pita|/pɛ̃ pi.ta/|Garnis le pain pita de salade.|pain pita
+hummus|le houmous|/u.mus/|Trempe les carottes dans le houmous.|houmous
+falafel|le falafel|/fa.la.fɛl/|J'ai commandé un wrap au falafel.|falafel
+kimchi|le kimchi|/kim.tʃi/|Ce kimchi est très épicé.|kimchi
+udon|les udon|/u.dɔn/|J'ai mangé des udon chauds à midi.|udon
+soba|les nouilles de sarrasin|/nuj də sa.ʁa.zɛ̃/|En été, j'aime les nouilles de sarrasin froides.|nouilles de sarrasin
+lasagna|les lasagnes|/la.zaɲ/|Maman a fait des lasagnes pour le dîner.|lasagnes
+risotto|le risotto|/ʁi.zɔ.to/|Le risotto aux champignons était crémeux.|risotto
+paella|la paella|/pa.e.ja/|Nous avons partagé une grande paella.|paella
+nachos|les nachos|/na.tʃo/|Nous avons mangé des nachos devant le match.|nachos
+quesadilla|la quesadilla|/ke.sa.di.ja/|J'ai fait une quesadilla au fromage.|quesadilla
+crepe|la crêpe sucrée|/kʁɛp sy.kʁe/|Elle a mangé une crêpe sucrée à la fraise.|crêpe sucrée
+granola|le granola|/ɡʁa.nɔ.la/|Je mange du granola avec du lait chaque matin.|granola
+trail mix|le mélange montagnard|/me.lɑ̃ʒ mɔ̃.ta.ɲaʁ/|Emporte du mélange montagnard pour la randonnée.|mélange montagnard
+protein shake|le shake protéiné|/ʃɛk pʁɔ.te.i.ne/|Il boit un shake protéiné après la salle.|shake protéiné
+meatloaf|le pain de viande|/pɛ̃ də vjɑ̃d/|Nous avons mangé du pain de viande et de la purée.|pain de viande
+chowder|la chaudrée|/ʃo.dʁe/|Ici, la chaudrée de palourdes est la meilleure.|chaudrée
+quiche|la quiche|/kiʃ/|Elle a fait cuire une quiche aux épinards.|quiche
+marmalade|la marmelade d'orange|/maʁ.mə.lad dɔ.ʁɑ̃ʒ/|J'ai étalé de la marmelade d'orange sur le pain.|marmelade d'orange
+tempura|le tempura|/tɑ̃.py.ʁa/|Le tempura de crevettes était croustillant.|tempura
+trekking pole|le bâton de marche|/bɑ.tɔ̃ də maʁʃ/|Le bâton de marche aide sur les sentiers raides.|bâton de marche
+carbon monoxide detector|le détecteur de monoxyde de carbone|/de.tɛk.tœʁ də mɔ.nɔk.sid də kaʁ.bɔn/|Chaque maison devrait avoir un détecteur de monoxyde de carbone.|détecteur de monoxyde de carbone
+doorbell camera|la sonnette vidéo|/sɔ.nɛt vi.de.o/|J'ai vu le livreur sur ma sonnette vidéo.|sonnette vidéo
+robot vacuum|l'aspirateur robot|/las.pi.ʁa.tœʁ ʁɔ.bo/|L'aspirateur robot nettoie le sol tous les jours.|aspirateur robot
+cordless drill|la perceuse sans fil|/pɛʁ.søz sɑ̃ fil/|Il a fixé l'étagère avec une perceuse sans fil.|perceuse sans fil
+electric toothbrush|la brosse à dents électrique|/bʁɔs a dɑ̃ e.lɛk.tʁik/|Recharge ta brosse à dents électrique chaque soir.|brosse à dents électrique
+electric shaver|le rasoir électrique|/ʁa.zwaʁ e.lɛk.tʁik/|Il se rase avec un rasoir électrique.|rasoir électrique
+selfie stick|la perche à selfie|/pɛʁʃ a sɛl.fi/|Elle a pris une photo de groupe avec une perche à selfie.|perche à selfie
+ring light|l'anneau lumineux|/la.no ly.mi.nø/|Elle utilise un anneau lumineux pour ses visios.|anneau lumineux
+memory foam|la mousse à mémoire de forme|/mus a me.mwaʁ də fɔʁm/|Cet oreiller est en mousse à mémoire de forme.|mousse à mémoire de forme
+fitted sheet|le drap-housse|/dʁa.us/|Mets le drap-housse sur le matelas.|drap-housse
+bay window|le bow-window|/bo.win.do/|Le chat dort dans le bow-window.|bow-window
+french door|la porte-fenêtre|/pɔʁt.fə.nɛtʁ/|La porte-fenêtre donne sur la terrasse.|porte-fenêtre
+carport|l'abri de voiture|/la.bʁi də vwa.tyʁ/|Gare la voiture sous l'abri de voiture.|abri de voiture
+gyoza|les gyozas|/ɡjo.za/|Ces gyozas sont croustillants dessous.|gyozas
+shingle|le bardeau|/baʁ.do/|La tempête a arraché un bardeau du toit.|bardeau
+boiler|la chaudière|/ʃo.djɛʁ/|La chaudière chauffe tout l'immeuble.|chaudière
+radiator|le radiateur de chauffage|/ʁa.dja.tœʁ də ʃo.faʒ/|Accroche les gants sur le radiateur de chauffage.|radiateur de chauffage
+pendant light|le luminaire suspendu|/ly.mi.nɛʁ sys.pɑ̃.dy/|Un luminaire suspendu est accroché au-dessus de la table.|luminaire suspendu
+motion sensor|le détecteur de mouvement|/de.tɛk.tœʁ də muv.mɑ̃/|La lampe a un détecteur de mouvement.|détecteur de mouvement
+latch|le loquet|/lɔ.kɛ/|Ferme le portail et soulève le loquet.|loquet
+soy milk|le lait de soja|/lɛ də sɔ.ʒa/|Je mets du lait de soja dans mon café.|lait de soja
+oat milk|le lait d'avoine|/lɛ da.vwan/|Fais le latte avec du lait d'avoine.|lait d'avoine
+discretionary|discrétionnaire|/dis.kʁe.sjɔ.nɛʁ/|La prime est discrétionnaire.|discrétionnaire
+finite|fini|/fi.ni/|Nos ressources sont finies.|finies
+incremental|progressif|/pʁɔ.ɡʁɛ.sif/|Nous avons fait des améliorations progressives.|progressives
+legitimate|légitime|/le.ʒi.tim/|C'est une question légitime.|légitime
+sports drink|la boisson isotonique|/bwa.sɔ̃ i.zɔ.tɔ.nik/|Bois une boisson isotonique après le sport.|boisson isotonique
+plausible|plausible|/plo.zibl/|Son excuse semblait plausible.|plausible
+tax-deductible|déductible des impôts|/de.dyk.tibl de.z‿ɛ̃.po/|Les dons à l'association sont déductibles des impôts.|déductibles des impôts
+transferable|cessible|/se.sibl/|Ce billet n'est pas cessible.|cessible
+unclaimed|non réclamé|/nɔ̃ ʁe.kla.me/|Les sacs non réclamés seront enlevés.|non réclamés
+miso|le miso|/mi.zo/|Délaye le miso dans la soupe.|miso
+mitigate|atténuer|/a.te.nɥe/|Les arbres aident à atténuer la chaleur.|atténuer
+prorate|calculer au prorata|/kal.ky.le o pʁɔ.ʁa.ta/|Nous allons calculer au prorata votre premier loyer.|calculer au prorata
+remit|régler par virement|/ʁe.ɡle paʁ viʁ.mɑ̃/|Veuillez régler par virement sous 30 jours.|régler par virement
+revoke|révoquer|/ʁe.vɔ.ke/|On lui a révoqué son permis de conduire.|révoqué
+subcontract|confier en sous-traitance|/kɔ̃.fje ɑ̃ su.tʁɛ.tɑ̃s/|Nous confions le nettoyage en sous-traitance.|en sous-traitance
+transcribe|transcrire|/tʁɑ̃s.kʁiʁ/|Merci de transcrire l'interview.|transcrire
+wasabi|le wasabi|/wa.sa.bi/|J'ai mis trop de wasabi.|wasabi

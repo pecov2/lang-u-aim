@@ -7798,3 +7798,103 @@ scoreboard|전광판|jeongwangpan|전광판 좀 봐!|전광판
 workbook|문제집|munjejip|문제집 10~12쪽을 풀어.|문제집
 protractor|각도기|gakdogi|각도기로 각도를 재.|각도기로
 kettlebell|케틀벨|keteulbel|그는 매일 아침 케틀벨로 운동해.|케틀벨로
+barista|바리스타|bariseuta|바리스타가 완벽한 라테를 만들어 줬어.|바리스타가
+bartender|바텐더|batendeo|바텐더가 우리에게 음료 두 잔을 만들어 줬어.|바텐더가
+takoyaki|다코야키|dakoyaki|축제에서 다코야키를 사 먹었어.|다코야키를
+optician|안경사|angyeongsa|안경사가 새 안경테 고르는 걸 도와줬어.|안경사가
+physical therapist|물리 치료사|mulli chiryosa|물리 치료사가 스트레칭 몇 가지를 알려 줬어.|물리 치료사가
+landscaper|조경업자|jogyeongeopja|정원을 다시 꾸미려고 조경업자를 고용했어.|조경업자를
+wedding planner|웨딩 플래너|weding peullaeneo|웨딩 플래너가 식장을 예약했어.|웨딩 플래너가
+statistician|통계학자|tonggyehakja|통계학자가 설문 데이터를 분석했어.|통계학자가
+actuary|보험 계리사|boheom gyerisa|보험 계리사는 보험 위험을 계산해.|보험 계리사는
+dim sum|딤섬|dimseom|일요일에 딤섬을 먹으러 갔어.|딤섬을
+nail salon|네일 숍|neil syop|그녀는 네일 숍에서 손톱 관리를 받았어.|네일 숍에서
+botanical garden|식물원|singmurwon|식물원에서 희귀한 꽃을 봤어.|식물원에서
+pawn shop|전당포|jeondangpo|그는 낡은 기타를 전당포에 팔았어.|전당포에
+skate park|스케이트 공원|seukeiteu gongwon|아이들은 스케이트 공원에 있어.|스케이트 공원에
+coworking space|공유 오피스|gongyu opiseu|그녀는 공유 오피스에서 책상을 빌려 써.|공유 오피스에서
+basketball court|농구장|nonggujang|그들은 방과 후에 농구장에서 놀아.|농구장에서
+matcha|말차|malcha|그녀는 말차 라테를 주문했어.|말차
+karaoke|노래방|noraebang|저녁 먹고 노래방에서 노래했어.|노래방에서
+playing cards|트럼프 카드|teureompeu kadeu|그는 트럼프 카드를 섞었어.|트럼프 카드를
+magic trick|마술 묘기|masul myogi|그는 동전으로 마술 묘기를 보여 줬어.|마술 묘기를
+checkers|체커|chekeo|할아버지가 체커 하는 법을 가르쳐 주셨어.|체커
+bubble tea|버블티|beobeulti|버블티를 사려고 줄을 섰어.|버블티를
+origami|종이접기|jongijeopgi|그녀는 종이접기로 학을 접었어.|종이접기로
+embroidery|자수|jasu|그 쿠션에는 아름다운 자수가 있어.|자수가
+watercolor|수채화|suchaehwa|그녀는 수채화로 호수를 그렸어.|수채화로
+iced coffee|아이스커피|aiseukeopi|아이스커피 주세요.|아이스커피
+club sandwich|클럽 샌드위치|keulleop saendeuwichi|점심으로 클럽 샌드위치를 시켰어.|클럽 샌드위치를
+edamame|풋콩|putkong|음료와 함께 풋콩을 시켰어.|풋콩을
+garlic bread|마늘빵|maneulppang|파스타에 마늘빵이 같이 나와.|마늘빵이
+baked potato|통감자구이|tonggamjagui|사워크림 올린 통감자구이 주세요.|통감자구이
+caesar salad|시저 샐러드|sijeo saelleodeu|그녀는 시저 샐러드를 주문했어.|시저 샐러드를
+poached egg|수란|suran|토스트에 수란을 올려 먹었어.|수란을
+frozen yogurt|프로즌 요거트|peurojeun yogeoteu|프로즌 요거트 먹으러 가자.|프로즌 요거트
+cinnamon roll|시나몬 롤|sinamon rol|그 빵집은 따뜻한 시나몬 롤을 팔아.|시나몬 롤을
+danish pastry|데니시 페이스트리|denisi peiseuteuri|커피와 함께 데니시 페이스트리를 먹었어.|데니시 페이스트리를
+baguette|바게트|bageteu|그녀는 빵집에서 바게트를 샀어.|바게트를
+sourdough|사워도우|sawodou|이 사워도우는 껍질이 바삭해.|사워도우는
+whole wheat bread|통밀빵|tongmilppang|나는 통밀빵이 더 좋아.|통밀빵이
+ciabatta|치아바타|chiabata|그 샌드위치는 치아바타로 만들어.|치아바타로
+flatbread|납작한 빵|napjakan ppang|따뜻한 납작한 빵과 카레를 먹었어.|납작한 빵과
+pita|피타 빵|pita ppang|피타 빵에 샐러드를 채워.|피타 빵에
+hummus|후무스|humuseu|당근을 후무스에 찍어 먹어.|후무스에
+falafel|팔라펠|pallapel|팔라펠 랩을 주문했어.|팔라펠
+kimchi|김치|gimchi|이 김치는 아주 매워.|김치는
+udon|우동|udong|점심으로 따뜻한 우동을 먹었어.|우동을
+soba|메밀국수|memilguksu|여름엔 차가운 메밀국수가 좋아.|메밀국수가
+lasagna|라자냐|rajanya|엄마가 저녁으로 라자냐를 만들었어.|라자냐를
+risotto|리소토|risoto|버섯 리소토는 크리미했어.|리소토는
+paella|파에야|paeya|우리는 커다란 파에야를 나눠 먹었어.|파에야를
+nachos|나초|nacho|경기를 보면서 나초를 먹었어.|나초를
+quesadilla|케사디야|kesadiya|치즈 케사디야를 만들었어.|케사디야를
+crepe|크레이프|keureipeu|그녀는 딸기 크레이프를 먹었어.|크레이프를
+granola|그래놀라|geuraenolla|매일 아침 그래놀라에 우유를 부어 먹어.|그래놀라에
+trail mix|견과류 믹스|gyeongwaryu mikseu|하이킹용으로 견과류 믹스를 챙겨.|견과류 믹스를
+protein shake|단백질 셰이크|danbaekjil syeikeu|그는 헬스장 다녀와서 단백질 셰이크를 마셔.|단백질 셰이크를
+meatloaf|미트로프|miteuropeu|미트로프와 으깬 감자를 먹었어.|미트로프와
+chowder|차우더|chaudeo|여기는 클램 차우더가 최고야.|차우더가
+quiche|키슈|kisyu|그녀는 시금치 키슈를 구웠어.|키슈를
+marmalade|마멀레이드|mameolleideu|토스트에 마멀레이드를 발랐어.|마멀레이드를
+tempura|튀김|twigim|새우 튀김이 바삭했어.|튀김이
+trekking pole|등산 스틱|deungsan seutik|가파른 길에선 등산 스틱이 도움이 돼.|등산 스틱이
+carbon monoxide detector|일산화탄소 경보기|ilsanhwatanso gyeongbogi|집집마다 일산화탄소 경보기가 있어야 해.|일산화탄소 경보기가
+doorbell camera|카메라 초인종|kamera choinjong|카메라 초인종으로 택배 기사가 보였어.|카메라 초인종으로
+robot vacuum|로봇 청소기|robot cheongsogi|로봇 청소기가 매일 바닥을 청소해.|로봇 청소기가
+cordless drill|무선 드릴|museon deuril|그는 무선 드릴로 선반을 달았어.|무선 드릴로
+electric toothbrush|전동 칫솔|jeondong chitsol|전동 칫솔은 매일 밤 충전해.|전동 칫솔은
+electric shaver|전기면도기|jeongimyeondogi|그는 전기면도기로 면도해.|전기면도기로
+selfie stick|셀카봉|selkabong|그녀는 셀카봉으로 단체 사진을 찍었어.|셀카봉으로
+ring light|링 라이트|ring raiteu|그녀는 화상 통화에 링 라이트를 써.|링 라이트를
+memory foam|메모리폼|memoripom|이 베개는 메모리폼으로 만들어졌어.|메모리폼으로
+fitted sheet|매트리스 커버|maeteuriseu keobeo|매트리스에 매트리스 커버를 씌워.|매트리스 커버를
+bay window|돌출창|dolchulchang|고양이는 돌출창에서 자.|돌출창에서
+french door|프렌치 도어|peurenchi doeo|프렌치 도어는 테라스 쪽으로 열려.|프렌치 도어는
+carport|차고 지붕|chago jibung|차를 차고 지붕 아래에 세워.|차고 지붕
+gyoza|군만두|gunmandu|이 군만두는 바닥이 바삭해.|군만두는
+shingle|지붕널|jibungneol|폭풍에 지붕널 한 장이 날아갔어.|지붕널
+boiler|보일러|boilleo|보일러가 건물 전체를 데워.|보일러가
+radiator|라디에이터|radieiteo|젖은 장갑을 라디에이터에 걸어.|라디에이터에
+pendant light|펜던트 조명|pendeonteu jomyeong|식탁 위에 펜던트 조명이 달려 있어.|펜던트 조명이
+motion sensor|동작 감지 센서|dongjak gamji senseo|그 조명엔 동작 감지 센서가 있어.|동작 감지 센서가
+latch|걸쇠|geolsoe|문을 닫고 걸쇠를 올려.|걸쇠를
+soy milk|두유|duyu|나는 커피에 두유를 넣어.|두유를
+oat milk|귀리 우유|gwiri uyu|오트밀 대신 귀리 우유로 라테를 만들어.|귀리 우유로
+discretionary|재량에 따른|jaeryange ttareun|그 보너스는 회사 재량에 따른 거야.|재량에 따른
+finite|유한한|yuhanhan|우리의 자원은 유한해.|유한해
+incremental|점진적인|jeomjinjeogin|우리는 점진적인 개선을 했어.|점진적인
+legitimate|정당한|jeongdanghan|그건 정당한 질문이야.|정당한
+sports drink|이온 음료|ion eumnyo|운동 후에 이온 음료를 마셔.|이온 음료를
+plausible|그럴듯한|geureoldeutan|그의 변명은 그럴듯하게 들렸어.|그럴듯하게
+tax-deductible|세금 공제가 되는|segeum gongjega doeneun|그 자선 단체 기부금은 세금 공제가 돼.|세금 공제가 돼
+transferable|양도 가능한|yangdo ganeunghan|이 티켓은 양도할 수 없어.|양도할 수 없어
+unclaimed|찾아가지 않은|chajagaji aneun|찾아가지 않은 가방은 치워질 거예요.|찾아가지 않은
+miso|된장|doenjang|국에 된장을 풀어.|된장을
+mitigate|누그러뜨리다|nugeureotteurida|나무는 더위를 누그러뜨리는 데 도움이 돼.|누그러뜨리는
+prorate|일할 계산하다|ilhal gyesanhada|첫 달 월세는 일할 계산할게요.|일할 계산할게요
+remit|송금하다|songgeumhada|30일 이내에 송금해 주세요.|송금해
+revoke|박탈하다|baktalhada|그의 운전면허가 박탈됐어.|박탈됐어
+subcontract|하청을 주다|hacheongeul juda|청소 작업은 하청을 줘.|하청을 줘
+transcribe|받아 적다|bada jeokda|인터뷰를 받아 적어 주세요.|받아 적어
+wasabi|고추냉이|gochunaengi|고추냉이를 너무 많이 넣었어.|고추냉이를

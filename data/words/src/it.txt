@@ -7798,3 +7798,103 @@ scoreboard|il tabellone segnapunti|/tabelˈloːne seɲɲaˈpunti/|Guarda il tabe
 workbook|il quaderno degli esercizi|/kwaˈdɛrno deʎʎi ezerˈtʃittsi/|Fai le pagine da 10 a 12 del quaderno degli esercizi.|quaderno degli esercizi
 protractor|il goniometro|/ɡoˈnjɔːmetro/|Misura l'angolo con il goniometro.|goniometro
 kettlebell|il kettlebell|/ˈkɛtlbel/|Si allena con il kettlebell ogni mattina.|kettlebell
+barista|il barista|/baˈrista/|Il barista mi ha preparato un latte perfetto.|barista
+bartender|il barman|/ˈbarman/|Il barman ci ha preparato due drink.|barman
+takoyaki|i takoyaki|/takoˈjaːki/|Abbiamo mangiato takoyaki alla festa.|takoyaki
+optician|l'ottico|/ˈlɔttiko/|L'ottico mi ha aiutato a scegliere la montatura.|ottico
+physical therapist|il fisioterapista|/fizjoteraˈpista/|Il fisioterapista mi ha mostrato alcuni allungamenti.|fisioterapista
+landscaper|il paesaggista|/paezadˈdʒista/|Abbiamo assunto un paesaggista per rifare il giardino.|paesaggista
+wedding planner|il wedding planner|/ˈwɛddiŋ ˈplɛnner/|Il wedding planner ha prenotato la location.|wedding planner
+statistician|lo statistico|/staˈtistiko/|Lo statistico ha analizzato i dati del sondaggio.|statistico
+actuary|l'attuario|/lattuˈaːrjo/|Un attuario calcola i rischi assicurativi.|attuario
+dim sum|i dim sum|/dim sum/|Domenica siamo andati a mangiare dim sum.|dim sum
+nail salon|il centro unghie|/ˈtʃɛntro ˈuŋɡje/|Si è fatta le unghie al centro unghie.|centro unghie
+botanical garden|l'orto botanico|/ˈlɔrto boˈtaːniko/|All'orto botanico abbiamo visto fiori rari.|orto botanico
+pawn shop|il banco dei pegni|/ˈbaŋko dei ˈpeɲɲi/|Ha venduto la vecchia chitarra al banco dei pegni.|banco dei pegni
+skate park|lo skatepark|/ˈskeitpark/|I bambini sono allo skatepark.|skatepark
+coworking space|lo spazio di coworking|/ˈspattsjo di koˈwɔrkiŋ/|Affitta una scrivania in uno spazio di coworking.|spazio di coworking
+basketball court|il campo da basket|/ˈkampo da ˈbasket/|Giocano sul campo da basket dopo la scuola.|campo da basket
+matcha|il matcha|/ˈmattʃa/|Ha ordinato un latte al matcha.|matcha
+karaoke|il karaoke|/karaˈɔːke/|Dopo cena abbiamo cantato al karaoke.|karaoke
+playing cards|il mazzo di carte|/ˈmattso di ˈkarte/|Ha mescolato il mazzo di carte.|mazzo di carte
+magic trick|il trucco di magia|/ˈtrukko di ˈmaːdʒa/|Ci ha mostrato un trucco di magia con una moneta.|trucco di magia
+checkers|la dama|/ˈdaːma/|Il nonno mi ha insegnato a giocare a dama.|dama
+bubble tea|il bubble tea|/ˈbabbol ˈtiː/|Abbiamo fatto la fila per il bubble tea.|bubble tea
+origami|l'origami|/loriˈɡaːmi/|Ha piegato una gru con l'origami.|origami
+embroidery|il ricamo|/riˈkaːmo/|Il cuscino ha un bel ricamo.|ricamo
+watercolor|l'acquerello|/lakkweˈrɛllo/|Ha dipinto il lago ad acquerello.|acquerello
+iced coffee|il caffè freddo|/kafˈfɛ ˈfreddo/|Un caffè freddo, per favore.|caffè freddo
+club sandwich|il club sandwich|/klab ˈsɛndwitʃ/|A pranzo ho ordinato un club sandwich.|club sandwich
+edamame|gli edamame|/edaˈmaːme/|Abbiamo ordinato edamame con le bevande.|edamame
+garlic bread|il pane all'aglio|/ˈpaːne alˈlaʎʎo/|La pasta è servita con pane all'aglio.|pane all'aglio
+baked potato|la patata al forno|/paˈtaːta al ˈforno/|Vorrei una patata al forno con panna acida.|patata al forno
+caesar salad|l'insalata Caesar|/linsaˈlaːta ˈtʃezar/|Ha ordinato un'insalata Caesar.|insalata Caesar
+poached egg|l'uovo in camicia|/ˈlwɔːvo in kaˈmiːtʃa/|Ho mangiato un uovo in camicia sul pane tostato.|uovo in camicia
+frozen yogurt|lo yogurt gelato|/ˈjɔɡurt dʒeˈlaːto/|Andiamo a prendere uno yogurt gelato.|yogurt gelato
+cinnamon roll|la girella alla cannella|/dʒiˈrɛlla alla kanˈnɛlla/|Il forno vende girelle alla cannella calde.|girelle alla cannella
+danish pastry|la sfogliatina danese|/sfoʎʎaˈtiːna daˈneːze/|Ho mangiato una sfogliatina danese con il caffè.|sfogliatina danese
+baguette|la baguette|/baˈɡɛt/|Ha comprato una baguette al forno.|baguette
+sourdough|il pane a lievitazione naturale|/ˈpaːne a ljevitatˈtsjoːne natuˈraːle/|Questo pane a lievitazione naturale ha la crosta croccante.|pane a lievitazione naturale
+whole wheat bread|il pane integrale|/ˈpaːne inteˈɡraːle/|Preferisco il pane integrale.|pane integrale
+ciabatta|la ciabatta|/tʃaˈbatta/|Il panino è fatto con la ciabatta.|ciabatta
+flatbread|la piadina|/pjaˈdiːna/|Abbiamo mangiato il curry con una piadina calda.|piadina
+pita|la pita|/ˈpiːta/|Riempi la pita con l'insalata.|pita
+hummus|l'hummus|/ˈlummus/|Intingi le carote nell'hummus.|hummus
+falafel|il falafel|/faˈlaːfel/|Ho ordinato un wrap con falafel.|falafel
+kimchi|il kimchi|/ˈkimtʃi/|Questo kimchi è molto piccante.|kimchi
+udon|gli udon|/ˈuːdon/|A pranzo ho mangiato udon caldi.|udon
+soba|i noodle di grano saraceno|/ˈnuːdol di ˈɡraːno saraˈtʃeːno/|D'estate mi piacciono i noodle di grano saraceno freddi.|noodle di grano saraceno
+lasagna|le lasagne|/laˈzaɲɲe/|La mamma ha fatto le lasagne per cena.|lasagne
+risotto|il risotto|/riˈzɔtto/|Il risotto ai funghi era cremoso.|risotto
+paella|la paella|/paˈɛʎʎa/|Abbiamo condiviso una grande paella.|paella
+nachos|i nachos|/ˈnatʃos/|Abbiamo mangiato nachos guardando la partita.|nachos
+quesadilla|la quesadilla|/kesaˈdiʎʎa/|Ho fatto una quesadilla al formaggio.|quesadilla
+crepe|la crêpe|/krɛp/|Ha mangiato una crêpe alle fragole.|crêpe
+granola|la granola|/ɡraˈnɔːla/|Mangio la granola col latte ogni mattina.|granola
+trail mix|il mix di frutta secca|/miks di ˈfrutta ˈsekka/|Porta un mix di frutta secca per l'escursione.|mix di frutta secca
+protein shake|il frullato proteico|/frulˈlaːto proˈtɛːiko/|Beve un frullato proteico dopo la palestra.|frullato proteico
+meatloaf|il polpettone|/polpetˈtoːne/|Abbiamo mangiato polpettone e purè.|polpettone
+chowder|la zuppa di vongole|/ˈtsuppa di ˈvoŋɡole/|Qui la zuppa di vongole è la migliore.|zuppa di vongole
+quiche|la quiche|/kiʃ/|Ha cotto una quiche agli spinaci.|quiche
+marmalade|la marmellata d'arance|/marmelˈlaːta daˈrantʃe/|Ho spalmato marmellata d'arance sul pane.|marmellata d'arance
+tempura|il tempura|/temˈpuːra/|Il tempura di gamberi era croccante.|tempura
+trekking pole|il bastoncino da trekking|/bastonˈtʃiːno da ˈtrɛkkiŋ/|Il bastoncino da trekking aiuta sui sentieri ripidi.|bastoncino da trekking
+carbon monoxide detector|il rilevatore di monossido di carbonio|/rilevaˈtoːre di moˈnɔssido di karˈbɔːnjo/|Ogni casa dovrebbe avere un rilevatore di monossido di carbonio.|rilevatore di monossido di carbonio
+doorbell camera|il videocitofono|/videotʃiˈtɔːfono/|Ho visto il corriere dal videocitofono.|videocitofono
+robot vacuum|il robot aspirapolvere|/ˈrɔːbot aspiraˈpolvere/|Il robot aspirapolvere pulisce il pavimento ogni giorno.|robot aspirapolvere
+cordless drill|il trapano a batteria|/ˈtraːpano a batteˈriːa/|Ha montato la mensola con il trapano a batteria.|trapano a batteria
+electric toothbrush|lo spazzolino elettrico|/spattsoˈliːno eˈlɛttriko/|Ricarica lo spazzolino elettrico ogni sera.|spazzolino elettrico
+electric shaver|il rasoio elettrico|/raˈzoːjo eˈlɛttriko/|Si rade con il rasoio elettrico.|rasoio elettrico
+selfie stick|il bastone per selfie|/basˈtoːne per ˈsɛlfi/|Ha scattato una foto di gruppo con il bastone per selfie.|bastone per selfie
+ring light|la luce ad anello|/ˈluːtʃe ad aˈnɛllo/|Usa una luce ad anello per le videochiamate.|luce ad anello
+memory foam|il memory foam|/ˈmɛmori foːm/|Questo cuscino è in memory foam.|memory foam
+fitted sheet|il lenzuolo con angoli|/lenˈtswɔːlo kon ˈaŋɡoli/|Metti il lenzuolo con angoli sul materasso.|lenzuolo con angoli
+bay window|il bovindo|/boˈvindo/|Il gatto dorme nel bovindo.|bovindo
+french door|la portafinestra|/portafiˈnɛstra/|La portafinestra si apre sulla terrazza.|portafinestra
+carport|la tettoia per auto|/tetˈtoːja per ˈauto/|Parcheggia l'auto sotto la tettoia per auto.|tettoia per auto
+gyoza|i gyoza|/ˈɡjɔdza/|Questi gyoza sono croccanti sotto.|gyoza
+shingle|la scandola|/ˈskandola/|La tempesta ha strappato una scandola dal tetto.|scandola
+boiler|la caldaia|/kalˈdaːja/|La caldaia riscalda tutto l'edificio.|caldaia
+radiator|il termosifone|/termoziˈfoːne/|Appendi i guanti bagnati al termosifone.|termosifone
+pendant light|la lampada a sospensione|/ˈlampada a sospenˈsjoːne/|Sopra il tavolo pende una lampada a sospensione.|lampada a sospensione
+motion sensor|il sensore di movimento|/senˈsoːre di moviˈmento/|La luce ha un sensore di movimento.|sensore di movimento
+latch|il chiavistello|/kjavisˈtɛllo/|Chiudi il cancello e alza il chiavistello.|chiavistello
+soy milk|il latte di soia|/ˈlatte di ˈsɔːja/|Metto il latte di soia nel caffè.|latte di soia
+oat milk|il latte d'avena|/ˈlatte daˈveːna/|Fai il latte con il latte d'avena.|latte d'avena
+discretionary|discrezionale|/diskrettsjoˈnaːle/|Il bonus è discrezionale.|discrezionale
+finite|finito|/fiˈniːto/|Le nostre risorse sono finite.|finite
+incremental|incrementale|/inkremenˈtaːle/|Abbiamo fatto miglioramenti incrementali.|incrementali
+legitimate|legittimo|/leˈdʒittimo/|È una domanda legittima.|legittima
+sports drink|la bevanda isotonica|/beˈvanda izoˈtɔːnika/|Bevi una bevanda isotonica dopo lo sport.|bevanda isotonica
+plausible|plausibile|/plauˈziːbile/|La sua scusa sembrava plausibile.|plausibile
+tax-deductible|deducibile dalle tasse|/deduˈtʃiːbile ˈdalle ˈtasse/|Le donazioni all'ente sono deducibili dalle tasse.|deducibili dalle tasse
+transferable|cedibile|/tʃeˈdiːbile/|Questo biglietto non è cedibile.|cedibile
+unclaimed|non reclamato|/non reklaˈmaːto/|Le borse non reclamate saranno rimosse.|non reclamate
+miso|il miso|/ˈmiːzo/|Sciogli il miso nella zuppa.|miso
+mitigate|mitigare|/mitiˈɡaːre/|Gli alberi aiutano a mitigare il caldo.|mitigare
+prorate|calcolare pro rata|/kalkoˈlaːre pro ˈraːta/|Calcoleremo pro rata l'affitto del primo mese.|pro rata
+remit|rimettere|/riˈmettere/|Si prega di rimettere il pagamento entro 30 giorni.|rimettere
+revoke|revocare|/revoˈkaːre/|Gli hanno revocato la patente.|revocato
+subcontract|subappaltare|/subappalˈtaːre/|Subappaltiamo le pulizie.|Subappaltiamo
+transcribe|trascrivere|/traˈskriːvere/|Per favore, trascrivi l'intervista.|trascrivi
+wasabi|il wasabi|/waˈzaːbi/|Ho messo troppo wasabi.|wasabi

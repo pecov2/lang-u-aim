@@ -7798,3 +7798,103 @@ scoreboard|el marcador|/maɾ.kaˈðoɾ/|¡Mira el marcador!|marcador
 workbook|el cuaderno de ejercicios|/kwaˈðeɾ.no ðe e.xeɾˈθi.θjos/|Haz las páginas 10 a 12 del cuaderno de ejercicios.|cuaderno de ejercicios
 protractor|el transportador|/tɾans.poɾ.taˈðoɾ/|Mide el ángulo con un transportador.|transportador
 kettlebell|la pesa rusa|/ˈpe.sa ˈru.sa/|Entrena con una pesa rusa cada mañana.|pesa rusa
+barista|el barista|/baˈɾis.ta/|El barista me preparó un latte perfecto.|barista
+bartender|el camarero de barra|/ka.maˈɾe.ɾo ðe ˈβa.ra/|El camarero de barra nos preparó dos copas.|camarero de barra
+takoyaki|los takoyaki|/ta.koˈʝa.ki/|Comimos takoyaki en el festival.|takoyaki
+optician|el óptico|/ˈop.ti.ko/|El óptico me ayudó a elegir montura nueva.|óptico
+physical therapist|el fisioterapeuta deportivo|/fi.sjo.te.ɾaˈpeu̯.ta ðe.poɾˈti.βo/|El fisioterapeuta deportivo me enseñó unos estiramientos.|fisioterapeuta deportivo
+landscaper|el paisajista|/pai̯.saˈxis.ta/|Contratamos a un paisajista para rehacer el jardín.|paisajista
+wedding planner|el organizador de bodas|/oɾ.ɣa.ni.θaˈðoɾ ðe ˈβo.ðas/|El organizador de bodas reservó el lugar.|organizador de bodas
+statistician|el estadístico|/es.taˈðis.ti.ko/|El estadístico analizó los datos de la encuesta.|estadístico
+actuary|el actuario|/ak.tuˈa.ɾjo/|Un actuario calcula los riesgos de seguros.|actuario
+dim sum|el dim sum|/dim sum/|El domingo fuimos a comer dim sum.|dim sum
+nail salon|el salón de uñas|/saˈlon de ˈu.ɲas/|Se arregló las uñas en el salón de uñas.|salón de uñas
+botanical garden|el jardín botánico|/xaɾˈðin boˈta.ni.ko/|Vimos flores raras en el jardín botánico.|jardín botánico
+pawn shop|la casa de empeño|/ˈka.sa ðe emˈpe.ɲo/|Vendió su vieja guitarra en una casa de empeño.|casa de empeño
+skate park|el skatepark|/esˈkeit.paɾk/|Los niños están en el skatepark.|skatepark
+coworking space|el espacio de coworking|/esˈpa.θjo ðe koˈwoɾ.kin/|Alquila un escritorio en un espacio de coworking.|espacio de coworking
+basketball court|la cancha de baloncesto|/ˈkan.tʃa ðe βa.lonˈθes.to/|Juegan en la cancha de baloncesto después de clase.|cancha de baloncesto
+matcha|el matcha|/ˈmat.tʃa/|Pidió un latte de matcha.|matcha
+karaoke|el karaoke|/ka.ɾaˈo.ke/|Cantamos en el karaoke después de cenar.|karaoke
+playing cards|la baraja|/baˈɾa.xa/|Barajó la baraja.|baraja
+magic trick|el truco de magia|/ˈtɾu.ko ðe ˈma.xja/|Nos hizo un truco de magia con una moneda.|truco de magia
+checkers|las damas|/ˈda.mas/|El abuelo me enseñó a jugar a las damas.|damas
+bubble tea|el té de burbujas|/te ðe βuɾˈβu.xas/|Hicimos cola para comprar té de burbujas.|té de burbujas
+origami|el origami|/o.ɾiˈɣa.mi/|Hizo una grulla de origami.|origami
+embroidery|el bordado|/boɾˈða.ðo/|El cojín tiene un bordado precioso.|bordado
+watercolor|la acuarela|/a.kwaˈɾe.la/|Pintó el lago con acuarela.|acuarela
+iced coffee|el café con hielo|/kaˈfe kon ˈʝe.lo/|Un café con hielo, por favor.|café con hielo
+club sandwich|el sándwich club|/ˈsan.ɡwitʃ klub/|Pedí un sándwich club para comer.|sándwich club
+edamame|el edamame|/e.ðaˈma.me/|Pedimos edamame con las bebidas.|edamame
+garlic bread|el pan de ajo|/pan de ˈa.xo/|La pasta viene con pan de ajo.|pan de ajo
+baked potato|la patata asada|/paˈta.ta aˈsa.ða/|Quiero una patata asada con nata agria.|patata asada
+caesar salad|la ensalada César|/en.saˈla.ða ˈθe.saɾ/|Pidió una ensalada César.|ensalada César
+poached egg|el huevo escalfado|/ˈwe.βo es.kalˈfa.ðo/|Comí un huevo escalfado sobre una tostada.|huevo escalfado
+frozen yogurt|el yogur helado|/ʝoˈɣuɾ eˈla.ðo/|Vamos a tomar yogur helado.|yogur helado
+cinnamon roll|el rollo de canela|/ˈro.ʎo ðe kaˈne.la/|La panadería vende rollos de canela calientes.|rollos de canela
+danish pastry|la pasta danesa|/ˈpas.ta ðaˈne.sa/|Me tomé una pasta danesa con el café.|pasta danesa
+baguette|la barra de pan|/ˈba.ra ðe pan/|Compró una barra de pan en la panadería.|barra de pan
+sourdough|el pan de masa madre|/pan de ˈma.sa ˈma.ðɾe/|Este pan de masa madre tiene la corteza crujiente.|pan de masa madre
+whole wheat bread|el pan integral|/pan in.teˈɣɾal/|Prefiero el pan integral.|pan integral
+ciabatta|la chapata|/tʃaˈpa.ta/|El sándwich está hecho con chapata.|chapata
+flatbread|el pan plano|/pan ˈpla.no/|Comimos curry con pan plano caliente.|pan plano
+pita|el pan de pita|/pan de ˈpi.ta/|Rellena el pan de pita con ensalada.|pan de pita
+hummus|el hummus|/ˈu.mus/|Moja las zanahorias en el hummus.|hummus
+falafel|el falafel|/faˈla.fel/|Pedí un wrap de falafel.|falafel
+kimchi|el kimchi|/ˈkim.tʃi/|Este kimchi es muy picante.|kimchi
+udon|el udon|/ˈu.ðon/|Comí udon caliente para almorzar.|udon
+soba|los fideos de alforfón|/fiˈðe.os ðe al.foɾˈfon/|En verano me gustan los fideos de alforfón fríos.|fideos de alforfón
+lasagna|la lasaña|/laˈsa.ɲa/|Mamá hizo lasaña para cenar.|lasaña
+risotto|el risotto|/riˈso.to/|El risotto de setas estaba cremoso.|risotto
+paella|la paella|/paˈe.ʎa/|Compartimos una gran paella.|paella
+nachos|los nachos|/ˈna.tʃos/|Comimos nachos mientras veíamos el partido.|nachos
+quesadilla|la quesadilla|/ke.saˈði.ʎa/|Hice una quesadilla de queso.|quesadilla
+crepe|el crepe|/ˈkɾe.pe/|Se comió un crepe de fresa.|crepe
+granola|la granola|/ɡɾaˈno.la/|Como granola con leche cada mañana.|granola
+trail mix|la mezcla de frutos secos|/ˈmeθ.kla ðe ˈfɾu.tos ˈse.kos/|Lleva mezcla de frutos secos para la excursión.|mezcla de frutos secos
+protein shake|el batido de proteínas|/baˈti.ðo ðe pɾo.teˈi.nas/|Se toma un batido de proteínas después del gimnasio.|batido de proteínas
+meatloaf|el pastel de carne|/pasˈtel de ˈkaɾ.ne/|Comimos pastel de carne con puré.|pastel de carne
+chowder|la crema de almejas|/ˈkɾe.ma ðe alˈme.xas/|Aquí la crema de almejas es la mejor.|crema de almejas
+quiche|la quiche|/kiʃ/|Horneó una quiche de espinacas.|quiche
+marmalade|la mermelada de naranja|/meɾ.meˈla.ða ðe naˈɾan.xa/|Unté mermelada de naranja en la tostada.|mermelada de naranja
+tempura|el tempura|/temˈpu.ɾa/|El tempura de gambas estaba crujiente.|tempura
+trekking pole|el bastón de trekking|/basˈton de ˈtɾe.kin/|El bastón de trekking ayuda en senderos empinados.|bastón de trekking
+carbon monoxide detector|el detector de monóxido de carbono|/de.tekˈtoɾ ðe moˈnok.si.ðo ðe kaɾˈβo.no/|Toda casa debería tener un detector de monóxido de carbono.|detector de monóxido de carbono
+doorbell camera|el timbre con cámara|/ˈtim.bɾe kon ˈka.ma.ɾa/|Vi al repartidor por el timbre con cámara.|timbre con cámara
+robot vacuum|el robot aspirador|/roˈβot as.pi.ɾaˈðoɾ/|El robot aspirador limpia el suelo cada día.|robot aspirador
+cordless drill|el taladro inalámbrico|/taˈla.ðɾo i.naˈlam.bɾi.ko/|Colgó la repisa con un taladro inalámbrico.|taladro inalámbrico
+electric toothbrush|el cepillo eléctrico|/θeˈpi.ʎo eˈlek.tɾi.ko/|Carga el cepillo eléctrico cada noche.|cepillo eléctrico
+electric shaver|la afeitadora eléctrica|/a.fei̯.taˈðo.ɾa eˈlek.tɾi.ka/|Se afeita con una afeitadora eléctrica.|afeitadora eléctrica
+selfie stick|el palo selfi|/ˈpa.lo ˈsel.fi/|Hizo una foto de grupo con un palo selfi.|palo selfi
+ring light|el aro de luz|/ˈa.ɾo ðe luθ/|Usa un aro de luz para las videollamadas.|aro de luz
+memory foam|la espuma viscoelástica|/esˈpu.ma βis.ko.eˈlas.ti.ka/|Esta almohada es de espuma viscoelástica.|espuma viscoelástica
+fitted sheet|la sábana bajera|/ˈsa.βa.na βaˈxe.ɾa/|Pon la sábana bajera en el colchón.|sábana bajera
+bay window|el ventanal en saliente|/ben.taˈnal en saˈljen.te/|El gato duerme en el ventanal en saliente.|ventanal en saliente
+french door|la puerta francesa|/ˈpweɾ.ta fɾanˈθe.sa/|La puerta francesa da a la terraza.|puerta francesa
+carport|la cochera techada|/koˈtʃe.ɾa teˈtʃa.ða/|Aparca el coche bajo la cochera techada.|cochera techada
+gyoza|las empanadillas japonesas|/em.pa.naˈði.ʎas xa.poˈne.sas/|Estas empanadillas japonesas están crujientes por abajo.|empanadillas japonesas
+shingle|la teja de madera|/ˈte.xa ðe maˈðe.ɾa/|La tormenta arrancó una teja de madera del tejado.|teja de madera
+boiler|la caldera|/kalˈde.ɾa/|La caldera calienta todo el edificio.|caldera
+radiator|el radiador|/ra.ðjaˈðoɾ/|Cuelga los guantes mojados en el radiador.|radiador
+pendant light|la lámpara colgante|/ˈlam.pa.ɾa kolˈɣan.te/|Sobre la mesa cuelga una lámpara colgante.|lámpara colgante
+motion sensor|el sensor de movimiento|/senˈsoɾ ðe mo.βiˈmjen.to/|La luz tiene un sensor de movimiento.|sensor de movimiento
+latch|el pestillo|/pesˈti.ʎo/|Cierra la verja y sube el pestillo.|pestillo
+soy milk|la leche de soja|/ˈle.tʃe ðe ˈso.xa/|Le pongo leche de soja al café.|leche de soja
+oat milk|la leche de avena|/ˈle.tʃe ðe aˈβe.na/|Haz el latte con leche de avena.|leche de avena
+discretionary|discrecional|/dis.kɾe.θjoˈnal/|La bonificación es discrecional.|discrecional
+finite|finito|/fiˈni.to/|Nuestros recursos son finitos.|finitos
+incremental|progresivo|/pɾo.ɣɾeˈsi.βo/|Hicimos mejoras progresivas.|progresivas
+legitimate|legítimo|/leˈxi.ti.mo/|Es una pregunta legítima.|legítima
+sports drink|la bebida isotónica|/beˈβi.ða i.soˈto.ni.ka/|Toma una bebida isotónica después de entrenar.|bebida isotónica
+plausible|verosímil|/be.ɾoˈsi.mil/|Su excusa sonaba verosímil.|verosímil
+tax-deductible|desgravable|/des.ɣɾaˈβa.βle/|Las donaciones a la ONG son desgravables.|desgravables
+transferable|transferible|/tɾans.feˈɾi.βle/|Esta entrada no es transferible.|transferible
+unclaimed|no reclamado|/no re.klaˈma.ðo/|Las bolsas no reclamadas serán retiradas.|no reclamadas
+miso|el miso|/ˈmi.so/|Disuelve el miso en la sopa.|miso
+mitigate|mitigar|/mi.tiˈɣaɾ/|Los árboles ayudan a mitigar el calor.|mitigar
+prorate|prorratear|/pɾo.ra.teˈaɾ/|Vamos a prorratear el alquiler del primer mes.|prorratear
+remit|remitir el pago|/re.miˈtiɾ el ˈpa.ɣo/|Por favor, remita el pago en 30 días.|remita el pago
+revoke|revocar|/re.βoˈkaɾ/|Le revocaron el carné de conducir.|revocaron
+subcontract|dar en subcontrata|/daɾ en suβ.konˈtɾa.ta/|Damos la limpieza en subcontrata.|en subcontrata
+transcribe|transcribir|/tɾans.kɾiˈβiɾ/|Por favor, transcribe la entrevista.|transcribe
+wasabi|el wasabi|/waˈsa.βi/|Puse demasiado wasabi.|wasabi
