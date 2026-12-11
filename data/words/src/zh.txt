@@ -8098,3 +8098,103 @@ minestrone|意式蔬菜汤|yìshì shūcài tāng|一碗意式蔬菜汤让我暖
 bruschetta|意式烤面包片|yìshì kǎo miànbāo piàn|意式烤面包片上放着番茄。|意式烤面包片
 focaccia|佛卡夏|fókǎxià|佛卡夏有迷迭香的香味。|佛卡夏
 calzone|意式披萨饺|yìshì pīsà jiǎo|我点了一份火腿意式披萨饺。|意式披萨饺
+wood glue|木工胶|mùgōngjiāo|用木工胶把椅子腿修好。|木工胶
+wood stain|木材染色剂|mùcái rǎnsèjì|我们给桌子涂了深色的木材染色剂。|木材染色剂
+varnish|清漆|qīngqī|清漆让地板闪闪发亮。|清漆
+primer|底漆|dǐqī|上漆之前先涂一层底漆。|底漆
+paint tray|油漆托盘|yóuqī tuōpán|往油漆托盘里倒点油漆。|油漆托盘
+sanding block|砂纸块|shāzhǐkuài|用砂纸块把边缘磨平。|砂纸块
+plumb line|铅垂线|qiānchuíxiàn|用铅垂线检查墙是不是直的。|铅垂线
+stain remover|去渍剂|qùzìjì|这种去渍剂对咖啡渍很有效。|去渍剂
+medicine cabinet|药柜|yàoguì|阿司匹林在药柜里。|药柜
+double bed|双人床|shuāngrénchuáng|那个房间有一张双人床。|双人床
+twin bed|单人床|dānrénchuáng|孩子们各睡一张单人床。|单人床
+bassinet|婴儿摇篮|yīng'ér yáolán|宝宝正在婴儿摇篮里睡觉。|婴儿摇篮
+diaper bag|妈咪包|māmībāo|把奶瓶放进妈咪包里。|妈咪包
+baby monitor|婴儿监视器|yīng'ér jiānshìqì|我们能通过婴儿监视器听到他的声音。|婴儿监视器
+teething ring|牙胶|yájiāo|宝宝在咬牙胶。|牙胶
+onesie|婴儿连体衣|yīng'ér liántǐyī|她给宝宝买了一件可爱的婴儿连体衣。|婴儿连体衣
+playpen|婴儿围栏|yīng'ér wéilán|把孩子放进婴儿围栏里一会儿。|婴儿围栏
+kindergarten|幼儿园|yòu'éryuán|我儿子四月上幼儿园。|幼儿园
+recess|课间休息|kèjiān xiūxi|孩子们课间休息时在外面玩。|课间休息
+hall pass|离堂许可证|lítáng xǔkězhèng|上课时离开教室需要离堂许可证。|离堂许可证
+honor roll|优等生名单|yōuděngshēng míngdān|她的名字又上了优等生名单。|优等生名单
+valedictorian|毕业生代表|bìyèshēng dàibiǎo|毕业生代表做了一场感人的演讲。|毕业生代表
+prom|毕业舞会|bìyè wǔhuì|他们在毕业舞会上一起跳舞。|毕业舞会
+homecoming|返校节|fǎnxiàojié|每年秋天校友们都会回来参加返校节。|返校节
+alumni|校友|xiàoyǒu|很多校友给学校捐了款。|校友
+dormitory|宿舍|sùshè|一年级学生住在宿舍里。|宿舍
+orientation day|迎新日|yíngxīnrì|新生在迎新日领到了学生证。|迎新日
+midterm|期中考试|qīzhōng kǎoshì|明天有数学期中考试。|期中考试
+final exam|期末考|qīmòkǎo|期末考考整本教科书。|期末考
+pop quiz|突击小测验|tūjī xiǎo cèyàn|今天老师给我们来了个突击小测验。|突击小测验
+construction paper|彩色卡纸|cǎisè kǎzhǐ|孩子们用彩色卡纸剪出了星星。|彩色卡纸
+scrapbook|剪贴簿|jiǎntiēbù|她把旅行车票贴在剪贴簿里。|剪贴簿
+bleachers|露天看台|lùtiān kàntái|我们坐在露天看台上看比赛。|露天看台
+sprinter|短跑运动员|duǎnpǎo yùndòngyuán|那名短跑运动员第一个冲过终点。|短跑运动员
+discus|铁饼|tiěbǐng|他把铁饼掷出了五十米。|铁饼
+shot put|铅球|qiānqiú|她在铅球比赛中获得了奖牌。|铅球
+pole vault|撑竿跳高|chēnggān tiàogāo|撑竿跳高的横杆设在五米。|撑竿跳高
+high jump|跳高|tiàogāo|他在跳高中跳过了两米。|跳高
+long jump|跳远|tiàoyuǎn|她在跳远中落在了沙坑的远处。|跳远
+triathlon|铁人三项|tiěrén sānxiàng|铁人三项包括游泳、骑车和跑步。|铁人三项
+marathon|马拉松|mǎlāsōng|成千上万的人跑了城市马拉松。|马拉松
+half marathon|半程马拉松|bànchéng mǎlāsōng|我用两个小时跑完了第一个半程马拉松。|半程马拉松
+water station|补给站|bǔjǐzhàn|在下一个补给站拿一杯水。|补给站
+mascot|吉祥物|jíxiángwù|球队的吉祥物是一只大熊。|吉祥物
+cheerleader|啦啦队员|lālāduìyuán|啦啦队员高高跳了起来。|啦啦队员
+pom-pom|啦啦球|lālāqiú|她摇着一个红色的啦啦球。|啦啦球
+athletics|田径|tiánjìng|他参加过全国级别的田径比赛。|田径
+dugout|球员休息区|qiúyuán xiūxiqū|球员们在球员休息区等候。|球员休息区
+home plate|本垒|běnlěi|他滑进了本垒。|本垒
+batting helmet|击球头盔|jīqiú tóukuī|上场击球前戴上击球头盔。|击球头盔
+catcher's mitt|接手手套|jiēshǒu shǒutào|球落进了接手手套里。|接手手套
+batting cage|击球笼|jīqiúlóng|我们在击球笼里练习打击。|击球笼
+starting block|起跑器|qǐpǎoqì|短跑运动员把脚放在起跑器上。|起跑器
+mouthguard|护齿|hùchǐ|拳击手戴护齿来保护牙齿。|护齿
+jersey|球衣|qiúyī|他穿着10号球衣。|球衣
+cleats|钉鞋|dīngxié|训练前穿上钉鞋。|钉鞋
+documentary|纪录片|jìlùpiàn|我们看了一部关于鲸鱼的纪录片。|纪录片
+elbow pad|护肘|hùzhǒu|摔倒时护肘能保护你。|护肘
+slam dunk|扣篮|kòulán|他用一记有力的扣篮结束了比赛。|扣篮
+foam roller|泡沫轴|pàomòzhóu|用泡沫轴放松双腿。|泡沫轴
+barbell|杠铃|gànglíng|他把沉重的杠铃举过头顶。|杠铃
+resistance band|弹力带|tánlìdài|用双臂拉开弹力带。|弹力带
+pull-up bar|引体向上杆|yǐntǐ xiàngshàng gān|他在引体向上杆上做了十个引体向上。|引体向上杆
+paddleboard|桨板|jiǎngbǎn|她在湖上站在桨板上。|桨板
+spa|水疗中心|shuǐliáo zhōngxīn|我们整个下午在水疗中心放松。|水疗中心
+stock room|库房|kùfáng|库房里还有更多箱子。|库房
+free throw|罚球|fáqiú|他两个罚球都投进了。|罚球
+rental counter|租车柜台|zūchē guìtái|在租车柜台领取车钥匙。|租车柜台
+halftime|中场休息|zhōngchǎng xiūxi|中场休息时乐队进行了演奏。|中场休息
+smoothie bowl|思慕雪碗|sīmùxuě wǎn|她在思慕雪碗上放了猕猴桃。|思慕雪碗
+koi|锦鲤|jǐnlǐ|橙色的锦鲤在花园的池塘里游。|锦鲤
+cougar|美洲狮|měizhōushī|有人在山路上看到了一只美洲狮。|美洲狮
+accordion|手风琴|shǒufēngqín|他在街上拉手风琴。|手风琴
+xylophone|木琴|mùqín|孩子用小棒敲木琴。|木琴
+tambourine|铃鼓|línggǔ|她随着节拍摇铃鼓。|铃鼓
+triangle|三角铁|sānjiǎotiě|歌曲结尾时他敲了一下三角铁。|三角铁
+ukulele|尤克里里|yóukèlǐlǐ|她在夏威夷学会了弹尤克里里。|尤克里里
+oboe|双簧管|shuānghuángguǎn|调音时由双簧管吹出第一个音。|双簧管
+bassoon|巴松管|bāsōngguǎn|巴松管的声音很低沉。|巴松管
+french horn|圆号|yuánhào|他在管弦乐团里吹圆号。|圆号
+trombone|长号|chánghào|她推动长号的滑管吹出低音。|长号
+clarinet|单簧管|dānhuángguǎn|他每天晚上练习单簧管。|单簧管
+piccolo|短笛|duǎndí|短笛比长笛小。|短笛
+castanets|响板|xiǎngbǎn|舞者敲响了响板。|响板
+bongo|邦戈鼓|bānggēgǔ|他用手拍邦戈鼓。|邦戈鼓
+baton|指挥棒|zhǐhuībàng|指挥举起了指挥棒。|指挥棒
+choir|合唱团|héchàngtuán|她在学校合唱团唱歌。|合唱团
+soloist|独奏者|dúzòuzhě|独奏者走到了舞台前方。|独奏者
+duet|二重唱|èrchóngchàng|两位歌手表演了二重唱。|二重唱
+quartet|四重奏乐团|sìchóngzòu yuètuán|婚礼上有一个弦乐四重奏乐团演奏。|四重奏乐团
+corner kick|角球|jiǎoqiú|他把角球顶进了球门。|角球
+trapdoor|活板门|huóbǎnmén|魔术师从活板门消失了。|活板门
+fog machine|烟雾机|yānwùjī|烟雾机让舞台上充满了烟雾。|烟雾机
+stage door|后台入口|hòutái rùkǒu|粉丝们在后台入口等着要签名。|后台入口
+cue card|提词卡|tící kǎ|主持人念了提词卡。|提词卡
+teleprompter|提词器|tícíqì|新闻主播看着提词器。|提词器
+green room|演员休息室|yǎnyuán xiūxishì|嘉宾们在节目开始前在演员休息室等候。|演员休息室
+clapperboard|场记板|chǎngjìbǎn|她在拍摄前打了一下场记板。|场记板
+stunt double|替身演员|tìshēn yǎnyuán|替身演员从屋顶跳了下来。|替身演员
+dubbing|配音|pèiyīn|那部电影是用西班牙语配音的。|配音

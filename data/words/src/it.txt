@@ -8098,3 +8098,103 @@ minestrone|il minestrone|/minesˈtroːne/|Una scodella di minestrone mi ha risca
 bruschetta|la bruschetta|/brusˈketta/|La bruschetta era condita con pomodori.|bruschetta
 focaccia|la focaccia|/foˈkattʃa/|La focaccia profumava di rosmarino.|focaccia
 calzone|il calzone|/kalˈtsoːne/|Ho ordinato un calzone al prosciutto.|calzone
+wood glue|la colla vinilica|/ˈkɔlla viˈniːlika/|Ripara la gamba della sedia con la colla vinilica.|colla vinilica
+wood stain|il mordente per legno|/morˈdɛnte per ˈleɲɲo/|Abbiamo dato un mordente per legno scuro al tavolo.|mordente per legno
+varnish|la vernice|/verˈniːt͡ʃe/|La vernice fa brillare il pavimento.|vernice
+primer|il fondo aggrappante|/ˈfondo aɡɡrapˈpante/|Dai una mano di fondo aggrappante prima di dipingere.|fondo aggrappante
+paint tray|la vaschetta per vernice|/vasˈketta per verˈniːt͡ʃe/|Versa un po' di pittura nella vaschetta per vernice.|vaschetta per vernice
+sanding block|il tampone abrasivo|/tamˈpoːne abraˈziːvo/|Leviga il bordo con un tampone abrasivo.|tampone abrasivo
+plumb line|il filo a piombo|/ˈfiːlo a ˈpjombo/|Usa un filo a piombo per controllare che il muro sia dritto.|filo a piombo
+stain remover|lo smacchiatore|/zmakkjaˈtoːre/|Questo smacchiatore funziona sulle macchie di caffè.|smacchiatore
+medicine cabinet|l'armadietto dei medicinali|/armaˈdjetto dei mediʧiˈnaːli/|L'aspirina è nell'armadietto dei medicinali.|armadietto dei medicinali
+double bed|il letto matrimoniale|/ˈlɛtto matrimoˈnjaːle/|La camera ha un letto matrimoniale.|letto matrimoniale
+twin bed|il letto singolo|/ˈlɛtto ˈsiŋɡolo/|Ogni bambino dorme in un letto singolo.|letto singolo
+bassinet|la culla per neonati|/ˈkulla per neoˈnaːti/|Il bambino dorme nella culla per neonati.|culla per neonati
+diaper bag|la borsa fasciatoio|/ˈborsa faʃʃaˈtoːjo/|Metti un biberon nella borsa fasciatoio.|borsa fasciatoio
+baby monitor|il baby monitor|/ˈbeibi ˈmɔnitor/|Lo sentiamo con il baby monitor.|baby monitor
+teething ring|il massaggiagengive|/massadʤaʤenˈʤiːve/|Il bambino mordeva il massaggiagengive.|massaggiagengive
+onesie|il body per neonati|/ˈbɔdi per neoˈnaːti/|Ha comprato un body per neonati carino.|body per neonati
+playpen|il box per bambini|/bɔks per bamˈbiːni/|Metti il piccolo nel box per bambini un attimo.|box per bambini
+kindergarten|la scuola materna|/ˈskwɔːla maˈtɛrna/|Mio figlio inizia la scuola materna ad aprile.|scuola materna
+recess|la ricreazione|/rikreatˈt͡sjoːne/|I bambini giocano fuori durante la ricreazione.|ricreazione
+hall pass|il permesso di uscita|/perˈmesso di uʃˈʃiːta/|Ti serve un permesso di uscita per lasciare la lezione.|permesso di uscita
+honor roll|l'albo d'onore|/ˈalbo doˈnoːre/|Il suo nome è di nuovo nell'albo d'onore.|albo d'onore
+valedictorian|il primo del corso|/ˈpriːmo del ˈkorso/|Il primo del corso ha fatto un discorso commovente.|primo del corso
+prom|il ballo di fine anno|/ˈballo di ˈfiːne ˈanno/|Hanno ballato insieme al ballo di fine anno.|ballo di fine anno
+homecoming|la festa del ritorno|/ˈfɛsta del riˈtorno/|Ogni autunno gli ex studenti tornano per la festa del ritorno.|festa del ritorno
+alumni|gli ex alunni|/ʎi ɛks aˈlunni/|Molti ex alunni hanno fatto donazioni alla scuola.|ex alunni
+dormitory|il dormitorio|/dormiˈtɔːrjo/|Gli studenti del primo anno vivono nel dormitorio.|dormitorio
+orientation day|la giornata di orientamento|/dʒorˈnaːta di orjentaˈmento/|I nuovi studenti hanno ricevuto il tesserino nella giornata di orientamento.|giornata di orientamento
+midterm|l'esame di metà semestre|/leˈzaːme di meˈta seˈmɛstre/|Domani ho l'esame di metà semestre di matematica.|esame di metà semestre
+final exam|l'esame finale|/leˈzaːme fiˈnaːle/|L'esame finale copre tutto il libro.|esame finale
+pop quiz|l'interrogazione a sorpresa|/interroɡatˈt͡sjoːne a sorˈpreːsa/|Oggi il prof ci ha fatto un'interrogazione a sorpresa.|interrogazione a sorpresa
+construction paper|il cartoncino colorato|/kartonˈt͡ʃiːno koloˈraːto/|I bambini hanno ritagliato stelle dal cartoncino colorato.|cartoncino colorato
+scrapbook|l'album dei ricordi|/ˈalbum dei riˈkɔrdi/|Tiene i biglietti dei viaggi nell'album dei ricordi.|album dei ricordi
+bleachers|le gradinate|/ɡradiˈnaːte/|Ci siamo seduti sulle gradinate a vedere la partita.|gradinate
+sprinter|il velocista|/veloˈtʃista/|Il velocista ha tagliato il traguardo per primo.|velocista
+discus|il disco|/ˈdisko/|Ha lanciato il disco a cinquanta metri.|disco
+shot put|il getto del peso|/ˈdʒɛtto del ˈpeːso/|Ha vinto una medaglia nel getto del peso.|getto del peso
+pole vault|il salto con l'asta|/ˈsalto kon ˈlasta/|L'asticella del salto con l'asta è a cinque metri.|salto con l'asta
+high jump|il salto in alto|/ˈsalto in ˈalto/|Ha superato due metri nel salto in alto.|salto in alto
+long jump|il salto in lungo|/ˈsalto in ˈluŋɡo/|Nel salto in lungo è atterrata lontano nella sabbia.|salto in lungo
+triathlon|il triathlon|/ˈtriːatlon/|Un triathlon comprende nuoto, bici e corsa.|triathlon
+marathon|la maratona|/maraˈtoːna/|Migliaia di persone hanno corso la maratona cittadina.|maratona
+half marathon|la mezza maratona|/ˈmɛddza maraˈtoːna/|Ho finito la mia prima mezza maratona in due ore.|mezza maratona
+water station|il punto di ristoro|/ˈpunto di risˈtɔːro/|Prendi un bicchiere al prossimo punto di ristoro.|punto di ristoro
+mascot|la mascotte|/masˈkɔt/|La mascotte della squadra è un grande orso.|mascotte
+cheerleader|la cheerleader|/ˈtʃirlider/|La cheerleader è saltata in alto.|cheerleader
+pom-pom|il pon pon|/pon ˈpon/|Ha agitato un pon pon rosso.|pon pon
+athletics|l'atletica|/aˈtlɛːtika/|Ha gareggiato nell'atletica a livello nazionale.|atletica
+dugout|la panchina coperta|/panˈkiːna koˈpɛrta/|I giocatori aspettavano nella panchina coperta.|panchina coperta
+home plate|casa base|/ˈkaːza ˈbaːze/|È scivolato in casa base.|casa base
+batting helmet|il casco da battitore|/ˈkasko da battiˈtoːre/|Mettiti il casco da battitore prima di battere.|casco da battitore
+catcher's mitt|il guantone del ricevitore|/ɡwanˈtoːne del ritʃeviˈtoːre/|La palla è finita nel guantone del ricevitore.|guantone del ricevitore
+batting cage|la gabbia di battuta|/ˈɡabbja di batˈtuːta/|Ci siamo allenati a battere nella gabbia di battuta.|gabbia di battuta
+starting block|il blocco di partenza|/ˈblɔkko di parˈtɛntsa/|La velocista ha messo i piedi sul blocco di partenza.|blocco di partenza
+mouthguard|il paradenti|/paraˈdɛnti/|I pugili usano il paradenti per proteggere i denti.|paradenti
+jersey|la maglia|/ˈmaʎʎa/|Indossava una maglia con il numero 10.|maglia
+cleats|le scarpe coi tacchetti|/ˈskarpe koi takˈketti/|Mettiti le scarpe coi tacchetti prima dell'allenamento.|scarpe coi tacchetti
+documentary|il documentario|/dokumenˈtaːrjo/|Abbiamo visto un documentario sulle balene.|documentario
+elbow pad|la gomitiera|/ɡomiˈtjɛːra/|La gomitiera ti protegge quando cadi.|gomitiera
+slam dunk|la schiacciata|/skjatˈtʃaːta/|Ha chiuso la partita con una schiacciata potente.|schiacciata
+foam roller|il foam roller|/foum ˈroller/|Usa il foam roller per rilassare le gambe.|foam roller
+barbell|il bilanciere|/bilanˈtʃɛːre/|Ha sollevato un bilanciere pesante sopra la testa.|bilanciere
+resistance band|l'elastico per esercizi|/eˈlastiko per ezerˈtʃittsi/|Tendi l'elastico per esercizi con entrambe le braccia.|elastico per esercizi
+pull-up bar|la sbarra per trazioni|/ˈzbarra per tratˈtsjoːni/|Ha fatto dieci trazioni alla sbarra per trazioni.|sbarra per trazioni
+paddleboard|la tavola da SUP|/ˈtaːvola da sap/|Era in piedi su una tavola da SUP sul lago.|tavola da SUP
+spa|la spa|/spa/|Ci siamo rilassati alla spa tutto il pomeriggio.|spa
+stock room|il magazzino del negozio|/maɡadˈdziːno del neˈɡɔtsjo/|Ci sono altre scatole nel magazzino del negozio.|magazzino del negozio
+free throw|il tiro libero|/ˈtiːro ˈliːbero/|Ha segnato entrambi i tiri liberi.|tiri liberi
+rental counter|il banco del noleggio|/ˈbaŋko del noˈleddʒo/|Ritira le chiavi dell'auto al banco del noleggio.|banco del noleggio
+halftime|l'intervallo della partita|/interˈvallo della parˈtiːta/|La banda ha suonato durante l'intervallo della partita.|intervallo della partita
+smoothie bowl|la smoothie bowl|/ˈzmuːti boul/|Ha guarnito la sua smoothie bowl con il kiwi.|smoothie bowl
+koi|la carpa koi|/ˈkarpa ˈkɔi/|Carpe koi arancioni nuotano nello stagno del giardino.|Carpe koi
+cougar|il puma|/ˈpuːma/|Un puma è stato avvistato sul sentiero di montagna.|puma
+accordion|la fisarmonica|/fizarˈmɔːnika/|Suonava la fisarmonica per strada.|fisarmonica
+xylophone|lo xilofono|/ksiˈlɔːfono/|Il bambino ha colpito lo xilofono con una bacchetta.|xilofono
+tambourine|il tamburello|/tambuˈrɛllo/|Scuoteva il tamburello a ritmo.|tamburello
+triangle|il triangolo musicale|/triˈaŋɡolo muziˈkaːle/|Alla fine della canzone ha suonato il triangolo musicale.|triangolo musicale
+ukulele|l'ukulele|/lukuˈlɛːle/|Ha imparato a suonare l'ukulele alle Hawaii.|ukulele
+oboe|l'oboe|/ˈlɔːboe/|L'oboe dà la prima nota per accordare.|oboe
+bassoon|il fagotto|/faˈɡɔtto/|Il fagotto ha un suono molto grave.|fagotto
+french horn|il corno francese|/ˈkɔrno franˈtʃeːze/|Suona il corno francese nell'orchestra.|corno francese
+trombone|il trombone|/tromˈboːne/|Ha allungato il trombone per suonare una nota grave.|trombone
+clarinet|il clarinetto|/klariˈnetto/|Si esercita al clarinetto ogni sera.|clarinetto
+piccolo|l'ottavino|/ottaˈviːno/|L'ottavino è più piccolo del flauto.|ottavino
+castanets|le nacchere|/ˈnakkere/|La ballerina ha fatto schioccare le nacchere.|nacchere
+bongo|il bongo|/ˈbɔŋɡo/|Ha suonato un bongo con le mani.|bongo
+baton|la bacchetta da direttore|/bakˈketta da diretˈtoːre/|La direttrice ha alzato la bacchetta da direttore.|bacchetta da direttore
+choir|il coro|/ˈkɔːro/|Canta nel coro della scuola.|coro
+soloist|il solista|/soˈlista/|Il solista si è portato davanti al palco.|solista
+duet|il duetto|/duˈetto/|I due cantanti hanno eseguito un duetto.|duetto
+quartet|il quartetto|/kwarˈtetto/|Un quartetto d'archi ha suonato al matrimonio.|quartetto
+corner kick|il calcio d'angolo|/ˈkaltʃo ˈdaŋɡolo/|Ha segnato di testa su calcio d'angolo.|calcio d'angolo
+trapdoor|la botola|/ˈbɔːtola/|Il mago è sparito attraverso una botola.|botola
+fog machine|la macchina del fumo|/ˈmakkina del ˈfuːmo/|La macchina del fumo ha riempito il palco.|macchina del fumo
+stage door|l'ingresso artisti|/inˈɡrɛsso arˈtisti/|I fan aspettavano gli autografi all'ingresso artisti.|ingresso artisti
+cue card|il gobbo di cartone|/ˈɡɔbbo di karˈtoːne/|Il presentatore ha letto il gobbo di cartone.|gobbo di cartone
+teleprompter|il gobbo elettronico|/ˈɡɔbbo eletˈtrɔːniko/|Il conduttore del telegiornale guardava il gobbo elettronico.|gobbo elettronico
+green room|la sala ospiti|/ˈsaːla ˈɔspiti/|Gli ospiti hanno aspettato nella sala ospiti prima del programma.|sala ospiti
+clapperboard|il ciak|/tʃak/|Ha battuto il ciak prima della scena.|ciak
+stunt double|la controfigura|/kontrofiˈɡuːra/|Una controfigura è saltata dal tetto.|controfigura
+dubbing|il doppiaggio|/dopˈpjaddʒo/|Il doppiaggio del film è stato fatto in spagnolo.|doppiaggio

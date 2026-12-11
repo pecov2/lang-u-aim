@@ -8098,3 +8098,103 @@ minestrone|미네스트로네|mineseuturone|미네스트로네 한 그릇에 몸
 bruschetta|브루스케타|beuruseuketa|브루스케타 위에 토마토가 올라가 있었어.|브루스케타
 focaccia|포카치아|pokachia|포카치아에서 로즈메리 향이 났어.|포카치아에서
 calzone|칼초네|kalchone|햄이 든 칼초네를 주문했어.|칼초네를
+wood glue|목공용 접착제|moggongyong jeopchakje|목공용 접착제로 의자 다리를 고쳐.|목공용 접착제로
+wood stain|목재 착색제|mokjae chaksaekje|탁자에 진한 목재 착색제를 칠했어.|목재 착색제를
+varnish|니스|niseu|니스 덕분에 바닥이 반짝여.|니스
+primer|프라이머|peuraimeo|칠하기 전에 프라이머를 한 번 발라.|프라이머를
+paint tray|페인트 트레이|peinteu teurei|페인트 트레이에 페인트를 조금 부어.|페인트 트레이에
+sanding block|샌딩 블록|saending beullok|샌딩 블록으로 모서리를 매끄럽게 해.|샌딩 블록으로
+plumb line|다림추|darimchu|다림추로 벽이 곧은지 확인해.|다림추로
+stain remover|얼룩 제거제|eollug jegeoje|이 얼룩 제거제는 커피 얼룩에 잘 들어.|얼룩 제거제는
+medicine cabinet|약장|yakjang|아스피린은 약장에 있어.|약장에
+double bed|더블베드|deobeulbedeu|그 방에는 더블베드가 하나 있어.|더블베드가
+twin bed|싱글 침대|singgeul chimdae|아이들은 각자 싱글 침대에서 자.|싱글 침대에서
+bassinet|아기 바구니 침대|agi baguni chimdae|아기가 아기 바구니 침대에서 자고 있어.|아기 바구니 침대에서
+diaper bag|기저귀 가방|gijeogwi gabang|기저귀 가방에 젖병을 챙겨.|기저귀 가방에
+baby monitor|베이비 모니터|beibi moniteo|베이비 모니터로 그 아이 소리가 들려.|베이비 모니터로
+teething ring|치발기|chibalgi|아기가 치발기를 씹었어.|치발기를
+onesie|아기 우주복|agi ujubok|그녀는 아기에게 귀여운 아기 우주복을 사 줬어.|아기 우주복을
+playpen|아기 울타리|agi ultari|잠깐 아기를 아기 울타리 안에 둬.|아기 울타리
+kindergarten|유치원|yuchiwon|아들은 4월에 유치원에 들어가.|유치원에
+recess|쉬는 시간|swineun sigan|아이들은 쉬는 시간에 밖에서 놀아.|쉬는 시간에
+hall pass|복도 통행증|bokdo tonghaengjeung|수업 중에 나가려면 복도 통행증이 필요해.|복도 통행증이
+honor roll|우등생 명단|udeungsaeng myeongdan|그녀 이름이 또 우등생 명단에 올랐어.|우등생 명단에
+valedictorian|졸업생 대표|joreopsaeng daepyo|졸업생 대표가 감동적인 연설을 했어.|졸업생 대표가
+prom|프롬|peurom|두 사람은 프롬에서 함께 춤췄어.|프롬에서
+homecoming|홈커밍|homkeoming|졸업생들은 매년 가을 홈커밍에 돌아와.|홈커밍에
+alumni|동문들|dongmundeul|많은 동문들이 학교에 기부했어.|동문들이
+dormitory|기숙사|gisuksa|1학년은 기숙사에 살아.|기숙사에
+orientation day|오리엔테이션 날|orienteisyeon nal|신입생들은 오리엔테이션 날에 학생증을 받았어.|오리엔테이션 날에
+midterm|중간고사|junggangosa|내일 수학 중간고사가 있어.|중간고사가
+final exam|기말고사|gimalgosa|기말고사는 교과서 전체가 범위야.|기말고사는
+pop quiz|깜짝 시험|kkamjjak siheom|오늘 선생님이 깜짝 시험을 봤어.|깜짝 시험을
+construction paper|색도화지|saekdohwaji|아이들은 색도화지로 별을 오렸어.|색도화지로
+scrapbook|스크랩북|seukeuraepbuk|그녀는 여행 티켓을 스크랩북에 붙여 둬.|스크랩북에
+bleachers|야외 관람석|yaoe gwallamseok|우리는 야외 관람석에 앉아 경기를 봤어.|야외 관람석에
+sprinter|단거리 선수|dangeori seonsu|그 단거리 선수가 1등으로 결승선을 통과했어.|단거리 선수가
+discus|투척용 원반|tucheogyong wonban|그는 투척용 원반을 50미터 던졌어.|투척용 원반을
+shot put|포환던지기|pohwandeonjigi|그녀는 포환던지기에서 메달을 땄어.|포환던지기에서
+pole vault|장대높이뛰기|jangdaenopittwigi|장대높이뛰기 바가 5미터에 걸려 있어.|장대높이뛰기
+high jump|높이뛰기|nopittwigi|그는 높이뛰기에서 2미터를 넘었어.|높이뛰기에서
+long jump|멀리뛰기|meollittwigi|그녀는 멀리뛰기에서 모래밭 멀리 착지했어.|멀리뛰기에서
+triathlon|철인 3종 경기|cheorin samjong gyeonggi|철인 3종 경기는 수영, 자전거, 달리기로 이루어져.|철인 3종 경기는
+marathon|마라톤|maraton|수천 명이 시민 마라톤을 달렸어.|마라톤을
+half marathon|하프 마라톤|hapeu maraton|첫 하프 마라톤을 두 시간에 완주했어.|하프 마라톤을
+water station|급수대|geupsudae|다음 급수대에서 컵을 집어.|급수대에서
+mascot|마스코트|maseukoteu|팀 마스코트는 커다란 곰이야.|마스코트는
+cheerleader|치어리더|chieorideo|치어리더가 공중으로 높이 뛰었어.|치어리더가
+pom-pom|응원 수술|eungwon susul|그녀는 빨간 응원 수술을 흔들었어.|응원 수술을
+athletics|육상 경기|yuksang gyeonggi|그는 전국 수준의 육상 경기에 출전했어.|육상 경기에
+dugout|더그아웃|deogeuaut|선수들은 더그아웃에서 기다렸어.|더그아웃에서
+home plate|홈 플레이트|hom peulleiteu|그는 홈 플레이트로 슬라이딩했어.|홈 플레이트로
+batting helmet|타자 헬멧|taja helmet|타석에 서기 전에 타자 헬멧을 써.|타자 헬멧을
+catcher's mitt|포수 미트|posu miteu|공이 포수 미트에 들어갔어.|포수 미트에
+batting cage|배팅 케이지|baeting keiji|우리는 배팅 케이지에서 타격 연습을 했어.|배팅 케이지에서
+starting block|스타팅 블록|seutating beullok|단거리 선수가 스타팅 블록에 발을 댔어.|스타팅 블록에
+mouthguard|마우스가드|mauseugadeu|권투 선수는 이를 보호하려고 마우스가드를 껴.|마우스가드를
+jersey|저지|jeoji|그는 등번호 10번 저지를 입었어.|저지를
+cleats|축구화|chukguhwa|연습 전에 축구화를 신어.|축구화를
+documentary|다큐멘터리|dakyumenteori|고래에 관한 다큐멘터리를 봤어.|다큐멘터리를
+elbow pad|팔꿈치 보호대|palkkumchi bohodae|팔꿈치 보호대는 넘어질 때 몸을 지켜 줘.|팔꿈치 보호대는
+slam dunk|슬램덩크|seullaemdeongkeu|그는 강력한 슬램덩크로 경기를 끝냈어.|슬램덩크로
+foam roller|폼롤러|pomrolleo|폼롤러로 다리를 풀어.|폼롤러로
+barbell|바벨|babel|그는 무거운 바벨을 머리 위로 들어 올렸어.|바벨을
+resistance band|저항 밴드|jeohang baendeu|두 팔로 저항 밴드를 당겨.|저항 밴드를
+pull-up bar|철봉|cheolbong|그는 철봉에서 턱걸이를 10번 했어.|철봉에서
+paddleboard|패들보드|paedeulbodeu|그녀는 호수에서 패들보드 위에 섰어.|패들보드
+spa|스파|seupa|우리는 오후 내내 스파에서 쉬었어.|스파에서
+stock room|재고실|jaegosil|재고실에 상자가 더 있어.|재고실에
+free throw|자유투|jayutu|그는 자유투 두 개를 모두 넣었어.|자유투
+rental counter|렌터카 카운터|renteoka kaunteo|렌터카 카운터에서 차 키를 받아.|렌터카 카운터에서
+halftime|하프타임|hapeutaim|하프타임에 밴드가 연주했어.|하프타임에
+smoothie bowl|스무디 볼|seumudi bol|그녀는 스무디 볼에 키위를 올렸어.|스무디 볼에
+koi|비단잉어|bidaningeo|주황색 비단잉어가 정원 연못에서 헤엄쳐.|비단잉어가
+cougar|퓨마|pyuma|산길에서 퓨마가 목격됐어.|퓨마가
+accordion|아코디언|akodieon|그는 거리에서 아코디언을 연주했어.|아코디언을
+xylophone|실로폰|sillopon|아이가 채로 실로폰을 쳤어.|실로폰을
+tambourine|탬버린|taembeorin|그녀는 박자에 맞춰 탬버린을 흔들었어.|탬버린을
+triangle|트라이앵글|teuraiaenggeul|곡 마지막에 그가 트라이앵글을 쳤어.|트라이앵글을
+ukulele|우쿨렐레|ukullelle|그녀는 하와이에서 우쿨렐레를 배웠어.|우쿨렐레를
+oboe|오보에|oboe|조율할 때 오보에가 첫 음을 내.|오보에가
+bassoon|바순|basun|바순은 아주 낮은 소리를 내.|바순은
+french horn|호른|horeun|그는 오케스트라에서 호른을 불어.|호른을
+trombone|트롬본|teurombon|그녀는 트롬본 슬라이드를 움직여 낮은 음을 냈어.|트롬본
+clarinet|클라리넷|keullarinet|그는 매일 저녁 클라리넷을 연습해.|클라리넷을
+piccolo|피콜로|pikollo|피콜로는 플루트보다 작아.|피콜로는
+castanets|캐스터네츠|kaeseuteonecheu|무용수가 캐스터네츠를 딱딱 쳤어.|캐스터네츠를
+bongo|봉고|bonggo|그는 손으로 봉고를 쳤어.|봉고를
+baton|지휘봉|jihwibong|지휘자가 지휘봉을 들어 올렸어.|지휘봉을
+choir|합창단|hapchangdan|그녀는 학교 합창단에서 노래해.|합창단에서
+soloist|독주자|dokjuja|독주자가 무대 앞으로 나왔어.|독주자가
+duet|듀엣|dyuet|두 가수가 듀엣을 불렀어.|듀엣을
+quartet|사중주단|sajungjudan|결혼식에서 현악 사중주단이 연주했어.|사중주단이
+corner kick|코너킥|koneokik|그는 코너킥을 헤딩으로 넣었어.|코너킥을
+trapdoor|무대 함정문|mudae hamjeongmun|마술사는 무대 함정문으로 사라졌어.|무대 함정문으로
+fog machine|포그 머신|pogeu meosin|포그 머신이 무대를 연기로 채웠어.|포그 머신이
+stage door|무대 출입구|mudae churipgu|팬들은 사인을 받으려고 무대 출입구에서 기다렸어.|무대 출입구에서
+cue card|큐카드|kyukadeu|진행자가 큐카드를 읽었어.|큐카드를
+teleprompter|프롬프터|peurompeuteo|뉴스 앵커가 프롬프터를 봤어.|프롬프터를
+green room|출연자 대기실|churyeonja daegisil|게스트들은 방송 전에 출연자 대기실에서 기다렸어.|출연자 대기실에서
+clapperboard|슬레이트|seulleiteu|그녀는 장면 전에 슬레이트를 쳤어.|슬레이트를
+stunt double|대역 스턴트|daeyeok seuteonteu|대역 스턴트 배우가 지붕에서 뛰어내렸어.|대역 스턴트
+dubbing|더빙|deobing|그 영화의 더빙은 스페인어로 했어.|더빙은

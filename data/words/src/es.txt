@@ -8098,3 +8098,103 @@ minestrone|el minestrone|/mi.nesˈtɾo.ne/|Un plato de minestrone me hizo entrar
 bruschetta|la bruschetta|/bɾusˈke.ta/|La bruschetta llevaba tomate por encima.|bruschetta
 focaccia|la focaccia|/foˈka.tʃa/|La focaccia olía a romero.|focaccia
 calzone|el calzone|/kalˈθo.ne/|Pedí un calzone de jamón.|calzone
+wood glue|la cola para madera|/ˈko.la ˈpa.ɾa maˈðe.ɾa/|Arregla la pata de la silla con cola para madera.|cola para madera
+wood stain|el tinte para madera|/ˈtin.te ˈpa.ɾa maˈðe.ɾa/|Aplicamos un tinte para madera oscuro a la mesa.|tinte para madera
+varnish|el barniz|/barˈniθ/|El barniz hace brillar el suelo.|barniz
+primer|la imprimación|/im.pɾi.maˈθjon/|Pon una capa de imprimación antes de pintar.|imprimación
+paint tray|la bandeja de pintura|/banˈde.xa ðe pinˈtu.ɾa/|Echa un poco de pintura en la bandeja de pintura.|bandeja de pintura
+sanding block|el taco de lijar|/ˈta.ko ðe liˈxaɾ/|Alisa el borde con un taco de lijar.|taco de lijar
+plumb line|la plomada|/ploˈma.ða/|Usa una plomada para comprobar que la pared está recta.|plomada
+stain remover|el quitamanchas|/ki.taˈman.t͡ʃas/|Este quitamanchas funciona con el café derramado.|quitamanchas
+medicine cabinet|el armario de las medicinas|/aɾˈma.ɾjo ðe las me.ðiˈθi.nas/|La aspirina está en el armario de las medicinas.|armario de las medicinas
+double bed|la cama de matrimonio|/ˈka.ma ðe ma.tɾiˈmo.njo/|La habitación tiene una cama de matrimonio.|cama de matrimonio
+twin bed|la cama individual|/ˈka.ma in.di.βiˈðwal/|Cada niño duerme en una cama individual.|cama individual
+bassinet|el moisés|/mojˈses/|El bebé duerme en el moisés.|moisés
+diaper bag|la bolsa de pañales|/ˈbol.sa ðe paˈɲa.les/|Mete un biberón en la bolsa de pañales.|bolsa de pañales
+baby monitor|el vigilabebés|/bi.xi.laβeˈβes/|Lo oímos por el vigilabebés.|vigilabebés
+teething ring|el aro de dentición|/ˈa.ɾo ðe ðen.tiˈθjon/|El bebé mordía un aro de dentición.|aro de dentición
+onesie|el body de bebé|/ˈbo.ði ðe βeˈβe/|Compró un body de bebé muy bonito.|body de bebé
+playpen|el corralito|/ko.raˈli.to/|Pon al niño en el corralito un momento.|corralito
+kindergarten|el jardín de infancia|/xaɾˈðin de inˈfan.θja/|Mi hijo empieza el jardín de infancia en abril.|jardín de infancia
+recess|el recreo|/reˈkɾe.o/|Los niños juegan fuera durante el recreo.|recreo
+hall pass|el pase de pasillo|/ˈpa.se ðe paˈsi.ʎo/|Necesitas un pase de pasillo para salir de clase.|pase de pasillo
+honor roll|el cuadro de honor|/ˈkwa.ðɾo ðe oˈnoɾ/|Su nombre está otra vez en el cuadro de honor.|cuadro de honor
+valedictorian|el mejor alumno de la promoción|/meˈxoɾ aˈlum.no ðe la pɾo.moˈθjon/|El mejor alumno de la promoción dio un discurso emotivo.|mejor alumno de la promoción
+prom|el baile de graduación|/ˈbaj.le ðe ɣɾa.ðwaˈθjon/|Bailaron juntos en el baile de graduación.|baile de graduación
+homecoming|la semana de bienvenida de exalumnos|/seˈma.na ðe βjem.beˈni.ða ðe eks.aˈlum.nos/|Los antiguos alumnos vuelven cada otoño para la semana de bienvenida de exalumnos.|semana de bienvenida de exalumnos
+alumni|los exalumnos|/eks.aˈlum.nos/|Muchos exalumnos donaron a la escuela.|exalumnos
+dormitory|la residencia estudiantil|/re.siˈðen.θja es.tu.ðjanˈtil/|Los estudiantes de primer año viven en la residencia estudiantil.|residencia estudiantil
+orientation day|el día de orientación|/ˈdi.a ðe o.ɾjen.taˈθjon/|Los nuevos alumnos recibieron su carné el día de orientación.|día de orientación
+midterm|el examen parcial|/ekˈsa.men paɾˈθjal/|Mañana tengo el examen parcial de matemáticas.|examen parcial
+final exam|el examen de fin de curso|/ekˈsa.men de fin de ˈkuɾ.so/|El examen de fin de curso cubre todo el libro.|examen de fin de curso
+pop quiz|el examen sorpresa|/ekˈsa.men soɾˈpɾe.sa/|Hoy el profesor nos puso un examen sorpresa.|examen sorpresa
+construction paper|la cartulina de colores|/kaɾ.tuˈli.na ðe koˈlo.ɾes/|Los niños recortaron estrellas de cartulina de colores.|cartulina de colores
+scrapbook|el álbum de recortes|/ˈal.βum de reˈkoɾ.tes/|Guarda sus billetes de viaje en un álbum de recortes.|álbum de recortes
+bleachers|las gradas|/ˈɡɾa.ðas/|Nos sentamos en las gradas para ver el partido.|gradas
+sprinter|el velocista|/be.loˈθis.ta/|El velocista cruzó la meta primero.|velocista
+discus|el disco|/ˈdis.ko/|Lanzó el disco cincuenta metros.|disco
+shot put|el lanzamiento de peso|/lan.θaˈmjen.to ðe ˈpe.so/|Ganó una medalla en lanzamiento de peso.|lanzamiento de peso
+pole vault|el salto con pértiga|/ˈsal.to kon ˈpeɾ.ti.ɣa/|El listón del salto con pértiga está a cinco metros.|salto con pértiga
+high jump|el salto de altura|/ˈsal.to ðe alˈtu.ɾa/|Superó dos metros en salto de altura.|salto de altura
+long jump|el salto de longitud|/ˈsal.to ðe lon.xiˈtuð/|En salto de longitud cayó muy lejos en la arena.|salto de longitud
+triathlon|el triatlón|/tɾi.aðˈlon/|Un triatlón incluye natación, ciclismo y carrera.|triatlón
+marathon|el maratón|/ma.ɾaˈton/|Miles de personas corrieron el maratón de la ciudad.|maratón
+half marathon|la media maratón|/ˈme.ðja ma.ɾaˈton/|Terminé mi primera media maratón en dos horas.|media maratón
+water station|el puesto de avituallamiento|/ˈpwes.to ðe a.βi.twa.ʎaˈmjen.to/|Coge un vaso en el próximo puesto de avituallamiento.|puesto de avituallamiento
+mascot|la mascota|/masˈko.ta/|La mascota del equipo es un oso grande.|mascota
+cheerleader|la animadora|/a.ni.maˈðo.ɾa/|La animadora saltó muy alto.|animadora
+pom-pom|el pompón|/pomˈpon/|Agitó un pompón rojo.|pompón
+athletics|el atletismo|/at.leˈtis.mo/|Compitió en atletismo a nivel nacional.|atletismo
+dugout|el banquillo|/banˈki.ʎo/|Los jugadores esperaban en el banquillo.|banquillo
+home plate|el home|/xom/|Se deslizó hasta el home.|home
+batting helmet|el casco de bateo|/ˈkas.ko ðe βaˈte.o/|Ponte el casco de bateo antes de batear.|casco de bateo
+catcher's mitt|la manopla de receptor|/maˈno.pla ðe re.θepˈtoɾ/|La pelota cayó en la manopla de receptor.|manopla de receptor
+batting cage|la jaula de bateo|/ˈxaw.la ðe βaˈte.o/|Practicamos el bateo en la jaula de bateo.|jaula de bateo
+starting block|el taco de salida|/ˈta.ko ðe saˈli.ða/|La velocista apoyó los pies en el taco de salida.|taco de salida
+mouthguard|el protector bucal|/pɾo.tekˈtoɾ βuˈkal/|Los boxeadores usan protector bucal para proteger los dientes.|protector bucal
+jersey|la camiseta deportiva|/ka.miˈse.ta ðe.poɾˈti.βa/|Llevaba una camiseta deportiva con el número 10.|camiseta deportiva
+cleats|los tacos|/ˈta.kos/|Ponte los tacos antes del entrenamiento.|tacos
+documentary|el documental|/do.ku.menˈtal/|Vimos un documental sobre ballenas.|documental
+elbow pad|la codera|/koˈðe.ɾa/|Una codera te protege cuando te caes.|codera
+slam dunk|el mate|/ˈma.te/|Terminó el partido con un mate potente.|mate
+foam roller|el rodillo de espuma|/roˈði.ʎo ðe esˈpu.ma/|Usa un rodillo de espuma para relajar las piernas.|rodillo de espuma
+barbell|la barra de pesas|/ˈba.ra ðe ˈpe.sas/|Levantó una barra de pesas pesada sobre la cabeza.|barra de pesas
+resistance band|la banda elástica|/ˈban.da eˈlas.ti.ka/|Estira la banda elástica con los dos brazos.|banda elástica
+pull-up bar|la barra de dominadas|/ˈba.ra ðe ðo.miˈna.ðas/|Hizo diez dominadas en la barra de dominadas.|barra de dominadas
+paddleboard|la tabla de pádel surf|/ˈta.βla ðe ˈpa.ðel surf/|Se puso de pie en una tabla de pádel surf en el lago.|tabla de pádel surf
+spa|el spa|/spa/|Nos relajamos en un spa toda la tarde.|spa
+stock room|el almacén de la tienda|/al.maˈθen de la ˈtjen.da/|Hay más cajas en el almacén de la tienda.|almacén de la tienda
+free throw|el tiro libre|/ˈti.ɾo ˈli.βɾe/|Encestó los dos tiros libres.|tiros libres
+rental counter|el mostrador de alquiler|/mos.tɾaˈðoɾ ðe al.kiˈleɾ/|Recoge las llaves del coche en el mostrador de alquiler.|mostrador de alquiler
+halftime|el descanso del partido|/desˈkan.so ðel paɾˈti.ðo/|La banda tocó durante el descanso del partido.|descanso del partido
+smoothie bowl|el bol de smoothie|/bol de ˈsmu.ði/|Cubrió su bol de smoothie con kiwi.|bol de smoothie
+koi|la carpa koi|/ˈkaɾ.pa koj/|Carpas koi naranjas nadan en el estanque del jardín.|Carpas koi
+cougar|el puma|/ˈpu.ma/|Se vio un puma en el sendero de la montaña.|puma
+accordion|el acordeón|/a.koɾ.ðeˈon/|Tocaba el acordeón en la calle.|acordeón
+xylophone|el xilófono|/siˈlo.fo.no/|El niño golpeó el xilófono con un palito.|xilófono
+tambourine|la pandereta|/pan.deˈɾe.ta/|Agitaba la pandereta al ritmo.|pandereta
+triangle|el triángulo musical|/tɾiˈaŋ.ɡu.lo mu.siˈkal/|Al final de la canción tocó el triángulo musical.|triángulo musical
+ukulele|el ukelele|/u.keˈle.le/|Aprendió a tocar el ukelele en Hawái.|ukelele
+oboe|el oboe|/oˈβo.e/|El oboe da la primera nota para afinar.|oboe
+bassoon|el fagot|/faˈɣot/|El fagot tiene un sonido muy grave.|fagot
+french horn|el corno francés|/ˈkoɾ.no fɾanˈθes/|Toca el corno francés en la orquesta.|corno francés
+trombone|el trombón|/tɾomˈbon/|Deslizó el trombón para tocar una nota grave.|trombón
+clarinet|el clarinete|/kla.ɾiˈne.te/|Practica el clarinete todas las noches.|clarinete
+piccolo|el flautín|/flawˈtin/|El flautín es más pequeño que la flauta.|flautín
+castanets|las castañuelas|/kas.taˈɲwe.las/|La bailarina tocó sus castañuelas.|castañuelas
+bongo|el bongó|/bonˈɡo/|Tocó un bongó con las manos.|bongó
+baton|la batuta|/baˈtu.ta/|La directora levantó la batuta.|batuta
+choir|el coro|/ˈko.ɾo/|Canta en el coro del colegio.|coro
+soloist|el solista|/soˈlis.ta/|El solista se adelantó al frente del escenario.|solista
+duet|el dúo|/ˈdu.o/|Los dos cantantes interpretaron un dúo.|dúo
+quartet|el cuarteto|/kwaɾˈte.to/|Un cuarteto de cuerda tocó en la boda.|cuarteto
+corner kick|el saque de esquina|/ˈsa.ke ðe esˈki.na/|Marcó de cabeza tras un saque de esquina.|saque de esquina
+trapdoor|la trampilla|/tɾamˈpi.ʎa/|El mago desapareció por una trampilla.|trampilla
+fog machine|la máquina de humo|/ˈma.ki.na ðe ˈu.mo/|La máquina de humo llenó el escenario.|máquina de humo
+stage door|la puerta de artistas|/ˈpweɾ.ta ðe aɾˈtis.tas/|Los fans esperaban autógrafos en la puerta de artistas.|puerta de artistas
+cue card|la tarjeta de apuntes|/taɾˈxe.ta ðe aˈpun.tes/|El presentador leyó la tarjeta de apuntes.|tarjeta de apuntes
+teleprompter|el teleprompter|/te.leˈpɾomp.teɾ/|El presentador de noticias miró el teleprompter.|teleprompter
+green room|la sala de espera de invitados|/ˈsa.la ðe esˈpe.ɾa ðe im.biˈta.ðos/|Los invitados esperaron en la sala de espera de invitados antes del programa.|sala de espera de invitados
+clapperboard|la claqueta|/klaˈke.ta/|Golpeó la claqueta antes de la escena.|claqueta
+stunt double|el doble de acción|/ˈdo.βle ðe akˈθjon/|Un doble de acción saltó desde el tejado.|doble de acción
+dubbing|el doblaje|/doˈβla.xe/|El doblaje de la película se hizo en español.|doblaje

@@ -1,0 +1,100 @@
+wood glue|4|hm
+wood stain|4|hm
+varnish|4|hm
+primer|4|hm
+paint tray|4|hm
+sanding block|4|hm
+plumb line|5|hm
+stain remover|4|hm
+medicine cabinet|4|hm
+double bed|4|hm
+twin bed|4|hm
+bassinet|4|hm
+diaper bag|4|hm
+baby monitor|4|hm
+teething ring|4|hm
+onesie|4|cl
+playpen|4|hm
+kindergarten|3|sc
+recess|4|sc
+hall pass|4|sc
+honor roll|4|sc
+valedictorian|5|sc
+prom|4|sc
+homecoming|4|sc
+alumni|5|sc
+dormitory|4|sc
+orientation day|4|sc
+midterm|4|sc
+final exam|4|sc
+pop quiz|4|sc
+construction paper|4|sc
+scrapbook|4|hm
+bleachers|4|sp
+sprinter|4|sp
+discus|4|sp
+shot put|4|sp
+pole vault|4|sp
+high jump|4|sp
+long jump|4|sp
+triathlon|4|sp
+marathon|3|sp
+half marathon|4|sp
+water station|4|sp
+mascot|4|sp
+cheerleader|4|sp
+pom-pom|4|sp
+athletics|4|sp
+dugout|4|sp
+home plate|4|sp
+batting helmet|4|sp
+catcher's mitt|4|sp
+batting cage|4|sp
+starting block|4|sp
+mouthguard|4|sp
+jersey|3|sp
+cleats|4|sp
+documentary|4|ar
+elbow pad|4|sp
+slam dunk|4|sp
+foam roller|4|sp
+barbell|4|sp
+resistance band|4|sp
+pull-up bar|4|sp
+paddleboard|4|sp
+spa|3|tr
+stock room|4|ad
+free throw|4|sp
+rental counter|4|tr
+halftime|4|sp
+smoothie bowl|4|fd
+koi|4|an
+cougar|4|an
+accordion|4|ar
+xylophone|4|ar
+tambourine|4|ar
+triangle|3|ar
+ukulele|4|ar
+oboe|4|ar
+bassoon|5|ar
+french horn|4|ar
+trombone|4|ar
+clarinet|4|ar
+piccolo|4|ar
+castanets|4|ar
+bongo|4|ar
+baton|4|ar
+choir|3|ar
+soloist|4|ar
+duet|4|ar
+quartet|4|ar
+corner kick|4|sp
+trapdoor|5|ar
+fog machine|4|ar
+stage door|4|ar
+cue card|4|ar
+teleprompter|5|ar
+green room|4|ar
+clapperboard|5|ar
+stunt double|4|ar
+dubbing|5|ar

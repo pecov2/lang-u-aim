@@ -8098,3 +8098,103 @@ minestrone|die Minestrone|/minɛsˈtʁoːnə/|Eine Schüssel Minestrone wärmte 
 bruschetta|die Bruschetta|/bʁʊsˈkɛta/|Die Bruschetta war mit Tomaten belegt.|Bruschetta
 focaccia|die Focaccia|/foˈkatʃa/|Die Focaccia duftete nach Rosmarin.|Focaccia
 calzone|die Calzone|/kalˈtsoːnə/|Ich bestellte eine Calzone mit Schinken.|Calzone
+wood glue|der Holzleim|/ˈhɔlt͡sˌlaɪ̯m/|Repariere das Stuhlbein mit Holzleim.|Holzleim
+wood stain|die Holzbeize|/ˈhɔlt͡sˌbaɪ̯t͡sə/|Wir haben eine dunkle Holzbeize auf den Tisch aufgetragen.|Holzbeize
+varnish|der Lack|/lak/|Der Lack bringt den Boden zum Glänzen.|Lack
+primer|die Grundierung|/ɡʁʊnˈdiːʁʊŋ/|Trag vor dem Streichen eine Grundierung auf.|Grundierung
+paint tray|die Farbwanne|/ˈfaʁpˌvanə/|Gieß etwas Farbe in die Farbwanne.|Farbwanne
+sanding block|der Schleifklotz|/ˈʃlaɪ̯fˌklɔt͡s/|Glätte die Kante mit einem Schleifklotz.|Schleifklotz
+plumb line|das Lot|/loːt/|Prüf mit einem Lot, ob die Wand gerade ist.|Lot
+stain remover|der Fleckentferner|/ˈflɛkʔɛntˌfɛʁnɐ/|Dieser Fleckentferner wirkt bei Kaffeeflecken.|Fleckentferner
+medicine cabinet|der Medizinschrank|/me.diˈt͡siːnˌʃʁaŋk/|Das Aspirin ist im Medizinschrank.|Medizinschrank
+double bed|das Doppelbett|/ˈdɔpl̩ˌbɛt/|Das Zimmer hat ein Doppelbett.|Doppelbett
+twin bed|das Einzelbett|/ˈaɪ̯nt͡sl̩ˌbɛt/|Jedes Kind schläft in einem Einzelbett.|Einzelbett
+bassinet|der Stubenwagen|/ˈʃtuːbn̩ˌvaːɡn̩/|Das Baby schläft im Stubenwagen.|Stubenwagen
+diaper bag|die Wickeltasche|/ˈvɪkl̩ˌtaʃə/|Pack eine Flasche in die Wickeltasche.|Wickeltasche
+baby monitor|das Babyfon|/ˈbeːbiˌfoːn/|Wir hören ihn über das Babyfon.|Babyfon
+teething ring|der Beißring|/ˈbaɪ̯sˌʁɪŋ/|Das Baby kaute auf einem Beißring.|Beißring
+onesie|der Babybody|/ˈbeːbiˌbɔdi/|Sie hat einen süßen Babybody gekauft.|Babybody
+playpen|der Laufstall|/ˈlaʊ̯fˌʃtal/|Setz das Kleinkind kurz in den Laufstall.|Laufstall
+kindergarten|der Kindergarten|/ˈkɪndɐˌɡaʁtn̩/|Mein Sohn kommt im April in den Kindergarten.|Kindergarten
+recess|die große Pause|/ˈɡʁoːsə ˈpaʊ̯zə/|Die Kinder spielen in der großen Pause draußen.|großen Pause
+hall pass|der Flurpass|/ˈfluːɐ̯ˌpas/|Du brauchst einen Flurpass, um den Unterricht zu verlassen.|Flurpass
+honor roll|die Ehrenliste|/ˈeːʁənˌlɪstə/|Ihr Name steht wieder auf der Ehrenliste.|Ehrenliste
+valedictorian|der Jahrgangsbeste|/ˈjaːɐ̯ɡaŋsˌbɛstə/|Der Jahrgangsbeste hielt eine bewegende Rede.|Jahrgangsbeste
+prom|der Abschlussball|/ˈapʃlʊsˌbal/|Sie haben auf dem Abschlussball zusammen getanzt.|Abschlussball
+homecoming|das Ehemaligentreffen|/ˈeːəmaːlɪɡn̩ˌtʁɛfn̩/|Jeden Herbst kommen ehemalige Schüler zum Ehemaligentreffen.|Ehemaligentreffen
+alumni|die Absolventen|/apzɔlˈvɛntn̩/|Viele Absolventen haben der Schule gespendet.|Absolventen
+dormitory|das Studentenwohnheim|/ʃtuˈdɛntn̩ˌvoːnhaɪ̯m/|Die Erstsemester wohnen im Studentenwohnheim.|Studentenwohnheim
+orientation day|der Einführungstag|/ˈaɪ̯nfyːʁʊŋsˌtaːk/|Die neuen Studenten bekamen am Einführungstag ihre Ausweise.|Einführungstag
+midterm|die Zwischenprüfung|/ˈt͡svɪʃn̩ˌpʁyːfʊŋ/|Morgen habe ich eine Zwischenprüfung in Mathe.|Zwischenprüfung
+final exam|die Abschlussprüfung|/ˈapʃlʊsˌpʁyːfʊŋ/|Die Abschlussprüfung umfasst das ganze Lehrbuch.|Abschlussprüfung
+pop quiz|der unangekündigte Test|/ˈʊnʔanɡəˌkʏndɪçtə tɛst/|Heute hat der Lehrer einen unangekündigten Test geschrieben.|unangekündigten Test
+construction paper|das Tonpapier|/ˈtoːnpaˌpiːɐ̯/|Die Kinder schnitten Sterne aus Tonpapier aus.|Tonpapier
+scrapbook|das Sammelalbum|/ˈzaml̩ʔalˌbʊm/|Sie klebt ihre Reisetickets in ein Sammelalbum.|Sammelalbum
+bleachers|die Zuschauertribüne|/ˈt͡suːʃaʊ̯ɐtʁiˌbyːnə/|Wir saßen auf der Zuschauertribüne und sahen das Spiel.|Zuschauertribüne
+sprinter|der Sprinter|/ˈʃpʁɪntɐ/|Der Sprinter lief als Erster über die Linie.|Sprinter
+discus|der Diskus|/ˈdɪskʊs/|Er warf den Diskus fünfzig Meter weit.|Diskus
+shot put|das Kugelstoßen|/ˈkuːɡl̩ˌʃtoːsn̩/|Sie gewann eine Medaille im Kugelstoßen.|Kugelstoßen
+pole vault|der Stabhochsprung|/ˈʃtaːphoːxˌʃpʁʊŋ/|Die Latte beim Stabhochsprung liegt bei fünf Metern.|Stabhochsprung
+high jump|der Hochsprung|/ˈhoːxˌʃpʁʊŋ/|Er schaffte zwei Meter im Hochsprung.|Hochsprung
+long jump|der Weitsprung|/ˈvaɪ̯tˌʃpʁʊŋ/|Beim Weitsprung landete sie weit hinten im Sand.|Weitsprung
+triathlon|der Triathlon|/ˈtʁiːatlɔn/|Ein Triathlon besteht aus Schwimmen, Radfahren und Laufen.|Triathlon
+marathon|der Marathon|/ˈmaːʁatɔn/|Tausende Menschen liefen den Marathon der Stadt.|Marathon
+half marathon|der Halbmarathon|/ˈhalpˌmaːʁatɔn/|Ich habe meinen ersten Halbmarathon in zwei Stunden geschafft.|Halbmarathon
+water station|die Wasserstation|/ˈvasɐʃtaˌt͡si̯oːn/|Nimm einen Becher an der nächsten Wasserstation.|Wasserstation
+mascot|das Maskottchen|/masˈkɔtçən/|Das Maskottchen der Mannschaft ist ein großer Bär.|Maskottchen
+cheerleader|die Cheerleaderin|/ˈtʃiːɐ̯ˌliːdəʁɪn/|Die Cheerleaderin sprang hoch in die Luft.|Cheerleaderin
+pom-pom|der Pompon|/pɔ̃ˈpɔ̃ː/|Sie schwenkte einen roten Pompon.|Pompon
+athletics|die Leichtathletik|/ˈlaɪ̯çtʔatˌleːtɪk/|Er trat in der Leichtathletik auf nationaler Ebene an.|Leichtathletik
+dugout|die Spielerbank|/ˈʃpiːlɐˌbaŋk/|Die Spieler warteten auf der Spielerbank.|Spielerbank
+home plate|die Home Plate|/hoːm pleːt/|Er rutschte auf die Home Plate.|Home Plate
+batting helmet|der Schlaghelm|/ˈʃlaːkˌhɛlm/|Setz deinen Schlaghelm auf, bevor du schlägst.|Schlaghelm
+catcher's mitt|der Fängerhandschuh|/ˈfɛŋɐˌhantʃuː/|Der Ball landete im Fängerhandschuh.|Fängerhandschuh
+batting cage|der Schlagkäfig|/ˈʃlaːkˌkɛːfɪç/|Wir übten das Schlagen im Schlagkäfig.|Schlagkäfig
+starting block|der Startblock|/ˈʃtaʁtˌblɔk/|Die Sprinterin stellte die Füße in den Startblock.|Startblock
+mouthguard|der Zahnschutz|/ˈt͡saːnˌʃʊt͡s/|Boxer tragen einen Zahnschutz, um ihre Zähne zu schützen.|Zahnschutz
+jersey|das Trikot|/tʁiˈkoː/|Er trug ein Trikot mit der Nummer 10.|Trikot
+cleats|die Stollenschuhe|/ˈʃtɔlənˌʃuːə/|Zieh vor dem Training deine Stollenschuhe an.|Stollenschuhe
+documentary|die Dokumentation|/dokumɛntaˈt͡si̯oːn/|Wir haben eine Dokumentation über Wale gesehen.|Dokumentation
+elbow pad|der Ellbogenschützer|/ˈɛlboːɡn̩ˌʃʏt͡sɐ/|Ein Ellbogenschützer schützt dich, wenn du fällst.|Ellbogenschützer
+slam dunk|der Slam Dunk|/slɛm daŋk/|Er beendete das Spiel mit einem kraftvollen Slam Dunk.|Slam Dunk
+foam roller|die Faszienrolle|/ˈfast͡si̯ənˌʁɔlə/|Lockere deine Beine mit einer Faszienrolle.|Faszienrolle
+barbell|die Langhantel|/ˈlaŋˌhantl̩/|Er stemmte eine schwere Langhantel über den Kopf.|Langhantel
+resistance band|das Widerstandsband|/ˈviːdɐʃtant͡sˌbant/|Zieh das Widerstandsband mit beiden Armen auseinander.|Widerstandsband
+pull-up bar|die Klimmzugstange|/ˈklɪmt͡suːkˌʃtaŋə/|Er machte zehn Klimmzüge an der Klimmzugstange.|Klimmzugstange
+paddleboard|das Stand-up-Paddle-Board|/stɛnt ap ˈpɛdl̩ bɔːɐ̯t/|Sie stand auf dem See auf einem Stand-up-Paddle-Board.|Stand-up-Paddle-Board
+spa|das Wellnesscenter|/ˈvɛlnɛsˌsɛntɐ/|Wir haben uns den ganzen Nachmittag im Wellnesscenter entspannt.|Wellnesscenter
+stock room|der Lagerraum|/ˈlaːɡɐˌʁaʊ̯m/|Im Lagerraum sind noch mehr Kartons.|Lagerraum
+free throw|der Freiwurf|/ˈfʁaɪ̯ˌvʊʁf/|Er traf beide Freiwürfe.|Freiwürfe
+rental counter|der Vermietschalter|/fɛɐ̯ˈmiːtˌʃaltɐ/|Hol die Autoschlüssel am Vermietschalter ab.|Vermietschalter
+halftime|die Halbzeitpause|/ˈhalptsaɪ̯tˌpaʊ̯zə/|In der Halbzeitpause spielte die Band.|Halbzeitpause
+smoothie bowl|die Smoothie-Bowl|/ˈsmuːði boʊ̯l/|Sie belegte ihre Smoothie-Bowl mit Kiwi.|Smoothie-Bowl
+koi|der Koi|/kɔɪ̯/|Orange Kois schwimmen im Gartenteich.|Kois
+cougar|der Puma|/ˈpuːma/|Auf dem Bergweg wurde ein Puma gesichtet.|Puma
+accordion|das Akkordeon|/aˈkɔʁdeɔn/|Er spielte auf der Straße Akkordeon.|Akkordeon
+xylophone|das Xylofon|/ksyloˈfoːn/|Das Kind schlug mit einem Stab auf das Xylofon.|Xylofon
+tambourine|das Tamburin|/tambuˈʁiːn/|Sie schüttelte das Tamburin im Takt.|Tamburin
+triangle|die Triangel|/ˈtʁiːaŋl̩/|Am Ende des Liedes schlug er die Triangel an.|Triangel
+ukulele|die Ukulele|/ukuˈleːlə/|Sie lernte auf Hawaii Ukulele spielen.|Ukulele
+oboe|die Oboe|/oˈboːə/|Die Oboe gibt den ersten Ton zum Stimmen an.|Oboe
+bassoon|das Fagott|/faˈɡɔt/|Das Fagott hat einen sehr tiefen Klang.|Fagott
+french horn|das Waldhorn|/ˈvaltˌhɔʁn/|Er spielt Waldhorn im Orchester.|Waldhorn
+trombone|die Posaune|/poˈzaʊ̯nə/|Sie zog die Posaune aus, um einen tiefen Ton zu spielen.|Posaune
+clarinet|die Klarinette|/klaʁiˈnɛtə/|Er übt jeden Abend Klarinette.|Klarinette
+piccolo|die Piccoloflöte|/ˈpɪkoloˌfløːtə/|Die Piccoloflöte ist kleiner als die Querflöte.|Piccoloflöte
+castanets|die Kastagnetten|/kastanˈjɛtn̩/|Die Tänzerin klapperte mit ihren Kastagnetten.|Kastagnetten
+bongo|die Bongo|/ˈbɔŋɡo/|Er spielte eine Bongo mit den Händen.|Bongo
+baton|der Taktstock|/ˈtaktˌʃtɔk/|Die Dirigentin hob den Taktstock.|Taktstock
+choir|der Chor|/koːɐ̯/|Sie singt im Chor der Schule.|Chor
+soloist|der Solist|/zoˈlɪst/|Der Solist trat an den Bühnenrand.|Solist
+duet|das Duett|/duˈɛt/|Die zwei Sänger sangen ein Duett.|Duett
+quartet|das Quartett|/kvaʁˈtɛt/|Ein Quartett spielte auf der Hochzeit.|Quartett
+corner kick|der Eckball|/ˈɛkˌbal/|Er köpfte den Eckball ins Tor.|Eckball
+trapdoor|die Falltür|/ˈfalˌtyːɐ̯/|Der Zauberer verschwand durch eine Falltür.|Falltür
+fog machine|die Nebelmaschine|/ˈneːbl̩maˌʃiːnə/|Die Nebelmaschine füllte die Bühne mit Rauch.|Nebelmaschine
+stage door|der Bühneneingang|/ˈbyːnənˌʔaɪ̯nɡaŋ/|Fans warteten am Bühneneingang auf Autogramme.|Bühneneingang
+cue card|die Stichwortkarte|/ˈʃtɪçvɔʁtˌkaʁtə/|Der Moderator las die Stichwortkarte vor.|Stichwortkarte
+teleprompter|der Teleprompter|/ˈteːləˌpʁɔmptɐ/|Der Nachrichtensprecher schaute auf den Teleprompter.|Teleprompter
+green room|der Gästeraum|/ˈɡɛstəˌʁaʊ̯m/|Die Gäste warteten vor der Sendung im Gästeraum.|Gästeraum
+clapperboard|die Filmklappe|/ˈfɪlmˌklapə/|Sie schlug vor der Szene die Filmklappe.|Filmklappe
+stunt double|das Stuntdouble|/ˈstantˌdaːbl̩/|Ein Stuntdouble sprang vom Dach.|Stuntdouble
+dubbing|die Synchronisation|/zʏnkʁonizaˈt͡si̯oːn/|Die Synchronisation des Films wurde auf Spanisch gemacht.|Synchronisation

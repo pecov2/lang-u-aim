@@ -8098,3 +8098,103 @@ minestrone|o minestrone|/minesˈtɾoni/|Uma tigela de minestrone me esquentou.|m
 bruschetta|a bruschetta|/bɾusˈketɐ/|A bruschetta vinha com tomate.|bruschetta
 focaccia|a focaccia|/foˈkatʃɐ/|A focaccia tinha cheiro de alecrim.|focaccia
 calzone|o calzone|/kawˈzoni/|Pedi um calzone de presunto.|calzone
+wood glue|a cola de madeira|/ˈkɔlɐ dʒi maˈdejɾɐ/|Conserte o pé da cadeira com cola de madeira.|cola de madeira
+wood stain|o tingidor de madeira|/tʃĩʒiˈdoʁ dʒi maˈdejɾɐ/|Aplicamos um tingidor de madeira escuro na mesa.|tingidor de madeira
+varnish|o verniz|/veʁˈnis/|O verniz faz o chão brilhar.|verniz
+primer|o primer|/ˈpɾajmeʁ/|Passe uma demão de primer antes de pintar.|primer
+paint tray|a bandeja de pintura|/bɐ̃ˈdeʒɐ dʒi pĩˈtuɾɐ/|Despeje um pouco de tinta na bandeja de pintura.|bandeja de pintura
+sanding block|o taco de lixa|/ˈtaku dʒi ˈliʃɐ/|Alise a borda com um taco de lixa.|taco de lixa
+plumb line|o fio de prumo|/ˈfiu dʒi ˈpɾumu/|Use um fio de prumo para ver se a parede está reta.|fio de prumo
+stain remover|o tira-manchas|/ˌtʃiɾɐˈmɐ̃ʃɐs/|Este tira-manchas funciona com café derramado.|tira-manchas
+medicine cabinet|o armário de remédios|/aʁˈmaɾju dʒi ʁeˈmɛdʒus/|A aspirina está no armário de remédios.|armário de remédios
+double bed|a cama de casal|/ˈkɐ̃mɐ dʒi kaˈzaw/|O quarto tem uma cama de casal.|cama de casal
+twin bed|a cama de solteiro|/ˈkɐ̃mɐ dʒi sowˈtejɾu/|Cada criança dorme numa cama de solteiro.|cama de solteiro
+bassinet|o moisés|/mojˈzɛs/|O bebê está dormindo no moisés.|moisés
+diaper bag|a bolsa de fraldas|/ˈbowsɐ dʒi ˈfɾawdɐs/|Coloque uma mamadeira na bolsa de fraldas.|bolsa de fraldas
+baby monitor|a babá eletrônica|/baˈba eleˈtɾonikɐ/|Ouvimos ele pela babá eletrônica.|babá eletrônica
+teething ring|o anel de dentição|/aˈnɛw dʒi dẽtʃiˈsɐ̃w/|O bebê mastigava um anel de dentição.|anel de dentição
+onesie|o body de bebê|/ˈbɔdʒi dʒi beˈbe/|Ela comprou um body de bebê fofo.|body de bebê
+playpen|o cercadinho|/seʁkaˈdʒiɲu/|Coloque o pequeno no cercadinho um minuto.|cercadinho
+kindergarten|o jardim de infância|/ʒaʁˈdʒĩ dʒi ĩˈfɐ̃sjɐ/|Meu filho começa no jardim de infância em abril.|jardim de infância
+recess|o recreio|/ʁeˈkɾeju/|As crianças brincam lá fora no recreio.|recreio
+hall pass|o passe de corredor|/ˈpasi dʒi koʁeˈdoʁ/|Você precisa de um passe de corredor para sair da aula.|passe de corredor
+honor roll|o quadro de honra|/ˈkwadɾu dʒi ˈõʁɐ/|O nome dela está de novo no quadro de honra.|quadro de honra
+valedictorian|o orador da turma|/oɾaˈdoʁ da ˈtuʁmɐ/|O orador da turma fez um discurso emocionante.|orador da turma
+prom|o baile de formatura|/ˈbajli dʒi foʁmaˈtuɾɐ/|Eles dançaram juntos no baile de formatura.|baile de formatura
+homecoming|a festa de boas-vindas dos ex-alunos|/ˈfɛstɐ dʒi ˌboɐzˈvĩdɐs dus ˌɛzaˈlunus/|Todo outono os antigos alunos voltam para a festa de boas-vindas dos ex-alunos.|festa de boas-vindas dos ex-alunos
+alumni|os ex-alunos|/ˌɛzaˈlunus/|Muitos ex-alunos fizeram doações à escola.|ex-alunos
+dormitory|o alojamento estudantil|/alɔʒaˈmẽtu istudɐ̃ˈtʃiw/|Os calouros moram no alojamento estudantil.|alojamento estudantil
+orientation day|o dia de integração|/ˈdʒiɐ dʒi ĩteɡɾaˈsɐ̃w/|Os novos alunos receberam a carteirinha no dia de integração.|dia de integração
+midterm|a prova parcial|/ˈpɾɔvɐ paʁsiˈaw/|Amanhã tenho a prova parcial de matemática.|prova parcial
+final exam|a prova final|/ˈpɾɔvɐ fiˈnaw/|A prova final cobre o livro inteiro.|prova final
+pop quiz|o teste surpresa|/ˈtɛstʃi suʁˈpɾezɐ/|Hoje o professor deu um teste surpresa.|teste surpresa
+construction paper|a cartolina colorida|/kaʁtoˈlinɐ koloˈɾidɐ/|As crianças recortaram estrelas de cartolina colorida.|cartolina colorida
+scrapbook|o álbum de recortes|/ˈawbũ dʒi ʁeˈkɔʁtʃis/|Ela guarda os bilhetes de viagem num álbum de recortes.|álbum de recortes
+bleachers|as arquibancadas|/aʁkibɐ̃ˈkadɐs/|Sentamos nas arquibancadas para ver o jogo.|arquibancadas
+sprinter|o velocista|/veloˈsistɐ/|O velocista cruzou a linha primeiro.|velocista
+discus|o disco|/ˈdʒisku/|Ele lançou o disco a cinquenta metros.|disco
+shot put|o arremesso de peso|/aʁeˈmesu dʒi ˈpezu/|Ela ganhou uma medalha no arremesso de peso.|arremesso de peso
+pole vault|o salto com vara|/ˈsawtu kõ ˈvaɾɐ/|A barra do salto com vara está a cinco metros.|salto com vara
+high jump|o salto em altura|/ˈsawtu ẽj awˈtuɾɐ/|Ele passou dois metros no salto em altura.|salto em altura
+long jump|o salto em distância|/ˈsawtu ẽj dʒisˈtɐ̃sjɐ/|No salto em distância ela caiu longe na areia.|salto em distância
+triathlon|o triatlo|/tɾiˈatlu/|Um triatlo inclui natação, ciclismo e corrida.|triatlo
+marathon|a maratona|/maɾaˈtonɐ/|Milhares de pessoas correram a maratona da cidade.|maratona
+half marathon|a meia maratona|/ˈmejɐ maɾaˈtonɐ/|Terminei minha primeira meia maratona em duas horas.|meia maratona
+water station|o posto de hidratação|/ˈpostu dʒi idɾataˈsɐ̃w/|Pegue um copo no próximo posto de hidratação.|posto de hidratação
+mascot|o mascote|/masˈkɔtʃi/|O mascote do time é um urso grande.|mascote
+cheerleader|a líder de torcida|/ˈlideʁ dʒi toʁˈsidɐ/|A líder de torcida saltou bem alto.|líder de torcida
+pom-pom|o pompom|/põˈpõ/|Ela sacudiu um pompom vermelho.|pompom
+athletics|o atletismo|/atleˈtʃizmu/|Ele competiu no atletismo em nível nacional.|atletismo
+dugout|o banco de reservas|/ˈbɐ̃ku dʒi ʁeˈzɛʁvɐs/|Os jogadores esperavam no banco de reservas.|banco de reservas
+home plate|a base principal|/ˈbazi pɾĩsiˈpaw/|Ele deslizou até a base principal.|base principal
+batting helmet|o capacete de rebatedor|/kapaˈsetʃi dʒi ʁebateˈdoʁ/|Coloque o capacete de rebatedor antes de rebater.|capacete de rebatedor
+catcher's mitt|a luva de receptor|/ˈluvɐ dʒi ʁesepˈtoʁ/|A bola caiu na luva de receptor.|luva de receptor
+batting cage|a gaiola de rebatidas|/ɡajˈɔlɐ dʒi ʁebaˈtʃidɐs/|Treinamos rebatidas na gaiola de rebatidas.|gaiola de rebatidas
+starting block|o bloco de partida|/ˈblɔku dʒi paʁˈtʃidɐ/|A velocista apoiou os pés no bloco de partida.|bloco de partida
+mouthguard|o protetor bucal|/pɾoteˈtoʁ buˈkaw/|Os boxeadores usam protetor bucal para proteger os dentes.|protetor bucal
+jersey|a camisa do time|/kaˈmizɐ du ˈtʃimi/|Ele usava a camisa do time com o número 10.|camisa do time
+cleats|as chuteiras|/ʃuˈtejɾɐs/|Calce as chuteiras antes do treino.|chuteiras
+documentary|o documentário|/dokumẽˈtaɾju/|Assistimos a um documentário sobre baleias.|documentário
+elbow pad|a cotoveleira|/kotoveˈlejɾɐ/|A cotoveleira protege você quando cai.|cotoveleira
+slam dunk|a enterrada|/ẽteˈʁadɐ/|Ele terminou o jogo com uma enterrada forte.|enterrada
+foam roller|o rolo de espuma|/ˈʁolu dʒi isˈpumɐ/|Use um rolo de espuma para relaxar as pernas.|rolo de espuma
+barbell|a barra olímpica|/ˈbaʁɐ oˈlĩpikɐ/|Ele ergueu uma barra olímpica pesada acima da cabeça.|barra olímpica
+resistance band|o elástico de exercício|/eˈlastʃiku dʒi ezeʁˈsisju/|Estique o elástico de exercício com os dois braços.|elástico de exercício
+pull-up bar|a barra fixa|/ˈbaʁɐ ˈfiksɐ/|Ele fez dez barras na barra fixa.|barra fixa
+paddleboard|a prancha de stand-up|/ˈpɾɐ̃ʃɐ dʒi stɛ̃ˈdapi/|Ela ficou de pé numa prancha de stand-up no lago.|prancha de stand-up
+spa|o spa|/ˈspa/|Relaxamos no spa a tarde toda.|spa
+stock room|o estoque da loja|/isˈtɔki da ˈlɔʒɐ/|Há mais caixas no estoque da loja.|estoque da loja
+free throw|o lance livre|/ˈlɐ̃si ˈlivɾi/|Ele acertou os dois lances livres.|lances livres
+rental counter|o balcão de aluguel|/bawˈkɐ̃w dʒi aluˈɡɛw/|Pegue as chaves do carro no balcão de aluguel.|balcão de aluguel
+halftime|o intervalo do jogo|/ĩteʁˈvalu du ˈʒoɡu/|A banda tocou no intervalo do jogo.|intervalo do jogo
+smoothie bowl|a tigela de smoothie|/tʃiˈʒɛlɐ dʒi ˈsmutʃi/|Ela cobriu a tigela de smoothie com kiwi.|tigela de smoothie
+koi|a carpa koi|/ˈkaʁpɐ ˈkɔj/|Carpas koi laranja nadam no lago do jardim.|Carpas koi
+cougar|o puma|/ˈpumɐ/|Um puma foi visto na trilha da montanha.|puma
+accordion|o acordeão|/akoʁdʒiˈɐ̃w/|Ele tocava acordeão na rua.|acordeão
+xylophone|o xilofone|/ʃiloˈfoni/|A criança bateu no xilofone com uma baqueta.|xilofone
+tambourine|o pandeiro|/pɐ̃ˈdejɾu/|Ela sacudia o pandeiro no ritmo.|pandeiro
+triangle|o triângulo musical|/tɾiˈɐ̃ɡulu muziˈkaw/|No fim da música ele tocou o triângulo musical.|triângulo musical
+ukulele|o ukulele|/ukuˈlɛli/|Ela aprendeu a tocar ukulele no Havaí.|ukulele
+oboe|o oboé|/oboˈɛ/|O oboé dá a primeira nota para afinar.|oboé
+bassoon|o fagote|/faˈɡɔtʃi/|O fagote tem um som muito grave.|fagote
+french horn|a trompa|/ˈtɾõpɐ/|Ele toca trompa na orquestra.|trompa
+trombone|o trombone|/tɾõˈboni/|Ela deslizou o trombone para tocar uma nota grave.|trombone
+clarinet|o clarinete|/klaɾiˈnetʃi/|Ele pratica clarinete toda noite.|clarinete
+piccolo|o flautim|/flawˈtʃĩ/|O flautim é menor que a flauta.|flautim
+castanets|as castanholas|/kastɐˈɲɔlɐs/|A dançarina tocou as castanholas.|castanholas
+bongo|o bongô|/bõˈɡo/|Ele tocou um bongô com as mãos.|bongô
+baton|a batuta|/baˈtutɐ/|A regente levantou a batuta.|batuta
+choir|o coro|/ˈkoɾu/|Ela canta no coro da escola.|coro
+soloist|o solista|/soˈlistɐ/|O solista foi para a frente do palco.|solista
+duet|o dueto|/duˈetu/|Os dois cantores fizeram um dueto.|dueto
+quartet|o quarteto|/kwaʁˈtetu/|Um quarteto de cordas tocou no casamento.|quarteto
+corner kick|o escanteio|/iskɐ̃ˈteju/|Ele marcou de cabeça num escanteio.|escanteio
+trapdoor|o alçapão|/awsaˈpɐ̃w/|O mágico desapareceu por um alçapão.|alçapão
+fog machine|a máquina de fumaça|/ˈmakinɐ dʒi fuˈmasɐ/|A máquina de fumaça encheu o palco.|máquina de fumaça
+stage door|a entrada dos artistas|/ẽˈtɾadɐ duz aʁˈtʃistɐs/|Os fãs esperavam autógrafos na entrada dos artistas.|entrada dos artistas
+cue card|o cartão de deixas|/kaʁˈtɐ̃w dʒi ˈdejʃɐs/|O apresentador leu o cartão de deixas.|cartão de deixas
+teleprompter|o teleprompter|/teleˈpɾõpteʁ/|O apresentador do jornal olhou para o teleprompter.|teleprompter
+green room|a sala dos convidados|/ˈsalɐ dus kõviˈdadus/|Os convidados esperaram na sala dos convidados antes do programa.|sala dos convidados
+clapperboard|a claquete|/klaˈkɛtʃi/|Ela bateu a claquete antes da cena.|claquete
+stunt double|o dublê|/duˈble/|Um dublê pulou do telhado.|dublê
+dubbing|a dublagem|/duˈblaʒẽj/|A dublagem do filme foi feita em espanhol.|dublagem

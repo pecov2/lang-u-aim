@@ -8098,3 +8098,103 @@ minestrone|le minestrone|/mi.nɛs.tʁɔn/|Un bol de minestrone m'a réchauffé.|
 bruschetta|la bruschetta|/bʁus.kɛ.ta/|La bruschetta était garnie de tomates.|bruschetta
 focaccia|la focaccia|/fɔ.ka.tʃa/|La focaccia sentait le romarin.|focaccia
 calzone|la calzone|/kal.zɔ.ne/|J'ai commandé une calzone au jambon.|calzone
+wood glue|la colle à bois|/kɔl a bwa/|Répare le pied de la chaise avec de la colle à bois.|colle à bois
+wood stain|la lasure|/la.zyʁ/|Nous avons appliqué une lasure foncée sur la table.|lasure
+varnish|le vernis|/vɛʁ.ni/|Le vernis fait briller le parquet.|vernis
+primer|la sous-couche|/su.kuʃ/|Mets une couche de sous-couche avant de peindre.|sous-couche
+paint tray|le bac à peinture|/bak a pɛ̃.tyʁ/|Verse un peu de peinture dans le bac à peinture.|bac à peinture
+sanding block|la cale à poncer|/kal a pɔ̃.se/|Lisse le bord avec une cale à poncer.|cale à poncer
+plumb line|le fil à plomb|/fil a plɔ̃/|Utilise un fil à plomb pour vérifier que le mur est droit.|fil à plomb
+stain remover|le détachant|/de.ta.ʃɑ̃/|Ce détachant marche sur les taches de café.|détachant
+medicine cabinet|l'armoire à pharmacie|/laʁ.mwaʁ a faʁ.ma.si/|L'aspirine est dans l'armoire à pharmacie.|armoire à pharmacie
+double bed|le lit double|/li dubl/|La chambre a un lit double.|lit double
+twin bed|le lit simple|/li sɛ̃pl/|Chaque enfant dort dans un lit simple.|lit simple
+bassinet|le couffin|/ku.fɛ̃/|Le bébé dort dans le couffin.|couffin
+diaper bag|le sac à langer|/sak a lɑ̃.ʒe/|Mets un biberon dans le sac à langer.|sac à langer
+baby monitor|le babyphone|/ba.bi.fɔn/|On l'entend avec le babyphone.|babyphone
+teething ring|l'anneau de dentition|/la.no də dɑ̃.ti.sjɔ̃/|Le bébé mâchait un anneau de dentition.|anneau de dentition
+onesie|le body bébé|/bɔ.di be.be/|Elle a acheté un joli body bébé.|body bébé
+playpen|le parc pour bébé|/paʁk puʁ be.be/|Mets le petit dans le parc pour bébé une minute.|parc pour bébé
+kindergarten|la maternelle|/ma.tɛʁ.nɛl/|Mon fils entre à la maternelle en avril.|maternelle
+recess|la récréation|/ʁe.kʁe.a.sjɔ̃/|Les enfants jouent dehors pendant la récréation.|récréation
+hall pass|le laissez-passer de couloir|/le.se.pa.se də ku.lwaʁ/|Il te faut un laissez-passer de couloir pour sortir du cours.|laissez-passer de couloir
+honor roll|le tableau d'honneur|/ta.blo dɔ.nœʁ/|Son nom est encore au tableau d'honneur.|tableau d'honneur
+valedictorian|le major de promotion|/ma.ʒɔʁ də pʁɔ.mɔ.sjɔ̃/|Le major de promotion a fait un discours émouvant.|major de promotion
+prom|le bal de promo|/bal də pʁɔ.mo/|Ils ont dansé ensemble au bal de promo.|bal de promo
+homecoming|la fête des anciens|/fɛt de.z‿ɑ̃.sjɛ̃/|Les anciens élèves reviennent chaque automne pour la fête des anciens.|fête des anciens
+alumni|les anciens élèves|/le.z‿ɑ̃.sjɛ̃.z‿e.lɛv/|Beaucoup d'anciens élèves ont fait un don à l'école.|anciens élèves
+dormitory|la résidence universitaire|/ʁe.zi.dɑ̃s y.ni.vɛʁ.si.tɛʁ/|Les étudiants de première année vivent à la résidence universitaire.|résidence universitaire
+orientation day|la journée d'accueil|/ʒuʁ.ne da.kœj/|Les nouveaux élèves ont reçu leur carte lors de la journée d'accueil.|journée d'accueil
+midterm|l'examen de mi-semestre|/lɛɡ.za.mɛ̃ də mi.sə.mɛstʁ/|J'ai un examen de mi-semestre de maths demain.|examen de mi-semestre
+final exam|l'examen final|/lɛɡ.za.mɛ̃ fi.nal/|L'examen final porte sur tout le manuel.|examen final
+pop quiz|l'interro surprise|/lɛ̃.te.ʁo syʁ.pʁiz/|Le prof nous a fait une interro surprise aujourd'hui.|interro surprise
+construction paper|le papier cartonné de couleur|/pa.pje kaʁ.tɔ.ne də ku.lœʁ/|Les enfants ont découpé des étoiles dans du papier cartonné de couleur.|papier cartonné de couleur
+scrapbook|l'album de souvenirs|/lal.bɔm də suv.niʁ/|Elle garde ses billets de voyage dans un album de souvenirs.|album de souvenirs
+bleachers|les gradins|/ɡʁa.dɛ̃/|On s'est assis dans les gradins pour regarder le match.|gradins
+sprinter|le sprinteur|/spʁin.tœʁ/|Le sprinteur a franchi la ligne en premier.|sprinteur
+discus|le disque|/disk/|Il a lancé le disque à cinquante mètres.|disque
+shot put|le lancer du poids|/lɑ̃.se dy pwa/|Elle a gagné une médaille au lancer du poids.|lancer du poids
+pole vault|le saut à la perche|/so a la pɛʁʃ/|La barre du saut à la perche est à cinq mètres.|saut à la perche
+high jump|le saut en hauteur|/so ɑ̃ o.tœʁ/|Il a passé deux mètres au saut en hauteur.|saut en hauteur
+long jump|le saut en longueur|/so ɑ̃ lɔ̃.ɡœʁ/|Au saut en longueur, elle a atterri loin dans le sable.|saut en longueur
+triathlon|le triathlon|/tʁi.at.lɔ̃/|Un triathlon comprend natation, vélo et course.|triathlon
+marathon|le marathon|/ma.ʁa.tɔ̃/|Des milliers de personnes ont couru le marathon de la ville.|marathon
+half marathon|le semi-marathon|/sə.mi.ma.ʁa.tɔ̃/|J'ai fini mon premier semi-marathon en deux heures.|semi-marathon
+water station|le point d'eau|/pwɛ̃ do/|Prends un gobelet au prochain point d'eau.|point d'eau
+mascot|la mascotte|/mas.kɔt/|La mascotte de l'équipe est un gros ours.|mascotte
+cheerleader|la pom-pom girl|/pɔm.pɔm ɡœʁl/|La pom-pom girl a sauté très haut.|pom-pom girl
+pom-pom|le pompon|/pɔ̃.pɔ̃/|Elle a agité un pompon rouge.|pompon
+athletics|l'athlétisme|/lat.le.tism/|Il a fait de l'athlétisme au niveau national.|athlétisme
+dugout|l'abri des joueurs|/la.bʁi de ʒwœʁ/|Les joueurs attendaient dans l'abri des joueurs.|abri des joueurs
+home plate|le marbre|/maʁbʁ/|Il a glissé jusqu'au marbre.|marbre
+batting helmet|le casque de frappeur|/kask də fʁa.pœʁ/|Mets ton casque de frappeur avant de frapper.|casque de frappeur
+catcher's mitt|le gant de receveur|/ɡɑ̃ də ʁəs.vœʁ/|La balle a atterri dans le gant de receveur.|gant de receveur
+batting cage|la cage de frappe|/kaʒ də fʁap/|On s'est entraînés à frapper dans la cage de frappe.|cage de frappe
+starting block|le bloc de départ|/blɔk də de.paʁ/|La sprinteuse a calé ses pieds sur le bloc de départ.|bloc de départ
+mouthguard|le protège-dents|/pʁɔ.tɛʒ.dɑ̃/|Les boxeurs portent un protège-dents pour protéger leurs dents.|protège-dents
+jersey|le maillot|/ma.jo/|Il portait un maillot avec le numéro 10.|maillot
+cleats|les crampons|/kʁɑ̃.pɔ̃/|Mets tes crampons avant l'entraînement.|crampons
+documentary|le documentaire|/dɔ.ky.mɑ̃.tɛʁ/|On a regardé un documentaire sur les baleines.|documentaire
+elbow pad|la coudière|/ku.djɛʁ/|Une coudière te protège quand tu tombes.|coudière
+slam dunk|le smash au panier|/smaʃ o pa.nje/|Il a fini le match avec un smash au panier.|smash au panier
+foam roller|le rouleau de massage|/ʁu.lo də ma.saʒ/|Utilise un rouleau de massage pour détendre tes jambes.|rouleau de massage
+barbell|la barre d'haltères|/baʁ dal.tɛʁ/|Il a soulevé une lourde barre d'haltères au-dessus de sa tête.|barre d'haltères
+resistance band|l'élastique de musculation|/le.las.tik də mys.ky.la.sjɔ̃/|Tire l'élastique de musculation avec les deux bras.|élastique de musculation
+pull-up bar|la barre de traction|/baʁ də tʁak.sjɔ̃/|Il a fait dix tractions sur la barre de traction.|barre de traction
+paddleboard|le paddle|/pa.dœl/|Elle s'est mise debout sur un paddle sur le lac.|paddle
+spa|le spa|/spa/|Nous nous sommes détendus au spa tout l'après-midi.|spa
+stock room|la réserve|/ʁe.zɛʁv/|Il y a d'autres cartons dans la réserve.|réserve
+free throw|le lancer franc|/lɑ̃.se fʁɑ̃/|Il a réussi ses deux lancers francs.|lancers francs
+rental counter|le comptoir de location|/kɔ̃.twaʁ də lɔ.ka.sjɔ̃/|Récupère les clés de la voiture au comptoir de location.|comptoir de location
+halftime|la mi-temps|/mi.tɑ̃/|La fanfare a joué pendant la mi-temps.|mi-temps
+smoothie bowl|le smoothie bowl|/smu.di bol/|Elle a garni son smoothie bowl de kiwi.|smoothie bowl
+koi|la carpe koï|/kaʁp kɔ.i/|Des carpes koï orange nagent dans le bassin du jardin.|carpes koï
+cougar|le puma|/py.ma/|Un puma a été aperçu sur le sentier de montagne.|puma
+accordion|l'accordéon|/la.kɔʁ.de.ɔ̃/|Il jouait de l'accordéon dans la rue.|accordéon
+xylophone|le xylophone|/ɡzi.lɔ.fɔn/|L'enfant a tapé sur le xylophone avec une baguette.|xylophone
+tambourine|le tambourin|/tɑ̃.bu.ʁɛ̃/|Elle secouait le tambourin en rythme.|tambourin
+triangle|le triangle|/tʁi.jɑ̃ɡl/|Il a frappé le triangle à la fin de la chanson.|triangle
+ukulele|le ukulélé|/u.ku.le.le/|Elle a appris le ukulélé à Hawaï.|ukulélé
+oboe|le hautbois|/o.bwa/|Le hautbois donne la première note pour s'accorder.|hautbois
+bassoon|le basson|/ba.sɔ̃/|Le basson a un son très grave.|basson
+french horn|le cor d'harmonie|/kɔʁ daʁ.mɔ.ni/|Il joue du cor d'harmonie dans l'orchestre.|cor d'harmonie
+trombone|le trombone à coulisse|/tʁɔ̃.bɔn a ku.lis/|Elle a fait glisser le trombone à coulisse pour jouer une note grave.|trombone à coulisse
+clarinet|la clarinette|/kla.ʁi.nɛt/|Il travaille la clarinette tous les soirs.|clarinette
+piccolo|le piccolo|/pi.kɔ.lo/|Le piccolo est plus petit que la flûte.|piccolo
+castanets|les castagnettes|/kas.ta.ɲɛt/|La danseuse a fait claquer ses castagnettes.|castagnettes
+bongo|le bongo|/bɔ̃.ɡo/|Il a joué du bongo avec les mains.|bongo
+baton|la baguette de chef d'orchestre|/ba.ɡɛt də ʃɛf dɔʁ.kɛstʁ/|La cheffe a levé sa baguette de chef d'orchestre.|baguette de chef d'orchestre
+choir|la chorale|/kɔ.ʁal/|Elle chante dans la chorale de l'école.|chorale
+soloist|le soliste|/sɔ.list/|Le soliste s'est avancé sur le devant de la scène.|soliste
+duet|le duo|/dɥo/|Les deux chanteurs ont interprété un duo.|duo
+quartet|le quatuor|/kwa.tɥɔʁ/|Un quatuor à cordes a joué au mariage.|quatuor
+corner kick|le corner|/kɔʁ.nɛʁ/|Il a marqué de la tête sur un corner.|corner
+trapdoor|la trappe|/tʁap/|Le magicien a disparu par une trappe.|trappe
+fog machine|la machine à fumée|/ma.ʃin a fy.me/|La machine à fumée a rempli la scène.|machine à fumée
+stage door|l'entrée des artistes|/lɑ̃.tʁe de.z‿aʁ.tist/|Les fans attendaient des autographes à l'entrée des artistes.|entrée des artistes
+cue card|l'antisèche|/lɑ̃.ti.sɛʃ/|Le présentateur a lu l'antisèche.|antisèche
+teleprompter|le prompteur|/pʁɔ̃p.tœʁ/|Le présentateur du journal a regardé le prompteur.|prompteur
+green room|le salon des invités|/sa.lɔ̃ de.z‿ɛ̃.vi.te/|Les invités ont attendu au salon des invités avant l'émission.|salon des invités
+clapperboard|le clap de cinéma|/klap də si.ne.ma/|Elle a frappé le clap de cinéma avant la scène.|clap de cinéma
+stunt double|la doublure cascade|/du.blyʁ kas.kad/|Une doublure cascade a sauté du toit.|doublure cascade
+dubbing|le doublage|/du.blaʒ/|Le doublage du film a été fait en espagnol.|doublage
