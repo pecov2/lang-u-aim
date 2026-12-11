@@ -1,0 +1,100 @@
+train ticket|3|tr
+beaver dam|3|an
+rain cover|3|hm
+polo shirt|3|cl
+motivation|4|ab
+front door|3|pc
+t-shirt|2|cl
+mouse pad|3|hm
+wind farm|3|pc
+flip phone|3|hm
+rain gutter|3|pc
+script|4|ar
+power bank|3|hm
+game controller|3|hm
+hard drive|3|hm
+smart watch|3|hm
+lightning rod|3|pc
+power line|3|pc
+producer|4|pp
+window box|3|pc
+surf shop|3|pc
+dome|3|pc
+javelin|4|sp
+pillar|3|pc
+usb stick|3|hm
+mascara|3|cl
+fleece|3|cl
+warranty|4|ab
+mole hill|3|an
+ice floe|3|wx
+sea foam|3|wx
+back door|2|hm
+tree ring|3|pl
+willow tree|3|pl
+apple tree|3|pl
+bridge tower|3|ar
+discourage|4|vb
+orange tree|3|pl
+olive tree|3|pl
+rose bush|3|pl
+berry bush|3|pl
+groan|4|vb
+inherit|4|vb
+interact|4|vb
+daisy chain|3|pl
+castle gate|3|pc
+four-leaf clover|3|pl
+sunflower seed|3|pl
+water lily|3|pl
+sand dollar|3|an
+repel|4|vb
+rain barrel|3|hm
+wild flower|3|pl
+specialize|4|vb
+tall grass|3|pl
+stone wall|3|pc
+venture|4|vb
+rabbit hole|3|an
+clock tower|3|pc
+ant hill|3|an
+concrete|4|ad
+horse stable|3|an
+crossing guard|3|pp
+educational|4|ad
+favorable|4|ad
+temple gate|3|pc
+horizontal|4|ad
+pig pen|3|an
+duck pond|3|an
+garden gnome|3|pc
+meaningful|4|ad
+delivery man|3|pp
+garden wall|3|hm
+roof tile|3|hm
+toll road|3|pc
+rhythmic|4|ad
+fox den|3|an
+rabbit hutch|3|an
+unwilling|4|ad
+door knocker|3|hm
+printer paper|3|hm
+school nurse|3|pp
+behavior|4|ab
+storm drain|3|pc
+contrast|4|ab
+definition|4|sc
+snow drift|3|wx
+bell tower|3|pc
+origami crane|3|hm
+paper towel|3|hm
+thunder cloud|3|wx
+church bell|3|pc
+dream catcher|3|hm
+taxi stand|3|pc
+craft paper|3|hm
+media|4|ab
+myth|4|ar
+origin|4|ab
+penalty|4|sp
+telephone pole|3|pc

@@ -4298,3 +4298,103 @@ ski mask|la cagoule|/ka.ɡul/|Il portait une cagoule dans la neige.|cagoule
 water gun|le pistolet à eau|/pis.tɔ.lɛ a o/|Nous avons joué aux pistolets à eau en été.|pistolets à eau
 play mat|le tapis d'éveil|/ta.pi de.vɛj/|Le bébé est allongé sur le tapis d'éveil.|tapis d'éveil
 bath towel|la serviette de bain|/sɛʁ.vjɛt də bɛ̃/|Enveloppe-toi dans la serviette de bain.|serviette de bain
+train ticket|le billet de train|/bi.jɛ də tʁɛ̃/|J'ai acheté un billet de train pour Kyoto.|billet de train
+beaver dam|le barrage de castors|/ba.ʁaʒ də kas.tɔʁ/|Les castors ont construit un barrage de castors.|barrage de castors
+rain cover|la protection pluie|/pʁɔ.tɛk.sjɔ̃ plɥi/|Mets la protection pluie sur la poussette.|protection pluie
+polo shirt|le polo|/pɔ.lo/|Il portait un polo bleu.|polo
+motivation|la motivation|/mɔ.ti.va.sjɔ̃/|La musique me donne de la motivation.|motivation
+front door|la porte d'entrée|/pɔʁt dɑ̃.tʁe/|Quelqu'un a frappé à la porte d'entrée.|porte d'entrée
+t-shirt|le tee-shirt|/ti.ʃœʁt/|En été, je porte un tee-shirt.|tee-shirt
+mouse pad|le tapis de souris|/ta.pi də su.ʁi/|Mon tapis de souris a un chat dessus.|tapis de souris
+wind farm|le parc éolien|/paʁk e.ɔ.ljɛ̃/|Il y a un parc éolien sur la colline.|parc éolien
+flip phone|le téléphone à clapet|/te.le.fɔn a kla.pɛ/|Papi utilise encore un téléphone à clapet.|téléphone à clapet
+rain gutter|la gouttière|/ɡu.tjɛʁ/|Des feuilles bouchent la gouttière.|gouttière
+script|le scénario|/se.na.ʁjo/|Les acteurs ont lu le scénario.|scénario
+power bank|la batterie externe|/ba.tʁi ɛks.tɛʁn/|Recharge ton téléphone avec la batterie externe.|batterie externe
+game controller|la manette|/ma.nɛt/|Il a serré la manette.|manette
+hard drive|le disque dur|/disk dyʁ/|Enregistre les photos sur le disque dur.|disque dur
+smart watch|la montre connectée|/mɔ̃tʁ kɔ.nɛk.te/|Ma montre connectée compte mes pas.|montre connectée
+lightning rod|le paratonnerre|/pa.ʁa.tɔ.nɛʁ/|L'église a un paratonnerre.|paratonnerre
+power line|la ligne électrique|/liɲ e.lɛk.tʁik/|Des oiseaux sont posés sur la ligne électrique.|ligne électrique
+producer|le producteur|/pʁɔ.dyk.tœʁ/|Le producteur a choisi les acteurs.|producteur
+window box|la jardinière|/ʒaʁ.di.njɛʁ/|Des fleurs rouges poussent dans la jardinière.|jardinière
+surf shop|le surf shop|/sœʁf ʃɔp/|Nous avons loué des planches au surf shop.|surf shop
+dome|le dôme|/dom/|Le bâtiment a un dôme doré.|dôme
+javelin|le javelot|/ʒa.vlo/|Elle a lancé le javelot loin.|javelot
+pillar|le pilier|/pi.lje/|Le temple a des piliers en pierre.|piliers
+usb stick|la clé USB|/kle y.ɛs.be/|Copie le fichier sur la clé USB.|clé USB
+mascara|le mascara|/mas.ka.ʁa/|Elle a mis du mascara.|mascara
+fleece|la veste polaire|/vɛst pɔ.lɛʁ/|Cette veste polaire est douce et chaude.|veste polaire
+warranty|la garantie|/ɡa.ʁɑ̃.ti/|La télé a deux ans de garantie.|garantie
+mole hill|la taupinière|/to.pi.njɛʁ/|Une taupinière est apparue sur la pelouse.|taupinière
+ice floe|la banquise flottante|/bɑ̃.kiz flɔ.tɑ̃t/|Un phoque se repose sur un morceau de banquise flottante.|banquise flottante
+sea foam|l'écume|/e.kym/|L'écume blanche a recouvert le sable.|écume
+back door|la porte de derrière|/pɔʁt də dɛ.ʁjɛʁ/|Le chien est sorti par la porte de derrière.|porte de derrière
+tree ring|le cerne|/sɛʁn/|Compte les cernes pour connaître l'âge de l'arbre.|cernes
+willow tree|le saule|/sol/|Un saule pend au-dessus de l'étang.|saule
+apple tree|le pommier|/pɔ.mje/|Nous avons cueilli des pommes sur le pommier.|pommier
+bridge tower|le pylône du pont|/pi.lon dy pɔ̃/|Les câbles pendent du pylône du pont.|pylône du pont
+discourage|décourager|/de.ku.ʁa.ʒe/|Ne laisse pas une erreur te décourager.|décourager
+orange tree|l'oranger|/ɔ.ʁɑ̃.ʒe/|L'oranger est plein de fruits.|oranger
+olive tree|l'olivier|/ɔ.li.vje/|Un vieil olivier pousse dans la cour.|olivier
+rose bush|le rosier|/ʁo.zje/|Le rosier a des épines pointues.|rosier
+berry bush|le buisson à baies|/bɥi.sɔ̃ a bɛ/|Les oiseaux mangent au buisson à baies.|buisson à baies
+groan|gémir|/ʒe.miʁ/|Il a gémi en voyant les devoirs.|gémi
+inherit|hériter|/e.ʁi.te/|Elle a hérité des yeux de sa mère.|hérité
+interact|interagir|/ɛ̃.te.ʁa.ʒiʁ/|Les enfants interagissent avec les animaux.|interagissent
+daisy chain|la couronne de pâquerettes|/ku.ʁɔn də pɑ.kʁɛt/|Elle a fait une couronne de pâquerettes.|couronne de pâquerettes
+castle gate|la porte du château|/pɔʁt dy ʃɑ.to/|Des gardes se tenaient à la porte du château.|porte du château
+four-leaf clover|le trèfle à quatre feuilles|/tʁɛfl a katʁ fœj/|J'ai trouvé un trèfle à quatre feuilles !|trèfle à quatre feuilles
+sunflower seed|la graine de tournesol|/ɡʁɛn də tuʁ.nə.sɔl/|Le hamster a mangé une graine de tournesol.|graine de tournesol
+water lily|le nénuphar|/ne.ny.faʁ/|Un nénuphar rose flotte sur l'étang.|nénuphar
+sand dollar|l'oursin plat|/uʁ.sɛ̃ pla/|J'ai trouvé un oursin plat sur la plage.|oursin plat
+repel|repousser|/ʁə.pu.se/|Ce spray repousse les moustiques.|repousse
+rain barrel|le récupérateur d'eau|/ʁe.ky.pe.ʁa.tœʁ do/|Nous arrosons le jardin avec le récupérateur d'eau.|récupérateur d'eau
+wild flower|la fleur sauvage|/flœʁ so.vaʒ/|Des fleurs sauvages poussent le long du chemin.|fleurs sauvages
+specialize|se spécialiser|/sə spe.sja.li.ze/|Cette boutique se spécialise dans le fromage.|spécialise
+tall grass|les hautes herbes|/ot.zɛʁb/|Un chat s'est caché dans les hautes herbes.|hautes herbes
+stone wall|le mur de pierre|/myʁ də pjɛʁ/|Le château a un haut mur de pierre.|mur de pierre
+venture|s'aventurer|/sa.vɑ̃.ty.ʁe/|Nous nous sommes aventurés dans la grotte sombre.|aventurés
+rabbit hole|le terrier|/tɛ.ʁje/|Le lapin a couru dans le terrier.|terrier
+clock tower|la tour de l'horloge|/tuʁ də lɔʁ.lɔʒ/|La tour de l'horloge sonne à midi.|tour de l'horloge
+ant hill|la fourmilière|/fuʁ.mi.ljɛʁ/|Les fourmis ont porté de la nourriture à la fourmilière.|fourmilière
+concrete|concret|/kɔ̃.kʁɛ/|Donne-moi un exemple concret.|concret
+horse stable|l'écurie|/e.ky.ʁi/|Les chevaux dorment à l'écurie.|écurie
+crossing guard|le brigadier scolaire|/bʁi.ɡa.dje skɔ.lɛʁ/|Le brigadier scolaire aide les enfants à traverser.|brigadier scolaire
+educational|éducatif|/e.dy.ka.tif/|C'est un jeu éducatif.|éducatif
+favorable|favorable|/fa.vɔ.ʁabl/|Le temps est favorable pour naviguer.|favorable
+temple gate|la porte du temple|/pɔʁt dy tɑ̃pl/|Une grande porte du temple se dresse à l'entrée.|porte du temple
+horizontal|horizontal|/ɔ.ʁi.zɔ̃.tal/|Trace une ligne horizontale.|horizontale
+pig pen|la porcherie|/pɔʁ.ʃə.ʁi/|Les cochons se roulent dans la boue de la porcherie.|porcherie
+duck pond|la mare aux canards|/maʁ o ka.naʁ/|Nous avons donné du pain à la mare aux canards.|mare aux canards
+garden gnome|le nain de jardin|/nɛ̃ də ʒaʁ.dɛ̃/|Un nain de jardin est près des fleurs.|nain de jardin
+meaningful|significatif|/si.ɲi.fi.ka.tif/|C'était un cadeau significatif.|significatif
+delivery man|le livreur|/li.vʁœʁ/|Le livreur a apporté un colis.|livreur
+garden wall|le muret du jardin|/my.ʁɛ dy ʒaʁ.dɛ̃/|Un chat est assis sur le muret du jardin.|muret du jardin
+roof tile|la tuile|/tɥil/|Le vent a emporté une tuile.|tuile
+toll road|l'autoroute à péage|/o.to.ʁut a pe.aʒ/|Nous avons pris l'autoroute à péage.|autoroute à péage
+rhythmic|rythmé|/ʁit.me/|J'ai entendu un tambour rythmé.|rythmé
+fox den|la tanière du renard|/ta.njɛʁ dy ʁə.naʁ/|Les renardeaux jouent devant la tanière du renard.|tanière du renard
+rabbit hutch|le clapier|/kla.pje/|Nettoie le clapier chaque semaine.|clapier
+unwilling|réticent|/ʁe.ti.sɑ̃/|Le chat était réticent à prendre un bain.|réticent
+door knocker|le heurtoir|/œʁ.twaʁ/|Le heurtoir a la forme d'un lion.|heurtoir
+printer paper|le papier d'imprimante|/pa.pje dɛ̃.pʁi.mɑ̃t/|Mets du papier d'imprimante dans le bac.|papier d'imprimante
+school nurse|l'infirmière scolaire|/ɛ̃.fiʁ.mjɛʁ skɔ.lɛʁ/|L'infirmière scolaire m'a mis un bandage au genou.|infirmière scolaire
+behavior|le comportement|/kɔ̃.pɔʁ.tə.mɑ̃/|Le comportement du chien s'est amélioré.|comportement
+storm drain|la bouche d'égout|/buʃ de.ɡu/|La pluie coule dans la bouche d'égout.|bouche d'égout
+contrast|le contraste|/kɔ̃.tʁast/|Il y a un fort contraste entre le noir et le blanc.|contraste
+definition|la définition|/de.fi.ni.sjɔ̃/|Cherche la définition dans le dictionnaire.|définition
+snow drift|la congère|/kɔ̃.ʒɛʁ/|La voiture est restée coincée dans une congère.|congère
+bell tower|le clocher|/klɔ.ʃe/|Des pigeons vivent dans le clocher.|clocher
+origami crane|la grue en origami|/ɡʁy ɑ̃ ɔ.ʁi.ɡa.mi/|Elle a plié une grue en origami.|grue en origami
+paper towel|l'essuie-tout|/e.sɥi.tu/|Essuie avec de l'essuie-tout.|essuie-tout
+thunder cloud|le nuage d'orage|/nɥaʒ dɔ.ʁaʒ/|Un nuage d'orage sombre approche.|nuage d'orage
+church bell|la cloche de l'église|/klɔʃ də le.ɡliz/|La cloche de l'église a sonné à midi.|cloche de l'église
+dream catcher|l'attrape-rêves|/a.tʁap.ʁɛv/|Un attrape-rêves est accroché au-dessus de mon lit.|attrape-rêves
+taxi stand|la station de taxis|/sta.sjɔ̃ də tak.si/|Attends à la station de taxis.|station de taxis
+craft paper|le papier de couleur|/pa.pje də ku.lœʁ/|Nous avons découpé des formes dans du papier de couleur.|papier de couleur
+media|les médias|/me.dja/|La nouvelle s'est répandue dans les médias.|médias
+myth|le mythe|/mit/|Nous avons lu un mythe grec.|mythe
+origin|l'origine|/ɔ.ʁi.ʒin/|Quelle est l'origine de ce mot ?|origine
+penalty|le penalty|/pe.nal.ti/|L'arbitre a sifflé un penalty.|penalty
+telephone pole|le poteau téléphonique|/pɔ.to te.le.fɔ.nik/|Un corbeau était posé sur le poteau téléphonique.|poteau téléphonique

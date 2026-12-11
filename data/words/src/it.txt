@@ -4298,3 +4298,103 @@ ski mask|il passamontagna|/passamonˈtaɲɲa/|Indossava un passamontagna nella n
 water gun|la pistola ad acqua|/pisˈtɔla ad ˈakkwa/|D'estate giocavamo con le pistole ad acqua.|pistole ad acqua
 play mat|il tappeto gioco|/tapˈpeto ˈdʒɔko/|Il bimbo è sul tappeto gioco.|tappeto gioco
 bath towel|l'asciugamano da bagno|/aʃʃuɡaˈmano da ˈbaɲɲo/|Avvolgiti nell'asciugamano da bagno.|asciugamano da bagno
+train ticket|il biglietto del treno|/biʎˈʎetto del ˈtrɛno/|Ho comprato un biglietto del treno per Kyoto.|biglietto del treno
+beaver dam|la diga dei castori|/ˈdiːɡa dei kasˈtɔri/|I castori hanno costruito una diga dei castori.|diga dei castori
+rain cover|la cappottina parapioggia|/kappotˈtina paraˈpjɔddʒa/|Metti la cappottina parapioggia sul passeggino.|cappottina parapioggia
+polo shirt|la polo|/ˈpɔlo/|Indossava una polo blu.|polo
+motivation|la motivazione|/motivatˈtsjone/|La musica mi dà motivazione per studiare.|motivazione
+front door|la porta d'ingresso|/ˈpɔrta dinˈɡrɛsso/|Qualcuno ha bussato alla porta d'ingresso.|porta d'ingresso
+t-shirt|la maglietta|/maʎˈʎetta/|D'estate porto la maglietta.|maglietta
+mouse pad|il tappetino del mouse|/tappeˈtino del ˈmaus/|Il mio tappetino del mouse ha un gatto.|tappetino del mouse
+wind farm|il parco eolico|/ˈparko eˈɔliko/|C'è un parco eolico sulla collina.|parco eolico
+flip phone|il cellulare a conchiglia|/tʃelluˈlare a konˈkiʎʎa/|Il nonno usa ancora un cellulare a conchiglia.|cellulare a conchiglia
+rain gutter|la grondaia|/ɡronˈdaja/|Le foglie hanno intasato la grondaia.|grondaia
+script|il copione|/koˈpjone/|Gli attori hanno letto il copione.|copione
+power bank|il power bank|/ˈpauer bɛnk/|Ricarica il telefono con il power bank.|power bank
+game controller|il controller|/konˈtrɔller/|Ha stretto il controller.|controller
+hard drive|il disco rigido|/ˈdisko ˈridʒido/|Salva le foto sul disco rigido.|disco rigido
+smart watch|lo smartwatch|/zmartˈwɔtʃ/|Il mio smartwatch conta i passi.|smartwatch
+lightning rod|il parafulmine|/paraˈfulmine/|La chiesa ha un parafulmine.|parafulmine
+power line|la linea elettrica|/ˈlinea eˈlɛttrika/|Gli uccelli stanno sulla linea elettrica.|linea elettrica
+producer|il produttore|/produtˈtore/|Il produttore ha scelto gli attori.|produttore
+window box|la fioriera|/fjoˈrjɛra/|Fiori rossi crescono nella fioriera.|fioriera
+surf shop|il negozio di surf|/neˈɡɔttsjo di ˈsɛrf/|Abbiamo noleggiato le tavole al negozio di surf.|negozio di surf
+dome|la cupola|/ˈkupola/|L'edificio ha una cupola dorata.|cupola
+javelin|il giavellotto|/dʒavelˈlɔtto/|Ha lanciato il giavellotto lontano.|giavellotto
+pillar|il pilastro|/piˈlastro/|Il tempio ha pilastri di pietra.|pilastri
+usb stick|la chiavetta USB|/kjaˈvetta uɛsˈbi/|Copia il file sulla chiavetta USB.|chiavetta USB
+mascara|il mascara|/maˈskara/|Si è messa il mascara.|mascara
+fleece|il pile|/ˈpaile/|Questo pile è morbido e caldo.|pile
+warranty|la garanzia|/ɡaranˈtsia/|La TV ha due anni di garanzia.|garanzia
+mole hill|il cumulo della talpa|/ˈkumulo ˈdella ˈtalpa/|È comparso un cumulo della talpa sul prato.|cumulo della talpa
+ice floe|il lastrone di ghiaccio|/lasˈtrone di ˈɡjattʃo/|Una foca riposa su un lastrone di ghiaccio.|lastrone di ghiaccio
+sea foam|la schiuma del mare|/ˈskjuma del ˈmare/|La schiuma del mare bianca ha coperto la sabbia.|schiuma del mare
+back door|la porta sul retro|/ˈpɔrta sul ˈrɛtro/|Il cane è uscito dalla porta sul retro.|porta sul retro
+tree ring|l'anello dell'albero|/aˈnɛllo delˈlalbero/|Conta gli anelli dell'albero per sapere l'età.|anelli dell'albero
+willow tree|il salice|/ˈsalitʃe/|Un salice pende sullo stagno.|salice
+apple tree|il melo|/ˈmɛlo/|Abbiamo raccolto mele dal melo.|melo
+bridge tower|la torre del ponte|/ˈtorre del ˈponte/|I cavi pendono dalla torre del ponte.|torre del ponte
+discourage|scoraggiare|/skoradˈdʒare/|Non lasciare che un errore ti scoraggi.|scoraggi
+orange tree|l'arancio|/aˈrantʃo/|L'arancio è pieno di frutti.|arancio
+olive tree|l'ulivo|/uˈlivo/|In cortile cresce un vecchio ulivo.|ulivo
+rose bush|il roseto|/roˈzeto/|Il roseto ha spine appuntite.|roseto
+berry bush|il cespuglio di bacche|/tʃesˈpuʎʎo di ˈbakke/|Gli uccelli mangiano dal cespuglio di bacche.|cespuglio di bacche
+groan|gemere|/ˈdʒɛmere/|Ha gemuto vedendo i compiti.|gemuto
+inherit|ereditare|/erediˈtare/|Ha ereditato gli occhi della madre.|ereditato
+interact|interagire|/interaˈdʒire/|I bambini interagiscono con gli animali.|interagiscono
+daisy chain|la coroncina di margherite|/koronˈtʃina di marɡeˈrite/|Ha fatto una coroncina di margherite.|coroncina di margherite
+castle gate|la porta del castello|/ˈpɔrta del kasˈtɛllo/|Le guardie stavano alla porta del castello.|porta del castello
+four-leaf clover|il quadrifoglio|/kwadriˈfɔʎʎo/|Ho trovato un quadrifoglio!|quadrifoglio
+sunflower seed|il seme di girasole|/ˈseːme di dʒiraˈsole/|Il criceto ha mangiato un seme di girasole.|seme di girasole
+water lily|la ninfea|/ninˈfɛa/|Una ninfea rosa galleggia sullo stagno.|ninfea
+sand dollar|il dollaro della sabbia|/ˈdɔllaro ˈdella ˈsabbja/|Ho trovato un dollaro della sabbia in spiaggia.|dollaro della sabbia
+repel|respingere|/resˈpindʒere/|Questo spray respinge le zanzare.|respinge
+rain barrel|il barile per l'acqua piovana|/baˈrile per ˈlakkwa pjoˈvana/|Annaffiamo l'orto con il barile per l'acqua piovana.|barile per l'acqua piovana
+wild flower|il fiore di campo|/ˈfjore di ˈkampo/|I fiori di campo crescono lungo il sentiero.|fiori di campo
+specialize|specializzarsi|/spetʃaliddˈdzarsi/|Questo negozio è specializzato in formaggi.|specializzato
+tall grass|l'erba alta|/ˈɛrba ˈalta/|Un gatto si è nascosto nell'erba alta.|erba alta
+stone wall|il muro di pietra|/ˈmuro di ˈpjɛtra/|Il castello ha un alto muro di pietra.|muro di pietra
+venture|avventurarsi|/avventuˈrarsi/|Ci siamo avventurati nella grotta buia.|avventurati
+rabbit hole|la tana del coniglio|/ˈtana del koˈniʎʎo/|Il coniglio è corso nella tana del coniglio.|tana del coniglio
+clock tower|la torre dell'orologio|/ˈtorre delloroˈlɔdʒo/|La torre dell'orologio suona a mezzogiorno.|torre dell'orologio
+ant hill|il formicaio|/formiˈkajo/|Le formiche hanno portato il cibo nel formicaio.|formicaio
+concrete|concreto|/konˈkrɛto/|Dammi un esempio concreto.|concreto
+horse stable|la stalla dei cavalli|/ˈstalla dei kaˈvalli/|I cavalli dormono nella stalla dei cavalli.|stalla dei cavalli
+crossing guard|il nonno vigile|/ˈnɔnno ˈviːdʒile/|Il nonno vigile aiuta i bambini ad attraversare.|nonno vigile
+educational|educativo|/edukaˈtivo/|È un gioco educativo.|educativo
+favorable|favorevole|/favoˈrevole/|Il tempo è favorevole per navigare.|favorevole
+temple gate|la porta del tempio|/ˈpɔrta del ˈtɛmpjo/|All'ingresso c'è una grande porta del tempio.|porta del tempio
+horizontal|orizzontale|/oriddzonˈtale/|Traccia una linea orizzontale.|orizzontale
+pig pen|il porcile|/porˈtʃile/|I maiali si rotolano nel fango del porcile.|porcile
+duck pond|lo stagno delle anatre|/ˈstaɲɲo ˈdelle ˈanatre/|Abbiamo dato il pane allo stagno delle anatre.|stagno delle anatre
+garden gnome|il nano da giardino|/ˈnano da dʒarˈdino/|Un nano da giardino sta vicino ai fiori.|nano da giardino
+meaningful|significativo|/siɲɲifikaˈtivo/|È stato un regalo significativo.|significativo
+delivery man|il corriere|/korˈrjɛːre/|Il corriere ha portato un pacco.|corriere
+garden wall|il muretto del giardino|/muˈretto del dʒarˈdino/|Un gatto è seduto sul muretto del giardino.|muretto del giardino
+roof tile|la tegola|/ˈteːɡola/|Il vento ha portato via una tegola.|tegola
+toll road|la strada a pedaggio|/ˈstrada a peˈdaddʒo/|Abbiamo preso la strada a pedaggio.|strada a pedaggio
+rhythmic|ritmico|/ˈritmiko/|Ho sentito un tamburo ritmico.|ritmico
+fox den|la tana della volpe|/ˈtana ˈdella ˈvolpe/|I volpacchiotti giocano fuori dalla tana della volpe.|tana della volpe
+rabbit hutch|la conigliera|/koniʎˈʎɛra/|Pulisci la conigliera ogni settimana.|conigliera
+unwilling|riluttante|/rilutˈtante/|Il gatto era riluttante a fare il bagno.|riluttante
+door knocker|il battiporta|/battiˈpɔrta/|Il battiporta ha la forma di un leone.|battiporta
+printer paper|la carta per stampante|/ˈkarta per stamˈpante/|Metti la carta per stampante nel vassoio.|carta per stampante
+school nurse|l'infermiera scolastica|/inferˈmjɛra skoˈlastika/|L'infermiera scolastica mi ha fasciato il ginocchio.|infermiera scolastica
+behavior|il comportamento|/komportaˈmento/|Il comportamento del cane è migliorato.|comportamento
+storm drain|il tombino|/tomˈbino/|La pioggia scorre nel tombino.|tombino
+contrast|il contrasto|/konˈtrasto/|C'è un forte contrasto tra il nero e il bianco.|contrasto
+definition|la definizione|/definitˈtsjone/|Cerca la definizione nel dizionario.|definizione
+snow drift|il cumulo di neve|/ˈkumulo di ˈneːve/|L'auto è rimasta bloccata in un cumulo di neve.|cumulo di neve
+bell tower|il campanile|/kampaˈnile/|I piccioni vivono nel campanile.|campanile
+origami crane|la gru di carta|/ɡru di ˈkarta/|Ha piegato una gru di carta.|gru di carta
+paper towel|la carta da cucina|/ˈkarta da kuˈtʃina/|Pulisci con la carta da cucina.|carta da cucina
+thunder cloud|la nube temporalesca|/ˈnuːbe temporaˈleska/|Si avvicina una nube temporalesca scura.|nube temporalesca
+church bell|la campana della chiesa|/kamˈpana ˈdella ˈkjɛza/|La campana della chiesa ha suonato a mezzogiorno.|campana della chiesa
+dream catcher|l'acchiappasogni|/akkjappaˈsoɲɲi/|Un acchiappasogni è appeso sopra il letto.|acchiappasogni
+taxi stand|il posteggio dei taxi|/posˈteddʒo dei ˈtaksi/|Aspetta al posteggio dei taxi.|posteggio dei taxi
+craft paper|la carta colorata|/ˈkarta koloˈrata/|Abbiamo ritagliato forme dalla carta colorata.|carta colorata
+media|i mezzi di comunicazione|/ˈmɛddzi di komunikatˈtsjone/|La notizia si è diffusa attraverso i mezzi di comunicazione.|mezzi di comunicazione
+myth|il mito|/ˈmito/|Abbiamo letto un mito greco.|mito
+origin|l'origine|/oˈridʒine/|Qual è l'origine di questa parola?|origine
+penalty|il rigore|/riˈɡore/|L'arbitro ha dato un rigore.|rigore
+telephone pole|il palo del telefono|/ˈpalo del teˈlɛfono/|Un corvo era sul palo del telefono.|palo del telefono
