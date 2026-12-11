@@ -6598,3 +6598,103 @@ public relations|대외 홍보|daeoe hongbo|그녀는 대기업에서 대외 홍
 customer loyalty|고객 충성도|gogaek chungseongdo|좋은 서비스는 고객 충성도를 높여.|고객 충성도를
 government office|관공서|gwangongseo|관공서에서 서류를 받았어.|관공서에서
 ad campaign|광고 캠페인|gwanggo kaempein|광고 캠페인은 다음 주에 시작해.|광고 캠페인은
+diligently|성실하게|seongsilhage|그녀는 보고서에 성실하게 매달렸어.|성실하게
+transfer fee|송금 수수료|songgeum susuryo|은행은 2달러의 송금 수수료를 받아.|송금 수수료를
+harbor|정박지|jeongbakji|어선들이 정박지에 매여 있어.|정박지에
+participation|참여|chamyeo|설문 조사 참여에 감사드립니다.|참여에
+maintenance work|보수 작업|bosu jageop|엘리베이터는 보수 작업으로 운행을 멈췄어.|보수 작업으로
+deliberate|의도적인|uidojeogin|가격을 낮게 유지한 건 의도적인 선택이었어.|의도적인
+condense|압축하다|apchukada|보고서를 한 페이지로 압축해 주세요.|압축해
+banker|은행가|eunhaengga|삼촌은 런던에서 은행가로 일해.|은행가로
+career path|경력 경로|gyeongnyeok gyeongno|그녀는 자기 경력 경로에 만족해.|경력 경로에
+consumption|소비|sobi|그 새 차는 연료 소비가 적어.|소비가
+advertiser|광고주|gwanggoju|그 잡지는 중요한 광고주를 잃었어.|광고주를
+hotel pool|호텔 수영장|hotel suyeongjang|아이들이 호텔 수영장에서 수영했어.|호텔 수영장에서
+car battery|자동차 배터리|jadongcha baeteori|오늘 아침 자동차 배터리가 방전됐어.|자동차 배터리가
+lawsuit|소송|sosong|그 손님은 회사를 상대로 소송을 냈어.|소송을
+truck stop|트럭 휴게소|teureok hyugeso|운전사는 트럭 휴게소에서 아침을 먹었어.|트럭 휴게소에서
+batch|한 판|han pan|그 빵집은 매시간 새 빵을 한 판씩 구워.|한 판씩
+mentorship|멘토링|mentoring|신입 사원은 선배에게 멘토링을 받아.|멘토링을
+wireless network|무선 네트워크|museon neteuwokeu|그 카페에는 무료 무선 네트워크가 있어.|무선 네트워크가
+customer feedback|고객 의견|gogaek uigyeon|고객 의견을 바탕으로 메뉴를 바꿨어.|고객 의견을
+boiler room|보일러실|boilleosil|관리인이 보일러실을 점검했어.|보일러실을
+face mask|마스크|maseukeu|병원에서는 마스크를 써 주세요.|마스크를
+cake pan|케이크 틀|keikeu teul|반죽을 케이크 틀에 부어.|케이크 틀에
+film festival|영화제|yeonghwaje|그녀의 영화가 영화제에서 상을 받았어.|영화제에서
+interior design|실내 디자인|sillae dijain|그는 밀라노에서 실내 디자인을 공부했어.|실내 디자인을
+verification|본인 인증|bonin injeung|본인 인증을 위해 코드를 입력하세요.|본인 인증을
+research center|연구 센터|yeongu senteo|그 회사는 새 연구 센터를 열었어.|연구 센터를
+shift manager|근무조 책임자|geunmujo chaegimja|내일 일정은 근무조 책임자에게 물어봐.|근무조 책임자에게
+internationally|국제적으로|gukjejeogeuro|그 브랜드는 국제적으로 알려져 있어.|국제적으로
+indefinitely|무기한으로|mugihaneuro|콘서트가 무기한 연기됐어.|무기한
+recycling program|재활용 프로그램|jaehwaryong peurogeuraem|시는 재활용 프로그램을 시작했어.|재활용 프로그램을
+sports event|스포츠 행사|seupocheu haengsa|그 경기장에서는 해마다 큰 스포츠 행사가 열려.|스포츠 행사가
+border crossing|국경 검문소|gukgyeong geommunso|국경 검문소에서 여권을 보여 줬어.|국경 검문소에서
+port authority|항만청|hangmancheong|항만청이 새 부두를 승인했어.|항만청이
+advance payment|선불|seonbul|호텔은 선불을 요구해.|선불을
+air freight|항공 화물|hanggong hwamul|부품은 항공 화물로 보내졌어.|항공 화물로
+home repair|집수리|jipsuri|그는 집수리 영상을 봐.|집수리
+wooden bridge|나무다리|namudari|우리는 작은 나무다리로 개울을 건넜어.|나무다리로
+specialty|대표 요리|daepyo yori|생선구이가 이 식당의 대표 요리야.|대표 요리야
+randomly|무작위로|mujagwiro|손님 열 명이 무작위로 뽑혔어.|무작위로
+vocalist|보컬|bokeol|그 밴드는 새 보컬을 찾았어.|보컬을
+royalty|인세|inse|작가는 책 한 권마다 인세를 받아.|인세를
+utility company|전력 회사|jeollyeok hoesa|정전되면 전력 회사에 전화해.|전력 회사에
+alphabetical|알파벳순의|alpabetsunui|이름은 알파벳순으로 되어 있어.|알파벳순으로
+indicator|지표|jipyo|매출은 성공의 좋은 지표야.|지표야
+bird watching|탐조|tamjo|할아버지의 취미는 탐조야.|탐조야
+grocery bill|장보기 비용|jangbogi biyong|이번 달 장보기 비용이 올랐어.|장보기 비용이
+rooftop bar|루프톱 바|rupeutop ba|루프톱 바에서 노을을 봤어.|루프톱 바에서
+placement|취업 알선|chwieop alseon|그 회사는 취업 알선을 도와줘.|취업 알선을
+sea view|바다 전망|bada jeonmang|바다 전망 객실을 예약했어.|바다 전망
+cruise terminal|크루즈 터미널|keurujeu teomineol|그 버스는 크루즈 터미널로 가.|크루즈 터미널로
+checkpoint|검문소|geommunso|경찰이 검문소에서 모든 차를 세웠어.|검문소에서
+creditor|채권자|chaegwonja|그 회사는 채권자에게 기한 안에 갚았어.|채권자에게
+conversion|개조|gaejo|헛간을 카페로 개조하는 데 1년이 걸렸어.|개조하는
+car door|차 문|cha mun|나가기 전에 차 문을 잠가.|차 문을
+back order|이월 주문|iwol jumun|파란 셔츠는 이월 주문 상태야.|이월 주문
+waterfront|해안가|haeanga|해안가에는 식당이 많아.|해안가에는
+wine bar|와인 바|wain ba|작은 와인 바에서 만났어.|와인 바에서
+seed packet|씨앗 봉지|ssiat bongji|그녀는 씨앗 봉지를 열어 씨를 심었어.|씨앗 봉지를
+excursion|소풍 여행|sopung yeohaeng|호텔이 섬으로 가는 소풍 여행을 마련해.|소풍 여행을
+flower market|꽃시장|kkotsijang|꽃시장에서 튤립을 샀어.|꽃시장에서
+food tour|먹방 투어|meokbang tueo|오사카에서 먹방 투어에 참가했어.|먹방 투어에
+reimbursement form|경비 정산서|gyeongbi jeongsanseo|영수증을 경비 정산서에 첨부하세요.|경비 정산서에
+sales agent|영업 대리인|yeongeop daerin|영업 대리인이 새 모델을 보여 줬어.|영업 대리인이
+intensify|거세지다|geosejida|폭풍이 밤사이 거세졌어.|거세졌어
+desk calendar|탁상 달력|taksang dallyeok|그녀는 탁상 달력에 회의를 표시했어.|탁상 달력에
+ferry service|페리 운항|peri unhang|강풍 때문에 페리 운항이 취소됐어.|페리 운항이
+legislation|법률|beomnyul|새 법률이 온라인 구매자를 보호해.|법률이
+sharply|급격히|geupgyeokhi|지난달 가격이 급격히 올랐어.|급격히
+unprecedented|전례 없는|jeollye eomneun|그 회사는 올해 전례 없는 성장을 했어.|전례 없는
+bedding|침구|chimgu|호텔은 매일 침구를 갈아.|침구를
+warehouse manager|창고 관리자|changgo gwallija|창고 관리자가 재고를 확인했어.|창고 관리자가
+office plant|사무실 화분|samusil hwabun|매주 월요일 누군가 사무실 화분에 물을 줘.|사무실 화분에
+garden gloves|원예 장갑|wonye janggap|원예 장갑을 끼고 장미를 다듬었어.|원예 장갑을
+cereal bowl|시리얼 그릇|sirieol geureut|그는 시리얼 그릇에 우유를 부었어.|시리얼 그릇에
+cash prize|상금|sanggeum|우승자는 500달러의 상금을 받아.|상금을
+expansion plan|확장 계획|hwakjang gyehoek|그 가게는 확장 계획을 발표했어.|확장 계획을
+walking tour|도보 투어|dobo tueo|구시가지 도보 투어에 참가했어.|도보 투어에
+office tower|오피스 빌딩|opiseu bilding|우리 회사는 오피스 빌딩 30층에 있어.|오피스 빌딩
+business expense|업무 비용|eommu biyong|택시비는 업무 비용이야.|업무 비용이야
+avenue|대로|daero|그 미술관은 5번가 대로에 있어.|대로에
+independently|혼자 힘으로|honja himeuro|그녀는 혼자 힘으로 스페인어를 배웠어.|혼자 힘으로
+compost pile|퇴비 더미|toebi deomi|채소 껍질을 퇴비 더미에 버려.|퇴비 더미에
+baking dish|오븐 용기|obeun yonggi|채소를 오븐 용기에 담아.|오븐 용기에
+consulting fee|자문료|jamullyo|자문료는 시간당 200달러야.|자문료는
+planning meeting|기획 회의|gihoek hoeui|축제 기획 회의가 있어.|기획 회의가
+arcade|오락실|orakshil|아이들은 오락실에서 게임을 했어.|오락실에서
+labor cost|인건비|ingeonbi|인건비가 예산의 절반을 차지해.|인건비가
+general manager|총지배인|chongjibaein|총지배인이 손님들을 맞이했어.|총지배인이
+consent form|동의서|donguiseo|보호자는 동의서에 서명해야 해.|동의서에
+operations manager|운영 관리자|unyeong gwallija|운영 관리자가 근무 계획을 바꿨어.|운영 관리자가
+calibrate|보정하다|bojeonghada|기술자가 저울을 보정했어.|보정했어
+side salad|곁들이 샐러드|gyeotdeuri saelleodeu|햄버거에 곁들이 샐러드가 나와.|곁들이 샐러드가
+food hall|식품관|sikpumgwan|그 백화점에는 큰 식품관이 있어.|식품관이
+lake shore|호숫가|hosutga|호숫가에서 소풍을 했어.|호숫가에서
+nature trail|자연 탐방로|jayeon tambangno|자연 탐방로를 따라 걸었어.|자연 탐방로를
+product catalog|제품 카탈로그|jepum katallogeu|제품 카탈로그를 보내 주세요.|제품 카탈로그를
+dominant|지배적인|jibaejeogin|그 회사는 휴대폰 시장에서 지배적이야.|지배적이야
+campus tour|캠퍼스 투어|kaempeoseu tueo|학생들이 방문객에게 캠퍼스 투어를 안내했어.|캠퍼스 투어를
+advisory|주의보|juuibo|오늘 폭염 주의보가 내려졌어.|주의보가
+motel|모텔|motel|고속도로 옆 모텔에 묵었어.|모텔에

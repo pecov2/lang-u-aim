@@ -1,0 +1,100 @@
+diligently|4|ad
+transfer fee|4|ab
+harbor|3|tr
+participation|4|ab
+maintenance work|4|ab
+deliberate|5|ad
+condense|5|vb
+banker|3|pp
+career path|4|ab
+consumption|4|ab
+advertiser|4|pp
+hotel pool|3|tr
+car battery|3|tr
+lawsuit|4|ab
+truck stop|3|tr
+batch|4|ab
+mentorship|5|ab
+wireless network|4|ab
+customer feedback|4|ab
+boiler room|4|hm
+face mask|3|bd
+cake pan|3|fd
+film festival|3|pc
+interior design|4|hm
+verification|4|ab
+research center|4|pc
+shift manager|4|pp
+internationally|4|ad
+indefinitely|5|ad
+recycling program|4|ab
+sports event|3|pc
+border crossing|4|tr
+port authority|5|tr
+advance payment|4|ab
+air freight|4|tr
+home repair|3|hm
+wooden bridge|3|pc
+specialty|4|fd
+randomly|4|ad
+vocalist|3|pp
+royalty|5|ab
+utility company|4|pc
+alphabetical|4|ad
+indicator|5|ab
+bird watching|3|pc
+grocery bill|3|fd
+rooftop bar|3|fd
+placement|4|ab
+sea view|3|tr
+cruise terminal|4|tr
+checkpoint|4|tr
+creditor|5|ab
+conversion|5|ab
+car door|3|tr
+back order|4|sc
+waterfront|4|pc
+wine bar|3|fd
+seed packet|3|hm
+excursion|4|tr
+flower market|3|pc
+food tour|3|fd
+reimbursement form|4|ab
+sales agent|4|pp
+intensify|4|vb
+desk calendar|3|hm
+ferry service|4|tr
+legislation|5|ab
+sharply|4|ad
+unprecedented|5|ad
+bedding|3|hm
+warehouse manager|4|pp
+office plant|3|hm
+garden gloves|3|hm
+cereal bowl|3|fd
+cash prize|3|ab
+expansion plan|4|ab
+walking tour|3|tr
+office tower|3|pc
+business expense|4|ab
+avenue|3|pc
+independently|4|ad
+compost pile|4|hm
+baking dish|3|fd
+consulting fee|4|ab
+planning meeting|4|ab
+arcade|3|pc
+labor cost|4|ab
+general manager|4|pp
+consent form|4|ab
+operations manager|4|pp
+calibrate|5|vb
+side salad|3|fd
+food hall|3|fd
+lake shore|3|pc
+nature trail|3|pc
+product catalog|4|ab
+dominant|5|ad
+campus tour|3|sc
+advisory|5|ab
+motel|3|tr

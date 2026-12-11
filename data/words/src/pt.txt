@@ -6598,3 +6598,103 @@ public relations|as relações públicas|/ʁelaˈsõjs ˈpublikɐs/|Ela trabalha
 customer loyalty|a fidelidade do cliente|/fideliˈdadʒi du kliˈẽtʃi/|Um bom atendimento aumenta a fidelidade do cliente.|fidelidade do cliente
 government office|a repartição pública|/ʁepaʁtʃiˈsɐ̃w ˈpublikɐ/|Peguei o formulário numa repartição pública.|repartição pública
 ad campaign|a campanha publicitária|/kɐ̃ˈpɐɲɐ publisiˈtaɾjɐ/|A campanha publicitária começa semana que vem.|campanha publicitária
+diligently|com afinco|/kõ aˈfĩku/|Ela trabalhou com afinco no relatório.|com afinco
+transfer fee|a tarifa de transferência|/taˈɾifɐ dʒi tɾɐ̃sfeˈɾẽsjɐ/|O banco cobra uma tarifa de transferência de dois dólares.|tarifa de transferência
+harbor|o ancoradouro|/ɐ̃koɾaˈdowɾu/|Os barcos de pesca estão amarrados no ancoradouro.|ancoradouro
+participation|a participação|/paʁtʃisipaˈsɐ̃w̃/|Obrigado pela participação na pesquisa.|participação
+maintenance work|os serviços de manutenção|/seʁˈvisuz dʒi manũtẽˈsɐ̃w̃/|O elevador está parado para serviços de manutenção.|serviços de manutenção
+deliberate|deliberado|/delibeˈɾadu/|Manter os preços baixos foi uma escolha deliberada.|deliberada
+condense|condensar|/kõdẽˈsaɾ/|Por favor, condense o relatório em uma página.|condense
+banker|o banqueiro|/bɐ̃ˈkejɾu/|Meu tio é banqueiro em Londres.|banqueiro
+career path|a trajetória profissional|/tɾaʒeˈtɔɾjɐ pɾofisjoˈnaw/|Ela está feliz com sua trajetória profissional.|trajetória profissional
+consumption|o consumo de combustível|/kõˈsumu dʒi kõbusˈtʃivew/|O carro novo tem baixo consumo de combustível.|consumo de combustível
+advertiser|o anunciante|/anũsiˈɐ̃tʃi/|A revista perdeu um anunciante importante.|anunciante
+hotel pool|a piscina do hotel|/piˈsinɐ du oˈtɛw/|As crianças nadaram na piscina do hotel.|piscina do hotel
+car battery|a bateria do carro|/bateˈɾiɐ du ˈkaʁu/|A bateria do carro descarregou hoje cedo.|bateria do carro
+lawsuit|o processo judicial|/pɾoˈsɛsu ʒudʒiˈsjaw/|O cliente abriu um processo judicial contra a empresa.|processo judicial
+truck stop|a parada de caminhoneiros|/paˈɾadɐ dʒi kamiɲoˈnejɾus/|O motorista tomou café numa parada de caminhoneiros.|parada de caminhoneiros
+batch|a fornada|/foʁˈnadɐ/|A padaria faz uma fornada de pão a cada hora.|fornada
+mentorship|a mentoria|/mẽtoˈɾiɐ/|Os novos recebem mentoria dos mais experientes.|mentoria
+wireless network|a rede sem fio|/ˈʁedʒi sẽj ˈfiu/|O café tem rede sem fio gratuita.|rede sem fio
+customer feedback|o retorno dos clientes|/ʁeˈtoʁnu duz kliˈẽtʃis/|Mudamos o cardápio com base no retorno dos clientes.|retorno dos clientes
+boiler room|a casa das caldeiras|/ˈkazɐ dɐs kawˈdejɾɐs/|O zelador verificou a casa das caldeiras.|casa das caldeiras
+face mask|a máscara facial|/ˈmaskaɾɐ faˈsjaw/|Use máscara facial no hospital.|máscara facial
+cake pan|a forma de bolo|/ˈfɔʁmɐ dʒi ˈbolu/|Despeje a massa na forma de bolo.|forma de bolo
+film festival|o festival de cinema|/festʃiˈvaw dʒi siˈnemɐ/|O filme dela ganhou um prêmio no festival de cinema.|festival de cinema
+interior design|o design de interiores|/dʒiˈzajn dʒi ĩteɾiˈoɾis/|Ele estudou design de interiores em Milão.|design de interiores
+verification|a verificação|/veɾifikaˈsɐ̃w̃/|Digite o código para a verificação.|verificação
+research center|o centro de pesquisa|/ˈsẽtɾu dʒi pesˈkizɐ/|A empresa abriu um novo centro de pesquisa.|centro de pesquisa
+shift manager|o gerente de turno|/ʒeˈɾẽtʃi dʒi ˈtuʁnu/|Pergunte ao gerente de turno sobre o horário de amanhã.|gerente de turno
+internationally|internacionalmente|/ĩteʁnasjonawˈmẽtʃi/|A marca é conhecida internacionalmente.|internacionalmente
+indefinitely|por tempo indeterminado|/poʁ ˈtẽpu ĩdeteʁmiˈnadu/|O show foi adiado por tempo indeterminado.|por tempo indeterminado
+recycling program|o programa de reciclagem|/pɾoˈɡɾɐmɐ dʒi ʁesiˈklaʒẽj/|A cidade iniciou um programa de reciclagem.|programa de reciclagem
+sports event|o evento esportivo|/eˈvẽtu ispoʁˈtʃivu/|O estádio recebe um grande evento esportivo todo ano.|evento esportivo
+border crossing|o posto de fronteira|/ˈpostu dʒi fɾõˈtejɾɐ/|Mostramos os passaportes no posto de fronteira.|posto de fronteira
+port authority|a autoridade portuária|/awtoɾiˈdadʒi poʁtuˈaɾjɐ/|A autoridade portuária aprovou o novo cais.|autoridade portuária
+advance payment|o pagamento antecipado|/paɡaˈmẽtu ɐ̃tesiˈpadu/|O hotel pede pagamento antecipado.|pagamento antecipado
+air freight|o frete aéreo|/ˈfɾɛtʃi aˈɛɾju/|As peças foram enviadas por frete aéreo.|frete aéreo
+home repair|os reparos domésticos|/ʁeˈpaɾuz doˈmɛstʃikus/|Ele assiste a vídeos de reparos domésticos.|reparos domésticos
+wooden bridge|a ponte de madeira|/ˈpõtʃi dʒi maˈdejɾɐ/|Atravessamos o riacho por uma pequena ponte de madeira.|ponte de madeira
+specialty|a especialidade da casa|/ispesjaliˈdadʒi da ˈkazɐ/|O peixe grelhado é a especialidade da casa.|especialidade da casa
+randomly|aleatoriamente|/aleatoɾiɐˈmẽtʃi/|Dez clientes foram escolhidos aleatoriamente.|aleatoriamente
+vocalist|o vocalista|/vokaˈlistɐ/|A banda achou um novo vocalista.|vocalista
+royalty|os royalties|/ʁojˈawtʃis/|O escritor recebe royalties por cada livro.|royalties
+utility company|a concessionária de energia|/kõsesjoˈnaɾjɐ dʒi eneʁˈʒiɐ/|Ligue para a concessionária de energia se faltar luz.|concessionária de energia
+alphabetical|alfabético|/awfaˈbɛtʃiku/|Os nomes estão em ordem alfabética.|alfabética
+indicator|o indicador|/ĩdʒikaˈdoɾ/|As vendas são um bom indicador de sucesso.|indicador
+bird watching|a observação de aves|/obseʁvaˈsɐ̃w dʒi ˈavis/|O hobby do meu avô é a observação de aves.|observação de aves
+grocery bill|a conta do mercado|/ˈkõtɐ du meʁˈkadu/|A conta do mercado subiu este mês.|conta do mercado
+rooftop bar|o bar no terraço|/baʁ nu teˈʁasu/|Vimos o pôr do sol de um bar no terraço.|bar no terraço
+placement|a colocação profissional|/kolokaˈsɐ̃w pɾofisjoˈnaw/|A agência ajuda na colocação profissional.|colocação profissional
+sea view|a vista para o mar|/ˈvistɐ ˈpaɾɐ u ˈmaʁ/|Reservamos um quarto com vista para o mar.|vista para o mar
+cruise terminal|o terminal de cruzeiros|/teʁmiˈnaw dʒi kɾuˈzejɾus/|O ônibus vai ao terminal de cruzeiros.|terminal de cruzeiros
+checkpoint|a barreira policial|/baˈʁejɾɐ polisiˈaw/|A polícia parou todos os carros na barreira policial.|barreira policial
+creditor|o credor|/kɾeˈdoɾ/|A empresa pagou os credores em dia.|credores
+conversion|a conversão|/kõveʁˈsɐ̃w̃/|A conversão do celeiro em café levou um ano.|conversão
+car door|a porta do carro|/ˈpɔʁtɐ du ˈkaʁu/|Tranque a porta do carro antes de sair.|porta do carro
+back order|a encomenda pendente|/ẽkoˈmẽdɐ pẽˈdẽtʃi/|A camisa azul está em encomenda pendente.|encomenda pendente
+waterfront|a orla|/ˈɔʁlɐ/|Há muitos restaurantes na orla.|orla
+wine bar|o bar de vinhos|/baʁ dʒi ˈviɲus/|Nos encontramos num pequeno bar de vinhos.|bar de vinhos
+seed packet|o pacote de sementes|/paˈkɔtʃi dʒi seˈmẽtʃis/|Ela abriu um pacote de sementes e as plantou.|pacote de sementes
+excursion|a excursão|/iskuʁˈsɐ̃w̃/|O hotel oferece uma excursão às ilhas.|excursão
+flower market|o mercado de flores|/meʁˈkadu dʒi ˈfloɾis/|Compramos tulipas no mercado de flores.|mercado de flores
+food tour|o passeio gastronômico|/paˈseju ɡastɾoˈnomiku/|Fizemos um passeio gastronômico em Osaka.|passeio gastronômico
+reimbursement form|o formulário de reembolso|/foʁmuˈlaɾju dʒi ʁeẽˈbowsu/|Anexe os recibos ao formulário de reembolso.|formulário de reembolso
+sales agent|o representante comercial|/ʁepɾezẽˈtɐ̃tʃi komeʁsiˈaw/|Um representante comercial nos mostrou o novo modelo.|representante comercial
+intensify|intensificar-se|/ĩtẽsifiˈkaʁ si/|A tempestade se intensificou durante a noite.|intensificou
+desk calendar|o calendário de mesa|/kalẽˈdaɾju dʒi ˈmezɐ/|Ela marcou a reunião no calendário de mesa.|calendário de mesa
+ferry service|o serviço de balsa|/seʁˈvisu dʒi ˈbawsɐ/|O serviço de balsa foi cancelado por causa do vento.|serviço de balsa
+legislation|a legislação|/leʒizlaˈsɐ̃w̃/|A nova legislação protege os compradores online.|legislação
+sharply|acentuadamente|/asẽtuadɐˈmẽtʃi/|Os preços subiram acentuadamente no mês passado.|acentuadamente
+unprecedented|sem precedentes|/sẽj pɾeseˈdẽtʃis/|A empresa teve um crescimento sem precedentes.|sem precedentes
+bedding|a roupa de cama|/ˈʁowpɐ dʒi ˈkɐmɐ/|O hotel troca a roupa de cama todo dia.|roupa de cama
+warehouse manager|o gerente de armazém|/ʒeˈɾẽtʃi dʒi aʁmaˈzẽj/|O gerente de armazém conferiu o estoque.|gerente de armazém
+office plant|a planta do escritório|/ˈplɐ̃tɐ du iskɾiˈtɔɾju/|Alguém rega a planta do escritório toda segunda.|planta do escritório
+garden gloves|as luvas de jardinagem|/ˈluvɐz dʒi ʒaʁdʒiˈnaʒẽj/|Coloquei as luvas de jardinagem para podar as rosas.|luvas de jardinagem
+cereal bowl|a tigela de cereal|/tʃiˈʒɛlɐ dʒi seɾeˈaw/|Ele pôs leite na tigela de cereal.|tigela de cereal
+cash prize|o prêmio em dinheiro|/ˈpɾemju ẽj dʒiˈɲejɾu/|O vencedor ganha um prêmio em dinheiro de 500 dólares.|prêmio em dinheiro
+expansion plan|o plano de expansão|/ˈplɐnu dʒi ispɐ̃ˈsɐ̃w̃/|A loja anunciou um plano de expansão.|plano de expansão
+walking tour|o passeio a pé|/paˈseju a ˈpɛ/|Fizemos um passeio a pé pelo centro histórico.|passeio a pé
+office tower|a torre comercial|/ˈtoʁi komeʁsiˈaw/|Nossa empresa fica no 30º andar de uma torre comercial.|torre comercial
+business expense|a despesa empresarial|/desˈpezɐ ẽpɾezaɾiˈaw/|O táxi é uma despesa empresarial.|despesa empresarial
+avenue|a avenida|/aveˈnidɐ/|O museu fica na Quinta Avenida.|Avenida
+independently|por conta própria|/poʁ ˈkõtɐ ˈpɾɔpɾjɐ/|Ela aprendeu espanhol por conta própria.|por conta própria
+compost pile|a pilha de compostagem|/ˈpiʎɐ dʒi kõpostaˈʒẽj/|Jogue as cascas na pilha de compostagem.|pilha de compostagem
+baking dish|a travessa refratária|/tɾaˈvɛsɐ ʁefɾaˈtaɾjɐ/|Coloque os legumes numa travessa refratária.|travessa refratária
+consulting fee|os honorários de consultoria|/onoˈɾaɾjuz dʒi kõsuwtoˈɾiɐ/|Os honorários de consultoria são 200 dólares por hora.|honorários de consultoria
+planning meeting|a reunião de planejamento|/ʁewniˈɐ̃w dʒi planeʒaˈmẽtu/|Temos uma reunião de planejamento para o festival.|reunião de planejamento
+arcade|o fliperama|/flipeˈɾɐmɐ/|As crianças jogaram no fliperama.|fliperama
+labor cost|os custos com mão de obra|/ˈkustus kõ ˈmɐ̃w dʒi ˈɔbɾɐ/|Os custos com mão de obra são metade do orçamento.|custos com mão de obra
+general manager|o gerente-geral|/ʒeˈɾẽtʃi ʒeˈɾaw/|O gerente-geral recebeu os convidados.|gerente-geral
+consent form|o termo de consentimento|/ˈteʁmu dʒi kõsẽtʃiˈmẽtu/|Os pais devem assinar o termo de consentimento.|termo de consentimento
+operations manager|o gerente de operações|/ʒeˈɾẽtʃi dʒi opeɾaˈsõjs/|O gerente de operações mudou a escala.|gerente de operações
+calibrate|aferir|/afeˈɾiɾ/|O técnico aferiu a balança.|aferiu
+side salad|a salada de acompanhamento|/saˈladɐ dʒi akõpɐɲaˈmẽtu/|O hambúrguer vem com salada de acompanhamento.|salada de acompanhamento
+food hall|o setor de alimentos|/seˈtoɾ dʒi aliˈmẽtus/|A loja de departamentos tem um grande setor de alimentos.|setor de alimentos
+lake shore|a margem do lago|/ˈmaʁʒẽj du ˈlaɡu/|Fizemos um piquenique na margem do lago.|margem do lago
+nature trail|a trilha ecológica|/ˈtɾiʎɐ ekoˈlɔʒikɐ/|Caminhamos pela trilha ecológica.|trilha ecológica
+product catalog|o catálogo de produtos|/kaˈtalogu dʒi pɾoˈdutus/|Envie-me seu catálogo de produtos.|catálogo de produtos
+dominant|dominante|/domiˈnɐ̃tʃi/|A empresa é dominante no mercado de celulares.|dominante
+campus tour|o tour pelo campus|/ˈtuʁ pelu ˈkɐ̃pus/|Os alunos guiaram um tour pelo campus.|tour pelo campus
+advisory|o aviso meteorológico|/aˈvizu meteoɾoˈlɔʒiku/|Hoje há um aviso meteorológico de calor.|aviso meteorológico
+motel|o motel|/moˈtɛw/|Ficamos num motel perto da rodovia.|motel
