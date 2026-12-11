@@ -1,0 +1,100 @@
+garden tools|3|hm
+swimming lesson|3|sc
+simplify|4|vb
+packing slip|4|ab
+valet parking|4|tr
+gym membership|4|ab
+spa treatment|4|tr
+stationery|4|ab
+opt for|4|vb
+arrival time|3|tr
+science museum|3|pc
+cardholder|4|pp
+lapse|5|vb
+keynote speaker|4|pp
+precede|5|vb
+sales call|4|ab
+pizza delivery|3|fd
+beneficial|4|ad
+free refill|3|fd
+receipt printer|4|ab
+phase out|4|vb
+gift wrapping|3|ab
+discount store|3|pc
+target market|4|ab
+town square|3|pc
+reconsider|4|vb
+commend|5|vb
+thoroughly|4|ad
+footage|4|ab
+day trip|3|tr
+list price|4|ab
+scrutinize|5|vb
+yoga mat|3|hm
+prestige|5|ab
+timely|4|ad
+promising|4|ad
+medical record|4|bd
+piano lesson|3|sc
+adverse|5|ad
+early check-in|3|tr
+vote count|4|ab
+benchmark|5|ab
+moving day|3|hm
+ski resort|3|pc
+online order|3|ab
+hiking club|3|sc
+depreciate|5|vb
+dog park|3|pc
+fuel cost|4|ab
+efficiently|4|ad
+daily report|4|ab
+unlimited|4|ad
+dance class|3|pc
+packaging|4|ab
+regulation|4|ab
+theater seat|3|pc
+meal voucher|3|fd
+camera shop|3|pc
+welcome desk|3|pc
+room rate|4|tr
+gate change|3|tr
+enforce|5|vb
+repair kit|3|hm
+tire pressure|4|tr
+shuttle stop|3|tr
+fishing pier|3|pc
+menu item|3|fd
+company outing|3|tr
+donor|4|pp
+internship program|4|ab
+radio station|3|pc
+disposable|4|ad
+sales growth|4|ab
+modernize|4|vb
+hand dryer|3|hm
+pull over|4|vb
+soap dispenser|3|hm
+articulate|5|ad
+premise|5|ab
+closing time|3|ab
+jogging path|3|pc
+printout|4|ab
+winter sale|3|pc
+hotel bill|3|tr
+price sticker|3|ab
+jeopardize|5|vb
+rush order|4|ab
+crane operator|4|pp
+cuisine|4|fd
+cleaning fee|4|tr
+lawn chair|3|hm
+luxury hotel|3|tr
+foster|5|vb
+boat tour|3|tr
+flower arrangement|4|hm
+observation deck|3|pc
+souvenir stand|3|pc
+intensive|4|ad
+shift schedule|3|ab
+leverage|5|vb
