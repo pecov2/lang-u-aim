@@ -301,11 +301,11 @@ const h=document.querySelector('header.site');addEventListener('scroll',()=>h.cl
 </script>"""
 
 
-def page(title, body, desc="", path="/", og_type="website", extra_head="", img=None):
+def page(title, body, desc="", path="/", og_type="website", extra_head="", img=None, ads=True):
     full = f"{title}｜{SITE['name']}" if title != SITE["name"] else f"{SITE['name']}｜{SITE['catch']}"
     url, d = SITE["url"] + path, desc or SITE["tagline"]
     ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={SITE["adsense"]}" crossorigin="anonymous"></script>\n'
-           if SITE["adsense"] else "")
+           if SITE["adsense"] and ads else "")   # YouTube の動画を埋め込むページには広告を出さない(YouTube API の規約)
     og_img = f'<meta property="og:image" content="{esc(SITE["url"] + img)}">\n<meta name="twitter:card" content="summary_large_image">' if img else '<meta name="twitter:card" content="summary">'
     return f"""<!DOCTYPE html>
 <html lang="ja">
@@ -455,6 +455,8 @@ ABOUT = """<p>ことばラボは、大人になってから外国語を学び直
 <li><strong>確かめてから書く。</strong>文法や表現は辞書・公的機関・信頼できる資料で確認し、記事の最後に参考にした情報をのせています。</li></ul>
 <h2>運営</h2><p>u-aim.com が運営しています。同じグループのサイトに、FPS の設定を解説する <a href="https://aim.u-aim.com/">AIM UNIVERSITY</a>、宇宙や神話の読みもの <a href="https://spirit.u-aim.com/">Myon ミュオン</a> があります。</p>
 <p class="small">記事の一部に、本や教材を紹介するアフィリエイトリンク(PR)を含みます。</p>"""
+
+PRIVACY_YT = """<h2>YouTube の動画について</h2><p>「動画シーン聞き取り」アプリでは、YouTube の動画を YouTube API サービス(YouTube の埋め込みプレーヤー)で再生しています。動画を開くと、YouTube のプレーヤーが読み込まれ、YouTube(Google)が Cookie などを使ってお使いの端末の情報を集めることがあります。YouTube の利用には <a href="https://www.youtube.com/t/terms" rel="noopener" target="_blank">YouTube 利用規約</a> が適用され、集められた情報は <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google プライバシーポリシー</a> にしたがって扱われます。当サイトがこのアプリで YouTube から個人の情報を受け取ったり保存したりすることはありません。YouTube に許可したアクセスは <a href="https://security.google.com/settings/security/permissions" rel="noopener" target="_blank">Google のセキュリティ設定</a> から取り消せます。なお、動画を埋め込んだページには広告を表示していません。</p>"""
 
 PRIVACY = """<h2>アクセス解析・広告について</h2><p>当サイトでは、サイトの改善のためにアクセス解析ツールを使うことがあります。これらは Cookie を使って匿名のデータを集めることがあり、個人を特定するものではありません。Cookie はブラウザの設定で無効にできます。</p>
 <p>当サイトは、第三者配信の広告サービス(Google AdSense)を利用しています。広告配信事業者は、ユーザーの興味に応じた広告を表示するために Cookie を使うことがあります。パーソナライズ広告は <a href="https://www.google.com/settings/ads" rel="noopener" target="_blank">広告設定</a> で無効にできます。</p>
@@ -613,33 +615,36 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 // 単語は全言語で同じ並び(IDS)なので、番号の位置で記録を詰める: m=クイズの段階(.=なし), s=出題済みのビット列, f=フラッシュカードの段階, k=聞き取りパズルの星
 const enc=(m,IDS)=>IDS.map(id=>id in m?String(Math.min(9,Math.max(0,m[id]|0))):'.').join('').replace(/\.+$/,'');
 const dec=(s,IDS)=>{const m={};(s||'').split('').forEach((c,j)=>{if(c!=='.'&&IDS[j])m[IDS[j]]=+c});return m};
-function pack(IDS){const langs=new Set(),l={};for(let i=0;i<LS.length;i++){const g=(LS.key(i)||'').match(/^k[qfl]-([a-z]{2})$/);if(g)langs.add(g[1])}
+function pack(IDS){const langs=new Set(),l={};for(let i=0;i<LS.length;i++){const g=(LS.key(i)||'').match(/^k[qflv]-([a-z]{2})$/);if(g)langs.add(g[1])}
  langs.forEach(lg=>{const x={};if(LS.getItem('kq-'+lg)!==null){const ss=new Set(get('kq-'+lg+'-seen')||[]);const bits=new Uint8Array(Math.ceil(IDS.length/8));IDS.forEach((id,j)=>{if(ss.has(id))bits[j>>3]|=1<<(j&7)});x.m=enc(get('kq-'+lg)||{},IDS);x.s=b64e(bits)}
-  const f=get('kf-'+lg);if(f&&Object.keys(f).length)x.f=enc(f,IDS);const L=get('kl-'+lg);if(L&&Object.keys(L).length)x.k=enc(L,IDS);if('m' in x||'f' in x||'k' in x)l[lg]=x});
- const o={v:2,f:1,k:1,l};const v=LS.getItem('kq-vol');if(v!==null)o.vol=v;return o}
+  const f=get('kf-'+lg);if(f&&Object.keys(f).length)x.f=enc(f,IDS);const L=get('kl-'+lg);if(L&&Object.keys(L).length)x.k=enc(L,IDS);
+  const Vv=get('kv-'+lg);if(Vv&&Object.keys(Vv).length){const g={};for(const key in Vv){const c=key.lastIndexOf(':'),yt=key.slice(0,c),i=+key.slice(c+1);if(!(i>=0&&i<200))continue;const a=(g[yt]||'').split('');while(a.length<=i)a.push('.');a[i]=String(Math.min(9,Vv[key]|0));g[yt]=a.join('')}x.v=g}
+  if('m' in x||'f' in x||'k' in x||'v' in x)l[lg]=x});
+ const o={v:2,f:1,k:1,vv:1,l};const v=LS.getItem('kq-vol');if(v!==null)o.vol=v;return o}
 function unpack(o,IDS){if(o.v===1)return o.d;const d={};for(const lg in o.l||{}){const x=o.l[lg];
   if('m' in x||'s' in x){const sn=[];const bits=x.s?b64d(x.s):new Uint8Array(0);IDS.forEach((id,j)=>{if(bits[j>>3]&(1<<(j&7)))sn.push(id)});d['kq-'+lg]=JSON.stringify(dec(x.m,IDS));d['kq-'+lg+'-seen']=JSON.stringify(sn)}
-  if(x.f)d['kf-'+lg]=JSON.stringify(dec(x.f,IDS));if(x.k)d['kl-'+lg]=JSON.stringify(dec(x.k,IDS))}
- if(o.f)d.__f=1;if(o.k)d.__k=1;if(o.vol!=null)d['kq-vol']=o.vol;return d}
+  if(x.f)d['kf-'+lg]=JSON.stringify(dec(x.f,IDS));if(x.k)d['kl-'+lg]=JSON.stringify(dec(x.k,IDS));
+  if(x.v){const m={};for(const yt in x.v)x.v[yt].split('').forEach((c,i)=>{if(c!=='.')m[yt+':'+i]=+c});d['kv-'+lg]=JSON.stringify(m)}}
+ if(o.f)d.__f=1;if(o.k)d.__k=1;if(o.vv)d.__v=1;if(o.vol!=null)d['kq-vol']=o.vol;return d}
 async function make(IDS){const raw=new TextEncoder().encode(JSON.stringify(pack(IDS)));
  if(window.CompressionStream){try{return 'z'+b64e(await pipe(raw,new CompressionStream('deflate-raw')))}catch(_){}}return 'j'+b64e(raw)}
 async function read(t,IDS){t=(t||'').trim();const m=t.match(/[#&]sync=([A-Za-z0-9_-]+)/);if(m)t=m[1];if(!/^[zj][A-Za-z0-9_-]+$/.test(t))throw 0;
  let u=b64d(t.slice(1));if(t[0]==='z'){if(!window.DecompressionStream)throw 1;u=await pipe(u,new DecompressionStream('deflate-raw'))}
  const o=JSON.parse(new TextDecoder().decode(u));if(!o||!(o.d||o.l))throw 0;return unpack(o,IDS)}
-const isQ=k=>/^kq-[a-z]{2}$/.test(k),isF=k=>/^kf-[a-z]{2}$/.test(k),isL=k=>/^kl-[a-z]{2}$/.test(k);
+const isQ=k=>/^kq-[a-z]{2}$/.test(k),isF=k=>/^kf-[a-z]{2}$/.test(k),isL=k=>/^kl-[a-z]{2}$/.test(k),isV=k=>/^kv-[a-z]{2}$/.test(k);
 const count=(src,isK,min)=>Object.keys(src).filter(isK).reduce((a,k)=>{try{return a+Object.values(typeof src[k]==='string'?JSON.parse(src[k]):src[k]).filter(v=>v>=min).length}catch(_){return a}},0);
-function describe(d){const langs=new Set(Object.keys(d).filter(k=>isQ(k)||isF(k)||isL(k)).map(k=>k.slice(3)));return {langs:langs.size,q:count(d,isQ,2),f:count(d,isF,1),k:count(d,isL,3)}}
+function describe(d){const langs=new Set(Object.keys(d).filter(k=>isQ(k)||isF(k)||isL(k)||isV(k)).map(k=>k.slice(3)));return {langs:langs.size,q:count(d,isQ,2),f:count(d,isF,1),k:count(d,isL,3),v:count(d,isV,3)}}
 // over=true: この端末の記録を置きかえる。フラッシュカード・聞き取りパズルの記録を持たない古いリンクでは、その記録はそのまま残す
-function apply(d,over){if(over){const rm=[];for(let i=0;i<LS.length;i++){const k=LS.key(i);if(!k||k in d)continue;if((k.startsWith('kq-')&&k!=='kq-vol')||(d.__f&&isF(k))||(d.__k&&isL(k)))rm.push(k)}rm.forEach(k=>LS.removeItem(k))}
- for(const k in d){if(!(k.startsWith('kq-')||isF(k)||isL(k)))continue;const v=d[k];
+function apply(d,over){if(over){const rm=[];for(let i=0;i<LS.length;i++){const k=LS.key(i);if(!k||k in d)continue;if((k.startsWith('kq-')&&k!=='kq-vol')||(d.__f&&isF(k))||(d.__k&&isL(k))||(d.__v&&isV(k)))rm.push(k)}rm.forEach(k=>LS.removeItem(k))}
+ for(const k in d){if(!(k.startsWith('kq-')||isF(k)||isL(k)||isV(k)))continue;const v=d[k];
   if(k==='kq-vol'){if(over)LS.setItem(k,v);continue}
   if(k.endsWith('-seen')){let a=[];try{a=over?[]:JSON.parse(LS.getItem(k)||'[]')}catch(_){}LS.setItem(k,JSON.stringify([...new Set([...a,...JSON.parse(v)])]));continue}
   let cur={};try{cur=over?{}:JSON.parse(LS.getItem(k)||'{}')||{}}catch(_){}const inc=JSON.parse(v);for(const id in inc){if(!over&&(cur[id]||0)>=inc[id])continue;cur[id]=inc[id]}
   LS.setItem(k,JSON.stringify(cur))}
- const all={};for(let i=0;i<LS.length;i++){const k=LS.key(i);if(k&&(isQ(k)||isF(k)||isL(k)))all[k]=LS.getItem(k)}return {q:count(all,isQ,2),f:count(all,isF,1),k:count(all,isL,3)}}
-const sum=r=>`四択クイズの習得済み ${r.q}語、フラッシュカードの「覚えた」${r.f}枚、聞き取りパズルの全部聞き取れた文 ${r.k||0}`;
+ const all={};for(let i=0;i<LS.length;i++){const k=LS.key(i);if(k&&(isQ(k)||isF(k)||isL(k)||isV(k)))all[k]=LS.getItem(k)}return {q:count(all,isQ,2),f:count(all,isF,1),k:count(all,isL,3),v:count(all,isV,3)}}
+const sum=r=>`四択クイズの習得済み ${r.q}語、フラッシュカードの「覚えた」${r.f}枚、聞き取りパズルの全部聞き取れた文 ${r.k||0}${r.v?`、動画シーンの全部聞き取れた場面 ${r.v}`:''}`;
 const panel=()=>`<details class="q-sync"><summary>ほかの端末に引き継ぐ</summary>
-<p class="q-sync-d">スマホとパソコンなどで記録をそろえられます。全言語の四択クイズ・フラッシュカード・聞き取りパズルの記録を、1つのリンクでまとめて引き継ぎます。</p>
+<p class="q-sync-d">スマホとパソコンなどで記録をそろえられます。全言語の四択クイズ・フラッシュカード・聞き取りパズル・動画シーン聞き取りの記録を、1つのリンクでまとめて引き継ぎます。</p>
 <p class="q-lbl">この端末の記録を送る</p><button type="button" class="q-sync-b" id="sx">引き継ぎリンクを作る</button><div id="sxo"></div>
 <p class="q-lbl">ほかの端末の記録を読み込む</p><p class="q-sync-d">引き継ぎリンクをこの端末で開くか、リンク(コード)をここに貼り付けてください。</p>
 <textarea id="sxi" rows="2" placeholder="引き継ぎリンクまたはコード"></textarea><button type="button" class="q-sync-b" id="sxr">読み込む</button></details>`;
@@ -1123,7 +1128,156 @@ def listen_app_page(key, words, books=None):
     return page(title, body, f"{ja}の例文{n}文を聞いて、抜けた単語をカードで埋める無料の聞き取り練習アプリ。イラストとゆっくり再生つき、聞き取れた文を記録できます。", f"/apps/listen-{key}/").replace("</body>", SYNC_JS + LISTEN_JS + "\n</body>")
 
 
-def apps_index(sets):
+SCENE_JS = r"""<script>
+(()=>{const D=JSON.parse(document.getElementById('vdata').textContent);const V=D.videos,KEY='kv-'+D.lang;
+const $=s=>document.querySelector(s),app=$('#va');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+let rec=get(KEY,{})||{};const sk=(v,i)=>v.yt+':'+i,best=(v,i)=>rec[sk(v,i)]||0,save=()=>put(KEY,rec);
+const vOk=v=>v.scenes.filter((_,i)=>best(v,i)>=3).length,vTried=v=>v.scenes.some((_,i)=>best(v,i)>0);
+let opt=Object.assign({nb:'2'},get('kv-opt',{}));
+let bad=new Set(get('kv-bad',[])||[]);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let VOL=1;try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}
+const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)});if(pl&&pl.setVolume)pl.setVolume(Math.round(v*100))};
+const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
+/* YouTube の公式埋め込みプレーヤー(IFrame Player API)。読み込むのは動画を選んだときだけ */
+let apiP=null;const api=()=>apiP||(apiP=new Promise((ok,ng)=>{if(window.YT&&YT.Player)return ok();const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{if(prev)prev();ok()};
+ const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{apiP=null;ng()};document.head.appendChild(s)}));
+let pl=null,plVid=null,tick=null,stopAt=null,want=null,plReady=null,waitT=null;
+const PLAY=1;
+function mkPlayer(v){return new Promise((ok,ng)=>{const box=app.querySelector('.vs-yt');box.innerHTML='<div id="vs-yt"></div>';plVid=v.yt;
+ pl=new YT.Player('vs-yt',{host:'https://www.youtube-nocookie.com',videoId:v.yt,width:'100%',height:'100%',
+  playerVars:{playsinline:1,rel:0,cc_load_policy:0,iv_load_policy:3,start:Math.floor(v.scenes[0].s)},
+  events:{onReady:()=>{try{pl.setVolume(Math.round(VOL*100))}catch(_){}ok()},onError:e=>{if([2,5,100,101,150].includes(e.data))broken(v,e.data);ng()},
+   onStateChange:e=>{if(e.data===PLAY){clearTimeout(waitT);hint(false);loop()}}}})})}
+function loop(){clearInterval(tick);if(stopAt==null)return;tick=setInterval(()=>{let t=0;try{t=pl.getCurrentTime()}catch(_){return}
+ if(t>=stopAt-.04){try{pl.pauseVideo()}catch(_){}clearInterval(tick);stopAt=null;const b=app.querySelector('.vs-play .on');if(b)b.classList.remove('on')}},40)}
+function hint(on){const h=app.querySelector('.vs-hint');if(h)h.hidden=!on}
+/* s〜e だけ再生する。rate=ゆっくり再生の速さ */
+async function play(s,e,rate,btn){if(!pl||!plReady)return;await plReady;try{pl.setPlaybackRate(rate||1)}catch(_){}
+ app.querySelectorAll('.vs-play button').forEach(b=>b.classList.toggle('on',b===btn));
+ stopAt=e;try{pl.seekTo(Math.max(0,s-.05),true);pl.playVideo()}catch(_){}loop();clearTimeout(waitT);waitT=setTimeout(()=>{try{if(pl.getPlayerState()!==PLAY)hint(true)}catch(_){}},2500)}
+function stop(){clearInterval(tick);stopAt=null;try{pl&&pl.pauseVideo()}catch(_){}}
+function broken(v,code){bad.add(v.yt);put('kv-bad',[...bad]);stop();st.on=false;
+ app.innerHTML=`<div class="q-card q-res"><p class="q-msg">この動画は、いまここでは再生できません。</p><p class="small">動画の持ち主が埋め込みを止めたか、動画が見られなくなっている可能性があります。ほかの動画をお試しください。</p><button class="q-go" type="button" id="back">動画の一覧へ</button></div>`;$('#back').onclick=home}
+/* 文を単語に分けて、穴をつくる */
+const WRE=/[\p{L}\p{M}\p{N}]+(?:['’\-][\p{L}\p{M}\p{N}]+)*/gu,low=s=>s.toLocaleLowerCase();
+const STOP=new Set('a an the i you he she it we they me him her us them my your his its our their is am are was were be been to of in on at for and or but so do does did not this that with as by from'.split(' '));
+function toks(s){const out=[];let p=0;for(const m of s.matchAll(WRE)){if(m.index>p)out.push({t:s.slice(p,m.index),w:false});out.push({t:m[0],w:true});p=m.index+m[0].length}if(p<s.length)out.push({t:s.slice(p),w:false});return out}
+function make(v,i){const sc=v.scenes[i],tk=toks(sc.t),wi=tk.map((t,j)=>t.w?j:-1).filter(j=>j>=0);
+ const score=j=>{const w=low(tk[j].t);return (STOP.has(w)?0:2)+(w.length>3?1:0)+Math.random()};
+ const nb=Math.min(+opt.nb,Math.max(1,wi.length-1)),blanks=wi.slice().sort((a,b)=>score(b)-score(a)).slice(0,nb).sort((a,b)=>a-b);
+ const have=new Set(tk.filter(t=>t.w).map(t=>low(t.t))),pool=[];v.scenes.forEach((o,k)=>{if(k!==i)toks(o.t).forEach(t=>{if(t.w&&t.t.length>1)pool.push(t.t)})});
+ V.forEach(o=>{if(o!==v)o.scenes.slice(0,8).forEach(x=>toks(x.t).forEach(t=>{if(t.w&&t.t.length>2)pool.push(t.t)}))});
+ const dis=[];for(const c of shuf(pool)){if(dis.length>=2)break;if(have.has(low(c))||dis.some(d=>low(d)===low(c))||/^[A-Z]/.test(c)!==/^[A-Z]/.test(tk[blanks[0]]?tk[blanks[0]].t:'a'))continue;dis.push(c)}
+ for(const c of shuf(pool)){if(dis.length>=2)break;if(!have.has(low(c))&&!dis.some(d=>low(d)===low(c)))dis.push(c)}
+ return {i,sc,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map(j=>({t:tk[j].t,u:0})),...dis.map(t=>({t,u:0}))]),done:!blanks.length,stars:blanks.length?0:3}}
+const NBS=[['1','1つ'],['2','2つ'],['3','3つ']];
+const segUI=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${opt[k]===v?'on':''}" aria-pressed="${opt[k]===v}">${t}</button>`).join('')}</div>`;
+const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});
+const starS=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+const fmt=s=>{s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+let st={on:false};
+function home(){stop();st.on=false;const tot=V.reduce((a,v)=>a+v.scenes.length,0),ok=V.reduce((a,v)=>a+vOk(v),0);
+app.innerHTML=`<div class="q-card q-home fc-home vs-home">
+<p class="q-stat">全部聞き取れた場面 <b>${ok}</b> / ${tot}<span class="q-bar"><i style="width:${tot?ok/tot*100:0}%"></i></span></p>
+<p class="q-how">動画の場面が1文ずつ流れます。抜けているところに入る単語を、下のカードから順番に選んでください。2回まちがえると答えが出ます。パソコンでは スペースでもう一度・↓でゆっくり・←で前へ・→で次へ。</p>
+<div class="vs-list">${V.map((v,k)=>{const n=v.scenes.length,o=vOk(v),x=bad.has(v.yt);return `<button type="button" class="vs-v${x?' x':''}" data-k="${k}"${x?' aria-disabled="true"':''}>
+<span class="vs-lv">${esc(v.lv||'')}</span><span class="vs-m"><b>${esc(v.ja||v.title)}</b><small lang="en">${esc(v.title)}</small><span class="bk2-bar"><i style="width:${n?o/n*100:0}%"></i></span></span><span class="vs-n">${x?'再生不可':`<b>${o}</b>/${n}場面`}</span></button>`}).join('')}</div>
+<p class="q-lbl">穴の数</p>${segUI('nb',NBS)}
+<p class="q-lbl">音量</p>${volUI()}
+${window.kqSync?kqSync.panel():''}
+${Object.keys(rec).length?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
+app.querySelectorAll('.vs-v').forEach(b=>b.onclick=()=>{const v=V[+b.dataset.k];if(bad.has(v.yt)){bad.delete(v.yt);put('kv-bad',[...bad])}open(v)});
+app.querySelectorAll('.fc-seg button').forEach(b=>b.onclick=()=>{opt[b.parentNode.dataset.k]=b.dataset.v;put('kv-opt',opt);b.parentNode.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})});
+app.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value)});
+if(window.kqSync)kqSync.bind(D.ids,syncAsk);
+const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){rec={};save();home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
+function syncAsk(d){kqSync.ask(app,d,()=>{rec=get(KEY,{})||{};home()},home);top_()}
+/* 動画を開く: まだ全部聞き取れていない最初の場面から */
+function open(v){stop();try{pl&&pl.destroy&&pl.destroy()}catch(_){}pl=null;plVid=null;let i=v.scenes.findIndex((_,k)=>best(v,k)<3);if(i<0)i=0;st={on:true,v,pz:[],i,start:i};
+ app.innerHTML=`<div class="fc ls vs"><div class="qz-top"><button type="button" class="qz-back">‹ 一覧へ</button><div class="fc-head"></div></div>
+<div class="qz-prog"><i></i></div><div class="vs-card"><div class="vs-yt"></div><p class="vs-hint" hidden>音が出ないときは、動画の ▶ を一度押してください。</p>
+<p class="vs-src">動画: <a href="https://www.youtube.com/watch?v=${esc(v.yt)}" target="_blank" rel="noopener">${esc(v.title)}</a>(VOA Learning English / YouTube)${v.src?` ・ <a href="${esc(v.src)}" target="_blank" rel="noopener">VOAの元ページ</a>`:''}</p>
+<div class="vs-play ls-play"><button type="button" class="ls-say" data-r="1">▶ もう一度</button><button type="button" class="ls-say ls-slow" data-r=".75">ゆっくり</button></div>
+<p class="ls-sent" lang="en"></p></div><div class="ls-bot"><div class="ls-chips"></div><div class="ls-res"></div></div><div class="fc-acts"></div></div>`;
+ app.querySelector('.qz-back').onclick=home;app.querySelectorAll('.vs-play button').forEach(b=>b.onclick=()=>{const p=pz();play(p.sc.s,p.sc.e,+b.dataset.r,b)});
+ show();top_();
+ plReady=api().then(()=>mkPlayer(v)).then(()=>{if(st.on&&st.v===v){const p=pz();play(p.sc.s,p.sc.e,1)}}).catch(()=>{if(!bad.has(v.yt)){const y=app.querySelector('.vs-yt');if(y)y.innerHTML='<p class="small vs-err">動画を読み込めませんでした。通信を確かめて、もう一度開いてください。</p>'}})}
+const pz=()=>st.pz[st.i]||(st.pz[st.i]=make(st.v,st.i));
+function head(){const v=st.v,ok=vOk(v),n=v.scenes.length;app.querySelector('.fc-head').innerHTML=`<p class="fc-cnt"><span class="fc-ok-n">全部聞き取れた <b>${ok}</b></span><span>場面 <b>${st.i+1}</b>/${n}</span></p>`;app.querySelector('.qz-prog i').style.width=(st.i/n*100)+'%'}
+function show(){head();draw();if(pl&&plVid===st.v.yt){const p=pz();play(p.sc.s,p.sc.e,1)}}
+function sent(p){const cur=p.done?-1:p.blanks[p.at];return p.tk.map((t,j)=>{if(!p.blanks.includes(j))return esc(t.t);
+ if(p.fill[j])return `<span class="ls-f ${p.fill[j]}">${esc(t.t)}</span>`;return `<span class="ls-b${j===cur?' cur':''}" role="img" aria-label="空欄"><span aria-hidden="true">${esc(t.t)}</span></span>`}).join('')}
+function res(p){return `<p class="ls-st s${p.stars}"><span aria-label="星${p.stars}つ">${starS(p.stars)}</span>${p.stars===3?'全部聞き取れました':p.stars===2?'聞き取れました':'赤いところを聞き直そう'}</p>${p.sc.ja?`<p class="ls-t">${esc(p.sc.ja)}</p>`:''}`}
+function draw(){const p=pz(),ls=app.querySelector('.ls');ls.classList.toggle('done',p.done);
+ ls.querySelector('.ls-sent').innerHTML=sent(p);ls.querySelector('.ls-res').innerHTML=p.done?res(p):'';
+ const ch=ls.querySelector('.ls-chips');ch.innerHTML=p.done?'':p.chips.map((c,i)=>`<button type="button" class="ls-c" data-i="${i}"${c.u?' disabled':''} lang="en">${esc(c.t)}</button>`).join('');
+ ch.querySelectorAll('.ls-c').forEach(b=>b.onclick=()=>tap(+b.dataset.i,b));
+ const last=st.i>=st.v.scenes.length-1;
+ ls.querySelector('.fc-acts').innerHTML=`<button type="button" class="fc-pv"${st.i>0?'':' disabled'}>‹ 前へ<small>←</small></button>${p.done?`<button type="button" class="q-go fc-nx" id="nx">${last?'おわり ›':'次へ ›'}<small>→</small></button>`:'<button type="button" class="fc-pv ls-ans" id="an">答えを見る</button>'}`;
+ ls.querySelector('.fc-pv').onclick=prev;const nx=ls.querySelector('#nx');if(nx)nx.onclick=next;const an=ls.querySelector('#an');if(an)an.onclick=reveal}
+function tap(i,b){const p=pz();if(p.done||!st.on)return;const c=p.chips[i];if(c.u)return;const j=p.blanks[p.at];
+ if(low(c.t)===low(p.tk[j].t)){c.u=1;p.fill[j]=p.miss[j]?'late':'ok';adv(p);return}
+ p.miss[j]=(p.miss[j]||0)+1;if(p.miss[j]>=2){use(p,j);p.fill[j]='miss';adv(p);return}
+ b.classList.remove('ng');void b.offsetWidth;b.classList.add('ng')}
+const use=(p,j)=>{const c=p.chips.find(c=>!c.u&&low(c.t)===low(p.tk[j].t));if(c)c.u=1};
+function adv(p){p.at++;if(p.at>=p.blanks.length)fin(p);else draw()}
+function reveal(){const p=pz();if(p.done)return;while(p.at<p.blanks.length){const j=p.blanks[p.at];use(p,j);p.fill[j]='miss';p.at++}fin(p)}
+function fin(p){p.done=true;const v=Object.values(p.fill);p.stars=v.includes('miss')?1:v.includes('late')?2:3;
+ if(p.stars>best(st.v,p.i)){rec[sk(st.v,p.i)]=p.stars;save()}draw();head();play(p.sc.s,p.sc.e,1)}
+function next(){if(!st.on||!pz().done)return;if(st.i>=st.v.scenes.length-1)return finish();st.i++;show()}
+function prev(){if(!st.on||st.i<1)return;st.i--;show()}
+/* 最後まで解いたら、場面を通して見られる */
+function finish(){stop();const v=st.v,ok=vOk(v),n=v.scenes.length,a=v.scenes[0].s,b=v.scenes[n-1].e;st.on=false;
+ const ls=app.querySelector('.ls');ls.querySelector('.ls-bot').innerHTML=`<div class="q-card q-res vs-fin"><p class="q-score"><b>${ok}</b>/${n}場面</p><p class="q-msg">${ok===n?'この動画の場面を、全部聞き取れました！':'この動画を最後まで聞き取りました！'}</p>
+<p class="small">最後に、字幕なしで通して見てみましょう(${fmt(b-a)})。</p></div>`;
+ ls.querySelector('.ls-sent').innerHTML='';ls.querySelector('.vs-play').innerHTML='<button type="button" class="ls-say" id="all">▶ 通して見る</button>';
+ ls.querySelector('#all').onclick=e=>{stop();play(a,b,1,e.currentTarget)};
+ ls.querySelector('.fc-acts').innerHTML=`<button type="button" class="fc-pv" id="again">もう一度</button><button type="button" class="q-go fc-nx" id="back">動画の一覧へ</button>`;
+ ls.querySelector('#again').onclick=()=>{st={on:true,v,pz:[],i:0};show()};ls.querySelector('#back').onclick=home;app.querySelector('.qz-prog i').style.width='100%'}
+document.addEventListener('keydown',e=>{if(!st.on||e.altKey||e.ctrlKey||e.metaKey)return;const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
+ if(e.key===' '&&!(t&&t.tagName==='BUTTON')){e.preventDefault();const p=pz();p.done?next():play(p.sc.s,p.sc.e,1)}else if(e.key==='ArrowDown'){e.preventDefault();const p=pz();play(p.sc.s,p.sc.e,.75)}
+ else if(e.key==='ArrowRight'||e.key==='Enter'&&!(t&&t.tagName==='BUTTON')){e.preventDefault();next()}else if(e.key==='ArrowLeft'){e.preventDefault();prev()}});
+if(!V.length){app.innerHTML='<p class="small">動画がありません。</p>';return}
+const chk=async()=>{const d=window.kqSync?await kqSync.fromHash(D.ids):null;if(d){syncAsk(d);return true}return false};
+window.addEventListener('hashchange',()=>chk());
+chk().then(ok=>{if(!ok)home()})})();
+</script>"""
+
+
+def scenes_title(key):
+    return f"{LANGS[key][1]}の動画シーン聞き取り"
+
+
+def load_scenes(key):
+    import json
+    p = os.path.join(ROOT, "data", "scenes", f"{key}.json")
+    if not os.path.exists(p):
+        return []
+    with open(p, encoding="utf-8") as f:
+        vids = json.load(f).get("videos", [])
+    return [v for v in vids if v.get("yt") and v.get("scenes")]
+
+
+def scenes_app_page(key, videos, ids):
+    en, ja, hello, code, color, _ = LANGS[key]
+    import json
+    data = json.dumps({"lang": key, "ids": ids, "videos": [{k: v[k] for k in ("yt", "title", "ja", "lv", "src", "scenes") if k in v} for v in videos]},
+                      ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    title = scenes_title(key)
+    n = sum(len(v["scenes"]) for v in videos)
+    body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
+<p>{ja}の動画{len(videos)}本・{n}場面を、1文ずつ聞いて穴埋めする聞き取り練習です。ゆっくり再生もでき、最後は字幕なしで通して見られます。</p>
+<p class="app-x"><a href="/apps/listen-{key}/">例文の聞き取りパズル →</a></p></div></section>
+<section class="sec in quiz-app fc-app ls-app vs-app" style="--c:{color}"><div id="va"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
+<script type="application/json" id="vdata">{data}</script>
+<p class="small vs-note">動画は Voice of America(VOA Learning English)が制作し YouTube で公開しているものを、YouTube の埋め込みプレーヤーで再生しています(このページは YouTube API サービスを使っています)。文字は VOA が公開している英文をもとにしています。<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 利用規約</a>・<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>・<a href="/privacy/">当サイトのプライバシーポリシー</a></p></section>"""
+    return page(title, body, f"{ja}の動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める無料の聞き取り練習アプリ。ゆっくり再生つき。", f"/apps/scenes-{key}/", ads=False).replace("</body>", SYNC_JS + SCENE_JS + "\n</body>")
+
+
+def apps_index(sets, scenes=None):
     ks = sorted(sets, key=lambda k: list(LANGS).index(k))
     n = max(len(sets[k]) for k in ks)
 
@@ -1136,7 +1290,13 @@ def apps_index(sets):
                 f'<span class="app-open">言語を選ぶ</span></summary><div class="app-langs">{langs}</div></details>')
 
     nl = max(sum(1 for w in sets[k] if w.get("e")) for k in ks)
-    cards = (pick_card("listen", "例文聞き取りパズル", f"{len(ks)}言語・各{nl}文。例文の音声を聞いて、抜けた単語をカードから選んで埋める聞き取り練習。ゆっくり再生つき。",
+    vcard = ""
+    if scenes:
+        tot = sum(len(v["scenes"]) for k in scenes for v in scenes[k])
+        vcard = "".join(f'<a class="app-card app-vs" href="/apps/scenes-{k}/" style="--c:#C2410C"><span class="app-vs-ic" aria-hidden="true">▶</span>'
+                        f'<span class="app-t">{esc(scenes_title(k))}</span><span class="app-d">動画{len(scenes[k])}本・{sum(len(v["scenes"]) for v in scenes[k])}場面。VOA の英語動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める聞き取り練習。</span>'
+                        f'<span class="app-open">はじめる</span></a>' for k in scenes)
+    cards = vcard + (pick_card("listen", "例文聞き取りパズル", f"{len(ks)}言語・各{nl}文。例文の音声を聞いて、抜けた単語をカードから選んで埋める聞き取り練習。ゆっくり再生つき。",
                        ("train", "coffee", "rain", "book"), "#1F9A8A")
              + pick_card("flash", "単語イラストフラッシュカード", f"{len(ks)}言語・各{n}語。イラストのカードをめくって、絵から単語を思い出す暗記アプリ。覚えた・まだを記録できます。",
                        ("cat", "bread", "run", "umbrella"), "#D9822B")
@@ -1144,7 +1304,7 @@ def apps_index(sets):
                          ("apple", "dog", "swim", "rainbow"), "#3D6AE0"))
     body = f"""<section class="l-head"><div class="in"><p class="kicker">APPS</p><h1>アプリ</h1><p>記事で読んだことばを、手を動かして覚えるための無料アプリです。登録はいりません。</p></div></section>
 <section class="sec in"><div class="app-grid">{cards}</div></section>"""
-    return page("アプリ", body, f"ことばラボの無料学習アプリ。例文聞き取りパズル・単語イラストフラッシュカード・単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
+    return page("アプリ", body, f"ことばラボの無料学習アプリ。{"動画シーン聞き取り・" if scenes else ""}例文聞き取りパズル・単語イラストフラッシュカード・単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
 
 
 def app_cta(lang, sets):
@@ -1206,8 +1366,17 @@ def build():
         write(f"/apps/flash-{k}/", flash_app_page(k, w, books))
         write(f"/apps/listen-{k}/", listen_app_page(k, w, books))
         urls += [(f"/apps/words-{k}/", None), (f"/apps/flash-{k}/", None), (f"/apps/listen-{k}/", None)]
+    scenes = {}
+    for k in LANGS:
+        vids = load_scenes(k)
+        if vids and k in WORDSETS:
+            scenes[k] = vids
+            write(f"/apps/scenes-{k}/", scenes_app_page(k, vids, [w["id"] for w in WORDSETS[k]]))
+            urls.append((f"/apps/scenes-{k}/", None))
+    if scenes:
+        write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY + PRIVACY_YT, "ことばラボのプライバシーポリシー。", "/privacy/"))
     if WORDSETS:
-        write("/apps/", apps_index(WORDSETS))
+        write("/apps/", apps_index(WORDSETS, scenes))
         urls.append(("/apps/", None))
     urls += [("/about/", None), ("/privacy/", None)]
     write("/feed.xml", feed(posts))
