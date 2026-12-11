@@ -4898,3 +4898,103 @@ corn maze|옥수수밭 미로|oksusubat miro|우리는 옥수수밭 미로에서
 egg hunt|달걀 찾기|dalgyal chatgi|아이들이 달걀 찾기에서 달걀 열 개를 찾았어.|달걀 찾기에서
 flag pole|국기 게양대|gukgi gyeyangdae|국기 게양대에 깃발을 올렸어.|국기 게양대에
 stone bridge|돌다리|doldari|오래된 돌다리가 강을 가로질러 놓여 있어.|돌다리가
+game show|퀴즈 프로그램|kwijeu peurogeuraem|그는 퀴즈 프로그램에서 차를 탔어.|퀴즈 프로그램에서
+fun house|요술의 집|yosurui jip|요술의 집 바닥은 기울어져 있어.|요술의 집
+check-in counter|체크인 카운터|chekeuin kaunteo|우리는 체크인 카운터에서 줄을 섰어.|체크인 카운터에서
+button hole|단춧구멍|danchutgumeong|단추를 단춧구멍에 끼워.|단춧구멍에
+polar night|극야|geugya|극야 동안에는 해가 뜨지 않아.|극야
+cold wave|한파|hanpa|한파로 호수가 얼었어.|한파로
+gym clothes|체육복|cheyukbok|수업 전에 체육복으로 갈아입어.|체육복으로
+water bed|물침대|mulchimdae|물침대는 앉으면 출렁거려.|물침대는
+bed frame|침대 틀|chimdae teul|아빠가 나무 침대 틀을 만들었어.|침대 틀을
+bed bug|빈대|bindae|그 호텔에는 빈대 문제가 있었어.|빈대
+music class|음악 수업|eumak sueop|음악 수업에서 노래를 불렀어.|음악 수업에서
+homework folder|숙제 파일|sukje pail|학습지를 숙제 파일에 넣어.|숙제 파일에
+book stand|독서대|dokseodae|그녀는 독서대에 놓인 레시피를 읽었어.|독서대에
+library book|도서관 책|doseogwan chaek|오늘 이 도서관 책을 반납해야 해.|도서관 책을
+rope swing|밧줄 그네|batjul geune|그는 밧줄 그네를 타고 개울을 건넜어.|밧줄 그네를
+chore chart|집안일 표|jibanil pyo|고양이 밥 주기는 내 집안일 표에 있어.|집안일 표에
+to-do list|할 일 목록|hal il mongnok|할 일 목록의 첫 번째 일에 줄을 그었어.|할 일 목록의
+toy kitchen|장난감 부엌|jangnangam bueok|아이들은 장난감 부엌에서 수프 만드는 놀이를 했어.|장난감 부엌에서
+paper chain|종이 고리 사슬|jongi gori saseul|방에 종이 고리 사슬을 걸었어.|종이 고리 사슬을
+negotiation|협상|hyeopsang|긴 협상 끝에 그들은 악수했어.|협상
+obstacle|장애물|jangaemul|쓰러진 나무가 길의 장애물이 됐어.|장애물이
+participant|참가자|chamgaja|참가자는 각자 번호를 받았어.|참가자는
+paper snowflake|종이 눈송이|jongi nunsongi|그녀는 창문에 붙일 종이 눈송이를 오렸어.|종이 눈송이를
+ice castle|얼음 성|eoreum seong|얼음 성은 밤에 빛났어.|얼음 성은
+ice slide|얼음 미끄럼틀|eoreum mikkeureomteul|아이들이 얼음 미끄럼틀을 타고 내려갔어.|얼음 미끄럼틀을
+reflection|비친 모습|bichin moseup|호수에 비친 내 모습을 봤어.|비친 내 모습을
+revenue|수익|suik|그 가게의 수익이 올해 늘었어.|수익이
+flower field|꽃밭|kkotbat|우리는 꽃밭을 달려서 지나갔어.|꽃밭을
+hay ride|건초 수레 타기|geoncho sure tagi|농장에서 건초 수레 타기를 했어.|건초 수레 타기를
+barn door|헛간 문|heotgan mun|헛간 문은 빨간색으로 칠해져 있었어.|헛간 문은
+sheep shearing|양털 깎기|yangteol kkakgi|농장에서 양털 깎기를 구경했어.|양털 깎기를
+allocate|할당하다|haldanghada|한 사람에게 한 조각씩 할당해.|할당해
+apple picking|사과 따기|sagwa ttagi|가을에 사과 따기를 하러 갔어.|사과 따기를
+bee hotel|벌 호텔|beol hotel|정원에 벌 호텔을 놓았어.|벌 호텔을
+ant farm|개미 관찰 키트|gaemi gwanchal kiteu|개미들이 개미 관찰 키트 안에서 굴을 팠어.|개미 관찰 키트
+lotus pond|연꽃 연못|yeonkkot yeonmot|연꽃 연못에 분홍 꽃이 떠 있었어.|연꽃 연못에
+watch tower|망루|mangnu|망루에 보초가 서 있었어.|망루에
+clock face|시계 문자판|sigye munjapan|그 시계 문자판에는 큰 숫자가 있어.|시계 문자판에는
+door chain|도어 체인|doeo chein|문을 열기 전에 도어 체인을 걸어.|도어 체인을
+peep hole|문구멍|mungumeong|먼저 문구멍으로 내다봐.|문구멍으로
+manhole cover|맨홀 뚜껑|maenhol ttukkeong|이 맨홀 뚜껑에는 꽃무늬가 있어.|맨홀 뚜껑에는
+bookend|북엔드|bukendeu|북엔드가 책들을 세워 둬.|북엔드가
+lamp shade|전등갓|jeondeunggat|전등갓이 먼지투성이야.|전등갓이
+milk carton|우유갑|uyugap|우유갑이 비었어.|우유갑이
+spray bottle|분무기|bunmugi|분무기로 식물에 물을 뿌려.|분무기로
+penetrate|통과하다|tonggwahada|햇빛은 얇은 커튼을 통과할 수 있어.|통과할
+ponder|곰곰이 생각하다|gomgomi saenggakada|그는 앉아서 퍼즐을 곰곰이 생각했어.|곰곰이 생각했어
+sock puppet|양말 인형|yangmal inhyeong|내 양말 인형은 단추 눈이 있어.|양말 인형은
+rain drop|빗방울|bitbangul|빗방울이 창문을 타고 흘러내렸어.|빗방울이
+restrain|제지하다|jejihada|그는 큰 개를 제지하려고 했어.|제지하려고
+gum ball|껌볼|kkeombol|기계에서 빨간 껌볼이 굴러 나왔어.|껌볼이
+cookie jar|과자 통|gwaja tong|그는 과자 통에 손을 넣었어.|과자 통에
+swim ring|튜브|tyubeu|그 아이는 튜브를 끼고 떠 있었어.|튜브를
+wave pool|파도 풀|pado pul|파도 풀에서 파도를 뛰어넘었어.|파도 풀에서
+adjacent|인접한|injeopan|공원은 학교와 인접해 있어.|인접해
+roller rink|롤러스케이트장|rolleoseukeiteujang|롤러스케이트장을 빙글빙글 돌았어.|롤러스케이트장을
+bowling pin|볼링 핀|bolling pin|공이 볼링 핀을 모두 쓰러뜨렸어.|볼링 핀을
+chess piece|체스 말|cheseu mal|나이트는 내가 제일 좋아하는 체스 말이야.|체스 말이야
+glow stick|야광봉|yagwangbong|야광봉을 구부리면 빛이 나.|야광봉을
+flash card|단어 카드|daneo kadeu|나는 단어 카드로 단어를 공부해.|단어 카드로
+milk bottle|우유병|uyubyeong|그 우유병은 유리로 만들어졌어.|우유병은
+elaborate|공들인|gongdeurin|그녀는 공들인 웨딩 케이크를 구웠어.|공들인
+honey jar|꿀단지|kkuldanji|꿀단지에 벌이 내려앉았어.|꿀단지에
+jam jar|잼 병|jaem byeong|이 잼 병을 열 수가 없어.|잼 병을
+cake slice|케이크 한 조각|keikeu han jogak|위에 체리가 올라간 케이크 한 조각 먹어도 돼?|케이크 한 조각
+foot bath|족욕|jogyok|따뜻한 족욕에 발을 담갔어.|족욕에
+bubble bath|거품 목욕|geopum mogyok|거품 목욕은 거품으로 가득했어.|거품 목욕은
+rubber glove|고무장갑|gomujanggap|설거지할 때는 고무장갑을 껴.|고무장갑을
+laundry bag|세탁망|setangmang|양말은 세탁망에 넣어.|세탁망에
+rice bowl|밥그릇|bapgeureut|밥그릇에 가득 담아.|밥그릇에
+lunch bag|도시락 가방|dosirak gabang|내 샌드위치는 도시락 가방에 있어.|도시락 가방에
+bubble wand|비눗방울 막대|binutbangul makdae|비눗방울 막대를 담갔다가 살살 불어.|비눗방울 막대를
+flower basket|꽃바구니|kkotbaguni|그녀는 꽃바구니를 들고 파티에 갔어.|꽃바구니를
+finger puppet|손가락 인형|songarak inhyeong|개구리 손가락 인형이 내 엄지에 있었어.|손가락 인형이
+desk fan|탁상 선풍기|taksang seonpunggi|탁상 선풍기 때문에 서류가 날아갔어.|탁상 선풍기
+rope ladder|줄사다리|julsadari|그는 줄사다리를 타고 나무 위 집으로 올라갔어.|줄사다리를
+tire swing|타이어 그네|taieo geune|아이들이 번갈아 타이어 그네를 탔어.|타이어 그네를
+soap dish|비누 받침|binu batchim|비누를 비누 받침에 다시 놓아.|비누 받침에
+dog sled|개썰매|gaesseolmae|개 여섯 마리가 개썰매를 끌었어.|개썰매를
+rigid|딱딱한|ttakttakan|그 자는 딱딱해서 휘지 않아.|딱딱해서
+fire pit|화로대|hwarodae|밤에 화로대 주위에 둘러앉았어.|화로대
+sleeping pad|캠핑 매트|kaemping maeteu|침낭 아래에 캠핑 매트를 깔아.|캠핑 매트를
+bike basket|자전거 바구니|jajeongeo baguni|내 강아지는 자전거 바구니에 타.|자전거 바구니에
+surgical|수술용|susuryong|의사는 수술용 마스크를 쓰고 있었어.|수술용
+tedious|지루한|jiruhan|동전 분류는 지루한 일이었어.|지루한
+baby carrier|아기띠|agitti|엄마가 아기띠로 아기를 안고 있었어.|아기띠로
+vague|어렴풋한|eoryeompeutan|안개 속에 어렴풋한 형체가 보였어.|어렴풋한
+vigorous|격렬한|gyeongnyeolhan|격렬한 운동 후에 그는 땀을 흘렸어.|격렬한
+plunger|뚫어뻥|ttureoppeong|아빠가 뚫어뻥으로 싱크대를 고쳤어.|뚫어뻥으로
+baby bath|아기 욕조|agi yokjo|아빠가 아기 욕조에서 아기를 씻겼어.|아기 욕조에서
+shell necklace|조개 목걸이|jogae mokgeori|그녀는 바닷가에서 조개 목걸이를 만들었어.|조개 목걸이를
+mop bucket|걸레 양동이|geolle yangdongi|걸레 양동이에 따뜻한 물을 채워.|걸레 양동이에
+pool table|당구대|danggudae|공들이 당구대 위를 굴러갔어.|당구대
+mouth wash|구강 청결제|gugang cheonggyeolje|이를 닦은 뒤 구강 청결제로 헹궈.|구강 청결제로
+baseball glove|야구 글러브|yagu geulleobeu|그는 야구 글러브로 공을 잡았어.|야구 글러브로
+soccer field|축구장|chukgujang|비가 온 뒤 축구장은 진흙투성이였어.|축구장은
+repeatedly|반복해서|banbokaeseo|새가 반복해서 창문에 부딪혔어.|반복해서
+piggyback ride|업기|eopgi|아빠가 집까지 나를 업어 줬어.|업어
+pillow fight|베개 싸움|begae ssaum|파자마 파티에서 베개 싸움을 했어.|베개 싸움을
+toilet brush|변기 솔|byeongi sol|변기 솔로 변기를 닦아.|변기 솔로

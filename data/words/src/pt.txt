@@ -4898,3 +4898,103 @@ corn maze|o labirinto de milho|/labiˈɾĩtu dʒi ˈmiʎu/|Nós nos perdemos no 
 egg hunt|a caça aos ovos|/ˈkasɐ awz ˈɔvus/|As crianças acharam dez ovos na caça aos ovos.|caça aos ovos
 flag pole|o mastro da bandeira|/ˈmastɾu da bɐ̃ˈdejɾɐ/|Eles hastearam a bandeira no mastro da bandeira.|mastro da bandeira
 stone bridge|a ponte de pedra|/ˈpõtʃi dʒi ˈpɛdɾɐ/|Uma velha ponte de pedra atravessa o rio.|ponte de pedra
+game show|o programa de auditório|/pɾoˈɡɾɐmɐ dʒi awdʒiˈtɔɾju/|Ele ganhou um carro num programa de auditório.|programa de auditório
+fun house|a casa maluca|/ˈkazɐ maˈlukɐ/|O chão da casa maluca é inclinado.|casa maluca
+check-in counter|o balcão de check-in|/bawˈkɐ̃w dʒi ʃɛˈkĩ/|Ficamos na fila do balcão de check-in.|balcão de check-in
+button hole|a casa do botão|/ˈkazɐ du boˈtɐ̃w̃/|Passe o botão pela casa do botão.|casa do botão
+polar night|a noite polar|/ˈnojtʃi poˈlaɾ/|Durante a noite polar, o sol nunca nasce.|noite polar
+cold wave|a onda de frio|/ˈõdɐ dʒi ˈfɾiu/|Uma onda de frio congelou o lago.|onda de frio
+gym clothes|a roupa de ginástica|/ˈʁowpɐ dʒi ʒiˈnastʃikɐ/|Vista a roupa de ginástica antes da aula.|roupa de ginástica
+water bed|a cama d'água|/ˈkɐmɐ ˈdaɡwɐ/|A cama d'água balança quando você senta.|cama d'água
+bed frame|a estrutura da cama|/estɾuˈtuɾɐ da ˈkɐmɐ/|O papai fez uma estrutura da cama de madeira.|estrutura da cama
+bed bug|o percevejo-de-cama|/peʁseˈveʒu dʒi ˈkɐmɐ/|O hotel tinha um problema de percevejos-de-cama.|percevejos-de-cama
+music class|a aula de música|/ˈawlɐ dʒi ˈmuzikɐ/|Cantamos uma música na aula de música.|aula de música
+homework folder|a pasta de lição de casa|/ˈpastɐ dʒi liˈsɐ̃w dʒi ˈkazɐ/|Coloque a folha na pasta de lição de casa.|pasta de lição de casa
+book stand|o suporte para livro|/suˈpɔʁtʃi ˈpaɾɐ ˈlivɾu/|Ela leu a receita no suporte para livro.|suporte para livro
+library book|o livro da biblioteca|/ˈlivɾu da bibljoˈtɛkɐ/|Preciso devolver este livro da biblioteca hoje.|livro da biblioteca
+rope swing|o balanço de corda|/baˈlɐ̃su dʒi ˈkɔʁdɐ/|Ele cruzou o riacho num balanço de corda.|balanço de corda
+chore chart|o quadro de tarefas|/ˈkwadɾu dʒi taˈɾɛfɐs/|Dar comida ao gato está no meu quadro de tarefas.|quadro de tarefas
+to-do list|a lista de afazeres|/ˈlistɐ dʒi afaˈzeɾis/|Risquei a primeira tarefa da lista de afazeres.|lista de afazeres
+toy kitchen|a cozinha de brinquedo|/koˈzĩɲɐ dʒi bɾĩˈkedu/|As crianças fingiram fazer sopa na cozinha de brinquedo.|cozinha de brinquedo
+paper chain|a corrente de papel|/koˈʁẽtʃi dʒi paˈpɛw/|Penduramos uma corrente de papel na sala.|corrente de papel
+negotiation|a negociação|/neɡosjaˈsɐ̃w̃/|Depois de uma longa negociação, eles apertaram as mãos.|negociação
+obstacle|o obstáculo|/obsˈtakulu/|Uma árvore caída era um obstáculo na estrada.|obstáculo
+participant|o participante|/paʁtʃisiˈpɐ̃tʃi/|Cada participante recebeu um número.|participante
+paper snowflake|o floco de neve de papel|/ˈflɔku dʒi ˈnɛvi dʒi paˈpɛw/|Ela recortou um floco de neve de papel para a janela.|floco de neve de papel
+ice castle|o castelo de gelo|/kasˈtɛlu dʒi ˈʒelu/|O castelo de gelo brilhava à noite.|castelo de gelo
+ice slide|o escorregador de gelo|/iskoʁeɡaˈdoɾ dʒi ˈʒelu/|As crianças desceram o escorregador de gelo.|escorregador de gelo
+reflection|o reflexo|/ʁeˈflɛksu/|Vi o meu reflexo no lago.|reflexo
+revenue|o faturamento|/fatuɾaˈmẽtu/|O faturamento da loja cresceu este ano.|faturamento
+flower field|o campo de flores|/ˈkɐ̃pu dʒi ˈfloɾis/|Corremos por um campo de flores.|campo de flores
+hay ride|o passeio de carroça de feno|/paˈseju dʒi kaˈʁɔsɐ dʒi ˈfenu/|Fizemos um passeio de carroça de feno na fazenda.|passeio de carroça de feno
+barn door|a porta do celeiro|/ˈpɔʁtɐ du seˈlejɾu/|A porta do celeiro estava pintada de vermelho.|porta do celeiro
+sheep shearing|a tosquia de ovelhas|/tosˈkiɐ dʒi oˈveʎɐs/|Assistimos à tosquia de ovelhas na fazenda.|tosquia de ovelhas
+allocate|atribuir|/atɾibuˈiɾ/|Atribuímos uma fatia a cada pessoa.|Atribuímos
+apple picking|a colheita de maçãs|/koˈʎejtɐ dʒi maˈsɐ̃s/|No outono fomos à colheita de maçãs.|colheita de maçãs
+bee hotel|o hotel de abelhas|/oˈtɛw dʒi aˈbeʎɐs/|Colocamos um hotel de abelhas no jardim.|hotel de abelhas
+ant farm|o formigário|/foʁmiˈɡaɾju/|As formigas cavaram túneis no formigário.|formigário
+lotus pond|o lago de lótus|/ˈlaɡu dʒi ˈlɔtus/|Flores cor-de-rosa flutuavam no lago de lótus.|lago de lótus
+watch tower|a torre de vigia|/ˈtoʁi dʒi viˈʒiɐ/|Um guarda estava na torre de vigia.|torre de vigia
+clock face|o mostrador do relógio|/mostɾaˈdoɾ du ʁeˈlɔʒju/|O mostrador do relógio tem números grandes.|mostrador do relógio
+door chain|a corrente da porta|/koˈʁẽtʃi da ˈpɔʁtɐ/|Coloque a corrente da porta antes de abrir.|corrente da porta
+peep hole|o olho mágico|/ˈoʎu ˈmaʒiku/|Olhe primeiro pelo olho mágico.|olho mágico
+manhole cover|a tampa de bueiro|/ˈtɐ̃pɐ dʒi buˈejɾu/|Esta tampa de bueiro tem um desenho de flores.|tampa de bueiro
+bookend|o aparador de livros|/apaɾaˈdoɾ dʒi ˈlivɾus/|O aparador de livros mantém os livros em pé.|aparador de livros
+lamp shade|a cúpula do abajur|/ˈkupulɐ du abaˈʒuɾ/|A cúpula do abajur está cheia de poeira.|cúpula do abajur
+milk carton|a caixa de leite|/ˈkajʃɐ dʒi ˈlejtʃi/|A caixa de leite está vazia.|caixa de leite
+spray bottle|o borrifador|/boʁifaˈdoɾ/|Borrife as plantas com o borrifador.|borrifador
+penetrate|penetrar|/peneˈtɾaɾ/|A luz do sol consegue penetrar a cortina fina.|penetrar
+ponder|ponderar|/põdeˈɾaɾ/|Ele sentou para ponderar o quebra-cabeça.|ponderar
+sock puppet|o fantoche de meia|/fɐ̃ˈtɔʃi dʒi ˈmejɐ/|O meu fantoche de meia tem olhos de botão.|fantoche de meia
+rain drop|a gota de chuva|/ˈɡotɐ dʒi ˈʃuvɐ/|Uma gota de chuva escorreu pela janela.|gota de chuva
+restrain|refrear|/ʁefɾeˈaɾ/|Ele tentou refrear o seu cachorro grande.|refrear
+gum ball|a bola de chiclete|/ˈbɔlɐ dʒi ʃiˈklɛtʃi/|Uma bola de chiclete vermelha saiu da máquina.|bola de chiclete
+cookie jar|o pote de biscoitos|/ˈpɔtʃi dʒi bisˈkojtus/|Ele enfiou a mão no pote de biscoitos.|pote de biscoitos
+swim ring|a boia redonda|/ˈbɔjɐ ʁeˈdõdɐ/|A criança flutuava numa boia redonda.|boia redonda
+wave pool|a piscina de ondas|/piˈsinɐ dʒi ˈõdɐs/|Pulamos as ondas na piscina de ondas.|piscina de ondas
+adjacent|adjacente|/adʒaˈsẽtʃi/|O parque é adjacente à escola.|adjacente
+roller rink|a pista de patinação|/ˈpistɐ dʒi patʃinaˈsɐ̃w̃/|Patinamos em círculos na pista de patinação.|pista de patinação
+bowling pin|o pino de boliche|/ˈpinu dʒi boˈliʃi/|A bola derrubou todos os pinos de boliche.|pinos de boliche
+chess piece|a peça de xadrez|/ˈpɛsɐ dʒi ʃaˈdɾes/|O cavalo é a minha peça de xadrez favorita.|peça de xadrez
+glow stick|o bastão luminoso|/basˈtɐ̃w lumiˈnozu/|Dobre o bastão luminoso para ele brilhar.|bastão luminoso
+flash card|o cartão de estudo|/kaʁˈtɐ̃w dʒi isˈtudu/|Estudo palavras com cartões de estudo.|cartões de estudo
+milk bottle|a garrafa de leite|/ɡaˈʁafɐ dʒi ˈlejtʃi/|A garrafa de leite é de vidro.|garrafa de leite
+elaborate|elaborado|/elaboˈɾadu/|Ela fez um bolo de casamento elaborado.|elaborado
+honey jar|o pote de mel|/ˈpɔtʃi dʒi mɛw/|Uma abelha pousou no pote de mel.|pote de mel
+jam jar|o pote de geleia|/ˈpɔtʃi dʒi ʒeˈlejɐ/|Não consigo abrir este pote de geleia.|pote de geleia
+cake slice|a fatia de bolo|/faˈtʃiɐ dʒi ˈbolu/|Posso pegar uma fatia de bolo com uma cereja em cima?|fatia de bolo
+foot bath|o escalda-pés|/isˈkawdɐ ˈpɛs/|Colocamos os pés num escalda-pés quente.|escalda-pés
+bubble bath|o banho de espuma|/ˈbɐ̃ɲu dʒi isˈpumɐ/|O banho de espuma estava cheio de bolhas.|banho de espuma
+rubber glove|a luva de borracha|/ˈluvɐ dʒi boˈʁaʃɐ/|Use luvas de borracha para lavar a louça.|luvas de borracha
+laundry bag|o saco de lavar roupa|/ˈsaku dʒi laˈvaɾ ˈʁowpɐ/|Coloque as meias no saco de lavar roupa.|saco de lavar roupa
+rice bowl|a tigela de arroz|/tʃiˈʒɛlɐ dʒi aˈʁos/|Encha a tigela de arroz até em cima.|tigela de arroz
+lunch bag|a sacola de lanche|/saˈkɔlɐ dʒi ˈlɐ̃ʃi/|O meu sanduíche está na sacola de lanche.|sacola de lanche
+bubble wand|o aro de bolhas|/ˈaɾu dʒi ˈboʎɐs/|Molhe o aro de bolhas e sopre devagar.|aro de bolhas
+flower basket|a cesta de flores|/ˈsestɐ dʒi ˈfloɾis/|Ela levou uma cesta de flores para a festa.|cesta de flores
+finger puppet|o fantoche de dedo|/fɐ̃ˈtɔʃi dʒi ˈdedu/|Um fantoche de dedo de sapo estava no meu polegar.|fantoche de dedo
+desk fan|o ventilador de mesa|/vẽtʃilaˈdoɾ dʒi ˈmezɐ/|O ventilador de mesa espalhou os meus papéis.|ventilador de mesa
+rope ladder|a escada de corda|/isˈkadɐ dʒi ˈkɔʁdɐ/|Ele subiu a escada de corda até a casa da árvore.|escada de corda
+tire swing|o balanço de pneu|/baˈlɐ̃su dʒi ˈpnew/|As crianças revezaram no balanço de pneu.|balanço de pneu
+soap dish|a saboneteira|/saboneˈtejɾɐ/|Coloque o sabonete de volta na saboneteira.|saboneteira
+dog sled|o trenó puxado por cães|/tɾeˈnɔ puˈʃadu poɾ ˈkɐ̃js/|Seis cães puxavam o trenó puxado por cães.|trenó puxado por cães
+rigid|rígido|/ˈʁiʒidu/|A régua é rígida, então não dobra.|rígida
+fire pit|o braseiro|/bɾaˈzejɾu/|À noite sentamos em volta do braseiro.|braseiro
+sleeping pad|o isolante térmico|/izoˈlɐ̃tʃi ˈtɛʁmiku/|Coloque o isolante térmico embaixo do saco de dormir.|isolante térmico
+bike basket|a cestinha da bicicleta|/sesˈtʃĩɲɐ da bisiˈklɛtɐ/|Meu filhote anda na cestinha da bicicleta.|cestinha da bicicleta
+surgical|cirúrgico|/siˈɾuʁʒiku/|O médico usava uma máscara cirúrgica.|cirúrgica
+tedious|tedioso|/tedʒiˈozu/|Separar as moedas foi um trabalho tedioso.|tedioso
+baby carrier|o carregador de bebê|/kaʁeɡaˈdoɾ dʒi beˈbe/|A mamãe levava o bebê no carregador de bebê.|carregador de bebê
+vague|vago|/ˈvaɡu/|Vi uma forma vaga na neblina.|vaga
+vigorous|vigoroso|/viɡoˈɾozu/|Depois do exercício vigoroso, ele estava suando.|vigoroso
+plunger|o desentupidor|/dezẽtupiˈdoɾ/|O papai consertou a pia com o desentupidor.|desentupidor
+baby bath|a banheira de bebê|/bɐ̃ˈɲejɾɐ dʒi beˈbe/|O papai lavou o bebê na banheira de bebê.|banheira de bebê
+shell necklace|o colar de conchas|/koˈlaɾ dʒi ˈkõʃɐs/|Ela fez um colar de conchas na praia.|colar de conchas
+mop bucket|o balde de esfregão|/ˈbawdʒi dʒi isfɾeˈɡɐ̃w̃/|Encha o balde de esfregão com água morna.|balde de esfregão
+pool table|a mesa de sinuca|/ˈmezɐ dʒi siˈnukɐ/|As bolas rolaram pela mesa de sinuca.|mesa de sinuca
+mouth wash|o enxaguante bucal|/ẽʃaˈɡwɐ̃tʃi buˈkaw/|Enxágue com enxaguante bucal depois de escovar.|enxaguante bucal
+baseball glove|a luva de beisebol|/ˈluvɐ dʒi bejzˈbɔw/|Ele pegou a bola com a luva de beisebol.|luva de beisebol
+soccer field|o campo de futebol|/ˈkɐ̃pu dʒi futʃiˈbɔw/|O campo de futebol estava enlameado depois da chuva.|campo de futebol
+repeatedly|repetidamente|/ʁepetʃidaˈmẽtʃi/|O pássaro bateu repetidamente na janela.|repetidamente
+piggyback ride|o cavalinho|/kavaˈlĩɲu/|O papai me levou de cavalinho até em casa.|cavalinho
+pillow fight|a guerra de travesseiros|/ˈɡɛʁɐ dʒi tɾaveˈsejɾus/|Fizemos uma guerra de travesseiros na festa do pijama.|guerra de travesseiros
+toilet brush|a escova sanitária|/isˈkovɐ sɐniˈtaɾjɐ/|Limpe o vaso com a escova sanitária.|escova sanitária

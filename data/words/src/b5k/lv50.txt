@@ -1,0 +1,100 @@
+game show|3|ar
+fun house|3|ar
+check-in counter|3|tr
+button hole|3|cl
+polar night|3|wx
+cold wave|3|wx
+gym clothes|3|cl
+water bed|3|hm
+bed frame|3|hm
+bed bug|3|an
+music class|3|sc
+homework folder|3|sc
+book stand|3|hm
+library book|3|sc
+rope swing|3|sp
+chore chart|3|hm
+to-do list|3|hm
+toy kitchen|3|hm
+paper chain|3|ar
+negotiation|4|ab
+obstacle|4|ab
+participant|4|ps
+paper snowflake|3|ar
+ice castle|3|wx
+ice slide|3|sp
+reflection|4|ab
+revenue|4|ab
+flower field|3|pl
+hay ride|3|pl
+barn door|3|pl
+sheep shearing|3|an
+allocate|4|vb
+apple picking|3|fd
+bee hotel|3|an
+ant farm|3|an
+lotus pond|3|pl
+watch tower|3|pl
+clock face|3|tm
+door chain|3|hm
+peep hole|3|hm
+manhole cover|3|pl
+bookend|3|hm
+lamp shade|3|hm
+milk carton|3|fd
+spray bottle|3|hm
+penetrate|4|vb
+ponder|4|vb
+sock puppet|3|ar
+rain drop|3|wx
+restrain|4|vb
+gum ball|3|fd
+cookie jar|3|fd
+swim ring|3|sp
+wave pool|3|sp
+adjacent|4|ad
+roller rink|3|sp
+bowling pin|3|sp
+chess piece|3|ar
+glow stick|3|ar
+flash card|3|sc
+milk bottle|3|fd
+elaborate|4|ad
+honey jar|3|fd
+jam jar|3|fd
+cake slice|3|fd
+foot bath|3|bd
+bubble bath|3|hm
+rubber glove|3|hm
+laundry bag|3|hm
+rice bowl|3|fd
+lunch bag|3|fd
+bubble wand|3|ar
+flower basket|3|pl
+finger puppet|3|ar
+desk fan|3|hm
+rope ladder|3|hm
+tire swing|3|sp
+soap dish|3|hm
+dog sled|3|tr
+rigid|4|ad
+fire pit|3|pl
+sleeping pad|3|hm
+bike basket|3|tr
+surgical|4|ad
+tedious|4|ad
+baby carrier|3|ps
+vague|4|ad
+vigorous|4|ad
+plunger|3|hm
+baby bath|3|hm
+shell necklace|3|cl
+mop bucket|3|hm
+pool table|3|sp
+mouth wash|3|bd
+baseball glove|3|sp
+soccer field|3|sp
+repeatedly|4|ad
+piggyback ride|3|ps
+pillow fight|3|hm
+toilet brush|3|hm

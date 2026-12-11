@@ -569,7 +569,7 @@ n	expert
 n	explanation
 n	explosion
 n	expression
-n	extent
+n	library book
 n	french toast
 n	trail map
 n	roller skates
@@ -594,7 +594,7 @@ n	form
 n	drying rack
 n	water gun
 n	foundation
-n	fraction
+n	rope swing
 n	paper towel
 n	freedom
 n	bar code
@@ -643,7 +643,7 @@ n	concert hall
 n	import
 n	impression
 n	improvement
-n	incident
+n	chore chart
 n	independence
 n	window frame
 n	camp table
@@ -653,7 +653,7 @@ n	spice rack
 n	dream catcher
 n	injury
 n	shower head
-n	insight
+n	to-do list
 n	inspiration
 n	curtain rod
 n	instinct
@@ -673,7 +673,7 @@ n	item
 n	jewel
 n	jewelry
 n	fingerprint
-n	judgment
+n	toy kitchen
 n	jury
 n	justice
 n	kingdom
@@ -709,7 +709,7 @@ n	down jacket
 n	material
 n	polo shirt
 n	mayor
-n	means
+n	paper chain
 n	media
 n	membership
 n	mercy
@@ -785,7 +785,7 @@ n	personality
 n	satellite dish
 n	yarn ball
 n	lip balm
-n	philosophy
+n	paper snowflake
 n	phrase
 n	physics
 n	sled dog
@@ -821,7 +821,7 @@ n	pin cushion
 n	pride
 n	priest
 n	ear plug
-n	priority
+n	ice castle
 n	privacy
 n	paper hat
 n	wind sock
@@ -838,7 +838,7 @@ n	proposal
 n	arm sling
 n	puppet show
 n	protest
-n	province
+n	ice slide
 n	straw hat
 n	purpose
 n	cream puff
@@ -896,7 +896,7 @@ n	blood test
 n	script
 n	sculpture
 n	section
-n	sector
+n	flower field
 n	sketchbook
 n	desk lamp
 n	sense
@@ -937,7 +937,7 @@ n	spice
 n	spirit
 n	sponsor
 n	spot
-n	stability
+n	hay ride
 n	staff
 n	stage
 n	stain
@@ -975,7 +975,7 @@ n	hard drive
 n	school bus
 n	teenager
 n	temper
-n	tendency
+n	barn door
 n	tension
 n	hand towel
 n	territory
@@ -1028,7 +1028,7 @@ n	ski jacket
 n	ginger cookie
 n	wealth
 n	wedding
-n	welfare
+n	sheep shearing
 n	wildlife
 n	cookie cutter
 n	lightning rod
@@ -1086,7 +1086,7 @@ v	bully
 v	bump
 n	sugar bowl
 n	baby tooth
-v	cease
+n	apple picking
 n	back door
 n	cake stand
 v	clarify
@@ -1101,7 +1101,7 @@ v	communicate
 v	commute
 v	compensate
 n	climbing wall
-v	complement
+n	bee hotel
 n	jelly bean
 n	measuring spoon
 v	compromise
@@ -1113,7 +1113,7 @@ v	conclude
 n	weather station
 v	conduct
 n	boarding pass
-v	confine
+n	ant farm
 v	confirm
 n	juice box
 n	garage door
@@ -1126,7 +1126,7 @@ n	lemon tart
 n	safety vest
 n	willow tree
 n	ski boot
-v	contend
+n	lotus pond
 n	cereal box
 v	contribute
 n	fruit basket
@@ -1151,7 +1151,7 @@ v	delete
 n	lunch break
 v	deny
 n	mashed potatoes
-v	deprive
+n	watch tower
 n	place card
 n	baggage claim
 n	bridge tower
@@ -1167,7 +1167,7 @@ n	night light
 n	onion rings
 n	tea cup
 n	hockey puck
-v	disclose
+n	clock face
 v	discourage
 n	shoe store
 n	houseboat
@@ -1181,7 +1181,7 @@ n	rope bridge
 n	report card
 v	download
 v	drain
-v	dwell
+n	door chain
 v	edit
 n	orange juice
 n	tooth fairy
@@ -1214,7 +1214,7 @@ v	exaggerate
 n	rose bush
 n	world map
 n	movie star
-v	execute
+n	peep hole
 n	picture book
 n	oven mitt
 n	corn cob
@@ -1230,7 +1230,7 @@ n	berry bush
 v	flourish
 n	leather jacket
 v	forbid
-v	formulate
+n	manhole cover
 n	strawberry field
 v	found
 v	frustrate
@@ -1249,7 +1249,7 @@ n	dish rack
 v	imitate
 v	immigrate
 n	cricket bat
-v	imply
+n	bookend
 n	fruit bowl
 v	impress
 v	imprison
@@ -1257,7 +1257,7 @@ n	packing tape
 n	bird seed
 n	rice cracker
 n	badminton racket
-v	indulge
+n	lamp shade
 v	infect
 v	inherit
 n	garden path
@@ -1273,7 +1273,7 @@ v	install
 n	grandfather clock
 v	insult
 v	insure
-v	integrate
+n	milk carton
 n	paper boat
 v	interact
 n	jewelry box
@@ -1303,7 +1303,7 @@ n	fishing net
 n	castle gate
 v	negotiate
 v	neglect
-v	nominate
+n	spray bottle
 n	park ranger
 n	eye drops
 v	occupy
@@ -1341,7 +1341,7 @@ n	race horse
 n	egg basket
 n	sippy cup
 n	vinegar
-v	prosper
+n	sock puppet
 n	pumpkin patch
 n	rag doll
 n	locker room
@@ -1359,7 +1359,7 @@ n	sleep mask
 v	recover
 v	recruit
 v	refer
-v	refine
+n	rain drop
 v	reform
 n	salad bowl
 n	tissue box
@@ -1416,7 +1416,7 @@ n	price list
 v	soothe
 n	bath salt
 v	specialize
-v	specify
+n	gum ball
 n	thank-you card
 n	chocolate chip
 n	wedding dress
@@ -1433,7 +1433,7 @@ n	tall grass
 v	subtract
 n	pencil holder
 v	supervise
-v	suppress
+n	cookie jar
 n	flower girl
 n	street sign
 v	suspend
@@ -1453,7 +1453,7 @@ n	castle wall
 v	transplant
 n	sea lion
 v	trigger
-v	undergo
+n	swim ring
 n	baby shower
 n	boiled egg
 v	update
@@ -1464,7 +1464,7 @@ n	shrimp tempura
 n	heating pad
 v	venture
 n	binder clip
-v	violate
+n	wave pool
 n	birthday party
 v	withdraw
 v	withstand
@@ -1493,7 +1493,7 @@ a	anonymous
 a	anxious
 n	peach tree
 n	spring roll
-a	appropriate
+n	roller rink
 n	tea party
 a	artificial
 n	clock tower
@@ -1526,7 +1526,7 @@ n	circus tent
 n	gas pump
 a	classic
 n	log cabin
-a	coherent
+n	bowling pin
 n	school trip
 a	comic
 a	commercial
@@ -1537,7 +1537,7 @@ n	birthday cake
 a	competitive
 n	diving mask
 a	complicated
-a	comprehensive
+n	chess piece
 a	compulsory
 a	concrete
 a	confident
@@ -1545,7 +1545,7 @@ a	confidential
 n	ham sandwich
 a	consecutive
 n	gift shop
-a	considerable
+n	glow stick
 n	summer camp
 n	ticket booth
 n	car wash
@@ -1560,7 +1560,7 @@ a	corporate
 n	steamed bun
 a	countless
 n	bike bell
-a	credible
+n	flash card
 n	horse stable
 n	ski jump
 a	cultural
@@ -1570,7 +1570,7 @@ n	popcorn machine
 n	fish cake
 n	water tower
 n	toll gate
-a	democratic
+n	milk bottle
 n	speed limit
 a	desperate
 a	destructive
@@ -1610,7 +1610,7 @@ a	environmental
 a	equivalent
 n	library card
 n	face paint
-a	ethical
+n	honey jar
 n	starting line
 a	evil
 n	garlic clove
@@ -1619,7 +1619,7 @@ n	water balloon
 a	exotic
 a	experienced
 a	experimental
-a	explicit
+n	jam jar
 a	exquisite
 n	tomato soup
 n	curry rice
@@ -1630,7 +1630,7 @@ a	faint
 n	sofa bed
 a	favorable
 n	cherry tree
-a	federal
+n	cake slice
 a	festive
 n	bus terminal
 n	parade float
@@ -1655,7 +1655,7 @@ n	temple gate
 a	gradual
 n	marching band
 a	greedy
-a	gross
+n	foot bath
 a	handy
 a	harmful
 n	dog bowl
@@ -1674,7 +1674,7 @@ n	bug jar
 a	humble
 a	identical
 a	idle
-a	ignorant
+n	bubble bath
 a	illegal
 a	imaginary
 n	hermit crab
@@ -1690,7 +1690,7 @@ n	snowstorm
 a	independent
 n	dentist chair
 a	indirect
-a	indispensable
+n	rubber glove
 a	industrial
 n	bronze medal
 n	sleeper train
@@ -1705,7 +1705,7 @@ n	lantern festival
 n	litter box
 a	inspiring
 n	blue whale
-a	intellectual
+n	laundry bag
 a	intelligent
 n	dog tag
 n	cotton candy machine
@@ -1716,7 +1716,7 @@ n	flat tire
 n	duck pond
 n	green tea
 a	intricate
-a	invaluable
+n	rice bowl
 a	irregular
 n	snow festival
 n	road map
@@ -1733,7 +1733,7 @@ n	bean bag
 n	garden gnome
 n	camper van
 n	school concert
-a	literary
+n	lunch bag
 a	lively
 n	pumpkin pie
 n	bird cage
@@ -1764,7 +1764,7 @@ n	train track
 n	gingerbread house
 a	monthly
 n	delivery man
-a	mortal
+n	bubble wand
 n	ski slope
 a	musical
 n	mushroom cap
@@ -1776,7 +1776,7 @@ a	naughty
 a	neat
 n	herbal tea
 a	nimble
-a	noble
+n	flower basket
 n	pine needle
 n	tea field
 a	numerous
@@ -1789,7 +1789,7 @@ a	occasional
 n	sticker chart
 a	opposite
 a	optimistic
-a	optional
+n	finger puppet
 a	oral
 a	organic
 n	lamb chop
@@ -1805,7 +1805,7 @@ n	bowling ball
 a	passionate
 n	circus ring
 a	peaceful
-a	peculiar
+n	desk fan
 a	permanent
 n	palm leaf
 n	side mirror
@@ -1825,21 +1825,21 @@ n	level crossing
 a	predictable
 a	pregnant
 n	balloon animal
-a	premature
+n	rope ladder
 n	banana peel
 n	roof rack
 n	roof tile
 n	golf ball
 a	primitive
 n	paper doll
-a	prior
+n	tire swing
 n	apple core
 n	hay bale
 a	profitable
 n	moving van
 n	home run
 n	ice fishing
-a	prosperous
+n	soap dish
 a	protective
 n	orange peel
 a	punctual
@@ -1858,7 +1858,7 @@ n	toll road
 n	chef hat
 n	water trough
 a	repetitive
-a	representative
+n	dog sled
 a	residential
 n	bottle cap
 a	resistant
@@ -1887,7 +1887,7 @@ a	sensitive
 a	sentimental
 a	separate
 n	butterfly net
-a	shameful
+n	fire pit
 n	board game
 a	similar
 a	sincere
@@ -1905,7 +1905,7 @@ a	spectacular
 n	feed bucket
 n	bamboo forest
 n	lily pad
-a	static
+n	sleeping pad
 a	stingy
 n	emergency exit
 n	oak leaf
@@ -1914,7 +1914,7 @@ a	stubborn
 a	stunning
 n	security gate
 n	sunflower field
-a	substantial
+n	bike basket
 n	frog pond
 a	suburban
 a	successful
@@ -1947,7 +1947,7 @@ a	traditional
 a	tragic
 n	flag pole
 n	rabbit hutch
-a	trivial
+n	baby carrier
 a	troublesome
 n	cat tree
 n	pine tree
@@ -1978,7 +1978,7 @@ a	valuable
 n	corner shop
 n	gift tag
 n	car jack
-a	viable
+n	game show
 n	oak tree
 a	vigorous
 a	virtual
@@ -1995,30 +1995,30 @@ a	willing
 a	wireless
 a	witty
 a	worldwide
-a	worthwhile
+n	fun house
 n	tray table
 n	water bottle
 n	ice rink
 d	accidentally
-d	alike
+n	plunger
 d	apparently
 n	sea cave
 d	basically
 n	beach ball
 n	freezer bag
 n	slow cooker
-d	considerably
+n	check-in counter
 d	constantly
 d	currently
-d	deliberately
+n	baby bath
 d	directly
 n	beach hut
 n	music shop
 d	entirely
 d	equally
 n	pressure cooker
-d	evidently
-d	exceptionally
+n	button hole
+n	shell necklace
 n	boardwalk
 n	noodle shop
 d	extremely
@@ -2028,17 +2028,17 @@ n	flower bed
 n	paper plane
 d	fully
 d	generally
-d	genuinely
+n	polar night
 d	greatly
 d	highly
 d	honestly
 d	hopefully
-d	increasingly
+n	mop bucket
 n	cow bell
 n	book fair
 n	hand mixer
-d	intentionally
-d	largely
+n	cold wave
+n	pool table
 d	lately
 d	literally
 d	mainly
@@ -2048,44 +2048,44 @@ n	craft fair
 n	shoe horn
 n	door knocker
 n	bird feeder
-d	notably
+n	gym clothes
 n	paper cup
-d	officially
+n	mouth wash
 n	lifeguard tower
 n	yard sale
 n	lint roller
 d	perfectly
-d	permanently
+n	water bed
 d	personally
 d	possibly
-d	potentially
+n	baseball glove
 n	rubber boat
 n	night market
 n	morning dew
-d	promptly
+n	bed frame
 d	properly
-d	purely
+n	soccer field
 d	rapidly
 n	mountain hut
 n	fish stall
 n	drinking fountain
-d	remarkably
+n	bed bug
 d	repeatedly
 d	separately
 n	tea house
 n	plastic cup
 d	similarly
 d	simply
-d	simultaneously
+n	music class
 d	somehow
-d	somewhat
+n	piggyback ride
 n	mountain path
 n	juice bar
 n	barber shop
 n	side dish
-d	substantially
+n	homework folder
 n	observatory
-d	sufficiently
+n	pillow fight
 d	surely
 d	surprisingly
 n	mountain peak
@@ -2093,10 +2093,10 @@ n	sushi bar
 n	bus driver
 n	paper bag
 n	bath toy
-d	ultimately
+n	book stand
 d	unexpectedly
 d	urgently
-d	virtually
+n	toilet brush
 n	walking stick
 d	widely
 n	maple leaf

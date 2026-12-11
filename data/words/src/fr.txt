@@ -4898,3 +4898,103 @@ corn maze|le labyrinthe de maïs|/la.bi.ʁɛ̃t də ma.is/|Nous nous sommes perd
 egg hunt|la chasse aux œufs|/ʃas o.zø/|Les enfants ont trouvé dix œufs à la chasse aux œufs.|chasse aux œufs
 flag pole|le mât de drapeau|/mɑ də dʁa.po/|Ils ont hissé le drapeau en haut du mât de drapeau.|mât de drapeau
 stone bridge|le pont de pierre|/pɔ̃ də pjɛʁ/|Un vieux pont de pierre traverse la rivière.|pont de pierre
+game show|le jeu télévisé|/ʒø te.le.vi.ze/|Il a gagné une voiture à un jeu télévisé.|jeu télévisé
+fun house|le palais du rire|/pa.lɛ dy ʁiʁ/|Le sol du palais du rire est penché.|palais du rire
+check-in counter|le comptoir d'enregistrement|/kɔ̃.twaʁ dɑ̃.ʁə.ʒis.tʁə.mɑ̃/|Nous avons fait la queue au comptoir d'enregistrement.|comptoir d'enregistrement
+button hole|la boutonnière|/bu.tɔ.njɛʁ/|Passe le bouton dans la boutonnière.|boutonnière
+polar night|la nuit polaire|/nɥi pɔ.lɛʁ/|Pendant la nuit polaire, le soleil ne se lève jamais.|nuit polaire
+cold wave|la vague de froid|/vaɡ də fʁwa/|Une vague de froid a gelé le lac.|vague de froid
+gym clothes|la tenue de sport|/tə.ny də spɔʁ/|Mets ta tenue de sport avant le cours.|tenue de sport
+water bed|le matelas à eau|/mat.la a o/|Le matelas à eau bouge quand on s'assoit.|matelas à eau
+bed frame|le cadre de lit|/kadʁ də li/|Papa a construit un cadre de lit en bois.|cadre de lit
+bed bug|la punaise de lit|/py.nɛz də li/|L'hôtel avait un problème de punaises de lit.|punaises de lit
+music class|le cours de musique|/kuʁ də my.zik/|Nous avons chanté une chanson au cours de musique.|cours de musique
+homework folder|la pochette de devoirs|/pɔ.ʃɛt də də.vwaʁ/|Range la fiche dans ta pochette de devoirs.|pochette de devoirs
+book stand|le lutrin|/ly.tʁɛ̃/|Elle a lu la recette posée sur un lutrin.|lutrin
+library book|le livre de bibliothèque|/livʁ də bi.bli.jɔ.tɛk/|Je dois rendre ce livre de bibliothèque aujourd'hui.|livre de bibliothèque
+rope swing|la balançoire de corde|/ba.lɑ̃.swaʁ də kɔʁd/|Il a traversé le ruisseau sur une balançoire de corde.|balançoire de corde
+chore chart|le tableau des corvées|/ta.blo de kɔʁ.ve/|Nourrir le chat est sur mon tableau des corvées.|tableau des corvées
+to-do list|la liste de choses à faire|/list də ʃoz a fɛʁ/|J'ai barré la première tâche de ma liste de choses à faire.|liste de choses à faire
+toy kitchen|la dînette|/di.nɛt/|Les enfants ont fait semblant de cuisiner une soupe dans la dînette.|dînette
+paper chain|la guirlande en papier|/ɡiʁ.lɑ̃d ɑ̃ pa.pje/|Nous avons accroché une guirlande en papier dans la pièce.|guirlande en papier
+negotiation|la négociation|/ne.ɡɔ.sja.sjɔ̃/|Après une longue négociation, ils se sont serré la main.|négociation
+obstacle|l'obstacle|/ɔp.stakl/|Un arbre tombé était un obstacle sur la route.|obstacle
+participant|le participant|/paʁ.ti.si.pɑ̃/|Chaque participant a reçu un numéro.|participant
+paper snowflake|le flocon en papier|/flɔ.kɔ̃ ɑ̃ pa.pje/|Elle a découpé un flocon en papier pour la fenêtre.|flocon en papier
+ice castle|le château de glace|/ʃɑ.to də ɡlas/|Le château de glace brillait la nuit.|château de glace
+ice slide|le toboggan de glace|/tɔ.bɔ.ɡɑ̃ də ɡlas/|Les enfants ont descendu le toboggan de glace.|toboggan de glace
+reflection|le reflet|/ʁə.flɛ/|J'ai vu mon reflet dans le lac.|reflet
+revenue|le chiffre d'affaires|/ʃifʁ da.fɛʁ/|Le chiffre d'affaires du magasin a augmenté cette année.|chiffre d'affaires
+flower field|le champ de fleurs|/ʃɑ̃ də flœʁ/|Nous avons couru dans un champ de fleurs.|champ de fleurs
+hay ride|la balade en charrette de foin|/ba.lad ɑ̃ ʃa.ʁɛt də fwɛ̃/|Nous avons fait une balade en charrette de foin à la ferme.|balade en charrette de foin
+barn door|la porte de grange|/pɔʁt də ɡʁɑ̃ʒ/|La porte de grange était peinte en rouge.|porte de grange
+sheep shearing|la tonte des moutons|/tɔ̃t de mu.tɔ̃/|Nous avons regardé la tonte des moutons à la ferme.|tonte des moutons
+allocate|attribuer|/a.tʁi.bɥe/|Nous attribuons une part à chaque personne.|attribuons
+apple picking|la cueillette des pommes|/kœ.jɛt de pɔm/|En automne, nous sommes allés à la cueillette des pommes.|cueillette des pommes
+bee hotel|l'hôtel à abeilles|/o.tɛl a a.bɛj/|Nous avons installé un hôtel à abeilles dans le jardin.|hôtel à abeilles
+ant farm|la fourmilière d'observation|/fuʁ.mi.ljɛʁ dɔp.sɛʁ.va.sjɔ̃/|Les fourmis ont creusé des tunnels dans la fourmilière d'observation.|fourmilière d'observation
+lotus pond|l'étang aux lotus|/e.tɑ̃ o lɔ.tys/|Des fleurs roses flottaient sur l'étang aux lotus.|étang aux lotus
+watch tower|la tour de guet|/tuʁ də ɡɛ/|Un garde se tenait sur la tour de guet.|tour de guet
+clock face|le cadran|/ka.dʁɑ̃/|Le cadran de l'horloge a de grands chiffres.|cadran
+door chain|la chaîne de sûreté|/ʃɛn də syʁ.te/|Mets la chaîne de sûreté avant d'ouvrir la porte.|chaîne de sûreté
+peep hole|le judas|/ʒy.da/|Regarde d'abord par le judas.|judas
+manhole cover|la plaque d'égout|/plak de.ɡu/|Cette plaque d'égout a un motif de fleurs.|plaque d'égout
+bookend|le serre-livres|/sɛʁ.livʁ/|Le serre-livres garde les livres debout.|serre-livres
+lamp shade|l'abat-jour|/a.ba.ʒuʁ/|L'abat-jour est couvert de poussière.|abat-jour
+milk carton|la brique de lait|/bʁik də lɛ/|La brique de lait est vide.|brique de lait
+spray bottle|le vaporisateur|/va.pɔ.ʁi.za.tœʁ/|Vaporise les plantes avec le vaporisateur.|vaporisateur
+penetrate|pénétrer|/pe.ne.tʁe/|La lumière du soleil peut pénétrer le rideau fin.|pénétrer
+ponder|cogiter|/kɔ.ʒi.te/|Il s'est assis pour cogiter sur l'énigme.|cogiter
+sock puppet|la marionnette chaussette|/ma.ʁjɔ.nɛt ʃo.sɛt/|Ma marionnette chaussette a des yeux en boutons.|marionnette chaussette
+rain drop|la goutte de pluie|/ɡut də plɥi/|Une goutte de pluie a coulé sur la vitre.|goutte de pluie
+restrain|retenir|/ʁə.tə.niʁ/|Il a essayé de retenir son gros chien.|retenir
+gum ball|la boule de chewing-gum|/bul də ʃwiŋ.ɡɔm/|Une boule de chewing-gum rouge est sortie de la machine.|boule de chewing-gum
+cookie jar|la boîte à biscuits|/bwat a bis.kɥi/|Il a mis la main dans la boîte à biscuits.|boîte à biscuits
+swim ring|la bouée gonflable|/bwe ɡɔ̃.flabl/|L'enfant flottait dans une bouée gonflable.|bouée gonflable
+wave pool|la piscine à vagues|/pi.sin a vaɡ/|Nous avons sauté par-dessus les vagues dans la piscine à vagues.|piscine à vagues
+adjacent|adjacent|/ad.ʒa.sɑ̃/|Le parc est adjacent à l'école.|adjacent
+roller rink|la piste de roller|/pist də ʁɔ.lœʁ/|Nous avons patiné en rond sur la piste de roller.|piste de roller
+bowling pin|la quille|/kij/|La boule a renversé toutes les quilles.|quilles
+chess piece|la pièce d'échecs|/pjɛs de.ʃɛk/|Le cavalier est ma pièce d'échecs préférée.|pièce d'échecs
+glow stick|le bâton lumineux|/bɑ.tɔ̃ ly.mi.nø/|Plie le bâton lumineux pour qu'il brille.|bâton lumineux
+flash card|la carte mémoire|/kaʁt me.mwaʁ/|J'apprends des mots avec des cartes mémoire.|cartes mémoire
+milk bottle|la bouteille de lait|/bu.tɛj də lɛ/|La bouteille de lait est en verre.|bouteille de lait
+elaborate|élaboré|/e.la.bɔ.ʁe/|Elle a préparé un gâteau de mariage très élaboré.|élaboré
+honey jar|le pot de miel|/po də mjɛl/|Une abeille s'est posée sur le pot de miel.|pot de miel
+jam jar|le pot de confiture|/po də kɔ̃.fi.tyʁ/|Je n'arrive pas à ouvrir ce pot de confiture.|pot de confiture
+cake slice|la part de gâteau|/paʁ də ɡɑ.to/|Je peux avoir une part de gâteau avec une cerise dessus ?|part de gâteau
+foot bath|le bain de pieds|/bɛ̃ də pje/|Nous avons trempé nos pieds dans un bain de pieds chaud.|bain de pieds
+bubble bath|le bain moussant|/bɛ̃ mu.sɑ̃/|Le bain moussant était plein de mousse.|bain moussant
+rubber glove|le gant en caoutchouc|/ɡɑ̃ ɑ̃ ka.ut.ʃu/|Mets des gants en caoutchouc pour faire la vaisselle.|gants en caoutchouc
+laundry bag|le filet à linge|/fi.lɛ a lɛ̃ʒ/|Mets tes chaussettes dans le filet à linge.|filet à linge
+rice bowl|le bol à riz|/bɔl a ʁi/|Remplis le bol à riz jusqu'en haut.|bol à riz
+lunch bag|le sac à goûter|/sak a ɡu.te/|Mon sandwich est dans mon sac à goûter.|sac à goûter
+bubble wand|la baguette à bulles|/ba.ɡɛt a byl/|Trempe la baguette à bulles et souffle doucement.|baguette à bulles
+flower basket|le panier de fleurs|/pa.nje də flœʁ/|Elle a apporté un panier de fleurs à la fête.|panier de fleurs
+finger puppet|la marionnette à doigt|/ma.ʁjɔ.nɛt a dwa/|Une marionnette à doigt en grenouille était sur mon pouce.|marionnette à doigt
+desk fan|le ventilateur de bureau|/vɑ̃.ti.la.tœʁ də by.ʁo/|Le ventilateur de bureau a fait s'envoler mes papiers.|ventilateur de bureau
+rope ladder|l'échelle de corde|/e.ʃɛl də kɔʁd/|Il a grimpé à l'échelle de corde jusqu'à la cabane.|échelle de corde
+tire swing|la balançoire en pneu|/ba.lɑ̃.swaʁ ɑ̃ pnø/|Les enfants ont joué à tour de rôle sur la balançoire en pneu.|balançoire en pneu
+soap dish|le porte-savon|/pɔʁt.sa.vɔ̃/|Remets le savon dans le porte-savon.|porte-savon
+dog sled|le traîneau à chiens|/tʁɛ.no a ʃjɛ̃/|Six chiens tiraient le traîneau à chiens.|traîneau à chiens
+rigid|rigide|/ʁi.ʒid/|La règle est rigide, elle ne plie pas.|rigide
+fire pit|le brasero|/bʁa.zə.ʁo/|Le soir, nous nous sommes assis autour du brasero.|brasero
+sleeping pad|le matelas de sol|/mat.la də sɔl/|Mets le matelas de sol sous ton sac de couchage.|matelas de sol
+bike basket|le panier de vélo|/pa.nje də ve.lo/|Mon chiot se promène dans le panier de vélo.|panier de vélo
+surgical|chirurgical|/ʃi.ʁyʁ.ʒi.kal/|Le médecin portait un masque chirurgical.|chirurgical
+tedious|fastidieux|/fas.ti.djø/|Trier les pièces était un travail fastidieux.|fastidieux
+baby carrier|le porte-bébé|/pɔʁt.be.be/|Maman portait le bébé dans un porte-bébé.|porte-bébé
+vague|vague|/vaɡ/|J'ai vu une forme vague dans le brouillard.|vague
+vigorous|vigoureux|/vi.ɡu.ʁø/|Après un exercice vigoureux, il transpirait.|vigoureux
+plunger|la ventouse|/vɑ̃.tuz/|Papa a réparé l'évier avec la ventouse.|ventouse
+baby bath|la baignoire pour bébé|/bɛ.ɲwaʁ puʁ be.be/|Papa a lavé le bébé dans la baignoire pour bébé.|baignoire pour bébé
+shell necklace|le collier de coquillages|/kɔ.lje də kɔ.ki.jaʒ/|Elle a fait un collier de coquillages à la plage.|collier de coquillages
+mop bucket|le seau de ménage|/so də me.naʒ/|Remplis le seau de ménage d'eau tiède.|seau de ménage
+pool table|la table de billard|/tabl də bi.jaʁ/|Les boules ont roulé sur la table de billard.|table de billard
+mouth wash|le bain de bouche|/bɛ̃ də buʃ/|Rince-toi avec du bain de bouche après le brossage.|bain de bouche
+baseball glove|le gant de baseball|/ɡɑ̃ də bɛz.bol/|Il a attrapé la balle avec son gant de baseball.|gant de baseball
+soccer field|le terrain de foot|/tɛ.ʁɛ̃ də fut/|Le terrain de foot était boueux après la pluie.|terrain de foot
+repeatedly|à plusieurs reprises|/a ply.zjœʁ ʁə.pʁiz/|L'oiseau a heurté la fenêtre à plusieurs reprises.|à plusieurs reprises
+piggyback ride|le dos|/do/|Papa m'a porté sur son dos jusqu'à la maison.|dos
+pillow fight|la bataille d'oreillers|/ba.taj dɔ.ʁɛ.je/|Nous avons fait une bataille d'oreillers à la soirée pyjama.|bataille d'oreillers
+toilet brush|la brosse à toilettes|/bʁɔs a twa.lɛt/|Nettoie les toilettes avec la brosse à toilettes.|brosse à toilettes

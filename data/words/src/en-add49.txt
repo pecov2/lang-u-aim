@@ -32,7 +32,7 @@ hair gel|/ˈher dʒel/|ヘアジェル|n|He styled his hair with hair gel.|彼�
 face cream|/ˈfeɪs kriːm/|フェイスクリーム|n|She puts on face cream every night.|彼女は毎晩フェイスクリームを塗る。|
 hand cream|/ˈhænd kriːm/|ハンドクリーム|n|My hands are dry, so I use hand cream.|手が乾燥するのでハンドクリームを使う。|
 observation|/ˌɑːbzərˈveɪʃn/|観察|n|We wrote down our observation of the moon.|私たちは月の観察を書き留めた。|
-parliament|/ˈpɑːrləmənt/|議会|n|The parliament meets in a big hall.|議会は大きな議場で開かれる。|
+parliament|/ˈpɑːrləmənt/|国会|n|The parliament meets in a big hall.|国会は大きな議場で開かれる。|
 lip balm|/ˈlɪp bɑːm/|リップクリーム|n|Put on lip balm in cold weather.|寒い日はリップクリームを塗って。|
 ear plug|/ˈɪr plʌɡ/|耳栓|n|I sleep with ear plugs on the plane.|飛行機では耳栓をして寝る。|ear plugs
 arm sling|/ˈɑːrm slɪŋ/|三角巾|n|He wore an arm sling after the fall.|彼は転んだ後、三角巾で腕をつっていた。|
@@ -50,7 +50,7 @@ ski boot|/ˈskiː buːt/|スキーブーツ|n|These ski boots are heavy.|この�
 hockey stick|/ˈhɑːki stɪk/|ホッケーのスティック|n|He swung his hockey stick.|彼はホッケーのスティックを振った。|
 hockey puck|/ˈhɑːki pʌk/|ホッケーのパック|n|The hockey puck slid across the ice.|ホッケーのパックが氷の上を滑った。|
 distort|/dɪˈstɔːrt/|ゆがめる|v|Curved mirrors distort your face.|曲がった鏡は顔をゆがめる。|
-erect|/ɪˈrekt/|建てる|v|They will erect a statue in the square.|広場に像を建てる予定だ。|
+erect|/ɪˈrekt/|(像などを)建てる|v|They will erect a statue in the square.|広場に像を建てる予定だ。|
 leather jacket|/ˈleðər ˌdʒækɪt/|革ジャン|n|She wore a black leather jacket.|彼女は黒い革ジャンを着ていた。|
 cricket bat|/ˈkrɪkɪt bæt/|クリケットのバット|n|He held a wooden cricket bat.|彼は木のクリケットのバットを持っていた。|
 badminton racket|/ˈbædmɪntn ˌrækɪt/|バドミントンのラケット|n|My badminton racket is very light.|私のバドミントンのラケットはとても軽い。|

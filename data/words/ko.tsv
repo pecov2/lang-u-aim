@@ -4833,7 +4833,7 @@ USB 메모리	yuesbi memori	USBメモリ	n	파일을 USB 메모리에 복사해.
 얼굴 크림	eolgul keurim	フェイスクリーム	n	그녀는 매일 밤 얼굴 크림을 발라.	彼女は毎晩フェイスクリームを塗る。	얼굴 크림을	face cream
 핸드크림	haendeukeurim	ハンドクリーム	n	손이 건조해서 핸드크림을 써.	手が乾燥するのでハンドクリームを使う。	핸드크림을	hand cream
 관찰	gwanchal	観察	n	우리는 달 관찰 기록을 적었어.	私たちは月の観察を書き留めた。	관찰	observation
-국회	gukhoe	議会	n	국회는 큰 회의장에서 열려.	議会は大きな議場で開かれる。	국회는	parliament
+국회	gukhoe	国会	n	국회는 큰 회의장에서 열려.	国会は大きな議場で開かれる。	국회는	parliament
 립밤	ripbam	リップクリーム	n	추운 날에는 립밤을 발라.	寒い日はリップクリームを塗って。	립밤을	lip balm
 이어플러그	ieopeulleogeu	耳栓	n	나는 비행기에서 이어플러그를 끼고 자.	飛行機では耳栓をして寝る。	이어플러그를	ear plug
 팔 걸이 붕대	pal geori bungdae	三角巾	n	그는 넘어진 뒤 팔 걸이 붕대를 했어.	彼は転んだ後、三角巾で腕をつっていた。	팔 걸이 붕대를	arm sling
@@ -4851,7 +4851,7 @@ USB 메모리	yuesbi memori	USBメモリ	n	파일을 USB 메모리에 복사해.
 하키 스틱	haki seutik	ホッケーのスティック	n	그는 하키 스틱을 휘둘렀어.	彼はホッケーのスティックを振った。	하키 스틱을	hockey stick
 하키 퍽	haki peok	ホッケーのパック	n	하키 퍽이 얼음 위로 미끄러졌어.	ホッケーのパックが氷の上を滑った。	하키 퍽이	hockey puck
 왜곡하다	waegokada	ゆがめる	v	휜 거울은 얼굴을 왜곡해.	曲がった鏡は顔をゆがめる。	왜곡해	distort
-세우다	seuda	建てる	v	광장에 동상을 세울 거야.	広場に像を建てる予定だ。	세울	erect
+세우다	seuda	(像などを)建てる	v	광장에 동상을 세울 거야.	広場に像を建てる予定だ。	세울	erect
 가죽 재킷	gajuk jaekit	革ジャン	n	그녀는 검은 가죽 재킷을 입고 있었어.	彼女は黒い革ジャンを着ていた。	가죽 재킷을	leather jacket
 크리켓 배트	keuriket baeteu	クリケットのバット	n	그는 나무 크리켓 배트를 들고 있었어.	彼は木のクリケットのバットを持っていた。	크리켓 배트를	cricket bat
 배드민턴 라켓	baedeuminteon raket	バドミントンのラケット	n	내 배드민턴 라켓은 아주 가벼워.	私のバドミントンのラケットはとても軽い。	배드민턴 라켓은	badminton racket
@@ -4899,3 +4899,103 @@ USB 메모리	yuesbi memori	USBメモリ	n	파일을 USB 메모리에 복사해.
 달걀 찾기	dalgyal chatgi	エッグハント	n	아이들이 달걀 찾기에서 달걀 열 개를 찾았어.	子どもたちはエッグハントで卵を10個見つけた。	달걀 찾기에서	egg hunt
 국기 게양대	gukgi gyeyangdae	旗ざお	n	국기 게양대에 깃발을 올렸어.	旗ざおに旗を揚げた。	국기 게양대에	flag pole
 돌다리	doldari	石橋	n	오래된 돌다리가 강을 가로질러 놓여 있어.	古い石橋が川にかかっている。	돌다리가	stone bridge
+퀴즈 프로그램	kwijeu peurogeuraem	クイズ番組	n	그는 퀴즈 프로그램에서 차를 탔어.	彼はクイズ番組で車を当てた。	퀴즈 프로그램에서	game show
+요술의 집	yosurui jip	びっくりハウス	n	요술의 집 바닥은 기울어져 있어.	びっくりハウスの床は傾いている。	요술의 집	fun house
+체크인 카운터	chekeuin kaunteo	チェックインカウンター	n	우리는 체크인 카운터에서 줄을 섰어.	チェックインカウンターで列に並んだ。	체크인 카운터에서	check-in counter
+단춧구멍	danchutgumeong	ボタン穴	n	단추를 단춧구멍에 끼워.	ボタンをボタン穴に通して。	단춧구멍에	button hole
+극야	geugya	極夜	n	극야 동안에는 해가 뜨지 않아.	極夜の間は太陽が昇らない。	극야	polar night
+한파	hanpa	寒波	n	한파로 호수가 얼었어.	寒波で湖が凍った。	한파로	cold wave
+체육복	cheyukbok	体操服	n	수업 전에 체육복으로 갈아입어.	授業の前に体操服に着替えて。	체육복으로	gym clothes
+물침대	mulchimdae	ウォーターベッド	n	물침대는 앉으면 출렁거려.	ウォーターベッドは座るとゆらゆらする。	물침대는	water bed
+침대 틀	chimdae teul	ベッドの枠	n	아빠가 나무 침대 틀을 만들었어.	父は木のベッドの枠を作った。	침대 틀을	bed frame
+빈대	bindae	トコジラミ	n	그 호텔에는 빈대 문제가 있었어.	そのホテルではトコジラミが問題になった。	빈대	bed bug
+음악 수업	eumak sueop	音楽の授業	n	음악 수업에서 노래를 불렀어.	音楽の授業で歌を歌った。	음악 수업에서	music class
+숙제 파일	sukje pail	宿題ファイル	n	학습지를 숙제 파일에 넣어.	プリントを宿題ファイルに入れて。	숙제 파일에	homework folder
+독서대	dokseodae	書見台	n	그녀는 독서대에 놓인 레시피를 읽었어.	彼女は書見台に置いたレシピを読んだ。	독서대에	book stand
+도서관 책	doseogwan chaek	図書館の本	n	오늘 이 도서관 책을 반납해야 해.	今日この図書館の本を返さなければならない。	도서관 책을	library book
+밧줄 그네	batjul geune	ロープブランコ	n	그는 밧줄 그네를 타고 개울을 건넜어.	彼はロープブランコで小川を飛び越えた。	밧줄 그네를	rope swing
+집안일 표	jibanil pyo	お手伝い表	n	고양이 밥 주기는 내 집안일 표에 있어.	猫のえさやりは私のお手伝い表に載っている。	집안일 표에	chore chart
+할 일 목록	hal il mongnok	やることリスト	n	할 일 목록의 첫 번째 일에 줄을 그었어.	やることリストの最初の用事に線を引いた。	할 일 목록의	to-do list
+장난감 부엌	jangnangam bueok	おままごとキッチン	n	아이들은 장난감 부엌에서 수프 만드는 놀이를 했어.	子どもたちはおままごとキッチンでスープを作るふりをした。	장난감 부엌에서	toy kitchen
+종이 고리 사슬	jongi gori saseul	輪つなぎ	n	방에 종이 고리 사슬을 걸었어.	部屋に輪つなぎを飾った。	종이 고리 사슬을	paper chain
+협상	hyeopsang	交渉	n	긴 협상 끝에 그들은 악수했어.	長い交渉の後、彼らは握手した。	협상	negotiation
+장애물	jangaemul	障害物	n	쓰러진 나무가 길의 장애물이 됐어.	倒れた木が道の障害物になった。	장애물이	obstacle
+참가자	chamgaja	参加者	n	참가자는 각자 번호를 받았어.	参加者はそれぞれ番号をもらった。	참가자는	participant
+종이 눈송이	jongi nunsongi	切り紙の雪の結晶	n	그녀는 창문에 붙일 종이 눈송이를 오렸어.	彼女は窓に飾る切り紙の雪の結晶を作った。	종이 눈송이를	paper snowflake
+얼음 성	eoreum seong	氷の城	n	얼음 성은 밤에 빛났어.	氷の城は夜に輝いた。	얼음 성은	ice castle
+얼음 미끄럼틀	eoreum mikkeureomteul	氷の滑り台	n	아이들이 얼음 미끄럼틀을 타고 내려갔어.	子どもたちは氷の滑り台をすべり降りた。	얼음 미끄럼틀을	ice slide
+비친 모습	bichin moseup	映った姿	n	호수에 비친 내 모습을 봤어.	湖に自分の姿が映っていた。	비친 내 모습을	reflection
+수익	suik	収益	n	그 가게의 수익이 올해 늘었어.	その店の収益は今年増えた。	수익이	revenue
+꽃밭	kkotbat	花畑	n	우리는 꽃밭을 달려서 지나갔어.	私たちは花畑を走り抜けた。	꽃밭을	flower field
+건초 수레 타기	geoncho sure tagi	干し草の荷車乗り	n	농장에서 건초 수레 타기를 했어.	農場で干し草を積んだ荷車に乗った。	건초 수레 타기를	hay ride
+헛간 문	heotgan mun	納屋の扉	n	헛간 문은 빨간색으로 칠해져 있었어.	納屋の扉は赤く塗られていた。	헛간 문은	barn door
+양털 깎기	yangteol kkakgi	羊の毛刈り	n	농장에서 양털 깎기를 구경했어.	農場で羊の毛刈りを見た。	양털 깎기를	sheep shearing
+할당하다	haldanghada	割り当てる	v	한 사람에게 한 조각씩 할당해.	一人に一切れずつ割り当てる。	할당해	allocate
+사과 따기	sagwa ttagi	りんご狩り	n	가을에 사과 따기를 하러 갔어.	秋にりんご狩りに行った。	사과 따기를	apple picking
+벌 호텔	beol hotel	ハチのすみか箱	n	정원에 벌 호텔을 놓았어.	庭にハチのすみか箱を置いた。	벌 호텔을	bee hotel
+개미 관찰 키트	gaemi gwanchal kiteu	アリの観察キット	n	개미들이 개미 관찰 키트 안에서 굴을 팠어.	アリが観察キットの中でトンネルを掘った。	개미 관찰 키트	ant farm
+연꽃 연못	yeonkkot yeonmot	蓮池	n	연꽃 연못에 분홍 꽃이 떠 있었어.	蓮池にピンクの花が浮かんでいた。	연꽃 연못에	lotus pond
+망루	mangnu	見張り塔	n	망루에 보초가 서 있었어.	見張り塔に番人が立っていた。	망루에	watch tower
+시계 문자판	sigye munjapan	時計の文字盤	n	그 시계 문자판에는 큰 숫자가 있어.	その時計の文字盤には大きな数字がある。	시계 문자판에는	clock face
+도어 체인	doeo chein	ドアチェーン	n	문을 열기 전에 도어 체인을 걸어.	ドアを開ける前にドアチェーンをかけて。	도어 체인을	door chain
+문구멍	mungumeong	のぞき穴	n	먼저 문구멍으로 내다봐.	まずのぞき穴からのぞいて。	문구멍으로	peep hole
+맨홀 뚜껑	maenhol ttukkeong	マンホールのふた	n	이 맨홀 뚜껑에는 꽃무늬가 있어.	このマンホールのふたには花の模様がある。	맨홀 뚜껑에는	manhole cover
+북엔드	bukendeu	ブックエンド	n	북엔드가 책들을 세워 둬.	ブックエンドが本を立てたままにしてくれる。	북엔드가	bookend
+전등갓	jeondeunggat	ランプのかさ	n	전등갓이 먼지투성이야.	ランプのかさがほこりだらけだ。	전등갓이	lamp shade
+우유갑	uyugap	牛乳パック	n	우유갑이 비었어.	牛乳パックは空だ。	우유갑이	milk carton
+분무기	bunmugi	霧吹き	n	분무기로 식물에 물을 뿌려.	霧吹きで植物に水を吹きかけて。	분무기로	spray bottle
+통과하다	tonggwahada	貫く	v	햇빛은 얇은 커튼을 통과할 수 있어.	日光は薄いカーテンを通り抜けられる。	통과할	penetrate
+곰곰이 생각하다	gomgomi saenggakada	じっくり考える	v	그는 앉아서 퍼즐을 곰곰이 생각했어.	彼は座ってパズルをじっくり考えた。	곰곰이 생각했어	ponder
+양말 인형	yangmal inhyeong	靴下人形	n	내 양말 인형은 단추 눈이 있어.	私の靴下人形にはボタンの目がある。	양말 인형은	sock puppet
+빗방울	bitbangul	雨粒	n	빗방울이 창문을 타고 흘러내렸어.	雨粒が窓をつたって流れた。	빗방울이	rain drop
+제지하다	jejihada	抑える	v	그는 큰 개를 제지하려고 했어.	彼は大きな犬を押さえようとした。	제지하려고	restrain
+껌볼	kkeombol	ガムボール	n	기계에서 빨간 껌볼이 굴러 나왔어.	機械から赤いガムボールが転がり出た。	껌볼이	gum ball
+과자 통	gwaja tong	クッキー入れ	n	그는 과자 통에 손을 넣었어.	彼はクッキー入れに手を入れた。	과자 통에	cookie jar
+튜브	tyubeu	浮き輪	n	그 아이는 튜브를 끼고 떠 있었어.	その子は浮き輪で浮かんでいた。	튜브를	swim ring
+파도 풀	pado pul	波のプール	n	파도 풀에서 파도를 뛰어넘었어.	波のプールで波を飛び越えた。	파도 풀에서	wave pool
+인접한	injeopan	隣接した	a	공원은 학교와 인접해 있어.	公園は学校に隣接している。	인접해	adjacent
+롤러스케이트장	rolleoseukeiteujang	ローラースケート場	n	롤러스케이트장을 빙글빙글 돌았어.	ローラースケート場をぐるぐる滑った。	롤러스케이트장을	roller rink
+볼링 핀	bolling pin	ボウリングのピン	n	공이 볼링 핀을 모두 쓰러뜨렸어.	ボールがボウリングのピンを全部倒した。	볼링 핀을	bowling pin
+체스 말	cheseu mal	チェスの駒	n	나이트는 내가 제일 좋아하는 체스 말이야.	ナイトが私のお気に入りのチェスの駒だ。	체스 말이야	chess piece
+야광봉	yagwangbong	ケミカルライト	n	야광봉을 구부리면 빛이 나.	ケミカルライトを折り曲げると光る。	야광봉을	glow stick
+단어 카드	daneo kadeu	単語カード	n	나는 단어 카드로 단어를 공부해.	私は単語カードで単語を勉強する。	단어 카드로	flash card
+우유병	uyubyeong	牛乳びん	n	그 우유병은 유리로 만들어졌어.	その牛乳びんはガラス製だ。	우유병은	milk bottle
+공들인	gongdeurin	手の込んだ	a	그녀는 공들인 웨딩 케이크를 구웠어.	彼女は手の込んだウエディングケーキを焼いた。	공들인	elaborate
+꿀단지	kkuldanji	はちみつのびん	n	꿀단지에 벌이 내려앉았어.	はちみつのびんにハチがとまった。	꿀단지에	honey jar
+잼 병	jaem byeong	ジャムのびん	n	이 잼 병을 열 수가 없어.	このジャムのびんが開けられない。	잼 병을	jam jar
+케이크 한 조각	keikeu han jogak	ケーキの一切れ	n	위에 체리가 올라간 케이크 한 조각 먹어도 돼?	さくらんぼがのったケーキを一切れもらえる?	케이크 한 조각	cake slice
+족욕	jogyok	足湯	n	따뜻한 족욕에 발을 담갔어.	温かい足湯に足をひたした。	족욕에	foot bath
+거품 목욕	geopum mogyok	泡風呂	n	거품 목욕은 거품으로 가득했어.	泡風呂は泡でいっぱいだった。	거품 목욕은	bubble bath
+고무장갑	gomujanggap	ゴム手袋	n	설거지할 때는 고무장갑을 껴.	皿を洗うときはゴム手袋をして。	고무장갑을	rubber glove
+세탁망	setangmang	洗濯ネット	n	양말은 세탁망에 넣어.	靴下を洗濯ネットに入れて。	세탁망에	laundry bag
+밥그릇	bapgeureut	ご飯茶わん	n	밥그릇에 가득 담아.	ご飯茶わんにいっぱいよそって。	밥그릇에	rice bowl
+도시락 가방	dosirak gabang	ランチバッグ	n	내 샌드위치는 도시락 가방에 있어.	サンドイッチはランチバッグに入っている。	도시락 가방에	lunch bag
+비눗방울 막대	binutbangul makdae	シャボン玉の吹き具	n	비눗방울 막대를 담갔다가 살살 불어.	吹き具をシャボン液にひたしてそっと吹いて。	비눗방울 막대를	bubble wand
+꽃바구니	kkotbaguni	花かご	n	그녀는 꽃바구니를 들고 파티에 갔어.	彼女は花かごを持ってパーティーへ行った。	꽃바구니를	flower basket
+손가락 인형	songarak inhyeong	指人形	n	개구리 손가락 인형이 내 엄지에 있었어.	カエルの指人形が親指にのっていた。	손가락 인형이	finger puppet
+탁상 선풍기	taksang seonpunggi	卓上扇風機	n	탁상 선풍기 때문에 서류가 날아갔어.	卓上扇風機で書類が飛ばされた。	탁상 선풍기	desk fan
+줄사다리	julsadari	縄ばしご	n	그는 줄사다리를 타고 나무 위 집으로 올라갔어.	彼は縄ばしごを登ってツリーハウスへ行った。	줄사다리를	rope ladder
+타이어 그네	taieo geune	タイヤブランコ	n	아이들이 번갈아 타이어 그네를 탔어.	子どもたちは交代でタイヤブランコに乗った。	타이어 그네를	tire swing
+비누 받침	binu batchim	石けん皿	n	비누를 비누 받침에 다시 놓아.	石けんを石けん皿に戻して。	비누 받침에	soap dish
+개썰매	gaesseolmae	犬ぞり	n	개 여섯 마리가 개썰매를 끌었어.	6匹の犬が犬ぞりを引いた。	개썰매를	dog sled
+딱딱한	ttakttakan	曲がらない	a	그 자는 딱딱해서 휘지 않아.	その定規は硬いので曲がらない。	딱딱해서	rigid
+화로대	hwarodae	たき火台	n	밤에 화로대 주위에 둘러앉았어.	夜、たき火台を囲んで座った。	화로대	fire pit
+캠핑 매트	kaemping maeteu	寝袋マット	n	침낭 아래에 캠핑 매트를 깔아.	寝袋の下に寝袋マットを敷いて。	캠핑 매트를	sleeping pad
+자전거 바구니	jajeongeo baguni	自転車のかご	n	내 강아지는 자전거 바구니에 타.	子犬は自転車のかごに乗る。	자전거 바구니에	bike basket
+수술용	susuryong	手術用の	a	의사는 수술용 마스크를 쓰고 있었어.	医者は手術用マスクをつけていた。	수술용	surgical
+지루한	jiruhan	退屈な	a	동전 분류는 지루한 일이었어.	硬貨の仕分けは退屈な作業だった。	지루한	tedious
+아기띠	agitti	抱っこひも	n	엄마가 아기띠로 아기를 안고 있었어.	母は抱っこひもで赤ちゃんを抱いていた。	아기띠로	baby carrier
+어렴풋한	eoryeompeutan	ぼんやりした	a	안개 속에 어렴풋한 형체가 보였어.	霧の中にぼんやりした形が見えた。	어렴풋한	vague
+격렬한	gyeongnyeolhan	激しい	a	격렬한 운동 후에 그는 땀을 흘렸어.	激しい運動の後、彼は汗をかいていた。	격렬한	vigorous
+뚫어뻥	ttureoppeong	ラバーカップ	n	아빠가 뚫어뻥으로 싱크대를 고쳤어.	父はラバーカップで流しを直した。	뚫어뻥으로	plunger
+아기 욕조	agi yokjo	ベビーバス	n	아빠가 아기 욕조에서 아기를 씻겼어.	父はベビーバスで赤ちゃんを洗った。	아기 욕조에서	baby bath
+조개 목걸이	jogae mokgeori	貝のネックレス	n	그녀는 바닷가에서 조개 목걸이를 만들었어.	彼女は浜辺で貝のネックレスを作った。	조개 목걸이를	shell necklace
+걸레 양동이	geolle yangdongi	モップ用バケツ	n	걸레 양동이에 따뜻한 물을 채워.	モップ用バケツにお湯を入れて。	걸레 양동이에	mop bucket
+당구대	danggudae	ビリヤード台	n	공들이 당구대 위를 굴러갔어.	球がビリヤード台の上を転がった。	당구대	pool table
+구강 청결제	gugang cheonggyeolje	マウスウォッシュ	n	이를 닦은 뒤 구강 청결제로 헹궈.	歯みがきの後にマウスウォッシュでゆすいで。	구강 청결제로	mouth wash
+야구 글러브	yagu geulleobeu	野球のグローブ	n	그는 야구 글러브로 공을 잡았어.	彼は野球のグローブでボールを捕った。	야구 글러브로	baseball glove
+축구장	chukgujang	サッカー場	n	비가 온 뒤 축구장은 진흙투성이였어.	雨の後、サッカー場はぬかるんでいた。	축구장은	soccer field
+반복해서	banbokaeseo	何度も	d	새가 반복해서 창문에 부딪혔어.	鳥が何度も窓にぶつかった。	반복해서	repeatedly
+업기	eopgi	おんぶ	n	아빠가 집까지 나를 업어 줬어.	父が家までおんぶしてくれた。	업어	piggyback ride
+베개 싸움	begae ssaum	枕投げ	n	파자마 파티에서 베개 싸움을 했어.	お泊まり会で枕投げをした。	베개 싸움을	pillow fight
+변기 솔	byeongi sol	トイレブラシ	n	변기 솔로 변기를 닦아.	トイレブラシで便器を掃除して。	변기 솔로	toilet brush
