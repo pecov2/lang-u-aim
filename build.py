@@ -982,14 +982,14 @@ def flash_app_page(key, words, books=None):
 
 
 # ---------- アプリ: 例文の聞き取りパズル ----------
-# 四択クイズと同じ単語の例文を読み上げ、抜けた単語をカードから順に選んで埋める。記録は kl-<言語>(id → 1〜3 の星。3 = 全部1回で聞き取れた)
+# 四択クイズと同じ単語の例文を読み上げ、文の単語をすべて穴にして、カードから順に選んで組み立てる。記録は kl-<言語>(id → 1〜3 の星。3 = 全部1回で聞き取れた)
 LISTEN_JS = r"""<script>
 (()=>{const D=JSON.parse(document.getElementById('ldata').textContent);const W=D.words.filter(w=>w.e),KEY='kl-'+D.lang,IDS=D.words.map(w=>w.id);
 const $=s=>document.querySelector(s),app=$('#la');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
 let rec=get(KEY,{})||{};const best=w=>rec[w.id]||0,perfect=w=>best(w)>=3,save=()=>put(KEY,rec);
-let opt=Object.assign({ord:'rnd',nb:'2'},get('kl-opt',{}));
+let opt=Object.assign({ord:'rnd'},get('kl-opt',{}));
 /* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
 const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
 let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.e):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
@@ -1015,16 +1015,12 @@ function toks(w){if(TK.has(w.id))return TK.get(w.id);const s=w.e,out=[];let p=0;
 const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','iu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','iu');
 const low=s=>s.toLocaleLowerCase();
-/* 1問をつくる: 覚える単語は必ず穴に。残りの穴はほかの単語からランダム。カードは穴の単語 + ほかの文の単語2つ */
-function make(w){const tk=toks(w),wi=tk.map((t,j)=>t.w?j:-1).filter(j=>j>=0);let tgt=[];
- const m=re_(w).exec(w.e);if(m){const a=m.index,b=a+m[0].length;tgt=wi.filter(j=>tk[j].a<b&&tk[j].b>a)}
- if(!tgt.length&&wi.length)tgt=[wi.slice().sort((x,y)=>tk[y].t.length-tk[x].t.length)[0]];
- const nb=Math.min(Math.max(+opt.nb,tgt.length),Math.max(1,wi.length-1)),bl=new Set(tgt);
- const rest=shuf(wi.filter(j=>!bl.has(j))).sort((x,y)=>(tk[y].t.length>1)-(tk[x].t.length>1));for(const j of rest){if(bl.size>=nb)break;bl.add(j)}
- const blanks=[...bl].sort((a,b)=>a-b),have=new Set(tk.filter(t=>t.w).map(t=>low(t.t))),dis=[];
+/* 1問をつくる: 文の単語はすべて穴に。カードは文の単語 + ほかの文の単語2つ */
+function make(w){const tk=toks(w),wi=tk.map((t,j)=>t.w?j:-1).filter(j=>j>=0);
+ const blanks=wi,have=new Set(tk.filter(t=>t.w).map(t=>low(t.t))),dis=[];
  for(let g=0;dis.length<2&&g<60;g++){const o=W[Math.random()*W.length|0];if(o===w)continue;const ot=toks(o).filter(t=>t.w&&(ZH||t.t.length>1));if(!ot.length)continue;const c=ot[Math.random()*ot.length|0].t;if(have.has(low(c))||dis.some(d=>low(d)===low(c)))continue;dis.push(c)}
- return {w,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map(j=>({t:tk[j].t,u:0})),...dis.map(t=>({t,u:0}))]),done:false,stars:0}}
-const ORDS=[['rnd','ランダム'],['seq','単語帳の順']],NBS=[['1','1つ'],['2','2つ'],['3','3つ']];
+ return {w,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map(j=>({t:tk[j].t,u:0})),...dis.map(t=>({t,u:0}))]),done:!blanks.length,stars:blanks.length?0:3}}
+const ORDS=[['rnd','ランダム'],['seq','単語帳の順']];
 const segUI=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${opt[k]===v?'on':''}" aria-pressed="${opt[k]===v}">${t}</button>`).join('')}</div>`;
 const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});
 const starS=n=>'★'.repeat(n)+'☆'.repeat(3-n);
@@ -1036,8 +1032,7 @@ ${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?
 <p class="q-stat">全部聞き取れた文 <b>${n}</b> / ${WB.length}<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
 ${todo?`<button class="q-go" type="button" id="go">はじめる<small>まだ聞き取れていない${todo}文を、続けて出します</small></button>`:'<p class="fc-all">この単語帳の文は、すべて聞き取れました！</p>'}
 ${n?`<button class="q-go fc-go2" type="button" id="rv">聞き取れた文をもう一度<small>${n}文</small></button>`:''}
-<p class="q-how">例文が読み上げられます。抜けているところに入る単語を、下のカードから順番に選んでください。2回まちがえると答えが出ます。パソコンでは スペースでもう一度聞く・↓でゆっくり・←で前へ・→で次へ。</p>
-<p class="q-lbl">穴の数</p>${segUI('nb',NBS)}
+<p class="q-how">例文が読み上げられます。聞こえた単語を、文の頭から順番に下のカードから選んでください。文に出てこない単語も2つまぎれています。同じところで2回まちがえると、そこの答えが出ます。パソコンでは スペースでもう一度聞く・↓でゆっくり・←で前へ・→で次へ。</p>
 <p class="q-lbl">出す順番</p>${segUI('ord',ORDS)}
 <p class="q-lbl">読み上げの音量</p>${volUI()}
 <p class="fc-quiz"><a href="/apps/flash-${D.lang}/">単語をフラッシュカードで覚える →</a></p>
@@ -1121,11 +1116,11 @@ def listen_app_page(key, words, books=None):
     title = listen_title(key)
     n = sum(1 for w in words if w.get("e"))
     body = f"""<section class="l-head" style="--c:{color}"><div class="in"><p class="kicker">APP · {en}</p><h1>{esc(title)}</h1>
-<p>{ja}の例文{n}文を聞いて、抜けている単語をカードから選んで埋める聞き取り練習です。イラストつき、ゆっくり再生もできます。</p>
+<p>{ja}の例文{n}文を聞いて、聞こえた単語をカードから順番に選び、文を組み立てる聞き取り練習です。イラストつき、ゆっくり再生もできます。</p>
 <p class="app-x"><a href="/apps/flash-{key}/">フラッシュカードで単語を覚える →</a></p></div></section>
 <section class="sec in quiz-app fc-app ls-app" style="--c:{color}"><div id="la"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="ldata">{data}</script></section>"""
-    return page(title, body, f"{ja}の例文{n}文を聞いて、抜けた単語をカードで埋める無料の聞き取り練習アプリ。イラストとゆっくり再生つき、聞き取れた文を記録できます。", f"/apps/listen-{key}/").replace("</body>", SYNC_JS + LISTEN_JS + "\n</body>")
+    return page(title, body, f"{ja}の例文{n}文を聞いて、聞こえた単語をカードで並べて文を組み立てる無料の聞き取り練習アプリ。イラストとゆっくり再生つき、聞き取れた文を記録できます。", f"/apps/listen-{key}/").replace("</body>", SYNC_JS + LISTEN_JS + "\n</body>")
 
 
 SCENE_JS = r"""<script>
@@ -1296,7 +1291,7 @@ def apps_index(sets, scenes=None):
         vcard = "".join(f'<a class="app-card app-vs" href="/apps/scenes-{k}/" style="--c:#C2410C"><span class="app-vs-ic" aria-hidden="true">▶</span>'
                         f'<span class="app-t">{esc(scenes_title(k))}</span><span class="app-d">動画{len(scenes[k])}本・{sum(len(v["scenes"]) for v in scenes[k])}場面。VOA の英語動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める聞き取り練習。</span>'
                         f'<span class="app-open">はじめる</span></a>' for k in scenes)
-    cards = vcard + (pick_card("listen", "例文聞き取りパズル", f"{len(ks)}言語・各{nl}文。例文の音声を聞いて、抜けた単語をカードから選んで埋める聞き取り練習。ゆっくり再生つき。",
+    cards = vcard + (pick_card("listen", "例文聞き取りパズル", f"{len(ks)}言語・各{nl}文。例文の音声を聞いて、聞こえた単語をカードで順に並べて文を組み立てる聞き取り練習。ゆっくり再生つき。",
                        ("train", "coffee", "rain", "book"), "#1F9A8A")
              + pick_card("flash", "単語イラストフラッシュカード", f"{len(ks)}言語・各{n}語。イラストのカードをめくって、絵から単語を思い出す暗記アプリ。覚えた・まだを記録できます。",
                        ("cat", "bread", "run", "umbrella"), "#D9822B")
