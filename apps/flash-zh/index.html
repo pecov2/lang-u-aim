@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=bef6b511">
+<link rel="stylesheet" href="/assets/style.css?v=94358c82">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -139,7 +139,7 @@ ${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?
 <p class="q-stat">覚えたカード <b>${n}</b> / ${WB.length}枚<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
 ${todo?`<button class="q-go" type="button" id="go">はじめる<small>まだ覚えていない${todo}枚を、続けてめくります</small></button>`:'<p class="fc-all">この単語帳のカードは、すべて覚えました！</p>'}
 ${n?`<button class="q-go fc-go2" type="button" id="rv">覚えたカードを見直す<small>${n}枚</small></button>`:''}
-<p class="q-how">絵を見て単語を思い出し、タップでめくって答えを確かめます。思い出せたら「覚えた」(右にスワイプ)、あやしければ「まだ」(左にスワイプ)。「まだ」のカードは少しあとにもう一度出ます。やめたいときは「‹ 戻る」。パソコンでは スペースでめくる・→ 覚えた・← まだ。</p>
+<p class="q-how">絵が出ると単語を読み上げます。絵と音で単語を思い出し、タップでめくって答えを確かめます。思い出せたら「覚えた」(右にスワイプ)、あやしければ「まだ」(左にスワイプ)。「まだ」のカードは少しあとにもう一度出ます。やめたいときは「‹ 戻る」。パソコンでは スペースでめくる・→ 覚えた・← まだ。</p>
 <p class="q-lbl">出す順番</p>${seg('ord',ORDS)}
 <p class="q-lbl">読み上げの音量</p>${volUI()}
 <p class="fc-quiz"><a href="/apps/words-${D.lang}/">覚えたら、四択クイズで確かめる →</a></p>
@@ -165,7 +165,7 @@ app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?fin
 function start(mode){let ws=mode==='rev'?shuf(WB.filter(known)).sort((a,b)=>(mem[a.id]||0)-(mem[b.id]||0)):WB.filter(w=>!known(w));if(mode!=='rev'&&opt.ord==='rnd')ws=shuf(ws);
  if(!ws.length)return home();st={on:true,mode,pool:ws,q:[],miss:{},ok:0,ng:0,total:ws.length,flip:false,busy:false};last={ok:0,ng:0};fill();card(true);top_()}
 const fill=()=>{while(st.q.length<6&&st.pool.length)st.q.push(st.pool.shift())};
-function front(w){return `<div class="fc-face fc-f"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><p class="fc-ask">この絵の単語は？</p>${w.t?`<button type="button" class="fc-hint">ヒント</button><p class="fc-h" hidden>${esc(w.t)}</p>`:''}</div>`}
+function front(w){return `<div class="fc-face fc-f"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><p class="fc-ask">この絵の単語は？</p><div class="fc-fa"><button class="say fc-say" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="もう一度聞く">▶ もう一度聞く</button>${w.t?`<button type="button" class="fc-hint">ヒント</button>`:''}</div>${w.t?`<p class="fc-h" hidden>${esc(w.t)}</p>`:''}</div>`}
 function back(w){return `<div class="fc-face fc-b"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><div class="fc-bd">
 <p class="wc-w"><b lang="${D.tts}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>
 ${w.ipa?`<p class="wc-ipa">${esc(w.ipa)}</p>`:''}<p class="wc-m"><span>${D.ps[w.p]}</span>${esc(w.m)}</p>
@@ -185,7 +185,7 @@ const done=st.total-st.pool.length-new Set(st.q.map(x=>x.id)).size;app.querySele
 const c=app.querySelector('.fc-card');c.style.transition='none';c.style.transform='';c.style.opacity='';c.className='fc-card in'+(st.miss[w.id]?' again':'');
 c.setAttribute('aria-label','カードをめくる');c.innerHTML=(st.miss[w.id]?'<span class="fc-again">もう一度</span>':'')+front(w);bindHint(c);
 void c.offsetWidth;c.style.transition='';acts();
-st.q.slice(1,5).forEach(preload);
+st.q.slice(1,5).forEach(preload);say(w.w);
 try{c.focus({preventScroll:true})}catch(_){}}
 function bindCard(){const c=app.querySelector('.fc-card'),stage=app.querySelector('.fc-stage');
 let sx=null,sy=0,dx=0,drag=false;
@@ -198,7 +198,7 @@ c.onpointercancel=()=>{sx=null;c.style.transition='';c.style.transform='';stage.
 c.onkeydown=e=>{if(e.target===c&&e.key==='Enter'){e.preventDefault();flip()}}}
 function flip(){if(st.busy||!st.on)return;const c=app.querySelector('.fc-card');if(!c)return;const w=st.q[0];st.busy=true;c.classList.remove('in');c.classList.add('turn');
  setTimeout(()=>{st.flip=!st.flip;c.innerHTML=(st.miss[w.id]?'<span class="fc-again">もう一度</span>':'')+(st.flip?back(w):front(w));c.setAttribute('aria-label',st.flip?'カードを表にもどす':'カードをめくる');bindHint(c);
-  c.classList.remove('turn');c.classList.add('turn2');acts();st.busy=false;if(st.flip)say(w.w)},70);
+  c.classList.remove('turn');c.classList.add('turn2');acts();st.busy=false},70);
  setTimeout(()=>c.classList.remove('turn2'),160)}
 function decide(ok){if(st.busy||!st.flip||!st.on)return;st.busy=true;const c=app.querySelector('.fc-card'),w=st.q.shift();
  c.style.transition='transform .12s ease-in,opacity .12s';c.style.transform=`translateX(${ok?120:-120}%) rotate(${ok?12:-12}deg)`;c.style.opacity='0';
