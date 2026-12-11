@@ -8298,3 +8298,103 @@ batting glove|der Schlaghandschuh|/ˈʃlaːkˌhantʃuː/|Er zog vor dem Schlagen
 tiebreaker|der Tiebreak|/ˈtaɪ̯bʁeːk/|Sie gewann den Satz im Tiebreak.|Tiebreak
 jump shot|der Sprungwurf|/ˈʃpʁʊŋˌvʊʁf/|Er traf mit einem Sprungwurf.|Sprungwurf
 chin-up|der Klimmzug im Untergriff|/ˈklɪmt͡suːk ɪm ˈʊntɐɡʁɪf/|Schaffst du einen Klimmzug im Untergriff?|Klimmzug im Untergriff
+pocket square|das Einstecktuch|/ˈaɪ̯nʃtɛkˌtuːx/|Er trug ein rotes Einstecktuch zum Anzug.|Einstecktuch
+lapel pin|die Anstecknadel|/ˈanʃtɛkˌnaːdl̩/|Jeder Mitarbeiter trägt die Anstecknadel der Firma.|Anstecknadel
+badge reader|das Ausweislesegerät|/ˈaʊ̯svaɪ̯sˌleːzəɡəˌʁɛːt/|Halte deinen Ausweis an das Ausweislesegerät, um die Tür zu öffnen.|Ausweislesegerät
+wedge heels|die Keilabsätze|/ˈkaɪ̯lʔapˌzɛt͡sə/|Keilabsätze sind bequemer als Pfennigabsätze.|Keilabsätze
+mezzanine|das Zwischengeschoss|/ˈt͡svɪʃn̩ɡəˌʃɔs/|Das Café liegt im Zwischengeschoss über der Lobby.|Zwischengeschoss
+nose ring|der Nasenring|/ˈnaːzn̩ˌʁɪŋ/|Sie trägt einen kleinen silbernen Nasenring.|Nasenring
+demotion|die Herabstufung|/hɛˈʁapˌʃtuːfʊŋ/|Er nahm eine Herabstufung an, um seinen Job zu behalten.|Herabstufung
+severance|die Abfindung|/ˈapfɪndʊŋ/|Sie erhielt eine Abfindung von sechs Monatsgehältern.|Abfindung
+resignation letter|das Kündigungsschreiben|/ˈkʏndɪɡʊŋsˌʃʁaɪ̯bn̩/|Er übergab sein Kündigungsschreiben dem Chef.|Kündigungsschreiben
+kimono|der Kimono|/kiˈmoːno/|Sie trug einen Kimono aus Seide zur Zeremonie.|Kimono
+ankle boots|die Stiefeletten|/ʃtiːfəˈlɛtn̩/|Diese Stiefeletten passen gut zu Jeans.|Stiefeletten
+onboarding|die Einarbeitung|/ˈaɪ̯nʔaʁbaɪ̯tʊŋ/|Die Einarbeitung neuer Mitarbeiter dauert zwei Wochen.|Einarbeitung
+breakout room|der Gruppenraum|/ˈɡʁʊpn̩ˌʁaʊ̯m/|Wir teilten uns im Gruppenraum in Teams auf.|Gruppenraum
+evening gown|das Abendkleid|/ˈaːbn̩tˌklaɪ̯t/|Sie kam in einem langen Abendkleid zur Gala.|Abendkleid
+anklet|das Fußkettchen|/ˈfuːsˌkɛtçən/|Sie trug ein goldenes Fußkettchen.|Fußkettchen
+binding machine|das Bindegerät|/ˈbɪndəɡəˌʁɛːt/|Mach mit dem Bindegerät eine Broschüre.|Bindegerät
+desk pad|die Schreibtischunterlage|/ˈʃʁaɪ̯ptɪʃˌʊntɐlaːɡə/|Sie schrieb eine Notiz auf die Schreibtischunterlage.|Schreibtischunterlage
+footrest|die Fußstütze|/ˈfuːsˌʃtʏt͡sə/|Eine Fußstütze macht das Sitzen am Schreibtisch bequemer.|Fußstütze
+ergonomic chair|der ergonomische Stuhl|/ɛʁɡoˈnoːmɪʃə ʃtuːl/|Die Firma kaufte jedem Mitarbeiter einen ergonomischen Stuhl.|ergonomischen Stuhl
+coffee station|die Kaffeeecke|/ˈkafeˌʔɛkə/|Lass uns in der Kaffeeecke plaudern.|Kaffeeecke
+supply closet|der Materialschrank|/mateˈʁi̯aːlˌʃʁaŋk/|Im Materialschrank ist noch mehr Druckertinte.|Materialschrank
+trench coat|der Trenchcoat|/ˈtʁɛntʃˌkoːt/|Er trug im Regen einen beigen Trenchcoat.|Trenchcoat
+pea coat|die Cabanjacke|/kaˈbanˌjakə/|Eine marineblaue Cabanjacke hält im Winter warm.|Cabanjacke
+turtleneck|der Rollkragenpullover|/ˈʁɔlkʁaːɡn̩pʊˌloːvɐ/|Sie trug einen schwarzen Rollkragenpullover.|Rollkragenpullover
+sweatpants|die Jogginghose|/ˈdʒɔɡɪŋˌhoːzə/|Zu Hause entspanne ich mich in der Jogginghose.|Jogginghose
+sarong|der Sarong|/ˈzaːʁɔŋ/|Sie band sich am Strand einen geblümten Sarong um.|Sarong
+sundress|das Sommerkleid|/ˈzɔmɐˌklaɪ̯t/|Sie trug zum Picknick ein gelbes Sommerkleid.|Sommerkleid
+espadrilles|die Espadrilles|/ɛspaˈdʁiːjə/|Diese Espadrilles sind perfekt für den Sommer.|Espadrilles
+kilt|der Kilt|/kɪlt/|Er trug beim schottischen Fest einen Kilt.|Kilt
+poncho|der Poncho|/ˈpɔntʃo/|Zieh den Poncho an, wenn es regnet.|Poncho
+fedora|der Filzhut|/ˈfɪlt͡sˌhuːt/|Der Detektiv trug einen grauen Filzhut.|Filzhut
+bucket hat|der Fischerhut|/ˈfɪʃɐˌhuːt/|Ein Fischerhut schützt das Gesicht vor der Sonne.|Fischerhut
+platform shoes|die Plateauschuhe|/plaˈtoːˌʃuːə/|Sie zog Plateauschuhe an, um größer zu wirken.|Plateauschuhe
+clogs|die Clogs|/klɔɡs/|Die Krankenschwester trägt bei der Arbeit Clogs.|Clogs
+fanny pack|die Bauchtasche|/ˈbaʊ̯xˌtaʃə/|Steck dein Handy beim Wandern in die Bauchtasche.|Bauchtasche
+loaf pan|die Kastenform|/ˈkastn̩ˌfɔʁm/|Gieß den Teig in die Kastenform.|Kastenform
+pie dish|die Tarteform|/ˈtaʁtəˌfɔʁm/|Drück den Teig in die Tarteform.|Tarteform
+potato masher|der Kartoffelstampfer|/kaʁˈtɔfl̩ˌʃtampfɐ/|Mach mit dem Kartoffelstampfer Kartoffelbrei.|Kartoffelstampfer
+meat thermometer|das Fleischthermometer|/ˈflaɪ̯ʃtɛʁmoˌmeːtɐ/|Prüf den Braten mit dem Fleischthermometer.|Fleischthermometer
+soup tureen|die Suppenterrine|/ˈzʊpn̩tɛˌʁiːnə/|Der Kellner brachte eine große Suppenterrine an den Tisch.|Suppenterrine
+money clip|die Geldklammer|/ˈɡɛltˌklamɐ/|Er trägt seine Scheine in einer Geldklammer.|Geldklammer
+cheese board|die Käseplatte|/ˈkɛːzəˌplatə/|Wir teilten eine Käseplatte mit Trauben und Crackern.|Käseplatte
+duffel bag|die Seesacktasche|/ˈzeːzakˌtaʃə/|Er packte seine Kleidung in die Seesacktasche.|Seesacktasche
+oven rack|der Backofenrost|/ˈbakʔoːfn̩ˌʁɔst/|Stell das Blech auf den mittleren Backofenrost.|Backofenrost
+french press|die Stempelkanne|/ˈʃtɛmpl̩ˌkanə/|Ich mache meinen Kaffee in der Stempelkanne.|Stempelkanne
+espresso machine|die Espressomaschine|/ɛsˈpʁɛsomaˌʃiːnə/|Das Café hat eine neue Espressomaschine gekauft.|Espressomaschine
+milk frother|der Milchaufschäumer|/ˈmɪlçʔaʊ̯fˌʃɔɪ̯mɐ/|Mach mit dem Milchaufschäumer Schaum für den Latte.|Milchaufschäumer
+tea strainer|das Teesieb|/ˈteːˌziːp/|Gieß den Tee durch das Teesieb.|Teesieb
+popsicle mold|die Eis-am-Stiel-Form|/aɪ̯s am ʃtiːl fɔʁm/|Wir füllten die Eis-am-Stiel-Form mit Saft.|Eis-am-Stiel-Form
+nutcracker|der Nussknacker|/ˈnʊsˌknakɐ/|Knack die Walnüsse mit dem Nussknacker.|Nussknacker
+egg slicer|der Eierschneider|/ˈaɪ̯ɐˌʃnaɪ̯dɐ/|Der Eierschneider schneidet ein gekochtes Ei in Scheiben.|Eierschneider
+melon baller|der Kugelausstecher|/ˈkuːɡl̩ʔaʊ̯sˌʃtɛçɐ/|Stich mit dem Kugelausstecher Melonenkugeln aus.|Kugelausstecher
+basting brush|der Backpinsel|/ˈbakˌpɪnzl̩/|Streich die Soße mit dem Backpinsel auf.|Backpinsel
+piping bag|der Spritzbeutel|/ˈʃpʁɪt͡sˌbɔɪ̯tl̩/|Verzier den Kuchen mit dem Spritzbeutel.|Spritzbeutel
+trellis|das Rankgitter|/ˈʁaŋkˌɡɪtɐ/|Rosen klettern am Rankgitter hoch.|Rankgitter
+picket fence|der Lattenzaun|/ˈlatn̩ˌt͡saʊ̯n/|Das Haus hat einen weißen Lattenzaun.|Lattenzaun
+gate latch|der Torriegel|/ˈtoːɐ̯ˌʁiːɡl̩/|Schließ den Torriegel, damit der Hund nicht rausläuft.|Torriegel
+porch swing|die Hollywoodschaukel|/ˈhɔlivʊtˌʃaʊ̯kl̩/|Opa liest auf der Hollywoodschaukel.|Hollywoodschaukel
+mulch|der Mulch|/mʊlç/|Verteil Mulch um die Pflanzen.|Mulch
+lavender|der Lavendel|/laˈvɛndl̩/|Das Feld war voller lila Lavendel.|Lavendel
+marigold|die Ringelblume|/ˈʁɪŋl̩ˌbluːmə/|Im Garten blühen orange Ringelblumen.|Ringelblumen
+carnation|die Nelke|/ˈnɛlkə/|Sie schenkte ihrer Mutter eine rote Nelke.|Nelke
+chrysanthemum|die Chrysantheme|/kʁyzanˈteːmə/|In Japan ist die Chrysantheme ein Symbol des Herbstes.|Chrysantheme
+hydrangea|die Hortensie|/hɔʁˈtɛnzi̯ə/|Blaue Hortensien blühen in der Regenzeit.|Hortensien
+poppy|der Mohn|/moːn/|Am Straßenrand wuchs roter Mohn.|Mohn
+succulent|die Sukkulente|/zʊkuˈlɛntə/|Eine Sukkulente braucht sehr wenig Wasser.|Sukkulente
+bonsai|der Bonsai|/ˈbɔnzaɪ̯/|Er schneidet jede Woche seinen Bonsai.|Bonsai
+starlight|das Sternenlicht|/ˈʃtɛʁnənˌlɪçt/|Wir zelteten im Sternenlicht.|Sternenlicht
+birch|die Birke|/ˈbɪʁkə/|Die Birke hat eine weiße Rinde.|Birke
+cedar|die Zeder|/ˈt͡seːdɐ/|Die alte Zeder ist höher als der Tempel.|Zeder
+cypress|die Zypresse|/t͡syˈpʁɛsə/|Eine hohe Zypresse steht am Tor.|Zypresse
+redwood|der Mammutbaum|/ˈmamʊtˌbaʊ̯m/|Der Mammutbaum ist einer der höchsten Bäume der Welt.|Mammutbaum
+eucalyptus|der Eukalyptus|/ɔɪ̯kaˈlʏptʊs/|Koalas fressen Blätter vom Eukalyptus.|Eukalyptus
+magnolia|die Magnolie|/maɡˈnoːli̯ə/|Die Magnolie hat große weiße Blüten.|Magnolie
+camellia|die Kamelie|/kaˈmeːli̯ə/|Die rote Kamelie blüht im Winter.|Kamelie
+azalea|die Azalee|/at͡saˈleːə/|Rosa Azaleen säumen den Weg.|Azaleen
+wisteria|der Blauregen|/ˈblaʊ̯ˌʁeːɡn̩/|Lila Blauregen hängt von der Pergola.|Blauregen
+hibiscus|der Hibiskus|/hiˈbɪskʊs/|Sie steckte sich einen roten Hibiskus hinters Ohr.|Hibiskus
+jasmine|der Jasmin|/jasˈmiːn/|Der Jasmin duftet nachts süß.|Jasmin
+ginkgo|der Ginkgo|/ˈɡɪŋko/|Der Ginkgo wird im Herbst leuchtend gelb.|Ginkgo
+monocle|das Monokel|/moˈnɔkl̩/|Der alte Herr trug ein Monokel.|Monokel
+earwig|der Ohrwurm|/ˈoːɐ̯ˌvʊʁm/|Ein Ohrwurm kroch unter dem Stein hervor.|Ohrwurm
+silkworm|die Seidenraupe|/ˈzaɪ̯dn̩ˌʁaʊ̯pə/|Die Seidenraupe spinnt einen Kokon.|Seidenraupe
+budgie|der Wellensittich|/ˈvɛlənˌzɪtɪç/|Unser grüner Wellensittich kann Hallo sagen.|Wellensittich
+macaw|der Ara|/ˈaːʁa/|Ein bunter Ara saß auf dem Ast.|Ara
+hornbill|der Nashornvogel|/ˈnaːshɔʁnˌfoːɡl̩/|Der Nashornvogel hat einen riesigen gebogenen Schnabel.|Nashornvogel
+roadrunner|der Rennkuckuck|/ˈʁɛnˌkʊkʊk/|Ein Rennkuckuck raste durch die Wüste.|Rennkuckuck
+ibis|der Ibis|/ˈiːbɪs/|Der Ibis hat einen langen, gebogenen Schnabel.|Ibis
+mallard|die Stockente|/ˈʃtɔkˌʔɛntə/|Eine Stockente mit grünem Kopf schwamm im Teich.|Stockente
+partridge|das Rebhuhn|/ˈʁeːpˌhuːn/|Ein Rebhuhn versteckte sich im hohen Gras.|Rebhuhn
+lark|die Lerche|/ˈlɛʁçə/|Eine Lerche sang hoch über dem Feld.|Lerche
+finch|der Fink|/fɪŋk/|Ein kleiner Fink fraß Körner aus dem Futterhaus.|Fink
+nightingale|die Nachtigall|/ˈnaxtɪɡal/|Die Nachtigall singt nachts wunderschön.|Nachtigall
+cuckoo|der Kuckuck|/ˈkʊkʊk/|Wir hörten einen Kuckuck im Wald.|Kuckuck
+tree frog|der Laubfrosch|/ˈlaʊ̯pˌfʁɔʃ/|Ein grüner Laubfrosch klammerte sich ans Blatt.|Laubfrosch
+bullfrog|der Ochsenfrosch|/ˈɔksn̩ˌfʁɔʃ/|Der Ochsenfrosch quakte laut am Teich.|Ochsenfrosch
+komodo dragon|der Komodowaran|/koˈmoːdovaˌʁaːn/|Der Komodowaran ist die größte Echse.|Komodowaran
+dung beetle|der Mistkäfer|/ˈmɪstˌkɛːfɐ/|Ein Mistkäfer rollte eine Kugel über den Sand.|Mistkäfer
+water strider|der Wasserläufer|/ˈvasɐˌlɔɪ̯fɐ/|Ein Wasserläufer glitt über den Teich.|Wasserläufer
+sea snake|die Seeschlange|/ˈzeːˌʃlaŋə/|Eine gestreifte Seeschlange schwamm nahe dem Riff.|Seeschlange

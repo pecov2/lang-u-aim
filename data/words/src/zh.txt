@@ -8298,3 +8298,103 @@ batting glove|击球手套|jīqiú shǒutào|他击球前戴上了击球手套�
 tiebreaker|抢七局|qiǎngqījú|她在抢七局中赢下了这一盘。|抢七局
 jump shot|跳投|tiàotóu|他用跳投得了分。|跳投
 chin-up|反手引体向上|fǎnshǒu yǐntǐ xiàngshàng|你能做一个反手引体向上吗?|反手引体向上
+pocket square|口袋巾|kǒudàijīn|他西装上插着一条红色口袋巾。|口袋巾
+lapel pin|领针|lǐngzhēn|每位员工都戴着公司的领针。|领针
+badge reader|门禁读卡器|ménjìn dúkǎqì|在门禁读卡器上刷工牌开门。|门禁读卡器
+wedge heels|坡跟鞋|pōgēnxié|坡跟鞋比高跟鞋好走。|坡跟鞋
+mezzanine|夹层|jiācéng|咖啡厅在大堂上方的夹层。|夹层
+nose ring|鼻环|bíhuán|她戴着一个小小的银鼻环。|鼻环
+demotion|降职|jiàngzhí|为了保住工作,他接受了降职。|降职
+severance|遣散费|qiǎnsànfèi|工厂关闭时她拿到了六个月的遣散费。|遣散费
+resignation letter|辞职信|cízhíxìn|他把辞职信交给了经理。|辞职信
+kimono|和服|héfú|她穿着丝绸和服去参加仪式。|和服
+ankle boots|短靴|duǎnxuē|这双短靴很配牛仔裤。|短靴
+onboarding|新员工入职流程|xīn yuángōng rùzhí liúchéng|新员工入职流程需要两周。|新员工入职流程
+breakout room|分组讨论室|fēnzǔ tǎolùnshì|我们在分组讨论室里分成了小组。|分组讨论室
+evening gown|晚礼服|wǎnlǐfú|她穿着一件长晚礼服来参加颁奖典礼。|晚礼服
+anklet|脚链|jiǎoliàn|她戴着一条金脚链。|脚链
+binding machine|装订机|zhuāngdìngjī|用装订机做一本小册子。|装订机
+desk pad|桌垫|zhuōdiàn|她在桌垫上写了一张便条。|桌垫
+footrest|脚踏凳|jiǎotàdèng|有了脚踏凳,坐在桌前更舒服。|脚踏凳
+ergonomic chair|人体工学椅|réntǐ gōngxué yǐ|公司给每位员工买了人体工学椅。|人体工学椅
+coffee station|咖啡角|kāfēijiǎo|我们在咖啡角聊聊吧。|咖啡角
+supply closet|办公用品柜|bàngōng yòngpǐn guì|办公用品柜里还有更多打印机墨水。|办公用品柜
+trench coat|风衣|fēngyī|他在雨中穿着米色风衣。|风衣
+pea coat|双排扣短大衣|shuāngpáikòu duǎndàyī|藏青色的双排扣短大衣冬天很暖和。|双排扣短大衣
+turtleneck|高领毛衣|gāolǐng máoyī|她穿着一件黑色高领毛衣。|高领毛衣
+sweatpants|运动裤|yùndòngkù|我在家穿着运动裤放松。|运动裤
+sarong|纱笼|shālóng|她在海滩上围着一条印花纱笼。|纱笼
+sundress|太阳裙|tàiyángqún|她穿着黄色太阳裙去野餐。|太阳裙
+espadrilles|草编鞋|cǎobiānxié|这双草编鞋夏天穿正合适。|草编鞋
+kilt|苏格兰短裙|Sūgélán duǎnqún|他在苏格兰节日上穿了苏格兰短裙。|苏格兰短裙
+poncho|斗篷雨衣|dǒupeng yǔyī|下雨了就穿上斗篷雨衣。|斗篷雨衣
+fedora|软呢帽|ruǎnnímào|侦探戴着一顶灰色软呢帽。|软呢帽
+bucket hat|渔夫帽|yúfūmào|渔夫帽能挡住照在脸上的阳光。|渔夫帽
+platform shoes|厚底鞋|hòudǐxié|她穿厚底鞋显得更高。|厚底鞋
+clogs|洞洞鞋|dòngdòngxié|那位护士上班时穿洞洞鞋。|洞洞鞋
+fanny pack|腰包|yāobāo|徒步时把手机放在腰包里。|腰包
+loaf pan|吐司模|tǔsīmú|把面糊倒进吐司模里。|吐司模
+pie dish|派盘|pàipán|把面团压进派盘里。|派盘
+potato masher|土豆压泥器|tǔdòu yānírqì|用土豆压泥器做土豆泥。|土豆压泥器
+meat thermometer|肉类温度计|ròulèi wēndùjì|用肉类温度计检查烤肉的熟度。|肉类温度计
+soup tureen|汤盆|tāngpén|服务员把一个大汤盆端上了桌。|汤盆
+money clip|钞票夹|chāopiàojiā|他把钞票夹在钞票夹里。|钞票夹
+cheese board|奶酪拼盘|nǎilào pīnpán|我们分享了一份配葡萄和饼干的奶酪拼盘。|奶酪拼盘
+duffel bag|圆筒旅行包|yuántǒng lǚxíngbāo|他把衣服装进了圆筒旅行包。|圆筒旅行包
+oven rack|烤箱架|kǎoxiāngjià|把烤盘放在烤箱中层的烤箱架上。|烤箱架
+french press|法压壶|fǎyāhú|我用法压壶煮咖啡。|法压壶
+espresso machine|意式咖啡机|yìshì kāfēijī|咖啡馆买了一台新的意式咖啡机。|意式咖啡机
+milk frother|奶泡器|nǎipàoqì|用奶泡器给拿铁打奶泡。|奶泡器
+tea strainer|茶滤|chálǜ|用茶滤把茶倒出来。|茶滤
+popsicle mold|冰棍模具|bīnggùn mújù|我们往冰棍模具里倒了果汁。|冰棍模具
+nutcracker|胡桃夹子|hútáo jiāzi|用胡桃夹子夹开核桃。|胡桃夹子
+egg slicer|切蛋器|qiēdànqì|切蛋器能把煮鸡蛋切成整齐的片。|切蛋器
+melon baller|挖球勺|wāqiúsháo|用挖球勺挖出圆圆的瓜球。|挖球勺
+basting brush|烤肉刷|kǎoròushuā|用烤肉刷把酱汁刷上去。|烤肉刷
+piping bag|裱花袋|biǎohuādài|用裱花袋装饰蛋糕。|裱花袋
+trellis|格子架|gézijià|玫瑰顺着格子架往上爬。|格子架
+picket fence|尖桩篱栅|jiānzhuāng lízhà|那栋房子有一圈白色尖桩篱栅。|尖桩篱栅
+gate latch|门的插销|mén de chāxiāo|把门的插销插上,别让狗跑出去。|门的插销
+porch swing|门廊秋千椅|ménláng qiūqiānyǐ|爷爷在门廊秋千椅上看书。|门廊秋千椅
+mulch|覆盖物|fùgàiwù|在植物周围铺上覆盖物以保持土壤湿润。|覆盖物
+lavender|薰衣草|xūnyīcǎo|田里开满了紫色的薰衣草。|薰衣草
+marigold|万寿菊|wànshòujú|花园里开着橙色的万寿菊。|万寿菊
+carnation|康乃馨|kāngnǎixīn|她送给妈妈一枝红色康乃馨。|康乃馨
+chrysanthemum|菊花|júhuā|在日本,菊花是秋天的象征。|菊花
+hydrangea|绣球花|xiùqiúhuā|梅雨季节蓝色的绣球花盛开。|绣球花
+poppy|罂粟花|yīngsùhuā|路边开着一朵红色罂粟花。|罂粟花
+succulent|多肉植物|duōròu zhíwù|多肉植物几乎不需要浇水。|多肉植物
+bonsai|盆景|pénjǐng|他每周修剪盆景。|盆景
+starlight|星光|xīngguāng|我们在星光下露营。|星光
+birch|白桦|báihuà|白桦树有白色的树皮。|白桦
+cedar|杉树|shānshù|那棵老杉树比寺庙还高。|杉树
+cypress|柏树|bǎishù|门边立着一棵高高的柏树。|柏树
+redwood|红杉|hóngshān|红杉是地球上最高的树之一。|红杉
+eucalyptus|桉树|ānshù|考拉吃桉树的叶子。|桉树
+magnolia|玉兰|yùlán|玉兰开着大朵的白花。|玉兰
+camellia|山茶花|shānchá huā|红色的山茶花在冬天开放。|山茶花
+azalea|杜鹃花|dùjuānhuā|粉色的杜鹃花沿着小路盛开。|杜鹃花
+wisteria|紫藤|zǐténg|紫色的紫藤从花架上垂下来。|紫藤
+hibiscus|扶桑花|fúsānghuā|她把一朵红色扶桑花插在耳边。|扶桑花
+jasmine|茉莉花|mòlìhuā|茉莉花在夜里散发甜香。|茉莉花
+ginkgo|银杏|yínxìng|银杏到了秋天会变成鲜黄色。|银杏
+monocle|单片眼镜|dānpiàn yǎnjìng|那位老绅士戴着单片眼镜。|单片眼镜
+earwig|蠼螋|qúsōu|一只蠼螋从石头下面爬了出来。|蠼螋
+silkworm|蚕|cán|蚕会吐丝结茧。|蚕
+budgie|虎皮鹦鹉|hǔpí yīngwǔ|我们家的绿色虎皮鹦鹉会说“你好”。|虎皮鹦鹉
+macaw|金刚鹦鹉|jīngāng yīngwǔ|一只色彩艳丽的金刚鹦鹉停在树枝上。|金刚鹦鹉
+hornbill|犀鸟|xīniǎo|犀鸟有一个巨大的弯喙。|犀鸟
+roadrunner|走鹃|zǒujuān|一只走鹃飞快地跑过沙漠。|走鹃
+ibis|朱鹮|zhūhuán|朱鹮有一张又长又弯的嘴。|朱鹮
+mallard|绿头鸭|lǜtóuyā|一只绿头鸭在池塘里游。|绿头鸭
+partridge|山鹑|shānchún|一只山鹑躲在高高的草丛里。|山鹑
+lark|云雀|yúnquè|云雀在田野上空高声歌唱。|云雀
+finch|雀鸟|quèniǎo|一只小雀鸟吃着喂食器里的种子。|雀鸟
+nightingale|夜莺|yèyīng|夜莺在夜里唱得很动听。|夜莺
+cuckoo|布谷鸟|bùgǔniǎo|我们在森林里听到了布谷鸟的叫声。|布谷鸟
+tree frog|树蛙|shùwā|一只绿色树蛙趴在叶子上。|树蛙
+bullfrog|牛蛙|niúwā|牛蛙在池塘边大声叫。|牛蛙
+komodo dragon|科莫多巨蜥|Kēmòduō jùxī|科莫多巨蜥是最大的蜥蜴。|科莫多巨蜥
+dung beetle|屎壳郎|shǐkelàng|屎壳郎在沙地上滚着一个球。|屎壳郎
+water strider|水黾|shuǐmǐn|水黾在池塘水面上滑行。|水黾
+sea snake|海蛇|hǎishé|一条带条纹的海蛇在珊瑚礁附近游动。|海蛇

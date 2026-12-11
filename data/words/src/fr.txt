@@ -8298,3 +8298,103 @@ batting glove|le gant de frappeur|/ɡɑ̃ də fʁa.pœʁ/|Il a enfilé un gant d
 tiebreaker|le jeu décisif|/ʒø de.si.zif/|Elle a gagné le set au jeu décisif.|jeu décisif
 jump shot|le tir en suspension|/tiʁ ɑ̃ sys.pɑ̃.sjɔ̃/|Il a marqué sur un tir en suspension.|tir en suspension
 chin-up|la traction en supination|/tʁak.sjɔ̃ ɑ̃ sy.pi.na.sjɔ̃/|Tu peux faire une traction en supination ?|traction en supination
+pocket square|la pochette|/pɔ.ʃɛt/|Il portait une pochette rouge avec son costume.|pochette
+lapel pin|l'épinglette|/le.pɛ̃.ɡlɛt/|Chaque employé porte l'épinglette de l'entreprise.|épinglette
+badge reader|le lecteur de badge|/lɛk.tœʁ də badʒ/|Passe ta carte sur le lecteur de badge pour ouvrir la porte.|lecteur de badge
+wedge heels|les compensées|/kɔ̃.pɑ̃.se/|Les compensées sont plus confortables que les talons aiguilles.|compensées
+mezzanine|la mezzanine|/mɛd.za.nin/|Le café est sur la mezzanine au-dessus du hall.|mezzanine
+nose ring|l'anneau de nez|/la.no də ne/|Elle porte un petit anneau de nez en argent.|anneau de nez
+demotion|la rétrogradation|/ʁe.tʁɔ.ɡʁa.da.sjɔ̃/|Il a accepté une rétrogradation pour garder son emploi.|rétrogradation
+severance|l'indemnité de licenciement|/lɛ̃.dɛm.ni.te də li.sɑ̃s.mɑ̃/|Elle a reçu six mois d'indemnité de licenciement.|indemnité de licenciement
+resignation letter|la lettre de démission|/lɛtʁ də de.mi.sjɔ̃/|Il a remis sa lettre de démission à son chef.|lettre de démission
+kimono|le kimono|/ki.mɔ.no/|Elle a porté un kimono de soie à la cérémonie.|kimono
+ankle boots|les bottines|/bɔ.tin/|Ces bottines vont bien avec un jean.|bottines
+onboarding|l'intégration des nouveaux|/lɛ̃.te.ɡʁa.sjɔ̃ de nu.vo/|L'intégration des nouveaux dure deux semaines.|intégration des nouveaux
+breakout room|la salle de sous-groupe|/sal də su.ɡʁup/|On s'est répartis en équipes dans la salle de sous-groupe.|salle de sous-groupe
+evening gown|la robe de soirée|/ʁɔb də swa.ʁe/|Elle est venue à la cérémonie en robe de soirée longue.|robe de soirée
+anklet|la chaîne de cheville|/ʃɛn də ʃə.vij/|Elle portait une chaîne de cheville en or.|chaîne de cheville
+binding machine|la relieuse|/ʁə.ljøz/|Utilise la relieuse pour faire un livret.|relieuse
+desk pad|le sous-main|/su.mɛ̃/|Elle a écrit une note sur son sous-main.|sous-main
+footrest|le repose-pieds|/ʁə.poz.pje/|Un repose-pieds rend le travail au bureau plus confortable.|repose-pieds
+ergonomic chair|le fauteuil ergonomique|/fo.tœj ɛʁ.ɡɔ.nɔ.mik/|L'entreprise a acheté un fauteuil ergonomique pour chaque employé.|fauteuil ergonomique
+coffee station|le coin café|/kwɛ̃ ka.fe/|Discutons au coin café.|coin café
+supply closet|le placard à fournitures|/pla.kaʁ a fuʁ.ni.tyʁ/|Il y a de l'encre en plus dans le placard à fournitures.|placard à fournitures
+trench coat|le trench|/tʁɛnʃ/|Il portait un trench beige sous la pluie.|trench
+pea coat|le caban|/ka.bɑ̃/|Un caban bleu marine tient chaud l'hiver.|caban
+turtleneck|le col roulé|/kɔl ʁu.le/|Elle portait un col roulé noir.|col roulé
+sweatpants|le pantalon de jogging|/pɑ̃.ta.lɔ̃ də dʒɔ.ɡiŋ/|À la maison, je me détends en pantalon de jogging.|pantalon de jogging
+sarong|le paréo|/pa.ʁe.o/|Elle a noué un paréo à fleurs sur la plage.|paréo
+sundress|la robe d'été|/ʁɔb de.te/|Elle a mis une robe d'été jaune pour le pique-nique.|robe d'été
+espadrilles|les espadrilles|/ɛs.pa.dʁij/|Ces espadrilles sont parfaites pour l'été.|espadrilles
+kilt|le kilt|/kilt/|Il a porté un kilt au festival écossais.|kilt
+poncho|le poncho|/pɔ̃.ʃo/|Mets ton poncho s'il commence à pleuvoir.|poncho
+fedora|le borsalino|/bɔʁ.sa.li.no/|Le détective portait un borsalino gris.|borsalino
+bucket hat|le bob|/bɔb/|Un bob protège le visage du soleil.|bob
+platform shoes|les chaussures à plateforme|/ʃo.syʁ a pla.tə.fɔʁm/|Elle a mis des chaussures à plateforme pour paraître plus grande.|chaussures à plateforme
+clogs|les sabots|/sa.bo/|L'infirmière porte des sabots au travail.|sabots
+fanny pack|le sac banane|/sak ba.nan/|Garde ton téléphone dans un sac banane pendant la randonnée.|sac banane
+loaf pan|le moule à cake|/mul a kɛk/|Verse la pâte dans le moule à cake.|moule à cake
+pie dish|le moule à tarte|/mul a taʁt/|Étale la pâte dans le moule à tarte.|moule à tarte
+potato masher|le presse-purée|/pʁɛs.py.ʁe/|Utilise le presse-purée pour faire la purée.|presse-purée
+meat thermometer|le thermomètre à viande|/tɛʁ.mɔ.mɛtʁ a vjɑ̃d/|Vérifie le rôti avec le thermomètre à viande.|thermomètre à viande
+soup tureen|la soupière|/su.pjɛʁ/|Le serveur a apporté une grande soupière à table.|soupière
+money clip|la pince à billets|/pɛ̃s a bi.jɛ/|Il garde ses billets dans une pince à billets.|pince à billets
+cheese board|le plateau de fromages|/pla.to də fʁɔ.maʒ/|Nous avons partagé un plateau de fromages avec du raisin.|plateau de fromages
+duffel bag|le sac polochon|/sak pɔ.lɔ.ʃɔ̃/|Il a mis ses vêtements dans un sac polochon.|sac polochon
+oven rack|la grille du four|/ɡʁij dy fuʁ/|Pose la plaque sur la grille du four du milieu.|grille du four
+french press|la cafetière à piston|/kaf.tjɛʁ a pis.tɔ̃/|Je fais mon café dans une cafetière à piston.|cafetière à piston
+espresso machine|la machine à expresso|/ma.ʃin a ɛks.pʁɛ.so/|Le café a acheté une nouvelle machine à expresso.|machine à expresso
+milk frother|le mousseur à lait|/mu.sœʁ a lɛ/|Utilise le mousseur à lait pour la mousse du latte.|mousseur à lait
+tea strainer|la passoire à thé|/pa.swaʁ a te/|Verse le thé à travers la passoire à thé.|passoire à thé
+popsicle mold|le moule à glaces|/mul a ɡlas/|Nous avons rempli le moule à glaces de jus.|moule à glaces
+nutcracker|le casse-noix|/kas.nwa/|Casse les noix avec le casse-noix.|casse-noix
+egg slicer|le coupe-œuf|/kup.œf/|Le coupe-œuf tranche un œuf dur proprement.|coupe-œuf
+melon baller|la cuillère parisienne|/kɥi.jɛʁ pa.ʁi.zjɛn/|Fais des billes de melon avec la cuillère parisienne.|cuillère parisienne
+basting brush|le pinceau de cuisine|/pɛ̃.so də kɥi.zin/|Badigeonne la sauce avec le pinceau de cuisine.|pinceau de cuisine
+piping bag|la poche à douille|/pɔʃ a duj/|Décore le gâteau avec la poche à douille.|poche à douille
+trellis|le treillage|/tʁɛ.jaʒ/|Les roses grimpent le long du treillage.|treillage
+picket fence|la palissade blanche|/pa.li.sad blɑ̃ʃ/|La maison a une palissade blanche.|palissade blanche
+gate latch|le loquet du portail|/lɔ.kɛ dy pɔʁ.taj/|Ferme le loquet du portail pour que le chien ne sorte pas.|loquet du portail
+porch swing|la balancelle de véranda|/ba.lɑ̃.sɛl də ve.ʁɑ̃.da/|Grand-père lit sur la balancelle de véranda.|balancelle de véranda
+mulch|le paillis|/pa.ji/|Étale du paillis autour des plantes.|paillis
+lavender|la lavande|/la.vɑ̃d/|Le champ était plein de lavande violette.|lavande
+marigold|le souci|/su.si/|Des soucis orange fleurissent au jardin.|soucis
+carnation|l'œillet|/lœ.jɛ/|Elle a offert un œillet rouge à sa mère.|œillet
+chrysanthemum|le chrysanthème|/kʁi.zɑ̃.tɛm/|Au Japon, le chrysanthème symbolise l'automne.|chrysanthème
+hydrangea|l'hortensia|/lɔʁ.tɑ̃.sja/|Les hortensias bleus fleurissent à la saison des pluies.|hortensias
+poppy|le coquelicot|/kɔ.kli.ko/|Un coquelicot rouge poussait au bord de la route.|coquelicot
+succulent|la plante grasse|/plɑ̃t ɡʁas/|Une plante grasse a besoin de très peu d'eau.|plante grasse
+bonsai|le bonsaï|/bɔ̃.za.i/|Il taille son bonsaï chaque semaine.|bonsaï
+starlight|la lumière des étoiles|/ly.mjɛʁ de.z‿e.twal/|Nous avons campé sous la lumière des étoiles.|lumière des étoiles
+birch|le bouleau|/bu.lo/|Le bouleau a une écorce blanche.|bouleau
+cedar|le cèdre|/sɛdʁ/|Le vieux cèdre est plus haut que le temple.|cèdre
+cypress|le cyprès|/si.pʁɛ/|Un grand cyprès se dresse près du portail.|cyprès
+redwood|le séquoia|/se.kɔ.ja/|Le séquoia est l'un des plus grands arbres du monde.|séquoia
+eucalyptus|l'eucalyptus|/lø.ka.lip.tys/|Les koalas mangent des feuilles d'eucalyptus.|eucalyptus
+magnolia|le magnolia|/ma.ɲɔ.lja/|Le magnolia a de grandes fleurs blanches.|magnolia
+camellia|le camélia|/ka.me.lja/|Le camélia rouge fleurit en hiver.|camélia
+azalea|l'azalée|/la.za.le/|Des azalées roses bordent l'allée.|azalées
+wisteria|la glycine|/ɡli.sin/|La glycine violette pend de la pergola.|glycine
+hibiscus|l'hibiscus|/li.bis.kys/|Elle a mis un hibiscus rouge derrière l'oreille.|hibiscus
+jasmine|le jasmin|/ʒas.mɛ̃/|Le jasmin sent bon la nuit.|jasmin
+ginkgo|le ginkgo|/ʒɛ̃.ko/|Le ginkgo devient jaune vif en automne.|ginkgo
+monocle|le monocle|/mɔ.nɔkl/|Le vieux monsieur portait un monocle.|monocle
+earwig|le perce-oreille|/pɛʁs.ɔ.ʁɛj/|Un perce-oreille est sorti de sous la pierre.|perce-oreille
+silkworm|le ver à soie|/vɛʁ a swa/|Le ver à soie tisse un cocon.|ver à soie
+budgie|la perruche|/pe.ʁyʃ/|Notre perruche verte sait dire bonjour.|perruche
+macaw|l'ara|/la.ʁa/|Un ara multicolore était perché sur la branche.|ara
+hornbill|le calao|/ka.la.o/|Le calao a un énorme bec courbé.|calao
+roadrunner|le géocoucou|/ʒe.o.ku.ku/|Un géocoucou a traversé le désert à toute vitesse.|géocoucou
+ibis|l'ibis|/li.bis/|L'ibis a un long bec courbé.|ibis
+mallard|le colvert|/kɔl.vɛʁ/|Un colvert à tête verte nageait dans l'étang.|colvert
+partridge|la perdrix|/pɛʁ.dʁi/|Une perdrix s'est cachée dans les hautes herbes.|perdrix
+lark|l'alouette|/la.lwɛt/|Une alouette chantait haut au-dessus du champ.|alouette
+finch|le pinson|/pɛ̃.sɔ̃/|Un petit pinson mangeait des graines dans la mangeoire.|pinson
+nightingale|le rossignol|/ʁɔ.si.ɲɔl/|Le rossignol chante merveilleusement la nuit.|rossignol
+cuckoo|le coucou gris|/ku.ku ɡʁi/|Nous avons entendu un coucou gris dans la forêt.|coucou gris
+tree frog|la rainette|/ʁɛ.nɛt/|Une rainette verte s'accrochait à la feuille.|rainette
+bullfrog|la grenouille-taureau|/ɡʁə.nuj.to.ʁo/|La grenouille-taureau a coassé fort près de l'étang.|grenouille-taureau
+komodo dragon|le dragon de Komodo|/dʁa.ɡɔ̃ də kɔ.mɔ.do/|Le dragon de Komodo est le plus grand lézard.|dragon de Komodo
+dung beetle|le bousier|/bu.zje/|Un bousier roulait une boule sur le sable.|bousier
+water strider|le gerris|/ʒe.ʁis/|Un gerris glissait sur l'étang.|gerris
+sea snake|le serpent de mer|/sɛʁ.pɑ̃ də mɛʁ/|Un serpent de mer rayé nageait près du récif.|serpent de mer

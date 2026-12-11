@@ -8298,3 +8298,103 @@ batting glove|a luva de rebatedor|/ˈluvɐ dʒi ʁebateˈdoʁ/|Ele calçou a luv
 tiebreaker|o tie-break|/tajˈbɾejk/|Ela venceu o set no tie-break.|tie-break
 jump shot|o arremesso em suspensão|/aʁeˈmesu ẽj suspẽˈsɐ̃w/|Ele marcou com um arremesso em suspensão.|arremesso em suspensão
 chin-up|a barra supinada|/ˈbaʁɐ supiˈnadɐ/|Você consegue fazer uma barra supinada?|barra supinada
+pocket square|o lenço de bolso|/ˈlẽsu dʒi ˈbowsu/|Ele usava um lenço de bolso vermelho com o terno.|lenço de bolso
+lapel pin|o broche de lapela|/ˈbɾɔʃi dʒi laˈpɛlɐ/|Todo funcionário usa o broche de lapela da empresa.|broche de lapela
+badge reader|o leitor de crachá|/lejˈtoʁ dʒi kɾaˈʃa/|Encoste o cartão no leitor de crachá para abrir a porta.|leitor de crachá
+wedge heels|o salto anabela|/ˈsawtu anaˈbɛlɐ/|O salto anabela é mais confortável que o salto fino.|salto anabela
+mezzanine|o mezanino|/mezɐˈninu/|O café fica no mezanino acima do saguão.|mezanino
+nose ring|o piercing de argola no nariz|/ˈpiʁsĩ dʒi aʁˈɡɔlɐ nu naˈɾis/|Ela usa um pequeno piercing de argola no nariz.|piercing de argola no nariz
+demotion|o rebaixamento de cargo|/ʁebajʃaˈmẽtu dʒi ˈkaʁɡu/|Ele aceitou um rebaixamento de cargo para manter o emprego.|rebaixamento de cargo
+severance|a indenização rescisória|/ĩdenizaˈsɐ̃w ʁesiˈzɔɾjɐ/|Ela recebeu seis meses de indenização rescisória.|indenização rescisória
+resignation letter|a carta de demissão|/ˈkaʁtɐ dʒi demiˈsɐ̃w/|Ele entregou a carta de demissão ao chefe.|carta de demissão
+kimono|o quimono|/kiˈmonu/|Ela usou um quimono de seda na cerimônia.|quimono
+ankle boots|as botinhas|/boˈtʃiɲɐs/|Essas botinhas combinam com jeans.|botinhas
+onboarding|o onboarding de funcionários|/õˈbɔʁdʒĩ dʒi fũsjoˈnaɾjus/|O onboarding de funcionários leva duas semanas.|onboarding de funcionários
+breakout room|a sala de grupos|/ˈsalɐ dʒi ˈɡɾupus/|Nos dividimos em equipes na sala de grupos.|sala de grupos
+evening gown|o vestido de gala|/vesˈtʃidu dʒi ˈɡalɐ/|Ela veio à cerimônia com um vestido de gala longo.|vestido de gala
+anklet|a tornozeleira|/toʁnozeˈlejɾɐ/|Ela usava uma tornozeleira de ouro.|tornozeleira
+binding machine|a encadernadora|/ẽkadeʁnaˈdoɾɐ/|Use a encadernadora para fazer um livreto.|encadernadora
+desk pad|o protetor de mesa|/pɾoteˈtoʁ dʒi ˈmezɐ/|Ela escreveu um bilhete no protetor de mesa.|protetor de mesa
+footrest|o apoio para os pés|/aˈpoju ˈpaɾɐ us ˈpɛs/|Um apoio para os pés torna mais confortável sentar à mesa.|apoio para os pés
+ergonomic chair|a cadeira ergonômica|/kaˈdejɾɐ eʁɡoˈnomikɐ/|A empresa comprou uma cadeira ergonômica para cada funcionário.|cadeira ergonômica
+coffee station|o cantinho do café|/kɐ̃ˈtʃiɲu du kaˈfɛ/|Vamos conversar no cantinho do café.|cantinho do café
+supply closet|o armário de suprimentos|/aʁˈmaɾju dʒi supɾiˈmẽtus/|Tem mais tinta de impressora no armário de suprimentos.|armário de suprimentos
+trench coat|o sobretudo trench|/sobɾeˈtudu tɾẽʃ/|Ele usava um sobretudo trench bege na chuva.|sobretudo trench
+pea coat|o casaco marinheiro|/kaˈzaku maɾiˈɲejɾu/|Um casaco marinheiro azul aquece no inverno.|casaco marinheiro
+turtleneck|a gola alta|/ˈɡɔlɐ ˈawtɐ/|Ela usava uma gola alta preta.|gola alta
+sweatpants|a calça de moletom|/ˈkawsɐ dʒi moleˈtõ/|Em casa eu relaxo de calça de moletom.|calça de moletom
+sarong|a canga|/ˈkɐ̃ɡɐ/|Ela amarrou uma canga florida na praia.|canga
+sundress|o vestido de alcinha|/vesˈtʃidu dʒi awˈsiɲɐ/|Ela usou um vestido de alcinha amarelo no piquenique.|vestido de alcinha
+espadrilles|as alpercatas|/awpeʁˈkatɐs/|Essas alpercatas são perfeitas para o verão.|alpercatas
+kilt|o kilt|/ˈkiwtʃi/|Ele usou um kilt no festival escocês.|kilt
+poncho|o poncho|/ˈpõʃu/|Vista o poncho se começar a chover.|poncho
+fedora|o chapéu de feltro|/ʃaˈpɛw dʒi ˈfewtɾu/|O detetive usava um chapéu de feltro cinza.|chapéu de feltro
+bucket hat|o chapéu bucket|/ʃaˈpɛw ˈbakɛtʃi/|O chapéu bucket protege o rosto do sol.|chapéu bucket
+platform shoes|o sapato plataforma|/saˈpatu plataˈfɔʁmɐ/|Ela calçou o sapato plataforma para parecer mais alta.|sapato plataforma
+clogs|os tamancos|/tɐˈmɐ̃kus/|A enfermeira usa tamancos no trabalho.|tamancos
+fanny pack|a pochete|/poˈʃɛtʃi/|Guarde o celular na pochete durante a trilha.|pochete
+loaf pan|a forma de bolo inglês|/ˈfoʁmɐ dʒi ˈbolu ĩˈɡles/|Despeje a massa na forma de bolo inglês.|forma de bolo inglês
+pie dish|a forma de torta|/ˈfoʁmɐ dʒi ˈtɔʁtɐ/|Abra a massa na forma de torta.|forma de torta
+potato masher|o amassador de batatas|/amasaˈdoʁ dʒi baˈtatɐs/|Use o amassador de batatas para fazer purê.|amassador de batatas
+meat thermometer|o termômetro de carne|/teʁˈmometɾu dʒi ˈkaʁni/|Verifique o assado com o termômetro de carne.|termômetro de carne
+soup tureen|a sopeira|/soˈpejɾɐ/|O garçom trouxe uma grande sopeira à mesa.|sopeira
+money clip|o prendedor de notas|/pɾẽdeˈdoʁ dʒi ˈnɔtɐs/|Ele guarda as notas num prendedor de notas.|prendedor de notas
+cheese board|a tábua de queijos|/ˈtabwɐ dʒi ˈkejʒus/|Dividimos uma tábua de queijos com uvas e biscoitos.|tábua de queijos
+duffel bag|a bolsa de lona|/ˈbowsɐ dʒi ˈlonɐ/|Ele pôs as roupas na bolsa de lona.|bolsa de lona
+oven rack|a grade do forno|/ˈɡɾadʒi du ˈfoʁnu/|Coloque a assadeira na grade do forno do meio.|grade do forno
+french press|a prensa francesa|/ˈpɾẽsɐ fɾɐ̃ˈsezɐ/|Faço meu café na prensa francesa.|prensa francesa
+espresso machine|a máquina de espresso|/ˈmakinɐ dʒi esˈpɾɛsu/|O café comprou uma máquina de espresso nova.|máquina de espresso
+milk frother|o espumador de leite|/ispumaˈdoʁ dʒi ˈlejtʃi/|Use o espumador de leite para fazer a espuma do latte.|espumador de leite
+tea strainer|o coador de chá|/koaˈdoʁ dʒi ʃa/|Sirva o chá pelo coador de chá.|coador de chá
+popsicle mold|a forminha de picolé|/foʁˈmiɲɐ dʒi pikoˈlɛ/|Enchemos a forminha de picolé com suco.|forminha de picolé
+nutcracker|o quebra-nozes|/ˌkɛbɾɐˈnɔzis/|Quebre as nozes com o quebra-nozes.|quebra-nozes
+egg slicer|o fatiador de ovos|/fatʃjaˈdoʁ dʒi ˈɔvus/|O fatiador de ovos corta o ovo cozido em fatias.|fatiador de ovos
+melon baller|o boleador|/boleaˈdoʁ/|Faça bolinhas de melão com o boleador.|boleador
+basting brush|o pincel de cozinha|/pĩˈsɛw dʒi koˈziɲɐ/|Passe o molho com o pincel de cozinha.|pincel de cozinha
+piping bag|o saco de confeitar|/ˈsaku dʒi kõfejˈtaʁ/|Decore o bolo com o saco de confeitar.|saco de confeitar
+trellis|a treliça|/tɾeˈlisɐ/|As rosas sobem pela treliça.|treliça
+picket fence|a cerca de estacas|/ˈseʁkɐ dʒi isˈtakɐs/|A casa tem uma cerca de estacas branca.|cerca de estacas
+gate latch|o trinco do portão|/ˈtɾĩku du poʁˈtɐ̃w/|Feche o trinco do portão para o cachorro não sair.|trinco do portão
+porch swing|o balanço da varanda|/baˈlɐ̃su da vaˈɾɐ̃dɐ/|O vovô lê no balanço da varanda.|balanço da varanda
+mulch|a cobertura morta|/kobeʁˈtuɾɐ ˈmɔʁtɐ/|Espalhe cobertura morta em volta das plantas.|cobertura morta
+lavender|a lavanda|/laˈvɐ̃dɐ/|O campo estava cheio de lavanda roxa.|lavanda
+marigold|o cravo-de-defunto|/ˌkɾavudʒideˈfũtu/|O cravo-de-defunto laranja floresce no jardim.|cravo-de-defunto
+carnation|o cravo|/ˈkɾavu/|Ela deu um cravo vermelho para a mãe.|cravo
+chrysanthemum|o crisântemo|/kɾiˈzɐ̃temu/|No Japão, o crisântemo é símbolo do outono.|crisântemo
+hydrangea|a hortênsia|/oʁˈtẽsjɐ/|As hortênsias azuis florescem na estação das chuvas.|hortênsias
+poppy|a papoula|/paˈpolɐ/|Uma papoula vermelha cresceu à beira da estrada.|papoula
+succulent|a suculenta|/sukuˈlẽtɐ/|A suculenta precisa de muito pouca água.|suculenta
+bonsai|o bonsai|/bõˈsaj/|Ele poda seu bonsai toda semana.|bonsai
+starlight|a luz das estrelas|/ˈlus das isˈtɾelɐs/|Acampamos sob a luz das estrelas.|luz das estrelas
+birch|a bétula|/ˈbɛtulɐ/|A bétula tem casca branca.|bétula
+cedar|o cedro|/ˈsedɾu/|O velho cedro é mais alto que o templo.|cedro
+cypress|o cipreste|/siˈpɾɛstʃi/|Um cipreste alto fica perto do portão.|cipreste
+redwood|a sequoia|/seˈkwɔjɐ/|A sequoia é uma das árvores mais altas do mundo.|sequoia
+eucalyptus|o eucalipto|/ewkaˈliptu/|Os coalas comem folhas de eucalipto.|eucalipto
+magnolia|a magnólia|/maɡˈnɔljɐ/|A magnólia tem flores brancas grandes.|magnólia
+camellia|a camélia|/kaˈmɛljɐ/|A camélia vermelha floresce no inverno.|camélia
+azalea|a azaleia|/azaˈlejɐ/|Azaleias rosas enfeitam o caminho.|Azaleias
+wisteria|a glicínia|/ɡliˈsiɲɐ/|A glicínia roxa pende da pérgola.|glicínia
+hibiscus|o hibisco|/iˈbisku/|Ela colocou um hibisco vermelho atrás da orelha.|hibisco
+jasmine|o jasmim|/ʒazˈmĩ/|O jasmim tem cheiro doce à noite.|jasmim
+ginkgo|o ginkgo|/ˈʒĩkɡu/|O ginkgo fica amarelo vivo no outono.|ginkgo
+monocle|o monóculo|/moˈnɔkulu/|O velho cavalheiro usava um monóculo.|monóculo
+earwig|a tesourinha|/tezowˈɾiɲɐ/|Uma tesourinha saiu de baixo da pedra.|tesourinha
+silkworm|o bicho-da-seda|/ˌbiʃudaˈsedɐ/|O bicho-da-seda tece um casulo.|bicho-da-seda
+budgie|o periquito|/peɾiˈkitu/|Nosso periquito verde sabe dizer olá.|periquito
+macaw|a arara|/aˈɾaɾɐ/|Uma arara colorida estava no galho.|arara
+hornbill|o calau|/kaˈlaw/|O calau tem um bico enorme e curvo.|calau
+roadrunner|o papa-léguas|/ˌpapɐˈlɛɡwɐs/|Um papa-léguas atravessou o deserto correndo.|papa-léguas
+ibis|o íbis|/ˈibis/|O íbis tem um bico longo e curvo.|íbis
+mallard|o pato-real|/ˌpatuʁeˈaw/|Um pato-real de cabeça verde nadava no lago.|pato-real
+partridge|a perdiz|/peʁˈdʒis/|Uma perdiz se escondeu no capim alto.|perdiz
+lark|a cotovia|/kotoˈviɐ/|Uma cotovia cantava alto sobre o campo.|cotovia
+finch|o tentilhão|/tẽtʃiˈʎɐ̃w/|Um pequeno tentilhão comia sementes do comedouro.|tentilhão
+nightingale|o rouxinol|/ʁowʃiˈnɔw/|O rouxinol canta lindamente à noite.|rouxinol
+cuckoo|o cuco|/ˈkuku/|Ouvimos um cuco na floresta.|cuco
+tree frog|a perereca|/peɾeˈɾɛkɐ/|Uma perereca verde se agarrava à folha.|perereca
+bullfrog|a rã-touro|/ˌʁɐ̃ˈtowɾu/|A rã-touro coaxou alto perto do lago.|rã-touro
+komodo dragon|o dragão-de-komodo|/dɾaˌɡɐ̃wdʒikoˈmodu/|O dragão-de-komodo é o maior lagarto.|dragão-de-komodo
+dung beetle|o besouro-rola-bosta|/beˌzowɾuˌʁɔlɐˈbɔstɐ/|Um besouro-rola-bosta rolava uma bola na areia.|besouro-rola-bosta
+water strider|o alfaiate-d'água|/awfajˌatʃiˈdaɡwɐ/|Um alfaiate-d'água deslizava no lago.|alfaiate-d'água
+sea snake|a cobra-do-mar|/ˌkɔbɾɐduˈmaʁ/|Uma cobra-do-mar listrada nadava perto do recife.|cobra-do-mar

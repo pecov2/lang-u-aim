@@ -1,0 +1,100 @@
+pocket square|4|cl
+lapel pin|4|cl
+badge reader|4|ad
+wedge heels|4|cl
+mezzanine|5|ad
+nose ring|4|cl
+demotion|5|ad
+severance|5|ad
+resignation letter|4|ad
+kimono|3|cl
+ankle boots|4|cl
+onboarding|4|ad
+breakout room|4|ad
+evening gown|4|cl
+anklet|4|cl
+binding machine|4|ad
+desk pad|4|ad
+footrest|4|ad
+ergonomic chair|4|ad
+coffee station|4|ad
+supply closet|4|ad
+trench coat|4|cl
+pea coat|4|cl
+turtleneck|3|cl
+sweatpants|3|cl
+sarong|4|cl
+sundress|4|cl
+espadrilles|4|cl
+kilt|4|cl
+poncho|3|cl
+fedora|4|cl
+bucket hat|4|cl
+platform shoes|4|cl
+clogs|4|cl
+fanny pack|4|cl
+loaf pan|4|hm
+pie dish|4|hm
+potato masher|4|hm
+meat thermometer|4|hm
+soup tureen|5|hm
+money clip|4|cl
+cheese board|4|hm
+duffel bag|4|cl
+oven rack|4|hm
+french press|4|hm
+espresso machine|4|hm
+milk frother|4|hm
+tea strainer|4|hm
+popsicle mold|4|hm
+nutcracker|4|hm
+egg slicer|4|hm
+melon baller|4|hm
+basting brush|4|hm
+piping bag|4|hm
+trellis|5|hm
+picket fence|4|hm
+gate latch|4|hm
+porch swing|4|hm
+mulch|5|hm
+lavender|3|pl
+marigold|4|pl
+carnation|4|pl
+chrysanthemum|4|pl
+hydrangea|4|pl
+poppy|4|pl
+succulent|4|pl
+bonsai|3|pl
+starlight|4|sc
+birch|4|pl
+cedar|4|pl
+cypress|5|pl
+redwood|4|pl
+eucalyptus|4|pl
+magnolia|4|pl
+camellia|5|pl
+azalea|5|pl
+wisteria|5|pl
+hibiscus|4|pl
+jasmine|4|pl
+ginkgo|4|pl
+monocle|5|cl
+earwig|5|an
+silkworm|4|an
+budgie|4|an
+macaw|4|an
+hornbill|5|an
+roadrunner|5|an
+ibis|5|an
+mallard|4|an
+partridge|5|an
+lark|4|an
+finch|4|an
+nightingale|4|an
+cuckoo|4|an
+tree frog|4|an
+bullfrog|4|an
+komodo dragon|4|an
+dung beetle|4|an
+water strider|4|an
+sea snake|4|an
