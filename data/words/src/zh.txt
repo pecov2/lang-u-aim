@@ -6298,3 +6298,103 @@ souvenir stand|纪念品摊|jìniànpǐn tān|我们在纪念品摊买了钥匙�
 intensive|强化的|qiánghuà de|她上了英语强化课程。|强化
 shift schedule|轮班表|lúnbānbiǎo|看一下下周的轮班表。|轮班表
 leverage|借助|jièzhù|我们可以借助在亚洲的经验。|借助
+bike share|共享单车|gòngxiǎng dānchē|我骑共享单车去车站。|共享单车
+art fair|艺术博览会|yìshù bólǎnhuì|她在艺术博览会上卖了三幅画。|艺术博览会
+closing remarks|闭幕词|bìmùcí|总裁致了闭幕词。|闭幕词
+sidewalk cafe|街边咖啡座|jiēbiān kāfēizuò|我们在街边咖啡座吃了午饭。|街边咖啡座
+home page|主页|zhǔyè|促销信息公布在我们的主页上。|主页
+opening remarks|开幕词|kāimùcí|市长致了开幕词。|开幕词
+depend on|要看|yào kàn|价格要看尺寸。|要看
+fire alarm|火灾警报器|huǒzāi jǐngbàoqì|开会时火灾警报器响了。|火灾警报器
+onward|起|qǐ|那家店上午九点起营业。|起
+coffee filter|咖啡滤纸|kāfēi lǜzhǐ|给机器放一张新的咖啡滤纸。|咖啡滤纸
+emergency room|急诊室|jízhěnshì|他被送进了急诊室。|急诊室
+single room|单人间|dānrénjiān|我订了两晚单人间。|单人间
+chronic|长期的|chángqī de|那座城市长期缺少停车位。|长期
+mini bar|迷你吧|mínǐbā|房间的迷你吧里有冷饮。|迷你吧
+work order|工单|gōngdān|技工查看了工单。|工单
+nominal|象征性的|xiàngzhēngxìng de|那家博物馆只收象征性的费用。|象征性
+cash advance|信用卡预借现金|xìnyòngkǎ yùjiè xiànjīn|他用信用卡预借现金。|预借现金
+double-decker bus|双层巴士|shuāngcéng bāshì|我们坐在双层巴士的上层。|双层巴士
+lane closure|车道封闭|chēdào fēngbì|车道封闭导致了长时间拥堵。|车道封闭
+production cost|生产成本|shēngchǎn chéngběn|我们需要降低生产成本。|生产成本
+microphone stand|麦克风架|màikèfēng jià|他把麦克风架调低了。|麦克风架
+weekend shift|周末班|zhōumò bān|她在酒店上周末班。|周末班
+institution|机构|jīgòu|那所大学是著名的机构。|机构
+farmers market|农夫市集|nóngfū shìjí|我们在农夫市集买新鲜鸡蛋。|农夫市集
+reserved seat|对号座位|duìhào zuòwèi|我有特快列车的对号座位。|对号座位
+mail slot|投信口|tóuxìnkǒu|信从投信口塞了进来。|投信口
+arbitrary|武断的|wǔduàn de|员工觉得那条规定很武断。|武断
+overseas branch|海外分公司|hǎiwài fēngōngsī|他调到了巴黎的海外分公司。|海外分公司
+online payment|在线支付|zàixiàn zhīfù|我们接受刷卡在线支付。|在线支付
+plastic fork|塑料叉子|sùliào chāzi|沙拉配一把塑料叉子。|塑料叉子
+cell tower|手机信号塔|shǒujī xìnhàotǎ|山上立着一座新的手机信号塔。|手机信号塔
+tasting menu|品鉴菜单|pǐnjiàn càidān|主厨提供七道菜的品鉴菜单。|品鉴菜单
+cooperative|合作的|hézuò de|新员工非常合作。|合作
+shop owner|店主|diànzhǔ|店主八点开门。|店主
+factory tour|参观工厂|cānguān gōngchǎng|我们去巧克力工厂参观工厂。|参观工厂
+market research|市场调研|shìchǎng diàoyán|市场调研显示年轻人喜欢这个产品。|市场调研
+centerpiece|桌饰|zhuōshì|一盆水果是桌子中央的桌饰。|桌饰
+street musician|街头艺人|jiētóu yìrén|街头艺人在公园里拉小提琴。|街头艺人
+bank transfer|银行转账|yínháng zhuǎnzhàng|您可以通过银行转账付款。|银行转账
+meeting minutes|会议纪要|huìyì jìyào|请把会议纪要发给大家。|会议纪要
+gallery opening|画展开幕式|huàzhǎn kāimùshì|许多画家来参加画展开幕式。|画展开幕式
+open house|开放日|kāifàngrì|那所学校五月举办开放日。|开放日
+portion|份量|fènliàng|这家餐厅的份量很大。|份量
+roster|值日表|zhírìbiǎo|这周的值日表上有我的名字。|值日表
+package locker|快递柜|kuàidìguì|我从快递柜取了包裹。|快递柜
+price match|比价补差|bǐjià bǔchā|如果别家更便宜，这家店提供比价补差。|比价补差
+increasingly|越来越|yuèláiyuè|网购越来越受欢迎。|越来越
+flash sale|限时抢购|xiànshí qiǎnggòu|限时抢购只持续一小时。|限时抢购
+ice bucket|冰桶|bīngtǒng|服务员给我们桌上拿来一个冰桶。|冰桶
+beach resort|海滨度假村|hǎibīn dùjiàcūn|我们住在泰国的海滨度假村。|海滨度假村
+locksmith|锁匠|suǒjiàng|我钥匙丢了，就叫了锁匠。|锁匠
+pop-up store|快闪店|kuàishǎndiàn|那个品牌开了一个月的快闪店。|快闪店
+ticket stub|票根|piàogēn|请保留票根以便再次入场。|票根
+bake sale|烘焙义卖|hōngbèi yìmài|学校举办烘焙义卖来筹款。|烘焙义卖
+table setting|餐桌摆设|cānzhuō bǎishè|聚会前她检查了每桌的餐桌摆设。|餐桌摆设
+cleaning service|保洁服务|bǎojié fúwù|那家公司晚上使用保洁服务。|保洁服务
+coincide|恰逢|qiàféng|促销恰逢假日。|恰逢
+poster board|海报板|hǎibàobǎn|孩子们在海报板上画了地图。|海报板
+outnumber|在数量上超过|zài shùliàng shàng chāoguò|我们办公室女性在数量上超过男性。|在数量上超过
+tram stop|电车站|diànchē zhàn|酒店就在电车站旁边。|电车站
+discreet|口风紧的|kǒufēng jǐn de|我们的员工礼貌且口风紧。|口风紧
+oil leak|漏油|lòuyóu|技工在车底发现了漏油。|漏油
+clothing line|服装系列|fúzhuāng xìliè|那位歌手推出了自己的服装系列。|服装系列
+taxi fare|出租车费|chūzūchē fèi|去机场的出租车费是四十美元。|出租车费
+clinic hours|门诊时间|ménzhěn shíjiān|门诊时间是九点到五点。|门诊时间
+joint venture|合资企业|hézī qǐyè|两家公司成立了合资企业。|合资企业
+antique shop|古董店|gǔdǒngdiàn|我在古董店找到一个旧钟。|古董店
+company newsletter|公司内刊|gōngsī nèikān|我的照片登上了公司内刊。|公司内刊
+bus lane|公交专用道|gōngjiāo zhuānyòngdào|汽车不能在公交专用道上行驶。|公交专用道
+driving school|驾校|jiàxiào|我儿子在上驾校。|驾校
+demographic|消费群体|xiāofèi qúntǐ|青少年是我们的主要消费群体。|消费群体
+window table|靠窗的桌子|kàochuāng de zhuōzi|能给我们一张靠窗的桌子吗？|靠窗的桌子
+street food|街头小吃|jiētóu xiǎochī|我们在曼谷尝了街头小吃。|街头小吃
+fun run|趣味跑|qùwèi pǎo|我们队参加了五公里趣味跑。|趣味跑
+takeout container|打包盒|dǎbāohé|把剩下的装进打包盒。|打包盒
+hiking boots|登山鞋|dēngshānxié|走山路要穿登山鞋。|登山鞋
+class reunion|同学聚会|tóngxué jùhuì|我在同学聚会上见到了老朋友。|同学聚会
+exchange student|交换生|jiāohuànshēng|一位来自巴西的交换生住在我家。|交换生
+developer|开发商|kāifāshāng|开发商计划在那块地上建房。|开发商
+craftsman|工匠|gōngjiàng|那张桌子是本地工匠做的。|工匠
+predecessor|前任|qiánrèn|我的前任给我留下了很好的笔记。|前任
+debut|出道|chūdào|那位歌手十六岁出道。|出道
+service counter|服务柜台|fúwù guìtái|礼品袋请到服务柜台询问。|服务柜台
+language school|语言学校|yǔyán xuéxiào|她在语言学校教日语。|语言学校
+registered mail|挂号信|guàhàoxìn|我用挂号信寄了合同。|挂号信
+overwhelming|压倒性的|yādǎoxìng de|新菜单获得了压倒性的反响。|压倒性
+cargo plane|货机|huòjī|这架货机运送新鲜水果。|货机
+window cleaner|擦窗工|cāchuānggōng|擦窗工在高楼上作业。|擦窗工
+credit history|信用记录|xìnyòng jìlù|银行查了我的信用记录。|信用记录
+question time|提问时间|tíwèn shíjiān|讲座后有提问时间。|提问时间
+snow plow|扫雪车|sǎoxuěchē|今天早上扫雪车清理了道路。|扫雪车
+bed and breakfast|家庭旅馆|jiātíng lǚguǎn|我们住在海边的一家家庭旅馆。|家庭旅馆
+intermittent|间歇性的|jiànxiēxìng de|今天会有间歇性降雨。|间歇性
+landing gear|起落架|qǐluòjià|飞行员放下了起落架。|起落架
+transit|运输途中|yùnshū túzhōng|您的包裹正在运输途中。|运输途中
+ribbon cutting|剪彩仪式|jiǎncǎi yíshì|市长出席了剪彩仪式。|剪彩仪式
+cold storage|冷藏|lěngcáng|鱼被冷藏保存。|冷藏
+forklift driver|叉车司机|chāchē sījī|叉车司机搬走了箱子。|叉车司机
+house wine|餐厅自酿葡萄酒|cāntīng zìniàng pútaojiǔ|我们点了一杯餐厅自酿葡萄酒。|餐厅自酿葡萄酒
+country road|乡间小路|xiāngjiān xiǎolù|我们开车行驶在安静的乡间小路上。|乡间小路

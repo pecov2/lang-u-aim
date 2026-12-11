@@ -6298,3 +6298,103 @@ souvenir stand|la bancarella di souvenir|/baŋkaˈrɛlla di suveˈnir/|Abbiamo c
 intensive|intensivo|/intenˈsiːvo/|Ha seguito un corso intensivo di inglese.|intensivo
 shift schedule|il calendario dei turni|/kalenˈdaːrjo dei ˈturni/|Controlla il calendario dei turni della settimana prossima.|calendario dei turni
 leverage|far leva su|/far ˈlɛːva su/|Possiamo far leva sulla nostra esperienza in Asia.|far leva
+bike share|il bike sharing|/baik ˈʃɛːrinɡ/|Uso il bike sharing per andare in stazione.|bike sharing
+art fair|la fiera d'arte|/ˈfjɛːra ˈdarte/|Ha venduto tre quadri alla fiera d'arte.|fiera d'arte
+closing remarks|il discorso di chiusura|/disˈkorso di kjuˈzuːra/|Il presidente ha tenuto il discorso di chiusura.|discorso di chiusura
+sidewalk cafe|il dehors del bar|/deˈɔr del bar/|Abbiamo pranzato al dehors del bar.|dehors del bar
+home page|la home page|/ˈhoːm peidʒ/|I saldi sono annunciati sulla nostra home page.|home page
+opening remarks|il discorso di apertura|/disˈkorso di aperˈtuːra/|Il sindaco ha tenuto il discorso di apertura.|discorso di apertura
+depend on|dipendere da|/diˈpɛndere da/|Il prezzo dipende dalla taglia.|dipende
+fire alarm|l'allarme antincendio|/alˈlarme antinˈtʃɛndjo/|L'allarme antincendio è suonato durante la riunione.|allarme antincendio
+onward|in poi|/in ˈpɔi/|Il negozio è aperto dalle 9 in poi.|in poi
+coffee filter|il filtro del caffè|/ˈfiltro del kafˈfɛ/|Metti un filtro del caffè nuovo nella macchina.|filtro del caffè
+emergency room|il pronto soccorso|/ˈpronto sokˈkorso/|L'hanno portato al pronto soccorso.|pronto soccorso
+single room|la camera singola|/ˈkaːmera ˈsinɡola/|Ho prenotato una camera singola per due notti.|camera singola
+chronic|cronico|/ˈkrɔːniko/|La città ha una carenza cronica di parcheggi.|cronica
+mini bar|il frigobar|/friɡoˈbar/|Il frigobar della camera ha bibite fresche.|frigobar
+work order|l'ordine di lavoro|/ˈordine di laˈvoːro/|Il meccanico ha controllato l'ordine di lavoro.|ordine di lavoro
+nominal|simbolico|/simˈbɔːliko/|Il museo chiede una tariffa simbolica.|simbolica
+cash advance|l'anticipo di contante|/anˈtiːtʃipo di konˈtante/|Ha preso un anticipo di contante con la carta.|anticipo di contante
+double-decker bus|l'autobus a due piani|/ˈautobus a ˈduːe ˈpjaːni/|Ci siamo seduti sopra in un autobus a due piani.|autobus a due piani
+lane closure|la chiusura di corsia|/kjuˈzuːra di korˈsiːa/|Una chiusura di corsia ha causato una lunga coda.|chiusura di corsia
+production cost|il costo di produzione|/ˈkɔsto di produtˈtsjoːne/|Dobbiamo ridurre i costi di produzione.|costi di produzione
+microphone stand|l'asta del microfono|/ˈasta del miˈkrɔːfono/|Ha abbassato l'asta del microfono.|asta del microfono
+weekend shift|il turno del weekend|/ˈturno del ˈwiːkend/|Fa il turno del weekend in albergo.|turno del weekend
+institution|l'istituzione|/istitutˈtsjoːne/|L'università è un'istituzione famosa.|istituzione
+farmers market|il mercato contadino|/merˈkaːto kontaˈdiːno/|Compriamo uova fresche al mercato contadino.|mercato contadino
+reserved seat|il posto prenotato|/ˈpɔsto prenoˈtaːto/|Ho un posto prenotato sul treno espresso.|posto prenotato
+mail slot|la feritoia per la posta|/feriˈtoːja per la ˈpɔsta/|La lettera è entrata dalla feritoia per la posta.|feritoia per la posta
+arbitrary|arbitrario|/arbiˈtraːrjo/|La regola sembra arbitraria al personale.|arbitraria
+overseas branch|la filiale estera|/fiˈljaːle ˈɛstera/|È stato trasferito alla filiale estera di Parigi.|filiale estera
+online payment|il pagamento online|/paɡaˈmento ˈɔnlain/|Accettiamo il pagamento online con carta.|pagamento online
+plastic fork|la forchetta di plastica|/forˈketta di ˈplastika/|L'insalata viene con una forchetta di plastica.|forchetta di plastica
+cell tower|il ripetitore telefonico|/ripetiˈtoːre teleˈfɔːniko/|Sulla collina c'è un nuovo ripetitore telefonico.|ripetitore telefonico
+tasting menu|il menù degustazione|/meˈnu deɡustatˈtsjoːne/|Lo chef propone un menù degustazione di sette portate.|menù degustazione
+cooperative|collaborativo|/kollaboraˈtiːvo/|Il nuovo personale è molto collaborativo.|collaborativo
+shop owner|il negoziante|/neɡotˈtsjante/|Il negoziante apre alle otto.|negoziante
+factory tour|la visita allo stabilimento|/ˈviːzita ˈallo stabiliˈmento/|Abbiamo fatto una visita allo stabilimento di cioccolato.|visita allo stabilimento
+market research|la ricerca di mercato|/riˈtʃerka di merˈkaːto/|La ricerca di mercato mostra che ai giovani piace il prodotto.|ricerca di mercato
+centerpiece|il centrotavola|/tʃentroˈtaːvola/|Una fruttiera era il centrotavola.|centrotavola
+street musician|il musicista di strada|/muziˈtʃista di ˈstraːda/|Un musicista di strada suonava il violino nel parco.|musicista di strada
+bank transfer|il bonifico bancario|/boˈniːfiko baŋˈkaːrjo/|Può pagare con bonifico bancario.|bonifico bancario
+meeting minutes|il verbale della riunione|/verˈbaːle ˈdella riuˈnjoːne/|Mandi a tutti il verbale della riunione.|verbale della riunione
+gallery opening|l'inaugurazione della mostra|/inauɡuratˈtsjoːne ˈdella ˈmostra/|Molti artisti sono venuti all'inaugurazione della mostra.|inaugurazione della mostra
+open house|l'open day|/ˈoːpen dei/|La scuola organizza un open day a maggio.|open day
+portion|la porzione|/porˈtsjoːne/|Le porzioni di questo ristorante sono abbondanti.|porzioni
+roster|la tabella dei turni|/taˈbɛlla dei ˈturni/|Il mio nome è nella tabella dei turni delle pulizie.|tabella dei turni
+package locker|il locker per pacchi|/ˈlɔkker per ˈpakki/|Ho ritirato l'ordine da un locker per pacchi.|locker per pacchi
+price match|l'adeguamento del prezzo|/adeɡwaˈmento del ˈprɛttso/|Il negozio offre l'adeguamento del prezzo se lo trovi più economico.|adeguamento del prezzo
+increasingly|sempre più|/ˈsɛmpre pju/|Lo shopping online è sempre più popolare.|sempre più
+flash sale|l'offerta lampo|/ofˈfɛrta ˈlampo/|L'offerta lampo dura solo un'ora.|offerta lampo
+ice bucket|il secchiello del ghiaccio|/sekˈkjɛllo del ˈɡjattʃo/|Il cameriere ha portato un secchiello del ghiaccio al tavolo.|secchiello del ghiaccio
+beach resort|il resort sul mare|/riˈzɔrt sul ˈmaːre/|Abbiamo alloggiato in un resort sul mare in Thailandia.|resort sul mare
+locksmith|il fabbro|/ˈfabbro/|Ho chiamato un fabbro quando ho perso la chiave.|fabbro
+pop-up store|il temporary store|/ˈtɛmporari stɔːr/|Il marchio ha aperto un temporary store per un mese.|temporary store
+ticket stub|la matrice del biglietto|/maˈtriːtʃe del biʎˈʎetto/|Conservi la matrice del biglietto per rientrare.|matrice del biglietto
+bake sale|la vendita di dolci|/ˈvendita di ˈdoltʃi/|La scuola ha fatto una vendita di dolci per raccogliere fondi.|vendita di dolci
+table setting|l'apparecchiatura della tavola|/apparekkjaˈtuːra ˈdella ˈtaːvola/|Ha controllato l'apparecchiatura della tavola prima della festa.|apparecchiatura della tavola
+cleaning service|l'impresa di pulizie|/imˈpreːza di puˈlittsje/|L'ufficio usa un'impresa di pulizie di notte.|impresa di pulizie
+coincide|coincidere|/koinˈtʃiːdere/|I saldi coincidono con la festa.|coincidono
+poster board|il cartoncino|/kartonˈtʃiːno/|I bambini hanno disegnato una mappa sul cartoncino.|cartoncino
+outnumber|superare in numero|/supeˈraːre in ˈnuːmero/|Nel nostro ufficio le donne superano in numero gli uomini.|superano in numero
+tram stop|la fermata del tram|/ferˈmaːta del tram/|L'hotel è accanto a una fermata del tram.|fermata del tram
+discreet|discreto|/disˈkreːto/|Il nostro personale è cortese e discreto.|discreto
+oil leak|la perdita d'olio|/ˈpɛrdita ˈdɔːljo/|Il meccanico ha trovato una perdita d'olio sotto l'auto.|perdita d'olio
+clothing line|la linea di abbigliamento|/ˈliːnea di abbiʎʎaˈmento/|La cantante ha lanciato una sua linea di abbigliamento.|linea di abbigliamento
+taxi fare|la tariffa del taxi|/taˈriffa del ˈtaksi/|La tariffa del taxi per l'aeroporto era di 40 dollari.|tariffa del taxi
+clinic hours|l'orario di ambulatorio|/oˈraːrjo di ambulaˈtɔːrjo/|L'orario di ambulatorio è dalle nove alle cinque.|orario di ambulatorio
+joint venture|la joint venture|/dʒɔint ˈventʃer/|Le due aziende hanno creato una joint venture.|joint venture
+antique shop|il negozio di antiquariato|/neˈɡɔttsjo di antikwaˈrjaːto/|Ho trovato un vecchio orologio in un negozio di antiquariato.|negozio di antiquariato
+company newsletter|il notiziario aziendale|/notitˈtsjaːrjo addzjenˈdaːle/|La mia foto era nel notiziario aziendale.|notiziario aziendale
+bus lane|la corsia preferenziale|/korˈsiːa preferenˈtsjaːle/|Le auto non possono usare la corsia preferenziale.|corsia preferenziale
+driving school|la scuola guida|/ˈskwɔːla ˈɡwiːda/|Mio figlio va a scuola guida.|scuola guida
+demographic|la fascia demografica|/ˈfaʃʃa demoˈɡraːfika/|Gli adolescenti sono la nostra principale fascia demografica.|fascia demografica
+window table|il tavolo vicino alla finestra|/ˈtaːvolo viˈtʃiːno ˈalla fiˈnɛstra/|Possiamo avere un tavolo vicino alla finestra?|tavolo vicino alla finestra
+street food|il cibo di strada|/ˈtʃiːbo di ˈstraːda/|Abbiamo assaggiato il cibo di strada a Bangkok.|cibo di strada
+fun run|la corsa non competitiva|/ˈkorsa non kompetiˈtiːva/|La nostra squadra ha fatto una corsa non competitiva di cinque chilometri.|corsa non competitiva
+takeout container|il contenitore da asporto|/konteniˈtoːre da asˈpɔrto/|Metti gli avanzi in un contenitore da asporto.|contenitore da asporto
+hiking boots|gli scarponi da trekking|/skarˈpoːni da ˈtrɛkkinɡ/|Metti gli scarponi da trekking sul sentiero.|scarponi da trekking
+class reunion|la rimpatriata di classe|/rimpaˈtrjaːta di ˈklasse/|Alla rimpatriata di classe ho rivisto vecchi amici.|rimpatriata di classe
+exchange student|lo studente di scambio|/stuˈdɛnte di ˈskambjo/|Uno studente di scambio brasiliano vive con noi.|studente di scambio
+developer|l'impresa immobiliare|/imˈpreːza immobiˈljaːre/|Un'impresa immobiliare vuole costruire case sul terreno.|impresa immobiliare
+craftsman|l'artigiano|/artiˈdʒaːno/|Il tavolo è stato fatto da un artigiano locale.|artigiano
+predecessor|il predecessore|/predetʃesˈsoːre/|Il mio predecessore mi ha lasciato buoni appunti.|predecessore
+debut|il debutto|/deˈbutto/|La cantante ha fatto il suo debutto a sedici anni.|debutto
+service counter|il banco assistenza clienti|/ˈbaŋko assisˈtɛntsa ˈkljɛnti/|Chieda i sacchetti regalo al banco assistenza clienti.|banco assistenza clienti
+language school|la scuola di lingue|/ˈskwɔːla di ˈliŋɡwe/|Insegna giapponese in una scuola di lingue.|scuola di lingue
+registered mail|la raccomandata|/rakkomanˈdaːta/|Ho spedito il contratto per raccomandata.|raccomandata
+overwhelming|travolgente|/travolˈdʒɛnte/|Il nuovo menù ha avuto una risposta travolgente.|travolgente
+cargo plane|l'aereo cargo|/aˈɛːreo ˈkarɡo/|L'aereo cargo trasporta frutta fresca.|aereo cargo
+window cleaner|il lavavetri|/lavaˈveːtri/|Un lavavetri lavora sul grattacielo.|lavavetri
+credit history|la storia creditizia|/ˈstɔːrja krediˈtittsja/|La banca ha controllato la mia storia creditizia.|storia creditizia
+question time|lo spazio per le domande|/ˈspattsjo per le doˈmande/|Dopo l'intervento ci sarà spazio per le domande.|spazio per le domande
+snow plow|lo spazzaneve|/spattsaˈneːve/|Uno spazzaneve ha pulito la strada stamattina.|spazzaneve
+bed and breakfast|il bed and breakfast|/bɛd ɛnd ˈbrɛkfast/|Abbiamo alloggiato in un bed and breakfast sul mare.|bed and breakfast
+intermittent|intermittente|/intermitˈtɛnte/|Oggi ci sarà pioggia intermittente.|intermittente
+landing gear|il carrello di atterraggio|/karˈrɛllo di atterˈraddʒo/|Il pilota ha abbassato il carrello di atterraggio.|carrello di atterraggio
+transit|in transito|/in ˈtranzito/|Il suo pacco è in transito.|in transito
+ribbon cutting|il taglio del nastro|/ˈtaʎʎo del ˈnastro/|Il sindaco ha partecipato al taglio del nastro.|taglio del nastro
+cold storage|la cella frigorifera|/ˈtʃɛlla friɡoˈriːfera/|Il pesce è conservato nella cella frigorifera.|cella frigorifera
+forklift driver|il carrellista|/karrelˈlista/|Il carrellista ha spostato le scatole.|carrellista
+house wine|il vino della casa|/ˈviːno ˈdella ˈkaːza/|Abbiamo ordinato un bicchiere di vino della casa.|vino della casa
+country road|la strada di campagna|/ˈstraːda di kamˈpaɲɲa/|Abbiamo guidato su una tranquilla strada di campagna.|strada di campagna

@@ -6298,3 +6298,103 @@ souvenir stand|el puesto de recuerdos|/ˈpwes.to ðe reˈkweɾ.ðos/|Compramos l
 intensive|intensivo|/in.tenˈsi.βo/|Hizo un curso intensivo de inglés.|intensivo
 shift schedule|el horario de turnos|/oˈɾa.ɾjo ðe ˈtuɾ.nos/|Revisa el horario de turnos de la semana que viene.|horario de turnos
 leverage|aprovechar al máximo|/a.pɾo.βeˈtʃaɾ al ˈmak.si.mo/|Podemos aprovechar al máximo nuestra experiencia en Asia.|aprovechar al máximo
+bike share|la bici compartida|/ˈbi.θi kom.paɾˈti.ða/|Uso la bici compartida para ir a la estación.|bici compartida
+art fair|la feria de arte|/ˈfe.ɾja ðe ˈaɾ.te/|Vendió tres cuadros en la feria de arte.|feria de arte
+closing remarks|las palabras de clausura|/pa.la.βɾas ðe klawˈsu.ɾa/|El presidente pronunció las palabras de clausura.|palabras de clausura
+sidewalk cafe|la cafetería con terraza|/ka.fe.teˈɾi.a kon teˈra.θa/|Comimos en una cafetería con terraza.|cafetería con terraza
+home page|la página de inicio|/ˈpa.xi.na ðe iˈni.θjo/|La oferta se anuncia en nuestra página de inicio.|página de inicio
+opening remarks|las palabras de apertura|/pa.la.βɾas ðe a.peɾˈtu.ɾa/|El alcalde pronunció las palabras de apertura.|palabras de apertura
+depend on|depender de|/de.penˈdeɾ ðe/|El precio depende del tamaño.|depende
+fire alarm|la alarma de incendios|/aˈlaɾ.ma ðe inˈθen.djos/|La alarma de incendios sonó durante la reunión.|alarma de incendios
+onward|en adelante|/en a.ðeˈlan.te/|La tienda abre de las 9 en adelante.|en adelante
+coffee filter|el filtro de café|/ˈfil.tɾo ðe kaˈfe/|Pon un filtro de café nuevo en la cafetera.|filtro de café
+emergency room|la sala de urgencias|/ˈsa.la ðe uɾˈxen.θjas/|Lo llevaron a la sala de urgencias.|sala de urgencias
+single room|la habitación individual|/a.βi.taˈθjon in.di.βiˈðwal/|Reservé una habitación individual para dos noches.|habitación individual
+chronic|crónico|/ˈkɾo.ni.ko/|La ciudad tiene una falta crónica de aparcamiento.|crónica
+mini bar|el minibar|/mi.niˈβaɾ/|El minibar de la habitación tiene bebidas frías.|minibar
+work order|la orden de trabajo|/ˈoɾ.ðen de tɾaˈβa.xo/|El mecánico revisó la orden de trabajo.|orden de trabajo
+nominal|simbólico|/simˈbo.li.ko/|El museo cobra una tarifa simbólica.|simbólica
+cash advance|el adelanto en efectivo|/a.ðeˈlan.to en e.fekˈti.βo/|Sacó un adelanto en efectivo con su tarjeta.|adelanto en efectivo
+double-decker bus|el autobús de dos pisos|/aw.toˈβus ðe ðos ˈpi.sos/|Nos sentamos arriba en un autobús de dos pisos.|autobús de dos pisos
+lane closure|el cierre de carril|/ˈθje.re ðe kaˈril/|Un cierre de carril provocó un largo atasco.|cierre de carril
+production cost|el coste de producción|/ˈkos.te ðe pɾo.ðukˈθjon/|Tenemos que reducir los costes de producción.|costes de producción
+microphone stand|el pie de micrófono|/pje ðe miˈkɾo.fo.no/|Bajó el pie de micrófono.|pie de micrófono
+weekend shift|el turno de fin de semana|/ˈtuɾ.no ðe fin de seˈma.na/|Trabaja en el turno de fin de semana del hotel.|turno de fin de semana
+institution|la institución|/ins.ti.tuˈθjon/|La universidad es una institución famosa.|institución
+farmers market|el mercado de productores|/meɾˈka.ðo ðe pɾo.ðukˈto.ɾes/|Compramos huevos frescos en el mercado de productores.|mercado de productores
+reserved seat|el asiento reservado|/aˈsjen.to re.seɾˈβa.ðo/|Tengo un asiento reservado en el tren expreso.|asiento reservado
+mail slot|la ranura del correo|/raˈnu.ɾa ðel koˈre.o/|La carta entró por la ranura del correo.|ranura del correo
+arbitrary|arbitrario|/aɾ.βiˈtɾa.ɾjo/|La norma les parece arbitraria a los empleados.|arbitraria
+overseas branch|la sucursal en el extranjero|/su.kuɾˈsal en el eks.tɾanˈxe.ɾo/|Lo trasladaron a la sucursal en el extranjero de París.|sucursal en el extranjero
+online payment|el pago en línea|/ˈpa.ɣo en ˈli.ne.a/|Aceptamos el pago en línea con tarjeta.|pago en línea
+plastic fork|el tenedor de plástico|/te.neˈðoɾ ðe ˈplas.ti.ko/|La ensalada viene con un tenedor de plástico.|tenedor de plástico
+cell tower|la antena de telefonía|/anˈte.na ðe te.le.foˈni.a/|Hay una nueva antena de telefonía en la colina.|antena de telefonía
+tasting menu|el menú degustación|/meˈnu ðe.ɣus.taˈθjon/|El chef ofrece un menú degustación de siete platos.|menú degustación
+cooperative|colaborador|/ko.la.βo.ɾaˈðoɾ/|El nuevo personal es muy colaborador.|colaborador
+shop owner|el dueño de la tienda|/ˈdwe.ɲo ðe la ˈtjen.da/|El dueño de la tienda abre a las ocho.|dueño de la tienda
+factory tour|la visita a la fábrica|/biˈsi.ta a la ˈfa.βɾi.ka/|Hicimos una visita a la fábrica de chocolate.|visita a la fábrica
+market research|el estudio de mercado|/esˈtu.ðjo ðe meɾˈka.ðo/|El estudio de mercado muestra que a los jóvenes les gusta.|estudio de mercado
+centerpiece|el centro de mesa|/ˈθen.tɾo ðe ˈme.sa/|Un frutero era el centro de mesa.|centro de mesa
+street musician|el músico callejero|/ˈmu.si.ko ka.ʎeˈxe.ɾo/|Un músico callejero tocaba el violín en el parque.|músico callejero
+bank transfer|la transferencia bancaria|/tɾans.feˈɾen.θja βanˈka.ɾja/|Puede pagar por transferencia bancaria.|transferencia bancaria
+meeting minutes|el acta de la reunión|/ˈak.ta ðe la re.uˈnjon/|Envíe el acta de la reunión a todos.|acta de la reunión
+gallery opening|la inauguración de la exposición|/i.naw.ɣu.ɾaˈθjon de la eks.po.siˈθjon/|Muchos artistas vinieron a la inauguración de la exposición.|inauguración de la exposición
+open house|la jornada de puertas abiertas|/xoɾˈna.ða ðe ˈpweɾ.tas aˈβjeɾ.tas/|El colegio celebra una jornada de puertas abiertas en mayo.|jornada de puertas abiertas
+portion|la porción|/poɾˈθjon/|Las porciones de este restaurante son grandes.|porciones
+roster|la lista de turnos|/ˈlis.ta ðe ˈtuɾ.nos/|Mi nombre está en la lista de turnos de limpieza.|lista de turnos
+package locker|la taquilla de paquetes|/taˈki.ʎa ðe paˈke.tes/|Recogí mi pedido en una taquilla de paquetes.|taquilla de paquetes
+price match|la igualación de precios|/i.ɣwa.laˈθjon de ˈpɾe.θjos/|La tienda ofrece igualación de precios si lo encuentras más barato.|igualación de precios
+increasingly|cada vez más|/ˈka.ða βeθ mas/|Las compras en línea son cada vez más populares.|cada vez más
+flash sale|la oferta relámpago|/oˈfeɾ.ta re.lamˈpa.ɣo/|La oferta relámpago dura solo una hora.|oferta relámpago
+ice bucket|la hielera|/jeˈle.ɾa/|El camarero trajo una hielera a la mesa.|hielera
+beach resort|el complejo de playa|/komˈple.xo ðe ˈpla.ʝa/|Nos alojamos en un complejo de playa en Tailandia.|complejo de playa
+locksmith|el cerrajero|/θe.raˈxe.ɾo/|Llamé a un cerrajero cuando perdí la llave.|cerrajero
+pop-up store|la tienda efímera|/ˈtjen.da eˈfi.me.ɾa/|La marca abrió una tienda efímera durante un mes.|tienda efímera
+ticket stub|la matriz de la entrada|/maˈtɾiθ ðe la enˈtɾa.ða/|Guarde la matriz de la entrada para volver a entrar.|matriz de la entrada
+bake sale|la venta de pasteles|/ˈben.ta ðe pasˈte.les/|El colegio organizó una venta de pasteles para recaudar fondos.|venta de pasteles
+table setting|la disposición de la mesa|/dis.po.siˈθjon de la ˈme.sa/|Revisó la disposición de la mesa antes de la fiesta.|disposición de la mesa
+cleaning service|la empresa de limpieza|/emˈpɾe.sa ðe limˈpje.θa/|La oficina contrata una empresa de limpieza por la noche.|empresa de limpieza
+coincide|coincidir|/ko.in.θiˈðiɾ/|La rebaja coincide con el festivo.|coincide
+poster board|el panel para pósteres|/paˈnel ˈpa.ɾa ˈpos.te.ɾes/|Los niños dibujaron un mapa en un panel para pósteres.|panel para pósteres
+outnumber|superar en número|/su.peˈɾaɾ en ˈnu.me.ɾo/|En nuestra oficina las mujeres superan en número a los hombres.|superan en número
+tram stop|la parada de tranvía|/paˈɾa.ða ðe tɾamˈbi.a/|El hotel está junto a una parada de tranvía.|parada de tranvía
+discreet|discreto|/disˈkɾe.to/|Nuestro personal es educado y discreto.|discreto
+oil leak|la fuga de aceite|/ˈfu.ɣa ðe aˈθej.te/|El mecánico encontró una fuga de aceite bajo el coche.|fuga de aceite
+clothing line|la línea de ropa|/ˈli.ne.a ðe ˈro.pa/|La cantante lanzó su propia línea de ropa.|línea de ropa
+taxi fare|la tarifa del taxi|/taˈɾi.fa ðel ˈtak.si/|La tarifa del taxi al aeropuerto fue de 40 dólares.|tarifa del taxi
+clinic hours|el horario de consulta|/oˈɾa.ɾjo ðe konˈsul.ta/|El horario de consulta es de nueve a cinco.|horario de consulta
+joint venture|la empresa conjunta|/emˈpɾe.sa konˈxun.ta/|Las dos empresas crearon una empresa conjunta.|empresa conjunta
+antique shop|la tienda de antigüedades|/ˈtjen.da ðe an.ti.ɣweˈða.ðes/|Encontré un reloj antiguo en una tienda de antigüedades.|tienda de antigüedades
+company newsletter|el boletín interno|/bo.leˈtin inˈteɾ.no/|Mi foto salió en el boletín interno.|boletín interno
+bus lane|el carril bus|/kaˈril βus/|Los coches no pueden circular por el carril bus.|carril bus
+driving school|la autoescuela|/aw.to.esˈkwe.la/|Mi hijo va a la autoescuela.|autoescuela
+demographic|el segmento de público|/seɣˈmen.to ðe ˈpu.βli.ko/|Los adolescentes son nuestro principal segmento de público.|segmento de público
+window table|la mesa junto a la ventana|/ˈme.sa ˈxun.to a la βenˈta.na/|¿Nos da una mesa junto a la ventana, por favor?|mesa junto a la ventana
+street food|la comida callejera|/koˈmi.ða ka.ʎeˈxe.ɾa/|Probamos la comida callejera en Bangkok.|comida callejera
+fun run|la carrera popular|/kaˈre.ɾa po.puˈlaɾ/|Nuestro equipo participó en una carrera popular de cinco kilómetros.|carrera popular
+takeout container|el envase para llevar|/emˈba.se ˈpa.ɾa ʎeˈβaɾ/|Pon las sobras en un envase para llevar.|envase para llevar
+hiking boots|las botas de montaña|/ˈbo.tas ðe monˈta.ɲa/|Lleva botas de montaña en el sendero.|botas de montaña
+class reunion|la reunión de antiguos alumnos|/re.uˈnjon de anˈti.ɣwos aˈlum.nos/|Vi a viejos amigos en la reunión de antiguos alumnos.|reunión de antiguos alumnos
+exchange student|el estudiante de intercambio|/es.tuˈðjan.te ðe in.teɾˈkam.bjo/|Un estudiante de intercambio de Brasil vive con nosotros.|estudiante de intercambio
+developer|la promotora inmobiliaria|/pɾo.moˈto.ɾa im.mo.βiˈlja.ɾja/|Una promotora inmobiliaria planea construir casas en el terreno.|promotora inmobiliaria
+craftsman|el artesano|/aɾ.teˈsa.no/|La mesa la hizo un artesano local.|artesano
+predecessor|el predecesor|/pɾe.ðe.θeˈsoɾ/|Mi predecesor me dejó buenas notas.|predecesor
+debut|el debut|/deˈβut/|La cantante hizo su debut a los dieciséis años.|debut
+service counter|el mostrador de atención al cliente|/mos.tɾaˈðoɾ ðe a.tenˈθjon al kliˈen.te/|Pida bolsas de regalo en el mostrador de atención al cliente.|mostrador de atención al cliente
+language school|la academia de idiomas|/a.kaˈðe.mja ðe iˈðjo.mas/|Enseña japonés en una academia de idiomas.|academia de idiomas
+registered mail|el correo certificado|/koˈre.o θeɾ.ti.fiˈka.ðo/|Envié el contrato por correo certificado.|correo certificado
+overwhelming|abrumador|/a.βɾu.maˈðoɾ/|El nuevo menú tuvo una respuesta abrumadora.|abrumadora
+cargo plane|el avión de carga|/aˈβjon de ˈkaɾ.ɣa/|El avión de carga transporta fruta fresca.|avión de carga
+window cleaner|el limpiacristales|/lim.pja.kɾisˈta.les/|Un limpiacristales trabaja en el edificio alto.|limpiacristales
+credit history|el historial crediticio|/is.toˈɾjal kɾe.ðiˈti.θjo/|El banco revisó mi historial crediticio.|historial crediticio
+question time|el turno de preguntas|/ˈtuɾ.no ðe pɾeˈɣun.tas/|Habrá un turno de preguntas después de la charla.|turno de preguntas
+snow plow|la quitanieves|/ki.taˈnje.βes/|Una quitanieves despejó la carretera esta mañana.|quitanieves
+bed and breakfast|la casa de huéspedes|/ˈka.sa ðe ˈwes.pe.ðes/|Nos alojamos en una casa de huéspedes junto al mar.|casa de huéspedes
+intermittent|intermitente|/in.teɾ.miˈten.te/|Hoy habrá lluvia intermitente.|intermitente
+landing gear|el tren de aterrizaje|/tɾen de a.te.riˈθa.xe/|El piloto bajó el tren de aterrizaje.|tren de aterrizaje
+transit|en tránsito|/en ˈtɾan.si.to/|Su paquete está en tránsito.|en tránsito
+ribbon cutting|el corte de cinta|/ˈkoɾ.te ðe ˈθin.ta/|El alcalde asistió al corte de cinta.|corte de cinta
+cold storage|la cámara frigorífica|/ˈka.ma.ɾa fɾi.ɣoˈɾi.fi.ka/|El pescado se guarda en la cámara frigorífica.|cámara frigorífica
+forklift driver|el carretillero|/ka.re.tiˈʎe.ɾo/|El carretillero movió las cajas.|carretillero
+house wine|el vino de la casa|/ˈbi.no ðe la ˈka.sa/|Pedimos una copa del vino de la casa.|vino de la casa
+country road|el camino rural|/kaˈmi.no ruˈɾal/|Condujimos por un tranquilo camino rural.|camino rural

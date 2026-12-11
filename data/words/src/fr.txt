@@ -6298,3 +6298,103 @@ souvenir stand|le stand de souvenirs|/stɑ̃d də suv.niʁ/|Nous avons acheté d
 intensive|intensif|/ɛ̃.tɑ̃.sif/|Elle a suivi un cours intensif d'anglais.|intensif
 shift schedule|le tableau de service|/ta.blo də sɛʁ.vis/|Vérifie le tableau de service de la semaine prochaine.|tableau de service
 leverage|capitaliser sur|/ka.pi.ta.li.ze syʁ/|Nous pouvons capitaliser sur notre expérience en Asie.|capitaliser sur
+bike share|le vélo en libre-service|/ve.lo ɑ̃ libʁ sɛʁ.vis/|Je prends le vélo en libre-service pour aller à la gare.|vélo en libre-service
+art fair|la foire d'art|/fwaʁ daʁ/|Elle a vendu trois tableaux à la foire d'art.|foire d'art
+closing remarks|le discours de clôture|/dis.kuʁ də klo.tyʁ/|Le président a prononcé le discours de clôture.|discours de clôture
+sidewalk cafe|la terrasse de café|/tɛ.ʁas də ka.fe/|Nous avons déjeuné à une terrasse de café.|terrasse de café
+home page|la page d'accueil|/paʒ da.kœj/|Les soldes sont annoncés sur notre page d'accueil.|page d'accueil
+opening remarks|l'allocution d'ouverture|/a.lɔ.ky.sjɔ̃ du.vɛʁ.tyʁ/|Le maire a prononcé l'allocution d'ouverture.|allocution d'ouverture
+depend on|dépendre de|/de.pɑ̃dʁ də/|Le prix dépend de la taille.|dépend de
+fire alarm|l'alarme incendie|/a.laʁm ɛ̃.sɑ̃.di/|L'alarme incendie a sonné pendant la réunion.|alarme incendie
+onward|à partir de|/a paʁ.tiʁ də/|Le magasin est ouvert à partir de 9 heures.|à partir de
+coffee filter|le filtre à café|/filtʁ a ka.fe/|Mets un nouveau filtre à café dans la machine.|filtre à café
+emergency room|les urgences|/yʁ.ʒɑ̃s/|On l'a emmené aux urgences.|urgences
+single room|la chambre simple|/ʃɑ̃bʁ sɛ̃pl/|J'ai réservé une chambre simple pour deux nuits.|chambre simple
+chronic|chronique|/kʁɔ.nik/|La ville manque de façon chronique de places de parking.|chronique
+mini bar|le minibar|/mi.ni.baʁ/|Le minibar de la chambre contient des boissons fraîches.|minibar
+work order|le bon de travail|/bɔ̃ də tʁa.vaj/|Le mécanicien a vérifié le bon de travail.|bon de travail
+nominal|symbolique|/sɛ̃.bɔ.lik/|Le musée demande un prix symbolique.|symbolique
+cash advance|l'avance de fonds|/a.vɑ̃s də fɔ̃/|Il a pris une avance de fonds sur sa carte.|avance de fonds
+double-decker bus|le bus à impériale|/bys a ɛ̃.pe.ʁjal/|Nous nous sommes assis en haut d'un bus à impériale.|bus à impériale
+lane closure|la fermeture de voie|/fɛʁ.mə.tyʁ də vwa/|Une fermeture de voie a causé un long bouchon.|fermeture de voie
+production cost|le coût de production|/ku də pʁɔ.dyk.sjɔ̃/|Nous devons réduire les coûts de production.|coûts de production
+microphone stand|le pied de micro|/pje də mi.kʁo/|Il a baissé le pied de micro.|pied de micro
+weekend shift|le service du week-end|/sɛʁ.vis dy wi.kɛnd/|Elle fait le service du week-end à l'hôtel.|service du week-end
+institution|l'institution|/ɛ̃s.ti.ty.sjɔ̃/|L'université est une institution célèbre.|institution
+farmers market|le marché fermier|/maʁ.ʃe fɛʁ.mje/|Nous achetons des œufs frais au marché fermier.|marché fermier
+reserved seat|la place réservée|/plas ʁe.zɛʁ.ve/|J'ai une place réservée dans le train express.|place réservée
+mail slot|la fente à lettres|/fɑ̃t a lɛtʁ/|La lettre est arrivée par la fente à lettres.|fente à lettres
+arbitrary|arbitraire|/aʁ.bi.tʁɛʁ/|La règle semble arbitraire au personnel.|arbitraire
+overseas branch|la filiale à l'étranger|/fi.ljal a le.tʁɑ̃.ʒe/|Il a été muté à notre filiale à l'étranger, à Paris.|filiale à l'étranger
+online payment|le paiement en ligne|/pɛ.mɑ̃ ɑ̃ liɲ/|Nous acceptons le paiement en ligne par carte.|paiement en ligne
+plastic fork|la fourchette en plastique|/fuʁ.ʃɛt ɑ̃ plas.tik/|La salade est servie avec une fourchette en plastique.|fourchette en plastique
+cell tower|l'antenne-relais|/ɑ̃.tɛn ʁə.lɛ/|Une nouvelle antenne-relais se dresse sur la colline.|antenne-relais
+tasting menu|le menu dégustation|/mə.ny de.ɡys.ta.sjɔ̃/|Le chef propose un menu dégustation en sept plats.|menu dégustation
+cooperative|coopératif|/ko.ɔ.pe.ʁa.tif/|Le nouveau personnel est très coopératif.|coopératif
+shop owner|le commerçant|/kɔ.mɛʁ.sɑ̃/|Le commerçant ouvre la boutique à huit heures.|commerçant
+factory tour|la visite d'usine|/vi.zit dy.zin/|Nous avons fait une visite d'usine chez le chocolatier.|visite d'usine
+market research|l'étude de marché|/e.tyd də maʁ.ʃe/|L'étude de marché montre que les jeunes aiment le produit.|étude de marché
+centerpiece|le centre de table|/sɑ̃tʁ də tabl/|Une coupe de fruits servait de centre de table.|centre de table
+street musician|le musicien de rue|/my.zi.sjɛ̃ də ʁy/|Un musicien de rue jouait du violon dans le parc.|musicien de rue
+bank transfer|le virement bancaire|/viʁ.mɑ̃ bɑ̃.kɛʁ/|Vous pouvez payer par virement bancaire.|virement bancaire
+meeting minutes|le compte rendu de réunion|/kɔ̃t ʁɑ̃.dy də ʁe.y.njɔ̃/|Envoyez le compte rendu de réunion à tout le monde.|compte rendu de réunion
+gallery opening|le vernissage|/vɛʁ.ni.saʒ/|Beaucoup d'artistes sont venus au vernissage.|vernissage
+open house|la journée portes ouvertes|/ʒuʁ.ne pɔʁt u.vɛʁt/|L'école organise une journée portes ouvertes en mai.|journée portes ouvertes
+portion|la portion|/pɔʁ.sjɔ̃/|Les portions de ce restaurant sont grandes.|portions
+roster|la liste de roulement|/list də ʁul.mɑ̃/|Mon nom est sur la liste de roulement du ménage.|liste de roulement
+package locker|la consigne à colis|/kɔ̃.siɲ a kɔ.li/|J'ai récupéré ma commande dans une consigne à colis.|consigne à colis
+price match|l'alignement des prix|/a.liɲ.mɑ̃ de pʁi/|Le magasin propose l'alignement des prix si c'est moins cher ailleurs.|alignement des prix
+increasingly|de plus en plus|/də ply.z‿ɑ̃ ply/|Les achats en ligne sont de plus en plus populaires.|de plus en plus
+flash sale|la vente flash|/vɑ̃t flaʃ/|La vente flash ne dure qu'une heure.|vente flash
+ice bucket|le seau à glace|/so a ɡlas/|Le serveur a apporté un seau à glace à notre table.|seau à glace
+beach resort|la station balnéaire|/sta.sjɔ̃ bal.ne.ɛʁ/|Nous avons séjourné dans une station balnéaire en Thaïlande.|station balnéaire
+locksmith|le serrurier|/se.ʁy.ʁje/|J'ai appelé un serrurier quand j'ai perdu ma clé.|serrurier
+pop-up store|la boutique éphémère|/bu.tik e.fe.mɛʁ/|La marque a ouvert une boutique éphémère pendant un mois.|boutique éphémère
+ticket stub|le talon de billet|/ta.lɔ̃ də bi.jɛ/|Gardez votre talon de billet pour revenir.|talon de billet
+bake sale|la vente de gâteaux|/vɑ̃t də ɡa.to/|L'école a organisé une vente de gâteaux pour récolter de l'argent.|vente de gâteaux
+table setting|la mise en place de la table|/miz ɑ̃ plas də la tabl/|Elle a vérifié la mise en place de la table avant la fête.|mise en place de la table
+cleaning service|le service de nettoyage|/sɛʁ.vis də nɛ.twa.jaʒ/|Le bureau fait appel à un service de nettoyage la nuit.|service de nettoyage
+coincide|coïncider|/ko.ɛ̃.si.de/|Les soldes coïncident avec le jour férié.|coïncident
+poster board|le carton à affiche|/kaʁ.tɔ̃ a a.fiʃ/|Les enfants ont dessiné une carte sur du carton à affiche.|carton à affiche
+outnumber|être plus nombreux que|/ɛtʁ ply nɔ̃.bʁø kə/|Au bureau, les femmes sont plus nombreuses que les hommes.|plus nombreuses que
+tram stop|l'arrêt de tram|/a.ʁɛ də tʁam/|L'hôtel est à côté d'un arrêt de tram.|arrêt de tram
+discreet|discret|/dis.kʁɛ/|Notre personnel est poli et discret.|discret
+oil leak|la fuite d'huile|/fɥit dɥil/|Le mécanicien a trouvé une fuite d'huile sous la voiture.|fuite d'huile
+clothing line|la ligne de vêtements|/liɲ də vɛt.mɑ̃/|La chanteuse a lancé sa propre ligne de vêtements.|ligne de vêtements
+taxi fare|le prix de la course|/pʁi də la kuʁs/|Le prix de la course jusqu'à l'aéroport était de 40 dollars.|prix de la course
+clinic hours|les heures de consultation|/œʁ də kɔ̃.syl.ta.sjɔ̃/|Les heures de consultation sont de neuf à dix-sept heures.|heures de consultation
+joint venture|la coentreprise|/ko.ɑ̃.tʁə.pʁiz/|Les deux sociétés ont créé une coentreprise.|coentreprise
+antique shop|le magasin d'antiquités|/ma.ɡa.zɛ̃ dɑ̃.ti.ki.te/|J'ai trouvé une vieille horloge dans un magasin d'antiquités.|magasin d'antiquités
+company newsletter|le journal interne|/ʒuʁ.nal ɛ̃.tɛʁn/|Ma photo était dans le journal interne.|journal interne
+bus lane|la voie de bus|/vwa də bys/|Les voitures ne peuvent pas rouler dans la voie de bus.|voie de bus
+driving school|l'auto-école|/o.to.e.kɔl/|Mon fils va à l'auto-école.|auto-école
+demographic|la tranche démographique|/tʁɑ̃ʃ de.mɔ.ɡʁa.fik/|Les adolescents sont notre principale tranche démographique.|tranche démographique
+window table|la table près de la fenêtre|/tabl pʁɛ də la fə.nɛtʁ/|Pourrions-nous avoir une table près de la fenêtre ?|table près de la fenêtre
+street food|la cuisine de rue|/kɥi.zin də ʁy/|Nous avons goûté la cuisine de rue à Bangkok.|cuisine de rue
+fun run|la course solidaire|/kuʁs sɔ.li.dɛʁ/|Notre équipe a participé à une course solidaire de cinq kilomètres.|course solidaire
+takeout container|la boîte à emporter|/bwat a ɑ̃.pɔʁ.te/|Mets les restes dans une boîte à emporter.|boîte à emporter
+hiking boots|les chaussures de randonnée|/ʃo.syʁ də ʁɑ̃.dɔ.ne/|Mets des chaussures de randonnée sur le sentier.|chaussures de randonnée
+class reunion|la réunion d'anciens élèves|/ʁe.y.njɔ̃ dɑ̃.sjɛ̃.z‿e.lɛv/|J'ai revu de vieux amis à la réunion d'anciens élèves.|réunion d'anciens élèves
+exchange student|l'étudiant d'échange|/e.ty.djɑ̃ de.ʃɑ̃ʒ/|Un étudiant d'échange brésilien vit chez nous.|étudiant d'échange
+developer|le promoteur|/pʁɔ.mɔ.tœʁ/|Un promoteur prévoit de construire des maisons sur le terrain.|promoteur
+craftsman|l'artisan|/aʁ.ti.zɑ̃/|La table a été faite par un artisan local.|artisan
+predecessor|le prédécesseur|/pʁe.de.se.sœʁ/|Mon prédécesseur m'a laissé de bonnes notes.|prédécesseur
+debut|les débuts|/de.by/|La chanteuse a fait ses débuts à seize ans.|débuts
+service counter|le comptoir de service|/kɔ̃.twaʁ də sɛʁ.vis/|Demandez des sacs cadeaux au comptoir de service.|comptoir de service
+language school|l'école de langues|/e.kɔl də lɑ̃ɡ/|Elle enseigne le japonais dans une école de langues.|école de langues
+registered mail|le courrier recommandé|/ku.ʁje ʁə.kɔ.mɑ̃.de/|J'ai envoyé le contrat en courrier recommandé.|courrier recommandé
+overwhelming|écrasant|/e.kʁa.zɑ̃/|Le nouveau menu a reçu un accueil écrasant.|écrasant
+cargo plane|l'avion-cargo|/a.vjɔ̃ kaʁ.ɡo/|L'avion-cargo transporte des fruits frais.|avion-cargo
+window cleaner|le laveur de vitres|/la.vœʁ də vitʁ/|Un laveur de vitres travaille sur la tour.|laveur de vitres
+credit history|l'historique de crédit|/is.tɔ.ʁik də kʁe.di/|La banque a vérifié mon historique de crédit.|historique de crédit
+question time|la séance de questions|/se.ɑ̃s də kɛs.tjɔ̃/|Il y aura une séance de questions après l'exposé.|séance de questions
+snow plow|le chasse-neige|/ʃas nɛʒ/|Un chasse-neige a dégagé la route ce matin.|chasse-neige
+bed and breakfast|la chambre d'hôtes|/ʃɑ̃bʁ dot/|Nous avons séjourné dans une chambre d'hôtes au bord de la mer.|chambre d'hôtes
+intermittent|intermittent|/ɛ̃.tɛʁ.mi.tɑ̃/|Il y aura de la pluie intermittente aujourd'hui.|intermittente
+landing gear|le train d'atterrissage|/tʁɛ̃ da.te.ʁi.saʒ/|Le pilote a sorti le train d'atterrissage.|train d'atterrissage
+transit|en transit|/ɑ̃ tʁɑ̃.zit/|Votre colis est en transit.|en transit
+ribbon cutting|l'inauguration officielle|/i.no.ɡy.ʁa.sjɔ̃ ɔ.fi.sjɛl/|Le maire a assisté à l'inauguration officielle.|inauguration officielle
+cold storage|l'entrepôt frigorifique|/ɑ̃.tʁə.po fʁi.ɡɔ.ʁi.fik/|Le poisson est gardé dans l'entrepôt frigorifique.|entrepôt frigorifique
+forklift driver|le cariste|/ka.ʁist/|Le cariste a déplacé les cartons.|cariste
+house wine|le vin maison|/vɛ̃ mɛ.zɔ̃/|Nous avons commandé un verre de vin maison.|vin maison
+country road|la route de campagne|/ʁut də kɑ̃.paɲ/|Nous avons roulé sur une route de campagne tranquille.|route de campagne

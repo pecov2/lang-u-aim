@@ -1,0 +1,100 @@
+bike share|3|tr
+art fair|3|pc
+closing remarks|4|ab
+sidewalk cafe|3|pc
+home page|3|ab
+opening remarks|4|ab
+depend on|3|vb
+fire alarm|3|hm
+onward|5|ad
+coffee filter|3|hm
+emergency room|3|pc
+single room|3|tr
+chronic|5|ad
+mini bar|3|tr
+work order|4|ab
+nominal|5|ad
+cash advance|4|ab
+double-decker bus|3|tr
+lane closure|4|tr
+production cost|4|ab
+microphone stand|3|hm
+weekend shift|4|ab
+institution|5|ab
+farmers market|3|pc
+reserved seat|3|tr
+mail slot|3|hm
+arbitrary|5|ad
+overseas branch|4|pc
+online payment|4|ab
+plastic fork|3|fd
+cell tower|4|pc
+tasting menu|4|fd
+cooperative|5|ad
+shop owner|3|pp
+factory tour|3|pc
+market research|4|ab
+centerpiece|4|ab
+street musician|3|pp
+bank transfer|4|ab
+meeting minutes|4|ab
+gallery opening|4|pc
+open house|3|pc
+portion|4|fd
+roster|4|ab
+package locker|4|pc
+price match|4|ab
+increasingly|4|ad
+flash sale|3|ab
+ice bucket|3|fd
+beach resort|3|pc
+locksmith|3|pp
+pop-up store|4|pc
+ticket stub|3|tr
+bake sale|3|fd
+table setting|3|fd
+cleaning service|4|ab
+coincide|5|vb
+poster board|4|ab
+outnumber|5|vb
+tram stop|3|tr
+discreet|5|ad
+oil leak|3|tr
+clothing line|4|ab
+taxi fare|3|tr
+clinic hours|4|ab
+joint venture|4|ab
+antique shop|3|pc
+company newsletter|4|ab
+bus lane|3|tr
+driving school|3|pc
+demographic|5|ab
+window table|3|fd
+street food|3|fd
+fun run|3|pc
+takeout container|3|fd
+hiking boots|3|cl
+class reunion|3|pp
+exchange student|3|pp
+developer|4|pp
+craftsman|4|pp
+predecessor|5|pp
+debut|4|ab
+service counter|4|pc
+language school|3|pc
+registered mail|4|ab
+overwhelming|4|ad
+cargo plane|3|tr
+window cleaner|3|pp
+credit history|4|ab
+question time|4|ab
+snow plow|3|tr
+bed and breakfast|4|tr
+intermittent|5|ad
+landing gear|4|tr
+transit|4|tr
+ribbon cutting|4|ab
+cold storage|4|ab
+forklift driver|4|pp
+house wine|3|fd
+country road|3|tr
