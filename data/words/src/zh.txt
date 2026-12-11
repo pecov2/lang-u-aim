@@ -5898,3 +5898,103 @@ surveyor|测量员|cèliángyuán|测量员测量了这块地。|测量员
 inspect|查验|cháyàn|官员查验了卡车。|查验
 corner office|转角办公室|zhuǎnjiǎo bàngōngshì|总裁在转角办公室办公。|转角办公室
 user name|用户名|yònghùmíng|输入用户名和密码。|用户名
+tax rate|税率|shuìlǜ|食品的税率是百分之八。|税率
+instruct|吩咐|fēnfù|经理吩咐我们锁好门。|吩咐
+room number|房间号|fángjiānhào|您的房间号是多少？|房间号
+food court|美食广场|měishí guǎngchǎng|我们在商场的美食广场吃了面条。|美食广场
+depict|描绘|miáohuì|这幅画描绘了热闹的市场。|描绘
+shipping fee|运费|yùnfèi|运费是五美元。|运费
+real estate|房地产|fángdìchǎn|她从事房地产工作，卖房子。|房地产
+exhibit hall|展览大厅|zhǎnlǎn dàtīng|新车在展览大厅里。|展览大厅
+hotline|热线电话|rèxiàn diànhuà|有问题就打热线电话。|热线电话
+ground floor|一楼|yī lóu|咖啡馆在一楼。|一楼
+power plant|发电厂|fādiànchǎng|发电厂为城市发电。|发电厂
+sales figures|销售数字|xiāoshòu shùzì|这个月的销售数字上升了。|销售数字
+appraiser|估价师|gūjiàshī|估价师检查了戒指的价值。|估价师
+simultaneous|同时的|tóngshí de|两个会议同时进行。|同时
+priority|优先事项|yōuxiān shìxiàng|安全是我们的首要优先事项。|优先事项
+entitle|使有资格|shǐ yǒu zīgé|这张券使你有资格领一杯免费饮料。|有资格
+order number|订单号|dìngdānhào|请告诉我您的订单号。|订单号
+sales team|销售团队|xiāoshòu tuánduì|销售团队完成了目标。|销售团队
+return policy|退货政策|tuìhuò zhèngcè|那家店的退货政策是三十天内可退。|退货政策
+engineering|工程学|gōngchéngxué|他在大学学了工程学。|工程学
+start date|入职日期|rùzhí rìqī|你的入职日期是四月一日。|入职日期
+reinstate|恢复原职|huīfù yuánzhí|公司让那名员工恢复了原职。|恢复了原职
+menu board|菜单板|càidānbǎn|价格写在菜单板上。|菜单板
+directory|楼层指南|lóucéng zhǐnán|看楼层指南找那家店。|楼层指南
+workplace|工作场所|gōngzuò chǎngsuǒ|我们的工作场所明亮整洁。|工作场所
+subsequent|随后的|suíhòu de|第一次试验失败了，但随后的试验都很顺利。|随后的
+quality control|质量控制|zhìliàng kòngzhì|质量控制部门检查每一个瓶子。|质量控制
+reservation number|预订号|yùdìnghào|在前台出示你的预订号。|预订号
+application form|申请表|shēnqǐngbiǎo|请用钢笔填写申请表。|申请表
+absent|缺席的|quēxí de|今天有两个学生缺席。|缺席
+encounter|遭遇|zāoyù|我们在山路上遭遇了一头熊。|遭遇
+board of directors|董事会|dǒngshìhuì|董事会选出了新总裁。|董事会
+automate|使自动化|shǐ zìdònghuà|工厂实现了包装线的自动化。|自动化
+cash flow|现金流|xiànjīnliú|良好的现金流让小公司得以生存。|现金流
+profit margin|利润率|lìrùnlǜ|咖啡的利润率很高。|利润率
+adjourn|休会|xiūhuì|主席在中午宣布休会。|休会
+gas bill|燃气费账单|ránqìfèi zhàngdān|冬天燃气费账单会变高。|燃气费账单
+daily special|每日特餐|měirì tècān|今天的每日特餐是鱼汤。|每日特餐
+income tax|所得税|suǒdéshuì|所得税从工资里扣除。|所得税
+vice president|副总裁|fù zǒngcái|副总裁发表了讲话。|副总裁
+quarterly report|季度报告|jìdù bàogào|公司今天发布了季度报告。|季度报告
+shareholder|股东|gǔdōng|公司给每位股东寄了信。|股东
+on-site|现场的|xiànchǎng de|那家工厂有一个现场诊所。|现场
+stock price|股价|gǔjià|消息传出后股价上涨了。|股价
+overlook|忽略|hūlüè|我忽略了报告里的一个错误。|忽略
+tax refund|退税|tuìshuì|我拿到了两百美元的退税。|退税
+subordinate|下属|xiàshǔ|经理表扬了她的下属。|下属
+recipient|收件人|shōujiànrén|在箱子上写上收件人的名字。|收件人
+health insurance|医疗保险|yīliáo bǎoxiǎn|这份工作附带医疗保险。|医疗保险
+conflict|时间冲突|shíjiān chōngtū|我周五有时间冲突。|时间冲突
+electronics store|电器商店|diànqì shāngdiàn|我在电器商店买了一台电视。|电器商店
+founder|创始人|chuàngshǐrén|创始人在车库里创办了公司。|创始人
+tourist information|游客咨询处|yóukè zīxúnchù|在游客咨询处拿一张地图。|游客咨询处
+guest list|宾客名单|bīnkè míngdān|我的名字在宾客名单上吗？|宾客名单
+paperwork|文书工作|wénshū gōngzuò|我今天有很多文书工作要完成。|文书工作
+overhaul|大修|dàxiū|旧发动机需要大修。|大修
+maternity leave|产假|chǎnjià|她休产假到春天。|产假
+fuel tank|油箱|yóuxiāng|油箱快空了。|油箱
+passport photo|护照照片|hùzhào zhàopiàn|我在车站拍了护照照片。|护照照片
+cleaning crew|保洁队|bǎojiéduì|保洁队在公司下班后来。|保洁队
+job seeker|求职者|qiúzhízhě|很多求职者来参加了招聘会。|求职者
+patio|露台|lùtái|我们在露台上吃了晚饭。|露台
+yield|产出|chǎnchū|这块田能产出很多大米。|产出
+thank-you note|感谢信|gǎnxièxìn|她在面试后写了感谢信。|感谢信
+freelance|自由职业的|zìyóu zhíyè de|他是一名自由职业摄影师。|自由职业
+limit|限制|xiànzhì|这里的限制速度是每小时四十公里。|限制
+door code|门禁密码|ménjìn mìmǎ|输入门禁密码才能进去。|门禁密码
+event planner|活动策划人|huódòng cèhuàrén|活动策划人为派对挑选了花。|活动策划人
+keypad|数字键盘|shùzì jiànpán|用数字键盘输入数字。|数字键盘
+day pass|一日通票|yīrì tōngpiào|有一日通票就能全天乘坐任何公交车。|一日通票
+action plan|行动计划|xíngdòng jìhuà|我们制定了下个月的行动计划。|行动计划
+board meeting|董事会会议|dǒngshìhuì huìyì|董事会会议九点开始。|董事会会议
+certify|证实|zhèngshí|这份文件证实你通过了课程。|证实
+sales floor|卖场|màichǎng|新员工在卖场工作。|卖场
+workbench|工作台桌|gōngzuò táizhuō|他的工具在工作台桌上。|工作台桌
+factory floor|车间|chējiān|车间里机器在运转。|车间
+aspect|方面|fāngmiàn|价格只是问题的一个方面。|方面
+range|品类|pǐnlèi|那家店的鞋子品类很丰富。|品类
+laptop bag|电脑包|diànnǎobāo|他把电脑放在电脑包里随身带着。|电脑包
+pie chart|饼图|bǐngtú|饼图显示了我们预算的用途。|饼图
+day shift|白班|báibān|她在医院上白班。|白班
+deduct|扣去|kòuqù|银行从我的账户里扣去了手续费。|扣去
+content|内装物|nèizhuāngwù|箱子的内装物容易碎。|内装物
+coffee break|咖啡时间|kāfēi shíjiān|三点我们喝杯咖啡休息一下吧。|咖啡
+annual budget|年度预算|niándù yùsuàn|市政府批准了年度预算。|年度预算
+designate|指定|zhǐdìng|这片区域被指定为停车区。|指定
+copy room|复印室|fùyìnshì|打印机在复印室里。|复印室
+glass door|玻璃门|bōlimén|推开玻璃门进来。|玻璃门
+merit|优点|yōudiǎn|这个计划有很多优点。|优点
+window display|橱窗陈列|chúchuāng chénliè|橱窗陈列着冬季大衣。|橱窗陈列
+vacate|腾出|téngchū|客人必须在中午前腾出房间。|腾出
+master's degree|硕士学位|shuòshì xuéwèi|她有历史学硕士学位。|硕士学位
+board member|董事|dǒngshì|她去年当上了董事。|董事
+desk phone|办公座机|bàngōng zuòjī|开会时办公座机响了。|办公座机
+direct deposit|直接转账|zhíjiē zhuǎnzhàng|我的工资通过直接转账发放。|直接转账
+roof garden|屋顶花园|wūdǐng huāyuán|那家酒店有一个开满鲜花的屋顶花园。|屋顶花园
+advance|预支|yùzhī|他请求预支工资。|预支
+server room|机房|jīfáng|机房保持低温。|机房
+residential area|住宅区|zhùzháiqū|那所学校在一个安静的住宅区里。|住宅区
+discount code|优惠码|yōuhuìmǎ|输入优惠码可以便宜百分之十。|优惠码

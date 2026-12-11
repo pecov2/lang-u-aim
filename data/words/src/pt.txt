@@ -5898,3 +5898,103 @@ surveyor|o agrimensor|/aɡɾimẽˈsoɾ/|Um agrimensor mediu o terreno.|agrimens
 inspect|inspecionar|/ĩspesjoˈnaɾ/|O fiscal inspecionou o caminhão.|inspecionou
 corner office|a sala de canto|/ˈsalɐ dʒi ˈkɐ̃tu/|O presidente trabalha na sala de canto.|sala de canto
 user name|o nome de usuário|/ˈnomi dʒi uzuˈaɾju/|Digite seu nome de usuário e senha.|nome de usuário
+tax rate|a alíquota de imposto|/aˈlikwɔtɐ dʒi ĩˈpostu/|A alíquota de imposto sobre alimentos é de oito por cento.|alíquota de imposto
+instruct|instruir|/ĩstɾuˈiɾ/|O gerente nos instruiu a trancar as portas.|instruiu
+room number|o número do quarto|/ˈnumeɾu du ˈkwaʁtu/|Qual é o número do seu quarto?|número do seu quarto
+food court|a praça de alimentação|/ˈpɾasɐ dʒi alimẽtaˈsɐ̃w̃/|Comemos macarrão na praça de alimentação do shopping.|praça de alimentação
+depict|retratar|/ʁetɾaˈtaɾ/|O quadro retrata um mercado movimentado.|retrata
+shipping fee|a taxa de envio|/ˈtaʃɐ dʒi ẽˈviu/|A taxa de envio é de cinco dólares.|taxa de envio
+real estate|o ramo imobiliário|/ˈʁɐ̃mu imobiliˈaɾju/|Ela trabalha no ramo imobiliário e vende casas.|ramo imobiliário
+exhibit hall|o pavilhão de exposições|/paviˈʎɐ̃w dʒi ispoziˈsõjs/|Os carros novos estão no pavilhão de exposições.|pavilhão de exposições
+hotline|a central de atendimento|/sẽˈtɾaw dʒi atẽdʒiˈmẽtu/|Ligue para a central de atendimento se tiver um problema.|central de atendimento
+ground floor|o térreo|/ˈtɛʁju/|O café fica no térreo.|térreo
+power plant|a usina elétrica|/uˈzinɐ eˈlɛtɾikɐ/|A usina elétrica produz a eletricidade da cidade.|usina elétrica
+sales figures|os números de vendas|/ˈnumeɾus dʒi ˈvẽdɐs/|Os números de vendas subiram este mês.|números de vendas
+appraiser|o avaliador|/avaliaˈdoɾ/|Um avaliador verificou o valor do anel.|avaliador
+simultaneous|simultâneo|/simuwˈtɐ̃nju/|Houve duas reuniões simultâneas.|simultâneas
+priority|a prioridade|/pɾjoɾiˈdadʒi/|A segurança é a nossa maior prioridade.|prioridade
+entitle|dar direito|/daʁ dʒiˈɾejtu/|Este bilhete dá direito a uma bebida grátis.|dá direito
+order number|o número do pedido|/ˈnumeɾu du peˈdʒidu/|Por favor, me diga o número do pedido.|número do pedido
+sales team|a equipe de vendas|/eˈkipi dʒi ˈvẽdɐs/|A equipe de vendas bateu a meta.|equipe de vendas
+return policy|a política de devolução|/poˈlitʃikɐ dʒi devoluˈsɐ̃w̃/|A política de devolução da loja permite 30 dias.|política de devolução
+engineering|a engenharia|/ẽʒeɲaˈɾiɐ/|Ele estudou engenharia na universidade.|engenharia
+start date|a data de início|/ˈdatɐ dʒi iˈnisju/|Sua data de início é 1º de abril.|data de início
+reinstate|readmitir|/ʁeadʒimiˈtʃiɾ/|A empresa readmitiu o funcionário.|readmitiu
+menu board|o quadro do cardápio|/ˈkwadɾu du kaʁˈdapju/|Os preços estão no quadro do cardápio.|quadro do cardápio
+directory|o painel de lojas|/pajˈnɛw dʒi ˈlɔʒɐs/|Veja o painel de lojas para achar a loja.|painel de lojas
+workplace|o local de trabalho|/loˈkaw dʒi tɾaˈbaʎu/|Nosso local de trabalho é claro e limpo.|local de trabalho
+subsequent|subsequente|/subseˈkwẽtʃi/|O primeiro teste falhou, mas os subsequentes foram bem.|subsequentes
+quality control|o controle de qualidade|/kõˈtɾoli dʒi kwaliˈdadʒi/|O controle de qualidade verifica cada garrafa.|controle de qualidade
+reservation number|o número da reserva|/ˈnumeɾu da ʁeˈzɛʁvɐ/|Mostre o número da reserva na recepção.|número da reserva
+application form|a ficha de inscrição|/ˈfiʃɐ dʒi ĩskɾiˈsɐ̃w̃/|Preencha a ficha de inscrição à caneta.|ficha de inscrição
+absent|ausente|/awˈzẽtʃi/|Hoje dois alunos estavam ausentes.|ausentes
+encounter|deparar-se|/depaˈɾaʁsi/|Nós nos deparamos com um urso na trilha.|deparamos
+board of directors|o conselho de administração|/kõˈseʎu dʒi adʒiministɾaˈsɐ̃w̃/|O conselho de administração escolheu um novo presidente.|conselho de administração
+automate|automatizar|/awtomatʃiˈzaɾ/|A fábrica automatizou a linha de embalagem.|automatizou
+cash flow|o fluxo de caixa|/ˈfluksu dʒi ˈkajʃɐ/|Um bom fluxo de caixa mantém viva uma pequena empresa.|fluxo de caixa
+profit margin|a margem de lucratividade|/ˈmaʁʒẽj dʒi lukɾatʃiviˈdadʒi/|A margem de lucratividade do café é alta.|margem de lucratividade
+adjourn|suspender a sessão|/suspẽˈdeɾ a seˈsɐ̃w̃/|O presidente suspendeu a sessão ao meio-dia.|suspendeu a sessão
+gas bill|a conta de gás|/ˈkõtɐ dʒi ɡajs/|A conta de gás sobe no inverno.|conta de gás
+daily special|o prato do dia|/ˈpɾatu du ˈdʒiɐ/|O prato do dia é sopa de peixe.|prato do dia
+income tax|o imposto de renda|/ĩˈpostu dʒi ˈʁẽdɐ/|O imposto de renda é descontado do salário.|imposto de renda
+vice president|o vice-presidente|/visi pɾeziˈdẽtʃi/|O vice-presidente fez um discurso.|vice-presidente
+quarterly report|o relatório trimestral|/ʁelaˈtɔɾju tɾimesˈtɾaw/|A empresa publicou hoje o relatório trimestral.|relatório trimestral
+shareholder|o acionista|/asjoˈnistɐ/|A empresa enviou uma carta a cada acionista.|acionista
+on-site|no local|/nu loˈkaw/|A fábrica tem uma clínica no local.|no local
+stock price|o preço das ações|/ˈpɾesu dɐz aˈsõjs/|O preço das ações subiu depois da notícia.|preço das ações
+overlook|deixar passar|/dejˈʃaʁ paˈsaʁ/|Deixei passar um erro no relatório.|Deixei passar
+tax refund|a restituição de imposto|/ʁestʃituiˈsɐ̃w dʒi ĩˈpostu/|Recebi uma restituição de imposto de 200 dólares.|restituição de imposto
+subordinate|o subordinado|/subɔʁdʒiˈnadu/|A gerente elogiou o subordinado.|subordinado
+recipient|o destinatário|/destʃinaˈtaɾju/|Escreva o nome do destinatário na caixa.|destinatário
+health insurance|o plano de saúde|/ˈplɐnu dʒi saˈudʒi/|O emprego inclui plano de saúde.|plano de saúde
+conflict|o choque de horários|/ˈʃɔki dʒi oˈɾaɾjus/|Tenho um choque de horários na sexta.|choque de horários
+electronics store|a loja de eletrônicos|/ˈlɔʒɐ dʒi eleˈtɾonikus/|Comprei uma TV na loja de eletrônicos.|loja de eletrônicos
+founder|o fundador|/fũdaˈdoɾ/|O fundador começou a empresa na garagem.|fundador
+tourist information|o posto de informações turísticas|/ˈpostu dʒi ĩfoʁmaˈsõjs tuˈɾistʃikɐs/|Peça um mapa no posto de informações turísticas.|posto de informações turísticas
+guest list|a lista de convidados|/ˈlistɐ dʒi kõviˈdadus/|Meu nome está na lista de convidados?|lista de convidados
+paperwork|a papelada|/papeˈladɐ/|Tenho muita papelada para terminar hoje.|papelada
+overhaul|a revisão geral|/ʁeviˈzɐ̃w ʒeˈɾaw/|O motor velho precisa de uma revisão geral.|revisão geral
+maternity leave|a licença-maternidade|/liˈsẽsɐ mateʁniˈdadʒi/|Ela está de licença-maternidade até a primavera.|licença-maternidade
+fuel tank|o tanque de combustível|/ˈtɐ̃ki dʒi kõbusˈtʃivew/|O tanque de combustível está quase vazio.|tanque de combustível
+passport photo|a foto para passaporte|/ˈfɔtu paɾɐ pasaˈpɔʁtʃi/|Tirei a foto para passaporte na estação.|foto para passaporte
+cleaning crew|a equipe de limpeza|/eˈkipi dʒi lĩˈpezɐ/|A equipe de limpeza vem depois que o escritório fecha.|equipe de limpeza
+job seeker|o candidato a emprego|/kɐ̃dʒiˈdatu a ẽˈpɾeɡu/|Muitos candidatos a emprego vieram à feira.|candidatos a emprego
+patio|o pátio|/ˈpatʃju/|Jantamos no pátio.|pátio
+yield|render|/ʁẽˈdeɾ/|Este campo rende muito arroz.|rende
+thank-you note|o bilhete de agradecimento|/biˈʎetʃi dʒi aɡɾadesiˈmẽtu/|Ela escreveu um bilhete de agradecimento após a entrevista.|bilhete de agradecimento
+freelance|autônomo|/awˈtonumu/|Ele é fotógrafo autônomo.|autônomo
+limit|o limite|/liˈmitʃi/|O limite de velocidade aqui é de 40 quilômetros por hora.|limite
+door code|o código da porta|/ˈkɔdʒiɡu da ˈpɔʁtɐ/|Digite o código da porta para entrar.|código da porta
+event planner|o organizador de eventos|/oʁɡanizaˈdoɾ dʒi eˈvẽtus/|O organizador de eventos escolheu as flores da festa.|organizador de eventos
+keypad|o teclado numérico|/teˈkladu nuˈmɛɾiku/|Digite os números no teclado numérico.|teclado numérico
+day pass|o passe diário|/ˈpasi dʒiˈaɾju/|Com o passe diário você pega qualquer ônibus o dia todo.|passe diário
+action plan|o plano de ação|/ˈplɐnu dʒi aˈsɐ̃w̃/|Fizemos um plano de ação para o mês que vem.|plano de ação
+board meeting|a reunião do conselho|/ʁewniˈɐ̃w du kõˈseʎu/|A reunião do conselho começa às nove.|reunião do conselho
+certify|certificar|/seʁtʃifiˈkaɾ/|Este documento certifica que você passou no curso.|certifica
+sales floor|o salão de vendas|/saˈlɐ̃w dʒi ˈvẽdɐs/|Os novos funcionários trabalham no salão de vendas.|salão de vendas
+workbench|a bancada|/bɐ̃ˈkadɐ/|As ferramentas dele estão na bancada.|bancada
+factory floor|o chão de fábrica|/ʃɐ̃w dʒi ˈfabɾikɐ/|As máquinas funcionam no chão de fábrica.|chão de fábrica
+aspect|o aspecto|/asˈpɛktu/|O preço é só um aspecto do problema.|aspecto
+range|o sortimento|/soʁtʃiˈmẽtu/|A loja tem um amplo sortimento de sapatos.|sortimento
+laptop bag|a bolsa para notebook|/ˈbowsɐ paɾɐ notʃiˈbuki/|Ele carrega o computador numa bolsa para notebook.|bolsa para notebook
+pie chart|o gráfico de pizza|/ˈɡɾafiku dʒi ˈpitsɐ/|O gráfico de pizza mostra como gastamos o orçamento.|gráfico de pizza
+day shift|o turno diurno|/ˈtuʁnu dʒiˈuʁnu/|Ela trabalha no turno diurno no hospital.|turno diurno
+deduct|descontar|/deskõˈtaɾ/|O banco descontou uma taxa da minha conta.|descontou
+content|o conteúdo|/kõteˈudu/|O conteúdo da caixa é frágil.|conteúdo
+coffee break|o intervalo para o café|/ĩteʁˈvalu paɾɐ u kaˈfɛ/|Vamos fazer um intervalo para o café às três.|intervalo para o café
+annual budget|o orçamento anual|/oʁsaˈmẽtu anuˈaw/|A cidade aprovou o orçamento anual.|orçamento anual
+designate|destinar|/destʃiˈnaɾ/|Esta área é destinada a estacionamento.|destinada
+copy room|a sala de cópias|/ˈsalɐ dʒi ˈkɔpjɐs/|A impressora fica na sala de cópias.|sala de cópias
+glass door|a porta de vidro|/ˈpɔʁtɐ dʒi ˈvidɾu/|Empurre a porta de vidro para entrar.|porta de vidro
+merit|o mérito|/ˈmɛɾitu/|O plano tem muitos méritos.|méritos
+window display|a vitrine|/viˈtɾini/|A vitrine mostra casacos de inverno.|vitrine
+vacate|desocupar|/dezokuˈpaɾ/|Os hóspedes devem desocupar o quarto até o meio-dia.|desocupar
+master's degree|o mestrado|/mesˈtɾadu/|Ela tem mestrado em história.|mestrado
+board member|a conselheira|/kõseˈʎejɾɐ/|Ela virou conselheira no ano passado.|conselheira
+desk phone|o telefone de mesa|/teleˈfoni dʒi ˈmezɐ/|O telefone de mesa tocou durante a reunião.|telefone de mesa
+direct deposit|o depósito em conta|/deˈpɔzitu ẽj ˈkõtɐ/|Meu salário é pago por depósito em conta.|depósito em conta
+roof garden|o jardim no terraço|/ʒaʁˈdʒĩ nu teˈʁasu/|O hotel tem um jardim no terraço com flores.|jardim no terraço
+advance|o adiantamento|/adʒiɐ̃taˈmẽtu/|Ele pediu um adiantamento do salário.|adiantamento
+server room|a sala de servidores|/ˈsalɐ dʒi seʁviˈdoɾis/|A sala de servidores é mantida fria.|sala de servidores
+residential area|o bairro residencial|/ˈbajʁu ʁeziˈdẽsjaw/|A escola fica num bairro residencial tranquilo.|bairro residencial
+discount code|o código de desconto|/ˈkɔdʒiɡu dʒi dʒisˈkõtu/|Digite o código de desconto para economizar dez por cento.|código de desconto

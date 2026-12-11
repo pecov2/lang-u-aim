@@ -1,0 +1,100 @@
+tax rate|4|ab
+instruct|4|vb
+room number|3|tr
+food court|3|pc
+depict|5|vb
+shipping fee|3|ab
+real estate|4|ab
+exhibit hall|4|pc
+hotline|4|ab
+ground floor|3|pc
+power plant|3|pc
+sales figures|4|ab
+appraiser|4|pp
+simultaneous|5|ad
+priority|4|ab
+entitle|5|vb
+order number|3|ab
+sales team|4|pp
+return policy|4|ab
+engineering|4|ab
+start date|3|ab
+reinstate|5|vb
+menu board|3|fd
+directory|4|ab
+workplace|3|pc
+subsequent|5|ad
+quality control|4|ab
+reservation number|3|ab
+application form|3|ab
+absent|3|ad
+encounter|4|vb
+board of directors|4|pp
+automate|4|vb
+cash flow|4|ab
+profit margin|4|ab
+adjourn|5|vb
+gas bill|3|hm
+daily special|3|fd
+income tax|4|ab
+vice president|4|pp
+quarterly report|4|ab
+shareholder|4|pp
+on-site|4|ad
+stock price|4|ab
+overlook|5|vb
+tax refund|4|ab
+subordinate|5|pp
+recipient|4|pp
+health insurance|4|ab
+conflict|4|ab
+electronics store|4|pc
+founder|4|pp
+tourist information|4|tr
+guest list|3|pp
+paperwork|4|ab
+overhaul|5|ab
+maternity leave|4|tm
+fuel tank|4|tr
+passport photo|3|tr
+cleaning crew|4|pp
+job seeker|4|pp
+patio|4|hm
+yield|5|vb
+thank-you note|3|sc
+freelance|4|ad
+limit|3|ab
+door code|3|hm
+event planner|4|pp
+keypad|3|hm
+day pass|3|tr
+action plan|4|ab
+board meeting|4|pc
+certify|5|vb
+sales floor|4|pc
+workbench|3|hm
+factory floor|4|pc
+aspect|5|ab
+range|4|ab
+laptop bag|3|cl
+pie chart|3|sc
+day shift|3|tm
+deduct|4|vb
+content|3|ab
+coffee break|3|fd
+annual budget|4|ab
+designate|5|vb
+copy room|3|pc
+glass door|3|hm
+merit|5|ab
+window display|4|pc
+vacate|5|vb
+master's degree|4|sc
+board member|4|pp
+desk phone|3|hm
+direct deposit|4|ab
+roof garden|3|pc
+advance|4|ab
+server room|4|pc
+residential area|4|pc
+discount code|3|ab

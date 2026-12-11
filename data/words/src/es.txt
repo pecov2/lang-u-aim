@@ -5898,3 +5898,103 @@ surveyor|el topógrafo|/toˈpo.ɣɾa.fo/|Un topógrafo midió el terreno.|topóg
 inspect|inspeccionar|/ins.pek.θjoˈnaɾ/|El agente inspeccionó el camión.|inspeccionó
 corner office|el despacho de la esquina|/desˈpa.tʃo ðe la esˈki.na/|El presidente trabaja en el despacho de la esquina.|despacho de la esquina
 user name|el nombre de usuario|/ˈnom.bɾe ðe u.suˈa.ɾjo/|Introduce tu nombre de usuario y contraseña.|nombre de usuario
+tax rate|el tipo impositivo|/ˈti.po im.po.siˈti.βo/|El tipo impositivo de los alimentos es del ocho por ciento.|tipo impositivo
+instruct|dar instrucciones|/daɾ ins.tɾukˈθjo.nes/|El gerente nos dio instrucciones de cerrar las puertas con llave.|dio instrucciones
+room number|el número de habitación|/ˈnu.me.ɾo ðe a.βi.taˈθjon/|¿Cuál es su número de habitación?|número de habitación
+food court|la zona de restaurantes|/ˈθo.na ðe res.tau̯ˈɾan.tes/|Comimos fideos en la zona de restaurantes del centro comercial.|zona de restaurantes
+depict|retratar|/re.tɾaˈtaɾ/|El cuadro retrata un mercado concurrido.|retrata
+shipping fee|los gastos de envío|/ˈɡas.tos ðe emˈbi.o/|Los gastos de envío son de cinco dólares.|gastos de envío
+real estate|el sector inmobiliario|/sekˈtoɾ im.mo.βiˈlja.ɾjo/|Trabaja en el sector inmobiliario y vende casas.|sector inmobiliario
+exhibit hall|la sala de exposiciones|/ˈsa.la ðe eks.po.siˈθjo.nes/|Los coches nuevos están en la sala de exposiciones.|sala de exposiciones
+hotline|la línea de atención|/ˈli.ne.a ðe a.tenˈθjon/|Llama a la línea de atención si tienes un problema.|línea de atención
+ground floor|la planta baja|/ˈplan.ta ˈβa.xa/|La cafetería está en la planta baja.|planta baja
+power plant|la central eléctrica|/θenˈtɾal eˈlek.tɾi.ka/|La central eléctrica produce la electricidad de la ciudad.|central eléctrica
+sales figures|las cifras de ventas|/ˈθi.fɾas ðe ˈβen.tas/|Las cifras de ventas subieron este mes.|cifras de ventas
+appraiser|el tasador|/ta.saˈðoɾ/|Un tasador comprobó el valor del anillo.|tasador
+simultaneous|simultáneo|/si.mulˈta.ne.o/|Hubo dos reuniones simultáneas.|simultáneas
+priority|la prioridad|/pɾi.o.ɾiˈðað/|La seguridad es nuestra máxima prioridad.|prioridad
+entitle|dar derecho|/daɾ ðeˈɾe.tʃo/|Este billete te da derecho a una bebida gratis.|da derecho
+order number|el número de pedido|/ˈnu.me.ɾo ðe peˈði.ðo/|Dígame su número de pedido, por favor.|número de pedido
+sales team|el equipo de ventas|/eˈki.po ðe ˈβen.tas/|El equipo de ventas alcanzó su objetivo.|equipo de ventas
+return policy|la política de devoluciones|/poˈli.ti.ka ðe ðe.βo.luˈθjo.nes/|La política de devoluciones de la tienda permite 30 días.|política de devoluciones
+engineering|la ingeniería|/in.xe.nje.ˈɾi.a/|Estudió ingeniería en la universidad.|ingeniería
+start date|la fecha de incorporación|/ˈfe.tʃa ðe iŋ.koɾ.po.ɾaˈθjon/|Tu fecha de incorporación es el 1 de abril.|fecha de incorporación
+reinstate|readmitir|/re.að.miˈtiɾ/|La empresa readmitió al trabajador.|readmitió
+menu board|la pizarra del menú|/piˈθa.ra ðel meˈnu/|Los precios están en la pizarra del menú.|pizarra del menú
+directory|el directorio|/di.ɾekˈto.ɾjo/|Mira el directorio para encontrar la tienda.|directorio
+workplace|el lugar de trabajo|/luˈɣaɾ ðe tɾaˈβa.xo/|Nuestro lugar de trabajo es luminoso y limpio.|lugar de trabajo
+subsequent|posterior|/pos.teˈɾjoɾ/|La primera prueba falló, pero las posteriores salieron bien.|posteriores
+quality control|el control de calidad|/konˈtɾol de ka.liˈðað/|El control de calidad revisa cada botella.|control de calidad
+reservation number|el número de reserva|/ˈnu.me.ɾo ðe reˈseɾ.βa/|Muestra tu número de reserva en recepción.|número de reserva
+application form|el formulario de solicitud|/foɾ.muˈla.ɾjo ðe so.li.θiˈtuð/|Rellena el formulario de solicitud con bolígrafo.|formulario de solicitud
+absent|ausente|/au̯ˈsen.te/|Hoy dos alumnos estaban ausentes.|ausentes
+encounter|toparse con|/toˈpaɾ.se kon/|Nos topamos con un oso en el sendero.|topamos
+board of directors|el consejo de administración|/konˈse.xo ðe að.mi.nis.tɾaˈθjon/|El consejo de administración eligió un nuevo presidente.|consejo de administración
+automate|automatizar|/au̯.to.ma.tiˈθaɾ/|La fábrica automatizó la línea de embalaje.|automatizó
+cash flow|el flujo de caja|/ˈflu.xo ðe ˈka.xa/|Un buen flujo de caja mantiene viva a una pequeña empresa.|flujo de caja
+profit margin|el margen de ganancia|/ˈmaɾ.xen de ɣaˈnan.θja/|El margen de ganancia del café es alto.|margen de ganancia
+adjourn|levantar la sesión|/le.βanˈtaɾ la seˈsjon/|La presidenta levantó la sesión a mediodía.|levantó la sesión
+gas bill|la factura del gas|/fakˈtu.ɾa ðel ɡas/|La factura del gas sube en invierno.|factura del gas
+daily special|el plato del día|/ˈpla.to ðel ˈdi.a/|El plato del día es sopa de pescado.|plato del día
+income tax|el impuesto sobre la renta|/imˈpwes.to ˈso.βɾe la ˈren.ta/|El impuesto sobre la renta se descuenta del sueldo.|impuesto sobre la renta
+vice president|el vicepresidente|/bi.θe.pɾe.siˈðen.te/|El vicepresidente dio un discurso.|vicepresidente
+quarterly report|el informe trimestral|/inˈfoɾ.me tɾi.mesˈtɾal/|La empresa publicó hoy su informe trimestral.|informe trimestral
+shareholder|el accionista|/ak.θjoˈnis.ta/|La empresa envió una carta a cada accionista.|accionista
+on-site|in situ|/in ˈsi.tu/|La fábrica tiene una clínica in situ.|in situ
+stock price|el precio de la acción|/ˈpɾe.θjo ðe la akˈθjon/|El precio de la acción subió tras la noticia.|precio de la acción
+overlook|pasar por alto|/paˈsaɾ poɾ ˈal.to/|Pasé por alto un error en el informe.|Pasé por alto
+tax refund|la devolución de impuestos|/de.βo.luˈθjon de imˈpwes.tos/|Recibí una devolución de impuestos de 200 dólares.|devolución de impuestos
+subordinate|el subordinado|/su.βoɾ.ðiˈna.ðo/|La gerente elogió a su subordinado.|subordinado
+recipient|el destinatario|/des.ti.naˈta.ɾjo/|Escribe el nombre del destinatario en la caja.|destinatario
+health insurance|el seguro médico|/seˈɣu.ɾo ˈme.ði.ko/|El trabajo incluye seguro médico.|seguro médico
+conflict|el solapamiento|/so.la.paˈmjen.to/|Tengo un solapamiento de horario el viernes.|solapamiento
+electronics store|la tienda de electrónica|/ˈtjen.da ðe e.lekˈtɾo.ni.ka/|Compré un televisor en la tienda de electrónica.|tienda de electrónica
+founder|el fundador|/fun.daˈðoɾ/|El fundador empezó la empresa en su garaje.|fundador
+tourist information|la oficina de turismo|/o.fiˈθi.na ðe tuˈɾis.mo/|Pide un mapa en la oficina de turismo.|oficina de turismo
+guest list|la lista de invitados|/ˈlis.ta ðe im.biˈta.ðos/|¿Está mi nombre en la lista de invitados?|lista de invitados
+paperwork|el papeleo|/pa.peˈle.o/|Hoy tengo mucho papeleo que terminar.|papeleo
+overhaul|la revisión completa|/re.βiˈsjon komˈple.ta/|El motor viejo necesita una revisión completa.|revisión completa
+maternity leave|la baja por maternidad|/ˈba.xa poɾ ma.teɾ.niˈðað/|Está de baja por maternidad hasta la primavera.|baja por maternidad
+fuel tank|el depósito de combustible|/deˈpo.si.to ðe kom.busˈti.βle/|El depósito de combustible está casi vacío.|depósito de combustible
+passport photo|la foto de pasaporte|/ˈfo.to ðe pa.saˈpoɾ.te/|Me hice la foto de pasaporte en la estación.|foto de pasaporte
+cleaning crew|el equipo de limpieza|/eˈki.po ðe limˈpje.θa/|El equipo de limpieza viene cuando cierra la oficina.|equipo de limpieza
+job seeker|el demandante de empleo|/de.manˈdan.te ðe emˈple.o/|Muchos demandantes de empleo vinieron a la feria.|demandantes de empleo
+patio|el patio|/ˈpa.tjo/|Cenamos en el patio.|patio
+yield|rendir|/renˈdiɾ/|Este campo rinde mucho arroz.|rinde
+thank-you note|la nota de agradecimiento|/ˈno.ta ðe a.ɣɾa.ðe.θiˈmjen.to/|Escribió una nota de agradecimiento después de la entrevista.|nota de agradecimiento
+freelance|autónomo|/au̯ˈto.no.mo/|Es fotógrafo autónomo.|autónomo
+limit|el límite|/ˈli.mi.te/|El límite de velocidad aquí es de 40 kilómetros por hora.|límite
+door code|el código de la puerta|/ˈko.ði.ɣo ðe la ˈpweɾ.ta/|Introduce el código de la puerta para entrar.|código de la puerta
+event planner|el organizador de eventos|/oɾ.ɣa.ni.θaˈðoɾ ðe eˈβen.tos/|El organizador de eventos eligió las flores de la fiesta.|organizador de eventos
+keypad|el teclado numérico|/teˈkla.ðo nuˈme.ɾi.ko/|Escribe los números en el teclado numérico.|teclado numérico
+day pass|el abono de un día|/aˈβo.no ðe un ˈdi.a/|Con el abono de un día puedes usar cualquier autobús todo el día.|abono de un día
+action plan|el plan de acción|/plan de akˈθjon/|Hicimos un plan de acción para el mes que viene.|plan de acción
+board meeting|la reunión del consejo|/re.uˈnjon del konˈse.xo/|La reunión del consejo empieza a las nueve.|reunión del consejo
+certify|certificar|/θeɾ.ti.fiˈkaɾ/|Este documento certifica que aprobaste el curso.|certifica
+sales floor|la zona de venta|/ˈθo.na ðe ˈβen.ta/|El personal nuevo trabaja en la zona de venta.|zona de venta
+workbench|el banco de trabajo|/ˈbaŋ.ko ðe tɾaˈβa.xo/|Sus herramientas están en el banco de trabajo.|banco de trabajo
+factory floor|la planta de producción|/ˈplan.ta ðe pɾo.ðukˈθjon/|Las máquinas funcionan en la planta de producción.|planta de producción
+aspect|el aspecto|/asˈpek.to/|El precio es solo un aspecto del problema.|aspecto
+range|el surtido|/suɾˈti.ðo/|La tienda tiene un amplio surtido de zapatos.|surtido
+laptop bag|el maletín para portátil|/ma.leˈtin ˈpa.ɾa poɾˈta.til/|Lleva el ordenador en un maletín para portátil.|maletín para portátil
+pie chart|el gráfico circular|/ˈɡɾa.fi.ko θiɾ.kuˈlaɾ/|El gráfico circular muestra en qué gastamos el presupuesto.|gráfico circular
+day shift|el turno de día|/ˈtuɾ.no ðe ˈði.a/|Trabaja en el turno de día en el hospital.|turno de día
+deduct|descontar|/des.konˈtaɾ/|El banco descontó una comisión de mi cuenta.|descontó
+content|el contenido|/kon.teˈni.ðo/|El contenido de la caja es frágil.|contenido
+coffee break|la pausa para el café|/ˈpau̯.sa ˈpa.ɾa el kaˈfe/|Hagamos una pausa para el café a las tres.|pausa para el café
+annual budget|el presupuesto anual|/pɾe.suˈpwes.to aˈnwal/|La ciudad aprobó su presupuesto anual.|presupuesto anual
+designate|designar|/de.siɣˈnaɾ/|Esta zona está designada para aparcar.|designada
+copy room|la sala de fotocopias|/ˈsa.la ðe fo.toˈko.pjas/|La impresora está en la sala de fotocopias.|sala de fotocopias
+glass door|la puerta de cristal|/ˈpweɾ.ta ðe kɾisˈtal/|Empuja la puerta de cristal para entrar.|puerta de cristal
+merit|el mérito|/ˈme.ɾi.to/|El plan tiene muchos méritos.|méritos
+window display|el escaparate|/es.ka.paˈɾa.te/|El escaparate muestra abrigos de invierno.|escaparate
+vacate|desalojar|/de.sa.loˈxaɾ/|Los huéspedes deben desalojar la habitación antes del mediodía.|desalojar
+master's degree|el máster|/ˈmas.teɾ/|Tiene un máster en historia.|máster
+board member|la consejera|/kon.seˈxe.ɾa/|El año pasado se hizo consejera.|consejera
+desk phone|el teléfono de escritorio|/teˈle.fo.no ðe es.kɾiˈto.ɾjo/|El teléfono de escritorio sonó durante la reunión.|teléfono de escritorio
+direct deposit|el depósito directo|/deˈpo.si.to ðiˈɾek.to/|Mi sueldo se paga por depósito directo.|depósito directo
+roof garden|el jardín en la azotea|/xaɾˈðin en la a.θoˈte.a/|El hotel tiene un jardín en la azotea con flores.|jardín en la azotea
+advance|el anticipo|/an.tiˈθi.po/|Pidió un anticipo de su sueldo.|anticipo
+server room|la sala de servidores|/ˈsa.la ðe seɾ.βiˈðo.ɾes/|La sala de servidores se mantiene fría.|sala de servidores
+residential area|la zona residencial|/ˈθo.na re.si.ðenˈθjal/|La escuela está en una zona residencial tranquila.|zona residencial
+discount code|el código de descuento|/ˈko.ði.ɣo ðe ðesˈkwen.to/|Introduce el código de descuento para ahorrar un diez por ciento.|código de descuento

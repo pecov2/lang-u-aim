@@ -5898,3 +5898,103 @@ surveyor|der Landvermesser|/ˈlantfɛɐ̯ˌmɛsɐ/|Ein Landvermesser vermaß das
 inspect|kontrollieren|/kɔntʁɔˈliːʁən/|Der Beamte kontrollierte den Lkw.|kontrollierte
 corner office|das Eckbüro|/ˈɛkbyˌʁoː/|Der Präsident arbeitet im Eckbüro.|Eckbüro
 user name|der Benutzername|/bəˈnʊt͡sɐˌnaːmə/|Gib deinen Benutzernamen und dein Passwort ein.|Benutzernamen
+tax rate|der Steuersatz|/ˈʃtɔɪ̯ɐˌzat͡s/|Der Steuersatz auf Lebensmittel beträgt acht Prozent.|Steuersatz
+instruct|anweisen|/ˈanˌvaɪ̯zn̩/|Der Chef wies uns an, die Türen abzuschließen.|wies
+room number|die Zimmernummer|/ˈt͡sɪmɐˌnʊmɐ/|Wie ist Ihre Zimmernummer?|Zimmernummer
+food court|der Food-Court|/ˈfuːtkɔːɐ̯t/|Wir aßen Nudeln im Food-Court des Einkaufszentrums.|Food-Court
+depict|darstellen|/ˈdaːɐ̯ˌʃtɛlən/|Das Gemälde stellt einen belebten Markt dar.|stellt
+shipping fee|die Versandkosten|/fɛɐ̯ˈzantˌkɔstn̩/|Die Versandkosten betragen fünf Dollar.|Versandkosten
+real estate|die Immobilien|/ɪmoˈbiːli̯ən/|Sie arbeitet in der Immobilienbranche und verkauft Häuser.|Immobilienbranche
+exhibit hall|die Ausstellungshalle|/ˈaʊ̯sʃtɛlʊŋsˌhalə/|Die neuen Autos stehen in der Ausstellungshalle.|Ausstellungshalle
+hotline|die Hotline|/ˈhɔtlaɪ̯n/|Ruf die Hotline an, wenn du ein Problem hast.|Hotline
+ground floor|das Erdgeschoss|/ˈeːɐ̯tɡəˌʃɔs/|Das Café ist im Erdgeschoss.|Erdgeschoss
+power plant|das Kraftwerk|/ˈkʁaftˌvɛʁk/|Das Kraftwerk erzeugt Strom für die Stadt.|Kraftwerk
+sales figures|die Verkaufszahlen|/fɛɐ̯ˈkaʊ̯fsˌt͡saːlən/|Die Verkaufszahlen stiegen diesen Monat.|Verkaufszahlen
+appraiser|der Gutachter|/ˈɡuːtˌʔaxtɐ/|Ein Gutachter prüfte den Wert des Rings.|Gutachter
+simultaneous|gleichzeitig|/ˈɡlaɪ̯çˌt͡saɪ̯tɪç/|Es gab zwei gleichzeitige Besprechungen.|gleichzeitige
+priority|die Priorität|/pʁi̯oʁiˈtɛːt/|Sicherheit hat für uns höchste Priorität.|Priorität
+entitle|berechtigen|/bəˈʁɛçtɪɡn̩/|Dieser Bon berechtigt dich zu einem Gratisgetränk.|berechtigt
+order number|die Bestellnummer|/bəˈʃtɛlˌnʊmɐ/|Bitte nennen Sie mir Ihre Bestellnummer.|Bestellnummer
+sales team|das Vertriebsteam|/fɛɐ̯ˈtʁiːpsˌtiːm/|Das Vertriebsteam erreichte sein Ziel.|Vertriebsteam
+return policy|die Rückgaberegelung|/ˈʁʏkɡaːbəˌʁeːɡəlʊŋ/|Die Rückgaberegelung des Ladens erlaubt 30 Tage.|Rückgaberegelung
+engineering|die Ingenieurwissenschaft|/ɪnʒeˈni̯øːɐ̯ˌvɪsn̩ʃaft/|Er studierte Ingenieurwissenschaft an der Uni.|Ingenieurwissenschaft
+start date|das Eintrittsdatum|/ˈaɪ̯ntʁɪt͡sˌdaːtʊm/|Ihr Eintrittsdatum ist der 1. April.|Eintrittsdatum
+reinstate|wiedereinstellen|/ˈviːdɐʔaɪ̯nˌʃtɛlən/|Die Firma stellte den Mitarbeiter wieder ein.|stellte den Mitarbeiter wieder ein
+menu board|die Menütafel|/meˈnyːˌtaːfl̩/|Die Preise stehen auf der Menütafel.|Menütafel
+directory|die Übersichtstafel|/ˈyːbɐzɪçt͡sˌtaːfl̩/|Schau auf die Übersichtstafel, um den Laden zu finden.|Übersichtstafel
+workplace|die Arbeitsstätte|/ˈaʁbaɪ̯t͡sˌʃtɛtə/|Unsere Arbeitsstätte ist hell und sauber.|Arbeitsstätte
+subsequent|nachfolgend|/ˈnaːxˌfɔlɡn̩t/|Der erste Test schlug fehl, aber die nachfolgenden Tests liefen gut.|nachfolgenden
+quality control|die Qualitätskontrolle|/kvaliˈtɛːt͡skɔnˌtʁɔlə/|Die Qualitätskontrolle prüft jede Flasche.|Qualitätskontrolle
+reservation number|die Reservierungsnummer|/ʁezɛʁˈviːʁʊŋsˌnʊmɐ/|Zeig deine Reservierungsnummer an der Rezeption.|Reservierungsnummer
+application form|das Antragsformular|/ˈantʁaːksfɔʁmuˌlaːɐ̯/|Füll das Antragsformular mit Kuli aus.|Antragsformular
+absent|abwesend|/ˈapˌveːzn̩t/|Heute waren zwei Schüler abwesend.|abwesend
+encounter|begegnen|/bəˈɡeːɡnən/|Wir begegneten einem Bären auf dem Weg.|begegneten
+board of directors|der Vorstand|/ˈfoːɐ̯ˌʃtant/|Der Vorstand wählte einen neuen Präsidenten.|Vorstand
+automate|automatisieren|/aʊ̯tomatiˈziːʁən/|Die Fabrik automatisierte die Verpackungslinie.|automatisierte
+cash flow|der Cashflow|/ˈkɛʃfloʊ̯/|Ein guter Cashflow hält eine kleine Firma am Leben.|Cashflow
+profit margin|die Gewinnspanne|/ɡəˈvɪnˌʃpanə/|Die Gewinnspanne bei Kaffee ist hoch.|Gewinnspanne
+adjourn|vertagen|/fɛɐ̯ˈtaːɡn̩/|Die Vorsitzende vertagte die Sitzung um zwölf.|vertagte
+gas bill|die Gasrechnung|/ˈɡaːsˌʁɛçnʊŋ/|Die Gasrechnung steigt im Winter.|Gasrechnung
+daily special|das Tagesgericht|/ˈtaːɡəsɡəˌʁɪçt/|Das Tagesgericht ist heute Fischsuppe.|Tagesgericht
+income tax|die Einkommensteuer|/ˈaɪ̯nkɔmənˌʃtɔɪ̯ɐ/|Die Einkommensteuer wird vom Gehalt abgezogen.|Einkommensteuer
+vice president|der Vizepräsident|/ˈfiːt͡səpʁɛziˌdɛnt/|Der Vizepräsident hielt eine Rede.|Vizepräsident
+quarterly report|der Quartalsbericht|/kvaʁˈtaːlsbəˌʁɪçt/|Die Firma veröffentlichte heute ihren Quartalsbericht.|Quartalsbericht
+shareholder|der Aktionär|/akt͡si̯oˈnɛːɐ̯/|Die Firma schickte jedem Aktionär einen Brief.|Aktionär
+on-site|betriebseigen|/bəˈtʁiːpsˌʔaɪ̯ɡn̩/|Die Fabrik hat eine betriebseigene Klinik.|betriebseigene
+stock price|der Aktienkurs|/ˈakt͡si̯ənˌkʊʁs/|Der Aktienkurs stieg nach der Nachricht.|Aktienkurs
+overlook|übersehen|/yːbɐˈzeːən/|Ich habe einen Fehler im Bericht übersehen.|übersehen
+tax refund|die Steuerrückerstattung|/ˈʃtɔɪ̯ɐʁʏkʔɛɐ̯ˌʃtatʊŋ/|Ich bekam eine Steuerrückerstattung von 200 Dollar.|Steuerrückerstattung
+subordinate|der Untergebene|/ˈʊntɐɡəˌbeːnə/|Die Chefin lobte ihren Untergebenen.|Untergebenen
+recipient|der Empfänger|/ɛmˈpfɛŋɐ/|Schreib den Namen des Empfängers auf die Kiste.|Empfängers
+health insurance|die Krankenversicherung|/ˈkʁaŋkn̩fɛɐ̯ˌzɪçəʁʊŋ/|Die Stelle beinhaltet eine Krankenversicherung.|Krankenversicherung
+conflict|die Terminüberschneidung|/tɛʁˈmiːnʔyːbɐˌʃnaɪ̯dʊŋ/|Am Freitag habe ich eine Terminüberschneidung.|Terminüberschneidung
+electronics store|der Elektronikmarkt|/elɛkˈtʁoːnɪkˌmaʁkt/|Ich kaufte einen Fernseher im Elektronikmarkt.|Elektronikmarkt
+founder|der Gründer|/ˈɡʁʏndɐ/|Der Gründer startete die Firma in seiner Garage.|Gründer
+tourist information|die Touristeninformation|/tuˈʁɪstn̩ʔɪnfɔʁmaˌt͡si̯oːn/|Hol dir eine Karte bei der Touristeninformation.|Touristeninformation
+guest list|die Gästeliste|/ˈɡɛstəˌlɪstə/|Steht mein Name auf der Gästeliste?|Gästeliste
+paperwork|der Papierkram|/paˈpiːɐ̯ˌkʁaːm/|Ich habe heute viel Papierkram zu erledigen.|Papierkram
+overhaul|die Generalüberholung|/ɡenəˈʁaːlʔyːbɐˌhoːlʊŋ/|Der alte Motor braucht eine Generalüberholung.|Generalüberholung
+maternity leave|der Mutterschaftsurlaub|/ˈmʊtɐʃaft͡sˌʔuːɐ̯laʊ̯p/|Sie ist bis zum Frühling im Mutterschaftsurlaub.|Mutterschaftsurlaub
+fuel tank|der Tank|/taŋk/|Der Tank ist fast leer.|Tank
+passport photo|das Passfoto|/ˈpasˌfoːto/|Ich ließ mein Passfoto am Bahnhof machen.|Passfoto
+cleaning crew|der Reinigungstrupp|/ˈʁaɪ̯nɪɡʊŋsˌtʁʊp/|Der Reinigungstrupp kommt, wenn das Büro schließt.|Reinigungstrupp
+job seeker|der Arbeitssuchende|/ˈaʁbaɪ̯t͡sˌzuːxn̩də/|Viele Arbeitssuchende kamen zur Messe.|Arbeitssuchende
+patio|die Terrasse|/tɛˈʁasə/|Wir aßen auf der Terrasse zu Abend.|Terrasse
+yield|hervorbringen|/hɛɐ̯ˈfoːɐ̯ˌbʁɪŋən/|Dieses Feld bringt viel Reis hervor.|bringt
+thank-you note|das Dankschreiben|/ˈdaŋkˌʃʁaɪ̯bn̩/|Sie schrieb nach dem Gespräch ein Dankschreiben.|Dankschreiben
+freelance|freiberuflich|/ˈfʁaɪ̯bəˌʁuːflɪç/|Er ist freiberuflicher Fotograf.|freiberuflicher
+limit|die Begrenzung|/bəˈɡʁɛnt͡sʊŋ/|Die Geschwindigkeitsbegrenzung hier ist 40 km/h.|Geschwindigkeitsbegrenzung
+door code|der Türcode|/ˈtyːɐ̯ˌkoːt/|Gib den Türcode ein, um hineinzukommen.|Türcode
+event planner|der Eventplaner|/iˈvɛntˌplaːnɐ/|Der Eventplaner wählte die Blumen für die Feier aus.|Eventplaner
+keypad|das Tastenfeld|/ˈtastn̩ˌfɛlt/|Gib die Zahlen auf dem Tastenfeld ein.|Tastenfeld
+day pass|die Tageskarte|/ˈtaːɡəsˌkaʁtə/|Mit der Tageskarte kannst du den ganzen Tag jeden Bus nehmen.|Tageskarte
+action plan|der Aktionsplan|/akˈt͡si̯oːnsˌplaːn/|Wir erstellten einen Aktionsplan für den nächsten Monat.|Aktionsplan
+board meeting|die Vorstandssitzung|/ˈfoːɐ̯ʃtant͡sˌzɪt͡sʊŋ/|Die Vorstandssitzung beginnt um neun.|Vorstandssitzung
+certify|bescheinigen|/bəˈʃaɪ̯nɪɡn̩/|Dieses Papier bescheinigt, dass du den Kurs bestanden hast.|bescheinigt
+sales floor|die Verkaufsfläche|/fɛɐ̯ˈkaʊ̯fsˌflɛçə/|Neue Mitarbeiter arbeiten auf der Verkaufsfläche.|Verkaufsfläche
+workbench|die Werkbank|/ˈvɛʁkˌbaŋk/|Seine Werkzeuge liegen auf der Werkbank.|Werkbank
+factory floor|die Fertigungshalle|/ˈfɛʁtɪɡʊŋsˌhalə/|In der Fertigungshalle laufen die Maschinen.|Fertigungshalle
+aspect|der Aspekt|/asˈpɛkt/|Der Preis ist nur ein Aspekt des Problems.|Aspekt
+range|das Sortiment|/zɔʁtiˈmɛnt/|Der Laden hat ein großes Sortiment an Schuhen.|Sortiment
+laptop bag|die Laptoptasche|/ˈlɛptɔpˌtaʃə/|Er trägt seinen Computer in einer Laptoptasche.|Laptoptasche
+pie chart|das Tortendiagramm|/ˈtɔʁtn̩diaˌɡʁam/|Das Tortendiagramm zeigt, wofür wir das Budget ausgeben.|Tortendiagramm
+day shift|die Tagschicht|/ˈtaːkˌʃɪçt/|Sie arbeitet in der Tagschicht im Krankenhaus.|Tagschicht
+deduct|abziehen|/ˈapˌt͡siːən/|Die Bank zog eine Gebühr von meinem Konto ab.|zog
+content|der Inhalt|/ˈɪnhalt/|Der Inhalt der Kiste ist zerbrechlich.|Inhalt
+coffee break|die Kaffeepause|/ˈkafeˌpaʊ̯zə/|Lass uns um drei eine Kaffeepause machen.|Kaffeepause
+annual budget|der Jahreshaushalt|/ˈjaːʁəsˌhaʊ̯shalt/|Die Stadt genehmigte ihren Jahreshaushalt.|Jahreshaushalt
+designate|ausweisen|/ˈaʊ̯sˌvaɪ̯zn̩/|Dieser Bereich ist als Parkfläche ausgewiesen.|ausgewiesen
+copy room|der Kopierraum|/koˈpiːɐ̯ˌʁaʊ̯m/|Der Drucker steht im Kopierraum.|Kopierraum
+glass door|die Glastür|/ˈɡlaːsˌtyːɐ̯/|Drück die Glastür, um hineinzugehen.|Glastür
+merit|der Vorzug|/ˈfoːɐ̯ˌt͡suːk/|Der Plan hat viele Vorzüge.|Vorzüge
+window display|die Schaufensterauslage|/ˈʃaʊ̯fɛnstɐˌʔaʊ̯slaːɡə/|Die Schaufensterauslage zeigt Wintermäntel.|Schaufensterauslage
+vacate|räumen|/ˈʁɔɪ̯mən/|Gäste müssen das Zimmer bis Mittag räumen.|räumen
+master's degree|der Masterabschluss|/ˈmaːstɐʔapˌʃlʊs/|Sie hat einen Masterabschluss in Geschichte.|Masterabschluss
+board member|das Vorstandsmitglied|/ˈfoːɐ̯ʃtant͡sˌmɪtɡliːt/|Sie wurde letztes Jahr Vorstandsmitglied.|Vorstandsmitglied
+desk phone|das Tischtelefon|/ˈtɪʃteleˌfoːn/|Das Tischtelefon klingelte während der Besprechung.|Tischtelefon
+direct deposit|die Direktüberweisung|/diˈʁɛktʔyːbɐˌvaɪ̯zʊŋ/|Mein Gehalt kommt per Direktüberweisung.|Direktüberweisung
+roof garden|der Dachgarten|/ˈdaxˌɡaʁtn̩/|Das Hotel hat einen Dachgarten mit Blumen.|Dachgarten
+advance|der Vorschuss|/ˈfoːɐ̯ˌʃʊs/|Er bat um einen Vorschuss auf sein Gehalt.|Vorschuss
+server room|der Serverraum|/ˈsœːɐ̯vɐˌʁaʊ̯m/|Der Serverraum wird kühl gehalten.|Serverraum
+residential area|das Wohngebiet|/ˈvoːnɡəˌbiːt/|Die Schule liegt in einem ruhigen Wohngebiet.|Wohngebiet
+discount code|der Rabattcode|/ʁaˈbatˌkoːt/|Gib den Rabattcode ein, um zehn Prozent zu sparen.|Rabattcode

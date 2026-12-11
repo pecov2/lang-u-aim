@@ -5898,3 +5898,103 @@ surveyor|측량사|cheungnyangsa|측량사가 땅을 측량했어.|측량사가
 inspect|점검하다|jeomgeomhada|담당자가 트럭을 점검했어.|점검했어
 corner office|모서리 임원실|moseori imwonsil|사장은 모서리 임원실에서 일해.|모서리 임원실에서
 user name|사용자 이름|sayongja ireum|사용자 이름과 비밀번호를 입력해.|사용자 이름과
+tax rate|세율|seyul|식품 세율은 8퍼센트야.|세율은
+instruct|지시하다|jisihada|부장이 우리에게 문을 잠그라고 지시했어.|지시했어
+room number|객실 번호|gaeksil beonho|객실 번호가 어떻게 되세요?|객실 번호가
+food court|푸드코트|pudeukoteu|쇼핑몰 푸드코트에서 국수를 먹었어.|푸드코트에서
+depict|그려 내다|geuryeo naeda|그 그림은 붐비는 시장을 그려 내고 있어.|그려 내고
+shipping fee|배송비|baesongbi|배송비는 5달러예요.|배송비는
+real estate|부동산|budongsan|그녀는 부동산 일을 하며 집을 팔아.|부동산
+exhibit hall|전시관|jeonsigwan|새 차들은 전시관에 있어.|전시관에
+hotline|상담 전화|sangdam jeonhwa|문제가 있으면 상담 전화로 연락해.|상담 전화로
+ground floor|1층|ilcheung|카페는 1층에 있어.|1층에
+power plant|발전소|baljeonso|발전소가 도시의 전기를 만들어.|발전소가
+sales figures|매출액|maechulaek|이번 달 매출액이 늘었어.|매출액이
+appraiser|감정사|gamjeongsa|감정사가 반지의 가치를 조사했어.|감정사가
+simultaneous|동시의|dongsiui|두 회의가 동시에 열렸어.|동시에
+priority|우선순위|useonsunwi|안전이 우리의 최우선순위야.|최우선순위야
+entitle|자격을 주다|jagyeogeul juda|이 쿠폰이 있으면 무료 음료를 받을 자격이 생겨.|자격이
+order number|주문 번호|jumun beonho|주문 번호를 알려 주세요.|주문 번호를
+sales team|영업팀|yeongeoptim|영업팀이 목표를 달성했어.|영업팀이
+return policy|반품 규정|banpum gyujeong|그 가게의 반품 규정은 30일이야.|반품 규정은
+engineering|공학|gonghak|그는 대학에서 공학을 공부했어.|공학을
+start date|근무 시작일|geunmu sijagil|근무 시작일은 4월 1일이에요.|근무 시작일은
+reinstate|복직시키다|bokjiksikida|회사는 그 직원을 복직시켰어.|복직시켰어
+menu board|메뉴판|menyupan|가격은 메뉴판에 적혀 있어.|메뉴판에
+directory|층별 안내도|cheungbyeol annaedo|층별 안내도를 보고 가게를 찾아.|층별 안내도를
+workplace|직장|jikjang|우리 직장은 밝고 깨끗해.|직장은
+subsequent|이후의|ihuui|첫 시험은 실패했지만 이후의 시험은 잘됐어.|이후의
+quality control|품질 관리|pumjil gwalli|품질 관리 부서에서 병을 하나하나 검사해.|품질 관리
+reservation number|예약 번호|yeyak beonho|프런트에서 예약 번호를 보여 줘.|예약 번호를
+application form|지원서 양식|jiwonseo yangsik|지원서 양식은 펜으로 작성해.|지원서 양식은
+absent|결석한|gyeolseokan|오늘 학생 두 명이 결석했어.|결석했어
+encounter|마주치다|majuchida|등산로에서 곰과 마주쳤어.|마주쳤어
+board of directors|이사회|isahoe|이사회가 새 사장을 뽑았어.|이사회가
+automate|자동화하다|jadonghwahada|공장은 포장 라인을 자동화했어.|자동화했어
+cash flow|현금 흐름|hyeongeum heureum|좋은 현금 흐름이 작은 회사를 살려.|현금 흐름이
+profit margin|이익률|iingnyul|커피의 이익률은 높아.|이익률은
+adjourn|휴회하다|hyuhoehada|의장은 정오에 회의를 휴회했어.|휴회했어
+gas bill|가스 요금 고지서|gaseu yogeum gojiseo|겨울에는 가스 요금 고지서가 많이 나와.|가스 요금 고지서가
+daily special|오늘의 메뉴|oneurui menyu|오늘의 메뉴는 생선 수프야.|오늘의 메뉴는
+income tax|소득세|sodeukse|소득세는 월급에서 빠져나가.|소득세는
+vice president|부사장|busajang|부사장이 연설을 했어.|부사장이
+quarterly report|분기 보고서|bungi bogoseo|회사는 오늘 분기 보고서를 발표했어.|분기 보고서를
+shareholder|주주|juju|회사는 모든 주주에게 편지를 보냈어.|주주에게
+on-site|현장의|hyeonjangui|그 공장에는 현장 진료소가 있어.|현장
+stock price|주가|juga|그 뉴스 이후 주가가 올랐어.|주가가
+overlook|간과하다|gangwahada|보고서의 실수를 간과했어.|간과했어
+tax refund|세금 환급|segeum hwangeup|200달러 세금 환급을 받았어.|세금 환급을
+subordinate|부하 직원|buha jigwon|부장은 부하 직원을 칭찬했어.|부하 직원을
+recipient|수령인|suryeongin|상자에 수령인 이름을 써.|수령인
+health insurance|건강 보험|geongang boheom|그 일자리는 건강 보험이 제공돼.|건강 보험이
+conflict|일정 충돌|iljeong chungdol|금요일에 일정 충돌이 있어.|일정 충돌이
+electronics store|전자 제품 매장|jeonja jepum maejang|전자 제품 매장에서 TV를 샀어.|전자 제품 매장에서
+founder|창업자|changeopja|창업자는 차고에서 회사를 시작했어.|창업자는
+tourist information|관광 안내소|gwangwang annaeso|관광 안내소에서 지도를 받아.|관광 안내소에서
+guest list|초대 손님 명단|chodae sonnim myeongdan|제 이름이 초대 손님 명단에 있나요?|초대 손님 명단에
+paperwork|서류 작업|seoryu jageop|오늘 끝내야 할 서류 작업이 많아.|서류 작업이
+overhaul|정밀 점검|jeongmil jeomgeom|오래된 엔진은 정밀 점검이 필요해.|정밀 점검이
+maternity leave|출산 휴가|chulsan hyuga|그녀는 봄까지 출산 휴가 중이야.|출산 휴가
+fuel tank|연료 탱크|yeollyo taengkeu|연료 탱크가 거의 비었어.|연료 탱크가
+passport photo|여권 사진|yeogwon sajin|역에서 여권 사진을 찍었어.|여권 사진을
+cleaning crew|청소 팀|cheongso tim|청소 팀은 회사가 문 닫은 뒤에 와.|청소 팀은
+job seeker|구직자|gujikja|많은 구직자가 박람회에 왔어.|구직자가
+patio|테라스|teraseu|우리는 테라스에서 저녁을 먹었어.|테라스에서
+yield|산출하다|sanchulhada|이 논에서는 쌀이 많이 나.|많이 나
+thank-you note|감사 편지|gamsa pyeonji|그녀는 면접 후에 감사 편지를 썼어.|감사 편지를
+freelance|프리랜서의|peurilaenseoui|그는 프리랜서 사진작가야.|프리랜서
+limit|제한|jehan|이곳의 제한 속도는 시속 40킬로미터야.|제한
+door code|출입문 비밀번호|churimmun bimilbeonho|들어가려면 출입문 비밀번호를 눌러.|출입문 비밀번호를
+event planner|행사 기획자|haengsa gihoekja|행사 기획자가 파티 꽃을 골랐어.|행사 기획자가
+keypad|숫자 키패드|sutja kipaedeu|숫자 키패드로 숫자를 입력해.|숫자 키패드로
+day pass|1일 승차권|iril seungchagwon|1일 승차권이 있으면 하루 종일 어느 버스든 탈 수 있어.|1일 승차권이
+action plan|실행 계획|silhaeng gyehoek|다음 달 실행 계획을 세웠어.|실행 계획을
+board meeting|이사회 회의|isahoe hoeui|이사회 회의는 9시에 시작해.|이사회 회의는
+certify|공식 인정하다|gongsik injeonghada|이 서류는 당신이 과정을 수료했음을 공식 인정해.|공식 인정해
+sales floor|판매 구역|panmae guyeok|새 직원은 판매 구역에서 일해.|판매 구역에서
+workbench|작업대|jageopdae|그의 공구는 작업대 위에 있어.|작업대
+factory floor|공장 작업장|gongjang jageopjang|공장 작업장에서 기계가 돌아가고 있어.|공장 작업장에서
+aspect|측면|cheungmyeon|가격은 그 문제의 한 측면일 뿐이야.|측면일
+range|품목|pummok|그 가게는 신발 품목이 다양해.|품목이
+laptop bag|노트북 가방|noteubuk gabang|그는 노트북 가방에 컴퓨터를 넣고 다녀.|노트북 가방에
+pie chart|원그래프|wongeuraepeu|원그래프는 예산을 어디에 쓰는지 보여 줘.|원그래프는
+day shift|주간 근무|jugan geunmu|그녀는 병원에서 주간 근무를 해.|주간 근무를
+deduct|공제하다|gongjehada|은행이 내 계좌에서 수수료를 공제했어.|공제했어
+content|내용물|naeyongmul|상자 내용물은 깨지기 쉬워.|내용물은
+coffee break|커피 타임|keopi taim|3시에 커피 타임을 갖자.|커피 타임을
+annual budget|연간 예산|yeongan yesan|시는 연간 예산을 승인했어.|연간 예산을
+designate|지정하다|jijeonghada|이 구역은 주차 구역으로 지정돼 있어.|지정돼
+copy room|복사실|boksasil|프린터는 복사실에 있어.|복사실에
+glass door|유리문|yurimun|유리문을 밀고 들어오세요.|유리문을
+merit|장점|jangjeom|그 계획에는 장점이 많아.|장점이
+window display|쇼윈도 진열|syowindo jinyeol|쇼윈도 진열에 겨울 코트가 있어.|쇼윈도 진열에
+vacate|비우다|biuda|투숙객은 정오까지 방을 비워야 해.|비워야
+master's degree|석사 학위|seoksa hagwi|그녀는 역사학 석사 학위가 있어.|석사 학위가
+board member|이사|isa|그녀는 작년에 이사가 됐어.|이사가
+desk phone|사무실 전화기|samusil jeonhwagi|회의 중에 사무실 전화기가 울렸어.|사무실 전화기가
+direct deposit|계좌 입금|gyejwa ipgeum|내 월급은 계좌 입금으로 들어와.|계좌 입금으로
+roof garden|옥상 정원|oksang jeongwon|그 호텔에는 꽃이 핀 옥상 정원이 있어.|옥상 정원이
+advance|가불|gabul|그는 월급 가불을 부탁했어.|가불을
+server room|서버실|seobeosil|서버실은 차갑게 유지돼.|서버실은
+residential area|주택가|jutaekga|그 학교는 조용한 주택가에 있어.|주택가에
+discount code|할인 코드|harin kodeu|할인 코드를 입력하면 10퍼센트 싸져.|할인 코드를

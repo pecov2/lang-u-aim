@@ -5898,3 +5898,103 @@ surveyor|le géomètre|/ʒe.ɔ.mɛtʁ/|Un géomètre a mesuré le terrain.|géom
 inspect|inspecter|/ɛ̃s.pɛk.te/|L'agent a inspecté le camion.|inspecté
 corner office|le bureau d'angle|/by.ʁo dɑ̃ɡl/|Le président travaille dans le bureau d'angle.|bureau d'angle
 user name|le nom d'utilisateur|/nɔ̃ dy.ti.li.za.tœʁ/|Saisis ton nom d'utilisateur et ton mot de passe.|nom d'utilisateur
+tax rate|le taux d'imposition|/to dɛ̃.po.zi.sjɔ̃/|Le taux d'imposition sur la nourriture est de huit pour cent.|taux d'imposition
+instruct|ordonner|/ɔʁ.dɔ.ne/|Le directeur nous a ordonné de fermer les portes à clé.|ordonné
+room number|le numéro de chambre|/ny.me.ʁo də ʃɑ̃bʁ/|Quel est votre numéro de chambre ?|numéro de chambre
+food court|l'aire de restauration|/ɛʁ də ʁɛs.to.ʁa.sjɔ̃/|Nous avons mangé des nouilles à l'aire de restauration du centre commercial.|aire de restauration
+depict|dépeindre|/de.pɛ̃dʁ/|Le tableau dépeint un marché animé.|dépeint
+shipping fee|les frais de port|/fʁɛ də pɔʁ/|Les frais de port sont de cinq dollars.|frais de port
+real estate|l'immobilier|/i.mɔ.bi.lje/|Elle travaille dans l'immobilier et vend des maisons.|immobilier
+exhibit hall|le hall d'exposition|/ol dɛk.spo.zi.sjɔ̃/|Les nouvelles voitures sont dans le hall d'exposition.|hall d'exposition
+hotline|la ligne d'assistance|/liɲ da.sis.tɑ̃s/|Appelle la ligne d'assistance si tu as un problème.|ligne d'assistance
+ground floor|le rez-de-chaussée|/ʁe.də.ʃo.se/|Le café est au rez-de-chaussée.|rez-de-chaussée
+power plant|la centrale électrique|/sɑ̃.tʁal e.lɛk.tʁik/|La centrale électrique produit l'électricité de la ville.|centrale électrique
+sales figures|les chiffres de vente|/ʃifʁ də vɑ̃t/|Les chiffres de vente ont augmenté ce mois-ci.|chiffres de vente
+appraiser|l'expert en estimation|/ɛk.spɛʁ ɑ̃ ɛs.ti.ma.sjɔ̃/|Un expert en estimation a vérifié la valeur de la bague.|expert en estimation
+simultaneous|simultané|/si.myl.ta.ne/|Il y a eu deux réunions simultanées.|simultanées
+priority|la priorité|/pʁi.jɔ.ʁi.te/|La sécurité est notre priorité absolue.|priorité
+entitle|donner droit|/dɔ.ne dʁwa/|Ce ticket vous donne droit à une boisson gratuite.|donne droit
+order number|le numéro de commande|/ny.me.ʁo də kɔ.mɑ̃d/|Donnez-moi votre numéro de commande, s'il vous plaît.|numéro de commande
+sales team|l'équipe commerciale|/e.kip kɔ.mɛʁ.sjal/|L'équipe commerciale a atteint son objectif.|équipe commerciale
+return policy|la politique de retour|/pɔ.li.tik də ʁə.tuʁ/|La politique de retour du magasin accorde 30 jours.|politique de retour
+engineering|l'ingénierie|/ɛ̃.ʒe.ni.ʁi/|Il a étudié l'ingénierie à l'université.|ingénierie
+start date|la date d'entrée en fonction|/dat dɑ̃.tʁe ɑ̃ fɔ̃k.sjɔ̃/|Votre date d'entrée en fonction est le 1er avril.|date d'entrée en fonction
+reinstate|réintégrer|/ʁe.ɛ̃.te.ɡʁe/|L'entreprise a réintégré l'employé.|réintégré
+menu board|l'ardoise du menu|/aʁ.dwaz dy mə.ny/|Les prix sont sur l'ardoise du menu.|ardoise du menu
+directory|le plan des boutiques|/plɑ̃ de bu.tik/|Regarde le plan des boutiques pour trouver le magasin.|plan des boutiques
+workplace|le lieu de travail|/ljø də tʁa.vaj/|Notre lieu de travail est clair et propre.|lieu de travail
+subsequent|ultérieur|/yl.te.ʁjœʁ/|Le premier essai a échoué, mais les essais ultérieurs ont réussi.|ultérieurs
+quality control|le contrôle qualité|/kɔ̃.tʁol ka.li.te/|Le contrôle qualité vérifie chaque bouteille.|contrôle qualité
+reservation number|le numéro de réservation|/ny.me.ʁo də ʁe.zɛʁ.va.sjɔ̃/|Montre ton numéro de réservation à l'accueil.|numéro de réservation
+application form|le formulaire de candidature|/fɔʁ.my.lɛʁ də kɑ̃.di.da.tyʁ/|Remplis le formulaire de candidature au stylo.|formulaire de candidature
+absent|absent|/ap.sɑ̃/|Deux élèves étaient absents aujourd'hui.|absents
+encounter|croiser|/kʁwa.ze/|Nous avons croisé un ours sur le sentier.|croisé
+board of directors|le conseil d'administration|/kɔ̃.sɛj dad.mi.nis.tʁa.sjɔ̃/|Le conseil d'administration a choisi un nouveau président.|conseil d'administration
+automate|automatiser|/o.tɔ.ma.ti.ze/|L'usine a automatisé la ligne d'emballage.|automatisé
+cash flow|la trésorerie|/tʁe.zɔʁ.ʁi/|Une bonne trésorerie fait vivre une petite entreprise.|trésorerie
+profit margin|le taux de marge|/to də maʁʒ/|Le taux de marge du café est élevé.|taux de marge
+adjourn|ajourner|/a.ʒuʁ.ne/|Le président a ajourné la réunion à midi.|ajourné
+gas bill|la facture de gaz|/fak.tyʁ də ɡaz/|La facture de gaz augmente en hiver.|facture de gaz
+daily special|le plat du jour|/pla dy ʒuʁ/|Le plat du jour est une soupe de poisson.|plat du jour
+income tax|l'impôt sur le revenu|/ɛ̃.po syʁ lə ʁəv.ny/|L'impôt sur le revenu est prélevé sur le salaire.|impôt sur le revenu
+vice president|le vice-président|/vis.pʁe.zi.dɑ̃/|Le vice-président a fait un discours.|vice-président
+quarterly report|le rapport trimestriel|/ʁa.pɔʁ tʁi.mɛs.tʁi.jɛl/|L'entreprise a publié aujourd'hui son rapport trimestriel.|rapport trimestriel
+shareholder|l'actionnaire|/ak.sjɔ.nɛʁ/|L'entreprise a envoyé une lettre à chaque actionnaire.|actionnaire
+on-site|sur place|/syʁ plas/|L'usine a une infirmerie sur place.|sur place
+stock price|le cours de l'action|/kuʁ də lak.sjɔ̃/|Le cours de l'action a monté après la nouvelle.|cours de l'action
+overlook|laisser passer|/lɛ.se pa.se/|J'ai laissé passer une erreur dans le rapport.|laissé passer
+tax refund|le remboursement d'impôt|/ʁɑ̃.buʁs.mɑ̃ dɛ̃.po/|J'ai reçu un remboursement d'impôt de 200 dollars.|remboursement d'impôt
+subordinate|le subordonné|/sy.bɔʁ.dɔ.ne/|La directrice a félicité son subordonné.|subordonné
+recipient|le destinataire|/dɛs.ti.na.tɛʁ/|Écris le nom du destinataire sur le carton.|destinataire
+health insurance|l'assurance maladie|/a.sy.ʁɑ̃s ma.la.di/|Le poste comprend une assurance maladie.|assurance maladie
+conflict|le conflit d'horaire|/kɔ̃.fli dɔ.ʁɛʁ/|J'ai un conflit d'horaire vendredi.|conflit d'horaire
+electronics store|le magasin d'électronique|/ma.ɡa.zɛ̃ de.lɛk.tʁɔ.nik/|J'ai acheté une télé au magasin d'électronique.|magasin d'électronique
+founder|le fondateur|/fɔ̃.da.tœʁ/|Le fondateur a lancé l'entreprise dans son garage.|fondateur
+tourist information|l'office de tourisme|/ɔ.fis də tu.ʁism/|Demande un plan à l'office de tourisme.|office de tourisme
+guest list|la liste des invités|/list de zɛ̃.vi.te/|Mon nom est-il sur la liste des invités ?|liste des invités
+paperwork|la paperasse|/pa.pʁas/|J'ai beaucoup de paperasse à finir aujourd'hui.|paperasse
+overhaul|la révision complète|/ʁe.vi.zjɔ̃ kɔ̃.plɛt/|Le vieux moteur a besoin d'une révision complète.|révision complète
+maternity leave|le congé maternité|/kɔ̃.ʒe ma.tɛʁ.ni.te/|Elle est en congé maternité jusqu'au printemps.|congé maternité
+fuel tank|le réservoir d'essence|/ʁe.zɛʁ.vwaʁ de.sɑ̃s/|Le réservoir d'essence est presque vide.|réservoir d'essence
+passport photo|la photo d'identité|/fɔ.to di.dɑ̃.ti.te/|J'ai fait ma photo d'identité à la gare.|photo d'identité
+cleaning crew|l'équipe de nettoyage|/e.kip də nɛ.twa.jaʒ/|L'équipe de nettoyage vient après la fermeture du bureau.|équipe de nettoyage
+job seeker|le demandeur d'emploi|/də.mɑ̃.dœʁ dɑ̃.plwa/|Beaucoup de demandeurs d'emploi sont venus au salon.|demandeurs d'emploi
+patio|la terrasse dallée|/tɛ.ʁas da.le/|Nous avons dîné sur la terrasse dallée.|terrasse dallée
+yield|fournir une récolte|/fuʁ.niʁ yn ʁe.kɔlt/|Ce champ fournit une récolte abondante de riz.|fournit une récolte
+thank-you note|le mot de remerciement|/mo də ʁə.mɛʁ.si.mɑ̃/|Elle a écrit un mot de remerciement après l'entretien.|mot de remerciement
+freelance|free-lance|/fʁi.lɑ̃s/|C'est un photographe free-lance.|free-lance
+limit|la limite|/li.mit/|La limite de vitesse ici est de 40 kilomètres à l'heure.|limite
+door code|le digicode|/di.ʒi.kɔd/|Tape le digicode pour entrer.|digicode
+event planner|l'organisateur d'événements|/ɔʁ.ɡa.ni.za.tœʁ de.vɛn.mɑ̃/|L'organisateur d'événements a choisi les fleurs de la fête.|organisateur d'événements
+keypad|le pavé numérique|/pa.ve ny.me.ʁik/|Tape les chiffres sur le pavé numérique.|pavé numérique
+day pass|le pass journée|/pas ʒuʁ.ne/|Avec le pass journée, tu peux prendre tous les bus toute la journée.|pass journée
+action plan|le plan d'action|/plɑ̃ dak.sjɔ̃/|Nous avons fait un plan d'action pour le mois prochain.|plan d'action
+board meeting|la réunion du conseil|/ʁe.y.njɔ̃ dy kɔ̃.sɛj/|La réunion du conseil commence à neuf heures.|réunion du conseil
+certify|certifier|/sɛʁ.ti.fje/|Ce document certifie que tu as réussi le cours.|certifie
+sales floor|la surface de vente|/syʁ.fas də vɑ̃t/|Le nouveau personnel travaille sur la surface de vente.|surface de vente
+workbench|l'établi|/e.ta.bli/|Ses outils sont sur l'établi.|établi
+factory floor|l'atelier de production|/a.tə.lje də pʁɔ.dyk.sjɔ̃/|Les machines tournent dans l'atelier de production.|atelier de production
+aspect|l'aspect|/as.pɛ/|Le prix n'est qu'un aspect du problème.|aspect
+range|la gamme|/ɡam/|Le magasin a une large gamme de chaussures.|gamme
+laptop bag|la sacoche d'ordinateur|/sa.kɔʃ dɔʁ.di.na.tœʁ/|Il transporte son ordinateur dans une sacoche d'ordinateur.|sacoche d'ordinateur
+pie chart|le camembert|/ka.mɑ̃.bɛʁ/|Le camembert montre comment nous dépensons le budget.|camembert
+day shift|le poste de jour|/pɔst də ʒuʁ/|Elle travaille au poste de jour à l'hôpital.|poste de jour
+deduct|prélever|/pʁe.lə.ve/|La banque a prélevé des frais sur mon compte.|prélevé
+content|le contenu|/kɔ̃t.ny/|Le contenu du carton est fragile.|contenu
+coffee break|la pause-café|/poz.ka.fe/|Faisons une pause-café à trois heures.|pause-café
+annual budget|le budget annuel|/byd.ʒɛ a.nɥɛl/|La ville a approuvé son budget annuel.|budget annuel
+designate|désigner|/de.zi.ɲe/|Cette zone est désignée pour le stationnement.|désignée
+copy room|la salle de reprographie|/sal də ʁə.pʁɔ.ɡʁa.fi/|L'imprimante est dans la salle de reprographie.|salle de reprographie
+glass door|la porte vitrée|/pɔʁt vi.tʁe/|Pousse la porte vitrée pour entrer.|porte vitrée
+merit|le mérite|/me.ʁit/|Le projet a beaucoup de mérites.|mérites
+window display|la vitrine|/vi.tʁin/|La vitrine présente des manteaux d'hiver.|vitrine
+vacate|quitter|/ki.te/|Les clients doivent quitter la chambre avant midi.|quitter
+master's degree|le master|/mas.tɛʁ/|Elle a un master en histoire.|master
+board member|l'administratrice|/ad.mi.nis.tʁa.tʁis/|Elle est devenue administratrice l'an dernier.|administratrice
+desk phone|le téléphone de bureau|/te.le.fɔn də by.ʁo/|Le téléphone de bureau a sonné pendant la réunion.|téléphone de bureau
+direct deposit|le virement direct|/viʁ.mɑ̃ di.ʁɛkt/|Mon salaire est payé par virement direct.|virement direct
+roof garden|le jardin sur le toit|/ʒaʁ.dɛ̃ syʁ lə twa/|L'hôtel a un jardin sur le toit avec des fleurs.|jardin sur le toit
+advance|l'avance|/a.vɑ̃s/|Il a demandé une avance sur son salaire.|avance
+server room|la salle des serveurs|/sal de sɛʁ.vœʁ/|La salle des serveurs est maintenue au froid.|salle des serveurs
+residential area|le quartier résidentiel|/kaʁ.tje ʁe.zi.dɑ̃.sjɛl/|L'école est dans un quartier résidentiel calme.|quartier résidentiel
+discount code|le code promo|/kɔd pʁɔ.mo/|Saisis le code promo pour économiser dix pour cent.|code promo
