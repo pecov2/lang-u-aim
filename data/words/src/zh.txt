@@ -7098,3 +7098,103 @@ chisel|凿子|záozi|木匠用凿子把木头削成形。|凿子
 unusually|异常地|yìcháng de|对五月来说，天气异常寒冷。|异常
 ice cream shop|冰激凌店|bīngjīlíng diàn|孩子们跑进了冰激凌店。|冰激凌店
 drummer|鼓手|gǔshǒu|鼓手稳稳地打着节拍。|鼓手
+tongs|夹子|jiāzi|用夹子把肉翻过来。|夹子
+artwork|艺术作品|yìshù zuòpǐn|大堂用当地的艺术作品装饰。|艺术作品
+hair straightener|直发器|zhífàqì|她用直发器把头发拉直了。|直发器
+creamer|咖啡伴侣|kāfēi bànlǚ|你的咖啡要加咖啡伴侣吗？|咖啡伴侣
+summer intern|暑期实习生|shǔqī shíxíshēng|我们今年招了两名暑期实习生。|暑期实习生
+costly|代价高的|dàijià gāo de|修屋顶的代价会很高。|代价会很高
+infrastructure|基础设施|jīchǔ shèshī|市政府正在投资新的基础设施。|基础设施
+recognition|认可|rènkě|她的努力工作得到了认可。|认可
+data analysis|数据分析|shùjù fēnxī|这份报告基于细致的数据分析。|数据分析
+sizable|相当大的|xiāngdāng dà de|那家公司向医院捐了相当大的一笔钱。|相当大
+suggestion|提议|tíyì|关于聚会你有什么提议吗？|提议
+complement|衬托|chèntuō|这款葡萄酒完美地衬托了鱼的味道。|衬托
+screen protector|屏幕保护膜|píngmù bǎohùmó|我给新手机贴了屏幕保护膜。|屏幕保护膜
+checkbook|支票簿|zhīpiàobù|他从支票簿上开了一张支票。|支票簿
+condiment|调味品|tiáowèipǐn|番茄酱和芥末是很受欢迎的调味品。|调味品
+accounting firm|会计师事务所|kuàijìshī shìwùsuǒ|她在一家大型会计师事务所工作。|会计师事务所
+tripod|三脚架|sānjiǎojià|他把相机架在三脚架上。|三脚架
+duty manager|当班经理|dāngbān jīnglǐ|有问题请找当班经理。|当班经理
+laminator|过塑机|guòsùjī|我们用过塑机来保护标牌。|过塑机
+grocer|杂货店老板|záhuòdiàn lǎobǎn|杂货店老板给了我们新鲜的苹果。|杂货店老板
+wok|炒锅|chǎoguō|他用炒锅炒了蔬菜。|炒锅
+rowing machine|划船机|huáchuánjī|我在健身房用划船机锻炼。|划船机
+perceive|视为|shìwéi|顾客们把这个品牌视为可靠的品牌。|视为
+subcontractor|分包商|fēnbāoshāng|建筑商为布线工程雇了一个分包商。|分包商
+brand manager|品牌经理|pǐnpái jīnglǐ|品牌经理选定了新标志。|品牌经理
+gratefully|感激地|gǎnjī de|我们感激地接受您的提议。|感激地
+backup plan|备用方案|bèiyòng fāng'àn|如果下雨，我们有备用方案。|备用方案
+cancellation fee|取消费|qǔxiāofèi|取消要收二十美元的取消费。|取消费
+paper cutter|切纸机|qiēzhǐjī|用切纸机把卡片切整齐。|切纸机
+energy cost|能源费用|néngyuán fèiyòng|今年冬天能源费用上涨了。|能源费用
+launch event|发布会|fābùhuì|数百名粉丝来到了发布会。|发布会
+accumulation|积雪|jīxuě|一夜之间积雪很厚。|积雪
+innovate|不断创新|búduàn chuàngxīn|企业必须不断创新才能生存。|不断创新
+environmentally|环保地|huánbǎo de|我们使用环保的包装。|环保
+cost reduction|成本削减|chéngběn xuējiǎn|新机器带来了大幅的成本削减。|成本削减
+concise|简洁的|jiǎnjié de|请把答案写得简洁些。|简洁
+marketer|营销人员|yíngxiāo rényuán|营销人员研究了年轻人买什么。|营销人员
+butter dish|黄油碟|huángyóudié|把黄油放回黄油碟里。|黄油碟
+curriculum|课程设置|kèchéng shèzhì|那所学校在课程设置中加入了编程。|课程设置
+punching bag|沙袋|shādài|他打了一个小时的沙袋。|沙袋
+cooling rack|晾架|liàngjià|把饼干放在晾架上冷却。|晾架
+napkin ring|餐巾环|cānjīnhuán|把餐巾穿进餐巾环里。|餐巾环
+mobilize|动员|dòngyuán|市政府动员志愿者清理海滩。|动员
+refusal|回绝|huíjué|他回绝签合同，让我们很吃惊。|回绝
+exchange policy|换货政策|huànhuò zhèngcè|我们的换货政策允许在三十天内换货。|换货政策
+alteration|改动|gǎidòng|这套西装需要一点小改动。|改动
+ranger station|护林站|hùlínzhàn|在护林站领一张步道地图吧。|护林站
+doorstop|门挡|méndǎng|在门下面塞个门挡，让门开着。|门挡
+gear shift|换挡杆|huàndǎnggǎn|把换挡杆挂到停车挡。|换挡杆
+interruption|插话|chāhuà|抱歉，插话一下。|插话
+navigate|导航|dǎoháng|我用手机导航在城里走。|导航
+car loan|车贷|chēdài|他办了车贷来买新车。|车贷
+hubcap|轮毂盖|lúngǔgài|在高速公路上掉了一个轮毂盖。|轮毂盖
+maintenance fee|物业费|wùyèfèi|那套公寓每月要交物业费。|物业费
+interpreter|口译员|kǒuyìyuán|会上有一名口译员帮忙。|口译员
+pay off|还清|huánqīng|她去年还清了助学贷款。|还清
+domestic flight|国内航班|guónèi hángbān|国内航班从一号航站楼出发。|国内航班
+conceal|掩饰|yǎnshì|他试图掩饰自己的惊讶。|掩饰
+reversal|逆转|nìzhuǎn|法院的决定是一次彻底的逆转。|逆转
+security system|安防系统|ānfáng xìtǒng|我们在家里安装了安防系统。|安防系统
+tire iron|轮胎扳手|lúntāi bānshou|他用轮胎扳手拧松了螺母。|轮胎扳手
+belt buckle|皮带扣|pídàikòu|他的皮带扣是马的形状。|皮带扣
+pocket watch|怀表|huáibiǎo|祖父随身带着一块金怀表。|怀表
+processing fee|手续费|shǒuxùfèi|每笔订单都会加收少量手续费。|手续费
+delivery van|送货面包车|sònghuò miànbāochē|一辆送货面包车停在了我们家门前。|送货面包车
+handkerchief|手帕|shǒupà|她用手帕擦了擦脸。|手帕
+proactive|积极主动的|jījí zhǔdòng de|要积极主动，尽早解决问题。|积极主动
+omit|省略|shěnglüè|最后一个问题可以省略。|省略
+maintenance schedule|维护计划表|wéihù jìhuàbiǎo|查看一下电梯的维护计划表。|维护计划表
+mediate|调解|tiáojiě|经理调解了两名员工的争吵。|调解
+travel policy|差旅政策|chāilǚ zhèngcè|我们公司的差旅政策规定要订经济舱。|差旅政策
+discretion|斟酌|zhēnzhuó|小费由顾客自行斟酌。|斟酌
+adoption|采用|cǎiyòng|采用新系统节省了时间。|采用
+traditionally|传统上|chuántǒng shang|传统上，人们过生日要吃蛋糕。|传统上
+table runner|桌旗|zhuōqí|她在餐桌中间铺了一条桌旗。|桌旗
+integrity|正直|zhèngzhí|我们需要一位正直的领导者。|正直
+spice jar|调料瓶|tiáoliàopíng|我给调料瓶贴上了标签。|调料瓶
+drainage|排水|páishuǐ|排水不畅导致街道被淹。|排水
+nursing home|养老院|yǎnglǎoyuàn|我奶奶住在养老院。|养老院
+trivet|隔热垫|gérèdiàn|把热锅放在隔热垫上。|隔热垫
+leave of absence|停薪留职|tíngxīn liúzhí|他为了照顾父亲而停薪留职。|停薪留职
+booking fee|订票费|dìngpiàofèi|要收三美元的订票费。|订票费
+approximate|大致的|dàzhì de|大致的费用是两百美元。|大致
+simultaneously|同时|tóngshí|这两件事同时发生了。|同时
+resilient|适应力强的|shìyìnglì qiáng de|孩子们通常适应力很强。|适应力很强
+prescribe|开药|kāiyào|医生给我的咳嗽开了药。|开了药
+garment bag|西装袋|xīzhuāngdài|把西装放进西装袋里挂起来。|西装袋
+insole|鞋垫|xiédiàn|我在鞋里放了一副软鞋垫。|鞋垫
+curling iron|卷发棒|juǎnfàbàng|她用卷发棒卷了头发。|卷发棒
+inconvenience|不便|búbiàn|给您带来不便，敬请谅解。|不便
+shaving cream|剃须膏|tìxūgāo|他在脸上抹了剃须膏。|剃须膏
+faculty|全体教员|quántǐ jiàoyuán|全体教员开会讨论新课程。|全体教员
+salad spinner|沙拉脱水器|shālā tuōshuǐqì|我用沙拉脱水器甩干了生菜。|沙拉脱水器
+nail file|指甲锉|zhǐjiacuò|她用指甲锉修整了指甲。|指甲锉
+preferably|最好|zuìhǎo|明天给我打电话，最好是上午。|最好
+wellness|身心健康|shēnxīn jiànkāng|那家水疗中心注重身心健康与放松。|身心健康
+makeup bag|化妆包|huàzhuāngbāo|她把口红放在化妆包里。|化妆包
+drinking water|饮用水|yǐnyòngshuǐ|去远足要带足饮用水。|饮用水
+willingly|乐意地|lèyì de|她乐意地帮邻居搬家。|乐意
+coherent|条理清楚的|tiáolǐ qīngchu de|她的报告清晰而有条理。|有条理

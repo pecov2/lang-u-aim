@@ -7098,3 +7098,103 @@ chisel|le ciseau à bois|/si.zo a bwa/|Le menuisier a façonné le bois avec un 
 unusually|exceptionnellement|/ɛk.sɛp.sjɔ.nɛl.mɑ̃/|Il fait exceptionnellement froid pour un mois de mai.|exceptionnellement
 ice cream shop|la boutique de glaces|/bu.tik də ɡlas/|Les enfants sont entrés en courant dans la boutique de glaces.|boutique de glaces
 drummer|le batteur|/ba.tœʁ/|Le batteur a gardé un rythme régulier.|batteur
+tongs|la pince de cuisine|/pɛ̃s də kɥi.zin/|Retourne la viande avec la pince de cuisine.|pince de cuisine
+artwork|l'œuvre d'art|/lœvʁ daʁ/|Le hall est décoré d'œuvres d'art locales.|œuvres d'art
+hair straightener|le lisseur|/li.sœʁ/|Elle s'est lissé les cheveux avec un lisseur.|lisseur
+creamer|le lait concentré pour café|/lɛ kɔ̃.sɑ̃.tʁe puʁ ka.fe/|Vous mettez du lait concentré pour café ?|lait concentré pour café
+summer intern|le stagiaire d'été|/sta.ʒjɛʁ de.te/|Cette année, nous avons embauché deux stagiaires d'été.|stagiaires d'été
+costly|coûteux|/ku.tø/|La réparation du toit sera coûteuse.|coûteuse
+infrastructure|l'infrastructure|/lɛ̃.fʁa.stʁyk.tyʁ/|La ville investit dans de nouvelles infrastructures.|infrastructures
+recognition|la reconnaissance|/ʁə.kɔ.nɛ.sɑ̃s/|Elle a obtenu de la reconnaissance pour son travail acharné.|reconnaissance
+data analysis|l'analyse de données|/la.na.liz də dɔ.ne/|Le rapport repose sur une analyse de données rigoureuse.|analyse de données
+sizable|conséquent|/kɔ̃.se.kɑ̃/|L'entreprise a fait un don conséquent à l'hôpital.|conséquent
+suggestion|la suggestion|/syɡ.ʒɛs.tjɔ̃/|Tu as des suggestions pour la fête ?|suggestions
+complement|sublimer|/sy.bli.me/|Le vin sublime parfaitement le poisson.|sublime
+screen protector|le protège-écran|/pʁɔ.tɛʒ.e.kʁɑ̃/|J'ai mis un protège-écran sur mon nouveau téléphone.|protège-écran
+checkbook|le chéquier|/ʃe.kje/|Il a rempli un chèque de son chéquier.|chéquier
+condiment|le condiment|/kɔ̃.di.mɑ̃/|Le ketchup et la moutarde sont des condiments populaires.|condiments
+accounting firm|le cabinet comptable|/ka.bi.nɛ kɔ̃.tabl/|Elle travaille dans un grand cabinet comptable.|cabinet comptable
+tripod|le trépied|/tʁe.pje/|Il a posé l'appareil photo sur un trépied.|trépied
+duty manager|le responsable de service|/ʁɛs.pɔ̃.sabl də sɛʁ.vis/|En cas de problème, adressez-vous au responsable de service.|responsable de service
+laminator|la plastifieuse|/plas.ti.fjøz/|Nous avons utilisé la plastifieuse pour protéger l'affiche.|plastifieuse
+grocer|l'épicier|/le.pi.sje/|L'épicier nous a donné des pommes fraîches.|épicier
+wok|le wok|/wɔk/|Il a fait sauter les légumes dans le wok.|wok
+rowing machine|le rameur|/ʁa.mœʁ/|Je fais de l'exercice sur le rameur à la salle de sport.|rameur
+perceive|percevoir|/pɛʁ.sə.vwaʁ/|Les clients perçoivent la marque comme fiable.|perçoivent
+subcontractor|le sous-traitant|/su.tʁɛ.tɑ̃/|L'entrepreneur a fait appel à un sous-traitant pour l'électricité.|sous-traitant
+brand manager|le chef de marque|/ʃɛf də maʁk/|Le chef de marque a choisi le nouveau logo.|chef de marque
+gratefully|avec gratitude|/a.vɛk ɡʁa.ti.tyd/|Nous acceptons votre offre avec gratitude.|avec gratitude
+backup plan|le plan de secours|/plɑ̃ də sə.kuʁ/|S'il pleut, nous avons un plan de secours.|plan de secours
+cancellation fee|les frais d'annulation|/fʁɛ da.ny.la.sjɔ̃/|Il y a des frais d'annulation de vingt dollars.|frais d'annulation
+paper cutter|le massicot|/ma.si.ko/|Coupe les cartes bien droites avec le massicot.|massicot
+energy cost|le coût de l'énergie|/ku də le.nɛʁ.ʒi/|Le coût de l'énergie a augmenté cet hiver.|coût de l'énergie
+launch event|la soirée de lancement|/swa.ʁe də lɑ̃s.mɑ̃/|Des centaines de fans sont venus à la soirée de lancement.|soirée de lancement
+accumulation|l'accumulation|/la.ky.my.la.sjɔ̃/|Il y a eu une forte accumulation de neige pendant la nuit.|accumulation
+innovate|innover|/i.nɔ.ve/|Les entreprises doivent innover pour survivre.|innover
+environmentally|écologiquement|/e.kɔ.lɔ.ʒik.mɑ̃/|Nous utilisons des emballages écologiquement responsables.|écologiquement
+cost reduction|la réduction des coûts|/ʁe.dyk.sjɔ̃ de ku/|La nouvelle machine a permis une forte réduction des coûts.|réduction des coûts
+concise|concis|/kɔ̃.si/|Merci d'être concis dans vos réponses.|concis
+marketer|le spécialiste du marketing|/spe.sja.list dy maʁ.kə.tiŋ/|Le spécialiste du marketing a étudié ce que les jeunes achètent.|spécialiste du marketing
+butter dish|le beurrier|/bœ.ʁje/|Remets le beurre dans le beurrier.|beurrier
+curriculum|le programme scolaire|/pʁɔ.ɡʁam skɔ.lɛʁ/|L'école a ajouté le codage à son programme scolaire.|programme scolaire
+punching bag|le sac de frappe|/sak də fʁap/|Il a frappé le sac de frappe pendant une heure.|sac de frappe
+cooling rack|la grille à pâtisserie|/ɡʁij a pɑ.tis.ʁi/|Laisse refroidir les biscuits sur la grille à pâtisserie.|grille à pâtisserie
+napkin ring|le rond de serviette|/ʁɔ̃ də sɛʁ.vjɛt/|Glisse la serviette dans le rond de serviette.|rond de serviette
+mobilize|mobiliser|/mɔ.bi.li.ze/|La ville a mobilisé des bénévoles pour nettoyer la plage.|mobilisé
+refusal|le refus|/ʁə.fy/|Son refus de signer le contrat nous a surpris.|refus
+exchange policy|la politique d'échange|/pɔ.li.tik de.ʃɑ̃ʒ/|Notre politique d'échange permet des échanges sous trente jours.|politique d'échange
+alteration|la retouche|/ʁə.tuʃ/|Le costume a besoin d'une petite retouche.|retouche
+ranger station|le poste des gardes forestiers|/pɔst de ɡaʁd fɔ.ʁɛs.tje/|Demande une carte des sentiers au poste des gardes forestiers.|poste des gardes forestiers
+doorstop|la cale-porte|/kal.pɔʁt/|Mets une cale-porte pour laisser la porte ouverte.|cale-porte
+gear shift|le levier de vitesse|/lə.vje də vi.tɛs/|Mets le levier de vitesse sur stationnement.|levier de vitesse
+interruption|l'interruption|/lɛ̃.te.ʁyp.sjɔ̃/|Pardon pour l'interruption.|interruption
+navigate|s'orienter|/sɔ.ʁjɑ̃.te/|J'ai utilisé mon téléphone pour m'orienter dans la ville.|m'orienter
+car loan|le crédit auto|/kʁe.di o.to/|Il a pris un crédit auto pour acheter une nouvelle voiture.|crédit auto
+hubcap|l'enjoliveur|/lɑ̃.ʒɔ.li.vœʁ/|Un enjoliveur est tombé sur l'autoroute.|enjoliveur
+maintenance fee|les frais d'entretien|/fʁɛ dɑ̃.tʁə.tjɛ̃/|L'appartement a des frais d'entretien mensuels.|frais d'entretien
+interpreter|l'interprète|/lɛ̃.tɛʁ.pʁɛt/|Un interprète a aidé pendant la réunion.|interprète
+pay off|rembourser entièrement|/ʁɑ̃.buʁ.se ɑ̃.tjɛʁ.mɑ̃/|Elle a remboursé entièrement son prêt étudiant l'an dernier.|remboursé entièrement
+domestic flight|le vol intérieur|/vɔl ɛ̃.te.ʁjœʁ/|Les vols intérieurs partent du terminal 1.|vols intérieurs
+conceal|dissimuler|/di.si.my.le/|Il a essayé de dissimuler sa surprise.|dissimuler
+reversal|le revirement|/ʁə.viʁ.mɑ̃/|La décision du tribunal a été un revirement complet.|revirement
+security system|le système de sécurité|/sis.tɛm də se.ky.ʁi.te/|Nous avons installé un système de sécurité à la maison.|système de sécurité
+tire iron|la clé en croix|/kle ɑ̃ kʁwa/|Il a desserré les écrous avec la clé en croix.|clé en croix
+belt buckle|la boucle de ceinture|/bukl də sɛ̃.tyʁ/|Sa boucle de ceinture a la forme d'un cheval.|boucle de ceinture
+pocket watch|la montre de gousset|/mɔ̃tʁ də ɡu.sɛ/|Mon grand-père portait une montre de gousset en or.|montre de gousset
+processing fee|les frais de traitement|/fʁɛ də tʁɛt.mɑ̃/|De petits frais de traitement s'ajoutent à chaque commande.|frais de traitement
+delivery van|la camionnette de livraison|/ka.mjɔ.nɛt də li.vʁɛ.zɔ̃/|La camionnette de livraison s'est arrêtée devant chez nous.|camionnette de livraison
+handkerchief|le mouchoir en tissu|/mu.ʃwaʁ ɑ̃ ti.sy/|Elle s'est essuyé le visage avec un mouchoir en tissu.|mouchoir en tissu
+proactive|proactif|/pʁɔ.ak.tif/|Sois proactif et règle les problèmes tôt.|proactif
+omit|omettre|/ɔ.mɛtʁ/|Vous pouvez omettre la dernière question.|omettre
+maintenance schedule|le calendrier d'entretien|/ka.lɑ̃.dʁi.je dɑ̃.tʁə.tjɛ̃/|Vérifie le calendrier d'entretien des ascenseurs.|calendrier d'entretien
+mediate|servir de médiateur|/sɛʁ.viʁ də me.dja.tœʁ/|Un responsable a servi de médiateur dans la dispute entre les deux employés.|servi de médiateur
+travel policy|la politique de voyage|/pɔ.li.tik də vwa.jaʒ/|Notre politique de voyage impose la classe économique.|politique de voyage
+discretion|la discrétion|/dis.kʁe.sjɔ̃/|Le pourboire est laissé à la discrétion du client.|discrétion
+adoption|l'adoption|/la.dɔp.sjɔ̃/|L'adoption du nouveau système a fait gagner du temps.|adoption
+traditionally|traditionnellement|/tʁa.di.sjɔ.nɛl.mɑ̃/|Traditionnellement, on mange du gâteau aux anniversaires.|Traditionnellement
+table runner|le chemin de table|/ʃə.mɛ̃ də tabl/|Elle a posé un chemin de table au milieu.|chemin de table
+integrity|l'intégrité|/lɛ̃.te.ɡʁi.te/|Nous avons besoin d'un dirigeant d'une grande intégrité.|intégrité
+spice jar|le pot à épices|/po a e.pis/|J'ai mis des étiquettes sur les pots à épices.|pots à épices
+drainage|l'évacuation des eaux|/le.va.kɥa.sjɔ̃ de.z‿o/|Une mauvaise évacuation des eaux a inondé la rue.|évacuation des eaux
+nursing home|la maison de retraite|/mɛ.zɔ̃ də ʁə.tʁɛt/|Ma grand-mère vit dans une maison de retraite.|maison de retraite
+trivet|le dessous-de-plat|/də.su.də.pla/|Pose la casserole chaude sur le dessous-de-plat.|dessous-de-plat
+leave of absence|le congé sans solde|/kɔ̃.ʒe sɑ̃ sɔld/|Il a pris un congé sans solde pour s'occuper de son père.|congé sans solde
+booking fee|les frais de réservation|/fʁɛ də ʁe.zɛʁ.va.sjɔ̃/|Il y a des frais de réservation de trois dollars.|frais de réservation
+approximate|approximatif|/a.pʁɔk.si.ma.tif/|Le coût approximatif est de 200 dollars.|approximatif
+simultaneously|simultanément|/si.myl.ta.ne.mɑ̃/|Les deux événements se sont produits simultanément.|simultanément
+resilient|résilient|/ʁe.zi.ljɑ̃/|Les enfants sont souvent très résilients.|résilients
+prescribe|prescrire|/pʁɛs.kʁiʁ/|Le médecin m'a prescrit un médicament contre la toux.|prescrit
+garment bag|la housse à vêtements|/us a vɛt.mɑ̃/|Suspends ton costume dans une housse à vêtements.|housse à vêtements
+insole|la semelle intérieure|/sə.mɛl ɛ̃.te.ʁjœʁ/|J'ai mis une semelle intérieure souple dans mes chaussures.|semelle intérieure
+curling iron|le fer à friser|/fɛʁ a fʁi.ze/|Elle s'est bouclé les cheveux avec un fer à friser.|fer à friser
+inconvenience|la gêne occasionnée|/ʒɛn ɔ.ka.zjɔ.ne/|Veuillez nous excuser pour la gêne occasionnée.|gêne occasionnée
+shaving cream|la crème à raser|/kʁɛm a ʁa.ze/|Il s'est étalé de la crème à raser sur le visage.|crème à raser
+faculty|le corps enseignant|/kɔʁ ɑ̃.sɛ.ɲɑ̃/|Le corps enseignant s'est réuni pour discuter du nouveau cours.|corps enseignant
+salad spinner|l'essoreuse à salade|/le.sɔ.ʁøz a sa.lad/|J'ai essoré la laitue avec l'essoreuse à salade.|essoreuse à salade
+nail file|la lime à ongles|/lim a ɔ̃ɡl/|Elle s'est limé les ongles avec une lime à ongles.|lime à ongles
+preferably|de préférence|/də pʁe.fe.ʁɑ̃s/|Appelle-moi demain, de préférence le matin.|de préférence
+wellness|le bien-être|/bjɛ̃.n‿ɛtʁ/|Le spa met l'accent sur le bien-être et la détente.|bien-être
+makeup bag|la trousse de maquillage|/tʁus də ma.ki.jaʒ/|Elle range son rouge à lèvres dans sa trousse de maquillage.|trousse de maquillage
+drinking water|l'eau potable|/lo pɔ.tabl/|Emporte assez d'eau potable pour la randonnée.|eau potable
+willingly|volontiers|/vɔ.lɔ̃.tje/|Elle a volontiers aidé sa voisine à déménager.|volontiers
+coherent|cohérent|/kɔ.e.ʁɑ̃/|Son rapport était clair et cohérent.|cohérent

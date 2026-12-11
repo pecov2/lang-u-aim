@@ -1,0 +1,100 @@
+tongs|3|fd
+artwork|4|pc
+hair straightener|4|hm
+creamer|3|fd
+summer intern|4|pp
+costly|4|ad
+infrastructure|5|pc
+recognition|4|sc
+data analysis|4|sc
+sizable|5|ad
+suggestion|3|ab
+complement|4|vb
+screen protector|4|sc
+checkbook|3|ab
+condiment|4|fd
+accounting firm|4|sc
+tripod|3|pc
+duty manager|4|pp
+laminator|4|sc
+grocer|4|pp
+wok|3|fd
+rowing machine|4|pc
+perceive|5|vb
+subcontractor|5|pp
+brand manager|4|pp
+gratefully|4|ad
+backup plan|4|sc
+cancellation fee|4|ab
+paper cutter|4|sc
+energy cost|4|ab
+launch event|4|pc
+accumulation|5|ab
+innovate|5|vb
+environmentally|4|ad
+cost reduction|4|sc
+concise|4|ad
+marketer|4|pp
+butter dish|3|fd
+curriculum|5|sc
+punching bag|4|pc
+cooling rack|5|fd
+napkin ring|5|fd
+mobilize|5|vb
+refusal|4|ab
+exchange policy|4|pc
+alteration|4|cl
+ranger station|4|pc
+doorstop|3|hm
+gear shift|4|tr
+interruption|4|ab
+navigate|4|vb
+car loan|4|ab
+hubcap|4|tr
+maintenance fee|4|ab
+interpreter|4|pp
+pay off|4|vb
+domestic flight|3|tr
+conceal|4|vb
+reversal|5|ab
+security system|4|hm
+tire iron|4|tr
+belt buckle|4|cl
+pocket watch|3|cl
+processing fee|4|ab
+delivery van|3|tr
+handkerchief|3|cl
+proactive|4|ad
+omit|5|vb
+maintenance schedule|4|sc
+mediate|5|vb
+travel policy|4|sc
+discretion|5|ab
+adoption|4|ab
+traditionally|4|ad
+table runner|5|hm
+integrity|5|ab
+spice jar|4|fd
+drainage|4|hm
+nursing home|4|pc
+trivet|5|fd
+leave of absence|4|sc
+booking fee|4|ab
+approximate|4|ad
+simultaneously|4|ad
+resilient|5|ad
+prescribe|4|vb
+garment bag|4|cl
+insole|4|cl
+curling iron|4|hm
+inconvenience|4|ab
+shaving cream|4|hm
+faculty|5|pp
+salad spinner|5|fd
+nail file|4|hm
+preferably|4|ad
+wellness|4|hm
+makeup bag|3|cl
+drinking water|3|fd
+willingly|4|ad
+coherent|5|ad
