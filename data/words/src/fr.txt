@@ -5598,3 +5598,103 @@ voice mail|la messagerie vocale|/me.saʒ.ʁi vɔ.kal/|Je t'ai laissé un message
 loan application|la demande de prêt|/də.mɑ̃d də pʁɛ/|La banque a approuvé sa demande de prêt.|demande de prêt
 research lab|le laboratoire de recherche|/la.bɔ.ʁa.twaʁ də ʁə.ʃɛʁʃ/|Elle travaille dans un laboratoire de recherche.|laboratoire de recherche
 premier|de premier ordre|/də pʁə.mje ʁ‿ɔʁdʁ/|C'est l'hôtel de premier ordre de la ville.|de premier ordre
+community center|le centre communautaire|/sɑ̃tʁ kɔ.my.no.tɛʁ/|Le centre communautaire propose des cours de yoga gratuits.|centre communautaire
+convene|convoquer|/kɔ̃.vɔ.ke/|La présidente a convoqué une réunion spéciale.|convoqué
+drive-through|le service au volant|/sɛʁ.vis o vɔ.lɑ̃/|Nous avons acheté du café au service au volant.|service au volant
+visibility|la visibilité|/vi.zi.bi.li.te/|La visibilité était mauvaise à cause du brouillard.|visibilité
+constraint|la contrainte|/kɔ̃.tʁɛ̃t/|Le temps est notre plus grande contrainte.|contrainte
+property tax|la taxe foncière|/taks fɔ̃.sjɛʁ/|Nous payons la taxe foncière chaque année.|taxe foncière
+dental clinic|le cabinet dentaire|/ka.bi.nɛ dɑ̃.tɛʁ/|Le cabinet dentaire ouvre à neuf heures.|cabinet dentaire
+light fixture|le luminaire|/ly.mi.nɛʁ/|L'électricien a installé un nouveau luminaire.|luminaire
+bus fare|le prix du ticket de bus|/pʁi dy ti.kɛ də bys/|Le prix du ticket de bus est passé à deux dollars.|prix du ticket de bus
+mileage|le kilométrage|/ki.lɔ.me.tʁaʒ/|Cette voiture d'occasion a un faible kilométrage.|kilométrage
+former|ex-|/ɛks/|C'est une ex-enseignante.|ex-enseignante
+withhold|différer l'annonce|/di.fe.ʁe la.nɔ̃s/|L'entreprise a différé l'annonce jusqu'à lundi.|différé l'annonce
+role|le rôle|/ʁol/|Elle a joué un rôle clé dans le projet.|rôle
+customize|personnaliser|/pɛʁ.sɔ.na.li.ze/|Tu peux personnaliser la couleur de ton vélo.|personnaliser
+patent|le brevet|/bʁə.vɛ/|L'inventrice a obtenu un brevet pour sa machine.|brevet
+carpool|faire du covoiturage|/fɛʁ dy ko.vwa.ty.ʁaʒ/|Nous faisons du covoiturage pour aller au travail.|faisons du covoiturage
+gauge|la jauge|/ʒoʒ/|La jauge d'essence montre que le réservoir est presque vide.|jauge
+billing|la facturation|/fak.ty.ʁa.sjɔ̃/|Appelle le service de facturation pour ta facture.|facturation
+research team|l'équipe de recherche|/e.kip də ʁə.ʃɛʁʃ/|L'équipe de recherche a testé un nouveau médicament.|équipe de recherche
+mutual|mutuel|/my.tɥɛl/|L'accord est dans notre intérêt mutuel.|mutuel
+lab results|les résultats d'analyses|/ʁe.zyl.ta da.na.liz/|Le médecin m'a expliqué les résultats d'analyses.|résultats d'analyses
+program director|le directeur des programmes|/di.ʁɛk.tœʁ de pʁɔ.ɡʁam/|Le directeur des programmes a conçu l'émission.|directeur des programmes
+city map|le plan de la ville|/plɑ̃ də la vil/|Nous avons trouvé le musée sur le plan de la ville.|plan de la ville
+price increase|la hausse des prix|/os de pʁi/|Les clients se sont plaints de la hausse des prix.|hausse des prix
+tenure|le mandat|/mɑ̃.da/|Pendant son mandat, les ventes ont doublé.|mandat
+trial period|la période d'essai|/pe.ʁjɔd de.sɛ/|Les nouveaux ont une période d'essai de trois mois.|période d'essai
+picnic area|l'aire de pique-nique|/ɛʁ də pik.nik/|Il y a des tables sur l'aire de pique-nique.|aire de pique-nique
+spare key|le double de clé|/dubl də kle/|Je garde un double de clé sous le paillasson.|double de clé
+hand sanitizer|le gel hydroalcoolique|/ʒɛl i.dʁo.al.kɔ.lik/|Il y a du gel hydroalcoolique à l'entrée.|gel hydroalcoolique
+laundry service|le service de blanchisserie|/sɛʁ.vis də blɑ̃.ʃis.ʁi/|L'hôtel propose un service de blanchisserie.|service de blanchisserie
+product sample|l'échantillon de produit|/e.ʃɑ̃.ti.jɔ̃ də pʁɔ.dɥi/|Le vendeur nous a donné un échantillon de produit.|échantillon de produit
+cooking class|le cours de cuisine|/kuʁ də kɥi.zin/|Je prends un cours de cuisine le samedi.|cours de cuisine
+beneficiary|le bénéficiaire|/be.ne.fi.sjɛʁ/|Son fils est le bénéficiaire de l'assurance.|bénéficiaire
+ice machine|la machine à glaçons|/ma.ʃin a ɡla.sɔ̃/|La machine à glaçons est au deuxième étage.|machine à glaçons
+cleaning supplies|les produits d'entretien|/pʁɔ.dɥi dɑ̃.tʁə.tjɛ̃/|Les produits d'entretien sont rangés dans le placard.|produits d'entretien
+availability|la disponibilité|/dis.pɔ.ni.bi.li.te/|Vérifiez la disponibilité des chambres en mai.|disponibilité
+freight elevator|le monte-charge|/mɔ̃t.ʃaʁʒ/|Utilise le monte-charge pour les cartons.|monte-charge
+passenger seat|le siège passager|/sjɛʒ pa.sa.ʒe/|Mon chien s'est assis sur le siège passager.|siège passager
+furniture store|le magasin de meubles|/ma.ɡa.zɛ̃ də mœbl/|Nous avons acheté une table au magasin de meubles.|magasin de meubles
+company logo|le logo de l'entreprise|/lo.ɡo də lɑ̃.tʁə.pʁiz/|Le logo de l'entreprise est imprimé sur chaque tasse.|logo de l'entreprise
+pending|en attente|/ɑ̃ na.tɑ̃t/|Votre commande est toujours en attente.|en attente
+market share|la part de marché|/paʁ də maʁ.ʃe/|L'entreprise a augmenté sa part de marché.|part de marché
+annex|l'annexe|/a.nɛks/|La réunion a lieu dans l'annexe.|annexe
+dress shirt|la chemise habillée|/ʃə.miz a.bi.je/|Il a repassé sa chemise habillée.|chemise habillée
+down payment|l'acompte|/a.kɔ̃t/|Nous avons versé un acompte pour la voiture.|acompte
+industrial park|la zone industrielle|/zon ɛ̃.dys.tʁi.jɛl/|L'usine est dans une zone industrielle.|zone industrielle
+parking fee|le tarif de stationnement|/ta.ʁif də sta.sjɔn.mɑ̃/|Le tarif de stationnement est de cinq dollars l'heure.|tarif de stationnement
+gourmet|gastronomique|/ɡas.tʁɔ.nɔ.mik/|Le magasin vend du fromage gastronomique.|gastronomique
+lab coat|la blouse de laboratoire|/bluz də la.bɔ.ʁa.twaʁ/|La scientifique portait une blouse de laboratoire.|blouse de laboratoire
+appeal|l'appel|/a.pɛl/|La ville a lancé un appel aux donneurs de sang.|appel
+conference table|la table de conférence|/tabl də kɔ̃.fe.ʁɑ̃s/|Dix personnes étaient assises à la table de conférence.|table de conférence
+ferry terminal|la gare maritime|/ɡaʁ ma.ʁi.tim/|Nous avons attendu à la gare maritime.|gare maritime
+charity event|la soirée caritative|/swa.ʁe ka.ʁi.ta.tiv/|La banque a parrainé une soirée caritative.|soirée caritative
+book signing|la séance de dédicace|/se.ɑ̃s də de.di.kas/|L'autrice a fait une séance de dédicace en librairie.|séance de dédicace
+press conference|la conférence de presse|/kɔ̃.fe.ʁɑ̃s də pʁɛs/|Le maire a tenu une conférence de presse.|conférence de presse
+conservation|la préservation|/pʁe.zɛʁ.va.sjɔ̃/|Le groupe travaille à la préservation des forêts.|préservation
+sign-up sheet|la feuille d'inscription|/fœj dɛ̃s.kʁip.sjɔ̃/|Écris ton nom sur la feuille d'inscription.|feuille d'inscription
+alternative|alternatif|/al.tɛʁ.na.tif/|Il nous faut un itinéraire alternatif.|alternatif
+credit limit|le plafond de crédit|/pla.fɔ̃ də kʁe.di/|Ma carte a un plafond de crédit de 3 000 dollars.|plafond de crédit
+customer base|la clientèle|/kli.ɑ̃.tɛl/|Le magasin veut élargir sa clientèle.|clientèle
+delivery service|le service de livraison|/sɛʁ.vis də li.vʁɛ.zɔ̃/|La pharmacie a un service de livraison.|service de livraison
+finance|la finance|/fi.nɑ̃s/|Il travaille dans la finance.|finance
+pottery class|le cours de poterie|/kuʁ də pɔ.tʁi/|Elle a fait un bol au cours de poterie.|cours de poterie
+consume|consommer|/kɔ̃.sɔ.me/|Cette voiture consomme beaucoup de carburant.|consomme
+sound system|la sonorisation|/sɔ.nɔ.ʁi.za.sjɔ̃/|La salle a une nouvelle sonorisation.|sonorisation
+desk drawer|le tiroir du bureau|/ti.ʁwaʁ dy by.ʁo/|L'agrafeuse est dans le tiroir du bureau.|tiroir du bureau
+repave|refaire la chaussée|/ʁə.fɛʁ la ʃo.se/|La ville a refait la chaussée de la vieille route.|refait la chaussée
+criteria|les critères|/kʁi.tɛʁ/|Quels sont les critères du prix ?|critères
+delegation|la délégation|/de.le.ɡa.sjɔ̃/|Une délégation chinoise a visité l'usine.|délégation
+electric car|la voiture électrique|/vwa.tyʁ e.lɛk.tʁik/|Elle recharge sa voiture électrique la nuit.|voiture électrique
+backlog|le retard accumulé|/ʁə.taʁ a.ky.my.le/|Nous avons un retard accumulé de commandes.|retard accumulé
+exchange counter|le bureau de change|/by.ʁo də ʃɑ̃ʒ/|Tu peux changer de l'argent au bureau de change.|bureau de change
+sales department|le service commercial|/sɛʁ.vis kɔ.mɛʁ.sjal/|Elle a été mutée au service commercial.|service commercial
+potted plant|la plante en pot|/plɑ̃t ɑ̃ po/|Il y a une plante en pot près de la fenêtre.|plante en pot
+fiber|les fibres|/fibʁ/|Les haricots sont riches en fibres.|fibres
+recycling center|le centre de recyclage|/sɑ̃tʁ də ʁə.si.klaʒ/|Nous avons apporté les vieilles bouteilles au centre de recyclage.|centre de recyclage
+refine|peaufiner|/po.fi.ne/|Nous avons peaufiné le plan après la réunion.|peaufiné
+team leader|le chef d'équipe|/ʃɛf de.kip/|Le chef d'équipe a donné une tâche à chacun.|chef d'équipe
+hotel guest|le client de l'hôtel|/kli.jɑ̃ də lo.tɛl/|Le petit-déjeuner est gratuit pour les clients de l'hôtel.|clients de l'hôtel
+return flight|le vol retour|/vɔl ʁə.tuʁ/|Notre vol retour part à midi.|vol retour
+culinary|culinaire|/ky.li.nɛʁ/|Il a fait une école culinaire à Paris.|culinaire
+project deadline|l'échéance du projet|/e.ʃe.ɑ̃s dy pʁɔ.ʒɛ/|Nous avons travaillé tard pour respecter l'échéance du projet.|échéance du projet
+instructor|le moniteur|/mɔ.ni.tœʁ/|Le moniteur de ski nous a appris à freiner.|moniteur
+food delivery|la livraison de repas|/li.vʁɛ.zɔ̃ də ʁə.pa/|Nous avons commandé une livraison de repas pour le déjeuner.|livraison de repas
+aptitude|l'aptitude|/ap.ti.tyd/|Elle a une aptitude pour les langues.|aptitude
+customer service|le service client|/sɛʁ.vis kli.jɑ̃/|Appelle le service client pour l'article cassé.|service client
+mission statement|la déclaration de mission|/de.kla.ʁa.sjɔ̃ də mi.sjɔ̃/|La déclaration de mission est affichée dans le hall.|déclaration de mission
+referral|la recommandation|/ʁə.kɔ.mɑ̃.da.sjɔ̃/|J'ai trouvé ce travail grâce à la recommandation d'un ami.|recommandation
+description|la description|/dɛs.kʁip.sjɔ̃/|Lis bien la description du produit.|description
+complaint form|le formulaire de plainte|/fɔʁ.my.lɛʁ də plɛ̃t/|Remplissez le formulaire de plainte à l'accueil.|formulaire de plainte
+utility bill|la facture des services publics|/fak.tyʁ de sɛʁ.vis py.blik/|Je paie la facture des services publics en ligne.|facture des services publics
+reading room|la salle de lecture|/sal də lɛk.tyʁ/|Restez silencieux dans la salle de lecture.|salle de lecture
+performance review|le bilan de performance|/bi.lɑ̃ də pɛʁ.fɔʁ.mɑ̃s/|Mon chef m'a fait un bon bilan de performance.|bilan de performance
+duty-free shop|la boutique hors taxes|/bu.tik ɔʁ taks/|Elle a acheté du parfum à la boutique hors taxes.|boutique hors taxes
+package tour|le voyage organisé|/vwa.jaʒ ɔʁ.ɡa.ni.ze/|Nous sommes allés à Hawaï en voyage organisé.|voyage organisé
+meeting point|le point de rendez-vous|/pwɛ̃ də ʁɑ̃.de.vu/|Le point de rendez-vous est devant la porte.|point de rendez-vous
+location|l'emplacement|/ɑ̃.plas.mɑ̃/|Le magasin a un excellent emplacement.|emplacement
+compact|compact|/kɔ̃.pakt/|Cet appareil photo compact tient dans la poche.|compact
+bottled water|l'eau en bouteille|/o ɑ̃ bu.tɛj/|L'hôtel offre de l'eau en bouteille aux clients.|eau en bouteille
+zip code|le code postal|/kɔd pɔs.tal/|N'oublie pas d'écrire le code postal.|code postal

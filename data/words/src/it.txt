@@ -5598,3 +5598,103 @@ voice mail|il messaggio in segreteria|/mesˈsaddʒo in seɡreteˈriːa/|Ti ho la
 loan application|la richiesta di prestito|/riˈkjɛːsta di ˈprɛstito/|La banca ha approvato la sua richiesta di prestito.|richiesta di prestito
 research lab|il laboratorio di ricerca|/laboraˈtɔːrjo di riˈtʃerka/|Lavora in un laboratorio di ricerca.|laboratorio di ricerca
 premier|di prim'ordine|/di primˈordine/|È l'albergo di prim'ordine della città.|di prim'ordine
+community center|il centro civico|/ˈtʃɛntro ˈtʃiːviko/|Il centro civico offre corsi di yoga gratuiti.|centro civico
+convene|convocare|/konvoˈkaːre/|La presidente ha convocato una riunione speciale.|convocato
+drive-through|il drive-through|/draivˈθru/|Abbiamo preso il caffè al drive-through.|drive-through
+visibility|la visibilità|/vizibiliˈta/|La visibilità era scarsa per la nebbia.|visibilità
+constraint|il vincolo|/ˈviŋkolo/|Il tempo è il nostro vincolo più grande.|vincolo
+property tax|l'imposta sugli immobili|/imˈposta ˈsuʎʎi imˈmɔːbili/|Paghiamo ogni anno l'imposta sugli immobili.|imposta sugli immobili
+dental clinic|lo studio dentistico|/ˈstuːdjo denˈtistiko/|Lo studio dentistico apre alle nove.|studio dentistico
+light fixture|la plafoniera|/plafoˈnjɛːra/|L'elettricista ha montato una nuova plafoniera.|plafoniera
+bus fare|la tariffa dell'autobus|/taˈriffa dellˈaːutobus/|La tariffa dell'autobus è salita a due dollari.|tariffa dell'autobus
+mileage|il chilometraggio|/kilomeˈtraddʒo/|Quest'auto usata ha un chilometraggio basso.|chilometraggio
+former|ex|/ɛks/|È un'ex insegnante.|ex
+withhold|tenere riservato|/teˈneːre riserˈvaːto/|L'azienda ha tenuto riservata la notizia fino a lunedì.|tenuto riservata
+role|la parte|/ˈparte/|Ha avuto una parte chiave nel progetto.|parte
+customize|personalizzare|/personalidˈdzaːre/|Puoi personalizzare il colore della bici.|personalizzare
+patent|il brevetto|/breˈvetto/|L'inventrice ha ottenuto il brevetto per la macchina.|brevetto
+carpool|fare car pooling|/ˈfaːre kar ˈpuːlinɡ/|Facciamo car pooling per andare al lavoro.|Facciamo car pooling
+gauge|l'indicatore|/indikaˈtoːre/|L'indicatore del carburante segna il serbatoio quasi vuoto.|indicatore
+billing|la fatturazione|/fatturatˈtsjoːne/|Chiama l'ufficio fatturazione per la tua fattura.|fatturazione
+research team|il gruppo di ricerca|/ˈɡruppo di riˈtʃerka/|Il gruppo di ricerca ha testato un nuovo farmaco.|gruppo di ricerca
+mutual|reciproco|/reˈtʃiːproko/|L'accordo è per il nostro reciproco vantaggio.|reciproco
+lab results|i risultati delle analisi|/rizulˈtaːti ˈdelle aˈnaːlizi/|Il medico mi ha spiegato i risultati delle analisi.|risultati delle analisi
+program director|il direttore dei programmi|/diretˈtoːre dei proˈɡrammi/|Il direttore dei programmi ha ideato la trasmissione.|direttore dei programmi
+city map|la pianta della città|/ˈpjanta ˈdella tʃitˈta/|Abbiamo trovato il museo sulla pianta della città.|pianta della città
+price increase|l'aumento dei prezzi|/auˈmento dei ˈprɛttsi/|I clienti si sono lamentati dell'aumento dei prezzi.|aumento dei prezzi
+tenure|il mandato|/manˈdaːto/|Durante il suo mandato le vendite sono raddoppiate.|mandato
+trial period|il periodo di prova|/peˈriːodo di ˈprɔːva/|I nuovi assunti hanno un periodo di prova di tre mesi.|periodo di prova
+picnic area|l'area picnic|/ˈaːrea ˈpiknik/|Nell'area picnic ci sono dei tavoli.|area picnic
+spare key|la chiave di riserva|/ˈkjaːve di riˈsɛrva/|Tengo una chiave di riserva sotto lo zerbino.|chiave di riserva
+hand sanitizer|il gel igienizzante|/dʒɛl idʒenidˈdzante/|All'ingresso c'è il gel igienizzante.|gel igienizzante
+laundry service|il servizio lavanderia|/serˈvittsjo lavandeˈriːa/|L'albergo offre il servizio lavanderia.|servizio lavanderia
+product sample|il campione del prodotto|/kamˈpjoːne del proˈdotto/|Il venditore ci ha dato un campione del prodotto.|campione del prodotto
+cooking class|la lezione di cucina|/letˈtsjoːne di kuˈtʃiːna/|Il sabato vado a lezione di cucina.|lezione di cucina
+beneficiary|il beneficiario|/benefiˈtʃaːrjo/|Il figlio è il beneficiario dell'assicurazione.|beneficiario
+ice machine|la macchina del ghiaccio|/ˈmakkina del ˈɡjattʃo/|La macchina del ghiaccio è al secondo piano.|macchina del ghiaccio
+cleaning supplies|i prodotti per la pulizia|/proˈdotti per la puˈlittsja/|I prodotti per la pulizia sono nell'armadio.|prodotti per la pulizia
+availability|la disponibilità|/disponibiliˈta/|Verifichi la disponibilità delle camere a maggio.|disponibilità
+freight elevator|il montacarichi|/montaˈkaːriki/|Usa il montacarichi per le scatole.|montacarichi
+passenger seat|il sedile del passeggero|/seˈdiːle del passedˈdʒɛːro/|Il mio cane si è seduto sul sedile del passeggero.|sedile del passeggero
+furniture store|il negozio di mobili|/neˈɡɔttsjo di ˈmɔːbili/|Abbiamo comprato un tavolo al negozio di mobili.|negozio di mobili
+company logo|il logo aziendale|/ˈlɔːɡo addzjenˈdaːle/|Il logo aziendale è stampato su ogni tazza.|logo aziendale
+pending|in sospeso|/in sosˈpeːzo/|Il suo ordine è ancora in sospeso.|in sospeso
+market share|la quota di mercato|/ˈkwɔːta di merˈkaːto/|L'azienda ha aumentato la quota di mercato.|quota di mercato
+annex|la dipendenza|/dipenˈdɛntsa/|La riunione è nella dipendenza.|dipendenza
+dress shirt|la camicia elegante|/kaˈmiːtʃa eleˈɡante/|Ha stirato la camicia elegante.|camicia elegante
+down payment|l'anticipo|/anˈtiːtʃipo/|Abbiamo versato l'anticipo per l'auto.|anticipo
+industrial park|la zona industriale|/ˈdzɔːna industriˈaːle/|La fabbrica è in una zona industriale.|zona industriale
+parking fee|la tariffa del parcheggio|/taˈriffa del parˈkeddʒo/|La tariffa del parcheggio è di cinque dollari l'ora.|tariffa del parcheggio
+gourmet|gourmet|/ɡurˈme/|Il negozio vende formaggi gourmet.|gourmet
+lab coat|il camice da laboratorio|/ˈkaːmitʃe da laboraˈtɔːrjo/|La scienziata indossava il camice da laboratorio.|camice da laboratorio
+appeal|l'appello|/apˈpɛllo/|Il comune ha lanciato un appello ai donatori di sangue.|appello
+conference table|il tavolo riunioni|/ˈtaːvolo riuˈnjoːni/|Dieci persone sedevano al tavolo riunioni.|tavolo riunioni
+ferry terminal|il terminal dei traghetti|/ˈtɛrminal dei traˈɡetti/|Abbiamo aspettato al terminal dei traghetti.|terminal dei traghetti
+charity event|l'evento benefico|/eˈvɛnto beˈnɛːfiko/|La banca ha sponsorizzato un evento benefico.|evento benefico
+book signing|il firmacopie|/firmaˈkɔːpje/|L'autrice ha fatto un firmacopie in libreria.|firmacopie
+press conference|la conferenza stampa|/konfeˈrɛntsa ˈstampa/|Il sindaco ha tenuto una conferenza stampa.|conferenza stampa
+conservation|la tutela|/tuˈtɛːla/|Il gruppo lavora per la tutela delle foreste.|tutela
+sign-up sheet|il foglio d'iscrizione|/ˈfɔʎʎo diskritˈtsjoːne/|Scrivi il tuo nome sul foglio d'iscrizione.|foglio d'iscrizione
+alternative|alternativo|/alternaˈtiːvo/|Ci serve un percorso alternativo.|alternativo
+credit limit|il limite di credito|/ˈliːmite di ˈkreːdito/|La mia carta ha un limite di credito di 3.000 dollari.|limite di credito
+customer base|la clientela|/kljenˈtɛːla/|Il negozio vuole ampliare la clientela.|clientela
+delivery service|il servizio di consegna|/serˈvittsjo di konˈseɲɲa/|La farmacia ha un servizio di consegna.|servizio di consegna
+finance|la finanza|/fiˈnantsa/|Lavora nella finanza.|finanza
+pottery class|il corso di ceramica|/ˈkorso di tʃeˈraːmika/|Ha fatto una ciotola al corso di ceramica.|corso di ceramica
+consume|consumare carburante|/konsuˈmaːre karbuˈrante/|Quest'auto consuma carburante in grande quantità.|consuma carburante
+sound system|l'impianto audio|/imˈpjanto ˈaːudjo/|La sala ha un nuovo impianto audio.|impianto audio
+desk drawer|il cassetto della scrivania|/kasˈsetto ˈdella skrivaˈniːa/|La spillatrice è nel cassetto della scrivania.|cassetto della scrivania
+repave|riasfaltare|/riasfalˈtaːre/|Il comune ha riasfaltato la vecchia strada.|riasfaltato
+criteria|i criteri|/kriˈtɛːri/|Quali sono i criteri del premio?|criteri
+delegation|la delegazione|/deleɡatˈtsjoːne/|Una delegazione cinese ha visitato la fabbrica.|delegazione
+electric car|l'auto elettrica|/ˈaːuto eˈlɛttrika/|Ricarica l'auto elettrica di notte.|auto elettrica
+backlog|l'arretrato|/arreˈtraːto/|Abbiamo un arretrato di ordini.|arretrato
+exchange counter|l'ufficio cambi|/ufˈfiːtʃo ˈkambi/|Puoi cambiare soldi all'ufficio cambi.|ufficio cambi
+sales department|l'ufficio vendite|/ufˈfiːtʃo ˈvendite/|È stata trasferita all'ufficio vendite.|ufficio vendite
+potted plant|la pianta in vaso|/ˈpjanta in ˈvaːzo/|C'è una pianta in vaso vicino alla finestra.|pianta in vaso
+fiber|le fibre|/ˈfiːbre/|I fagioli sono ricchi di fibre.|fibre
+recycling center|l'isola ecologica|/ˈiːzola ekoˈlɔːdʒika/|Abbiamo portato le bottiglie all'isola ecologica.|isola ecologica
+refine|perfezionare|/perfettsjoˈnaːre/|Abbiamo perfezionato il piano dopo la riunione.|perfezionato
+team leader|il caposquadra|/kaposˈkwaːdra/|Il caposquadra ha dato un compito a tutti.|caposquadra
+hotel guest|l'ospite dell'albergo|/ˈɔspite dellalˈbɛrɡo/|La colazione è gratuita per gli ospiti dell'albergo.|ospiti dell'albergo
+return flight|il volo di ritorno|/ˈvoːlo di riˈtorno/|Il nostro volo di ritorno parte a mezzogiorno.|volo di ritorno
+culinary|culinario|/kuliˈnaːrjo/|Ha frequentato una scuola culinaria a Parigi.|culinaria
+project deadline|la scadenza del progetto|/skaˈdɛntsa del proˈdʒɛtto/|Abbiamo lavorato fino a tardi per la scadenza del progetto.|scadenza del progetto
+instructor|l'istruttore|/istrutˈtoːre/|L'istruttore di sci ci ha insegnato a frenare.|istruttore
+food delivery|il cibo a domicilio|/ˈtʃiːbo a domiˈtʃiːljo/|Abbiamo ordinato cibo a domicilio per pranzo.|cibo a domicilio
+aptitude|l'attitudine|/attiˈtuːdine/|Ha attitudine per le lingue.|attitudine
+customer service|il servizio clienti|/serˈvittsjo kliˈɛnti/|Chiama il servizio clienti per l'articolo rotto.|servizio clienti
+mission statement|la dichiarazione d'intenti|/dikjaratˈtsjoːne dinˈtɛnti/|La dichiarazione d'intenti è appesa nell'atrio.|dichiarazione d'intenti
+referral|la segnalazione|/seɲɲalatˈtsjoːne/|Ho trovato questo lavoro grazie alla segnalazione di un amico.|segnalazione
+description|la descrizione|/deskritˈtsjoːne/|Leggi bene la descrizione del prodotto.|descrizione
+complaint form|il modulo per i reclami|/ˈmɔːdulo per i reˈklaːmi/|Compili il modulo per i reclami al banco.|modulo per i reclami
+utility bill|la bolletta delle utenze|/bolˈletta ˈdelle uˈtɛntse/|Pago online la bolletta delle utenze.|bolletta delle utenze
+reading room|la sala di lettura|/ˈsaːla di letˈtuːra/|Fate silenzio nella sala di lettura.|sala di lettura
+performance review|la revisione delle prestazioni|/reviˈzjoːne ˈdelle prestatˈtsjoːni/|Il capo mi ha dato una buona revisione delle prestazioni.|revisione delle prestazioni
+duty-free shop|il duty free|/ˈdjuːti friː/|Ha comprato un profumo al duty free.|duty free
+package tour|il viaggio organizzato|/ˈvjaddʒo orɡanidˈdzaːto/|Siamo andati alle Hawaii con un viaggio organizzato.|viaggio organizzato
+meeting point|il punto d'incontro|/ˈpunto diŋˈkontro/|Il punto d'incontro è davanti al cancello.|punto d'incontro
+location|la posizione|/poziˈtsjoːne/|Il negozio ha un'ottima posizione.|posizione
+compact|compatto|/komˈpatto/|Questa fotocamera compatta sta in tasca.|compatta
+bottled water|l'acqua in bottiglia|/ˈakkwa in botˈtiʎʎa/|L'albergo offre acqua in bottiglia gratis.|acqua in bottiglia
+zip code|il codice postale|/ˈkɔːditʃe posˈtaːle/|Non dimenticare di scrivere il codice postale.|codice postale

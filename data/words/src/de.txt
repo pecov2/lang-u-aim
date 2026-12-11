@@ -5598,3 +5598,103 @@ voice mail|die Sprachnachricht|/ˈʃpʁaːxˌnaːxʁɪçt/|Ich habe dir eine Spr
 loan application|der Kreditantrag|/kʁeˈdiːtʔanˌtʁaːk/|Die Bank genehmigte ihren Kreditantrag.|Kreditantrag
 research lab|das Forschungslabor|/ˈfɔʁʃʊŋslaˌboːɐ̯/|Sie arbeitet in einem Forschungslabor.|Forschungslabor
 premier|erstklassig|/ˈeːɐ̯stˌklasɪç/|Es ist das erstklassige Hotel der Stadt.|erstklassige
+community center|das Gemeindezentrum|/ɡəˈmaɪ̯ndət͡sɛnˌtʁʊm/|Das Gemeindezentrum bietet kostenlose Yogakurse an.|Gemeindezentrum
+convene|einberufen|/ˈaɪ̯nbəˌʁuːfn̩/|Die Vorsitzende berief eine Sondersitzung ein.|berief
+drive-through|der Drive-in|/dʁaɪ̯fˈʔɪn/|Wir kauften Kaffee am Drive-in.|Drive-in
+visibility|die Sicht|/zɪçt/|Wegen des Nebels war die Sicht schlecht.|Sicht
+constraint|die Einschränkung|/ˈaɪ̯nˌʃʁɛŋkʊŋ/|Zeit ist unsere größte Einschränkung.|Einschränkung
+property tax|die Grundsteuer|/ˈɡʁʊntˌʃtɔɪ̯ɐ/|Wir zahlen jedes Jahr Grundsteuer für unser Haus.|Grundsteuer
+dental clinic|die Zahnarztpraxis|/ˈt͡saːnʔaːɐ̯t͡stˌpʁaksɪs/|Die Zahnarztpraxis öffnet um neun.|Zahnarztpraxis
+light fixture|die Deckenleuchte|/ˈdɛkn̩ˌlɔɪ̯çtə/|Der Elektriker montierte eine neue Deckenleuchte.|Deckenleuchte
+bus fare|der Busfahrpreis|/ˈbʊsfaːɐ̯ˌpʁaɪ̯s/|Der Busfahrpreis stieg auf zwei Dollar.|Busfahrpreis
+mileage|der Kilometerstand|/kiloˈmeːtɐˌʃtant/|Dieser Gebrauchtwagen hat einen niedrigen Kilometerstand.|Kilometerstand
+former|ehemalig|/ˈeːəˌmaːlɪç/|Sie ist eine ehemalige Lehrerin.|ehemalige
+withhold|zurückbehalten|/t͡suˈʁʏkbəˌhaltn̩/|Die Firma behielt die Nachricht bis Montag zurück.|behielt
+role|die Rolle|/ˈʁɔlə/|Sie spielte eine wichtige Rolle im Projekt.|Rolle
+customize|individuell anpassen|/ɪndiviˈdu̯ɛl ˈanˌpasn̩/|Du kannst die Farbe deines Rads individuell anpassen.|individuell anpassen
+patent|das Patent|/paˈtɛnt/|Die Erfinderin bekam ein Patent auf ihre Maschine.|Patent
+carpool|Fahrgemeinschaft bilden|/ˈfaːɐ̯ɡəˌmaɪ̯nʃaft ˈbɪldn̩/|Wir bilden jeden Tag eine Fahrgemeinschaft zur Arbeit.|bilden jeden Tag eine Fahrgemeinschaft
+gauge|die Anzeige|/ˈanˌt͡saɪ̯ɡə/|Die Tankanzeige zeigt, dass der Tank fast leer ist.|Tankanzeige
+billing|die Rechnungsstellung|/ˈʁɛçnʊŋsˌʃtɛlʊŋ/|Ruf wegen deiner Rechnung die Abteilung Rechnungsstellung an.|Rechnungsstellung
+research team|das Forschungsteam|/ˈfɔʁʃʊŋsˌtiːm/|Das Forschungsteam testete ein neues Medikament.|Forschungsteam
+mutual|gegenseitig|/ˈɡeːɡn̩ˌzaɪ̯tɪç/|Der Vertrag ist zu unserem gegenseitigen Nutzen.|gegenseitigen
+lab results|die Laborergebnisse|/laˈboːɐ̯ʔɛɐ̯ˌɡeːpnɪsə/|Der Arzt erklärte mir die Laborergebnisse.|Laborergebnisse
+program director|der Programmdirektor|/pʁoˈɡʁamdiˌʁɛktoːɐ̯/|Der Programmdirektor plante die Fernsehsendung.|Programmdirektor
+city map|der Stadtplan|/ˈʃtatˌplaːn/|Wir fanden das Museum auf dem Stadtplan.|Stadtplan
+price increase|die Preiserhöhung|/ˈpʁaɪ̯sʔɛɐ̯ˌhøːʊŋ/|Die Kunden beschwerten sich über die Preiserhöhung.|Preiserhöhung
+tenure|die Amtszeit|/ˈamt͡sˌt͡saɪ̯t/|In seiner Amtszeit verdoppelte sich der Umsatz.|Amtszeit
+trial period|die Probezeit|/ˈpʁoːbəˌt͡saɪ̯t/|Neue Mitarbeiter haben drei Monate Probezeit.|Probezeit
+picnic area|der Picknickplatz|/ˈpɪknɪkˌplat͡s/|Auf dem Picknickplatz stehen Tische.|Picknickplatz
+spare key|der Ersatzschlüssel|/ɛɐ̯ˈzat͡sˌʃlʏsl̩/|Ich habe einen Ersatzschlüssel unter der Matte.|Ersatzschlüssel
+hand sanitizer|das Handdesinfektionsmittel|/ˈhantdɛsʔɪnfɛkˌt͡si̯oːnsmɪtl̩/|Am Eingang steht Handdesinfektionsmittel.|Handdesinfektionsmittel
+laundry service|der Wäscheservice|/ˈvɛʃəˌzœʁvɪs/|Das Hotel bietet einen Wäscheservice an.|Wäscheservice
+product sample|das Produktmuster|/pʁoˈdʊktˌmʊstɐ/|Der Verkäufer gab uns ein Produktmuster.|Produktmuster
+cooking class|der Kochkurs|/ˈkɔxˌkʊʁs/|Samstags besuche ich einen Kochkurs.|Kochkurs
+beneficiary|der Begünstigte|/bəˈɡʏnstɪçtə/|Ihr Sohn ist der Begünstigte der Versicherung.|Begünstigte
+ice machine|der Eiswürfelautomat|/ˈaɪ̯svʏʁfl̩ʔaʊ̯toˌmaːt/|Der Eiswürfelautomat ist im zweiten Stock.|Eiswürfelautomat
+cleaning supplies|die Putzmittel|/ˈpʊt͡sˌmɪtl̩/|Die Putzmittel stehen im Schrank.|Putzmittel
+availability|die Verfügbarkeit|/fɛɐ̯ˈfyːkbaːɐ̯kaɪ̯t/|Bitte prüfen Sie die Verfügbarkeit der Zimmer im Mai.|Verfügbarkeit
+freight elevator|der Lastenaufzug|/ˈlastn̩ʔaʊ̯fˌt͡suːk/|Nimm für die Kisten den Lastenaufzug.|Lastenaufzug
+passenger seat|der Beifahrersitz|/ˈbaɪ̯faːʁɐˌzɪt͡s/|Mein Hund saß auf dem Beifahrersitz.|Beifahrersitz
+furniture store|das Möbelhaus|/ˈmøːbl̩ˌhaʊ̯s/|Wir kauften einen Tisch im Möbelhaus.|Möbelhaus
+company logo|das Firmenlogo|/ˈfɪʁmənˌloːɡo/|Das Firmenlogo ist auf jede Tasse gedruckt.|Firmenlogo
+pending|ausstehend|/ˈaʊ̯sˌʃteːənt/|Ihre Bestellung ist noch ausstehend.|ausstehend
+market share|der Marktanteil|/ˈmaʁktʔanˌtaɪ̯l/|Die Firma steigerte ihren Marktanteil.|Marktanteil
+annex|der Anbau|/ˈanˌbaʊ̯/|Das Treffen findet im Anbau statt.|Anbau
+dress shirt|das Oberhemd|/ˈoːbɐˌhɛmt/|Er bügelte sein Oberhemd.|Oberhemd
+down payment|die Anzahlung|/ˈanˌt͡saːlʊŋ/|Wir leisteten eine Anzahlung für das Auto.|Anzahlung
+industrial park|das Gewerbegebiet|/ɡəˈvɛʁbəɡəˌbiːt/|Die Fabrik liegt in einem Gewerbegebiet.|Gewerbegebiet
+parking fee|die Parkgebühr|/ˈpaʁkɡəˌbyːɐ̯/|Die Parkgebühr beträgt fünf Dollar pro Stunde.|Parkgebühr
+gourmet|Feinschmecker-|/ˈfaɪ̯nˌʃmɛkɐ/|Der Laden verkauft Feinschmeckerkäse.|Feinschmeckerkäse
+lab coat|der Laborkittel|/laˈboːɐ̯ˌkɪtl̩/|Die Wissenschaftlerin trug einen Laborkittel.|Laborkittel
+appeal|der Aufruf|/ˈaʊ̯fˌʁuːf/|Die Stadt startete einen Aufruf zur Blutspende.|Aufruf
+conference table|der Konferenztisch|/kɔnfeˈʁɛnt͡sˌtɪʃ/|Zehn Leute saßen am Konferenztisch.|Konferenztisch
+ferry terminal|das Fährterminal|/ˈfɛːɐ̯tœʁmiˌnaːl/|Wir warteten am Fährterminal.|Fährterminal
+charity event|die Wohltätigkeitsveranstaltung|/ˈvoːlˌtɛːtɪçkaɪ̯t͡sfɛɐ̯ˌʔanʃtaltʊŋ/|Die Bank sponserte eine Wohltätigkeitsveranstaltung.|Wohltätigkeitsveranstaltung
+book signing|die Signierstunde|/zɪˈɡniːɐ̯ˌʃtʊndə/|Die Autorin gab eine Signierstunde im Laden.|Signierstunde
+press conference|die Pressekonferenz|/ˈpʁɛsəkɔnfeˌʁɛnt͡s/|Der Bürgermeister gab eine Pressekonferenz.|Pressekonferenz
+conservation|der Naturschutz|/naˈtuːɐ̯ˌʃʊt͡s/|Die Gruppe engagiert sich im Naturschutz der Wälder.|Naturschutz
+sign-up sheet|die Teilnehmerliste|/ˈtaɪ̯lneːmɐˌlɪstə/|Trag deinen Namen in die Teilnehmerliste ein.|Teilnehmerliste
+alternative|alternativ|/altɛʁnaˈtiːf/|Wir brauchen eine alternative Route.|alternative
+credit limit|das Kreditlimit|/kʁeˈdiːtˌlɪmɪt/|Meine Karte hat ein Kreditlimit von 3.000 Dollar.|Kreditlimit
+customer base|der Kundenstamm|/ˈkʊndn̩ˌʃtam/|Der Laden will seinen Kundenstamm vergrößern.|Kundenstamm
+delivery service|der Lieferdienst|/ˈliːfɐˌdiːnst/|Die Apotheke hat einen Lieferdienst.|Lieferdienst
+finance|das Finanzwesen|/fiˈnant͡sˌveːzn̩/|Er arbeitet im Finanzwesen.|Finanzwesen
+pottery class|der Töpferkurs|/ˈtœpfɐˌkʊʁs/|Sie machte im Töpferkurs eine Schale.|Töpferkurs
+consume|verbrauchen|/fɛɐ̯ˈbʁaʊ̯xn̩/|Dieses Auto verbraucht viel Kraftstoff.|verbraucht
+sound system|die Tonanlage|/ˈtoːnʔanˌlaːɡə/|Der Saal hat eine neue Tonanlage.|Tonanlage
+desk drawer|die Schreibtischschublade|/ˈʃʁaɪ̯ptɪʃˌʃuːplaːdə/|Der Tacker ist in meiner Schreibtischschublade.|Schreibtischschublade
+repave|neu asphaltieren|/nɔɪ̯ asfalˈtiːʁən/|Die Stadt asphaltierte die alte Straße neu.|asphaltierte
+criteria|die Kriterien|/kʁiˈteːʁi̯ən/|Was sind die Kriterien für den Preis?|Kriterien
+delegation|die Delegation|/deleɡaˈt͡si̯oːn/|Eine Delegation aus China besuchte die Fabrik.|Delegation
+electric car|das Elektroauto|/eˈlɛktʁoˌʔaʊ̯to/|Sie lädt ihr Elektroauto nachts.|Elektroauto
+backlog|der Rückstand|/ˈʁʏkˌʃtant/|Wir haben einen Rückstand bei den Bestellungen.|Rückstand
+exchange counter|die Wechselstube|/ˈvɛksl̩ˌʃtuːbə/|In der Wechselstube kannst du Geld tauschen.|Wechselstube
+sales department|die Vertriebsabteilung|/fɛɐ̯ˈtʁiːpsʔapˌtaɪ̯lʊŋ/|Sie wurde in die Vertriebsabteilung versetzt.|Vertriebsabteilung
+potted plant|die Topfpflanze|/ˈtɔpfˌpflant͡sə/|Am Fenster steht eine Topfpflanze.|Topfpflanze
+fiber|die Ballaststoffe|/ˈbalastˌʃtɔfə/|Bohnen enthalten viele Ballaststoffe.|Ballaststoffe
+recycling center|der Wertstoffhof|/ˈveːɐ̯tʃtɔfˌhoːf/|Wir brachten die alten Flaschen zum Wertstoffhof.|Wertstoffhof
+refine|verfeinern|/fɛɐ̯ˈfaɪ̯nɐn/|Wir verfeinerten den Plan nach dem Treffen.|verfeinerten
+team leader|der Teamleiter|/ˈtiːmˌlaɪ̯tɐ/|Der Teamleiter gab allen eine Aufgabe.|Teamleiter
+hotel guest|der Hotelgast|/hoˈtɛlˌɡast/|Für Hotelgäste ist das Frühstück kostenlos.|Hotelgäste
+return flight|der Rückflug|/ˈʁʏkˌfluːk/|Unser Rückflug geht um zwölf Uhr.|Rückflug
+culinary|kulinarisch|/kuliˈnaːʁɪʃ/|Er besuchte eine kulinarische Schule in Paris.|kulinarische
+project deadline|die Projektfrist|/pʁoˈjɛktˌfʁɪst/|Wir arbeiteten lange, um die Projektfrist einzuhalten.|Projektfrist
+instructor|der Skilehrer|/ˈʃiːˌleːʁɐ/|Der Skilehrer zeigte uns, wie man bremst.|Skilehrer
+food delivery|der Essenslieferdienst|/ˈɛsn̩sˌliːfɐdiːnst/|Wir bestellten mittags beim Essenslieferdienst.|Essenslieferdienst
+aptitude|die Begabung|/bəˈɡaːbʊŋ/|Sie hat eine Begabung für Sprachen.|Begabung
+customer service|der Kundendienst|/ˈkʊndn̩ˌdiːnst/|Ruf wegen des kaputten Artikels den Kundendienst an.|Kundendienst
+mission statement|das Leitbild|/ˈlaɪ̯tˌbɪlt/|Das Leitbild hängt in der Eingangshalle.|Leitbild
+referral|die Empfehlung|/ɛmˈpfeːlʊŋ/|Ich fand diesen Job auf Empfehlung eines Freundes.|Empfehlung
+description|die Beschreibung|/bəˈʃʁaɪ̯bʊŋ/|Lies die Produktbeschreibung genau.|Produktbeschreibung
+complaint form|das Beschwerdeformular|/bəˈʃveːɐ̯dəfɔʁmuˌlaːɐ̯/|Füllen Sie am Schalter ein Beschwerdeformular aus.|Beschwerdeformular
+utility bill|die Nebenkostenabrechnung|/ˈneːbn̩kɔstn̩ʔapˌʁɛçnʊŋ/|Ich bezahle die Nebenkostenabrechnung online.|Nebenkostenabrechnung
+reading room|der Lesesaal|/ˈleːzəˌzaːl/|Bitte seien Sie im Lesesaal leise.|Lesesaal
+performance review|das Mitarbeitergespräch|/ˈmɪtʔaʁbaɪ̯tɐɡəˌʃpʁɛːç/|Mein Chef gab mir im Mitarbeitergespräch gute Noten.|Mitarbeitergespräch
+duty-free shop|der Duty-free-Shop|/ˈdjuːtiˌfʁiːʃɔp/|Sie kaufte Parfüm im Duty-free-Shop.|Duty-free-Shop
+package tour|die Pauschalreise|/paʊ̯ˈʃaːlˌʁaɪ̯zə/|Wir flogen mit einer Pauschalreise nach Hawaii.|Pauschalreise
+meeting point|der Treffpunkt|/ˈtʁɛfˌpʊŋkt/|Der Treffpunkt ist vor dem Tor.|Treffpunkt
+location|der Standort|/ˈʃtantˌʔɔʁt/|Der Laden hat einen tollen Standort.|Standort
+compact|kompakt|/kɔmˈpakt/|Diese kompakte Kamera passt in die Tasche.|kompakte
+bottled water|das Flaschenwasser|/ˈflaʃn̩ˌvasɐ/|Das Hotel gibt den Gästen kostenloses Flaschenwasser.|Flaschenwasser
+zip code|die Postleitzahl|/ˈpɔstˌlaɪ̯t͡saːl/|Vergiss nicht, die Postleitzahl zu schreiben.|Postleitzahl

@@ -5598,3 +5598,103 @@ voice mail|语音留言|yǔyīn liúyán|我给你留了语音留言。|语音�
 loan application|贷款申请|dàikuǎn shēnqǐng|银行批准了她的贷款申请。|贷款申请
 research lab|研究室|yánjiūshì|她在研究室工作。|研究室
 premier|顶级的|dǐngjí de|那是这座城市的顶级酒店。|顶级
+community center|社区中心|shèqū zhōngxīn|社区中心有免费的瑜伽课。|社区中心
+convene|召集|zhàojí|主席召集了一次临时会议。|召集
+drive-through|得来速|délái sù|我们在得来速买了咖啡。|得来速
+visibility|能见度|néngjiàndù|因为有雾，能见度很低。|能见度
+constraint|制约因素|zhìyuē yīnsù|时间是我们最大的制约因素。|制约因素
+property tax|房产税|fángchǎnshuì|我们每年都要交房产税。|房产税
+dental clinic|牙科诊所|yákē zhěnsuǒ|那家牙科诊所九点开门。|牙科诊所
+light fixture|灯具|dēngjù|电工安装了一个新灯具。|灯具
+bus fare|公交车费|gōngjiāo chēfèi|公交车费涨到了两美元。|公交车费
+mileage|行驶里程|xíngshǐ lǐchéng|这辆二手车的行驶里程很少。|行驶里程
+former|前任的|qiánrèn de|她以前是老师，是前任教师。|前任
+withhold|暂不公布|zàn bù gōngbù|公司把消息暂不公布，直到周一。|暂不公布
+role|作用|zuòyòng|她在这个项目中起了关键作用。|作用
+customize|定制|dìngzhì|你可以定制自行车的颜色。|定制
+patent|专利|zhuānlì|发明家为她的机器申请到了专利。|专利
+carpool|拼车|pīnchē|我们每天拼车上班。|拼车
+gauge|仪表|yíbiǎo|燃油仪表显示油箱快空了。|仪表
+billing|账单部门|zhàngdān bùmén|发票的事请打电话给账单部门。|账单部门
+research team|研究团队|yánjiū tuánduì|研究团队测试了一种新药。|研究团队
+mutual|互惠的|hùhuì de|这笔交易对双方互惠互利。|互惠
+lab results|化验结果|huàyàn jiéguǒ|医生给我解释了化验结果。|化验结果
+program director|节目总监|jiémù zǒngjiān|节目总监策划了那档电视节目。|节目总监
+city map|城市地图|chéngshì dìtú|我们在城市地图上找到了博物馆。|城市地图
+price increase|涨价|zhǎngjià|顾客们对涨价表示不满。|涨价
+tenure|任期|rènqī|在他任期内，销售额翻了一番。|任期
+trial period|试用期|shìyòngqī|新员工有三个月的试用期。|试用期
+picnic area|野餐区|yěcānqū|野餐区里有桌子。|野餐区
+spare key|备用钥匙|bèiyòng yàoshi|我把备用钥匙放在垫子下面。|备用钥匙
+hand sanitizer|洗手液|xǐshǒuyè|入口处有免洗洗手液。|洗手液
+laundry service|洗衣服务|xǐyī fúwù|那家酒店有洗衣服务。|洗衣服务
+product sample|产品样品|chǎnpǐn yàngpǐn|销售员给了我们一个产品样品。|产品样品
+cooking class|烹饪课|pēngrènkè|我每周六上烹饪课。|烹饪课
+beneficiary|受益人|shòuyìrén|保险的受益人是她的儿子。|受益人
+ice machine|制冰机|zhìbīngjī|制冰机在三楼。|制冰机
+cleaning supplies|清洁用品|qīngjié yòngpǐn|清洁用品放在壁橱里。|清洁用品
+availability|空房情况|kòngfáng qíngkuàng|请查看五月的空房情况。|空房情况
+freight elevator|货梯|huòtī|搬箱子请用货梯。|货梯
+passenger seat|副驾驶座|fùjiàshǐzuò|我的狗坐在副驾驶座上。|副驾驶座
+furniture store|家具店|jiājùdiàn|我们在家具店买了一张桌子。|家具店
+company logo|公司标志|gōngsī biāozhì|每个杯子上都印着公司标志。|公司标志
+pending|待处理的|dài chǔlǐ de|你的订单还在待处理中。|待处理
+market share|市场份额|shìchǎng fèn'é|那家公司扩大了市场份额。|市场份额
+annex|附楼|fùlóu|会议在附楼举行。|附楼
+dress shirt|正装衬衫|zhèngzhuāng chènshān|他熨了正装衬衫。|正装衬衫
+down payment|首付|shǒufù|我们付了车子的首付。|首付
+industrial park|工业园区|gōngyè yuánqū|那家工厂在工业园区里。|工业园区
+parking fee|停车费|tíngchēfèi|停车费每小时五美元。|停车费
+gourmet|美食级的|měishí jí de|那家店卖美食级的奶酪。|美食级
+lab coat|实验服|shíyànfú|科学家穿着实验服。|实验服
+appeal|呼吁|hūyù|市政府呼吁市民献血。|呼吁
+conference table|会议桌|huìyìzhuō|十个人围坐在会议桌旁。|会议桌
+ferry terminal|轮渡码头|lúndù mǎtou|我们在轮渡码头等着。|轮渡码头
+charity event|慈善活动|císhàn huódòng|那家银行赞助了一场慈善活动。|慈善活动
+book signing|签售会|qiānshòuhuì|作家在书店办了签售会。|签售会
+press conference|记者招待会|jìzhě zhāodàihuì|市长召开了记者招待会。|记者招待会
+conservation|生态保育|shēngtài bǎoyù|那个团体致力于森林生态保育。|生态保育
+sign-up sheet|报名表|bàomíngbiǎo|在报名表上写下你的名字。|报名表
+alternative|替代的|tìdài de|我们需要一条替代路线。|替代
+credit limit|信用额度|xìnyòng édù|我的卡信用额度是三千美元。|信用额度
+customer base|客户群|kèhùqún|那家店想扩大客户群。|客户群
+delivery service|配送服务|pèisòng fúwù|那家药店提供配送服务。|配送服务
+finance|金融|jīnróng|他从事金融工作。|金融
+pottery class|陶艺课|táoyìkè|她在陶艺课上做了一个碗。|陶艺课
+consume|消耗|xiāohào|这辆车耗油很多，消耗大量燃料。|消耗
+sound system|音响系统|yīnxiǎng xìtǒng|大厅里有新的音响系统。|音响系统
+desk drawer|书桌抽屉|shūzhuō chōuti|订书机在我的书桌抽屉里。|书桌抽屉
+repave|重新铺路|chóngxīn pūlù|市政府重新铺了那条旧路。|重新铺
+criteria|评选标准|píngxuǎn biāozhǔn|这个奖的评选标准是什么？|评选标准
+delegation|代表团|dàibiǎotuán|中国代表团参观了工厂。|代表团
+electric car|电动汽车|diàndòng qìchē|她晚上给电动汽车充电。|电动汽车
+backlog|积压|jīyā|订单积压了很多。|积压
+exchange counter|外币兑换处|wàibì duìhuànchù|你可以在外币兑换处换钱。|外币兑换处
+sales department|销售部|xiāoshòubù|她被调到了销售部。|销售部
+potted plant|盆栽|pénzāi|窗边有一盆盆栽。|盆栽
+fiber|膳食纤维|shànshí xiānwéi|豆类富含膳食纤维。|膳食纤维
+recycling center|回收站|huíshōuzhàn|我们把旧瓶子送到了回收站。|回收站
+refine|完善|wánshàn|会后我们完善了计划。|完善
+team leader|组长|zǔzhǎng|组长给每个人分配了任务。|组长
+hotel guest|住客|zhùkè|住客享受免费早餐。|住客
+return flight|回程航班|huíchéng hángbān|我们的回程航班中午起飞。|回程航班
+culinary|烹饪的|pēngrèn de|他在巴黎上过烹饪学校。|烹饪
+project deadline|项目截止期|xiàngmù jiézhǐqī|为了赶上项目截止期，我们加班到很晚。|项目截止期
+instructor|滑雪指导员|huáxuě zhǐdǎoyuán|滑雪指导员教我们怎么停下来。|指导员
+food delivery|外卖|wàimài|我们午饭叫了外卖。|外卖
+aptitude|天资|tiānzī|她在语言方面很有天资。|天资
+customer service|客服|kèfú|东西坏了就打电话给客服。|客服
+mission statement|使命宣言|shǐmìng xuānyán|大厅里挂着公司的使命宣言。|使命宣言
+referral|推荐介绍|tuījiàn jièshào|我是通过朋友的推荐介绍找到这份工作的。|推荐介绍
+description|商品说明|shāngpǐn shuōmíng|仔细阅读商品说明。|商品说明
+complaint form|投诉表|tóusùbiǎo|在服务台填写投诉表。|投诉表
+utility bill|水电费账单|shuǐdiànfèi zhàngdān|水电费账单我在网上付。|水电费账单
+reading room|阅览室|yuèlǎnshì|在阅览室请保持安静。|阅览室
+performance review|绩效考评|jìxiào kǎopíng|上司给了我很好的绩效考评。|绩效考评
+duty-free shop|免税店|miǎnshuìdiàn|她在免税店买了香水。|免税店
+package tour|跟团游|gēntuányóu|我们参加跟团游去了夏威夷。|跟团游
+meeting point|集合地点|jíhé dìdiǎn|集合地点在大门前。|集合地点
+location|地段|dìduàn|那家店的地段非常好。|地段
+compact|小巧的|xiǎoqiǎo de|这台小巧的相机能放进口袋。|小巧
+bottled water|瓶装水|píngzhuāngshuǐ|酒店免费给客人提供瓶装水。|瓶装水
+zip code|邮政编码|yóuzhèng biānmǎ|别忘了写邮政编码。|邮政编码

@@ -1,0 +1,100 @@
+community center|3|pc
+convene|5|vb
+drive-through|3|pc
+visibility|4|ab
+constraint|5|ab
+property tax|4|ab
+dental clinic|3|pc
+light fixture|4|hm
+bus fare|3|tr
+mileage|4|tr
+former|4|ad
+withhold|5|vb
+role|3|ab
+customize|4|vb
+patent|5|ab
+carpool|4|vb
+gauge|5|ab
+billing|4|ab
+research team|4|pp
+mutual|5|ad
+lab results|4|ab
+program director|4|pp
+city map|3|tr
+price increase|3|ab
+tenure|5|tm
+trial period|4|tm
+picnic area|3|pc
+spare key|3|hm
+hand sanitizer|3|hm
+laundry service|3|tr
+product sample|4|hm
+cooking class|3|sc
+beneficiary|5|pp
+ice machine|3|hm
+cleaning supplies|3|hm
+availability|4|ab
+freight elevator|4|pc
+passenger seat|3|tr
+furniture store|3|pc
+company logo|4|ab
+pending|4|ad
+market share|4|ab
+annex|5|pc
+dress shirt|3|cl
+down payment|4|ab
+industrial park|4|pc
+parking fee|3|tr
+gourmet|4|ad
+lab coat|3|cl
+appeal|4|ab
+conference table|4|hm
+ferry terminal|3|tr
+charity event|4|ab
+book signing|3|ab
+press conference|4|ab
+conservation|4|ab
+sign-up sheet|4|hm
+alternative|4|ad
+credit limit|4|ab
+customer base|4|ab
+delivery service|4|ab
+finance|4|ab
+pottery class|3|sc
+consume|4|vb
+sound system|4|hm
+desk drawer|3|hm
+repave|5|vb
+criteria|5|ab
+delegation|5|pp
+electric car|3|tr
+backlog|5|ab
+exchange counter|4|tr
+sales department|4|ab
+potted plant|3|hm
+fiber|4|fd
+recycling center|3|pc
+refine|5|vb
+team leader|4|pp
+hotel guest|3|pp
+return flight|3|tr
+culinary|5|ad
+project deadline|4|tm
+instructor|4|pp
+food delivery|3|fd
+aptitude|5|ab
+customer service|4|ab
+mission statement|4|ab
+referral|4|ab
+description|4|ab
+complaint form|4|hm
+utility bill|4|hm
+reading room|3|pc
+performance review|4|ab
+duty-free shop|3|pc
+package tour|3|tr
+meeting point|3|tr
+location|4|ab
+compact|4|ad
+bottled water|3|fd
+zip code|3|ab

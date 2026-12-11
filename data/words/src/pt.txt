@@ -5598,3 +5598,103 @@ voice mail|a mensagem de voz|/mẽˈsaʒẽj dʒi vɔs/|Deixei uma mensagem de v
 loan application|o pedido de empréstimo|/peˈdʒidu dʒi ẽˈpɾɛstʃimu/|O banco aprovou o pedido de empréstimo dela.|pedido de empréstimo
 research lab|o laboratório de pesquisa|/laboɾaˈtɔɾju dʒi peʁˈkizɐ/|Ela trabalha num laboratório de pesquisa.|laboratório de pesquisa
 premier|de primeira linha|/dʒi pɾiˈmejɾɐ ˈliɲɐ/|É o hotel de primeira linha da cidade.|de primeira linha
+community center|o centro comunitário|/ˈsẽtɾu komuniˈtaɾju/|O centro comunitário oferece aulas de ioga grátis.|centro comunitário
+convene|convocar|/kõvoˈkaɾ/|A presidente convocou uma reunião especial.|convocou
+drive-through|o drive-thru|/dɾajviˈtɾu/|Compramos café no drive-thru.|drive-thru
+visibility|a visibilidade|/vizibiliˈdadʒi/|A visibilidade estava ruim por causa da neblina.|visibilidade
+constraint|a restrição|/ʁestɾiˈsɐ̃w̃/|O tempo é a nossa maior restrição.|restrição
+property tax|o IPTU|/i pe te ˈu/|Pagamos o IPTU da casa todo ano.|IPTU
+dental clinic|o consultório odontológico|/kõsuwˈtɔɾju odõtoˈlɔʒiku/|O consultório odontológico abre às nove.|consultório odontológico
+light fixture|o plafon|/plaˈfõ/|O eletricista instalou um plafon novo.|plafon
+bus fare|a tarifa de ônibus|/taˈɾifɐ dʒi ˈonibus/|A tarifa de ônibus subiu para dois dólares.|tarifa de ônibus
+mileage|a quilometragem|/kilomeˈtɾaʒẽj/|Este carro usado tem baixa quilometragem.|quilometragem
+former|ex-|/ɛʃ/|Ela é ex-professora.|ex-professora
+withhold|reter|/ʁeˈteɾ/|A empresa reteve a notícia até segunda.|reteve
+role|a função no projeto|/fũˈsɐ̃w nu pɾoˈʒɛtu/|Ela teve uma função no projeto muito importante.|função no projeto
+customize|personalizar|/peʁsonaliˈzaɾ/|Você pode personalizar a cor da bicicleta.|personalizar
+patent|a patente de invenção|/paˈtẽtʃi dʒi ĩvẽˈsɐ̃w̃/|A inventora obteve a patente de invenção da máquina.|patente de invenção
+carpool|fazer carona|/faˈzeɾ kaˈɾonɐ/|Fazemos carona para o trabalho todo dia.|Fazemos carona
+gauge|o medidor|/medʒiˈdoɾ/|O medidor de combustível mostra o tanque quase vazio.|medidor
+billing|o setor de cobrança|/seˈtoɾ dʒi koˈbɾɐ̃sɐ/|Ligue para o setor de cobrança sobre a sua fatura.|setor de cobrança
+research team|a equipe de pesquisa|/eˈkipi dʒi peʁˈkizɐ/|A equipe de pesquisa testou um novo remédio.|equipe de pesquisa
+mutual|mútuo|/ˈmutuu/|O acordo é para benefício mútuo.|mútuo
+lab results|os resultados dos exames|/ʁezuwˈtadus dus eˈzɐmis/|O médico me explicou os resultados dos exames.|resultados dos exames
+program director|o diretor de programação|/dʒiɾeˈtoɾ dʒi pɾoɡɾamaˈsɐ̃w̃/|O diretor de programação planejou o programa.|diretor de programação
+city map|o mapa da cidade|/ˈmapɐ da siˈdadʒi/|Achamos o museu no mapa da cidade.|mapa da cidade
+price increase|o aumento de preço|/awˈmẽtu dʒi ˈpɾesu/|Os clientes reclamaram do aumento de preço.|aumento de preço
+tenure|o mandato|/mɐ̃ˈdatu/|Durante o mandato dele, as vendas dobraram.|mandato
+trial period|o período de experiência|/peˈɾiudu dʒi ispeɾiˈẽsjɐ/|Os novos têm um período de experiência de três meses.|período de experiência
+picnic area|a área de piquenique|/ˈaɾiɐ dʒi pikiˈniki/|Há mesas na área de piquenique.|área de piquenique
+spare key|a chave reserva|/ˈʃavi ʁeˈzɛʁvɐ/|Deixo uma chave reserva embaixo do tapete.|chave reserva
+hand sanitizer|o álcool em gel|/ˈawkow ẽj ʒɛw/|Tem álcool em gel na entrada.|álcool em gel
+laundry service|o serviço de lavanderia|/seʁˈvisu dʒi lavɐ̃deˈɾiɐ/|O hotel oferece serviço de lavanderia.|serviço de lavanderia
+product sample|a amostra do produto|/aˈmɔstɾɐ du pɾoˈdutu/|O vendedor nos deu uma amostra do produto.|amostra do produto
+cooking class|a aula de culinária|/ˈawlɐ dʒi kuliˈnaɾjɐ/|Faço aula de culinária aos sábados.|aula de culinária
+beneficiary|o beneficiário|/benefisiˈaɾju/|O filho dela é o beneficiário do seguro.|beneficiário
+ice machine|a máquina de gelo|/ˈmakinɐ dʒi ˈʒelu/|A máquina de gelo fica no terceiro andar.|máquina de gelo
+cleaning supplies|os produtos de limpeza|/pɾoˈdutus dʒi lĩˈpezɐ/|Os produtos de limpeza ficam no armário.|produtos de limpeza
+availability|a disponibilidade|/dʒisponibiliˈdadʒi/|Verifique a disponibilidade de quartos em maio.|disponibilidade
+freight elevator|o elevador de carga|/elevaˈdoɾ dʒi ˈkaʁɡɐ/|Use o elevador de carga para as caixas.|elevador de carga
+passenger seat|o banco do passageiro|/ˈbɐ̃ku du pasaˈʒejɾu/|Meu cachorro sentou no banco do passageiro.|banco do passageiro
+furniture store|a loja de móveis|/ˈlɔʒɐ dʒi ˈmɔvejs/|Compramos uma mesa na loja de móveis.|loja de móveis
+company logo|o logotipo da empresa|/loɡoˈtʃipu da ẽˈpɾezɐ/|O logotipo da empresa está em cada xícara.|logotipo da empresa
+pending|pendente|/pẽˈdẽtʃi/|Seu pedido ainda está pendente.|pendente
+market share|a participação de mercado|/paʁtʃisipaˈsɐ̃w dʒi meʁˈkadu/|A empresa aumentou sua participação de mercado.|participação de mercado
+annex|o prédio anexo|/ˈpɾɛdʒu aˈnɛksu/|A reunião é no prédio anexo.|prédio anexo
+dress shirt|a camisa social|/kaˈmizɐ sosiˈaw/|Ele passou a camisa social.|camisa social
+down payment|o valor de entrada|/vaˈloɾ dʒi ẽˈtɾadɐ/|Pagamos o valor de entrada do carro.|valor de entrada
+industrial park|o polo industrial|/ˈpɔlu ĩdustɾiˈaw/|A fábrica fica num polo industrial.|polo industrial
+parking fee|a taxa de estacionamento|/ˈtaʃɐ dʒi istasjonaˈmẽtu/|A taxa de estacionamento é cinco dólares por hora.|taxa de estacionamento
+gourmet|gourmet|/ɡuʁˈme/|A loja vende queijos gourmet.|gourmet
+lab coat|o jaleco|/ʒaˈleku/|A cientista usava jaleco.|jaleco
+appeal|o apelo|/aˈpelu/|A cidade fez um apelo aos doadores de sangue.|apelo
+conference table|a mesa de reunião|/ˈmezɐ dʒi ʁewniˈɐ̃w̃/|Dez pessoas se sentaram à mesa de reunião.|mesa de reunião
+ferry terminal|o terminal de balsas|/teʁmiˈnaw dʒi ˈbawsɐs/|Esperamos no terminal de balsas.|terminal de balsas
+charity event|o evento de caridade|/eˈvẽtu dʒi kaɾiˈdadʒi/|O banco patrocinou um evento de caridade.|evento de caridade
+book signing|a sessão de autógrafos|/seˈsɐ̃w dʒi awˈtɔɡɾafus/|A autora fez uma sessão de autógrafos na livraria.|sessão de autógrafos
+press conference|a coletiva de imprensa|/koleˈtʃivɐ dʒi ĩˈpɾẽsɐ/|O prefeito deu uma coletiva de imprensa.|coletiva de imprensa
+conservation|a conservação|/kõseʁvaˈsɐ̃w̃/|O grupo trabalha na conservação das florestas.|conservação
+sign-up sheet|a lista de inscrição|/ˈlistɐ dʒi ĩskɾiˈsɐ̃w̃/|Escreva seu nome na lista de inscrição.|lista de inscrição
+alternative|alternativo|/awteʁnaˈtʃivu/|Precisamos de um caminho alternativo.|alternativo
+credit limit|o limite de crédito|/liˈmitʃi dʒi ˈkɾɛdʒitu/|Meu cartão tem limite de crédito de 3.000 dólares.|limite de crédito
+customer base|a base de clientes|/ˈbazi dʒi kliˈẽtʃis/|A loja quer ampliar a base de clientes.|base de clientes
+delivery service|o serviço de entrega|/seʁˈvisu dʒi ẽˈtɾeɡɐ/|A farmácia tem serviço de entrega.|serviço de entrega
+finance|as finanças|/fiˈnɐ̃sɐs/|Ele trabalha com finanças.|finanças
+pottery class|a aula de cerâmica|/ˈawlɐ dʒi seˈɾɐmikɐ/|Ela fez uma tigela na aula de cerâmica.|aula de cerâmica
+consume|consumir|/kõsuˈmiɾ/|Este carro consome muito combustível.|consome
+sound system|o sistema de som|/sisˈtemɐ dʒi sõ/|O salão tem um sistema de som novo.|sistema de som
+desk drawer|a gaveta da mesa|/ɡaˈvetɐ da ˈmezɐ/|O grampeador está na gaveta da mesa.|gaveta da mesa
+repave|recapear|/ʁekapeˈaɾ/|A prefeitura recapeou a estrada velha.|recapeou
+criteria|os critérios|/kɾiˈtɛɾjus/|Quais são os critérios do prêmio?|critérios
+delegation|a delegação|/deleɡaˈsɐ̃w̃/|Uma delegação da China visitou a fábrica.|delegação
+electric car|o carro elétrico|/ˈkaʁu eˈlɛtɾiku/|Ela carrega o carro elétrico à noite.|carro elétrico
+backlog|o acúmulo de pedidos|/aˈkumulu dʒi peˈdʒidus/|Temos um acúmulo de pedidos.|acúmulo de pedidos
+exchange counter|a casa de câmbio|/ˈkazɐ dʒi ˈkɐ̃bju/|Você pode trocar dinheiro na casa de câmbio.|casa de câmbio
+sales department|o departamento de vendas|/depaʁtaˈmẽtu dʒi ˈvẽdɐs/|Ela foi transferida para o departamento de vendas.|departamento de vendas
+potted plant|a planta de vaso|/ˈplɐ̃tɐ dʒi ˈvazu/|Tem uma planta de vaso perto da janela.|planta de vaso
+fiber|a fibra|/ˈfibɾɐ/|O feijão tem muita fibra.|fibra
+recycling center|o ponto de reciclagem|/ˈpõtu dʒi ʁesiˈklaʒẽj/|Levamos as garrafas velhas ao ponto de reciclagem.|ponto de reciclagem
+refine|aprimorar|/apɾimoˈɾaɾ/|Aprimoramos o plano depois da reunião.|Aprimoramos
+team leader|o líder da equipe|/ˈlideʁ da eˈkipi/|O líder da equipe deu uma tarefa a cada um.|líder da equipe
+hotel guest|o hóspede|/ˈɔspedʒi/|O café da manhã é grátis para os hóspedes.|hóspedes
+return flight|o voo de volta|/ˈvou dʒi ˈvɔwtɐ/|Nosso voo de volta sai ao meio-dia.|voo de volta
+culinary|culinário|/kuliˈnaɾju/|Ele estudou numa escola culinária em Paris.|culinária
+project deadline|o prazo do projeto|/ˈpɾazu du pɾoˈʒɛtu/|Trabalhamos até tarde para cumprir o prazo do projeto.|prazo do projeto
+instructor|o instrutor|/ĩstɾuˈtoɾ/|O instrutor de esqui nos ensinou a frear.|instrutor
+food delivery|o delivery de comida|/deˈlivɛɾi dʒi koˈmidɐ/|Pedimos delivery de comida no almoço.|delivery de comida
+aptitude|a aptidão|/aptʃiˈdɐ̃w̃/|Ela tem aptidão para idiomas.|aptidão
+customer service|o atendimento ao cliente|/atẽdʒiˈmẽtu aw kliˈẽtʃi/|Ligue para o atendimento ao cliente sobre o item quebrado.|atendimento ao cliente
+mission statement|a declaração de missão|/deklaɾaˈsɐ̃w dʒi miˈsɐ̃w̃/|A declaração de missão fica no saguão.|declaração de missão
+referral|a indicação|/ĩdʒikaˈsɐ̃w̃/|Achei este emprego por indicação de um amigo.|indicação
+description|a descrição|/deskɾiˈsɐ̃w̃/|Leia com atenção a descrição do produto.|descrição
+complaint form|o formulário de queixa|/foʁmuˈlaɾju dʒi ˈkejʃɐ/|Preencha o formulário de queixa no balcão.|formulário de queixa
+utility bill|a conta de consumo|/ˈkõtɐ dʒi kõˈsumu/|Pago a conta de consumo pela internet.|conta de consumo
+reading room|a sala de leitura|/ˈsalɐ dʒi lejˈtuɾɐ/|Faça silêncio na sala de leitura.|sala de leitura
+performance review|a avaliação de desempenho anual|/avaljaˈsɐ̃w dʒi dezẽˈpeɲu anuˈaw/|Meu chefe me deu uma boa avaliação de desempenho anual.|avaliação de desempenho anual
+duty-free shop|o free shop|/fɾi ˈʃɔpi/|Ela comprou perfume no free shop.|free shop
+package tour|o pacote turístico|/paˈkɔtʃi tuˈɾistʃiku/|Fomos ao Havaí num pacote turístico.|pacote turístico
+meeting point|o ponto de encontro|/ˈpõtu dʒi ẽˈkõtɾu/|O ponto de encontro é em frente ao portão.|ponto de encontro
+location|a localização|/lokalizaˈsɐ̃w̃/|A loja tem uma ótima localização.|localização
+compact|compacto|/kõˈpaktu/|Esta câmera compacta cabe no bolso.|compacta
+bottled water|a água engarrafada|/ˈaɡwɐ ẽɡaʁaˈfadɐ/|O hotel oferece água engarrafada grátis.|água engarrafada
+zip code|o CEP|/ˈsɛpi/|Não esqueça de escrever o CEP.|CEP

@@ -5598,3 +5598,103 @@ voice mail|el mensaje de voz|/menˈsa.xe ðe βoθ/|Te dejé un mensaje de voz.|
 loan application|la solicitud de préstamo|/so.li.θiˈtuð ðe ˈpɾes.ta.mo/|El banco aprobó su solicitud de préstamo.|solicitud de préstamo
 research lab|el laboratorio de investigación|/la.βo.ɾaˈto.ɾjo ðe im.bes.ti.ɣaˈθjon/|Trabaja en un laboratorio de investigación.|laboratorio de investigación
 premier|de primer nivel|/de pɾiˈmeɾ niˈβel/|Es el hotel de primer nivel de la ciudad.|de primer nivel
+community center|el centro comunitario|/ˈθen.tɾo ko.mu.niˈta.ɾjo/|El centro comunitario ofrece clases de yoga gratis.|centro comunitario
+convene|convocar|/kom.boˈkaɾ/|La presidenta convocó una reunión especial.|convocó
+drive-through|el autoservicio|/au̯.to.seɾˈβi.θjo/|Compramos café en el autoservicio.|autoservicio
+visibility|la visibilidad|/bi.si.βi.liˈðað/|La visibilidad era mala por la niebla.|visibilidad
+constraint|la limitación|/li.mi.taˈθjon/|El tiempo es nuestra mayor limitación.|limitación
+property tax|el impuesto sobre bienes inmuebles|/imˈpwes.to ˈso.βɾe ˈβje.nes im.ˈmwe.βles/|Pagamos el impuesto sobre bienes inmuebles cada año.|impuesto sobre bienes inmuebles
+dental clinic|la clínica dental|/ˈkli.ni.ka ðenˈtal/|La clínica dental abre a las nueve.|clínica dental
+light fixture|la lámpara de techo|/ˈlam.pa.ɾa ðe ˈte.tʃo/|El electricista instaló una lámpara de techo nueva.|lámpara de techo
+bus fare|la tarifa del autobús|/taˈɾi.fa ðel au̯.toˈβus/|La tarifa del autobús subió a dos dólares.|tarifa del autobús
+mileage|el kilometraje|/ki.lo.meˈtɾa.xe/|Este coche usado tiene poco kilometraje.|kilometraje
+former|exprofesor|/eks.pɾo.feˈsoɾ/|Ella es exprofesora.|exprofesora
+withhold|retener|/re.teˈneɾ/|La empresa retuvo la noticia hasta el lunes.|retuvo
+role|el rol|/rol/|Tuvo un rol clave en el proyecto.|rol
+customize|personalizar|/peɾ.so.na.liˈθaɾ/|Puedes personalizar el color de tu bici.|personalizar
+patent|la patente|/paˈten.te/|La inventora obtuvo la patente de su máquina.|patente
+carpool|compartir coche|/kom.paɾˈtiɾ ˈko.tʃe/|Compartimos coche para ir al trabajo cada día.|Compartimos coche
+gauge|el indicador|/in.di.kaˈðoɾ/|El indicador de combustible muestra el depósito casi vacío.|indicador
+billing|el departamento de cobros|/de.paɾ.taˈmen.to ðe ˈko.βɾos/|Llama al departamento de cobros por tu factura.|departamento de cobros
+research team|el equipo de investigación|/eˈki.po ðe im.bes.ti.ɣaˈθjon/|El equipo de investigación probó un nuevo medicamento.|equipo de investigación
+mutual|mutuo|/ˈmu.two/|El acuerdo es para beneficio mutuo.|mutuo
+lab results|los resultados de laboratorio|/re.sulˈta.ðos ðe la.βo.ɾaˈto.ɾjo/|El médico me explicó los resultados de laboratorio.|resultados de laboratorio
+program director|el director de programas|/di.ɾekˈtoɾ ðe pɾoˈɣɾa.mas/|El director de programas planificó el programa de televisión.|director de programas
+city map|el plano de la ciudad|/ˈpla.no ðe la θjuˈðað/|Encontramos el museo en el plano de la ciudad.|plano de la ciudad
+price increase|la subida de precios|/suˈβi.ða ðe ˈpɾe.θjos/|Los clientes se quejaron de la subida de precios.|subida de precios
+tenure|el mandato|/manˈda.to/|Durante su mandato, las ventas se duplicaron.|mandato
+trial period|el periodo de prueba|/peˈɾi.o.ðo ðe ˈpɾwe.βa/|Los nuevos tienen un periodo de prueba de tres meses.|periodo de prueba
+picnic area|la zona de pícnic|/ˈθo.na ðe ˈpik.nik/|Hay mesas en la zona de pícnic.|zona de pícnic
+spare key|la llave de repuesto|/ˈʎa.βe ðe reˈpwes.to/|Guardo una llave de repuesto bajo el felpudo.|llave de repuesto
+hand sanitizer|el gel desinfectante|/xel de.sin.fekˈtan.te/|Hay gel desinfectante en la entrada.|gel desinfectante
+laundry service|el servicio de lavandería|/seɾˈβi.θjo ðe la.βan.deˈɾi.a/|El hotel tiene servicio de lavandería.|servicio de lavandería
+product sample|la muestra del producto|/ˈmwes.tɾa ðel pɾoˈðuk.to/|El vendedor nos dio una muestra del producto.|muestra del producto
+cooking class|la clase de cocina|/ˈkla.se ðe koˈθi.na/|Voy a una clase de cocina los sábados.|clase de cocina
+beneficiary|el beneficiario|/be.ne.fiˈθja.ɾjo/|Su hijo es el beneficiario del seguro.|beneficiario
+ice machine|la máquina de hielo|/ˈma.ki.na ðe ˈʝe.lo/|La máquina de hielo está en el tercer piso.|máquina de hielo
+cleaning supplies|los productos de limpieza|/pɾoˈðuk.tos ðe limˈpje.θa/|Los productos de limpieza se guardan en el armario.|productos de limpieza
+availability|la disponibilidad|/dis.po.ni.βi.liˈðað/|Compruebe la disponibilidad de habitaciones en mayo.|disponibilidad
+freight elevator|el montacargas|/mon.taˈkaɾ.ɣas/|Usa el montacargas para las cajas.|montacargas
+passenger seat|el asiento del copiloto|/aˈsjen.to ðel ko.piˈlo.to/|Mi perro se sentó en el asiento del copiloto.|asiento del copiloto
+furniture store|la tienda de muebles|/ˈtjen.da ðe ˈmwe.βles/|Compramos una mesa en la tienda de muebles.|tienda de muebles
+company logo|el logotipo de la empresa|/lo.ɣoˈti.po ðe la emˈpɾe.sa/|El logotipo de la empresa está en cada taza.|logotipo de la empresa
+pending|en trámite|/en ˈtɾa.mi.te/|Su pedido sigue en trámite.|en trámite
+market share|la cuota de mercado|/ˈkwo.ta ðe meɾˈka.ðo/|La empresa aumentó su cuota de mercado.|cuota de mercado
+annex|el anexo|/aˈnek.so/|La reunión es en el anexo.|anexo
+dress shirt|la camisa de vestir|/kaˈmi.sa ðe βesˈtiɾ/|Planchó su camisa de vestir.|camisa de vestir
+down payment|el pago inicial|/ˈpa.ɣo i.niˈθjal/|Hicimos el pago inicial del coche.|pago inicial
+industrial park|el polígono industrial|/poˈli.ɣo.no in.dusˈtɾjal/|La fábrica está en un polígono industrial.|polígono industrial
+parking fee|la tarifa de aparcamiento|/taˈɾi.fa ðe a.paɾ.kaˈmjen.to/|La tarifa de aparcamiento es de cinco dólares la hora.|tarifa de aparcamiento
+gourmet|gourmet|/ɡuɾˈme/|La tienda vende queso gourmet.|gourmet
+lab coat|la bata de laboratorio|/ˈba.ta ðe la.βo.ɾaˈto.ɾjo/|La científica llevaba bata de laboratorio.|bata de laboratorio
+appeal|el llamamiento|/ʎa.maˈmjen.to/|La ciudad hizo un llamamiento a los donantes de sangre.|llamamiento
+conference table|la mesa de reuniones|/ˈme.sa ðe re.uˈnjo.nes/|Diez personas se sentaron a la mesa de reuniones.|mesa de reuniones
+ferry terminal|la terminal de ferris|/teɾ.miˈnal de ˈfe.ris/|Esperamos en la terminal de ferris.|terminal de ferris
+charity event|el acto benéfico|/ˈak.to βeˈne.fi.ko/|El banco patrocinó un acto benéfico.|acto benéfico
+book signing|la firma de libros|/ˈfiɾ.ma ðe ˈli.βɾos/|La autora hizo una firma de libros en la librería.|firma de libros
+press conference|la rueda de prensa|/ˈrwe.ða ðe ˈpɾen.sa/|El alcalde dio una rueda de prensa.|rueda de prensa
+conservation|la conservación|/kon.seɾ.βaˈθjon/|El grupo trabaja en la conservación de los bosques.|conservación
+sign-up sheet|la hoja de inscripción|/ˈo.xa ðe ins.kɾipˈθjon/|Escribe tu nombre en la hoja de inscripción.|hoja de inscripción
+alternative|alternativo|/al.teɾ.naˈti.βo/|Necesitamos una ruta alternativa.|alternativa
+credit limit|el límite de crédito|/ˈli.mi.te ðe ˈkɾe.ði.to/|Mi tarjeta tiene un límite de crédito de 3.000 dólares.|límite de crédito
+customer base|la base de clientes|/ˈba.se ðe ˈkljen.tes/|La tienda quiere ampliar su base de clientes.|base de clientes
+delivery service|el servicio a domicilio|/seɾˈβi.θjo a ðo.miˈθi.ljo/|La farmacia tiene servicio a domicilio.|servicio a domicilio
+finance|las finanzas|/fiˈnan.θas/|Trabaja en finanzas.|finanzas
+pottery class|la clase de cerámica|/ˈkla.se ðe θeˈɾa.mi.ka/|Hizo un cuenco en su clase de cerámica.|clase de cerámica
+consume|consumir|/kon.suˈmiɾ/|Este coche consume mucho combustible.|consume
+sound system|el equipo de sonido|/eˈki.po ðe soˈni.ðo/|La sala tiene un equipo de sonido nuevo.|equipo de sonido
+desk drawer|el cajón del escritorio|/kaˈxon del es.kɾiˈto.ɾjo/|La grapadora está en el cajón del escritorio.|cajón del escritorio
+repave|repavimentar|/re.pa.βi.menˈtaɾ/|La ciudad repavimentó la vieja carretera.|repavimentó
+criteria|los criterios|/kɾiˈte.ɾjos/|¿Cuáles son los criterios del premio?|criterios
+delegation|la delegación|/de.le.ɣaˈθjon/|Una delegación china visitó la fábrica.|delegación
+electric car|el coche eléctrico|/ˈko.tʃe eˈlek.tɾi.ko/|Carga su coche eléctrico por la noche.|coche eléctrico
+backlog|el atraso acumulado|/aˈtɾa.so a.ku.muˈla.ðo/|Tenemos un atraso acumulado de pedidos.|atraso acumulado
+exchange counter|la casa de cambio|/ˈka.sa ðe ˈkam.bjo/|Puedes cambiar dinero en la casa de cambio.|casa de cambio
+sales department|el departamento de ventas|/de.paɾ.taˈmen.to ðe ˈβen.tas/|La trasladaron al departamento de ventas.|departamento de ventas
+potted plant|la planta en maceta|/ˈplan.ta en maˈθe.ta/|Hay una planta en maceta junto a la ventana.|planta en maceta
+fiber|la fibra|/ˈfi.βɾa/|Las legumbres tienen mucha fibra.|fibra
+recycling center|el punto limpio|/ˈpun.to ˈlim.pjo/|Llevamos las botellas viejas al punto limpio.|punto limpio
+refine|pulir|/puˈliɾ/|Pulimos el plan después de la reunión.|Pulimos
+team leader|el jefe de equipo|/ˈxe.fe ðe eˈki.po/|El jefe de equipo dio una tarea a cada uno.|jefe de equipo
+hotel guest|el huésped|/ˈwes.peð/|El desayuno es gratis para los huéspedes.|huéspedes
+return flight|el vuelo de vuelta|/ˈbwe.lo ðe ˈβwel.ta/|Nuestro vuelo de vuelta sale a mediodía.|vuelo de vuelta
+culinary|culinario|/ku.liˈna.ɾjo/|Estudió en una escuela culinaria de París.|culinaria
+project deadline|el plazo del proyecto|/ˈpla.θo ðel pɾoˈʝek.to/|Trabajamos hasta tarde para cumplir el plazo del proyecto.|plazo del proyecto
+instructor|el monitor|/mo.niˈtoɾ/|El monitor de esquí nos enseñó a frenar.|monitor
+food delivery|la comida a domicilio|/koˈmi.ða a ðo.miˈθi.ljo/|Pedimos comida a domicilio para almorzar.|comida a domicilio
+aptitude|la aptitud|/apˈti.tuð/|Tiene aptitud para los idiomas.|aptitud
+customer service|la atención al cliente|/a.tenˈθjon al ˈkljen.te/|Llama a atención al cliente por el artículo roto.|atención al cliente
+mission statement|la declaración de misión|/de.kla.ɾaˈθjon de miˈsjon/|La declaración de misión cuelga en el vestíbulo.|declaración de misión
+referral|la recomendación|/re.ko.men.daˈθjon/|Encontré este trabajo por recomendación de un amigo.|recomendación
+description|la descripción|/des.kɾipˈθjon/|Lee bien la descripción del producto.|descripción
+complaint form|la hoja de reclamaciones|/ˈo.xa ðe re.kla.maˈθjo.nes/|Rellene la hoja de reclamaciones en el mostrador.|hoja de reclamaciones
+utility bill|la factura de suministros|/fakˈtu.ɾa ðe su.miˈnis.tɾos/|Pago la factura de suministros por internet.|factura de suministros
+reading room|la sala de lectura|/ˈsa.la ðe lekˈtu.ɾa/|Guarde silencio en la sala de lectura.|sala de lectura
+performance review|la revisión del rendimiento|/re.βiˈsjon del ren.diˈmjen.to/|Mi jefe me hizo una buena revisión del rendimiento.|revisión del rendimiento
+duty-free shop|la tienda libre de impuestos|/ˈtjen.da ˈli.βɾe ðe imˈpwes.tos/|Compró perfume en la tienda libre de impuestos.|tienda libre de impuestos
+package tour|el viaje organizado|/ˈbja.xe oɾ.ɣa.niˈθa.ðo/|Fuimos a Hawái en un viaje organizado.|viaje organizado
+meeting point|el punto de encuentro|/ˈpun.to ðe eŋˈkwen.tɾo/|El punto de encuentro está delante de la puerta.|punto de encuentro
+location|la ubicación|/u.βi.kaˈθjon/|La tienda tiene una ubicación excelente.|ubicación
+compact|compacto|/komˈpak.to/|Esta cámara compacta cabe en el bolsillo.|compacta
+bottled water|el agua embotellada|/ˈa.ɣwa em.bo.teˈʎa.ða/|El hotel da agua embotellada gratis a los huéspedes.|agua embotellada
+zip code|el código postal|/ˈko.ði.ɣo posˈtal/|No olvides escribir el código postal.|código postal
