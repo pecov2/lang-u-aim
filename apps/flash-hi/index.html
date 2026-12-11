@@ -101,16 +101,30 @@ function bind(IDS,onRead){const $=s=>document.querySelector(s),sx=$('#sx');if(!s
 function ask(app,d,after,cancel){const s=describe(d),$=x=>app.querySelector(x),clr=()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}};
  app.innerHTML=`<div class="q-card q-home q-sync-ask"><p class="q-stat">引き継ぎデータがあります</p><p class="q-how">${s.langs}言語ぶん、${esc(sum(s))}の記録です。この端末の記録とどうしますか？</p>
 <button class="q-go" type="button" id="sm">この端末の記録と合わせる</button><button class="q-sync-b" type="button" id="so">この端末の記録を置きかえる</button><button class="q-reset" type="button" id="sc">やめる</button></div>`;
- const done=over=>{const r=apply(d,over);clr();after(r);const h=document.querySelector('.q-home');if(h){const p=document.createElement('p');p.className='q-sync-ok';p.textContent=`引き継ぎました(全言語で ${sum(r)})`;h.prepend(p)}};
+ const done=over=>{const r=apply(d,over);if(window.kqLink)kqLink.unifyAll();clr();after(r);const h=document.querySelector('.q-home');if(h){const p=document.createElement('p');p.className='q-sync-ok';p.textContent=`引き継ぎました(全言語で ${sum(r)})`;h.prepend(p)}};
  $('#sm').onclick=()=>done(false);$('#so').onclick=()=>done(true);$('#sc').onclick=()=>{clr();cancel()}}
 async function fromHash(IDS){if(!/[#&]sync=/.test(location.hash))return null;try{return await read(location.hash,IDS)}catch(_){return null}}
 return {make,read,apply,describe,panel,bind,ask,fromHash}})();
+/* 四択クイズの「習得済み」(kq 2以上)とフラッシュカードの「覚えた」(kf 1以上)を同じにする */
+window.kqLink=(()=>{const g=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(_){return{}}},p=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+const seenAdd=(lg,ids)=>{if(!ids.length)return;const k='kq-'+lg+'-seen';let a=[];try{a=JSON.parse(localStorage.getItem(k)||'[]')}catch(_){}const s=new Set(a);ids.forEach(i=>s.add(i));p(k,[...s])};
+/* どちらかで覚えていれば両方に付ける(読み込み時・引き継ぎ後) */
+function unify(lg){const q=g('kq-'+lg),f=g('kf-'+lg),aq=[];let cf=0;
+ for(const id in f)if(f[id]>=1&&(q[id]||0)<2){q[id]=2;aq.push(id)}
+ for(const id in q)if(q[id]>=2&&(f[id]||0)<1){f[id]=1;cf=1}
+ if(aq.length){p('kq-'+lg,q);seenAdd(lg,aq)}if(cf)p('kf-'+lg,f)}
+function unifyAll(){const ls=new Set();for(let i=0;i<localStorage.length;i++){const m=/^k[qf]-([a-z]{2})$/.exec(localStorage.key(i));if(m)ls.add(m[1])}ls.forEach(unify)}
+/* クイズで記録したとき: 習得済みになった語は「覚えた」に、外れた語は「覚えた」を外す */
+function fromQ(lg,q){const f=g('kf-'+lg);let c=0;for(const id in q){if(q[id]>=2&&(f[id]||0)<1){f[id]=1;c=1}}for(const id in f){if(f[id]>=1&&(q[id]||0)<2){f[id]=0;c=1}}if(c)p('kf-'+lg,f)}
+/* フラッシュカードで付け外ししたとき: クイズの習得済みも同じにする */
+function fromF(lg,f){const q=g('kq-'+lg),aq=[];let c=0;for(const id in f){if(f[id]>=1&&(q[id]||0)<2){q[id]=2;aq.push(id);c=1}}for(const id in q){if(q[id]>=2&&(f[id]||0)<1){q[id]=0;c=1}}if(c)p('kq-'+lg,q);seenAdd(lg,aq)}
+return {unify,unifyAll,fromQ,fromF}})();
 </script><script>
 (()=>{const D=JSON.parse(document.getElementById('fdata').textContent);const W=D.words.filter(w=>w.xi),KEY='kf-'+D.lang,IDS=D.words.map(w=>w.id);
 const $=s=>document.querySelector(s),app=$('#fa');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
-let mem=get(KEY,{})||{};const known=w=>(mem[w.id]||0)>=1,save=()=>put(KEY,mem);
+if(window.kqLink)kqLink.unify(D.lang);let mem=get(KEY,{})||{};const known=w=>(mem[w.id]||0)>=1,save=()=>{put(KEY,mem);if(window.kqLink)kqLink.fromF(D.lang,mem)};
 let opt=Object.assign({ord:'rnd'},get('kf-opt',{}));
 /* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
 const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
