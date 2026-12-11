@@ -5298,3 +5298,103 @@ inventory|盘点|pándiǎn|我们每个月盘点一次。|盘点
 swivel chair|转椅|zhuànyǐ|她坐在转椅上转了一圈。|转椅
 reinforce|加固|jiāgù|工人们加固了那座旧桥。|加固
 transfer|调任|diàorèn|公司将把他调任到大阪。|调任
+potential|潜在的|qiánzài de|我们在展会上见了三位潜在客户。|潜在
+residence|官邸|guāndǐ|市长官邸在公园附近。|官邸
+repair shop|修理店|xiūlǐdiàn|我把自行车送到了修理店。|修理店
+trade show|展销会|zhǎnxiāohuì|我们在展销会上展示了新手机。|展销会
+dry cleaner|干洗店|gānxǐdiàn|我从干洗店取回了西装。|干洗店
+promotion|晋升|jìnshēng|她晋升为组长。|晋升
+sales tax|销售税|xiāoshòushuì|这个价格不含销售税。|销售税
+postpone|推迟|tuīchí|他们把会议推迟到了星期一。|推迟
+incentive|激励金|jīlìjīn|好点子能得到现金激励金。|激励金
+annually|每年一次|měinián yí cì|公司野餐每年举办一次。|每年
+replenish|补充|bǔchōng|请给打印机补充纸张。|补充
+product launch|新品发布会|xīnpǐn fābùhuì|记者们来参加了新品发布会。|新品发布会
+marketing|市场营销|shìchǎng yíngxiāo|他从事市场营销工作。|市场营销
+feasible|可行的|kěxíng de|这个计划在我们的预算内可行吗？|可行
+motivate|激励|jīlì|好教练懂得如何激励队员。|激励
+parking ticket|违章停车罚单|wéizhāng tíngchē fádān|我的挡风玻璃上被贴了违章停车罚单。|违章停车罚单
+dividend|股息|gǔxī|股东们拿到了一大笔股息。|股息
+symposium|专题研讨会|zhuāntí yántǎohuì|专家们在气候专题研讨会上发言。|专题研讨会
+identify|查明|chámíng|我们需要查明问题的原因。|查明
+liability|法律责任|fǎlǜ zérèn|公司承认了事故的法律责任。|法律责任
+diligent|勤奋的|qínfèn de|她是一名勤奋的员工。|勤奋
+undertake|承接|chéngjiē|那家公司承接了这个大项目。|承接
+allowance|补贴|bǔtiē|员工有交通补贴。|补贴
+membership card|会员卡|huìyuánkǎ|在健身房要出示会员卡。|会员卡
+renowned|名气大的|míngqi dà de|那家酒店有一位名气大的主厨。|名气大
+job fair|招聘会|zhāopìnhuì|我在招聘会上和十家公司谈过。|招聘会
+presenter|演讲人|yǎnjiǎngrén|演讲人在屏幕上展示了一张图表。|演讲人
+business trip|出差|chūchāi|他在首尔出差。|出差
+machinery|机械设备|jīxiè shèbèi|工厂买了新的机械设备。|机械设备
+authentic|地道的|dìdao de|这家餐厅做地道的意大利菜。|地道
+reputable|信誉好的|xìnyù hǎo de|要从信誉好的经销商那里买。|信誉好
+car dealer|汽车经销商|qìchē jīngxiāoshāng|我们从本地的汽车经销商那里买了面包车。|汽车经销商
+represent|代表|dàibiǎo|她将在活动上代表我们公司。|代表
+cover letter|求职信|qiúzhíxìn|请把求职信和简历一起寄来。|求职信
+construction site|工地|gōngdì|在工地要戴安全帽。|工地
+affiliate|关联公司|guānlián gōngsī|那家银行在伦敦有一家关联公司。|关联公司
+regulate|管制|guǎnzhì|市政府管制夜间噪音。|管制
+reimburse|报销|bàoxiāo|公司会给你报销出租车费。|报销
+ink cartridge|墨盒|mòhé|打印机需要一个新墨盒。|墨盒
+display case|展示柜|zhǎnshìguì|手表放在玻璃展示柜里。|展示柜
+determine|确定|quèdìng|专家们正在努力确定火灾原因。|确定
+eligible|有资格的|yǒu zīgé de|你有资格享受折扣。|有资格
+premises|场所内|chǎngsuǒ nèi|场所内禁止吸烟。|场所
+dress code|着装规定|zhuózhuāng guīdìng|那家公司的着装规定很休闲。|着装规定
+logistics|物流|wùliú|他在一家运输公司管理物流。|物流
+upcoming|即将到来的|jíjiāng dàolái de|我们来谈谈即将到来的促销吧。|即将到来
+facility|设施|shèshī|新的体育设施里有游泳池。|设施
+expedite|加快|jiākuài|我们多付了钱来加快送货。|加快
+multiple|多个|duō gè|那台打印机有多个纸盒。|多个
+efficient|高效的|gāoxiào de|LED灯更高效。|高效
+implement|实施|shíshī|学校将实施一条新规定。|实施
+rental car|租来的车|zū lái de chē|我们在机场取了租来的车。|租来的车
+extension|分机|fēnjī|打分机204找我。|分机
+shipping label|快递单|kuàidìdān|把快递单贴在箱子上。|快递单
+wholesale|批发的|pīfā de|商店以批发价进货。|批发
+maintain|打理|dǎlǐ|打理一个大花园很辛苦。|打理
+consolidate|合并办公|hébìng bàngōng|我们把两个办事处合并办公。|合并办公
+eligibility|申请资格|shēnqǐng zīgé|确认一下你的奖学金申请资格。|申请资格
+transaction|交易|jiāoyì|每笔交易都有记录。|交易
+restricted|禁止入内的|jìnzhǐ rùnèi de|这里是禁止入内的区域。|禁止入内
+parking garage|立体停车场|lìtǐ tíngchēchǎng|那座立体停车场有五层。|立体停车场
+troubleshoot|排查故障|páichá gùzhàng|技术员排查了网络故障。|排查
+immigration|入境检查|rùjìng jiǎnchá|我们在入境检查处等了一个小时。|入境检查
+cash register|收银机|shōuyínjī|店员打开了收银机。|收银机
+productivity|生产率|shēngchǎnlǜ|新软件提高了生产率。|生产率
+maintenance|检修|jiǎnxiū|电梯因检修而停运。|检修
+completion|竣工|jùngōng|大桥即将竣工。|竣工
+acquisition|收购|shōugòu|那次收购让公司变大了。|收购
+installation|安装工作|ānzhuāng gōngzuò|空调的安装工作需要一个小时。|安装工作
+exceptional|卓越的|zhuóyuè de|那家酒店提供卓越的服务。|卓越
+registration|报名登记|bàomíng dēngjì|研讨会的报名登记周五截止。|报名登记
+compliance|合规|héguī|那家工厂在安全法规方面合规。|合规
+qualification|资格证|zīgézhèng|需要教师资格证。|资格证
+organization|组织|zǔzhī|她在一家卫生组织工作。|组织
+compensation|赔偿金|péichángjīn|乘客们因延误得到了赔偿金。|赔偿金
+correspond|通信|tōngxìn|我和一位加拿大朋友通信。|通信
+knowledgeable|博学的|bóxué de|那位导游对历史非常博学。|博学
+order form|订购单|dìnggòudān|请填好订购单寄给我们。|订购单
+staff meeting|员工会议|yuángōng huìyì|每周一有员工会议。|员工会议
+inspection|安全检验|ānquán jiǎnyàn|那辆车通过了安全检验。|安全检验
+fitting room|试衣间|shìyījiān|你可以在试衣间试穿外套。|试衣间
+substantial|可观的|kěguān de|公司获得了可观的利润。|可观
+malfunction|故障|gùzhàng|机器因故障停了下来。|故障
+projection|预估|yùgū|我们的销售预估太低了。|预估
+hospitality|款待|kuǎndài|感谢你们的热情款待。|款待
+commission|提成|tíchéng|销售员每卖一件都能拿提成。|提成
+evaluation|评语|píngyǔ|老师给每个学生写了评语。|评语
+preliminary|初步的|chūbù de|初步结果看起来不错。|初步
+room service|客房送餐服务|kèfáng sòngcān fúwù|我们用客房送餐服务点了早餐。|客房送餐服务
+surveillance|监控|jiānkòng|那家店使用视频监控。|监控
+boarding gate|登机口|dēngjīkǒu|请到12号登机口。|登机口
+temporarily|暂时|zànshí|那家店暂时关门了。|暂时
+spokesperson|发言人|fāyánrén|发言人回答了记者的提问。|发言人
+job interview|求职面试|qiúzhí miànshì|我穿西装去参加求职面试。|求职面试
+flip chart|挂纸白板|guàzhǐ báibǎn|他在挂纸白板上画了一张图。|挂纸白板
+correspondence|信函|xìnhán|她负责处理经理的信函。|信函
+expense report|报销单|bàoxiāodān|把收据附在报销单上。|报销单
+sponsorship|赞助|zànzhù|那个节日得到了一家银行的赞助。|赞助
+replacement|替换品|tìhuànpǐn|商店寄来了坏灯的替换品。|替换品
+conference call|电话会议|diànhuà huìyì|我们和东京办事处开了电话会议。|电话会议

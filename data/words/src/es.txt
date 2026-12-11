@@ -5298,3 +5298,103 @@ inventory|el inventario|/im.benˈta.ɾjo/|Hacemos inventario cada mes.|inventari
 swivel chair|la silla giratoria|/ˈsi.ʎa xi.ɾaˈto.ɾja/|Dio una vuelta en su silla giratoria.|silla giratoria
 reinforce|reforzar|/re.foɾˈθaɾ/|Los obreros reforzaron el viejo puente.|reforzaron
 transfer|trasladar|/tɾas.laˈðaɾ/|La empresa lo va a trasladar a Osaka.|trasladar
+potential|potencial|/po.tenˈθjal/|Conocimos a tres clientes potenciales en la feria.|potenciales
+residence|la residencia|/re.siˈðen.θja/|La residencia del alcalde está cerca del parque.|residencia
+repair shop|el taller de reparaciones|/taˈʎeɾ ðe re.pa.ɾaˈθjo.nes/|Llevé la bici al taller de reparaciones.|taller de reparaciones
+trade show|la feria comercial|/ˈfe.ɾja ko.meɾˈθjal/|Presentamos el nuevo teléfono en la feria comercial.|feria comercial
+dry cleaner|la tintorería|/tin.to.ɾeˈɾi.a/|Recogí mi traje en la tintorería.|tintorería
+promotion|el ascenso|/asˈθen.so/|Consiguió un ascenso a jefa de equipo.|ascenso
+sales tax|el impuesto sobre las ventas|/imˈpwes.to ˈso.βɾe las ˈβen.tas/|El precio no incluye el impuesto sobre las ventas.|impuesto sobre las ventas
+postpone|aplazar|/a.plaˈθaɾ/|Aplazaron la reunión hasta el lunes.|Aplazaron
+incentive|el incentivo|/in.θenˈti.βo/|Los empleados reciben un incentivo en efectivo por buenas ideas.|incentivo
+annually|anualmente|/a.nwalˈmen.te/|El pícnic de la empresa se celebra anualmente.|anualmente
+replenish|reponer|/re.poˈneɾ/|Por favor, repón el papel de la impresora.|repón
+product launch|el lanzamiento del producto|/lan.θaˈmjen.to ðel pɾoˈðuk.to/|Los periodistas vinieron al lanzamiento del producto.|lanzamiento del producto
+marketing|el marketing|/ˈmaɾ.ke.tin/|Trabaja en marketing.|marketing
+feasible|factible|/fakˈti.βle/|¿Es factible el plan con nuestro presupuesto?|factible
+motivate|motivar|/mo.tiˈβaɾ/|Un buen entrenador sabe motivar a los jugadores.|motivar
+parking ticket|la multa de aparcamiento|/ˈmul.ta ðe a.paɾ.kaˈmjen.to/|Me pusieron una multa de aparcamiento en el parabrisas.|multa de aparcamiento
+dividend|el dividendo|/di.βiˈðen.do/|Los accionistas recibieron un gran dividendo.|dividendo
+symposium|el simposio|/simˈpo.sjo/|Los expertos hablaron en el simposio sobre el clima.|simposio
+identify|identificar|/i.ðen.ti.fiˈkaɾ/|Tenemos que identificar la causa del problema.|identificar
+liability|la responsabilidad civil|/res.pon.sa.βi.liˈðað θiˈβil/|La empresa aceptó la responsabilidad civil del accidente.|responsabilidad civil
+diligent|diligente|/di.liˈxen.te/|Es una trabajadora diligente.|diligente
+undertake|emprender|/em.pɾenˈdeɾ/|La empresa emprendió el gran proyecto.|emprendió
+allowance|la ayuda de transporte|/aˈʝu.ða ðe tɾansˈpoɾ.te/|Los empleados reciben una ayuda de transporte.|ayuda de transporte
+membership card|el carné de socio|/kaɾˈne ðe ˈso.θjo/|Muestra tu carné de socio en el gimnasio.|carné de socio
+renowned|renombrado|/re.nomˈbɾa.ðo/|El hotel tiene un chef renombrado.|renombrado
+job fair|la feria de empleo|/ˈfe.ɾja ðe emˈple.o/|Hablé con diez empresas en la feria de empleo.|feria de empleo
+presenter|el ponente|/poˈnen.te/|El ponente mostró un gráfico en la pantalla.|ponente
+business trip|el viaje de negocios|/ˈbja.xe ðe neˈɣo.θjos/|Está en Seúl en un viaje de negocios.|viaje de negocios
+machinery|la maquinaria|/ma.kiˈna.ɾja/|La fábrica compró maquinaria nueva.|maquinaria
+authentic|auténtico|/au̯ˈten.ti.ko/|Este restaurante sirve comida italiana auténtica.|auténtica
+reputable|de buena reputación|/de ˈβwe.na re.pu.taˈθjon/|Compra a un vendedor de buena reputación.|de buena reputación
+car dealer|el concesionario|/kon.θe.sjoˈna.ɾjo/|Compramos la furgoneta en un concesionario local.|concesionario
+represent|representar|/re.pɾe.senˈtaɾ/|Ella representará a nuestra empresa en el evento.|representará
+cover letter|la carta de presentación|/ˈkaɾ.ta ðe pɾe.sen.taˈθjon/|Envía una carta de presentación con tu currículum.|carta de presentación
+construction site|la obra|/ˈo.βɾa/|Lleva casco en la obra.|obra
+affiliate|la filial|/fiˈljal/|El banco tiene una filial en Londres.|filial
+regulate|reglamentar|/re.ɣla.menˈtaɾ/|La ciudad reglamenta el ruido por la noche.|reglamenta
+reimburse|reembolsar|/re.em.bolˈsaɾ/|La empresa te reembolsará el taxi.|reembolsará
+ink cartridge|el cartucho de tinta|/kaɾˈtu.tʃo ðe ˈtin.ta/|La impresora necesita un cartucho de tinta nuevo.|cartucho de tinta
+display case|la vitrina|/biˈtɾi.na/|Los relojes están en una vitrina de cristal.|vitrina
+determine|determinar|/de.teɾ.miˈnaɾ/|Los expertos intentan determinar la causa del incendio.|determinar
+eligible|con derecho|/kon deˈɾe.tʃo/|Usted tiene derecho a un descuento.|derecho
+premises|el recinto|/reˈθin.to/|No se permite fumar en el recinto.|recinto
+dress code|el código de vestimenta|/ˈko.ði.ɣo ðe βes.tiˈmen.ta/|La oficina tiene un código de vestimenta informal.|código de vestimenta
+logistics|la logística|/loˈxis.ti.ka/|Gestiona la logística de una empresa de transporte.|logística
+upcoming|próximo|/ˈpɾok.si.mo/|Hablemos de la próxima rebaja.|próxima
+facility|la instalación|/ins.ta.laˈθjon/|La nueva instalación deportiva tiene piscina.|instalación
+expedite|agilizar|/a.xi.liˈθaɾ/|Pagamos más para agilizar la entrega.|agilizar
+multiple|múltiple|/ˈmul.ti.ple/|La impresora tiene múltiples bandejas.|múltiples
+efficient|eficiente|/e.fiˈθjen.te/|Las luces LED son más eficientes.|eficientes
+implement|implementar|/im.ple.menˈtaɾ/|La escuela implementará una nueva norma.|implementará
+rental car|el coche de alquiler|/ˈko.tʃe ðe alˈki.leɾ/|Recogimos un coche de alquiler en el aeropuerto.|coche de alquiler
+extension|la extensión|/eks.tenˈsjon/|Llámame a la extensión 204.|extensión
+shipping label|la etiqueta de envío|/e.tiˈke.ta ðe emˈbi.o/|Pega la etiqueta de envío en la caja.|etiqueta de envío
+wholesale|al por mayor|/al poɾ maˈʝoɾ/|Las tiendas compran productos a precios al por mayor.|al por mayor
+maintain|conservar en buen estado|/kon.seɾˈβaɾ en ˈbwen esˈta.ðo/|Es difícil conservar en buen estado un jardín grande.|conservar en buen estado
+consolidate|consolidar|/kon.so.liˈðaɾ/|Consolidamos dos oficinas en una.|Consolidamos
+eligibility|la elegibilidad|/e.le.xi.βi.liˈðað/|Comprueba tu elegibilidad para la beca.|elegibilidad
+transaction|la transacción|/tɾan.sakˈθjon/|Cada transacción queda registrada.|transacción
+restricted|restringido|/res.tɾinˈxi.ðo/|Esta es una zona de acceso restringido.|restringido
+parking garage|el aparcamiento de varias plantas|/a.paɾ.kaˈmjen.to ðe ˈβa.ɾjas ˈplan.tas/|El aparcamiento de varias plantas tiene cinco pisos.|aparcamiento de varias plantas
+troubleshoot|localizar averías|/lo.ka.liˈθaɾ a.βeˈɾi.as/|El técnico localizó las averías de la red.|localizó las averías
+immigration|el control de inmigración|/konˈtɾol de im.mi.ɣɾaˈθjon/|Esperamos una hora en el control de inmigración.|control de inmigración
+cash register|la caja registradora|/ˈka.xa re.xis.tɾaˈðo.ɾa/|El cajero abrió la caja registradora.|caja registradora
+productivity|la productividad|/pɾo.ðuk.ti.βiˈðað/|El nuevo software mejoró la productividad.|productividad
+maintenance|el mantenimiento|/man.te.niˈmjen.to/|El ascensor está cerrado por mantenimiento.|mantenimiento
+completion|la finalización|/fi.na.li.θaˈθjon/|El puente está cerca de su finalización.|finalización
+acquisition|la adquisición|/að.ki.siˈθjon/|La adquisición hizo crecer la empresa.|adquisición
+installation|la instalación eléctrica|/ins.ta.laˈθjon eˈlek.tɾi.ka/|La instalación eléctrica del aire acondicionado lleva una hora.|instalación eléctrica
+exceptional|excepcional|/eks.θep.θjoˈnal/|El hotel ofrece un servicio excepcional.|excepcional
+registration|la inscripción|/ins.kɾipˈθjon/|La inscripción al seminario cierra el viernes.|inscripción
+compliance|el cumplimiento|/kum.pliˈmjen.to/|La fábrica está en cumplimiento de las leyes de seguridad.|cumplimiento
+qualification|la titulación|/ti.tu.laˈθjon/|Se exige una titulación de profesor.|titulación
+organization|la organización|/oɾ.ɣa.ni.θaˈθjon/|Trabaja para una organización de salud.|organización
+compensation|la indemnización|/in.dem.ni.θaˈθjon/|Los pasajeros recibieron una indemnización por el retraso.|indemnización
+correspond|cartearse|/kaɾ.teˈaɾ.se/|Me carteo con un amigo de Canadá.|carteo
+knowledgeable|entendido|/en.tenˈdi.ðo/|El guía era muy entendido en historia.|entendido
+order form|el formulario de pedido|/foɾ.muˈla.ɾjo ðe peˈði.ðo/|Rellena el formulario de pedido y envíanoslo.|formulario de pedido
+staff meeting|la reunión de personal|/re.uˈnjon de peɾ.soˈnal/|Tenemos una reunión de personal cada lunes.|reunión de personal
+inspection|la inspección|/ins.pekˈθjon/|El coche pasó la inspección de seguridad.|inspección
+fitting room|el probador|/pɾo.βaˈðoɾ/|Puede probarse la chaqueta en el probador.|probador
+substantial|sustancial|/sus.tanˈθjal/|La empresa obtuvo un beneficio sustancial.|sustancial
+malfunction|el fallo|/ˈfa.ʎo/|Un fallo paró la máquina.|fallo
+projection|la proyección|/pɾo.ʝekˈθjon/|Nuestra proyección de ventas fue demasiado baja.|proyección
+hospitality|la hospitalidad|/os.pi.ta.liˈðað/|Gracias por su amable hospitalidad.|hospitalidad
+commission|la comisión|/ko.miˈsjon/|Los vendedores cobran una comisión por cada venta.|comisión
+evaluation|el informe de evaluación|/inˈfoɾ.me ðe e.βa.lwaˈθjon/|El profesor escribió un informe de evaluación de cada alumno.|informe de evaluación
+preliminary|preliminar|/pɾe.li.miˈnaɾ/|Los resultados preliminares son buenos.|preliminares
+room service|el servicio de habitaciones|/seɾˈβi.θjo ðe a.βi.taˈθjo.nes/|Pedimos el desayuno al servicio de habitaciones.|servicio de habitaciones
+surveillance|la videovigilancia|/bi.ðe.o.βi.xiˈlan.θja/|La tienda usa videovigilancia.|videovigilancia
+boarding gate|la puerta de embarque|/ˈpweɾ.ta ðe emˈbaɾ.ke/|Vaya a la puerta de embarque 12.|puerta de embarque
+temporarily|temporalmente|/tem.po.ɾalˈmen.te/|La tienda está cerrada temporalmente.|temporalmente
+spokesperson|el portavoz|/poɾ.taˈβoθ/|Un portavoz respondió a las preguntas de la prensa.|portavoz
+job interview|la entrevista de trabajo|/en.tɾeˈβis.ta ðe tɾaˈβa.xo/|Fui con traje a la entrevista de trabajo.|entrevista de trabajo
+flip chart|el rotafolio|/ro.taˈfo.ljo/|Dibujó un diagrama en el rotafolio.|rotafolio
+correspondence|la correspondencia|/ko.res.ponˈden.θja/|Ella gestiona la correspondencia del gerente.|correspondencia
+expense report|el informe de gastos|/inˈfoɾ.me ðe ˈɣas.tos/|Adjunta los recibos al informe de gastos.|informe de gastos
+sponsorship|el patrocinio|/pa.tɾoˈθi.njo/|El festival recibió el patrocinio de un banco.|patrocinio
+replacement|el repuesto|/reˈpwes.to/|La tienda envió un repuesto de la lámpara rota.|repuesto
+conference call|la llamada en conferencia|/ˈʎa.ma.ða en kon.feˈɾen.θja/|Tuvimos una llamada en conferencia con la oficina de Tokio.|llamada en conferencia

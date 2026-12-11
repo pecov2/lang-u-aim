@@ -1,0 +1,100 @@
+potential|4|ad
+residence|4|pc
+repair shop|3|pc
+trade show|4|ab
+dry cleaner|3|pc
+promotion|3|ab
+sales tax|4|ab
+postpone|4|vb
+incentive|4|ab
+annually|4|tm
+replenish|5|vb
+product launch|4|ab
+marketing|3|ab
+feasible|5|ad
+motivate|4|vb
+parking ticket|4|tr
+dividend|5|ab
+symposium|4|ab
+identify|4|vb
+liability|5|ab
+diligent|4|ad
+undertake|5|vb
+allowance|4|ab
+membership card|3|hm
+renowned|4|ad
+job fair|4|pc
+presenter|4|pp
+business trip|3|tr
+machinery|4|hm
+authentic|4|ad
+reputable|4|ad
+car dealer|4|pc
+represent|4|vb
+cover letter|4|hm
+construction site|4|pc
+affiliate|5|ab
+regulate|4|vb
+reimburse|5|vb
+ink cartridge|4|hm
+display case|4|hm
+determine|4|vb
+eligible|4|ad
+premises|4|pc
+dress code|4|ab
+logistics|4|ab
+upcoming|4|tm
+facility|4|pc
+expedite|5|vb
+multiple|4|ad
+efficient|4|ad
+implement|4|vb
+rental car|3|tr
+extension|4|ab
+shipping label|4|hm
+wholesale|4|ad
+maintain|4|vb
+consolidate|5|vb
+eligibility|5|ab
+transaction|4|ab
+restricted|4|ad
+parking garage|3|pc
+troubleshoot|4|vb
+immigration|4|tr
+cash register|3|hm
+productivity|4|ab
+maintenance|4|ab
+completion|4|ab
+acquisition|4|ab
+installation|4|ab
+exceptional|4|ad
+registration|4|ab
+compliance|5|ab
+qualification|4|ab
+organization|4|ab
+compensation|4|ab
+correspond|4|vb
+knowledgeable|4|ad
+order form|3|hm
+staff meeting|3|ab
+inspection|4|ab
+fitting room|3|pc
+substantial|5|ad
+malfunction|4|ab
+projection|4|ab
+hospitality|4|ab
+commission|4|ab
+evaluation|4|ab
+preliminary|5|ad
+room service|3|tr
+surveillance|5|ab
+boarding gate|3|tr
+temporarily|4|tm
+spokesperson|4|pp
+job interview|3|ab
+flip chart|4|hm
+correspondence|5|ab
+expense report|4|ab
+sponsorship|4|ab
+replacement|4|ab
+conference call|4|ab

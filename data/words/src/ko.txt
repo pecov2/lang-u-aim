@@ -5298,3 +5298,103 @@ inventory|재고 조사|jaego josa|매달 재고 조사를 해.|재고 조사를
 swivel chair|회전의자|hoejeonuija|그녀는 회전의자에 앉아 빙글 돌았어.|회전의자에
 reinforce|보강하다|bogangHada|작업자들이 낡은 다리를 보강했어.|보강했어
 transfer|전근시키다|jeongeunsikida|회사는 그를 오사카로 전근시킬 거야.|전근시킬
+potential|잠재적인|jamjaejeogin|박람회에서 잠재 고객을 세 명 만났어.|잠재
+residence|관저|gwanjeo|시장 관저는 공원 근처에 있어.|관저는
+repair shop|수리점|surijeom|자전거를 수리점에 가져갔어.|수리점에
+trade show|무역 박람회|muyeok bangnamhoe|무역 박람회에서 새 휴대폰을 선보였어.|무역 박람회에서
+dry cleaner|세탁소|setakso|세탁소에서 정장을 찾아왔어.|세탁소에서
+promotion|승진|seungjin|그녀는 팀장으로 승진했어.|승진했어
+sales tax|판매세|panmaese|그 가격에는 판매세가 포함되지 않아.|판매세가
+postpone|연기하다|yeongihada|그들은 회의를 월요일로 연기했어.|연기했어
+incentive|장려금|jangnyeogeum|좋은 아이디어에는 현금 장려금이 나와.|장려금이
+annually|해마다|haemada|회사 소풍은 해마다 열려.|해마다
+replenish|보충하다|bochunghada|프린터에 종이를 보충해 주세요.|보충해
+product launch|신제품 발표회|sinjepum balpyohoe|신제품 발표회에 기자들이 왔어.|신제품 발표회에
+marketing|마케팅|maketing|그는 마케팅 일을 해.|마케팅
+feasible|실현 가능한|silhyeon ganeunghan|그 계획은 우리 예산으로 실현 가능할까?|실현 가능할까
+motivate|동기를 부여하다|donggireul buyeohada|좋은 코치는 선수들에게 동기를 부여할 줄 알아.|동기를 부여할
+parking ticket|주차 위반 딱지|jucha wiban ttakji|앞 유리에 주차 위반 딱지가 붙어 있었어.|주차 위반 딱지가
+dividend|배당금|baedanggeum|주주들은 많은 배당금을 받았어.|배당금을
+symposium|심포지엄|simpojieom|전문가들이 기후 심포지엄에서 발표했어.|심포지엄에서
+identify|규명하다|gyumyeonghada|문제의 원인을 규명해야 해.|규명해야
+liability|법적 책임|beopjeok chaegim|회사는 사고의 법적 책임을 인정했어.|법적 책임을
+diligent|부지런한|bujireonhan|그녀는 부지런한 직원이야.|부지런한
+undertake|떠맡다|tteomatda|그 회사는 큰 사업을 떠맡았어.|떠맡았어
+allowance|교통비 지원금|gyotongbi jiwongeum|직원들은 교통비 지원금을 받아.|교통비 지원금을
+membership card|회원증|hoewonjeung|헬스장에서는 회원증을 보여 줘.|회원증을
+renowned|이름난|ireumnan|그 호텔에는 이름난 주방장이 있어.|이름난
+job fair|취업 박람회|chwieop bangnamhoe|취업 박람회에서 열 개 회사와 이야기했어.|취업 박람회에서
+presenter|발표자|balpyoja|발표자가 화면에 그래프를 보여 줬어.|발표자가
+business trip|출장|chuljang|그는 출장으로 서울에 있어.|출장으로
+machinery|기계류|gigyeryu|공장은 새 기계류를 샀어.|기계류를
+authentic|정통|jeongtong|이 식당은 정통 이탈리아 요리를 내.|정통
+reputable|평판 좋은|pyeongpan joeun|평판 좋은 판매점에서 사.|평판 좋은
+car dealer|자동차 판매점|jadongcha panmaejeom|동네 자동차 판매점에서 승합차를 샀어.|자동차 판매점에서
+represent|대표하다|daepyohada|그녀가 그 행사에서 우리 회사를 대표할 거야.|대표할
+cover letter|자기소개서|jagisogaeseo|이력서와 함께 자기소개서를 보내 주세요.|자기소개서를
+construction site|공사 현장|gongsa hyeonjang|공사 현장에서는 헬멧을 써.|공사 현장에서는
+affiliate|계열사|gyeyeolsa|그 은행은 런던에 계열사가 있어.|계열사가
+regulate|규제하다|gyujehada|시는 밤에 소음을 규제해.|규제해
+reimburse|환급하다|hwangeupada|회사가 택시비를 환급해 줄 거야.|환급해
+ink cartridge|잉크 카트리지|ingkeu kateuriji|프린터에 새 잉크 카트리지가 필요해.|잉크 카트리지가
+display case|진열장|jinyeoljang|손목시계는 유리 진열장 안에 있어.|진열장
+determine|밝혀내다|balkyeonaeda|전문가들이 화재 원인을 밝혀내려 하고 있어.|밝혀내려
+eligible|자격이 있는|jagyeogi inneun|당신은 할인을 받을 자격이 있어요.|자격이 있어요
+premises|구내|gunae|구내에서는 흡연이 금지예요.|구내에서는
+dress code|복장 규정|bokjang gyujeong|그 회사의 복장 규정은 캐주얼이야.|복장 규정은
+logistics|물류|mullyu|그는 운송 회사에서 물류를 관리해.|물류를
+upcoming|다가오는|dagaoneun|다가오는 세일에 대해 이야기하자.|다가오는
+facility|시설|siseol|새 체육 시설에는 수영장이 있어.|시설에는
+expedite|앞당기다|apdanggida|배송을 앞당기려고 추가 요금을 냈어.|앞당기려고
+multiple|여러 개의|yeoreo gaeui|그 프린터는 트레이가 여러 개 있어.|여러 개
+efficient|효율적인|hyoyuljeogin|LED 전구가 더 효율적이야.|효율적이야
+implement|시행하다|sihaenghada|학교는 새 규칙을 시행할 거야.|시행할
+rental car|렌터카|renteoka|공항에서 렌터카를 받았어.|렌터카를
+extension|내선|naeseon|내선 204번으로 전화해.|내선
+shipping label|배송 라벨|baesong rabel|상자에 배송 라벨을 붙여.|배송 라벨을
+wholesale|도매의|domaeui|가게들은 물건을 도매가로 사들여.|도매가로
+maintain|관리하다|gwallihada|넓은 정원을 관리하는 건 힘들어.|관리하는
+consolidate|통폐합하다|tongpyehapada|두 사무소를 하나로 통폐합했어.|통폐합했어
+eligibility|자격 요건|jagyeok yogeon|장학금 자격 요건을 확인해.|자격 요건을
+transaction|거래|georae|모든 거래가 기록돼.|거래가
+restricted|출입이 제한된|churibi jehandoen|여기는 출입이 제한된 구역이야.|출입이 제한된
+parking garage|주차 빌딩|jucha bilding|그 주차 빌딩은 5층이야.|주차 빌딩은
+troubleshoot|문제를 진단하다|munjereul jindanhada|기술자가 네트워크 문제를 진단했어.|문제를 진단했어
+immigration|입국 심사|ipguk simsa|입국 심사에서 한 시간 기다렸어.|입국 심사에서
+cash register|금전 등록기|geumjeon deungnokgi|점원이 금전 등록기를 열었어.|금전 등록기를
+productivity|생산성|saengsanseong|새 소프트웨어로 생산성이 올랐어.|생산성이
+maintenance|정비|jeongbi|엘리베이터는 정비 때문에 멈춰 있어.|정비
+completion|완공|wangong|다리는 완공을 앞두고 있어.|완공을
+acquisition|인수|insu|그 인수로 회사가 커졌어.|인수로
+installation|설치|seolchi|에어컨 설치는 한 시간 걸려.|설치는
+exceptional|특별히 뛰어난|teukbyeolhi ttwieonan|그 호텔은 특별히 뛰어난 서비스를 제공해.|특별히 뛰어난
+registration|참가 등록|chamga deungnok|세미나 참가 등록은 금요일에 마감해.|참가 등록은
+compliance|준수|junsu|그 공장은 안전법을 준수하고 있어.|준수하고
+qualification|자격증|jagyeokjeung|교사 자격증이 필요해.|자격증이
+organization|단체|danche|그녀는 보건 단체에서 일해.|단체에서
+compensation|보상|bosang|승객들은 지연에 대한 보상을 받았어.|보상을
+correspond|편지를 주고받다|pyeonjireul jugobatda|나는 캐나다 친구와 편지를 주고받아.|편지를 주고받아
+knowledgeable|박식한|baksikan|그 가이드는 역사에 아주 박식했어.|박식했어
+order form|주문서|jumunseo|주문서를 작성해서 보내 주세요.|주문서를
+staff meeting|직원 회의|jigwon hoeui|매주 월요일에 직원 회의가 있어.|직원 회의가
+inspection|검사|geomsa|그 차는 안전 검사를 통과했어.|검사를
+fitting room|피팅룸|pitingnum|재킷은 피팅룸에서 입어 볼 수 있어요.|피팅룸에서
+substantial|상당한|sangdanghan|회사는 상당한 이익을 냈어.|상당한
+malfunction|오작동|ojakdong|오작동으로 기계가 멈췄어.|오작동으로
+projection|추정치|chujeongchi|매출 추정치가 너무 낮았어.|추정치가
+hospitality|환대|hwandae|따뜻한 환대에 감사드려요.|환대에
+commission|판매 수수료|panmae susuryo|판매원은 팔 때마다 판매 수수료를 받아.|판매 수수료를
+evaluation|평가서|pyeonggaseo|선생님은 학생마다 평가서를 썼어.|평가서를
+preliminary|예비|yebi|예비 결과가 좋아 보여.|예비
+room service|룸서비스|rumseobiseu|룸서비스로 아침을 시켰어.|룸서비스로
+surveillance|감시|gamsi|그 가게는 영상 감시를 사용해.|감시를
+boarding gate|탑승구|tapseunggu|12번 탑승구로 가세요.|탑승구로
+temporarily|일시적으로|ilsijeogeuro|그 가게는 일시적으로 문을 닫았어.|일시적으로
+spokesperson|대변인|daebyeonin|대변인이 기자들의 질문에 답했어.|대변인이
+job interview|입사 면접|ipsa myeonjeop|입사 면접에 정장을 입고 갔어.|입사 면접에
+flip chart|플립 차트|peullip chateu|그는 플립 차트에 도표를 그렸어.|플립 차트에
+correspondence|서신|seosin|그녀는 부장의 서신을 처리해.|서신을
+expense report|경비 보고서|gyeongbi bogoseo|경비 보고서에 영수증을 첨부해.|경비 보고서에
+sponsorship|후원|huwon|그 축제는 은행의 후원을 받았어.|후원을
+replacement|교환품|gyohwanpum|가게가 깨진 램프의 교환품을 보내 줬어.|교환품을
+conference call|전화 회의|jeonhwa hoeui|도쿄 사무소와 전화 회의를 했어.|전화 회의를

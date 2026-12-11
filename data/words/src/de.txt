@@ -5298,3 +5298,103 @@ inventory|die Inventur|/ɪnvɛnˈtuːɐ̯/|Wir machen jeden Monat Inventur.|Inve
 swivel chair|der Drehstuhl|/ˈdʁeːˌʃtuːl/|Sie drehte sich auf ihrem Drehstuhl.|Drehstuhl
 reinforce|verstärken|/fɛɐ̯ˈʃtɛʁkn̩/|Arbeiter verstärkten die alte Brücke.|verstärkten
 transfer|versetzen|/fɛɐ̯ˈzɛt͡sn̩/|Die Firma wird ihn nach Osaka versetzen.|versetzen
+potential|potenziell|/potɛnˈt͡si̯ɛl/|Wir trafen drei potenzielle Kunden auf der Messe.|potenzielle
+residence|der Amtssitz|/ˈamt͡sˌzɪt͡s/|Der Amtssitz des Bürgermeisters liegt am Park.|Amtssitz
+repair shop|die Reparaturwerkstatt|/ʁepaʁaˈtuːɐ̯ˌvɛʁkʃtat/|Ich brachte mein Rad in die Reparaturwerkstatt.|Reparaturwerkstatt
+trade show|die Fachmesse|/ˈfaxˌmɛsə/|Wir zeigten das neue Handy auf der Fachmesse.|Fachmesse
+dry cleaner|die Reinigung|/ˈʁaɪ̯nɪɡʊŋ/|Ich holte meinen Anzug aus der Reinigung.|Reinigung
+promotion|die Beförderung|/bəˈfœʁdəʁʊŋ/|Sie bekam eine Beförderung zur Teamleiterin.|Beförderung
+sales tax|die Umsatzsteuer|/ˈʊmzat͡sˌʃtɔɪ̯ɐ/|Der Preis enthält keine Umsatzsteuer.|Umsatzsteuer
+postpone|verschieben|/fɛɐ̯ˈʃiːbn̩/|Sie verschoben das Treffen auf Montag.|verschoben
+incentive|der Anreiz|/ˈanˌʁaɪ̯t͡s/|Mitarbeiter bekommen einen Geldanreiz für gute Ideen.|Geldanreiz
+annually|alljährlich|/ˈalˌjɛːɐ̯lɪç/|Das Firmenpicknick findet alljährlich statt.|alljährlich
+replenish|nachfüllen|/ˈnaːxˌfʏlən/|Bitte füll das Papier im Drucker nach.|füll
+product launch|die Produkteinführung|/pʁoˈdʊktʔaɪ̯nˌfyːʁʊŋ/|Reporter kamen zur Produkteinführung.|Produkteinführung
+marketing|das Marketing|/ˈmaʁkətɪŋ/|Er arbeitet im Marketing.|Marketing
+feasible|machbar|/ˈmaxbaːɐ̯/|Ist der Plan mit unserem Budget machbar?|machbar
+motivate|motivieren|/motiˈviːʁən/|Ein guter Trainer weiß, wie man Spieler motiviert.|motiviert
+parking ticket|der Strafzettel|/ˈʃtʁaːfˌt͡sɛtl̩/|Ich hatte einen Strafzettel an der Windschutzscheibe.|Strafzettel
+dividend|die Dividende|/diviˈdɛndə/|Die Aktionäre erhielten eine hohe Dividende.|Dividende
+symposium|das Symposium|/zʏmˈpoːzi̯ʊm/|Experten sprachen auf dem Klimasymposium.|Klimasymposium
+identify|ausfindig machen|/ˈaʊ̯sfɪndɪç ˈmaxn̩/|Wir müssen die Ursache des Problems ausfindig machen.|ausfindig machen
+liability|die Haftung|/ˈhaftʊŋ/|Die Firma übernahm die Haftung für den Unfall.|Haftung
+diligent|gewissenhaft|/ɡəˈvɪsn̩haft/|Sie ist eine gewissenhafte Mitarbeiterin.|gewissenhafte
+undertake|in Angriff nehmen|/ɪn ˈanɡʁɪf ˈneːmən/|Die Firma nahm das große Projekt in Angriff.|nahm das große Projekt in Angriff
+allowance|die Zulage|/ˈt͡suːˌlaːɡə/|Mitarbeiter bekommen eine Fahrtkostenzulage.|Fahrtkostenzulage
+membership card|der Mitgliedsausweis|/ˈmɪtɡliːt͡sʔaʊ̯sˌvaɪ̯s/|Zeig im Fitnessstudio deinen Mitgliedsausweis.|Mitgliedsausweis
+renowned|renommiert|/ʁenɔˈmiːɐ̯t/|Das Hotel hat einen renommierten Koch.|renommierten
+job fair|die Jobmesse|/ˈd͡ʒɔpˌmɛsə/|Ich sprach auf der Jobmesse mit zehn Firmen.|Jobmesse
+presenter|der Vortragende|/ˈfoːɐ̯ˌtʁaːɡn̩də/|Der Vortragende zeigte ein Diagramm auf der Leinwand.|Vortragende
+business trip|die Geschäftsreise|/ɡəˈʃɛft͡sˌʁaɪ̯zə/|Er ist auf Geschäftsreise in Seoul.|Geschäftsreise
+machinery|die Maschinen|/maˈʃiːnən/|Die Fabrik kaufte neue Maschinen.|Maschinen
+authentic|original|/oʁiɡiˈnaːl/|Dieses Restaurant serviert original italienisches Essen.|original
+reputable|seriös|/zeˈʁi̯øːs/|Kauf bei einem seriösen Händler.|seriösen
+car dealer|der Autohändler|/ˈaʊ̯toˌhɛndlɐ/|Wir kauften den Transporter bei einem Autohändler vor Ort.|Autohändler
+represent|vertreten|/fɛɐ̯ˈtʁeːtn̩/|Sie wird unsere Firma bei der Veranstaltung vertreten.|vertreten
+cover letter|das Anschreiben|/ˈanˌʃʁaɪ̯bn̩/|Schicken Sie ein Anschreiben mit Ihrem Lebenslauf.|Anschreiben
+construction site|die Baustelle|/ˈbaʊ̯ˌʃtɛlə/|Trag auf der Baustelle einen Helm.|Baustelle
+affiliate|die Tochtergesellschaft|/ˈtɔxtɐɡəˌzɛlʃaft/|Die Bank hat eine Tochtergesellschaft in London.|Tochtergesellschaft
+regulate|regeln|/ˈʁeːɡl̩n/|Die Stadt regelt den Lärm in der Nacht.|regelt
+reimburse|erstatten|/ɛɐ̯ˈʃtatn̩/|Die Firma wird dir das Taxi erstatten.|erstatten
+ink cartridge|die Tintenpatrone|/ˈtɪntn̩paˌtʁoːnə/|Der Drucker braucht eine neue Tintenpatrone.|Tintenpatrone
+display case|die Vitrine|/viˈtʁiːnə/|Die Uhren liegen in einer Glasvitrine.|Glasvitrine
+determine|feststellen|/ˈfɛstˌʃtɛlən/|Experten versuchen, die Brandursache festzustellen.|festzustellen
+eligible|berechtigt|/bəˈʁɛçtɪçt/|Sie sind zu einem Rabatt berechtigt.|berechtigt
+premises|das Gelände|/ɡəˈlɛndə/|Rauchen ist auf dem Gelände verboten.|Gelände
+dress code|die Kleiderordnung|/ˈklaɪ̯dɐˌʔɔʁdnʊŋ/|Das Büro hat eine lockere Kleiderordnung.|Kleiderordnung
+logistics|die Logistik|/loˈɡɪstɪk/|Er leitet die Logistik einer Spedition.|Logistik
+upcoming|bevorstehend|/bəˈfoːɐ̯ˌʃteːənt/|Lass uns über den bevorstehenden Ausverkauf reden.|bevorstehenden
+facility|die Anlage|/ˈanˌlaːɡə/|Die neue Sportanlage hat ein Schwimmbad.|Sportanlage
+expedite|zügig abwickeln|/ˈt͡syːɡɪç ˈapˌvɪkl̩n/|Wir zahlten extra, um die Lieferung zügig abzuwickeln.|zügig abzuwickeln
+multiple|mehrfach|/ˈmeːɐ̯ˌfax/|Der Drucker hat mehrfache Fächer.|mehrfache
+efficient|effizient|/ɛfiˈt͡si̯ɛnt/|LED-Lampen sind effizienter.|effizienter
+implement|realisieren|/ʁealiˈziːʁən/|Die Schule wird eine neue Regel realisieren.|realisieren
+rental car|der Mietwagen|/ˈmiːtˌvaːɡn̩/|Wir holten am Flughafen einen Mietwagen ab.|Mietwagen
+extension|die Durchwahl|/ˈdʊʁçˌvaːl/|Ruf mich unter der Durchwahl 204 an.|Durchwahl
+shipping label|das Versandetikett|/fɛɐ̯ˈzantʔetiˌkɛt/|Kleb das Versandetikett auf den Karton.|Versandetikett
+wholesale|Großhandels-|/ˈɡʁoːsˌhandl̩s/|Läden kaufen Waren zu Großhandelspreisen.|Großhandelspreisen
+maintain|instand halten|/ɪnˈʃtant ˈhaltn̩/|Es ist schwer, einen großen Garten instand zu halten.|instand zu halten
+consolidate|zusammenlegen|/t͡suˈzamənˌleːɡn̩/|Wir legten zwei Büros zu einem zusammen.|legten
+eligibility|die Anspruchsberechtigung|/ˈanʃpʁʊxsbəˌʁɛçtɪɡʊŋ/|Prüfe deine Anspruchsberechtigung für das Stipendium.|Anspruchsberechtigung
+transaction|die Transaktion|/tʁanzakˈt͡si̯oːn/|Jede Transaktion wird gespeichert.|Transaktion
+restricted|gesperrt|/ɡəˈʃpɛʁt/|Dies ist ein gesperrter Bereich.|gesperrter
+parking garage|das Parkhaus|/ˈpaʁkˌhaʊ̯s/|Das Parkhaus hat fünf Etagen.|Parkhaus
+troubleshoot|Fehler suchen|/ˈfeːlɐ ˈzuːxn̩/|Der Techniker suchte Fehler im Netzwerk.|suchte Fehler
+immigration|die Einreisekontrolle|/ˈaɪ̯nʁaɪ̯zəkɔnˌtʁɔlə/|Wir warteten eine Stunde an der Einreisekontrolle.|Einreisekontrolle
+cash register|die Registrierkasse|/ʁeɡɪsˈtʁiːɐ̯ˌkasə/|Der Kassierer öffnete die Registrierkasse.|Registrierkasse
+productivity|die Produktivität|/pʁodʊktiviˈtɛːt/|Die neue Software steigerte die Produktivität.|Produktivität
+maintenance|die Wartung|/ˈvaʁtʊŋ/|Der Aufzug ist wegen Wartung geschlossen.|Wartung
+completion|die Fertigstellung|/ˈfɛʁtɪçˌʃtɛlʊŋ/|Die Brücke steht kurz vor der Fertigstellung.|Fertigstellung
+acquisition|die Übernahme|/ˈyːbɐˌnaːmə/|Die Übernahme machte die Firma größer.|Übernahme
+installation|die Installation|/ɪnstalaˈt͡si̯oːn/|Die Installation der Klimaanlage dauert eine Stunde.|Installation
+exceptional|außergewöhnlich|/ˈaʊ̯sɐɡəˌvøːnlɪç/|Das Hotel bietet außergewöhnlichen Service.|außergewöhnlichen
+registration|die Anmeldung|/ˈanˌmɛldʊŋ/|Die Anmeldung zum Seminar endet am Freitag.|Anmeldung
+compliance|die Einhaltung|/ˈaɪ̯nˌhaltʊŋ/|Die Fabrik achtet auf die Einhaltung der Sicherheitsgesetze.|Einhaltung
+qualification|die Qualifikation|/kvalifikaˈt͡si̯oːn/|Eine Lehrerqualifikation ist erforderlich.|Lehrerqualifikation
+organization|die Organisation|/ɔʁɡanizaˈt͡si̯oːn/|Sie arbeitet für eine Gesundheitsorganisation.|Gesundheitsorganisation
+compensation|die Entschädigung|/ɛntˈʃɛːdɪɡʊŋ/|Die Fahrgäste erhielten eine Entschädigung für die Verspätung.|Entschädigung
+correspond|korrespondieren|/kɔʁɛspɔnˈdiːʁən/|Ich korrespondiere mit einem Freund in Kanada.|korrespondiere
+knowledgeable|sachkundig|/ˈzaxˌkʊndɪç/|Der Führer war in Geschichte sehr sachkundig.|sachkundig
+order form|das Bestellformular|/bəˈʃtɛlfɔʁmuˌlaːɐ̯/|Füllen Sie das Bestellformular aus und schicken Sie es uns.|Bestellformular
+staff meeting|die Mitarbeiterbesprechung|/ˈmɪtʔaʁbaɪ̯tɐbəˌʃpʁɛçʊŋ/|Wir haben jeden Montag eine Mitarbeiterbesprechung.|Mitarbeiterbesprechung
+inspection|die Inspektion|/ɪnspɛkˈt͡si̯oːn/|Das Auto bestand die Sicherheitsinspektion.|Sicherheitsinspektion
+fitting room|die Anprobe|/ˈanˌpʁoːbə/|Sie können die Jacke in der Anprobe anziehen.|Anprobe
+substantial|beträchtlich|/bəˈtʁɛçtlɪç/|Die Firma machte einen beträchtlichen Gewinn.|beträchtlichen
+malfunction|die Störung|/ˈʃtøːʁʊŋ/|Eine Störung stoppte die Maschine.|Störung
+projection|die Hochrechnung|/ˈhoːxˌʁɛçnʊŋ/|Unsere Umsatzhochrechnung war zu niedrig.|Umsatzhochrechnung
+hospitality|die Gastfreundschaft|/ˈɡastfʁɔɪ̯ntʃaft/|Danke für Ihre freundliche Gastfreundschaft.|Gastfreundschaft
+commission|die Provision|/pʁoviˈzi̯oːn/|Verkäufer erhalten eine Provision für jeden Verkauf.|Provision
+evaluation|die Beurteilung|/bəˈʔʊʁtaɪ̯lʊŋ/|Die Lehrerin schrieb eine Beurteilung für jedes Kind.|Beurteilung
+preliminary|vorläufig ermittelt|/ˈfoːɐ̯ˌlɔɪ̯fɪç ɛɐ̯ˈmɪtl̩t/|Die vorläufig ermittelten Ergebnisse sehen gut aus.|vorläufig ermittelten
+room service|der Zimmerservice|/ˈt͡sɪmɐˌzœʁvɪs/|Wir bestellten das Frühstück beim Zimmerservice.|Zimmerservice
+surveillance|die Videoüberwachung|/ˈviːdeoʔyːbɐˌvaxʊŋ/|Der Laden nutzt Videoüberwachung.|Videoüberwachung
+boarding gate|das Abfluggate|/ˈapfluːkˌɡeːt/|Gehen Sie zum Abfluggate 12.|Abfluggate
+temporarily|zeitweilig|/ˈt͡saɪ̯tˌvaɪ̯lɪç/|Der Laden ist zeitweilig geschlossen.|zeitweilig
+spokesperson|der Sprecher|/ˈʃpʁɛçɐ/|Ein Sprecher beantwortete Fragen der Presse.|Sprecher
+job interview|das Bewerbungsgespräch|/bəˈvɛʁbʊŋsɡəˌʃpʁɛːç/|Ich trug einen Anzug zum Bewerbungsgespräch.|Bewerbungsgespräch
+flip chart|das Flipchart|/ˈflɪpt͡ʃaːɐ̯t/|Er zeichnete ein Diagramm auf das Flipchart.|Flipchart
+correspondence|die Korrespondenz|/kɔʁɛspɔnˈdɛnt͡s/|Sie erledigt die Korrespondenz des Chefs.|Korrespondenz
+expense report|die Spesenabrechnung|/ˈʃpeːzn̩ʔapˌʁɛçnʊŋ/|Leg die Quittungen der Spesenabrechnung bei.|Spesenabrechnung
+sponsorship|das Sponsoring|/ˈspɔnsəʁɪŋ/|Das Festival bekam Sponsoring von einer Bank.|Sponsoring
+replacement|der Ersatz|/ɛɐ̯ˈzat͡s/|Der Laden schickte Ersatz für die kaputte Lampe.|Ersatz
+conference call|die Telefonkonferenz|/teleˈfoːnkɔnfeˌʁɛnt͡s/|Wir hatten eine Telefonkonferenz mit dem Büro in Tokio.|Telefonkonferenz
