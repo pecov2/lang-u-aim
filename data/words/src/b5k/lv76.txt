@@ -1,0 +1,100 @@
+on-call|4|ad
+weight limit|3|tr
+counter seat|3|fd
+joint account|5|ps
+year-end bonus|4|pc
+fragile sticker|4|pc
+private room|3|fd
+credit score|5|ps
+phone interview|3|pc
+gate agent|4|tr
+corner table|4|fd
+overdraft fee|5|ps
+notice period|5|pc
+seat map|4|tr
+table for two|3|fd
+direct debit|5|ps
+exit interview|5|pc
+middle seat|3|tr
+soup of the day|3|fd
+money order|5|ps
+all-hands meeting|4|pc
+legroom|3|tr
+draft beer|3|fd
+split the bill|3|fd
+one-on-one|4|pc
+armrest|3|tr
+decaf|3|fd
+corkage fee|5|fd
+action item|4|pc
+reading light|3|tr
+espresso|3|fd
+nonrefundable|4|ad
+follow-up email|4|pc
+in-flight meal|3|tr
+latte|3|fd
+prepaid|4|ad
+reply-all|4|pc
+in-flight entertainment|4|tr
+cappuccino|3|fd
+missed call|3|pc
+intranet|4|pc
+headrest|3|tr
+sparkling water|3|fd
+hold the line|4|pc
+company directory|4|pc
+galley|5|tr
+tap water|3|fd
+transfer a call|4|pc
+code of conduct|5|pc
+wing|3|tr
+dressing|3|fd
+caller ID|4|pc
+visitor log|4|pc
+tarmac|5|tr
+butter knife|3|fd
+busy signal|4|pc
+sign-in sheet|4|pc
+deadbolt|5|bd
+cake server|4|fd
+ringtone|3|pc
+open office|4|pc
+travel document|4|tr
+wine pairing|4|fd
+hot desk|4|pc
+arrival card|3|tr
+sommelier|5|fd
+courier service|5|pc
+ride-hailing app|4|tr
+deep fryer|4|fd
+express mail|3|pc
+baggage carousel|4|tr
+griddle|4|fd
+fiscal year|5|ps
+shower gel|3|tr
+cost-effective|5|ad
+income statement|5|ps
+rollaway bed|4|tr
+understaffed|5|ad
+gross profit|5|ps
+connecting rooms|4|tr
+unpaid|4|ad
+fixed cost|4|ps
+continental breakfast|5|fd
+inclusive|5|ad
+break-even point|5|ps
+resort fee|4|tr
+personalized|4|ad
+release date|3|ps
+city tax|4|tr
+reusable|3|ad
+bulk discount|4|ps
+incidental charges|5|tr
+frugal|5|ad
+early-bird discount|4|ps
+registration card|4|tr
+incoming|3|ad
+student discount|3|ps
+hospitable|4|ad
+gift receipt|3|ps
+extended warranty|4|ps

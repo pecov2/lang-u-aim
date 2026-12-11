@@ -7498,3 +7498,103 @@ sauna|le sauna|/so.na/|La salle de sport a un sauna et une piscine.|sauna
 penthouse|le penthouse|/pɛnt.haʊs/|Ils vivent dans un penthouse avec une vue superbe.|penthouse
 packing cubes|les cubes de rangement|/kyb də ʁɑ̃ʒ.mɑ̃/|Les cubes de rangement facilitent la valise.|cubes de rangement
 size chart|le guide des tailles|/ɡid de taj/|Consulte le guide des tailles avant de commander.|guide des tailles
+on-call|d'astreinte|/da.stʁɛ̃t/|Un médecin est d'astreinte chaque nuit.|d'astreinte
+weight limit|la limite de poids|/li.mit də pwa/|La limite de poids des bagages en soute est de 23 kilos.|limite de poids
+counter seat|la place au comptoir|/plas o kɔ̃.twaʁ/|Nous avons pris des places au comptoir pour regarder le chef.|places au comptoir
+joint account|le compte joint|/kɔ̃t ʒwɛ̃/|Le couple a ouvert un compte joint.|compte joint
+year-end bonus|la prime de fin d'année|/pʁim də fɛ̃ da.ne/|Tout le monde a reçu une prime de fin d'année.|prime de fin d'année
+fragile sticker|l'étiquette fragile|/le.ti.kɛt fʁa.ʒil/|Colle une étiquette fragile sur le carton.|étiquette fragile
+private room|le salon privé|/sa.lɔ̃ pʁi.ve/|Nous avons réservé un salon privé pour le dîner.|salon privé
+credit score|la cote de crédit|/kɔt də kʁe.di/|Une bonne cote de crédit aide à obtenir un prêt.|cote de crédit
+phone interview|l'entretien téléphonique|/lɑ̃.tʁə.tjɛ̃ te.le.fɔ.nik/|La première étape est un entretien téléphonique.|entretien téléphonique
+gate agent|l'agent d'embarquement|/la.ʒɑ̃ dɑ̃.baʁ.kə.mɑ̃/|L'agent d'embarquement a scanné nos cartes.|agent d'embarquement
+corner table|la table d'angle|/tabl dɑ̃ɡl/|Pourrions-nous avoir la table d'angle près de la fenêtre ?|table d'angle
+overdraft fee|les frais de découvert|/fʁɛ də de.ku.vɛʁ/|La banque m'a facturé des frais de découvert.|frais de découvert
+notice period|le délai de préavis|/de.lɛ də pʁe.a.vi/|Mon délai de préavis est d'un mois.|délai de préavis
+seat map|le plan de cabine|/plɑ̃ də ka.bin/|Choisis ta place sur le plan de cabine.|plan de cabine
+table for two|la table pour deux|/tabl puʁ dø/|Une table pour deux, s'il vous plaît.|table pour deux
+direct debit|le prélèvement automatique|/pʁe.lɛv.mɑ̃ o.tɔ.ma.tik/|Je paie le gaz par prélèvement automatique.|prélèvement automatique
+exit interview|l'entretien de départ|/lɑ̃.tʁə.tjɛ̃ də de.paʁ/|Les RH ont mené l'entretien de départ le dernier jour.|entretien de départ
+middle seat|le siège du milieu|/sjɛʒ dy mi.ljø/|Je n'aime pas être sur le siège du milieu.|siège du milieu
+soup of the day|la soupe du jour|/sup dy ʒuʁ/|La soupe du jour est au potiron.|soupe du jour
+money order|le mandat postal|/mɑ̃.da pɔs.tal/|Tu peux payer le loyer par mandat postal.|mandat postal
+all-hands meeting|la réunion plénière|/ʁe.y.njɔ̃ ple.njɛʁ/|Le PDG a pris la parole à la réunion plénière.|réunion plénière
+legroom|l'espace pour les jambes|/lɛs.pas puʁ le ʒɑ̃b/|Les sièges près des sorties ont plus d'espace pour les jambes.|espace pour les jambes
+draft beer|la bière pression|/bjɛʁ pʁe.sjɔ̃/|Deux bières pression, s'il vous plaît.|bières pression
+split the bill|partager l'addition|/paʁ.ta.ʒe la.di.sjɔ̃/|Partageons l'addition.|Partageons l'addition
+one-on-one|l'entretien individuel|/lɑ̃.tʁə.tjɛ̃ ɛ̃.di.vi.dɥɛl/|J'ai un entretien individuel avec ma responsable chaque semaine.|entretien individuel
+armrest|l'accoudoir|/la.ku.dwaʁ/|Il a posé son bras sur l'accoudoir.|accoudoir
+decaf|le déca|/de.ka/|Un déca, s'il vous plaît.|déca
+corkage fee|le droit de bouchon|/dʁwa də bu.ʃɔ̃/|Le restaurant facture un droit de bouchon pour le vin.|droit de bouchon
+action item|le point d'action|/pwɛ̃ dak.sjɔ̃/|Revoyons les points d'action de la réunion.|points d'action
+reading light|la liseuse|/li.zøz/|Appuie sur le bouton pour allumer la liseuse.|liseuse
+espresso|l'expresso|/lɛk.spʁɛ.so/|Il boit un expresso après le déjeuner.|expresso
+nonrefundable|non remboursable|/nɔ̃ ʁɑ̃.buʁ.sabl/|Ce billet n'est pas remboursable.|pas remboursable
+follow-up email|l'e-mail de suivi|/li.mɛl də sɥi.vi/|Envoie un e-mail de suivi après l'entretien.|e-mail de suivi
+in-flight meal|le repas en vol|/ʁə.pa ɑ̃ vɔl/|Le repas en vol était du poulet ou du poisson.|repas en vol
+latte|le café latte|/ka.fe la.te/|Elle a commandé un grand café latte.|café latte
+prepaid|prépayé|/pʁe.pe.je/|J'ai acheté une carte téléphonique prépayée.|prépayée
+reply-all|répondre à tous|/ʁe.pɔ̃dʁ a tus/|Merci de ne pas utiliser répondre à tous pour ce message.|répondre à tous
+in-flight entertainment|le divertissement à bord|/di.vɛʁ.tis.mɑ̃ a bɔʁ/|Le divertissement à bord propose beaucoup de nouveaux films.|divertissement à bord
+cappuccino|le cappuccino|/ka.pu.tʃi.no/|Un cappuccino avec beaucoup de mousse, s'il vous plaît.|cappuccino
+missed call|l'appel manqué|/la.pɛl mɑ̃.ke/|J'avais trois appels manqués de mon chef.|appels manqués
+intranet|l'intranet|/lɛ̃.tʁa.nɛt/|Les formulaires sont sur l'intranet de l'entreprise.|intranet
+headrest|l'appui-tête|/la.pɥi.tɛt/|Règle l'appui-tête à ta hauteur.|appui-tête
+sparkling water|l'eau gazeuse|/lo ɡa.zøz/|Vous voulez de l'eau plate ou de l'eau gazeuse ?|eau gazeuse
+hold the line|rester en ligne|/ʁɛs.te ɑ̃ liɲ/|Restez en ligne pendant que je vérifie.|Restez en ligne
+company directory|l'annuaire interne|/la.nɥɛʁ ɛ̃.tɛʁn/|Cherche son numéro de poste dans l'annuaire interne.|annuaire interne
+galley|l'office|/lɔ.fis/|Les hôtesses ont préparé les boissons dans l'office.|office
+tap water|l'eau du robinet|/lo dy ʁɔ.bi.nɛ/|On peut boire l'eau du robinet ici ?|eau du robinet
+transfer a call|transférer un appel|/tʁɑ̃s.fe.ʁe œ̃.n‿a.pɛl/|Je transfère votre appel au service commercial.|transfère votre appel
+code of conduct|le code de conduite|/kɔd də kɔ̃.dɥit/|Tout le personnel doit respecter le code de conduite.|code de conduite
+wing|l'aile|/lɛl/|Ma place était juste au-dessus de l'aile.|aile
+dressing|la sauce salade|/sos sa.lad/|Quelle sauce salade voulez-vous ?|sauce salade
+caller ID|l'affichage du numéro|/la.fi.ʃaʒ dy ny.me.ʁo/|L'affichage du numéro indiquait un inconnu.|affichage du numéro
+visitor log|le registre des visiteurs|/ʁə.ʒistʁ de vi.zi.tœʁ/|Inscrivez votre nom dans le registre des visiteurs.|registre des visiteurs
+tarmac|le tarmac|/taʁ.mak/|L'avion a attendu une heure sur le tarmac.|tarmac
+butter knife|le couteau à beurre|/ku.to a bœʁ/|Utilise le couteau à beurre pour le pain.|couteau à beurre
+busy signal|la tonalité occupée|/tɔ.na.li.te ɔ.ky.pe/|J'ai toujours la tonalité occupée.|tonalité occupée
+sign-in sheet|la feuille d'émargement|/fœj de.maʁ.ʒə.mɑ̃/|Inscrivez votre nom sur la feuille d'émargement.|feuille d'émargement
+deadbolt|le verrou de sûreté|/vɛ.ʁu də syʁ.te/|Nous avons posé un verrou de sûreté sur la porte d'entrée.|verrou de sûreté
+cake server|la pelle à tarte|/pɛl a taʁt/|Utilise la pelle à tarte pour servir chaque part.|pelle à tarte
+ringtone|la sonnerie du téléphone|/sɔn.ʁi dy te.le.fɔn/|J'ai changé la sonnerie du téléphone pour une mélodie douce.|sonnerie du téléphone
+open office|l'open space|/lɔ.pɛn spɛs/|Notre équipe travaille en open space.|open space
+travel document|les papiers de voyage|/pa.pje də vwa.jaʒ/|Garde tes papiers de voyage en lieu sûr.|papiers de voyage
+wine pairing|l'accord mets et vins|/la.kɔʁ mɛ e vɛ̃/|Le menu est servi avec un accord mets et vins.|accord mets et vins
+hot desk|le bureau partagé|/by.ʁo paʁ.ta.ʒe/|J'utilise un bureau partagé quand je viens.|bureau partagé
+arrival card|la carte de débarquement|/kaʁt də de.baʁ.kə.mɑ̃/|Remplis la carte de débarquement avant l'atterrissage.|carte de débarquement
+sommelier|le sommelier|/sɔ.mə.lje/|Le sommelier a recommandé un vin rouge.|sommelier
+courier service|le service de coursier|/sɛʁ.vis də kuʁ.sje/|Nous avons envoyé le contrat par service de coursier.|service de coursier
+ride-hailing app|l'appli de VTC|/la.pli də ve.te.se/|J'ai réservé une voiture avec une appli de VTC.|appli de VTC
+deep fryer|la friteuse|/fʁi.tøz/|Les frites cuisent dans la friteuse.|friteuse
+express mail|le courrier express|/ku.ʁje ɛk.spʁɛs/|Envoie les documents en courrier express.|courrier express
+baggage carousel|le tapis à bagages|/ta.pi a ba.ɡaʒ/|Nos valises sont arrivées sur le tapis à bagages 3.|tapis à bagages
+griddle|la plancha|/plɑ̃.ʃa/|Le cuisinier a fait des pancakes sur la plancha.|plancha
+fiscal year|l'exercice fiscal|/lɛɡ.zɛʁ.sis fis.kal/|L'exercice fiscal commence en avril.|exercice fiscal
+shower gel|le gel douche|/ʒɛl duʃ/|L'hôtel fournit du gel douche et du shampooing.|gel douche
+cost-effective|d'un bon rapport coût-efficacité|/dœ̃ bɔ̃ ʁa.pɔʁ ku.e.fi.ka.si.te/|La publicité en ligne offre un bon rapport coût-efficacité.|bon rapport coût-efficacité
+income statement|le compte de résultat|/kɔ̃t də ʁe.zyl.ta/|Le compte de résultat montre une petite perte.|compte de résultat
+rollaway bed|le lit d'appoint|/li da.pwɛ̃/|Nous avons demandé un lit d'appoint pour notre fils.|lit d'appoint
+understaffed|en sous-effectif|/ɑ̃ su.ze.fɛk.tif/|Le magasin est en sous-effectif le week-end.|en sous-effectif
+gross profit|la marge brute|/maʁʒ bʁyt/|La marge brute a augmenté de dix pour cent.|marge brute
+connecting rooms|les chambres communicantes|/ʃɑ̃bʁ kɔ.my.ni.kɑ̃t/|La famille a logé dans des chambres communicantes.|chambres communicantes
+unpaid|impayé|/ɛ̃.pɛ.je/|Il y a deux factures impayées.|impayées
+fixed cost|le coût fixe|/ku fiks/|Le loyer est notre plus gros coût fixe.|coût fixe
+continental breakfast|le petit-déjeuner continental|/pə.ti.de.ʒœ.ne kɔ̃.ti.nɑ̃.tal/|Le prix comprend un petit-déjeuner continental.|petit-déjeuner continental
+inclusive|compris|/kɔ̃.pʁi/|Le prix est taxes comprises.|comprises
+break-even point|le seuil de rentabilité|/sœj də ʁɑ̃.ta.bi.li.te/|La boutique a atteint son seuil de rentabilité en six mois.|seuil de rentabilité
+resort fee|les frais de station|/fʁɛ də sta.sjɔ̃/|L'hôtel ajoute des frais de station pour la piscine et la salle de sport.|frais de station
+personalized|personnalisé|/pɛʁ.sɔ.na.li.ze/|Elle m'a offert une tasse personnalisée.|personnalisée
+release date|la date de sortie|/dat də sɔʁ.ti/|La date de sortie du jeu est le 1er mai.|date de sortie
+city tax|la taxe de séjour|/taks də se.ʒuʁ/|On paie une petite taxe de séjour à l'hôtel.|taxe de séjour
+reusable|réutilisable|/ʁe.y.ti.li.zabl/|Prends un sac réutilisable pour faire les courses.|réutilisable
+bulk discount|la remise sur quantité|/ʁə.miz syʁ kɑ̃.ti.te/|Nous avons une remise sur quantité pour le papier.|remise sur quantité
+incidental charges|les frais divers|/fʁɛ di.vɛʁ/|La caution couvre les frais divers comme le room service.|frais divers
+frugal|économe|/e.kɔ.nɔm/|Il a vécu de façon économe et mis de l'argent de côté.|économe
+early-bird discount|le tarif préférentiel anticipé|/ta.ʁif pʁe.fe.ʁɑ̃.sjɛl ɑ̃.ti.si.pe/|Inscrivez-vous maintenant pour le tarif préférentiel anticipé.|tarif préférentiel anticipé
+registration card|la fiche d'enregistrement|/fiʃ dɑ̃.ʁə.ʒis.tʁə.mɑ̃/|Signez la fiche d'enregistrement à l'arrivée.|fiche d'enregistrement
+incoming|entrant|/ɑ̃.tʁɑ̃/|Elle a un appel entrant.|entrant
+student discount|la réduction étudiante|/ʁe.dyk.sjɔ̃ e.ty.djɑ̃t/|Montre ta carte pour avoir la réduction étudiante.|réduction étudiante
+hospitable|hospitalier|/ɔs.pi.ta.lje/|Les habitants du village ont été très hospitaliers.|hospitaliers
+gift receipt|le ticket cadeau|/ti.kɛ ka.do/|Vous pouvez ajouter un ticket cadeau ?|ticket cadeau
+extended warranty|l'extension de garantie|/lɛk.stɑ̃.sjɔ̃ də ɡa.ʁɑ̃.ti/|J'ai pris une extension de garantie pour l'ordinateur.|extension de garantie

@@ -7498,3 +7498,103 @@ sauna|die Sauna|/ˈzaʊ̯na/|Das Fitnessstudio hat eine Sauna und ein Becken.|Sa
 penthouse|das Penthouse|/ˈpɛnthaʊ̯s/|Sie wohnen in einem Penthouse mit toller Aussicht.|Penthouse
 packing cubes|die Packwürfel|/ˈpakˌvʏʁfl̩/|Packwürfel machen das Kofferpacken leichter.|Packwürfel
 size chart|die Größentabelle|/ˈɡʁøːsn̩taˌbɛlə/|Prüf vor der Bestellung die Größentabelle.|Größentabelle
+on-call|in Rufbereitschaft|/ɪn ˈʁuːfbəˌʁaɪ̯tʃaft/|Jede Nacht ist ein Arzt in Rufbereitschaft.|in Rufbereitschaft
+weight limit|die Gewichtsgrenze|/ɡəˈvɪçtsˌɡʁɛntsə/|Die Gewichtsgrenze für Koffer liegt bei 23 Kilo.|Gewichtsgrenze
+counter seat|der Thekenplatz|/ˈteːkn̩ˌplats/|Wir saßen auf Thekenplätzen und sahen dem Koch zu.|Thekenplätzen
+joint account|das Gemeinschaftskonto|/ɡəˈmaɪ̯nʃaftsˌkɔnto/|Das Paar eröffnete ein Gemeinschaftskonto.|Gemeinschaftskonto
+year-end bonus|die Jahresendprämie|/ˈjaːʁəsʔɛntˌpʁɛːmi̯ə/|Alle bekamen eine Jahresendprämie.|Jahresendprämie
+fragile sticker|der Zerbrechlich-Aufkleber|/tsɛɐ̯ˈbʁɛçlɪç ˈaʊ̯fˌkleːbɐ/|Kleb einen Zerbrechlich-Aufkleber auf den Karton.|Zerbrechlich-Aufkleber
+private room|das Separee|/zepaˈʁeː/|Wir haben für das Abendessen ein Separee gebucht.|Separee
+credit score|der Schufa-Score|/ˈʃuːfaˌskoːɐ̯/|Ein guter Schufa-Score hilft bei einem Kredit.|Schufa-Score
+phone interview|das Telefoninterview|/teleˈfoːnʔɪntɐˌvjuː/|Die erste Runde ist ein Telefoninterview.|Telefoninterview
+gate agent|der Gate-Mitarbeiter|/ɡeːt ˈmɪtʔaʁˌbaɪ̯tɐ/|Der Gate-Mitarbeiter scannte unsere Bordkarten.|Gate-Mitarbeiter
+corner table|der Ecktisch|/ˈɛkˌtɪʃ/|Können wir den Ecktisch am Fenster haben?|Ecktisch
+overdraft fee|die Überziehungsgebühr|/yːbɐˈtsiːʊŋsɡəˌbyːɐ̯/|Die Bank berechnete mir eine Überziehungsgebühr.|Überziehungsgebühr
+notice period|die Kündigungsfrist|/ˈkʏndɪɡʊŋsˌfʁɪst/|Meine Kündigungsfrist beträgt einen Monat.|Kündigungsfrist
+seat map|die Sitzplatzkarte|/ˈzɪtsplatsˌkaʁtə/|Wähl deinen Platz auf der Sitzplatzkarte.|Sitzplatzkarte
+table for two|der Tisch für zwei|/tɪʃ fyːɐ̯ tsvaɪ̯/|Einen Tisch für zwei, bitte.|Tisch für zwei
+direct debit|die Lastschrift|/ˈlastˌʃʁɪft/|Ich zahle das Gas per Lastschrift.|Lastschrift
+exit interview|das Austrittsgespräch|/ˈaʊ̯stʁɪtsɡəˌʃpʁɛːç/|Am letzten Tag führte die Personalabteilung das Austrittsgespräch.|Austrittsgespräch
+middle seat|der Mittelplatz|/ˈmɪtl̩ˌplats/|Ich sitze nicht gern auf dem Mittelplatz.|Mittelplatz
+soup of the day|die Tagessuppe|/ˈtaːɡəsˌzʊpə/|Die Tagessuppe ist Kürbissuppe.|Tagessuppe
+money order|die Postanweisung|/ˈpɔstʔanˌvaɪ̯zʊŋ/|Du kannst die Miete per Postanweisung zahlen.|Postanweisung
+all-hands meeting|die Betriebsversammlung|/bəˈtʁiːpsfɛɐ̯ˌzamlʊŋ/|Der Chef sprach auf der Betriebsversammlung.|Betriebsversammlung
+legroom|die Beinfreiheit|/ˈbaɪ̯nˌfʁaɪ̯haɪ̯t/|Die Notausgangsplätze haben mehr Beinfreiheit.|Beinfreiheit
+draft beer|das Fassbier|/ˈfasˌbiːɐ̯/|Zwei Fassbier, bitte.|Fassbier
+split the bill|die Rechnung teilen|/diː ˈʁɛçnʊŋ ˈtaɪ̯lən/|Lass uns die Rechnung teilen.|die Rechnung teilen
+one-on-one|das Einzelgespräch|/ˈaɪ̯ntsl̩ɡəˌʃpʁɛːç/|Ich habe jede Woche ein Einzelgespräch mit meiner Chefin.|Einzelgespräch
+armrest|die Armlehne|/ˈaʁmˌleːnə/|Er legte den Arm auf die Armlehne.|Armlehne
+decaf|der entkoffeinierte Kaffee|/ɛntkɔfeiˈniːɐ̯tə ˈkafe/|Einen entkoffeinierten Kaffee, bitte.|entkoffeinierten Kaffee
+corkage fee|das Korkgeld|/ˈkɔʁkˌɡɛlt/|Das Restaurant verlangt Korkgeld für mitgebrachten Wein.|Korkgeld
+action item|der Aktionspunkt|/akˈtsi̯oːnsˌpʊŋkt/|Gehen wir die Aktionspunkte der Besprechung durch.|Aktionspunkte
+reading light|das Leselicht|/ˈleːzəˌlɪçt/|Drück den Knopf, um das Leselicht einzuschalten.|Leselicht
+espresso|der Espresso|/ɛsˈpʁɛso/|Nach dem Mittagessen trinkt er einen Espresso.|Espresso
+nonrefundable|nicht erstattungsfähig|/nɪçt ɛɐ̯ˈʃtatʊŋsˌfɛːɪç/|Dieses Ticket ist nicht erstattungsfähig.|nicht erstattungsfähig
+follow-up email|die Nachfass-E-Mail|/ˈnaːxfasˌʔiːmeɪ̯l/|Schick nach dem Gespräch eine Nachfass-E-Mail.|Nachfass-E-Mail
+in-flight meal|das Bordessen|/ˈbɔʁtˌʔɛsn̩/|Das Bordessen war Hähnchen oder Fisch.|Bordessen
+latte|der Milchkaffee|/ˈmɪlçˌkafe/|Sie bestellte einen großen Milchkaffee.|Milchkaffee
+prepaid|vorausbezahlt|/foˈʁaʊ̯sbəˌtsaːlt/|Ich habe eine vorausbezahlte Telefonkarte gekauft.|vorausbezahlte
+reply-all|allen antworten|/ˈalən ˈantvɔʁtn̩/|Bitte nicht allen antworten bei dieser Nachricht.|allen antworten
+in-flight entertainment|das Bordunterhaltungsprogramm|/ˈbɔʁtʔʊntɐˌhaltʊŋspʁoˌɡʁam/|Das Bordunterhaltungsprogramm hat viele neue Filme.|Bordunterhaltungsprogramm
+cappuccino|der Cappuccino|/kapʊˈtʃiːno/|Einen Cappuccino mit viel Schaum, bitte.|Cappuccino
+missed call|der verpasste Anruf|/fɛɐ̯ˈpastə ˈanʁuːf/|Ich hatte drei verpasste Anrufe von meinem Chef.|verpasste Anrufe
+intranet|das Intranet|/ˈɪntʁanɛt/|Die Formulare sind im Firmen-Intranet.|Intranet
+headrest|die Kopfstütze|/ˈkɔpfˌʃtʏtsə/|Stell die Kopfstütze auf deine Größe ein.|Kopfstütze
+sparkling water|das Sprudelwasser|/ˈʃpʁuːdl̩ˌvasɐ/|Möchten Sie stilles Wasser oder Sprudelwasser?|Sprudelwasser
+hold the line|in der Leitung bleiben|/ɪn deːɐ̯ ˈlaɪ̯tʊŋ ˈblaɪ̯bn̩/|Bleiben Sie bitte in der Leitung, während ich nachsehe.|in der Leitung
+company directory|das Mitarbeiterverzeichnis|/ˈmɪtʔaʁbaɪ̯tɐfɛɐ̯ˌtsaɪ̯çnɪs/|Such ihre Durchwahl im Mitarbeiterverzeichnis.|Mitarbeiterverzeichnis
+galley|die Bordküche|/ˈbɔʁtˌkʏçə/|Die Flugbegleiter bereiteten in der Bordküche Getränke zu.|Bordküche
+tap water|das Leitungswasser|/ˈlaɪ̯tʊŋsˌvasɐ/|Kann man hier das Leitungswasser trinken?|Leitungswasser
+transfer a call|einen Anruf weiterleiten|/ˈaɪ̯nən ˈanʁuːf ˈvaɪ̯tɐˌlaɪ̯tn̩/|Ich leite Ihren Anruf an den Vertrieb weiter.|leite Ihren Anruf an den Vertrieb weiter
+code of conduct|der Verhaltenskodex|/fɛɐ̯ˈhaltn̩sˌkoːdɛks/|Alle Mitarbeiter müssen den Verhaltenskodex einhalten.|Verhaltenskodex
+wing|die Tragfläche|/ˈtʁaːkˌflɛçə/|Mein Platz war direkt über der Tragfläche.|Tragfläche
+dressing|das Dressing|/ˈdʁɛsɪŋ/|Welches Dressing möchten Sie zum Salat?|Dressing
+caller ID|die Anruferkennung|/ˈanʁuːfʔɛɐ̯ˌkɛnʊŋ/|Die Anruferkennung zeigte eine unbekannte Nummer.|Anruferkennung
+visitor log|das Besucherbuch|/bəˈzuːxɐˌbuːx/|Tragen Sie Ihren Namen ins Besucherbuch ein.|Besucherbuch
+tarmac|das Vorfeld|/ˈfoːɐ̯ˌfɛlt/|Das Flugzeug wartete eine Stunde auf dem Vorfeld.|Vorfeld
+butter knife|das Buttermesser|/ˈbʊtɐˌmɛsɐ/|Nimm das Buttermesser für das Brot.|Buttermesser
+busy signal|das Besetztzeichen|/bəˈzɛtstˌtsaɪ̯çn̩/|Ich höre immer nur das Besetztzeichen.|Besetztzeichen
+sign-in sheet|die Eintragungsliste|/ˈaɪ̯ntʁaːɡʊŋsˌlɪstə/|Tragen Sie sich in die Eintragungsliste ein.|Eintragungsliste
+deadbolt|der Sicherheitsriegel|/ˈzɪçɐhaɪ̯tsˌʁiːɡl̩/|Wir haben einen Sicherheitsriegel an der Haustür angebracht.|Sicherheitsriegel
+cake server|der Tortenheber|/ˈtɔʁtn̩ˌheːbɐ/|Nimm den Tortenheber für jedes Stück.|Tortenheber
+ringtone|der Klingelton|/ˈklɪŋl̩ˌtoːn/|Ich habe meinen Klingelton geändert.|Klingelton
+open office|das Großraumbüro|/ˈɡʁoːsʁaʊ̯mbyˌʁoː/|Unser Team arbeitet im Großraumbüro.|Großraumbüro
+travel document|die Reisedokumente|/ˈʁaɪ̯zədokuˌmɛntə/|Bewahre deine Reisedokumente sicher auf.|Reisedokumente
+wine pairing|die Weinbegleitung|/ˈvaɪ̯nbəˌɡlaɪ̯tʊŋ/|Zum Menü gibt es eine Weinbegleitung.|Weinbegleitung
+hot desk|der Desksharing-Platz|/ˈdɛskʃɛːʁɪŋˌplats/|Im Büro nutze ich einen Desksharing-Platz.|Desksharing-Platz
+arrival card|die Einreisekarte|/ˈaɪ̯nʁaɪ̯zəˌkaʁtə/|Füll vor der Landung die Einreisekarte aus.|Einreisekarte
+sommelier|der Sommelier|/zɔməˈli̯eː/|Der Sommelier empfahl einen Rotwein.|Sommelier
+courier service|der Kurierdienst|/kuˈʁiːɐ̯ˌdiːnst/|Wir haben den Vertrag per Kurierdienst geschickt.|Kurierdienst
+ride-hailing app|die Fahrdienst-App|/ˈfaːɐ̯diːnstˌʔɛp/|Ich habe ein Auto über eine Fahrdienst-App bestellt.|Fahrdienst-App
+deep fryer|die Fritteuse|/fʁɪˈtøːzə/|Die Pommes werden in der Fritteuse gebacken.|Fritteuse
+express mail|die Eilpost|/ˈaɪ̯lˌpɔst/|Schick die Unterlagen per Eilpost.|Eilpost
+baggage carousel|das Gepäckband|/ɡəˈpɛkˌbant/|Unsere Koffer kamen auf Gepäckband 3.|Gepäckband
+griddle|die Grillplatte|/ˈɡʁɪlˌplatə/|Der Koch machte Pfannkuchen auf der Grillplatte.|Grillplatte
+fiscal year|das Geschäftsjahr|/ɡəˈʃɛftsˌjaːɐ̯/|Das Geschäftsjahr beginnt im April.|Geschäftsjahr
+shower gel|das Duschgel|/ˈduːʃˌɡeːl/|Das Hotel stellt Duschgel und Shampoo bereit.|Duschgel
+cost-effective|kosteneffizient|/ˈkɔstn̩ʔɛfiˌtsi̯ɛnt/|Onlinewerbung ist besonders kosteneffizient.|kosteneffizient
+income statement|die Gewinn-und-Verlust-Rechnung|/ɡəˈvɪn ʊnt fɛɐ̯ˈlʊst ˈʁɛçnʊŋ/|Die Gewinn-und-Verlust-Rechnung zeigt einen kleinen Verlust.|Gewinn-und-Verlust-Rechnung
+rollaway bed|das Zustellbett|/ˈtsuːʃtɛlˌbɛt/|Wir baten um ein Zustellbett für unseren Sohn.|Zustellbett
+understaffed|unterbesetzt|/ˈʊntɐbəˌzɛtst/|Der Laden ist am Wochenende unterbesetzt.|unterbesetzt
+gross profit|der Rohgewinn|/ˈʁoːɡəˌvɪn/|Der Rohgewinn stieg um zehn Prozent.|Rohgewinn
+connecting rooms|die Verbindungszimmer|/fɛɐ̯ˈbɪndʊŋsˌtsɪmɐ/|Die Familie wohnte in Verbindungszimmern.|Verbindungszimmern
+unpaid|unbezahlt|/ˈʊnbəˌtsaːlt/|Es gibt zwei unbezahlte Rechnungen.|unbezahlte
+fixed cost|die Fixkosten|/ˈfɪksˌkɔstn̩/|Die Miete ist unser größter Posten bei den Fixkosten.|Fixkosten
+continental breakfast|das kontinentale Frühstück|/kɔntinɛnˈtaːlə ˈfʁyːʃtʏk/|Im Preis ist ein kontinentales Frühstück enthalten.|kontinentales Frühstück
+inclusive|inklusive|/ɪnkluˈziːvə/|Der Preis ist inklusive Steuer.|inklusive
+break-even point|die Gewinnschwelle|/ɡəˈvɪnˌʃvɛlə/|Der Laden erreichte nach sechs Monaten die Gewinnschwelle.|Gewinnschwelle
+resort fee|die Resortgebühr|/ʁeˈzɔʁtɡəˌbyːɐ̯/|Das Hotel berechnet eine Resortgebühr für Pool und Fitnessraum.|Resortgebühr
+personalized|personalisiert|/pɛʁzonaliˈziːɐ̯t/|Sie schenkte mir eine personalisierte Tasse.|personalisierte
+release date|der Erscheinungstermin|/ɛɐ̯ˈʃaɪ̯nʊŋstɛʁˌmiːn/|Der Erscheinungstermin des Spiels ist der 1. Mai.|Erscheinungstermin
+city tax|die Kurtaxe|/ˈkuːɐ̯ˌtaksə/|Im Hotel zahlt man eine kleine Kurtaxe.|Kurtaxe
+reusable|wiederverwendbar|/ˈviːdɐfɛɐ̯ˌvɛntbaːɐ̯/|Nimm zum Einkaufen eine wiederverwendbare Tasche mit.|wiederverwendbare
+bulk discount|der Mengenrabatt|/ˈmɛŋənʁaˌbat/|Wir bekommen beim Papier einen Mengenrabatt.|Mengenrabatt
+incidental charges|die Nebenkosten des Aufenthalts|/ˈneːbn̩ˌkɔstn̩ dɛs ˈaʊ̯fʔɛnthalts/|Die Kaution deckt die Nebenkosten des Aufenthalts wie den Zimmerservice.|Nebenkosten des Aufenthalts
+frugal|genügsam|/ɡəˈnyːkzaːm/|Er lebte genügsam und sparte Geld.|genügsam
+early-bird discount|der Frühbucherrabatt|/ˈfʁyːbuːxɐʁaˌbat/|Melde dich jetzt an und sichere dir den Frühbucherrabatt.|Frühbucherrabatt
+registration card|der Meldeschein|/ˈmɛldəˌʃaɪ̯n/|Bitte unterschreiben Sie beim Check-in den Meldeschein.|Meldeschein
+incoming|ankommend|/ˈanˌkɔmənt/|Sie hat einen ankommenden Anruf.|ankommenden
+student discount|der Studentenrabatt|/ʃtuˈdɛntn̩ʁaˌbat/|Zeig deinen Ausweis für den Studentenrabatt.|Studentenrabatt
+hospitable|gastfreundlich|/ˈɡastˌfʁɔɪ̯ntlɪç/|Die Dorfbewohner waren sehr gastfreundlich.|gastfreundlich
+gift receipt|der Geschenkbeleg|/ɡəˈʃɛŋkbəˌleːk/|Können Sie einen Geschenkbeleg beilegen?|Geschenkbeleg
+extended warranty|die Garantieverlängerung|/ɡaʁanˈtiːfɛɐ̯ˌlɛŋəʁʊŋ/|Ich habe eine Garantieverlängerung für den Laptop gekauft.|Garantieverlängerung

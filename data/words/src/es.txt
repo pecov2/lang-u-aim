@@ -7498,3 +7498,103 @@ sauna|la sauna|/ˈsau̯.na/|El gimnasio tiene sauna y piscina.|sauna
 penthouse|el ático de lujo|/ˈa.ti.ko ðe ˈlu.xo/|Viven en un ático de lujo con vistas magníficas.|ático de lujo
 packing cubes|los organizadores de maleta|/oɾ.ɣa.ni.θaˈðo.ɾes ðe maˈle.ta/|Los organizadores de maleta facilitan hacer el equipaje.|organizadores de maleta
 size chart|la tabla de tallas|/ˈta.βla ðe ˈta.ʎas/|Consulta la tabla de tallas antes de pedir.|tabla de tallas
+on-call|de guardia|/de ˈɣwaɾ.ðja/|Cada noche hay un médico de guardia.|de guardia
+weight limit|el límite de peso|/ˈli.mi.te ðe ˈpe.so/|El límite de peso del equipaje facturado es de 23 kilos.|límite de peso
+counter seat|el asiento en la barra|/aˈsjen.to en la ˈβa.ra/|Nos sentamos en la barra y miramos al chef.|barra
+joint account|la cuenta conjunta|/ˈkwen.ta konˈxun.ta/|La pareja abrió una cuenta conjunta.|cuenta conjunta
+year-end bonus|la paga extra de fin de año|/ˈpa.ɣa ˈeks.tɾa ðe fin de ˈa.ɲo/|Todos recibieron la paga extra de fin de año.|paga extra de fin de año
+fragile sticker|la etiqueta de frágil|/e.tiˈke.ta ðe ˈfɾa.xil/|Pon una etiqueta de frágil en la caja.|etiqueta de frágil
+private room|el reservado|/re.seɾˈβa.ðo/|Reservamos un reservado para la cena.|reservado
+credit score|la puntuación crediticia|/pun.twaˈθjon kɾe.ðiˈti.θja/|Una buena puntuación crediticia te ayuda a conseguir un préstamo.|puntuación crediticia
+phone interview|la entrevista telefónica|/en.tɾeˈβis.ta te.leˈfo.ni.ka/|La primera fase es una entrevista telefónica.|entrevista telefónica
+gate agent|el agente de puerta|/aˈxen.te ðe ˈpweɾ.ta/|El agente de puerta escaneó nuestras tarjetas de embarque.|agente de puerta
+corner table|la mesa del rincón|/ˈme.sa ðel rinˈkon/|¿Nos da la mesa del rincón junto a la ventana?|mesa del rincón
+overdraft fee|la comisión por descubierto|/ko.miˈsjon poɾ ðes.kuˈβjeɾ.to/|El banco me cobró una comisión por descubierto.|comisión por descubierto
+notice period|el plazo de preaviso|/ˈpla.θo ðe pɾe.aˈβi.so/|Mi plazo de preaviso es de un mes.|plazo de preaviso
+seat map|el mapa de asientos|/ˈma.pa ðe aˈsjen.tos/|Elige tu asiento en el mapa de asientos.|mapa de asientos
+table for two|la mesa para dos|/ˈme.sa ˈpa.ɾa ðos/|Una mesa para dos, por favor.|mesa para dos
+direct debit|la domiciliación bancaria|/do.mi.θi.ljaˈθjon banˈka.ɾja/|Pago el gas por domiciliación bancaria.|domiciliación bancaria
+exit interview|la entrevista de salida|/en.tɾeˈβis.ta ðe saˈli.ða/|Recursos humanos hizo la entrevista de salida su último día.|entrevista de salida
+middle seat|el asiento del medio|/aˈsjen.to ðel ˈme.ðjo/|No me gusta sentarme en el asiento del medio.|asiento del medio
+soup of the day|la sopa del día|/ˈso.pa ðel ˈdi.a/|La sopa del día es de calabaza.|sopa del día
+money order|el giro postal|/ˈxi.ɾo posˈtal/|Puedes pagar el alquiler con un giro postal.|giro postal
+all-hands meeting|la reunión general de la plantilla|/re.uˈnjon xe.neˈɾal de la planˈti.ʎa/|El director habló en la reunión general de la plantilla.|reunión general de la plantilla
+legroom|el espacio para las piernas|/esˈpa.θjo ˈpa.ɾa las ˈpjeɾ.nas/|Los asientos de salida tienen más espacio para las piernas.|espacio para las piernas
+draft beer|la cerveza de barril|/θeɾˈβe.θa ðe βaˈril/|Dos cervezas de barril, por favor.|cervezas de barril
+split the bill|pagar a medias|/paˈɣaɾ a ˈme.ðjas/|Paguemos a medias.|Paguemos a medias
+one-on-one|la reunión individual|/re.uˈnjon in.di.βiˈðwal/|Tengo una reunión individual con mi jefe cada semana.|reunión individual
+armrest|el reposabrazos|/re.po.saˈβɾa.θos/|Apoyó el brazo en el reposabrazos.|reposabrazos
+decaf|el descafeinado|/des.ka.fei̯ˈna.ðo/|Un descafeinado, por favor.|descafeinado
+corkage fee|el descorche|/desˈkoɾ.tʃe/|El restaurante cobra descorche por el vino.|descorche
+action item|la tarea pendiente|/taˈɾe.a penˈdjen.te/|Repasemos las tareas pendientes de la reunión.|tareas pendientes
+reading light|la luz de lectura|/luθ ðe lekˈtu.ɾa/|Pulsa el botón para encender la luz de lectura.|luz de lectura
+espresso|el café solo|/kaˈfe ˈso.lo/|Se toma un café solo después de comer.|café solo
+nonrefundable|no reembolsable|/no re.em.bolˈsa.βle/|Este billete no es reembolsable.|no es reembolsable
+follow-up email|el correo de seguimiento|/koˈre.o ðe se.ɣiˈmjen.to/|Envía un correo de seguimiento después de la entrevista.|correo de seguimiento
+in-flight meal|la comida a bordo|/koˈmi.ða a ˈβoɾ.ðo/|La comida a bordo era pollo o pescado.|comida a bordo
+latte|el café con leche|/kaˈfe kon ˈle.tʃe/|Pidió un café con leche grande.|café con leche
+prepaid|de prepago|/de pɾeˈpa.ɣo/|Compré una tarjeta telefónica de prepago.|de prepago
+reply-all|responder a todos|/res.ponˈdeɾ a ˈto.ðos/|Por favor, no uses responder a todos en este correo.|responder a todos
+in-flight entertainment|el entretenimiento a bordo|/en.tɾe.te.niˈmjen.to a ˈβoɾ.ðo/|El entretenimiento a bordo tiene muchas películas nuevas.|entretenimiento a bordo
+cappuccino|el capuchino|/ka.puˈtʃi.no/|Un capuchino con mucha espuma, por favor.|capuchino
+missed call|la llamada perdida|/ʎaˈma.ða peɾˈði.ða/|Tenía tres llamadas perdidas de mi jefe.|llamadas perdidas
+intranet|la intranet|/in.tɾaˈnet/|Los formularios están en la intranet de la empresa.|intranet
+headrest|el reposacabezas|/re.po.sa.kaˈβe.θas/|Ajusta el reposacabezas a tu altura.|reposacabezas
+sparkling water|el agua con gas|/ˈa.ɣwa kon ɡas/|¿Quiere agua sin gas o con gas?|con gas
+hold the line|no colgar|/no kolˈɣaɾ/|No cuelgue mientras lo compruebo, por favor.|No cuelgue
+company directory|el directorio de la empresa|/di.ɾekˈto.ɾjo ðe la emˈpɾe.sa/|Busca su extensión en el directorio de la empresa.|directorio de la empresa
+galley|la cocina de a bordo|/koˈθi.na ðe a ˈβoɾ.ðo/|Los auxiliares prepararon bebidas en la cocina de a bordo.|cocina de a bordo
+tap water|el agua del grifo|/ˈa.ɣwa ðel ˈɡɾi.fo/|¿Se puede beber el agua del grifo aquí?|agua del grifo
+transfer a call|pasar la llamada|/paˈsaɾ la ʎaˈma.ða/|Le paso la llamada al departamento de ventas.|paso la llamada
+code of conduct|el código de conducta|/ˈko.ði.ɣo ðe konˈduk.ta/|Todo el personal debe seguir el código de conducta.|código de conducta
+wing|el ala|/ˈa.la/|Mi asiento estaba justo sobre el ala.|ala
+dressing|el aliño|/aˈli.ɲo/|¿Qué aliño quiere para la ensalada?|aliño
+caller ID|la identificación de llamadas|/i.ðen.ti.fi.kaˈθjon de ʎaˈma.ðas/|La identificación de llamadas mostraba un número desconocido.|identificación de llamadas
+visitor log|el registro de visitas|/reˈxis.tɾo ðe βiˈsi.tas/|Escriba su nombre en el registro de visitas.|registro de visitas
+tarmac|la pista de estacionamiento|/ˈpis.ta ðe es.ta.θjo.naˈmjen.to/|El avión esperó una hora en la pista de estacionamiento.|pista de estacionamiento
+butter knife|el cuchillo de untar|/kuˈtʃi.ʎo ðe unˈtaɾ/|Usa el cuchillo de untar para el pan.|cuchillo de untar
+busy signal|el tono de ocupado|/ˈto.no ðe o.kuˈpa.ðo/|Sigo oyendo el tono de ocupado.|tono de ocupado
+sign-in sheet|la hoja de registro|/ˈo.xa ðe reˈxis.tɾo/|Escriba su nombre en la hoja de registro.|hoja de registro
+deadbolt|el cerrojo de seguridad|/θeˈro.xo ðe se.ɣu.ɾiˈðað/|Pusimos un cerrojo de seguridad en la puerta principal.|cerrojo de seguridad
+cake server|la pala de tarta|/ˈpa.la ðe ˈtaɾ.ta/|Usa la pala de tarta para servir cada porción.|pala de tarta
+ringtone|el tono de llamada|/ˈto.no ðe ʎaˈma.ða/|Cambié el tono de llamada por una melodía suave.|tono de llamada
+open office|la oficina diáfana|/o.fiˈθi.na ˈðja.fa.na/|Nuestro equipo trabaja en una oficina diáfana.|oficina diáfana
+travel document|la documentación de viaje|/do.ku.men.taˈθjon de ˈβja.xe/|Guarda la documentación de viaje en un lugar seguro.|documentación de viaje
+wine pairing|el maridaje|/ma.ɾiˈða.xe/|El menú incluye maridaje.|maridaje
+hot desk|el puesto compartido|/ˈpwes.to kom.paɾˈti.ðo/|Uso un puesto compartido cuando voy a la oficina.|puesto compartido
+arrival card|la tarjeta de llegada|/taɾˈxe.ta ðe ʎeˈɣa.ða/|Rellena la tarjeta de llegada antes de aterrizar.|tarjeta de llegada
+sommelier|el sumiller|/su.miˈʎeɾ/|El sumiller recomendó un vino tinto.|sumiller
+courier service|el servicio de mensajería|/seɾˈβi.θjo ðe men.sa.xeˈɾi.a/|Enviamos el contrato por servicio de mensajería.|servicio de mensajería
+ride-hailing app|la aplicación de transporte|/a.pli.kaˈθjon de tɾans.poɾˈte/|Pedí un coche con una aplicación de transporte.|aplicación de transporte
+deep fryer|la freidora|/fɾei̯ˈðo.ɾa/|Las patatas se hacen en la freidora.|freidora
+express mail|el correo urgente|/koˈre.o uɾˈxen.te/|Envía los documentos por correo urgente.|correo urgente
+baggage carousel|la cinta de equipajes|/ˈθin.ta ðe e.kiˈpa.xes/|Las maletas salieron por la cinta de equipajes 3.|cinta de equipajes
+griddle|la plancha de cocina|/ˈplan.tʃa ðe koˈθi.na/|El cocinero hizo tortitas en la plancha de cocina.|plancha de cocina
+fiscal year|el ejercicio fiscal|/e.xeɾˈθi.θjo fisˈkal/|El ejercicio fiscal empieza en abril.|ejercicio fiscal
+shower gel|el gel de ducha|/xel de ˈðu.tʃa/|El hotel tiene gel de ducha y champú.|gel de ducha
+cost-effective|económicamente eficiente|/e.koˈno.mi.ka.men.te e.fiˈθjen.te/|La publicidad en línea es económicamente más eficiente.|económicamente más eficiente
+income statement|la cuenta de resultados|/ˈkwen.ta ðe re.sulˈta.ðos/|La cuenta de resultados muestra una pequeña pérdida.|cuenta de resultados
+rollaway bed|la cama supletoria|/ˈka.ma su.pleˈto.ɾja/|Pedimos una cama supletoria para nuestro hijo.|cama supletoria
+understaffed|falto de personal|/ˈfal.to ðe peɾ.soˈnal/|La tienda está falta de personal los fines de semana.|falta de personal
+gross profit|el beneficio bruto|/be.neˈfi.θjo ˈβɾu.to/|El beneficio bruto subió un diez por ciento.|beneficio bruto
+connecting rooms|las habitaciones comunicadas|/a.βi.taˈθjo.nes ko.mu.niˈka.ðas/|La familia se alojó en habitaciones comunicadas.|habitaciones comunicadas
+unpaid|impagado|/im.paˈɣa.ðo/|Hay dos facturas impagadas.|impagadas
+fixed cost|el costo fijo|/ˈkos.to ˈfi.xo/|El alquiler es nuestro mayor costo fijo.|costo fijo
+continental breakfast|el desayuno continental|/de.saˈʝu.no kon.ti.nenˈtal/|El precio incluye desayuno continental.|desayuno continental
+inclusive|incluido|/in.kluˈi.ðo/|El precio es con el impuesto incluido.|incluido
+break-even point|el punto de equilibrio|/ˈpun.to ðe e.kiˈli.βɾjo/|La tienda alcanzó el punto de equilibrio en seis meses.|punto de equilibrio
+resort fee|la tarifa de resort|/taˈɾi.fa ðe reˈsoɾt/|El hotel añade una tarifa de resort por la piscina y el gimnasio.|tarifa de resort
+personalized|personalizado|/peɾ.so.na.liˈθa.ðo/|Me regaló una taza personalizada.|personalizada
+release date|la fecha de lanzamiento|/ˈfe.tʃa ðe lan.θaˈmjen.to/|La fecha de lanzamiento del juego es el 1 de mayo.|fecha de lanzamiento
+city tax|la tasa turística|/ˈta.sa tuˈɾis.ti.ka/|En el hotel se paga una pequeña tasa turística.|tasa turística
+reusable|reutilizable|/re.u.ti.liˈθa.βle/|Lleva una bolsa reutilizable cuando compres.|reutilizable
+bulk discount|el descuento por volumen|/desˈkwen.to poɾ βoˈlu.men/|Tenemos descuento por volumen en el papel.|descuento por volumen
+incidental charges|los gastos adicionales|/ˈɡas.tos a.ði.θjoˈna.les/|El depósito cubre gastos adicionales como el servicio de habitaciones.|gastos adicionales
+frugal|austero|/au̯sˈte.ɾo/|Vivió de forma austera y ahorró dinero.|austera
+early-bird discount|el descuento por reserva anticipada|/desˈkwen.to poɾ reˈseɾ.βa an.ti.θiˈpa.ða/|Inscríbete ya para obtener el descuento por reserva anticipada.|descuento por reserva anticipada
+registration card|la ficha de registro|/ˈfi.tʃa ðe reˈxis.tɾo/|Firme la ficha de registro al hacer el check-in.|ficha de registro
+incoming|la llamada entrante|/ʎaˈma.ða enˈtɾan.te/|Tiene una llamada entrante.|llamada entrante
+student discount|el descuento para estudiantes|/desˈkwen.to ˈpa.ɾa es.tuˈðjan.tes/|Enseña el carné para tener descuento para estudiantes.|descuento para estudiantes
+hospitable|hospitalario|/os.pi.taˈla.ɾjo/|Los vecinos del pueblo fueron muy hospitalarios.|hospitalarios
+gift receipt|el tique regalo|/ˈti.ke reˈɣa.lo/|¿Me pone un tique regalo?|tique regalo
+extended warranty|la garantía extendida|/ɡa.ɾanˈti.a eks.tenˈdi.ða/|Compré la garantía extendida para el portátil.|garantía extendida

@@ -7498,3 +7498,103 @@ sauna|桑拿房|sāngnáfáng|那家健身房有桑拿房和泳池。|桑拿房
 penthouse|顶层豪华公寓|dǐngcéng háohuá gōngyù|他们住在视野很好的顶层豪华公寓里。|顶层豪华公寓
 packing cubes|收纳袋|shōunàdài|用收纳袋整理衣服，打包更轻松。|收纳袋
 size chart|尺码表|chǐmǎbiǎo|下单前请查看尺码表。|尺码表
+on-call|值班待命的|zhíbān dàimìng de|每天晚上都有一名医生值班待命。|值班待命
+weight limit|重量限制|zhòngliàng xiànzhì|托运行李的重量限制是二十三公斤。|重量限制
+counter seat|吧台座位|bātái zuòwèi|我们坐在吧台座位看厨师做菜。|吧台座位
+joint account|联名账户|liánmíng zhànghù|那对夫妻开了一个联名账户。|联名账户
+year-end bonus|年终奖|niánzhōngjiǎng|每个人都拿到了年终奖。|年终奖
+fragile sticker|易碎标签|yìsuì biāoqiān|在箱子上贴上易碎标签。|易碎标签
+private room|包间|bāojiān|我们为晚宴订了一个包间。|包间
+credit score|信用评分|xìnyòng píngfēn|信用评分高更容易贷款。|信用评分
+phone interview|电话面试|diànhuà miànshì|第一轮是电话面试。|电话面试
+gate agent|登机口工作人员|dēngjīkǒu gōngzuò rényuán|登机口工作人员扫描了我们的登机牌。|登机口工作人员
+corner table|角落的桌子|jiǎoluò de zhuōzi|能给我们靠窗角落的桌子吗？|角落的桌子
+overdraft fee|透支费|tòuzhīfèi|银行收了我一笔透支费。|透支费
+notice period|离职通知期|lízhí tōngzhīqī|我的离职通知期是一个月。|离职通知期
+seat map|座位图|zuòwèitú|在座位图上选座位。|座位图
+table for two|两人桌|liǎngrénzhuō|麻烦给我们一张两人桌。|两人桌
+direct debit|自动扣款|zìdòng kòukuǎn|我的燃气费是自动扣款的。|自动扣款
+exit interview|离职面谈|lízhí miàntán|最后一天人事部做了离职面谈。|离职面谈
+middle seat|中间座位|zhōngjiān zuòwèi|我不喜欢坐中间座位。|中间座位
+soup of the day|每日例汤|měirì lìtāng|每日例汤是南瓜汤。|每日例汤
+money order|汇票|huìpiào|房租可以用汇票支付。|汇票
+all-hands meeting|全员大会|quányuán dàhuì|总经理在全员大会上讲话。|全员大会
+legroom|腿部空间|tuǐbù kōngjiān|紧急出口座位的腿部空间更大。|腿部空间
+draft beer|生啤|shēngpí|请来两杯生啤。|生啤
+split the bill|平摊账单|píngtān zhàngdān|我们平摊账单吧。|平摊账单
+one-on-one|一对一面谈|yī duì yī miàntán|我每周和经理有一次一对一面谈。|一对一面谈
+armrest|座椅扶手|zuòyǐ fúshǒu|他把胳膊搭在座椅扶手上。|座椅扶手
+decaf|低因咖啡|dīyīn kāfēi|请给我一杯低因咖啡。|低因咖啡
+corkage fee|开瓶费|kāipíngfèi|那家餐厅收葡萄酒开瓶费。|开瓶费
+action item|待办事项|dàibàn shìxiàng|我们来确认会议的待办事项。|待办事项
+reading light|阅读灯|yuèdúdēng|按下按钮阅读灯就会亮。|阅读灯
+espresso|意式浓缩咖啡|yìshì nóngsuō kāfēi|他午饭后喝一杯意式浓缩咖啡。|意式浓缩咖啡
+nonrefundable|不可退款的|bùkě tuìkuǎn de|这张票不可退款。|不可退款
+follow-up email|跟进邮件|gēnjìn yóujiàn|面试后发一封跟进邮件。|跟进邮件
+in-flight meal|飞机餐|fēijīcān|飞机餐是鸡肉或鱼。|飞机餐
+latte|拿铁|nátiě|她点了一杯大杯拿铁。|拿铁
+prepaid|预付的|yùfù de|我买了一张预付电话卡。|预付
+reply-all|全部回复|quánbù huífù|这封邮件请不要全部回复。|全部回复
+in-flight entertainment|机上娱乐系统|jīshàng yúlè xìtǒng|机上娱乐系统有很多新电影。|机上娱乐系统
+cappuccino|卡布奇诺|kǎbùqínuò|请给我一杯多加奶泡的卡布奇诺。|卡布奇诺
+missed call|未接来电|wèijiē láidiàn|我有三个老板打来的未接来电。|未接来电
+intranet|内网|nèiwǎng|表格在公司内网上。|内网
+headrest|头枕|tóuzhěn|按身高调整头枕。|头枕
+sparkling water|气泡水|qìpàoshuǐ|您要普通水还是气泡水？|气泡水
+hold the line|别挂断|bié guàduàn|我查一下，请别挂断。|别挂断
+company directory|公司通讯录|gōngsī tōngxùnlù|在公司通讯录里查她的分机号。|公司通讯录
+galley|机上厨房|jīshàng chúfáng|乘务员在机上厨房准备饮料。|机上厨房
+tap water|自来水|zìláishuǐ|这里的自来水能直接喝吗？|自来水
+transfer a call|转接电话|zhuǎnjiē diànhuà|我帮您转接电话到销售部。|转接电话
+code of conduct|行为准则|xíngwéi zhǔnzé|所有员工必须遵守行为准则。|行为准则
+wing|机翼|jīyì|我的座位正好在机翼上方。|机翼
+dressing|沙拉酱|shālājiàng|沙拉要配什么沙拉酱？|沙拉酱
+caller ID|来电显示|láidiàn xiǎnshì|来电显示是一个陌生号码。|来电显示
+visitor log|访客登记簿|fǎngkè dēngjìbù|请在访客登记簿上写下您的名字。|访客登记簿
+tarmac|停机坪|tíngjīpíng|飞机在停机坪上等了一个小时。|停机坪
+butter knife|黄油刀|huángyóudāo|面包用黄油刀抹。|黄油刀
+busy signal|忙音|mángyīn|我一直听到忙音。|忙音
+sign-in sheet|签到表|qiāndàobiǎo|请在签到表上写名字。|签到表
+deadbolt|防盗锁|fángdàosuǒ|我们在前门装了防盗锁。|防盗锁
+cake server|蛋糕铲|dàngāochǎn|用蛋糕铲一块一块地分。|蛋糕铲
+ringtone|铃声|língshēng|我把铃声换成了一首安静的曲子。|铃声
+open office|开放式办公室|kāifàngshì bàngōngshì|我们团队在开放式办公室工作。|开放式办公室
+travel document|旅行证件|lǚxíng zhèngjiàn|把旅行证件放在安全的地方。|旅行证件
+wine pairing|餐酒搭配|cānjiǔ dāpèi|这个套餐包含餐酒搭配。|餐酒搭配
+hot desk|共享工位|gòngxiǎng gōngwèi|我来公司时用共享工位。|共享工位
+arrival card|入境卡|rùjìngkǎ|着陆前填写入境卡。|入境卡
+sommelier|侍酒师|shìjiǔshī|侍酒师推荐了一款红酒。|侍酒师
+courier service|快递服务|kuàidì fúwù|我们用快递服务寄出了合同。|快递服务
+ride-hailing app|打车软件|dǎchē ruǎnjiàn|我用打车软件叫了车。|打车软件
+deep fryer|油炸锅|yóuzháguō|薯条是用油炸锅炸的。|油炸锅
+express mail|特快专递|tèkuài zhuāndì|把文件用特快专递寄出去。|特快专递
+baggage carousel|行李转盘|xíngli zhuànpán|我们的行李从三号行李转盘出来了。|行李转盘
+griddle|铁板|tiěbǎn|厨师在铁板上烤了松饼。|铁板
+fiscal year|财政年度|cáizhèng niándù|财政年度从四月开始。|财政年度
+shower gel|沐浴露|mùyùlù|那家酒店有沐浴露和洗发水。|沐浴露
+cost-effective|性价比高的|xìngjiàbǐ gāo de|网络广告性价比更高。|性价比
+income statement|损益表|sǔnyìbiǎo|损益表显示了小幅亏损。|损益表
+rollaway bed|加床|jiāchuáng|我们为儿子要了一张加床。|加床
+understaffed|人手不足的|rénshǒu bùzú de|那家店周末人手不足。|人手不足
+gross profit|毛利|máolì|毛利增长了百分之十。|毛利
+connecting rooms|连通房|liántōngfáng|一家人住在连通房里。|连通房
+unpaid|未付的|wèifù de|有两张未付的账单。|未付
+fixed cost|固定成本|gùdìng chéngběn|房租是我们最大的固定成本。|固定成本
+continental breakfast|欧陆式早餐|ōulùshì zǎocān|价格包含欧陆式早餐。|欧陆式早餐
+inclusive|含…在内的|hán…zàinèi de|价格含税。|含税
+break-even point|盈亏平衡点|yíngkuī pínghéngdiǎn|那家店半年就达到了盈亏平衡点。|盈亏平衡点
+resort fee|度假村设施费|dùjiàcūn shèshīfèi|那家酒店会加收泳池和健身房的度假村设施费。|度假村设施费
+personalized|定制的|dìngzhì de|她送了我一个定制的马克杯。|定制
+release date|发售日期|fāshòu rìqī|那款游戏的发售日期是五月一日。|发售日期
+city tax|住宿税|zhùsùshuì|在酒店要付一点住宿税。|住宿税
+reusable|可重复使用的|kě chóngfù shǐyòng de|购物时带上可重复使用的袋子。|可重复使用
+bulk discount|批量折扣|pīliàng zhékòu|我们买纸可以享受批量折扣。|批量折扣
+incidental charges|杂费|záfèi|客房服务等杂费从押金中扣除。|杂费
+frugal|节俭的|jiéjiǎn de|他生活节俭，攒了不少钱。|节俭
+early-bird discount|早鸟优惠|zǎoniǎo yōuhuì|现在报名可享受早鸟优惠。|早鸟优惠
+registration card|住宿登记卡|zhùsù dēngjìkǎ|入住时请在住宿登记卡上签名。|住宿登记卡
+incoming|打进来的|dǎ jìnlái de|有电话打进来找她。|打进来
+student discount|学生优惠|xuéshēng yōuhuì|出示学生证可以享受学生优惠。|学生优惠
+hospitable|好客的|hàokè de|村民们非常好客。|好客
+gift receipt|礼品收据|lǐpǐn shōujù|能放一张礼品收据吗？|礼品收据
+extended warranty|延长保修|yáncháng bǎoxiū|我给笔记本电脑买了延长保修。|延长保修
