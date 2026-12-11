@@ -4598,3 +4598,103 @@ park ranger|le garde forestier|/ɡaʁd fɔ.ʁɛs.tje/|Le garde forestier nous a 
 stop sign|le panneau stop|/pa.no stɔp/|La voiture s'est arrêtée au panneau stop.|panneau stop
 vegetable garden|le potager|/pɔ.ta.ʒe/|Mamie fait pousser des carottes dans son potager.|potager
 pumpkin patch|le champ de citrouilles|/ʃɑ̃ də si.tʁuj/|Nous avons choisi une grosse citrouille au champ de citrouilles.|champ de citrouilles
+yield sign|le panneau cédez-le-passage|/pa.no se.de lə pa.saʒ/|Ralentis au panneau cédez-le-passage.|panneau cédez-le-passage
+gift bag|le sac cadeau|/sak ka.do/|Mets le cadeau dans un sac cadeau.|sac cadeau
+thank-you card|la carte de remerciement|/kaʁt də ʁə.mɛʁ.si.mɑ̃/|J'ai écrit une carte de remerciement à ma tante.|carte de remerciement
+flower girl|la demoiselle d'honneur|/də.mwa.zɛl dɔ.nœʁ/|La demoiselle d'honneur a lancé des pétales.|demoiselle d'honneur
+baby shower|la fête prénatale|/fɛt pʁe.na.tal/|Nous avons apporté des cadeaux à la fête prénatale.|fête prénatale
+withstand|résister à|/ʁe.zis.te a/|Cette tente résiste aux vents forts.|résiste
+costume party|la fête déguisée|/fɛt de.ɡi.ze/|Il est venu à la fête déguisée en pirate.|fête déguisée
+tea party|le goûter de poupées|/ɡu.te də pu.pe/|Les filles ont fait un goûter de poupées.|goûter de poupées
+school trip|le voyage scolaire|/vwa.jaʒ skɔ.lɛʁ/|Nous sommes allés à Kyoto en voyage scolaire.|voyage scolaire
+compulsory|obligatoire|/ɔ.bli.ɡa.twaʁ/|Ici, le casque est obligatoire.|obligatoire
+summer camp|la colonie de vacances|/kɔ.lɔ.ni də va.kɑ̃s/|Je me suis fait des amis en colonie de vacances.|colonie de vacances
+ski jump|le tremplin de saut à ski|/tʁɑ̃.plɛ̃ də so a ski/|Il a volé loin du tremplin de saut à ski.|tremplin de saut à ski
+bowling alley|la salle de bowling|/sal də bu.liŋ/|Nous avons fait une fête dans une salle de bowling.|salle de bowling
+goal post|le poteau de but|/pɔ.to də byt/|Le ballon a frappé le poteau de but.|poteau de but
+starting line|la ligne de départ|/liɲ də de.paʁ/|Les coureurs attendaient sur la ligne de départ.|ligne de départ
+exquisite|raffiné|/ʁa.fi.ne/|Le vase a des motifs raffinés.|raffinés
+dog collar|le collier de chien|/kɔ.lje də ʃjɛ̃/|Le collier de chien a un petit grelot.|collier de chien
+cotton ball|la boule de coton|/bul də kɔ.tɔ̃/|L'infirmière a nettoyé la coupure avec une boule de coton.|boule de coton
+silver medal|la médaille d'argent|/me.daj daʁ.ʒɑ̃/|Il a gagné la médaille d'argent.|médaille d'argent
+bronze medal|la médaille de bronze|/me.daj də bʁɔ̃z/|Elle a gagné la médaille de bronze en natation.|médaille de bronze
+cotton candy machine|la machine à barbe à papa|/ma.ʃin a baʁb a pa.pa/|La machine à barbe à papa tournait du sucre rose.|machine à barbe à papa
+snow festival|la fête de la neige|/fɛt də la nɛʒ/|Nous avons vu d'énormes sculptures de glace à la fête de la neige.|fête de la neige
+blinds|le store|/stɔʁ/|Ferme le store, s'il te plaît.|store
+mushroom cap|le chapeau du champignon|/ʃa.po dy ʃɑ̃.pi.ɲɔ̃/|Le chapeau du champignon est rouge à pois blancs.|chapeau du champignon
+pine needle|l'aiguille de pin|/e.ɡɥij də pɛ̃/|Des aiguilles de pin couvraient le chemin.|aiguilles de pin
+lamb chop|la côtelette d'agneau|/kot.lɛt da.ɲo/|Papa a grillé des côtelettes d'agneau.|côtelettes d'agneau
+palm leaf|la feuille de palmier|/fœj də pal.mje/|Une grande feuille de palmier nous faisait de l'ombre.|feuille de palmier
+banana peel|la peau de banane|/po də ba.nan/|Ne glisse pas sur la peau de banane !|peau de banane
+apple core|le trognon de pomme|/tʁɔ.ɲɔ̃ də pɔm/|Jette le trognon de pomme à la poubelle.|trognon de pomme
+orange peel|l'écorce d'orange|/e.kɔʁs dɔ.ʁɑ̃ʒ/|L'écorce d'orange sent bon.|écorce d'orange
+residential|résidentiel|/ʁe.zi.dɑ̃.sjɛl/|Nous habitons un quartier résidentiel calme.|résidentiel
+cherry pit|le noyau de cerise|/nwa.jo də sə.ʁiz/|Crache le noyau de cerise dans ta main.|noyau de cerise
+melon seed|le pépin de melon|/pe.pɛ̃ də mə.lɔ̃/|Enlève les pépins de melon avec une cuillère.|pépins de melon
+oak leaf|la feuille de chêne|/fœj də ʃɛn/|La feuille de chêne a des bords ondulés.|feuille de chêne
+frog pond|la mare aux grenouilles|/maʁ o ɡʁə.nuj/|Nous avons entendu coasser dans la mare aux grenouilles.|mare aux grenouilles
+cactus flower|la fleur de cactus|/flœʁ də kak.tys/|Une fleur de cactus rose a fleuri.|fleur de cactus
+desert sand|le sable du désert|/sabl dy de.zɛʁ/|Le sable du désert était brûlant.|sable du désert
+unanimous|unanime|/y.na.nim/|Le vote a été unanime.|unanime
+lion cub|le lionceau|/ljɔ̃.so/|Le lionceau jouait avec la queue de sa mère.|lionceau
+virtual|virtuel|/viʁ.tɥɛl/|Elle a visité un musée virtuel avec un casque.|virtuel
+sea cave|la grotte marine|/ɡʁɔt ma.ʁin/|Les vagues s'engouffraient dans la grotte marine.|grotte marine
+beach hut|la cabine de plage|/ka.bin də plaʒ/|Nous nous sommes changés dans une cabine de plage.|cabine de plage
+boardwalk|la promenade en bois|/pʁɔm.nad ɑ̃ bwa/|Nous avons marché sur la promenade en bois.|promenade en bois
+cow bell|la cloche de vache|/klɔʃ də vaʃ/|Nous avons entendu les cloches de vache sur la colline.|cloches de vache
+fish hook|l'hameçon|/am.sɔ̃/|Mets le ver sur l'hameçon.|hameçon
+lifeguard tower|la chaise de maître-nageur|/ʃɛz də mɛtʁ.na.ʒœʁ/|Le surveillant est assis sur la chaise de maître-nageur.|chaise de maître-nageur
+rubber boat|le canot pneumatique|/ka.no pnø.ma.tik/|Nous avons descendu la rivière en canot pneumatique.|canot pneumatique
+mountain hut|le refuge de montagne|/ʁə.fyʒ də mɔ̃.taɲ/|Nous avons dormi dans un refuge de montagne.|refuge de montagne
+separately|séparément|/se.pa.ʁe.mɑ̃/|Sors les canettes et les bouteilles séparément.|séparément
+mountain path|le sentier de montagne|/sɑ̃.tje də mɔ̃.taɲ/|Le sentier de montagne est raide et rocheux.|sentier de montagne
+mountain peak|le sommet de la montagne|/sɔ.mɛ də la mɔ̃.taɲ/|La neige couvre le sommet de la montagne.|sommet de la montagne
+walking stick|la canne|/kan/|Papi marche avec une canne.|canne
+evolution|l'évolution|/e.vɔ.ly.sjɔ̃/|Ce schéma montre l'évolution du cheval.|évolution
+trail map|la carte des sentiers|/kaʁt de sɑ̃.tje/|Regarde la carte des sentiers avant de partir.|carte des sentiers
+camp chair|la chaise de camping|/ʃɛz də kɑ̃.piŋ/|Papa s'est reposé dans une chaise de camping.|chaise de camping
+camp table|la table de camping|/tabl də kɑ̃.piŋ/|Nous avons dîné sur une table de camping.|table de camping
+instinct|l'instinct|/ɛ̃s.tɛ̃/|Les oiseaux font leur nid par instinct.|instinct
+tent peg|le piquet de tente|/pi.kɛ də tɑ̃t/|Enfonce le piquet de tente dans le sol.|piquet de tente
+marshmallow stick|la brochette à guimauve|/bʁɔ.ʃɛt a ɡi.mov/|Tiens la brochette à guimauve au-dessus du feu.|brochette à guimauve
+night sky|le ciel nocturne|/sjɛl nɔk.tyʁn/|Le ciel nocturne était rempli d'étoiles.|ciel nocturne
+solar panel|la plaque solaire|/plak sɔ.lɛʁ/|Il y a des plaques solaires sur notre toit.|plaques solaires
+satellite dish|l'antenne parabolique|/ɑ̃.tɛn pa.ʁa.bɔ.lik/|Il y a une antenne parabolique sur le toit.|antenne parabolique
+radio tower|la tour radio|/tuʁ ʁa.djo/|La tour radio a une lumière rouge en haut.|tour radio
+wind sock|la manche à air|/mɑ̃ʃ a ɛʁ/|La manche à air montre d'où vient le vent.|manche à air
+rain gauge|le pluviomètre|/ply.vjɔ.mɛtʁ/|Le pluviomètre a recueilli 2 cm de pluie.|pluviomètre
+snow shovel|la pelle à neige|/pɛl a nɛʒ/|Dégage les marches avec la pelle à neige.|pelle à neige
+ice scraper|le grattoir à givre|/ɡʁa.twaʁ a ʒivʁ/|Utilise le grattoir à givre sur le pare-brise.|grattoir à givre
+settlement|le hameau|/a.mo/|Il y a un petit hameau près de la rivière.|hameau
+garden fork|la fourche à bêcher|/fuʁʃ a be.ʃe/|Retourne la terre avec la fourche à bêcher.|fourche à bêcher
+triumph|le triomphe|/tʁi.jɔ̃f/|L'équipe a fêté son triomphe.|triomphe
+accumulate|s'accumuler|/sa.ky.my.le/|La neige s'est accumulée sur la voiture.|accumulée
+seed tray|la caissette de semis|/kɛ.sɛt də sə.mi/|Sème les graines dans la caissette de semis.|caissette de semis
+cling|s'agripper|/sa.ɡʁi.pe/|Le bébé koala s'agrippe à sa mère.|agrippe
+tote bag|le sac fourre-tout|/sak fuʁ.tu/|Elle porte ses livres dans un sac fourre-tout.|sac fourre-tout
+shoulder bag|le sac à bandoulière|/sak a bɑ̃.du.ljɛʁ/|Il porte un sac à bandoulière marron.|sac à bandoulière
+crayon box|la boîte de crayons|/bwat də kʁɛ.jɔ̃/|La boîte de crayons a 24 couleurs.|boîte de crayons
+paint box|la boîte de peinture|/bwat də pɛ̃.tyʁ/|Ouvre ta boîte de peinture et prends un pinceau.|boîte de peinture
+paint can|le pot de peinture|/po də pɛ̃.tyʁ/|Ne donne pas de coup de pied dans le pot de peinture !|pot de peinture
+color pencil|le crayon de couleur|/kʁɛ.jɔ̃ də ku.lœʁ/|Colorie la feuille avec un crayon de couleur vert.|crayon de couleur
+business card|la carte de visite|/kaʁt də vi.zit/|Elle m'a donné sa carte de visite.|carte de visite
+mail truck|la camionnette de la poste|/ka.mjɔ.nɛt də la pɔst/|La camionnette de la poste s'arrête chez nous.|camionnette de la poste
+packing tape|le ruban adhésif d'emballage|/ʁy.bɑ̃ a.de.zif dɑ̃.ba.laʒ/|Ferme le carton avec du ruban adhésif d'emballage.|ruban adhésif d'emballage
+hat box|la boîte à chapeau|/bwat a ʃa.po/|Le nouveau chapeau était dans une boîte à chapeau ronde.|boîte à chapeau
+pizza box|la boîte à pizza|/bwat a pid.za/|La boîte à pizza est encore chaude.|boîte à pizza
+pizza cutter|la roulette à pizza|/ʁu.lɛt a pid.za/|Coupe la pizza avec la roulette à pizza.|roulette à pizza
+egg cup|le coquetier|/kɔk.tje/|Mets l'œuf dur dans le coquetier.|coquetier
+ice cream cone|le cornet de glace|/kɔʁ.nɛ də ɡlas/|Mon cornet de glace fond !|cornet de glace
+ice cream scoop|la cuillère à glace|/kɥi.jɛʁ a ɡlas/|Utilise la cuillère à glace pour faire des boules.|cuillère à glace
+rejoice|exulter|/ɛɡ.zyl.te/|Les supporters ont exulté après le but.|exulté
+dog bed|le panier pour chien|/pa.nje puʁ ʃjɛ̃/|Le chiot s'est roulé en boule dans son panier pour chien.|panier pour chien
+chocolate chip|la pépite de chocolat|/pe.pit də ʃɔ.kɔ.la/|Ces biscuits ont des pépites de chocolat.|pépites de chocolat
+potato salad|la salade de pommes de terre|/sa.lad də pɔm də tɛʁ/|Maman a fait une salade de pommes de terre.|salade de pommes de terre
+boiled egg|l'œuf dur|/œf dyʁ/|J'ai écalé un œuf dur.|œuf dur
+egg yolk|le jaune d'œuf|/ʒon dœf/|Sépare le jaune d'œuf du blanc.|jaune d'œuf
+egg white|le blanc d'œuf|/blɑ̃ dœf/|Bats le blanc d'œuf jusqu'à ce qu'il mousse.|blanc d'œuf
+bread basket|la corbeille à pain|/kɔʁ.bɛj a pɛ̃/|Passe-moi la corbeille à pain, s'il te plaît.|corbeille à pain
+cheese slice|la tranche de fromage|/tʁɑ̃ʃ də fʁɔ.maʒ/|Mets une tranche de fromage sur le toast.|tranche de fromage
+ham sandwich|le sandwich au jambon|/sɑ̃d.wit͡ʃ o ʒɑ̃.bɔ̃/|J'ai mangé un sandwich au jambon.|sandwich au jambon
+contemporary|contemporain|/kɔ̃.tɑ̃.pɔ.ʁɛ̃/|Nous avons vu de l'art contemporain au musée.|contemporain
+fish stick|le bâtonnet de poisson|/bɑ.tɔ.nɛ də pwa.sɔ̃/|Les enfants adorent les bâtonnets de poisson.|bâtonnets de poisson

@@ -4598,3 +4598,103 @@ park ranger|공원 관리인|gongwon gwalliin|공원 관리인이 길을 알려 
 stop sign|정지 표지판|jeongji pyojipan|차가 정지 표지판에서 멈췄어.|정지 표지판에서
 vegetable garden|텃밭|teotbat|할머니는 텃밭에서 당근을 키우셔.|텃밭에서
 pumpkin patch|호박밭|hobakbat|호박밭에서 큰 주황색 호박을 골랐어.|호박밭에서
+yield sign|양보 표지판|yangbo pyojipan|양보 표지판 앞에서 속도를 줄여.|양보 표지판
+gift bag|선물 봉투|seonmul bongtu|선물을 선물 봉투에 넣어.|선물 봉투에
+thank-you card|감사 카드|gamsa kadeu|이모에게 감사 카드를 썼어.|감사 카드를
+flower girl|화동|hwadong|결혼식에서 화동이 꽃잎을 뿌렸어.|화동이
+baby shower|베이비 샤워|beibi syawo|베이비 샤워에 선물을 가져갔어.|베이비 샤워에
+withstand|견디다|gyeondida|이 텐트는 강풍을 견딜 수 있어.|견딜
+costume party|가장 파티|gajang pati|그는 해적 차림으로 가장 파티에 왔어.|가장 파티에
+tea party|다과회|dagwahoe|여자아이들이 인형과 다과회를 했어.|다과회를
+school trip|수학여행|suhangnyeohaeng|수학여행으로 교토에 갔어.|수학여행으로
+compulsory|의무적인|uimujeogin|여기서는 헬멧 착용이 의무야.|의무
+summer camp|여름 캠프|yeoreum kaempeu|여름 캠프에서 새 친구를 사귀었어.|여름 캠프에서
+ski jump|스키 점프대|seuki jeompeudae|그는 스키 점프대에서 멀리 날았어.|스키 점프대에서
+bowling alley|볼링장|bollingjang|볼링장에서 파티를 했어.|볼링장에서
+goal post|골대|goldae|공이 골대에 맞았어.|골대에
+starting line|출발선|chulbalseon|선수들이 출발선에서 기다렸어.|출발선에서
+exquisite|정교한|jeonggyohan|그 꽃병에는 정교한 무늬가 있어.|정교한
+dog collar|개 목걸이|gae mokgeori|개 목걸이에는 작은 방울이 달려 있어.|개 목걸이에는
+cotton ball|솜뭉치|somungchi|간호사가 솜뭉치로 상처를 닦았어.|솜뭉치로
+silver medal|은메달|eunmedal|그는 은메달을 땄어.|은메달을
+bronze medal|동메달|dongmedal|그녀는 수영에서 동메달을 땄어.|동메달을
+cotton candy machine|솜사탕 기계|somsatang gigye|솜사탕 기계가 분홍 설탕을 돌렸어.|솜사탕 기계가
+snow festival|눈 축제|nun chukje|눈 축제에서 거대한 얼음 조각을 봤어.|눈 축제에서
+blinds|블라인드|beullaindeu|블라인드를 닫아 주세요.|블라인드를
+mushroom cap|버섯 갓|beoseot gat|그 버섯 갓은 빨간색에 하얀 점이 있어.|버섯 갓은
+pine needle|솔잎|sollip|솔잎이 길을 덮고 있었어.|솔잎이
+lamb chop|양갈비|yanggalbi|아빠가 저녁으로 양갈비를 구웠어.|양갈비를
+palm leaf|야자 잎|yaja ip|커다란 야자 잎이 그늘을 만들어 줬어.|야자 잎이
+banana peel|바나나 껍질|banana kkeopjil|바나나 껍질에 미끄러지지 마!|바나나 껍질에
+apple core|사과 속|sagwa sok|사과 속은 쓰레기통에 버려.|사과 속은
+orange peel|귤껍질|gyulkkeopjil|귤껍질에서 달콤한 향이 나.|귤껍질에서
+residential|주거의|jugeoui|우리는 조용한 주택가에 살아.|주택가에
+cherry pit|체리 씨|cheri ssi|체리 씨는 손에 뱉어.|체리 씨는
+melon seed|멜론 씨|mellon ssi|숟가락으로 멜론 씨를 파내.|멜론 씨를
+oak leaf|참나무 잎|chamnamu ip|참나무 잎은 가장자리가 물결 모양이야.|참나무 잎은
+frog pond|개구리 연못|gaeguri yeonmot|개구리 연못에서 개굴개굴 소리가 들렸어.|개구리 연못에서
+cactus flower|선인장 꽃|seoninjang kkot|분홍 선인장 꽃이 피었어.|선인장 꽃이
+desert sand|사막 모래|samak morae|사막 모래는 아주 뜨거웠어.|사막 모래는
+unanimous|만장일치의|manjangilchiui|투표는 만장일치였어.|만장일치였어
+lion cub|아기 사자|agi saja|아기 사자가 엄마 꼬리를 가지고 놀았어.|아기 사자가
+virtual|가상의|gasangui|그녀는 고글을 쓰고 가상 박물관을 둘러봤어.|가상
+sea cave|해식 동굴|haesik donggul|파도가 해식 동굴로 밀려들었어.|해식 동굴로
+beach hut|해변 오두막|haebyeon odumak|해변 오두막에서 옷을 갈아입었어.|해변 오두막에서
+boardwalk|해변 산책로|haebyeon sanchaengno|바닷가 해변 산책로를 걸었어.|해변 산책로를
+cow bell|소 방울|so bangul|언덕에서 소 방울 소리가 들렸어.|소 방울
+fish hook|낚싯바늘|naksitbaneul|낚싯바늘에 지렁이를 꿰어.|낚싯바늘에
+lifeguard tower|감시탑|gamsitap|안전요원은 감시탑에 앉아 있어.|감시탑에
+rubber boat|고무보트|gomuboteu|고무보트를 저어서 강을 내려갔어.|고무보트를
+mountain hut|산장|sanjang|산장에서 잤어.|산장에서
+separately|따로따로|ttarottaro|캔과 병은 따로따로 내놔.|따로따로
+mountain path|산길|sangil|산길은 가파르고 바위투성이야.|산길은
+mountain peak|산꼭대기|sankkokdaegi|산꼭대기가 눈으로 덮여 있어.|산꼭대기가
+walking stick|지팡이|jipangi|할아버지는 지팡이를 짚고 걸으셔.|지팡이를
+evolution|진화|jinhwa|이 그림은 말의 진화를 보여 줘.|진화를
+trail map|등산 지도|deungsan jido|출발 전에 등산 지도를 확인해.|등산 지도를
+camp chair|캠핑 의자|kaemping uija|아빠가 캠핑 의자에서 쉬었어.|캠핑 의자에서
+camp table|캠핑 테이블|kaemping teibeul|캠핑 테이블에서 저녁을 먹었어.|캠핑 테이블에서
+instinct|본능|bonneung|새는 본능으로 둥지를 지어.|본능으로
+tent peg|텐트 팩|tenteu paek|텐트 팩을 땅에 박아.|텐트 팩을
+marshmallow stick|마시멜로 꼬치|masimello kkochi|마시멜로 꼬치를 불 위에 대.|마시멜로 꼬치를
+night sky|밤하늘|bamhaneul|밤하늘에 별이 가득했어.|밤하늘에
+solar panel|태양광 패널|taeyanggwang paeneol|우리 집 지붕에는 태양광 패널이 있어.|태양광 패널이
+satellite dish|위성 안테나|wiseong antena|지붕에 위성 안테나가 있어.|위성 안테나가
+radio tower|전파탑|jeonpatap|전파탑 꼭대기에는 빨간 불이 있어.|전파탑
+wind sock|바람자루|baramjaru|바람자루는 바람 방향을 알려 줘.|바람자루는
+rain gauge|우량계|uryanggye|우량계에 비가 2센티 모였어.|우량계에
+snow shovel|눈삽|nunsap|눈삽으로 계단의 눈을 치워.|눈삽으로
+ice scraper|성에 제거기|seonge jegeogi|앞유리에 성에 제거기를 써.|성에 제거기를
+settlement|정착지|jeongchakji|강가에 작은 정착지가 있어.|정착지가
+garden fork|정원용 포크|jeongwonyong pokeu|정원용 포크로 흙을 갈아엎어.|정원용 포크로
+triumph|대승리|daeseungni|팀이 대승리를 축하했어.|대승리를
+accumulate|쌓이다|ssaida|차 위에 눈이 쌓였어.|쌓였어
+seed tray|모종판|mojongpan|모종판에 씨앗을 심어.|모종판에
+cling|꼭 붙어 있다|kkok buteo itda|아기 코알라가 엄마에게 꼭 붙어 있어.|꼭 붙어
+tote bag|토트백|toteubaek|그녀는 책을 토트백에 넣어 다녀.|토트백에
+shoulder bag|숄더백|syoldeobaek|그는 갈색 숄더백을 메고 있어.|숄더백을
+crayon box|크레용 상자|keureyong sangja|크레용 상자에는 24색이 있어.|크레용 상자에는
+paint box|물감 상자|mulgam sangja|물감 상자를 열고 붓을 꺼내.|물감 상자를
+paint can|페인트 통|peinteu tong|페인트 통을 차지 마!|페인트 통을
+color pencil|색연필|saegyeonpil|초록 색연필로 잎을 칠해.|색연필로
+business card|명함|myeongham|그녀가 명함을 줬어.|명함을
+mail truck|우편 트럭|upyeon teureok|우편 트럭이 우리 집 앞에 서.|우편 트럭이
+packing tape|박스 테이프|bakseu teipeu|박스 테이프로 상자를 붙여.|박스 테이프로
+hat box|모자 상자|moja sangja|새 모자는 둥근 모자 상자에 들어 있었어.|모자 상자에
+pizza box|피자 상자|pija sangja|피자 상자가 아직 따뜻해.|피자 상자가
+pizza cutter|피자 커터|pija keoteo|피자 커터로 피자를 잘라.|피자 커터로
+egg cup|달걀 받침|dalgyal batchim|삶은 달걀을 달걀 받침에 올려.|달걀 받침에
+ice cream cone|아이스크림콘|aiseukeurimkon|내 아이스크림콘이 녹고 있어!|아이스크림콘이
+ice cream scoop|아이스크림 스쿠프|aiseukeurim seukupeu|아이스크림 스쿠프로 동그랗게 떠.|아이스크림 스쿠프로
+rejoice|기뻐 날뛰다|gippeo nalttwida|골이 들어가자 팬들이 기뻐 날뛰었어.|기뻐 날뛰었어
+dog bed|강아지 침대|gangaji chimdae|강아지가 침대에서 몸을 말고 있어.|침대에서
+chocolate chip|초코칩|chokochip|이 쿠키에는 초코칩이 들어 있어.|초코칩이
+potato salad|감자 샐러드|gamja saelleodeu|엄마가 소풍용 감자 샐러드를 만들었어.|감자 샐러드를
+boiled egg|삶은 달걀|salmeun dalgyal|삶은 달걀 껍질을 깠어.|삶은 달걀
+egg yolk|노른자|noreunja|노른자를 흰자에서 분리해.|노른자를
+egg white|흰자|hinja|흰자를 폭신해질 때까지 거품 내.|흰자를
+bread basket|빵 바구니|ppang baguni|빵 바구니 좀 건네줘.|빵 바구니
+cheese slice|슬라이스 치즈|seullaiseu chijeu|토스트에 슬라이스 치즈를 올려.|슬라이스 치즈를
+ham sandwich|햄 샌드위치|haem saendeuwichi|점심으로 햄 샌드위치를 먹었어.|햄 샌드위치를
+contemporary|현대의|hyeondaeui|미술관에서 현대 미술을 봤어.|현대
+fish stick|피시 스틱|pisi seutik|아이들은 케첩 찍은 피시 스틱을 좋아해.|피시 스틱을

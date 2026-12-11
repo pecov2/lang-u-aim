@@ -4598,3 +4598,103 @@ park ranger|der Parkranger|/ˈpaʁkˌʁeɪ̯ndʒɐ/|Der Parkranger zeigte uns de
 stop sign|das Stoppschild|/ˈʃtɔpˌʃɪlt/|Das Auto hielt am Stoppschild.|Stoppschild
 vegetable garden|der Gemüsegarten|/ɡəˈmyːzəˌɡaʁtn̩/|Oma baut Karotten im Gemüsegarten an.|Gemüsegarten
 pumpkin patch|das Kürbisfeld|/ˈkʏʁbɪsˌfɛlt/|Wir suchten auf dem Kürbisfeld einen großen Kürbis aus.|Kürbisfeld
+yield sign|das Vorfahrt-gewähren-Schild|/ˈfoːɐ̯faːɐ̯t ɡəˈvɛːʁən ʃɪlt/|Fahr am Vorfahrt-gewähren-Schild langsamer.|Vorfahrt-gewähren-Schild
+gift bag|die Geschenktüte|/ɡəˈʃɛŋkˌtyːtə/|Steck das Geschenk in eine Geschenktüte.|Geschenktüte
+thank-you card|die Dankeskarte|/ˈdaŋkəsˌkaʁtə/|Ich schrieb meiner Tante eine Dankeskarte.|Dankeskarte
+flower girl|das Blumenmädchen|/ˈbluːmənˌmɛːtçən/|Das Blumenmädchen streute Blütenblätter.|Blumenmädchen
+baby shower|die Babyparty|/ˈbeːbiˌpaːɐ̯ti/|Wir brachten Geschenke zur Babyparty.|Babyparty
+withstand|standhalten|/ˈʃtantˌhaltn̩/|Dieses Zelt hält starkem Wind stand.|hält
+costume party|die Kostümparty|/kɔsˈtyːmˌpaːɐ̯ti/|Er kam als Pirat zur Kostümparty.|Kostümparty
+tea party|die Teeparty|/ˈteːˌpaːɐ̯ti/|Die Mädchen machten eine Teeparty mit ihren Puppen.|Teeparty
+school trip|die Klassenfahrt|/ˈklasn̩ˌfaːɐ̯t/|Wir fuhren auf Klassenfahrt nach Kyoto.|Klassenfahrt
+compulsory|vorgeschrieben|/ˈfoːɐ̯ɡəˌʃʁiːbn̩/|Hier ist ein Helm vorgeschrieben.|vorgeschrieben
+summer camp|das Sommerlager|/ˈzɔmɐˌlaːɡɐ/|Im Sommerlager fand ich neue Freunde.|Sommerlager
+ski jump|die Sprungschanze|/ˈʃpʁʊŋˌʃant͡sə/|Er flog weit von der Sprungschanze.|Sprungschanze
+bowling alley|die Bowlingbahn|/ˈboːlɪŋˌbaːn/|Wir feierten auf der Bowlingbahn.|Bowlingbahn
+goal post|der Torpfosten|/ˈtoːɐ̯ˌpfɔstn̩/|Der Ball traf den Torpfosten.|Torpfosten
+starting line|die Startlinie|/ˈʃtaʁtˌliːni̯ə/|Die Läufer warteten an der Startlinie.|Startlinie
+exquisite|erlesen|/ɛɐ̯ˈleːzn̩/|Die Vase hat erlesene Muster.|erlesene
+dog collar|das Hundehalsband|/ˈhʊndəˌhalsbant/|Das Hundehalsband hat ein Glöckchen.|Hundehalsband
+cotton ball|der Wattebausch|/ˈvatəˌbaʊ̯ʃ/|Die Krankenschwester reinigte die Schnittwunde mit einem Wattebausch.|Wattebausch
+silver medal|die Silbermedaille|/ˈzɪlbɐmeˌdaljə/|Er gewann die Silbermedaille.|Silbermedaille
+bronze medal|die Bronzemedaille|/ˈbʁɔ̃ːsəmeˌdaljə/|Sie gewann die Bronzemedaille im Schwimmen.|Bronzemedaille
+cotton candy machine|die Zuckerwattemaschine|/ˈt͡sʊkɐvatəmaˌʃiːnə/|Die Zuckerwattemaschine drehte rosa Zucker.|Zuckerwattemaschine
+snow festival|das Schneefest|/ˈʃneːˌfɛst/|Auf dem Schneefest sahen wir riesige Eisskulpturen.|Schneefest
+blinds|die Jalousie|/ʒaluˈziː/|Mach bitte die Jalousie zu.|Jalousie
+mushroom cap|der Pilzhut|/ˈpɪlt͡sˌhuːt/|Der Pilzhut ist rot mit weißen Punkten.|Pilzhut
+pine needle|die Kiefernnadel|/ˈkiːfɐnˌnaːdl̩/|Kiefernnadeln bedeckten den Weg.|Kiefernnadeln
+lamb chop|das Lammkotelett|/ˈlamkɔtˌlɛt/|Papa grillte Lammkoteletts zum Abendessen.|Lammkoteletts
+palm leaf|das Palmblatt|/ˈpalmˌblat/|Ein großes Palmblatt spendete uns Schatten.|Palmblatt
+banana peel|die Bananenschale|/baˈnaːnənˌʃaːlə/|Rutsch nicht auf der Bananenschale aus!|Bananenschale
+apple core|das Kerngehäuse|/ˈkɛʁnɡəˌhɔɪ̯zə/|Wirf das Kerngehäuse in den Müll.|Kerngehäuse
+orange peel|die Orangenschale|/oˈʁɑ̃ːʒn̩ˌʃaːlə/|Die Orangenschale riecht süß.|Orangenschale
+residential|Wohn-|/voːn/|Wir wohnen in einem ruhigen Wohngebiet.|Wohngebiet
+cherry pit|der Kirschkern|/ˈkɪʁʃˌkɛʁn/|Spuck den Kirschkern in die Hand.|Kirschkern
+melon seed|der Melonenkern|/meˈloːnənˌkɛʁn/|Hol die Melonenkerne mit einem Löffel heraus.|Melonenkerne
+oak leaf|das Eichenblatt|/ˈaɪ̯çn̩ˌblat/|Ein Eichenblatt hat gewellte Ränder.|Eichenblatt
+frog pond|der Froschteich|/ˈfʁɔʃˌtaɪ̯ç/|Aus dem Froschteich hörten wir Quaken.|Froschteich
+cactus flower|die Kaktusblüte|/ˈkaktʊsˌblyːtə/|Eine rosa Kaktusblüte ist aufgegangen.|Kaktusblüte
+desert sand|der Wüstensand|/ˈvyːstn̩ˌzant/|Der Wüstensand war sehr heiß.|Wüstensand
+unanimous|einstimmig|/ˈaɪ̯nˌʃtɪmɪç/|Die Abstimmung war einstimmig.|einstimmig
+lion cub|das Löwenjunge|/ˈløːvn̩ˌjʊŋə/|Das Löwenjunge spielte mit dem Schwanz der Mutter.|Löwenjunge
+virtual|virtuell|/vɪʁtuˈɛl/|Sie besuchte mit einer Brille ein virtuelles Museum.|virtuelles
+sea cave|die Meereshöhle|/ˈmeːʁəsˌhøːlə/|Die Wellen schlugen in die Meereshöhle.|Meereshöhle
+beach hut|die Strandhütte|/ˈʃtʁantˌhʏtə/|Wir zogen uns in einer Strandhütte um.|Strandhütte
+boardwalk|der Holzsteg|/ˈhɔlt͡sˌʃteːk/|Wir gingen auf dem Holzsteg am Meer.|Holzsteg
+cow bell|die Kuhglocke|/ˈkuːˌɡlɔkə/|Wir hörten die Kuhglocken auf dem Hügel.|Kuhglocken
+fish hook|der Angelhaken|/ˈaŋl̩ˌhaːkn̩/|Steck den Wurm auf den Angelhaken.|Angelhaken
+lifeguard tower|der Rettungsturm|/ˈʁɛtʊŋsˌtʊʁm/|Der Rettungsschwimmer sitzt auf dem Rettungsturm.|Rettungsturm
+rubber boat|das Schlauchboot|/ˈʃlaʊ̯xˌboːt/|Wir paddelten mit dem Schlauchboot den Fluss hinunter.|Schlauchboot
+mountain hut|die Berghütte|/ˈbɛʁkˌhʏtə/|Wir schliefen in einer Berghütte.|Berghütte
+separately|gesondert|/ɡəˈzɔndɐt/|Stell Dosen und Flaschen gesondert raus.|gesondert
+mountain path|der Bergpfad|/ˈbɛʁkˌpfaːt/|Der Bergpfad ist steil und felsig.|Bergpfad
+mountain peak|der Berggipfel|/ˈbɛʁkˌɡɪpfl̩/|Schnee bedeckt den Berggipfel.|Berggipfel
+walking stick|der Spazierstock|/ʃpaˈt͡siːɐ̯ˌʃtɔk/|Opa geht mit einem Spazierstock.|Spazierstock
+evolution|die Evolution|/evoluˈt͡si̯oːn/|Dieses Bild zeigt die Evolution des Pferdes.|Evolution
+trail map|die Wanderkarte|/ˈvandɐˌkaʁtə/|Schau vor dem Start auf die Wanderkarte.|Wanderkarte
+camp chair|der Campingstuhl|/ˈkɛmpɪŋˌʃtuːl/|Papa entspannte sich im Campingstuhl.|Campingstuhl
+camp table|der Campingtisch|/ˈkɛmpɪŋˌtɪʃ/|Wir aßen am Campingtisch zu Abend.|Campingtisch
+instinct|der Instinkt|/ɪnˈstɪŋkt/|Vögel bauen Nester aus Instinkt.|Instinkt
+tent peg|der Hering|/ˈheːʁɪŋ/|Schlag den Hering in den Boden.|Hering
+marshmallow stick|der Marshmallowspieß|/ˈmaːɐ̯ʃmɛloˌʃpiːs/|Halt den Marshmallowspieß über das Feuer.|Marshmallowspieß
+night sky|der Nachthimmel|/ˈnaxtˌhɪml̩/|Der Nachthimmel war voller Sterne.|Nachthimmel
+solar panel|die Solarzelle|/zoˈlaːɐ̯ˌt͡sɛlə/|Auf unserem Dach sind Solarzellen.|Solarzellen
+satellite dish|die Satellitenschüssel|/zatɛˈliːtn̩ˌʃʏsl̩/|Auf dem Dach ist eine Satellitenschüssel.|Satellitenschüssel
+radio tower|der Funkturm|/ˈfʊŋkˌtʊʁm/|Der Funkturm hat oben ein rotes Licht.|Funkturm
+wind sock|der Windsack|/ˈvɪntˌzak/|Der Windsack zeigt die Windrichtung.|Windsack
+rain gauge|der Regenmesser|/ˈʁeːɡn̩ˌmɛsɐ/|Der Regenmesser fing 2 cm Regen auf.|Regenmesser
+snow shovel|die Schneeschaufel|/ˈʃneːˌʃaʊ̯fl̩/|Räum die Stufen mit der Schneeschaufel frei.|Schneeschaufel
+ice scraper|der Eiskratzer|/ˈaɪ̯sˌkʁat͡sɐ/|Nimm den Eiskratzer für die Windschutzscheibe.|Eiskratzer
+settlement|die Siedlung|/ˈziːdlʊŋ/|Am Fluss liegt eine kleine Siedlung.|Siedlung
+garden fork|die Grabegabel|/ˈɡʁaːbəˌɡaːbl̩/|Lockere die Erde mit der Grabegabel.|Grabegabel
+triumph|der Triumph|/tʁiˈʊmf/|Die Mannschaft feierte ihren Triumph.|Triumph
+accumulate|sich ansammeln|/zɪç ˈanˌzaml̩n/|Auf dem Auto sammelte sich Schnee an.|sammelte
+seed tray|die Anzuchtschale|/ˈant͡sʊxtˌʃaːlə/|Säe die Samen in die Anzuchtschale.|Anzuchtschale
+cling|sich klammern|/zɪç ˈklamɐn/|Das Koalababy klammert sich an seine Mutter.|klammert
+tote bag|die Stofftasche|/ˈʃtɔfˌtaʃə/|Sie trägt Bücher in einer Stofftasche.|Stofftasche
+shoulder bag|die Umhängetasche|/ˈʊmhɛŋəˌtaʃə/|Er trägt eine braune Umhängetasche.|Umhängetasche
+crayon box|die Wachsmalstiftschachtel|/ˈvaksmaːlʃtɪftˌʃaxtl̩/|Die Wachsmalstiftschachtel hat 24 Farben.|Wachsmalstiftschachtel
+paint box|der Malkasten|/ˈmaːlˌkastn̩/|Öffne deinen Malkasten und nimm einen Pinsel.|Malkasten
+paint can|der Farbeimer|/ˈfaʁpˌʔaɪ̯mɐ/|Tritt nicht gegen den Farbeimer!|Farbeimer
+color pencil|der Buntstift|/ˈbʊntˌʃtɪft/|Mal das Blatt mit einem grünen Buntstift an.|Buntstift
+business card|die Visitenkarte|/viˈziːtn̩ˌkaʁtə/|Sie gab mir ihre Visitenkarte.|Visitenkarte
+mail truck|das Postauto|/ˈpɔstˌʔaʊ̯to/|Das Postauto hält vor unserem Haus.|Postauto
+packing tape|das Paketband|/paˈkeːtˌbant/|Kleb den Karton mit Paketband zu.|Paketband
+hat box|die Hutschachtel|/ˈhuːtˌʃaxtl̩/|Der neue Hut kam in einer runden Hutschachtel.|Hutschachtel
+pizza box|der Pizzakarton|/ˈpɪt͡saˌkaʁtɔŋ/|Der Pizzakarton ist noch warm.|Pizzakarton
+pizza cutter|der Pizzaschneider|/ˈpɪt͡saˌʃnaɪ̯dɐ/|Schneid die Pizza mit dem Pizzaschneider.|Pizzaschneider
+egg cup|der Eierbecher|/ˈaɪ̯ɐˌbɛçɐ/|Stell das gekochte Ei in den Eierbecher.|Eierbecher
+ice cream cone|die Eiswaffel|/ˈaɪ̯sˌvafl̩/|Meine Eiswaffel schmilzt!|Eiswaffel
+ice cream scoop|der Eisportionierer|/ˈaɪ̯spɔʁt͡si̯oˌniːʁɐ/|Nimm den Eisportionierer für runde Kugeln.|Eisportionierer
+rejoice|jubeln|/ˈjuːbl̩n/|Die Fans jubelten nach dem Tor.|jubelten
+dog bed|das Hundebett|/ˈhʊndəˌbɛt/|Der Welpe rollte sich in seinem Hundebett ein.|Hundebett
+chocolate chip|der Schokotropfen|/ˈʃoːkoˌtʁɔpfn̩/|Diese Kekse haben Schokotropfen.|Schokotropfen
+potato salad|der Kartoffelsalat|/kaʁˈtɔfl̩zaˌlaːt/|Mama machte Kartoffelsalat fürs Picknick.|Kartoffelsalat
+boiled egg|das gekochte Ei|/ɡəˈkɔxtə aɪ̯/|Ich pellte ein gekochtes Ei.|gekochtes Ei
+egg yolk|das Eigelb|/ˈaɪ̯ˌɡɛlp/|Trenne das Eigelb vom Eiweiß.|Eigelb
+egg white|das Eiweiß|/ˈaɪ̯ˌvaɪ̯s/|Schlag das Eiweiß schaumig.|Eiweiß
+bread basket|der Brotkorb|/ˈbʁoːtˌkɔʁp/|Gib mir bitte den Brotkorb.|Brotkorb
+cheese slice|die Käsescheibe|/ˈkɛːzəˌʃaɪ̯bə/|Leg eine Käsescheibe auf den Toast.|Käsescheibe
+ham sandwich|das Schinkenbrot|/ˈʃɪŋkn̩ˌbʁoːt/|Ich aß ein Schinkenbrot zu Mittag.|Schinkenbrot
+contemporary|zeitgenössisch|/ˈt͡saɪ̯tɡəˌnøsɪʃ/|Wir sahen zeitgenössische Kunst im Museum.|zeitgenössische
+fish stick|das Fischstäbchen|/ˈfɪʃˌʃtɛːpçən/|Kinder lieben Fischstäbchen mit Ketchup.|Fischstäbchen

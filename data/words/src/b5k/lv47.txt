@@ -1,0 +1,100 @@
+yield sign|3|tr
+gift bag|3|pc
+thank-you card|3|pc
+flower girl|3|pc
+baby shower|3|pc
+withstand|4|vb
+costume party|3|pc
+tea party|3|pc
+school trip|3|sc
+compulsory|4|ad
+summer camp|3|sc
+ski jump|3|sp
+bowling alley|3|sp
+goal post|3|sp
+starting line|3|sp
+exquisite|4|ad
+dog collar|3|an
+cotton ball|3|hm
+silver medal|3|sp
+bronze medal|3|sp
+cotton candy machine|3|pc
+snow festival|3|pc
+blinds|3|hm
+mushroom cap|3|pl
+pine needle|3|pl
+lamb chop|3|fd
+palm leaf|3|pl
+banana peel|3|fd
+apple core|3|fd
+orange peel|3|fd
+residential|4|ad
+cherry pit|3|fd
+melon seed|3|fd
+oak leaf|3|pl
+frog pond|3|pl
+cactus flower|3|pl
+desert sand|3|pl
+unanimous|4|ad
+lion cub|3|an
+virtual|4|ad
+sea cave|3|pl
+beach hut|3|pc
+boardwalk|3|pc
+cow bell|3|an
+fish hook|3|sp
+lifeguard tower|3|pc
+rubber boat|3|sp
+mountain hut|3|pc
+separately|4|ad
+mountain path|3|pl
+mountain peak|3|pl
+walking stick|3|hm
+evolution|4|ab
+trail map|3|pc
+camp chair|3|pc
+camp table|3|pc
+instinct|4|ab
+tent peg|3|pc
+marshmallow stick|3|pc
+night sky|3|pl
+solar panel|3|pc
+satellite dish|3|pc
+radio tower|3|pc
+wind sock|3|pc
+rain gauge|3|pc
+snow shovel|3|hm
+ice scraper|3|hm
+settlement|4|ab
+garden fork|3|pl
+triumph|4|ab
+accumulate|4|vb
+seed tray|3|pl
+cling|4|vb
+tote bag|3|pc
+shoulder bag|3|pc
+crayon box|3|sc
+paint box|3|sc
+paint can|3|hm
+color pencil|3|sc
+business card|3|pc
+mail truck|3|pc
+packing tape|3|pc
+hat box|3|pc
+pizza box|3|fd
+pizza cutter|3|fd
+egg cup|3|fd
+ice cream cone|3|fd
+ice cream scoop|3|fd
+rejoice|4|vb
+dog bed|3|an
+chocolate chip|3|fd
+potato salad|3|fd
+boiled egg|3|fd
+egg yolk|3|fd
+egg white|3|fd
+bread basket|3|fd
+cheese slice|3|fd
+ham sandwich|3|fd
+contemporary|4|ad
+fish stick|3|fd

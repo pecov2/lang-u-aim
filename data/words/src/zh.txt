@@ -4598,3 +4598,103 @@ park ranger|公园管理员|gōngyuán guǎnlǐyuán|公园管理员给我们指
 stop sign|停车标志|tíngchē biāozhì|车在停车标志前停下了。|停车标志
 vegetable garden|菜园|càiyuán|奶奶在菜园里种胡萝卜。|菜园
 pumpkin patch|南瓜地|nánguādì|我们在南瓜地里挑了一个大橙色南瓜。|南瓜地
+yield sign|让行标志|ràngxíng biāozhì|在让行标志前减速。|让行标志
+gift bag|礼品袋|lǐpǐndài|把礼物放进礼品袋里。|礼品袋
+thank-you card|感谢卡|gǎnxièkǎ|我给阿姨写了一张感谢卡。|感谢卡
+flower girl|花童|huātóng|花童在婚礼上撒花瓣。|花童
+baby shower|迎婴派对|yíngyīng pàiduì|我们带礼物去参加迎婴派对。|迎婴派对
+withstand|经得住|jīngdezhù|这顶帐篷经得住大风。|经得住
+costume party|化装舞会|huàzhuāng wǔhuì|他打扮成海盗来参加化装舞会。|化装舞会
+tea party|茶会|cháhuì|女孩们和娃娃一起开茶会。|茶会
+school trip|修学旅行|xiūxué lǚxíng|我们修学旅行去了京都。|修学旅行
+compulsory|必须的|bìxū de|在这里必须戴头盔。|必须
+summer camp|夏令营|xiàlìngyíng|我在夏令营交了新朋友。|夏令营
+ski jump|跳台|tiàotái|他从跳台上飞得很远。|跳台
+bowling alley|保龄球馆|bǎolíngqiúguǎn|我们在保龄球馆开派对。|保龄球馆
+goal post|门柱|ménzhù|球打在了门柱上。|门柱
+starting line|起跑线|qǐpǎoxiàn|运动员们在起跑线上等待。|起跑线
+exquisite|精美的|jīngměi de|那个花瓶上有精美的图案。|精美
+dog collar|狗项圈|gǒu xiàngquān|狗项圈上有一个小铃铛。|狗项圈
+cotton ball|棉球|miánqiú|护士用棉球擦了伤口。|棉球
+silver medal|银牌|yínpái|他获得了银牌。|银牌
+bronze medal|铜牌|tóngpái|她在游泳比赛中获得了铜牌。|铜牌
+cotton candy machine|棉花糖机|miánhuatángjī|棉花糖机转着粉色的糖。|棉花糖机
+snow festival|冰雪节|bīngxuějié|我们在冰雪节上看到了巨大的冰雕。|冰雪节
+blinds|百叶帘|bǎiyèlián|请把百叶帘拉上。|百叶帘
+mushroom cap|菌盖|jūngài|那个菌盖是红色的,带白点。|菌盖
+pine needle|松针|sōngzhēn|松针铺满了小路。|松针
+lamb chop|羊排|yángpái|爸爸晚饭烤了羊排。|羊排
+palm leaf|棕榈叶|zōnglǘyè|一片大棕榈叶给我们遮阴。|棕榈叶
+banana peel|香蕉皮|xiāngjiāopí|别踩到香蕉皮滑倒!|香蕉皮
+apple core|苹果核|píngguǒhé|把苹果核扔进垃圾桶。|苹果核
+orange peel|橘子皮|júzipí|橘子皮闻起来很香甜。|橘子皮
+residential|住宅的|zhùzhái de|我们住在一个安静的住宅区。|住宅
+cherry pit|樱桃核|yīngtáohé|把樱桃核吐到手里。|樱桃核
+melon seed|甜瓜籽|tiánguāzǐ|用勺子把甜瓜籽挖出来。|甜瓜籽
+oak leaf|橡树叶|xiàngshùyè|橡树叶的边缘是波浪形的。|橡树叶
+frog pond|青蛙池塘|qīngwā chítáng|青蛙池塘里传来呱呱声。|青蛙池塘
+cactus flower|仙人掌花|xiānrénzhǎng huā|一朵粉色的仙人掌花开了。|仙人掌花
+desert sand|沙漠的沙子|shāmò de shāzi|沙漠的沙子非常烫。|沙漠的沙子
+unanimous|一致的|yízhì de|投票结果是全体一致的。|全体一致
+lion cub|小狮子|xiǎo shīzi|小狮子玩着妈妈的尾巴。|小狮子
+virtual|虚拟的|xūnǐ de|她戴着头盔参观了虚拟博物馆。|虚拟
+sea cave|海蚀洞|hǎishídòng|海浪冲进了海蚀洞。|海蚀洞
+beach hut|海滩小屋|hǎitān xiǎowū|我们在海滩小屋里换衣服。|海滩小屋
+boardwalk|木板路|mùbǎnlù|我们沿着海边的木板路散步。|木板路
+cow bell|牛铃|niúlíng|我们听到山坡上传来牛铃声。|牛铃
+fish hook|鱼钩|yúgōu|把虫子挂在鱼钩上。|鱼钩
+lifeguard tower|救生瞭望台|jiùshēng liàowàngtái|救生员坐在救生瞭望台上。|救生瞭望台
+rubber boat|橡皮艇|xiàngpítǐng|我们划着橡皮艇顺流而下。|橡皮艇
+mountain hut|山间小屋|shānjiān xiǎowū|我们在山间小屋过夜。|山间小屋
+separately|分开地|fēnkāi de|罐子和瓶子要分开扔。|分开
+mountain path|山路|shānlù|山路又陡又多石头。|山路
+mountain peak|山峰|shānfēng|山峰被雪覆盖着。|山峰
+walking stick|手杖|shǒuzhàng|爷爷拄着手杖走路。|手杖
+evolution|演化|yǎnhuà|这张图显示了马的演化。|演化
+trail map|登山地图|dēngshān dìtú|出发前看看登山地图。|登山地图
+camp chair|露营椅|lùyíngyǐ|爸爸坐在露营椅上休息。|露营椅
+camp table|露营桌|lùyíngzhuō|我们在露营桌上吃晚饭。|露营桌
+instinct|本能|běnnéng|鸟凭本能筑巢。|本能
+tent peg|帐篷钉|zhàngpengdīng|把帐篷钉钉进地里。|帐篷钉
+marshmallow stick|棉花糖签|miánhuatángqiān|把棉花糖签举到火上。|棉花糖签
+night sky|夜空|yèkōng|夜空中满是星星。|夜空
+solar panel|太阳能板|tàiyángnéngbǎn|我们家屋顶上有太阳能板。|太阳能板
+satellite dish|卫星天线|wèixīng tiānxiàn|屋顶上有一个卫星天线。|卫星天线
+radio tower|电波塔|diànbōtǎ|电波塔顶上有一盏红灯。|电波塔
+wind sock|风向袋|fēngxiàngdài|风向袋显示风往哪边吹。|风向袋
+rain gauge|雨量计|yǔliàngjì|雨量计里积了两厘米雨水。|雨量计
+snow shovel|雪铲|xuěchǎn|用雪铲把台阶上的雪铲掉。|雪铲
+ice scraper|除冰铲|chúbīngchǎn|在挡风玻璃上用除冰铲。|除冰铲
+settlement|定居点|dìngjūdiǎn|河边有一个小定居点。|定居点
+garden fork|园艺叉|yuányìchā|用园艺叉翻土。|园艺叉
+triumph|大获全胜|dàhuò quánshèng|球队庆祝大获全胜。|大获全胜
+accumulate|积|jī|车上积了雪。|积
+seed tray|育苗盘|yùmiáopán|把种子种在育苗盘里。|育苗盘
+cling|紧抱|jǐnbào|小考拉紧抱着妈妈。|紧抱
+tote bag|托特包|tuōtèbāo|她把书装在托特包里带着。|托特包
+shoulder bag|单肩包|dānjiānbāo|他背着一个棕色单肩包。|单肩包
+crayon box|蜡笔盒|làbǐhé|蜡笔盒里有24种颜色。|蜡笔盒
+paint box|颜料盒|yánliàohé|打开颜料盒拿出画笔。|颜料盒
+paint can|油漆桶|yóuqītǒng|别踢油漆桶!|油漆桶
+color pencil|彩色铅笔|cǎisè qiānbǐ|用绿色的彩色铅笔给叶子涂色。|彩色铅笔
+business card|名片|míngpiàn|她给了我她的名片。|名片
+mail truck|邮车|yóuchē|邮车停在我家门前。|邮车
+packing tape|封箱胶带|fēngxiāng jiāodài|用封箱胶带把箱子封好。|封箱胶带
+hat box|帽盒|màohé|新帽子装在一个圆帽盒里。|帽盒
+pizza box|披萨盒|pīsàhé|披萨盒还是热的。|披萨盒
+pizza cutter|披萨刀|pīsàdāo|用披萨刀切披萨。|披萨刀
+egg cup|蛋杯|dànbēi|把煮鸡蛋放在蛋杯里。|蛋杯
+ice cream cone|甜筒|tiántǒng|我的甜筒化了!|甜筒
+ice cream scoop|冰淇淋勺|bīngqílínsháo|用冰淇淋勺挖出圆球。|冰淇淋勺
+rejoice|欢腾|huānténg|进球后球迷们一片欢腾。|欢腾
+dog bed|狗窝|gǒuwō|小狗在狗窝里蜷成一团。|狗窝
+chocolate chip|巧克力豆|qiǎokèlì dòu|这些饼干里有巧克力豆。|巧克力豆
+potato salad|土豆沙拉|tǔdòu shālā|妈妈为野餐做了土豆沙拉。|土豆沙拉
+boiled egg|煮鸡蛋|zhǔ jīdàn|我剥了一个煮鸡蛋。|煮鸡蛋
+egg yolk|蛋黄|dànhuáng|把蛋黄和蛋白分开。|蛋黄
+egg white|蛋白|dànbái|把蛋白打发到蓬松。|蛋白
+bread basket|面包篮|miànbāolán|请把面包篮递给我。|面包篮
+cheese slice|奶酪片|nǎilàopiàn|在吐司上放一片奶酪片。|奶酪片
+ham sandwich|火腿三明治|huǒtuǐ sānmíngzhì|我午饭吃了火腿三明治。|火腿三明治
+contemporary|当代的|dāngdài de|我们在美术馆看了当代艺术。|当代
+fish stick|鱼条|yútiáo|孩子们喜欢蘸番茄酱的鱼条。|鱼条
