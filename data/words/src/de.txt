@@ -8198,3 +8198,103 @@ green room|der Gästeraum|/ˈɡɛstəˌʁaʊ̯m/|Die Gäste warteten vor der Sen
 clapperboard|die Filmklappe|/ˈfɪlmˌklapə/|Sie schlug vor der Szene die Filmklappe.|Filmklappe
 stunt double|das Stuntdouble|/ˈstantˌdaːbl̩/|Ein Stuntdouble sprang vom Dach.|Stuntdouble
 dubbing|die Synchronisation|/zʏnkʁonizaˈt͡si̯oːn/|Die Synchronisation des Films wurde auf Spanisch gemacht.|Synchronisation
+cobbler|der Schuster|/ˈʃuːstɐ/|Der Schuster hat den Absatz meines Stiefels repariert.|Schuster
+fishmonger|der Fischhändler|/ˈfɪʃˌhɛndlɐ/|Der Fischhändler hat mir frischen Lachs verkauft.|Fischhändler
+jeweler|der Juwelier|/juveˈliːɐ̯/|Der Juwelier prüfte den Diamanten mit einer Lupe.|Juwelier
+midwife|die Hebamme|/ˈheːbʔamə/|Eine Hebamme half bei der Geburt des Babys.|Hebamme
+deckhand|der Decksmann|/ˈdɛksˌman/|Der Decksmann machte das Boot am Steg fest.|Decksmann
+chauffeur|der Chauffeur|/ʃɔˈføːɐ̯/|Der Chauffeur öffnete ihr die Autotür.|Chauffeur
+illustrator|der Illustrator|/ɪlʊsˈtʁaːtoːɐ̯/|Der Illustrator zeichnete die Bilder für das Kinderbuch.|Illustrator
+animator|der Animator|/aniˈmaːtoːɐ̯/|Der Animator zeichnete jedes Bild von Hand.|Animator
+potter|der Töpfer|/ˈtœpfɐ/|Der Töpfer formte den Ton auf der Scheibe.|Töpfer
+weaver|der Weber|/ˈveːbɐ/|Der Weber machte einen Teppich am Webstuhl.|Weber
+blacksmith|der Schmied|/ʃmiːt/|Der Schmied hämmerte das heiße Eisen.|Schmied
+glassblower|der Glasbläser|/ˈɡlaːsˌblɛːzɐ/|Der Glasbläser machte eine blaue Vase.|Glasbläser
+watchmaker|der Uhrmacher|/ˈuːɐ̯ˌmaxɐ/|Der Uhrmacher reparierte die alte Uhr.|Uhrmacher
+commentator|der Kommentator|/kɔmɛnˈtaːtoːɐ̯/|Der Kommentator schrie, als das Tor fiel.|Kommentator
+meteorologist|der Meteorologe|/meteoʁoˈloːɡə/|Der Meteorologe sagte starken Regen voraus.|Meteorologe
+geologist|der Geologe|/ɡeoˈloːɡə/|Der Geologe untersuchte die Gesteinsschichten.|Geologe
+botanist|der Botaniker|/boˈtaːnɪkɐ/|Der Botaniker fand eine seltene Blume.|Botaniker
+zoologist|der Zoologe|/t͡soˈloːɡə/|Der Zoologe beobachtete die Gorillas monatelang.|Zoologe
+egret|der Seidenreiher|/ˈzaɪ̯dn̩ˌʁaɪ̯ɐ/|Ein Seidenreiher stand auf einem Bein im Reisfeld.|Seidenreiher
+astronomer|der Astronom|/astʁoˈnoːm/|Der Astronom entdeckte einen neuen Stern.|Astronom
+archaeologist|der Archäologe|/aʁçɛoˈloːɡə/|Der Archäologe grub einen alten Topf aus.|Archäologe
+historian|der Historiker|/hɪsˈtoːʁɪkɐ/|Der Historiker schrieb ein Buch über die Burg.|Historiker
+condor|der Kondor|/ˈkɔndoːɐ̯/|Der Kondor flog hoch über den Anden.|Kondor
+radiologist|der Radiologe|/ʁadi̯oˈloːɡə/|Der Radiologe sah sich das Röntgenbild an.|Radiologe
+chiropractor|der Chiropraktiker|/çiʁoˈpʁaktɪkɐ/|Der Chiropraktiker behandelte meine Rückenschmerzen.|Chiropraktiker
+beaker|das Becherglas|/ˈbɛçɐˌɡlaːs/|Gieß das Wasser in das Becherglas.|Becherglas
+test tube rack|der Reagenzglasständer|/ʁeaˈɡɛnt͡sɡlaːsˌʃtɛndɐ/|Stell die Röhrchen zurück in den Reagenzglasständer.|Reagenzglasständer
+pipette|die Pipette|/piˈpɛtə/|Gib mit einer Pipette einen Tropfen dazu.|Pipette
+petri dish|die Petrischale|/ˈpeːtʁiˌʃaːlə/|In der Petrischale wuchsen Bakterien.|Petrischale
+bunsen burner|der Bunsenbrenner|/ˈbʊnzn̩ˌbʁɛnɐ/|Zünde den Bunsenbrenner vorsichtig an.|Bunsenbrenner
+fume hood|der Laborabzug|/laˈboːɐ̯ˌʔapt͡suːk/|Misch die Chemikalien unter dem Laborabzug.|Laborabzug
+centrifuge|die Zentrifuge|/t͡sɛntʁiˈfuːɡə/|Die Proben drehen sich in der Zentrifuge.|Zentrifuge
+barometer|das Barometer|/baʁoˈmeːtɐ/|Das Barometer zeigt, dass ein Sturm kommt.|Barometer
+hygrometer|das Hygrometer|/hyɡʁoˈmeːtɐ/|Das Hygrometer zeigt sechzig Prozent.|Hygrometer
+weather balloon|der Wetterballon|/ˈvɛtɐbaˌlɔn/|Sie ließen einen Wetterballon in den Himmel steigen.|Wetterballon
+anemometer|der Windmesser|/ˈvɪntˌmɛsɐ/|Der Windmesser dreht sich bei starkem Wind schneller.|Windmesser
+seismograph|der Seismograf|/zaɪ̯smoˈɡʁaːf/|Der Seismograf zeichnete ein kleines Erdbeben auf.|Seismograf
+prism|das Prisma|/ˈpʁɪsma/|Das Prisma zerlegte das Licht in Farben.|Prisma
+scalpel|das Skalpell|/skalˈpɛl/|Der Chirurg nahm ein Skalpell.|Skalpell
+blood pressure cuff|die Blutdruckmanschette|/ˈbluːtdʁʊkmanˌʃɛtə/|Die Krankenschwester legte mir die Blutdruckmanschette um den Arm.|Blutdruckmanschette
+tongue depressor|der Zungenspatel|/ˈt͡sʊŋənˌʃpaːtl̩/|Der Arzt sah mir mit einem Zungenspatel in den Hals.|Zungenspatel
+inhaler|der Inhalator|/ɪnhaˈlaːtoːɐ̯/|Er hat immer einen Inhalator dabei.|Inhalator
+hospital gown|das Krankenhaushemd|/ˈkʁaŋkn̩haʊ̯sˌhɛmt/|Der Patient zog ein Krankenhaushemd an.|Krankenhaushemd
+recovery room|der Aufwachraum|/ˈaʊ̯fvaxˌʁaʊ̯m/|Nach der Operation wachte sie im Aufwachraum auf.|Aufwachraum
+maternity ward|die Entbindungsstation|/ɛntˈbɪndʊŋsʃtaˌt͡si̯oːn/|Die jungen Mütter ruhen sich auf der Entbindungsstation aus.|Entbindungsstation
+barracuda|der Barrakuda|/baʁaˈkuːda/|Der Barrakuda hat scharfe Zähne.|Barrakuda
+pill organizer|die Tablettenbox|/taˈblɛtn̩ˌbɔks/|Sie legt ihre Vitamine in eine Tablettenbox.|Tablettenbox
+gauze|die Mullbinde|/ˈmʊlˌbɪndə/|Die Krankenschwester deckte den Schnitt mit einer Mullbinde ab.|Mullbinde
+splint|die Schiene|/ˈʃiːnə/|Der Arzt legte ihm eine Schiene an den Finger.|Schiene
+neck brace|die Halskrause|/ˈhalsˌkʁaʊ̯zə/|Nach dem Unfall trug er eine Halskrause.|Halskrause
+fjord|der Fjord|/fjɔʁt/|Wir fuhren mit dem Schiff durch einen Fjord in Norwegen.|Fjord
+mesa|der Tafelberg|/ˈtaːfl̩ˌbɛʁk/|Ein flacher Tafelberg ragte über der Wüste auf.|Tafelberg
+atoll|das Atoll|/aˈtɔl/|Ein Atoll ist ein Ring aus Koralleninseln.|Atoll
+isthmus|die Landenge|/ˈlantˌʔɛŋə/|Eine schmale Landenge verbindet die beiden Gebiete.|Landenge
+strait|die Meerenge|/ˈmeːɐ̯ˌʔɛŋə/|Jeden Tag fahren Schiffe durch die Meerenge.|Meerenge
+marlin|der Marlin|/ˈmaʁlɪn/|Der Fischer fing einen riesigen Marlin.|Marlin
+steppe|die Steppe|/ˈʃtɛpə/|Pferde laufen über die weite Steppe.|Steppe
+stalactite|der Stalaktit|/ʃtalakˈtiːt/|Ein langer Stalaktit hängt von der Höhlendecke.|Stalaktit
+stalagmite|der Stalagmit|/ʃtalaˈɡmiːt/|Ein Stalagmit wächst vom Höhlenboden nach oben.|Stalagmit
+sandbar|die Sandbank|/ˈzantˌbaŋk/|Bei Ebbe liefen wir zur Sandbank hinaus.|Sandbank
+osprey|der Fischadler|/ˈfɪʃˌʔaːdlɐ/|Ein Fischadler fing einen Fisch im See.|Fischadler
+terraced field|das Terrassenfeld|/tɛˈʁasn̩ˌfɛlt/|Auf dem Terrassenfeld wächst Tee.|Terrassenfeld
+windbreak|der Windschutzstreifen|/ˈvɪntʃʊt͡sˌʃtʁaɪ̯fn̩/|Eine Baumreihe dient als Windschutzstreifen.|Windschutzstreifen
+treeline|die Baumgrenze|/ˈbaʊ̯mˌɡʁɛnt͡sə/|Oberhalb der Baumgrenze gibt es nur Fels und Schnee.|Baumgrenze
+mine shaft|der Schacht|/ʃaxt/|Die Bergleute fuhren in den Schacht ein.|Schacht
+crescent moon|die Mondsichel|/ˈmoːntˌzɪçl̩/|Eine schmale Mondsichel hing am Himmel.|Mondsichel
+black hole|das Schwarze Loch|/ˈʃvaʁt͡sə lɔx/|Nicht einmal Licht kann einem Schwarzen Loch entkommen.|Schwarzen Loch
+nebula|der Nebel im All|/ˈneːbl̩ ɪm al/|Das Teleskop zeigte einen bunten Nebel im All.|Nebel im All
+asteroid|der Asteroid|/asteʁoˈiːt/|Ein Asteroid flog nah an der Erde vorbei.|Asteroid
+launch pad|die Startrampe|/ˈʃtaʁtˌʁampə/|Die Rakete steht auf der Startrampe.|Startrampe
+magpie|die Elster|/ˈɛlstɐ/|Eine Elster hob einen glänzenden Löffel auf.|Elster
+blue jay|der Blauhäher|/ˈblaʊ̯ˌhɛːɐ/|Ein Blauhäher landete auf dem Zaun.|Blauhäher
+pheasant|der Fasan|/faˈzaːn/|Ein Fasan rannte über das Feld.|Fasan
+wallaby|das Wallaby|/ˈvɔləbi/|Das Wallaby ist kleiner als das Känguru.|Wallaby
+antelope|die Antilope|/antiˈloːpə/|Eine Antilope sprang durch das Gras.|Antilope
+ibex|der Steinbock|/ˈʃtaɪ̯nˌbɔk/|Ein Steinbock kletterte die steilen Felsen hinauf.|Steinbock
+beluga|der Belugawal|/beˈluːɡaˌvaːl/|Ein weißer Belugawal schwamm im kalten Meer.|Belugawal
+hammerhead|der Hammerhai|/ˈhamɐˌhaɪ̯/|Der Hammerhai hat einen breiten, flachen Kopf.|Hammerhai
+trout|die Forelle|/foˈʁɛlə/|Er fing eine Forelle im Fluss.|Forelle
+cod|der Kabeljau|/ˈkaːbl̩jaʊ̯/|Fish and Chips macht man oft mit Kabeljau.|Kabeljau
+halibut|der Heilbutt|/ˈhaɪ̯lˌbʊt/|Der Heilbutt liegt flach auf dem Meeresgrund.|Heilbutt
+anchovy|die Sardelle|/zaʁˈdɛlə/|Sie legte eine Sardelle auf die Pizza.|Sardelle
+mackerel|die Makrele|/maˈkʁeːlə/|Wir haben Makrele zum Abendessen gegrillt.|Makrele
+sea cucumber|die Seegurke|/ˈzeːˌɡʊʁkə/|Eine Seegurke bewegt sich langsam über den Sand.|Seegurke
+krill|der Krill|/kʁɪl/|Wale fressen tonnenweise Krill.|Krill
+plankton|das Plankton|/ˈplaŋktɔn/|Winziges Plankton treibt im Ozean.|Plankton
+stag beetle|der Hirschkäfer|/ˈhɪʁʃˌkɛːfɐ/|Der Junge fing im Wald einen Hirschkäfer.|Hirschkäfer
+manta ray|der Mantarochen|/ˈmantaˌʁɔxn̩/|Ein riesiger Mantarochen glitt an den Tauchern vorbei.|Mantarochen
+tarantula|die Vogelspinne|/ˈfoːɡl̩ˌʃpɪnə/|Eine haarige Vogelspinne krabbelte über den Baumstamm.|Vogelspinne
+leech|der Blutegel|/ˈbluːtˌʔeːɡl̩/|Im Teich saugte sich ein Blutegel an seinem Bein fest.|Blutegel
+python|der Python|/ˈpyːtɔn/|Der Python wickelte sich um den Ast.|Python
+rattlesnake|die Klapperschlange|/ˈklapɐˌʃlaŋə/|Wir hörten eine Klapperschlange mit dem Schwanz rasseln.|Klapperschlange
+soundtrack|der Soundtrack|/ˈsaʊ̯ntˌtʁɛk/|Ich liebe den Soundtrack dieses Films.|Soundtrack
+sound effect|der Soundeffekt|/ˈsaʊ̯ntʔɛˌfɛkt/|Sie fügten einen Soundeffekt von Donner hinzu.|Soundeffekt
+voice actor|der Synchronsprecher|/zʏnˈkʁoːnˌʃpʁɛçɐ/|Der Synchronsprecher nahm die Texte für den Zeichentrickfilm auf.|Synchronsprecher
+animation studio|das Animationsstudio|/animaˈt͡si̯oːnsˌʃtuːdi̯o/|Sie arbeitet in einem Animationsstudio in Tokio.|Animationsstudio
+batting glove|der Schlaghandschuh|/ˈʃlaːkˌhantʃuː/|Er zog vor dem Schlagen einen Schlaghandschuh an.|Schlaghandschuh
+tiebreaker|der Tiebreak|/ˈtaɪ̯bʁeːk/|Sie gewann den Satz im Tiebreak.|Tiebreak
+jump shot|der Sprungwurf|/ˈʃpʁʊŋˌvʊʁf/|Er traf mit einem Sprungwurf.|Sprungwurf
+chin-up|der Klimmzug im Untergriff|/ˈklɪmt͡suːk ɪm ˈʊntɐɡʁɪf/|Schaffst du einen Klimmzug im Untergriff?|Klimmzug im Untergriff

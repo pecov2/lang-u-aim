@@ -1,0 +1,100 @@
+cobbler|/ˈkɑːblər/|靴修理屋|n|The cobbler fixed the heel of my boot.|靴修理屋がブーツのかかとを直してくれた。|
+fishmonger|/ˈfɪʃmʌŋɡər/|魚屋(人)|n|The fishmonger sold me fresh salmon.|魚屋が新鮮なサケを売ってくれた。|
+jeweler|/ˈdʒuːələr/|宝石商|n|The jeweler checked the diamond with a lens.|宝石商はルーペでダイヤモンドを調べた。|
+midwife|/ˈmɪdwaɪf/|助産師|n|A midwife helped deliver the baby.|助産師が赤ちゃんの出産を手伝った。|
+deckhand|/ˈdekhænd/|甲板員|n|The deckhand tied the boat to the dock.|甲板員が船を桟橋につないだ。|
+chauffeur|/ʃoʊˈfɜːr/|お抱え運転手|n|The chauffeur opened the car door for her.|お抱え運転手が彼女のために車のドアを開けた。|
+illustrator|/ˈɪləstreɪtər/|イラストレーター|n|The illustrator drew pictures for the children's book.|イラストレーターが絵本の絵を描いた。|
+animator|/ˈænɪmeɪtər/|アニメーター|n|The animator drew each frame by hand.|アニメーターは1コマずつ手で描いた。|
+potter|/ˈpɑːtər/|陶芸家|n|The potter shaped the clay on the wheel.|陶芸家はろくろで粘土を形作った。|
+weaver|/ˈwiːvər/|織り手|n|The weaver made a rug on the loom.|織り手は織機でじゅうたんを織った。|
+blacksmith|/ˈblæksmɪθ/|鍛冶屋|n|The blacksmith hammered the hot iron.|鍛冶屋は熱い鉄をハンマーでたたいた。|
+glassblower|/ˈɡlæsbloʊər/|ガラス職人|n|The glassblower made a blue vase.|ガラス職人は青い花瓶を作った。|
+watchmaker|/ˈwɑːtʃmeɪkər/|時計職人|n|The watchmaker repaired the old watch.|時計職人が古い腕時計を修理した。|
+commentator|/ˈkɑːmənteɪtər/|実況アナウンサー|n|The commentator shouted when the goal was scored.|ゴールが決まると実況アナウンサーが叫んだ。|
+meteorologist|/ˌmiːtiəˈrɑːlədʒɪst/|気象予報士|n|The meteorologist predicted heavy rain.|気象予報士は大雨を予報した。|
+geologist|/dʒiˈɑːlədʒɪst/|地質学者|n|The geologist studied the layers of rock.|地質学者は岩の地層を調べた。|
+botanist|/ˈbɑːtənɪst/|植物学者|n|The botanist found a rare flower.|植物学者が珍しい花を見つけた。|
+zoologist|/zoʊˈɑːlədʒɪst/|動物学者|n|The zoologist watched the gorillas for months.|動物学者は何か月もゴリラを観察した。|
+egret|/ˈiːɡrət/|シラサギ|n|An egret stood on one leg in the rice field.|シラサギが田んぼで片足で立っていた。|
+astronomer|/əˈstrɑːnəmər/|天文学者|n|The astronomer discovered a new star.|天文学者が新しい星を発見した。|
+archaeologist|/ˌɑːrkiˈɑːlədʒɪst/|考古学者|n|The archaeologist dug up an old pot.|考古学者が古いつぼを掘り出した。|
+historian|/hɪˈstɔːriən/|歴史学者|n|The historian wrote a book about the castle.|歴史学者はその城についての本を書いた。|
+condor|/ˈkɑːndɔːr/|コンドル|n|A condor flew high over the Andes.|コンドルがアンデス山脈の上を高く飛んだ。|
+radiologist|/ˌreɪdiˈɑːlədʒɪst/|放射線科医|n|The radiologist looked at the X-ray.|放射線科医がレントゲン写真を見た。|
+chiropractor|/ˈkaɪroʊpræktər/|カイロプラクター|n|The chiropractor treated my back pain.|カイロプラクターが私の腰痛を治療した。|
+beaker|/ˈbiːkər/|ビーカー|n|Pour the water into the beaker.|水をビーカーに注いで。|
+test tube rack|/ˈtest tuːb ræk/|試験管立て|n|Put the tubes back in the test tube rack.|試験管を試験管立てに戻して。|
+pipette|/paɪˈpet/|ピペット|n|Use a pipette to add one drop.|ピペットで1滴加えて。|
+petri dish|/ˈpiːtri dɪʃ/|シャーレ|n|Bacteria grew in the petri dish.|シャーレの中で細菌が増えた。|
+bunsen burner|/ˌbʌnsn ˈbɜːrnər/|ブンゼンバーナー|n|Light the bunsen burner carefully.|ブンゼンバーナーに注意して火をつけて。|
+fume hood|/ˈfjuːm hʊd/|ドラフトチャンバー|n|Mix the chemicals under the fume hood.|薬品はドラフトチャンバーの中で混ぜて。|
+centrifuge|/ˈsentrɪfjuːdʒ/|遠心分離機|n|The samples spin in the centrifuge.|サンプルは遠心分離機の中で回転する。|
+barometer|/bəˈrɑːmɪtər/|気圧計|n|The barometer shows that a storm is coming.|気圧計は嵐が近づいていることを示している。|
+hygrometer|/haɪˈɡrɑːmɪtər/|湿度計|n|The hygrometer reads sixty percent.|湿度計は60パーセントを示している。|
+weather balloon|/ˈweðər bəˌluːn/|気象観測気球|n|They released a weather balloon into the sky.|彼らは気象観測気球を空に放った。|
+anemometer|/ˌænɪˈmɑːmɪtər/|風速計|n|The anemometer spins faster in strong wind.|風速計は強風だと速く回る。|
+seismograph|/ˈsaɪzməɡræf/|地震計|n|The seismograph recorded a small earthquake.|地震計が小さな地震を記録した。|
+prism|/ˈprɪzəm/|プリズム|n|The prism split the light into colors.|プリズムが光をいくつもの色に分けた。|
+scalpel|/ˈskælpəl/|メス(手術用)|n|The surgeon picked up a scalpel.|外科医はメスを手に取った。|
+blood pressure cuff|/ˈblʌd preʃər kʌf/|血圧計の腕帯|n|The nurse wrapped the blood pressure cuff around my arm.|看護師が私の腕に血圧計の腕帯を巻いた。|
+tongue depressor|/ˈtʌŋ dɪˌpresər/|舌圧子|n|The doctor used a tongue depressor to look at my throat.|医者は舌圧子を使って私ののどを見た。|
+inhaler|/ɪnˈheɪlər/|吸入器|n|He always carries an inhaler.|彼はいつも吸入器を持ち歩いている。|
+hospital gown|/ˈhɑːspɪtl ɡaʊn/|入院着|n|The patient changed into a hospital gown.|患者は入院着に着替えた。|
+recovery room|/rɪˈkʌvəri ruːm/|回復室|n|After surgery, she woke up in the recovery room.|手術後、彼女は回復室で目を覚ました。|
+maternity ward|/məˈtɜːrnəti wɔːrd/|産科病棟|n|The new mothers rest in the maternity ward.|出産したばかりの母親たちは産科病棟で休む。|
+barracuda|/ˌbærəˈkuːdə/|カマス(バラクーダ)|n|A barracuda has sharp teeth.|バラクーダは鋭い歯を持っている。|
+pill organizer|/ˈpɪl ˌɔːrɡənaɪzər/|ピルケース(曜日別)|n|She puts her vitamins in a pill organizer.|彼女はビタミン剤を曜日別ピルケースに入れている。|
+gauze|/ɡɔːz/|ガーゼ|n|The nurse covered the cut with gauze.|看護師は傷をガーゼで覆った。|
+splint|/splɪnt/|添え木|n|The doctor put a splint on his finger.|医者は彼の指に添え木を当てた。|
+neck brace|/ˈnek breɪs/|首のコルセット|n|After the accident, he wore a neck brace.|事故の後、彼は首のコルセットを着けていた。|
+fjord|/fjɔːrd/|フィヨルド|n|We sailed through a fjord in Norway.|私たちはノルウェーのフィヨルドを船で通った。|
+mesa|/ˈmeɪsə/|メサ(卓状台地)|n|A flat mesa rose above the desert.|平らなメサが砂漠にそびえていた。|
+atoll|/ˈætɔːl/|環礁|n|The atoll is a ring of coral islands.|環礁はサンゴの島が輪になったものだ。|
+isthmus|/ˈɪsməs/|地峡|n|A narrow isthmus connects the two lands.|細い地峡が二つの陸地をつないでいる。|
+strait|/streɪt/|海峡|n|Ships pass through the strait every day.|毎日、船がその海峡を通る。|
+marlin|/ˈmɑːrlɪn/|カジキ|n|The fisherman caught a huge marlin.|漁師は巨大なカジキを釣り上げた。|
+steppe|/step/|ステップ(草原地帯)|n|Horses run across the wide steppe.|馬が広いステップを駆けていく。|
+stalactite|/stəˈlæktaɪt/|鍾乳石(つらら状)|n|A long stalactite hangs from the cave ceiling.|長い鍾乳石が洞窟の天井から垂れている。|
+stalagmite|/stəˈlæɡmaɪt/|石筍|n|A stalagmite grows up from the cave floor.|石筍が洞窟の床から伸びている。|
+sandbar|/ˈsændbɑːr/|砂州|n|At low tide we walked out to the sandbar.|干潮のとき、私たちは砂州まで歩いていった。|
+osprey|/ˈɑːspri/|ミサゴ|n|An osprey caught a fish from the lake.|ミサゴが湖から魚を捕らえた。|
+terraced field|/ˈterəst fiːld/|段々畑|n|Tea grows on the terraced field.|段々畑で茶が育っている。|
+windbreak|/ˈwɪndbreɪk/|防風林|n|A row of trees acts as a windbreak.|並んだ木々が防風林の役目をしている。|
+treeline|/ˈtriːlaɪn/|森林限界|n|Above the treeline, only rocks and snow remain.|森林限界より上には岩と雪しかない。|
+mine shaft|/ˈmaɪn ʃæft/|坑道の立坑|n|The miners went down the mine shaft.|鉱夫たちは立坑を下りていった。|
+crescent moon|/ˌkresnt ˈmuːn/|三日月|n|A thin crescent moon hung in the sky.|細い三日月が空に浮かんでいた。|
+black hole|/ˌblæk ˈhoʊl/|ブラックホール|n|Not even light can escape a black hole.|光でさえブラックホールからは逃れられない。|
+nebula|/ˈnebjələ/|星雲|n|The telescope showed a colorful nebula.|望遠鏡に色鮮やかな星雲が映った。|
+asteroid|/ˈæstərɔɪd/|小惑星|n|An asteroid passed close to the earth.|小惑星が地球の近くを通過した。|
+launch pad|/ˈlɔːntʃ pæd/|発射台|n|The rocket stands on the launch pad.|ロケットは発射台に立っている。|
+magpie|/ˈmæɡpaɪ/|カササギ|n|A magpie picked up a shiny spoon.|カササギがぴかぴかのスプーンを拾った。|
+blue jay|/ˈbluː dʒeɪ/|アオカケス|n|A blue jay landed on the fence.|アオカケスがフェンスに止まった。|
+pheasant|/ˈfeznt/|キジ|n|A pheasant ran across the field.|キジが畑を走って横切った。|
+wallaby|/ˈwɑːləbi/|ワラビー|n|A wallaby is smaller than a kangaroo.|ワラビーはカンガルーより小さい。|
+antelope|/ˈæntɪloʊp/|レイヨウ(アンテロープ)|n|An antelope leaped across the grass.|アンテロープが草原を跳ねていった。|
+ibex|/ˈaɪbeks/|アイベックス|n|An ibex climbed the steep rocks.|アイベックスが険しい岩を登った。|
+beluga|/bəˈluːɡə/|シロイルカ|n|A white beluga swam in the cold sea.|白いシロイルカが冷たい海を泳いでいた。|
+hammerhead|/ˈhæmərhed/|シュモクザメ|n|A hammerhead has a wide, flat head.|シュモクザメは平たく幅広い頭をしている。|
+trout|/traʊt/|マス|n|He caught a trout in the river.|彼は川でマスを釣った。|
+cod|/kɑːd/|タラ|n|Fish and chips is often made with cod.|フィッシュアンドチップスはタラで作られることが多い。|
+halibut|/ˈhælɪbət/|オヒョウ|n|The halibut lies flat on the sea floor.|オヒョウは海底に平らに横たわる。|
+anchovy|/ˈæntʃoʊvi/|カタクチイワシ|n|She put an anchovy on the pizza.|彼女はピザにカタクチイワシをのせた。|
+mackerel|/ˈmækrəl/|サバ|n|We grilled mackerel for dinner.|夕食にサバを焼いた。|
+sea cucumber|/ˈsiː ˌkjuːkʌmbər/|ナマコ|n|A sea cucumber moves slowly on the sand.|ナマコが砂の上をゆっくり動く。|
+krill|/krɪl/|オキアミ|n|Whales eat tons of krill.|クジラは大量のオキアミを食べる。|
+plankton|/ˈplæŋktən/|プランクトン|n|Tiny plankton float in the ocean.|小さなプランクトンが海を漂っている。|
+stag beetle|/ˈstæɡ ˌbiːtl/|クワガタムシ|n|The boy caught a stag beetle in the woods.|男の子は森でクワガタムシを捕まえた。|
+manta ray|/ˈmæntə reɪ/|オニイトマキエイ(マンタ)|n|A huge manta ray glided past the divers.|巨大なマンタがダイバーのそばを滑るように泳いでいった。|
+tarantula|/təˈræntʃələ/|タランチュラ|n|A hairy tarantula crawled on the log.|毛むくじゃらのタランチュラが丸太の上をはっていた。|
+leech|/liːtʃ/|ヒル|n|A leech stuck to his leg in the pond.|池で彼の脚にヒルが吸いついた。|
+python|/ˈpaɪθɑːn/|ニシキヘビ|n|The python wrapped around the branch.|ニシキヘビが枝に巻きついた。|
+rattlesnake|/ˈrætlsneɪk/|ガラガラヘビ|n|We heard a rattlesnake shake its tail.|ガラガラヘビが尾を振る音が聞こえた。|
+soundtrack|/ˈsaʊndtræk/|サウンドトラック|n|I love the soundtrack of that movie.|あの映画のサウンドトラックが大好きだ。|
+sound effect|/ˈsaʊnd ɪˌfekt/|効果音|n|They added a sound effect of thunder.|雷の効果音を加えた。|
+voice actor|/ˈvɔɪs ˌæktər/|声優|n|The voice actor recorded lines for the cartoon.|声優がアニメのせりふを収録した。|
+animation studio|/ˌænɪˈmeɪʃn ˌstuːdioʊ/|アニメ制作スタジオ|n|She works at an animation studio in Tokyo.|彼女は東京のアニメ制作スタジオで働いている。|
+batting glove|/ˈbætɪŋ ɡlʌv/|バッティング手袋|n|He pulled on a batting glove before hitting.|彼は打つ前にバッティング手袋をはめた。|
+tiebreaker|/ˈtaɪbreɪkər/|タイブレーク|n|She won the set in a tiebreaker.|彼女はタイブレークでセットを取った。|
+jump shot|/ˈdʒʌmp ʃɑːt/|ジャンプシュート|n|He scored with a jump shot.|彼はジャンプシュートで得点した。|
+chin-up|/ˈtʃɪn ʌp/|懸垂(逆手)|n|Can you do a single chin-up?|逆手懸垂を1回できる?|

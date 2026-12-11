@@ -8198,3 +8198,103 @@ green room|la sala de espera de invitados|/ˈsa.la ðe esˈpe.ɾa ðe im.biˈta.
 clapperboard|la claqueta|/klaˈke.ta/|Golpeó la claqueta antes de la escena.|claqueta
 stunt double|el doble de acción|/ˈdo.βle ðe akˈθjon/|Un doble de acción saltó desde el tejado.|doble de acción
 dubbing|el doblaje|/doˈβla.xe/|El doblaje de la película se hizo en español.|doblaje
+cobbler|el zapatero remendón|/θa.paˈte.ɾo re.menˈdon/|El zapatero remendón arregló el tacón de mi bota.|zapatero remendón
+fishmonger|el pescadero|/pes.kaˈðe.ɾo/|El pescadero me vendió salmón fresco.|pescadero
+jeweler|el joyero de oficio|/xoˈʝe.ɾo ðe oˈfi.θjo/|El joyero de oficio examinó el diamante con una lupa.|joyero de oficio
+midwife|la comadrona|/ko.maˈðɾo.na/|Una comadrona ayudó a dar a luz al bebé.|comadrona
+deckhand|el marinero de cubierta|/ma.ɾiˈne.ɾo ðe kuˈβjeɾ.ta/|El marinero de cubierta amarró el barco al muelle.|marinero de cubierta
+chauffeur|el chófer|/ˈt͡ʃo.feɾ/|El chófer le abrió la puerta del coche.|chófer
+illustrator|el ilustrador|/i.lus.tɾaˈðoɾ/|El ilustrador hizo los dibujos del libro infantil.|ilustrador
+animator|el animador|/a.ni.maˈðoɾ/|El animador dibujó cada fotograma a mano.|animador
+potter|el alfarero|/al.faˈɾe.ɾo/|El alfarero dio forma al barro en el torno.|alfarero
+weaver|el tejedor|/te.xeˈðoɾ/|El tejedor hizo una alfombra en el telar.|tejedor
+blacksmith|el herrero|/eˈre.ɾo/|El herrero martilleó el hierro caliente.|herrero
+glassblower|el soplador de vidrio|/so.plaˈðoɾ ðe ˈβi.ðɾjo/|El soplador de vidrio hizo un jarrón azul.|soplador de vidrio
+watchmaker|el relojero|/re.loˈxe.ɾo/|El relojero reparó el reloj antiguo.|relojero
+commentator|el comentarista|/ko.men.taˈɾis.ta/|El comentarista gritó cuando marcaron el gol.|comentarista
+meteorologist|el meteorólogo|/me.te.oˈɾo.lo.ɣo/|El meteorólogo pronosticó lluvias fuertes.|meteorólogo
+geologist|el geólogo|/xeˈo.lo.ɣo/|El geólogo estudió las capas de roca.|geólogo
+botanist|el botánico|/boˈta.ni.ko/|El botánico encontró una flor rara.|botánico
+zoologist|el zoólogo|/θoˈo.lo.ɣo/|El zoólogo observó a los gorilas durante meses.|zoólogo
+egret|la garceta|/ɡaɾˈθe.ta/|Una garceta estaba en el arrozal sobre una pata.|garceta
+astronomer|el astrónomo|/asˈtɾo.no.mo/|El astrónomo descubrió una nueva estrella.|astrónomo
+archaeologist|el arqueólogo|/aɾ.keˈo.lo.ɣo/|El arqueólogo desenterró una vasija antigua.|arqueólogo
+historian|el historiador|/is.to.ɾjaˈðoɾ/|El historiador escribió un libro sobre el castillo.|historiador
+condor|el cóndor|/ˈkon.doɾ/|El cóndor volaba alto sobre los Andes.|cóndor
+radiologist|el radiólogo|/raˈðjo.lo.ɣo/|El radiólogo miró la radiografía.|radiólogo
+chiropractor|el quiropráctico|/ki.ɾoˈpɾak.ti.ko/|El quiropráctico me trató el dolor de espalda.|quiropráctico
+beaker|el vaso de precipitados|/ˈba.so ðe pɾe.θi.piˈta.ðos/|Echa el agua en el vaso de precipitados.|vaso de precipitados
+test tube rack|la gradilla|/ɡɾaˈði.ʎa/|Vuelve a poner los tubos en la gradilla.|gradilla
+pipette|la pipeta|/piˈpe.ta/|Usa una pipeta para añadir una gota.|pipeta
+petri dish|la placa de Petri|/ˈpla.ka ðe ˈpe.tɾi/|Las bacterias crecieron en la placa de Petri.|placa de Petri
+bunsen burner|el mechero Bunsen|/meˈt͡ʃe.ɾo ˈbun.sen/|Enciende el mechero Bunsen con cuidado.|mechero Bunsen
+fume hood|la campana extractora de gases|/kamˈpa.na eks.tɾakˈto.ɾa ðe ˈɣa.ses/|Mezcla los productos bajo la campana extractora de gases.|campana extractora de gases
+centrifuge|la centrifugadora|/θen.tɾi.fu.ɣaˈðo.ɾa/|Las muestras giran en la centrifugadora.|centrifugadora
+barometer|el barómetro|/baˈɾo.me.tɾo/|El barómetro indica que viene una tormenta.|barómetro
+hygrometer|el higrómetro|/iˈɣɾo.me.tɾo/|El higrómetro marca un sesenta por ciento.|higrómetro
+weather balloon|el globo meteorológico|/ˈɡlo.βo me.te.o.ɾoˈlo.xi.ko/|Soltaron un globo meteorológico al cielo.|globo meteorológico
+anemometer|el anemómetro|/a.neˈmo.me.tɾo/|El anemómetro gira más rápido con viento fuerte.|anemómetro
+seismograph|el sismógrafo|/sisˈmo.ɣɾa.fo/|El sismógrafo registró un pequeño terremoto.|sismógrafo
+prism|el prisma|/ˈpɾis.ma/|El prisma separó la luz en colores.|prisma
+scalpel|el bisturí|/bis.tuˈɾi/|El cirujano tomó un bisturí.|bisturí
+blood pressure cuff|el manguito del tensiómetro|/manˈɡi.to ðel ten.sjoˈme.tɾo/|La enfermera me puso el manguito del tensiómetro en el brazo.|manguito del tensiómetro
+tongue depressor|el depresor lingual|/de.pɾeˈsoɾ linˈɡwal/|El médico usó un depresor lingual para verme la garganta.|depresor lingual
+inhaler|el inhalador|/i.na.laˈðoɾ/|Siempre lleva un inhalador.|inhalador
+hospital gown|la bata de hospital|/ˈba.ta ðe os.piˈtal/|El paciente se puso la bata de hospital.|bata de hospital
+recovery room|la sala de recuperación|/ˈsa.la ðe re.ku.pe.ɾaˈθjon/|Tras la operación, despertó en la sala de recuperación.|sala de recuperación
+maternity ward|la sala de maternidad|/ˈsa.la ðe ma.teɾ.niˈðað/|Las madres recientes descansan en la sala de maternidad.|sala de maternidad
+barracuda|la barracuda|/ba.raˈku.ða/|La barracuda tiene dientes afilados.|barracuda
+pill organizer|el pastillero semanal|/pas.tiˈʎe.ɾo se.maˈnal/|Guarda sus vitaminas en un pastillero semanal.|pastillero semanal
+gauze|la gasa|/ˈɡa.sa/|La enfermera cubrió el corte con una gasa.|gasa
+splint|la férula|/ˈfe.ɾu.la/|El médico le puso una férula en el dedo.|férula
+neck brace|el collarín|/ko.ʎaˈɾin/|Tras el accidente llevaba un collarín.|collarín
+fjord|el fiordo|/ˈfjoɾ.ðo/|Navegamos por un fiordo en Noruega.|fiordo
+mesa|la meseta aislada|/meˈse.ta ajsˈla.ða/|Una meseta aislada se alzaba sobre el desierto.|meseta aislada
+atoll|el atolón|/a.toˈlon/|Un atolón es un anillo de islas de coral.|atolón
+isthmus|el istmo|/ˈist.mo/|Un istmo estrecho une las dos tierras.|istmo
+strait|el estrecho marítimo|/esˈtɾe.t͡ʃo maˈɾi.ti.mo/|Los barcos cruzan el estrecho marítimo cada día.|estrecho marítimo
+marlin|el marlín|/maɾˈlin/|El pescador sacó un marlín enorme.|marlín
+steppe|la estepa|/esˈte.pa/|Los caballos corren por la amplia estepa.|estepa
+stalactite|la estalactita|/es.ta.lakˈti.ta/|Una larga estalactita cuelga del techo de la cueva.|estalactita
+stalagmite|la estalagmita|/es.ta.laɣˈmi.ta/|Una estalagmita crece desde el suelo de la cueva.|estalagmita
+sandbar|el banco de arena|/ˈbaŋ.ko ðe aˈɾe.na/|Con la marea baja caminamos hasta el banco de arena.|banco de arena
+osprey|el águila pescadora|/ˈa.ɣi.la pes.kaˈðo.ɾa/|Un águila pescadora atrapó un pez en el lago.|águila pescadora
+terraced field|el bancal|/baŋˈkal/|El té crece en el bancal.|bancal
+windbreak|la barrera cortavientos|/baˈre.ɾa koɾ.taˈβjen.tos/|Una fila de árboles hace de barrera cortavientos.|barrera cortavientos
+treeline|el límite arbóreo|/ˈli.mi.te aɾˈβo.ɾe.o/|Por encima del límite arbóreo solo hay rocas y nieve.|límite arbóreo
+mine shaft|el pozo de mina|/ˈpo.θo ðe ˈmi.na/|Los mineros bajaron por el pozo de mina.|pozo de mina
+crescent moon|la luna creciente|/ˈlu.na kɾe.ˈθjen.te/|Una fina luna creciente colgaba en el cielo.|luna creciente
+black hole|el agujero negro|/a.ɣuˈxe.ɾo ˈne.ɣɾo/|Ni siquiera la luz escapa de un agujero negro.|agujero negro
+nebula|la nebulosa|/ne.βuˈlo.sa/|El telescopio mostró una nebulosa de colores.|nebulosa
+asteroid|el asteroide|/as.teˈɾoj.ðe/|Un asteroide pasó cerca de la Tierra.|asteroide
+launch pad|la plataforma de lanzamiento|/pla.taˈfoɾ.ma ðe lan.θaˈmjen.to/|El cohete está en la plataforma de lanzamiento.|plataforma de lanzamiento
+magpie|la urraca|/uˈra.ka/|Una urraca cogió una cuchara brillante.|urraca
+blue jay|el arrendajo azul|/a.renˈda.xo aˈθul/|Un arrendajo azul se posó en la valla.|arrendajo azul
+pheasant|el faisán|/fajˈsan/|Un faisán cruzó el campo corriendo.|faisán
+wallaby|el ualabí|/wa.laˈβi/|El ualabí es más pequeño que el canguro.|ualabí
+antelope|el antílope|/anˈti.lo.pe/|Un antílope saltó por la hierba.|antílope
+ibex|la cabra montés|/ˈka.βɾa monˈtes/|Una cabra montés trepó por las rocas empinadas.|cabra montés
+beluga|la beluga|/beˈlu.ɣa/|Una beluga blanca nadaba en el mar frío.|beluga
+hammerhead|el tiburón martillo|/ti.βuˈɾon maɾˈti.ʎo/|El tiburón martillo tiene la cabeza ancha y plana.|tiburón martillo
+trout|la trucha|/ˈtɾu.t͡ʃa/|Pescó una trucha en el río.|trucha
+cod|el bacalao|/ba.kaˈla.o/|El pescado con patatas suele hacerse con bacalao.|bacalao
+halibut|el fletán|/fleˈtan/|El fletán yace plano en el fondo del mar.|fletán
+anchovy|la anchoa|/anˈt͡ʃo.a/|Puso una anchoa en la pizza.|anchoa
+mackerel|la caballa|/kaˈβa.ʎa/|Asamos caballa para cenar.|caballa
+sea cucumber|el pepino de mar|/peˈpi.no ðe maɾ/|Un pepino de mar se mueve despacio por la arena.|pepino de mar
+krill|el kril|/kɾil/|Las ballenas comen toneladas de kril.|kril
+plankton|el plancton|/ˈplaŋk.ton/|El diminuto plancton flota en el océano.|plancton
+stag beetle|el ciervo volante|/ˈθjeɾ.βo βoˈlan.te/|El niño atrapó un ciervo volante en el bosque.|ciervo volante
+manta ray|la manta raya|/ˈman.ta ˈra.ʝa/|Una enorme manta raya pasó junto a los buzos.|manta raya
+tarantula|la tarántula|/taˈɾan.tu.la/|Una tarántula peluda trepaba por el tronco.|tarántula
+leech|la sanguijuela|/saŋ.ɡiˈxwe.la/|En el estanque se le pegó una sanguijuela a la pierna.|sanguijuela
+python|la pitón|/piˈton/|La pitón se enroscó en la rama.|pitón
+rattlesnake|la serpiente de cascabel|/seɾˈpjen.te ðe kas.kaˈβel/|Oímos a una serpiente de cascabel agitar la cola.|serpiente de cascabel
+soundtrack|la banda sonora|/ˈban.da soˈno.ɾa/|Me encanta la banda sonora de esa película.|banda sonora
+sound effect|el efecto de sonido|/eˈfek.to ðe soˈni.ðo/|Añadieron un efecto de sonido de trueno.|efecto de sonido
+voice actor|el actor de doblaje|/akˈtoɾ ðe ðoˈβla.xe/|El actor de doblaje grabó los diálogos del dibujo animado.|actor de doblaje
+animation studio|el estudio de animación|/esˈtu.ðjo ðe a.ni.maˈθjon/|Trabaja en un estudio de animación en Tokio.|estudio de animación
+batting glove|el guante de bateo|/ˈɡwan.te ðe βaˈte.o/|Se puso un guante de bateo antes de batear.|guante de bateo
+tiebreaker|el desempate|/de.semˈpa.te/|Ganó el set en el desempate.|desempate
+jump shot|el tiro en suspensión|/ˈti.ɾo en sus.penˈsjon/|Anotó con un tiro en suspensión.|tiro en suspensión
+chin-up|la dominada supina|/do.miˈna.ða suˈpi.na/|¿Puedes hacer una dominada supina?|dominada supina

@@ -8198,3 +8198,103 @@ green room|la sala ospiti|/ˈsaːla ˈɔspiti/|Gli ospiti hanno aspettato nella 
 clapperboard|il ciak|/tʃak/|Ha battuto il ciak prima della scena.|ciak
 stunt double|la controfigura|/kontrofiˈɡuːra/|Una controfigura è saltata dal tetto.|controfigura
 dubbing|il doppiaggio|/dopˈpjaddʒo/|Il doppiaggio del film è stato fatto in spagnolo.|doppiaggio
+cobbler|il calzolaio|/kaltsoˈlaːjo/|Il calzolaio ha riparato il tacco del mio stivale.|calzolaio
+fishmonger|il pescivendolo|/peʃʃiˈvendolo/|Il pescivendolo mi ha venduto del salmone fresco.|pescivendolo
+jeweler|il gioielliere|/dʒojelˈljɛːre/|Il gioielliere ha esaminato il diamante con la lente.|gioielliere
+midwife|l'ostetrica|/osˈtɛːtrika/|Un'ostetrica ha aiutato a far nascere il bambino.|ostetrica
+deckhand|il marinaio di coperta|/mariˈnaːjo di koˈpɛrta/|Il marinaio di coperta ha legato la barca al molo.|marinaio di coperta
+chauffeur|l'autista privato|/awˈtista priˈvaːto/|L'autista privato le ha aperto la portiera.|autista privato
+illustrator|l'illustratore|/illustraˈtoːre/|L'illustratore ha disegnato le figure del libro per bambini.|illustratore
+animator|l'animatore|/animaˈtoːre/|L'animatore ha disegnato ogni fotogramma a mano.|animatore
+potter|il vasaio|/vaˈzaːjo/|Il vasaio ha modellato l'argilla al tornio.|vasaio
+weaver|il tessitore|/tessiˈtoːre/|Il tessitore ha fatto un tappeto al telaio.|tessitore
+blacksmith|il fabbro ferraio|/ˈfabbro ferˈraːjo/|Il fabbro ferraio ha martellato il ferro caldo.|fabbro ferraio
+glassblower|il soffiatore di vetro|/soffjaˈtoːre di ˈveːtro/|Il soffiatore di vetro ha fatto un vaso blu.|soffiatore di vetro
+watchmaker|l'orologiaio|/oroloˈdʒaːjo/|L'orologiaio ha riparato il vecchio orologio.|orologiaio
+commentator|il telecronista|/telekroˈnista/|Il telecronista ha urlato al gol.|telecronista
+meteorologist|il meteorologo|/meteoˈrɔːloɡo/|Il meteorologo ha previsto forti piogge.|meteorologo
+geologist|il geologo|/dʒeˈɔːloɡo/|Il geologo ha studiato gli strati di roccia.|geologo
+botanist|il botanico|/boˈtaːniko/|Il botanico ha trovato un fiore raro.|botanico
+zoologist|lo zoologo|/dzoˈɔːloɡo/|Lo zoologo ha osservato i gorilla per mesi.|zoologo
+egret|la garzetta|/ɡarˈdzetta/|Una garzetta stava su una zampa nella risaia.|garzetta
+astronomer|l'astronomo|/asˈtrɔːnomo/|L'astronomo ha scoperto una nuova stella.|astronomo
+archaeologist|l'archeologo|/arkeˈɔːloɡo/|L'archeologo ha dissotterrato un vaso antico.|archeologo
+historian|lo storico di professione|/ˈstɔːriko di profesˈsjoːne/|Lo storico di professione ha scritto un libro sul castello.|storico di professione
+condor|il condor|/ˈkɔndor/|Il condor volava alto sopra le Ande.|condor
+radiologist|il radiologo|/raˈdjɔːloɡo/|Il radiologo ha guardato la radiografia.|radiologo
+chiropractor|il chiropratico|/kiroˈpraːtiko/|Il chiropratico mi ha curato il mal di schiena.|chiropratico
+beaker|il becher|/ˈbɛker/|Versa l'acqua nel becher.|becher
+test tube rack|il portaprovette|/portaproˈvette/|Rimetti le provette nel portaprovette.|portaprovette
+pipette|la pipetta|/piˈpetta/|Usa una pipetta per aggiungere una goccia.|pipetta
+petri dish|la piastra di Petri|/ˈpjastra di ˈpɛːtri/|I batteri sono cresciuti nella piastra di Petri.|piastra di Petri
+bunsen burner|il becco Bunsen|/ˈbekko ˈbunsen/|Accendi il becco Bunsen con attenzione.|becco Bunsen
+fume hood|la cappa chimica|/ˈkappa ˈkiːmika/|Mescola i reagenti sotto la cappa chimica.|cappa chimica
+centrifuge|la centrifuga da laboratorio|/tʃenˈtriːfuɡa da laboraˈtɔːrjo/|I campioni girano nella centrifuga da laboratorio.|centrifuga da laboratorio
+barometer|il barometro|/baˈrɔːmetro/|Il barometro indica che arriva un temporale.|barometro
+hygrometer|l'igrometro|/iˈɡrɔːmetro/|L'igrometro segna il sessanta per cento.|igrometro
+weather balloon|il pallone sonda|/palˈloːne ˈsonda/|Hanno lanciato un pallone sonda nel cielo.|pallone sonda
+anemometer|l'anemometro|/aneˈmɔːmetro/|L'anemometro gira più veloce con il vento forte.|anemometro
+seismograph|il sismografo|/sizˈmɔːɡrafo/|Il sismografo ha registrato un piccolo terremoto.|sismografo
+prism|il prisma|/ˈprizma/|Il prisma ha scomposto la luce in colori.|prisma
+scalpel|il bisturi|/ˈbisturi/|Il chirurgo ha preso un bisturi.|bisturi
+blood pressure cuff|il bracciale dello sfigmomanometro|/bratˈtʃaːle dello sfiɡmomaˈnɔːmetro/|L'infermiera mi ha messo il bracciale dello sfigmomanometro al braccio.|bracciale dello sfigmomanometro
+tongue depressor|l'abbassalingua|/abbassaˈliŋɡwa/|Il medico ha usato l'abbassalingua per guardarmi la gola.|abbassalingua
+inhaler|l'inalatore|/inalaˈtoːre/|Porta sempre con sé un inalatore.|inalatore
+hospital gown|il camice da paziente|/ˈkaːmitʃe da patˈtsjɛnte/|Il paziente ha indossato il camice da paziente.|camice da paziente
+recovery room|la sala risveglio|/ˈsaːla rizˈveʎʎo/|Dopo l'intervento si è svegliata nella sala risveglio.|sala risveglio
+maternity ward|il reparto maternità|/reˈparto materniˈta/|Le neomamme riposano nel reparto maternità.|reparto maternità
+barracuda|il barracuda|/barraˈkuːda/|Il barracuda ha denti affilati.|barracuda
+pill organizer|il portapillole settimanale|/portaˈpillole settimaˈnaːle/|Mette le vitamine nel portapillole settimanale.|portapillole settimanale
+gauze|la garza|/ˈɡardza/|L'infermiera ha coperto il taglio con la garza.|garza
+splint|la stecca|/ˈstekka/|Il medico gli ha messo una stecca al dito.|stecca
+neck brace|il collare cervicale|/kolˈlaːre tʃerviˈkaːle/|Dopo l'incidente portava un collare cervicale.|collare cervicale
+fjord|il fiordo|/ˈfjordo/|Abbiamo navigato in un fiordo in Norvegia.|fiordo
+mesa|la mesa rocciosa|/ˈmeːza rotˈtʃoːza/|Una mesa rocciosa si ergeva sopra il deserto.|mesa rocciosa
+atoll|l'atollo|/aˈtɔllo/|Un atollo è un anello di isole coralline.|atollo
+isthmus|l'istmo|/ˈistmo/|Uno stretto istmo collega le due terre.|istmo
+strait|lo stretto di mare|/ˈstretto di ˈmaːre/|Le navi attraversano lo stretto di mare ogni giorno.|stretto di mare
+marlin|il marlin|/ˈmarlin/|Il pescatore ha preso un marlin enorme.|marlin
+steppe|la steppa|/ˈsteppa/|I cavalli corrono attraverso l'ampia steppa.|steppa
+stalactite|la stalattite|/stalatˈtiːte/|Una lunga stalattite pende dal soffitto della grotta.|stalattite
+stalagmite|la stalagmite|/stalaɡˈmiːte/|Una stalagmite cresce dal pavimento della grotta.|stalagmite
+sandbar|la secca di sabbia|/ˈsekka di ˈsabbja/|Con la bassa marea abbiamo camminato fino alla secca di sabbia.|secca di sabbia
+osprey|il falco pescatore|/ˈfalko peskaˈtoːre/|Un falco pescatore ha preso un pesce nel lago.|falco pescatore
+terraced field|il campo terrazzato|/ˈkampo terratˈtsaːto/|Il tè cresce sul campo terrazzato.|campo terrazzato
+windbreak|il frangivento|/frandʒiˈvɛnto/|Una fila di alberi fa da frangivento.|frangivento
+treeline|il limite degli alberi|/ˈliːmite ˈdeʎʎi ˈalberi/|Sopra il limite degli alberi ci sono solo rocce e neve.|limite degli alberi
+mine shaft|il pozzo minerario|/ˈpottso mineˈraːrjo/|I minatori sono scesi nel pozzo minerario.|pozzo minerario
+crescent moon|la falce di luna|/ˈfaltʃe di ˈluːna/|Una sottile falce di luna era nel cielo.|falce di luna
+black hole|il buco nero|/ˈbuːko ˈneːro/|Nemmeno la luce sfugge a un buco nero.|buco nero
+nebula|la nebulosa|/nebuˈloːza/|Il telescopio ha mostrato una nebulosa colorata.|nebulosa
+asteroid|l'asteroide|/asteˈrɔːide/|Un asteroide è passato vicino alla Terra.|asteroide
+launch pad|la rampa di lancio|/ˈrampa di ˈlantʃo/|Il razzo è sulla rampa di lancio.|rampa di lancio
+magpie|la gazza|/ˈɡaddza/|Una gazza ha preso un cucchiaio luccicante.|gazza
+blue jay|la ghiandaia azzurra|/ɡjanˈdaːja adˈdzurra/|Una ghiandaia azzurra si è posata sul recinto.|ghiandaia azzurra
+pheasant|il fagiano|/faˈdʒaːno/|Un fagiano ha attraversato il campo di corsa.|fagiano
+wallaby|il wallaby|/ˈwɔlləbi/|Il wallaby è più piccolo del canguro.|wallaby
+antelope|l'antilope|/anˈtiːlope/|Un'antilope è balzata tra l'erba.|antilope
+ibex|lo stambecco|/stamˈbekko/|Uno stambecco si è arrampicato sulle rocce ripide.|stambecco
+beluga|il beluga|/beˈluːɡa/|Un beluga bianco nuotava nel mare freddo.|beluga
+hammerhead|lo squalo martello|/ˈskwaːlo marˈtɛllo/|Lo squalo martello ha la testa larga e piatta.|squalo martello
+trout|la trota|/ˈtrɔːta/|Ha pescato una trota nel fiume.|trota
+cod|il merluzzo|/merˈluttso/|Il fish and chips si fa spesso con il merluzzo.|merluzzo
+halibut|l'halibut|/ˈalibut/|L'halibut sta piatto sul fondo del mare.|halibut
+anchovy|l'acciuga|/atˈtʃuːɡa/|Ha messo un'acciuga sulla pizza.|acciuga
+mackerel|lo sgombro|/ˈzɡombro/|Abbiamo grigliato lo sgombro per cena.|sgombro
+sea cucumber|il cetriolo di mare|/tʃetriˈɔːlo di ˈmaːre/|Un cetriolo di mare si muove piano sulla sabbia.|cetriolo di mare
+krill|il krill|/kril/|Le balene mangiano tonnellate di krill.|krill
+plankton|il plancton|/ˈplankton/|Il minuscolo plancton galleggia nell'oceano.|plancton
+stag beetle|il cervo volante|/ˈtʃɛrvo voˈlante/|Il bambino ha catturato un cervo volante nel bosco.|cervo volante
+manta ray|la manta gigante|/ˈmanta dʒiˈɡante/|Un'enorme manta gigante è passata vicino ai sub.|manta gigante
+tarantula|la tarantola|/taˈrantola/|Una tarantola pelosa strisciava sul tronco.|tarantola
+leech|la sanguisuga|/saŋɡwiˈzuːɡa/|Nello stagno una sanguisuga gli si è attaccata alla gamba.|sanguisuga
+python|il pitone|/piˈtoːne/|Il pitone si è avvolto intorno al ramo.|pitone
+rattlesnake|il serpente a sonagli|/serˈpɛnte a soˈnaʎʎi/|Abbiamo sentito un serpente a sonagli scuotere la coda.|serpente a sonagli
+soundtrack|la colonna sonora|/koˈlonna soˈnɔːra/|Adoro la colonna sonora di quel film.|colonna sonora
+sound effect|l'effetto sonoro|/efˈfɛtto soˈnɔːro/|Hanno aggiunto un effetto sonoro di tuono.|effetto sonoro
+voice actor|il doppiatore|/doppjaˈtoːre/|Il doppiatore ha registrato le battute del cartone.|doppiatore
+animation studio|lo studio di animazione|/ˈstuːdjo di animatˈtsjoːne/|Lavora in uno studio di animazione a Tokyo.|studio di animazione
+batting glove|il guanto da battuta|/ˈɡwanto da batˈtuːta/|Si è messo un guanto da battuta prima di battere.|guanto da battuta
+tiebreaker|il tie-break|/taiˈbrɛik/|Ha vinto il set al tie-break.|tie-break
+jump shot|il tiro in sospensione|/ˈtiːro in sospenˈsjoːne/|Ha segnato con un tiro in sospensione.|tiro in sospensione
+chin-up|la trazione supina|/tratˈtsjoːne suˈpiːna/|Riesci a fare una trazione supina?|trazione supina

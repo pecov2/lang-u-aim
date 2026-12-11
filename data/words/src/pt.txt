@@ -8198,3 +8198,103 @@ green room|a sala dos convidados|/ˈsalɐ dus kõviˈdadus/|Os convidados espera
 clapperboard|a claquete|/klaˈkɛtʃi/|Ela bateu a claquete antes da cena.|claquete
 stunt double|o dublê|/duˈble/|Um dublê pulou do telhado.|dublê
 dubbing|a dublagem|/duˈblaʒẽj/|A dublagem do filme foi feita em espanhol.|dublagem
+cobbler|o sapateiro|/sapaˈtejɾu/|O sapateiro consertou o salto da minha bota.|sapateiro
+fishmonger|o peixeiro|/pejˈʃejɾu/|O peixeiro me vendeu salmão fresco.|peixeiro
+jeweler|o joalheiro|/ʒoaˈʎejɾu/|O joalheiro examinou o diamante com uma lupa.|joalheiro
+midwife|a parteira|/paʁˈtejɾɐ/|Uma parteira ajudou no parto do bebê.|parteira
+deckhand|o marujo de convés|/maˈɾuʒu dʒi kõˈvɛs/|O marujo de convés amarrou o barco no cais.|marujo de convés
+chauffeur|o chofer particular|/ʃoˈfɛʁ paʁtʃikuˈlaʁ/|O chofer particular abriu a porta do carro para ela.|chofer particular
+illustrator|o ilustrador|/ilustɾaˈdoʁ/|O ilustrador fez os desenhos do livro infantil.|ilustrador
+animator|o animador|/animaˈdoʁ/|O animador desenhou cada quadro à mão.|animador
+potter|o oleiro|/oˈlejɾu/|O oleiro moldou o barro no torno.|oleiro
+weaver|o tecelão|/teseˈlɐ̃w/|O tecelão fez um tapete no tear.|tecelão
+blacksmith|o ferreiro|/feˈʁejɾu/|O ferreiro martelou o ferro quente.|ferreiro
+glassblower|o soprador de vidro|/sopɾaˈdoʁ dʒi ˈvidɾu/|O soprador de vidro fez um vaso azul.|soprador de vidro
+watchmaker|o relojoeiro|/ʁeloʒoˈejɾu/|O relojoeiro consertou o relógio antigo.|relojoeiro
+commentator|o narrador esportivo|/naʁaˈdoʁ ispoʁˈtʃivu/|O narrador esportivo gritou quando saiu o gol.|narrador esportivo
+meteorologist|o meteorologista|/meteoɾoloˈʒistɐ/|O meteorologista previu chuva forte.|meteorologista
+geologist|o geólogo|/ʒeˈɔloɡu/|O geólogo estudou as camadas de rocha.|geólogo
+botanist|o botânico|/boˈtɐniku/|O botânico encontrou uma flor rara.|botânico
+zoologist|o zoólogo|/zoˈɔloɡu/|O zoólogo observou os gorilas por meses.|zoólogo
+egret|a garça-branca|/ˌɡaʁsɐˈbɾɐ̃kɐ/|Uma garça-branca estava num pé só no arrozal.|garça-branca
+astronomer|o astrônomo|/asˈtɾonomu/|O astrônomo descobriu uma nova estrela.|astrônomo
+archaeologist|o arqueólogo|/aʁkeˈɔloɡu/|O arqueólogo desenterrou um pote antigo.|arqueólogo
+historian|o historiador|/istoɾjaˈdoʁ/|O historiador escreveu um livro sobre o castelo.|historiador
+condor|o condor|/kõˈdoʁ/|O condor voava alto sobre os Andes.|condor
+radiologist|o radiologista|/ʁadʒjoloˈʒistɐ/|O radiologista olhou o raio-X.|radiologista
+chiropractor|o quiroprata|/kiɾoˈpɾatɐ/|O quiroprata tratou minha dor nas costas.|quiroprata
+beaker|o béquer|/ˈbɛkeʁ/|Despeje a água no béquer.|béquer
+test tube rack|a estante para tubos de ensaio|/isˈtɐ̃tʃi ˈpaɾɐ ˈtubus dʒi ẽˈsaju/|Coloque os tubos de volta na estante para tubos de ensaio.|estante para tubos de ensaio
+pipette|a pipeta|/piˈpetɐ/|Use uma pipeta para adicionar uma gota.|pipeta
+petri dish|a placa de Petri|/ˈplakɐ dʒi ˈpɛtɾi/|As bactérias cresceram na placa de Petri.|placa de Petri
+bunsen burner|o bico de Bunsen|/ˈbiku dʒi ˈbũsẽ/|Acenda o bico de Bunsen com cuidado.|bico de Bunsen
+fume hood|a capela de exaustão|/kaˈpɛlɐ dʒi ezawsˈtɐ̃w/|Misture os produtos na capela de exaustão.|capela de exaustão
+centrifuge|a centrífuga de laboratório|/sẽˈtɾifuɡɐ dʒi labowɾaˈtɔɾju/|As amostras giram na centrífuga de laboratório.|centrífuga de laboratório
+barometer|o barômetro|/baˈɾometɾu/|O barômetro mostra que vem uma tempestade.|barômetro
+hygrometer|o higrômetro|/iˈɡɾometɾu/|O higrômetro marca sessenta por cento.|higrômetro
+weather balloon|o balão meteorológico|/baˈlɐ̃w meteoɾoˈlɔʒiku/|Eles soltaram um balão meteorológico no céu.|balão meteorológico
+anemometer|o anemômetro|/aneˈmometɾu/|O anemômetro gira mais rápido com vento forte.|anemômetro
+seismograph|o sismógrafo|/sizˈmɔɡɾafu/|O sismógrafo registrou um pequeno terremoto.|sismógrafo
+prism|o prisma|/ˈpɾizmɐ/|O prisma separou a luz em cores.|prisma
+scalpel|o bisturi|/bistuˈɾi/|O cirurgião pegou um bisturi.|bisturi
+blood pressure cuff|a braçadeira do medidor de pressão|/bɾasaˈdejɾɐ du medʒiˈdoʁ dʒi pɾeˈsɐ̃w/|A enfermeira colocou a braçadeira do medidor de pressão no meu braço.|braçadeira do medidor de pressão
+tongue depressor|o abaixador de língua|/abajʃaˈdoʁ dʒi ˈlĩɡwɐ/|O médico usou um abaixador de língua para ver minha garganta.|abaixador de língua
+inhaler|a bombinha de asma|/bõˈbiɲɐ dʒi ˈazmɐ/|Ele sempre carrega uma bombinha de asma.|bombinha de asma
+hospital gown|a camisola hospitalar|/kamiˈzɔlɐ ospitaˈlaʁ/|O paciente vestiu a camisola hospitalar.|camisola hospitalar
+recovery room|a sala de recuperação|/ˈsalɐ dʒi ʁekupeɾaˈsɐ̃w/|Depois da cirurgia, ela acordou na sala de recuperação.|sala de recuperação
+maternity ward|a maternidade|/mateʁniˈdadʒi/|As novas mães descansam na maternidade.|maternidade
+barracuda|a barracuda|/baʁaˈkudɐ/|A barracuda tem dentes afiados.|barracuda
+pill organizer|o porta-comprimidos semanal|/ˌpɔʁtɐkõpɾiˈmidus semaˈnaw/|Ela guarda as vitaminas num porta-comprimidos semanal.|porta-comprimidos semanal
+gauze|a gaze|/ˈɡazi/|A enfermeira cobriu o corte com gaze.|gaze
+splint|a tala|/ˈtalɐ/|O médico colocou uma tala no dedo dele.|tala
+neck brace|o colar cervical|/koˈlaʁ seʁviˈkaw/|Depois do acidente, ele usava um colar cervical.|colar cervical
+fjord|o fiorde|/fiˈɔʁdʒi/|Navegamos por um fiorde na Noruega.|fiorde
+mesa|a mesa rochosa|/ˈmezɐ ʁoˈʃɔzɐ/|Uma mesa rochosa se erguia sobre o deserto.|mesa rochosa
+atoll|o atol|/aˈtɔw/|Um atol é um anel de ilhas de coral.|atol
+isthmus|o istmo|/ˈistʃimu/|Um istmo estreito liga as duas terras.|istmo
+strait|o estreito marítimo|/isˈtɾejtu maˈɾitʃimu/|Os navios passam pelo estreito marítimo todos os dias.|estreito marítimo
+marlin|o marlim|/maʁˈlĩ/|O pescador fisgou um marlim enorme.|marlim
+steppe|a estepe da Ásia|/isˈtɛpi da ˈazjɐ/|Cavalos correm pela vasta estepe da Ásia.|estepe da Ásia
+stalactite|a estalactite|/istalakˈtʃitʃi/|Uma longa estalactite pende do teto da caverna.|estalactite
+stalagmite|a estalagmite|/istalaɡˈmitʃi/|Uma estalagmite cresce do chão da caverna.|estalagmite
+sandbar|o banco de areia|/ˈbɐ̃ku dʒi aˈɾejɐ/|Na maré baixa, caminhamos até o banco de areia.|banco de areia
+osprey|a águia-pescadora|/ˌaɡjɐpeskaˈdoɾɐ/|Uma águia-pescadora pegou um peixe no lago.|águia-pescadora
+terraced field|o campo em socalcos|/ˈkɐ̃pu ẽj soˈkawkus/|O chá cresce no campo em socalcos.|campo em socalcos
+windbreak|o quebra-vento|/ˌkɛbɾɐˈvẽtu/|Uma fileira de árvores serve de quebra-vento.|quebra-vento
+treeline|o limite das árvores|/ˈlimitʃi das ˈaɾvoɾis/|Acima do limite das árvores só há rochas e neve.|limite das árvores
+mine shaft|o poço de mina|/ˈposu dʒi ˈminɐ/|Os mineiros desceram pelo poço de mina.|poço de mina
+crescent moon|a lua crescente|/ˈluɐ kɾeˈsẽtʃi/|Uma fina lua crescente estava no céu.|lua crescente
+black hole|o buraco negro|/buˈɾaku ˈneɡɾu/|Nem a luz escapa de um buraco negro.|buraco negro
+nebula|a nebulosa|/nebuˈlɔzɐ/|O telescópio mostrou uma nebulosa colorida.|nebulosa
+asteroid|o asteroide|/asteˈɾɔjdʒi/|Um asteroide passou perto da Terra.|asteroide
+launch pad|a plataforma de lançamento|/plataˈfɔʁmɐ dʒi lɐ̃saˈmẽtu/|O foguete está na plataforma de lançamento.|plataforma de lançamento
+magpie|a pega|/ˈpeɡɐ/|Uma pega pegou uma colher brilhante.|pega
+blue jay|o gaio-azul|/ˌɡajuaˈzuw/|Um gaio-azul pousou na cerca.|gaio-azul
+pheasant|o faisão|/fajˈzɐ̃w/|Um faisão atravessou o campo correndo.|faisão
+wallaby|o canguru-wallaby|/kɐ̃ɡuˌɾuˈwɔlɐbi/|O canguru-wallaby é menor que o canguru.|canguru-wallaby
+antelope|o antílope|/ɐ̃ˈtʃilopi/|Um antílope saltou pela grama.|antílope
+ibex|o íbex|/ˈibeks/|Um íbex escalou as rochas íngremes.|íbex
+beluga|a beluga|/beˈluɡɐ/|Uma beluga branca nadava no mar frio.|beluga
+hammerhead|o tubarão-martelo|/tubaˌɾɐ̃wmaʁˈtɛlu/|O tubarão-martelo tem a cabeça larga e achatada.|tubarão-martelo
+trout|a truta|/ˈtɾutɐ/|Ele pescou uma truta no rio.|truta
+cod|o bacalhau|/bakaˈʎaw/|O peixe com fritas costuma ser feito com bacalhau.|bacalhau
+halibut|o alabote|/alaˈbɔtʃi/|O alabote fica deitado no fundo do mar.|alabote
+anchovy|a anchova|/ɐ̃ˈʃovɐ/|Ela pôs uma anchova na pizza.|anchova
+mackerel|a cavala|/kaˈvalɐ/|Grelhamos cavala para o jantar.|cavala
+sea cucumber|o pepino-do-mar|/peˌpinuduˈmaʁ/|Um pepino-do-mar se move devagar na areia.|pepino-do-mar
+krill|o krill|/ˈkɾiw/|As baleias comem toneladas de krill.|krill
+plankton|o plâncton|/ˈplɐ̃kitõ/|O minúsculo plâncton flutua no oceano.|plâncton
+stag beetle|o besouro-veado|/beˌzowɾuveˈadu/|O menino pegou um besouro-veado na mata.|besouro-veado
+manta ray|a raia-manta|/ˌʁajɐˈmɐ̃tɐ/|Uma enorme raia-manta deslizou perto dos mergulhadores.|raia-manta
+tarantula|a tarântula|/taˈɾɐ̃tulɐ/|Uma tarântula peluda rastejava no tronco.|tarântula
+leech|a sanguessuga|/sɐ̃ɡeˈsuɡɐ/|No lago, uma sanguessuga grudou na perna dele.|sanguessuga
+python|a píton|/ˈpitõ/|A píton se enrolou no galho.|píton
+rattlesnake|a cascavel|/kaskaˈvɛw/|Ouvimos uma cascavel sacudir o rabo.|cascavel
+soundtrack|a trilha sonora|/ˈtɾiʎɐ soˈnɔɾɐ/|Adoro a trilha sonora daquele filme.|trilha sonora
+sound effect|o efeito sonoro|/eˈfejtu soˈnɔɾu/|Eles adicionaram um efeito sonoro de trovão.|efeito sonoro
+voice actor|o dublador|/dublaˈdoʁ/|O dublador gravou as falas do desenho.|dublador
+animation studio|o estúdio de animação|/isˈtudʒu dʒi animaˈsɐ̃w/|Ela trabalha num estúdio de animação em Tóquio.|estúdio de animação
+batting glove|a luva de rebatedor|/ˈluvɐ dʒi ʁebateˈdoʁ/|Ele calçou a luva de rebatedor antes de rebater.|luva de rebatedor
+tiebreaker|o tie-break|/tajˈbɾejk/|Ela venceu o set no tie-break.|tie-break
+jump shot|o arremesso em suspensão|/aʁeˈmesu ẽj suspẽˈsɐ̃w/|Ele marcou com um arremesso em suspensão.|arremesso em suspensão
+chin-up|a barra supinada|/ˈbaʁɐ supiˈnadɐ/|Você consegue fazer uma barra supinada?|barra supinada

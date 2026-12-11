@@ -1,0 +1,100 @@
+cobbler|4|ps
+fishmonger|4|ps
+jeweler|4|ps
+midwife|4|ps
+deckhand|4|ps
+chauffeur|4|ps
+illustrator|4|ps
+animator|4|ps
+potter|4|ps
+weaver|4|ps
+blacksmith|4|ps
+glassblower|4|ps
+watchmaker|4|ps
+commentator|4|ps
+meteorologist|4|ps
+geologist|4|ps
+botanist|4|ps
+zoologist|4|ps
+egret|5|an
+astronomer|4|ps
+archaeologist|4|ps
+historian|3|ps
+condor|4|an
+radiologist|5|ps
+chiropractor|5|ps
+beaker|4|sc
+test tube rack|4|sc
+pipette|4|sc
+petri dish|4|sc
+bunsen burner|4|sc
+fume hood|5|sc
+centrifuge|5|sc
+barometer|4|wx
+hygrometer|5|wx
+weather balloon|4|wx
+anemometer|5|wx
+seismograph|5|sc
+prism|4|sc
+scalpel|4|bd
+blood pressure cuff|4|bd
+tongue depressor|5|bd
+inhaler|4|bd
+hospital gown|4|bd
+recovery room|4|bd
+maternity ward|4|bd
+barracuda|4|an
+pill organizer|4|bd
+gauze|4|bd
+splint|4|bd
+neck brace|4|bd
+fjord|4|pl
+mesa|4|pl
+atoll|4|pl
+isthmus|5|pl
+strait|4|pl
+marlin|4|an
+steppe|4|pl
+stalactite|5|pl
+stalagmite|5|pl
+sandbar|4|pl
+osprey|5|an
+terraced field|4|pl
+windbreak|4|pl
+treeline|5|pl
+mine shaft|4|pl
+crescent moon|3|sc
+black hole|3|sc
+nebula|4|sc
+asteroid|4|sc
+launch pad|4|sc
+magpie|4|an
+blue jay|4|an
+pheasant|4|an
+wallaby|4|an
+antelope|4|an
+ibex|4|an
+beluga|4|an
+hammerhead|4|an
+trout|3|an
+cod|4|an
+halibut|5|an
+anchovy|4|an
+mackerel|4|an
+sea cucumber|4|an
+krill|5|an
+plankton|4|an
+stag beetle|4|an
+manta ray|4|an
+tarantula|4|an
+leech|4|an
+python|4|an
+rattlesnake|4|an
+soundtrack|3|ar
+sound effect|4|ar
+voice actor|4|ar
+animation studio|4|ar
+batting glove|4|sp
+tiebreaker|4|sp
+jump shot|4|sp
+chin-up|4|sp

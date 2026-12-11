@@ -8198,3 +8198,103 @@ green room|le salon des invités|/sa.lɔ̃ de.z‿ɛ̃.vi.te/|Les invités ont a
 clapperboard|le clap de cinéma|/klap də si.ne.ma/|Elle a frappé le clap de cinéma avant la scène.|clap de cinéma
 stunt double|la doublure cascade|/du.blyʁ kas.kad/|Une doublure cascade a sauté du toit.|doublure cascade
 dubbing|le doublage|/du.blaʒ/|Le doublage du film a été fait en espagnol.|doublage
+cobbler|le cordonnier|/kɔʁ.dɔ.nje/|Le cordonnier a réparé le talon de ma botte.|cordonnier
+fishmonger|le poissonnier|/pwa.sɔ.nje/|Le poissonnier m'a vendu du saumon frais.|poissonnier
+jeweler|le bijoutier|/bi.ʒu.tje/|Le bijoutier a examiné le diamant à la loupe.|bijoutier
+midwife|la sage-femme|/saʒ.fam/|Une sage-femme a aidé à mettre le bébé au monde.|sage-femme
+deckhand|le matelot de pont|/mat.lo də pɔ̃/|Le matelot de pont a amarré le bateau au quai.|matelot de pont
+chauffeur|le chauffeur privé|/ʃo.fœʁ pʁi.ve/|Le chauffeur privé lui a ouvert la portière.|chauffeur privé
+illustrator|l'illustrateur|/li.lys.tʁa.tœʁ/|L'illustrateur a dessiné les images du livre pour enfants.|illustrateur
+animator|l'animateur|/la.ni.ma.tœʁ/|L'animateur a dessiné chaque image à la main.|animateur
+potter|le potier|/pɔ.tje/|Le potier a façonné l'argile sur le tour.|potier
+weaver|le tisserand|/tis.ʁɑ̃/|Le tisserand a fait un tapis sur le métier.|tisserand
+blacksmith|le forgeron|/fɔʁ.ʒə.ʁɔ̃/|Le forgeron a martelé le fer chaud.|forgeron
+glassblower|le souffleur de verre|/su.flœʁ də vɛʁ/|Le souffleur de verre a fait un vase bleu.|souffleur de verre
+watchmaker|l'horloger|/lɔʁ.lɔ.ʒe/|L'horloger a réparé la vieille montre.|horloger
+commentator|le commentateur|/kɔ.mɑ̃.ta.tœʁ/|Le commentateur a crié quand le but a été marqué.|commentateur
+meteorologist|le météorologue|/me.te.ɔ.ʁɔ.lɔɡ/|Le météorologue a prévu de fortes pluies.|météorologue
+geologist|le géologue|/ʒe.ɔ.lɔɡ/|Le géologue a étudié les couches de roche.|géologue
+botanist|le botaniste|/bɔ.ta.nist/|Le botaniste a trouvé une fleur rare.|botaniste
+zoologist|le zoologiste|/zɔ.ɔ.lɔ.ʒist/|Le zoologiste a observé les gorilles pendant des mois.|zoologiste
+egret|l'aigrette|/lɛ.ɡʁɛt/|Une aigrette se tenait sur une patte dans la rizière.|aigrette
+astronomer|l'astronome|/las.tʁɔ.nɔm/|L'astronome a découvert une nouvelle étoile.|astronome
+archaeologist|l'archéologue|/laʁ.ke.ɔ.lɔɡ/|L'archéologue a déterré un vieux pot.|archéologue
+historian|l'historien|/lis.tɔ.ʁjɛ̃/|L'historien a écrit un livre sur le château.|historien
+condor|le condor|/kɔ̃.dɔʁ/|Le condor volait haut au-dessus des Andes.|condor
+radiologist|le radiologue|/ʁa.dj‿ɔ.lɔɡ/|Le radiologue a regardé la radio.|radiologue
+chiropractor|le chiropracteur|/ki.ʁɔ.pʁak.tœʁ/|Le chiropracteur a soigné mon mal de dos.|chiropracteur
+beaker|le bécher|/be.ʃɛʁ/|Verse l'eau dans le bécher.|bécher
+test tube rack|le portoir à tubes|/pɔʁ.twaʁ a tyb/|Remets les tubes dans le portoir à tubes.|portoir à tubes
+pipette|la pipette|/pi.pɛt/|Utilise une pipette pour ajouter une goutte.|pipette
+petri dish|la boîte de Petri|/bwat də pe.tʁi/|Les bactéries ont poussé dans la boîte de Petri.|boîte de Petri
+bunsen burner|le bec Bunsen|/bɛk bœ̃.zɛn/|Allume le bec Bunsen avec précaution.|bec Bunsen
+fume hood|la hotte de laboratoire|/ɔt də la.bɔ.ʁa.twaʁ/|Mélange les produits sous la hotte de laboratoire.|hotte de laboratoire
+centrifuge|la centrifugeuse de laboratoire|/sɑ̃.tʁi.fy.ʒøz də la.bɔ.ʁa.twaʁ/|Les échantillons tournent dans la centrifugeuse de laboratoire.|centrifugeuse de laboratoire
+barometer|le baromètre|/ba.ʁɔ.mɛtʁ/|Le baromètre indique qu'un orage arrive.|baromètre
+hygrometer|l'hygromètre|/li.ɡʁɔ.mɛtʁ/|L'hygromètre indique soixante pour cent.|hygromètre
+weather balloon|le ballon-sonde|/ba.lɔ̃.sɔ̃d/|Ils ont lâché un ballon-sonde dans le ciel.|ballon-sonde
+anemometer|l'anémomètre|/la.ne.mɔ.mɛtʁ/|L'anémomètre tourne plus vite par grand vent.|anémomètre
+seismograph|le sismographe|/sis.mɔ.ɡʁaf/|Le sismographe a enregistré un petit séisme.|sismographe
+prism|le prisme|/pʁism/|Le prisme a décomposé la lumière en couleurs.|prisme
+scalpel|le scalpel|/skal.pɛl/|Le chirurgien a pris un scalpel.|scalpel
+blood pressure cuff|le brassard de tensiomètre|/bʁa.saʁ də tɑ̃.sjɔ.mɛtʁ/|L'infirmière m'a mis le brassard de tensiomètre au bras.|brassard de tensiomètre
+tongue depressor|l'abaisse-langue|/la.bɛs.lɑ̃ɡ/|Le médecin a utilisé un abaisse-langue pour voir ma gorge.|abaisse-langue
+inhaler|l'inhalateur|/li.na.la.tœʁ/|Il a toujours un inhalateur sur lui.|inhalateur
+hospital gown|la blouse d'hôpital|/bluz do.pi.tal/|Le patient a enfilé une blouse d'hôpital.|blouse d'hôpital
+recovery room|la salle de réveil|/sal də ʁe.vɛj/|Après l'opération, elle s'est réveillée en salle de réveil.|salle de réveil
+maternity ward|la maternité|/ma.tɛʁ.ni.te/|Les jeunes mamans se reposent à la maternité.|maternité
+barracuda|le barracuda|/ba.ʁa.ky.da/|Le barracuda a des dents acérées.|barracuda
+pill organizer|le pilulier|/pi.ly.lje/|Elle range ses vitamines dans un pilulier.|pilulier
+gauze|la compresse de gaze|/kɔ̃.pʁɛs də ɡaz/|L'infirmière a couvert la coupure avec une compresse de gaze.|compresse de gaze
+splint|l'attelle|/la.tɛl/|Le médecin lui a mis une attelle au doigt.|attelle
+neck brace|la minerve|/mi.nɛʁv/|Après l'accident, il portait une minerve.|minerve
+fjord|le fjord|/fjɔʁ/|Nous avons navigué dans un fjord en Norvège.|fjord
+mesa|la mesa rocheuse|/me.za ʁɔ.ʃøz/|Une mesa rocheuse se dressait au-dessus du désert.|mesa rocheuse
+atoll|l'atoll|/la.tɔl/|Un atoll est un anneau d'îles de corail.|atoll
+isthmus|l'isthme|/lism/|Un isthme étroit relie les deux terres.|isthme
+strait|le détroit|/de.tʁwa/|Les navires passent le détroit chaque jour.|détroit
+marlin|le marlin|/maʁ.lɛ̃/|Le pêcheur a attrapé un énorme marlin.|marlin
+steppe|la steppe|/stɛp/|Des chevaux courent à travers la vaste steppe.|steppe
+stalactite|la stalactite|/sta.lak.tit/|Une longue stalactite pend du plafond de la grotte.|stalactite
+stalagmite|la stalagmite|/sta.laɡ.mit/|Une stalagmite pousse depuis le sol de la grotte.|stalagmite
+sandbar|le banc de sable|/bɑ̃ də sabl/|À marée basse, nous avons marché jusqu'au banc de sable.|banc de sable
+osprey|le balbuzard|/bal.by.zaʁ/|Un balbuzard a attrapé un poisson dans le lac.|balbuzard
+terraced field|la culture en terrasses|/kyl.tyʁ ɑ̃ tɛ.ʁas/|Le thé pousse sur la culture en terrasses.|culture en terrasses
+windbreak|le brise-vent|/bʁiz.vɑ̃/|Une rangée d'arbres sert de brise-vent.|brise-vent
+treeline|la limite des arbres|/li.mit de.z‿aʁbʁ/|Au-dessus de la limite des arbres, il n'y a que rochers et neige.|limite des arbres
+mine shaft|le puits de mine|/pɥi də min/|Les mineurs sont descendus dans le puits de mine.|puits de mine
+crescent moon|le croissant de lune|/kʁwa.sɑ̃ də lyn/|Un fin croissant de lune brillait dans le ciel.|croissant de lune
+black hole|le trou noir|/tʁu nwaʁ/|Même la lumière ne peut s'échapper d'un trou noir.|trou noir
+nebula|la nébuleuse|/ne.by.løz/|Le télescope a montré une nébuleuse colorée.|nébuleuse
+asteroid|l'astéroïde|/las.te.ʁɔ.id/|Un astéroïde est passé près de la Terre.|astéroïde
+launch pad|le pas de tir|/pɑ də tiʁ/|La fusée est sur le pas de tir.|pas de tir
+magpie|la pie|/pi/|Une pie a ramassé une cuillère brillante.|pie
+blue jay|le geai bleu|/ʒɛ blø/|Un geai bleu s'est posé sur la clôture.|geai bleu
+pheasant|le faisan|/fə.zɑ̃/|Un faisan a traversé le champ en courant.|faisan
+wallaby|le wallaby|/wa.la.bi/|Le wallaby est plus petit que le kangourou.|wallaby
+antelope|l'antilope|/lɑ̃.ti.lɔp/|Une antilope a bondi à travers les herbes.|antilope
+ibex|le bouquetin|/buk.tɛ̃/|Un bouquetin a grimpé les rochers escarpés.|bouquetin
+beluga|le béluga|/be.ly.ɡa/|Un béluga blanc nageait dans la mer froide.|béluga
+hammerhead|le requin-marteau|/ʁə.kɛ̃.maʁ.to/|Le requin-marteau a une tête large et plate.|requin-marteau
+trout|la truite|/tʁɥit/|Il a pêché une truite dans la rivière.|truite
+cod|le cabillaud|/ka.bi.jo/|Le fish and chips se fait souvent avec du cabillaud.|cabillaud
+halibut|le flétan|/fle.tɑ̃/|Le flétan reste à plat sur le fond de la mer.|flétan
+anchovy|l'anchois|/lɑ̃.ʃwa/|Elle a mis un anchois sur la pizza.|anchois
+mackerel|le maquereau|/ma.kʁo/|Nous avons grillé du maquereau pour le dîner.|maquereau
+sea cucumber|le concombre de mer|/kɔ̃.kɔ̃bʁ də mɛʁ/|Un concombre de mer avance lentement sur le sable.|concombre de mer
+krill|le krill|/kʁil/|Les baleines mangent des tonnes de krill.|krill
+plankton|le plancton|/plɑ̃k.tɔ̃/|Le minuscule plancton flotte dans l'océan.|plancton
+stag beetle|le lucane cerf-volant|/ly.kan sɛʁ.vɔ.lɑ̃/|Le garçon a attrapé un lucane cerf-volant dans les bois.|lucane cerf-volant
+manta ray|la raie manta|/ʁɛ mɑ̃.ta/|Une énorme raie manta a glissé près des plongeurs.|raie manta
+tarantula|la mygale|/mi.ɡal/|Une mygale poilue rampait sur la bûche.|mygale
+leech|la sangsue|/sɑ̃.sy/|Dans l'étang, une sangsue s'est collée à sa jambe.|sangsue
+python|le python|/pi.tɔ̃/|Le python s'est enroulé autour de la branche.|python
+rattlesnake|le serpent à sonnette|/sɛʁ.pɑ̃ a sɔ.nɛt/|Nous avons entendu un serpent à sonnette agiter sa queue.|serpent à sonnette
+soundtrack|la bande originale|/bɑ̃d ɔ.ʁi.ʒi.nal/|J'adore la bande originale de ce film.|bande originale
+sound effect|le bruitage|/bʁɥi.taʒ/|Ils ont ajouté un bruitage de tonnerre.|bruitage
+voice actor|le comédien de doublage|/kɔ.me.djɛ̃ də du.blaʒ/|Le comédien de doublage a enregistré les répliques du dessin animé.|comédien de doublage
+animation studio|le studio d'animation|/sty.djo da.ni.ma.sjɔ̃/|Elle travaille dans un studio d'animation à Tokyo.|studio d'animation
+batting glove|le gant de frappeur|/ɡɑ̃ də fʁa.pœʁ/|Il a enfilé un gant de frappeur avant de frapper.|gant de frappeur
+tiebreaker|le jeu décisif|/ʒø de.si.zif/|Elle a gagné le set au jeu décisif.|jeu décisif
+jump shot|le tir en suspension|/tiʁ ɑ̃ sys.pɑ̃.sjɔ̃/|Il a marqué sur un tir en suspension.|tir en suspension
+chin-up|la traction en supination|/tʁak.sjɔ̃ ɑ̃ sy.pi.na.sjɔ̃/|Tu peux faire une traction en supination ?|traction en supination

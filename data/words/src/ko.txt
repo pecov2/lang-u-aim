@@ -8198,3 +8198,103 @@ green room|출연자 대기실|churyeonja daegisil|게스트들은 방송 전에
 clapperboard|슬레이트|seulleiteu|그녀는 장면 전에 슬레이트를 쳤어.|슬레이트를
 stunt double|대역 스턴트|daeyeok seuteonteu|대역 스턴트 배우가 지붕에서 뛰어내렸어.|대역 스턴트
 dubbing|더빙|deobing|그 영화의 더빙은 스페인어로 했어.|더빙은
+cobbler|구두 수선공|gudu suseongong|구두 수선공이 내 부츠 굽을 고쳐 줬어.|구두 수선공이
+fishmonger|생선 장수|saengseon jangsu|생선 장수가 신선한 연어를 팔았어.|생선 장수가
+jeweler|보석상|boseoksang|보석상이 루페로 다이아몬드를 살펴봤어.|보석상이
+midwife|조산사|josansa|조산사가 아기 출산을 도왔어.|조산사가
+deckhand|갑판원|gappanwon|갑판원이 배를 부두에 묶었어.|갑판원이
+chauffeur|전속 기사|jeonsok gisa|전속 기사가 그녀를 위해 차 문을 열었어.|전속 기사가
+illustrator|일러스트레이터|illeoseuteureiteo|일러스트레이터가 그림책의 그림을 그렸어.|일러스트레이터가
+animator|애니메이터|aenimeiteo|애니메이터가 한 장면씩 손으로 그렸어.|애니메이터가
+potter|도예가|doyega|도예가가 물레 위에서 점토를 빚었어.|도예가가
+weaver|직조공|jikjogong|직조공이 베틀로 깔개를 짰어.|직조공이
+blacksmith|대장장이|daejangjangi|대장장이가 뜨거운 쇠를 망치로 두드렸어.|대장장이가
+glassblower|유리 공예가|yuri gongyega|유리 공예가가 파란 꽃병을 만들었어.|유리 공예가가
+watchmaker|시계공|sigyegong|시계공이 오래된 손목시계를 고쳤어.|시계공이
+commentator|해설자|haeseolja|골이 들어가자 해설자가 소리쳤어.|해설자가
+meteorologist|기상학자|gisanghakja|기상학자는 폭우를 예보했어.|기상학자는
+geologist|지질학자|jijilhakja|지질학자가 암석층을 조사했어.|지질학자가
+botanist|식물학자|singmulhakja|식물학자가 희귀한 꽃을 발견했어.|식물학자가
+zoologist|동물학자|dongmulhakja|동물학자는 몇 달 동안 고릴라를 관찰했어.|동물학자는
+egret|백로|baengno|백로가 논에 한 다리로 서 있었어.|백로가
+astronomer|천문학자|cheonmunhakja|천문학자가 새로운 별을 발견했어.|천문학자가
+archaeologist|고고학자|gogohakja|고고학자가 오래된 항아리를 발굴했어.|고고학자가
+historian|역사학자|yeoksahakja|역사학자가 그 성에 관한 책을 썼어.|역사학자가
+condor|콘도르|kondoreu|콘도르가 안데스 산맥 위를 높이 날았어.|콘도르가
+radiologist|영상의학과 의사|yeongsanguihakgwa uisa|영상의학과 의사가 엑스레이 사진을 봤어.|영상의학과 의사가
+chiropractor|척추 지압사|cheokchu jiapsa|척추 지압사가 내 허리 통증을 치료했어.|척추 지압사가
+beaker|비커|bikeo|물을 비커에 부어.|비커에
+test tube rack|시험관 꽂이|siheomgwan kkoji|시험관을 시험관 꽂이에 다시 꽂아.|시험관 꽂이에
+pipette|피펫|pipet|피펫으로 한 방울 넣어.|피펫으로
+petri dish|페트리 접시|peteuri jeopsi|페트리 접시에서 세균이 자랐어.|페트리 접시에서
+bunsen burner|분젠 버너|bunjen beoneo|분젠 버너에 조심해서 불을 붙여.|분젠 버너에
+fume hood|흄 후드|hyum hudeu|약품은 흄 후드 안에서 섞어.|흄 후드
+centrifuge|원심분리기|wonsimbulligi|샘플이 원심분리기 안에서 돌아가.|원심분리기
+barometer|기압계|giapgye|기압계를 보니 폭풍이 오고 있어.|기압계를
+hygrometer|습도계|seupdogye|습도계가 60퍼센트를 가리켜.|습도계가
+weather balloon|기상 관측 기구|gisang gwancheuk gigu|그들은 기상 관측 기구를 하늘로 띄웠어.|기상 관측 기구를
+anemometer|풍속계|pungsokgye|풍속계는 강풍이 불면 더 빨리 돌아.|풍속계는
+seismograph|지진계|jijingye|지진계가 작은 지진을 기록했어.|지진계가
+prism|프리즘|peurijeum|프리즘이 빛을 여러 색으로 나눴어.|프리즘이
+scalpel|수술용 메스|susullyong meseu|외과 의사가 수술용 메스를 집어 들었어.|수술용 메스를
+blood pressure cuff|혈압계 커프|hyeorapgye keopeu|간호사가 내 팔에 혈압계 커프를 감았어.|혈압계 커프를
+tongue depressor|설압자|seorapja|의사가 설압자로 내 목을 봤어.|설압자로
+inhaler|흡입기|heubipgi|그는 늘 흡입기를 가지고 다녀.|흡입기를
+hospital gown|환자복|hwanjabok|환자는 환자복으로 갈아입었어.|환자복으로
+recovery room|회복실|hoeboksil|수술 후 그녀는 회복실에서 깨어났어.|회복실에서
+maternity ward|산부인과 병동|sanbuingwa byeongdong|갓 출산한 엄마들은 산부인과 병동에서 쉬어.|산부인과 병동에서
+barracuda|꼬치고기|kkochigogi|꼬치고기는 날카로운 이빨을 가졌어.|꼬치고기는
+pill organizer|요일별 약통|yoilbyeol yaktong|그녀는 비타민을 요일별 약통에 넣어 둬.|요일별 약통에
+gauze|거즈|geojeu|간호사가 상처를 거즈로 덮었어.|거즈로
+splint|부목|bumok|의사가 그의 손가락에 부목을 댔어.|부목을
+neck brace|목 보호대|mok bohodae|사고 후 그는 목 보호대를 했어.|목 보호대를
+fjord|피오르|pioreu|우리는 노르웨이의 피오르를 배로 지나갔어.|피오르를
+mesa|메사|mesa|평평한 메사가 사막 위로 솟아 있었어.|메사가
+atoll|환초|hwancho|환초는 산호섬이 고리 모양으로 이어진 거야.|환초는
+isthmus|지협|jihyeop|좁은 지협이 두 땅을 이어 줘.|지협이
+strait|해협|haehyeop|매일 배들이 그 해협을 지나가.|해협을
+marlin|청새치|cheongsaechi|어부가 거대한 청새치를 낚았어.|청새치를
+steppe|스텝 초원|seutep chowon|말들이 넓은 스텝 초원을 달려.|스텝 초원을
+stalactite|종유석|jongyuseok|긴 종유석이 동굴 천장에 매달려 있어.|종유석이
+stalagmite|석순|seoksun|석순이 동굴 바닥에서 자라 올라와.|석순이
+sandbar|모래톱|moraetop|썰물 때 우리는 모래톱까지 걸어 나갔어.|모래톱까지
+osprey|물수리|mulsuri|물수리가 호수에서 물고기를 낚아챘어.|물수리가
+terraced field|계단식 밭|gyedansik bat|계단식 밭에서 차가 자라.|계단식 밭에서
+windbreak|방풍림|bangpungnim|줄지어 선 나무들이 방풍림 역할을 해.|방풍림
+treeline|수목한계선|sumokhangyeseon|수목한계선 위로는 바위와 눈뿐이야.|수목한계선
+mine shaft|수직 갱도|sujik gaengdo|광부들이 수직 갱도로 내려갔어.|수직 갱도로
+crescent moon|초승달|choseungdal|가느다란 초승달이 하늘에 떠 있었어.|초승달이
+black hole|블랙홀|beullaekhol|빛조차 블랙홀에서 빠져나올 수 없어.|블랙홀에서
+nebula|성운|seongun|망원경에 화려한 성운이 보였어.|성운이
+asteroid|소행성|sohaengseong|소행성이 지구 가까이를 지나갔어.|소행성이
+launch pad|발사대|balsadae|로켓이 발사대에 서 있어.|발사대에
+magpie|까치|kkachi|까치가 반짝이는 숟가락을 주웠어.|까치가
+blue jay|큰어치|keuneochi|큰어치가 울타리에 내려앉았어.|큰어치가
+pheasant|꿩|kkwong|꿩이 밭을 가로질러 달렸어.|꿩이
+wallaby|왈라비|wallabi|왈라비는 캥거루보다 작아.|왈라비는
+antelope|앤털로프|aenteollopeu|앤털로프가 풀밭을 뛰어 건너갔어.|앤털로프가
+ibex|아이벡스|aibekseu|아이벡스가 가파른 바위를 올랐어.|아이벡스가
+beluga|흰고래|huingorae|하얀 흰고래가 차가운 바다를 헤엄쳤어.|흰고래가
+hammerhead|귀상어|gwisangeo|귀상어는 넓고 납작한 머리를 가졌어.|귀상어는
+trout|송어|songeo|그는 강에서 송어를 잡았어.|송어를
+cod|대구|daegu|피시 앤 칩스는 흔히 대구로 만들어.|대구로
+halibut|넙치|neopchi|넙치는 바다 밑바닥에 납작하게 누워 있어.|넙치는
+anchovy|멸치|myeolchi|그녀는 피자에 멸치를 올렸어.|멸치를
+mackerel|고등어|godeungeo|저녁으로 고등어를 구웠어.|고등어를
+sea cucumber|해삼|haesam|해삼이 모래 위를 천천히 움직여.|해삼이
+krill|크릴|keuril|고래는 엄청난 양의 크릴을 먹어.|크릴을
+plankton|플랑크톤|peullangkeuton|작은 플랑크톤이 바다를 떠다녀.|플랑크톤이
+stag beetle|사슴벌레|saseumbeolle|남자아이가 숲에서 사슴벌레를 잡았어.|사슴벌레를
+manta ray|쥐가오리|jwigaori|거대한 쥐가오리가 다이버들 곁을 미끄러지듯 지나갔어.|쥐가오리가
+tarantula|타란툴라|tarantulla|털이 숭숭한 타란툴라가 통나무 위를 기어갔어.|타란툴라가
+leech|거머리|geomeori|연못에서 거머리가 그의 다리에 달라붙었어.|거머리가
+python|비단뱀|bidanbaem|비단뱀이 나뭇가지를 휘감았어.|비단뱀이
+rattlesnake|방울뱀|bangulbaem|방울뱀이 꼬리를 흔드는 소리가 들렸어.|방울뱀이
+soundtrack|사운드트랙|saundeuteuraek|그 영화의 사운드트랙이 정말 좋아.|사운드트랙이
+sound effect|효과음|hyogwaeum|천둥 효과음을 넣었어.|효과음을
+voice actor|성우|seongu|성우가 만화 영화 대사를 녹음했어.|성우가
+animation studio|애니메이션 스튜디오|aenimeisyeon seutyudio|그녀는 도쿄의 애니메이션 스튜디오에서 일해.|애니메이션 스튜디오에서
+batting glove|배팅 장갑|baeting janggap|그는 치기 전에 배팅 장갑을 꼈어.|배팅 장갑을
+tiebreaker|타이브레이크|taibeureikeu|그녀는 타이브레이크에서 세트를 따냈어.|타이브레이크에서
+jump shot|점프슛|jeompeusyut|그는 점프슛으로 득점했어.|점프슛으로
+chin-up|턱걸이|teokgeori|턱걸이 한 번 할 수 있어?|턱걸이

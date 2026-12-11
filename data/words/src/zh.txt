@@ -8198,3 +8198,103 @@ green room|演员休息室|yǎnyuán xiūxishì|嘉宾们在节目开始前在�
 clapperboard|场记板|chǎngjìbǎn|她在拍摄前打了一下场记板。|场记板
 stunt double|替身演员|tìshēn yǎnyuán|替身演员从屋顶跳了下来。|替身演员
 dubbing|配音|pèiyīn|那部电影是用西班牙语配音的。|配音
+cobbler|修鞋匠|xiūxiéjiàng|修鞋匠修好了我靴子的鞋跟。|修鞋匠
+fishmonger|鱼贩|yúfàn|鱼贩卖给我新鲜的三文鱼。|鱼贩
+jeweler|珠宝商|zhūbǎoshāng|珠宝商用放大镜检查钻石。|珠宝商
+midwife|助产士|zhùchǎnshì|助产士帮忙接生了宝宝。|助产士
+deckhand|甲板水手|jiǎbǎn shuǐshǒu|甲板水手把船系在码头上。|甲板水手
+chauffeur|专职司机|zhuānzhí sījī|专职司机为她打开了车门。|专职司机
+illustrator|插画师|chāhuàshī|插画师为童书画了插图。|插画师
+animator|动画师|dònghuàshī|动画师一帧一帧地手绘。|动画师
+potter|陶艺家|táoyìjiā|陶艺家在转盘上捏塑黏土。|陶艺家
+weaver|织工|zhīgōng|织工用织布机织了一块地毯。|织工
+blacksmith|铁匠|tiějiang|铁匠用锤子敲打烧红的铁。|铁匠
+glassblower|吹玻璃工|chuī bōli gōng|吹玻璃工做了一个蓝色花瓶。|吹玻璃工
+watchmaker|钟表匠|zhōngbiǎojiàng|钟表匠修好了那块旧手表。|钟表匠
+commentator|解说员|jiěshuōyuán|进球时解说员大叫起来。|解说员
+meteorologist|气象学家|qìxiàng xuéjiā|气象学家预报会有大雨。|气象学家
+geologist|地质学家|dìzhì xuéjiā|地质学家研究了岩层。|地质学家
+botanist|植物学家|zhíwù xuéjiā|植物学家发现了一朵稀有的花。|植物学家
+zoologist|动物学家|dòngwù xuéjiā|动物学家观察了大猩猩好几个月。|动物学家
+egret|白鹭|báilù|一只白鹭单脚站在稻田里。|白鹭
+astronomer|天文学家|tiānwén xuéjiā|天文学家发现了一颗新星。|天文学家
+archaeologist|考古学家|kǎogǔ xuéjiā|考古学家挖出了一个古老的罐子。|考古学家
+historian|历史学家|lìshǐ xuéjiā|历史学家写了一本关于那座城堡的书。|历史学家
+condor|秃鹰|tūyīng|秃鹰在安第斯山脉上空高飞。|秃鹰
+radiologist|放射科医生|fàngshèkē yīshēng|放射科医生看了X光片。|放射科医生
+chiropractor|脊椎按摩师|jǐzhuī ànmóshī|脊椎按摩师治疗了我的腰痛。|脊椎按摩师
+beaker|烧杯|shāobēi|把水倒进烧杯里。|烧杯
+test tube rack|试管架|shìguǎnjià|把试管放回试管架上。|试管架
+pipette|移液管|yíyèguǎn|用移液管加一滴。|移液管
+petri dish|培养皿|péiyǎngmǐn|细菌在培养皿里繁殖了。|培养皿
+bunsen burner|本生灯|běnshēngdēng|小心点燃本生灯。|本生灯
+fume hood|通风橱|tōngfēngchú|在通风橱里混合化学品。|通风橱
+centrifuge|离心机|líxīnjī|样本在离心机里旋转。|离心机
+barometer|气压计|qìyājì|气压计显示暴风雨要来了。|气压计
+hygrometer|湿度计|shīdùjì|湿度计显示百分之六十。|湿度计
+weather balloon|气象气球|qìxiàng qìqiú|他们把气象气球放上了天空。|气象气球
+anemometer|风速计|fēngsùjì|风大时风速计转得更快。|风速计
+seismograph|地震仪|dìzhènyí|地震仪记录到了一次小地震。|地震仪
+prism|棱镜|léngjìng|棱镜把光分成了多种颜色。|棱镜
+scalpel|手术刀|shǒushùdāo|外科医生拿起了手术刀。|手术刀
+blood pressure cuff|血压计袖带|xuèyājì xiùdài|护士把血压计袖带绑在我胳膊上。|血压计袖带
+tongue depressor|压舌板|yāshébǎn|医生用压舌板看我的喉咙。|压舌板
+inhaler|吸入器|xīrùqì|他总是随身带着吸入器。|吸入器
+hospital gown|病号服|bìnghàofú|病人换上了病号服。|病号服
+recovery room|恢复室|huīfùshì|手术后她在恢复室醒来。|恢复室
+maternity ward|产科病房|chǎnkē bìngfáng|刚生完孩子的妈妈们在产科病房休息。|产科病房
+barracuda|梭鱼|suōyú|梭鱼长着锋利的牙齿。|梭鱼
+pill organizer|分药盒|fēnyàohé|她把维生素放在分药盒里。|分药盒
+gauze|纱布|shābù|护士用纱布盖住了伤口。|纱布
+splint|夹板|jiābǎn|医生给他的手指上了夹板。|夹板
+neck brace|颈托|jǐngtuō|事故后他戴着颈托。|颈托
+fjord|峡湾|xiáwān|我们乘船穿过了挪威的峡湾。|峡湾
+mesa|平顶山|píngdǐngshān|一座平顶山耸立在沙漠之上。|平顶山
+atoll|环礁|huánjiāo|环礁是由珊瑚岛围成的环。|环礁
+isthmus|地峡|dìxiá|一条狭窄的地峡连接着两块陆地。|地峡
+strait|海峡|hǎixiá|每天都有船只通过那个海峡。|海峡
+marlin|枪鱼|qiāngyú|渔夫钓到了一条巨大的枪鱼。|枪鱼
+steppe|草原带|cǎoyuándài|马群奔跑在广阔的草原带上。|草原带
+stalactite|钟乳石|zhōngrǔshí|一根长长的钟乳石挂在洞顶。|钟乳石
+stalagmite|石笋|shísǔn|石笋从洞底向上生长。|石笋
+sandbar|沙洲|shāzhōu|退潮时我们走到了沙洲上。|沙洲
+osprey|鹗|è|一只鹗从湖里抓起了一条鱼。|鹗
+terraced field|梯田|tītián|梯田上种着茶树。|梯田
+windbreak|防风林|fángfēnglín|一排树起到了防风林的作用。|防风林
+treeline|林木线|línmùxiàn|林木线以上只有岩石和积雪。|林木线
+mine shaft|矿井|kuàngjǐng|矿工们下到了矿井里。|矿井
+crescent moon|月牙|yuèyá|一弯细细的月牙挂在天上。|月牙
+black hole|黑洞|hēidòng|连光都逃不出黑洞。|黑洞
+nebula|星云|xīngyún|望远镜里出现了一片绚丽的星云。|星云
+asteroid|小行星|xiǎoxíngxīng|一颗小行星从地球附近经过。|小行星
+launch pad|发射台|fāshètái|火箭立在发射台上。|发射台
+magpie|喜鹊|xǐquè|一只喜鹊叼起了一把亮晶晶的勺子。|喜鹊
+blue jay|冠蓝鸦|guānlányā|一只冠蓝鸦落在篱笆上。|冠蓝鸦
+pheasant|野鸡|yějī|一只野鸡跑过了田地。|野鸡
+wallaby|沙袋鼠|shādàishǔ|沙袋鼠比袋鼠小。|沙袋鼠
+antelope|羚羊|língyáng|一只羚羊跳跃着穿过草地。|羚羊
+ibex|北山羊|běishānyáng|一只北山羊爬上了陡峭的岩石。|北山羊
+beluga|白鲸|báijīng|一头白鲸在冰冷的海里游。|白鲸
+hammerhead|双髻鲨|shuāngjìshā|双髻鲨的头又宽又扁。|双髻鲨
+trout|鳟鱼|zūnyú|他在河里钓到了一条鳟鱼。|鳟鱼
+cod|鳕鱼|xuěyú|炸鱼薯条通常是用鳕鱼做的。|鳕鱼
+halibut|大比目鱼|dàbǐmùyú|大比目鱼平躺在海底。|大比目鱼
+anchovy|凤尾鱼|fèngwěiyú|她在披萨上放了凤尾鱼。|凤尾鱼
+mackerel|鲭鱼|qīngyú|我们晚饭烤了鲭鱼。|鲭鱼
+sea cucumber|海参|hǎishēn|海参在沙子上慢慢移动。|海参
+krill|磷虾|línxiā|鲸鱼吃大量的磷虾。|磷虾
+plankton|浮游生物|fúyóu shēngwù|微小的浮游生物在海洋中漂浮。|浮游生物
+stag beetle|锹形虫|qiāoxíngchóng|男孩在树林里抓到了一只锹形虫。|锹形虫
+manta ray|蝠鲼|fúfèn|一只巨大的蝠鲼从潜水员身边滑过。|蝠鲼
+tarantula|狼蛛|lángzhū|一只毛茸茸的狼蛛在木头上爬。|狼蛛
+leech|水蛭|shuǐzhì|在池塘里一条水蛭叮在了他的腿上。|水蛭
+python|蟒蛇|mǎngshé|蟒蛇缠在了树枝上。|蟒蛇
+rattlesnake|响尾蛇|xiǎngwěishé|我们听到响尾蛇在摇尾巴。|响尾蛇
+soundtrack|原声音乐|yuánshēng yīnyuè|我很喜欢那部电影的原声音乐。|原声音乐
+sound effect|音效|yīnxiào|他们加了打雷的音效。|音效
+voice actor|配音演员|pèiyīn yǎnyuán|配音演员为动画片录了台词。|配音演员
+animation studio|动画工作室|dònghuà gōngzuòshì|她在东京的一家动画工作室工作。|动画工作室
+batting glove|击球手套|jīqiú shǒutào|他击球前戴上了击球手套。|击球手套
+tiebreaker|抢七局|qiǎngqījú|她在抢七局中赢下了这一盘。|抢七局
+jump shot|跳投|tiàotóu|他用跳投得了分。|跳投
+chin-up|反手引体向上|fǎnshǒu yǐntǐ xiàngshàng|你能做一个反手引体向上吗?|反手引体向上
