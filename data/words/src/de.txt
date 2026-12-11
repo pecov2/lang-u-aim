@@ -8398,3 +8398,103 @@ komodo dragon|der Komodowaran|/koˈmoːdovaˌʁaːn/|Der Komodowaran ist die gr�
 dung beetle|der Mistkäfer|/ˈmɪstˌkɛːfɐ/|Ein Mistkäfer rollte eine Kugel über den Sand.|Mistkäfer
 water strider|der Wasserläufer|/ˈvasɐˌlɔɪ̯fɐ/|Ein Wasserläufer glitt über den Teich.|Wasserläufer
 sea snake|die Seeschlange|/ˈzeːˌʃlaŋə/|Eine gestreifte Seeschlange schwamm nahe dem Riff.|Seeschlange
+brake pedal|das Bremspedal|/ˈbʁɛmspeˌdaːl/|Tritt sanft auf das Bremspedal.|Bremspedal
+airbag|der Airbag|/ˈɛːɐ̯bɛk/|Der Airbag ging beim Unfall auf.|Airbag
+tailpipe|das Auspuffrohr|/ˈaʊ̯spʊfˌʁoːɐ̯/|Aus dem Auspuffrohr kam Rauch.|Auspuffrohr
+fender|der Kotflügel|/ˈkoːtˌflyːɡl̩/|Das Auto hat eine Delle im vorderen Kotflügel.|Kotflügel
+tow hitch|die Anhängerkupplung|/ˈanhɛŋɐˌkʊplʊŋ/|Häng den Anhänger an die Anhängerkupplung.|Anhängerkupplung
+spark plug|die Zündkerze|/ˈt͡sʏntˌkɛʁt͡sə/|Der Mechaniker wechselte eine Zündkerze.|Zündkerze
+dipstick|der Ölmessstab|/ˈøːlmɛsˌʃtaːp/|Prüf das Öl mit dem Ölmessstab.|Ölmessstab
+lug nut|die Radmutter|/ˈʁaːtˌmʊtɐ/|Lös jede Radmutter, bevor du das Auto anhebst.|Radmutter
+fog lights|die Nebelscheinwerfer|/ˈneːbl̩ˌʃaɪ̯nvɛʁfɐ/|Schalte bei dichtem Nebel die Nebelscheinwerfer ein.|Nebelscheinwerfer
+cruise control|der Tempomat|/tɛmpoˈmaːt/|Er nutzte auf der Autobahn den Tempomat.|Tempomat
+convertible|das Cabrio|/ˈkaːbʁi̯o/|Sie fuhren in einem roten Cabrio die Küste entlang.|Cabrio
+hatchback|das Schrägheckauto|/ˈʃʁɛːkhɛkˌʔaʊ̯to/|Ein Schrägheckauto ist leicht in der Stadt zu parken.|Schrägheckauto
+minivan|der Minivan|/ˈmɪnivɛn/|Die sechsköpfige Familie fährt einen Minivan.|Minivan
+station wagon|der Kombi|/ˈkɔmbi/|Wir luden die Campingsachen in den Kombi.|Kombi
+limousine|die Limousine|/limuˈziːnə/|Eine lange Limousine wartete vor dem Hotel.|Limousine
+sidecar|der Beiwagen|/ˈbaɪ̯ˌvaːɡn̩/|Der Hund fuhr im Beiwagen des Motorrads mit.|Beiwagen
+tandem bicycle|das Tandem|/ˈtandɛm/|Das Paar fuhr mit dem Tandem um den See.|Tandem
+hoverboard|das Hoverboard|/ˈhɔvɐbɔːɐ̯t/|Der Junge glitt auf einem Hoverboard durch den Flur.|Hoverboard
+crampons|die Steigeisen|/ˈʃtaɪ̯kˌʔaɪ̯zn̩/|Er schnallte die Steigeisen an, um übers Eis zu gehen.|Steigeisen
+colonnade|der Säulengang|/ˈzɔɪ̯lənˌɡaŋ/|Wir gingen unter dem langen Säulengang.|Säulengang
+steeple|die Kirchturmspitze|/ˈkɪʁçtʊʁmˌʃpɪt͡sə/|Die Kirchturmspitze ragt über das Dorf.|Kirchturmspitze
+turret|das Türmchen|/ˈtʏʁmçən/|Die Burg hat an jeder Ecke ein Türmchen.|Türmchen
+gargoyle|der Wasserspeier|/ˈvasɐˌʃpaɪ̯ɐ/|Ein steinerner Wasserspeier sitzt auf dem Dach des Doms.|Wasserspeier
+gable|der Giebel|/ˈɡiːbl̩/|Im Giebel ist ein rundes Fenster.|Giebel
+eaves|die Dachtraufe|/ˈdaxˌtʁaʊ̯fə/|Vögel bauten ein Nest unter der Dachtraufe.|Dachtraufe
+chimney sweep|der Schornsteinfeger|/ˈʃɔʁnʃtaɪ̯nˌfeːɡɐ/|Der Schornsteinfeger stieg aufs Dach.|Schornsteinfeger
+downspout|das Fallrohr|/ˈfalˌʁoːɐ̯/|Das Regenwasser läuft durch das Fallrohr.|Fallrohr
+mudroom|der Schmutzraum|/ˈʃmʊt͡sˌʁaʊ̯m/|Lass die schmutzigen Stiefel im Schmutzraum.|Schmutzraum
+walk-in closet|der begehbare Kleiderschrank|/bəˈɡeːbaːʁə ˈklaɪ̯dɐˌʃʁaŋk/|Das Schlafzimmer hat einen großen begehbaren Kleiderschrank.|begehbaren Kleiderschrank
+sunroom|der Wintergarten|/ˈvɪntɐˌɡaʁtn̩/|Im Wintergarten wachsen die Pflanzen gut.|Wintergarten
+baseboard|die Fußleiste|/ˈfuːsˌlaɪ̯stə/|Entlang der Fußleiste sammelt sich Staub.|Fußleiste
+parquet|das Parkett|/paʁˈkɛt/|Die alte Bibliothek hat ein schönes Parkett.|Parkett
+zip line|die Seilrutsche|/ˈzaɪ̯lˌʁʊtʃə/|Wir überquerten das Tal mit der Seilrutsche.|Seilrutsche
+townhouse|das Reihenhaus|/ˈʁaɪ̯ənˌhaʊ̯s/|Sie mieten ein dreistöckiges Reihenhaus.|Reihenhaus
+mansion|die Villa|/ˈvɪla/|Der Schauspieler wohnt in einer riesigen Villa.|Villa
+ski wax|das Skiwachs|/ˈʃiːˌvaks/|Trag Skiwachs auf die Unterseite der Skier auf.|Skiwachs
+toilet tank|der Spülkasten|/ˈʃpyːlˌkastn̩/|Der Spülkasten füllt sich mit Wasser.|Spülkasten
+bidet|das Bidet|/biˈdeː/|Das Hotelbad hat ein Bidet.|Bidet
+shower caddy|das Duschregal|/ˈdʊʃʁeˌɡaːl/|Stell das Shampoo ins Duschregal.|Duschregal
+loofah|der Luffaschwamm|/ˈlʊfaˌʃvam/|Sie schrubbte sich den Rücken mit einem Luffaschwamm.|Luffaschwamm
+pumice stone|der Bimsstein|/ˈbɪmsˌʃtaɪ̯n/|Reib deine Fersen mit dem Bimsstein.|Bimsstein
+cuticle|die Nagelhaut|/ˈnaːɡl̩ˌhaʊ̯t/|Schieb die Nagelhaut zurück, bevor du lackierst.|Nagelhaut
+aftershave|das Rasierwasser|/ʁaˈziːɐ̯ˌvasɐ/|Er trug etwas Rasierwasser auf.|Rasierwasser
+retainer|der Retainer|/ʁiˈteːnɐ/|Nach der Zahnspange trägt sie nachts einen Retainer.|Retainer
+makeup brush|der Make-up-Pinsel|/meːkˈʔap ˌpɪnzl̩/|Trag den Puder mit einem weichen Make-up-Pinsel auf.|Make-up-Pinsel
+eyeliner|der Eyeliner|/ˈaɪ̯laɪ̯nɐ/|Sie zog mit schwarzem Eyeliner eine feine Linie.|Eyeliner
+compact mirror|der Taschenspiegel|/ˈtaʃn̩ˌʃpiːɡl̩/|Sie prüfte ihren Lippenstift im Taschenspiegel.|Taschenspiegel
+allen key|der Inbusschlüssel|/ˈɪnbʊsˌʃlʏsl̩/|Für dieses Regal brauchst du einen Inbusschlüssel.|Inbusschlüssel
+sledgehammer|der Vorschlaghammer|/ˈfoːɐ̯ʃlaːkˌhamɐ/|Er riss die Wand mit einem Vorschlaghammer ein.|Vorschlaghammer
+pickaxe|die Spitzhacke|/ˈʃpɪt͡sˌhakə/|Der Bergmann schlug mit der Spitzhacke auf den Fels.|Spitzhacke
+caulk gun|die Kartuschenpistole|/kaʁˈtʊʃn̩pɪsˌtoːlə/|Dichte die Fuge an der Wanne mit der Kartuschenpistole ab.|Kartuschenpistole
+utility knife|das Teppichmesser|/ˈtɛpɪçˌmɛsɐ/|Schneid den Karton mit dem Teppichmesser.|Teppichmesser
+carabiner|der Karabiner|/kaʁaˈbiːnɐ/|Hak das Seil mit einem Karabiner am Gurt ein.|Karabiner
+weatherstrip|das Dichtungsband|/ˈdɪçtʊŋsˌbant/|Kleb ein Dichtungsband um die Tür gegen Zugluft.|Dichtungsband
+cinder block|der Betonstein|/beˈtɔŋˌʃtaɪ̯n/|Die Mauer ist aus Betonsteinen gebaut.|Betonsteinen
+asphalt|der Asphalt|/asˈfalt/|Die Arbeiter verteilten heißen Asphalt auf der Straße.|Asphalt
+grout|die Fugenmasse|/ˈfuːɡn̩ˌmasə/|Reinige die Fugenmasse zwischen den Fliesen.|Fugenmasse
+ladder rung|die Leitersprosse|/ˈlaɪ̯tɐˌʃpʁɔsə/|Eine Leitersprosse ist kaputt.|Leitersprosse
+soldering iron|der Lötkolben|/ˈløːtˌkɔlbn̩/|Er reparierte das Kabel mit dem Lötkolben.|Lötkolben
+water filter|der Wasserfilter|/ˈvasɐˌfɪltɐ/|Wir tranken Bachwasser durch einen Wasserfilter.|Wasserfilter
+trailhead|der Wanderparkplatz|/ˈvandɐpaʁkˌplat͡s/|Treffen wir uns um sieben am Wanderparkplatz.|Wanderparkplatz
+switchback|die Serpentinen|/zɛʁpɛnˈtiːnən/|Der Pfad steigt in Serpentinen den Hügel hinauf.|Serpentinen
+cairn|das Steinmännchen|/ˈʃtaɪ̯nˌmɛnçən/|Ein Steinmännchen markiert den Weg über die Felsen.|Steinmännchen
+s'more|das S'more|/smɔːɐ̯/|Wir machten am Lagerfeuer ein S'more.|S'more
+bear spray|das Bärenspray|/ˈbɛːʁənˌʃpʁeː/|Nimm beim Wandern im Wald Bärenspray mit.|Bärenspray
+gym bag|die Sporttasche|/ˈʃpɔʁtˌtaʃə/|Er hat sein Handtuch in der Sporttasche.|Sporttasche
+marina|der Jachthafen|/ˈjaxtˌhaːfn̩/|Im Jachthafen liegen Dutzende Jachten.|Jachthafen
+catamaran|der Katamaran|/katamaˈʁaːn/|Wir segelten mit einem Katamaran zur Insel.|Katamaran
+water ski|der Wasserski|/ˈvasɐˌʃiː/|Sie stand hinter dem Boot auf dem Wasserski.|Wasserski
+wakeboard|das Wakeboard|/ˈveːkbɔːɐ̯t/|Er sprang mit dem Wakeboard über die Welle.|Wakeboard
+surf wax|das Surfwachs|/ˈsœːɐ̯fˌvaks/|Reib Surfwachs auf das Brett, damit du nicht rutschst.|Surfwachs
+boogie board|das Bodyboard|/ˈbɔdibɔːɐ̯t/|Die Kinder ritten mit dem Bodyboard auf den Wellen.|Bodyboard
+party popper|der Partyknaller|/ˈpaːɐ̯tiˌknalɐ/|Um Mitternacht zogen wir am Partyknaller.|Partyknaller
+beach bag|die Strandtasche|/ˈʃtʁantˌtaʃə/|Pack die Sonnencreme in die Strandtasche.|Strandtasche
+ice axe|der Eispickel|/ˈaɪ̯sˌpɪkl̩/|Der Bergsteiger rammte den Eispickel in den Schnee.|Eispickel
+snowshoes|die Schneeschuhe|/ˈʃneːˌʃuːə/|Wir gingen mit Schneeschuhen durch den tiefen Schnee.|Schneeschuhen
+ski lodge|die Skihütte|/ˈʃiːˌhʏtə/|Nach dem Skifahren wärmten wir uns in der Skihütte auf.|Skihütte
+snowblower|die Schneefräse|/ˈʃneːˌfʁɛːzə/|Er räumte die Einfahrt mit der Schneefräse.|Schneefräse
+tire chains|die Schneeketten|/ˈʃneːˌkɛtn̩/|Du brauchst Schneeketten, um auf den Berg zu fahren.|Schneeketten
+rock salt|das Streusalz|/ˈʃtʁɔɪ̯ˌzalt͡s/|Streu Streusalz auf die vereisten Stufen.|Streusalz
+avalanche|die Lawine|/laˈviːnə/|Die Lawine begrub die Straße unter Schnee.|Lawine
+landslide|der Erdrutsch|/ˈeːɐ̯tˌʁʊtʃ/|Der Starkregen löste einen Erdrutsch aus.|Erdrutsch
+frostbite|die Erfrierung|/ɛɐ̯ˈfʁiːʁʊŋ/|Bedeck deine Finger, um eine Erfrierung zu vermeiden.|Erfrierung
+thermal underwear|die Thermounterwäsche|/ˈtɛʁmoˌʔʊntɐvɛʃə/|Zieh Thermounterwäsche unter die Skikleidung.|Thermounterwäsche
+wool socks|die Wollsocken|/ˈvɔlˌzɔkn̩/|Wollsocken halten die Füße warm.|Wollsocken
+hand warmer|der Handwärmer|/ˈhantˌvɛʁmɐ/|Sie hatte einen Handwärmer in der Tasche.|Handwärmer
+firewood|das Brennholz|/ˈbʁɛnˌhɔlt͡s/|Stapel das Brennholz neben der Tür.|Brennholz
+kindling|das Anmachholz|/ˈanmaxˌhɔlt͡s/|Mach das Feuer mit trockenem Anmachholz an.|Anmachholz
+bellows|der Blasebalg|/ˈblaːzəˌbalk/|Fach das Feuer mit dem Blasebalg an.|Blasebalg
+teddy bear|der Teddybär|/ˈtɛdiˌbɛːɐ̯/|Das Kind umarmte seinen Teddybär.|Teddybär
+jack-in-the-box|der Springteufel|/ˈʃpʁɪŋˌtɔɪ̯fl̩/|Ein Clown sprang aus dem Springteufel.|Springteufel
+slinky|die Treppenspirale|/ˈtʁɛpn̩ʃpiˌʁaːlə/|Die Treppenspirale lief von selbst die Treppe hinunter.|Treppenspirale
+rubik's cube|der Zauberwürfel|/ˈt͡saʊ̯bɐˌvʏʁfl̩/|Er löste den Zauberwürfel in einer Minute.|Zauberwürfel
+tic-tac-toe|das Tic-Tac-Toe|/tɪk tak toː/|Wir spielten Tic-Tac-Toe auf einer Serviette.|Tic-Tac-Toe
+monkey bars|das Hangelgerüst|/ˈhaŋl̩ɡəˌʁʏst/|Die Kinder hangelten sich über das Hangelgerüst.|Hangelgerüst
+bouncy castle|die Hüpfburg|/ˈhʏpfˌbʊʁk/|Die Kinder sprangen auf der Hüpfburg.|Hüpfburg
+piñata|die Piñata|/pɪnˈjaːta/|Süßigkeiten fielen heraus, als die Piñata zerbrach.|Piñata
+party favor|das Gastgeschenk|/ˈɡastɡəˌʃɛŋk/|Jeder Gast nahm ein Gastgeschenk mit nach Hause.|Gastgeschenk
+streamer|die Luftschlange|/ˈlʊftˌʃlaŋə/|Wir hängten eine Luftschlange an die Decke.|Luftschlange
+balloon arch|der Ballonbogen|/baˈlɔŋˌboːɡn̩/|Die Gäste gingen durch den Ballonbogen.|Ballonbogen

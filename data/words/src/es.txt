@@ -8398,3 +8398,103 @@ komodo dragon|el dragón de Komodo|/dɾaˈɣon de koˈmo.ðo/|El dragón de Komo
 dung beetle|el escarabajo pelotero|/es.ka.ɾaˈβa.xo pe.loˈte.ɾo/|Un escarabajo pelotero rodaba una bola por la arena.|escarabajo pelotero
 water strider|el zapatero de agua|/θa.paˈte.ɾo ðe ˈa.ɣwa/|Un zapatero de agua patinaba sobre el estanque.|zapatero de agua
 sea snake|la serpiente marina|/seɾˈpjen.te maˈɾi.na/|Una serpiente marina rayada nadaba cerca del arrecife.|serpiente marina
+brake pedal|el pedal de freno|/peˈðal de ˈfɾe.no/|Pisa el pedal de freno con suavidad.|pedal de freno
+airbag|el airbag|/ˈeɾ.βaɣ/|El airbag se abrió en el choque.|airbag
+tailpipe|el tubo de escape|/ˈtu.βo ðe esˈka.pe/|Salió humo del tubo de escape.|tubo de escape
+fender|el guardabarros|/ɡwaɾ.ðaˈβa.ros/|El coche tiene una abolladura en el guardabarros delantero.|guardabarros
+tow hitch|el enganche de remolque|/eŋˈɡan.t͡ʃe ðe reˈmol.ke/|Engancha el remolque al enganche de remolque.|enganche de remolque
+spark plug|la bujía|/buˈxi.a/|El mecánico cambió una bujía.|bujía
+dipstick|la varilla del aceite|/baˈɾi.ʎa ðel aˈθej.te/|Revisa el aceite con la varilla del aceite.|varilla del aceite
+lug nut|la tuerca de rueda|/ˈtweɾ.ka ðe ˈrwe.ða/|Afloja cada tuerca de rueda antes de levantar el coche.|tuerca de rueda
+fog lights|los faros antiniebla|/ˈfa.ɾos an.tiˈnje.βla/|Enciende los faros antiniebla con niebla espesa.|faros antiniebla
+cruise control|el control de crucero|/konˈtɾol de kɾuˈθe.ɾo/|Usó el control de crucero en la autopista.|control de crucero
+convertible|el descapotable|/des.ka.poˈta.βle/|Recorrieron la costa en un descapotable rojo.|descapotable
+hatchback|el utilitario de cinco puertas|/u.ti.liˈta.ɾjo ðe ˈθiŋ.ko ˈpweɾ.tas/|Un utilitario de cinco puertas es fácil de aparcar.|utilitario de cinco puertas
+minivan|el monovolumen|/mo.no.βoˈlu.men/|La familia de seis viaja en monovolumen.|monovolumen
+station wagon|el coche familiar|/ˈko.t͡ʃe fa.miˈljaɾ/|Cargamos el equipo de camping en el coche familiar.|coche familiar
+limousine|la limusina|/li.muˈsi.na/|Una limusina larga esperaba fuera del hotel.|limusina
+sidecar|el sidecar|/siðeˈkaɾ/|El perro iba en el sidecar de la moto.|sidecar
+tandem bicycle|la bicicleta tándem|/bi.θiˈkle.ta ˈtan.dem/|La pareja recorrió el lago en bicicleta tándem.|bicicleta tándem
+hoverboard|el patinete de autoequilibrio|/pa.tiˈne.te ðe aw.to.e.kiˈli.βɾjo/|El niño se deslizó por el pasillo en un patinete de autoequilibrio.|patinete de autoequilibrio
+crampons|los crampones|/kɾamˈpo.nes/|Se puso los crampones para caminar sobre el hielo.|crampones
+colonnade|la columnata|/ko.lumˈna.ta/|Caminamos bajo la larga columnata.|columnata
+steeple|el campanario puntiagudo|/kam.paˈna.ɾjo pun.tjaˈɣu.ðo/|El campanario puntiagudo se alza sobre el pueblo.|campanario puntiagudo
+turret|el torreón|/to.reˈon/|El castillo tiene un torreón en cada esquina.|torreón
+gargoyle|la gárgola|/ˈɡaɾ.ɣo.la/|Una gárgola de piedra está en el tejado de la catedral.|gárgola
+gable|el hastial|/asˈtjal/|Hay una ventana redonda en el hastial.|hastial
+eaves|el alero|/aˈle.ɾo/|Los pájaros anidaron bajo el alero.|alero
+chimney sweep|el deshollinador|/de.so.ʎi.naˈðoɾ/|El deshollinador subió al tejado.|deshollinador
+downspout|la bajante|/baˈxan.te/|El agua de lluvia baja por la bajante.|bajante
+mudroom|el cuarto de botas|/ˈkwaɾ.to ðe ˈβo.tas/|Deja las botas sucias en el cuarto de botas.|cuarto de botas
+walk-in closet|el vestidor|/bes.tiˈðoɾ/|El dormitorio tiene un vestidor grande.|vestidor
+sunroom|el solárium|/soˈla.ɾjum/|Las plantas crecen bien en el solárium.|solárium
+baseboard|el zócalo|/ˈθo.ka.lo/|El polvo se acumula a lo largo del zócalo.|zócalo
+parquet|el parqué|/paɾˈke/|La vieja biblioteca tiene un parqué precioso.|parqué
+zip line|la tirolina|/ti.ɾoˈli.na/|Cruzamos el valle en tirolina.|tirolina
+townhouse|la casa adosada|/ˈka.sa a.ðoˈsa.ða/|Alquilan una casa adosada de tres plantas.|casa adosada
+mansion|la mansión|/manˈsjon/|El actor vive en una enorme mansión.|mansión
+ski wax|la cera para esquís|/ˈθe.ɾa ˈpa.ɾa esˈkis/|Pon cera para esquís en la base de los esquís.|cera para esquís
+toilet tank|la cisterna del váter|/θisˈteɾ.na ðel ˈba.teɾ/|La cisterna del váter se está llenando.|cisterna del váter
+bidet|el bidé|/biˈðe/|El baño del hotel tiene un bidé.|bidé
+shower caddy|el estante de ducha|/esˈtan.te ðe ˈðu.t͡ʃa/|Deja el champú en el estante de ducha.|estante de ducha
+loofah|la esponja vegetal|/esˈpon.xa βe.xeˈtal/|Se frotó la espalda con una esponja vegetal.|esponja vegetal
+pumice stone|la piedra pómez|/ˈpje.ðɾa ˈpo.meθ/|Frótate los talones con la piedra pómez.|piedra pómez
+cuticle|la cutícula|/kuˈti.ku.la/|Empuja la cutícula antes de pintarte las uñas.|cutícula
+aftershave|la loción para después del afeitado|/loˈθjon ˈpa.ɾa ðesˈpwes ðel a.fejˈta.ðo/|Se echó loción para después del afeitado.|loción para después del afeitado
+retainer|el retenedor dental|/re.te.neˈðoɾ ðenˈtal/|Tras quitarse los brackets, usa un retenedor dental por la noche.|retenedor dental
+makeup brush|la brocha de maquillaje|/ˈbɾo.t͡ʃa ðe ma.kiˈʎa.xe/|Aplica los polvos con una brocha de maquillaje suave.|brocha de maquillaje
+eyeliner|el delineador de ojos|/de.li.ne.aˈðoɾ ðe ˈo.xos/|Trazó una línea fina con el delineador de ojos negro.|delineador de ojos
+compact mirror|el espejo de bolsillo|/esˈpe.xo ðe βolˈsi.ʎo/|Se miró el pintalabios en el espejo de bolsillo.|espejo de bolsillo
+allen key|la llave Allen|/ˈʎa.βe ˈa.len/|Necesitas una llave Allen para montar esta estantería.|llave Allen
+sledgehammer|el marro|/ˈma.ro/|Rompió la pared con un marro.|marro
+pickaxe|el pico de minero|/ˈpi.ko ðe miˈne.ɾo/|El minero golpeó la roca con el pico de minero.|pico de minero
+caulk gun|la pistola de sellador|/pisˈto.la ðe se.ʎaˈðoɾ/|Sella la junta de la bañera con la pistola de sellador.|pistola de sellador
+utility knife|el cúter|/ˈku.teɾ/|Corta el cartón con el cúter.|cúter
+carabiner|el mosquetón|/mos.keˈton/|Engancha la cuerda al arnés con un mosquetón.|mosquetón
+weatherstrip|el burlete|/buɾˈle.te/|Pon un burlete alrededor de la puerta para evitar corrientes.|burlete
+cinder block|el bloque de hormigón|/ˈblo.ke ðe oɾ.miˈɣon/|El muro está hecho de bloques de hormigón.|bloques de hormigón
+asphalt|el asfalto|/asˈfal.to/|Los obreros extendieron asfalto caliente en la calle.|asfalto
+grout|la lechada|/leˈt͡ʃa.ða/|Limpia la lechada entre los azulejos.|lechada
+ladder rung|el peldaño de la escalera|/pelˈda.ɲo ðe la es.kaˈle.ɾa/|Un peldaño de la escalera está roto.|peldaño de la escalera
+soldering iron|el soldador de estaño|/sol.daˈðoɾ ðe esˈta.ɲo/|Arregló el cable con el soldador de estaño.|soldador de estaño
+water filter|el filtro de agua|/ˈfil.tɾo ðe ˈa.ɣwa/|Bebimos agua del arroyo con un filtro de agua.|filtro de agua
+trailhead|el inicio del sendero|/iˈni.θjo ðel senˈde.ɾo/|Quedamos en el inicio del sendero a las siete.|inicio del sendero
+switchback|las curvas en zigzag|/ˈkuɾ.βas en θiɣˈθaɣ/|El sendero sube la colina en curvas en zigzag.|curvas en zigzag
+cairn|el hito de piedras|/ˈi.to ðe ˈpje.ðɾas/|Un hito de piedras marca el camino entre las rocas.|hito de piedras
+s'more|el s'more|/es.moɾ/|Hicimos un s'more en la fogata.|s'more
+bear spray|el aerosol antiosos|/a.e.ɾoˈsol an.tiˈo.sos/|Lleva aerosol antiosos al caminar por el bosque.|aerosol antiosos
+gym bag|la bolsa de deporte|/ˈbol.sa ðe ðeˈpoɾ.te/|Guarda la toalla en la bolsa de deporte.|bolsa de deporte
+marina|el puerto deportivo|/ˈpweɾ.to ðe.poɾˈti.βo/|Hay decenas de yates en el puerto deportivo.|puerto deportivo
+catamaran|el catamarán|/ka.ta.maˈɾan/|Fuimos a la isla en catamarán.|catamarán
+water ski|el esquí acuático|/esˈki aˈkwa.ti.ko/|Se puso de pie sobre el esquí acuático detrás del barco.|esquí acuático
+wakeboard|la tabla de wakeboard|/ˈta.βla ðe ˈwejk.βoɾð/|Saltó la ola con su tabla de wakeboard.|tabla de wakeboard
+surf wax|la cera de surf|/ˈθe.ɾa ðe suɾf/|Pon cera de surf en la tabla para no resbalar.|cera de surf
+boogie board|la tabla de bodyboard|/ˈta.βla ðe ˈβo.ði.βoɾð/|Los niños cogieron olas con la tabla de bodyboard.|tabla de bodyboard
+party popper|el lanzaconfeti|/lan.θa.konˈfe.ti/|A medianoche tiramos del lanzaconfeti.|lanzaconfeti
+beach bag|la bolsa de playa|/ˈbol.sa ðe ˈpla.ʝa/|Mete el protector solar en la bolsa de playa.|bolsa de playa
+ice axe|el piolet|/pjoˈlet/|El escalador clavó el piolet en la nieve.|piolet
+snowshoes|las raquetas de nieve|/raˈke.tas ðe ˈnje.βe/|Caminamos por la nieve con raquetas de nieve.|raquetas de nieve
+ski lodge|el refugio de esquí|/reˈfu.xjo ðe esˈki/|Después de esquiar nos calentamos en el refugio de esquí.|refugio de esquí
+snowblower|la máquina quitanieves|/ˈma.ki.na ki.taˈnje.βes/|Despejó la entrada con la máquina quitanieves.|máquina quitanieves
+tire chains|las cadenas para nieve|/kaˈðe.nas ˈpa.ɾa ˈnje.βe/|Necesitas cadenas para nieve para subir la montaña.|cadenas para nieve
+rock salt|la sal de deshielo|/sal de desˈʝe.lo/|Echa sal de deshielo en los escalones helados.|sal de deshielo
+avalanche|el alud|/aˈluð/|El alud cubrió la carretera de nieve.|alud
+landslide|el deslizamiento de tierra|/des.li.θaˈmjen.to ðe ˈtje.ra/|La lluvia provocó un deslizamiento de tierra.|deslizamiento de tierra
+frostbite|la congelación|/koŋ.xe.laˈθjon/|Cúbrete los dedos para evitar la congelación.|congelación
+thermal underwear|la ropa interior térmica|/ˈro.pa in.teˈɾjoɾ ˈteɾ.mi.ka/|Ponte ropa interior térmica bajo la ropa de esquí.|ropa interior térmica
+wool socks|los calcetines de lana|/kal.θeˈti.nes ðe ˈla.na/|Los calcetines de lana mantienen los pies calientes.|calcetines de lana
+hand warmer|el calentador de manos|/ka.len.taˈðoɾ ðe ˈma.nos/|Llevaba un calentador de manos en el bolsillo.|calentador de manos
+firewood|la leña|/ˈle.ɲa/|Apila la leña junto a la puerta.|leña
+kindling|las astillas para encender|/asˈti.ʎas ˈpa.ɾa en.θenˈdeɾ/|Enciende el fuego con astillas para encender secas.|astillas para encender
+bellows|el fuelle|/ˈfwe.ʎe/|Usa el fuelle para avivar el fuego.|fuelle
+teddy bear|el osito de peluche|/oˈsi.to ðe peˈlu.t͡ʃe/|La niña abrazó a su osito de peluche.|osito de peluche
+jack-in-the-box|la caja sorpresa|/ˈka.xa soɾˈpɾe.sa/|Un payaso saltó de la caja sorpresa.|caja sorpresa
+slinky|el muelle saltarín|/ˈmwe.ʎe sal.taˈɾin/|El muelle saltarín bajó solo las escaleras.|muelle saltarín
+rubik's cube|el cubo de Rubik|/ˈku.βo ðe ˈru.βik/|Resolvió el cubo de Rubik en un minuto.|cubo de Rubik
+tic-tac-toe|el tres en raya|/tɾes en ˈra.ʝa/|Jugamos al tres en raya en una servilleta.|tres en raya
+monkey bars|las barras de mono|/ˈba.ras ðe ˈmo.no/|Los niños cruzaron las barras de mono colgados.|barras de mono
+bouncy castle|el castillo hinchable|/kasˈti.ʎo inˈt͡ʃa.βle/|Los niños saltaron en el castillo hinchable.|castillo hinchable
+piñata|la piñata|/piˈɲa.ta/|Cayeron dulces cuando se rompió la piñata.|piñata
+party favor|el detalle para invitados|/deˈta.ʎe ˈpa.ɾa im.biˈta.ðos/|Cada invitado se llevó un detalle para invitados.|detalle para invitados
+streamer|la serpentina|/seɾ.penˈti.na/|Colgamos una serpentina del techo.|serpentina
+balloon arch|el arco de globos|/ˈaɾ.ko ðe ˈɣlo.βos/|Los invitados pasaron bajo el arco de globos.|arco de globos

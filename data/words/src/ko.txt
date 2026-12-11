@@ -8398,3 +8398,103 @@ komodo dragon|코모도왕도마뱀|komodowangdomabaem|코모도왕도마뱀은 
 dung beetle|쇠똥구리|soettonguri|쇠똥구리가 모래 위에서 공을 굴렸어.|쇠똥구리가
 water strider|소금쟁이|sogeumjaengi|소금쟁이가 연못 위를 미끄러지듯 다녔어.|소금쟁이가
 sea snake|바다뱀|badabaem|줄무늬 바다뱀이 산호초 근처를 헤엄쳤어.|바다뱀이
+brake pedal|브레이크 페달|beureikeu pedal|브레이크 페달을 살살 밟아.|브레이크 페달을
+airbag|에어백|eeobaek|충돌할 때 에어백이 터졌어.|에어백이
+tailpipe|배기관|baegigwan|배기관에서 연기가 나왔어.|배기관에서
+fender|펜더|pendeo|그 차는 앞 펜더가 찌그러져 있어.|펜더가
+tow hitch|견인 고리|gyeonin gori|트레일러를 견인 고리에 연결해.|견인 고리에
+spark plug|점화 플러그|jeomhwa peulleogeu|정비사가 점화 플러그를 교체했어.|점화 플러그를
+dipstick|오일 게이지|oil geiji|오일 게이지로 엔진 오일을 확인해.|오일 게이지로
+lug nut|휠 너트|hwil neoteu|차를 들기 전에 휠 너트를 하나씩 풀어.|휠 너트를
+fog lights|안개등|angaedeung|짙은 안개 속에서는 안개등을 켜.|안개등을
+cruise control|크루즈 컨트롤|keurujeu keonteurol|그는 고속도로에서 크루즈 컨트롤을 썼어.|크루즈 컨트롤을
+convertible|오픈카|opeunka|그들은 빨간 오픈카를 타고 해안을 달렸어.|오픈카를
+hatchback|해치백|haechibaek|해치백은 시내에서 주차하기 쉬워.|해치백은
+minivan|미니밴|minibaen|여섯 식구는 미니밴을 타고 다녀.|미니밴을
+station wagon|스테이션 왜건|seuteisyeon waegeon|캠핑 장비를 스테이션 왜건에 실었어.|스테이션 왜건에
+limousine|리무진|rimujin|긴 리무진이 호텔 밖에서 기다리고 있었어.|리무진이
+sidecar|사이드카|saideuka|개가 오토바이 사이드카에 타고 있었어.|사이드카에
+tandem bicycle|2인용 자전거|iinyong jajeongeo|두 사람은 2인용 자전거를 타고 호수를 돌았어.|2인용 자전거를
+hoverboard|호버보드|hobeobodeu|남자아이가 호버보드를 타고 복도를 미끄러져 갔어.|호버보드를
+crampons|아이젠|aijen|빙판길을 걸으려고 등산화에 아이젠을 달았어.|아이젠을
+colonnade|열주랑|yeoljurang|우리는 긴 열주랑 아래를 걸었어.|열주랑
+steeple|첨탑|cheomtap|교회 첨탑이 마을 위로 솟아 있어.|첨탑이
+turret|작은 탑|jageun tap|그 성은 네 모퉁이마다 작은 탑이 있어.|작은 탑이
+gargoyle|가고일|gagoil|대성당 지붕에 돌 가고일이 앉아 있어.|가고일이
+gable|박공|bakgong|박공에 둥근 창이 나 있어.|박공에
+eaves|처마|cheoma|새들이 처마 밑에 둥지를 틀었어.|처마
+chimney sweep|굴뚝 청소부|gulttuk cheongsobu|굴뚝 청소부가 지붕 위로 올라갔어.|굴뚝 청소부가
+downspout|선홈통|seonhomtong|빗물이 선홈통을 타고 흘러내려.|선홈통을
+mudroom|신발 벗는 방|sinbal beonneun bang|흙투성이 부츠는 신발 벗는 방에 둬.|신발 벗는 방에
+walk-in closet|드레스룸|deureseurum|그 침실에는 큰 드레스룸이 있어.|드레스룸이
+sunroom|선룸|seonrum|선룸에서는 식물이 잘 자라.|선룸에서는
+baseboard|걸레받이|georrebaji|걸레받이를 따라 먼지가 쌓여.|걸레받이를
+parquet|쪽마루|jjongmaru|오래된 도서관에는 아름다운 쪽마루 바닥이 있어.|쪽마루
+zip line|짚라인|jipnain|우리는 짚라인을 타고 계곡을 건넜어.|짚라인을
+townhouse|타운하우스|taunhauseu|그들은 3층짜리 타운하우스를 빌려 살아.|타운하우스를
+mansion|대저택|daejeotaek|그 배우는 거대한 대저택에 살아.|대저택에
+ski wax|스키 왁스|seuki waksseu|스키 바닥에 스키 왁스를 발라.|스키 왁스를
+toilet tank|변기 물탱크|byeongi multaengkeu|변기 물탱크에 물이 차고 있어.|변기 물탱크에
+bidet|비데|bide|그 호텔 욕실에는 비데가 있어.|비데가
+shower caddy|샤워 선반|syawo seonban|샴푸는 샤워 선반에 둬.|샤워 선반에
+loofah|수세미 스펀지|susemi seupeonji|그녀는 수세미 스펀지로 등을 문질렀어.|수세미 스펀지로
+pumice stone|경석|gyeongseok|발뒤꿈치를 경석으로 문질러.|경석으로
+cuticle|큐티클|kyutikeul|매니큐어를 바르기 전에 큐티클을 밀어 올려.|큐티클을
+aftershave|애프터셰이브|aepeuteosyeibeu|그는 애프터셰이브를 얼굴에 톡톡 발랐어.|애프터셰이브를
+retainer|교정 유지 장치|gyojeong yuji jangchi|교정기를 뗀 뒤 그녀는 밤마다 교정 유지 장치를 껴.|교정 유지 장치를
+makeup brush|메이크업 브러시|meikeueop beureosi|부드러운 메이크업 브러시로 파우더를 발라.|메이크업 브러시로
+eyeliner|아이라이너|airaineo|그녀는 검은 아이라이너로 얇은 선을 그렸어.|아이라이너로
+compact mirror|손거울|songeoul|그녀는 손거울로 립스틱을 확인했어.|손거울로
+allen key|육각 렌치|yukgak renchi|이 선반을 조립하려면 육각 렌치가 필요해.|육각 렌치가
+sledgehammer|해머|haemeo|그는 해머로 벽을 부쉈어.|해머로
+pickaxe|곡괭이|gokgwaengi|광부가 바위에 곡괭이를 휘둘렀어.|곡괭이를
+caulk gun|코킹건|kokinggeon|욕조 주위 틈을 코킹건으로 메워.|코킹건으로
+utility knife|커터칼|keoteokal|커터칼로 상자를 잘라.|커터칼로
+carabiner|카라비너|karabineo|카라비너로 로프를 하네스에 걸어.|카라비너로
+weatherstrip|문풍지|munpungji|외풍을 막으려고 문 둘레에 문풍지를 붙여.|문풍지를
+cinder block|시멘트 블록|siment beullok|그 담은 시멘트 블록으로 지어졌어.|시멘트 블록으로
+asphalt|아스팔트|aseupalteu|작업자들이 도로에 뜨거운 아스팔트를 깔았어.|아스팔트를
+grout|줄눈|julnun|타일 사이 줄눈을 청소해.|줄눈을
+ladder rung|사다리 가로대|sadari garodae|사다리 가로대 하나가 부러졌어.|사다리 가로대
+soldering iron|납땜인두|napttaemindu|그는 납땜인두로 전선을 고쳤어.|납땜인두로
+water filter|정수 필터|jeongsu pilteo|우리는 정수 필터로 시냇물을 걸러 마셨어.|정수 필터로
+trailhead|등산로 입구|deungsallo ipgu|7시에 등산로 입구에서 만나자.|등산로 입구에서
+switchback|지그재그 길|jigeujaegeu gil|오솔길은 지그재그 길로 언덕을 올라가.|지그재그 길로
+cairn|돌무더기 이정표|dolmudeogi ijeongpyo|돌무더기 이정표가 바위 지대의 길을 알려 줘.|돌무더기 이정표가
+s'more|스모어|seumoeo|모닥불에서 스모어를 만들었어.|스모어를
+bear spray|곰 퇴치 스프레이|gom toechi seupeurei|숲에서 하이킹할 땐 곰 퇴치 스프레이를 챙겨.|곰 퇴치 스프레이를
+gym bag|운동 가방|undong gabang|그는 운동 가방에 수건을 넣고 다녀.|운동 가방에
+marina|마리나|marina|마리나에 요트 수십 척이 정박해 있어.|마리나에
+catamaran|쌍동선|ssangdongseon|우리는 쌍동선을 타고 섬으로 갔어.|쌍동선을
+water ski|수상 스키|susang seuki|그녀는 보트에 끌려 수상 스키 위에 섰어.|수상 스키
+wakeboard|웨이크보드|weikeubodeu|그는 웨이크보드로 파도를 뛰어넘었어.|웨이크보드로
+surf wax|서프 왁스|seopeu waksseu|미끄러지지 않게 보드에 서프 왁스를 발라.|서프 왁스를
+boogie board|보디보드|bodibodeu|아이들이 보디보드로 파도를 탔어.|보디보드로
+party popper|파티 폭죽|pati pokjuk|우리는 자정에 파티 폭죽을 터뜨렸어.|파티 폭죽을
+beach bag|비치 백|bichi baek|선크림을 비치 백에 넣어.|비치 백에
+ice axe|피켈|pikel|등반가는 피켈을 눈에 꽂았어.|피켈을
+snowshoes|설피|seolpi|우리는 설피를 신고 깊은 눈 위를 걸었어.|설피를
+ski lodge|스키 산장|seuki sanjang|스키를 탄 뒤 스키 산장에서 몸을 녹였어.|스키 산장에서
+snowblower|제설기|jeseolgi|그는 제설기로 진입로의 눈을 치웠어.|제설기로
+tire chains|스노체인|seunochein|산에 차로 올라가려면 스노체인이 필요해.|스노체인이
+rock salt|제설용 소금|jeseollyong sogeum|얼어붙은 계단에 제설용 소금을 뿌려.|제설용 소금을
+avalanche|눈사태|nunsatae|눈사태가 도로를 눈으로 덮었어.|눈사태가
+landslide|산사태|sansatae|폭우로 언덕에 산사태가 났어.|산사태가
+frostbite|동상 상처|dongsang sangcheo|동상 상처를 입지 않게 손가락을 덮어.|동상 상처를
+thermal underwear|내복|naebok|스키복 안에 내복을 입어.|내복을
+wool socks|울 양말|ul yangmal|울 양말은 발을 따뜻하게 해 줘.|울 양말은
+hand warmer|손난로|sonnallo|그녀는 주머니에 손난로를 넣어 뒀어.|손난로를
+firewood|장작|jangjak|장작을 문 옆에 쌓아.|장작을
+kindling|불쏘시개|bulssosigae|마른 불쏘시개로 불을 붙여.|불쏘시개로
+bellows|풀무|pulmu|풀무로 불에 바람을 불어 넣어.|풀무로
+teddy bear|곰 인형|gom inhyeong|아이는 곰 인형을 꼭 껴안았어.|곰 인형을
+jack-in-the-box|깜짝 상자|kkamjjak sangja|깜짝 상자에서 광대가 튀어나왔어.|깜짝 상자에서
+slinky|스프링 장난감|seupeuring jangnangam|스프링 장난감이 혼자서 계단을 내려갔어.|스프링 장난감이
+rubik's cube|루빅큐브|rubikkyubeu|그는 루빅큐브를 1분 만에 맞췄어.|루빅큐브를
+tic-tac-toe|틱택토|tiktaekto|우리는 냅킨에 틱택토를 그려서 놀았어.|틱택토를
+monkey bars|구름사다리|gureumsadari|아이들이 구름사다리를 매달려 건넜어.|구름사다리를
+bouncy castle|에어바운스|eeobaunseu|아이들이 에어바운스에서 뛰놀았어.|에어바운스에서
+piñata|피냐타|pinyata|피냐타가 깨지자 사탕이 쏟아졌어.|피냐타가
+party favor|답례품|damnyepum|손님들은 각자 답례품을 가져갔어.|답례품을
+streamer|종이 테이프 장식|jongi teipeu jangsik|천장에 종이 테이프 장식을 매달았어.|종이 테이프 장식을
+balloon arch|풍선 아치|pungseon achi|손님들은 풍선 아치를 지나 들어왔어.|풍선 아치를

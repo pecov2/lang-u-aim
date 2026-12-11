@@ -1,0 +1,100 @@
+brake pedal|4|tr
+airbag|3|tr
+tailpipe|4|tr
+fender|4|tr
+tow hitch|5|tr
+spark plug|4|tr
+dipstick|5|tr
+lug nut|5|tr
+fog lights|4|tr
+cruise control|4|tr
+convertible|4|tr
+hatchback|4|tr
+minivan|3|tr
+station wagon|4|tr
+limousine|4|tr
+sidecar|4|tr
+tandem bicycle|4|tr
+hoverboard|4|tr
+crampons|5|sp
+colonnade|5|hm
+steeple|4|hm
+turret|5|hm
+gargoyle|5|hm
+gable|5|hm
+eaves|5|hm
+chimney sweep|4|hm
+downspout|5|hm
+mudroom|4|hm
+walk-in closet|4|hm
+sunroom|4|hm
+baseboard|5|hm
+parquet|5|hm
+zip line|4|sp
+townhouse|4|hm
+mansion|3|hm
+ski wax|4|sp
+toilet tank|4|hm
+bidet|4|hm
+shower caddy|4|hm
+loofah|4|hm
+pumice stone|4|hm
+cuticle|5|bd
+aftershave|4|bd
+retainer|4|bd
+makeup brush|4|bd
+eyeliner|4|bd
+compact mirror|4|bd
+allen key|4|hm
+sledgehammer|4|hm
+pickaxe|4|hm
+caulk gun|5|hm
+utility knife|4|hm
+carabiner|4|sp
+weatherstrip|5|hm
+cinder block|4|hm
+asphalt|4|hm
+grout|5|hm
+ladder rung|4|hm
+soldering iron|4|hm
+water filter|4|sp
+trailhead|4|sp
+switchback|5|sp
+cairn|5|sp
+s'more|4|sp
+bear spray|4|sp
+gym bag|4|sp
+marina|4|sp
+catamaran|4|sp
+water ski|4|sp
+wakeboard|4|sp
+surf wax|4|sp
+boogie board|4|sp
+party popper|4|ab
+beach bag|4|sp
+ice axe|4|sp
+snowshoes|4|sp
+ski lodge|4|sp
+snowblower|4|wx
+tire chains|4|wx
+rock salt|4|wx
+avalanche|3|wx
+landslide|4|wx
+frostbite|4|wx
+thermal underwear|4|sp
+wool socks|4|sp
+hand warmer|4|hm
+firewood|3|hm
+kindling|5|hm
+bellows|5|hm
+teddy bear|3|ab
+jack-in-the-box|4|ab
+slinky|4|ab
+rubik's cube|4|ab
+tic-tac-toe|4|ab
+monkey bars|4|ab
+bouncy castle|4|ab
+piñata|4|ab
+party favor|4|ab
+streamer|4|ab
+balloon arch|4|ab

@@ -8398,3 +8398,103 @@ komodo dragon|科莫多巨蜥|Kēmòduō jùxī|科莫多巨蜥是最大的蜥�
 dung beetle|屎壳郎|shǐkelàng|屎壳郎在沙地上滚着一个球。|屎壳郎
 water strider|水黾|shuǐmǐn|水黾在池塘水面上滑行。|水黾
 sea snake|海蛇|hǎishé|一条带条纹的海蛇在珊瑚礁附近游动。|海蛇
+brake pedal|刹车踏板|shāchē tàbǎn|轻轻踩刹车踏板。|刹车踏板
+airbag|安全气囊|ānquán qìnáng|撞车时安全气囊弹了出来。|安全气囊
+tailpipe|排气管|páiqìguǎn|排气管里冒出了烟。|排气管
+fender|翼子板|yìzǐbǎn|那辆车的前翼子板有个凹痕。|翼子板
+tow hitch|拖车钩|tuōchēgōu|把拖车挂到拖车钩上。|拖车钩
+spark plug|火花塞|huǒhuāsāi|修车师傅换了一个火花塞。|火花塞
+dipstick|机油尺|jīyóuchǐ|用机油尺检查机油。|机油尺
+lug nut|轮毂螺母|lúngǔ luómǔ|抬车之前先把每个轮毂螺母拧松。|轮毂螺母
+fog lights|雾灯|wùdēng|大雾天要打开雾灯。|雾灯
+cruise control|定速巡航|dìngsù xúnháng|他在高速公路上用了定速巡航。|定速巡航
+convertible|敞篷车|chǎngpéngchē|他们开着一辆红色敞篷车沿海岸兜风。|敞篷车
+hatchback|两厢车|liǎngxiāngchē|两厢车在城里很好停。|两厢车
+minivan|小型厢式旅行车|xiǎoxíng xiāngshì lǚxíngchē|六口之家坐小型厢式旅行车出行。|小型厢式旅行车
+station wagon|旅行车|lǚxíngchē|我们把露营装备装进了旅行车。|旅行车
+limousine|豪华轿车|háohuá jiàochē|一辆加长豪华轿车在酒店外等候。|豪华轿车
+sidecar|边车|biānchē|狗坐在摩托车的边车里。|边车
+tandem bicycle|双人自行车|shuāngrén zìxíngchē|两人骑着双人自行车绕湖一圈。|双人自行车
+hoverboard|平衡车|pínghéngchē|男孩踩着平衡车在走廊里滑行。|平衡车
+crampons|冰爪|bīngzhuǎ|为了走冰路,他在登山鞋上装了冰爪。|冰爪
+colonnade|柱廊|zhùláng|我们在长长的柱廊下散步。|柱廊
+steeple|尖顶|jiāndǐng|教堂的尖顶高耸在村庄上方。|尖顶
+turret|角楼|jiǎolóu|那座城堡的每个角上都有一座角楼。|角楼
+gargoyle|滴水兽|dīshuǐshòu|大教堂的屋顶上蹲着一只石头滴水兽。|滴水兽
+gable|山墙|shānqiáng|山墙上开着一扇圆窗。|山墙
+eaves|屋檐|wūyán|鸟儿在屋檐下筑了巢。|屋檐
+chimney sweep|烟囱清扫工|yāncōng qīngsǎogōng|烟囱清扫工爬上了屋顶。|烟囱清扫工
+downspout|落水管|luòshuǐguǎn|雨水顺着落水管流下来。|落水管
+mudroom|脱鞋间|tuōxiéjiān|把沾满泥的靴子放在脱鞋间。|脱鞋间
+walk-in closet|步入式衣帽间|bùrùshì yīmàojiān|那间卧室有一个大大的步入式衣帽间。|步入式衣帽间
+sunroom|阳光房|yángguāngfáng|阳光房里的植物长得很好。|阳光房
+baseboard|踢脚线|tījiǎoxiàn|踢脚线上积了灰尘。|踢脚线
+parquet|拼花地板|pīnhuā dìbǎn|那座老图书馆铺着漂亮的拼花地板。|拼花地板
+zip line|高空滑索|gāokōng huásuǒ|我们坐高空滑索飞越了山谷。|高空滑索
+townhouse|联排别墅|liánpái biéshù|他们租了一栋三层的联排别墅。|联排别墅
+mansion|豪宅|háozhái|那位演员住在一栋巨大的豪宅里。|豪宅
+ski wax|滑雪蜡|huáxuělà|在雪板底部涂上滑雪蜡。|滑雪蜡
+toilet tank|马桶水箱|mǎtǒng shuǐxiāng|马桶水箱正在注水。|马桶水箱
+bidet|坐浴盆|zuòyùpén|那家酒店的浴室有坐浴盆。|坐浴盆
+shower caddy|淋浴置物架|línyù zhìwùjià|把洗发水放在淋浴置物架上。|淋浴置物架
+loofah|丝瓜络|sīguāluò|她用丝瓜络搓背。|丝瓜络
+pumice stone|浮石|fúshí|用浮石搓搓脚后跟。|浮石
+cuticle|指甲根部的死皮|zhǐjia gēnbù de sǐpí|涂指甲油前先把指甲根部的死皮推上去。|指甲根部的死皮
+aftershave|须后水|xūhòushuǐ|他往脸上拍了些须后水。|须后水
+retainer|保持器|bǎochíqì|摘掉牙套后,她晚上戴着保持器。|保持器
+makeup brush|化妆刷|huàzhuāngshuā|用柔软的化妆刷上粉。|化妆刷
+eyeliner|眼线笔|yǎnxiànbǐ|她用黑色眼线笔画了一条细线。|眼线笔
+compact mirror|随身化妆镜|suíshēn huàzhuāngjìng|她用随身化妆镜检查口红。|随身化妆镜
+allen key|内六角扳手|nèiliùjiǎo bānshou|组装这个架子需要内六角扳手。|内六角扳手
+sledgehammer|大锤|dàchuí|他用大锤砸开了墙。|大锤
+pickaxe|鹤嘴锄|hèzuǐchú|矿工朝岩石挥动鹤嘴锄。|鹤嘴锄
+caulk gun|打胶枪|dǎjiāoqiāng|用打胶枪把浴缸周围的缝隙封好。|打胶枪
+utility knife|美工刀|měigōngdāo|用美工刀切开纸箱。|美工刀
+carabiner|登山扣|dēngshānkòu|用登山扣把绳子扣在安全带上。|登山扣
+weatherstrip|密封条|mìfēngtiáo|在门周围贴上密封条挡风。|密封条
+cinder block|煤渣砖|méizhāzhuān|那堵墙是用煤渣砖砌的。|煤渣砖
+asphalt|沥青|lìqīng|工人在路上铺了热沥青。|沥青
+grout|瓷砖缝|cízhuānfèng|把瓷砖之间的瓷砖缝清理干净。|瓷砖缝
+ladder rung|梯级|tījí|有一根梯级断了。|梯级
+soldering iron|电烙铁|diànlàotiě|他用电烙铁修好了电线。|电烙铁
+water filter|净水器|jìngshuǐqì|我们用净水器过滤溪水来喝。|净水器
+trailhead|步道入口|bùdào rùkǒu|我们七点在步道入口见。|步道入口
+switchback|之字形山路|zhīzìxíng shānlù|小路沿着之字形山路爬上山坡。|之字形山路
+cairn|石堆路标|shíduī lùbiāo|石堆路标标出了穿过岩石的路。|石堆路标
+s'more|棉花糖夹心饼|miánhuatáng jiāxīnbǐng|我们在篝火上做了棉花糖夹心饼。|棉花糖夹心饼
+bear spray|防熊喷雾|fángxióng pēnwù|在森林里徒步要带防熊喷雾。|防熊喷雾
+gym bag|健身包|jiànshēnbāo|他把毛巾放在健身包里。|健身包
+marina|游艇码头|yóutǐng mǎtou|游艇码头停着几十艘游艇。|游艇码头
+catamaran|双体船|shuāngtǐchuán|我们乘双体船去了岛上。|双体船
+water ski|滑水橇|huáshuǐqiāo|她在船后站上了滑水橇。|滑水橇
+wakeboard|尾波板|wěibōbǎn|他踩着尾波板跃过了浪。|尾波板
+surf wax|冲浪蜡|chōnglàng là|在板上抹冲浪蜡防滑。|冲浪蜡
+boogie board|趴板|pābǎn|孩子们用趴板冲浪。|趴板
+party popper|拉炮|lāpào|我们在午夜拉响了拉炮。|拉炮
+beach bag|沙滩包|shātānbāo|把防晒霜装进沙滩包里。|沙滩包
+ice axe|冰镐|bīnggǎo|登山者把冰镐插进雪里。|冰镐
+snowshoes|雪鞋|xuěxié|我们穿着雪鞋走过深雪。|雪鞋
+ski lodge|滑雪小屋|huáxuě xiǎowū|滑完雪后我们在滑雪小屋里取暖。|滑雪小屋
+snowblower|吹雪机|chuīxuějī|他用吹雪机清理了车道上的雪。|吹雪机
+tire chains|防滑链|fánghuáliàn|开车上山需要防滑链。|防滑链
+rock salt|融雪盐|róngxuěyán|在结冰的台阶上撒融雪盐。|融雪盐
+avalanche|雪崩|xuěbēng|雪崩把道路埋在了雪里。|雪崩
+landslide|山体滑坡|shāntǐ huápō|大雨导致山坡发生了山体滑坡。|山体滑坡
+frostbite|冻伤|dòngshāng|把手指包好,免得冻伤。|冻伤
+thermal underwear|保暖内衣|bǎonuǎn nèiyī|在滑雪服里面穿上保暖内衣。|保暖内衣
+wool socks|羊毛袜|yángmáowà|羊毛袜能让脚保持温暖。|羊毛袜
+hand warmer|暖手宝|nuǎnshǒubǎo|她口袋里放着一个暖手宝。|暖手宝
+firewood|木柴|mùchái|把木柴堆在门边。|木柴
+kindling|引火柴|yǐnhuǒchái|用干的引火柴生火。|引火柴
+bellows|风箱|fēngxiāng|用风箱往火里鼓风。|风箱
+teddy bear|泰迪熊|tàidíxióng|孩子紧紧抱着她的泰迪熊。|泰迪熊
+jack-in-the-box|玩偶盒|wán'ǒuhé|一个小丑从玩偶盒里弹了出来。|玩偶盒
+slinky|彩虹圈|cǎihóngquān|彩虹圈自己走下了楼梯。|彩虹圈
+rubik's cube|魔方|mófāng|他一分钟就拼好了魔方。|魔方
+tic-tac-toe|井字棋|jǐngzìqí|我们在餐巾纸上玩井字棋。|井字棋
+monkey bars|单杠攀爬梯|dāngàng pānpátī|孩子们抓着单杠攀爬梯荡了过去。|单杠攀爬梯
+bouncy castle|充气城堡|chōngqì chéngbǎo|孩子们在充气城堡上蹦蹦跳跳。|充气城堡
+piñata|彩罐|cǎiguàn|彩罐一破,糖果就掉了出来。|彩罐
+party favor|派对小礼物|pàiduì xiǎo lǐwù|每位客人都带走了一份派对小礼物。|派对小礼物
+streamer|彩带|cǎidài|我们把彩带挂在天花板上。|彩带
+balloon arch|气球拱门|qìqiú gǒngmén|客人们穿过气球拱门走了进来。|气球拱门

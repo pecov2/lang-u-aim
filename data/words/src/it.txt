@@ -8398,3 +8398,103 @@ komodo dragon|il drago di Komodo|/ˈdraːɡo di koˈmɔːdo/|Il drago di Komodo 
 dung beetle|lo scarabeo stercorario|/skaraˈbɛːo sterkoˈraːrjo/|Uno scarabeo stercorario rotolava una palla sulla sabbia.|scarabeo stercorario
 water strider|il gerride|/ˈdʒɛrride/|Un gerride pattinava sullo stagno.|gerride
 sea snake|il serpente marino|/serˈpɛnte maˈriːno/|Un serpente marino a strisce nuotava vicino alla barriera.|serpente marino
+brake pedal|il pedale del freno|/peˈdaːle del ˈfreːno/|Premi piano il pedale del freno.|pedale del freno
+airbag|l'airbag|/ˈɛrbeɡ/|L'airbag si è aperto durante l'incidente.|airbag
+tailpipe|il tubo di scappamento|/ˈtuːbo di skappaˈmento/|È uscito fumo dal tubo di scappamento.|tubo di scappamento
+fender|il parafango|/paraˈfaŋɡo/|L'auto ha un'ammaccatura sul parafango anteriore.|parafango
+tow hitch|il gancio di traino|/ˈɡantʃo di ˈtraːino/|Aggancia il rimorchio al gancio di traino.|gancio di traino
+spark plug|la candela d'accensione|/kanˈdeːla dattʃenˈsjoːne/|Il meccanico ha sostituito una candela d'accensione.|candela d'accensione
+dipstick|l'astina dell'olio|/asˈtiːna delˈlɔːljo/|Controlla l'olio con l'astina dell'olio.|astina dell'olio
+lug nut|il dado della ruota|/ˈdaːdo della ˈrwɔːta/|Allenta ogni dado della ruota prima di sollevare l'auto.|dado della ruota
+fog lights|i fendinebbia|/fendiˈnebbja/|Accendi i fendinebbia con la nebbia fitta.|fendinebbia
+cruise control|il cruise control|/kruːz konˈtrol/|Ha usato il cruise control in autostrada.|cruise control
+convertible|la decappottabile|/dekappotˈtaːbile/|Hanno percorso la costa in una decappottabile rossa.|decappottabile
+hatchback|la berlina a due volumi|/berˈliːna a ˈduːe voˈluːmi/|Una berlina a due volumi è facile da parcheggiare.|berlina a due volumi
+minivan|la monovolume|/monovoˈluːme/|La famiglia di sei persone viaggia in monovolume.|monovolume
+station wagon|la station wagon|/ˈsteiʃon ˈwɛɡon/|Abbiamo caricato l'attrezzatura nella station wagon.|station wagon
+limousine|la limousine|/limuˈzin/|Una lunga limousine aspettava fuori dall'albergo.|limousine
+sidecar|il sidecar|/ˈsaidkar/|Il cane viaggiava nel sidecar della moto.|sidecar
+tandem bicycle|il tandem|/ˈtandem/|La coppia ha fatto il giro del lago in tandem.|tandem
+hoverboard|l'hoverboard|/ˈovərbord/|Il bambino è scivolato nel corridoio sull'hoverboard.|hoverboard
+crampons|i ramponi|/ramˈpoːni/|Ha messo i ramponi per camminare sul ghiaccio.|ramponi
+colonnade|il colonnato|/kolonˈnaːto/|Abbiamo camminato sotto il lungo colonnato.|colonnato
+steeple|la guglia|/ˈɡuʎʎa/|La guglia della chiesa svetta sul paese.|guglia
+turret|la torretta|/torˈretta/|Il castello ha una torretta su ogni angolo.|torretta
+gargoyle|il doccione|/dotˈtʃoːne/|Un doccione di pietra sta sul tetto della cattedrale.|doccione
+gable|il frontone del tetto|/fronˈtoːne del ˈtetto/|Nel frontone del tetto c'è una finestra rotonda.|frontone del tetto
+eaves|la gronda|/ˈɡronda/|Gli uccelli hanno fatto il nido sotto la gronda.|gronda
+chimney sweep|lo spazzacamino|/spattsakaˈmiːno/|Lo spazzacamino è salito sul tetto.|spazzacamino
+downspout|il pluviale|/pluˈvjaːle/|L'acqua piovana scende nel pluviale.|pluviale
+mudroom|l'ingresso di servizio|/inˈɡrɛsso di serˈvittsjo/|Lascia gli stivali sporchi nell'ingresso di servizio.|ingresso di servizio
+walk-in closet|la cabina armadio|/kaˈbiːna arˈmaːdjo/|La camera ha una grande cabina armadio.|cabina armadio
+sunroom|la veranda vetrata|/veˈranda veˈtraːta/|Le piante crescono bene nella veranda vetrata.|veranda vetrata
+baseboard|il battiscopa|/battiˈskoːpa/|La polvere si accumula lungo il battiscopa.|battiscopa
+parquet|il parquet a spina|/parˈkɛ a ˈspiːna/|La vecchia biblioteca ha un bel parquet a spina.|parquet a spina
+zip line|la zipline|/ˈtsiplain/|Abbiamo attraversato la valle con la zipline.|zipline
+townhouse|la villetta a schiera|/vilˈletta a ˈskjɛːra/|Affittano una villetta a schiera di tre piani.|villetta a schiera
+mansion|la villa di lusso|/ˈvilla di ˈlusso/|L'attore vive in un'enorme villa di lusso.|villa di lusso
+ski wax|la sciolina|/ʃoˈliːna/|Metti la sciolina sotto gli sci.|sciolina
+toilet tank|la cassetta del water|/kasˈsetta del ˈvater/|La cassetta del water si sta riempiendo.|cassetta del water
+bidet|il bidè|/biˈdɛ/|Il bagno dell'albergo ha un bidè.|bidè
+shower caddy|il portaoggetti da doccia|/portaodˈdʒɛtti da ˈdottʃa/|Metti lo shampoo nel portaoggetti da doccia.|portaoggetti da doccia
+loofah|la spugna di luffa|/ˈspuɲɲa di ˈluffa/|Si è strofinata la schiena con la spugna di luffa.|spugna di luffa
+pumice stone|la pietra pomice|/ˈpjɛːtra ˈpɔːmitʃe/|Strofina i talloni con la pietra pomice.|pietra pomice
+cuticle|la cuticola|/kuˈtiːkola/|Spingi indietro la cuticola prima dello smalto.|cuticola
+aftershave|il dopobarba|/dopoˈbarba/|Si è messo un po' di dopobarba.|dopobarba
+retainer|l'apparecchio di contenzione|/appaˈrekkjo di kontenˈtsjoːne/|Dopo l'apparecchio fisso, porta un apparecchio di contenzione la notte.|apparecchio di contenzione
+makeup brush|il pennello da trucco|/penˈnɛllo da ˈtrukko/|Applica la cipria con un pennello da trucco morbido.|pennello da trucco
+eyeliner|l'eyeliner|/aiˈlainer/|Ha tracciato una linea sottile con l'eyeliner nero.|eyeliner
+compact mirror|lo specchietto da borsa|/spekˈkjetto da ˈborsa/|Ha controllato il rossetto nello specchietto da borsa.|specchietto da borsa
+allen key|la chiave a brugola|/ˈkjaːve a ˈbruːɡola/|Ti serve una chiave a brugola per montare lo scaffale.|chiave a brugola
+sledgehammer|la mazza|/ˈmattsa/|Ha abbattuto il muro con una mazza.|mazza
+pickaxe|il piccone|/pikˈkoːne/|Il minatore ha colpito la roccia col piccone.|piccone
+caulk gun|la pistola per silicone|/pisˈtɔːla per siliˈkoːne/|Sigilla la fessura della vasca con la pistola per silicone.|pistola per silicone
+utility knife|il taglierino|/taʎʎeˈriːno/|Taglia il cartone con il taglierino.|taglierino
+carabiner|il moschettone|/mosketˈtoːne/|Aggancia la corda all'imbrago col moschettone.|moschettone
+weatherstrip|la guarnizione paraspifferi|/ɡwarnitˈtsjoːne paraˈspifferi/|Metti una guarnizione paraspifferi intorno alla porta.|guarnizione paraspifferi
+cinder block|il blocco di cemento|/ˈblɔkko di tʃeˈmento/|Il muro è fatto di blocchi di cemento.|blocchi di cemento
+asphalt|l'asfalto|/asˈfalto/|Gli operai hanno steso asfalto caldo sulla strada.|asfalto
+grout|lo stucco per fughe|/ˈstukko per ˈfuːɡe/|Pulisci lo stucco per fughe tra le piastrelle.|stucco per fughe
+ladder rung|il piolo della scala|/ˈpjɔːlo della ˈskaːla/|Un piolo della scala è rotto.|piolo della scala
+soldering iron|il saldatore a stagno|/saldaˈtoːre a ˈstaɲɲo/|Ha riparato il filo con il saldatore a stagno.|saldatore a stagno
+water filter|il filtro per l'acqua|/ˈfiltro per ˈlakkwa/|Abbiamo bevuto l'acqua del ruscello col filtro per l'acqua.|filtro per l'acqua
+trailhead|l'inizio del sentiero|/iˈnittsjo del senˈtjɛːro/|Vediamoci all'inizio del sentiero alle sette.|inizio del sentiero
+switchback|i tornanti|/torˈnanti/|Il sentiero sale la collina con tornanti.|tornanti
+cairn|l'ometto di pietre|/oˈmetto di ˈpjɛːtre/|Un ometto di pietre segna il sentiero tra le rocce.|ometto di pietre
+s'more|lo s'more|/zmɔr/|Abbiamo fatto uno s'more sul fuoco.|s'more
+bear spray|lo spray anti-orso|/sprai antiˈorso/|Porta lo spray anti-orso quando cammini nel bosco.|spray anti-orso
+gym bag|la borsa da palestra|/ˈborsa da paˈlɛstra/|Tiene l'asciugamano nella borsa da palestra.|borsa da palestra
+marina|il porticciolo|/portitˈtʃɔːlo/|Ci sono decine di yacht nel porticciolo.|porticciolo
+catamaran|il catamarano|/katamaˈraːno/|Siamo andati all'isola in catamarano.|catamarano
+water ski|lo sci nautico|/ʃi ˈnautiko/|Si è alzata sullo sci nautico dietro la barca.|sci nautico
+wakeboard|il wakeboard|/ˈweikbord/|Ha saltato l'onda col wakeboard.|wakeboard
+surf wax|la cera da surf|/ˈtʃeːra da sɜrf/|Passa la cera da surf sulla tavola per non scivolare.|cera da surf
+boogie board|il bodyboard|/ˈbɔdibord/|I bambini hanno cavalcato le onde col bodyboard.|bodyboard
+party popper|il cannone sparacoriandoli|/kanˈnoːne sparakoˈrjandoli/|A mezzanotte abbiamo fatto scoppiare il cannone sparacoriandoli.|cannone sparacoriandoli
+beach bag|la borsa da spiaggia|/ˈborsa da ˈspjaddʒa/|Metti la crema solare nella borsa da spiaggia.|borsa da spiaggia
+ice axe|la piccozza|/pikˈkɔttsa/|L'alpinista ha piantato la piccozza nella neve.|piccozza
+snowshoes|le ciaspole|/ˈtʃaspole/|Abbiamo camminato nella neve con le ciaspole.|ciaspole
+ski lodge|il rifugio sciistico|/riˈfuːdʒo ʃiˈistiko/|Dopo lo sci ci siamo scaldati nel rifugio sciistico.|rifugio sciistico
+snowblower|lo spazzaneve a turbina|/spattsaˈneːve a turˈbiːna/|Ha liberato il vialetto con lo spazzaneve a turbina.|spazzaneve a turbina
+tire chains|le catene da neve|/kaˈteːne da ˈneːve/|Servono le catene da neve per salire in montagna.|catene da neve
+rock salt|il sale antighiaccio|/ˈsaːle antiˈɡjattʃo/|Spargi il sale antighiaccio sui gradini ghiacciati.|sale antighiaccio
+avalanche|la valanga|/vaˈlaŋɡa/|La valanga ha coperto la strada di neve.|valanga
+landslide|la frana|/ˈfraːna/|La pioggia ha causato una frana sulla collina.|frana
+frostbite|il congelamento|/kondʒelaˈmento/|Copri le dita per evitare il congelamento.|congelamento
+thermal underwear|l'intimo termico|/ˈintimo ˈtɛrmiko/|Metti l'intimo termico sotto la tuta da sci.|intimo termico
+wool socks|i calzini di lana|/kalˈtsiːni di ˈlaːna/|I calzini di lana tengono i piedi al caldo.|calzini di lana
+hand warmer|lo scaldamani|/skaldaˈmaːni/|Teneva uno scaldamani in tasca.|scaldamani
+firewood|la legna da ardere|/ˈleɲɲa da ˈardere/|Impila la legna da ardere vicino alla porta.|legna da ardere
+kindling|i rametti per accendere|/raˈmetti per atˈtʃendere/|Accendi il fuoco con rametti per accendere secchi.|rametti per accendere
+bellows|il mantice|/ˈmantitʃe/|Usa il mantice per ravvivare il fuoco.|mantice
+teddy bear|l'orsacchiotto|/orsakˈkjɔtto/|La bambina ha abbracciato il suo orsacchiotto.|orsacchiotto
+jack-in-the-box|la scatola a sorpresa|/ˈskaːtola a sorˈpreːsa/|Un pagliaccio è saltato fuori dalla scatola a sorpresa.|scatola a sorpresa
+slinky|la molla magica|/ˈmɔlla ˈmaːdʒika/|La molla magica è scesa da sola dalle scale.|molla magica
+rubik's cube|il cubo di Rubik|/ˈkuːbo di ˈruːbik/|Ha risolto il cubo di Rubik in un minuto.|cubo di Rubik
+tic-tac-toe|il tris|/tris/|Abbiamo giocato a tris su un tovagliolo.|tris
+monkey bars|la scala orizzontale|/ˈskaːla oriddzonˈtaːle/|I bambini hanno attraversato la scala orizzontale.|scala orizzontale
+bouncy castle|il castello gonfiabile|/kasˈtɛllo ɡonˈfjaːbile/|I bambini hanno saltato sul castello gonfiabile.|castello gonfiabile
+piñata|la pentolaccia|/pentoˈlattʃa/|Sono caduti dolci quando si è rotta la pentolaccia.|pentolaccia
+party favor|la bomboniera|/bomboˈnjɛːra/|Ogni ospite ha portato a casa una bomboniera.|bomboniera
+streamer|la stella filante|/ˈstella fiˈlante/|Abbiamo appeso una stella filante al soffitto.|stella filante
+balloon arch|l'arco di palloncini|/ˈarko di pallonˈtʃiːni/|Gli ospiti sono passati sotto l'arco di palloncini.|arco di palloncini

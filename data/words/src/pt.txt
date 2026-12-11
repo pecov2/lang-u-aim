@@ -8398,3 +8398,103 @@ komodo dragon|o dragão-de-komodo|/dɾaˌɡɐ̃wdʒikoˈmodu/|O dragão-de-komod
 dung beetle|o besouro-rola-bosta|/beˌzowɾuˌʁɔlɐˈbɔstɐ/|Um besouro-rola-bosta rolava uma bola na areia.|besouro-rola-bosta
 water strider|o alfaiate-d'água|/awfajˌatʃiˈdaɡwɐ/|Um alfaiate-d'água deslizava no lago.|alfaiate-d'água
 sea snake|a cobra-do-mar|/ˌkɔbɾɐduˈmaʁ/|Uma cobra-do-mar listrada nadava perto do recife.|cobra-do-mar
+brake pedal|o pedal do freio|/peˈdaw du ˈfɾeju/|Pise o pedal do freio com cuidado.|pedal do freio
+airbag|o airbag|/ɛɾˈbɛɡi/|O airbag abriu durante a batida.|airbag
+tailpipe|o cano de escape|/ˈkɐnu dʒi isˈkapi/|Saiu fumaça do cano de escape.|cano de escape
+fender|o para-lama|/ˌpaɾɐˈlɐmɐ/|O carro tem um amassado no para-lama dianteiro.|para-lama
+tow hitch|o engate de reboque|/ẽˈɡatʃi dʒi ʁeˈbɔki/|Prenda o reboque no engate de reboque.|engate de reboque
+spark plug|a vela de ignição|/ˈvɛlɐ dʒi iɡniˈsɐ̃w/|O mecânico trocou uma vela de ignição.|vela de ignição
+dipstick|a vareta de óleo|/vaˈɾetɐ dʒi ˈɔlju/|Verifique o óleo com a vareta de óleo.|vareta de óleo
+lug nut|a porca da roda|/ˈpɔʁkɐ da ˈʁɔdɐ/|Afrouxe cada porca da roda antes de levantar o carro.|porca da roda
+fog lights|os faróis de neblina|/faˈɾɔjs dʒi neˈblinɐ/|Acenda os faróis de neblina na neblina densa.|faróis de neblina
+cruise control|o piloto automático|/piˈlotu awtoˈmatʃiku/|Ele usou o piloto automático na rodovia.|piloto automático
+convertible|o conversível|/kõveʁˈsivew/|Eles passearam pela costa num conversível vermelho.|conversível
+hatchback|o hatch|/ˈɛtʃi/|O hatch é fácil de estacionar na cidade.|hatch
+minivan|a minivan|/miniˈvɐ̃/|A família de seis viaja numa minivan.|minivan
+station wagon|a perua|/peˈɾuɐ/|Colocamos o equipamento de camping na perua.|perua
+limousine|a limusine|/limuˈzini/|Uma limusine comprida esperava na frente do hotel.|limusine
+sidecar|o sidecar|/sajdʒiˈkaʁ/|O cachorro ia no sidecar da moto.|sidecar
+tandem bicycle|a bicicleta dupla|/bisiˈklɛtɐ ˈduplɐ/|O casal deu a volta no lago de bicicleta dupla.|bicicleta dupla
+hoverboard|o hoverboard|/ovɛʁˈbɔʁdʒi/|O menino deslizou pelo corredor no hoverboard.|hoverboard
+crampons|os grampons|/ɡɾɐ̃ˈpõs/|Ele colocou os grampons para andar no gelo.|grampons
+colonnade|a colunata|/koluˈnatɐ/|Caminhamos sob a longa colunata.|colunata
+steeple|o campanário pontiagudo|/kɐ̃paˈnaɾju põtʃjaˈɡudu/|O campanário pontiagudo se ergue sobre a vila.|campanário pontiagudo
+turret|o torreão|/toʁeˈɐ̃w/|O castelo tem um torreão em cada canto.|torreão
+gargoyle|a gárgula|/ˈɡaʁɡulɐ/|Uma gárgula de pedra fica no telhado da catedral.|gárgula
+gable|a empena|/ẽˈpenɐ/|Há uma janela redonda na empena.|empena
+eaves|o beiral|/bejˈɾaw/|Os pássaros fizeram ninho debaixo do beiral.|beiral
+chimney sweep|o limpador de chaminé|/lĩpaˈdoʁ dʒi ʃamiˈnɛ/|O limpador de chaminé subiu no telhado.|limpador de chaminé
+downspout|o tubo de queda|/ˈtubu dʒi ˈkɛdɐ/|A água da chuva desce pelo tubo de queda.|tubo de queda
+mudroom|a antessala das botas|/ɐ̃teˈsalɐ das ˈbɔtɐs/|Deixe as botas sujas na antessala das botas.|antessala das botas
+walk-in closet|o closet|/ˈklɔzetʃi/|O quarto tem um closet grande.|closet
+sunroom|a varanda envidraçada|/vaˈɾɐ̃dɐ ẽvidɾaˈsadɐ/|As plantas crescem bem na varanda envidraçada.|varanda envidraçada
+baseboard|o rodapé|/ʁodaˈpɛ/|A poeira se acumula ao longo do rodapé.|rodapé
+parquet|o parquê|/paʁˈke/|A velha biblioteca tem um belo parquê.|parquê
+zip line|a tirolesa|/tʃiɾoˈlezɐ/|Atravessamos o vale de tirolesa.|tirolesa
+townhouse|o sobrado geminado|/soˈbɾadu ʒemiˈnadu/|Eles alugam um sobrado geminado de três andares.|sobrado geminado
+mansion|a mansão|/mɐ̃ˈsɐ̃w/|O ator mora numa mansão enorme.|mansão
+ski wax|a cera de esqui|/ˈseɾɐ dʒi isˈki/|Passe cera de esqui na base dos esquis.|cera de esqui
+toilet tank|a caixa acoplada|/ˈkajʃɐ akoˈpladɐ/|A caixa acoplada está enchendo de água.|caixa acoplada
+bidet|o bidê|/biˈde/|O banheiro do hotel tem um bidê.|bidê
+shower caddy|o porta-shampoo|/ˌpɔʁtɐʃɐ̃ˈpu/|Deixe o xampu no porta-shampoo.|porta-shampoo
+loofah|a bucha vegetal|/ˈbuʃɐ veʒeˈtaw/|Ela esfregou as costas com uma bucha vegetal.|bucha vegetal
+pumice stone|a pedra-pomes|/ˌpɛdɾɐˈpomis/|Esfregue os calcanhares com a pedra-pomes.|pedra-pomes
+cuticle|a cutícula|/kuˈtʃikulɐ/|Empurre a cutícula antes de pintar as unhas.|cutícula
+aftershave|a loção pós-barba|/loˈsɐ̃w ˌpɔzˈbaʁbɐ/|Ele passou um pouco de loção pós-barba.|loção pós-barba
+retainer|a contenção dentária|/kõtẽˈsɐ̃w dẽˈtaɾjɐ/|Depois do aparelho, ela usa contenção dentária à noite.|contenção dentária
+makeup brush|o pincel de maquiagem|/pĩˈsɛw dʒi makiˈaʒẽj/|Aplique o pó com um pincel de maquiagem macio.|pincel de maquiagem
+eyeliner|o delineador|/delineaˈdoʁ/|Ela fez um traço fino com o delineador preto.|delineador
+compact mirror|o espelho de bolsa|/isˈpeʎu dʒi ˈbowsɐ/|Ela conferiu o batom no espelho de bolsa.|espelho de bolsa
+allen key|a chave Allen|/ˈʃavi ˈalẽ/|Você precisa de uma chave Allen para montar a prateleira.|chave Allen
+sledgehammer|a marreta|/maˈʁetɐ/|Ele quebrou a parede com uma marreta.|marreta
+pickaxe|a picareta|/pikaˈɾetɐ/|O mineiro golpeou a rocha com a picareta.|picareta
+caulk gun|a pistola de silicone|/pisˈtɔlɐ dʒi siliˈkoni/|Vede a fresta da banheira com a pistola de silicone.|pistola de silicone
+utility knife|o estilete|/istʃiˈlɛtʃi/|Corte o papelão com o estilete.|estilete
+carabiner|o mosquetão|/moskeˈtɐ̃w/|Prenda a corda na cadeirinha com um mosquetão.|mosquetão
+weatherstrip|a vedação de porta|/vedaˈsɐ̃w dʒi ˈpɔʁtɐ/|Coloque a vedação de porta para barrar o vento.|vedação de porta
+cinder block|o bloco de concreto|/ˈblɔku dʒi kõˈkɾetu/|O muro é feito de blocos de concreto.|blocos de concreto
+asphalt|o asfalto|/asˈfawtu/|Os operários espalharam asfalto quente na rua.|asfalto
+grout|o rejunte|/ʁeˈʒũtʃi/|Limpe o rejunte entre os azulejos.|rejunte
+ladder rung|o degrau da escada|/deˈɡɾaw da isˈkadɐ/|Um degrau da escada está quebrado.|degrau da escada
+soldering iron|o ferro de solda|/ˈfɛʁu dʒi ˈsɔwdɐ/|Ele consertou o fio com o ferro de solda.|ferro de solda
+water filter|o filtro de água|/ˈfiwtɾu dʒi ˈaɡwɐ/|Bebemos água do riacho com um filtro de água.|filtro de água
+trailhead|o início da trilha|/iˈnisju da ˈtɾiʎɐ/|Vamos nos encontrar no início da trilha às sete.|início da trilha
+switchback|as curvas em zigue-zague|/ˈkuʁvɐs ẽj ˌziɡiˈzaɡi/|A trilha sobe o morro em curvas em zigue-zague.|curvas em zigue-zague
+cairn|o marco de pedras|/ˈmaʁku dʒi ˈpɛdɾɐs/|Um marco de pedras indica o caminho entre as rochas.|marco de pedras
+s'more|o s'more|/isˈmɔʁ/|Fizemos um s'more na fogueira.|s'more
+bear spray|o spray antiurso|/isˈpɾej ɐ̃tʃiˈuʁsu/|Leve spray antiurso ao caminhar na floresta.|spray antiurso
+gym bag|a bolsa de academia|/ˈbowsɐ dʒi akadeˈmiɐ/|Ele guarda a toalha na bolsa de academia.|bolsa de academia
+marina|a marina|/maˈɾinɐ/|Há dezenas de iates ancorados na marina.|marina
+catamaran|o catamarã|/katamaˈɾɐ̃/|Fomos até a ilha de catamarã.|catamarã
+water ski|o esqui aquático|/isˈki aˈkwatʃiku/|Ela ficou de pé no esqui aquático atrás do barco.|esqui aquático
+wakeboard|a prancha de wakeboard|/ˈpɾɐ̃ʃɐ dʒi wejkiˈbɔʁdʒi/|Ele saltou a onda na prancha de wakeboard.|prancha de wakeboard
+surf wax|a parafina de surfe|/paɾaˈfinɐ dʒi ˈsuʁfi/|Passe parafina de surfe na prancha para não escorregar.|parafina de surfe
+boogie board|o bodyboard|/bɔdʒiˈbɔʁdʒi/|As crianças pegaram ondas no bodyboard.|bodyboard
+party popper|o lança-confete|/ˌlɐ̃sɐkõˈfɛtʃi/|À meia-noite, estouramos o lança-confete.|lança-confete
+beach bag|a bolsa de praia|/ˈbowsɐ dʒi ˈpɾajɐ/|Coloque o protetor solar na bolsa de praia.|bolsa de praia
+ice axe|a piqueta|/piˈketɐ/|O alpinista cravou a piqueta na neve.|piqueta
+snowshoes|as raquetes de neve|/ʁaˈketʃis dʒi ˈnɛvi/|Andamos na neve funda com raquetes de neve.|raquetes de neve
+ski lodge|o chalé de esqui|/ʃaˈlɛ dʒi isˈki/|Depois de esquiar nos aquecemos no chalé de esqui.|chalé de esqui
+snowblower|o soprador de neve|/sopɾaˈdoʁ dʒi ˈnɛvi/|Ele limpou a entrada com o soprador de neve.|soprador de neve
+tire chains|as correntes de neve|/koˈʁẽtʃis dʒi ˈnɛvi/|Você precisa de correntes de neve para subir a montanha.|correntes de neve
+rock salt|o sal grosso antigelo|/ˈsaw ˈɡɾosu ɐ̃tʃiˈʒɛlu/|Espalhe sal grosso antigelo nos degraus congelados.|sal grosso antigelo
+avalanche|a avalanche|/avaˈlɐ̃ʃi/|A avalanche cobriu a estrada de neve.|avalanche
+landslide|o deslizamento de terra|/dezlizaˈmẽtu dʒi ˈtɛʁɐ/|A chuva forte causou um deslizamento de terra.|deslizamento de terra
+frostbite|a queimadura de frio|/kejmaˈduɾɐ dʒi ˈfɾiu/|Cubra os dedos para evitar queimadura de frio.|queimadura de frio
+thermal underwear|a roupa térmica|/ˈʁowpɐ ˈtɛʁmikɐ/|Use roupa térmica por baixo da roupa de esqui.|roupa térmica
+wool socks|as meias de lã|/ˈmejɐs dʒi ˈlɐ̃/|As meias de lã mantêm os pés quentes.|meias de lã
+hand warmer|o aquecedor de mãos|/akeseˈdoʁ dʒi ˈmɐ̃ws/|Ela tinha um aquecedor de mãos no bolso.|aquecedor de mãos
+firewood|a lenha|/ˈlẽɲɐ/|Empilhe a lenha perto da porta.|lenha
+kindling|os gravetos|/ɡɾaˈvetus/|Acenda o fogo com gravetos secos.|gravetos
+bellows|o fole|/ˈfɔli/|Use o fole para avivar o fogo.|fole
+teddy bear|o ursinho de pelúcia|/uʁˈsiɲu dʒi peˈlusjɐ/|A menina abraçou o ursinho de pelúcia.|ursinho de pelúcia
+jack-in-the-box|a caixa-surpresa|/ˌkajʃɐsuʁˈpɾezɐ/|Um palhaço pulou da caixa-surpresa.|caixa-surpresa
+slinky|a mola maluca|/ˈmɔlɐ maˈlukɐ/|A mola maluca desceu a escada sozinha.|mola maluca
+rubik's cube|o cubo mágico|/ˈkubu ˈmaʒiku/|Ele resolveu o cubo mágico em um minuto.|cubo mágico
+tic-tac-toe|o jogo da velha|/ˈʒoɡu da ˈvɛʎɐ/|Jogamos jogo da velha num guardanapo.|jogo da velha
+monkey bars|a escada horizontal|/isˈkadɐ oɾizõˈtaw/|As crianças atravessaram a escada horizontal.|escada horizontal
+bouncy castle|o pula-pula inflável|/ˌpulɐˈpulɐ ĩˈflavew/|As crianças pularam no pula-pula inflável.|pula-pula inflável
+piñata|a pinhata|/piˈɲatɐ/|Caíram doces quando a pinhata quebrou.|pinhata
+party favor|a lembrancinha de festa|/lẽbɾɐ̃ˈsiɲɐ dʒi ˈfɛstɐ/|Cada convidado levou uma lembrancinha de festa para casa.|lembrancinha de festa
+streamer|a serpentina|/seʁpẽˈtʃinɐ/|Penduramos uma serpentina no teto.|serpentina
+balloon arch|o arco de balões|/ˈaʁku dʒi baˈlõjs/|Os convidados passaram pelo arco de balões.|arco de balões

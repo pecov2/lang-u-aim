@@ -8398,3 +8398,103 @@ komodo dragon|le dragon de Komodo|/dʁa.ɡɔ̃ də kɔ.mɔ.do/|Le dragon de Komo
 dung beetle|le bousier|/bu.zje/|Un bousier roulait une boule sur le sable.|bousier
 water strider|le gerris|/ʒe.ʁis/|Un gerris glissait sur l'étang.|gerris
 sea snake|le serpent de mer|/sɛʁ.pɑ̃ də mɛʁ/|Un serpent de mer rayé nageait près du récif.|serpent de mer
+brake pedal|la pédale de frein|/pe.dal də fʁɛ̃/|Appuie doucement sur la pédale de frein.|pédale de frein
+airbag|l'airbag|/lɛʁ.baɡ/|L'airbag s'est ouvert lors du choc.|airbag
+tailpipe|le pot d'échappement|/po de.ʃap.mɑ̃/|De la fumée sortait du pot d'échappement.|pot d'échappement
+fender|l'aile de voiture|/lɛl də vwa.tyʁ/|La voiture a une bosse sur l'aile de voiture avant.|aile de voiture
+tow hitch|l'attelage|/la.tə.laʒ/|Accroche la remorque à l'attelage.|attelage
+spark plug|la bougie d'allumage|/bu.ʒi da.ly.maʒ/|Le mécanicien a changé une bougie d'allumage.|bougie d'allumage
+dipstick|la jauge d'huile|/ʒoʒ dɥil/|Vérifie l'huile avec la jauge d'huile.|jauge d'huile
+lug nut|l'écrou de roue|/le.kʁu də ʁu/|Desserre chaque écrou de roue avant de soulever la voiture.|écrou de roue
+fog lights|les feux antibrouillard|/fø ɑ̃.ti.bʁu.jaʁ/|Allume les feux antibrouillard dans le brouillard épais.|feux antibrouillard
+cruise control|le régulateur de vitesse|/ʁe.ɡy.la.tœʁ də vi.tɛs/|Il a utilisé le régulateur de vitesse sur l'autoroute.|régulateur de vitesse
+convertible|le cabriolet|/ka.bʁi.ɔ.lɛ/|Ils ont longé la côte en cabriolet rouge.|cabriolet
+hatchback|la berline compacte|/bɛʁ.lin kɔ̃.pakt/|Une berline compacte se gare facilement en ville.|berline compacte
+minivan|le monospace|/mɔ.nɔ.spas/|La famille de six voyage en monospace.|monospace
+station wagon|le break|/bʁɛk/|Nous avons chargé le matériel de camping dans le break.|break
+limousine|la limousine|/li.mu.zin/|Une longue limousine attendait devant l'hôtel.|limousine
+sidecar|le side-car|/sajd.kaʁ/|Le chien était assis dans le side-car de la moto.|side-car
+tandem bicycle|le tandem|/tɑ̃.dɛm/|Le couple a fait le tour du lac en tandem.|tandem
+hoverboard|l'hoverboard|/lɔ.vœʁ.bɔʁd/|Le garçon a glissé dans le couloir sur un hoverboard.|hoverboard
+crampons|les crampons à glace|/kʁɑ̃.pɔ̃ a ɡlas/|Il a mis ses crampons à glace pour marcher sur la glace.|crampons à glace
+colonnade|la colonnade|/kɔ.lɔ.nad/|Nous avons marché sous la longue colonnade.|colonnade
+steeple|la flèche du clocher|/flɛʃ dy klɔ.ʃe/|La flèche du clocher domine le village.|flèche du clocher
+turret|la tourelle|/tu.ʁɛl/|Le château a une tourelle à chaque coin.|tourelle
+gargoyle|la gargouille|/ɡaʁ.ɡuj/|Une gargouille de pierre est posée sur le toit de la cathédrale.|gargouille
+gable|le pignon|/pi.ɲɔ̃/|Une fenêtre ronde est percée dans le pignon.|pignon
+eaves|l'avant-toit|/la.vɑ̃.twa/|Des oiseaux ont fait leur nid sous l'avant-toit.|avant-toit
+chimney sweep|le ramoneur|/ʁa.mɔ.nœʁ/|Le ramoneur est monté sur le toit.|ramoneur
+downspout|le tuyau de descente|/tɥi.jo də de.sɑ̃t/|L'eau de pluie coule dans le tuyau de descente.|tuyau de descente
+mudroom|le vestiaire d'entrée|/vɛs.tjɛʁ dɑ̃.tʁe/|Laisse tes bottes boueuses dans le vestiaire d'entrée.|vestiaire d'entrée
+walk-in closet|le dressing|/dʁɛ.siŋ/|La chambre a un grand dressing.|dressing
+sunroom|la véranda vitrée|/ve.ʁɑ̃.da vi.tʁe/|Les plantes poussent bien dans la véranda vitrée.|véranda vitrée
+baseboard|la plinthe|/plɛ̃t/|La poussière s'accumule le long de la plinthe.|plinthe
+parquet|le parquet en mosaïque|/paʁ.kɛ ɑ̃ mɔ.za.ik/|La vieille bibliothèque a un beau parquet en mosaïque.|parquet en mosaïque
+zip line|la tyrolienne|/ti.ʁɔ.ljɛn/|Nous avons traversé la vallée en tyrolienne.|tyrolienne
+townhouse|la maison mitoyenne|/mɛ.zɔ̃ mi.twa.jɛn/|Ils louent une maison mitoyenne de trois étages.|maison mitoyenne
+mansion|le manoir|/ma.nwaʁ/|L'acteur vit dans un immense manoir.|manoir
+ski wax|le fart|/faʁ/|Mets du fart sous tes skis.|fart
+toilet tank|le réservoir des toilettes|/ʁe.zɛʁ.vwaʁ de twa.lɛt/|Le réservoir des toilettes se remplit d'eau.|réservoir des toilettes
+bidet|le bidet|/bi.dɛ/|La salle de bains de l'hôtel a un bidet.|bidet
+shower caddy|le serviteur de douche|/sɛʁ.vi.tœʁ də duʃ/|Range le shampoing sur le serviteur de douche.|serviteur de douche
+loofah|le gant de luffa|/ɡɑ̃ də ly.fa/|Elle s'est frotté le dos avec un gant de luffa.|gant de luffa
+pumice stone|la pierre ponce|/pjɛʁ pɔ̃s/|Frotte tes talons avec la pierre ponce.|pierre ponce
+cuticle|la cuticule|/ky.ti.kyl/|Repousse la cuticule avant de vernir tes ongles.|cuticule
+aftershave|l'après-rasage|/la.pʁɛ.ʁa.zaʒ/|Il s'est mis de l'après-rasage.|après-rasage
+retainer|la gouttière de contention|/ɡu.tjɛʁ də kɔ̃.tɑ̃.sjɔ̃/|Après ses bagues, elle porte une gouttière de contention la nuit.|gouttière de contention
+makeup brush|le pinceau de maquillage|/pɛ̃.so də ma.ki.jaʒ/|Applique la poudre avec un pinceau de maquillage doux.|pinceau de maquillage
+eyeliner|l'eye-liner|/la.j‿la.jnœʁ/|Elle a tracé un trait fin avec l'eye-liner noir.|eye-liner
+compact mirror|le miroir de poche|/mi.ʁwaʁ də pɔʃ/|Elle a vérifié son rouge à lèvres dans son miroir de poche.|miroir de poche
+allen key|la clé Allen|/kle a.lɛn/|Il faut une clé Allen pour monter cette étagère.|clé Allen
+sledgehammer|la masse|/mas/|Il a cassé le mur avec une masse.|masse
+pickaxe|la pioche|/pjɔʃ/|Le mineur a frappé la roche avec sa pioche.|pioche
+caulk gun|le pistolet à mastic|/pis.tɔ.lɛ a mas.tik/|Bouche le joint de la baignoire avec le pistolet à mastic.|pistolet à mastic
+utility knife|le cutter|/ky.tœʁ/|Coupe le carton avec le cutter.|cutter
+carabiner|le mousqueton|/mus.kə.tɔ̃/|Accroche la corde au baudrier avec un mousqueton.|mousqueton
+weatherstrip|le bourrelet de porte|/buʁ.lɛ də pɔʁt/|Pose un bourrelet de porte pour arrêter les courants d'air.|bourrelet de porte
+cinder block|le parpaing|/paʁ.pɛ̃/|Le mur est fait de parpaings.|parpaings
+asphalt|le bitume|/bi.tym/|Les ouvriers ont étalé du bitume chaud sur la route.|bitume
+grout|le joint de carrelage|/ʒwɛ̃ də kaʁ.laʒ/|Nettoie le joint de carrelage entre les carreaux.|joint de carrelage
+ladder rung|le barreau d'échelle|/ba.ʁo de.ʃɛl/|Un barreau d'échelle est cassé.|barreau d'échelle
+soldering iron|le fer à souder|/fɛʁ a su.de/|Il a réparé le fil avec le fer à souder.|fer à souder
+water filter|le filtre à eau|/filtʁ a o/|Nous avons bu l'eau du ruisseau avec un filtre à eau.|filtre à eau
+trailhead|le départ du sentier|/de.paʁ dy sɑ̃.tje/|Retrouvons-nous au départ du sentier à sept heures.|départ du sentier
+switchback|les lacets|/la.sɛ/|Le sentier monte la colline en lacets.|lacets
+cairn|le cairn|/kɛʁn/|Un cairn indique le chemin à travers les rochers.|cairn
+s'more|le s'more|/smɔʁ/|Nous avons fait un s'more au feu de camp.|s'more
+bear spray|la bombe anti-ours|/bɔ̃b ɑ̃.ti.uʁs/|Emporte une bombe anti-ours en forêt.|bombe anti-ours
+gym bag|le sac de sport|/sak də spɔʁ/|Il garde sa serviette dans son sac de sport.|sac de sport
+marina|le port de plaisance|/pɔʁ də plɛ.zɑ̃s/|Des dizaines de voiliers sont au port de plaisance.|port de plaisance
+catamaran|le catamaran|/ka.ta.ma.ʁɑ̃/|Nous sommes allés à l'île en catamaran.|catamaran
+water ski|le ski nautique|/ski no.tik/|Elle s'est levée sur le ski nautique derrière le bateau.|ski nautique
+wakeboard|le wakeboard|/wɛk.bɔʁd/|Il a sauté la vague sur son wakeboard.|wakeboard
+surf wax|le wax de surf|/waks də sœʁf/|Mets du wax de surf sur la planche pour ne pas glisser.|wax de surf
+boogie board|le bodyboard|/bɔ.di.bɔʁd/|Les enfants ont surfé les vagues en bodyboard.|bodyboard
+party popper|le cotillon à tirer|/kɔ.ti.jɔ̃ a ti.ʁe/|À minuit, nous avons tiré le cotillon à tirer.|cotillon à tirer
+beach bag|le sac de plage|/sak də plaʒ/|Mets la crème solaire dans le sac de plage.|sac de plage
+ice axe|le piolet|/pjɔ.lɛ/|Le grimpeur a planté son piolet dans la neige.|piolet
+snowshoes|les raquettes à neige|/ʁa.kɛt a nɛʒ/|Nous avons marché dans la neige avec des raquettes à neige.|raquettes à neige
+ski lodge|le chalet de ski|/ʃa.lɛ də ski/|Après le ski, nous nous sommes réchauffés au chalet de ski.|chalet de ski
+snowblower|la souffleuse à neige|/su.fløz a nɛʒ/|Il a déblayé l'allée avec la souffleuse à neige.|souffleuse à neige
+tire chains|les chaînes à neige|/ʃɛn a nɛʒ/|Il faut des chaînes à neige pour monter la montagne.|chaînes à neige
+rock salt|le sel de déneigement|/sɛl də de.nɛʒ.mɑ̃/|Répands du sel de déneigement sur les marches glacées.|sel de déneigement
+avalanche|l'avalanche|/la.va.lɑ̃ʃ/|L'avalanche a recouvert la route de neige.|avalanche
+landslide|le glissement de terrain|/ɡlis.mɑ̃ də tɛ.ʁɛ̃/|La pluie a provoqué un glissement de terrain.|glissement de terrain
+frostbite|l'engelure|/lɑ̃.ʒlyʁ/|Couvre tes doigts pour éviter l'engelure.|engelure
+thermal underwear|les sous-vêtements thermiques|/su.vɛt.mɑ̃ tɛʁ.mik/|Mets des sous-vêtements thermiques sous ta tenue de ski.|sous-vêtements thermiques
+wool socks|les chaussettes en laine|/ʃo.sɛt ɑ̃ lɛn/|Les chaussettes en laine gardent les pieds au chaud.|chaussettes en laine
+hand warmer|la chaufferette|/ʃo.fʁɛt/|Elle gardait une chaufferette dans sa poche.|chaufferette
+firewood|le bois de chauffage|/bwa də ʃo.faʒ/|Empile le bois de chauffage près de la porte.|bois de chauffage
+kindling|le petit bois|/pə.ti bwa/|Allume le feu avec du petit bois sec.|petit bois
+bellows|le soufflet|/su.flɛ/|Utilise le soufflet pour attiser le feu.|soufflet
+teddy bear|l'ours en peluche|/luʁs ɑ̃ pə.lyʃ/|La fillette a serré son ours en peluche.|ours en peluche
+jack-in-the-box|le diable en boîte|/djabl ɑ̃ bwat/|Un clown a jailli du diable en boîte.|diable en boîte
+slinky|le ressort magique|/ʁə.sɔʁ ma.ʒik/|Le ressort magique a descendu l'escalier tout seul.|ressort magique
+rubik's cube|le Rubik's Cube|/ʁu.bik kjub/|Il a résolu le Rubik's Cube en une minute.|Rubik's Cube
+tic-tac-toe|le morpion|/mɔʁ.pjɔ̃/|On a joué au morpion sur une serviette.|morpion
+monkey bars|l'échelle horizontale|/le.ʃɛl ɔ.ʁi.zɔ̃.tal/|Les enfants ont traversé l'échelle horizontale.|échelle horizontale
+bouncy castle|le château gonflable|/ʃɑ.to ɡɔ̃.flabl/|Les enfants ont sauté sur le château gonflable.|château gonflable
+piñata|la piñata|/pi.ɲa.ta/|Des bonbons sont tombés quand la piñata s'est cassée.|piñata
+party favor|le cadeau d'invité|/ka.do dɛ̃.vi.te/|Chaque invité est reparti avec un cadeau d'invité.|cadeau d'invité
+streamer|le serpentin|/sɛʁ.pɑ̃.tɛ̃/|Nous avons accroché un serpentin au plafond.|serpentin
+balloon arch|l'arche de ballons|/laʁʃ də ba.lɔ̃/|Les invités sont passés sous l'arche de ballons.|arche de ballons
