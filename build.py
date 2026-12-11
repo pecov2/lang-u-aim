@@ -1057,13 +1057,13 @@ function start(mode){let ws=mode==='rev'?shuf(WB.filter(perfect)):WB.filter(w=>!
  if(!ws.length)return home();st={on:true,mode,pool:ws,pz:[],i:0,total:ws.length};last={n:0,ok:0};show(true);top_()}
 const pz=()=>st.pz[st.i]||(st.pz[st.i]=make(st.pool[st.i]));
 function sent(p){const cur=p.done?-1:p.blanks[p.at];return p.tk.map((t,j)=>{if(!p.blanks.includes(j))return esc(t.t);
- if(p.fill[j])return `<span class="ls-f ${p.fill[j]}">${esc(t.t)}</span>`;return `<span class="ls-b${j===cur?' cur':''}" aria-label="空欄">${esc(t.t)}</span>`}).join('')}
+ if(p.fill[j])return `<span class="ls-f ${p.fill[j]}">${esc(t.t)}</span>`;return `<span class="ls-b${j===cur?' cur':''}" role="img" aria-label="空欄"><span aria-hidden="true">${esc(t.t)}</span></span>`}).join('')}
 function res(p){const w=p.w;return `<p class="ls-st s${p.stars}"><span aria-label="星${p.stars}つ">${starS(p.stars)}</span>${p.stars===3?'全部聞き取れました':p.stars===2?'聞き取れました':'赤いところを聞き直そう'}</p>
 <p class="ls-t">${esc(w.t||'')}</p><p class="ls-w"><b lang="${D.tts}">${esc(w.w)}</b>${esc(w.m)}</p>`}
 function show(first){const p=pz(),w=p.w;
  if(first||!app.querySelector('.ls')){app.innerHTML=`<div class="fc ls"><div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button><div class="fc-head"></div></div>
 <div class="qz-prog"><i></i></div><div class="ls-card"><img class="ls-pic" alt="" width="400" height="300"><div class="ls-play"><button type="button" class="ls-say" data-r=".95">▶ もう一度</button><button type="button" class="ls-say ls-slow" data-r=".6">ゆっくり</button></div>
-<p class="ls-sent" lang="${D.tts}" dir="auto"></p><div class="ls-res"></div></div><div class="ls-chips" dir="auto"></div><div class="fc-acts"></div></div>`;
+<p class="ls-sent" lang="${D.tts}" dir="auto"></p></div><div class="ls-bot"><div class="ls-chips" dir="auto"></div><div class="ls-res"></div></div><div class="fc-acts"></div></div>`;
  app.querySelector('.qz-back').onclick=home;app.querySelectorAll('.ls-say').forEach(b=>b.onclick=()=>say(pz().w.e,+b.dataset.r))}
  const ok=st.pool.filter(perfect).length;app.querySelector('.fc-head').innerHTML=`<p class="fc-cnt"><span class="fc-ok-n">全部聞き取れた <b>${ok}</b></span><span>のこり <b>${st.total-st.i}</b>文</span></p>`;
  app.querySelector('.qz-prog i').style.width=(st.i/st.total*100)+'%';
