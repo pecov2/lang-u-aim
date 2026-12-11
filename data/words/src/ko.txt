@@ -7998,3 +7998,103 @@ bibimbap|비빔밥|bibimbap|먹기 전에 비빔밥을 잘 비벼.|비빔밥을
 bulgogi|불고기|bulgogi|한국 식당에서 불고기를 먹었어.|불고기를
 gnocchi|뇨키|nyoki|뇨키가 토마토소스에 담겨 나왔어.|뇨키가
 ravioli|라비올리|rabiolli|그 라비올리 안에는 치즈가 가득해.|라비올리
+extension ladder|연장 사다리|yeonjang sadari|지붕에 올라가려고 연장 사다리를 썼어.|연장 사다리를
+toiletry bag|세면도구 가방|semyeondogu gabang|세면도구 가방 잊지 마.|세면도구 가방
+neck wallet|목걸이 지갑|mokgeori jigap|여권은 목걸이 지갑에 넣어 둬.|목걸이 지갑에
+call button|호출 버튼|hochul beoteun|도움이 필요하면 호출 버튼을 누르세요.|호출 버튼을
+airsickness bag|위생 봉투|wisaeng bongtu|좌석 주머니에 위생 봉투가 있어.|위생 봉투가
+vise|바이스|baiseu|판자를 바이스에 단단히 물려.|바이스에
+body scanner|전신 스캐너|jeonsin seukaeneo|전신 스캐너에 들어가서 팔을 드세요.|전신 스캐너에
+transit lounge|환승 라운지|hwanseung raunji|환승 라운지에서 세 시간 기다렸어.|환승 라운지에서
+airport shuttle|공항 셔틀버스|gonghang syeoteulbeoseu|그 호텔은 무료 공항 셔틀버스를 운행해.|공항 셔틀버스를
+presidential suite|프레지덴셜 스위트|peurejidensyeol seuwiteu|그 가수는 프레지덴셜 스위트에 묵었어.|프레지덴셜 스위트에
+honeymoon suite|허니문 스위트|heonimun seuwiteu|부부는 허니문 스위트를 예약했어.|허니문 스위트를
+king-size bed|킹사이즈 침대|kingsaijeu chimdae|그 방엔 킹사이즈 침대가 있어.|킹사이즈 침대가
+sawdust|톱밥|toppap|작업장 바닥이 톱밥으로 덮여 있었어.|톱밥으로
+face wash|클렌징폼|keullenjingpom|매일 아침 순한 클렌징폼을 써.|클렌징폼을
+makeup remover|메이크업 리무버|meikeueop rimubeo|그녀는 메이크업 리무버로 얼굴을 닦았어.|메이크업 리무버로
+eyelash curler|뷰러|byureo|그녀는 뷰러로 속눈썹을 올렸어.|뷰러로
+staple gun|타카|taka|타카로 포스터를 판자에 고정해.|타카로
+wire cutters|니퍼|nipeo|니퍼로 전선을 잘라.|니퍼로
+sheet music|악보|akbo|피아니스트가 악보를 넘겼어.|악보를
+music stand|보면대|bomyeondae|악보를 보면대에 올려.|보면대에
+tuning fork|소리굽쇠|sorigupsoe|그는 소리굽쇠로 기타를 조율했어.|소리굽쇠로
+drumstick|드럼 스틱|deureom seutik|드러머가 관객에게 드럼 스틱을 던졌어.|드럼 스틱을
+guitar pick|기타 피크|gita pikeu|기타 피크를 또 잃어버렸어.|기타 피크를
+amplifier|앰프|aempeu|기타를 앰프에 연결해.|앰프에
+headphone jack|이어폰 단자|ieopon danja|이 휴대폰엔 이어폰 단자가 없어.|이어폰 단자가
+record player|레코드플레이어|rekodeupeulleieo|아빠는 아직 낡은 레코드플레이어를 써.|레코드플레이어를
+orchestra pit|오케스트라 피트|okeseuteura piteu|연주자들은 오케스트라 피트에서 연주해.|오케스트라 피트에서
+balcony seat|발코니석|balkoniseok|오페라에서 우리는 발코니석에 앉았어.|발코니석에
+matinee|낮 공연|nat gongyeon|낮 공연 티켓은 더 싸.|낮 공연
+opening night|첫 공연 날|cheot gongyeon nal|첫 공연 날 밤 배우들은 긴장했어.|첫 공연 날
+playbill|공연 팸플릿|gongyeon paempeullit|공연 팸플릿에 모든 출연진이 나와 있어.|공연 팸플릿에
+stagehand|무대 담당자|mudae damdangja|무대 담당자가 무대 장치를 옮겼어.|무대 담당자가
+backstage|무대 뒤|mudae dwi|우리는 무대 뒤에서 가수를 만났어.|무대 뒤에서
+dressing room|분장실|bunjangsil|분장실 문에 그녀의 이름이 있어.|분장실
+makeup artist|메이크업 아티스트|meikeueop atiseuteu|메이크업 아티스트가 모델을 준비시켰어.|메이크업 아티스트가
+understudy|대역 배우|daeyeok baeu|오늘 밤엔 대역 배우가 주연을 맡았어.|대역 배우가
+audition|오디션|odisyeon|그녀는 뮤지컬 오디션에 합격했어.|오디션에
+talent show|장기 자랑|janggi jarang|그는 학교 장기 자랑에서 저글링을 했어.|장기 자랑에서
+open mic|오픈 마이크|opeun maikeu|그 카페는 금요일마다 오픈 마이크 행사가 있어.|오픈 마이크
+jam session|잼 세션|jaem sesyeon|밴드는 차고에서 잼 세션을 했어.|잼 세션을
+pegboard|타공판|tagongpan|공구를 타공판에 걸어 둬.|타공판에
+mime|마임 배우|maim baeu|마임 배우가 상자에 갇힌 척했어.|마임 배우가
+ventriloquist|복화술사|bokhwasulsa|복화술사가 인형을 말하게 했어.|복화술사가
+chinchilla|친칠라|chinchilla|친칠라는 털이 아주 부드러워.|친칠라는
+coyote|코요테|koyote|밤에 코요테가 우는 소리를 들었어.|코요테가
+gerbil|저빌|jeobil|내 남동생은 저빌을 키워.|저빌을
+jaguar|재규어|jaegyueo|재규어가 나뭇가지 위에서 쉬고 있었어.|재규어가
+manatee|매너티|maeneoti|매너티가 우리 배 옆을 천천히 헤엄쳐 갔어.|매너티가
+mongoose|몽구스|monguseu|몽구스는 재빠르고 용감해.|몽구스는
+narwhal|일각고래|ilgakgorae|일각고래는 긴 엄니가 있어.|일각고래는
+quail|메추라기|mechuragi|메추라기 알을 삶았어.|메추라기
+tapir|맥|maek|맥은 코가 짧아.|맥은
+guinea pig|기니피그|ginipigeu|우리 반은 기니피그를 키워.|기니피그를
+red panda|레서판다|reseopanda|레서판다가 나무 위에서 몸을 웅크렸어.|레서판다가
+snow leopard|눈표범|nunpyobeom|눈표범은 산악 지대에 살아.|눈표범은
+stud finder|벽 탐지기|byeok tamjigi|구멍 뚫기 전에 벽 탐지기를 써.|벽 탐지기를
+curry roux|카레 루|kare ru|카레 루를 넣고 저어.|카레 루를
+dango|당고|danggo|벚나무 아래서 당고를 먹었어.|당고를
+green tea ice cream|녹차 아이스크림|nokcha aiseukeurim|녹차 아이스크림으로 할게요.|녹차 아이스크림으로
+funnel cake|퍼널 케이크|peoneol keikeu|축제에서 퍼널 케이크를 나눠 먹었어.|퍼널 케이크를
+praline|프랄린|peurallin|이 초콜릿엔 프랄린이 들어 있어.|프랄린이
+truffle|트러플 초콜릿|teureopeul chokollit|그녀가 트러플 초콜릿 한 상자를 줬어.|트러플 초콜릿
+espresso shot|에스프레소 샷|eseupeureso syat|라테에 에스프레소 샷을 추가해 주세요.|에스프레소 샷을
+peppermint tea|페퍼민트 차|pepeominteu cha|과식했을 땐 페퍼민트 차가 좋아.|페퍼민트 차가
+earl grey|얼그레이|eolgeurei|그녀는 얼그레이에 레몬을 넣어 마셔.|얼그레이에
+breakfast burrito|아침 부리토|achim burito|가는 길에 아침 부리토를 샀어.|아침 부리토를
+bagel sandwich|베이글 샌드위치|beigeul saendeuwichi|그는 연어 베이글 샌드위치를 시켰어.|베이글 샌드위치를
+fruit cup|과일 컵|gwail keop|아이들은 각자 과일 컵을 받았어.|과일 컵을
+acai bowl|아사이볼|asaibol|그녀는 아침으로 아사이볼을 먹었어.|아사이볼을
+overnight oats|오버나이트 오트밀|obeonaiteu oteumil|자기 전에 오버나이트 오트밀을 만들어 둬.|오버나이트 오트밀을
+bratwurst|브라트부르스트|beurateubureuseuteu|축제에서 브라트부르스트를 구웠어.|브라트부르스트를
+tuna sandwich|참치 샌드위치|chamchi saendeuwichi|점심으로 참치 샌드위치를 싸 왔어.|참치 샌드위치를
+egg salad|에그 샐러드|egeu saelleodeu|그녀는 소풍 갈 때 에그 샐러드를 만들었어.|에그 샐러드를
+coleslaw|코울슬로|koulseullo|치킨에 코울슬로가 같이 나와.|코울슬로가
+pasta salad|파스타 샐러드|paseuta saelleodeu|파티에 파스타 샐러드 한 그릇 가져와.|파스타 샐러드
+greek salad|그릭 샐러드|geurik saelleodeu|그릭 샐러드엔 페타 치즈와 올리브가 들어가.|그릭 샐러드엔
+cobb salad|콥 샐러드|kop saelleodeu|닭고기가 든 콥 샐러드를 주문했어.|콥 샐러드를
+wonton|완탕|wantang|완탕 수프가 맛있었어.|완탕
+banh mi|반미|banmi|반미에는 절인 당근이 들어 있었어.|반미에는
+tteokbokki|떡볶이|tteokbokki|떡볶이는 매운 한국 길거리 음식이야.|떡볶이는
+gyro|기로스|giroseu|요거트 소스 기로스를 먹었어.|기로스를
+tikka masala|티카 마살라|tika masalla|치킨 티카 마살라는 내가 제일 좋아하는 카레야.|티카 마살라는
+tandoori chicken|탄두리 치킨|tanduri chikin|탄두리 치킨은 새빨갰어.|탄두리 치킨은
+fish and chips|피시 앤드 칩스|pisi aendeu chipseu|우리는 바닷가에서 피시 앤드 칩스를 먹었어.|피시 앤드 칩스를
+shepherd's pie|셰퍼드 파이|syepeodeu pai|엄마가 셰퍼드 파이를 구웠어.|셰퍼드 파이를
+goulash|굴라시|gullasi|굴라시는 진하고 몸이 따뜻해졌어.|굴라시는
+borscht|보르시|boreusi|보르시는 비트 때문에 빨간색이야.|보르시는
+schnitzel|슈니첼|syunichel|슈니첼에 레몬이 곁들여 나왔어.|슈니첼에
+fondue|퐁뒤|pongdwi|치즈 퐁뒤에 빵을 찍었어.|퐁뒤에
+raclette|라클레트|rakeulleteu|감자 위에 라클레트를 녹여 얹었어.|라클레트를
+ratatouille|라타투이|ratatui|라타투이에는 여름 채소가 가득해.|라타투이에는
+bouillabaisse|부야베스|buyabeseu|부야베스에는 홍합과 생선이 들어 있었어.|부야베스에는
+tortellini|토르텔리니|toreutellini|토르텔리니가 크림소스에 담겨 나왔어.|토르텔리니가
+carbonara|카르보나라|kareubonara|그는 달걀과 치즈로 카르보나라를 만들어.|카르보나라를
+pesto|페스토|peseuto|파스타를 페스토에 버무려.|페스토에
+bolognese|볼로네제|bolloneje|아이들은 스파게티 볼로네제를 아주 좋아해.|볼로네제를
+minestrone|미네스트로네|mineseuturone|미네스트로네 한 그릇에 몸이 따뜻해졌어.|미네스트로네
+bruschetta|브루스케타|beuruseuketa|브루스케타 위에 토마토가 올라가 있었어.|브루스케타
+focaccia|포카치아|pokachia|포카치아에서 로즈메리 향이 났어.|포카치아에서
+calzone|칼초네|kalchone|햄이 든 칼초네를 주문했어.|칼초네를

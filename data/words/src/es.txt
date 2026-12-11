@@ -7998,3 +7998,103 @@ bibimbap|el bibimbap|/ˈbi.βim.bap/|Mezcla bien el bibimbap antes de comer.|bib
 bulgogi|el bulgogi|/bulˈɣo.ɣi/|Comimos bulgogi en un restaurante coreano.|bulgogi
 gnocchi|los ñoquis|/ˈɲo.kis/|Los ñoquis venían con salsa de tomate.|ñoquis
 ravioli|los raviolis|/ra.ˈβjo.lis/|Los raviolis están rellenos de queso.|raviolis
+extension ladder|la escalera extensible|/es.kaˈle.ɾa eks.tenˈsi.βle/|Usó una escalera extensible para subir al tejado.|escalera extensible
+toiletry bag|el neceser de aseo|/ne.θeˈseɾ ðe aˈse.o/|No olvides el neceser de aseo.|neceser de aseo
+neck wallet|la cartera de cuello|/kaɾˈte.ɾa ðe ˈkwe.ʎo/|Guarda el pasaporte en una cartera de cuello.|cartera de cuello
+call button|el botón de llamada|/boˈton de ʎaˈma.ða/|Pulse el botón de llamada si necesita ayuda.|botón de llamada
+airsickness bag|la bolsa para el mareo|/ˈbol.sa ˈpa.ɾa el maˈɾe.o/|Hay una bolsa para el mareo en el bolsillo del asiento.|bolsa para el mareo
+vise|el tornillo de banco|/toɾˈni.ʎo ðe ˈβan.ko/|Sujeta bien la tabla en el tornillo de banco.|tornillo de banco
+body scanner|el escáner corporal|/esˈka.neɾ koɾ.poˈɾal/|Entre en el escáner corporal y levante los brazos.|escáner corporal
+transit lounge|la sala de tránsito|/ˈsa.la ðe ˈtɾan.si.to/|Esperamos tres horas en la sala de tránsito.|sala de tránsito
+airport shuttle|el autobús lanzadera al aeropuerto|/au̯.toˈβus lan.θaˈðe.ɾa al a.e.ɾoˈpweɾ.to/|El hotel tiene un autobús lanzadera al aeropuerto gratis.|autobús lanzadera al aeropuerto
+presidential suite|la suite presidencial|/swit pɾe.si.ðenˈθjal/|El cantante se alojó en la suite presidencial.|suite presidencial
+honeymoon suite|la suite nupcial|/swit nupˈθjal/|La pareja reservó la suite nupcial.|suite nupcial
+king-size bed|la cama extragrande|/ˈka.ma eks.tɾaˈɣɾan.de/|La habitación tiene una cama extragrande.|cama extragrande
+sawdust|el serrín|/seˈrin/|El suelo del taller estaba cubierto de serrín.|serrín
+face wash|el limpiador facial|/lim.pjaˈðoɾ faˈθjal/|Usa un limpiador facial suave cada mañana.|limpiador facial
+makeup remover|el desmaquillante|/des.ma.kiˈʎan.te/|Se limpió la cara con desmaquillante.|desmaquillante
+eyelash curler|el rizador de pestañas|/ri.θaˈðoɾ ðe pesˈta.ɲas/|Se rizó las pestañas con un rizador de pestañas.|rizador de pestañas
+staple gun|la grapadora de pistola|/ɡɾa.paˈðo.ɾa ðe pisˈto.la/|Fija el póster al tablero con la grapadora de pistola.|grapadora de pistola
+wire cutters|los alicates de corte|/a.liˈka.tes ðe ˈkoɾ.te/|Corta el cable con los alicates de corte.|alicates de corte
+sheet music|la partitura|/paɾ.tiˈtu.ɾa/|El pianista pasó la partitura.|partitura
+music stand|el atril de partituras|/aˈtɾil de paɾ.tiˈtu.ɾas/|Pon la partitura en el atril de partituras.|atril de partituras
+tuning fork|el diapasón|/dja.paˈson/|Afinó la guitarra con un diapasón.|diapasón
+drumstick|la baqueta|/baˈke.ta/|El batería lanzó una baqueta al público.|baqueta
+guitar pick|la púa|/ˈpu.a/|He vuelto a perder la púa.|púa
+amplifier|el amplificador|/am.pli.fi.kaˈðoɾ/|Conecta la guitarra al amplificador.|amplificador
+headphone jack|la toma de auriculares|/ˈto.ma ðe au̯.ɾiˈku.la.ɾes/|Este móvil no tiene toma de auriculares.|toma de auriculares
+record player|el tocadiscos|/to.kaˈðis.kos/|Papá todavía usa su viejo tocadiscos.|tocadiscos
+orchestra pit|el foso de la orquesta|/ˈfo.so ðe la oɾˈkes.ta/|Los músicos tocan en el foso de la orquesta.|foso de la orquesta
+balcony seat|el asiento de palco|/aˈsjen.to ðe ˈpal.ko/|En la ópera teníamos asientos de palco.|asientos de palco
+matinee|la función de tarde|/funˈθjon de ˈtaɾ.ðe/|Las entradas para la función de tarde son más baratas.|función de tarde
+opening night|la noche del estreno|/ˈno.tʃe ðel esˈtɾe.no/|Los actores estaban nerviosos la noche del estreno.|noche del estreno
+playbill|el programa de mano|/pɾoˈɣɾa.ma ðe ˈma.no/|El programa de mano incluye a todo el reparto.|programa de mano
+stagehand|el tramoyista|/tɾa.moˈʝis.ta/|Un tramoyista movió el decorado.|tramoyista
+backstage|los bastidores|/bas.tiˈðo.ɾes/|Conocimos a la cantante entre bastidores.|bastidores
+dressing room|el camerino|/ka.meˈɾi.no/|Su nombre está en la puerta del camerino.|camerino
+makeup artist|el maquillador|/ma.ki.ʎaˈðoɾ/|El maquillador preparó a la modelo.|maquillador
+understudy|el actor suplente|/akˈtoɾ suˈplen.te/|Esta noche el actor suplente hizo el papel principal.|actor suplente
+audition|la audición|/au̯.ðiˈθjon/|Aprobó la audición para el musical.|audición
+talent show|el concurso de talentos|/konˈkuɾ.so ðe taˈlen.tos/|Hizo malabares en el concurso de talentos del colegio.|concurso de talentos
+open mic|el micro abierto|/ˈmi.kɾo aˈβjeɾ.to/|La cafetería tiene micro abierto cada viernes.|micro abierto
+jam session|la jam session|/dʒam ˈse.ʃon/|La banda hizo una jam session en el garaje.|jam session
+pegboard|el panel perforado|/paˈnel peɾ.foˈɾa.ðo/|Cuelga las herramientas en el panel perforado.|panel perforado
+mime|el mimo|/ˈmi.mo/|El mimo fingió estar atrapado en una caja.|mimo
+ventriloquist|el ventrílocuo|/benˈtɾi.lo.kwo/|El ventrílocuo hizo hablar al muñeco.|ventrílocuo
+chinchilla|la chinchilla|/tʃinˈtʃi.ʎa/|La chinchilla tiene un pelo muy suave.|chinchilla
+coyote|el coyote|/koˈʝo.te/|Oímos aullar a un coyote por la noche.|coyote
+gerbil|el jerbo|/ˈxeɾ.βo/|Mi hermanito tiene un jerbo.|jerbo
+jaguar|el jaguar|/xaˈɣwaɾ/|Un jaguar descansaba en una rama.|jaguar
+manatee|el manatí|/ma.naˈti/|Un manatí nadó despacio junto a nuestro barco.|manatí
+mongoose|la mangosta|/manˈɡos.ta/|La mangosta es rápida y valiente.|mangosta
+narwhal|el narval|/naɾˈβal/|El narval tiene un colmillo largo.|narval
+quail|la codorniz|/ko.ðoɾˈniθ/|Cocimos unos huevos de codorniz.|codorniz
+tapir|el tapir|/taˈpiɾ/|El tapir tiene una trompa corta.|tapir
+guinea pig|el cobaya|/koˈβa.ʝa/|Nuestra clase tiene un cobaya.|cobaya
+red panda|el panda rojo|/ˈpan.da ˈro.xo/|El panda rojo se acurrucó en el árbol.|panda rojo
+snow leopard|el leopardo de las nieves|/le.oˈpaɾ.ðo ðe las ˈnje.βes/|El leopardo de las nieves vive en las montañas.|leopardo de las nieves
+stud finder|el detector de vigas|/de.tekˈtoɾ ðe ˈβi.ɣas/|Usa un detector de vigas antes de taladrar.|detector de vigas
+curry roux|la pastilla de curry|/pasˈti.ʎa ðe ˈku.ri/|Añade la pastilla de curry y remueve.|pastilla de curry
+dango|el dango|/ˈdan.ɡo/|Comimos dango bajo los cerezos.|dango
+green tea ice cream|el helado de té verde|/eˈla.ðo ðe te ˈβeɾ.ðe/|Tomaré el helado de té verde.|helado de té verde
+funnel cake|el buñuelo en espiral|/buˈɲwe.lo en esˈpi.ɾal/|Compartimos un buñuelo en espiral en la feria.|buñuelo en espiral
+praline|el praliné|/pɾa.liˈne/|Este bombón tiene relleno de praliné.|praliné
+truffle|la trufa de chocolate|/ˈtɾu.fa ðe tʃo.koˈla.te/|Me regaló una caja de trufas de chocolate.|trufas de chocolate
+espresso shot|la carga de espresso|/ˈkaɾ.ɣa ðe esˈpɾe.so/|Ponle una carga de espresso extra a mi latte.|carga de espresso
+peppermint tea|el té de menta|/te ðe ˈmen.ta/|El té de menta ayuda después de una comida copiosa.|té de menta
+earl grey|el Earl Grey|/eɾl ɡɾei̯/|Toma el Earl Grey con limón.|Earl Grey
+breakfast burrito|el burrito de desayuno|/buˈri.to ðe ðe.saˈʝu.no/|Compré un burrito de desayuno de camino.|burrito de desayuno
+bagel sandwich|el sándwich de bagel|/ˈsan.ɡwitʃ ðe ˈβei̯.ɣel/|Pidió un sándwich de bagel con salmón.|sándwich de bagel
+fruit cup|el vasito de fruta|/baˈsi.to ðe ˈfɾu.ta/|Cada niño recibió un vasito de fruta.|vasito de fruta
+acai bowl|el bol de açaí|/bol de a.saˈi/|Desayunó un bol de açaí.|bol de açaí
+overnight oats|la avena remojada|/aˈβe.na re.moˈxa.ða/|Preparo avena remojada antes de dormir.|avena remojada
+bratwurst|la salchicha alemana|/salˈtʃi.tʃa a.leˈma.na/|Asamos salchichas alemanas en la fiesta.|salchichas alemanas
+tuna sandwich|el sándwich de atún|/ˈsan.ɡwitʃ ðe aˈtun/|Me traje un sándwich de atún para comer.|sándwich de atún
+egg salad|la ensalada de huevo|/en.saˈla.ða ðe ˈwe.βo/|Hizo ensalada de huevo para el pícnic.|ensalada de huevo
+coleslaw|la ensalada de col|/en.saˈla.ða ðe kol/|El pollo viene con ensalada de col.|ensalada de col
+pasta salad|la ensalada de pasta|/en.saˈla.ða ðe ˈpas.ta/|Trae una ensalada de pasta a la fiesta.|ensalada de pasta
+greek salad|la ensalada griega|/en.saˈla.ða ˈɣɾje.ɣa/|La ensalada griega lleva queso feta y aceitunas.|ensalada griega
+cobb salad|la ensalada Cobb|/en.saˈla.ða kob/|Pedí una ensalada Cobb con pollo.|ensalada Cobb
+wonton|el wantán|/wanˈtan/|La sopa de wantán estaba deliciosa.|wantán
+banh mi|el bánh mì|/ban mi/|El bánh mì llevaba zanahoria encurtida.|bánh mì
+tteokbokki|el tteokbokki|/tok.ˈbo.ki/|El tteokbokki es una comida callejera coreana picante.|tteokbokki
+gyro|el gyros|/ˈʝi.ɾos/|Me comí un gyros con salsa de yogur.|gyros
+tikka masala|el tikka masala|/ˈti.ka maˈsa.la/|El pollo tikka masala es mi curry favorito.|tikka masala
+tandoori chicken|el pollo tandoori|/ˈpo.ʎo tanˈdu.ɾi/|El pollo tandoori era de un rojo intenso.|pollo tandoori
+fish and chips|el pescado con patatas|/pesˈka.ðo kon paˈta.tas/|Comimos pescado con patatas junto al mar.|pescado con patatas
+shepherd's pie|el pastel de carne y puré|/pasˈtel de ˈkaɾ.ne i puˈɾe/|Mamá horneó un pastel de carne y puré.|pastel de carne y puré
+goulash|el gulash|/ˈɡu.laʃ/|El gulash era sabroso y reconfortante.|gulash
+borscht|el borsch|/boɾʃ/|El borsch debe su color rojo a la remolacha.|borsch
+schnitzel|el escalope empanado|/es.kaˈlo.pe em.paˈna.ðo/|El escalope empanado venía con limón.|escalope empanado
+fondue|la fondue|/fonˈdu/|Mojamos pan en la fondue de queso.|fondue
+raclette|la raclette|/raˈklet/|Fundimos raclette sobre las patatas.|raclette
+ratatouille|el pisto provenzal|/ˈpis.to pɾo.βenˈθal/|El pisto provenzal lleva muchas verduras de verano.|pisto provenzal
+bouillabaisse|la bullabesa|/bu.ʎaˈβe.sa/|La bullabesa llevaba mejillones y pescado.|bullabesa
+tortellini|los tortellini|/toɾ.teˈli.ni/|Los tortellini venían con salsa de nata.|tortellini
+carbonara|la carbonara|/kaɾ.βoˈna.ɾa/|Hace la carbonara con huevo y queso.|carbonara
+pesto|el pesto|/ˈpes.to/|Mezcla la pasta con pesto.|pesto
+bolognese|la boloñesa|/bo.loˈɲe.sa/|A los niños les encantan los espaguetis a la boloñesa.|boloñesa
+minestrone|el minestrone|/mi.nesˈtɾo.ne/|Un plato de minestrone me hizo entrar en calor.|minestrone
+bruschetta|la bruschetta|/bɾusˈke.ta/|La bruschetta llevaba tomate por encima.|bruschetta
+focaccia|la focaccia|/foˈka.tʃa/|La focaccia olía a romero.|focaccia
+calzone|el calzone|/kalˈθo.ne/|Pedí un calzone de jamón.|calzone

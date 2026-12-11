@@ -7998,3 +7998,103 @@ bibimbap|石锅拌饭|shíguō bànfàn|吃之前把石锅拌饭拌匀。|石锅
 bulgogi|韩式烤牛肉|hánshì kǎo niúròu|我们在韩国餐厅吃了韩式烤牛肉。|韩式烤牛肉
 gnocchi|意式土豆团子|yìshì tǔdòu tuánzi|意式土豆团子配番茄酱上桌。|意式土豆团子
 ravioli|意式饺子|yìshì jiǎozi|这种意式饺子里塞满了奶酪。|意式饺子
+extension ladder|伸缩梯|shēnsuōtī|他用伸缩梯爬上了屋顶。|伸缩梯
+toiletry bag|洗漱包|xǐshùbāo|别忘了你的洗漱包。|洗漱包
+neck wallet|挂颈钱包|guàjǐng qiánbāo|把护照放在挂颈钱包里。|挂颈钱包
+call button|呼叫按钮|hūjiào ànniǔ|需要帮助请按呼叫按钮。|呼叫按钮
+airsickness bag|呕吐袋|ǒutùdài|座椅口袋里有呕吐袋。|呕吐袋
+vise|台钳|táiqián|把木板牢牢夹在台钳上。|台钳
+body scanner|人体扫描仪|réntǐ sǎomiáoyí|请走进人体扫描仪并举起双臂。|人体扫描仪
+transit lounge|转机休息室|zhuǎnjī xiūxishì|我们在转机休息室等了三个小时。|转机休息室
+airport shuttle|机场接驳车|jīchǎng jiēbóchē|那家酒店有免费的机场接驳车。|机场接驳车
+presidential suite|总统套房|zǒngtǒng tàofáng|那位歌手住在总统套房。|总统套房
+honeymoon suite|蜜月套房|mìyuè tàofáng|这对夫妇订了蜜月套房。|蜜月套房
+king-size bed|特大号床|tèdàhào chuáng|那个房间有一张特大号床。|特大号床
+sawdust|锯末|jùmò|车间地板上满是锯末。|锯末
+face wash|洗面奶|xǐmiànnǎi|每天早上用温和的洗面奶。|洗面奶
+makeup remover|卸妆液|xièzhuāngyè|她用卸妆液擦了脸。|卸妆液
+eyelash curler|睫毛夹|jiémáojiā|她用睫毛夹夹翘了睫毛。|睫毛夹
+staple gun|射钉枪式订书机|shèdīngqiāng shì dìngshūjī|用射钉枪式订书机把海报钉到板上。|射钉枪式订书机
+wire cutters|剪线钳|jiǎnxiànqián|用剪线钳剪断电线。|剪线钳
+sheet music|乐谱|yuèpǔ|钢琴师翻了翻乐谱。|乐谱
+music stand|谱架|pǔjià|把乐谱放在谱架上。|谱架
+tuning fork|音叉|yīnchā|他用音叉给吉他调音。|音叉
+drumstick|鼓槌|gǔchuí|鼓手把鼓槌扔向观众。|鼓槌
+guitar pick|吉他拨片|jítā bōpiàn|我又把吉他拨片弄丢了。|吉他拨片
+amplifier|音箱功放|yīnxiāng gōngfàng|把吉他接到音箱功放上。|音箱功放
+headphone jack|耳机插孔|ěrjī chākǒng|这部手机没有耳机插孔。|耳机插孔
+record player|唱片机|chàngpiànjī|爸爸还在用他的旧唱片机。|唱片机
+orchestra pit|乐池|yuèchí|乐手们在乐池里演奏。|乐池
+balcony seat|楼座|lóuzuò|看歌剧时我们坐在楼座。|楼座
+matinee|日场|rìchǎng|日场的票比较便宜。|日场
+opening night|首演之夜|shǒuyǎn zhī yè|首演之夜演员们很紧张。|首演之夜
+playbill|节目单|jiémùdān|节目单上列出了所有演员。|节目单
+stagehand|舞台工作人员|wǔtái gōngzuò rényuán|舞台工作人员搬动了布景。|舞台工作人员
+backstage|后台|hòutái|我们在后台见到了歌手。|后台
+dressing room|化妆间|huàzhuāngjiān|化妆间的门上有她的名字。|化妆间
+makeup artist|化妆师|huàzhuāngshī|化妆师为模特做好了准备。|化妆师
+understudy|替补演员|tìbǔ yǎnyuán|今晚由替补演员出演主角。|替补演员
+audition|试镜|shìjìng|她通过了音乐剧的试镜。|试镜
+talent show|才艺表演|cáiyì biǎoyǎn|他在学校才艺表演上表演了抛球。|才艺表演
+open mic|开放麦|kāifàng mài|那家咖啡馆每周五有开放麦。|开放麦
+jam session|即兴演奏会|jíxìng yǎnzòuhuì|乐队在车库里来了一场即兴演奏会。|即兴演奏会
+pegboard|洞洞板|dòngdòngbǎn|把工具挂在洞洞板上。|洞洞板
+mime|哑剧演员|yǎjù yǎnyuán|哑剧演员假装被困在箱子里。|哑剧演员
+ventriloquist|腹语师|fùyǔshī|腹语师让木偶开口说话。|腹语师
+chinchilla|龙猫|lóngmāo|龙猫的毛非常柔软。|龙猫
+coyote|郊狼|jiāoláng|夜里我们听到郊狼的嚎叫。|郊狼
+gerbil|沙鼠|shāshǔ|我弟弟养了一只沙鼠。|沙鼠
+jaguar|美洲豹|měizhōubào|一只美洲豹在树枝上休息。|美洲豹
+manatee|海牛|hǎiniú|一头海牛慢慢游过我们的船边。|海牛
+mongoose|獴|měng|獴又快又勇敢。|獴
+narwhal|独角鲸|dújiǎojīng|独角鲸有一根长长的长牙。|独角鲸
+quail|鹌鹑|ānchun|我们煮了些鹌鹑蛋。|鹌鹑
+tapir|貘|mò|貘有一个短短的鼻子。|貘
+guinea pig|豚鼠|túnshǔ|我们班养了一只豚鼠。|豚鼠
+red panda|小熊猫|xiǎoxióngmāo|小熊猫在树上蜷成一团。|小熊猫
+snow leopard|雪豹|xuěbào|雪豹生活在山区。|雪豹
+stud finder|墙体探测仪|qiángtǐ tàncèyí|钻孔前先用墙体探测仪。|墙体探测仪
+curry roux|咖喱块|gālíkuài|放入咖喱块并搅拌。|咖喱块
+dango|日式团子|rìshì tuánzi|我们在樱花树下吃了日式团子。|日式团子
+green tea ice cream|抹茶冰淇淋|mǒchá bīngqílín|我要抹茶冰淇淋。|抹茶冰淇淋
+funnel cake|漏斗蛋糕|lòudǒu dàngāo|我们在集市上分吃了一个漏斗蛋糕。|漏斗蛋糕
+praline|果仁糖|guǒréntáng|这块巧克力里有果仁糖。|果仁糖
+truffle|松露巧克力|sōnglù qiǎokèlì|她送了我一盒松露巧克力。|松露巧克力
+espresso shot|浓缩咖啡shot|nóngsuō kāfēi shot|我的拿铁请加一份浓缩咖啡shot。|浓缩咖啡shot
+peppermint tea|薄荷茶|bòhechá|吃多了喝薄荷茶有帮助。|薄荷茶
+earl grey|伯爵茶|bójuéchá|她喝伯爵茶时加柠檬。|伯爵茶
+breakfast burrito|早餐卷饼|zǎocān juǎnbǐng|我在路上买了个早餐卷饼。|早餐卷饼
+bagel sandwich|百吉饼三明治|bǎijíbǐng sānmíngzhì|他点了一份三文鱼百吉饼三明治。|百吉饼三明治
+fruit cup|水果杯|shuǐguǒbēi|孩子们每人拿到一份水果杯。|水果杯
+acai bowl|巴西莓碗|bāxīméi wǎn|她早餐吃了巴西莓碗。|巴西莓碗
+overnight oats|隔夜燕麦|géyè yànmài|我睡前做好隔夜燕麦。|隔夜燕麦
+bratwurst|德式烤肠|déshì kǎocháng|我们在节日上烤了德式烤肠。|德式烤肠
+tuna sandwich|金枪鱼三明治|jīnqiāngyú sānmíngzhì|我午饭带了金枪鱼三明治。|金枪鱼三明治
+egg salad|鸡蛋沙拉|jīdàn shālā|她为野餐做了鸡蛋沙拉。|鸡蛋沙拉
+coleslaw|凉拌卷心菜|liángbàn juǎnxīncài|鸡肉配有凉拌卷心菜。|凉拌卷心菜
+pasta salad|意面沙拉|yìmiàn shālā|带一碗意面沙拉来参加派对吧。|意面沙拉
+greek salad|希腊沙拉|xīlà shālā|希腊沙拉里有菲达奶酪和橄榄。|希腊沙拉
+cobb salad|科布沙拉|kēbù shālā|我点了一份加鸡肉的科布沙拉。|科布沙拉
+wonton|馄饨|húntun|馄饨汤很好喝。|馄饨
+banh mi|越南法包|yuènán fǎbāo|越南法包里夹着腌胡萝卜。|越南法包
+tteokbokki|辣炒年糕|làchǎo niángāo|辣炒年糕是韩国的辣味街头小吃。|辣炒年糕
+gyro|希腊烤肉卷|xīlà kǎoròujuǎn|我吃了配酸奶酱的希腊烤肉卷。|希腊烤肉卷
+tikka masala|玛莎拉烤鸡块|mǎshālā kǎojīkuài|玛莎拉烤鸡块是我最爱的咖喱。|玛莎拉烤鸡块
+tandoori chicken|唐杜里烤鸡|tángdùlǐ kǎojī|唐杜里烤鸡是鲜红色的。|唐杜里烤鸡
+fish and chips|炸鱼薯条|zháyú shǔtiáo|我们在海边吃了炸鱼薯条。|炸鱼薯条
+shepherd's pie|牧羊人派|mùyángrén pài|妈妈烤了牧羊人派。|牧羊人派
+goulash|匈牙利炖牛肉|xiōngyálì dùn niúròu|匈牙利炖牛肉浓郁又暖身。|匈牙利炖牛肉
+borscht|罗宋汤|luósòngtāng|罗宋汤的红色来自甜菜。|罗宋汤
+schnitzel|维也纳炸肉排|wéiyěnà zhá ròupái|维也纳炸肉排配了柠檬。|维也纳炸肉排
+fondue|奶酪火锅|nǎilào huǒguō|我们把面包蘸进奶酪火锅里。|奶酪火锅
+raclette|拉克莱特奶酪|lākèláitè nǎilào|我们把拉克莱特奶酪融化后淋在土豆上。|拉克莱特奶酪
+ratatouille|普罗旺斯杂烩|pǔluówàngsī záhuì|普罗旺斯杂烩里有很多夏季蔬菜。|普罗旺斯杂烩
+bouillabaisse|马赛鱼汤|mǎsài yútāng|马赛鱼汤里有贻贝和鱼。|马赛鱼汤
+tortellini|意式小馄饨|yìshì xiǎo húntun|意式小馄饨配奶油酱上桌。|意式小馄饨
+carbonara|培根蛋面|péigēn dàn miàn|他用鸡蛋和奶酪做培根蛋面。|培根蛋面
+pesto|青酱|qīngjiàng|把意面和青酱拌在一起。|青酱
+bolognese|肉酱意面|ròujiàng yìmiàn|孩子们特别爱吃肉酱意面。|肉酱意面
+minestrone|意式蔬菜汤|yìshì shūcài tāng|一碗意式蔬菜汤让我暖和起来。|意式蔬菜汤
+bruschetta|意式烤面包片|yìshì kǎo miànbāo piàn|意式烤面包片上放着番茄。|意式烤面包片
+focaccia|佛卡夏|fókǎxià|佛卡夏有迷迭香的香味。|佛卡夏
+calzone|意式披萨饺|yìshì pīsà jiǎo|我点了一份火腿意式披萨饺。|意式披萨饺

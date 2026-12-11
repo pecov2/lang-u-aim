@@ -7998,3 +7998,103 @@ bibimbap|il bibimbap|/ˈbibimbap/|Mescola bene il bibimbap prima di mangiare.|bi
 bulgogi|il bulgogi|/bulˈɡɔːɡi/|Abbiamo mangiato bulgogi in un ristorante coreano.|bulgogi
 gnocchi|gli gnocchi|/ˈɲɔkki/|Gli gnocchi erano al pomodoro.|gnocchi
 ravioli|i ravioli|/raviˈɔːli/|I ravioli sono ripieni di formaggio.|ravioli
+extension ladder|la scala allungabile|/ˈskaːla allunˈɡaːbile/|È salito sul tetto con una scala allungabile.|scala allungabile
+toiletry bag|il beauty case|/ˈbjuːti keis/|Non dimenticare il beauty case.|beauty case
+neck wallet|il portadocumenti da collo|/portadokuˈmenti da ˈkɔllo/|Tieni il passaporto nel portadocumenti da collo.|portadocumenti da collo
+call button|il pulsante di chiamata|/pulˈsante di kjaˈmaːta/|Premi il pulsante di chiamata se hai bisogno.|pulsante di chiamata
+airsickness bag|il sacchetto per il mal d'aria|/sakˈketto per il mal ˈdaːrja/|Nella tasca del sedile c'è un sacchetto per il mal d'aria.|sacchetto per il mal d'aria
+vise|la morsa|/ˈmɔrsa/|Stringi bene l'asse nella morsa.|morsa
+body scanner|il body scanner|/ˈbɔdi ˈskanner/|Entri nel body scanner e alzi le braccia.|body scanner
+transit lounge|la sala transiti|/ˈsaːla tranˈziːti/|Abbiamo aspettato tre ore nella sala transiti.|sala transiti
+airport shuttle|la navetta per l'aeroporto|/naˈvetta per laeroˈpɔrto/|L'hotel offre una navetta per l'aeroporto gratuita.|navetta per l'aeroporto
+presidential suite|la suite presidenziale|/swit prezidenˈtsjaːle/|Il cantante ha soggiornato nella suite presidenziale.|suite presidenziale
+honeymoon suite|la suite nuziale|/swit nutˈtsjaːle/|La coppia ha prenotato la suite nuziale.|suite nuziale
+king-size bed|il letto king-size|/ˈlɛtto kiŋ ˈsaiz/|La camera ha un letto king-size.|letto king-size
+sawdust|la segatura|/seɡaˈtuːra/|Il pavimento del laboratorio era coperto di segatura.|segatura
+face wash|il detergente viso|/deterˈdʒɛnte ˈviːzo/|Usa un detergente viso delicato ogni mattina.|detergente viso
+makeup remover|lo struccante|/strukˈkante/|Si è pulita il viso con lo struccante.|struccante
+eyelash curler|il piegaciglia|/pjeɡaˈtʃiʎʎa/|Si è piegata le ciglia con il piegaciglia.|piegaciglia
+staple gun|la sparapunti|/sparaˈpunti/|Fissa il poster al pannello con la sparapunti.|sparapunti
+wire cutters|il tronchesino|/trokeˈziːno/|Taglia il filo con il tronchesino.|tronchesino
+sheet music|lo spartito|/sparˈtiːto/|Il pianista ha girato lo spartito.|spartito
+music stand|il leggio musicale|/ledˈdʒiːo muziˈkaːle/|Metti lo spartito sul leggio musicale.|leggio musicale
+tuning fork|il diapason|/ˈdjaːpazon/|Ha accordato la chitarra con il diapason.|diapason
+drumstick|la bacchetta|/bakˈketta/|Il batterista ha lanciato una bacchetta al pubblico.|bacchetta
+guitar pick|il plettro|/ˈplɛttro/|Ho perso di nuovo il plettro.|plettro
+amplifier|l'amplificatore|/lamplifikaˈtoːre/|Collega la chitarra all'amplificatore.|amplificatore
+headphone jack|il jack per le cuffie|/dʒɛk per le ˈkuffje/|Questo telefono non ha il jack per le cuffie.|jack per le cuffie
+record player|il giradischi|/dʒiraˈdiski/|Papà usa ancora il suo vecchio giradischi.|giradischi
+orchestra pit|la buca dell'orchestra|/ˈbuːka dellorˈkɛstra/|I musicisti suonano nella buca dell'orchestra.|buca dell'orchestra
+balcony seat|il posto in galleria|/ˈpɔsto in ɡalleˈriːa/|All'opera avevamo posti in galleria.|posti in galleria
+matinee|la pomeridiana|/pomeriˈdjaːna/|I biglietti per la pomeridiana costano meno.|pomeridiana
+opening night|la sera della prima|/ˈseːra ˈdella ˈpriːma/|La sera della prima gli attori erano nervosi.|sera della prima
+playbill|il libretto di sala|/liˈbretto di ˈsaːla/|Il libretto di sala elenca tutto il cast.|libretto di sala
+stagehand|il macchinista teatrale|/makkiˈnista teaˈtraːle/|Un macchinista teatrale ha spostato la scenografia.|macchinista teatrale
+backstage|il dietro le quinte|/ˈdjɛːtro le ˈkwinte/|Abbiamo incontrato la cantante dietro le quinte.|dietro le quinte
+dressing room|il camerino degli artisti|/kameˈriːno ˈdeʎʎi arˈtisti/|Il suo nome è sulla porta del camerino degli artisti.|camerino degli artisti
+makeup artist|il truccatore|/trukkaˈtoːre/|Il truccatore ha preparato la modella.|truccatore
+understudy|il sostituto|/sostiˈtuːto/|Stasera il sostituto ha interpretato il ruolo principale.|sostituto
+audition|il provino|/proˈviːno/|Ha superato il provino per il musical.|provino
+talent show|lo spettacolo di talenti|/spetˈtaːkolo di taˈlɛnti/|Ha fatto giocoleria allo spettacolo di talenti della scuola.|spettacolo di talenti
+open mic|il microfono aperto|/miˈkrɔːfono aˈpɛrto/|Il caffè ha un microfono aperto ogni venerdì.|microfono aperto
+jam session|la jam session|/dʒɛm ˈsɛʃʃon/|La band ha fatto una jam session in garage.|jam session
+pegboard|il pannello forato|/panˈnɛllo foˈraːto/|Appendi gli attrezzi al pannello forato.|pannello forato
+mime|il mimo|/ˈmiːmo/|Il mimo fingeva di essere chiuso in una scatola.|mimo
+ventriloquist|il ventriloquo|/venˈtriːlokwo/|Il ventriloquo ha fatto parlare il pupazzo.|ventriloquo
+chinchilla|il cincillà|/tʃintʃilˈla/|Il cincillà ha un pelo morbidissimo.|cincillà
+coyote|il coyote|/koˈjɔːte/|Di notte abbiamo sentito ululare un coyote.|coyote
+gerbil|il gerbillo|/dʒerˈbillo/|Mio fratellino ha un gerbillo.|gerbillo
+jaguar|il giaguaro|/dʒaˈɡwaːro/|Un giaguaro riposava su un ramo.|giaguaro
+manatee|il lamantino|/lamanˈtiːno/|Un lamantino ha nuotato piano vicino alla barca.|lamantino
+mongoose|la mangusta|/manˈɡusta/|La mangusta è veloce e coraggiosa.|mangusta
+narwhal|il narvalo|/narˈvaːlo/|Il narvalo ha una lunga zanna.|narvalo
+quail|la quaglia|/ˈkwaʎʎa/|Abbiamo bollito delle uova di quaglia.|quaglia
+tapir|il tapiro|/ˈtaːpiro/|Il tapiro ha una proboscide corta.|tapiro
+guinea pig|il porcellino d'India|/portʃelˈliːno ˈdindja/|La nostra classe ha un porcellino d'India.|porcellino d'India
+red panda|il panda rosso|/ˈpanda ˈrosso/|Il panda rosso si è raggomitolato sull'albero.|panda rosso
+snow leopard|il leopardo delle nevi|/leoˈpardo ˈdelle ˈneːvi/|Il leopardo delle nevi vive in montagna.|leopardo delle nevi
+stud finder|il rilevatore di montanti|/rilevaˈtoːre di monˈtanti/|Usa un rilevatore di montanti prima di forare.|rilevatore di montanti
+curry roux|il roux al curry|/ru al ˈkarri/|Aggiungi il roux al curry e mescola.|roux al curry
+dango|i dango|/ˈdaŋɡo/|Abbiamo mangiato dango sotto i ciliegi.|dango
+green tea ice cream|il gelato al tè verde|/dʒeˈlaːto al tɛ ˈverde/|Prendo il gelato al tè verde.|gelato al tè verde
+funnel cake|la frittella a spirale|/fritˈtɛlla a spiˈraːle/|Alla fiera abbiamo diviso una frittella a spirale.|frittella a spirale
+praline|il pralinato|/praliˈnaːto/|Questo cioccolatino ha un ripieno pralinato.|pralinato
+truffle|il tartufo di cioccolato|/tarˈtuːfo di tʃokkoˈlaːto/|Mi ha regalato una scatola di tartufi di cioccolato.|tartufi di cioccolato
+espresso shot|lo shot di espresso|/ʃɔt di esˈprɛsso/|Aggiungi uno shot di espresso al mio latte.|shot di espresso
+peppermint tea|il tè alla menta piperita|/tɛ alla ˈmenta pipeˈriːta/|Il tè alla menta piperita aiuta dopo un pasto abbondante.|tè alla menta piperita
+earl grey|l'Earl Grey|/ˈerl ˈɡrei/|Beve l'Earl Grey con il limone.|Earl Grey
+breakfast burrito|il burrito per colazione|/burˈriːto per kolatˈtsjoːne/|Ho preso un burrito per colazione per strada.|burrito per colazione
+bagel sandwich|il bagel farcito|/ˈbeiɡel farˈtʃiːto/|Ha ordinato un bagel farcito al salmone.|bagel farcito
+fruit cup|la coppetta di frutta|/kopˈpetta di ˈfrutta/|Ogni bambino ha ricevuto una coppetta di frutta.|coppetta di frutta
+acai bowl|l'açaí bowl|/asaˈi boul/|A colazione ha mangiato un'açaí bowl.|açaí bowl
+overnight oats|l'avena in ammollo|/laˈveːna in amˈmɔllo/|Preparo l'avena in ammollo prima di dormire.|avena in ammollo
+bratwurst|la salsiccia tedesca|/salˈsittʃa teˈdeska/|Alla festa abbiamo grigliato salsicce tedesche.|salsicce tedesche
+tuna sandwich|il panino al tonno|/paˈniːno al ˈtonno/|Ho portato un panino al tonno per pranzo.|panino al tonno
+egg salad|l'insalata di uova|/linsaˈlaːta di ˈwɔːva/|Ha preparato l'insalata di uova per il picnic.|insalata di uova
+coleslaw|l'insalata di cavolo|/linsaˈlaːta di ˈkaːvolo/|Il pollo è servito con insalata di cavolo.|insalata di cavolo
+pasta salad|l'insalata di pasta|/linsaˈlaːta di ˈpasta/|Porta un'insalata di pasta alla festa.|insalata di pasta
+greek salad|l'insalata greca|/linsaˈlaːta ˈɡrɛːka/|L'insalata greca ha feta e olive.|insalata greca
+cobb salad|l'insalata Cobb|/linsaˈlaːta kɔb/|Ho ordinato un'insalata Cobb con pollo.|insalata Cobb
+wonton|il wonton|/ˈwonton/|La zuppa di wonton era deliziosa.|wonton
+banh mi|il bánh mì|/ban mi/|Il bánh mì aveva carote sottaceto.|bánh mì
+tteokbokki|il tteokbokki|/tokˈbɔkki/|Il tteokbokki è un cibo di strada coreano piccante.|tteokbokki
+gyro|il gyros|/ˈdʒiros/|Ho mangiato un gyros con salsa allo yogurt.|gyros
+tikka masala|il tikka masala|/ˈtikka maˈsaːla/|Il pollo tikka masala è il mio curry preferito.|tikka masala
+tandoori chicken|il pollo tandoori|/ˈpollo tanˈduːri/|Il pollo tandoori era rosso acceso.|pollo tandoori
+fish and chips|il fish and chips|/fiʃ end tʃips/|Abbiamo mangiato fish and chips sul mare.|fish and chips
+shepherd's pie|lo shepherd's pie|/ˈʃɛperds pai/|La mamma ha cotto uno shepherd's pie.|shepherd's pie
+goulash|il gulasch|/ˈɡulaʃ/|Il gulasch era saporito e caldo.|gulasch
+borscht|il boršč|/borʃtʃ/|Il boršč deve il suo colore rosso alla barbabietola.|boršč
+schnitzel|la cotoletta impanata|/kotoˈletta impaˈnaːta/|La cotoletta impanata era servita con il limone.|cotoletta impanata
+fondue|la fonduta|/fonˈduːta/|Abbiamo intinto il pane nella fonduta di formaggio.|fonduta
+raclette|la raclette|/raˈklɛt/|Abbiamo fuso la raclette sulle patate.|raclette
+ratatouille|la ratatouille|/rataˈtuj/|La ratatouille è piena di verdure estive.|ratatouille
+bouillabaisse|la bouillabaisse|/bujaˈbɛs/|La bouillabaisse aveva cozze e pesce.|bouillabaisse
+tortellini|i tortellini|/tortelˈliːni/|I tortellini erano alla panna.|tortellini
+carbonara|la carbonara|/karboˈnaːra/|Fa la carbonara con uova e formaggio.|carbonara
+pesto|il pesto|/ˈpesto/|Condisci la pasta con il pesto.|pesto
+bolognese|il ragù alla bolognese|/raˈɡu alla boloɲˈɲeːze/|I bambini adorano gli spaghetti al ragù alla bolognese.|ragù alla bolognese
+minestrone|il minestrone|/minesˈtroːne/|Una scodella di minestrone mi ha riscaldato.|minestrone
+bruschetta|la bruschetta|/brusˈketta/|La bruschetta era condita con pomodori.|bruschetta
+focaccia|la focaccia|/foˈkattʃa/|La focaccia profumava di rosmarino.|focaccia
+calzone|il calzone|/kalˈtsoːne/|Ho ordinato un calzone al prosciutto.|calzone

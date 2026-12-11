@@ -1,0 +1,100 @@
+extension ladder|5|hm
+toiletry bag|4|tr
+neck wallet|4|tr
+call button|4|tr
+airsickness bag|4|tr
+vise|5|hm
+body scanner|5|tr
+transit lounge|4|tr
+airport shuttle|3|tr
+presidential suite|5|tr
+honeymoon suite|4|tr
+king-size bed|3|tr
+sawdust|4|hm
+face wash|3|hm
+makeup remover|4|hm
+eyelash curler|4|hm
+staple gun|5|hm
+wire cutters|4|hm
+sheet music|3|ar
+music stand|4|ar
+tuning fork|5|ar
+drumstick|4|ar
+guitar pick|4|ar
+amplifier|3|ar
+headphone jack|4|ar
+record player|4|ar
+orchestra pit|5|ar
+balcony seat|4|ar
+matinee|4|ar
+opening night|4|ar
+playbill|5|ar
+stagehand|5|ar
+backstage|3|ar
+dressing room|4|ar
+makeup artist|4|ar
+understudy|5|ar
+audition|3|ar
+talent show|4|ar
+open mic|4|ar
+jam session|4|ar
+pegboard|5|hm
+mime|5|ar
+ventriloquist|5|ar
+chinchilla|5|an
+coyote|4|an
+gerbil|4|an
+jaguar|3|an
+manatee|5|an
+mongoose|5|an
+narwhal|5|an
+quail|4|an
+tapir|5|an
+guinea pig|3|an
+red panda|3|an
+snow leopard|4|an
+stud finder|5|hm
+curry roux|5|fd
+dango|4|fd
+green tea ice cream|3|fd
+funnel cake|5|fd
+praline|5|fd
+truffle|4|fd
+espresso shot|4|fd
+peppermint tea|4|fd
+earl grey|4|fd
+breakfast burrito|4|fd
+bagel sandwich|4|fd
+fruit cup|4|fd
+acai bowl|4|fd
+overnight oats|4|fd
+bratwurst|4|fd
+tuna sandwich|3|fd
+egg salad|3|fd
+coleslaw|4|fd
+pasta salad|4|fd
+greek salad|4|fd
+cobb salad|4|fd
+wonton|4|fd
+banh mi|5|fd
+tteokbokki|5|fd
+gyro|5|fd
+tikka masala|4|fd
+tandoori chicken|4|fd
+fish and chips|3|fd
+shepherd's pie|5|fd
+goulash|5|fd
+borscht|4|fd
+schnitzel|4|fd
+fondue|4|fd
+raclette|5|fd
+ratatouille|4|fd
+bouillabaisse|5|fd
+tortellini|4|fd
+carbonara|3|fd
+pesto|3|fd
+bolognese|4|fd
+minestrone|4|fd
+bruschetta|4|fd
+focaccia|4|fd
+calzone|4|fd

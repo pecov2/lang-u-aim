@@ -7998,3 +7998,103 @@ bibimbap|das Bibimbap|/ˈbiːbɪmbap/|Misch das Bibimbap vor dem Essen gut.|Bibi
 bulgogi|das Bulgogi|/bʊlˈɡoːɡi/|Wir aßen Bulgogi in einem koreanischen Restaurant.|Bulgogi
 gnocchi|die Gnocchi|/ˈnjɔki/|Die Gnocchi kamen in Tomatensoße.|Gnocchi
 ravioli|die Ravioli|/ʁaviˈoːli/|Die Ravioli sind mit Käse gefüllt.|Ravioli
+extension ladder|die Schiebeleiter|/ˈʃiːbəˌlaɪ̯tɐ/|Er stieg mit einer Schiebeleiter aufs Dach.|Schiebeleiter
+toiletry bag|der Kulturbeutel|/kʊlˈtuːɐ̯ˌbɔɪ̯tl̩/|Vergiss deinen Kulturbeutel nicht.|Kulturbeutel
+neck wallet|der Brustbeutel|/ˈbʁʊstˌbɔɪ̯tl̩/|Bewahr den Pass im Brustbeutel auf.|Brustbeutel
+call button|der Rufknopf|/ˈʁuːfˌknɔpf/|Drücken Sie den Rufknopf, wenn Sie Hilfe brauchen.|Rufknopf
+airsickness bag|die Spucktüte|/ˈʃpʊkˌtyːtə/|In der Sitztasche ist eine Spucktüte.|Spucktüte
+vise|der Schraubstock|/ˈʃʁaʊ̯pˌʃtɔk/|Spann das Brett fest in den Schraubstock.|Schraubstock
+body scanner|der Körperscanner|/ˈkœʁpɐˌskɛnɐ/|Treten Sie in den Körperscanner und heben Sie die Arme.|Körperscanner
+transit lounge|die Transitlounge|/tʁanˈziːtˌlaʊ̯ntʃ/|Wir warteten drei Stunden in der Transitlounge.|Transitlounge
+airport shuttle|der Flughafenshuttle|/ˈfluːkhaːfn̩ˌʃatl̩/|Das Hotel bietet einen kostenlosen Flughafenshuttle.|Flughafenshuttle
+presidential suite|die Präsidentensuite|/pʁɛziˈdɛntn̩ˌsviːtə/|Der Sänger wohnte in der Präsidentensuite.|Präsidentensuite
+honeymoon suite|die Hochzeitssuite|/ˈhɔxtsaɪ̯tsˌsviːtə/|Das Paar buchte die Hochzeitssuite.|Hochzeitssuite
+king-size bed|das Kingsize-Bett|/ˈkɪŋsaɪ̯sˌbɛt/|Das Zimmer hat ein Kingsize-Bett.|Kingsize-Bett
+sawdust|das Sägemehl|/ˈzɛːɡəˌmeːl/|Der Werkstattboden war mit Sägemehl bedeckt.|Sägemehl
+face wash|das Gesichtswaschgel|/ɡəˈzɪçtsˌvaʃɡeːl/|Benutze jeden Morgen ein mildes Gesichtswaschgel.|Gesichtswaschgel
+makeup remover|der Make-up-Entferner|/meːkˈʔapʔɛntˌfɛʁnɐ/|Sie wischte ihr Gesicht mit Make-up-Entferner ab.|Make-up-Entferner
+eyelash curler|die Wimpernzange|/ˈvɪmpɐnˌtsaŋə/|Sie bog ihre Wimpern mit einer Wimpernzange.|Wimpernzange
+staple gun|der Elektrotacker|/eˈlɛktʁoˌtakɐ/|Befestige das Poster mit dem Elektrotacker am Brett.|Elektrotacker
+wire cutters|der Seitenschneider|/ˈzaɪ̯tn̩ˌʃnaɪ̯dɐ/|Schneid den Draht mit dem Seitenschneider ab.|Seitenschneider
+sheet music|die Noten|/ˈnoːtn̩/|Der Pianist blätterte die Noten um.|Noten
+music stand|der Notenständer|/ˈnoːtn̩ˌʃtɛndɐ/|Stell die Noten auf den Notenständer.|Notenständer
+tuning fork|die Stimmgabel|/ˈʃtɪmˌɡaːbl̩/|Er stimmte die Gitarre mit einer Stimmgabel.|Stimmgabel
+drumstick|der Trommelstock|/ˈtʁɔml̩ˌʃtɔk/|Der Schlagzeuger warf einen Trommelstock ins Publikum.|Trommelstock
+guitar pick|das Plektrum|/ˈplɛktʁʊm/|Ich habe mein Plektrum schon wieder verloren.|Plektrum
+amplifier|der Verstärker|/fɛɐ̯ˈʃtɛʁkɐ/|Schließ die Gitarre an den Verstärker an.|Verstärker
+headphone jack|die Kopfhörerbuchse|/ˈkɔpfhøːʁɐˌbʊksə/|Dieses Handy hat keine Kopfhörerbuchse.|Kopfhörerbuchse
+record player|der Plattenspieler|/ˈplatn̩ˌʃpiːlɐ/|Papa benutzt noch seinen alten Plattenspieler.|Plattenspieler
+orchestra pit|der Orchestergraben|/ɔʁˈkɛstɐˌɡʁaːbn̩/|Die Musiker spielen im Orchestergraben.|Orchestergraben
+balcony seat|der Balkonplatz|/balˈkoːnˌplats/|In der Oper hatten wir Balkonplätze.|Balkonplätze
+matinee|die Nachmittagsvorstellung|/ˈnaːxmɪtaːksfoːɐ̯ˌʃtɛlʊŋ/|Karten für die Nachmittagsvorstellung sind billiger.|Nachmittagsvorstellung
+opening night|der Premierenabend|/pʁəˈmi̯eːʁənˌʔaːbn̩t/|Am Premierenabend waren die Schauspieler nervös.|Premierenabend
+playbill|das Programmheft|/pʁoˈɡʁamˌhɛft/|Das Programmheft nennt alle Darsteller.|Programmheft
+stagehand|der Bühnenarbeiter|/ˈbyːnənʔaʁˌbaɪ̯tɐ/|Ein Bühnenarbeiter verschob die Kulisse.|Bühnenarbeiter
+backstage|hinter der Bühne|/ˈhɪntɐ deːɐ̯ ˈbyːnə/|Wir trafen die Sängerin hinter der Bühne.|hinter der Bühne
+dressing room|die Garderobe der Künstler|/ɡaʁdəˈʁoːbə deːɐ̯ ˈkʏnstlɐ/|Ihr Name steht an der Tür der Garderobe der Künstler.|Garderobe der Künstler
+makeup artist|der Visagist|/vizaˈʒɪst/|Der Visagist machte das Model fertig.|Visagist
+understudy|die Zweitbesetzung|/ˈtsvaɪ̯tbəˌzɛtsʊŋ/|Heute Abend spielte die Zweitbesetzung die Hauptrolle.|Zweitbesetzung
+audition|das Vorsprechen|/ˈfoːɐ̯ˌʃpʁɛçn̩/|Sie hat das Vorsprechen für das Musical bestanden.|Vorsprechen
+talent show|die Talentshow|/taˈlɛntˌʃoː/|Er jonglierte bei der Talentshow der Schule.|Talentshow
+open mic|die offene Bühne|/ˈɔfənə ˈbyːnə/|Das Café hat jeden Freitag eine offene Bühne.|offene Bühne
+jam session|die Jamsession|/ˈdʒɛmˌzɛʃn̩/|Die Band machte eine Jamsession in der Garage.|Jamsession
+pegboard|die Lochwand|/ˈlɔxˌvant/|Häng die Werkzeuge an die Lochwand.|Lochwand
+mime|der Pantomime|/pantoˈmiːmə/|Der Pantomime tat so, als stecke er in einer Kiste fest.|Pantomime
+ventriloquist|der Bauchredner|/ˈbaʊ̯xˌʁeːdnɐ/|Der Bauchredner ließ die Puppe sprechen.|Bauchredner
+chinchilla|das Chinchilla|/tʃɪnˈtʃɪla/|Das Chinchilla hat sehr weiches Fell.|Chinchilla
+coyote|der Kojote|/koˈjoːtə/|Nachts hörten wir einen Kojoten heulen.|Kojoten
+gerbil|die Rennmaus|/ˈʁɛnˌmaʊ̯s/|Mein kleiner Bruder hält eine Rennmaus.|Rennmaus
+jaguar|der Jaguar|/ˈjaːɡu̯aːɐ̯/|Ein Jaguar ruhte auf einem Ast.|Jaguar
+manatee|die Seekuh|/ˈzeːˌkuː/|Eine Seekuh schwamm langsam an unserem Boot vorbei.|Seekuh
+mongoose|der Mungo|/ˈmʊŋɡo/|Der Mungo ist schnell und mutig.|Mungo
+narwhal|der Narwal|/ˈnaʁvaːl/|Der Narwal hat einen langen Stoßzahn.|Narwal
+quail|die Wachtel|/ˈvaxtl̩/|Wir kochten ein paar Wachteleier.|Wachteleier
+tapir|der Tapir|/ˈtaːpiːɐ̯/|Der Tapir hat einen kurzen Rüssel.|Tapir
+guinea pig|das Meerschweinchen|/ˈmeːɐ̯ˌʃvaɪ̯nçən/|Unsere Klasse hat ein Meerschweinchen.|Meerschweinchen
+red panda|der Kleine Panda|/ˈklaɪ̯nə ˈpanda/|Der Kleine Panda rollte sich im Baum zusammen.|Kleine Panda
+snow leopard|der Schneeleopard|/ˈʃneːleoˌpaʁt/|Der Schneeleopard lebt in den Bergen.|Schneeleopard
+stud finder|das Ortungsgerät|/ˈɔʁtʊŋsɡəˌʁɛːt/|Benutze vor dem Bohren ein Ortungsgerät.|Ortungsgerät
+curry roux|die Currywürfel|/ˈkœʁiˌvʏʁfl̩/|Gib die Currywürfel dazu und rühr um.|Currywürfel
+dango|die Dango|/ˈdaŋɡo/|Wir aßen Dango unter den Kirschbäumen.|Dango
+green tea ice cream|das Grüntee-Eis|/ˈɡʁyːnteːˌʔaɪ̯s/|Ich nehme das Grüntee-Eis.|Grüntee-Eis
+funnel cake|der Trichterkuchen|/ˈtʁɪçtɐˌkuːxn̩/|Wir teilten uns auf dem Jahrmarkt einen Trichterkuchen.|Trichterkuchen
+praline|das Nougat-Praliné|/ˈnuːɡatpʁaliˌneː/|Diese Schokolade hat eine Nougat-Praliné-Füllung.|Nougat-Praliné
+truffle|die Schokotrüffel|/ˈʃɔkoˌtʁʏfl̩/|Sie schenkte mir eine Schachtel Schokotrüffel.|Schokotrüffel
+espresso shot|der Espresso-Shot|/ɛsˈpʁɛsoˌʃɔt/|Gib noch einen Espresso-Shot in meinen Latte.|Espresso-Shot
+peppermint tea|der Pfefferminztee|/ˈpfɛfɐmɪntsˌteː/|Pfefferminztee hilft nach einem großen Essen.|Pfefferminztee
+earl grey|der Earl Grey|/œːɐ̯l ɡʁeː/|Sie trinkt Earl Grey mit Zitrone.|Earl Grey
+breakfast burrito|der Frühstücksburrito|/ˈfʁyːʃtʏksbʊˌʁiːto/|Ich habe unterwegs einen Frühstücksburrito gekauft.|Frühstücksburrito
+bagel sandwich|der belegte Bagel|/bəˈleːktə ˈbeːɡl̩/|Er bestellte einen belegten Bagel mit Lachs.|belegten Bagel
+fruit cup|der Obstbecher|/ˈoːpstˌbɛçɐ/|Jedes Kind bekam einen Obstbecher.|Obstbecher
+acai bowl|die Açaí-Bowl|/asaˈiːˌboːl/|Sie aß zum Frühstück eine Açaí-Bowl.|Açaí-Bowl
+overnight oats|die Overnight Oats|/ˈoːvɐnaɪ̯t ˈoːts/|Ich mache vor dem Schlafen Overnight Oats.|Overnight Oats
+bratwurst|die Bratwurst|/ˈbʁaːtˌvʊʁst/|Wir grillten Bratwürste auf dem Fest.|Bratwürste
+tuna sandwich|das Thunfischsandwich|/ˈtuːnfɪʃˌzɛntvɪtʃ/|Ich habe ein Thunfischsandwich mitgebracht.|Thunfischsandwich
+egg salad|der Eiersalat|/ˈaɪ̯ɐzaˌlaːt/|Sie machte Eiersalat für das Picknick.|Eiersalat
+coleslaw|der Krautsalat|/ˈkʁaʊ̯tzaˌlaːt/|Zum Hähnchen gibt es Krautsalat.|Krautsalat
+pasta salad|der Nudelsalat|/ˈnuːdl̩zaˌlaːt/|Bring einen Nudelsalat zur Party mit.|Nudelsalat
+greek salad|der griechische Salat|/ˈɡʁiːçɪʃə zaˈlaːt/|Im griechischen Salat sind Feta und Oliven.|griechischen Salat
+cobb salad|der Cobb Salad|/kɔp ˈsɛlət/|Ich bestellte einen Cobb Salad mit Hähnchen.|Cobb Salad
+wonton|die Wan-Tan|/vanˈtan/|Die Wan-Tan-Suppe war köstlich.|Wan-Tan-Suppe
+banh mi|das Banh Mi|/baːn miː/|Im Banh Mi waren eingelegte Karotten.|Banh Mi
+tteokbokki|das Tteokbokki|/tɔkˈbɔki/|Tteokbokki ist ein scharfes koreanisches Straßenessen.|Tteokbokki
+gyro|das Gyros|/ˈɡyːʁɔs/|Ich aß ein Gyros mit Joghurtsoße.|Gyros
+tikka masala|das Tikka Masala|/ˈtɪka maˈzaːla/|Chicken Tikka Masala ist mein Lieblingscurry.|Tikka Masala
+tandoori chicken|das Tandoori-Hähnchen|/tanˈduːʁiˌhɛːnçən/|Das Tandoori-Hähnchen war knallrot.|Tandoori-Hähnchen
+fish and chips|das Fish and Chips|/fɪʃ ɛnt tʃɪps/|Wir aßen Fish and Chips am Meer.|Fish and Chips
+shepherd's pie|der Shepherd's Pie|/ˈʃɛpɐts paɪ̯/|Mama hat einen Shepherd's Pie gebacken.|Shepherd's Pie
+goulash|das Gulasch|/ˈɡuːlaʃ/|Das Gulasch war kräftig und wärmend.|Gulasch
+borscht|der Borschtsch|/bɔʁʃtʃ/|Der Borschtsch bekommt seine rote Farbe von Roter Bete.|Borschtsch
+schnitzel|das Schnitzel|/ˈʃnɪtsl̩/|Das Schnitzel wurde mit Zitrone serviert.|Schnitzel
+fondue|das Fondue|/fɔ̃ˈdyː/|Wir tunkten Brot ins Käsefondue.|Käsefondue
+raclette|der Raclettekäse|/ʁaˈklɛtˌkɛːzə/|Wir schmolzen Raclettekäse über die Kartoffeln.|Raclettekäse
+ratatouille|das Ratatouille|/ʁataˈtuːj/|Ratatouille steckt voller Sommergemüse.|Ratatouille
+bouillabaisse|die Bouillabaisse|/bujaˈbɛːs/|In der Bouillabaisse waren Muscheln und Fisch.|Bouillabaisse
+tortellini|die Tortellini|/tɔʁtɛˈliːni/|Die Tortellini kamen in Sahnesoße.|Tortellini
+carbonara|die Carbonara|/kaʁboˈnaːʁa/|Er macht Carbonara mit Ei und Käse.|Carbonara
+pesto|das Pesto|/ˈpɛsto/|Misch die Nudeln mit Pesto.|Pesto
+bolognese|die Bolognese|/boloˈnjeːzə/|Die Kinder lieben Spaghetti Bolognese.|Bolognese
+minestrone|die Minestrone|/minɛsˈtʁoːnə/|Eine Schüssel Minestrone wärmte mich auf.|Minestrone
+bruschetta|die Bruschetta|/bʁʊsˈkɛta/|Die Bruschetta war mit Tomaten belegt.|Bruschetta
+focaccia|die Focaccia|/foˈkatʃa/|Die Focaccia duftete nach Rosmarin.|Focaccia
+calzone|die Calzone|/kalˈtsoːnə/|Ich bestellte eine Calzone mit Schinken.|Calzone

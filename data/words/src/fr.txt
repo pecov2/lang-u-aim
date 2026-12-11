@@ -7998,3 +7998,103 @@ bibimbap|le bibimbap|/bi.bim.bap/|Mélange bien le bibimbap avant de manger.|bib
 bulgogi|le bulgogi|/bul.ɡɔ.ɡi/|Nous avons mangé du bulgogi dans un restaurant coréen.|bulgogi
 gnocchi|les gnocchis|/ɲɔ.ki/|Les gnocchis étaient servis avec une sauce tomate.|gnocchis
 ravioli|les raviolis|/ʁa.vjɔ.li/|Les raviolis sont farcis au fromage.|raviolis
+extension ladder|l'échelle coulissante|/le.ʃɛl ku.li.sɑ̃t/|Il a utilisé une échelle coulissante pour monter sur le toit.|échelle coulissante
+toiletry bag|la trousse de toilette|/tʁus də twa.lɛt/|N'oublie pas ta trousse de toilette.|trousse de toilette
+neck wallet|la pochette tour de cou|/pɔ.ʃɛt tuʁ də ku/|Garde ton passeport dans une pochette tour de cou.|pochette tour de cou
+call button|le bouton d'appel|/bu.tɔ̃ da.pɛl/|Appuyez sur le bouton d'appel si vous avez besoin d'aide.|bouton d'appel
+airsickness bag|le sac vomitoire|/sak vɔ.mi.twaʁ/|Il y a un sac vomitoire dans la pochette du siège.|sac vomitoire
+vise|l'étau|/le.to/|Serre bien la planche dans l'étau.|étau
+body scanner|le scanner corporel|/ska.nɛʁ kɔʁ.pɔ.ʁɛl/|Entrez dans le scanner corporel et levez les bras.|scanner corporel
+transit lounge|la salle de transit|/sal də tʁɑ̃.zit/|Nous avons attendu trois heures en salle de transit.|salle de transit
+airport shuttle|la navette aéroport|/na.vɛt a.e.ʁɔ.pɔʁ/|L'hôtel propose une navette aéroport gratuite.|navette aéroport
+presidential suite|la suite présidentielle|/sɥit pʁe.zi.dɑ̃.sjɛl/|Le chanteur a séjourné dans la suite présidentielle.|suite présidentielle
+honeymoon suite|la suite nuptiale|/sɥit nyp.sjal/|Le couple a réservé la suite nuptiale.|suite nuptiale
+king-size bed|le lit king-size|/li kiŋ.sajz/|La chambre a un lit king-size.|lit king-size
+sawdust|la sciure|/sjyʁ/|Le sol de l'atelier était couvert de sciure.|sciure
+face wash|le nettoyant visage|/nɛ.twa.jɑ̃ vi.zaʒ/|Utilise un nettoyant visage doux chaque matin.|nettoyant visage
+makeup remover|le démaquillant|/de.ma.ki.jɑ̃/|Elle s'est essuyé le visage avec du démaquillant.|démaquillant
+eyelash curler|le recourbe-cils|/ʁə.kuʁb.sil/|Elle a courbé ses cils avec un recourbe-cils.|recourbe-cils
+staple gun|l'agrafeuse murale|/la.ɡʁa.føz my.ʁal/|Fixe l'affiche au panneau avec l'agrafeuse murale.|agrafeuse murale
+wire cutters|la pince coupante|/pɛ̃s ku.pɑ̃t/|Coupe le fil avec la pince coupante.|pince coupante
+sheet music|la partition|/paʁ.ti.sjɔ̃/|Le pianiste a tourné la partition.|partition
+music stand|le pupitre|/py.pitʁ/|Pose la partition sur le pupitre.|pupitre
+tuning fork|le diapason|/dja.pa.zɔ̃/|Il a accordé la guitare avec un diapason.|diapason
+drumstick|la baguette de batterie|/ba.ɡɛt də ba.tʁi/|Le batteur a lancé une baguette de batterie dans la foule.|baguette de batterie
+guitar pick|le médiator|/me.dja.tɔʁ/|J'ai encore perdu mon médiator.|médiator
+amplifier|l'ampli|/lɑ̃.pli/|Branche la guitare sur l'ampli.|ampli
+headphone jack|la prise casque|/pʁiz kask/|Ce téléphone n'a pas de prise casque.|prise casque
+record player|le tourne-disque|/tuʁn.disk/|Papa utilise encore son vieux tourne-disque.|tourne-disque
+orchestra pit|la fosse d'orchestre|/fos dɔʁ.kɛstʁ/|Les musiciens jouent dans la fosse d'orchestre.|fosse d'orchestre
+balcony seat|la place au balcon|/plas o bal.kɔ̃/|À l'opéra, nous avions des places au balcon.|places au balcon
+matinee|la matinée|/ma.ti.ne/|Les billets pour la matinée sont moins chers.|matinée
+opening night|le soir de la première|/swaʁ də la pʁə.mjɛʁ/|Les acteurs étaient nerveux le soir de la première.|soir de la première
+playbill|le programme du spectacle|/pʁɔ.ɡʁam dy spɛk.takl/|Le programme du spectacle liste tous les comédiens.|programme du spectacle
+stagehand|le machiniste|/ma.ʃi.nist/|Un machiniste a déplacé le décor.|machiniste
+backstage|les coulisses|/ku.lis/|Nous avons rencontré la chanteuse dans les coulisses.|coulisses
+dressing room|la loge d'artiste|/lɔʒ daʁ.tist/|Son nom est sur la porte de la loge d'artiste.|loge d'artiste
+makeup artist|le maquilleur|/ma.ki.jœʁ/|Le maquilleur a préparé le mannequin.|maquilleur
+understudy|la doublure|/du.blyʁ/|Ce soir, la doublure a joué le rôle principal.|doublure
+audition|l'audition|/lo.di.sjɔ̃/|Elle a réussi l'audition pour la comédie musicale.|audition
+talent show|le spectacle de talents|/spɛk.takl də ta.lɑ̃/|Il a jonglé au spectacle de talents de l'école.|spectacle de talents
+open mic|la scène ouverte|/sɛn u.vɛʁt/|Le café organise une scène ouverte chaque vendredi.|scène ouverte
+jam session|la jam-session|/dʒam.se.ʃɔn/|Le groupe a fait une jam-session dans le garage.|jam-session
+pegboard|le panneau perforé|/pa.no pɛʁ.fɔ.ʁe/|Accroche les outils au panneau perforé.|panneau perforé
+mime|le mime|/mim/|Le mime a fait semblant d'être coincé dans une boîte.|mime
+ventriloquist|le ventriloque|/vɑ̃.tʁi.lɔk/|Le ventriloque a fait parler la marionnette.|ventriloque
+chinchilla|le chinchilla|/ʃɛ̃.ʃi.la/|Le chinchilla a une fourrure très douce.|chinchilla
+coyote|le coyote|/kɔ.jɔt/|Nous avons entendu un coyote hurler la nuit.|coyote
+gerbil|la gerbille|/ʒɛʁ.bij/|Mon petit frère a une gerbille.|gerbille
+jaguar|le jaguar|/ʒa.ɡwaʁ/|Un jaguar se reposait sur une branche.|jaguar
+manatee|le lamantin|/la.mɑ̃.tɛ̃/|Un lamantin a nagé lentement près de notre bateau.|lamantin
+mongoose|la mangouste|/mɑ̃.ɡust/|La mangouste est rapide et courageuse.|mangouste
+narwhal|le narval|/naʁ.val/|Le narval a une longue défense.|narval
+quail|la caille|/kaj/|Nous avons fait cuire des œufs de caille.|caille
+tapir|le tapir|/ta.piʁ/|Le tapir a une courte trompe.|tapir
+guinea pig|le cochon d'Inde|/kɔ.ʃɔ̃ dɛ̃d/|Notre classe a un cochon d'Inde.|cochon d'Inde
+red panda|le panda roux|/pɑ̃.da ʁu/|Le panda roux s'est roulé en boule dans l'arbre.|panda roux
+snow leopard|la panthère des neiges|/pɑ̃.tɛʁ de nɛʒ/|La panthère des neiges vit dans les montagnes.|panthère des neiges
+stud finder|le détecteur de montants|/de.tɛk.tœʁ də mɔ̃.tɑ̃/|Utilise un détecteur de montants avant de percer.|détecteur de montants
+curry roux|le roux de curry|/ʁu də ky.ʁi/|Ajoute le roux de curry et remue.|roux de curry
+dango|les dango|/dɑ̃.ɡo/|Nous avons mangé des dango sous les cerisiers.|dango
+green tea ice cream|la glace au thé vert|/ɡlas o te vɛʁ/|Je prendrai la glace au thé vert.|glace au thé vert
+funnel cake|le beignet en entonnoir|/bɛ.ɲɛ ɑ̃.n‿ɑ̃.tɔ.nwaʁ/|Nous avons partagé un beignet en entonnoir à la fête.|beignet en entonnoir
+praline|le praliné|/pʁa.li.ne/|Ce chocolat est fourré au praliné.|praliné
+truffle|la truffe au chocolat|/tʁyf o ʃɔ.kɔ.la/|Elle m'a offert une boîte de truffes au chocolat.|truffes au chocolat
+espresso shot|la dose d'espresso|/doz dɛs.pʁɛ.so/|Ajoute une dose d'espresso à mon latte.|dose d'espresso
+peppermint tea|le thé à la menthe poivrée|/te a la mɑ̃t pwa.vʁe/|Le thé à la menthe poivrée aide après un gros repas.|thé à la menthe poivrée
+earl grey|le thé Earl Grey|/te œʁl ɡʁɛ/|Elle boit du thé Earl Grey avec du citron.|thé Earl Grey
+breakfast burrito|le burrito du petit-déjeuner|/by.ʁi.to dy pə.ti.de.ʒœ.ne/|J'ai pris un burrito du petit-déjeuner en chemin.|burrito du petit-déjeuner
+bagel sandwich|le bagel garni|/ba.ɡɛl ɡaʁ.ni/|Il a commandé un bagel garni au saumon.|bagel garni
+fruit cup|la coupe de fruits|/kup də fʁɥi/|Chaque enfant a eu une coupe de fruits.|coupe de fruits
+acai bowl|le bol d'açaï|/bɔl da.sa.i/|Elle a mangé un bol d'açaï au petit-déjeuner.|bol d'açaï
+overnight oats|le porridge de la veille|/pɔ.ʁidʒ də la vɛj/|Je prépare un porridge de la veille avant de dormir.|porridge de la veille
+bratwurst|la saucisse allemande|/so.sis al.mɑ̃d/|Nous avons grillé des saucisses allemandes à la fête.|saucisses allemandes
+tuna sandwich|le sandwich au thon|/sɑ̃d.witʃ o tɔ̃/|J'ai pris un sandwich au thon pour le déjeuner.|sandwich au thon
+egg salad|la salade aux œufs|/sa.lad o.z‿ø/|Elle a fait une salade aux œufs pour le pique-nique.|salade aux œufs
+coleslaw|la salade de chou|/sa.lad də ʃu/|Le poulet est servi avec de la salade de chou.|salade de chou
+pasta salad|la salade de pâtes|/sa.lad də pɑt/|Apporte une salade de pâtes à la fête.|salade de pâtes
+greek salad|la salade grecque|/sa.lad ɡʁɛk/|La salade grecque contient de la feta et des olives.|salade grecque
+cobb salad|la salade Cobb|/sa.lad kɔb/|J'ai commandé une salade Cobb au poulet.|salade Cobb
+wonton|le wonton|/wɔn.tɔn/|La soupe de wontons était délicieuse.|wontons
+banh mi|le bánh mì|/ban mi/|Le bánh mì contenait des carottes marinées.|bánh mì
+tteokbokki|le tteokbokki|/tɔk.bɔ.ki/|Le tteokbokki est un plat de rue coréen épicé.|tteokbokki
+gyro|le gyros|/ʒi.ʁos/|J'ai mangé un gyros sauce yaourt.|gyros
+tikka masala|le tikka masala|/ti.ka ma.sa.la/|Le poulet tikka masala est mon curry préféré.|tikka masala
+tandoori chicken|le poulet tandoori|/pu.lɛ tɑ̃.du.ʁi/|Le poulet tandoori était tout rouge.|poulet tandoori
+fish and chips|le fish and chips|/fiʃ ɛn tʃips/|Nous avons mangé un fish and chips au bord de la mer.|fish and chips
+shepherd's pie|le hachis parmentier|/a.ʃi paʁ.mɑ̃.tje/|Maman a fait un hachis parmentier.|hachis parmentier
+goulash|le goulasch|/ɡu.laʃ/|Le goulasch était riche et réconfortant.|goulasch
+borscht|le bortsch|/bɔʁtʃ/|Le bortsch doit sa couleur rouge à la betterave.|bortsch
+schnitzel|l'escalope viennoise|/lɛs.ka.lɔp vjɛ.nwaz/|L'escalope viennoise était servie avec du citron.|escalope viennoise
+fondue|la fondue|/fɔ̃.dy/|Nous avons trempé du pain dans la fondue au fromage.|fondue
+raclette|la raclette|/ʁa.klɛt/|Nous avons fait fondre la raclette sur les pommes de terre.|raclette
+ratatouille|la ratatouille|/ʁa.ta.tuj/|La ratatouille est pleine de légumes d'été.|ratatouille
+bouillabaisse|la bouillabaisse|/bu.ja.bɛs/|La bouillabaisse contenait des moules et du poisson.|bouillabaisse
+tortellini|les tortellinis|/tɔʁ.tɛ.li.ni/|Les tortellinis étaient servis à la crème.|tortellinis
+carbonara|les pâtes carbonara|/pɑt kaʁ.bɔ.na.ʁa/|Il fait les pâtes carbonara avec des œufs et du fromage.|pâtes carbonara
+pesto|le pesto|/pɛs.to/|Mélange les pâtes avec du pesto.|pesto
+bolognese|la bolognaise|/bɔ.lɔ.ɲɛz/|Les enfants adorent les spaghettis à la bolognaise.|bolognaise
+minestrone|le minestrone|/mi.nɛs.tʁɔn/|Un bol de minestrone m'a réchauffé.|minestrone
+bruschetta|la bruschetta|/bʁus.kɛ.ta/|La bruschetta était garnie de tomates.|bruschetta
+focaccia|la focaccia|/fɔ.ka.tʃa/|La focaccia sentait le romarin.|focaccia
+calzone|la calzone|/kal.zɔ.ne/|J'ai commandé une calzone au jambon.|calzone
