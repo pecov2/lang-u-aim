@@ -5798,3 +5798,103 @@ bank statement|l'estratto conto|/esˈtratto ˈkonto/|Controlla l'estratto conto 
 used car|l'auto usata|/ˈaːuto uˈzaːta/|Ha comprato un'auto usata a suo figlio.|auto usata
 diploma|il diploma|/diˈplɔːma/|Ha ricevuto il diploma alla cerimonia.|diploma
 fiscal|fiscale|/fisˈkaːle/|L'anno fiscale inizia ad aprile.|fiscale
+exempt|esente|/eˈzɛnte/|I bambini sotto i sei anni sono esenti dalla tariffa.|esenti
+water bill|la bolletta dell'acqua|/bolˈletta delˈlakkwa/|Oggi è arrivata per posta la bolletta dell'acqua.|bolletta dell'acqua
+payable|pagabile|/paˈɡaːbile/|L'affitto è pagabile il primo di ogni mese.|pagabile
+filing cabinet|lo schedario|/skeˈdaːrjo/|Metti i contratti nello schedario.|schedario
+power strip|la ciabatta elettrica|/tʃaˈbatta eˈlɛttrika/|Collega la lampada alla ciabatta elettrica.|ciabatta elettrica
+inspection report|il verbale di ispezione|/verˈbaːle di ispetˈtsjoːne/|Il verbale di ispezione non ha trovato problemi.|verbale di ispezione
+doorman|il portiere d'albergo|/porˈtjɛːre dalˈbɛrɡo/|Il portiere d'albergo ci ha aperto la porta.|portiere d'albergo
+errand|la commissione|/kommisˈsjoːne/|Devo fare una commissione all'ufficio postale.|commissione
+construction worker|l'operaio edile|/opeˈraːjo ˈɛːdile/|Un operaio edile ha portato le barre d'acciaio.|operaio edile
+smoking area|l'area fumatori|/ˈaːrea fumaˈtoːri/|Si può fumare solo nell'area fumatori.|area fumatori
+oil change|il cambio dell'olio|/ˈkambjo delˈlɔːljo/|La mia auto ha bisogno del cambio dell'olio.|cambio dell'olio
+company car|l'auto aziendale|/ˈaːuto addzjenˈdaːle/|Usa l'auto aziendale per visitare i clienti.|auto aziendale
+bilingual|bilingue|/biˈliŋɡwe/|È bilingue in inglese e spagnolo.|bilingue
+testimonial|la testimonianza|/testimoˈnjantsa/|Il sito mostra la testimonianza di un cliente soddisfatto.|testimonianza
+nominate|candidare|/kandiˈdaːre/|L'hanno candidata al premio.|candidata
+email address|l'indirizzo email|/indiˈrittso ˈiːmeil/|Scriva qui il suo indirizzo email.|indirizzo email
+factor|il fattore|/fatˈtoːre/|Il prezzo è un fattore importante per gli acquirenti.|fattore
+portfolio|il portfolio|/portˈfɔːljo/|La designer ci ha mostrato il suo portfolio.|portfolio
+season ticket|l'abbonamento stagionale|/abbonaˈmento stadʒoˈnaːle/|Ha l'abbonamento stagionale della squadra di baseball.|abbonamento stagionale
+passport control|il controllo passaporti|/konˈtrɔllo passaˈpɔrti/|Abbiamo fatto la fila al controllo passaporti.|controllo passaporti
+banquet hall|la sala banchetti|/ˈsaːla baŋˈketti/|La cena si è tenuta nella sala banchetti dell'albergo.|sala banchetti
+job description|il mansionario|/mansjoˈnaːrjo/|Leggi il mansionario prima di candidarti.|mansionario
+bellhop|il fattorino d'albergo|/fattoˈriːno dalˈbɛrɡo/|Il fattorino d'albergo ha portato le borse in camera.|fattorino d'albergo
+air purifier|il purificatore d'aria|/purifikaˈtoːre ˈdaːrja/|Abbiamo messo un purificatore d'aria in camera.|purificatore d'aria
+store credit|il buono di reso|/ˈbwɔːno di ˈreːzo/|Invece del rimborso mi hanno dato un buono di reso.|buono di reso
+line graph|il grafico a linee|/ˈɡraːfiko a ˈliːnee/|Il grafico a linee mostra le vendite dell'anno.|grafico a linee
+checking account|il conto corrente|/ˈkonto korˈrɛnte/|Lo stipendio arriva sul mio conto corrente.|conto corrente
+clothing rack|lo stender|/ˈstɛnder/|Le camicie sono appese allo stender.|stender
+employer|il datore di lavoro|/daˈtoːre di laˈvoːro/|Il mio datore di lavoro mi paga l'abbonamento del treno.|datore di lavoro
+stationery store|la cartoleria|/kartoleˈriːa/|Ho comprato delle penne in cartoleria.|cartoleria
+hardware store|la ferramenta|/ferraˈmenta/|Ha comprato i chiodi in ferramenta.|ferramenta
+home office|lo studio di casa|/ˈstuːdjo di ˈkaːza/|Il venerdì lavora nello studio di casa.|studio di casa
+public transportation|i mezzi pubblici|/ˈmɛddzi ˈpubblitʃi/|Molti usano i mezzi pubblici per andare al lavoro.|mezzi pubblici
+label maker|l'etichettatrice|/etikettaˈtriːtʃe/|Abbiamo segnato le scatole con l'etichettatrice.|etichettatrice
+payday|il giorno di paga|/ˈdʒorno di ˈpaːɡa/|Il giorno di paga è il 25.|giorno di paga
+rooftop|la terrazza sul tetto|/terˈrattsa sul ˈtetto/|Abbiamo pranzato sulla terrazza sul tetto.|terrazza sul tetto
+evacuation route|la via di fuga|/ˈviːa di ˈfuːɡa/|La via di fuga è indicata sulla mappa vicino alla porta.|via di fuga
+side entrance|l'ingresso laterale|/inˈɡrɛsso lateˈraːle/|Dopo le 20 usate l'ingresso laterale.|ingresso laterale
+insight|l'intuizione|/intuitˈtsjoːne/|Il rapporto ci ha dato una nuova intuizione sui clienti.|intuizione
+expiration|la cessazione|/tʃessatˈtsjoːne/|La cessazione del contratto è il mese prossimo.|cessazione
+purchase order|l'ordine d'acquisto|/ˈordine dakˈkwisto/|Il direttore ha firmato l'ordine d'acquisto.|ordine d'acquisto
+video conference|la videoconferenza|/videokonfeˈrɛntsa/|Abbiamo fatto una videoconferenza con l'ufficio di Tokyo.|videoconferenza
+cold call|la chiamata a freddo|/kjaˈmaːta a ˈfreddo/|Ha fatto una chiamata a freddo a una nuova azienda.|chiamata a freddo
+adjustment|la regolazione|/reɡolatˈtsjoːne/|Il meccanico ha fatto una piccola regolazione ai freni.|regolazione
+breakthrough|la svolta|/ˈzvɔlta/|Gli scienziati hanno fatto una svolta nella ricerca sul cancro.|svolta
+search engine|il motore di ricerca|/moˈtoːre di riˈtʃerka/|Scrivi il nome in un motore di ricerca.|motore di ricerca
+legal advice|la consulenza legale|/konsuˈlɛntsa leˈɡaːle/|Dovresti chiedere una consulenza legale prima di firmare.|consulenza legale
+lunch meeting|il pranzo di lavoro|/ˈprandzo di laˈvoːro/|Abbiamo discusso il piano a un pranzo di lavoro.|pranzo di lavoro
+advocate|la paladina|/palaˈdiːna/|È una grande paladina dei diritti dei bambini.|paladina
+ratio|la proporzione|/proporˈtsjoːne/|La proporzione tra studenti e insegnanti è di dieci a uno.|proporzione
+travel agent|l'agente di viaggio|/aˈdʒɛnte di ˈvjaddʒo/|L'agente di viaggio ci ha prenotato il volo.|agente di viaggio
+belongings|gli effetti personali|/efˈfɛtti persoˈnaːli/|Portate con voi tutti gli effetti personali.|effetti personali
+boardroom|la sala del consiglio|/ˈsaːla del konˈsiʎʎo/|I dirigenti si sono riuniti nella sala del consiglio.|sala del consiglio
+apparel|l'abbigliamento|/abbiʎʎaˈmento/|Il negozio vende abbigliamento sportivo.|abbigliamento
+speeding ticket|la multa per eccesso di velocità|/ˈmulta per etˈtʃɛsso di velotʃiˈta/|Ha preso una multa per eccesso di velocità in autostrada.|multa per eccesso di velocità
+freight train|il treno merci|/ˈtrɛːno ˈmɛrtʃi/|Un lungo treno merci è passato in stazione.|treno merci
+bid price|il prezzo d'offerta|/ˈprɛttso dofˈfɛrta/|Il nostro prezzo d'offerta era il più basso.|prezzo d'offerta
+office party|la festa aziendale|/ˈfɛsta addzjenˈdaːle/|A fine anno abbiamo fatto la festa aziendale.|festa aziendale
+balance sheet|lo stato patrimoniale|/ˈstaːto patrimoˈnjaːle/|Il contabile ha controllato lo stato patrimoniale.|stato patrimoniale
+sales event|l'evento promozionale|/eˈvɛnto promottsjoˈnaːle/|Il negozio fa un grande evento promozionale questo fine settimana.|evento promozionale
+weekly meeting|la riunione settimanale|/rjuˈnjoːne settimaˈnaːle/|La nostra riunione settimanale è il lunedì mattina.|riunione settimanale
+web browser|il browser|/ˈbrauzer/|Apri il sito nel tuo browser.|browser
+manuscript|il manoscritto|/manoˈskritto/|La scrittrice ha mandato il manoscritto all'editore.|manoscritto
+household|il nucleo familiare|/ˈnuːkleo familiˈjaːre/|Ogni nucleo familiare ha ricevuto una lettera dal comune.|nucleo familiare
+itemize|dettagliare|/dettaʎˈʎaːre/|Dettagli le spese su questo modulo.|Dettagli
+electric bill|la bolletta della luce|/bolˈletta ˈdella ˈluːtʃe/|D'estate la bolletta della luce è alta.|bolletta della luce
+job offer|l'offerta di lavoro|/ofˈfɛrta di laˈvoːro/|Ha ricevuto un'offerta di lavoro da una banca.|offerta di lavoro
+job posting|l'annuncio di lavoro|/anˈnuntʃo di laˈvoːro/|Ho visto l'annuncio di lavoro online.|annuncio di lavoro
+safety gear|l'attrezzatura di sicurezza|/attrettsaˈtuːra di sikuˈrettsa/|Gli operai devono indossare l'attrezzatura di sicurezza in cantiere.|attrezzatura di sicurezza
+slide show|la presentazione di diapositive|/prezentatˈtsjoːne di djapoziˈtiːve/|Ha mostrato una presentazione di diapositive sul viaggio.|presentazione di diapositive
+print shop|la tipografia|/tipoɡraˈfiːa/|Abbiamo ordinato i manifesti a una tipografia.|tipografia
+moving company|la ditta di traslochi|/ˈditta di trazˈlɔːki/|Abbiamo chiamato una ditta di traslochi per i mobili.|ditta di traslochi
+threshold|la soglia della porta|/ˈsɔʎʎa ˈdella ˈpɔrta/|Era in piedi sulla soglia della porta della stanza.|soglia della porta
+customs form|il modulo doganale|/ˈmɔːdulo doɡaˈnaːle/|Compila il modulo doganale prima dell'atterraggio.|modulo doganale
+ground staff|il personale di terra|/persoˈnaːle di ˈtɛrra/|Il personale di terra ha caricato i bagagli sull'aereo.|personale di terra
+setback|la battuta d'arresto|/batˈtuːta darˈrɛsto/|Perdere quel cliente è stato una grossa battuta d'arresto.|battuta d'arresto
+circulation|la tiratura|/tiraˈtuːra/|Il giornale ha una tiratura di un milione.|tiratura
+guided tour|il giro con la guida|/ˈdʒiːro kon la ˈɡwiːda/|Abbiamo fatto un giro con la guida del castello.|giro con la guida
+turnout|l'affluenza|/affluˈɛntsa/|C'è stata una grande affluenza al festival.|affluenza
+impose|imporre|/imˈporre/|Il comune ha imposto una nuova tassa agli alberghi.|imposto
+exit ramp|lo svincolo d'uscita|/ˈzvinkolo duʃˈʃiːta/|Prendi il prossimo svincolo d'uscita per l'aeroporto.|svincolo d'uscita
+brainstorm|fare brainstorming|/ˈfaːre breinˈstɔrmiŋɡ/|Il team ha fatto brainstorming per la pubblicità.|brainstorming
+area code|il prefisso|/preˈfisso/|Qual è il prefisso di Osaka?|prefisso
+dance studio|la scuola di danza|/ˈskwɔːla di ˈdantsa/|Insegna balletto in una scuola di danza.|scuola di danza
+contractor|l'appaltatore|/appaltaˈtoːre/|Abbiamo ingaggiato un appaltatore per la nuova cucina.|appaltatore
+department store|il grande magazzino|/ˈɡrande maɡadˈdziːno/|Il grande magazzino ha dieci piani.|grande magazzino
+text message|l'SMS|/ˈɛsse ˈɛmme ˈɛsse/|Le ho mandato un SMS.|SMS
+management|la dirigenza|/diriˈdʒɛntsa/|La dirigenza ha deciso di aprire un nuovo negozio.|dirigenza
+apprentice|l'apprendista|/apprenˈdista/|L'apprendista ha imparato dal vecchio falegname.|apprendista
+bundle|il fascio|/ˈfaʃʃo/|Portava un fascio di giornali.|fascio
+buyer|l'acquirente|/akkwiˈrɛnte/|Hanno trovato un acquirente per la casa.|acquirente
+training session|la sessione di formazione|/sesˈsjoːne di formatˈtsjoːne/|Il nuovo personale partecipa a una sessione di formazione lunedì.|sessione di formazione
+furnish|arredare|/arreˈdaːre/|Hanno arredato l'appartamento con divani nuovi.|arredato
+office building|il palazzo per uffici|/paˈlattso per ufˈfiːtʃi/|La nostra azienda è al decimo piano di questo palazzo per uffici.|palazzo per uffici
+plaque|la targa commemorativa|/ˈtarɡa kommemoraˈtiːva/|Una targa commemorativa sul muro indica l'anno di costruzione.|targa commemorativa
+accessory|l'accessorio|/attʃesˈsɔːrjo/|Portava un cappello come accessorio.|accessorio
+surveyor|il geometra|/dʒeˈɔːmetra/|Un geometra ha misurato il terreno.|geometra
+inspect|ispezionare|/ispettsjoˈnaːre/|L'agente ha ispezionato il camion.|ispezionato
+corner office|l'ufficio d'angolo|/ufˈfiːtʃo ˈdaŋɡolo/|Il presidente lavora nell'ufficio d'angolo.|ufficio d'angolo
+user name|il nome utente|/ˈnoːme uˈtɛnte/|Inserisci nome utente e password.|nome utente

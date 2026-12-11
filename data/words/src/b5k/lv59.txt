@@ -1,0 +1,100 @@
+exempt|5|ad
+water bill|3|hm
+payable|5|ad
+filing cabinet|4|hm
+power strip|3|hm
+inspection report|4|ab
+doorman|3|pp
+errand|4|ab
+construction worker|3|pp
+smoking area|3|pc
+oil change|3|tr
+company car|3|tr
+bilingual|4|ad
+testimonial|5|ab
+nominate|5|vb
+email address|3|ab
+factor|4|ab
+portfolio|5|ab
+season ticket|3|pc
+passport control|4|tr
+banquet hall|4|pc
+job description|4|ab
+bellhop|4|pp
+air purifier|3|hm
+store credit|4|ab
+line graph|3|ab
+checking account|4|ab
+clothing rack|3|cl
+employer|4|pp
+stationery store|3|pc
+hardware store|3|pc
+home office|3|hm
+public transportation|4|tr
+label maker|4|hm
+payday|3|tm
+rooftop|3|pc
+evacuation route|4|ab
+side entrance|4|pc
+insight|5|ab
+expiration|5|ab
+purchase order|4|ab
+video conference|4|ab
+cold call|4|ab
+adjustment|5|ab
+breakthrough|5|ab
+search engine|3|ab
+legal advice|4|ab
+lunch meeting|3|ab
+advocate|5|pp
+ratio|5|ab
+travel agent|3|pp
+belongings|3|ab
+boardroom|4|pc
+apparel|5|cl
+speeding ticket|3|tr
+freight train|3|tr
+bid price|4|ab
+office party|3|pc
+balance sheet|4|ab
+sales event|4|ab
+weekly meeting|4|ab
+web browser|3|ab
+manuscript|5|ab
+household|4|ab
+itemize|5|vb
+electric bill|3|hm
+job offer|4|ab
+job posting|4|ab
+safety gear|4|cl
+slide show|3|ab
+print shop|4|pc
+moving company|4|hm
+threshold|5|ab
+customs form|4|ab
+ground staff|4|pp
+setback|5|ab
+circulation|5|ab
+guided tour|3|tr
+turnout|5|ab
+impose|5|vb
+exit ramp|4|tr
+brainstorm|4|vb
+area code|3|ab
+dance studio|3|pc
+contractor|4|pp
+department store|3|pc
+text message|3|ab
+management|4|ab
+apprentice|4|pp
+bundle|3|ab
+buyer|3|pp
+training session|4|ab
+furnish|5|vb
+office building|3|pc
+plaque|5|ab
+accessory|5|ab
+surveyor|4|pp
+inspect|4|vb
+corner office|4|pc
+user name|3|ab

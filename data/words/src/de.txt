@@ -5798,3 +5798,103 @@ bank statement|der Kontoauszug|/ˈkɔntoˌʔaʊ̯st͡suːk/|Prüf jeden Monat de
 used car|der Gebrauchtwagen|/ɡəˈbʁaʊ̯xtˌvaːɡn̩/|Er kaufte seinem Sohn einen Gebrauchtwagen.|Gebrauchtwagen
 diploma|das Abschlusszeugnis|/ˈapʃlʊsˌt͡sɔɪ̯knɪs/|Sie erhielt bei der Feier ihr Abschlusszeugnis.|Abschlusszeugnis
 fiscal|Haushalts-|/ˈhaʊ̯shalt͡s/|Das Haushaltsjahr beginnt im April.|Haushaltsjahr
+exempt|befreit|/bəˈfʁaɪ̯t/|Kinder unter sechs Jahren sind von der Gebühr befreit.|befreit
+water bill|die Wasserrechnung|/ˈvasɐˌʁɛçnʊŋ/|Die Wasserrechnung kam heute mit der Post.|Wasserrechnung
+payable|zahlbar|/ˈt͡saːlbaːɐ̯/|Die Miete ist am Ersten jedes Monats zahlbar.|zahlbar
+filing cabinet|der Aktenschrank|/ˈaktn̩ˌʃʁaŋk/|Leg die Verträge in den Aktenschrank.|Aktenschrank
+power strip|die Steckdosenleiste|/ˈʃtɛkdoːzn̩ˌlaɪ̯stə/|Steck die Lampe in die Steckdosenleiste.|Steckdosenleiste
+inspection report|der Prüfbericht|/ˈpʁyːfbəˌʁɪçt/|Der Prüfbericht fand keine Probleme.|Prüfbericht
+doorman|der Portier|/pɔʁˈti̯eː/|Der Portier öffnete uns die Tür.|Portier
+errand|die Besorgung|/bəˈzɔʁɡʊŋ/|Ich muss eine Besorgung bei der Post machen.|Besorgung
+construction worker|der Bauarbeiter|/ˈbaʊ̯ʔaʁˌbaɪ̯tɐ/|Ein Bauarbeiter trug die Stahlstangen.|Bauarbeiter
+smoking area|der Raucherbereich|/ˈʁaʊ̯xɐbəˌʁaɪ̯ç/|Rauchen ist nur im Raucherbereich erlaubt.|Raucherbereich
+oil change|der Ölwechsel|/ˈøːlˌvɛksl̩/|Mein Auto braucht einen Ölwechsel.|Ölwechsel
+company car|der Firmenwagen|/ˈfɪʁmənˌvaːɡn̩/|Er fährt einen Firmenwagen zu den Kunden.|Firmenwagen
+bilingual|zweisprachig|/ˈt͡svaɪ̯ˌʃpʁaːxɪç/|Sie ist zweisprachig, Englisch und Spanisch.|zweisprachig
+testimonial|das Kundenzeugnis|/ˈkʊndn̩ˌt͡sɔɪ̯knɪs/|Die Website zeigt das Kundenzeugnis eines zufriedenen Käufers.|Kundenzeugnis
+nominate|nominieren|/nomiˈniːʁən/|Sie nominierten sie für den Preis.|nominierten
+email address|die E-Mail-Adresse|/ˈiːmeɪ̯lʔaˌdʁɛsə/|Bitte schreiben Sie hier Ihre E-Mail-Adresse.|E-Mail-Adresse
+factor|der Faktor|/ˈfaktoːɐ̯/|Der Preis ist ein wichtiger Faktor für Käufer.|Faktor
+portfolio|die Arbeitsmappe|/ˈaʁbaɪ̯t͡sˌmapə/|Die Designerin zeigte uns ihre Arbeitsmappe.|Arbeitsmappe
+season ticket|die Dauerkarte|/ˈdaʊ̯ɐˌkaʁtə/|Er hat eine Dauerkarte für das Baseballteam.|Dauerkarte
+passport control|die Passkontrolle|/ˈpaskɔnˌtʁɔlə/|Wir standen an der Passkontrolle Schlange.|Passkontrolle
+banquet hall|der Festsaal|/ˈfɛstˌzaːl/|Das Abendessen fand im Festsaal des Hotels statt.|Festsaal
+job description|die Stellenbeschreibung|/ˈʃtɛlənbəˌʃʁaɪ̯bʊŋ/|Lies die Stellenbeschreibung, bevor du dich bewirbst.|Stellenbeschreibung
+bellhop|der Page|/ˈpaːʒə/|Der Page trug unser Gepäck aufs Zimmer.|Page
+air purifier|der Luftreiniger|/ˈlʊftˌʁaɪ̯nɪɡɐ/|Wir stellten einen Luftreiniger ins Schlafzimmer.|Luftreiniger
+store credit|die Warengutschrift|/ˈvaːʁənˌɡuːtʃʁɪft/|Statt einer Erstattung bekam ich eine Warengutschrift.|Warengutschrift
+line graph|das Liniendiagramm|/ˈliːni̯əndiaˌɡʁam/|Das Liniendiagramm zeigt die Umsätze des Jahres.|Liniendiagramm
+checking account|das Girokonto|/ˈʒiːʁoˌkɔnto/|Mein Gehalt geht auf mein Girokonto.|Girokonto
+clothing rack|der Kleiderständer|/ˈklaɪ̯dɐˌʃtɛndɐ/|Die Hemden hängen an einem Kleiderständer.|Kleiderständer
+employer|der Arbeitgeber|/ˈaʁbaɪ̯tˌɡeːbɐ/|Mein Arbeitgeber zahlt meine Monatskarte.|Arbeitgeber
+stationery store|das Schreibwarengeschäft|/ˈʃʁaɪ̯pvaːʁənɡəˌʃɛft/|Ich kaufte Stifte im Schreibwarengeschäft.|Schreibwarengeschäft
+hardware store|der Baumarkt|/ˈbaʊ̯ˌmaʁkt/|Er kaufte Nägel im Baumarkt.|Baumarkt
+home office|das Arbeitszimmer|/ˈaʁbaɪ̯t͡sˌt͡sɪmɐ/|Freitags arbeitet sie in ihrem Arbeitszimmer.|Arbeitszimmer
+public transportation|die öffentlichen Verkehrsmittel|/ˈœfn̩tlɪçn̩ fɛɐ̯ˈkeːɐ̯smɪtl̩/|Viele fahren mit öffentlichen Verkehrsmitteln zur Arbeit.|öffentlichen Verkehrsmitteln
+label maker|das Beschriftungsgerät|/bəˈʃʁɪftʊŋsɡəˌʁɛːt/|Wir beschrifteten die Kisten mit einem Beschriftungsgerät.|Beschriftungsgerät
+payday|der Zahltag|/ˈt͡saːlˌtaːk/|Der Zahltag ist am 25.|Zahltag
+rooftop|die Dachterrasse|/ˈdaxtɛˌʁasə/|Wir aßen auf der Dachterrasse zu Mittag.|Dachterrasse
+evacuation route|der Fluchtweg|/ˈflʊxtˌveːk/|Der Fluchtweg ist auf dem Plan neben der Tür eingezeichnet.|Fluchtweg
+side entrance|der Seiteneingang|/ˈzaɪ̯tn̩ʔaɪ̯nˌɡaŋ/|Nach 20 Uhr benutzen Sie bitte den Seiteneingang.|Seiteneingang
+insight|die Einsicht|/ˈaɪ̯nˌzɪçt/|Der Bericht gab uns neue Einsicht in unsere Kunden.|Einsicht
+expiration|der Ablauf|/ˈapˌlaʊ̯f/|Der Ablauf des Vertrags ist nächsten Monat.|Ablauf
+purchase order|die Bestellung|/bəˈʃtɛlʊŋ/|Der Leiter unterschrieb die Bestellung.|Bestellung
+video conference|die Videokonferenz|/ˈviːdeokɔnfeˌʁɛnt͡s/|Wir hatten eine Videokonferenz mit dem Büro in Tokio.|Videokonferenz
+cold call|der Kaltakquise-Anruf|/ˈkaltʔakˌviːzəˈʔanʁuːf/|Er machte einen Kaltakquise-Anruf bei einer neuen Firma.|Kaltakquise-Anruf
+adjustment|die Nachjustierung|/ˈnaːxjʊsˌtiːʁʊŋ/|Der Mechaniker nahm eine kleine Nachjustierung an den Bremsen vor.|Nachjustierung
+breakthrough|der Durchbruch|/ˈdʊʁçˌbʁʊx/|Die Forscher erzielten einen Durchbruch in der Krebsforschung.|Durchbruch
+search engine|die Suchmaschine|/ˈzuːxmaˌʃiːnə/|Gib den Namen in eine Suchmaschine ein.|Suchmaschine
+legal advice|die Rechtsberatung|/ˈʁɛçt͡sbəˌʁaːtʊŋ/|Du solltest vor der Unterschrift eine Rechtsberatung einholen.|Rechtsberatung
+lunch meeting|das Arbeitsessen|/ˈaʁbaɪ̯t͡sˌʔɛsn̩/|Wir besprachen den Plan bei einem Arbeitsessen.|Arbeitsessen
+advocate|die Fürsprecherin|/ˈfyːɐ̯ˌʃpʁɛçəʁɪn/|Sie ist eine starke Fürsprecherin der Kinderrechte.|Fürsprecherin
+ratio|das Verhältnis|/fɛɐ̯ˈhɛltnɪs/|Das Verhältnis von Schülern zu Lehrern ist zehn zu eins.|Verhältnis
+travel agent|der Reisebürokaufmann|/ˈʁaɪ̯zəbyˌʁoːkaʊ̯fman/|Der Reisebürokaufmann buchte unseren Flug.|Reisebürokaufmann
+belongings|die Habseligkeiten|/ˈhaːpzeːlɪçˌkaɪ̯tn̩/|Bitte nehmen Sie alle Ihre Habseligkeiten mit.|Habseligkeiten
+boardroom|der Sitzungssaal|/ˈzɪt͡sʊŋsˌzaːl/|Die Direktoren trafen sich im Sitzungssaal.|Sitzungssaal
+apparel|die Bekleidung|/bəˈklaɪ̯dʊŋ/|Der Laden verkauft Sportbekleidung.|Sportbekleidung
+speeding ticket|der Bußgeldbescheid|/ˈbuːsɡɛltbəˌʃaɪ̯t/|Er bekam auf der Autobahn einen Bußgeldbescheid wegen zu schnellen Fahrens.|Bußgeldbescheid
+freight train|der Güterzug|/ˈɡyːtɐˌt͡suːk/|Ein langer Güterzug fuhr durch den Bahnhof.|Güterzug
+bid price|der Angebotspreis|/ˈanɡəboːt͡sˌpʁaɪ̯s/|Unser Angebotspreis war der niedrigste.|Angebotspreis
+office party|die Betriebsfeier|/bəˈtʁiːpsˌfaɪ̯ɐ/|Zum Jahresende hatten wir eine Betriebsfeier.|Betriebsfeier
+balance sheet|die Bilanz|/biˈlant͡s/|Der Buchhalter prüfte die Bilanz.|Bilanz
+sales event|die Verkaufsaktion|/fɛɐ̯ˈkaʊ̯fsʔakˌt͡si̯oːn/|Der Laden hat dieses Wochenende eine große Verkaufsaktion.|Verkaufsaktion
+weekly meeting|die Wochenbesprechung|/ˈvɔxn̩bəˌʃpʁɛçʊŋ/|Unsere Wochenbesprechung ist am Montagmorgen.|Wochenbesprechung
+web browser|der Webbrowser|/ˈvɛpˌbʁaʊ̯zɐ/|Öffne die Seite in deinem Webbrowser.|Webbrowser
+manuscript|das Manuskript|/manuˈskʁɪpt/|Die Autorin schickte ihr Manuskript an den Verlag.|Manuskript
+household|der Haushalt|/ˈhaʊ̯sˌhalt/|Jeder Haushalt bekam einen Brief von der Stadt.|Haushalt
+itemize|einzeln aufführen|/ˈaɪ̯nt͡sl̩n ˈaʊ̯fˌfyːʁən/|Bitte führen Sie Ihre Ausgaben auf diesem Formular einzeln auf.|einzeln auf
+electric bill|die Stromrechnung|/ˈʃtʁoːmˌʁɛçnʊŋ/|Im Sommer ist die Stromrechnung hoch.|Stromrechnung
+job offer|das Stellenangebot|/ˈʃtɛlənʔanɡəˌboːt/|Sie bekam ein Stellenangebot von einer Bank.|Stellenangebot
+job posting|die Stellenanzeige|/ˈʃtɛlənʔanˌt͡saɪ̯ɡə/|Ich sah die Stellenanzeige online.|Stellenanzeige
+safety gear|die Schutzausrüstung|/ˈʃʊt͡sʔaʊ̯sˌʁʏstʊŋ/|Arbeiter müssen auf der Baustelle Schutzausrüstung tragen.|Schutzausrüstung
+slide show|die Diashow|/ˈdiːaˌʃoː/|Sie zeigte eine Diashow über ihre Reise.|Diashow
+print shop|die Druckerei|/dʁʊkəˈʁaɪ̯/|Wir bestellten Plakate bei einer Druckerei.|Druckerei
+moving company|die Umzugsfirma|/ˈʊmt͡suːksˌfɪʁma/|Wir beauftragten eine Umzugsfirma für die Möbel.|Umzugsfirma
+threshold|die Schwelle|/ˈʃvɛlə/|Sie stand an der Schwelle des Zimmers.|Schwelle
+customs form|das Zollformular|/ˈt͡sɔlfɔʁmuˌlaːɐ̯/|Füll das Zollformular vor der Landung aus.|Zollformular
+ground staff|das Bodenpersonal|/ˈboːdn̩pɛʁzoˌnaːl/|Das Bodenpersonal lud das Gepäck ins Flugzeug.|Bodenpersonal
+setback|der Rückschlag|/ˈʁʏkˌʃlaːk/|Den Kunden zu verlieren war ein großer Rückschlag.|Rückschlag
+circulation|die Druckauflage|/ˈdʁʊkʔaʊ̯fˌlaːɡə/|Die Zeitung hat eine Druckauflage von einer Million.|Druckauflage
+guided tour|die Burgführung|/ˈbʊʁkˌfyːʁʊŋ/|Wir machten eine Burgführung.|Burgführung
+turnout|die Beteiligung|/bəˈtaɪ̯lɪɡʊŋ/|Beim Festival gab es eine große Beteiligung.|Beteiligung
+impose|auferlegen|/ˈaʊ̯fʔɛɐ̯ˌleːɡn̩/|Die Stadt erlegte den Hotels eine neue Steuer auf.|erlegte
+exit ramp|die Ausfahrt|/ˈaʊ̯sˌfaːɐ̯t/|Nimm die nächste Ausfahrt zum Flughafen.|Ausfahrt
+brainstorm|Ideen sammeln|/iˈdeːən ˈzamln̩/|Das Team sammelte Ideen für die Werbung.|sammelte Ideen
+area code|die Vorwahl|/ˈfoːɐ̯ˌvaːl/|Wie lautet die Vorwahl von Osaka?|Vorwahl
+dance studio|das Tanzstudio|/ˈtant͡sˌʃtuːdi̯o/|Sie unterrichtet Ballett in einem Tanzstudio.|Tanzstudio
+contractor|der Auftragnehmer|/ˈaʊ̯ftʁaːkˌneːmɐ/|Wir beauftragten einen Auftragnehmer für die neue Küche.|Auftragnehmer
+department store|das Kaufhaus|/ˈkaʊ̯fˌhaʊ̯s/|Das Kaufhaus hat zehn Stockwerke.|Kaufhaus
+text message|die SMS|/ʔɛsʔɛmˈʔɛs/|Ich schickte ihr eine SMS.|SMS
+management|die Geschäftsleitung|/ɡəˈʃɛft͡sˌlaɪ̯tʊŋ/|Die Geschäftsleitung beschloss, einen neuen Laden zu eröffnen.|Geschäftsleitung
+apprentice|der Lehrling|/ˈleːɐ̯lɪŋ/|Der Lehrling lernte von dem alten Zimmermann.|Lehrling
+bundle|das Zeitungsbündel|/ˈt͡saɪ̯tʊŋsˌbʏndl̩/|Er trug ein Zeitungsbündel.|Zeitungsbündel
+buyer|der Käufer|/ˈkɔɪ̯fɐ/|Sie fanden einen Käufer für ihr Haus.|Käufer
+training session|die Schulungseinheit|/ˈʃuːlʊŋsʔaɪ̯nˌhaɪ̯t/|Neue Mitarbeiter nehmen am Montag an einer Schulungseinheit teil.|Schulungseinheit
+furnish|möblieren|/møˈbliːʁən/|Sie möblierten die Wohnung mit neuen Sofas.|möblierten
+office building|das Bürogebäude|/byˈʁoːɡəˌbɔɪ̯də/|Unsere Firma ist im zehnten Stock dieses Bürogebäudes.|Bürogebäudes
+plaque|die Gedenktafel|/ɡəˈdɛŋkˌtaːfl̩/|Eine Gedenktafel an der Wand zeigt das Baujahr.|Gedenktafel
+accessory|das Accessoire|/aksɛˈsoaːɐ̯/|Sie trug einen Hut als Accessoire.|Accessoire
+surveyor|der Landvermesser|/ˈlantfɛɐ̯ˌmɛsɐ/|Ein Landvermesser vermaß das Grundstück.|Landvermesser
+inspect|kontrollieren|/kɔntʁɔˈliːʁən/|Der Beamte kontrollierte den Lkw.|kontrollierte
+corner office|das Eckbüro|/ˈɛkbyˌʁoː/|Der Präsident arbeitet im Eckbüro.|Eckbüro
+user name|der Benutzername|/bəˈnʊt͡sɐˌnaːmə/|Gib deinen Benutzernamen und dein Passwort ein.|Benutzernamen

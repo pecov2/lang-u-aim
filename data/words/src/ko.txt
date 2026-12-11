@@ -5798,3 +5798,103 @@ bank statement|은행 거래 내역서|eunhaeng georae naeyeokseo|매달 은행 
 used car|중고차|junggocha|그는 아들에게 중고차를 사 줬어.|중고차를
 diploma|졸업장|joreopjang|그녀는 식에서 졸업장을 받았어.|졸업장을
 fiscal|회계의|hoegyeui|회계 연도는 4월에 시작해.|회계
+exempt|면제된|myeonjedoen|6세 미만 어린이는 요금이 면제돼.|면제돼
+water bill|수도 요금 고지서|sudo yogeum gojiseo|오늘 수도 요금 고지서가 우편으로 왔어.|수도 요금 고지서가
+payable|지불해야 할|jibulhaeya hal|집세는 매달 1일에 지불해야 해.|지불해야
+filing cabinet|서류 캐비닛|seoryu kaebinit|계약서를 서류 캐비닛에 넣어 줘.|서류 캐비닛에
+power strip|전원 멀티탭|jeonwon meoltitaep|램프를 전원 멀티탭에 꽂아.|전원 멀티탭에
+inspection report|검사 보고서|geomsa bogoseo|검사 보고서에는 문제가 없었어.|검사 보고서에는
+doorman|도어맨|doeomaen|도어맨이 우리에게 문을 열어 줬어.|도어맨이
+errand|볼일|bollil|우체국에 볼일 보러 가야 해.|볼일
+construction worker|건설 노동자|geonseol nodongja|건설 노동자가 철근을 날랐어.|건설 노동자가
+smoking area|흡연 구역|heubyeon guyeok|담배는 흡연 구역에서만 피울 수 있어.|흡연 구역에서만
+oil change|오일 교환|oil gyohwan|내 차는 오일 교환이 필요해.|오일 교환이
+company car|회사 차|hoesa cha|그는 회사 차로 고객을 방문해.|회사 차로
+bilingual|2개 국어를 하는|dugae gugeoreul haneun|그녀는 영어와 스페인어 2개 국어를 해.|2개 국어를
+testimonial|추천 후기|chucheon hugi|웹사이트에 만족한 고객의 추천 후기가 있어.|추천 후기가
+nominate|후보로 지명하다|hubo-ro jimyeonghada|그들은 그녀를 그 상의 후보로 지명했어.|후보로 지명했어
+email address|이메일 주소|imeil juso|여기에 이메일 주소를 써 주세요.|이메일 주소를
+factor|요인|yoin|가격은 구매자에게 중요한 요인이야.|요인이야
+portfolio|포트폴리오|poteupollio|그 디자이너는 우리에게 포트폴리오를 보여 줬어.|포트폴리오를
+season ticket|시즌권|sijeungwon|그는 그 야구팀 시즌권이 있어.|시즌권이
+passport control|출입국 심사대|churipguk simsadae|우리는 출입국 심사대에서 줄을 섰어.|출입국 심사대에서
+banquet hall|연회장|yeonhoejang|만찬은 호텔 연회장에서 열렸어.|연회장에서
+job description|직무 기술서|jingmu gisulseo|지원하기 전에 직무 기술서를 읽어.|직무 기술서를
+bellhop|벨보이|belboi|벨보이가 우리 짐을 방까지 옮겨 줬어.|벨보이가
+air purifier|공기 청정기|gonggi cheongjeonggi|침실에 공기 청정기를 놓았어.|공기 청정기를
+store credit|매장 적립금|maejang jeongnipgeum|환불 대신 매장 적립금을 받았어.|매장 적립금을
+line graph|꺾은선 그래프|kkeokkeunseon geuraepeu|꺾은선 그래프는 1년간의 매출을 보여 줘.|꺾은선 그래프는
+checking account|입출금 계좌|ipchulgeum gyejwa|월급은 입출금 계좌로 들어와.|입출금 계좌로
+clothing rack|옷걸이 행거|otgeori haengeo|셔츠가 옷걸이 행거에 걸려 있어.|옷걸이 행거에
+employer|고용주|goyongju|고용주가 내 정기권 비용을 내 줘.|고용주가
+stationery store|문구점|munguijeom|문구점에서 펜을 샀어.|문구점에서
+hardware store|철물점|cheolmuljeom|그는 철물점에서 못을 샀어.|철물점에서
+home office|재택 사무실|jaetaek samusil|그녀는 금요일엔 재택 사무실에서 일해.|재택 사무실에서
+public transportation|대중교통|daejunggyotong|많은 사람이 대중교통으로 출근해.|대중교통으로
+label maker|라벨 프린터|rabel peurinteo|라벨 프린터로 상자에 표시를 했어.|라벨 프린터로
+payday|월급날|wolgeumnal|월급날은 25일이야.|월급날은
+rooftop|옥상|oksang|우리는 옥상에서 점심을 먹었어.|옥상에서
+evacuation route|대피 경로|daepi gyeongno|대피 경로는 문 옆 지도에 나와 있어.|대피 경로는
+side entrance|옆문|yeommun|오후 8시 이후에는 옆문을 이용해 주세요.|옆문을
+insight|통찰|tongchal|그 보고서로 고객에 대한 새로운 통찰을 얻었어.|통찰을
+expiration|만료|mallyo|계약 만료는 다음 달이야.|만료는
+purchase order|구매 주문서|gumae jumunseo|부장이 구매 주문서에 서명했어.|구매 주문서에
+video conference|화상 회의|hwasang hoeui|도쿄 지사와 화상 회의를 했어.|화상 회의를
+cold call|영업 전화|yeongeop jeonhwa|그는 새 회사에 영업 전화를 걸었어.|영업 전화를
+adjustment|조정|jojeong|정비사가 브레이크를 조금 조정했어.|조정했어
+breakthrough|돌파구|dolpagu|과학자들은 암 연구에서 돌파구를 찾았어.|돌파구를
+search engine|검색 엔진|geomsaek enjin|이름을 검색 엔진에 입력해.|검색 엔진에
+legal advice|법률 상담|beomnyul sangdam|서명하기 전에 법률 상담을 받아야 해.|법률 상담을
+lunch meeting|점심 회의|jeomsim hoeui|점심 회의에서 그 계획을 논의했어.|점심 회의에서
+advocate|옹호자|onghoja|그녀는 아동 인권의 열렬한 옹호자야.|옹호자야
+ratio|비율|biyul|학생 대 교사 비율은 10대 1이야.|비율은
+travel agent|여행사 직원|yeohaengsa jigwon|여행사 직원이 비행기를 예약해 줬어.|여행사 직원이
+belongings|소지품|sojipum|소지품을 모두 챙겨 가세요.|소지품을
+boardroom|이사회실|isahoesil|임원들이 이사회실에 모였어.|이사회실에
+apparel|의류|uiryu|그 가게는 스포츠 의류를 팔아.|의류를
+speeding ticket|과속 딱지|gwasok ttakji|그는 고속도로에서 과속 딱지를 뗐어.|과속 딱지를
+freight train|화물 열차|hwamul yeolcha|긴 화물 열차가 역을 지나갔어.|화물 열차가
+bid price|입찰가|ipchalga|우리 입찰가가 가장 낮았어.|입찰가가
+office party|회사 파티|hoesa pati|연말에 회사 파티를 했어.|회사 파티를
+balance sheet|대차대조표|daechadaejopyo|회계사가 대차대조표를 확인했어.|대차대조표를
+sales event|판매 행사|panmae haengsa|그 가게는 이번 주말에 큰 판매 행사를 해.|판매 행사를
+weekly meeting|주간 회의|jugan hoeui|주간 회의는 월요일 아침이야.|주간 회의는
+web browser|웹 브라우저|wep beurauje|웹 브라우저로 그 사이트를 열어.|웹 브라우저로
+manuscript|원고|wongo|작가가 출판사에 원고를 보냈어.|원고를
+household|가정|gajeong|모든 가정에 시에서 편지가 왔어.|가정에
+itemize|항목별로 적다|hangmokbyeollo jeokda|이 양식에 경비를 항목별로 적어 주세요.|항목별로 적어
+electric bill|전기 요금 고지서|jeongi yogeum gojiseo|여름에는 전기 요금 고지서가 비싸.|전기 요금 고지서가
+job offer|채용 제의|chaeyong jeui|그녀는 은행에서 채용 제의를 받았어.|채용 제의를
+job posting|채용 공고|chaeyong gonggo|인터넷에서 그 채용 공고를 봤어.|채용 공고를
+safety gear|안전 장비|anjeon jangbi|작업자는 현장에서 안전 장비를 착용해야 해.|안전 장비를
+slide show|슬라이드 쇼|seullaideu syo|그녀는 여행에 관한 슬라이드 쇼를 보여 줬어.|슬라이드 쇼를
+print shop|인쇄소|inswaeso|인쇄소에 포스터를 주문했어.|인쇄소에
+moving company|이삿짐센터|isatjimsenteo|가구를 옮기려고 이삿짐센터를 불렀어.|이삿짐센터를
+threshold|문지방|munjibang|그녀는 방 문지방에 서 있었어.|문지방에
+customs form|세관 신고서|segwan singoseo|착륙 전에 세관 신고서를 작성해.|세관 신고서를
+ground staff|지상 직원|jisang jigwon|지상 직원이 짐을 비행기에 실었어.|지상 직원이
+setback|차질|chajil|그 고객을 잃은 건 큰 차질이었어.|차질이었어
+circulation|발행 부수|balhaeng busu|그 신문의 발행 부수는 100만 부야.|발행 부수는
+guided tour|가이드 투어|gaideu tueo|우리는 가이드 투어로 성을 둘러봤어.|가이드 투어로
+turnout|참가자 수|chamgaja su|축제의 참가자 수가 많았어.|참가자 수가
+impose|부과하다|bugwahada|시는 호텔에 새 세금을 부과했어.|부과했어
+exit ramp|고속도로 출구|gosokdoro chulgu|다음 고속도로 출구로 나가 공항으로 가.|고속도로 출구로
+brainstorm|브레인스토밍하다|beureinseutomingada|팀은 광고 아이디어를 브레인스토밍했어.|브레인스토밍했어
+area code|지역 번호|jiyeok beonho|오사카 지역 번호는 몇 번이에요?|지역 번호는
+dance studio|댄스 스튜디오|daenseu seutyudio|그녀는 댄스 스튜디오에서 발레를 가르쳐.|댄스 스튜디오에서
+contractor|시공업자|sigongeopja|새 부엌을 만들려고 시공업자를 고용했어.|시공업자를
+department store|백화점|baekhwajeom|그 백화점은 10층짜리야.|백화점은
+text message|문자 메시지|munja mesiji|그녀에게 문자 메시지를 보냈어.|문자 메시지를
+management|경영진|gyeongyeongjin|경영진은 새 매장을 열기로 했어.|경영진은
+apprentice|견습생|gyeonseupsaeng|견습생은 나이 든 목수에게서 배웠어.|견습생은
+bundle|묶음|mukkeum|그는 신문 묶음을 날랐어.|묶음을
+buyer|구매자|gumaeja|그들은 집 구매자를 찾았어.|구매자를
+training session|연수회|yeonsuhoe|신입 사원은 월요일에 연수회에 참석해.|연수회에
+furnish|가구를 들이다|gagureul deurida|그들은 아파트에 새 소파를 들였어.|들였어
+office building|사무용 빌딩|samuyong bilding|우리 회사는 이 사무용 빌딩 10층에 있어.|사무용 빌딩
+plaque|명판|myeongpan|벽의 명판에 지어진 해가 적혀 있어.|명판에
+accessory|액세서리|aekseseori|그녀는 액세서리로 모자를 썼어.|액세서리로
+surveyor|측량사|cheungnyangsa|측량사가 땅을 측량했어.|측량사가
+inspect|점검하다|jeomgeomhada|담당자가 트럭을 점검했어.|점검했어
+corner office|모서리 임원실|moseori imwonsil|사장은 모서리 임원실에서 일해.|모서리 임원실에서
+user name|사용자 이름|sayongja ireum|사용자 이름과 비밀번호를 입력해.|사용자 이름과

@@ -5798,3 +5798,103 @@ bank statement|le relevé bancaire|/ʁəl.ve bɑ̃.kɛʁ/|Vérifie ton relevé b
 used car|la voiture d'occasion|/vwa.tyʁ dɔ.ka.zjɔ̃/|Il a acheté une voiture d'occasion à son fils.|voiture d'occasion
 diploma|le diplôme|/di.plom/|Elle a reçu son diplôme à la cérémonie.|diplôme
 fiscal|fiscal|/fis.kal/|L'année fiscale commence en avril.|fiscale
+exempt|exempté|/ɛɡ.zɑ̃p.te/|Les enfants de moins de six ans sont exemptés du tarif.|exemptés
+water bill|la facture d'eau|/fak.tyʁ do/|La facture d'eau est arrivée par la poste aujourd'hui.|facture d'eau
+payable|payable|/pɛ.jabl/|Le loyer est payable le premier de chaque mois.|payable
+filing cabinet|le classeur à tiroirs|/kla.sœʁ a ti.ʁwaʁ/|Range les contrats dans le classeur à tiroirs.|classeur à tiroirs
+power strip|la multiprise|/myl.ti.pʁiz/|Branche la lampe sur la multiprise.|multiprise
+inspection report|le rapport d'inspection|/ʁa.pɔʁ dɛ̃s.pɛk.sjɔ̃/|Le rapport d'inspection n'a relevé aucun problème.|rapport d'inspection
+doorman|le portier|/pɔʁ.tje/|Le portier nous a ouvert la porte.|portier
+errand|la petite course|/pə.tit kuʁs/|Je dois faire une petite course à la poste.|petite course
+construction worker|l'ouvrier du bâtiment|/u.vʁi.je dy ba.ti.mɑ̃/|Un ouvrier du bâtiment a porté les barres d'acier.|ouvrier du bâtiment
+smoking area|l'espace fumeurs|/ɛs.pas fy.mœʁ/|On ne peut fumer que dans l'espace fumeurs.|espace fumeurs
+oil change|la vidange|/vi.dɑ̃ʒ/|Ma voiture a besoin d'une vidange.|vidange
+company car|la voiture de fonction|/vwa.tyʁ də fɔ̃k.sjɔ̃/|Il prend une voiture de fonction pour voir ses clients.|voiture de fonction
+bilingual|bilingue|/bi.lɛ̃ɡ/|Elle est bilingue en anglais et en espagnol.|bilingue
+testimonial|le témoignage|/te.mwa.ɲaʒ/|Le site montre le témoignage d'un client satisfait.|témoignage
+nominate|nominer|/nɔ.mi.ne/|Ils l'ont nominée pour le prix.|nominée
+email address|l'adresse e-mail|/a.dʁɛs i.mɛl/|Écrivez votre adresse e-mail ici.|adresse e-mail
+factor|l'élément déterminant|/e.le.mɑ̃ de.tɛʁ.mi.nɑ̃/|Le prix est un élément déterminant pour les acheteurs.|élément déterminant
+portfolio|le book|/buk/|La créatrice nous a montré son book.|book
+season ticket|l'abonnement de saison|/a.bɔn.mɑ̃ də sɛ.zɔ̃/|Il a un abonnement de saison pour l'équipe de baseball.|abonnement de saison
+passport control|le guichet des passeports|/ɡi.ʃɛ de pas.pɔʁ/|Nous avons fait la queue au guichet des passeports.|guichet des passeports
+banquet hall|la salle de banquet|/sal də bɑ̃.kɛ/|Le dîner a eu lieu dans la salle de banquet de l'hôtel.|salle de banquet
+job description|la fiche de poste|/fiʃ də pɔst/|Lis la fiche de poste avant de postuler.|fiche de poste
+bellhop|le bagagiste|/ba.ɡa.ʒist/|Le bagagiste a porté nos sacs jusqu'à la chambre.|bagagiste
+air purifier|le purificateur d'air|/py.ʁi.fi.ka.tœʁ dɛʁ/|Nous avons mis un purificateur d'air dans la chambre.|purificateur d'air
+store credit|l'avoir|/a.vwaʁ/|Au lieu d'un remboursement, ils m'ont donné un avoir.|avoir
+line graph|le graphique linéaire|/ɡʁa.fik li.ne.ɛʁ/|Le graphique linéaire montre les ventes de l'année.|graphique linéaire
+checking account|le compte courant|/kɔ̃t ku.ʁɑ̃/|Mon salaire arrive sur mon compte courant.|compte courant
+clothing rack|le portant|/pɔʁ.tɑ̃/|Les chemises sont accrochées à un portant.|portant
+employer|l'employeur|/ɑ̃.plwa.jœʁ/|Mon employeur paie mon abonnement de train.|employeur
+stationery store|la papeterie|/pa.pɛ.tʁi/|J'ai acheté des stylos à la papeterie.|papeterie
+hardware store|la quincaillerie|/kɛ̃.kaj.ʁi/|Il a acheté des clous à la quincaillerie.|quincaillerie
+home office|le bureau à domicile|/by.ʁo a dɔ.mi.sil/|Le vendredi, elle travaille dans son bureau à domicile.|bureau à domicile
+public transportation|les transports en commun|/tʁɑ̃s.pɔʁ ɑ̃ kɔ.mœ̃/|Beaucoup de gens prennent les transports en commun pour aller travailler.|transports en commun
+label maker|l'étiqueteuse|/e.tik.tøz/|Nous avons marqué les cartons avec une étiqueteuse.|étiqueteuse
+payday|le jour de paie|/ʒuʁ də pɛ/|Le jour de paie est le 25.|jour de paie
+rooftop|le toit-terrasse|/twa.tɛ.ʁas/|Nous avons déjeuné sur le toit-terrasse.|toit-terrasse
+evacuation route|l'itinéraire d'évacuation|/i.ti.ne.ʁɛʁ de.va.kɥa.sjɔ̃/|L'itinéraire d'évacuation figure sur le plan près de la porte.|itinéraire d'évacuation
+side entrance|l'entrée latérale|/ɑ̃.tʁe la.te.ʁal/|Après 20 heures, utilisez l'entrée latérale.|entrée latérale
+insight|l'éclairage|/e.klɛ.ʁaʒ/|Le rapport nous a donné un nouvel éclairage sur nos clients.|éclairage
+expiration|l'échéance|/e.ʃe.ɑ̃s/|L'échéance du contrat est le mois prochain.|échéance
+purchase order|l'ordre d'achat|/ɔʁdʁ da.ʃa/|Le directeur a signé l'ordre d'achat.|ordre d'achat
+video conference|la visioconférence|/vi.zjo.kɔ̃.fe.ʁɑ̃s/|Nous avons eu une visioconférence avec le bureau de Tokyo.|visioconférence
+cold call|l'appel à froid|/a.pɛl a fʁwa/|Il a passé un appel à froid à une nouvelle entreprise.|appel à froid
+adjustment|le réglage|/ʁe.ɡlaʒ/|Le mécanicien a fait un petit réglage des freins.|réglage
+breakthrough|la percée|/pɛʁ.se/|Les chercheurs ont fait une percée dans la recherche sur le cancer.|percée
+search engine|le moteur de recherche|/mɔ.tœʁ də ʁə.ʃɛʁʃ/|Tape le nom dans un moteur de recherche.|moteur de recherche
+legal advice|le conseil juridique|/kɔ̃.sɛj ʒy.ʁi.dik/|Tu devrais demander un conseil juridique avant de signer.|conseil juridique
+lunch meeting|le déjeuner d'affaires|/de.ʒœ.ne da.fɛʁ/|Nous avons discuté du projet lors d'un déjeuner d'affaires.|déjeuner d'affaires
+advocate|la militante|/mi.li.tɑ̃t/|Elle est une ardente militante des droits de l'enfant.|militante
+ratio|le ratio|/ʁa.sjo/|Le ratio élèves par professeur est de dix pour un.|ratio
+travel agent|l'agent de voyages|/a.ʒɑ̃ də vwa.jaʒ/|L'agent de voyages a réservé notre vol.|agent de voyages
+belongings|les affaires personnelles|/a.fɛʁ pɛʁ.sɔ.nɛl/|Veuillez emporter toutes vos affaires personnelles.|affaires personnelles
+boardroom|la salle du conseil|/sal dy kɔ̃.sɛj/|Les directeurs se sont réunis dans la salle du conseil.|salle du conseil
+apparel|l'habillement|/a.bij.mɑ̃/|Le magasin vend de l'habillement de sport.|habillement
+speeding ticket|l'amende pour excès de vitesse|/a.mɑ̃d puʁ ɛk.sɛ də vi.tɛs/|Il a eu une amende pour excès de vitesse sur l'autoroute.|amende pour excès de vitesse
+freight train|le train de marchandises|/tʁɛ̃ də maʁ.ʃɑ̃.diz/|Un long train de marchandises est passé en gare.|train de marchandises
+bid price|le prix de soumission|/pʁi də su.mi.sjɔ̃/|Notre prix de soumission était le plus bas.|prix de soumission
+office party|la fête du bureau|/fɛt dy by.ʁo/|Nous avons fait la fête du bureau en fin d'année.|fête du bureau
+balance sheet|le bilan|/bi.lɑ̃/|Le comptable a vérifié le bilan.|bilan
+sales event|l'opération commerciale|/ɔ.pe.ʁa.sjɔ̃ kɔ.mɛʁ.sjal/|Le magasin organise une grande opération commerciale ce week-end.|opération commerciale
+weekly meeting|la réunion hebdomadaire|/ʁe.y.njɔ̃ ɛb.dɔ.ma.dɛʁ/|Notre réunion hebdomadaire a lieu le lundi matin.|réunion hebdomadaire
+web browser|le navigateur web|/na.vi.ɡa.tœʁ wɛb/|Ouvre le site dans ton navigateur web.|navigateur web
+manuscript|le manuscrit|/ma.nys.kʁi/|L'écrivaine a envoyé son manuscrit à l'éditeur.|manuscrit
+household|le foyer|/fwa.je/|Chaque foyer a reçu une lettre de la mairie.|foyer
+itemize|détailler|/de.ta.je/|Veuillez détailler vos dépenses sur ce formulaire.|détailler
+electric bill|la facture d'électricité|/fak.tyʁ de.lɛk.tʁi.si.te/|La facture d'électricité est élevée en été.|facture d'électricité
+job offer|la proposition d'embauche|/pʁɔ.pɔ.zi.sjɔ̃ dɑ̃.boʃ/|Elle a reçu une proposition d'embauche d'une banque.|proposition d'embauche
+job posting|l'offre d'emploi|/ɔfʁ dɑ̃.plwa/|J'ai vu l'offre d'emploi en ligne.|offre d'emploi
+safety gear|l'équipement de sécurité|/e.kip.mɑ̃ də se.ky.ʁi.te/|Les ouvriers doivent porter l'équipement de sécurité sur le chantier.|équipement de sécurité
+slide show|le diaporama|/dja.pɔ.ʁa.ma/|Elle a présenté un diaporama sur son voyage.|diaporama
+print shop|l'imprimerie|/ɛ̃.pʁim.ʁi/|Nous avons commandé des affiches à une imprimerie.|imprimerie
+moving company|l'entreprise de déménagement|/ɑ̃.tʁə.pʁiz də de.me.naʒ.mɑ̃/|Nous avons engagé une entreprise de déménagement pour les meubles.|entreprise de déménagement
+threshold|le seuil|/sœj/|Elle se tenait sur le seuil de la pièce.|seuil
+customs form|le formulaire de douane|/fɔʁ.my.lɛʁ də dwan/|Remplis le formulaire de douane avant l'atterrissage.|formulaire de douane
+ground staff|le personnel au sol|/pɛʁ.sɔ.nɛl o sɔl/|Le personnel au sol a chargé les bagages dans l'avion.|personnel au sol
+setback|le revers|/ʁə.vɛʁ/|Perdre ce client a été un gros revers.|revers
+circulation|le tirage|/ti.ʁaʒ/|Le journal a un tirage d'un million.|tirage
+guided tour|la visite commentée|/vi.zit kɔ.mɑ̃.te/|Nous avons fait une visite commentée du château.|visite commentée
+turnout|l'affluence|/a.fly.ɑ̃s/|Il y a eu une grande affluence au festival.|affluence
+impose|imposer|/ɛ̃.po.ze/|La ville a imposé une nouvelle taxe aux hôtels.|imposé
+exit ramp|la bretelle de sortie|/bʁə.tɛl də sɔʁ.ti/|Prends la prochaine bretelle de sortie vers l'aéroport.|bretelle de sortie
+brainstorm|faire un remue-méninges|/fɛʁ œ̃ ʁə.my.me.nɛ̃ʒ/|L'équipe a fait un remue-méninges pour la pub.|remue-méninges
+area code|l'indicatif régional|/ɛ̃.di.ka.tif ʁe.ʒjɔ.nal/|Quel est l'indicatif régional d'Osaka ?|indicatif régional
+dance studio|le studio de danse|/sty.djo də dɑ̃s/|Elle enseigne le ballet dans un studio de danse.|studio de danse
+contractor|l'entreprise sous-traitante|/ɑ̃.tʁə.pʁiz su.tʁɛ.tɑ̃t/|Nous avons engagé une entreprise sous-traitante pour la nouvelle cuisine.|entreprise sous-traitante
+department store|le grand magasin|/ɡʁɑ̃ ma.ɡa.zɛ̃/|Le grand magasin compte dix étages.|grand magasin
+text message|le SMS|/ɛs.ɛm.ɛs/|Je lui ai envoyé un SMS.|SMS
+management|les dirigeants|/di.ʁi.ʒɑ̃/|Les dirigeants ont décidé d'ouvrir un nouveau magasin.|dirigeants
+apprentice|l'apprenti|/a.pʁɑ̃.ti/|L'apprenti a appris auprès du vieux charpentier.|apprenti
+bundle|la liasse|/ljas/|Il portait une liasse de journaux.|liasse
+buyer|l'acquéreur|/a.ke.ʁœʁ/|Ils ont trouvé un acquéreur pour leur maison.|acquéreur
+training session|la séance de formation|/se.ɑ̃s də fɔʁ.ma.sjɔ̃/|Les nouveaux employés suivent une séance de formation lundi.|séance de formation
+furnish|meubler|/mœ.ble/|Ils ont meublé l'appartement avec de nouveaux canapés.|meublé
+office building|l'immeuble de bureaux|/i.mœbl də by.ʁo/|Notre société est au dixième étage de cet immeuble de bureaux.|immeuble de bureaux
+plaque|la plaque commémorative|/plak kɔ.me.mɔ.ʁa.tiv/|Une plaque commémorative au mur indique l'année de construction.|plaque commémorative
+accessory|l'accessoire|/ak.se.swaʁ/|Elle portait un chapeau comme accessoire.|accessoire
+surveyor|le géomètre|/ʒe.ɔ.mɛtʁ/|Un géomètre a mesuré le terrain.|géomètre
+inspect|inspecter|/ɛ̃s.pɛk.te/|L'agent a inspecté le camion.|inspecté
+corner office|le bureau d'angle|/by.ʁo dɑ̃ɡl/|Le président travaille dans le bureau d'angle.|bureau d'angle
+user name|le nom d'utilisateur|/nɔ̃ dy.ti.li.za.tœʁ/|Saisis ton nom d'utilisateur et ton mot de passe.|nom d'utilisateur

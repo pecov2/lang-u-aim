@@ -1,0 +1,100 @@
+exempt|/ɪɡˈzempt/|免除された|a|Children under six are exempt from the fee.|6歳未満の子どもは料金を免除される。|
+water bill|/ˈwɔːtər ˌbɪl/|水道代の請求書|n|The water bill came in the mail today.|今日、水道代の請求書が郵便で届いた。|
+payable|/ˈpeɪəbəl/|支払うべき|a|The rent is payable on the first of each month.|家賃は毎月1日に支払うべきものだ。|
+filing cabinet|/ˈfaɪlɪŋ ˌkæbɪnət/|書類整理棚|n|Put the contracts in the filing cabinet.|契約書を書類整理棚にしまって。|
+power strip|/ˈpaʊər ˌstrɪp/|電源タップ|n|Plug the lamp into the power strip.|ランプを電源タップにつないで。|
+inspection report|/ɪnˈspekʃən rɪˌpɔːrt/|検査報告書|n|The inspection report found no problems.|検査報告書では問題は見つからなかった。|
+doorman|/ˈdɔːrmæn/|ドアマン|n|The doorman opened the door for us.|ドアマンが私たちのためにドアを開けた。|
+errand|/ˈerənd/|用事(お使い)|n|I have to run an errand to the post office.|郵便局まで用足しに行かないといけない。|
+construction worker|/kənˈstrʌkʃən ˌwɜːrkər/|建設作業員|n|A construction worker carried the steel bars.|建設作業員が鉄筋を運んだ。|
+smoking area|/ˈsmoʊkɪŋ ˌeriə/|喫煙所|n|Smoking is allowed only in the smoking area.|たばこは喫煙所でしか吸えない。|
+oil change|/ˈɔɪl ˌtʃeɪndʒ/|オイル交換|n|My car needs an oil change.|私の車はオイル交換が必要だ。|
+company car|/ˈkʌmpəni ˌkɑːr/|社用車|n|He drives a company car to visit clients.|彼は社用車で顧客を訪ねる。|
+bilingual|/baɪˈlɪŋɡwəl/|2か国語を話す|a|She is bilingual in English and Spanish.|彼女は英語とスペイン語の2か国語を話す。|
+testimonial|/ˌtestɪˈmoʊniəl/|推薦の言葉|n|The website shows a testimonial from a happy customer.|サイトには満足した客からの推薦の言葉が載っている。|
+nominate|/ˈnɑːmɪneɪt/|候補に指名する|v|They nominated her for the award.|彼らは彼女をその賞の候補に指名した。|nominated
+email address|/ˈiːmeɪl əˌdres/|メールアドレス|n|Please write your email address here.|ここにメールアドレスを書いてください。|
+factor|/ˈfæktər/|要因|n|Price is an important factor for buyers.|価格は買い手にとって重要な要因だ。|
+portfolio|/pɔːrtˈfoʊlioʊ/|作品集|n|The designer showed us her portfolio.|そのデザイナーは私たちに作品集を見せた。|
+season ticket|/ˈsiːzən ˌtɪkɪt/|シーズンチケット|n|He has a season ticket for the baseball team.|彼はその野球チームのシーズンチケットを持っている。|
+passport control|/ˈpæspɔːrt kənˌtroʊl/|出国審査|n|We waited in line at passport control.|私たちは出国審査で列に並んだ。|
+banquet hall|/ˈbæŋkwɪt ˌhɔːl/|宴会場|n|The dinner was held in the hotel's banquet hall.|夕食会はホテルの宴会場で開かれた。|
+job description|/ˈdʒɑːb dɪˌskrɪpʃən/|職務記述書|n|Read the job description before you apply.|応募する前に職務記述書を読んで。|
+bellhop|/ˈbelhɑːp/|ベルボーイ|n|The bellhop carried our bags to the room.|ベルボーイが荷物を部屋まで運んだ。|
+air purifier|/ˈer ˌpjʊrɪfaɪər/|空気清浄機|n|We put an air purifier in the bedroom.|寝室に空気清浄機を置いた。|
+store credit|/ˈstɔːr ˌkredɪt/|店舗クレジット|n|Instead of a refund, they gave me store credit.|返金の代わりに店舗クレジットをもらった。|
+line graph|/ˈlaɪn ˌɡræf/|折れ線グラフ|n|The line graph shows sales over the year.|折れ線グラフは1年間の売上を示している。|
+checking account|/ˈtʃekɪŋ əˌkaʊnt/|当座預金口座|n|My salary goes into my checking account.|給料は当座預金口座に振り込まれる。|
+clothing rack|/ˈkloʊðɪŋ ˌræk/|洋服ラック|n|The shirts hang on a clothing rack.|シャツが洋服ラックに掛かっている。|
+employer|/ɪmˈplɔɪər/|雇用主|n|My employer pays for my train pass.|雇用主が私の定期代を払ってくれる。|
+stationery store|/ˈsteɪʃəneri ˌstɔːr/|文房具店|n|I bought pens at the stationery store.|文房具店でペンを買った。|
+hardware store|/ˈhɑːrdwer ˌstɔːr/|金物店|n|He bought nails at the hardware store.|彼は金物店でくぎを買った。|
+home office|/ˌhoʊm ˈɔːfɪs/|自宅の仕事部屋|n|She works from her home office on Fridays.|彼女は金曜日は自宅の仕事部屋で働く。|
+public transportation|/ˈpʌblɪk ˌtrænspərˈteɪʃən/|公共交通機関|n|Many people use public transportation to get to work.|多くの人が公共交通機関で通勤する。|
+label maker|/ˈleɪbəl ˌmeɪkər/|ラベルプリンター|n|We used a label maker to mark the boxes.|ラベルプリンターで箱に印をつけた。|
+payday|/ˈpeɪdeɪ/|給料日|n|Payday is on the 25th.|給料日は25日だ。|Payday
+rooftop|/ˈruːftɑːp/|屋上|n|We had lunch on the rooftop.|私たちは屋上で昼食をとった。|
+evacuation route|/ɪˌvækjuˈeɪʃən ˌruːt/|避難経路|n|The evacuation route is shown on the map by the door.|避難経路はドアのそばの地図に示されている。|
+side entrance|/ˈsaɪd ˌentrəns/|通用口|n|Please use the side entrance after 8 p.m.|午後8時以降は通用口をご利用ください。|
+insight|/ˈɪnsaɪt/|洞察|n|The report gave us new insight into our customers.|その報告で顧客について新たな洞察が得られた。|
+expiration|/ˌekspəˈreɪʃən/|(期限の)満了|n|The expiration of the contract is next month.|契約の満了は来月だ。|
+purchase order|/ˈpɜːrtʃəs ˌɔːrdər/|発注書|n|The manager signed the purchase order.|部長が発注書に署名した。|
+video conference|/ˈvɪdioʊ ˌkɑːnfərəns/|テレビ会議|n|We had a video conference with the Tokyo office.|東京支社とテレビ会議をした。|
+cold call|/ˈkoʊld ˌkɔːl/|飛び込みの営業電話|n|He made a cold call to a new company.|彼は新しい会社に飛び込みの営業電話をかけた。|
+adjustment|/əˈdʒʌstmənt/|調整|n|The mechanic made a small adjustment to the brakes.|整備士がブレーキを少し調整した。|
+breakthrough|/ˈbreɪkθruː/|大発見|n|The scientists made a breakthrough in cancer research.|科学者たちはがん研究で大発見をした。|
+search engine|/ˈsɜːrtʃ ˌendʒɪn/|検索エンジン|n|Type the name into a search engine.|名前を検索エンジンに入力して。|
+legal advice|/ˈliːɡəl ədˌvaɪs/|法律相談|n|You should get legal advice before you sign.|署名する前に法律相談を受けるべきだ。|
+lunch meeting|/ˈlʌntʃ ˌmiːtɪŋ/|昼食会議|n|We discussed the plan at a lunch meeting.|昼食会議でその計画を話し合った。|
+advocate|/ˈædvəkət/|擁護者|n|She is a strong advocate for children's rights.|彼女は子どもの権利の強力な擁護者だ。|
+ratio|/ˈreɪʃioʊ/|比率|n|The ratio of students to teachers is ten to one.|生徒と先生の比率は10対1だ。|
+travel agent|/ˈtrævəl ˌeɪdʒənt/|旅行代理店の係員|n|The travel agent booked our flight.|旅行代理店の係員が飛行機を予約してくれた。|
+belongings|/bɪˈlɔːŋɪŋz/|所持品|n|Please take all your belongings with you.|所持品はすべてお持ちください。|
+boardroom|/ˈbɔːrdruːm/|役員会議室|n|The directors met in the boardroom.|役員たちが役員会議室に集まった。|
+apparel|/əˈperəl/|衣料品|n|The store sells sports apparel.|その店はスポーツ衣料品を売っている。|
+speeding ticket|/ˈspiːdɪŋ ˌtɪkɪt/|スピード違反切符|n|He got a speeding ticket on the highway.|彼は高速道路でスピード違反切符を切られた。|
+freight train|/ˈfreɪt ˌtreɪn/|貨物列車|n|A long freight train passed the station.|長い貨物列車が駅を通過した。|
+bid price|/ˈbɪd ˌpraɪs/|入札価格|n|Our bid price was the lowest.|我が社の入札価格がいちばん安かった。|
+office party|/ˈɔːfɪs ˌpɑːrti/|社内パーティー|n|We had an office party at the end of the year.|年末に社内パーティーを開いた。|
+balance sheet|/ˈbæləns ˌʃiːt/|貸借対照表|n|The accountant checked the balance sheet.|会計士が貸借対照表を確認した。|
+sales event|/ˈseɪlz ɪˌvent/|販売イベント|n|The store is having a big sales event this weekend.|その店は今週末に大きな販売イベントを開く。|
+weekly meeting|/ˈwiːkli ˌmiːtɪŋ/|週例会議|n|Our weekly meeting is on Monday morning.|週例会議は月曜の朝だ。|
+web browser|/ˈweb ˌbraʊzər/|ウェブブラウザー|n|Open the site in your web browser.|ウェブブラウザーでそのサイトを開いて。|
+manuscript|/ˈmænjəskrɪpt/|原稿|n|The writer sent her manuscript to the publisher.|作家は原稿を出版社に送った。|
+household|/ˈhaʊshoʊld/|世帯|n|Every household got a letter from the city.|すべての世帯に市から手紙が届いた。|
+itemize|/ˈaɪtəmaɪz/|項目別に記載する|v|Please itemize your expenses on this form.|この用紙に経費を項目別に記載してください。|
+electric bill|/ɪˈlektrɪk ˌbɪl/|電気代の請求書|n|The electric bill is high in summer.|夏は電気代の請求書が高い。|
+job offer|/ˈdʒɑːb ˌɔːfər/|採用通知|n|She got a job offer from a bank.|彼女は銀行から採用通知を受け取った。|
+job posting|/ˈdʒɑːb ˌpoʊstɪŋ/|求人掲載|n|I saw the job posting online.|ネットでその求人掲載を見た。|
+safety gear|/ˈseɪfti ˌɡɪr/|安全装備|n|Workers must wear safety gear at the site.|作業員は現場で安全装備を身に着けなければならない。|
+slide show|/ˈslaɪd ˌʃoʊ/|スライドショー|n|She gave a slide show about her trip.|彼女は旅行についてスライドショーを見せた。|
+print shop|/ˈprɪnt ˌʃɑːp/|印刷所|n|We ordered posters from a print shop.|印刷所にポスターを注文した。|
+moving company|/ˈmuːvɪŋ ˌkʌmpəni/|引っ越し業者|n|We hired a moving company to carry our furniture.|家具を運ぶために引っ越し業者を雇った。|
+threshold|/ˈθreʃhoʊld/|敷居|n|She stood at the threshold of the room.|彼女は部屋の敷居のところに立っていた。|
+customs form|/ˈkʌstəmz ˌfɔːrm/|税関申告書|n|Fill out the customs form before you land.|着陸前に税関申告書に記入して。|
+ground staff|/ˈɡraʊnd ˌstæf/|地上係員|n|The ground staff loaded the bags onto the plane.|地上係員が荷物を飛行機に積んだ。|
+setback|/ˈsetbæk/|つまずき|n|Losing the client was a big setback.|その顧客を失ったのは大きなつまずきだった。|
+circulation|/ˌsɜːrkjəˈleɪʃən/|発行部数|n|The newspaper has a circulation of one million.|その新聞の発行部数は100万部だ。|
+guided tour|/ˌɡaɪdɪd ˈtʊr/|ガイド付きツアー|n|We took a guided tour of the castle.|私たちはガイド付きツアーで城を見学した。|
+turnout|/ˈtɜːrnaʊt/|参加者数|n|There was a big turnout for the festival.|祭りの参加者数は多かった。|
+impose|/ɪmˈpoʊz/|(税などを)課す|v|The city imposed a new tax on hotels.|市はホテルに新しい税を課した。|imposed
+exit ramp|/ˈeɡzɪt ˌræmp/|高速道路の出口|n|Take the next exit ramp to the airport.|次の出口から空港へ向かって。|
+brainstorm|/ˈbreɪnstɔːrm/|アイデアを出し合う|v|The team brainstormed ideas for the ad.|チームは広告のアイデアを出し合った。|brainstormed
+area code|/ˈeriə ˌkoʊd/|市外局番|n|What is the area code for Osaka?|大阪の市外局番は何番ですか。|
+dance studio|/ˈdæns ˌstuːdioʊ/|ダンススタジオ|n|She teaches ballet at a dance studio.|彼女はダンススタジオでバレエを教えている。|
+contractor|/ˈkɑːntræktər/|請負業者|n|We hired a contractor to build the new kitchen.|新しい台所を作るため請負業者を雇った。|
+department store|/dɪˈpɑːrtmənt ˌstɔːr/|百貨店|n|The department store has ten floors.|その百貨店は10階建てだ。|
+text message|/ˈtekst ˌmesɪdʒ/|ショートメッセージ|n|I sent her a text message.|彼女にショートメッセージを送った。|
+management|/ˈmænɪdʒmənt/|経営陣|n|Management decided to open a new store.|経営陣は新店舗を開くことを決めた。|Management
+apprentice|/əˈprentɪs/|見習い|n|The apprentice learned from the old carpenter.|見習いは年配の大工から学んだ。|
+bundle|/ˈbʌndəl/|束|n|He carried a bundle of newspapers.|彼は新聞の束を運んだ。|
+buyer|/ˈbaɪər/|買い手|n|They found a buyer for their house.|彼らは家の買い手を見つけた。|
+training session|/ˈtreɪnɪŋ ˌseʃən/|研修会|n|New staff attend a training session on Monday.|新入社員は月曜に研修会に出る。|
+furnish|/ˈfɜːrnɪʃ/|家具を備え付ける|v|They furnished the apartment with new sofas.|彼らはアパートに新しいソファを備え付けた。|furnished
+office building|/ˈɔːfɪs ˌbɪldɪŋ/|オフィスビル|n|Our company is on the tenth floor of this office building.|当社はこのオフィスビルの10階にある。|
+plaque|/plæk/|記念銘板|n|A plaque on the wall shows the year it was built.|壁の記念銘板に建てられた年が書いてある。|
+accessory|/əkˈsesəri/|装身具|n|She wore a hat as an accessory.|彼女は装身具として帽子をかぶった。|
+surveyor|/sərˈveɪər/|測量士|n|A surveyor measured the land.|測量士が土地を測量した。|
+inspect|/ɪnˈspekt/|点検する|v|The officer inspected the truck.|係官がトラックを点検した。|inspected
+corner office|/ˌkɔːrnər ˈɔːfɪs/|角部屋の重役室|n|The president works in the corner office.|社長は角部屋の重役室で仕事をしている。|
+user name|/ˈjuːzər ˌneɪm/|ユーザー名|n|Enter your user name and password.|ユーザー名とパスワードを入力して。|

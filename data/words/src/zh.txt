@@ -5798,3 +5798,103 @@ bank statement|银行对账单|yínháng duìzhàngdān|每个月都要核对银
 used car|二手车|èrshǒuchē|他给儿子买了一辆二手车。|二手车
 diploma|毕业证书|bìyè zhèngshū|她在典礼上拿到了毕业证书。|毕业证书
 fiscal|财政的|cáizhèng de|财政年度从四月开始。|财政
+exempt|免除的|miǎnchú de|六岁以下儿童免除费用。|免除
+water bill|水费账单|shuǐfèi zhàngdān|今天水费账单寄到了。|水费账单
+payable|应付的|yīngfù de|房租应在每月一号支付。|应在每月一号支付
+filing cabinet|文件柜|wénjiànguì|把合同放进文件柜里。|文件柜
+power strip|插线板|chāxiànbǎn|把台灯插到插线板上。|插线板
+inspection report|检查报告|jiǎnchá bàogào|检查报告没有发现问题。|检查报告
+doorman|门童|méntóng|门童为我们开了门。|门童
+errand|差事|chāishi|我得去邮局办点差事。|差事
+construction worker|建筑工人|jiànzhù gōngrén|建筑工人搬运了钢筋。|建筑工人
+smoking area|吸烟区|xīyānqū|只能在吸烟区吸烟。|吸烟区
+oil change|换机油|huàn jīyóu|我的车需要换机油了。|换机油
+company car|公司车|gōngsī chē|他开公司车去拜访客户。|公司车
+bilingual|双语的|shuāngyǔ de|她会说英语和西班牙语两种语言，是双语人才。|双语
+testimonial|推荐语|tuījiànyǔ|网站上有满意顾客的推荐语。|推荐语
+nominate|提名|tímíng|他们提名她角逐这个奖项。|提名
+email address|电子邮箱地址|diànzǐ yóuxiāng dìzhǐ|请在这里写下你的电子邮箱地址。|电子邮箱地址
+factor|因素|yīnsù|价格是买家考虑的重要因素。|因素
+portfolio|作品集|zuòpǐnjí|那位设计师给我们看了她的作品集。|作品集
+season ticket|季票|jìpiào|他有那支棒球队的季票。|季票
+passport control|护照检查处|hùzhào jiǎncháchù|我们在护照检查处排队。|护照检查处
+banquet hall|宴会厅|yànhuìtīng|晚宴在酒店宴会厅举行。|宴会厅
+job description|职位描述|zhíwèi miáoshù|申请前先看看职位描述。|职位描述
+bellhop|酒店行李生|jiǔdiàn xínglishēng|酒店行李生把我们的包送到了房间。|酒店行李生
+air purifier|空气净化器|kōngqì jìnghuàqì|我们在卧室放了一台空气净化器。|空气净化器
+store credit|店铺抵用金|diànpù dǐyòngjīn|他们没退款，而是给了我店铺抵用金。|店铺抵用金
+line graph|折线图|zhéxiàntú|折线图显示了全年的销售额。|折线图
+checking account|活期账户|huóqī zhànghù|我的工资打到活期账户里。|活期账户
+clothing rack|衣架子|yījiàzi|衬衫挂在衣架子上。|衣架子
+employer|雇主|gùzhǔ|雇主为我支付月票费用。|雇主
+stationery store|文具店|wénjùdiàn|我在文具店买了笔。|文具店
+hardware store|五金店|wǔjīndiàn|他在五金店买了钉子。|五金店
+home office|家庭办公室|jiātíng bàngōngshì|她周五在家庭办公室工作。|家庭办公室
+public transportation|公共交通|gōnggòng jiāotōng|很多人乘公共交通上班。|公共交通
+label maker|标签机|biāoqiānjī|我们用标签机给箱子做了标记。|标签机
+payday|发薪日|fāxīnrì|发薪日是二十五号。|发薪日
+rooftop|楼顶天台|lóudǐng tiāntái|我们在楼顶天台吃了午饭。|楼顶天台
+evacuation route|疏散路线|shūsàn lùxiàn|疏散路线标在门边的地图上。|疏散路线
+side entrance|侧门|cèmén|晚上八点以后请走侧门。|侧门
+insight|洞察|dòngchá|这份报告让我们对客户有了新的洞察。|洞察
+expiration|期满|qīmǎn|合同下个月期满。|期满
+purchase order|采购单|cǎigòudān|经理在采购单上签了字。|采购单
+video conference|视频会议|shìpín huìyì|我们和东京分公司开了视频会议。|视频会议
+cold call|推销电话|tuīxiāo diànhuà|他给一家新公司打了推销电话。|推销电话
+adjustment|微调|wēitiáo|修理工对刹车做了一点微调。|微调
+breakthrough|突破|tūpò|科学家在癌症研究上取得了突破。|突破
+search engine|搜索引擎|sōusuǒ yǐnqíng|把名字输入搜索引擎。|搜索引擎
+legal advice|法律咨询|fǎlǜ zīxún|签字前你应该先做法律咨询。|法律咨询
+lunch meeting|午餐会|wǔcānhuì|我们在午餐会上讨论了这个计划。|午餐会
+advocate|倡导者|chàngdǎozhě|她是儿童权利的坚定倡导者。|倡导者
+ratio|比例|bǐlì|学生与老师的比例是十比一。|比例
+travel agent|旅行社职员|lǚxíngshè zhíyuán|旅行社职员帮我们订了机票。|旅行社职员
+belongings|随身物品|suíshēn wùpǐn|请带好您的全部随身物品。|随身物品
+boardroom|董事会议室|dǒngshì huìyìshì|董事们在董事会议室开会。|董事会议室
+apparel|服饰|fúshì|那家店卖运动服饰。|服饰
+speeding ticket|超速罚单|chāosù fádān|他在高速公路上吃了一张超速罚单。|超速罚单
+freight train|货运列车|huòyùn lièchē|一列长长的货运列车驶过车站。|货运列车
+bid price|投标价|tóubiāojià|我们的投标价最低。|投标价
+office party|公司聚会|gōngsī jùhuì|年底我们开了公司聚会。|公司聚会
+balance sheet|资产负债表|zīchǎn fùzhàibiǎo|会计核对了资产负债表。|资产负债表
+sales event|促销活动|cùxiāo huódòng|那家店这个周末有大型促销活动。|促销活动
+weekly meeting|周会|zhōuhuì|我们的周会在周一早上。|周会
+web browser|网页浏览器|wǎngyè liúlǎnqì|用网页浏览器打开那个网站。|网页浏览器
+manuscript|手稿|shǒugǎo|作家把手稿寄给了出版社。|手稿
+household|住户|zhùhù|每家住户都收到了市里的来信。|住户
+itemize|逐项列出|zhúxiàng lièchū|请在这张表上逐项列出你的费用。|逐项列出
+electric bill|电费单|diànfèidān|夏天的电费单很贵。|电费单
+job offer|录用通知|lùyòng tōngzhī|她收到了一家银行的录用通知。|录用通知
+job posting|招聘启事|zhāopìn qǐshì|我在网上看到了那则招聘启事。|招聘启事
+safety gear|安全装备|ānquán zhuāngbèi|工人在工地必须穿戴安全装备。|安全装备
+slide show|幻灯片放映|huàndēngpiàn fàngyìng|她放映了关于旅行的幻灯片。|幻灯片
+print shop|印刷店|yìnshuādiàn|我们在印刷店订了海报。|印刷店
+moving company|搬家公司|bānjiā gōngsī|我们请了搬家公司来搬家具。|搬家公司
+threshold|门槛|ménkǎn|她站在房间的门槛上。|门槛
+customs form|海关申报单|hǎiguān shēnbàodān|降落前请填写海关申报单。|海关申报单
+ground staff|地勤人员|dìqín rényuán|地勤人员把行李装上了飞机。|地勤人员
+setback|挫折|cuòzhé|失去那个客户是个大挫折。|挫折
+circulation|发行量|fāxíngliàng|那份报纸的发行量是一百万份。|发行量
+guided tour|导览游|dǎolǎn yóu|我们参加导览游参观了城堡。|导览游
+turnout|到场人数|dàochǎng rénshù|节日的到场人数很多。|到场人数
+impose|征收|zhēngshōu|市政府对酒店征收了一项新税。|征收
+exit ramp|匝道出口|zādào chūkǒu|从下一个匝道出口出去前往机场。|匝道出口
+brainstorm|集思广益|jísī guǎngyì|团队为广告集思广益。|集思广益
+area code|区号|qūhào|大阪的区号是多少？|区号
+dance studio|舞蹈室|wǔdǎoshì|她在舞蹈室教芭蕾。|舞蹈室
+contractor|承包商|chéngbāoshāng|我们请了承包商来装修新厨房。|承包商
+department store|百货商店|bǎihuò shāngdiàn|那家百货商店有十层。|百货商店
+text message|短信|duǎnxìn|我给她发了一条短信。|短信
+management|管理层|guǎnlǐcéng|管理层决定开一家新店。|管理层
+apprentice|学徒|xuétú|学徒跟着老木匠学手艺。|学徒
+bundle|捆|kǔn|他搬着一捆报纸。|捆
+buyer|买主|mǎizhǔ|他们为房子找到了买主。|买主
+training session|培训课|péixùnkè|新员工周一参加培训课。|培训课
+furnish|布置家具|bùzhì jiājù|他们给公寓配置了新沙发。|配置
+office building|写字楼|xiězìlóu|我们公司在这栋写字楼的十楼。|写字楼
+plaque|纪念牌|jìniànpái|墙上的纪念牌写着建造年份。|纪念牌
+accessory|配饰|pèishì|她戴了一顶帽子作为配饰。|配饰
+surveyor|测量员|cèliángyuán|测量员测量了这块地。|测量员
+inspect|查验|cháyàn|官员查验了卡车。|查验
+corner office|转角办公室|zhuǎnjiǎo bàngōngshì|总裁在转角办公室办公。|转角办公室
+user name|用户名|yònghùmíng|输入用户名和密码。|用户名
