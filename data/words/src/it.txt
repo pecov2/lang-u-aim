@@ -4698,3 +4698,103 @@ cheese slice|la fetta di formaggio|/ˈfetta di forˈmaddʒo/|Metti una fetta di 
 ham sandwich|il panino al prosciutto|/paˈniːno al proʃˈʃutto/|A pranzo ho mangiato un panino al prosciutto.|panino al prosciutto
 contemporary|contemporaneo|/kontempoˈraːneo/|Abbiamo visto arte contemporanea al museo.|contemporanea
 fish stick|il bastoncino di pesce|/bastonˈtʃiːno di ˈpeʃʃe/|I bambini adorano i bastoncini di pesce.|bastoncini di pesce
+chicken wing|l'aletta di pollo|/aˈletta di ˈpollo/|Abbiamo mangiato alette di pollo piccanti.|alette di pollo
+pea pod|il baccello di piselli|/batˈtʃɛllo di piˈzɛlli/|Apri il baccello di piselli.|baccello di piselli
+garlic clove|lo spicchio d'aglio|/ˈspikkjo ˈdaʎʎo/|Schiaccia uno spicchio d'aglio per il sugo.|spicchio d'aglio
+tomato soup|la zuppa di pomodoro|/ˈtsuppa di pomoˈdɔːro/|Una tazza di zuppa di pomodoro mi scalda.|zuppa di pomodoro
+hiking trail|il sentiero escursionistico|/senˈtjɛːro eskursjoˈnistiko/|Il sentiero escursionistico attraversa il bosco.|sentiero escursionistico
+bug jar|il barattolo per insetti|/baˈrattolo per inˈsɛtti/|Ha messo uno scarabeo nel barattolo per insetti.|barattolo per insetti
+paddle boat|il pedalò|/pedaˈlɔ/|Siamo andati sul pedalò a forma di cigno.|pedalò
+sleeper train|il treno notte|/ˈtrɛːno ˈnɔtte/|Abbiamo dormito sul treno notte.|treno notte
+kitchen counter|il piano di lavoro|/ˈpjaːno di laˈvoːro/|La mamma ha tagliato le carote sul piano di lavoro.|piano di lavoro
+road map|la carta stradale|/ˈkarta straˈdaːle/|Papà ha controllato la carta stradale.|carta stradale
+spare tire|la ruota di scorta|/ˈrwɔːta di ˈskɔrta/|Abbiamo messo la ruota di scorta.|ruota di scorta
+taillight|il fanale posteriore|/faˈnaːle posteˈrjoːre/|I fanali posteriori dell'auto brillavano rossi.|fanali posteriori
+plastic bottle|la bottiglia di plastica|/botˈtiʎʎa di ˈplastika/|Ricicla la bottiglia di plastica.|bottiglia di plastica
+parallel|parallelo|/paralˈlɛːlo/|Traccia due linee parallele.|parallele
+side mirror|lo specchietto laterale|/spekˈkjetto lateˈraːle/|Guarda lo specchietto laterale prima di girare.|specchietto laterale
+roof rack|il portapacchi|/portaˈpakki/|Le bici sono sul portapacchi.|portapacchi
+moving van|il camion dei traslochi|/ˈkaːmjon dei trazˈlɔːki/|Il camion dei traslochi ha portato via i mobili.|camion dei traslochi
+pickup truck|il pick-up|/piˈkap/|Il contadino guida un pick-up.|pick-up
+bottle cap|il tappo della bottiglia|/ˈtappo ˈdella botˈtiʎʎa/|Non riesco ad aprire il tappo della bottiglia.|tappo della bottiglia
+pot lid|il coperchio della pentola|/koˈpɛrkjo ˈdella ˈpɛntola/|Metti il coperchio della pentola per tenere calda la zuppa.|coperchio della pentola
+hair spray|la lacca|/ˈlakka/|Ha usato la lacca per fissare i capelli.|lacca
+hot dog stand|il chiosco di hot dog|/ˈkjɔsko di ɔtˈdɔɡ/|Abbiamo preso il pranzo al chiosco di hot dog.|chiosco di hot dog
+lemonade stand|la bancarella di limonata|/bankaˈrɛlla di limoˈnaːta/|I bambini hanno aperto una bancarella di limonata.|bancarella di limonata
+flower stall|la bancarella dei fiori|/bankaˈrɛlla dei ˈfjoːri/|Ha comprato tulipani alla bancarella dei fiori.|bancarella dei fiori
+newsstand|l'edicola|/eˈdiːkola/|Ha comprato una rivista all'edicola.|edicola
+unbearable|insopportabile|/insopporˈtaːbile/|Il caldo era insopportabile.|insopportabile
+corner shop|il negozietto all'angolo|/neɡotˈtsjetto alˈlaŋɡolo/|Ho comprato il latte al negozietto all'angolo.|negozietto all'angolo
+fridge magnet|la calamita da frigo|/kalaˈmiːta da ˈfriːɡo/|Una calamita da frigo tiene il mio disegno.|calamita da frigo
+freezer bag|il sacchetto per freezer|/sakˈketto per ˈfriːzer/|Metti gli avanzi in un sacchetto per freezer.|sacchetto per freezer
+music shop|il negozio di strumenti|/neˈɡɔttsjo di struˈmenti/|Ha provato una chitarra al negozio di strumenti.|negozio di strumenti
+noodle shop|il ristorante di ramen|/ristoˈrante di ˈraːmen/|Abbiamo mangiato in un ristorante di ramen.|ristorante di ramen
+book fair|la fiera del libro|/ˈfjɛːra del ˈliːbro/|Ho comprato tre libri alla fiera del libro.|fiera del libro
+craft fair|la fiera dell'artigianato|/ˈfjɛːra dellartidʒaˈnaːto/|Ha venduto le borse alla fiera dell'artigianato.|fiera dell'artigianato
+yard sale|il mercatino in cortile|/merkaˈtiːno in korˈtiːle/|Abbiamo venduto vecchi giochi al mercatino in cortile.|mercatino in cortile
+night market|il mercato notturno|/merˈkaːto notˈturno/|Abbiamo mangiato al mercato notturno.|mercato notturno
+fish stall|il banco del pesce|/ˈbaŋko del ˈpeʃʃe/|Il banco del pesce vende tonno fresco.|banco del pesce
+tea house|la casa del tè|/ˈkaːza del tɛ/|Ci siamo riposati in una vecchia casa del tè.|casa del tè
+juice bar|il bar dei succhi|/bar dei ˈsukki/|Ho ordinato un succo di mango al bar dei succhi.|bar dei succhi
+sushi bar|il sushi bar|/ˈsuʃi bar/|Lo chef ha preparato il sushi al sushi bar.|sushi bar
+waffle iron|la piastra per waffle|/ˈpjastra per ˈwɔfol/|Versa l'impasto nella piastra per waffle.|piastra per waffle
+drying rack|lo stendino|/stenˈdiːno/|Stendi i calzini sullo stendino.|stendino
+heritage|il patrimonio|/patriˈmɔːnjo/|Questo antico tempio fa parte del nostro patrimonio.|patrimonio
+spice rack|il portaspezie|/portaˈspɛttsje/|Il pepe è sul portaspezie.|portaspezie
+magazine rack|il portariviste|/portariˈviste/|Metti i fumetti nel portariviste.|portariviste
+laundry room|la lavanderia di casa|/lavandeˈriːa di ˈkaːza/|La lavatrice è nella lavanderia di casa.|lavanderia di casa
+sewing kit|il kit da cucito|/kit da kuˈtʃiːto/|Ho riattaccato il bottone col kit da cucito.|kit da cucito
+knitting needle|il ferro da maglia|/ˈfɛrro da ˈmaʎʎa/|La nonna lavora con lunghi ferri da maglia.|ferri da maglia
+crochet hook|l'uncinetto|/untʃiˈnetto/|Ha fatto un cappello all'uncinetto.|uncinetto
+yarn ball|il gomitolo|/ɡoˈmiːtolo/|Il gattino ha inseguito il gomitolo.|gomitolo
+pin cushion|il puntaspilli|/puntaˈspilli/|Infila gli spilli nel puntaspilli.|puntaspilli
+shoe polish|il lucido da scarpe|/ˈluːtʃido da ˈskarpe/|Papà ha lucidato le scarpe col lucido da scarpe.|lucido da scarpe
+rain poncho|il poncho antipioggia|/ˈpontʃo antiˈpjɔddʒa/|Metti un poncho antipioggia al parco.|poncho antipioggia
+sand storm|la tempesta di sabbia|/temˈpɛsta di ˈsabbja/|Una tempesta di sabbia ha nascosto il sole.|tempesta di sabbia
+hail storm|la grandinata|/ɡrandiˈnaːta/|La grandinata ha danneggiato le auto.|grandinata
+shortage|la carenza|/kaˈrɛntsa/|Quest'estate c'è carenza d'acqua.|carenza
+ant colony|la colonia di formiche|/koˈlɔːnja di forˈmiːke/|Sotto il sasso vive una colonia di formiche.|colonia di formiche
+bee sting|la puntura d'ape|/punˈtuːra ˈdaːpe/|Metti del ghiaccio sulla puntura d'ape.|puntura d'ape
+bird song|il canto degli uccelli|/ˈkanto ˈdeʎʎi utˈtʃɛlli/|Ci ha svegliato il canto degli uccelli.|canto degli uccelli
+fish scale|la squama di pesce|/ˈskwaːma di ˈpeʃʃe/|Le squame di pesce brillano come l'argento.|squame di pesce
+shark fin|la pinna di squalo|/ˈpinna di ˈskwaːlo/|Una pinna di squalo tagliava l'acqua.|pinna di squalo
+whale tail|la coda della balena|/ˈkoːda ˈdella baˈleːna/|Abbiamo visto la coda della balena colpire il mare.|coda della balena
+soup spoon|il cucchiaio da minestra|/kukˈkjaːjo da miˈnɛstra/|Mangia la zuppa col cucchiaio da minestra.|cucchiaio da minestra
+bath bomb|la bomba da bagno|/ˈbomba da ˈbaɲɲo/|La bomba da bagno ha frizzato nell'acqua.|bomba da bagno
+pony ride|il giro sul pony|/ˈdʒiːro sul ˈpɔːni/|I bambini si sono divertiti col giro sul pony.|giro sul pony
+camel ride|la passeggiata in cammello|/passedˈdʒaːta in kamˈmɛllo/|Abbiamo fatto una passeggiata in cammello.|passeggiata in cammello
+pet carrier|il trasportino|/trasporˈtiːno/|Il gatto è nel trasportino.|trasportino
+extract|estrarre|/esˈtrarre/|Il dentista mi ha estratto un dente.|estratto
+illuminate|illuminare|/illumiˈnaːre/|Le lanterne illuminano il giardino.|illuminano
+bird seed|il becchime|/bekˈkiːme/|Riempi la mangiatoia di becchime.|becchime
+fish food|il mangime per pesci|/manˈdʒiːme per ˈpeʃʃi/|Spargi il mangime per pesci nell'acquario.|mangime per pesci
+cat food|il cibo per gatti|/ˈtʃiːbo per ˈɡatti/|Metti il cibo per gatti nella ciotola.|cibo per gatti
+dog food|il cibo per cani|/ˈtʃiːbo per ˈkaːni/|Il cane ha mangiato tutto il cibo per cani.|cibo per cani
+hamster cage|la gabbia del criceto|/ˈɡabbja del kriˈtʃeːto/|Il criceto corre nella gabbia del criceto.|gabbia del criceto
+prohibit|proibire|/projˈbiːre/|Qui è proibito fumare.|proibito
+radiate|irradiare|/irraˈdjaːre/|La stufa irradia calore.|irradia
+tree root|la radice dell'albero|/raˈdiːtʃe delˈlalbero/|Sono inciampato nella radice dell'albero.|radice dell'albero
+revolve|ruotare attorno|/rwoˈtaːre atˈtorno/|La Terra ruota attorno al Sole.|ruota attorno
+tree bark|la corteccia|/korˈtettʃa/|La corteccia è ruvida.|corteccia
+leaf pile|il mucchio di foglie|/ˈmukkjo di ˈfɔʎʎe/|I bambini sono saltati nel mucchio di foglie.|mucchio di foglie
+flower crown|la coroncina di fiori|/koronˈtʃiːna di ˈfjoːri/|Portava una coroncina di fiori alla festa.|coroncina di fiori
+abstract|astratto|/asˈtratto/|Dipinge quadri astratti.|astratti
+anonymous|anonimo|/aˈnɔːnimo/|Ho ricevuto una lettera anonima.|anonima
+rye bread|il pane di segale|/ˈpaːne di ˈseːɡale/|Il pane di segale è scuro e pesante.|pane di segale
+corn bread|il pane di mais|/ˈpaːne di ˈmaːis/|Abbiamo mangiato pane di mais col chili.|pane di mais
+consecutive|consecutivo|/konsekuˈtiːvo/|La nostra squadra ha vinto tre partite consecutive.|consecutive
+rice cake|il dolce di riso|/ˈdoltʃe di ˈriːzo/|A Capodanno abbiamo mangiato dolci di riso grigliati.|dolci di riso
+fish cake|il tortino di pesce|/torˈtiːno di ˈpeʃʃe/|Nella zuppa di noodle c'è il tortino di pesce.|tortino di pesce
+diverse|variegato|/varjeˈɡaːto/|La nostra classe è molto variegata.|variegata
+equivalent|equivalente|/ekwivaˈlɛnte/|Un chilo è equivalente a mille grammi.|equivalente
+instant noodle|gli spaghetti istantanei|/spaˈɡetti istanˈtaːnei/|Versa acqua calda sugli spaghetti istantanei.|spaghetti istantanei
+curry rice|il riso al curry|/ˈriːzo al ˈkarri/|Il riso al curry è la mia cena preferita.|riso al curry
+miso soup|la zuppa di miso|/ˈtsuppa di ˈmiːzo/|Ogni mattina bevo la zuppa di miso.|zuppa di miso
+identical|identico|/iˈdɛntiko/|I gemelli portano camicie identiche.|identiche
+chicken nugget|la crocchetta di pollo|/krokˈketta di ˈpollo/|Intingi le crocchette di pollo nella salsa.|crocchette di pollo
+fruit punch|il punch alla frutta|/pantʃ ˈalla ˈfrutta/|Nel punch alla frutta ci sono fragole.|punch alla frutta
+green tea|il tè verde|/tɛ ˈverde/|La nonna beve il tè verde.|tè verde
+black tea|il tè nero|/tɛ ˈneːro/|Mi piace il tè nero col latte.|tè nero
+metropolitan|metropolitano|/metropoliˈtaːno/|Tokyo è un'enorme area metropolitana.|metropolitana
+herbal tea|la tisana|/tiˈzaːna/|La tisana mi aiuta a rilassarmi.|tisana
+obsolete|obsoleto|/obsoˈlɛːto/|Questo vecchio telefono è obsoleto.|obsoleto

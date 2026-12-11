@@ -4698,3 +4698,103 @@ cheese slice|奶酪片|nǎilàopiàn|在吐司上放一片奶酪片。|奶酪片
 ham sandwich|火腿三明治|huǒtuǐ sānmíngzhì|我午饭吃了火腿三明治。|火腿三明治
 contemporary|当代的|dāngdài de|我们在美术馆看了当代艺术。|当代
 fish stick|鱼条|yútiáo|孩子们喜欢蘸番茄酱的鱼条。|鱼条
+chicken wing|鸡翅|jīchì|我们吃了辣鸡翅。|鸡翅
+pea pod|豌豆荚|wāndòujiá|剥开豌豆荚取出豆子。|豌豆荚
+garlic clove|蒜瓣|suànbàn|为酱汁压碎一瓣蒜瓣。|蒜瓣
+tomato soup|番茄汤|fānqiétāng|一碗番茄汤让我暖和起来。|番茄汤
+hiking trail|远足步道|yuǎnzú bùdào|远足步道穿过森林。|远足步道
+bug jar|昆虫瓶|kūnchóngpíng|他把甲虫放进了昆虫瓶。|昆虫瓶
+paddle boat|脚踏船|jiǎotàchuán|我们在湖上坐了天鹅脚踏船。|脚踏船
+sleeper train|卧铺列车|wòpù lièchē|我们在卧铺列车上睡觉。|卧铺列车
+kitchen counter|厨房台面|chúfáng táimiàn|妈妈在厨房台面上切胡萝卜。|厨房台面
+road map|公路地图|gōnglù dìtú|爸爸查看了公路地图。|公路地图
+spare tire|备胎|bèitāi|我们用备胎换下了瘪胎。|备胎
+taillight|尾灯|wěidēng|汽车的尾灯亮着红光。|尾灯
+plastic bottle|塑料瓶|sùliàopíng|把塑料瓶回收。|塑料瓶
+parallel|平行的|píngxíng de|画两条平行的线。|平行
+side mirror|侧后视镜|cè hòushìjìng|转弯前看一下侧后视镜。|侧后视镜
+roof rack|车顶行李架|chēdǐng xínglijià|自行车放在车顶行李架上。|车顶行李架
+moving van|搬家卡车|bānjiā kǎchē|搬家卡车运走了我们的家具。|搬家卡车
+pickup truck|皮卡|píkǎ|农夫开着一辆皮卡。|皮卡
+bottle cap|瓶盖|pínggài|这个瓶盖我打不开。|瓶盖
+pot lid|锅盖|guōgài|盖上锅盖让汤保温。|锅盖
+hair spray|发胶|fàjiāo|她用发胶固定发型。|发胶
+hot dog stand|热狗摊|règǒutān|我们在热狗摊买了午饭。|热狗摊
+lemonade stand|柠檬水摊|níngméngshuǐtān|孩子们开了个柠檬水摊。|柠檬水摊
+flower stall|花摊|huātān|她在花摊买了郁金香。|花摊
+newsstand|报亭|bàotíng|他在报亭买了一本杂志。|报亭
+unbearable|难以忍受的|nányǐ rěnshòu de|炎热难以忍受。|难以忍受
+corner shop|街角小店|jiējiǎo xiǎodiàn|我在街角小店买了牛奶。|街角小店
+fridge magnet|冰箱贴|bīngxiāngtiē|冰箱贴把我的画固定住了。|冰箱贴
+freezer bag|冷冻袋|lěngdòngdài|把剩菜放进冷冻袋。|冷冻袋
+music shop|乐器店|yuèqìdiàn|他在乐器店试了一把吉他。|乐器店
+noodle shop|面馆|miànguǎn|我们在面馆吃了拉面。|面馆
+book fair|书展|shūzhǎn|我在书展上买了三本书。|书展
+craft fair|手工艺市集|shǒugōngyì shìjí|她在手工艺市集上卖包。|手工艺市集
+yard sale|庭院旧物拍卖|tíngyuàn jiùwù pāimài|我们在庭院旧物拍卖上卖了旧玩具。|庭院旧物拍卖
+night market|夜市|yèshì|我们在夜市吃了小吃。|夜市
+fish stall|鱼摊|yútān|鱼摊在卖新鲜的金枪鱼。|鱼摊
+tea house|茶馆|cháguǎn|我们在一家老茶馆歇了歇。|茶馆
+juice bar|果汁吧|guǒzhībā|我在果汁吧点了芒果汁。|果汁吧
+sushi bar|寿司店|shòusīdiàn|寿司店的师傅在捏寿司。|寿司店
+waffle iron|华夫饼机|huáfūbǐngjī|把面糊倒进华夫饼机。|华夫饼机
+drying rack|晾衣架|liàngyījià|把袜子挂在晾衣架上。|晾衣架
+heritage|遗产|yíchǎn|这座古寺是我们遗产的一部分。|遗产
+spice rack|调料架|tiáoliàojià|胡椒在调料架上。|调料架
+magazine rack|杂志架|zázhìjià|把漫画放进杂志架。|杂志架
+laundry room|洗衣房|xǐyīfáng|洗衣机在洗衣房里。|洗衣房
+sewing kit|针线包|zhēnxiànbāo|我用针线包缝好了纽扣。|针线包
+knitting needle|毛衣针|máoyīzhēn|奶奶用长毛衣针织毛线。|毛衣针
+crochet hook|钩针|gōuzhēn|她用钩针织了一顶帽子。|钩针
+yarn ball|毛线球|máoxiànqiú|小猫追着毛线球跑。|毛线球
+pin cushion|针插|zhēnchā|把大头针插在针插上。|针插
+shoe polish|鞋油|xiéyóu|爸爸用鞋油擦皮鞋。|鞋油
+rain poncho|雨披|yǔpī|在游乐园穿上雨披。|雨披
+sand storm|沙尘暴|shāchénbào|沙尘暴遮住了太阳。|沙尘暴
+hail storm|冰雹暴|bīngbáobào|冰雹暴砸坏了汽车。|冰雹暴
+shortage|短缺|duǎnquē|今年夏天缺水,水资源短缺。|短缺
+ant colony|蚁群|yǐqún|石头底下住着一个蚁群。|蚁群
+bee sting|蜂蜇处|fēngzhēchù|在蜂蜇处敷上冰块。|蜂蜇处
+bird song|鸟鸣|niǎomíng|我们被鸟鸣声叫醒了。|鸟鸣
+fish scale|鱼鳞|yúlín|鱼鳞像银子一样闪亮。|鱼鳞
+shark fin|鲨鱼鳍|shāyúqí|鲨鱼鳍划破了水面。|鲨鱼鳍
+whale tail|鲸鱼尾巴|jīngyú wěiba|我们看到鲸鱼尾巴拍打海面。|鲸鱼尾巴
+soup spoon|汤匙|tāngchí|用汤匙喝汤。|汤匙
+bath bomb|沐浴球|mùyùqiú|沐浴球在水里冒着泡。|沐浴球
+pony ride|骑小马|qí xiǎomǎ|孩子们很喜欢骑小马。|骑小马
+camel ride|骑骆驼|qí luòtuo|我们在沙漠里骑骆驼。|骑骆驼
+pet carrier|宠物箱|chǒngwùxiāng|猫在宠物箱里。|宠物箱
+extract|拔|bá|牙医拔了我的牙。|拔
+illuminate|照亮|zhàoliàng|灯笼照亮了花园。|照亮
+bird seed|鸟食|niǎoshí|往喂食器里加鸟食。|鸟食
+fish food|鱼食|yúshí|往鱼缸里撒鱼食。|鱼食
+cat food|猫粮|māoliáng|往碗里倒猫粮。|猫粮
+dog food|狗粮|gǒuliáng|狗把狗粮全吃光了。|狗粮
+hamster cage|仓鼠笼|cāngshǔlóng|仓鼠在仓鼠笼里跑。|仓鼠笼
+prohibit|严禁|yánjìn|这里严禁吸烟。|严禁
+radiate|散发|sànfā|炉子散发出热量。|散发
+tree root|树根|shùgēn|我被树根绊倒了。|树根
+revolve|公转|gōngzhuàn|地球绕着太阳公转。|公转
+tree bark|树皮|shùpí|树皮很粗糙。|树皮
+leaf pile|落叶堆|luòyèduī|孩子们跳进了落叶堆。|落叶堆
+flower crown|花冠|huāguān|她在派对上戴着花冠。|花冠
+abstract|抽象的|chōuxiàng de|他画抽象画。|抽象
+anonymous|匿名的|nìmíng de|我收到了一封匿名信。|匿名
+rye bread|黑麦面包|hēimài miànbāo|黑麦面包颜色深而且很沉。|黑麦面包
+corn bread|玉米面包|yùmǐ miànbāo|我们配着辣豆酱吃玉米面包。|玉米面包
+consecutive|连续的|liánxù de|我们队连续赢了三场比赛。|连续
+rice cake|年糕|niángāo|新年我们吃了烤年糕。|年糕
+fish cake|鱼板|yúbǎn|拉面里有鱼板。|鱼板
+diverse|多元的|duōyuán de|我们班非常多元。|多元
+equivalent|相当于|xiāngdāngyú|一公斤相当于一千克。|相当于
+instant noodle|方便面|fāngbiànmiàn|往方便面里倒热水。|方便面
+curry rice|咖喱饭|gālífàn|咖喱饭是我最爱的晚饭。|咖喱饭
+miso soup|味噌汤|wèizēngtāng|我每天早上喝味噌汤。|味噌汤
+identical|一模一样的|yìmú yíyàng de|双胞胎穿着一模一样的衬衫。|一模一样
+chicken nugget|鸡块|jīkuài|把鸡块蘸上酱。|鸡块
+fruit punch|水果宾治|shuǐguǒ bīnzhì|水果宾治里有草莓。|水果宾治
+green tea|绿茶|lǜchá|奶奶喝绿茶。|绿茶
+black tea|红茶|hóngchá|我喜欢加牛奶的红茶。|红茶
+metropolitan|大都市的|dàdūshì de|东京是一个巨大的大都市圈。|大都市
+herbal tea|花草茶|huācǎochá|喝花草茶让我放松。|花草茶
+obsolete|过时的|guòshí de|这部旧电话已经过时了。|过时

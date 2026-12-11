@@ -4698,3 +4698,103 @@ cheese slice|die Käsescheibe|/ˈkɛːzəˌʃaɪ̯bə/|Leg eine Käsescheibe auf
 ham sandwich|das Schinkenbrot|/ˈʃɪŋkn̩ˌbʁoːt/|Ich aß ein Schinkenbrot zu Mittag.|Schinkenbrot
 contemporary|zeitgenössisch|/ˈt͡saɪ̯tɡəˌnøsɪʃ/|Wir sahen zeitgenössische Kunst im Museum.|zeitgenössische
 fish stick|das Fischstäbchen|/ˈfɪʃˌʃtɛːpçən/|Kinder lieben Fischstäbchen mit Ketchup.|Fischstäbchen
+chicken wing|der Chicken Wing|/ˈt͡ʃɪkn̩ vɪŋ/|Wir aßen scharfe Chicken Wings.|Chicken Wings
+pea pod|die Erbsenschote|/ˈɛʁpsn̩ˌʃoːtə/|Öffne die Erbsenschote.|Erbsenschote
+garlic clove|die Knoblauchzehe|/ˈknoːplaʊ̯xˌt͡seːə/|Zerdrück eine Knoblauchzehe für die Soße.|Knoblauchzehe
+tomato soup|die Tomatensuppe|/toˈmaːtn̩ˌzʊpə/|Eine Schüssel Tomatensuppe wärmt mich.|Tomatensuppe
+hiking trail|der Wanderweg|/ˈvandɐˌveːk/|Der Wanderweg führt durch den Wald.|Wanderweg
+bug jar|das Insektenglas|/ɪnˈzɛktn̩ˌɡlaːs/|Er steckte einen Käfer in sein Insektenglas.|Insektenglas
+paddle boat|das Tretboot|/ˈtʁeːtˌboːt/|Wir fuhren mit einem Schwanen-Tretboot auf dem See.|Schwanen-Tretboot
+sleeper train|der Schlafwagenzug|/ˈʃlaːfvaːɡn̩ˌt͡suːk/|Wir schliefen in einem Schlafwagenzug.|Schlafwagenzug
+kitchen counter|die Arbeitsplatte|/ˈaʁbaɪ̯t͡sˌplatə/|Mama schnitt Karotten auf der Arbeitsplatte.|Arbeitsplatte
+road map|die Straßenkarte|/ˈʃtʁaːsn̩ˌkaʁtə/|Papa schaute auf die Straßenkarte.|Straßenkarte
+spare tire|das Reserverad|/ʁeˈzɛʁvəˌʁaːt/|Wir montierten das Reserverad.|Reserverad
+taillight|das Rücklicht|/ˈʁʏkˌlɪçt/|Die Rücklichter des Autos leuchteten rot.|Rücklichter
+plastic bottle|die Plastikflasche|/ˈplastɪkˌflaʃə/|Recycle die Plastikflasche.|Plastikflasche
+parallel|parallel|/paʁaˈleːl/|Zeichne zwei parallele Linien.|parallele
+side mirror|der Seitenspiegel|/ˈzaɪ̯tn̩ˌʃpiːɡl̩/|Schau vor dem Abbiegen in den Seitenspiegel.|Seitenspiegel
+roof rack|der Dachgepäckträger|/ˈdaxɡəˌpɛktʁɛːɡɐ/|Die Räder sind auf dem Dachgepäckträger.|Dachgepäckträger
+moving van|der Umzugswagen|/ˈʊmt͡suːksˌvaːɡn̩/|Der Umzugswagen brachte unsere Möbel weg.|Umzugswagen
+pickup truck|der Pick-up|/ˈpɪkʔap/|Der Bauer fährt einen Pick-up.|Pick-up
+bottle cap|der Flaschendeckel|/ˈflaʃn̩ˌdɛkl̩/|Ich kriege diesen Flaschendeckel nicht auf.|Flaschendeckel
+pot lid|der Topfdeckel|/ˈtɔpfˌdɛkl̩/|Leg den Topfdeckel drauf, damit die Suppe warm bleibt.|Topfdeckel
+hair spray|das Haarspray|/ˈhaːɐ̯ˌʃpʁeː/|Sie nahm Haarspray für ihre Frisur.|Haarspray
+hot dog stand|die Hotdogbude|/ˈhɔtdɔɡˌbuːdə/|Wir kauften Mittagessen an einer Hotdogbude.|Hotdogbude
+lemonade stand|der Limonadenstand|/limoˈnaːdn̩ˌʃtant/|Die Kinder machten einen Limonadenstand.|Limonadenstand
+flower stall|der Blumenstand|/ˈbluːmənˌʃtant/|Sie kaufte Tulpen am Blumenstand.|Blumenstand
+newsstand|der Zeitungskiosk|/ˈt͡saɪ̯tʊŋsˌkiːɔsk/|Er kaufte eine Zeitschrift am Zeitungskiosk.|Zeitungskiosk
+unbearable|unerträglich|/ʊnʔɛɐ̯ˈtʁɛːklɪç/|Die Hitze war unerträglich.|unerträglich
+corner shop|der Laden an der Ecke|/ˈlaːdn̩ an deːɐ̯ ˈɛkə/|Ich kaufte Milch im Laden an der Ecke.|Laden an der Ecke
+fridge magnet|der Kühlschrankmagnet|/ˈkyːlʃʁaŋkmaˌɡneːt/|Ein Kühlschrankmagnet hält mein Bild.|Kühlschrankmagnet
+freezer bag|der Gefrierbeutel|/ɡəˈfʁiːɐ̯ˌbɔɪ̯tl̩/|Pack die Reste in einen Gefrierbeutel.|Gefrierbeutel
+music shop|das Musikgeschäft|/muˈziːkɡəˌʃɛft/|Er probierte eine Gitarre im Musikgeschäft.|Musikgeschäft
+noodle shop|das Nudelrestaurant|/ˈnuːdl̩ʁɛstoˌʁɑ̃ː/|Wir aßen Ramen in einem Nudelrestaurant.|Nudelrestaurant
+book fair|die Buchmesse|/ˈbuːxˌmɛsə/|Ich kaufte drei Bücher auf der Buchmesse.|Buchmesse
+craft fair|der Kunsthandwerkermarkt|/ˈkʊnsthantvɛʁkɐˌmaʁkt/|Sie verkaufte Taschen auf dem Kunsthandwerkermarkt.|Kunsthandwerkermarkt
+yard sale|der Hofflohmarkt|/ˈhoːfˌfloːmaʁkt/|Wir verkauften alte Spielsachen beim Hofflohmarkt.|Hofflohmarkt
+night market|der Nachtmarkt|/ˈnaxtˌmaʁkt/|Wir aßen auf dem Nachtmarkt.|Nachtmarkt
+fish stall|der Fischstand|/ˈfɪʃˌʃtant/|Der Fischstand verkauft frischen Thunfisch.|Fischstand
+tea house|das Teehaus|/ˈteːˌhaʊ̯s/|Wir rasteten in einem alten Teehaus.|Teehaus
+juice bar|die Saftbar|/ˈzaftˌbaːɐ̯/|Ich bestellte einen Mangosaft an der Saftbar.|Saftbar
+sushi bar|die Sushibar|/ˈzuːʃiˌbaːɐ̯/|Der Koch machte Sushi an der Sushibar.|Sushibar
+waffle iron|das Waffeleisen|/ˈvafl̩ˌʔaɪ̯zn̩/|Gieß den Teig ins Waffeleisen.|Waffeleisen
+drying rack|der Wäscheständer|/ˈvɛʃəˌʃtɛndɐ/|Häng die Socken auf den Wäscheständer.|Wäscheständer
+heritage|das Kulturerbe|/kʊlˈtuːɐ̯ˌʔɛʁbə/|Dieser alte Tempel gehört zu unserem Kulturerbe.|Kulturerbe
+spice rack|das Gewürzregal|/ɡəˈvʏʁt͡sʁeˌɡaːl/|Der Pfeffer steht im Gewürzregal.|Gewürzregal
+magazine rack|der Zeitschriftenständer|/ˈt͡saɪ̯tʃʁɪftn̩ˌʃtɛndɐ/|Leg die Comics in den Zeitschriftenständer.|Zeitschriftenständer
+laundry room|die Waschküche|/ˈvaʃˌkʏçə/|Die Waschmaschine steht in der Waschküche.|Waschküche
+sewing kit|das Nähset|/ˈnɛːˌzɛt/|Ich nähte den Knopf mit dem Nähset an.|Nähset
+knitting needle|die Stricknadel|/ˈʃtʁɪkˌnaːdl̩/|Oma strickt mit langen Stricknadeln.|Stricknadeln
+crochet hook|die Häkelnadel|/ˈhɛːkl̩ˌnaːdl̩/|Sie häkelte eine Mütze mit der Häkelnadel.|Häkelnadel
+yarn ball|das Wollknäuel|/ˈvɔlˌknɔɪ̯əl/|Das Kätzchen jagte das Wollknäuel.|Wollknäuel
+pin cushion|das Nadelkissen|/ˈnaːdl̩ˌkɪsn̩/|Steck die Nadeln ins Nadelkissen.|Nadelkissen
+shoe polish|die Schuhcreme|/ˈʃuːˌkʁeːm/|Papa putzte seine Schuhe mit Schuhcreme.|Schuhcreme
+rain poncho|der Regenponcho|/ˈʁeːɡn̩ˌpɔnt͡ʃo/|Zieh im Freizeitpark einen Regenponcho an.|Regenponcho
+sand storm|der Sandsturm|/ˈzantˌʃtʊʁm/|Ein Sandsturm verdeckte die Sonne.|Sandsturm
+hail storm|das Hagelunwetter|/ˈhaːɡl̩ˌʔʊnvɛtɐ/|Das Hagelunwetter beschädigte die Autos.|Hagelunwetter
+shortage|der Mangel|/ˈmaŋl̩/|Diesen Sommer herrscht Wassermangel.|Wassermangel
+ant colony|das Ameisenvolk|/ˈaːmaɪ̯zn̩ˌfɔlk/|Unter dem Stein lebt ein Ameisenvolk.|Ameisenvolk
+bee sting|der Bienenstich|/ˈbiːnənˌʃtɪç/|Leg Eis auf den Bienenstich.|Bienenstich
+bird song|der Vogelgesang|/ˈfoːɡl̩ɡəˌzaŋ/|Wir wachten vom Vogelgesang auf.|Vogelgesang
+fish scale|die Fischschuppe|/ˈfɪʃˌʃʊpə/|Fischschuppen glänzen wie Silber.|Fischschuppen
+shark fin|die Haifischflosse|/ˈhaɪ̯fɪʃˌflɔsə/|Eine Haifischflosse schnitt durchs Wasser.|Haifischflosse
+whale tail|die Walflosse|/ˈvaːlˌflɔsə/|Wir sahen eine Walflosse aufs Meer klatschen.|Walflosse
+soup spoon|der Suppenlöffel|/ˈzʊpn̩ˌlœfl̩/|Iss die Suppe mit dem Suppenlöffel.|Suppenlöffel
+bath bomb|die Badekugel|/ˈbaːdəˌkuːɡl̩/|Die Badekugel sprudelte im Wasser.|Badekugel
+pony ride|das Ponyreiten|/ˈpɔniˌʁaɪ̯tn̩/|Die Kinder hatten Spaß beim Ponyreiten.|Ponyreiten
+camel ride|der Kamelritt|/kaˈmeːlˌʁɪt/|Wir machten einen Kamelritt in der Wüste.|Kamelritt
+pet carrier|die Transportbox|/tʁansˈpɔʁtˌbɔks/|Die Katze ist in der Transportbox.|Transportbox
+extract|einen Zahn ziehen|/ˈaɪ̯nən t͡saːn ˈt͡siːən/|Der Zahnarzt hat mir einen Zahn gezogen.|Zahn gezogen
+illuminate|beleuchten|/bəˈlɔɪ̯çtn̩/|Laternen beleuchten den Garten.|beleuchten
+bird seed|das Vogelfutter|/ˈfoːɡl̩ˌfʊtɐ/|Füll das Futterhaus mit Vogelfutter.|Vogelfutter
+fish food|das Fischfutter|/ˈfɪʃˌfʊtɐ/|Streu Fischfutter ins Aquarium.|Fischfutter
+cat food|das Katzenfutter|/ˈkat͡sn̩ˌfʊtɐ/|Gib Katzenfutter in den Napf.|Katzenfutter
+dog food|das Hundefutter|/ˈhʊndəˌfʊtɐ/|Der Hund fraß sein ganzes Hundefutter.|Hundefutter
+hamster cage|der Hamsterkäfig|/ˈhamstɐˌkɛːfɪç/|Der Hamster rennt in seinem Hamsterkäfig.|Hamsterkäfig
+prohibit|untersagen|/ʊntɐˈzaːɡn̩/|Rauchen ist hier untersagt.|untersagt
+radiate|ausstrahlen|/ˈaʊ̯sˌʃtʁaːlən/|Der Ofen strahlt Wärme aus.|strahlt
+tree root|die Baumwurzel|/ˈbaʊ̯mˌvʊʁt͡sl̩/|Ich stolperte über eine Baumwurzel.|Baumwurzel
+revolve|kreisen|/ˈkʁaɪ̯zn̩/|Die Erde kreist um die Sonne.|kreist
+tree bark|die Baumrinde|/ˈbaʊ̯mˌʁɪndə/|Die Baumrinde ist rau.|Baumrinde
+leaf pile|der Laubhaufen|/ˈlaʊ̯pˌhaʊ̯fn̩/|Die Kinder sprangen in den Laubhaufen.|Laubhaufen
+flower crown|der Blumenkranz|/ˈbluːmənˌkʁant͡s/|Sie trug auf der Party einen Blumenkranz.|Blumenkranz
+abstract|abstrakt|/apsˈtʁakt/|Er malt abstrakte Bilder.|abstrakte
+anonymous|anonym|/anoˈnyːm/|Ich bekam einen anonymen Brief.|anonymen
+rye bread|das Roggenbrot|/ˈʁɔɡn̩ˌbʁoːt/|Roggenbrot ist dunkel und schwer.|Roggenbrot
+corn bread|das Maisbrot|/ˈmaɪ̯sˌbʁoːt/|Wir aßen Maisbrot mit Chili.|Maisbrot
+consecutive|aufeinanderfolgend|/aʊ̯fʔaɪ̯ˈnandɐˌfɔlɡn̩t/|Unser Team gewann drei aufeinanderfolgende Spiele.|aufeinanderfolgende
+rice cake|der Reiskuchen|/ˈʁaɪ̯sˌkuːxn̩/|Zu Neujahr aßen wir gegrillte Reiskuchen.|Reiskuchen
+fish cake|der Fischkuchen|/ˈfɪʃˌkuːxn̩/|In der Nudelsuppe ist Fischkuchen.|Fischkuchen
+diverse|vielfältig|/ˈfiːlfɛltɪç/|Unsere Klasse ist sehr vielfältig.|vielfältig
+equivalent|gleichwertig|/ˈɡlaɪ̯çˌveːɐ̯tɪç/|Ein Kilo ist gleichwertig mit tausend Gramm.|gleichwertig
+instant noodle|die Instantnudeln|/ɪnˈstantˌnuːdl̩n/|Gieß heißes Wasser auf die Instantnudeln.|Instantnudeln
+curry rice|der Curryreis|/ˈkœʁiˌʁaɪ̯s/|Curryreis ist mein Lieblingsessen.|Curryreis
+miso soup|die Misosuppe|/ˈmiːzoˌzʊpə/|Ich esse jeden Morgen Misosuppe.|Misosuppe
+identical|identisch|/iˈdɛntɪʃ/|Die Zwillinge tragen identische Hemden.|identische
+chicken nugget|das Chicken Nugget|/ˈt͡ʃɪkn̩ ˈnaɡɪt/|Tunk die Chicken Nuggets in die Soße.|Chicken Nuggets
+fruit punch|die Fruchtbowle|/ˈfʁʊxtˌboːlə/|In der Fruchtbowle sind Erdbeeren.|Fruchtbowle
+green tea|der grüne Tee|/ˈɡʁyːnə teː/|Oma trinkt grünen Tee.|grünen Tee
+black tea|der Schwarztee|/ˈʃvaʁt͡sˌteː/|Ich mag Schwarztee mit Milch.|Schwarztee
+metropolitan|großstädtisch|/ˈɡʁoːsˌʃtɛːtɪʃ/|Tokio ist ein riesiger großstädtischer Raum.|großstädtischer
+herbal tea|der Kräutertee|/ˈkʁɔɪ̯tɐˌteː/|Kräutertee hilft mir beim Entspannen.|Kräutertee
+obsolete|veraltet|/fɛɐ̯ˈʔaltət/|Dieses alte Telefon ist veraltet.|veraltet

@@ -4698,3 +4698,103 @@ cheese slice|la tranche de fromage|/tʁɑ̃ʃ də fʁɔ.maʒ/|Mets une tranche d
 ham sandwich|le sandwich au jambon|/sɑ̃d.wit͡ʃ o ʒɑ̃.bɔ̃/|J'ai mangé un sandwich au jambon.|sandwich au jambon
 contemporary|contemporain|/kɔ̃.tɑ̃.pɔ.ʁɛ̃/|Nous avons vu de l'art contemporain au musée.|contemporain
 fish stick|le bâtonnet de poisson|/bɑ.tɔ.nɛ də pwa.sɔ̃/|Les enfants adorent les bâtonnets de poisson.|bâtonnets de poisson
+chicken wing|l'aile de poulet|/ɛl də pu.lɛ/|Nous avons mangé des ailes de poulet épicées.|ailes de poulet
+pea pod|la cosse de petit pois|/kɔs də pə.ti pwa/|Ouvre la cosse de petit pois.|cosse de petit pois
+garlic clove|la gousse d'ail|/ɡus daj/|Écrase une gousse d'ail pour la sauce.|gousse d'ail
+tomato soup|la soupe à la tomate|/sup a la tɔ.mat/|Un bol de soupe à la tomate me réchauffe.|soupe à la tomate
+hiking trail|le sentier de randonnée|/sɑ̃.tje də ʁɑ̃.dɔ.ne/|Le sentier de randonnée traverse la forêt.|sentier de randonnée
+bug jar|le bocal à insectes|/bɔ.kal a ɛ̃.sɛkt/|Il a mis un scarabée dans son bocal à insectes.|bocal à insectes
+paddle boat|le pédalo|/pe.da.lo/|Nous avons fait du pédalo cygne sur le lac.|pédalo
+sleeper train|le train de nuit|/tʁɛ̃ də nɥi/|Nous avons dormi dans un train de nuit.|train de nuit
+kitchen counter|le plan de travail|/plɑ̃ də tʁa.vaj/|Maman a coupé des carottes sur le plan de travail.|plan de travail
+road map|la carte routière|/kaʁt ʁu.tjɛʁ/|Papa a regardé la carte routière.|carte routière
+spare tire|la roue de secours|/ʁu də sə.kuʁ/|Nous avons mis la roue de secours.|roue de secours
+taillight|le feu arrière|/fø a.ʁjɛʁ/|Les feux arrière de la voiture brillaient en rouge.|feux arrière
+plastic bottle|la bouteille en plastique|/bu.tɛj ɑ̃ plas.tik/|Recycle la bouteille en plastique.|bouteille en plastique
+parallel|parallèle|/pa.ʁa.lɛl/|Trace deux lignes parallèles.|parallèles
+side mirror|le rétroviseur latéral|/ʁe.tʁo.vi.zœʁ la.te.ʁal/|Regarde le rétroviseur latéral avant de tourner.|rétroviseur latéral
+roof rack|la galerie de toit|/ɡal.ʁi də twa/|Les vélos sont sur la galerie de toit.|galerie de toit
+moving van|le camion de déménagement|/ka.mjɔ̃ də de.me.naʒ.mɑ̃/|Le camion de déménagement a emporté nos meubles.|camion de déménagement
+pickup truck|le pick-up|/pik.œp/|Le fermier conduit un pick-up.|pick-up
+bottle cap|le bouchon de bouteille|/bu.ʃɔ̃ də bu.tɛj/|Je n'arrive pas à ouvrir ce bouchon de bouteille.|bouchon de bouteille
+pot lid|le couvercle de la casserole|/ku.vɛʁkl də la kas.ʁɔl/|Mets le couvercle de la casserole pour garder la soupe chaude.|couvercle de la casserole
+hair spray|la laque|/lak/|Elle a mis de la laque pour fixer sa coiffure.|laque
+hot dog stand|le stand de hot-dogs|/stɑ̃d də ɔt.dɔɡ/|Nous avons acheté à manger à un stand de hot-dogs.|stand de hot-dogs
+lemonade stand|le stand de limonade|/stɑ̃d də li.mɔ.nad/|Les enfants ont tenu un stand de limonade.|stand de limonade
+flower stall|l'étal de fleurs|/e.tal də flœʁ/|Elle a acheté des tulipes à l'étal de fleurs.|étal de fleurs
+newsstand|le kiosque à journaux|/kjɔsk a ʒuʁ.no/|Il a acheté un magazine au kiosque à journaux.|kiosque à journaux
+unbearable|insupportable|/ɛ̃.sy.pɔʁ.tabl/|La chaleur était insupportable.|insupportable
+corner shop|l'épicerie du coin|/e.pi.sʁi dy kwɛ̃/|J'ai acheté du lait à l'épicerie du coin.|épicerie du coin
+fridge magnet|l'aimant de frigo|/ɛ.mɑ̃ də fʁi.ɡo/|Un aimant de frigo tient mon dessin.|aimant de frigo
+freezer bag|le sac de congélation|/sak də kɔ̃.ʒe.la.sjɔ̃/|Mets les restes dans un sac de congélation.|sac de congélation
+music shop|le magasin de musique|/ma.ɡa.zɛ̃ də my.zik/|Il a essayé une guitare au magasin de musique.|magasin de musique
+noodle shop|le restaurant de nouilles|/ʁɛs.to.ʁɑ̃ də nuj/|Nous avons mangé des ramen dans un restaurant de nouilles.|restaurant de nouilles
+book fair|le salon du livre|/sa.lɔ̃ dy livʁ/|J'ai acheté trois livres au salon du livre.|salon du livre
+craft fair|le marché artisanal|/maʁ.ʃe aʁ.ti.za.nal/|Elle a vendu ses sacs au marché artisanal.|marché artisanal
+yard sale|le vide-grenier|/vid.ɡʁə.nje/|Nous avons vendu de vieux jouets au vide-grenier.|vide-grenier
+night market|le marché de nuit|/maʁ.ʃe də nɥi/|Nous avons mangé au marché de nuit.|marché de nuit
+fish stall|l'étal de poissons|/e.tal də pwa.sɔ̃/|L'étal de poissons vend du thon frais.|étal de poissons
+tea house|le salon de thé|/sa.lɔ̃ də te/|Nous nous sommes reposés dans un vieux salon de thé.|salon de thé
+juice bar|le bar à jus|/baʁ a ʒy/|J'ai commandé un jus de mangue au bar à jus.|bar à jus
+sushi bar|le bar à sushis|/baʁ a su.ʃi/|Le chef a préparé des sushis au bar à sushis.|bar à sushis
+waffle iron|le gaufrier|/ɡo.fʁi.je/|Verse la pâte dans le gaufrier.|gaufrier
+drying rack|le séchoir à linge|/se.ʃwaʁ a lɛ̃ʒ/|Étends les chaussettes sur le séchoir à linge.|séchoir à linge
+heritage|le patrimoine|/pa.tʁi.mwan/|Ce vieux temple fait partie de notre patrimoine.|patrimoine
+spice rack|l'étagère à épices|/e.ta.ʒɛʁ a e.pis/|Le poivre est sur l'étagère à épices.|étagère à épices
+magazine rack|le porte-revues|/pɔʁt.ʁə.vy/|Range les BD dans le porte-revues.|porte-revues
+laundry room|la buanderie|/bɥɑ̃.dʁi/|La machine à laver est dans la buanderie.|buanderie
+sewing kit|la trousse de couture|/tʁus də ku.tyʁ/|J'ai recousu le bouton avec la trousse de couture.|trousse de couture
+knitting needle|l'aiguille à tricoter|/e.ɡɥij a tʁi.kɔ.te/|Mamie tricote avec de longues aiguilles à tricoter.|aiguilles à tricoter
+crochet hook|l'aiguille à crochet|/e.ɡɥij a kʁɔ.ʃɛ/|Elle a fait un bonnet avec une aiguille à crochet.|aiguille à crochet
+yarn ball|la pelote de laine|/pə.lɔt də lɛn/|Le chaton a couru après la pelote de laine.|pelote de laine
+pin cushion|la pelote à épingles|/pə.lɔt a e.pɛ̃ɡl/|Plante les épingles dans la pelote à épingles.|pelote à épingles
+shoe polish|le cirage|/si.ʁaʒ/|Papa a ciré ses chaussures avec du cirage.|cirage
+rain poncho|le poncho de pluie|/pɔ̃.tʃo də plɥi/|Mets un poncho de pluie au parc d'attractions.|poncho de pluie
+sand storm|la tempête de sable|/tɑ̃.pɛt də sabl/|Une tempête de sable a caché le soleil.|tempête de sable
+hail storm|l'orage de grêle|/ɔ.ʁaʒ də ɡʁɛl/|L'orage de grêle a abîmé les voitures.|orage de grêle
+shortage|la pénurie|/pe.ny.ʁi/|Il y a une pénurie d'eau cet été.|pénurie
+ant colony|la colonie de fourmis|/kɔ.lɔ.ni də fuʁ.mi/|Une colonie de fourmis vit sous la pierre.|colonie de fourmis
+bee sting|la piqûre d'abeille|/pi.kyʁ da.bɛj/|Mets de la glace sur la piqûre d'abeille.|piqûre d'abeille
+bird song|le chant des oiseaux|/ʃɑ̃ de.z‿wa.zo/|Le chant des oiseaux nous a réveillés.|chant des oiseaux
+fish scale|l'écaille de poisson|/e.kaj də pwa.sɔ̃/|Les écailles de poisson brillent comme l'argent.|écailles de poisson
+shark fin|l'aileron de requin|/ɛl.ʁɔ̃ də ʁə.kɛ̃/|Un aileron de requin fendait l'eau.|aileron de requin
+whale tail|la queue de baleine|/kø də ba.lɛn/|Nous avons vu une queue de baleine frapper la mer.|queue de baleine
+soup spoon|la cuillère à soupe|/kɥi.jɛʁ a sup/|Mange la soupe avec la cuillère à soupe.|cuillère à soupe
+bath bomb|la boule de bain|/bul də bɛ̃/|La boule de bain a pétillé dans l'eau.|boule de bain
+pony ride|la promenade à poney|/pʁɔm.nad a pɔ.nɛ/|Les enfants ont adoré la promenade à poney.|promenade à poney
+camel ride|la balade à dos de chameau|/ba.lad a do də ʃa.mo/|Nous avons fait une balade à dos de chameau.|balade à dos de chameau
+pet carrier|la caisse de transport|/kɛs də tʁɑ̃s.pɔʁ/|Le chat est dans la caisse de transport.|caisse de transport
+extract|extraire|/ɛks.tʁɛʁ/|Le dentiste m'a extrait une dent.|extrait
+illuminate|illuminer|/i.ly.mi.ne/|Les lanternes illuminent le jardin.|illuminent
+bird seed|les graines pour oiseaux|/ɡʁɛn puʁ wa.zo/|Remplis la mangeoire de graines pour oiseaux.|graines pour oiseaux
+fish food|la nourriture pour poissons|/nu.ʁi.tyʁ puʁ pwa.sɔ̃/|Saupoudre de la nourriture pour poissons.|nourriture pour poissons
+cat food|les croquettes pour chat|/kʁɔ.kɛt puʁ ʃa/|Mets des croquettes pour chat dans le bol.|croquettes pour chat
+dog food|les croquettes pour chien|/kʁɔ.kɛt puʁ ʃjɛ̃/|Le chien a mangé toutes ses croquettes pour chien.|croquettes pour chien
+hamster cage|la cage à hamster|/kaʒ a am.stɛʁ/|Le hamster court dans sa cage à hamster.|cage à hamster
+prohibit|proscrire|/pʁɔs.kʁiʁ/|Fumer est proscrit ici.|proscrit
+radiate|rayonner|/ʁɛ.jɔ.ne/|Le poêle rayonne de la chaleur.|rayonne
+tree root|la racine d'arbre|/ʁa.sin daʁbʁ/|J'ai trébuché sur une racine d'arbre.|racine d'arbre
+revolve|tourner autour|/tuʁ.ne o.tuʁ/|La Terre tourne autour du Soleil.|tourne autour
+tree bark|l'écorce d'arbre|/e.kɔʁs daʁbʁ/|L'écorce d'arbre est rugueuse.|écorce d'arbre
+leaf pile|le tas de feuilles|/tɑ də fœj/|Les enfants ont sauté dans le tas de feuilles.|tas de feuilles
+flower crown|la couronne de fleurs|/ku.ʁɔn də flœʁ/|Elle portait une couronne de fleurs à la fête.|couronne de fleurs
+abstract|abstrait|/ab.stʁɛ/|Il peint des tableaux abstraits.|abstraits
+anonymous|anonyme|/a.nɔ.nim/|J'ai reçu une lettre anonyme.|anonyme
+rye bread|le pain de seigle|/pɛ̃ də sɛɡl/|Le pain de seigle est sombre et lourd.|pain de seigle
+corn bread|le pain de maïs|/pɛ̃ də ma.is/|Nous avons mangé du pain de maïs avec du chili.|pain de maïs
+consecutive|consécutif|/kɔ̃.se.ky.tif/|Notre équipe a gagné trois matchs consécutifs.|consécutifs
+rice cake|le gâteau de riz gluant|/ɡɑ.to də ʁi ɡly.ɑ̃/|Nous avons mangé des gâteaux de riz gluant grillés.|gâteaux de riz gluant
+fish cake|la galette de poisson|/ɡa.lɛt də pwa.sɔ̃/|Il y a de la galette de poisson dans les nouilles.|galette de poisson
+diverse|diversifié|/di.vɛʁ.si.fje/|Notre classe est très diversifiée.|diversifiée
+equivalent|équivalent|/e.ki.va.lɑ̃/|Un kilo est équivalent à mille grammes.|équivalent
+instant noodle|les nouilles instantanées|/nuj ɛ̃s.tɑ̃.ta.ne/|Verse de l'eau chaude sur les nouilles instantanées.|nouilles instantanées
+curry rice|le riz au curry|/ʁi o ky.ʁi/|Le riz au curry est mon dîner préféré.|riz au curry
+miso soup|la soupe miso|/sup mi.zo/|Je prends une soupe miso chaque matin.|soupe miso
+identical|identique|/i.dɑ̃.tik/|Les jumeaux portent des chemises identiques.|identiques
+chicken nugget|le nugget de poulet|/nœ.ɡɛt də pu.lɛ/|Trempe les nuggets de poulet dans la sauce.|nuggets de poulet
+fruit punch|le punch aux fruits|/pœ̃ʃ o fʁɥi/|Le punch aux fruits contient des fraises.|punch aux fruits
+green tea|le thé vert|/te vɛʁ/|Mamie boit du thé vert.|thé vert
+black tea|le thé noir|/te nwaʁ/|J'aime le thé noir avec du lait.|thé noir
+metropolitan|métropolitain|/me.tʁɔ.pɔ.li.tɛ̃/|Tokyo est une immense zone métropolitaine.|métropolitaine
+herbal tea|la tisane|/ti.zan/|La tisane m'aide à me détendre.|tisane
+obsolete|obsolète|/ɔp.sɔ.lɛt/|Ce vieux téléphone est obsolète.|obsolète

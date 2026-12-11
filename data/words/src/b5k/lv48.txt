@@ -1,0 +1,100 @@
+chicken wing|3|fd
+pea pod|3|fd
+garlic clove|3|fd
+tomato soup|3|fd
+hiking trail|3|pl
+bug jar|3|an
+paddle boat|3|tr
+sleeper train|3|tr
+kitchen counter|3|hm
+road map|3|tr
+spare tire|3|tr
+taillight|3|tr
+plastic bottle|2|hm
+parallel|4|ad
+side mirror|3|tr
+roof rack|3|tr
+moving van|3|tr
+pickup truck|3|tr
+bottle cap|3|hm
+pot lid|3|hm
+hair spray|3|hm
+hot dog stand|3|pc
+lemonade stand|3|pc
+flower stall|3|pc
+newsstand|3|pc
+unbearable|4|ad
+corner shop|3|pc
+fridge magnet|3|hm
+freezer bag|3|hm
+music shop|3|pc
+noodle shop|3|pc
+book fair|3|pc
+craft fair|3|pc
+yard sale|3|pc
+night market|3|pc
+fish stall|3|pc
+tea house|3|pc
+juice bar|3|pc
+sushi bar|3|pc
+waffle iron|3|hm
+drying rack|3|hm
+heritage|4|ab
+spice rack|3|hm
+magazine rack|3|hm
+laundry room|3|hm
+sewing kit|3|hm
+knitting needle|3|hm
+crochet hook|3|hm
+yarn ball|3|hm
+pin cushion|3|hm
+shoe polish|3|hm
+rain poncho|3|cl
+sand storm|3|wx
+hail storm|3|wx
+shortage|4|ab
+ant colony|3|an
+bee sting|3|an
+bird song|3|an
+fish scale|3|an
+shark fin|3|an
+whale tail|3|an
+soup spoon|2|hm
+bath bomb|3|hm
+pony ride|3|an
+camel ride|3|an
+pet carrier|3|an
+extract|4|vb
+illuminate|4|vb
+bird seed|3|an
+fish food|3|an
+cat food|3|an
+dog food|3|an
+hamster cage|3|an
+prohibit|4|vb
+radiate|4|vb
+tree root|3|pl
+revolve|4|vb
+tree bark|3|pl
+leaf pile|3|pl
+flower crown|3|pl
+abstract|4|ad
+anonymous|4|ad
+rye bread|3|fd
+corn bread|3|fd
+consecutive|4|ad
+rice cake|3|fd
+fish cake|3|fd
+diverse|4|ad
+equivalent|4|ad
+instant noodle|3|fd
+curry rice|3|fd
+miso soup|3|fd
+identical|4|ad
+chicken nugget|3|fd
+fruit punch|3|fd
+green tea|3|fd
+black tea|3|fd
+metropolitan|4|ad
+herbal tea|3|fd
+obsolete|4|ad

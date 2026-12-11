@@ -4698,3 +4698,103 @@ cheese slice|슬라이스 치즈|seullaiseu chijeu|토스트에 슬라이스 치
 ham sandwich|햄 샌드위치|haem saendeuwichi|점심으로 햄 샌드위치를 먹었어.|햄 샌드위치를
 contemporary|현대의|hyeondaeui|미술관에서 현대 미술을 봤어.|현대
 fish stick|피시 스틱|pisi seutik|아이들은 케첩 찍은 피시 스틱을 좋아해.|피시 스틱을
+chicken wing|닭 날개|dak nalgae|매운 닭 날개를 먹었어.|닭 날개를
+pea pod|완두콩 꼬투리|wandukong kkoturi|완두콩 꼬투리를 열어서 콩을 꺼내.|완두콩 꼬투리를
+garlic clove|마늘 한 쪽|maneul han jjok|소스용으로 마늘 한 쪽을 으깨.|마늘 한 쪽을
+tomato soup|토마토 수프|tomato supeu|토마토 수프 한 그릇이면 몸이 따뜻해져.|토마토 수프
+hiking trail|등산로|deungsanno|등산로는 숲을 지나가.|등산로는
+bug jar|곤충 채집통|gonchung chaejiptong|그는 장수풍뎅이를 곤충 채집통에 넣었어.|곤충 채집통에
+paddle boat|오리배|oribae|호수에서 백조 오리배를 탔어.|오리배를
+sleeper train|침대 열차|chimdae yeolcha|침대 열차에서 잤어.|침대 열차에서
+kitchen counter|조리대|joridae|엄마가 조리대에서 당근을 썰었어.|조리대에서
+road map|도로 지도|doro jido|아빠가 도로 지도를 확인했어.|도로 지도를
+spare tire|스페어타이어|seupeeotaieo|펑크 난 타이어를 스페어타이어로 바꿨어.|스페어타이어로
+taillight|미등|mideung|차 미등이 빨갛게 빛났어.|미등이
+plastic bottle|페트병|peteubyeong|페트병을 재활용해.|페트병을
+parallel|평행한|pyeonghaenghan|평행한 선을 두 개 그어.|평행한
+side mirror|사이드 미러|saideu mireo|돌기 전에 사이드 미러를 확인해.|사이드 미러를
+roof rack|루프랙|rupeuraek|자전거가 루프랙에 실려 있어.|루프랙에
+moving van|이삿짐 트럭|isatjim teureok|이삿짐 트럭이 가구를 실어 갔어.|이삿짐 트럭이
+pickup truck|픽업트럭|pigeopteureok|농부는 픽업트럭을 몰아.|픽업트럭을
+bottle cap|병뚜껑|byeongttukkeong|이 병뚜껑이 안 열려.|병뚜껑이
+pot lid|냄비 뚜껑|naembi ttukkeong|수프가 식지 않게 냄비 뚜껑을 덮어.|냄비 뚜껑을
+hair spray|헤어스프레이|heeoseupeurei|그녀는 헤어스프레이로 머리 모양을 고정했어.|헤어스프레이로
+hot dog stand|핫도그 노점|hatdogeu nojeom|핫도그 노점에서 점심을 샀어.|핫도그 노점에서
+lemonade stand|레모네이드 가판대|remoneideu gapandae|아이들이 레모네이드 가판대를 열었어.|레모네이드 가판대를
+flower stall|꽃 노점|kkot nojeom|그녀는 꽃 노점에서 튤립을 샀어.|꽃 노점에서
+newsstand|가판대|gapandae|그는 가판대에서 잡지를 샀어.|가판대에서
+unbearable|견딜 수 없는|gyeondil su eomneun|더위가 견딜 수 없을 정도였어.|견딜 수 없을
+corner shop|동네 가게|dongne gage|동네 가게에서 우유를 샀어.|동네 가게에서
+fridge magnet|냉장고 자석|naengjanggo jaseok|냉장고 자석이 내 그림을 붙잡고 있어.|냉장고 자석이
+freezer bag|냉동 지퍼백|naengdong jipeobaek|남은 음식을 냉동 지퍼백에 넣어.|냉동 지퍼백에
+music shop|악기점|akgijeom|그는 악기점에서 기타를 쳐 봤어.|악기점에서
+noodle shop|라멘집|ramenjip|라멘집에서 라멘을 먹었어.|라멘집에서
+book fair|도서 박람회|doseo bangnamhoe|도서 박람회에서 책을 세 권 샀어.|도서 박람회에서
+craft fair|수공예 장터|sugongye jangteo|그녀는 수공예 장터에서 가방을 팔았어.|수공예 장터에서
+yard sale|마당 벼룩시장|madang byeoruksijang|마당 벼룩시장에서 낡은 장난감을 팔았어.|마당 벼룩시장에서
+night market|야시장|yasijang|야시장에서 길거리 음식을 먹었어.|야시장에서
+fish stall|생선 가게|saengseon gage|생선 가게에서 신선한 참치를 팔아.|생선 가게에서
+tea house|찻집|chatjip|오래된 찻집에서 쉬었어.|찻집에서
+juice bar|주스 가게|juseu gage|주스 가게에서 망고 주스를 주문했어.|주스 가게에서
+sushi bar|초밥집|chobapjip|초밥집에서 요리사가 초밥을 쥐었어.|초밥집에서
+waffle iron|와플 기계|wapeul gigye|반죽을 와플 기계에 부어.|와플 기계에
+drying rack|빨래 건조대|ppallae geonjodae|양말을 빨래 건조대에 널어.|빨래 건조대에
+heritage|유산|yusan|이 오래된 절은 우리 유산의 일부야.|유산의
+spice rack|양념통 선반|yangnyeomtong seonban|후추는 양념통 선반에 있어.|양념통 선반에
+magazine rack|잡지꽂이|japjikkoji|만화책을 잡지꽂이에 꽂아.|잡지꽂이에
+laundry room|세탁실|setaksil|세탁기는 세탁실에 있어.|세탁실에
+sewing kit|반짇고리|banjitgori|반짇고리로 단추를 달았어.|반짇고리로
+knitting needle|뜨개바늘|tteugaebaneul|할머니는 긴 뜨개바늘로 뜨개질을 하셔.|뜨개바늘로
+crochet hook|코바늘|kobaneul|그녀는 코바늘로 모자를 떴어.|코바늘로
+yarn ball|털실 뭉치|teolsil mungchi|아기 고양이가 털실 뭉치를 쫓아갔어.|털실 뭉치를
+pin cushion|바늘꽂이|baneulkkoji|시침핀을 바늘꽂이에 꽂아.|바늘꽂이에
+shoe polish|구두약|gudu-yak|아빠는 구두약으로 구두를 닦았어.|구두약으로
+rain poncho|우비 판초|ubi pancho|놀이공원에서는 우비 판초를 입어.|우비 판초를
+sand storm|모래 폭풍|morae pokpung|모래 폭풍이 해를 가렸어.|모래 폭풍이
+hail storm|우박 폭풍|ubak pokpung|우박 폭풍에 차들이 상했어.|우박 폭풍에
+shortage|부족 현상|bujok hyeonsang|이번 여름에는 물 부족 현상이 있어.|부족 현상이
+ant colony|개미 군락|gaemi gullak|바위 아래에 개미 군락이 살아.|개미 군락이
+bee sting|벌에 쏘인 곳|beore ssoin got|벌에 쏘인 곳에 얼음을 대.|벌에 쏘인 곳에
+bird song|새소리|saesori|새소리에 잠이 깼어.|새소리에
+fish scale|물고기 비늘|mulgogi bineul|물고기 비늘은 은처럼 빛나.|물고기 비늘은
+shark fin|상어 지느러미|sangeo jineureomi|상어 지느러미가 물살을 갈랐어.|상어 지느러미가
+whale tail|고래 꼬리|gorae kkori|고래 꼬리가 바다를 치는 걸 봤어.|고래 꼬리가
+soup spoon|수프 숟가락|supeu sutgarak|수프는 수프 숟가락으로 먹어.|수프 숟가락으로
+bath bomb|배스밤|baeseubam|배스밤이 물속에서 보글보글 거품을 냈어.|배스밤이
+pony ride|조랑말 타기|jorangmal tagi|아이들은 조랑말 타기를 즐겼어.|조랑말 타기를
+camel ride|낙타 타기|nakta tagi|사막에서 낙타 타기를 했어.|낙타 타기를
+pet carrier|이동장|idongjang|고양이가 이동장에 들어 있어.|이동장에
+extract|뽑다|ppopda|치과 의사가 내 이를 뽑았어.|뽑았어
+illuminate|밝히다|balkida|랜턴이 정원을 밝혀.|밝혀
+bird seed|새 모이|sae moi|모이통에 새 모이를 채워.|새 모이를
+fish food|물고기 밥|mulgogi bap|수조에 물고기 밥을 뿌려.|물고기 밥을
+cat food|고양이 사료|goyangi saryo|그릇에 고양이 사료를 담아.|고양이 사료를
+dog food|개 사료|gae saryo|개가 사료를 다 먹었어.|사료를
+hamster cage|햄스터 우리|haemseuteo uri|햄스터가 햄스터 우리 안에서 달려.|햄스터 우리
+prohibit|금하다|geumhada|여기서는 흡연이 금지되어 있어.|금지되어
+radiate|내뿜다|naeppumda|난로는 열을 내뿜어.|내뿜어
+tree root|나무뿌리|namuppuri|나무뿌리에 걸려 넘어졌어.|나무뿌리에
+revolve|공전하다|gongjeonhada|지구는 태양 주위를 공전해.|공전해
+tree bark|나무껍질|namukkeopjil|나무껍질은 거칠거칠해.|나무껍질은
+leaf pile|낙엽 더미|nagyeop deomi|아이들이 낙엽 더미에 뛰어들었어.|낙엽 더미에
+flower crown|화관|hwagwan|그녀는 파티에서 화관을 썼어.|화관을
+abstract|추상적인|chusangjeogin|그는 추상화를 그려.|추상화를
+anonymous|익명의|ingmyeongui|익명의 편지를 받았어.|익명의
+rye bread|호밀빵|homilppang|호밀빵은 색이 어둡고 묵직해.|호밀빵은
+corn bread|옥수수빵|oksusuppang|칠리와 함께 옥수수빵을 먹었어.|옥수수빵을
+consecutive|연속의|yeonsogui|우리 팀이 3연승을 했어.|3연승을
+rice cake|떡|tteok|설날에 구운 떡을 먹었어.|떡을
+fish cake|어묵|eomuk|라멘에 어묵이 들어 있어.|어묵이
+diverse|다양한|dayanghan|우리 반은 아주 다양해.|다양해
+equivalent|동등한|dongdeunghan|1킬로그램은 1000그램과 동등해.|동등해
+instant noodle|라면|ramyeon|라면에 뜨거운 물을 부어.|라면에
+curry rice|카레라이스|kareraiseu|카레라이스는 내가 제일 좋아하는 저녁이야.|카레라이스는
+miso soup|된장국|doenjangguk|매일 아침 된장국을 먹어.|된장국을
+identical|동일한|dongilhan|쌍둥이는 동일한 셔츠를 입고 있어.|동일한
+chicken nugget|치킨너깃|chikinneogit|치킨너깃을 소스에 찍어.|치킨너깃을
+fruit punch|과일 펀치|gwail peonchi|과일 펀치에 딸기가 들어 있어.|과일 펀치에
+green tea|녹차|nokcha|할머니는 녹차를 드셔.|녹차를
+black tea|홍차|hongcha|나는 우유 넣은 홍차를 좋아해.|홍차를
+metropolitan|대도시의|daedosiui|도쿄는 거대한 대도시권이야.|대도시권
+herbal tea|허브차|heobeucha|허브차를 마시면 마음이 편해져.|허브차를
+obsolete|구식의|gusigui|이 낡은 전화기는 구식이야.|구식이야

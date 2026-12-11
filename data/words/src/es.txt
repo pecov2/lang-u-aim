@@ -4698,3 +4698,103 @@ cheese slice|la loncha de queso|/ˈlon.tʃa ðe ˈke.so/|Pon una loncha de queso
 ham sandwich|el sándwich de jamón|/ˈsan.ɡwitʃ de xaˈmon/|Comí un sándwich de jamón.|sándwich de jamón
 contemporary|contemporáneo|/kon.tem.poˈɾa.ne.o/|Vimos arte contemporáneo en el museo.|contemporáneo
 fish stick|la barrita de pescado|/baˈri.ta ðe pesˈka.ðo/|A los niños les encantan las barritas de pescado.|barritas de pescado
+chicken wing|el ala de pollo|/ˈa.la ðe ˈpo.ʎo/|Comimos alas de pollo picantes.|alas de pollo
+pea pod|la vaina de guisantes|/ˈbaj.na ðe ɡiˈsan.tes/|Abre la vaina de guisantes.|vaina de guisantes
+garlic clove|el diente de ajo|/ˈdjen.te ðe ˈa.xo/|Machaca un diente de ajo para la salsa.|diente de ajo
+tomato soup|la sopa de tomate|/ˈso.pa ðe toˈma.te/|Un plato de sopa de tomate me calienta.|sopa de tomate
+hiking trail|la ruta de senderismo|/ˈru.ta ðe sen.deˈɾis.mo/|La ruta de senderismo cruza el bosque.|ruta de senderismo
+bug jar|el bote de bichos|/ˈbo.te ðe ˈβi.tʃos/|Metió un escarabajo en su bote de bichos.|bote de bichos
+paddle boat|el hidropedal|/i.ðɾo.peˈðal/|Montamos en un hidropedal de cisne en el lago.|hidropedal
+sleeper train|el tren nocturno|/tɾen nokˈtuɾ.no/|Dormimos en un tren nocturno.|tren nocturno
+kitchen counter|la encimera|/en.θiˈme.ɾa/|Mamá picó zanahorias en la encimera.|encimera
+road map|el mapa de carreteras|/ˈma.pa ðe ka.reˈte.ɾas/|Papá miró el mapa de carreteras.|mapa de carreteras
+spare tire|la rueda de repuesto|/ˈrwe.ða ðe reˈpwes.to/|Cambiamos la rueda pinchada por la rueda de repuesto.|rueda de repuesto
+taillight|la luz trasera|/luθ tɾaˈse.ɾa/|Las luces traseras del coche brillaban en rojo.|luces traseras
+plastic bottle|la botella de plástico|/boˈte.ʎa ðe ˈplas.ti.ko/|Recicla la botella de plástico.|botella de plástico
+parallel|paralelo|/pa.ɾaˈle.lo/|Dibuja dos líneas paralelas.|paralelas
+side mirror|el retrovisor lateral|/re.tɾo.βiˈsoɾ la.teˈɾal/|Mira el retrovisor lateral antes de girar.|retrovisor lateral
+roof rack|la baca|/ˈba.ka/|Las bicis van en la baca.|baca
+moving van|el camión de mudanzas|/kaˈmjon de muˈðan.θas/|El camión de mudanzas se llevó los muebles.|camión de mudanzas
+pickup truck|la camioneta|/ka.mjoˈne.ta/|El granjero conduce una camioneta.|camioneta
+bottle cap|el tapón de la botella|/taˈpon de la βoˈte.ʎa/|No puedo abrir este tapón de la botella.|tapón de la botella
+pot lid|la tapa de la olla|/ˈta.pa ðe la ˈo.ʎa/|Pon la tapa de la olla para que la sopa no se enfríe.|tapa de la olla
+hair spray|la laca|/ˈla.ka/|Usó laca para fijar el peinado.|laca
+hot dog stand|el puesto de perritos calientes|/ˈpwes.to ðe peˈri.tos kaˈljen.tes/|Compramos el almuerzo en un puesto de perritos calientes.|puesto de perritos calientes
+lemonade stand|el puesto de limonada|/ˈpwes.to ðe li.moˈna.ða/|Los niños montaron un puesto de limonada.|puesto de limonada
+flower stall|el puesto de flores|/ˈpwes.to ðe ˈflo.ɾes/|Compró tulipanes en el puesto de flores.|puesto de flores
+newsstand|el quiosco de prensa|/ˈkjos.ko ðe ˈpɾen.sa/|Compró una revista en el quiosco de prensa.|quiosco de prensa
+unbearable|insoportable|/in.so.poɾˈta.βle/|El calor era insoportable.|insoportable
+corner shop|la tienda de la esquina|/ˈtjen.da ðe la esˈki.na/|Compré leche en la tienda de la esquina.|tienda de la esquina
+fridge magnet|el imán de nevera|/iˈman de neˈβe.ɾa/|Un imán de nevera sujeta mi dibujo.|imán de nevera
+freezer bag|la bolsa de congelación|/ˈbol.sa ðe koŋ.xe.laˈθjon/|Mete las sobras en una bolsa de congelación.|bolsa de congelación
+music shop|la tienda de música|/ˈtjen.da ðe ˈmu.si.ka/|Probó una guitarra en la tienda de música.|tienda de música
+noodle shop|el restaurante de fideos|/res.tawˈɾan.te ðe fiˈðe.os/|Comimos ramen en un restaurante de fideos.|restaurante de fideos
+book fair|la feria del libro|/ˈfe.ɾja ðel ˈli.βɾo/|Compré tres libros en la feria del libro.|feria del libro
+craft fair|la feria de artesanía|/ˈfe.ɾja ðe aɾ.te.saˈni.a/|Vendió sus bolsos en la feria de artesanía.|feria de artesanía
+yard sale|la venta de garaje|/ˈben.ta ðe ɡaˈɾa.xe/|Vendimos juguetes viejos en la venta de garaje.|venta de garaje
+night market|el mercado nocturno|/meɾˈka.ðo nokˈtuɾ.no/|Comimos en el mercado nocturno.|mercado nocturno
+fish stall|el puesto de pescado|/ˈpwes.to ðe pesˈka.ðo/|El puesto de pescado vende atún fresco.|puesto de pescado
+tea house|la casa de té|/ˈka.sa ðe te/|Descansamos en una vieja casa de té.|casa de té
+juice bar|la juguería|/xu.ɣeˈɾi.a/|Pedí un zumo de mango en la juguería.|juguería
+sushi bar|el bar de sushi|/baɾ de ˈsu.ʃi/|El chef preparó sushi en el bar de sushi.|bar de sushi
+waffle iron|la gofrera|/ɡoˈfɾe.ɾa/|Echa la masa en la gofrera.|gofrera
+drying rack|el tendedero plegable|/ten.deˈðe.ɾo ple.ˈɣa.βle/|Cuelga los calcetines en el tendedero plegable.|tendedero plegable
+heritage|el patrimonio|/pa.tɾiˈmo.njo/|Este templo antiguo es parte de nuestro patrimonio.|patrimonio
+spice rack|el especiero|/es.peˈθje.ɾo/|La pimienta está en el especiero.|especiero
+magazine rack|el revistero|/re.βisˈte.ɾo/|Pon los cómics en el revistero.|revistero
+laundry room|el cuarto de lavado|/ˈkwaɾ.to ðe laˈβa.ðo/|La lavadora está en el cuarto de lavado.|cuarto de lavado
+sewing kit|el costurero|/kos.tuˈɾe.ɾo/|Arreglé el botón con el costurero.|costurero
+knitting needle|la aguja de tejer|/aˈɣu.xa ðe teˈxeɾ/|La abuela teje con largas agujas de tejer.|agujas de tejer
+crochet hook|el ganchillo|/ɡanˈtʃi.ʎo/|Hizo un gorro con el ganchillo.|ganchillo
+yarn ball|el ovillo|/oˈβi.ʎo/|El gatito persiguió el ovillo.|ovillo
+pin cushion|el acerico|/a.θeˈɾi.ko/|Clava los alfileres en el acerico.|acerico
+shoe polish|el betún|/beˈtun/|Papá limpió los zapatos con betún.|betún
+rain poncho|el poncho para lluvia|/ˈpon.tʃo ˈpa.ɾa ˈʎu.βja/|Ponte un poncho para lluvia en el parque.|poncho para lluvia
+sand storm|la tormenta de arena|/toɾˈmen.ta ðe aˈɾe.na/|Una tormenta de arena tapó el sol.|tormenta de arena
+hail storm|la granizada|/ɡɾa.niˈθa.ða/|La granizada dañó los coches.|granizada
+shortage|la escasez|/es.kaˈseθ/|Este verano hay escasez de agua.|escasez
+ant colony|la colonia de hormigas|/koˈlo.nja ðe oɾˈmi.ɣas/|Una colonia de hormigas vive bajo la roca.|colonia de hormigas
+bee sting|la picadura de abeja|/pi.kaˈðu.ɾa ðe aˈβe.xa/|Pon hielo en la picadura de abeja.|picadura de abeja
+bird song|el canto de los pájaros|/ˈkan.to ðe los ˈpa.xa.ɾos/|Nos despertó el canto de los pájaros.|canto de los pájaros
+fish scale|la escama de pez|/esˈka.ma ðe peθ/|Las escamas de pez brillan como la plata.|escamas de pez
+shark fin|la aleta de tiburón|/aˈle.ta ðe ti.βuˈɾon/|Una aleta de tiburón cortaba el agua.|aleta de tiburón
+whale tail|la cola de ballena|/ˈko.la ðe βaˈʎe.na/|Vimos una cola de ballena golpear el mar.|cola de ballena
+soup spoon|la cuchara sopera|/kuˈtʃa.ɾa soˈpe.ɾa/|Toma la sopa con la cuchara sopera.|cuchara sopera
+bath bomb|la bomba de baño|/ˈbom.ba ðe ˈba.ɲo/|La bomba de baño burbujeó en el agua.|bomba de baño
+pony ride|el paseo en poni|/paˈse.o en ˈpo.ni/|Los niños disfrutaron del paseo en poni.|paseo en poni
+camel ride|el paseo en camello|/paˈse.o en kaˈme.ʎo/|Hicimos un paseo en camello por el desierto.|paseo en camello
+pet carrier|el transportín|/tɾans.poɾˈtin/|El gato está en el transportín.|transportín
+extract|extraer|/eks.tɾaˈeɾ/|El dentista me extrajo una muela.|extrajo
+illuminate|iluminar|/i.lu.miˈnaɾ/|Los farolillos iluminan el jardín.|iluminan
+bird seed|el alpiste|/alˈpis.te/|Llena el comedero de alpiste.|alpiste
+fish food|la comida para peces|/koˈmi.ða ˈpa.ɾa ˈpe.θes/|Echa comida para peces en la pecera.|comida para peces
+cat food|la comida para gatos|/koˈmi.ða ˈpa.ɾa ˈɣa.tos/|Pon comida para gatos en el cuenco.|comida para gatos
+dog food|el pienso para perros|/ˈpjen.so ˈpa.ɾa ˈpe.ros/|El perro se comió todo su pienso para perros.|pienso para perros
+hamster cage|la jaula de hámster|/ˈxaw.la ðe ˈxams.teɾ/|El hámster corre en su jaula de hámster.|jaula de hámster
+prohibit|vedar|/beˈðaɾ/|Aquí está vedado fumar.|vedado
+radiate|irradiar|/i.raˈðjaɾ/|La estufa irradia calor.|irradia
+tree root|la raíz del árbol|/raˈiθ ðel ˈaɾ.βol/|Tropecé con la raíz del árbol.|raíz del árbol
+revolve|girar alrededor|/xiˈɾaɾ al.reðeˈðoɾ/|La Tierra gira alrededor del Sol.|gira alrededor
+tree bark|la corteza del árbol|/koɾˈte.θa ðel ˈaɾ.βol/|La corteza del árbol es áspera.|corteza del árbol
+leaf pile|el montón de hojas|/monˈton de ˈo.xas/|Los niños saltaron al montón de hojas.|montón de hojas
+flower crown|la corona de flores|/koˈɾo.na ðe ˈflo.ɾes/|Llevaba una corona de flores en la fiesta.|corona de flores
+abstract|abstracto|/aβsˈtɾak.to/|Pinta cuadros abstractos.|abstractos
+anonymous|anónimo|/aˈno.ni.mo/|Recibí una carta anónima.|anónima
+rye bread|el pan de centeno|/pan de θenˈte.no/|El pan de centeno es oscuro y pesado.|pan de centeno
+corn bread|el pan de maíz|/pan de maˈiθ/|Comimos pan de maíz con chili.|pan de maíz
+consecutive|consecutivo|/kon.se.kuˈti.βo/|Nuestro equipo ganó tres partidos consecutivos.|consecutivos
+rice cake|el pastel de arroz|/pasˈtel de aˈroθ/|Comimos pasteles de arroz asados en Año Nuevo.|pasteles de arroz
+fish cake|el pastel de pescado|/pasˈtel de pesˈka.ðo/|Hay pastel de pescado en la sopa de fideos.|pastel de pescado
+diverse|diverso|/diˈβeɾ.so/|Nuestra clase es muy diversa.|diversa
+equivalent|equivalente|/e.ki.βaˈlen.te/|Un kilo es equivalente a mil gramos.|equivalente
+instant noodle|los fideos instantáneos|/fiˈðe.os ins.tanˈta.ne.os/|Echa agua caliente a los fideos instantáneos.|fideos instantáneos
+curry rice|el arroz con curry|/aˈroθ kon ˈku.ri/|El arroz con curry es mi cena favorita.|arroz con curry
+miso soup|la sopa de miso|/ˈso.pa ðe ˈmi.so/|Tomo sopa de miso cada mañana.|sopa de miso
+identical|idéntico|/iˈðen.ti.ko/|Los gemelos llevan camisas idénticas.|idénticas
+chicken nugget|el nugget de pollo|/ˈnu.ɣet de ˈpo.ʎo/|Moja los nuggets de pollo en la salsa.|nuggets de pollo
+fruit punch|el ponche de frutas|/ˈpon.tʃe ðe ˈfɾu.tas/|El ponche de frutas lleva fresas.|ponche de frutas
+green tea|el té verde|/te ˈβeɾ.ðe/|La abuela bebe té verde.|té verde
+black tea|el té negro|/te ˈne.ɣɾo/|Me gusta el té negro con leche.|té negro
+metropolitan|metropolitano|/me.tɾo.po.liˈta.no/|Tokio es una enorme área metropolitana.|metropolitana
+herbal tea|la infusión|/in.fuˈsjon/|La infusión me ayuda a relajarme.|infusión
+obsolete|obsoleto|/oβ.soˈle.to/|Este teléfono viejo está obsoleto.|obsoleto

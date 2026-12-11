@@ -4698,3 +4698,103 @@ cheese slice|a fatia de queijo|/faˈtʃiɐ dʒi ˈkejʒu/|Coloque uma fatia de q
 ham sandwich|o sanduíche de presunto|/sɐ̃duˈiʃi dʒi pɾeˈzũtu/|Comi um sanduíche de presunto no almoço.|sanduíche de presunto
 contemporary|contemporâneo|/kõtẽpoˈɾɐnju/|Vimos arte contemporânea no museu.|contemporânea
 fish stick|o empanado de peixe|/ẽpaˈnadu dʒi ˈpejʃi/|As crianças adoram empanado de peixe com ketchup.|empanado de peixe
+chicken wing|a asa de frango|/ˈazɐ dʒi ˈfɾɐ̃ɡu/|Comemos asas de frango apimentadas.|asas de frango
+pea pod|a vagem de ervilha|/ˈvaʒẽj dʒi eʁˈviʎɐ/|Abra a vagem de ervilha.|vagem de ervilha
+garlic clove|o dente de alho|/ˈdẽtʃi dʒi ˈaʎu/|Amasse um dente de alho para o molho.|dente de alho
+tomato soup|a sopa de tomate|/ˈsopɐ dʒi toˈmatʃi/|Um prato de sopa de tomate me esquenta.|sopa de tomate
+hiking trail|a trilha de caminhada|/ˈtɾiʎɐ dʒi kamiˈɲadɐ/|A trilha de caminhada passa pela floresta.|trilha de caminhada
+bug jar|o pote de insetos|/ˈpɔtʃi dʒi ĩˈsɛtus/|Ele pôs um besouro no pote de insetos.|pote de insetos
+paddle boat|o pedalinho|/pedaˈliɲu/|Andamos de pedalinho de cisne no lago.|pedalinho
+sleeper train|o trem-leito|/ˈtɾẽj ˈlejtu/|Dormimos no trem-leito.|trem-leito
+kitchen counter|a bancada da cozinha|/bɐ̃ˈkadɐ dɐ koˈziɲɐ/|A mamãe cortou cenouras na bancada da cozinha.|bancada da cozinha
+road map|o mapa rodoviário|/ˈmapɐ ʁodoviˈaɾju/|O papai conferiu o mapa rodoviário.|mapa rodoviário
+spare tire|o estepe|/isˈtɛpi/|Trocamos o pneu furado pelo estepe.|estepe
+taillight|a lanterna traseira|/lɐ̃ˈtɛʁnɐ tɾaˈzejɾɐ/|As lanternas traseiras do carro brilhavam vermelhas.|lanternas traseiras
+plastic bottle|a garrafa de plástico|/ɡaˈʁafɐ dʒi ˈplastʃiku/|Recicle a garrafa de plástico.|garrafa de plástico
+parallel|paralelo|/paɾaˈlɛlu/|Desenhe duas linhas paralelas.|paralelas
+side mirror|o retrovisor lateral|/ʁetɾoviˈzoɾ lateˈɾaw/|Olhe o retrovisor lateral antes de virar.|retrovisor lateral
+roof rack|o bagageiro de teto|/baɡaˈʒejɾu dʒi ˈtɛtu/|As bicicletas estão no bagageiro de teto.|bagageiro de teto
+moving van|o caminhão de mudança|/kamiˈɲɐ̃w dʒi muˈdɐ̃sɐ/|O caminhão de mudança levou nossos móveis.|caminhão de mudança
+pickup truck|a caminhonete|/kamiɲoˈnɛtʃi/|O fazendeiro dirige uma caminhonete.|caminhonete
+bottle cap|a tampinha de garrafa|/tɐ̃ˈpiɲɐ dʒi ɡaˈʁafɐ/|Não consigo abrir esta tampinha de garrafa.|tampinha de garrafa
+pot lid|a tampa da panela|/ˈtɐ̃pɐ dɐ paˈnɛlɐ/|Coloque a tampa da panela para a sopa não esfriar.|tampa da panela
+hair spray|o spray de cabelo|/isˈpɾej dʒi kaˈbelu/|Ela usou spray de cabelo para fixar o penteado.|spray de cabelo
+hot dog stand|a barraca de cachorro-quente|/baˈʁakɐ dʒi kaˈʃoʁu ˈkẽtʃi/|Compramos o almoço numa barraca de cachorro-quente.|barraca de cachorro-quente
+lemonade stand|a barraquinha de limonada|/baʁaˈkiɲɐ dʒi limoˈnadɐ/|As crianças montaram uma barraquinha de limonada.|barraquinha de limonada
+flower stall|a banca de flores|/ˈbɐ̃kɐ dʒi ˈfloɾis/|Ela comprou tulipas na banca de flores.|banca de flores
+newsstand|a banca de jornal|/ˈbɐ̃kɐ dʒi ʒoʁˈnaw/|Ele comprou uma revista na banca de jornal.|banca de jornal
+unbearable|insuportável|/ĩsupoʁˈtavew/|O calor estava insuportável.|insuportável
+corner shop|a vendinha da esquina|/vẽˈdʒiɲɐ dɐ isˈkinɐ/|Comprei leite na vendinha da esquina.|vendinha da esquina
+fridge magnet|o ímã de geladeira|/ˈimɐ̃ dʒi ʒelaˈdejɾɐ/|Um ímã de geladeira segura meu desenho.|ímã de geladeira
+freezer bag|o saco para congelar|/ˈsaku ˈpaɾɐ kõʒeˈlaɾ/|Coloque as sobras num saco para congelar.|saco para congelar
+music shop|a loja de instrumentos|/ˈlɔʒɐ dʒi ĩstɾuˈmẽtus/|Ele experimentou um violão na loja de instrumentos.|loja de instrumentos
+noodle shop|a casa de lámen|/ˈkazɐ dʒi ˈlɐmẽ/|Comemos lámen numa casa de lámen.|casa de lámen
+book fair|a feira do livro|/ˈfejɾɐ du ˈlivɾu/|Comprei três livros na feira do livro.|feira do livro
+craft fair|a feira de artesanato|/ˈfejɾɐ dʒi aʁtezaˈnatu/|Ela vendeu bolsas na feira de artesanato.|feira de artesanato
+yard sale|o bazar de garagem|/baˈzaɾ dʒi ɡaˈɾaʒẽj/|Vendemos brinquedos velhos no bazar de garagem.|bazar de garagem
+night market|a feira noturna|/ˈfejɾɐ noˈtuʁnɐ/|Comemos na feira noturna.|feira noturna
+fish stall|a banca de peixe|/ˈbɐ̃kɐ dʒi ˈpejʃi/|A banca de peixe vende atum fresco.|banca de peixe
+tea house|a casa de chá|/ˈkazɐ dʒi ˈʃa/|Descansamos numa antiga casa de chá.|casa de chá
+juice bar|a casa de sucos|/ˈkazɐ dʒi ˈsukus/|Pedi um suco de manga na casa de sucos.|casa de sucos
+sushi bar|o restaurante de sushi|/ʁestawˈɾɐ̃tʃi dʒi ˈsuʃi/|O chef fez sushi no restaurante de sushi.|restaurante de sushi
+waffle iron|a máquina de waffle|/ˈmakinɐ dʒi ˈwafow/|Despeje a massa na máquina de waffle.|máquina de waffle
+drying rack|o varal de chão|/vaˈɾaw dʒi ˈʃɐ̃w/|Pendure as meias no varal de chão.|varal de chão
+heritage|o patrimônio|/patɾiˈmonju/|Este templo antigo faz parte do nosso patrimônio.|patrimônio
+spice rack|o porta-temperos|/ˈpɔʁtɐ tẽˈpeɾus/|A pimenta está no porta-temperos.|porta-temperos
+magazine rack|o porta-revistas|/ˈpɔʁtɐ ʁeˈvistɐs/|Coloque os gibis no porta-revistas.|porta-revistas
+laundry room|a lavanderia de casa|/lavɐ̃deˈɾiɐ dʒi ˈkazɐ/|A máquina de lavar fica na lavanderia de casa.|lavanderia de casa
+sewing kit|o kit de costura|/ˈkitʃi dʒi kosˈtuɾɐ/|Consertei o botão com o kit de costura.|kit de costura
+knitting needle|a agulha de tricô|/aˈɡuʎɐ dʒi tɾiˈko/|A vovó tricota com longas agulhas de tricô.|agulhas de tricô
+crochet hook|a agulha de crochê|/aˈɡuʎɐ dʒi kɾoˈʃe/|Ela fez um gorro com a agulha de crochê.|agulha de crochê
+yarn ball|o novelo de lã|/noˈvɛlu dʒi ˈlɐ̃/|O gatinho correu atrás do novelo de lã.|novelo de lã
+pin cushion|a almofada de alfinetes|/awmoˈfadɐ dʒi awfiˈnetʃis/|Espete os alfinetes na almofada de alfinetes.|almofada de alfinetes
+shoe polish|a graxa de sapato|/ˈɡɾaʃɐ dʒi saˈpatu/|O papai lustrou os sapatos com graxa de sapato.|graxa de sapato
+rain poncho|o poncho de chuva|/ˈpõʃu dʒi ˈʃuvɐ/|Use um poncho de chuva no parque.|poncho de chuva
+sand storm|a tempestade de areia|/tẽpesˈtadʒi dʒi aˈɾejɐ/|Uma tempestade de areia escondeu o sol.|tempestade de areia
+hail storm|a chuva de granizo|/ˈʃuvɐ dʒi ɡɾaˈnizu/|A chuva de granizo danificou os carros.|chuva de granizo
+shortage|a falta|/ˈfawtɐ/|Neste verão há falta de água.|falta
+ant colony|a colônia de formigas|/koˈlonjɐ dʒi foʁˈmiɡɐs/|Uma colônia de formigas vive sob a pedra.|colônia de formigas
+bee sting|a picada de abelha|/piˈkadɐ dʒi aˈbeʎɐ/|Coloque gelo na picada de abelha.|picada de abelha
+bird song|o canto dos pássaros|/ˈkɐ̃tu dus ˈpasaɾus/|Acordamos com o canto dos pássaros.|canto dos pássaros
+fish scale|a escama de peixe|/isˈkɐmɐ dʒi ˈpejʃi/|As escamas de peixe brilham como prata.|escamas de peixe
+shark fin|a barbatana de tubarão|/baʁbaˈtɐnɐ dʒi tubaˈɾɐ̃w/|Uma barbatana de tubarão cortava a água.|barbatana de tubarão
+whale tail|a cauda de baleia|/ˈkawdɐ dʒi baˈlejɐ/|Vimos a cauda de baleia bater no mar.|cauda de baleia
+soup spoon|a colher de sopa|/koˈʎɛɾ dʒi ˈsopɐ/|Tome a sopa com a colher de sopa.|colher de sopa
+bath bomb|a bomba de banho|/ˈbõbɐ dʒi ˈbɐɲu/|A bomba de banho borbulhou na água.|bomba de banho
+pony ride|o passeio de pônei|/paˈseju dʒi ˈponej/|As crianças adoraram o passeio de pônei.|passeio de pônei
+camel ride|o passeio de camelo|/paˈseju dʒi kaˈmelu/|Fizemos um passeio de camelo no deserto.|passeio de camelo
+pet carrier|a caixa de transporte|/ˈkajʃɐ dʒi tɾɐ̃sˈpɔʁtʃi/|O gato está na caixa de transporte.|caixa de transporte
+extract|extrair|/estɾaˈiɾ/|O dentista extraiu meu dente.|extraiu
+illuminate|iluminar|/ilumiˈnaɾ/|As lanternas iluminam o jardim.|iluminam
+bird seed|o alpiste|/awˈpistʃi/|Encha o comedouro com alpiste.|alpiste
+fish food|a ração de peixe|/ʁaˈsɐ̃w dʒi ˈpejʃi/|Jogue ração de peixe no aquário.|ração de peixe
+cat food|a ração de gato|/ʁaˈsɐ̃w dʒi ˈɡatu/|Coloque ração de gato na tigela.|ração de gato
+dog food|a ração de cachorro|/ʁaˈsɐ̃w dʒi kaˈʃoʁu/|O cachorro comeu toda a ração de cachorro.|ração de cachorro
+hamster cage|a gaiola de hamster|/ɡajˈɔlɐ dʒi ˈɐ̃stɛɾ/|O hamster corre na gaiola de hamster.|gaiola de hamster
+prohibit|vedar|/veˈdaɾ/|Aqui é vedado fumar.|vedado
+radiate|irradiar|/iʁadʒiˈaɾ/|O aquecedor irradia calor.|irradia
+tree root|a raiz da árvore|/ʁaˈiz dɐ ˈaʁvoɾi/|Tropecei na raiz da árvore.|raiz da árvore
+revolve|girar em torno|/ʒiˈɾaɾ ẽj ˈtoʁnu/|A Terra gira em torno do Sol.|gira em torno
+tree bark|a casca da árvore|/ˈkaskɐ dɐ ˈaʁvoɾi/|A casca da árvore é áspera.|casca da árvore
+leaf pile|o monte de folhas|/ˈmõtʃi dʒi ˈfoʎɐs/|As crianças pularam no monte de folhas.|monte de folhas
+flower crown|a coroa de flores|/koˈɾoɐ dʒi ˈfloɾis/|Ela usava uma coroa de flores na festa.|coroa de flores
+abstract|abstrato|/absˈtɾatu/|Ele pinta quadros abstratos.|abstratos
+anonymous|anônimo|/aˈnonimu/|Recebi uma carta anônima.|anônima
+rye bread|o pão de centeio|/ˈpɐ̃w dʒi sẽˈteju/|O pão de centeio é escuro e pesado.|pão de centeio
+corn bread|o pão de milho|/ˈpɐ̃w dʒi ˈmiʎu/|Comemos pão de milho com chili.|pão de milho
+consecutive|consecutivo|/kõsekuˈtʃivu/|Nosso time venceu três jogos consecutivos.|consecutivos
+rice cake|o mochi|/ˈmoʃi/|Comemos mochi grelhado no Ano-Novo.|mochi
+fish cake|o bolinho de peixe|/boˈliɲu dʒi ˈpejʃi/|Tem bolinho de peixe na sopa de macarrão.|bolinho de peixe
+diverse|diverso|/dʒiˈvɛʁsu/|Nossa turma é muito diversa.|diversa
+equivalent|equivalente|/ekivaˈlẽtʃi/|Um quilo é equivalente a mil gramas.|equivalente
+instant noodle|o miojo|/miˈɔʒu/|Coloque água quente no miojo.|miojo
+curry rice|o arroz com curry|/aˈʁoz kõ ˈkuʁi/|Arroz com curry é meu jantar favorito.|Arroz com curry
+miso soup|a sopa de missô|/ˈsopɐ dʒi miˈso/|Tomo sopa de missô toda manhã.|sopa de missô
+identical|idêntico|/iˈdẽtʃiku/|Os gêmeos usam camisas idênticas.|idênticas
+chicken nugget|o nugget de frango|/ˈnaɡetʃi dʒi ˈfɾɐ̃ɡu/|Mergulhe os nuggets de frango no molho.|nuggets de frango
+fruit punch|o ponche de frutas|/ˈpõʃi dʒi ˈfɾutɐs/|O ponche de frutas tem morangos.|ponche de frutas
+green tea|o chá verde|/ˈʃa ˈveʁdʒi/|A vovó toma chá verde.|chá verde
+black tea|o chá preto|/ˈʃa ˈpɾetu/|Gosto de chá preto com leite.|chá preto
+metropolitan|metropolitano|/metɾopoliˈtɐnu/|Tóquio é uma enorme região metropolitana.|metropolitana
+herbal tea|o chá de ervas|/ˈʃa dʒi ˈɛʁvɐs/|O chá de ervas me ajuda a relaxar.|chá de ervas
+obsolete|obsoleto|/obsoˈletu/|Este telefone velho está obsoleto.|obsoleto
