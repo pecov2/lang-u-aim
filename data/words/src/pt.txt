@@ -7698,3 +7698,103 @@ dignity|a dignidade|/dʒiɡniˈdadʒi/|Trate cada cliente com dignidade.|dignida
 ambiguity|a ambiguidade|/ɐ̃biɡwiˈdadʒi/|O contrato tem certa ambiguidade.|ambiguidade
 analogy|a analogia|/analoˈʒiɐ/|Ele usou uma analogia simples para explicar.|analogia
 irony|a ironia|/iɾoˈniɐ/|A ironia é que o quartel dos bombeiros pegou fogo.|ironia
+full-time|em tempo integral|/ẽj ˈtẽpu ĩteˈɡɾaw/|Ela tem um emprego em tempo integral num banco.|em tempo integral
+long-term|de longo prazo|/dʒi ˈlõɡu ˈpɾazu/|Precisamos de um plano de longo prazo.|de longo prazo
+short-term|de curto prazo|/dʒi ˈkuʁtu ˈpɾazu/|É só uma solução de curto prazo.|de curto prazo
+meanwhile|enquanto isso|/ẽˈkwɐ̃tu ˈisu/|Enquanto isso, os convidados esperaram no saguão.|Enquanto isso
+notably|notadamente|/notadaˈmẽtʃi/|Os preços subiram, notadamente os dos alimentos frescos.|notadamente
+substantially|substancialmente|/substɐ̃sjawˈmẽtʃi/|As vendas aumentaram substancialmente este ano.|substancialmente
+whereas|ao passo que|/aw ˈpasu ki/|Ele gosta de chá, ao passo que a esposa gosta de café.|ao passo que
+combination lock|o cadeado de segredo|/kadeˈadu dʒi seˈɡɾedu/|Coloquei um cadeado de segredo no armário.|cadeado de segredo
+nevertheless|não obstante|/nɐ̃w obsˈtɐ̃tʃi/|Estava chovendo. Não obstante, saímos.|Não obstante
+trackpad|o trackpad|/tɾɛkiˈpɛdʒi/|Deslize dois dedos no trackpad para rolar.|trackpad
+year-round|o ano todo|/u ˈɐnu ˈtodu/|A piscina fica aberta o ano todo.|o ano todo
+user-friendly|fácil de usar|/ˈfasiw dʒi uˈzaʁ/|O novo aplicativo é muito fácil de usar.|fácil de usar
+in-house|próprio da empresa|/ˈpɾɔpɾju da ẽˈpɾezɐ/|Temos uma equipe de design própria da empresa.|própria da empresa
+off-site|fora da empresa|/ˈfɔɾɐ da ẽˈpɾezɐ/|O treinamento será fora da empresa.|fora da empresa
+well-attended|bem frequentado|/bẽj fɾekwẽˈtadu/|O seminário foi bem frequentado.|bem frequentado
+attainable|alcançável|/awkɐ̃ˈsavew/|Defina metas alcançáveis.|alcançáveis
+elevated|elevado|/eleˈvadu/|O trem corre num trilho elevado.|elevado
+expandable|expansível|/ispɐ̃ˈsivew/|Esta mala é expansível.|expansível
+bungee cord|o extensor elástico|/istẽˈsoʁ eˈlastʃiku/|Prenda a bagagem com um extensor elástico.|extensor elástico
+hacksaw|o arco de serra|/ˈaʁku dʒi ˈsɛʁɐ/|Corte o cano com um arco de serra.|arco de serra
+imbalance|o desequilíbrio|/dezekiˈlibɾju/|Há um desequilíbrio entre oferta e demanda.|desequilíbrio
+thereby|com isso|/kõ ˈisu/|Ele treinou muito e, com isso, melhorou a velocidade.|com isso
+stand out|destacar-se|/destaˈkaʁsi/|O casaco vermelho dela se destaca na multidão.|se destaca
+end up|acabar|/akaˈbaʁ/|Acabamos pegando um táxi.|Acabamos
+speak up|falar mais alto|/faˈlaʁ majs ˈawtu/|Fale mais alto para todos ouvirem.|Fale mais alto
+move up|antecipar|/ɐ̃tesiˈpaʁ/|Antecipamos a reunião para segunda.|Antecipamos
+iron out|aparar as arestas|/apaˈɾaʁ az aˈɾɛstɐs/|Precisamos aparar as arestas de alguns detalhes.|aparar as arestas
+log out|sair da conta|/saˈiʁ da ˈkõtɐ/|Não esqueça de sair da conta.|sair da conta
+opt out|cancelar a inscrição|/kɐ̃seˈlaʁ a ĩskɾiˈsɐ̃w/|Você pode cancelar a inscrição no boletim.|cancelar a inscrição
+stock up|estocar|/istoˈkaʁ/|Estocamos água antes da tempestade.|Estocamos
+clock in|bater o ponto na entrada|/baˈteʁ u ˈpõtu na ẽˈtɾadɐ/|Os funcionários devem bater o ponto na entrada até as nove.|bater o ponto na entrada
+clock out|bater o ponto na saída|/baˈteʁ u ˈpõtu na saˈidɐ/|Ela bateu o ponto na saída às seis.|bateu o ponto na saída
+server|o servidor|/seʁviˈdoʁ/|O servidor está fora do ar para manutenção.|servidor
+firewall|o firewall|/fajɐˈwɔw/|O firewall bloqueia sites perigosos.|firewall
+touchscreen|a tela sensível ao toque|/ˈtɛlɐ sẽˈsivew aw ˈtɔki/|Toque no ícone na tela sensível ao toque.|tela sensível ao toque
+usb cable|o cabo USB|/ˈkabu u ɛsi ˈbe/|Conecte a câmera com um cabo USB.|cabo USB
+wi-fi password|a senha do wi-fi|/ˈsẽɲɐ du waj ˈfaj/|Qual é a senha do wi-fi?|senha do wi-fi
+download speed|a velocidade de download|/velosiˈdadʒi dʒi dawnˈlowdʒi/|A velocidade de download está muito lenta hoje.|velocidade de download
+software license|a licença de software|/liˈsẽsɐ dʒi ˈsɔftwɛʁ/|Nossa licença de software vence no mês que vem.|licença de software
+two-step verification|a verificação em duas etapas|/veɾifikaˈsɐ̃w ẽj ˈduɐz eˈtapɐs/|Ative a verificação em duas etapas na sua conta.|verificação em duas etapas
+shared drive|a pasta compartilhada|/ˈpastɐ kõpaʁtʃiˈʎadɐ/|Salve o arquivo na pasta compartilhada.|pasta compartilhada
+spam folder|a pasta de spam|/ˈpastɐ dʒi isˈpɐ̃/|Verifique a pasta de spam.|pasta de spam
+out-of-office reply|a resposta automática de ausência|/ʁesˈpɔstɐ awtoˈmatʃikɐ dʒi awˈzẽsjɐ/|Recebi a resposta automática de ausência dela.|resposta automática de ausência
+mute button|o botão de mudo|/boˈtɐ̃w dʒi ˈmudu/|Aperte o botão de mudo durante a chamada.|botão de mudo
+whiteboard marker|o pincel de quadro branco|/pĩˈsɛw dʒi ˈkwadɾu ˈbɾɐ̃ku/|O pincel de quadro branco secou.|pincel de quadro branco
+stock level|o nível de estoque|/ˈnivew dʒi isˈtɔki/|Confira o nível de estoque toda sexta.|nível de estoque
+parental leave|a licença parental|/liˈsẽsɐ paɾẽˈtaw/|Ele tirou licença parental quando o filho nasceu.|licença parental
+retirement plan|o plano de aposentadoria|/ˈplɐnu dʒi apozẽtadoˈɾiɐ/|A empresa oferece um bom plano de aposentadoria.|plano de aposentadoria
+farewell party|a festa de despedida|/ˈfɛstɐ dʒi despeˈdʒidɐ/|Fizemos uma festa de despedida para a Sra. Lee.|festa de despedida
+accounts payable|as contas a pagar|/ˈkõtɐs a paˈɡaʁ/|Envie a fatura para contas a pagar.|contas a pagar
+net profit|o lucro líquido|/ˈlukɾu ˈlikidu/|Nosso lucro líquido dobrou este ano.|lucro líquido
+bookkeeping|a escrituração|/iskɾituɾaˈsɐ̃w/|Ela faz a escrituração de uma lojinha.|escrituração
+distributor|o distribuidor|/dʒistɾibuiˈdoʁ/|Procuramos um distribuidor na Ásia.|distribuidor
+cardboard box|a caixa de papelão|/ˈkajʃɐ dʒi papeˈlɐ̃w/|Coloque os livros numa caixa de papelão.|caixa de papelão
+half price|metade do preço|/meˈtadʒi du ˈpɾesu/|Hoje todas as camisas estão pela metade do preço.|metade do preço
+sawhorse|o cavalete de serrar|/kavaˈletʃi dʒi seˈʁaʁ/|Apoie a tábua em dois cavaletes de serrar.|cavaletes de serrar
+cash on delivery|o pagamento na entrega|/paɡaˈmẽtu na ẽˈtɾeɡɐ/|Você pode fazer o pagamento na entrega.|pagamento na entrega
+return label|a etiqueta de devolução|/etʃiˈketɐ dʒi devoluˈsɐ̃w/|Imprima a etiqueta de devolução e cole na caixa.|etiqueta de devolução
+return counter|o balcão de devoluções|/bawˈkɐ̃w dʒi devoluˈsõjs/|Leve o item ao balcão de devoluções.|balcão de devoluções
+steel-toed boots|as botas com biqueira de aço|/ˈbɔtɐs kõ biˈkejɾɐ dʒi ˈasu/|Os operários devem usar botas com biqueira de aço.|botas com biqueira de aço
+sim card|o chip de celular|/ʃip dʒi seluˈlaʁ/|Comprei um chip de celular no aeroporto.|chip de celular
+raw materials|as matérias-primas|/maˈtɛɾjɐs ˈpɾimɐs/|O preço das matérias-primas subiu.|matérias-primas
+synergy|a sinergia|/sineʁˈʒiɐ/|A fusão criou sinergia entre as duas empresas.|sinergia
+nail gun|a pistola de pregos|/pisˈtɔlɐ dʒi ˈpɾɛɡus/|Ele prendeu as tábuas rápido com uma pistola de pregos.|pistola de pregos
+federal|federal|/fedeˈɾaw/|Ele trabalha para o governo federal.|federal
+local train|o trem parador|/tɾẽj paɾaˈdoʁ/|O trem parador para em todas as estações.|trem parador
+appointment card|o cartão de consulta|/kaʁˈtɐ̃w dʒi kõˈsuwtɐ/|Traga seu cartão de consulta da próxima vez.|cartão de consulta
+painkiller|o analgésico|/anawˈʒɛziku/|Ela tomou um analgésico para a dor de cabeça.|analgésico
+cough syrup|o xarope para tosse|/ʃaˈɾɔpi ˈpaɾɐ ˈtɔsi/|Tome uma colher de xarope para tosse antes de dormir.|xarope para tosse
+flu shot|a vacina da gripe|/vaˈsinɐ da ˈɡɾipi/|Tomei a vacina da gripe semana passada.|vacina da gripe
+sick note|o atestado médico|/atesˈtadu ˈmɛdʒiku/|Traga um atestado médico do seu doutor.|atestado médico
+furnished|mobiliado|/mobiliˈadu/|Alugamos um apartamento mobiliado.|mobiliado
+unfurnished|sem mobília|/sẽj moˈbiljɐ/|A casa está sem mobília.|sem mobília
+contradictory|contraditório|/kõtɾadʒiˈtɔɾju/|Os dois relatórios são contraditórios.|contraditórios
+questionnaire|o formulário de pesquisa|/foʁmuˈlaɾju dʒi pesˈkizɐ/|Por favor, preencha este formulário de pesquisa.|formulário de pesquisa
+glue gun|a pistola de cola quente|/pisˈtɔlɐ dʒi ˈkɔlɐ ˈkẽtʃi/|Cole os enfeites com a pistola de cola quente.|pistola de cola quente
+social media post|a postagem nas redes sociais|/posˈtaʒẽj nas ˈʁedʒis sosiˈajs/|A postagem nas redes sociais dela teve muitas curtidas.|postagem nas redes sociais
+influencer|o influenciador|/ĩfluẽsjaˈdoʁ/|A marca contratou um influenciador famoso.|influenciador
+index card|a ficha pautada|/ˈfiʃɐ pawˈtadɐ/|Escreva as anotações numa ficha pautada.|ficha pautada
+banquet|o banquete de gala|/bɐ̃ˈketʃi dʒi ˈɡalɐ/|O banquete de gala da premiação começa às sete.|banquete de gala
+clamp|o grampo de marceneiro|/ˈɡɾɐ̃pu dʒi maʁseˈnejɾu/|Prenda com um grampo de marceneiro até a cola secar.|grampo de marceneiro
+juicer|a centrífuga|/sẽˈtɾifuɡɐ/|Faço suco de laranja com a centrífuga.|centrífuga
+toaster oven|o forninho elétrico|/foʁˈniɲu eˈlɛtɾiku/|Esquente o pão no forninho elétrico.|forninho elétrico
+saucepan|a panela de cabo|/paˈnɛlɐ dʒi ˈkabu/|Esquente o leite numa panela de cabo pequena.|panela de cabo
+zip bag|o saco com fecho|/ˈsaku kõ ˈfeʃu/|Guarde os lanches num saco com fecho.|saco com fecho
+cuff|o punho da camisa|/ˈpũɲu da kaˈmizɐ/|Há uma mancha no punho da camisa dele.|punho da camisa
+hem|a bainha|/baˈĩɲɐ/|A bainha da minha saia está descosturando.|bainha
+windbreaker|o corta-vento|/ˈkɔʁtɐ ˈvẽtu/|Use um corta-vento no barco.|corta-vento
+loafers|os mocassins|/mokaˈsĩs/|Ele foi ao escritório de mocassins marrons.|mocassins
+hoe|a enxada|/ẽˈʃadɐ/|Ela cavou a terra com uma enxada.|enxada
+pruning shears|a tesoura de poda|/teˈzowɾɐ dʒi ˈpɔdɐ/|Corte os galhos secos com a tesoura de poda.|tesoura de poda
+densely|densamente|/dẽsaˈmẽtʃi/|Tóquio é uma cidade densamente povoada.|densamente
+turn signal|o pisca-pisca|/ˈpiskɐ ˈpiskɐ/|Ligue o pisca-pisca ao mudar de faixa.|pisca-pisca
+gas pedal|o acelerador|/aseleɾaˈdoʁ/|Pise no acelerador com cuidado.|acelerador
+odometer|o hodômetro|/oˈdometɾu/|O hodômetro marca 50.000 quilômetros.|hodômetro
+cold front|a frente fria|/ˈfɾẽtʃi ˈfɾiɐ/|Uma frente fria vai trazer chuva amanhã.|frente fria
+scoreboard|o placar|/plaˈkaʁ/|Olha o placar!|placar
+workbook|o caderno de exercícios|/kaˈdeʁnu dʒi ezeʁˈsisjus/|Faça as páginas 10 a 12 do caderno de exercícios.|caderno de exercícios
+protractor|o transferidor|/tɾɐ̃sfeɾiˈdoʁ/|Meça o ângulo com um transferidor.|transferidor
+kettlebell|o kettlebell|/ˈkɛtʃiwbɛw/|Ele treina com kettlebell toda manhã.|kettlebell

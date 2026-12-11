@@ -7698,3 +7698,103 @@ dignity|la dignité|/di.ɲi.te/|Traitez chaque client avec dignité.|dignité
 ambiguity|l'ambiguïté|/lɑ̃.bi.ɡɥi.te/|Le contrat présente une certaine ambiguïté.|ambiguïté
 analogy|l'analogie|/la.na.lɔ.ʒi/|Il a utilisé une analogie simple pour l'expliquer.|analogie
 irony|l'ironie|/li.ʁɔ.ni/|L'ironie, c'est que la caserne de pompiers a brûlé.|ironie
+full-time|à temps plein|/a tɑ̃ plɛ̃/|Elle a un emploi à temps plein dans une banque.|à temps plein
+long-term|à long terme|/a lɔ̃ tɛʁm/|Il nous faut un plan à long terme.|à long terme
+short-term|à court terme|/a kuʁ tɛʁm/|Ce n'est qu'une solution à court terme.|à court terme
+meanwhile|pendant ce temps|/pɑ̃.dɑ̃ sə tɑ̃/|Pendant ce temps, les invités attendaient dans le hall.|Pendant ce temps
+notably|notamment|/nɔ.ta.mɑ̃/|Les prix ont augmenté, notamment pour les produits frais.|notamment
+substantially|substantiellement|/syp.stɑ̃.sjɛl.mɑ̃/|Les ventes ont augmenté substantiellement cette année.|substantiellement
+whereas|tandis que|/tɑ̃.di kə/|Il aime le thé, tandis que sa femme préfère le café.|tandis que
+combination lock|le cadenas à code|/kad.na a kɔd/|J'ai mis un cadenas à code sur le casier.|cadenas à code
+nevertheless|néanmoins|/ne.ɑ̃.mwɛ̃/|Il pleuvait. Néanmoins, nous sommes sortis.|Néanmoins
+trackpad|le pavé tactile|/pa.ve tak.til/|Fais glisser deux doigts sur le pavé tactile pour défiler.|pavé tactile
+year-round|toute l'année|/tut la.ne/|La piscine est ouverte toute l'année.|toute l'année
+user-friendly|convivial|/kɔ̃.vi.vjal/|La nouvelle appli est très conviviale.|conviviale
+in-house|interne|/ɛ̃.tɛʁn/|Nous avons une équipe de design interne.|interne
+off-site|hors site|/ɔʁ sit/|La formation aura lieu hors site.|hors site
+well-attended|très suivi|/tʁɛ sɥi.vi/|Le séminaire a été très suivi.|très suivi
+attainable|atteignable|/a.tɛ.ɲabl/|Fixe-toi des objectifs atteignables.|atteignables
+elevated|surélevé|/sy.ʁel.ve/|Le train roule sur une voie surélevée.|surélevée
+expandable|à soufflet|/a su.flɛ/|Cette valise est à soufflet.|à soufflet
+bungee cord|le tendeur élastique|/tɑ̃.dœʁ e.las.tik/|Attache les bagages avec un tendeur élastique.|tendeur élastique
+hacksaw|la scie à métaux|/si a me.to/|Coupe le tuyau avec une scie à métaux.|scie à métaux
+imbalance|le déséquilibre|/de.ze.ki.libʁ/|Il y a un déséquilibre entre l'offre et la demande.|déséquilibre
+thereby|ce faisant|/sə fə.zɑ̃/|Il s'est beaucoup entraîné, améliorant ce faisant sa vitesse.|ce faisant
+stand out|se démarquer|/sə de.maʁ.ke/|Son manteau rouge se démarque dans la foule.|se démarque
+end up|finir par|/fi.niʁ paʁ/|Nous avons fini par prendre un taxi.|fini par
+speak up|parler plus fort|/paʁ.le ply fɔʁ/|Parle plus fort pour que tout le monde entende.|Parle plus fort
+move up|avancer|/a.vɑ̃.se/|Nous avons avancé la réunion à lundi.|avancé
+iron out|aplanir|/a.pla.niʁ/|Nous devons aplanir quelques détails.|aplanir
+log out|se déconnecter|/sə de.kɔ.nɛk.te/|N'oublie pas de te déconnecter.|déconnecter
+opt out|se désinscrire|/sə de.zɛ̃s.kʁiʁ/|Tu peux te désinscrire de la newsletter.|désinscrire
+stock up|faire des provisions|/fɛʁ de pʁɔ.vi.zjɔ̃/|Nous avons fait des provisions d'eau avant la tempête.|fait des provisions
+clock in|pointer à l'arrivée|/pwɛ̃.te a la.ʁi.ve/|Le personnel doit pointer à l'arrivée avant neuf heures.|pointer à l'arrivée
+clock out|pointer au départ|/pwɛ̃.te o de.paʁ/|Elle a pointé au départ à six heures.|pointé au départ
+server|le serveur informatique|/sɛʁ.vœʁ ɛ̃.fɔʁ.ma.tik/|Le serveur informatique est arrêté pour maintenance.|serveur informatique
+firewall|le pare-feu|/paʁ.fø/|Le pare-feu bloque les sites dangereux.|pare-feu
+touchscreen|l'écran tactile|/le.kʁɑ̃ tak.til/|Appuie sur l'icône de l'écran tactile.|écran tactile
+usb cable|le câble USB|/kɑbl y.ɛs.be/|Branche l'appareil photo avec un câble USB.|câble USB
+wi-fi password|le code wifi|/kɔd wi.fi/|Quel est le code wifi ?|code wifi
+download speed|la vitesse de téléchargement|/vi.tɛs də te.le.ʃaʁʒ.mɑ̃/|La vitesse de téléchargement est très lente aujourd'hui.|vitesse de téléchargement
+software license|la licence logicielle|/li.sɑ̃s lɔ.ʒi.sjɛl/|Notre licence logicielle expire le mois prochain.|licence logicielle
+two-step verification|la validation en deux étapes|/va.li.da.sjɔ̃ ɑ̃ dø.z‿e.tap/|Active la validation en deux étapes sur ton compte.|validation en deux étapes
+shared drive|le lecteur partagé|/lɛk.tœʁ paʁ.ta.ʒe/|Enregistre le fichier sur le lecteur partagé.|lecteur partagé
+spam folder|le dossier des indésirables|/do.sje de.z‿ɛ̃.de.zi.ʁabl/|Vérifie ton dossier des indésirables.|dossier des indésirables
+out-of-office reply|le message d'absence|/me.saʒ dap.sɑ̃s/|J'ai reçu son message d'absence.|message d'absence
+mute button|le bouton muet|/bu.tɔ̃ mɥɛ/|Appuie sur le bouton muet pendant l'appel.|bouton muet
+whiteboard marker|le feutre pour tableau blanc|/føtʁ puʁ ta.blo blɑ̃/|Le feutre pour tableau blanc est sec.|feutre pour tableau blanc
+stock level|le niveau des stocks|/ni.vo de stɔk/|Vérifie le niveau des stocks chaque vendredi.|niveau des stocks
+parental leave|le congé parental|/kɔ̃.ʒe pa.ʁɑ̃.tal/|Il a pris un congé parental à la naissance de son fils.|congé parental
+retirement plan|le régime de retraite|/ʁe.ʒim də ʁə.tʁɛt/|L'entreprise propose un bon régime de retraite.|régime de retraite
+farewell party|la fête d'adieu|/fɛt da.djø/|Nous avons organisé une fête d'adieu pour Mme Lee.|fête d'adieu
+accounts payable|le service fournisseurs|/sɛʁ.vis fuʁ.ni.sœʁ/|Envoie la facture au service fournisseurs.|service fournisseurs
+net profit|le bénéfice net|/be.ne.fis nɛt/|Notre bénéfice net a doublé cette année.|bénéfice net
+bookkeeping|la tenue des comptes|/tə.ny de kɔ̃t/|Elle s'occupe de la tenue des comptes d'une petite boutique.|tenue des comptes
+distributor|le distributeur|/dis.tʁi.by.tœʁ/|Nous cherchons un distributeur en Asie.|distributeur
+cardboard box|le carton|/kaʁ.tɔ̃/|Range les livres dans un carton.|carton
+half price|moitié prix|/mwa.tje pʁi/|Aujourd'hui, toutes les chemises sont à moitié prix.|moitié prix
+sawhorse|le tréteau|/tʁe.to/|Pose la planche sur deux tréteaux.|tréteaux
+cash on delivery|le paiement à la livraison|/pɛ.mɑ̃ a la li.vʁɛ.zɔ̃/|Vous pouvez choisir le paiement à la livraison.|paiement à la livraison
+return label|l'étiquette de retour|/le.ti.kɛt də ʁə.tuʁ/|Imprime l'étiquette de retour et colle-la sur le carton.|étiquette de retour
+return counter|le comptoir des retours|/kɔ̃.twaʁ de ʁə.tuʁ/|Apporte l'article au comptoir des retours.|comptoir des retours
+steel-toed boots|les chaussures à coque|/ʃo.syʁ a kɔk/|Les ouvriers doivent porter des chaussures à coque.|chaussures à coque
+sim card|la carte SIM|/kaʁt sim/|J'ai acheté une carte SIM à l'aéroport.|carte SIM
+raw materials|les matières premières|/ma.tjɛʁ pʁə.mjɛʁ/|Le prix des matières premières a augmenté.|matières premières
+synergy|la synergie|/si.nɛʁ.ʒi/|La fusion a créé une synergie entre les deux sociétés.|synergie
+nail gun|la cloueuse|/klu.øz/|Il a fixé les planches vite avec une cloueuse.|cloueuse
+federal|fédéral|/fe.de.ʁal/|Il travaille pour le gouvernement fédéral.|fédéral
+local train|l'omnibus|/lɔm.ni.bys/|L'omnibus s'arrête à toutes les gares.|omnibus
+appointment card|la carte de rendez-vous|/kaʁt də ʁɑ̃.de.vu/|Apportez votre carte de rendez-vous la prochaine fois.|carte de rendez-vous
+painkiller|l'antidouleur|/lɑ̃.ti.du.lœʁ/|Elle a pris un antidouleur pour sa migraine.|antidouleur
+cough syrup|le sirop contre la toux|/si.ʁo kɔ̃.tʁə la tu/|Prends une cuillère de sirop contre la toux avant de dormir.|sirop contre la toux
+flu shot|le vaccin contre la grippe|/vak.sɛ̃ kɔ̃.tʁə la ɡʁip/|J'ai fait le vaccin contre la grippe la semaine dernière.|vaccin contre la grippe
+sick note|l'arrêt maladie|/la.ʁɛ ma.la.di/|Apportez un arrêt maladie de votre médecin.|arrêt maladie
+furnished|meublé|/mœ.ble/|Nous avons loué un appartement meublé.|meublé
+unfurnished|non meublé|/nɔ̃ mœ.ble/|La maison est non meublée.|non meublée
+contradictory|contradictoire|/kɔ̃.tʁa.dik.twaʁ/|Les deux rapports sont contradictoires.|contradictoires
+questionnaire|le questionnaire|/kɛs.tjɔ.nɛʁ/|Veuillez remplir ce questionnaire.|questionnaire
+glue gun|le pistolet à colle|/pis.tɔ.lɛ a kɔl/|Colle les décorations avec le pistolet à colle.|pistolet à colle
+social media post|la publication sur les réseaux sociaux|/py.bli.ka.sjɔ̃ syʁ le ʁe.zo sɔ.sjo/|Sa publication sur les réseaux sociaux a reçu beaucoup de « j'aime ».|publication sur les réseaux sociaux
+influencer|l'influenceur|/lɛ̃.fly.ɑ̃.sœʁ/|La marque a engagé un influenceur célèbre.|influenceur
+index card|la fiche bristol|/fiʃ bʁis.tɔl/|Écris les notes de ton exposé sur une fiche bristol.|fiche bristol
+banquet|le banquet|/bɑ̃.kɛ/|Le banquet de remise des prix commence à sept heures.|banquet
+clamp|le serre-joint|/sɛʁ.ʒwɛ̃/|Maintiens-le avec un serre-joint jusqu'à ce que la colle sèche.|serre-joint
+juicer|la centrifugeuse|/sɑ̃.tʁi.fy.ʒøz/|Je fais du jus d'orange avec une centrifugeuse.|centrifugeuse
+toaster oven|le mini-four|/mi.ni.fuʁ/|Fais chauffer le pain dans le mini-four.|mini-four
+saucepan|la casserole|/kas.ʁɔl/|Fais chauffer le lait dans une petite casserole.|casserole
+zip bag|le sachet zippé|/sa.ʃɛ zi.pe/|Garde les en-cas dans un sachet zippé.|sachet zippé
+cuff|le poignet de chemise|/pwa.ɲɛ də ʃə.miz/|Il y a une tache sur le poignet de chemise.|poignet de chemise
+hem|l'ourlet|/luʁ.lɛ/|L'ourlet de ma jupe se défait.|ourlet
+windbreaker|le coupe-vent|/kup.vɑ̃/|Mets un coupe-vent sur le bateau.|coupe-vent
+loafers|les mocassins|/mɔ.ka.sɛ̃/|Il est allé au bureau en mocassins marron.|mocassins
+hoe|la binette|/bi.nɛt/|Elle a retourné la terre avec une binette.|binette
+pruning shears|le sécateur|/se.ka.tœʁ/|Coupe les branches mortes avec le sécateur.|sécateur
+densely|densément|/dɑ̃.se.mɑ̃/|Tokyo est une ville densément peuplée.|densément
+turn signal|le clignotant|/kli.ɲɔ.tɑ̃/|Mets ton clignotant pour changer de voie.|clignotant
+gas pedal|l'accélérateur|/lak.se.le.ʁa.tœʁ/|Appuie doucement sur l'accélérateur.|accélérateur
+odometer|le compteur kilométrique|/kɔ̃.tœʁ ki.lɔ.me.tʁik/|Le compteur kilométrique indique 50 000 kilomètres.|compteur kilométrique
+cold front|le front froid|/fʁɔ̃ fʁwa/|Un front froid apportera de la pluie demain.|front froid
+scoreboard|le tableau de score|/ta.blo də skɔʁ/|Regarde le tableau de score !|tableau de score
+workbook|le cahier d'exercices|/ka.je d‿ɛɡ.zɛʁ.sis/|Fais les pages 10 à 12 du cahier d'exercices.|cahier d'exercices
+protractor|le rapporteur|/ʁa.pɔʁ.tœʁ/|Mesure l'angle avec un rapporteur.|rapporteur
+kettlebell|le kettlebell|/kɛ.tœl.bɛl/|Il s'entraîne avec un kettlebell chaque matin.|kettlebell

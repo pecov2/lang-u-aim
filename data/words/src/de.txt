@@ -7698,3 +7698,103 @@ dignity|die Würde|/ˈvʏʁdə/|Behandle jeden Kunden mit Würde.|Würde
 ambiguity|die Mehrdeutigkeit|/ˈmeːɐ̯dɔɪ̯tɪçkaɪ̯t/|Der Vertrag enthält eine gewisse Mehrdeutigkeit.|Mehrdeutigkeit
 analogy|die Analogie|/analoˈɡiː/|Er erklärte es mit einer einfachen Analogie.|Analogie
 irony|die Ironie|/iʁoˈniː/|Die Ironie ist, dass die Feuerwache abbrannte.|Ironie
+full-time|Vollzeit-|/ˈfɔlˌtsaɪ̯t/|Sie hat eine Vollzeitstelle bei einer Bank.|Vollzeitstelle
+long-term|langfristig|/ˈlaŋˌfʁɪstɪç/|Wir brauchen einen langfristigen Plan.|langfristigen
+short-term|kurzfristig|/ˈkʊʁtsˌfʁɪstɪç/|Das ist nur eine kurzfristige Lösung.|kurzfristige
+meanwhile|inzwischen|/ɪnˈtsvɪʃn̩/|Inzwischen warteten die Gäste in der Lobby.|Inzwischen
+notably|insbesondere|/ɪnsbəˈzɔndəʁə/|Die Preise stiegen, insbesondere bei frischen Lebensmitteln.|insbesondere
+substantially|erheblich|/ɛɐ̯ˈheːplɪç/|Der Umsatz ist dieses Jahr erheblich gestiegen.|erheblich
+whereas|wohingegen|/vohɪnˈɡeːɡn̩/|Er mag Tee, wohingegen seine Frau Kaffee mag.|wohingegen
+combination lock|das Zahlenschloss|/ˈtsaːlənˌʃlɔs/|Ich habe ein Zahlenschloss an den Spind gehängt.|Zahlenschloss
+nevertheless|dennoch|/ˈdɛnɔx/|Es regnete. Dennoch gingen wir hinaus.|Dennoch
+trackpad|das Trackpad|/ˈtʁɛkpɛt/|Wisch mit zwei Fingern über das Trackpad, um zu scrollen.|Trackpad
+year-round|ganzjährig|/ˈɡantsˌjɛːʁɪç/|Das Schwimmbad ist ganzjährig geöffnet.|ganzjährig
+user-friendly|benutzerfreundlich|/bəˈnʊtsɐˌfʁɔɪ̯ntlɪç/|Die neue App ist sehr benutzerfreundlich.|benutzerfreundlich
+in-house|hauseigen|/ˈhaʊ̯sˌʔaɪ̯ɡn̩/|Wir haben ein hauseigenes Designteam.|hauseigenes
+off-site|außerhalb des Firmengeländes|/ˈaʊ̯sɐhalp dɛs ˈfɪʁmənɡəˌlɛndəs/|Die Schulung findet außerhalb des Firmengeländes statt.|außerhalb des Firmengeländes
+well-attended|gut besucht|/ɡuːt bəˈzuːxt/|Das Seminar war gut besucht.|gut besucht
+attainable|erreichbar|/ɛɐ̯ˈʁaɪ̯çbaːɐ̯/|Setz dir erreichbare Ziele.|erreichbare
+elevated|erhöht|/ɛɐ̯ˈhøːt/|Der Zug fährt auf einer erhöhten Trasse.|erhöhten
+expandable|erweiterbar|/ɛɐ̯ˈvaɪ̯tɐbaːɐ̯/|Dieser Koffer ist erweiterbar.|erweiterbar
+bungee cord|der Expander|/ɛksˈpandɐ/|Befestige das Gepäck mit einem Expander.|Expander
+hacksaw|die Metallsäge|/meˈtalˌzɛːɡə/|Säg das Rohr mit einer Metallsäge ab.|Metallsäge
+imbalance|das Ungleichgewicht|/ˈʊnɡlaɪ̯çɡəˌvɪçt/|Es gibt ein Ungleichgewicht zwischen Angebot und Nachfrage.|Ungleichgewicht
+thereby|dadurch|/daˈdʊʁç/|Er trainierte hart und verbesserte dadurch sein Tempo.|dadurch
+stand out|hervorstechen|/hɛɐ̯ˈfoːɐ̯ˌʃtɛçn̩/|Ihr roter Mantel sticht in der Menge hervor.|sticht
+end up|am Ende|/am ˈɛndə/|Am Ende nahmen wir ein Taxi.|Am Ende
+speak up|lauter sprechen|/ˈlaʊ̯tɐ ˈʃpʁɛçn̩/|Bitte sprechen Sie lauter, damit alle es hören.|sprechen Sie lauter
+move up|vorverlegen|/ˈfoːɐ̯fɛɐ̯ˌleːɡn̩/|Wir haben die Sitzung auf Montag vorverlegt.|vorverlegt
+iron out|ausbügeln|/ˈaʊ̯sˌbyːɡl̩n/|Wir müssen noch ein paar Details ausbügeln.|ausbügeln
+log out|sich abmelden|/zɪç ˈapˌmɛldn̩/|Vergiss nicht, dich abzumelden.|abzumelden
+opt out|sich austragen|/zɪç ˈaʊ̯sˌtʁaːɡn̩/|Du kannst dich aus dem Newsletter austragen.|austragen
+stock up|sich eindecken|/zɪç ˈaɪ̯nˌdɛkn̩/|Wir haben uns vor dem Sturm mit Wasser eingedeckt.|eingedeckt
+clock in|einstempeln|/ˈaɪ̯nˌʃtɛmpl̩n/|Die Mitarbeiter müssen bis neun Uhr einstempeln.|einstempeln
+clock out|ausstempeln|/ˈaʊ̯sˌʃtɛmpl̩n/|Sie hat um sechs ausgestempelt.|ausgestempelt
+server|der Server|/ˈsœːɐ̯vɐ/|Der Server ist wegen Wartung nicht erreichbar.|Server
+firewall|die Firewall|/ˈfaɪ̯ɐvɔːl/|Die Firewall blockiert gefährliche Websites.|Firewall
+touchscreen|der Touchscreen|/ˈtatʃˌskʁiːn/|Tippe auf das Symbol auf dem Touchscreen.|Touchscreen
+usb cable|das USB-Kabel|/uːʔɛsˈbeːˌkaːbl̩/|Schließ die Kamera mit einem USB-Kabel an.|USB-Kabel
+wi-fi password|das WLAN-Passwort|/ˈveːlaːnˌpasvɔʁt/|Wie lautet das WLAN-Passwort?|WLAN-Passwort
+download speed|die Downloadgeschwindigkeit|/ˈdaʊ̯nloːtɡəˌʃvɪndɪçkaɪ̯t/|Die Downloadgeschwindigkeit ist heute sehr langsam.|Downloadgeschwindigkeit
+software license|die Softwarelizenz|/ˈsɔftvɛːɐ̯liˌtsɛnts/|Unsere Softwarelizenz läuft nächsten Monat ab.|Softwarelizenz
+two-step verification|die Zwei-Faktor-Bestätigung|/ˈtsvaɪ̯faktoːɐ̯bəˌʃtɛːtɪɡʊŋ/|Aktiviere die Zwei-Faktor-Bestätigung für dein Konto.|Zwei-Faktor-Bestätigung
+shared drive|das freigegebene Laufwerk|/ˈfʁaɪ̯ɡəˌɡeːbənə ˈlaʊ̯fvɛʁk/|Speichere die Datei auf dem freigegebenen Laufwerk.|freigegebenen Laufwerk
+spam folder|der Spamordner|/ˈspɛmˌʔɔʁtnɐ/|Schau in deinen Spamordner.|Spamordner
+out-of-office reply|die Abwesenheitsnotiz|/ˈapveːzn̩haɪ̯tsnoˌtiːts/|Ich bekam ihre Abwesenheitsnotiz.|Abwesenheitsnotiz
+mute button|die Stummtaste|/ˈʃtʊmˌtastə/|Drück während des Anrufs die Stummtaste.|Stummtaste
+whiteboard marker|der Whiteboardmarker|/ˈvaɪ̯tbɔːɐ̯tˌmaʁkɐ/|Der Whiteboardmarker ist ausgetrocknet.|Whiteboardmarker
+stock level|der Bestandsstand|/bəˈʃtantsˌʃtant/|Prüf jeden Freitag den Bestandsstand.|Bestandsstand
+parental leave|die Elternzeit|/ˈɛltɐnˌtsaɪ̯t/|Er nahm nach der Geburt seines Sohnes Elternzeit.|Elternzeit
+retirement plan|die betriebliche Altersvorsorge|/bəˈtʁiːplɪçə ˈaltɐsˌfoːɐ̯zɔʁɡə/|Die Firma bietet eine gute betriebliche Altersvorsorge.|betriebliche Altersvorsorge
+farewell party|die Abschiedsfeier|/ˈapʃiːtsˌfaɪ̯ɐ/|Wir haben eine Abschiedsfeier für Frau Lee gegeben.|Abschiedsfeier
+accounts payable|die Kreditorenbuchhaltung|/kʁediˈtoːʁənˌbuːxhaltʊŋ/|Schick die Rechnung an die Kreditorenbuchhaltung.|Kreditorenbuchhaltung
+net profit|der Reingewinn|/ˈʁaɪ̯nɡəˌvɪn/|Unser Reingewinn hat sich dieses Jahr verdoppelt.|Reingewinn
+bookkeeping|die Buchführung|/ˈbuːxˌfyːʁʊŋ/|Sie macht die Buchführung für einen kleinen Laden.|Buchführung
+distributor|der Vertriebspartner|/fɛɐ̯ˈtʁiːpsˌpaʁtnɐ/|Wir suchen einen Vertriebspartner in Asien.|Vertriebspartner
+cardboard box|der Pappkarton|/ˈpapkaʁˌtɔŋ/|Pack die Bücher in einen Pappkarton.|Pappkarton
+half price|halber Preis|/ˈhalbɐ pʁaɪ̯s/|Heute gibt es alle Hemden zum halben Preis.|halben Preis
+sawhorse|der Sägebock|/ˈzɛːɡəˌbɔk/|Leg das Brett auf zwei Sägeböcke.|Sägeböcke
+cash on delivery|die Nachnahme|/ˈnaːxˌnaːmə/|Sie können per Nachnahme bezahlen.|Nachnahme
+return label|das Rücksendeetikett|/ˈʁʏkzɛndəʔetiˌkɛt/|Druck das Rücksendeetikett aus und kleb es auf den Karton.|Rücksendeetikett
+return counter|der Rückgabeschalter|/ˈʁʏkɡaːbəˌʃaltɐ/|Bring den Artikel zum Rückgabeschalter.|Rückgabeschalter
+steel-toed boots|die Sicherheitsstiefel|/ˈzɪçɐhaɪ̯tsˌʃtiːfl̩/|Arbeiter müssen Sicherheitsstiefel tragen.|Sicherheitsstiefel
+sim card|die SIM-Karte|/ˈzɪmˌkaʁtə/|Ich habe am Flughafen eine SIM-Karte gekauft.|SIM-Karte
+raw materials|die Rohstoffe|/ˈʁoːˌʃtɔfə/|Der Preis der Rohstoffe ist gestiegen.|Rohstoffe
+synergy|der Synergieeffekt|/zʏnɛʁˈɡiːʔɛˌfɛkt/|Die Fusion schuf einen Synergieeffekt zwischen den Firmen.|Synergieeffekt
+nail gun|das Nagelgerät|/ˈnaːɡl̩ɡəˌʁɛːt/|Er befestigte die Bretter schnell mit einem Nagelgerät.|Nagelgerät
+federal|Bundes-|/ˈbʊndəs/|Er arbeitet für die Bundesregierung.|Bundesregierung
+local train|der Regionalzug|/ʁeɡi̯oˈnaːlˌtsuːk/|Der Regionalzug hält an jedem Bahnhof.|Regionalzug
+appointment card|die Terminkarte|/tɛʁˈmiːnˌkaʁtə/|Bringen Sie nächstes Mal Ihre Terminkarte mit.|Terminkarte
+painkiller|das Schmerzmittel|/ˈʃmɛʁtsˌmɪtl̩/|Sie nahm ein Schmerzmittel gegen die Kopfschmerzen.|Schmerzmittel
+cough syrup|der Hustensaft|/ˈhuːstn̩ˌzaft/|Nimm vor dem Schlafen einen Löffel Hustensaft.|Hustensaft
+flu shot|die Grippeimpfung|/ˈɡʁɪpəˌʔɪmpfʊŋ/|Ich habe letzte Woche die Grippeimpfung bekommen.|Grippeimpfung
+sick note|die Krankmeldung|/ˈkʁaŋkˌmɛldʊŋ/|Bring eine Krankmeldung vom Arzt mit.|Krankmeldung
+furnished|möbliert|/møˈbliːɐ̯t/|Wir haben eine möblierte Wohnung gemietet.|möblierte
+unfurnished|unmöbliert|/ˈʊnmøˌbliːɐ̯t/|Das Haus ist unmöbliert.|unmöbliert
+contradictory|widersprüchlich|/ˈviːdɐˌʃpʁʏçlɪç/|Die beiden Berichte sind widersprüchlich.|widersprüchlich
+questionnaire|der Fragebogen|/ˈfʁaːɡəˌboːɡn̩/|Bitte füllen Sie diesen Fragebogen aus.|Fragebogen
+glue gun|die Heißklebepistole|/ˈhaɪ̯sˌkleːbəpɪsˌtoːlə/|Kleb die Deko mit der Heißklebepistole fest.|Heißklebepistole
+social media post|der Social-Media-Beitrag|/ˈzoːʃl̩ˈmiːdi̯abaɪ̯ˌtʁaːk/|Ihr Social-Media-Beitrag bekam viele Likes.|Social-Media-Beitrag
+influencer|der Influencer|/ˈɪnfluənsɐ/|Die Marke engagierte einen bekannten Influencer.|Influencer
+index card|die Karteikarte|/kaʁˈtaɪ̯ˌkaʁtə/|Schreib die Stichpunkte auf eine Karteikarte.|Karteikarte
+banquet|das Bankett|/baŋˈkɛt/|Das Preisverleihungsbankett beginnt um sieben.|Preisverleihungsbankett
+clamp|die Schraubzwinge|/ˈʃʁaʊ̯pˌtsvɪŋə/|Halte es mit einer Schraubzwinge fest, bis der Leim trocken ist.|Schraubzwinge
+juicer|der Entsafter|/ɛntˈzaftɐ/|Ich mache Orangensaft mit dem Entsafter.|Entsafter
+toaster oven|der Minibackofen|/ˈmiːniˌbakʔoːfn̩/|Wärm das Brot im Minibackofen auf.|Minibackofen
+saucepan|der Stieltopf|/ˈʃtiːlˌtɔpf/|Wärm die Milch in einem kleinen Stieltopf.|Stieltopf
+zip bag|der Zippbeutel|/ˈtsɪpˌbɔɪ̯tl̩/|Bewahr die Snacks in einem Zippbeutel auf.|Zippbeutel
+cuff|die Manschette|/manˈʃɛtə/|Auf der Manschette seines Hemdes ist ein Fleck.|Manschette
+hem|der Saum|/zaʊ̯m/|Der Saum meines Rocks löst sich.|Saum
+windbreaker|die Windjacke|/ˈvɪntˌjakə/|Zieh auf dem Boot eine Windjacke an.|Windjacke
+loafers|die Slipper|/ˈslɪpɐ/|Er trug braune Slipper ins Büro.|Slipper
+hoe|die Hacke|/ˈhakə/|Sie grub die Erde mit einer Hacke um.|Hacke
+pruning shears|die Gartenschere|/ˈɡaʁtn̩ˌʃeːʁə/|Schneide die toten Äste mit der Gartenschere ab.|Gartenschere
+densely|dicht besiedelt|/dɪçt bəˈziːdl̩t/|Tokio ist eine dicht besiedelte Stadt.|dicht besiedelte
+turn signal|der Blinker|/ˈblɪŋkɐ/|Setz den Blinker, wenn du die Spur wechselst.|Blinker
+gas pedal|das Gaspedal|/ˈɡaːspeˌdaːl/|Tritt sanft aufs Gaspedal.|Gaspedal
+odometer|der Kilometerzähler|/kiloˈmeːtɐˌtsɛːlɐ/|Der Kilometerzähler zeigt 50.000 Kilometer.|Kilometerzähler
+cold front|die Kaltfront|/ˈkaltˌfʁɔnt/|Eine Kaltfront bringt morgen Regen.|Kaltfront
+scoreboard|die Anzeigetafel|/ˈanˌtsaɪ̯ɡəˌtaːfl̩/|Schau auf die Anzeigetafel!|Anzeigetafel
+workbook|das Arbeitsheft|/ˈaʁbaɪ̯tsˌhɛft/|Mach die Seiten 10 bis 12 im Arbeitsheft.|Arbeitsheft
+protractor|der Winkelmesser|/ˈvɪŋkl̩ˌmɛsɐ/|Miss den Winkel mit einem Winkelmesser.|Winkelmesser
+kettlebell|die Kettlebell|/ˈkɛtl̩bɛl/|Er trainiert jeden Morgen mit einer Kettlebell.|Kettlebell

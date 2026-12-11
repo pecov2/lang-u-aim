@@ -7698,3 +7698,103 @@ dignity|la dignidad|/diɣ.niˈðað/|Trata a cada cliente con dignidad.|dignidad
 ambiguity|la ambigüedad|/am.bi.ɣweˈðað/|El contrato tiene cierta ambigüedad.|ambigüedad
 analogy|la analogía|/a.na.loˈxi.a/|Usó una analogía sencilla para explicarlo.|analogía
 irony|la ironía|/i.ɾoˈni.a/|La ironía es que el cuartel de bomberos se quemó.|ironía
+full-time|a tiempo completo|/a ˈtjem.po komˈple.to/|Tiene un trabajo a tiempo completo en un banco.|a tiempo completo
+long-term|a largo plazo|/a ˈlaɾ.ɣo ˈpla.θo/|Necesitamos un plan a largo plazo.|a largo plazo
+short-term|a corto plazo|/a ˈkoɾ.to ˈpla.θo/|Es solo una solución a corto plazo.|a corto plazo
+meanwhile|mientras tanto|/ˈmjen.tɾas ˈtan.to/|Mientras tanto, los invitados esperaron en el vestíbulo.|Mientras tanto
+notably|en particular|/en paɾ.ti.kuˈlaɾ/|Los precios subieron, en particular los de los alimentos frescos.|en particular
+substantially|sustancialmente|/sus.tan.θjalˈmen.te/|Las ventas aumentaron sustancialmente este año.|sustancialmente
+whereas|mientras que|/ˈmjen.tɾas ke/|A él le gusta el té, mientras que a su esposa le gusta el café.|mientras que
+combination lock|el candado de combinación|/kanˈda.ðo ðe kom.bi.naˈθjon/|Puse un candado de combinación en la taquilla.|candado de combinación
+nevertheless|no obstante|/no oβsˈtan.te/|Llovía. No obstante, salimos.|No obstante
+trackpad|el panel táctil|/paˈnel ˈtak.til/|Desliza dos dedos por el panel táctil para desplazarte.|panel táctil
+year-round|todo el año|/ˈto.ðo el ˈa.ɲo/|La piscina abre todo el año.|todo el año
+user-friendly|fácil de usar|/ˈfa.θil de uˈsaɾ/|La nueva aplicación es muy fácil de usar.|fácil de usar
+in-house|propio|/ˈpɾo.pjo/|Tenemos un equipo de diseño propio.|propio
+off-site|externo|/eksˈteɾ.no/|La formación será en un lugar externo.|externo
+well-attended|concurrido|/kon.kuˈri.ðo/|El seminario estuvo muy concurrido.|concurrido
+attainable|alcanzable|/al.kanˈθa.βle/|Fíjate metas alcanzables.|alcanzables
+elevated|elevado|/e.leˈβa.ðo/|El tren circula por una vía elevada.|elevada
+expandable|expandible|/eks.panˈdi.βle/|Esta maleta es expandible.|expandible
+bungee cord|el pulpo elástico|/ˈpul.po eˈlas.ti.ko/|Sujeta el equipaje con un pulpo elástico.|pulpo elástico
+hacksaw|la sierra para metales|/ˈsje.ra ˈpa.ɾa meˈta.les/|Corta el tubo con una sierra para metales.|sierra para metales
+imbalance|el desequilibrio|/de.se.kiˈli.βɾjo/|Hay un desequilibrio entre la oferta y la demanda.|desequilibrio
+thereby|con lo cual|/kon lo kwal/|Entrenó mucho, con lo cual mejoró su velocidad.|con lo cual
+stand out|destacar|/des.taˈkaɾ/|Su abrigo rojo destaca entre la multitud.|destaca
+end up|acabar|/a.kaˈβaɾ/|Acabamos tomando un taxi.|Acabamos
+speak up|hablar más alto|/aˈβlaɾ mas ˈal.to/|Habla más alto para que todos te oigan.|Habla más alto
+move up|adelantar|/a.ðe.lanˈtaɾ/|Adelantamos la reunión al lunes.|Adelantamos
+iron out|limar|/liˈmaɾ/|Tenemos que limar algunos detalles.|limar
+log out|cerrar sesión|/θeˈraɾ seˈsjon/|No olvides cerrar sesión.|cerrar sesión
+opt out|darse de baja|/ˈdaɾ.se ðe ˈβa.xa/|Puedes darte de baja del boletín.|darte de baja
+stock up|abastecerse|/a.βas.teˈθeɾ.se/|Nos abastecimos de agua antes de la tormenta.|abastecimos
+clock in|fichar a la entrada|/fiˈtʃaɾ a la enˈtɾa.ða/|El personal debe fichar a la entrada antes de las nueve.|fichar a la entrada
+clock out|fichar a la salida|/fiˈtʃaɾ a la saˈli.ða/|Fichó a la salida a las seis.|Fichó a la salida
+server|el servidor|/seɾ.βiˈðoɾ/|El servidor está caído por mantenimiento.|servidor
+firewall|el cortafuegos|/koɾ.taˈfwe.ɣos/|El cortafuegos bloquea los sitios peligrosos.|cortafuegos
+touchscreen|la pantalla táctil|/panˈta.ʎa ˈtak.til/|Toca el icono en la pantalla táctil.|pantalla táctil
+usb cable|el cable USB|/ˈka.βle u.eseˈβe/|Conecta la cámara con un cable USB.|cable USB
+wi-fi password|la contraseña del wifi|/kon.tɾaˈse.ɲa ðel ˈwi.fi/|¿Cuál es la contraseña del wifi?|contraseña del wifi
+download speed|la velocidad de descarga|/be.lo.θiˈðað ðe ðesˈkaɾ.ɣa/|Hoy la velocidad de descarga es muy lenta.|velocidad de descarga
+software license|la licencia de software|/liˈθen.θja ðe ˈsof.weɾ/|Nuestra licencia de software vence el mes que viene.|licencia de software
+two-step verification|la verificación en dos pasos|/be.ɾi.fi.kaˈθjon en dos ˈpa.sos/|Activa la verificación en dos pasos en tu cuenta.|verificación en dos pasos
+shared drive|la unidad compartida|/u.niˈðað kom.paɾˈti.ða/|Guarda el archivo en la unidad compartida.|unidad compartida
+spam folder|la carpeta de spam|/kaɾˈpe.ta ðe esˈpam/|Revisa la carpeta de spam.|carpeta de spam
+out-of-office reply|la respuesta de fuera de la oficina|/resˈpwes.ta ðe ˈfwe.ɾa ðe la o.fiˈθi.na/|Recibí su respuesta de fuera de la oficina.|respuesta de fuera de la oficina
+mute button|el botón de silencio|/boˈton de siˈlen.θjo/|Pulsa el botón de silencio durante la llamada.|botón de silencio
+whiteboard marker|el rotulador de pizarra|/ro.tu.laˈðoɾ ðe piˈθa.ra/|El rotulador de pizarra se ha secado.|rotulador de pizarra
+stock level|el nivel de existencias|/niˈβel de ek.sisˈten.θjas/|Revisa el nivel de existencias cada viernes.|nivel de existencias
+parental leave|la baja parental|/ˈba.xa pa.ɾenˈtal/|Se tomó la baja parental cuando nació su hijo.|baja parental
+retirement plan|el plan de jubilación|/plan de xu.βi.laˈθjon/|La empresa ofrece un buen plan de jubilación.|plan de jubilación
+farewell party|la fiesta de despedida|/ˈfjes.ta ðe ðes.peˈði.ða/|Hicimos una fiesta de despedida para la Sra. Lee.|fiesta de despedida
+accounts payable|cuentas por pagar|/ˈkwen.tas poɾ paˈɣaɾ/|Envía la factura a cuentas por pagar.|cuentas por pagar
+net profit|el beneficio neto|/be.neˈfi.θjo ˈne.to/|Nuestro beneficio neto se duplicó este año.|beneficio neto
+bookkeeping|la teneduría de libros|/te.ne.ðuˈɾi.a ðe ˈli.βɾos/|Ella lleva la teneduría de libros de una tienda pequeña.|teneduría de libros
+distributor|el distribuidor|/dis.tɾi.βwiˈðoɾ/|Buscamos un distribuidor en Asia.|distribuidor
+cardboard box|la caja de cartón|/ˈka.xa ðe kaɾˈton/|Mete los libros en una caja de cartón.|caja de cartón
+half price|mitad de precio|/miˈtað ðe ˈpɾe.θjo/|Hoy todas las camisas están a mitad de precio.|mitad de precio
+sawhorse|el caballete de carpintero|/ka.βaˈʎe.te ðe kaɾ.pinˈte.ɾo/|Apoya la tabla sobre dos caballetes de carpintero.|caballetes de carpintero
+cash on delivery|el pago contra reembolso|/ˈpa.ɣo ˈkon.tɾa re.emˈbol.so/|Puede pagar contra reembolso.|contra reembolso
+return label|la etiqueta de devolución|/e.tiˈke.ta ðe ðe.βo.luˈθjon/|Imprime la etiqueta de devolución y pégala en la caja.|etiqueta de devolución
+return counter|el mostrador de devoluciones|/mos.tɾaˈðoɾ ðe ðe.βo.luˈθjo.nes/|Lleva el artículo al mostrador de devoluciones.|mostrador de devoluciones
+steel-toed boots|las botas con puntera de acero|/ˈbo.tas kon punˈte.ɾa ðe aˈθe.ɾo/|Los trabajadores deben llevar botas con puntera de acero.|botas con puntera de acero
+sim card|la tarjeta SIM|/taɾˈxe.ta sim/|Compré una tarjeta SIM en el aeropuerto.|tarjeta SIM
+raw materials|las materias primas|/maˈte.ɾjas ˈpɾi.mas/|El precio de las materias primas ha subido.|materias primas
+synergy|la sinergia|/siˈneɾ.xja/|La fusión creó sinergia entre las dos empresas.|sinergia
+nail gun|la pistola de clavos|/pisˈto.la ðe ˈkla.βos/|Fijó las tablas rápido con una pistola de clavos.|pistola de clavos
+federal|federal|/fe.ðeˈɾal/|Trabaja para el gobierno federal.|federal
+local train|el tren regional|/tɾen re.xjoˈnal/|El tren regional para en todas las estaciones.|tren regional
+appointment card|la tarjeta de citas|/taɾˈxe.ta ðe ˈθi.tas/|Traiga su tarjeta de citas la próxima vez.|tarjeta de citas
+painkiller|el analgésico|/a.nalˈxe.si.ko/|Tomó un analgésico para el dolor de cabeza.|analgésico
+cough syrup|el jarabe para la tos|/xaˈɾa.βe ˈpa.ɾa la tos/|Toma una cucharada de jarabe para la tos antes de dormir.|jarabe para la tos
+flu shot|la vacuna contra la gripe|/baˈku.na ˈkon.tɾa la ˈɣɾi.pe/|La semana pasada me puse la vacuna contra la gripe.|vacuna contra la gripe
+sick note|el justificante médico|/xus.ti.fiˈkan.te ˈme.ði.ko/|Trae un justificante médico de tu doctor.|justificante médico
+furnished|amueblado|/a.mweˈβla.ðo/|Alquilamos un piso amueblado.|amueblado
+unfurnished|sin amueblar|/sin a.mweˈβlaɾ/|La casa está sin amueblar.|sin amueblar
+contradictory|contradictorio|/kon.tɾa.ðikˈto.ɾjo/|Los dos informes son contradictorios.|contradictorios
+questionnaire|el formulario de encuesta|/foɾ.muˈla.ɾjo ðe enˈkwes.ta/|Por favor, rellene este formulario de encuesta.|formulario de encuesta
+glue gun|la pistola de silicona|/pisˈto.la ðe si.liˈko.na/|Pega los adornos con la pistola de silicona.|pistola de silicona
+social media post|la publicación en redes sociales|/pu.βli.kaˈθjon en ˈre.ðes soˈθja.les/|Su publicación en redes sociales recibió muchos «me gusta».|publicación en redes sociales
+influencer|el influencer|/inˈflwen.seɾ/|La marca contrató a un influencer famoso.|influencer
+index card|la ficha de cartulina|/ˈfi.tʃa ðe kaɾ.tuˈli.na/|Escribe las notas de la charla en una ficha de cartulina.|ficha de cartulina
+banquet|el banquete de gala|/banˈke.te ðe ˈɣa.la/|El banquete de gala de los premios empieza a las siete.|banquete de gala
+clamp|la abrazadera|/a.βɾa.θaˈðe.ɾa/|Sujétalo con una abrazadera hasta que seque el pegamento.|abrazadera
+juicer|la licuadora de jugos|/li.kwaˈðo.ɾa ðe ˈxu.ɣos/|Hago zumo de naranja con la licuadora de jugos.|licuadora de jugos
+toaster oven|el horno tostador|/ˈoɾ.no tos.taˈðoɾ/|Calienta el pan en el horno tostador.|horno tostador
+saucepan|el cazo|/ˈka.θo/|Calienta la leche en un cazo pequeño.|cazo
+zip bag|la bolsa con cierre|/ˈbol.sa kon ˈθje.re/|Guarda los snacks en una bolsa con cierre.|bolsa con cierre
+cuff|el puño de la camisa|/ˈpu.ɲo ðe la kaˈmi.sa/|Hay una mancha en el puño de la camisa.|puño de la camisa
+hem|el dobladillo|/do.βlaˈði.ʎo/|Se me está descosiendo el dobladillo de la falda.|dobladillo
+windbreaker|el cortavientos|/koɾ.taˈβjen.tos/|Ponte un cortavientos en el barco.|cortavientos
+loafers|los mocasines|/mo.kaˈsi.nes/|Fue a la oficina con unos mocasines marrones.|mocasines
+hoe|la azada|/aˈθa.ða/|Cavó la tierra con una azada.|azada
+pruning shears|las tijeras de podar|/tiˈxe.ɾas ðe poˈðaɾ/|Corta las ramas secas con las tijeras de podar.|tijeras de podar
+densely|densamente|/den.saˈmen.te/|Tokio es una ciudad densamente poblada.|densamente
+turn signal|el intermitente del coche|/in.teɾ.miˈten.te ðel ˈko.tʃe/|Pon el intermitente del coche al cambiar de carril.|intermitente del coche
+gas pedal|el acelerador|/a.θe.le.ɾaˈðoɾ/|Pisa el acelerador suavemente.|acelerador
+odometer|el cuentakilómetros|/kwen.ta.kiˈlo.me.tɾos/|El cuentakilómetros marca 50.000 kilómetros.|cuentakilómetros
+cold front|el frente frío|/ˈfɾen.te ˈfɾi.o/|Un frente frío traerá lluvia mañana.|frente frío
+scoreboard|el marcador|/maɾ.kaˈðoɾ/|¡Mira el marcador!|marcador
+workbook|el cuaderno de ejercicios|/kwaˈðeɾ.no ðe e.xeɾˈθi.θjos/|Haz las páginas 10 a 12 del cuaderno de ejercicios.|cuaderno de ejercicios
+protractor|el transportador|/tɾans.poɾ.taˈðoɾ/|Mide el ángulo con un transportador.|transportador
+kettlebell|la pesa rusa|/ˈpe.sa ˈru.sa/|Entrena con una pesa rusa cada mañana.|pesa rusa

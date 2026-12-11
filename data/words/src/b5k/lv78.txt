@@ -1,0 +1,100 @@
+full-time|3|ad
+long-term|3|ad
+short-term|3|ad
+meanwhile|4|ad
+notably|5|ad
+substantially|5|ad
+whereas|5|ad
+combination lock|4|hm
+nevertheless|5|ad
+trackpad|4|pc
+year-round|4|ad
+user-friendly|3|ad
+in-house|4|ad
+off-site|4|ad
+well-attended|4|ad
+attainable|5|ad
+elevated|5|ad
+expandable|5|ad
+bungee cord|5|hm
+hacksaw|5|hm
+imbalance|5|ab
+thereby|5|ad
+stand out|3|vb
+end up|3|vb
+speak up|3|vb
+move up|4|vb
+iron out|5|vb
+log out|3|vb
+opt out|5|vb
+stock up|4|vb
+clock in|4|vb
+clock out|4|vb
+server|3|pc
+firewall|4|pc
+touchscreen|3|pc
+usb cable|3|pc
+wi-fi password|3|pc
+download speed|4|pc
+software license|4|pc
+two-step verification|4|pc
+shared drive|4|pc
+spam folder|4|pc
+out-of-office reply|4|pc
+mute button|3|pc
+whiteboard marker|4|sc
+stock level|4|ps
+parental leave|4|ps
+retirement plan|4|ps
+farewell party|3|ps
+accounts payable|5|ps
+net profit|4|ps
+bookkeeping|5|ps
+distributor|4|ps
+cardboard box|3|ps
+half price|3|ps
+sawhorse|5|hm
+cash on delivery|4|ps
+return label|4|ps
+return counter|4|ps
+steel-toed boots|4|ps
+sim card|4|pc
+raw materials|4|ps
+synergy|5|ab
+nail gun|5|hm
+federal|5|ad
+local train|3|tr
+appointment card|4|bd
+painkiller|3|bd
+cough syrup|4|bd
+flu shot|4|bd
+sick note|4|bd
+furnished|4|hm
+unfurnished|4|hm
+contradictory|5|ad
+questionnaire|4|ab
+glue gun|5|hm
+social media post|4|pc
+influencer|4|pc
+index card|4|sc
+banquet|4|fd
+clamp|5|hm
+juicer|3|hm
+toaster oven|4|hm
+saucepan|4|hm
+zip bag|4|hm
+cuff|5|cl
+hem|5|cl
+windbreaker|4|cl
+loafers|4|cl
+hoe|5|hm
+pruning shears|4|hm
+densely|5|ad
+turn signal|4|tr
+gas pedal|4|tr
+odometer|5|tr
+cold front|5|wx
+scoreboard|3|sp
+workbook|3|sc
+protractor|5|sc
+kettlebell|4|sp

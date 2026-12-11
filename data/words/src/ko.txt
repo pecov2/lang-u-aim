@@ -7698,3 +7698,103 @@ dignity|존엄성|joneomseong|모든 고객을 존엄성 있게 대해.|존엄�
 ambiguity|모호함|mohoham|그 계약에는 모호함이 좀 있어.|모호함이
 analogy|비유|biyu|그는 쉬운 비유로 그걸 설명했어.|비유로
 irony|아이러니|aireoni|아이러니하게도 소방서가 불에 탔어.|아이러니하게도
+full-time|정규직의|jeonggyujigui|그녀는 은행에서 정규직으로 일해.|정규직으로
+long-term|장기적인|janggijeogin|우리에겐 장기적인 계획이 필요해.|장기적인
+short-term|단기적인|dangijeogin|이건 단기적인 해결책일 뿐이야.|단기적인
+meanwhile|그동안|geudongan|그동안 손님들은 로비에서 기다렸어.|그동안
+notably|그중에서도|geujungeseodo|물가가 올랐어, 그중에서도 신선식품이.|그중에서도
+substantially|대폭|daepok|올해 매출이 대폭 늘었어.|대폭
+whereas|반면에|banmyeone|그는 차를 좋아하는 반면에 아내는 커피를 좋아해.|반면에
+combination lock|번호 자물쇠|beonho jamulsoe|사물함에 번호 자물쇠를 채웠어.|번호 자물쇠를
+nevertheless|그럼에도 불구하고|geureomedo bulguhago|비가 왔어. 그럼에도 불구하고 우리는 나갔어.|그럼에도 불구하고
+trackpad|트랙패드|teuraekpaedeu|두 손가락으로 트랙패드를 밀어 스크롤해.|트랙패드를
+year-round|연중 내내|yeonjung naenae|그 수영장은 연중 내내 열려 있어.|연중 내내
+user-friendly|사용하기 쉬운|sayonghagi swiun|새 앱은 아주 사용하기 쉬워.|사용하기 쉬워
+in-house|사내의|sanaeui|우리 회사엔 사내 디자인팀이 있어.|사내
+off-site|외부의|oebuui|연수는 외부 장소에서 열려.|외부
+well-attended|참석자가 많은|chamseokjaga maneun|그 세미나는 참석자가 많았어.|참석자가 많았어
+attainable|달성 가능한|dalseong ganeunghan|달성 가능한 목표를 세워.|달성 가능한
+elevated|고가의|gogaui|그 전철은 고가 선로를 달려.|고가
+expandable|확장 가능한|hwakjang ganeunghan|이 여행 가방은 확장 가능해.|확장 가능해
+bungee cord|고무 고정줄|gomu gojeongjul|고무 고정줄로 짐을 묶어.|고무 고정줄로
+hacksaw|쇠톱|soetop|쇠톱으로 파이프를 잘라.|쇠톱으로
+imbalance|불균형|bulgyunhyeong|수요와 공급 사이에 불균형이 있어.|불균형이
+thereby|그로써|geurosseo|그는 열심히 훈련했고, 그로써 속도를 높였어.|그로써
+stand out|눈에 띄다|nune ttwida|그녀의 빨간 코트는 사람들 속에서 눈에 띄어.|눈에 띄어
+end up|결국 ~하게 되다|gyeolguk hage doeda|우리는 결국 택시를 타게 됐어.|결국
+speak up|크게 말하다|keuge malhada|모두 들을 수 있게 크게 말해 주세요.|크게 말해
+move up|일정을 앞당기다|iljeongeul apdanggida|회의 일정을 월요일로 앞당겼어.|일정을 월요일로 앞당겼어
+iron out|조율하다|joyulhada|몇 가지 세부 사항을 조율해야 해.|조율해야
+log out|로그아웃하다|rogeuautada|로그아웃하는 거 잊지 마.|로그아웃하는
+opt out|수신을 거부하다|susineul geobuhada|뉴스레터 수신을 거부할 수 있어.|수신을 거부할
+stock up|사재기하다|sajaegihada|폭풍 전에 물을 사재기했어.|사재기했어
+clock in|출근 기록을 하다|chulgeun girogeul hada|직원은 9시까지 출근 기록을 해야 해.|출근 기록을
+clock out|퇴근 기록을 하다|toegeun girogeul hada|그녀는 6시에 퇴근 기록을 했어.|퇴근 기록을
+server|서버|seobeo|서버가 점검 때문에 멈춰 있어.|서버가
+firewall|방화벽|banghwabyeok|방화벽이 위험한 사이트를 막아.|방화벽이
+touchscreen|터치스크린|teochiseukeurin|터치스크린의 아이콘을 눌러.|터치스크린의
+usb cable|USB 케이블|yu-eseubi keibeul|USB 케이블로 카메라를 연결해.|USB 케이블로
+wi-fi password|와이파이 비밀번호|waipai bimilbeonho|와이파이 비밀번호가 뭐예요?|와이파이 비밀번호가
+download speed|다운로드 속도|daunrodeu sokdo|오늘은 다운로드 속도가 아주 느려.|다운로드 속도가
+software license|소프트웨어 라이선스|sopeuteuweeo raiseonseu|우리 소프트웨어 라이선스가 다음 달에 만료돼.|소프트웨어 라이선스가
+two-step verification|2단계 인증|idangye injeung|계정에 2단계 인증을 켜.|2단계 인증을
+shared drive|공유 드라이브|gongyu deuraibeu|파일을 공유 드라이브에 저장해.|공유 드라이브에
+spam folder|스팸 메일함|seupaem meilham|스팸 메일함을 확인해.|스팸 메일함을
+out-of-office reply|부재중 자동 회신|bujaejung jadong hoesin|그녀에게서 부재중 자동 회신이 왔어.|부재중 자동 회신이
+mute button|음소거 버튼|eumsogeo beoteun|통화 중엔 음소거 버튼을 눌러.|음소거 버튼을
+whiteboard marker|화이트보드 마커|hwaiteubodeu makeo|화이트보드 마커가 다 말랐어.|화이트보드 마커가
+stock level|재고 수준|jaego sujun|매주 금요일에 재고 수준을 확인해.|재고 수준을
+parental leave|육아 휴직|yuga hyujik|그는 아들이 태어난 뒤 육아 휴직을 썼어.|육아 휴직을
+retirement plan|퇴직 연금 제도|toejik yeongeum jedo|그 회사는 좋은 퇴직 연금 제도를 제공해.|퇴직 연금 제도를
+farewell party|송별회|songbyeolhoe|리 씨의 송별회를 열었어.|송별회를
+accounts payable|지급 담당 부서|jigeup damdang buseo|청구서는 지급 담당 부서로 보내.|지급 담당 부서로
+net profit|순이익|suniik|올해 순이익이 두 배가 됐어.|순이익이
+bookkeeping|장부 정리|jangbu jeongni|그녀는 작은 가게의 장부 정리를 해.|장부 정리를
+distributor|유통업체|yutongeopche|우리는 아시아 유통업체를 찾고 있어.|유통업체를
+cardboard box|골판지 상자|golpanji sangja|책을 골판지 상자에 넣어.|골판지 상자에
+half price|반값|bangap|오늘 셔츠가 전부 반값이야.|반값이야
+sawhorse|작업대 받침|jageopdae batchim|판자를 작업대 받침 두 개 위에 올려.|작업대 받침
+cash on delivery|착불 결제|chakbul gyeolje|착불 결제로 지불할 수 있어요.|착불 결제로
+return label|반품 라벨|banpum rabel|반품 라벨을 인쇄해서 상자에 붙여.|반품 라벨을
+return counter|반품 창구|banpum changgu|물건을 반품 창구로 가져가.|반품 창구로
+steel-toed boots|안전화|anjeonhwa|작업자는 안전화를 신어야 해.|안전화를
+sim card|유심 카드|yusim kadeu|공항에서 유심 카드를 샀어.|유심 카드를
+raw materials|원자재|wonjajae|원자재 가격이 올랐어.|원자재
+synergy|시너지|sineoji|합병으로 두 회사에 시너지가 생겼어.|시너지가
+nail gun|타정기|tajeonggi|타정기로 판자를 빨리 고정했어.|타정기로
+federal|연방의|yeonbangui|그는 연방 정부에서 일해.|연방
+local train|완행열차|wanhaengnyeolcha|완행열차는 모든 역에 서.|완행열차는
+appointment card|진료 카드|jillyo kadeu|다음에 진료 카드를 가져오세요.|진료 카드를
+painkiller|진통제|jintongje|그녀는 두통 때문에 진통제를 먹었어.|진통제를
+cough syrup|기침 시럽|gichim sireop|자기 전에 기침 시럽을 한 숟갈 먹어.|기침 시럽을
+flu shot|독감 예방 주사|dokgam yebang jusa|지난주에 독감 예방 주사를 맞았어.|독감 예방 주사를
+sick note|진단서|jindanseo|의사의 진단서를 가져오세요.|진단서를
+furnished|가구가 딸린|gaguga ttallin|우리는 가구가 딸린 아파트를 빌렸어.|가구가 딸린
+unfurnished|가구가 없는|gaguga eomneun|그 집은 가구가 없어.|가구가 없어
+contradictory|모순된|mosundoen|두 보고서는 서로 모순돼.|모순돼
+questionnaire|설문지|seolmunji|이 설문지를 작성해 주세요.|설문지를
+glue gun|글루건|geulleugeon|글루건으로 장식을 붙여.|글루건으로
+social media post|SNS 게시물|eseuenseu gesimul|그녀의 SNS 게시물이 '좋아요'를 많이 받았어.|SNS 게시물이
+influencer|인플루언서|inpeulluеonseo|그 브랜드는 유명한 인플루언서를 기용했어.|인플루언서를
+index card|색인 카드|saegin kadeu|발표 메모를 색인 카드에 써.|색인 카드에
+banquet|연회|yeonhoe|시상 연회는 7시에 시작해.|연회는
+clamp|클램프|keullaempeu|풀이 마를 때까지 클램프로 고정해.|클램프로
+juicer|착즙기|chakjeupgi|착즙기로 오렌지 주스를 만들어.|착즙기로
+toaster oven|오븐 토스터|obeun toseuteo|빵을 오븐 토스터에 데워.|오븐 토스터에
+saucepan|편수 냄비|pyeonsu naembi|작은 편수 냄비에 우유를 데워.|편수 냄비에
+zip bag|지퍼백|jipeobaek|간식은 지퍼백에 넣어 둬.|지퍼백에
+cuff|소맷부리|somaetburi|그의 셔츠 소맷부리에 얼룩이 있어.|소맷부리에
+hem|단|dan|내 치마 단이 풀리고 있어.|단이
+windbreaker|바람막이|barammagi|배에서는 바람막이를 입어.|바람막이를
+loafers|로퍼|ropeo|그는 갈색 로퍼를 신고 출근했어.|로퍼를
+hoe|괭이|gwaengi|그녀는 괭이로 흙을 팠어.|괭이로
+pruning shears|전지가위|jeonjigawi|마른 가지를 전지가위로 잘라.|전지가위로
+densely|빽빽하게|ppaekppaekage|도쿄는 인구가 빽빽하게 밀집한 도시야.|빽빽하게
+turn signal|방향 지시등|banghyang jisideung|차선을 바꿀 땐 방향 지시등을 켜.|방향 지시등을
+gas pedal|가속 페달|gasok pedal|가속 페달을 살살 밟아.|가속 페달을
+odometer|주행 거리계|juhaeng georigye|주행 거리계가 5만 킬로미터를 가리켜.|주행 거리계가
+cold front|한랭 전선|hallaeng jeonseon|한랭 전선 때문에 내일 비가 와.|한랭 전선
+scoreboard|전광판|jeongwangpan|전광판 좀 봐!|전광판
+workbook|문제집|munjejip|문제집 10~12쪽을 풀어.|문제집
+protractor|각도기|gakdogi|각도기로 각도를 재.|각도기로
+kettlebell|케틀벨|keteulbel|그는 매일 아침 케틀벨로 운동해.|케틀벨로

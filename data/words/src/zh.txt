@@ -7698,3 +7698,103 @@ dignity|尊严|zūnyán|要尊重每位顾客的尊严。|尊严
 ambiguity|含糊之处|hánhu zhī chù|那份合同有些含糊之处。|含糊之处
 analogy|类比|lèibǐ|他用一个简单的类比来解释。|类比
 irony|讽刺|fěngcì|讽刺的是，消防站被烧毁了。|讽刺
+full-time|全职的|quánzhí de|她在银行有一份全职工作。|全职
+long-term|长远的|chángyuǎn de|我们需要一个长远的计划。|长远
+short-term|短期的|duǎnqī de|这只是一个短期的解决办法。|短期
+meanwhile|与此同时|yǔ cǐ tóngshí|与此同时，客人们在大厅等候。|与此同时
+notably|尤其|yóuqí|物价上涨了，尤其是生鲜食品。|尤其
+substantially|大幅度地|dà fúdù de|今年销售额大幅度地增长了。|大幅度
+whereas|而|ér|他喜欢茶，而他的妻子喜欢咖啡。|而
+combination lock|密码锁|mìmǎsuǒ|我给储物柜装了密码锁。|密码锁
+nevertheless|尽管如此|jǐnguǎn rúcǐ|下着雨。尽管如此，我们还是出去了。|尽管如此
+trackpad|触控板|chùkòngbǎn|用两根手指在触控板上滑动来滚动。|触控板
+year-round|全年|quánnián|那个游泳池全年开放。|全年
+user-friendly|易于使用的|yìyú shǐyòng de|新应用非常易于使用。|易于使用
+in-house|公司内部的|gōngsī nèibù de|我们有公司内部的设计团队。|公司内部
+off-site|场外的|chǎngwài de|培训将在场外地点举行。|场外
+well-attended|出席人数多的|chūxí rénshù duō de|那场研讨会出席人数很多。|出席人数很多
+attainable|可实现的|kě shíxiàn de|要设定可实现的目标。|可实现
+elevated|高架的|gāojià de|那列电车在高架轨道上行驶。|高架
+expandable|可扩展的|kě kuòzhǎn de|这个行李箱是可扩展的。|可扩展
+bungee cord|弹力绳|tánlìshéng|用弹力绳把行李固定好。|弹力绳
+hacksaw|钢锯|gāngjù|用钢锯把管子锯断。|钢锯
+imbalance|失衡|shīhéng|供需之间存在失衡。|失衡
+thereby|从而|cóng'ér|他刻苦训练，从而提高了速度。|从而
+stand out|显眼|xiǎnyǎn|她的红大衣在人群中很显眼。|显眼
+end up|最终|zuìzhōng|我们最终坐了出租车。|最终
+speak up|大声点说|dàshēng diǎn shuō|请大声点说，让大家都能听见。|大声点说
+move up|提前|tíqián|我们把会议提前到了星期一。|提前
+iron out|解决|jiějué|我们需要解决几个细节问题。|解决
+log out|退出登录|tuìchū dēnglù|别忘了退出登录。|退出登录
+opt out|选择退出|xuǎnzé tuìchū|你可以选择退出新闻简报。|选择退出
+stock up|囤货|túnhuò|暴风雨来之前我们囤了水。|囤了水
+clock in|打卡上班|dǎkǎ shàngbān|员工必须在九点前打卡上班。|打卡上班
+clock out|打卡下班|dǎkǎ xiàbān|她六点打卡下班。|打卡下班
+server|服务器|fúwùqì|服务器因维护而停机。|服务器
+firewall|防火墙|fánghuǒqiáng|防火墙会拦截危险网站。|防火墙
+touchscreen|触摸屏|chùmōpíng|点一下触摸屏上的图标。|触摸屏
+usb cable|USB数据线|USB shùjùxiàn|用USB数据线连接相机。|USB数据线
+wi-fi password|Wi-Fi密码|Wi-Fi mìmǎ|Wi-Fi密码是多少？|Wi-Fi密码
+download speed|下载速度|xiàzài sùdù|今天下载速度很慢。|下载速度
+software license|软件许可证|ruǎnjiàn xǔkězhèng|我们的软件许可证下个月到期。|软件许可证
+two-step verification|两步验证|liǎng bù yànzhèng|为你的账户开启两步验证。|两步验证
+shared drive|共享盘|gòngxiǎngpán|把文件保存到共享盘。|共享盘
+spam folder|垃圾邮件文件夹|lājī yóujiàn wénjiànjiā|检查一下你的垃圾邮件文件夹。|垃圾邮件文件夹
+out-of-office reply|外出自动回复|wàichū zìdòng huífù|我收到了她的外出自动回复。|外出自动回复
+mute button|静音键|jìngyīnjiàn|通话时按静音键。|静音键
+whiteboard marker|白板笔|báibǎnbǐ|白板笔没水了。|白板笔
+stock level|库存水平|kùcún shuǐpíng|每周五检查一下库存水平。|库存水平
+parental leave|育儿假|yù'érjià|儿子出生后，他休了育儿假。|育儿假
+retirement plan|退休金计划|tuìxiūjīn jìhuà|那家公司提供很好的退休金计划。|退休金计划
+farewell party|欢送会|huānsònghuì|我们为李女士开了欢送会。|欢送会
+accounts payable|应付账款部|yìngfù zhàngkuǎn bù|把发票寄给应付账款部。|应付账款部
+net profit|净利润|jìnglìrùn|今年净利润翻了一番。|净利润
+bookkeeping|记账|jìzhàng|她给一家小店记账。|记账
+distributor|经销商|jīngxiāoshāng|我们正在寻找亚洲的经销商。|经销商
+cardboard box|纸箱|zhǐxiāng|把书装进纸箱。|纸箱
+half price|半价|bànjià|今天所有衬衫半价。|半价
+sawhorse|锯木架|jùmùjià|把木板放在两个锯木架上。|锯木架
+cash on delivery|货到付款|huò dào fùkuǎn|可以货到付款。|货到付款
+return label|退货标签|tuìhuò biāoqiān|打印退货标签并贴在箱子上。|退货标签
+return counter|退货柜台|tuìhuò guìtái|把商品拿到退货柜台。|退货柜台
+steel-toed boots|钢头靴|gāngtóuxuē|工人必须穿钢头靴。|钢头靴
+sim card|SIM卡|SIM kǎ|我在机场买了一张SIM卡。|SIM卡
+raw materials|原材料|yuáncáiliào|原材料价格上涨了。|原材料
+synergy|协同效应|xiétóng xiàoyìng|合并为两家公司带来了协同效应。|协同效应
+nail gun|射钉枪|shèdīngqiāng|他用射钉枪很快把木板钉好了。|射钉枪
+federal|联邦的|liánbāng de|他在联邦政府工作。|联邦
+local train|慢车|mànchē|慢车每站都停。|慢车
+appointment card|挂号卡|guàhàokǎ|下次请带上挂号卡。|挂号卡
+painkiller|止痛药|zhǐtòngyào|她因为头疼吃了止痛药。|止痛药
+cough syrup|止咳糖浆|zhǐké tángjiāng|睡前喝一勺止咳糖浆。|止咳糖浆
+flu shot|流感疫苗|liúgǎn yìmiáo|我上周打了流感疫苗。|流感疫苗
+sick note|病假条|bìngjiàtiáo|请带医生开的病假条来。|病假条
+furnished|带家具的|dài jiājù de|我们租了一套带家具的公寓。|带家具
+unfurnished|不带家具的|bù dài jiājù de|那所房子不带家具。|不带家具
+contradictory|矛盾的|máodùn de|两份报告相互矛盾。|矛盾
+questionnaire|调查问卷|diàochá wènjuàn|请填写这份调查问卷。|调查问卷
+glue gun|热熔胶枪|rèróngjiāoqiāng|用热熔胶枪粘装饰品。|热熔胶枪
+social media post|社交媒体帖子|shèjiāo méitǐ tiězi|她的社交媒体帖子收到了很多赞。|社交媒体帖子
+influencer|网红|wǎnghóng|那个品牌请了一位有名的网红。|网红
+index card|索引卡|suǒyǐnkǎ|把演讲要点写在索引卡上。|索引卡
+banquet|宴会|yànhuì|颁奖宴会七点开始。|宴会
+clamp|夹钳|jiāqián|用夹钳固定，直到胶水干透。|夹钳
+juicer|榨汁机|zhàzhījī|我用榨汁机做橙汁。|榨汁机
+toaster oven|小烤箱|xiǎo kǎoxiāng|把面包放进小烤箱里热一下。|小烤箱
+saucepan|单柄锅|dānbǐngguō|用小单柄锅热牛奶。|单柄锅
+zip bag|密封袋|mìfēngdài|把零食放进密封袋里。|密封袋
+cuff|袖口|xiùkǒu|他衬衫的袖口上有污渍。|袖口
+hem|下摆|xiàbǎi|我裙子的下摆开线了。|下摆
+windbreaker|防风夹克|fángfēng jiākè|在船上穿防风夹克。|防风夹克
+loafers|乐福鞋|lèfúxié|他穿着棕色乐福鞋去上班。|乐福鞋
+hoe|锄头|chútou|她用锄头挖土。|锄头
+pruning shears|修枝剪|xiūzhījiǎn|用修枝剪剪掉枯枝。|修枝剪
+densely|稠密地|chóumì de|东京是人口稠密的城市。|稠密
+turn signal|转向灯|zhuǎnxiàngdēng|变道时打转向灯。|转向灯
+gas pedal|油门|yóumén|轻轻踩油门。|油门
+odometer|里程表|lǐchéngbiǎo|里程表显示五万公里。|里程表
+cold front|冷锋|lěngfēng|冷锋明天会带来降雨。|冷锋
+scoreboard|记分牌|jìfēnpái|看记分牌！|记分牌
+workbook|练习册|liànxícè|做练习册第十到十二页。|练习册
+protractor|量角器|liángjiǎoqì|用量角器量角度。|量角器
+kettlebell|壶铃|húlíng|他每天早上用壶铃锻炼。|壶铃

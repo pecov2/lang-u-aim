@@ -7698,3 +7698,103 @@ dignity|la dignità|/diɲɲiˈta/|Tratta ogni cliente con dignità.|dignità
 ambiguity|l'ambiguità|/lambiɡuiˈta/|Il contratto presenta una certa ambiguità.|ambiguità
 analogy|l'analogia|/lanaloˈdʒiːa/|Ha usato una semplice analogia per spiegarlo.|analogia
 irony|l'ironia|/liroˈniːa/|L'ironia è che la caserma dei pompieri è bruciata.|ironia
+full-time|a tempo pieno|/a ˈtɛmpo ˈpjɛːno/|Ha un lavoro a tempo pieno in banca.|a tempo pieno
+long-term|a lungo termine|/a ˈluŋɡo ˈtɛrmine/|Ci serve un piano a lungo termine.|a lungo termine
+short-term|a breve termine|/a ˈbrɛːve ˈtɛrmine/|È solo una soluzione a breve termine.|a breve termine
+meanwhile|nel frattempo|/nel fratˈtɛmpo/|Nel frattempo, gli ospiti aspettavano nella hall.|Nel frattempo
+notably|in particolare|/in partikoˈlaːre/|I prezzi sono saliti, in particolare quelli dei prodotti freschi.|in particolare
+substantially|sostanzialmente|/sostantsjalˈmente/|Le vendite sono aumentate sostanzialmente quest'anno.|sostanzialmente
+whereas|mentre invece|/ˈmentre inˈveːtʃe/|A lui piace il tè, mentre invece la moglie preferisce il caffè.|mentre invece
+combination lock|il lucchetto a combinazione|/lukˈketto a kombinatˈtsjoːne/|Ho messo un lucchetto a combinazione all'armadietto.|lucchetto a combinazione
+nevertheless|ciononostante|/tʃononosˈtante/|Pioveva. Ciononostante, siamo usciti.|Ciononostante
+trackpad|il trackpad|/ˈtrɛkpɛd/|Scorri con due dita sul trackpad.|trackpad
+year-round|tutto l'anno|/ˈtutto ˈlanno/|La piscina è aperta tutto l'anno.|tutto l'anno
+user-friendly|facile da usare|/ˈfaːtʃile da uˈzaːre/|La nuova app è molto facile da usare.|facile da usare
+in-house|interno all'azienda|/inˈtɛrno alladdzjenˈdaːa/|Abbiamo un team di design interno all'azienda.|interno all'azienda
+off-site|fuori sede|/ˈfwɔːri ˈsɛːde/|La formazione si terrà fuori sede.|fuori sede
+well-attended|molto partecipato|/ˈmolto parteˈtʃipaːto/|Il seminario è stato molto partecipato.|molto partecipato
+attainable|raggiungibile|/raddʒunˈdʒiːbile/|Fissa obiettivi raggiungibili.|raggiungibili
+elevated|sopraelevato|/sopraeleˈvaːto/|Il treno corre su un binario sopraelevato.|sopraelevato
+expandable|espandibile|/espanˈdiːbile/|Questa valigia è espandibile.|espandibile
+bungee cord|il ragno elastico|/ˈraɲɲo eˈlastiko/|Fissa i bagagli con un ragno elastico.|ragno elastico
+hacksaw|il seghetto per metalli|/seˈɡetto per meˈtalli/|Taglia il tubo con un seghetto per metalli.|seghetto per metalli
+imbalance|lo squilibrio|/skwiˈliːbrjo/|C'è uno squilibrio tra domanda e offerta.|squilibrio
+thereby|in tal modo|/in tal ˈmɔːdo/|Si è allenato molto, migliorando in tal modo la velocità.|in tal modo
+stand out|spiccare|/spikˈkaːre/|Il suo cappotto rosso spicca tra la folla.|spicca
+end up|finire per|/fiˈniːre per/|Abbiamo finito per prendere un taxi.|finito per
+speak up|parlare più forte|/parˈlaːre pju ˈfɔrte/|Parla più forte, così ti sentono tutti.|Parla più forte
+move up|anticipare|/antitʃiˈpaːre/|Abbiamo anticipato la riunione a lunedì.|anticipato
+iron out|appianare|/appjaˈnaːre/|Dobbiamo appianare alcuni dettagli.|appianare
+log out|disconnettersi|/diskonˈnɛttersi/|Non dimenticare di disconnetterti.|disconnetterti
+opt out|disiscriversi|/diziˈskriːversi/|Puoi disiscriverti dalla newsletter.|disiscriverti
+stock up|fare scorta|/ˈfaːre ˈskɔrta/|Abbiamo fatto scorta d'acqua prima della tempesta.|fatto scorta
+clock in|timbrare l'entrata|/timˈbraːre lenˈtraːta/|Il personale deve timbrare l'entrata entro le nove.|timbrare l'entrata
+clock out|timbrare l'uscita|/timˈbraːre luʃˈʃiːta/|Ha timbrato l'uscita alle sei.|timbrato l'uscita
+server|il server|/ˈsɛrver/|Il server è fermo per manutenzione.|server
+firewall|il firewall|/ˈfaierwol/|Il firewall blocca i siti pericolosi.|firewall
+touchscreen|il touchscreen|/tatʃˈskriːn/|Tocca l'icona sul touchscreen.|touchscreen
+usb cable|il cavo USB|/ˈkaːvo uˈɛsse ˈbi/|Collega la fotocamera con un cavo USB.|cavo USB
+wi-fi password|la password del wi-fi|/ˈpasswɔrd del ˈwaifai/|Qual è la password del wi-fi?|password del wi-fi
+download speed|la velocità di download|/velotʃiˈta di ˈdaunlod/|Oggi la velocità di download è molto bassa.|velocità di download
+software license|la licenza software|/liˈtʃɛntsa ˈsɔftwer/|La nostra licenza software scade il mese prossimo.|licenza software
+two-step verification|la verifica in due passaggi|/veˈriːfika in ˈduːe pasˈsaddʒi/|Attiva la verifica in due passaggi sull'account.|verifica in due passaggi
+shared drive|l'unità condivisa|/luniˈta kondiˈviːza/|Salva il file nell'unità condivisa.|unità condivisa
+spam folder|la cartella spam|/karˈtɛlla spam/|Controlla la cartella spam.|cartella spam
+out-of-office reply|la risposta automatica di assenza|/risˈposta autoˈmaːtika di asˈsɛntsa/|Ho ricevuto la sua risposta automatica di assenza.|risposta automatica di assenza
+mute button|il tasto muto|/ˈtasto ˈmuːto/|Premi il tasto muto durante la chiamata.|tasto muto
+whiteboard marker|il pennarello per lavagna|/pennaˈrɛllo per laˈvaɲɲa/|Il pennarello per lavagna si è seccato.|pennarello per lavagna
+stock level|il livello delle scorte|/liˈvɛllo delle ˈskɔrte/|Controlla il livello delle scorte ogni venerdì.|livello delle scorte
+parental leave|il congedo parentale|/konˈdʒɛːdo parenˈtaːle/|Ha preso il congedo parentale alla nascita del figlio.|congedo parentale
+retirement plan|il piano pensionistico|/ˈpjaːno pensjoˈnistiko/|L'azienda offre un buon piano pensionistico.|piano pensionistico
+farewell party|la festa d'addio|/ˈfɛsta dadˈdiːo/|Abbiamo fatto una festa d'addio per la signora Lee.|festa d'addio
+accounts payable|la contabilità fornitori|/kontabiliˈta forniˈtoːri/|Manda la fattura alla contabilità fornitori.|contabilità fornitori
+net profit|l'utile netto|/ˈluːtile ˈnetto/|Il nostro utile netto è raddoppiato quest'anno.|utile netto
+bookkeeping|la tenuta dei libri contabili|/teˈnuːta dei ˈliːbri konˈtaːbili/|Si occupa della tenuta dei libri contabili di un piccolo negozio.|tenuta dei libri contabili
+distributor|il distributore|/distribuˈtoːre/|Cerchiamo un distributore in Asia.|distributore
+cardboard box|lo scatolone|/skatoˈloːne/|Metti i libri in uno scatolone.|scatolone
+half price|metà prezzo|/meˈta ˈprɛttso/|Oggi tutte le camicie sono a metà prezzo.|metà prezzo
+sawhorse|il cavalletto da lavoro|/kavalˈletto da laˈvoːro/|Appoggia l'asse su due cavalletti da lavoro.|cavalletti da lavoro
+cash on delivery|il pagamento in contrassegno|/paɡaˈmento in kontrasˈseɲɲo/|Può pagare con il pagamento in contrassegno.|pagamento in contrassegno
+return label|l'etichetta di reso|/letiˈketta di ˈreːzo/|Stampa l'etichetta di reso e attaccala alla scatola.|etichetta di reso
+return counter|il banco resi|/ˈbaŋko ˈreːzi/|Porta l'articolo al banco resi.|banco resi
+steel-toed boots|gli scarponi antinfortunistici|/skarˈpoːni antinfortuˈnistitʃi/|Gli operai devono indossare scarponi antinfortunistici.|scarponi antinfortunistici
+sim card|la scheda SIM|/ˈskɛːda sim/|Ho comprato una scheda SIM all'aeroporto.|scheda SIM
+raw materials|le materie prime|/maˈtɛːrje ˈpriːme/|Il prezzo delle materie prime è salito.|materie prime
+synergy|la sinergia|/siˈnɛrdʒa/|La fusione ha creato sinergia tra le due aziende.|sinergia
+nail gun|la sparachiodi|/sparaˈkjɔːdi/|Ha fissato le assi in fretta con la sparachiodi.|sparachiodi
+federal|federale|/fedeˈraːle/|Lavora per il governo federale.|federale
+local train|il treno locale|/ˈtrɛːno loˈkaːle/|Il treno locale ferma in tutte le stazioni.|treno locale
+appointment card|il tesserino degli appuntamenti|/tesseˈriːno deʎʎi appuntaˈmenti/|La prossima volta porti il tesserino degli appuntamenti.|tesserino degli appuntamenti
+painkiller|l'antidolorifico|/lantidoloˈriːfiko/|Ha preso un antidolorifico per il mal di testa.|antidolorifico
+cough syrup|lo sciroppo per la tosse|/ʃiˈrɔppo per la ˈtosse/|Prendi un cucchiaio di sciroppo per la tosse prima di dormire.|sciroppo per la tosse
+flu shot|il vaccino antinfluenzale|/vatˈtʃiːno antinfluenˈtsaːle/|La settimana scorsa ho fatto il vaccino antinfluenzale.|vaccino antinfluenzale
+sick note|il certificato di malattia|/tʃertifiˈkaːto di malatˈtiːa/|Porta un certificato di malattia del medico.|certificato di malattia
+furnished|arredato|/arreˈdaːto/|Abbiamo affittato un appartamento arredato.|arredato
+unfurnished|non arredato|/non arreˈdaːto/|La casa è non arredata.|non arredata
+contradictory|contraddittorio|/kontradditˈtɔːrjo/|I due rapporti sono contraddittori.|contraddittori
+questionnaire|il questionario|/kwestjoˈnaːrjo/|Compili questo questionario, per favore.|questionario
+glue gun|la pistola per colla a caldo|/pisˈtɔːla per ˈkɔlla a ˈkaldo/|Incolla le decorazioni con la pistola per colla a caldo.|pistola per colla a caldo
+social media post|il post sui social|/pɔst ˈsuːi ˈsɔʃal/|Il suo post sui social ha ricevuto molti like.|post sui social
+influencer|l'influencer|/ˈinfluenser/|Il marchio ha ingaggiato un influencer famoso.|influencer
+index card|la scheda|/ˈskɛːda/|Scrivi gli appunti del discorso su una scheda.|scheda
+banquet|il banchetto di gala|/baŋˈketto di ˈɡaːla/|Il banchetto di gala delle premiazioni inizia alle sette.|banchetto di gala
+clamp|il morsetto|/morˈsetto/|Tienilo fermo con un morsetto finché la colla asciuga.|morsetto
+juicer|la centrifuga|/tʃenˈtriːfuɡa/|Faccio la spremuta d'arancia con la centrifuga.|centrifuga
+toaster oven|il fornetto elettrico|/forˈnetto eˈlɛttriko/|Scalda il pane nel fornetto elettrico.|fornetto elettrico
+saucepan|il pentolino|/pentoˈliːno/|Scalda il latte in un pentolino.|pentolino
+zip bag|il sacchetto con zip|/sakˈketto kon dzip/|Tieni gli snack in un sacchetto con zip.|sacchetto con zip
+cuff|il polsino della camicia|/polˈsiːno ˈdella kaˈmiːtʃa/|C'è una macchia sul polsino della camicia.|polsino della camicia
+hem|l'orlo|/ˈlorlo/|L'orlo della mia gonna si sta scucendo.|orlo
+windbreaker|la giacca a vento|/ˈdʒakka a ˈvɛnto/|Metti una giacca a vento sulla barca.|giacca a vento
+loafers|i mocassini|/mokasˈsiːni/|È andato in ufficio con mocassini marroni.|mocassini
+hoe|la zappa|/ˈtsappa/|Ha scavato la terra con una zappa.|zappa
+pruning shears|le cesoie da giardino|/tʃeˈzoːje da dʒarˈdiːno/|Taglia i rami secchi con le cesoie da giardino.|cesoie da giardino
+densely|densamente|/densaˈmente/|Tokyo è una città densamente popolata.|densamente
+turn signal|l'indicatore di direzione|/lindikaˈtoːre di diretˈtsjoːne/|Usa l'indicatore di direzione quando cambi corsia.|indicatore di direzione
+gas pedal|l'acceleratore|/lattʃeleraˈtoːre/|Premi piano l'acceleratore.|acceleratore
+odometer|il contachilometri|/kontakiˈlɔːmetri/|Il contachilometri segna 50.000 chilometri.|contachilometri
+cold front|il fronte freddo|/ˈfronte ˈfreddo/|Un fronte freddo porterà pioggia domani.|fronte freddo
+scoreboard|il tabellone segnapunti|/tabelˈloːne seɲɲaˈpunti/|Guarda il tabellone segnapunti!|tabellone segnapunti
+workbook|il quaderno degli esercizi|/kwaˈdɛrno deʎʎi ezerˈtʃittsi/|Fai le pagine da 10 a 12 del quaderno degli esercizi.|quaderno degli esercizi
+protractor|il goniometro|/ɡoˈnjɔːmetro/|Misura l'angolo con il goniometro.|goniometro
+kettlebell|il kettlebell|/ˈkɛtlbel/|Si allena con il kettlebell ogni mattina.|kettlebell
