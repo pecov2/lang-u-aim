@@ -7898,3 +7898,103 @@ revoke|revogar|/ʁevoˈɡaʁ/|Revogaram a carteira de motorista dele.|Revogaram
 subcontract|subcontratar|/subkõtɾaˈtaʁ/|Subcontratamos o serviço de limpeza.|Subcontratamos
 transcribe|transcrever|/tɾɐ̃skɾeˈveʁ/|Por favor, transcreva a entrevista.|transcreva
 wasabi|o wasabi|/waˈzabi/|Coloquei wasabi demais.|wasabi
+typhoon|o tufão|/tuˈfɐ̃w/|O tufão cancelou todos os voos.|tufão
+tornado|o tornado|/toʁˈnadu/|Um tornado danificou várias casas.|tornado
+hurricane|o furacão|/fuɾaˈkɐ̃w/|O furacão atingiu a costa ontem à noite.|furacão
+monsoon|a monção|/mõˈsɐ̃w/|A monção traz chuvas fortes todo verão.|monção
+sleet|a chuva com neve|/ˈʃuvɐ kõ ˈnɛvi/|À tarde a chuva virou chuva com neve.|chuva com neve
+dew|o orvalho|/oʁˈvaʎu/|A grama estava molhada de orvalho.|orvalho
+smog|o smog|/isˈmɔɡi/|Um smog denso cobriu a cidade.|smog
+dusk|o crepúsculo|/kɾeˈpuskulu/|Os postes acendem no crepúsculo.|crepúsculo
+new moon|a lua nova|/ˈluɐ ˈnɔvɐ/|O céu fica muito escuro na lua nova.|lua nova
+meteor shower|a chuva de meteoros|/ˈʃuvɐ dʒi meteˈɔɾus/|Ontem à noite vimos uma chuva de meteoros.|chuva de meteoros
+constellation|a constelação|/kõstelaˈsɐ̃w/|Você acha a constelação de Órion?|constelação
+wind chill|a sensação térmica|/sẽsaˈsɐ̃w ˈtɛʁmikɐ/|Com o vento, a sensação térmica é de dez abaixo de zero.|sensação térmica
+uv index|o índice UV|/ˈĩdʒisi u ˈve/|Hoje o índice UV está alto.|índice UV
+pollen count|a contagem de pólen|/kõˈtaʒẽj dʒi ˈpɔlẽj/|A contagem de pólen está muito alta nesta semana.|contagem de pólen
+rapids|as corredeiras|/koʁeˈdejɾɐs/|Descemos as corredeiras de bote.|corredeiras
+plateau|o planalto|/plɐˈnawtu/|A cidade fica num planalto alto.|planalto
+ridge|a crista|/ˈkɾistɐ/|Caminhamos pela crista.|crista
+archipelago|o arquipélago|/aʁkiˈpɛlaɡu/|O Japão é um arquipélago.|arquipélago
+delta|o delta|/ˈdɛwtɐ/|O arroz cresce bem no delta do rio.|delta
+estuary|o estuário|/istuˈaɾju/|Muitas aves se alimentam no estuário.|estuário
+crater|a cratera|/kɾaˈtɛɾɐ/|Há um lago dentro da cratera.|cratera
+foothill|o sopé|/soˈpɛ/|A vila fica no sopé dos Alpes.|sopé
+tundra|a tundra|/ˈtũdɾɐ/|Poucas árvores crescem na tundra.|tundra
+savanna|a savana|/saˈvɐnɐ/|Os leões vivem na savana africana.|savana
+mangrove|o manguezal|/mɐ̃ɡeˈzaw/|Os caranguejos se escondem entre as raízes do manguezal.|manguezal
+sunburn|a queimadura de sol|/kejmaˈduɾɐ dʒi ˈsɔw/|Tive uma queimadura de sol forte na praia.|queimadura de sol
+hangover|a ressaca|/ʁeˈsakɐ/|Ele estava de ressaca depois da festa.|ressaca
+insomnia|a insônia|/ĩˈsonjɐ/|Café à noite pode causar insônia.|insônia
+migraine|a enxaqueca|/ẽʃaˈkekɐ/|Ela ficou em casa com enxaqueca.|enxaqueca
+sprain|a torção|/toʁˈsɐ̃w/|Não é fratura, só uma torção.|torção
+fracture|a fratura|/fɾaˈtuɾɐ/|O raio-X mostrou uma pequena fratura.|fratura
+hay fever|a rinite alérgica|/ʁiˈnitʃi aˈlɛʁʒikɐ/|Espirro muito por causa da rinite alérgica.|rinite alérgica
+pulse|a pulsação|/puwsaˈsɐ̃w/|A enfermeira mediu minha pulsação.|pulsação
+reflex|os reflexos|/ʁeˈflɛksus/|Goleiros precisam de reflexos rápidos.|reflexos
+hearing aid|o aparelho auditivo|/apaˈɾeʎu awdʒiˈtʃivu/|A vovó usa aparelho auditivo.|aparelho auditivo
+nasal spray|o spray nasal|/isˈpɾej naˈzaw/|Use o spray nasal duas vezes por dia.|spray nasal
+knee brace|a joelheira|/ʒoeˈʎejɾɐ/|Ele usa joelheira quando corre.|joelheira
+pierogi|o pierogi|/pjeˈɾɔɡi/|A vovó fez pierogi de batata.|pierogi
+blood donor|o doador de sangue|/doaˈdoʁ dʒi ˈsɐ̃ɡi/|Ele é doador de sangue regular.|doador de sangue
+organ donor|o doador de órgãos|/doaˈdoʁ dʒi ˈɔʁɡɐ̃ws/|Ela se cadastrou como doadora de órgãos.|doadora de órgãos
+nostril|a narina|/naˈɾinɐ/|Inspire pela narina esquerda.|narina
+earlobe|o lóbulo da orelha|/ˈlɔbulu da oˈɾeʎɐ/|Ela tem uma pinta no lóbulo da orelha.|lóbulo da orelha
+knuckle|os nós dos dedos|/nɔjz dus ˈdedus/|Ele bateu na porta com os nós dos dedos.|nós dos dedos
+shin|a canela da perna|/kaˈnɛlɐ da ˈpɛʁnɐ/|Bati a canela da perna na mesa.|canela da perna
+thigh|a coxa|/ˈkoʃɐ/|Corredores têm coxas fortes.|coxas
+hip|o quadril|/kwaˈdɾiw/|Ela pôs as mãos no quadril.|quadril
+rib|a costela|/kosˈtɛlɐ/|Ele quebrou uma costela na queda.|costela
+spine|a coluna vertebral|/koˈlunɐ veʁteˈbɾaw/|Sente-se reto para proteger a coluna vertebral.|coluna vertebral
+skull|o crânio|/ˈkɾɐnju/|O capacete protege o crânio.|crânio
+teriyaki|o teriyaki|/teɾiˈjaki/|Pedi frango teriyaki.|teriyaki
+okonomiyaki|o okonomiyaki|/okonomiˈjaki/|Fizemos okonomiyaki na chapa.|okonomiyaki
+sake|o saquê|/saˈke/|Eles brindaram com saquê quente.|saquê
+tonkatsu|o tonkatsu|/tõˈkatsu/|O tonkatsu combina com repolho fatiado.|tonkatsu
+sashimi|o sashimi|/saˈʃimi/|O sashimi de atum estava muito fresco.|sashimi
+red bean|o feijão-azuqui|/fejˈʒɐ̃w azuˈki/|Este pãozinho é recheado de feijão-azuqui doce.|feijão-azuqui
+taiyaki|o taiyaki|/tajˈjaki/|O taiyaki estava quentinho e doce.|taiyaki
+coconut milk|o leite de coco|/ˈlejtʃi dʒi ˈkoku/|Acrescente leite de coco ao curry.|leite de coco
+almond milk|o leite de amêndoa|/ˈlejtʃi dʒi aˈmẽdwɐ/|Ela bebe leite de amêndoa em vez de leite de vaca.|leite de amêndoa
+churro|o churro|/ˈʃuʁu/|Comprei um churro no parque de diversões.|churro
+fudge|o fudge|/ˈfadʒi/|A vovó faz fudge de chocolate no Natal.|fudge
+nougat|o nugá|/nuˈɡa/|Esta barra tem nugá por dentro.|nugá
+macaron|o macaron|/makaˈɾõ/|Ela comprou uma caixa de macarons coloridos.|macarons
+eclair|a bomba de chocolate|/ˈbõbɐ dʒi ʃokoˈlatʃi/|Comi uma bomba de chocolate com o chá.|bomba de chocolate
+tiramisu|o tiramisù|/tʃiɾamiˈsu/|De sobremesa, vou querer o tiramisù.|tiramisù
+panna cotta|a panna cotta|/ˈpɐnɐ ˈkɔtɐ/|A panna cotta veio com calda de frutas vermelhas.|panna cotta
+creme brulee|o crème brûlée|/kɾɛmi bɾuˈle/|Bata de leve no crème brûlée com a colher.|crème brûlée
+mousse|a musse|/ˈmusi/|A musse de chocolate estava leve e aerada.|musse
+sorbet|o sorbet|/soʁˈbe/|O sorbet de limão é refrescante no verão.|sorbet
+parfait|o parfait|/paʁˈfe/|O parfait de morango era enorme.|parfait
+sundae|o sundae|/ˈsɐ̃dej/|Ele pediu um sundae com calda quente.|sundae
+root beer|a root beer|/ʁutʃi ˈbiɾ/|Você já provou root beer?|root beer
+ginger ale|o ginger ale|/ˈʒĩʒeʁ ˈejw/|Um ginger ale, por favor.|ginger ale
+tonic water|a água tônica|/ˈaɡwɐ ˈtonikɐ/|Misture o suco com água tônica.|água tônica
+kombucha|a kombucha|/kõˈbutʃɐ/|Ela faz a própria kombucha em casa.|kombucha
+cold brew|o cold brew|/kowd ˈbɾu/|No verão prefiro cold brew.|cold brew
+chai|o chai|/tʃaj/|O café serve chai com especiarias.|chai
+chamomile|a camomila|/kɐmoˈmilɐ/|Uma xícara de camomila me ajuda a dormir.|camomila
+oolong|o chá oolong|/ʃa ˈulõ/|Tomamos chá oolong com o dim sum.|chá oolong
+jasmine tea|o chá de jasmim|/ʃa dʒi ʒazˈmĩ/|O chá de jasmim tem um aroma ótimo.|chá de jasmim
+barley tea|o chá de cevada|/ʃa dʒi seˈvadɐ/|O chá de cevada gelado é popular no Japão.|chá de cevada
+avocado toast|a torrada de abacate|/toˈʁadɐ dʒi abaˈkatʃi/|Comi torrada de abacate no brunch.|torrada de abacate
+eggs benedict|os ovos Benedict|/ˈɔvuz beneˈdʒiktʃi/|O hotel serve ovos Benedict aos domingos.|ovos Benedict
+hash browns|a batata rösti|/baˈtatɐ ˈʁøsti/|O café da manhã vem com batata rösti.|batata rösti
+corned beef|a carne enlatada|/ˈkaʁni ẽlaˈtadɐ/|Ele fez um sanduíche de carne enlatada.|carne enlatada
+pastrami|o pastrami|/pasˈtɾɐmi/|A delicatéssen é famosa pelo pastrami.|pastrami
+salami|o salame|/saˈlɐmi/|Corte o salame em fatias finas.|salame
+prosciutto|o presunto cru|/pɾeˈzũtu ˈkɾu/|Enrole o melão no presunto cru.|presunto cru
+chorizo|o chouriço|/ʃowˈɾisu/|Acrescente um pouco de chouriço à paella.|chouriço
+pepperoni|o pepperoni|/pepeˈɾoni/|Quero uma pizza de pepperoni.|pepperoni
+kebab|o espetinho|/ispeˈtʃiɲu/|Assamos espetinhos de cordeiro.|espetinhos
+shawarma|o shawarma|/ʃaˈwaʁmɐ/|A barraca de shawarma está sempre cheia.|shawarma
+samosa|o samosa|/saˈmozɐ/|O samosa estava crocante e apimentado.|samosa
+naan|o pão naan|/pɐ̃w nɐ̃/|Molhe o pão naan no curry.|pão naan
+biryani|o biryani|/biɾiˈɐni/|O biryani de frango cheirava muito bem.|biryani
+pad thai|o pad thai|/padʒi ˈtaj/|Pedi pad thai com camarão.|pad thai
+pho|o pho|/fo/|Uma tigela de pho quente é perfeita num dia frio.|pho
+bibimbap|o bibimbap|/bibĩˈbapi/|Misture bem o bibimbap antes de comer.|bibimbap
+bulgogi|o bulgogi|/buwˈɡɔɡi/|Comemos bulgogi num restaurante coreano.|bulgogi
+gnocchi|o nhoque|/ˈɲɔki/|O nhoque veio com molho de tomate.|nhoque
+ravioli|o ravióli|/ʁaviˈɔli/|O ravióli é recheado de queijo.|ravióli

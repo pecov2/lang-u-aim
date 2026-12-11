@@ -1,0 +1,100 @@
+typhoon|/taɪˈfuːn/|台風|n|The typhoon canceled all flights.|台風で全便が欠航になった。|
+tornado|/tɔːrˈneɪdoʊ/|竜巻|n|A tornado damaged several houses.|竜巻で数軒の家が被害を受けた。|
+hurricane|/ˈhɜːrəkeɪn/|ハリケーン|n|The hurricane hit the coast last night.|昨夜ハリケーンが沿岸を襲った。|
+monsoon|/mɑːnˈsuːn/|モンスーン(雨季)|n|The monsoon brings heavy rain every summer.|モンスーンが毎夏大雨をもたらす。|
+sleet|/sliːt/|みぞれ|n|Rain turned to sleet in the afternoon.|午後には雨がみぞれに変わった。|
+dew|/duː/|露|n|The grass was wet with dew.|草は露でぬれていた。|
+smog|/smɑːɡ/|スモッグ|n|Thick smog covered the city.|濃いスモッグが街を覆った。|
+dusk|/dʌsk/|夕暮れ|n|The streetlights come on at dusk.|夕暮れになると街灯がつく。|
+new moon|/ˌnuː ˈmuːn/|新月|n|The sky is very dark during a new moon.|新月の夜は空がとても暗い。|
+meteor shower|/ˈmiːtiər ˌʃaʊər/|流星群|n|We watched a meteor shower last night.|昨夜、流星群を見た。|
+constellation|/ˌkɑːnstəˈleɪʃn/|星座|n|Can you find the constellation Orion?|オリオン座を見つけられる?|
+wind chill|/ˈwɪnd tʃɪl/|風による体感温度の低下|n|With the wind chill, it feels like minus ten.|風のせいで体感温度はマイナス10度だ。|
+uv index|/ˌjuː ˈviː ˌɪndeks/|紫外線指数|n|The UV index is high today.|今日は紫外線指数が高い。|UV index
+pollen count|/ˈpɑːlən kaʊnt/|花粉の飛散量|n|The pollen count is very high this week.|今週は花粉の飛散量がとても多い。|
+rapids|/ˈræpɪdz/|急流|n|We rafted down the rapids.|私たちはいかだで急流を下った。|
+plateau|/plæˈtoʊ/|高原(台地)|n|The town sits on a high plateau.|その町は高い台地の上にある。|
+ridge|/rɪdʒ/|尾根|n|We hiked along the ridge.|私たちは尾根に沿って歩いた。|
+archipelago|/ˌɑːrkɪˈpeləɡoʊ/|群島(列島)|n|Japan is an archipelago.|日本は列島だ。|
+delta|/ˈdeltə/|三角州|n|Rice grows well in the river delta.|川の三角州では米がよく育つ。|
+estuary|/ˈestʃueri/|河口(入り江)|n|Many birds feed in the estuary.|河口ではたくさんの鳥がえさを食べる。|
+crater|/ˈkreɪtər/|噴火口(クレーター)|n|There is a lake in the crater.|噴火口の中に湖がある。|
+foothill|/ˈfʊthɪl/|山麓の丘|n|The village lies in the foothills of the Alps.|その村はアルプスのふもとの丘にある。|foothills
+tundra|/ˈtʌndrə/|ツンドラ(凍土帯)|n|Few trees grow in the tundra.|ツンドラには木がほとんど生えない。|
+savanna|/səˈvænə/|サバンナ|n|Lions live on the African savanna.|ライオンはアフリカのサバンナにすむ。|
+mangrove|/ˈmæŋɡroʊv/|マングローブ|n|Crabs hide among the mangrove roots.|カニはマングローブの根の間に隠れる。|
+sunburn|/ˈsʌnbɜːrn/|日焼け(炎症)|n|I got a bad sunburn at the beach.|海でひどく日焼けした。|
+hangover|/ˈhæŋoʊvər/|二日酔い|n|He had a hangover after the party.|パーティーの後、彼は二日酔いだった。|
+insomnia|/ɪnˈsɑːmniə/|不眠症|n|Coffee at night can cause insomnia.|夜のコーヒーは不眠の原因になりうる。|
+migraine|/ˈmaɪɡreɪn/|片頭痛|n|She stayed home with a migraine.|彼女は片頭痛で家にいた。|
+sprain|/spreɪn/|ねんざ|n|It's only a sprain, not a break.|骨折ではなくただのねんざだ。|
+fracture|/ˈfræktʃər/|骨折|n|The X-ray showed a small fracture.|レントゲンで小さな骨折が見つかった。|
+hay fever|/ˈheɪ ˌfiːvər/|花粉症|n|I sneeze a lot because of hay fever.|花粉症でくしゃみがよく出る。|
+pulse|/pʌls/|脈拍|n|The nurse checked my pulse.|看護師が私の脈を測った。|
+reflex|/ˈriːfleks/|反射(反射神経)|n|Goalkeepers need quick reflexes.|ゴールキーパーには素早い反射神経が必要だ。|reflexes
+hearing aid|/ˈhɪrɪŋ eɪd/|補聴器|n|Grandma wears a hearing aid.|祖母は補聴器をつけている。|
+nasal spray|/ˈneɪzl spreɪ/|点鼻薬|n|Use the nasal spray twice a day.|点鼻薬を1日2回使って。|
+knee brace|/ˈniː breɪs/|ひざのサポーター|n|He wears a knee brace when he runs.|彼は走るときひざのサポーターを着ける。|
+pierogi|/pɪˈroʊɡi/|ピエロギ(ポーランドの餃子)|n|Grandma made potato pierogi.|祖母がジャガイモのピエロギを作った。|
+blood donor|/ˈblʌd ˌdoʊnər/|献血者|n|He is a regular blood donor.|彼は定期的に献血している。|
+organ donor|/ˈɔːrɡən ˌdoʊnər/|臓器提供者(ドナー)|n|She signed up as an organ donor.|彼女は臓器提供者として登録した。|
+nostril|/ˈnɑːstrəl/|鼻の穴|n|Breathe in through your left nostril.|左の鼻の穴から息を吸って。|
+earlobe|/ˈɪrloʊb/|耳たぶ|n|She has a small mole on her earlobe.|彼女の耳たぶに小さなほくろがある。|
+knuckle|/ˈnʌkl/|指の関節|n|He knocked on the door with his knuckles.|彼は指の関節でドアをノックした。|knuckles
+shin|/ʃɪn/|すね|n|I hit my shin on the table.|テーブルにすねをぶつけた。|
+thigh|/θaɪ/|太もも|n|Runners have strong thighs.|ランナーは太ももが強い。|thighs
+hip|/hɪp/|腰(ヒップ)|n|She put her hands on her hips.|彼女は腰に手を当てた。|hips
+rib|/rɪb/|肋骨(あばら骨)|n|He broke a rib in the fall.|彼は転んで肋骨を折った。|
+spine|/spaɪn/|背骨|n|Sit up straight to protect your spine.|背骨を守るために背筋を伸ばして座って。|
+skull|/skʌl/|頭蓋骨|n|The helmet protects your skull.|ヘルメットは頭蓋骨を守る。|
+teriyaki|/ˌteriˈjɑːki/|照り焼き|n|I ordered the chicken teriyaki.|チキンの照り焼きを注文した。|
+okonomiyaki|/oʊˌkoʊnoʊmiˈjɑːki/|お好み焼き|n|We made okonomiyaki on a hot plate.|ホットプレートでお好み焼きを作った。|
+sake|/ˈsɑːki/|日本酒|n|They toasted with warm sake.|彼らは燗酒で乾杯した。|
+tonkatsu|/tɑːnˈkætsuː/|とんかつ|n|Tonkatsu goes well with shredded cabbage.|とんかつは千切りキャベツとよく合う。|Tonkatsu
+sashimi|/sɑːˈʃiːmi/|刺身|n|The tuna sashimi was very fresh.|マグロの刺身はとても新鮮だった。|
+red bean|/ˌred ˈbiːn/|あずき|n|This bun is filled with sweet red bean.|このパンには甘いあずきが入っている。|
+taiyaki|/taɪˈjɑːki/|たい焼き|n|The taiyaki was warm and sweet.|たい焼きは温かくて甘かった。|
+coconut milk|/ˈkoʊkənʌt mɪlk/|ココナッツミルク|n|Add coconut milk to the curry.|カレーにココナッツミルクを加えて。|
+almond milk|/ˈɑːmənd mɪlk/|アーモンドミルク|n|She drinks almond milk instead of cow's milk.|彼女は牛乳の代わりにアーモンドミルクを飲む。|
+churro|/ˈtʃʊroʊ/|チュロス|n|I bought a churro at the amusement park.|遊園地でチュロスを買った。|
+fudge|/fʌdʒ/|ファッジ(ソフトキャンディ)|n|Grandma makes chocolate fudge at Christmas.|祖母はクリスマスにチョコレートのファッジを作る。|
+nougat|/ˈnuːɡət/|ヌガー|n|This candy bar has nougat inside.|このチョコバーの中にはヌガーが入っている。|
+macaron|/ˌmækəˈrɑːn/|マカロン|n|She bought a box of colorful macarons.|彼女はカラフルなマカロンを1箱買った。|macarons
+eclair|/eɪˈkler/|エクレア|n|I had a chocolate eclair with my tea.|紅茶と一緒にチョコレートエクレアを食べた。|
+tiramisu|/ˌtɪrəmɪˈsuː/|ティラミス|n|For dessert, I'll have the tiramisu.|デザートはティラミスにします。|
+panna cotta|/ˌpænə ˈkɑːtə/|パンナコッタ|n|The panna cotta came with berry sauce.|パンナコッタにはベリーソースが添えられていた。|
+creme brulee|/ˌkrem bruːˈleɪ/|クレームブリュレ|n|Tap the top of the creme brulee with a spoon.|スプーンでクレームブリュレの表面をたたいて。|
+mousse|/muːs/|ムース|n|The chocolate mousse was light and airy.|チョコレートムースは軽くてふんわりしていた。|
+sorbet|/sɔːrˈbeɪ/|シャーベット|n|Lemon sorbet is refreshing in summer.|レモンシャーベットは夏に爽やかだ。|
+parfait|/pɑːrˈfeɪ/|パフェ|n|The strawberry parfait was huge.|イチゴパフェは巨大だった。|
+sundae|/ˈsʌndeɪ/|サンデー(アイスのデザート)|n|He ordered a hot fudge sundae.|彼はホットファッジサンデーを注文した。|
+root beer|/ˈruːt bɪr/|ルートビア|n|Have you ever tried root beer?|ルートビアを飲んだことある?|
+ginger ale|/ˌdʒɪndʒər ˈeɪl/|ジンジャーエール|n|I'll have a ginger ale, please.|ジンジャーエールをお願いします。|
+tonic water|/ˈtɑːnɪk ˌwɔːtər/|トニックウォーター|n|Mix the juice with tonic water.|ジュースをトニックウォーターで割って。|
+kombucha|/kɑːmˈbuːtʃə/|コンブチャ(発酵茶)|n|She brews her own kombucha at home.|彼女は家でコンブチャを自家製している。|
+cold brew|/ˈkoʊld bruː/|水出しコーヒー|n|I prefer cold brew in summer.|夏は水出しコーヒーのほうが好きだ。|
+chai|/tʃaɪ/|チャイ|n|The café serves spiced chai.|そのカフェはスパイスの効いたチャイを出している。|
+chamomile|/ˈkæməmaɪl/|カモミール(ティー)|n|A cup of chamomile helps me sleep.|カモミールティーを1杯飲むとよく眠れる。|
+oolong|/ˈuːlɔːŋ/|ウーロン茶|n|We drank oolong with our dim sum.|飲茶と一緒にウーロン茶を飲んだ。|
+jasmine tea|/ˈdʒæzmɪn tiː/|ジャスミン茶|n|Jasmine tea has a lovely smell.|ジャスミン茶はいい香りがする。|Jasmine tea
+barley tea|/ˈbɑːrli tiː/|麦茶|n|Cold barley tea is popular in Japan.|冷たい麦茶は日本で人気がある。|
+avocado toast|/ˌævəˌkɑːdoʊ ˈtoʊst/|アボカドトースト|n|I had avocado toast for brunch.|ブランチにアボカドトーストを食べた。|
+eggs benedict|/ˌeɡz ˈbenədɪkt/|エッグベネディクト|n|The hotel serves eggs Benedict on Sundays.|そのホテルは日曜日にエッグベネディクトを出す。|eggs Benedict
+hash browns|/ˈhæʃ braʊnz/|ハッシュブラウン|n|The breakfast comes with hash browns.|朝食にはハッシュブラウンが付く。|
+corned beef|/ˌkɔːrnd ˈbiːf/|コンビーフ|n|He made a corned beef sandwich.|彼はコンビーフのサンドイッチを作った。|
+pastrami|/pəˈstrɑːmi/|パストラミ|n|The deli is famous for its pastrami.|その総菜店はパストラミで有名だ。|
+salami|/səˈlɑːmi/|サラミ|n|Slice the salami thinly.|サラミを薄く切って。|
+prosciutto|/proʊˈʃuːtoʊ/|生ハム(プロシュート)|n|Wrap the melon in prosciutto.|メロンを生ハムで巻いて。|
+chorizo|/tʃəˈriːzoʊ/|チョリソー|n|Add some chorizo to the paella.|パエリアにチョリソーを少し加えて。|
+pepperoni|/ˌpepəˈroʊni/|ペパロニ|n|I'd like a pepperoni pizza.|ペパロニピザをください。|
+kebab|/kɪˈbɑːb/|ケバブ|n|We grilled lamb kebabs.|ラム肉のケバブを焼いた。|kebabs
+shawarma|/ʃəˈwɑːrmə/|シャワルマ|n|The shawarma stand is always busy.|シャワルマの屋台はいつも混んでいる。|
+samosa|/səˈmoʊsə/|サモサ|n|The samosa was crispy and spicy.|サモサはサクサクでスパイシーだった。|
+naan|/nɑːn/|ナン|n|Dip the naan in the curry.|ナンをカレーにつけて。|
+biryani|/ˌbɪriˈɑːni/|ビリヤニ|n|The chicken biryani smelled amazing.|チキンビリヤニはすばらしい香りがした。|
+pad thai|/ˌpɑːd ˈtaɪ/|パッタイ|n|I ordered pad thai with shrimp.|エビ入りのパッタイを注文した。|
+pho|/fɜː/|フォー|n|A bowl of hot pho is perfect on a cold day.|寒い日には温かいフォーが最高だ。|
+bibimbap|/ˈbiːbɪmbæp/|ビビンバ|n|Mix the bibimbap well before eating.|食べる前にビビンバをよく混ぜて。|
+bulgogi|/bʊlˈɡoʊɡi/|プルコギ|n|We had bulgogi at a Korean restaurant.|韓国料理店でプルコギを食べた。|
+gnocchi|/ˈnjɑːki/|ニョッキ|n|The gnocchi came in a tomato sauce.|ニョッキはトマトソースで出てきた。|
+ravioli|/ˌræviˈoʊli/|ラビオリ|n|The ravioli is filled with cheese.|そのラビオリにはチーズが詰まっている。|

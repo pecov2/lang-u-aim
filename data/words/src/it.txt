@@ -7898,3 +7898,103 @@ revoke|revocare|/revoˈkaːre/|Gli hanno revocato la patente.|revocato
 subcontract|subappaltare|/subappalˈtaːre/|Subappaltiamo le pulizie.|Subappaltiamo
 transcribe|trascrivere|/traˈskriːvere/|Per favore, trascrivi l'intervista.|trascrivi
 wasabi|il wasabi|/waˈzaːbi/|Ho messo troppo wasabi.|wasabi
+typhoon|il tifone|/tiˈfoːne/|Il tifone ha fatto cancellare tutti i voli.|tifone
+tornado|il tornado|/torˈnaːdo/|Un tornado ha danneggiato diverse case.|tornado
+hurricane|l'uragano|/luraˈɡaːno/|L'uragano ha colpito la costa ieri sera.|uragano
+monsoon|il monsone|/monˈsoːne/|Il monsone porta forti piogge ogni estate.|monsone
+sleet|il nevischio|/neˈviskjo/|Nel pomeriggio la pioggia è diventata nevischio.|nevischio
+dew|la rugiada|/ruˈdʒaːda/|L'erba era bagnata di rugiada.|rugiada
+smog|lo smog|/zmɔɡ/|Uno smog denso copriva la città.|smog
+dusk|il crepuscolo|/kreˈpuskolo/|I lampioni si accendono al crepuscolo.|crepuscolo
+new moon|la luna nuova|/ˈluːna ˈnwɔːva/|Con la luna nuova il cielo è molto buio.|luna nuova
+meteor shower|lo sciame meteorico|/ˈʃaːme meteˈɔːriko/|Ieri sera abbiamo visto uno sciame meteorico.|sciame meteorico
+constellation|la costellazione|/kostellatˈtsjoːne/|Riesci a trovare la costellazione di Orione?|costellazione
+wind chill|la temperatura percepita|/temperaˈtuːra pertʃeˈpiːta/|La temperatura percepita è di meno dieci.|temperatura percepita
+uv index|l'indice UV|/ˈlinditʃe u ˈvu/|Oggi l'indice UV è alto.|indice UV
+pollen count|la concentrazione di pollini|/kontʃentratˈtsjoːne di ˈpɔllini/|Questa settimana la concentrazione di pollini è alta.|concentrazione di pollini
+rapids|le rapide|/ˈraːpide/|Abbiamo disceso le rapide in gommone.|rapide
+plateau|l'altopiano|/altoˈpjaːno/|Il paese sorge su un altopiano.|altopiano
+ridge|il crinale|/kriˈnaːle/|Abbiamo camminato lungo il crinale.|crinale
+archipelago|l'arcipelago|/lartʃiˈpɛːlaɡo/|Il Giappone è un arcipelago.|arcipelago
+delta|il delta|/ˈdɛlta/|Il riso cresce bene nel delta del fiume.|delta
+estuary|l'estuario|/lestuˈaːrjo/|Molti uccelli si nutrono nell'estuario.|estuario
+crater|il cratere|/kraˈtɛːre/|C'è un lago nel cratere.|cratere
+foothill|le pendici|/penˈdiːtʃi/|Il paese si trova alle pendici delle Alpi.|pendici
+tundra|la tundra|/ˈtundra/|Nella tundra crescono pochi alberi.|tundra
+savanna|la savana|/saˈvaːna/|I leoni vivono nella savana africana.|savana
+mangrove|la mangrovia|/maŋˈɡrɔːvja/|I granchi si nascondono tra le radici della mangrovia.|mangrovia
+sunburn|la scottatura|/skottaˈtuːra/|Mi sono preso una brutta scottatura in spiaggia.|scottatura
+hangover|i postumi della sbornia|/ˈpɔstumi della ˈzbɔrnja/|Dopo la festa aveva i postumi della sbornia.|postumi della sbornia
+insomnia|l'insonnia|/linˈsɔnnja/|Il caffè la sera può causare insonnia.|insonnia
+migraine|l'emicrania|/lemiˈkraːnja/|È rimasta a casa per l'emicrania.|emicrania
+sprain|la storta|/ˈstɔrta/|Non è una frattura, solo una storta.|storta
+fracture|la frattura|/fratˈtuːra/|La radiografia ha mostrato una piccola frattura.|frattura
+hay fever|il raffreddore da fieno|/raffredˈdoːre da ˈfjɛːno/|Starnutisco molto per il raffreddore da fieno.|raffreddore da fieno
+pulse|il battito del polso|/ˈbattito del ˈpolso/|L'infermiera mi ha misurato il battito del polso.|battito del polso
+reflex|i riflessi|/riˈflɛssi/|I portieri hanno bisogno di riflessi rapidi.|riflessi
+hearing aid|l'apparecchio acustico|/lappaˈrekkjo aˈkustiko/|La nonna porta l'apparecchio acustico.|apparecchio acustico
+nasal spray|lo spray nasale|/ˈsprai naˈzaːle/|Usa lo spray nasale due volte al giorno.|spray nasale
+knee brace|la ginocchiera|/dʒinokˈkjɛːra/|Quando corre porta la ginocchiera.|ginocchiera
+pierogi|i pierogi|/pjeˈrɔːɡi/|La nonna ha fatto i pierogi di patate.|pierogi
+blood donor|il donatore di sangue|/donaˈtoːre di ˈsaŋɡwe/|È un donatore di sangue abituale.|donatore di sangue
+organ donor|il donatore di organi|/donaˈtoːre di ˈɔrɡani/|Si è registrata come donatrice di organi.|donatrice di organi
+nostril|la narice|/naˈriːtʃe/|Inspira dalla narice sinistra.|narice
+earlobe|il lobo dell'orecchio|/ˈlɔːbo dellorˈrekkjo/|Ha un neo sul lobo dell'orecchio.|lobo dell'orecchio
+knuckle|le nocche|/ˈnɔkke/|Ha bussato alla porta con le nocche.|nocche
+shin|lo stinco|/ˈstiŋko/|Ho battuto lo stinco contro il tavolo.|stinco
+thigh|la coscia|/ˈkɔʃʃa/|I corridori hanno cosce forti.|cosce
+hip|il fianco|/ˈfjaŋko/|Si è messa le mani sui fianchi.|fianchi
+rib|la costola|/ˈkɔstola/|Si è rotto una costola cadendo.|costola
+spine|la colonna vertebrale|/koˈlonna verteˈbraːle/|Siediti dritto per proteggere la colonna vertebrale.|colonna vertebrale
+skull|il cranio|/ˈkraːnjo/|Il casco protegge il cranio.|cranio
+teriyaki|il teriyaki|/teriˈjaːki/|Ho ordinato il pollo teriyaki.|teriyaki
+okonomiyaki|l'okonomiyaki|/okonomiˈjaːki/|Abbiamo fatto l'okonomiyaki sulla piastra.|okonomiyaki
+sake|il sakè|/saˈkɛ/|Hanno brindato con sakè caldo.|sakè
+tonkatsu|il tonkatsu|/tonˈkatsu/|Il tonkatsu si abbina bene al cavolo tagliato fine.|tonkatsu
+sashimi|il sashimi|/saʃˈʃiːmi/|Il sashimi di tonno era freschissimo.|sashimi
+red bean|il fagiolo rosso dolce|/faˈdʒɔːlo ˈrosso ˈdoltʃe/|Questo panino è ripieno di fagiolo rosso dolce.|fagiolo rosso dolce
+taiyaki|il taiyaki|/taiˈjaːki/|Il taiyaki era caldo e dolce.|taiyaki
+coconut milk|il latte di cocco|/ˈlatte di ˈkɔkko/|Aggiungi latte di cocco al curry.|latte di cocco
+almond milk|il latte di mandorla|/ˈlatte di ˈmandorla/|Beve latte di mandorla invece del latte vaccino.|latte di mandorla
+churro|il churro|/ˈtʃurro/|Ho comprato un churro al luna park.|churro
+fudge|il fudge|/fadʒ/|La nonna fa il fudge al cioccolato a Natale.|fudge
+nougat|il torrone morbido|/torˈroːne ˈmɔrbido/|Questa barretta ha dentro torrone morbido.|torrone morbido
+macaron|il macaron|/makaˈron/|Ha comprato una scatola di macaron colorati.|macaron
+eclair|l'éclair|/leˈklɛr/|Ho mangiato un éclair al cioccolato col tè.|éclair
+tiramisu|il tiramisù|/tiramiˈsu/|Come dolce prendo il tiramisù.|tiramisù
+panna cotta|la panna cotta|/ˈpanna ˈkɔtta/|La panna cotta era servita con salsa ai frutti di bosco.|panna cotta
+creme brulee|la crème brûlée|/krɛm bruˈle/|Batti il cucchiaio sulla crème brûlée.|crème brûlée
+mousse|la mousse|/mus/|La mousse al cioccolato era leggera e soffice.|mousse
+sorbet|il sorbetto|/sorˈbetto/|Il sorbetto al limone è rinfrescante d'estate.|sorbetto
+parfait|la coppa parfait|/ˈkɔppa parˈfɛ/|La coppa parfait alle fragole era enorme.|coppa parfait
+sundae|la coppa gelato|/ˈkɔppa dʒeˈlaːto/|Ha ordinato una coppa gelato con cioccolato caldo.|coppa gelato
+root beer|la root beer|/rut biːr/|Hai mai assaggiato la root beer?|root beer
+ginger ale|il ginger ale|/ˈdʒindʒer ɛl/|Un ginger ale, per favore.|ginger ale
+tonic water|l'acqua tonica|/ˈlakkwa ˈtɔːnika/|Mescola il succo con acqua tonica.|acqua tonica
+kombucha|la kombucha|/komˈbuːtʃa/|Si prepara la kombucha in casa.|kombucha
+cold brew|il cold brew|/kold bru/|D'estate preferisco il cold brew.|cold brew
+chai|il chai|/tʃai/|Il bar serve chai speziato.|chai
+chamomile|la camomilla|/kamoˈmilla/|Una tazza di camomilla mi aiuta a dormire.|camomilla
+oolong|il tè oolong|/tɛ ˈuːloŋ/|Abbiamo bevuto tè oolong con i dim sum.|tè oolong
+jasmine tea|il tè al gelsomino|/tɛ al dʒelsoˈmiːno/|Il tè al gelsomino ha un profumo delizioso.|tè al gelsomino
+barley tea|il tè d'orzo|/tɛ ˈdɔrdzo/|Il tè d'orzo freddo è popolare in Giappone.|tè d'orzo
+avocado toast|il toast all'avocado|/tɔst allavoˈkaːdo/|A brunch ho mangiato un toast all'avocado.|toast all'avocado
+eggs benedict|le uova alla Benedict|/ˈwɔːva alla ˈbɛnedikt/|L'hotel serve le uova alla Benedict la domenica.|uova alla Benedict
+hash browns|le frittelle di patate|/fritˈtɛlle di paˈtaːte/|La colazione include frittelle di patate.|frittelle di patate
+corned beef|il manzo in scatola|/ˈmandzo in ˈskaːtola/|Ha fatto un panino con manzo in scatola.|manzo in scatola
+pastrami|il pastrami|/pasˈtraːmi/|La gastronomia è famosa per il pastrami.|pastrami
+salami|il salame|/saˈlaːme/|Taglia il salame a fette sottili.|salame
+prosciutto|il prosciutto crudo|/proʃˈʃutto ˈkruːdo/|Avvolgi il melone nel prosciutto crudo.|prosciutto crudo
+chorizo|il chorizo|/tʃoˈriːθo/|Aggiungi un po' di chorizo alla paella.|chorizo
+pepperoni|il salamino piccante|/salaˈmiːno pikˈkante/|Vorrei una pizza al salamino piccante.|salamino piccante
+kebab|lo spiedino di carne|/spjeˈdiːno di ˈkarne/|Abbiamo grigliato spiedini di carne d'agnello.|spiedini di carne
+shawarma|lo shawarma|/ʃaˈwarma/|Il chiosco di shawarma è sempre pieno.|shawarma
+samosa|il samosa|/saˈmɔːza/|Il samosa era croccante e piccante.|samosa
+naan|il pane naan|/ˈpaːne naːn/|Intingi il pane naan nel curry.|pane naan
+biryani|il biryani|/birˈjaːni/|Il biryani di pollo aveva un profumo meraviglioso.|biryani
+pad thai|il pad thai|/pad ˈtai/|Ho ordinato il pad thai con i gamberi.|pad thai
+pho|il pho|/fo/|Una ciotola di pho caldo è perfetta quando fa freddo.|pho
+bibimbap|il bibimbap|/ˈbibimbap/|Mescola bene il bibimbap prima di mangiare.|bibimbap
+bulgogi|il bulgogi|/bulˈɡɔːɡi/|Abbiamo mangiato bulgogi in un ristorante coreano.|bulgogi
+gnocchi|gli gnocchi|/ˈɲɔkki/|Gli gnocchi erano al pomodoro.|gnocchi
+ravioli|i ravioli|/raviˈɔːli/|I ravioli sono ripieni di formaggio.|ravioli

@@ -1,0 +1,100 @@
+typhoon|3|wx
+tornado|3|wx
+hurricane|3|wx
+monsoon|4|wx
+sleet|5|wx
+dew|4|wx
+smog|4|wx
+dusk|3|wx
+new moon|4|wx
+meteor shower|4|wx
+constellation|3|wx
+wind chill|5|wx
+uv index|4|wx
+pollen count|4|wx
+rapids|4|pl
+plateau|5|pl
+ridge|4|pl
+archipelago|5|pl
+delta|5|pl
+estuary|5|pl
+crater|4|pl
+foothill|5|pl
+tundra|5|pl
+savanna|5|pl
+mangrove|5|pl
+sunburn|3|bd
+hangover|3|bd
+insomnia|4|bd
+migraine|4|bd
+sprain|5|bd
+fracture|4|bd
+hay fever|4|bd
+pulse|3|bd
+reflex|5|bd
+hearing aid|3|bd
+nasal spray|4|bd
+knee brace|4|bd
+pierogi|5|fd
+blood donor|4|bd
+organ donor|4|bd
+nostril|5|bd
+earlobe|5|bd
+knuckle|5|bd
+shin|4|bd
+thigh|3|bd
+hip|3|bd
+rib|4|bd
+spine|4|bd
+skull|4|bd
+teriyaki|3|fd
+okonomiyaki|4|fd
+sake|3|fd
+tonkatsu|4|fd
+sashimi|3|fd
+red bean|4|fd
+taiyaki|4|fd
+coconut milk|4|fd
+almond milk|4|fd
+churro|4|fd
+fudge|5|fd
+nougat|5|fd
+macaron|3|fd
+eclair|4|fd
+tiramisu|3|fd
+panna cotta|4|fd
+creme brulee|4|fd
+mousse|4|fd
+sorbet|4|fd
+parfait|3|fd
+sundae|4|fd
+root beer|4|fd
+ginger ale|3|fd
+tonic water|4|fd
+kombucha|5|fd
+cold brew|4|fd
+chai|4|fd
+chamomile|4|fd
+oolong|4|fd
+jasmine tea|4|fd
+barley tea|4|fd
+avocado toast|4|fd
+eggs benedict|4|fd
+hash browns|4|fd
+corned beef|4|fd
+pastrami|5|fd
+salami|4|fd
+prosciutto|5|fd
+chorizo|5|fd
+pepperoni|4|fd
+kebab|4|fd
+shawarma|5|fd
+samosa|4|fd
+naan|3|fd
+biryani|5|fd
+pad thai|4|fd
+pho|4|fd
+bibimbap|4|fd
+bulgogi|4|fd
+gnocchi|5|fd
+ravioli|3|fd

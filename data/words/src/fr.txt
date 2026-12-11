@@ -7898,3 +7898,103 @@ revoke|révoquer|/ʁe.vɔ.ke/|On lui a révoqué son permis de conduire.|révoqu
 subcontract|confier en sous-traitance|/kɔ̃.fje ɑ̃ su.tʁɛ.tɑ̃s/|Nous confions le nettoyage en sous-traitance.|en sous-traitance
 transcribe|transcrire|/tʁɑ̃s.kʁiʁ/|Merci de transcrire l'interview.|transcrire
 wasabi|le wasabi|/wa.sa.bi/|J'ai mis trop de wasabi.|wasabi
+typhoon|le typhon|/ti.fɔ̃/|Le typhon a fait annuler tous les vols.|typhon
+tornado|la tornade|/tɔʁ.nad/|Une tornade a endommagé plusieurs maisons.|tornade
+hurricane|l'ouragan|/lu.ʁa.ɡɑ̃/|L'ouragan a frappé la côte hier soir.|ouragan
+monsoon|la mousson|/mu.sɔ̃/|La mousson apporte de fortes pluies chaque été.|mousson
+sleet|la neige fondue|/nɛʒ fɔ̃.dy/|L'après-midi, la pluie s'est changée en neige fondue.|neige fondue
+dew|la rosée|/ʁo.ze/|L'herbe était mouillée de rosée.|rosée
+smog|le smog|/smɔɡ/|Un smog épais a recouvert la ville.|smog
+dusk|le crépuscule|/kʁe.pys.kyl/|Les réverbères s'allument au crépuscule.|crépuscule
+new moon|la nouvelle lune|/nu.vɛl lyn/|Le ciel est très sombre à la nouvelle lune.|nouvelle lune
+meteor shower|la pluie d'étoiles filantes|/plɥi de.twal fi.lɑ̃t/|Hier soir, nous avons vu une pluie d'étoiles filantes.|pluie d'étoiles filantes
+constellation|la constellation|/kɔ̃s.te.la.sjɔ̃/|Tu trouves la constellation d'Orion ?|constellation
+wind chill|la température ressentie|/tɑ̃.pe.ʁa.tyʁ ʁə.sɑ̃.ti/|La température ressentie est de moins dix.|température ressentie
+uv index|l'indice UV|/lɛ̃.dis y.ve/|L'indice UV est élevé aujourd'hui.|indice UV
+pollen count|le taux de pollen|/to də pɔ.lɛn/|Cette semaine, le taux de pollen est très élevé.|taux de pollen
+rapids|les rapides|/ʁa.pid/|Nous avons descendu les rapides en raft.|rapides
+plateau|le haut plateau|/o pla.to/|La ville se trouve sur un haut plateau.|haut plateau
+ridge|la crête|/kʁɛt/|Nous avons marché le long de la crête.|crête
+archipelago|l'archipel|/laʁ.ʃi.pɛl/|Le Japon est un archipel.|archipel
+delta|le delta|/dɛl.ta/|Le riz pousse bien dans le delta du fleuve.|delta
+estuary|l'estuaire|/lɛs.tɥɛʁ/|Beaucoup d'oiseaux se nourrissent dans l'estuaire.|estuaire
+crater|le cratère|/kʁa.tɛʁ/|Il y a un lac dans le cratère.|cratère
+foothill|les contreforts|/kɔ̃.tʁə.fɔʁ/|Le village est dans les contreforts des Alpes.|contreforts
+tundra|la toundra|/tun.dʁa/|Peu d'arbres poussent dans la toundra.|toundra
+savanna|la savane|/sa.van/|Les lions vivent dans la savane africaine.|savane
+mangrove|la mangrove|/mɑ̃.ɡʁɔv/|Les crabes se cachent dans les racines de la mangrove.|mangrove
+sunburn|le coup de soleil|/ku də sɔ.lɛj/|J'ai attrapé un gros coup de soleil à la plage.|coup de soleil
+hangover|la gueule de bois|/ɡœl də bwa/|Il avait la gueule de bois après la fête.|gueule de bois
+insomnia|l'insomnie|/lɛ̃.sɔm.ni/|Le café le soir peut provoquer l'insomnie.|insomnie
+migraine|la migraine|/mi.ɡʁɛn/|Elle est restée à la maison à cause d'une migraine.|migraine
+sprain|l'entorse|/lɑ̃.tɔʁs/|Ce n'est pas une fracture, juste une entorse.|entorse
+fracture|la fracture|/fʁak.tyʁ/|La radio a montré une petite fracture.|fracture
+hay fever|le rhume des foins|/ʁym de fwɛ̃/|J'éternue beaucoup à cause du rhume des foins.|rhume des foins
+pulse|le pouls|/pu/|L'infirmière a pris mon pouls.|pouls
+reflex|les réflexes|/ʁe.flɛks/|Les gardiens ont besoin de réflexes rapides.|réflexes
+hearing aid|l'appareil auditif|/la.pa.ʁɛj o.di.tif/|Mamie porte un appareil auditif.|appareil auditif
+nasal spray|le spray nasal|/spʁɛ na.zal/|Utilise le spray nasal deux fois par jour.|spray nasal
+knee brace|la genouillère|/ʒə.nu.jɛʁ/|Il porte une genouillère quand il court.|genouillère
+pierogi|les pierogi|/pje.ʁɔ.ɡi/|Mamie a fait des pierogi aux pommes de terre.|pierogi
+blood donor|le donneur de sang|/dɔ.nœʁ də sɑ̃/|C'est un donneur de sang régulier.|donneur de sang
+organ donor|le donneur d'organes|/dɔ.nœʁ dɔʁ.ɡan/|Elle s'est inscrite comme donneuse d'organes.|donneuse d'organes
+nostril|la narine|/na.ʁin/|Inspire par la narine gauche.|narine
+earlobe|le lobe de l'oreille|/lɔb də lɔ.ʁɛj/|Elle a un grain de beauté sur le lobe de l'oreille.|lobe de l'oreille
+knuckle|l'articulation du doigt|/laʁ.ti.ky.la.sjɔ̃ dy dwa/|Il a frappé à la porte avec l'articulation du doigt.|articulation du doigt
+shin|le tibia|/ti.bja/|Je me suis cogné le tibia contre la table.|tibia
+thigh|la cuisse|/kɥis/|Les coureurs ont des cuisses fortes.|cuisses
+hip|la hanche|/ɑ̃ʃ/|Elle a mis les mains sur les hanches.|hanches
+rib|la côte du thorax|/kot dy tɔ.ʁaks/|Il s'est cassé une côte du thorax en tombant.|côte du thorax
+spine|la colonne vertébrale|/kɔ.lɔn vɛʁ.te.bʁal/|Tiens-toi droit pour protéger ta colonne vertébrale.|colonne vertébrale
+skull|le crâne|/kʁɑn/|Le casque protège le crâne.|crâne
+teriyaki|le teriyaki|/te.ʁi.ja.ki/|J'ai commandé du poulet teriyaki.|teriyaki
+okonomiyaki|l'okonomiyaki|/lo.ko.no.mi.ja.ki/|Nous avons fait des okonomiyaki sur une plaque chauffante.|okonomiyaki
+sake|le saké|/sa.ke/|Ils ont trinqué avec du saké chaud.|saké
+tonkatsu|le tonkatsu|/tɔn.kat.su/|Le tonkatsu se marie bien avec du chou émincé.|tonkatsu
+sashimi|le sashimi|/sa.ʃi.mi/|Le sashimi de thon était très frais.|sashimi
+red bean|le haricot rouge sucré|/a.ʁi.ko ʁuʒ sy.kʁe/|Ce petit pain est fourré au haricot rouge sucré.|haricot rouge sucré
+taiyaki|le taiyaki|/taj.ja.ki/|Le taiyaki était chaud et sucré.|taiyaki
+coconut milk|le lait de coco|/lɛ də ko.ko/|Ajoute du lait de coco au curry.|lait de coco
+almond milk|le lait d'amande|/lɛ da.mɑ̃d/|Elle boit du lait d'amande au lieu du lait de vache.|lait d'amande
+churro|le churro|/tʃu.ʁo/|J'ai acheté un churro au parc d'attractions.|churro
+fudge|le fondant au chocolat|/fɔ̃.dɑ̃ o ʃɔ.kɔ.la/|Mamie fait du fondant au chocolat à Noël.|fondant au chocolat
+nougat|le nougat|/nu.ɡa/|Cette barre contient du nougat.|nougat
+macaron|le macaron|/ma.ka.ʁɔ̃/|Elle a acheté une boîte de macarons colorés.|macarons
+eclair|l'éclair au chocolat|/le.klɛʁ o ʃɔ.kɔ.la/|J'ai mangé un éclair au chocolat avec mon thé.|éclair au chocolat
+tiramisu|le tiramisu|/ti.ʁa.mi.su/|En dessert, je prendrai le tiramisu.|tiramisu
+panna cotta|la panna cotta|/pa.na kɔ.ta/|La panna cotta était servie avec un coulis de fruits rouges.|panna cotta
+creme brulee|la crème brûlée|/kʁɛm bʁy.le/|Tapote le dessus de la crème brûlée avec une cuillère.|crème brûlée
+mousse|la mousse au chocolat|/mus o ʃɔ.kɔ.la/|La mousse au chocolat était légère et aérienne.|mousse au chocolat
+sorbet|le sorbet|/sɔʁ.bɛ/|Le sorbet au citron est rafraîchissant en été.|sorbet
+parfait|le parfait glacé|/paʁ.fɛ ɡla.se/|Le parfait glacé à la fraise était énorme.|parfait glacé
+sundae|la coupe glacée|/kup ɡla.se/|Il a commandé une coupe glacée au chocolat chaud.|coupe glacée
+root beer|la root beer|/ʁut biʁ/|Tu as déjà goûté la root beer ?|root beer
+ginger ale|le ginger ale|/dʒin.dʒœʁ ɛl/|Un ginger ale, s'il vous plaît.|ginger ale
+tonic water|le tonic|/tɔ.nik/|Mélange le jus avec du tonic.|tonic
+kombucha|le kombucha|/kɔm.bu.tʃa/|Elle fait son propre kombucha à la maison.|kombucha
+cold brew|le café infusé à froid|/ka.fe ɛ̃.fy.ze a fʁwa/|En été, je préfère le café infusé à froid.|café infusé à froid
+chai|le chaï|/tʃaj/|Le café sert un chaï épicé.|chaï
+chamomile|la camomille|/ka.mɔ.mij/|Une tasse de camomille m'aide à dormir.|camomille
+oolong|le thé oolong|/te u.lɔŋ/|Nous avons bu du thé oolong avec les dim sum.|thé oolong
+jasmine tea|le thé au jasmin|/te o ʒas.mɛ̃/|Le thé au jasmin sent très bon.|thé au jasmin
+barley tea|le thé d'orge|/te dɔʁʒ/|Le thé d'orge froid est populaire au Japon.|thé d'orge
+avocado toast|la tartine d'avocat|/taʁ.tin da.vɔ.ka/|J'ai mangé une tartine d'avocat au brunch.|tartine d'avocat
+eggs benedict|les œufs Bénédicte|/ø be.ne.dikt/|L'hôtel sert des œufs Bénédicte le dimanche.|œufs Bénédicte
+hash browns|les galettes de pommes de terre|/ɡa.lɛt də pɔm də tɛʁ/|Le petit-déjeuner est servi avec des galettes de pommes de terre.|galettes de pommes de terre
+corned beef|le corned-beef|/kɔʁ.nɛd.bif/|Il a fait un sandwich au corned-beef.|corned-beef
+pastrami|le pastrami|/pas.tʁa.mi/|L'épicerie fine est célèbre pour son pastrami.|pastrami
+salami|le salami|/sa.la.mi/|Coupe le salami en fines tranches.|salami
+prosciutto|le jambon cru|/ʒɑ̃.bɔ̃ kʁy/|Enroule le melon dans du jambon cru.|jambon cru
+chorizo|le chorizo|/ʃɔ.ʁi.zo/|Ajoute un peu de chorizo à la paella.|chorizo
+pepperoni|le pepperoni|/pe.pe.ʁɔ.ni/|Je voudrais une pizza au pepperoni.|pepperoni
+kebab|la brochette de viande|/bʁɔ.ʃɛt də vjɑ̃d/|Nous avons grillé des brochettes de viande d'agneau.|brochettes de viande
+shawarma|le chawarma|/ʃa.waʁ.ma/|Le stand de chawarma est toujours bondé.|chawarma
+samosa|le samoussa|/sa.mu.sa/|Le samoussa était croustillant et épicé.|samoussa
+naan|le naan|/nan/|Trempe le naan dans le curry.|naan
+biryani|le biryani|/biʁ.ja.ni/|Le biryani au poulet sentait délicieusement bon.|biryani
+pad thai|le pad thaï|/pad taj/|J'ai commandé un pad thaï aux crevettes.|pad thaï
+pho|le phở|/fø/|Un bol de phở chaud est parfait par temps froid.|phở
+bibimbap|le bibimbap|/bi.bim.bap/|Mélange bien le bibimbap avant de manger.|bibimbap
+bulgogi|le bulgogi|/bul.ɡɔ.ɡi/|Nous avons mangé du bulgogi dans un restaurant coréen.|bulgogi
+gnocchi|les gnocchis|/ɲɔ.ki/|Les gnocchis étaient servis avec une sauce tomate.|gnocchis
+ravioli|les raviolis|/ʁa.vjɔ.li/|Les raviolis sont farcis au fromage.|raviolis

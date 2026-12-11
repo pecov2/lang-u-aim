@@ -7898,3 +7898,103 @@ revoke|박탈하다|baktalhada|그의 운전면허가 박탈됐어.|박탈됐어
 subcontract|하청을 주다|hacheongeul juda|청소 작업은 하청을 줘.|하청을 줘
 transcribe|받아 적다|bada jeokda|인터뷰를 받아 적어 주세요.|받아 적어
 wasabi|고추냉이|gochunaengi|고추냉이를 너무 많이 넣었어.|고추냉이를
+typhoon|태풍|taepung|태풍 때문에 모든 항공편이 결항됐어.|태풍
+tornado|토네이도|toneido|토네이도로 집 몇 채가 피해를 입었어.|토네이도로
+hurricane|허리케인|heorikein|어젯밤 허리케인이 해안을 강타했어.|허리케인이
+monsoon|장마|jangma|장마가 매년 여름 큰비를 몰고 와.|장마가
+sleet|진눈깨비|jinnunkkaebi|오후에 비가 진눈깨비로 바뀌었어.|진눈깨비로
+dew|이슬|iseul|풀이 이슬에 젖어 있었어.|이슬에
+smog|스모그|seumogeu|짙은 스모그가 도시를 뒤덮었어.|스모그가
+dusk|해 질 녘|hae jil nyeok|해 질 녘이면 가로등이 켜져.|해 질 녘이면
+new moon|신월|sinwol|신월 밤에는 하늘이 아주 어두워.|신월
+meteor shower|유성우|yuseongu|어젯밤 유성우를 봤어.|유성우를
+constellation|별자리|byeoljari|오리온자리 찾을 수 있어? 그 별자리 말이야.|별자리
+wind chill|체감 온도|chegam ondo|바람 때문에 체감 온도는 영하 10도야.|체감 온도는
+uv index|자외선 지수|jaoeseon jisu|오늘은 자외선 지수가 높아.|자외선 지수가
+pollen count|꽃가루 농도|kkotgaru nongdo|이번 주는 꽃가루 농도가 아주 높아.|꽃가루 농도가
+rapids|급류|geumnyu|우리는 뗏목으로 급류를 타고 내려갔어.|급류를
+plateau|고원|gowon|그 마을은 높은 고원 위에 있어.|고원
+ridge|능선|neungseon|우리는 능선을 따라 걸었어.|능선을
+archipelago|군도|gundo|일본은 군도야.|군도야
+delta|삼각주|samgakju|강 삼각주에서는 쌀이 잘 자라.|삼각주에서는
+estuary|하구|hagu|하구에서 많은 새가 먹이를 먹어.|하구에서
+crater|분화구|bunhwagu|분화구 안에 호수가 있어.|분화구
+foothill|산기슭|sangiseut|그 마을은 알프스 산기슭에 있어.|산기슭에
+tundra|툰드라|tundeura|툰드라에는 나무가 거의 없어.|툰드라에는
+savanna|사바나|sabana|사자는 아프리카 사바나에 살아.|사바나에
+mangrove|맹그로브|maenggeurobeu|게들이 맹그로브 뿌리 사이에 숨어.|맹그로브
+sunburn|햇볕 화상|haetbyeot hwasang|해변에서 심한 햇볕 화상을 입었어.|햇볕 화상을
+hangover|숙취|sukchwi|그는 파티 후에 숙취가 있었어.|숙취가
+insomnia|불면증|bulmyeonjeung|밤에 마시는 커피는 불면증을 일으킬 수 있어.|불면증을
+migraine|편두통|pyeondutong|그녀는 편두통 때문에 집에 있었어.|편두통
+sprain|염좌|yeomjwa|부러진 게 아니라 그냥 염좌야.|염좌야
+fracture|골절|goljeol|엑스레이에 작은 골절이 보였어.|골절이
+hay fever|꽃가루 알레르기|kkotgaru allereugi|꽃가루 알레르기 때문에 재채기를 많이 해.|꽃가루 알레르기
+pulse|맥박|maekbak|간호사가 내 맥박을 쟀어.|맥박을
+reflex|반사 신경|bansa singyeong|골키퍼는 빠른 반사 신경이 필요해.|반사 신경이
+hearing aid|보청기|bocheonggi|할머니는 보청기를 끼셔.|보청기를
+nasal spray|코 스프레이|ko seupeurei|코 스프레이를 하루 두 번 써.|코 스프레이를
+knee brace|무릎 보조기|mureup bojogi|그는 달릴 때 무릎 보조기를 차.|무릎 보조기를
+pierogi|피에로기|pierogi|할머니가 감자 피에로기를 만드셨어.|피에로기를
+blood donor|헌혈자|heonhyeolja|그는 정기적인 헌혈자야.|헌혈자야
+organ donor|장기 기증자|janggi gijeungja|그녀는 장기 기증자로 등록했어.|장기 기증자로
+nostril|콧구멍|kotgumeong|왼쪽 콧구멍으로 숨을 들이마셔.|콧구멍으로
+earlobe|귓불|gwitbul|그녀의 귓불에 작은 점이 있어.|귓불에
+knuckle|손가락 마디|son-garak madi|그는 손가락 마디로 문을 두드렸어.|손가락 마디로
+shin|정강이|jeonggangi|탁자에 정강이를 부딪쳤어.|정강이를
+thigh|허벅지|heobeokji|달리기 선수는 허벅지가 튼튼해.|허벅지가
+hip|골반|golban|그녀는 골반에 손을 얹었어.|골반에
+rib|갈비뼈|galbippyeo|그는 넘어져서 갈비뼈가 부러졌어.|갈비뼈가
+spine|척추|cheokchu|척추를 보호하려면 허리를 펴고 앉아.|척추를
+skull|두개골|dugaegol|헬멧이 두개골을 보호해.|두개골을
+teriyaki|데리야키|deriyaki|치킨 데리야키를 주문했어.|데리야키를
+okonomiyaki|오코노미야키|okonomiyaki|핫플레이트로 오코노미야키를 만들었어.|오코노미야키를
+sake|사케|sake|그들은 따뜻한 사케로 건배했어.|사케로
+tonkatsu|돈가스|dongaseu|돈가스는 채 썬 양배추와 잘 어울려.|돈가스는
+sashimi|회|hoe|참치 회가 아주 신선했어.|회가
+red bean|팥|pat|이 빵엔 달콤한 팥이 들어 있어.|팥이
+taiyaki|붕어빵|bungeoppang|붕어빵이 따뜻하고 달았어.|붕어빵이
+coconut milk|코코넛 밀크|kokoneot milkeu|카레에 코코넛 밀크를 넣어.|코코넛 밀크를
+almond milk|아몬드 우유|amondeu uyu|그녀는 우유 대신 아몬드 우유를 마셔.|아몬드 우유를
+churro|추로스|churoseu|놀이공원에서 추로스를 샀어.|추로스를
+fudge|퍼지|peoji|할머니는 크리스마스에 초콜릿 퍼지를 만드셔.|퍼지를
+nougat|누가|nuga|이 초코바 안에는 누가가 들어 있어.|누가가
+macaron|마카롱|makarong|그녀는 알록달록한 마카롱 한 상자를 샀어.|마카롱
+eclair|에클레어|ekeulleeo|차와 함께 초콜릿 에클레어를 먹었어.|에클레어를
+tiramisu|티라미수|tiramisu|디저트는 티라미수로 할게요.|티라미수로
+panna cotta|판나코타|pannakota|판나코타에 베리 소스가 곁들여 나왔어.|판나코타에
+creme brulee|크렘 브륄레|keurem beurwille|숟가락으로 크렘 브륄레 윗면을 톡톡 쳐 봐.|크렘 브륄레
+mousse|무스 케이크|museu keikeu|초콜릿 무스 케이크는 가볍고 폭신했어.|무스 케이크는
+sorbet|셔벗|syeobeot|레몬 셔벗은 여름에 상큼해.|셔벗은
+parfait|파르페|pareupe|딸기 파르페가 엄청 컸어.|파르페가
+sundae|선데이|seondei|그는 핫 퍼지 선데이를 주문했어.|선데이를
+root beer|루트 비어|ruteu bieo|루트 비어 마셔 본 적 있어?|루트 비어
+ginger ale|진저에일|jinjeoeil|진저에일 주세요.|진저에일
+tonic water|토닉 워터|tonik woteo|주스를 토닉 워터에 섞어.|토닉 워터에
+kombucha|콤부차|kombucha|그녀는 집에서 콤부차를 직접 담가.|콤부차를
+cold brew|콜드브루|koldeubeuru|여름엔 콜드브루가 더 좋아.|콜드브루가
+chai|짜이|jjai|그 카페는 향신료가 들어간 짜이를 팔아.|짜이를
+chamomile|캐모마일|kaemomail|캐모마일 한 잔이면 잠이 잘 와.|캐모마일
+oolong|우롱차|urongcha|딤섬과 함께 우롱차를 마셨어.|우롱차를
+jasmine tea|자스민차|jaseumincha|자스민차는 향이 좋아.|자스민차는
+barley tea|보리차|boricha|차가운 보리차는 일본에서 인기가 많아.|보리차는
+avocado toast|아보카도 토스트|abokado toseuteu|브런치로 아보카도 토스트를 먹었어.|아보카도 토스트를
+eggs benedict|에그 베네딕트|egeu benedikteu|그 호텔은 일요일에 에그 베네딕트를 내.|에그 베네딕트를
+hash browns|해시 브라운|haesi beuraun|아침 식사에 해시 브라운이 나와.|해시 브라운이
+corned beef|콘비프|konbipeu|그는 콘비프 샌드위치를 만들었어.|콘비프
+pastrami|파스트라미|paseuteurami|그 델리는 파스트라미로 유명해.|파스트라미로
+salami|살라미|sallami|살라미를 얇게 썰어.|살라미를
+prosciutto|프로슈토|peurosyuto|멜론을 프로슈토로 감싸.|프로슈토로
+chorizo|초리소|chooriso|파에야에 초리소를 조금 넣어.|초리소를
+pepperoni|페퍼로니|pepeoroni|페퍼로니 피자 주세요.|페퍼로니
+kebab|케밥|kebap|우리는 양고기 케밥을 구웠어.|케밥을
+shawarma|샤와르마|syawareuma|샤와르마 노점은 항상 붐벼.|샤와르마
+samosa|사모사|samosa|사모사는 바삭하고 매콤했어.|사모사는
+naan|난|nan|난을 카레에 찍어 먹어.|난을
+biryani|비리야니|biriyani|치킨 비리야니에서 좋은 냄새가 났어.|비리야니에서
+pad thai|팟타이|pattai|새우 팟타이를 주문했어.|팟타이를
+pho|쌀국수|ssalguksu|추운 날엔 뜨거운 쌀국수 한 그릇이 최고야.|쌀국수
+bibimbap|비빔밥|bibimbap|먹기 전에 비빔밥을 잘 비벼.|비빔밥을
+bulgogi|불고기|bulgogi|한국 식당에서 불고기를 먹었어.|불고기를
+gnocchi|뇨키|nyoki|뇨키가 토마토소스에 담겨 나왔어.|뇨키가
+ravioli|라비올리|rabiolli|그 라비올리 안에는 치즈가 가득해.|라비올리

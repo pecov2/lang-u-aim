@@ -7898,3 +7898,103 @@ revoke|revocar|/re.βoˈkaɾ/|Le revocaron el carné de conducir.|revocaron
 subcontract|dar en subcontrata|/daɾ en suβ.konˈtɾa.ta/|Damos la limpieza en subcontrata.|en subcontrata
 transcribe|transcribir|/tɾans.kɾiˈβiɾ/|Por favor, transcribe la entrevista.|transcribe
 wasabi|el wasabi|/waˈsa.βi/|Puse demasiado wasabi.|wasabi
+typhoon|el tifón|/tiˈfon/|El tifón canceló todos los vuelos.|tifón
+tornado|el tornado|/toɾˈna.ðo/|Un tornado dañó varias casas.|tornado
+hurricane|el huracán|/u.ɾaˈkan/|El huracán azotó la costa anoche.|huracán
+monsoon|el monzón|/monˈθon/|El monzón trae lluvias fuertes cada verano.|monzón
+sleet|el aguanieve|/a.ɣwaˈnje.βe/|Por la tarde la lluvia se volvió aguanieve.|aguanieve
+dew|el rocío|/roˈθi.o/|La hierba estaba mojada de rocío.|rocío
+smog|el esmog|/esˈmoɣ/|Un denso esmog cubrió la ciudad.|esmog
+dusk|el anochecer|/a.no.tʃeˈθeɾ/|Las farolas se encienden al anochecer.|anochecer
+new moon|la luna nueva|/ˈlu.na ˈnwe.βa/|El cielo está muy oscuro con luna nueva.|luna nueva
+meteor shower|la lluvia de estrellas|/ˈʎu.βja ðe esˈtɾe.ʎas/|Anoche vimos una lluvia de estrellas.|lluvia de estrellas
+constellation|la constelación|/kons.te.laˈθjon/|¿Encuentras la constelación de Orión?|constelación
+wind chill|la sensación térmica|/sen.saˈθjon ˈteɾ.mi.ka/|Con la sensación térmica, parecen diez bajo cero.|sensación térmica
+uv index|el índice UV|/ˈin.di.θe u.ˈβe/|Hoy el índice UV es alto.|índice UV
+pollen count|el nivel de polen|/niˈβel de ˈpo.len/|Esta semana el nivel de polen es muy alto.|nivel de polen
+rapids|los rápidos|/ˈra.pi.ðos/|Bajamos los rápidos en balsa.|rápidos
+plateau|la meseta|/meˈse.ta/|El pueblo está en una meseta alta.|meseta
+ridge|la cresta|/ˈkɾes.ta/|Caminamos por la cresta.|cresta
+archipelago|el archipiélago|/aɾ.tʃiˈpje.la.ɣo/|Japón es un archipiélago.|archipiélago
+delta|el delta|/ˈdel.ta/|El arroz crece bien en el delta del río.|delta
+estuary|el estuario|/esˈtwa.ɾjo/|Muchas aves se alimentan en el estuario.|estuario
+crater|el cráter|/ˈkɾa.teɾ/|Hay un lago dentro del cráter.|cráter
+foothill|las estribaciones|/es.tɾi.βaˈθjo.nes/|El pueblo está en las estribaciones de los Alpes.|estribaciones
+tundra|la tundra|/ˈtun.dɾa/|En la tundra crecen pocos árboles.|tundra
+savanna|la sabana|/saˈβa.na/|Los leones viven en la sabana africana.|sabana
+mangrove|el manglar|/manˈɡlaɾ/|Los cangrejos se esconden entre las raíces del manglar.|manglar
+sunburn|la quemadura solar|/ke.maˈðu.ɾa soˈlaɾ/|Me di una quemadura solar fuerte en la playa.|quemadura solar
+hangover|la resaca|/reˈsa.ka/|Tenía resaca después de la fiesta.|resaca
+insomnia|el insomnio|/inˈsom.njo/|El café por la noche puede causar insomnio.|insomnio
+migraine|la migraña|/miˈɣɾa.ɲa/|Se quedó en casa por una migraña.|migraña
+sprain|el esguince|/esˈɣin.θe/|No es una fractura, solo un esguince.|esguince
+fracture|la fractura|/fɾakˈtu.ɾa/|La radiografía mostró una pequeña fractura.|fractura
+hay fever|la fiebre del heno|/ˈfje.βɾe ðel ˈe.no/|Estornudo mucho por la fiebre del heno.|fiebre del heno
+pulse|el pulso|/ˈpul.so/|La enfermera me tomó el pulso.|pulso
+reflex|los reflejos|/reˈfle.xos/|Los porteros necesitan reflejos rápidos.|reflejos
+hearing aid|el audífono|/au̯ˈði.fo.no/|La abuela lleva audífono.|audífono
+nasal spray|el espray nasal|/esˈpɾai̯ naˈsal/|Usa el espray nasal dos veces al día.|espray nasal
+knee brace|la rodillera|/ro.ðiˈʎe.ɾa/|Lleva una rodillera cuando corre.|rodillera
+pierogi|los pierogi|/pjeˈɾo.ɣi/|La abuela hizo pierogi de patata.|pierogi
+blood donor|el donante de sangre|/doˈnan.te ðe ˈsan.ɡɾe/|Es donante de sangre habitual.|donante de sangre
+organ donor|el donante de órganos|/doˈnan.te ðe ˈoɾ.ɣa.nos/|Se registró como donante de órganos.|donante de órganos
+nostril|la fosa nasal|/ˈfo.sa naˈsal/|Inspira por la fosa nasal izquierda.|fosa nasal
+earlobe|el lóbulo de la oreja|/ˈlo.βu.lo ðe la oˈɾe.xa/|Tiene un lunar en el lóbulo de la oreja.|lóbulo de la oreja
+knuckle|los nudillos|/nuˈði.ʎos/|Llamó a la puerta con los nudillos.|nudillos
+shin|la espinilla|/es.piˈni.ʎa/|Me di en la espinilla con la mesa.|espinilla
+thigh|el muslo|/ˈmus.lo/|Los corredores tienen muslos fuertes.|muslos
+hip|la cadera|/kaˈðe.ɾa/|Se puso las manos en las caderas.|caderas
+rib|la costilla|/kosˈti.ʎa/|Se rompió una costilla en la caída.|costilla
+spine|la columna vertebral|/koˈlum.na βeɾ.teˈβɾal/|Siéntate derecho para proteger la columna vertebral.|columna vertebral
+skull|el cráneo|/ˈkɾa.ne.o/|El casco protege el cráneo.|cráneo
+teriyaki|el teriyaki|/te.ɾiˈʝa.ki/|Pedí pollo teriyaki.|teriyaki
+okonomiyaki|el okonomiyaki|/o.ko.no.miˈʝa.ki/|Hicimos okonomiyaki en una plancha.|okonomiyaki
+sake|el sake|/ˈsa.ke/|Brindaron con sake caliente.|sake
+tonkatsu|el tonkatsu|/tonˈkat.su/|El tonkatsu va bien con col rallada.|tonkatsu
+sashimi|el sashimi|/saˈʃi.mi/|El sashimi de atún estaba muy fresco.|sashimi
+red bean|la judía roja dulce|/xuˈði.a ˈro.xa ˈðul.θe/|Este bollo está relleno de judía roja dulce.|judía roja dulce
+taiyaki|el taiyaki|/tai̯ˈʝa.ki/|El taiyaki estaba calentito y dulce.|taiyaki
+coconut milk|la leche de coco|/ˈle.tʃe ðe ˈko.ko/|Añade leche de coco al curry.|leche de coco
+almond milk|la leche de almendras|/ˈle.tʃe ðe alˈmen.dɾas/|Toma leche de almendras en vez de leche de vaca.|leche de almendras
+churro|el churro|/ˈtʃu.ro/|Compré un churro en el parque de atracciones.|churro
+fudge|el dulce de chocolate cremoso|/ˈdul.θe ðe tʃo.koˈla.te kɾeˈmo.so/|La abuela hace dulce de chocolate cremoso en Navidad.|dulce de chocolate cremoso
+nougat|el turrón blando|/tuˈron ˈblan.do/|Esta barrita tiene turrón blando dentro.|turrón blando
+macaron|el macaron|/ma.kaˈɾon/|Compró una caja de macarons de colores.|macarons
+eclair|el éclair|/eˈkleɾ/|Me comí un éclair de chocolate con el té.|éclair
+tiramisu|el tiramisú|/ti.ɾa.miˈsu/|De postre, tomaré el tiramisú.|tiramisú
+panna cotta|la panna cotta|/ˈpa.na ˈko.ta/|La panna cotta venía con salsa de frutos rojos.|panna cotta
+creme brulee|la crema catalana|/ˈkɾe.ma ka.taˈla.na/|Golpea la superficie de la crema catalana con la cuchara.|crema catalana
+mousse|la mousse|/ˈmu.se/|La mousse de chocolate estaba ligera y esponjosa.|mousse
+sorbet|el sorbete|/soɾˈβe.te/|El sorbete de limón es refrescante en verano.|sorbete
+parfait|la copa parfait|/ˈko.pa paɾˈfei̯/|La copa parfait de fresa era enorme.|copa parfait
+sundae|la copa de helado con sirope|/ˈko.pa ðe eˈla.ðo kon siˈɾo.pe/|Pidió una copa de helado con sirope de chocolate.|copa de helado con sirope
+root beer|la cerveza de raíz|/θeɾˈβe.θa ðe raˈiθ/|¿Has probado alguna vez la cerveza de raíz?|cerveza de raíz
+ginger ale|el ginger ale|/ˈdʒin.dʒeɾ eil/|Un ginger ale, por favor.|ginger ale
+tonic water|la tónica|/ˈto.ni.ka/|Mezcla el zumo con tónica.|tónica
+kombucha|la kombucha|/komˈbu.tʃa/|Prepara su propia kombucha en casa.|kombucha
+cold brew|el café de extracción en frío|/kaˈfe ðe eks.tɾakˈθjon en ˈfɾi.o/|En verano prefiero el café de extracción en frío.|café de extracción en frío
+chai|el chai|/tʃai̯/|La cafetería sirve chai con especias.|chai
+chamomile|la manzanilla|/man.θaˈni.ʎa/|Una taza de manzanilla me ayuda a dormir.|manzanilla
+oolong|el té oolong|/te ˈu.loŋ/|Tomamos té oolong con el dim sum.|té oolong
+jasmine tea|el té de jazmín|/te ðe xaθˈmin/|El té de jazmín huele muy bien.|té de jazmín
+barley tea|el té de cebada|/te ðe θeˈβa.ða/|El té de cebada frío es popular en Japón.|té de cebada
+avocado toast|la tostada de aguacate|/tosˈta.ða ðe a.ɣwaˈka.te/|Desayuné una tostada de aguacate.|tostada de aguacate
+eggs benedict|los huevos Benedict|/ˈwe.βos ˈbe.ne.ðikt/|El hotel sirve huevos Benedict los domingos.|huevos Benedict
+hash browns|las patatas hash brown|/paˈta.tas ˈxaʃ βɾaun/|El desayuno viene con patatas hash brown.|patatas hash brown
+corned beef|la carne en conserva|/ˈkaɾ.ne en konˈseɾ.βa/|Hizo un sándwich de carne en conserva.|carne en conserva
+pastrami|el pastrami|/pasˈtɾa.mi/|La charcutería es famosa por su pastrami.|pastrami
+salami|el salami|/saˈla.mi/|Corta el salami en lonchas finas.|salami
+prosciutto|el jamón curado|/xaˈmon kuˈɾa.ðo/|Envuelve el melón con jamón curado.|jamón curado
+chorizo|el chorizo|/tʃoˈɾi.θo/|Añade un poco de chorizo a la paella.|chorizo
+pepperoni|el pepperoni|/pe.peˈɾo.ni/|Quiero una pizza de pepperoni.|pepperoni
+kebab|el pincho moruno|/ˈpin.tʃo moˈɾu.no/|Asamos pinchos morunos de cordero.|pinchos morunos
+shawarma|el shawarma|/ʃaˈwaɾ.ma/|El puesto de shawarma siempre está lleno.|shawarma
+samosa|la samosa|/saˈmo.sa/|La samosa estaba crujiente y picante.|samosa
+naan|el pan naan|/pan nan/|Moja el pan naan en el curry.|pan naan
+biryani|el biryani|/biɾˈʝa.ni/|El biryani de pollo olía de maravilla.|biryani
+pad thai|el pad thai|/pad tai̯/|Pedí pad thai con gambas.|pad thai
+pho|el pho|/fo/|Un tazón de pho caliente es perfecto en un día frío.|pho
+bibimbap|el bibimbap|/ˈbi.βim.bap/|Mezcla bien el bibimbap antes de comer.|bibimbap
+bulgogi|el bulgogi|/bulˈɣo.ɣi/|Comimos bulgogi en un restaurante coreano.|bulgogi
+gnocchi|los ñoquis|/ˈɲo.kis/|Los ñoquis venían con salsa de tomate.|ñoquis
+ravioli|los raviolis|/ra.ˈβjo.lis/|Los raviolis están rellenos de queso.|raviolis

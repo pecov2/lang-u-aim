@@ -7898,3 +7898,103 @@ revoke|entziehen|/ɛntˈtsiːən/|Man hat ihm den Führerschein entzogen.|entzog
 subcontract|an Subunternehmer vergeben|/an ˈzʊpʔʊntɐˌneːmɐ fɛɐ̯ˈɡeːbn̩/|Wir vergeben die Reinigung an Subunternehmer.|an Subunternehmer
 transcribe|transkribieren|/tʁanskʁiˈbiːʁən/|Bitte transkribieren Sie das Interview.|transkribieren
 wasabi|der Wasabi|/vaˈzaːbi/|Ich habe zu viel Wasabi genommen.|Wasabi
+typhoon|der Taifun|/taɪ̯ˈfuːn/|Der Taifun führte zur Streichung aller Flüge.|Taifun
+tornado|der Tornado|/tɔʁˈnaːdo/|Ein Tornado beschädigte mehrere Häuser.|Tornado
+hurricane|der Hurrikan|/ˈhʊʁikan/|Der Hurrikan traf gestern Abend die Küste.|Hurrikan
+monsoon|der Monsun|/mɔnˈzuːn/|Der Monsun bringt jeden Sommer starken Regen.|Monsun
+sleet|der Schneeregen|/ˈʃneːˌʁeːɡn̩/|Am Nachmittag wurde der Regen zu Schneeregen.|Schneeregen
+dew|der Tau|/taʊ̯/|Das Gras war nass vom Tau.|Tau
+smog|der Smog|/smɔk/|Dichter Smog lag über der Stadt.|Smog
+dusk|die Abenddämmerung|/ˈaːbn̩tˌdɛməʁʊŋ/|In der Abenddämmerung gehen die Laternen an.|Abenddämmerung
+new moon|der Neumond|/ˈnɔɪ̯ˌmoːnt/|Bei Neumond ist der Himmel sehr dunkel.|Neumond
+meteor shower|der Meteorschauer|/meteˈoːɐ̯ˌʃaʊ̯ɐ/|Gestern Nacht sahen wir einen Meteorschauer.|Meteorschauer
+constellation|das Sternbild|/ˈʃtɛʁnˌbɪlt/|Findest du das Sternbild Orion?|Sternbild
+wind chill|die gefühlte Temperatur|/ɡəˈfyːltə tɛmpəʁaˈtuːɐ̯/|Die gefühlte Temperatur liegt bei minus zehn Grad.|gefühlte Temperatur
+uv index|der UV-Index|/uːˈfaʊ̯ˌʔɪndɛks/|Der UV-Index ist heute hoch.|UV-Index
+pollen count|der Pollenflug|/ˈpɔlənˌfluːk/|Diese Woche ist der Pollenflug sehr stark.|Pollenflug
+rapids|die Stromschnellen|/ˈʃtʁoːmˌʃnɛlən/|Wir fuhren mit dem Floß die Stromschnellen hinunter.|Stromschnellen
+plateau|die Hochebene|/ˈhoːxˌʔeːbənə/|Der Ort liegt auf einer Hochebene.|Hochebene
+ridge|der Bergkamm|/ˈbɛʁkˌkam/|Wir wanderten am Bergkamm entlang.|Bergkamm
+archipelago|der Archipel|/aʁçiˈpeːl/|Japan ist ein Archipel.|Archipel
+delta|das Flussdelta|/ˈflʊsˌdɛlta/|Im Flussdelta wächst Reis gut.|Flussdelta
+estuary|die Flussmündung|/ˈflʊsˌmʏndʊŋ/|Viele Vögel fressen in der Flussmündung.|Flussmündung
+crater|der Krater|/ˈkʁaːtɐ/|Im Krater liegt ein See.|Krater
+foothill|die Vorberge|/ˈfoːɐ̯ˌbɛʁɡə/|Das Dorf liegt in den Vorbergen der Alpen.|Vorbergen
+tundra|die Tundra|/ˈtʊndʁa/|In der Tundra wachsen kaum Bäume.|Tundra
+savanna|die Savanne|/zaˈvanə/|Löwen leben in der afrikanischen Savanne.|Savanne
+mangrove|die Mangrove|/maŋˈɡʁoːvə/|Krabben verstecken sich zwischen den Wurzeln der Mangrove.|Mangrove
+sunburn|der Sonnenbrand|/ˈzɔnənˌbʁant/|Ich habe am Strand einen schlimmen Sonnenbrand bekommen.|Sonnenbrand
+hangover|der Kater|/ˈkaːtɐ/|Nach der Party hatte er einen Kater.|Kater
+insomnia|die Schlaflosigkeit|/ˈʃlaːfloːzɪçkaɪ̯t/|Kaffee am Abend kann Schlaflosigkeit verursachen.|Schlaflosigkeit
+migraine|die Migräne|/miˈɡʁɛːnə/|Sie blieb wegen einer Migräne zu Hause.|Migräne
+sprain|die Verstauchung|/fɛɐ̯ˈʃtaʊ̯xʊŋ/|Es ist kein Bruch, nur eine Verstauchung.|Verstauchung
+fracture|der Knochenbruch|/ˈknɔxn̩ˌbʁʊx/|Das Röntgenbild zeigte einen kleinen Knochenbruch.|Knochenbruch
+hay fever|der Heuschnupfen|/ˈhɔɪ̯ˌʃnʊpfn̩/|Wegen Heuschnupfen niese ich viel.|Heuschnupfen
+pulse|der Puls|/pʊls/|Die Krankenschwester maß meinen Puls.|Puls
+reflex|die Reflexe|/ʁeˈflɛksə/|Torhüter brauchen schnelle Reflexe.|Reflexe
+hearing aid|das Hörgerät|/ˈhøːɐ̯ɡəˌʁɛːt/|Oma trägt ein Hörgerät.|Hörgerät
+nasal spray|das Nasenspray|/ˈnaːzn̩ˌʃpʁeː/|Nimm das Nasenspray zweimal täglich.|Nasenspray
+knee brace|die Kniebandage|/ˈkniːbanˌdaːʒə/|Beim Laufen trägt er eine Kniebandage.|Kniebandage
+pierogi|die Piroggen|/piˈʁɔɡn̩/|Oma hat Kartoffel-Piroggen gemacht.|Kartoffel-Piroggen
+blood donor|der Blutspender|/ˈbluːtˌʃpɛndɐ/|Er ist regelmäßiger Blutspender.|Blutspender
+organ donor|der Organspender|/ɔʁˈɡaːnˌʃpɛndɐ/|Sie hat sich als Organspenderin registriert.|Organspenderin
+nostril|das Nasenloch|/ˈnaːzn̩ˌlɔx/|Atme durch das linke Nasenloch ein.|Nasenloch
+earlobe|das Ohrläppchen|/ˈoːɐ̯ˌlɛpçən/|Sie hat ein Muttermal am Ohrläppchen.|Ohrläppchen
+knuckle|der Fingerknöchel|/ˈfɪŋɐˌknœçl̩/|Er klopfte mit dem Fingerknöchel an die Tür.|Fingerknöchel
+shin|das Schienbein|/ˈʃiːnˌbaɪ̯n/|Ich habe mir das Schienbein am Tisch gestoßen.|Schienbein
+thigh|der Oberschenkel|/ˈoːbɐˌʃɛŋkl̩/|Läufer haben kräftige Oberschenkel.|Oberschenkel
+hip|die Hüfte|/ˈhʏftə/|Sie stemmte die Hände in die Hüften.|Hüften
+rib|die Rippe|/ˈʁɪpə/|Er brach sich beim Sturz eine Rippe.|Rippe
+spine|die Wirbelsäule|/ˈvɪʁbl̩ˌzɔɪ̯lə/|Sitz gerade, um deine Wirbelsäule zu schützen.|Wirbelsäule
+skull|der Schädel|/ˈʃɛːdl̩/|Der Helm schützt den Schädel.|Schädel
+teriyaki|das Teriyaki|/teʁiˈjaːki/|Ich habe Hähnchen-Teriyaki bestellt.|Hähnchen-Teriyaki
+okonomiyaki|das Okonomiyaki|/okonomiˈjaːki/|Wir machten Okonomiyaki auf einer heißen Platte.|Okonomiyaki
+sake|der Sake|/ˈzaːkə/|Sie stießen mit warmem Sake an.|Sake
+tonkatsu|das Tonkatsu|/tɔnˈkatsu/|Tonkatsu passt gut zu fein geschnittenem Kohl.|Tonkatsu
+sashimi|das Sashimi|/zaˈʃiːmi/|Das Thunfisch-Sashimi war sehr frisch.|Thunfisch-Sashimi
+red bean|die rote Bohnenpaste|/ˈʁoːtə ˈboːnənˌpastə/|Dieses Brötchen ist mit roter Bohnenpaste gefüllt.|roter Bohnenpaste
+taiyaki|das Taiyaki|/taɪ̯ˈjaːki/|Das Taiyaki war warm und süß.|Taiyaki
+coconut milk|die Kokosmilch|/ˈkoːkɔsˌmɪlç/|Gib Kokosmilch zum Curry.|Kokosmilch
+almond milk|die Mandelmilch|/ˈmandl̩ˌmɪlç/|Sie trinkt Mandelmilch statt Kuhmilch.|Mandelmilch
+churro|der Churro|/ˈtʃʊʁo/|Ich habe im Freizeitpark einen Churro gekauft.|Churro
+fudge|das Fudge|/fadʒ/|Oma macht an Weihnachten Schokoladen-Fudge.|Schokoladen-Fudge
+nougat|der Nugat|/ˈnuːɡat/|In diesem Riegel ist Nugat.|Nugat
+macaron|das Macaron|/makaˈʁɔ̃ː/|Sie kaufte eine Schachtel bunter Macarons.|Macarons
+eclair|der Eclair|/eˈklɛːɐ̯/|Ich aß einen Schoko-Eclair zum Tee.|Schoko-Eclair
+tiramisu|das Tiramisu|/tiʁamiˈzuː/|Zum Nachtisch nehme ich das Tiramisu.|Tiramisu
+panna cotta|die Panna cotta|/ˈpana ˈkɔta/|Die Panna cotta kam mit Beerensoße.|Panna cotta
+creme brulee|die Crème brûlée|/kʁɛːm bʁyˈleː/|Klopf mit dem Löffel auf die Crème brûlée.|Crème brûlée
+mousse|die Mousse|/mʊs/|Die Schokoladenmousse war leicht und luftig.|Schokoladenmousse
+sorbet|das Sorbet|/zɔʁˈbeː/|Zitronensorbet ist im Sommer erfrischend.|Zitronensorbet
+parfait|das Parfait|/paʁˈfɛː/|Das Erdbeer-Parfait war riesig.|Erdbeer-Parfait
+sundae|der Eisbecher|/ˈaɪ̯sˌbɛçɐ/|Er bestellte einen Eisbecher mit heißer Schokosoße.|Eisbecher
+root beer|das Root Beer|/ʁuːt biːɐ̯/|Hast du schon mal Root Beer probiert?|Root Beer
+ginger ale|das Ginger Ale|/ˈdʒɪndʒɐ eɪ̯l/|Ein Ginger Ale, bitte.|Ginger Ale
+tonic water|das Tonic Water|/ˈtɔnɪk ˈvɔːtɐ/|Misch den Saft mit Tonic Water.|Tonic Water
+kombucha|der Kombucha|/kɔmˈbuːtʃa/|Sie braut ihren eigenen Kombucha zu Hause.|Kombucha
+cold brew|der Cold Brew|/koʊ̯ld bʁuː/|Im Sommer mag ich lieber Cold Brew.|Cold Brew
+chai|der Chai|/tʃaɪ̯/|Das Café serviert gewürzten Chai.|Chai
+chamomile|der Kamillentee|/kaˈmɪlənˌteː/|Eine Tasse Kamillentee hilft mir beim Einschlafen.|Kamillentee
+oolong|der Oolong-Tee|/ˈuːlɔŋˌteː/|Zum Dim Sum tranken wir Oolong-Tee.|Oolong-Tee
+jasmine tea|der Jasmintee|/jasˈmiːnˌteː/|Jasmintee duftet herrlich.|Jasmintee
+barley tea|der Gerstentee|/ˈɡɛʁstn̩ˌteː/|Kalter Gerstentee ist in Japan beliebt.|Gerstentee
+avocado toast|der Avocado-Toast|/avoˈkaːdoˌtoːst/|Zum Brunch aß ich Avocado-Toast.|Avocado-Toast
+eggs benedict|die Eggs Benedict|/ɛks ˈbɛnədɪkt/|Das Hotel serviert sonntags Eggs Benedict.|Eggs Benedict
+hash browns|die Rösti|/ˈʁøːsti/|Zum Frühstück gibt es Rösti.|Rösti
+corned beef|das Corned Beef|/ˈkɔʁnət ˈbiːf/|Er machte ein Sandwich mit Corned Beef.|Corned Beef
+pastrami|das Pastrami|/pasˈtʁaːmi/|Das Feinkostgeschäft ist für sein Pastrami bekannt.|Pastrami
+salami|die Salami|/zaˈlaːmi/|Schneid die Salami in dünne Scheiben.|Salami
+prosciutto|der Rohschinken|/ˈʁoːˌʃɪŋkn̩/|Wickle die Melone in Rohschinken.|Rohschinken
+chorizo|die Chorizo|/tʃoˈʁiːso/|Gib etwas Chorizo in die Paella.|Chorizo
+pepperoni|die Peperoni-Salami|/pepeˈʁoːniˌzaˈlaːmi/|Ich hätte gern eine Pizza mit Peperoni-Salami.|Peperoni-Salami
+kebab|der Fleischspieß|/ˈflaɪ̯ʃˌʃpiːs/|Wir grillten Lammfleischspieße.|Lammfleischspieße
+shawarma|das Schawarma|/ʃaˈvaʁma/|Der Schawarma-Stand ist immer voll.|Schawarma-Stand
+samosa|die Samosa|/zaˈmoːza/|Die Samosa war knusprig und scharf.|Samosa
+naan|das Naan-Brot|/ˈnaːnˌbʁoːt/|Tunk das Naan-Brot in das Curry.|Naan-Brot
+biryani|das Biryani|/bɪʁˈjaːni/|Das Hähnchen-Biryani duftete herrlich.|Hähnchen-Biryani
+pad thai|das Pad Thai|/pɛt taɪ̯/|Ich bestellte Pad Thai mit Garnelen.|Pad Thai
+pho|die Pho|/fɤː/|Eine heiße Pho ist perfekt an kalten Tagen.|Pho
+bibimbap|das Bibimbap|/ˈbiːbɪmbap/|Misch das Bibimbap vor dem Essen gut.|Bibimbap
+bulgogi|das Bulgogi|/bʊlˈɡoːɡi/|Wir aßen Bulgogi in einem koreanischen Restaurant.|Bulgogi
+gnocchi|die Gnocchi|/ˈnjɔki/|Die Gnocchi kamen in Tomatensoße.|Gnocchi
+ravioli|die Ravioli|/ʁaviˈoːli/|Die Ravioli sind mit Käse gefüllt.|Ravioli
