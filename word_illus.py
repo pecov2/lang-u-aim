@@ -27449,7 +27449,7 @@ def _(): return k_sky("#CDEBFA", "#7FC4F4", 40) + _ship(60, 0, .9) + S(rd(-174, 
 
 
 @sc("free gift")
-def _(): return k_shopfront(0, 260, RED, "#FFFFFF") + fig(-40, GROUND, .8, "hold", G, "smile") + fig(60, GROUND, .8, "hold", O, "smile", flip=True) + box(10, 0, .4, RED) + txt(120, -110, "FREE", 20, RED)
+def _(): return k_shopfront(0, 260, RED, "#FFFFFF") + fig(-40, GROUND, .8, "hold", G, "smile") + fig(60, GROUND, .8, "hold", O, "smile", flip=True) + box(10, 0, .4, RED) + S(rd(90, -128, 64, 30, 6), Y) + txt(122, -106, "¥0", 20, RED)
 
 
 @sc("lecture hall")
@@ -27965,7 +27965,7 @@ def _(): return z5_wall("#EAF2FB") + S(rd(-140, -60, 80, 120, 8), "#FFFFFF") + "
 
 
 @sc("exit row")
-def _(): return z5_wall("#EAF2FB") + "".join(S(rd(x, -40, 50, 90, 10), BLUE) for x in (-160, -100, 80, 140)) + S(rd(-40, -100, 100, 180, 10), "#C9CED8") + S(rd(-20, -80, 60, 40, 4), "#BFE6FF") + S(rd(-30, -120, 80, 20, 4), G) + txt(10, -110, "EXIT", 12, "#FFFFFF")
+def _(): return z5_wall("#EAF2FB") + "".join(S(rd(x, -40, 50, 90, 10), BLUE) for x in (-160, -100, 80, 140)) + S(rd(-40, -100, 100, 180, 10), "#C9CED8") + S(rd(-20, -80, 60, 40, 4), "#BFE6FF") + S(rd(-30, -122, 80, 24, 4), G) + k_run_icon(10, -110)
 
 
 @sc("to-go cup")
@@ -28005,7 +28005,7 @@ def _(): return z5_wall("#EAF2FB") + S(rd(-40, -60, 80, 130, 6), "#5A6178") + S(
 
 
 @sc("water taxi")
-def _(): return k_sky("#CDEBFA", "#7FC4F4", 20) + S("M-100 30h200l-30 40h-140z", Y) + S(rd(-60, -10, 100, 40, 6), "#FFFFFF") + S(rd(-50, -2, 30, 20, 3), "#7FC4F4") + txt(10, 10, "TAXI", 12, "#22305A") + "".join(ln(f"M{x} 80q15 -8 30 0", 2, "#FFFFFF") for x in range(-170, 170, 60)) + building(140, 20, 50, 90, "#F6E1C8")
+def _(): return k_sky("#CDEBFA", "#7FC4F4", 20) + S("M-100 30h200l-30 40h-140z", Y) + S(rd(-60, -10, 100, 40, 6), "#FFFFFF") + S(rd(-50, -2, 30, 20, 3), "#7FC4F4") + S(rd(-30, -22, 40, 12, 3), Y) + "".join(S(rd(-26 + i * 8, -20, 4, 4), "#22305A") for i in range(4)) + "".join(ln(f"M{x} 80q15 -8 30 0", 2, "#FFFFFF") for x in range(-170, 170, 60)) + building(140, 20, 50, 90, "#F6E1C8")
 
 
 @sc("breakout session")
@@ -32265,6 +32265,9 @@ def _(): return z5_wall("#FFF0F4") + "".join(ln(f"M{x} -131q20 40 0 80t0 80t0 80
 
 @sc("balloon arch")
 def _(): return z5_wall("#FFF0F4") + "".join(S(cd(130 * _m.cos(3.14 - a * .2), 100 - 160 * _m.sin(3.14 - a * .2), 20), [RED, Y, BLUE, P, G][a % 5]) for a in range(16)) + fig(0, GROUND, .8, "walk", "#22305A", "smile")
+
+@sc("skylight")
+def _(): return z5_wall("#F4EBDD") + S("M-174 -131H174V-60L-174 -20z", "#C9B08A") + S("M-60 -120h120l-10 50h-100z", "#BFE6FF") + ln("M-60 -120h120l-10 50h-100z", 4, "#8B5A3C") + ln("M0 -120v50", 3, "#8B5A3C") + S("M-50 -70h100l40 150h-180z", "#FFF3B044") + sofa(0, 90, .9) + fig(-30, 60, .6, "sit", BLUE, "smile") + sun_(130, -110, 14)
 
 
 # ---------- シンプルな絵柄(ことばラボ) ----------

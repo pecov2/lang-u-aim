@@ -3456,7 +3456,7 @@ meeting|la riunione|/rjuˈnjone/|La riunione inizia alle dieci.|riunione
 headache|il mal di testa|/mal di ˈtɛsta/|Ho mal di testa.|mal di testa
 pot|la pentola|/ˈpentola/|La mamma cucina la zuppa in una pentola grande.|pentola
 furniture|i mobili|/ˈmɔbili/|Abbiamo comprato mobili nuovi per il soggiorno.|mobili
-basement|il seminterrato|/semintеrˈrato/|La nostra lavatrice è nel seminterrato.|seminterrato
+basement|il seminterrato|/seminterˈrato/|La nostra lavatrice è nel seminterrato.|seminterrato
 warehouse|il magazzino|/maɡadˈdzino/|Le scatole sono conservate in un magazzino.|magazzino
 guidebook|la guida turistica|/ˈɡwida tuˈristika/|Ho letto una guida turistica su Parigi.|guida turistica
 advice|il consiglio|/konˈsiʎʎo/|Il nonno mi ha dato un buon consiglio.|consiglio

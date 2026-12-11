@@ -3069,7 +3069,7 @@ successful|성공적인|seonggongjeogin|로켓 발사는 성공적이었어요.|
 unexpected|뜻밖의|tteutbakkui|뜻밖의 손님이 왔어요.|뜻밖의
 weird|이상한 (기묘한)|gimyohan|저 물고기는 기묘하게 생겼네.|기묘하게
 directly|곧장|gotjang|방과 후에 곧장 집에 가.|곧장
-hopefully|바라건대|baragеondae|바라건대 내일은 맑았으면 좋겠어요.|바라건대
+hopefully|바라건대|barageondae|바라건대 내일은 맑았으면 좋겠어요.|바라건대
 similarly|비슷하게|biseutage|쌍둥이는 비슷하게 옷을 입었어요.|비슷하게
 bracelet|팔찌|paljji|그녀는 은 팔찌를 하고 있어요.|팔찌를
 website|웹사이트|wepsaiteu|우리 학교에 새 웹사이트가 생겼어요.|웹사이트가
@@ -7775,7 +7775,7 @@ contradictory|모순된|mosundoen|두 보고서는 서로 모순돼.|모순돼
 questionnaire|설문지|seolmunji|이 설문지를 작성해 주세요.|설문지를
 glue gun|글루건|geulleugeon|글루건으로 장식을 붙여.|글루건으로
 social media post|SNS 게시물|eseuenseu gesimul|그녀의 SNS 게시물이 '좋아요'를 많이 받았어.|SNS 게시물이
-influencer|인플루언서|inpeulluеonseo|그 브랜드는 유명한 인플루언서를 기용했어.|인플루언서를
+influencer|인플루언서|inpeullueonseo|그 브랜드는 유명한 인플루언서를 기용했어.|인플루언서를
 index card|색인 카드|saegin kadeu|발표 메모를 색인 카드에 써.|색인 카드에
 banquet|연회|yeonhoe|시상 연회는 7시에 시작해.|연회는
 clamp|클램프|keullaempeu|풀이 마를 때까지 클램프로 고정해.|클램프로

@@ -6,7 +6,7 @@
 - 出力: index.html, page/N/, posts/<slug>/, lang/<key>/, tags/<tag>/, img/posts/, feed.xml, sitemap.xml, about/, privacy/, 404.html
 - 記事の中の例文は、ブラウザの読み上げ(Web Speech API)で音声を聞ける
 """
-import hashlib, html, os, re, shutil, sys
+import hashlib, html, os, re, shutil, sys, unicodedata
 from datetime import datetime, timezone, timedelta
 
 try:
@@ -1603,9 +1603,10 @@ def build():
     for k, w in WORDSETS.items():
         for x in w:
             key = x.pop("k")
-            if not x.get("e") or not re.fullmatch(r"[A-Za-z]+(['\u2019]?[a-z]+)*([ -][A-Za-z]+(['\u2019]?[a-z]+)*)*", key):
+            ak = unicodedata.normalize("NFKD", key).encode("ascii", "ignore").decode()   # piñata → pinata(ファイル名だけ)
+            if not x.get("e") or not re.fullmatch(r"[A-Za-z]+(['\u2019]?[a-z]+)*([ -][A-Za-z]+(['\u2019]?[a-z]+)*)*", ak):
                 continue
-            fn = re.sub(r"['\u2019]", "", key.lower()).replace(" ", "-")   # 2語のキー(ice cream など)はハイフンでつなぐ。o'clock → oclock
+            fn = re.sub(r"['\u2019]", "", ak.lower()).replace(" ", "-")   # 2語のキー(ice cream など)はハイフンでつなぐ。o'clock → oclock
             if key not in made:
                 open(os.path.join(ROOT, "img", "words", "ex", fn + ".svg"), "w", encoding="utf-8").write(word_illus.scene_art(key))
                 made.add(key)
