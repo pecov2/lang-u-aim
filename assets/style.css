@@ -571,3 +571,38 @@ body.wc-open{overflow:hidden}
 .fc-acts .fc-mk{flex:0 0 28%}
 .fc-pv small{display:block;font-size:.7rem;opacity:.7;font-weight:700}
 @media (hover:none){.fc-pv small{display:none}}
+/* 例文聞き取りパズル: 文を聞いて、抜けた単語をカードで順に埋める */
+.ls-card{background:#fff;border-radius:20px;box-shadow:0 10px 26px -16px rgba(30,36,51,.45);padding:14px 16px 16px;max-width:520px;margin:0 auto;text-align:center;min-height:330px}
+.ls-card.in{animation:fcnew .11s ease-out}
+.ls-pic{display:block;width:58%;max-width:240px;height:auto;aspect-ratio:4/3;margin:0 auto;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.ls-play{display:flex;gap:8px;justify-content:center;margin:10px 0 4px}
+.ls-say{border:none;background:var(--c);color:#fff;border-radius:999px;padding:5px 16px;font-weight:800;font-size:.85rem}
+.ls-say.ls-slow{background:#fff;color:var(--c);border:1.5px solid var(--c)}
+.ls-say:active{transform:scale(.96)}
+.ls-sent{margin:12px 0 0;font-family:var(--serif);font-size:clamp(1.15rem,4.6vw,1.4rem);line-height:2;font-weight:600;word-break:break-word}
+.ls-sent:lang(ko),.ls-sent:lang(zh-CN),.ls-sent:lang(hi-IN),.ls-sent:lang(ar-SA){font-family:var(--sans)}
+.ls-b{display:inline-block;color:transparent;user-select:none;-webkit-user-select:none;border-bottom:3px solid #B9C2D3;background:#F1F4F9;border-radius:6px 6px 0 0;padding:0 3px;line-height:1.45;min-width:1.6em}
+.ls-b.cur{border-bottom-color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);animation:lsblink 1.1s ease-in-out infinite}
+@keyframes lsblink{50%{background:color-mix(in srgb,var(--c) 4%,#fff)}}
+.ls-f{display:inline-block;border-radius:6px;padding:0 3px;line-height:1.45;animation:pop .2s ease-out}
+.ls-f.ok{color:#2E8B57;background:#E5F3EA}
+.ls-f.late{color:#B7791F;background:#FDF1DD}
+.ls-f.miss{color:#D9465B;background:#FBE7E3}
+.ls-res:empty{display:none}
+.ls-res{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.ls-res p{margin:0}
+.ls-st{font-weight:900;font-size:.95rem;color:var(--sub)}
+.ls-st span{font-size:1.25rem;letter-spacing:.08em;margin-right:8px;color:#E3A21A}
+.ls-st.s3{color:#2E8B57}
+.ls-t{margin-top:6px!important;font-size:.92rem}
+.ls-w{margin-top:6px!important;font-size:.85rem;color:var(--sub)}
+.ls-w b{color:var(--ink);font-size:1rem;margin-right:8px}
+.ls-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:520px;margin:14px auto 0;min-height:48px}
+.ls-c{border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 14px;font-weight:800;font-size:1.05rem;color:var(--ink);box-shadow:0 3px 0 #D7DEEA;transition:transform .08s,opacity .15s}
+.ls-c:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 #D7DEEA}
+.ls-c:disabled{opacity:.18;box-shadow:none}
+.ls-c.ng{border-color:#D9465B;animation:lsshake .3s}
+@keyframes lsshake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.ls .fc-acts{max-width:520px}
+.ls .fc-acts .fc-pv{flex:0 0 26%}
+.ls .fc-acts .ls-ans{flex:1;color:var(--sub)}
