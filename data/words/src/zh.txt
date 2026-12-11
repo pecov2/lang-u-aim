@@ -5698,3 +5698,103 @@ location|地段|dìduàn|那家店的地段非常好。|地段
 compact|小巧的|xiǎoqiǎo de|这台小巧的相机能放进口袋。|小巧
 bottled water|瓶装水|píngzhuāngshuǐ|酒店免费给客人提供瓶装水。|瓶装水
 zip code|邮政编码|yóuzhèng biānmǎ|别忘了写邮政编码。|邮政编码
+opening ceremony|开幕式|kāimùshì|市长在开幕式上致辞。|开幕式
+analytical|分析性的|fēnxī xìng de|这份工作需要很强的分析能力。|分析能力
+computer lab|电脑室|diànnǎoshì|学生们放学后使用电脑室。|电脑室
+wholesaler|批发商|pīfāshāng|那家店从批发商那里进大米。|批发商
+project manager|项目经理|xiàngmù jīnglǐ|项目经理确认了日程。|项目经理
+rental fee|租金|zūjīn|自行车的租金是每天十美元。|租金
+business plan|商业计划书|shāngyè jìhuàshū|她把商业计划书给银行看了。|商业计划书
+heating system|供暖系统|gōngnuǎn xìtǒng|旧楼需要新的供暖系统。|供暖系统
+phone bill|电话费|diànhuàfèi|上个月的电话费很高。|电话费
+chain store|连锁店|liánsuǒdiàn|那家连锁店在全国有五百家门店。|连锁店
+water heater|热水器|rèshuǐqì|水管工修好了热水器。|热水器
+stock market|股市|gǔshì|今天股市上涨了。|股市
+intake|摄入量|shèrùliàng|医生说我们应该减少盐的摄入量。|摄入量
+data entry|数据录入|shùjù lùrù|他在银行做数据录入工作。|数据录入
+outdoor seating|户外座位|hùwài zuòwèi|那家咖啡馆有户外座位。|户外座位
+bistro|小酒馆|xiǎo jiǔguǎn|我们在一家小酒馆吃了午饭。|小酒馆
+prospect|可能性|kěnéngxìng|今天几乎没有下雨的可能性。|可能性
+contingency|意外情况|yìwài qíngkuàng|我们为各种意外情况都做了计划。|意外情况
+warehouse worker|仓库工人|cāngkù gōngrén|仓库工人把货装上了卡车。|仓库工人
+tuition|学费|xuéfèi|学费每年都涨。|学费
+security desk|安保台|ānbǎotái|访客必须在安保台登记。|安保台
+telephone line|电话线|diànhuàxiàn|暴风雨把电话线弄断了。|电话线
+commitment|投入|tóurù|感谢你对团队的投入。|投入
+wedding hall|婚礼礼堂|hūnlǐ lǐtáng|他们预订了六月的婚礼礼堂。|婚礼礼堂
+repair work|维修工程|wéixiū gōngchéng|大桥的维修工程周一开始。|维修工程
+parking space|停车位|tíngchēwèi|我在门口附近找到了一个停车位。|停车位
+brand name|品牌名称|pǐnpái míngchēng|很多人只认品牌名称买东西。|品牌名称
+room key|房间钥匙|fángjiān yàoshi|我把房间钥匙交到了前台。|房间钥匙
+pharmaceutical|制药的|zhìyào de|他在一家制药公司工作。|制药
+entry fee|报名费|bàomíngfèi|那场比赛的报名费是二十美元。|报名费
+round trip|往返行程|wǎngfǎn xíngchéng|往返行程需要六个小时。|往返行程
+oversight|疏忽|shūhu|那个错误是一时疏忽。|疏忽
+membership fee|会费|huìfèi|那个俱乐部的会费按年缴纳。|会费
+work gloves|劳保手套|láobǎo shǒutào|搬木头时戴上劳保手套。|劳保手套
+textile|纺织品|fǎngzhīpǐn|那个小镇以纺织品闻名。|纺织品
+counterpart|对口官员|duìkǒu guānyuán|部长会见了法国的对口官员。|对口官员
+school supplies|学习用品|xuéxí yòngpǐn|我们为新学期买了学习用品。|学习用品
+housing market|房地产市场|fángdìchǎn shìchǎng|今年房地产市场不景气。|房地产市场
+seat number|座位号|zuòwèihào|座位号写在票上。|座位号
+correction|更正|gēngzhèng|报纸刊登了更正启事。|更正
+courtyard|庭院|tíngyuàn|那家酒店有一个安静的庭院。|庭院
+publication|出版物|chūbǎnwù|那本杂志是月刊出版物。|出版物
+branch office|分行|fēnháng|那家银行在京都开了一家分行。|分行
+shuttle service|接驳服务|jiēbó fúwù|酒店提供到机场的接驳服务。|接驳服务
+sliding door|推拉门|tuīlāmén|请把推拉门关上。|推拉门
+clearance|清仓|qīngcāng|那家店正在清仓大甩卖。|清仓
+stage manager|舞台监督|wǔtái jiāndū|舞台监督把演员们叫了过来。|舞台监督
+briefing|情况简介|qíngkuàng jiǎnjiè|飞行员们在起飞前听取了情况简介。|情况简介
+assembly line|装配线|zhuāngpèixiàn|装配线上有机器人在工作。|装配线
+banking|银行业|yínhángyè|他在银行业工作了十年。|银行业
+work permit|工作许可证|gōngzuò xǔkězhèng|在这个国家工作需要工作许可证。|工作许可证
+office space|办公空间|bàngōng kōngjiān|我们在市中心找办公空间。|办公空间
+margin|页边空白|yèbiān kòngbái|把笔记写在页边空白处。|页边空白
+storage space|储物空间|chǔwù kōngjiān|这套公寓有很多储物空间。|储物空间
+discontinue|停产|tíngchǎn|公司停产了这个型号。|停产
+tour bus|旅游大巴|lǚyóu dàbā|旅游大巴停在城堡前。|旅游大巴
+store manager|店长|diànzhǎng|店长九点开了店门。|店长
+discrepancy|差异|chāyì|两份报告之间有差异。|差异
+rest area|服务区|fúwùqū|我们在高速公路服务区休息了一下。|服务区
+terms and conditions|条款与条件|tiáokuǎn yǔ tiáojiàn|同意之前请阅读条款与条件。|条款与条件
+budget cut|预算削减|yùsuàn xuējiǎn|那家图书馆因预算削减而关闭了。|预算削减
+momentum|势头|shìtou|这项运动势头越来越猛。|势头
+team member|团队成员|tuánduì chéngyuán|每位团队成员的工作都不一样。|团队成员
+bulk order|大宗订单|dàzōng dìngdān|一所学校下了铅笔的大宗订单。|大宗订单
+attempt|尝试|chángshì|那是他第一次尝试攀登那座山。|尝试
+administer|管理|guǎnlǐ|那座公园由市政府管理。|管理
+tax form|税表|shuìbiǎo|我昨晚填了税表。|税表
+retailer|零售商|língshòushāng|那家零售商在网上卖鞋。|零售商
+hand truck|搬运小车|bānyùn xiǎochē|他用搬运小车搬箱子。|搬运小车
+writing desk|写字台|xiězìtái|她在写字台前写信。|写字台
+web designer|网页设计师|wǎngyè shèjìshī|网页设计师做了我们的新网站。|网页设计师
+internet access|上网服务|shàngwǎng fúwù|那家酒店提供免费上网服务。|上网服务
+consignment|寄售|jìshòu|那家店寄售二手衣服。|寄售
+hygiene|卫生|wèishēng|厨房里卫生很重要。|卫生
+snack bar|小吃部|xiǎochībù|我们在小吃部买了热狗。|小吃部
+sales manager|销售经理|xiāoshòu jīnglǐ|销售经理定了新目标。|销售经理
+flight crew|机组人员|jīzǔ rényuán|机组人员走过机场。|机组人员
+overnight delivery|次日达|cìrì dá|我们付了次日达的费用。|次日达
+travel bag|旅行包|lǚxíngbāo|她前一天晚上收拾好了旅行包。|旅行包
+exit sign|安全出口标志|ānquán chūkǒu biāozhì|紧急时请跟着安全出口标志走。|安全出口标志
+contact information|联系方式|liánxì fāngshì|请留下您的联系方式。|联系方式
+lab assistant|实验助理|shíyàn zhùlǐ|实验助理洗了试管。|实验助理
+offset|抵消|dǐxiāo|销售增长抵消了成本上涨。|抵消
+defect|缺陷|quēxiàn|那款车因缺陷被召回。|缺陷
+occupancy|入住率|rùzhùlǜ|夏天酒店的入住率很高。|入住率
+financial advisor|理财顾问|lǐcái gùwèn|理财顾问帮我存了钱。|理财顾问
+tourist spot|旅游景点|lǚyóu jǐngdiǎn|那座桥是热门旅游景点。|旅游景点
+software update|软件更新|ruǎnjiàn gēngxīn|我的手机需要软件更新。|软件更新
+bar chart|柱状图|zhùzhuàngtú|柱状图显示了每月的销售额。|柱状图
+pioneer|先驱|xiānqū|她是计算机科学的先驱。|先驱
+plumbing|水管系统|shuǐguǎn xìtǒng|那栋老房子的水管系统很差。|水管系统
+obligation|义务|yìwù|你没有购买任何东西的义务。|义务
+engine oil|机油|jīyóu|修理工换了机油。|机油
+peak|旺季的|wàngjì de|旺季时酒店很贵。|旺季
+test drive|试驾|shìjià|我去试驾了那辆车。|试驾
+ticket price|票价|piàojià|票价包含一杯饮料。|票价
+bank statement|银行对账单|yínháng duìzhàngdān|每个月都要核对银行对账单。|银行对账单
+used car|二手车|èrshǒuchē|他给儿子买了一辆二手车。|二手车
+diploma|毕业证书|bìyè zhèngshū|她在典礼上拿到了毕业证书。|毕业证书
+fiscal|财政的|cáizhèng de|财政年度从四月开始。|财政

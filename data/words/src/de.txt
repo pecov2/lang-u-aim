@@ -5698,3 +5698,103 @@ location|der Standort|/ˈʃtantˌʔɔʁt/|Der Laden hat einen tollen Standort.|S
 compact|kompakt|/kɔmˈpakt/|Diese kompakte Kamera passt in die Tasche.|kompakte
 bottled water|das Flaschenwasser|/ˈflaʃn̩ˌvasɐ/|Das Hotel gibt den Gästen kostenloses Flaschenwasser.|Flaschenwasser
 zip code|die Postleitzahl|/ˈpɔstˌlaɪ̯t͡saːl/|Vergiss nicht, die Postleitzahl zu schreiben.|Postleitzahl
+opening ceremony|die Eröffnungsfeier|/ɛɐ̯ˈʔœfnʊŋsˌfaɪ̯ɐ/|Der Bürgermeister sprach bei der Eröffnungsfeier.|Eröffnungsfeier
+analytical|analytisch|/anaˈlyːtɪʃ/|Der Job erfordert starke analytische Fähigkeiten.|analytische
+computer lab|der Computerraum|/kɔmˈpjuːtɐˌʁaʊ̯m/|Die Schüler nutzen nach dem Unterricht den Computerraum.|Computerraum
+wholesaler|der Großhändler|/ˈɡʁoːsˌhɛndlɐ/|Der Laden kauft Reis bei einem Großhändler.|Großhändler
+project manager|der Projektleiter|/pʁoˈjɛktˌlaɪ̯tɐ/|Der Projektleiter prüfte den Zeitplan.|Projektleiter
+rental fee|die Leihgebühr|/ˈlaɪ̯ɡəˌbyːɐ̯/|Die Leihgebühr für das Rad beträgt zehn Dollar am Tag.|Leihgebühr
+business plan|der Geschäftsplan|/ɡəˈʃɛft͡sˌplaːn/|Sie zeigte der Bank ihren Geschäftsplan.|Geschäftsplan
+heating system|die Heizungsanlage|/ˈhaɪ̯t͡sʊŋsʔanˌlaːɡə/|Das alte Gebäude braucht eine neue Heizungsanlage.|Heizungsanlage
+phone bill|die Telefonrechnung|/teleˈfoːnˌʁɛçnʊŋ/|Meine Telefonrechnung war letzten Monat sehr hoch.|Telefonrechnung
+chain store|die Ladenkette|/ˈlaːdn̩ˌkɛtə/|Die Ladenkette hat 500 Filialen im Land.|Ladenkette
+water heater|der Warmwasserbereiter|/ˈvaʁmvasɐbəˌʁaɪ̯tɐ/|Der Klempner reparierte den Warmwasserbereiter.|Warmwasserbereiter
+stock market|der Aktienmarkt|/ˈakt͡si̯ənˌmaʁkt/|Der Aktienmarkt stieg heute.|Aktienmarkt
+intake|die Aufnahme|/ˈaʊ̯fˌnaːmə/|Ärzte sagen, wir sollten die Salzaufnahme senken.|Salzaufnahme
+data entry|die Dateneingabe|/ˈdaːtn̩ʔaɪ̯nˌɡaːbə/|Er macht Dateneingabe für eine Bank.|Dateneingabe
+outdoor seating|die Außenplätze|/ˈaʊ̯sn̩ˌplɛt͡sə/|Das Café hat Außenplätze.|Außenplätze
+bistro|das Bistro|/ˈbɪstʁo/|Wir aßen in einem kleinen Bistro zu Mittag.|Bistro
+prospect|die Aussichten|/ˈaʊ̯sˌzɪçtn̩/|Die Aussichten auf Regen sind heute gering.|Aussichten
+contingency|der Eventualfall|/evɛnˈtu̯aːlˌfal/|Wir haben für jeden Eventualfall einen Plan.|Eventualfall
+warehouse worker|der Lagerarbeiter|/ˈlaːɡɐˌʔaʁbaɪ̯tɐ/|Der Lagerarbeiter belud den Lkw.|Lagerarbeiter
+tuition|die Studiengebühren|/ˈʃtuːdi̯ənɡəˌbyːʁən/|Die Studiengebühren steigen jedes Jahr.|Studiengebühren
+security desk|die Sicherheitszentrale|/ˈzɪçɐhaɪ̯t͡st͡sɛnˌtʁaːlə/|Besucher müssen sich an der Sicherheitszentrale eintragen.|Sicherheitszentrale
+telephone line|die Telefonleitung|/teleˈfoːnˌlaɪ̯tʊŋ/|Der Sturm unterbrach die Telefonleitung.|Telefonleitung
+commitment|das Engagement|/ɑ̃ɡaʒəˈmɑ̃ː/|Danke für dein Engagement im Team.|Engagement
+wedding hall|der Hochzeitssaal|/ˈhɔxt͡saɪ̯t͡sˌzaːl/|Sie buchten einen Hochzeitssaal für Juni.|Hochzeitssaal
+repair work|die Reparaturarbeiten|/ʁepaʁaˈtuːɐ̯ˌʔaʁbaɪ̯tn̩/|Die Reparaturarbeiten an der Brücke beginnen am Montag.|Reparaturarbeiten
+parking space|die Parklücke|/ˈpaʁkˌlʏkə/|Ich fand eine Parklücke nahe der Tür.|Parklücke
+brand name|der Markenname|/ˈmaʁkn̩ˌnaːmə/|Viele kaufen nur Markennamen.|Markennamen
+room key|der Zimmerschlüssel|/ˈt͡sɪmɐˌʃlʏsl̩/|Ich gab den Zimmerschlüssel an der Rezeption ab.|Zimmerschlüssel
+pharmaceutical|pharmazeutisch|/faʁmaˈt͡sɔɪ̯tɪʃ/|Er arbeitet bei einem pharmazeutischen Unternehmen.|pharmazeutischen
+entry fee|die Startgebühr|/ˈʃtaʁtɡəˌbyːɐ̯/|Das Rennen hat eine Startgebühr von 20 Dollar.|Startgebühr
+round trip|die Hin- und Rückfahrt|/hɪn ʊnt ˈʁʏkfaːɐ̯t/|Die Hin- und Rückfahrt dauert sechs Stunden.|Hin- und Rückfahrt
+oversight|das Versehen|/fɛɐ̯ˈzeːən/|Der Fehler war ein Versehen.|Versehen
+membership fee|der Mitgliedsbeitrag|/ˈmɪtɡliːt͡sˌbaɪ̯tʁaːk/|Der Mitgliedsbeitrag des Klubs wird jährlich bezahlt.|Mitgliedsbeitrag
+work gloves|die Arbeitshandschuhe|/ˈaʁbaɪ̯t͡sˌhantʃuːə/|Trag Arbeitshandschuhe, wenn du das Holz trägst.|Arbeitshandschuhe
+textile|die Textilien|/tɛksˈtiːli̯ən/|Die Stadt ist für ihre Textilien bekannt.|Textilien
+counterpart|der Amtskollege|/ˈamt͡skɔˌleːɡə/|Die Ministerin traf ihre französische Amtskollegin.|Amtskollegin
+school supplies|der Schulbedarf|/ˈʃuːlbəˌdaʁf/|Wir kauften Schulbedarf für das neue Schuljahr.|Schulbedarf
+housing market|der Wohnungsmarkt|/ˈvoːnʊŋsˌmaʁkt/|Der Wohnungsmarkt ist dieses Jahr schwach.|Wohnungsmarkt
+seat number|die Sitznummer|/ˈzɪt͡sˌnʊmɐ/|Deine Sitznummer steht auf der Karte.|Sitznummer
+correction|die Richtigstellung|/ˈʁɪçtɪçˌʃtɛlʊŋ/|Die Zeitung druckte eine Richtigstellung.|Richtigstellung
+courtyard|der Innenhof|/ˈɪnənˌhoːf/|Das Hotel hat einen ruhigen Innenhof.|Innenhof
+publication|die Publikation|/publikaˈt͡si̯oːn/|Die Zeitschrift ist eine monatliche Publikation.|Publikation
+branch office|die Zweigstelle|/ˈt͡svaɪ̯kˌʃtɛlə/|Die Bank eröffnete eine Zweigstelle in Kyoto.|Zweigstelle
+shuttle service|der Shuttleservice|/ˈʃatl̩ˌzœʁvɪs/|Das Hotel bietet einen Shuttleservice zum Flughafen.|Shuttleservice
+sliding door|die Schiebetür|/ˈʃiːbəˌtyːɐ̯/|Mach bitte die Schiebetür zu.|Schiebetür
+clearance|der Räumungsverkauf|/ˈʁɔɪ̯mʊŋsfɛɐ̯ˌkaʊ̯f/|Der Laden hat Räumungsverkauf.|Räumungsverkauf
+stage manager|der Inspizient|/ɪnspiˈt͡si̯ɛnt/|Der Inspizient rief die Schauspieler.|Inspizient
+briefing|die Einsatzbesprechung|/ˈaɪ̯nzat͡sbəˌʃpʁɛçʊŋ/|Die Piloten hatten vor dem Flug eine Einsatzbesprechung.|Einsatzbesprechung
+assembly line|das Fließband|/ˈfliːsˌbant/|Am Fließband arbeiten Roboter.|Fließband
+banking|das Bankwesen|/ˈbaŋkˌveːzn̩/|Er arbeitet seit zehn Jahren im Bankwesen.|Bankwesen
+work permit|die Arbeitserlaubnis|/ˈaʁbaɪ̯t͡sʔɛɐ̯ˌlaʊ̯pnɪs/|Du brauchst eine Arbeitserlaubnis, um hier zu arbeiten.|Arbeitserlaubnis
+office space|die Büroräume|/byˈʁoːˌʁɔɪ̯mə/|Wir suchen Büroräume in der Innenstadt.|Büroräume
+margin|der Rand|/ʁant/|Schreib deine Notizen an den Rand.|Rand
+storage space|der Stauraum|/ˈʃtaʊ̯ˌʁaʊ̯m/|Diese Wohnung hat viel Stauraum.|Stauraum
+discontinue|aus dem Sortiment nehmen|/aʊ̯s deːm zɔʁtiˈmɛnt ˈneːmən/|Die Firma nahm dieses Modell aus dem Sortiment.|aus dem Sortiment
+tour bus|der Reisebus|/ˈʁaɪ̯zəˌbʊs/|Der Reisebus hielt an der Burg.|Reisebus
+store manager|der Marktleiter|/ˈmaʁktˌlaɪ̯tɐ/|Der Marktleiter öffnete den Laden um neun.|Marktleiter
+discrepancy|die Abweichung|/ˈapˌvaɪ̯çʊŋ/|Zwischen den zwei Berichten gibt es eine Abweichung.|Abweichung
+rest area|die Raststätte|/ˈʁastˌʃtɛtə/|Wir hielten an einer Raststätte an der Autobahn.|Raststätte
+terms and conditions|die Geschäftsbedingungen|/ɡəˈʃɛft͡sbəˌdɪŋʊŋən/|Lies die Geschäftsbedingungen, bevor du zustimmst.|Geschäftsbedingungen
+budget cut|die Etatkürzung|/eˈtaːˌkʏʁt͡sʊŋ/|Die Bibliothek schloss wegen Etatkürzungen.|Etatkürzungen
+momentum|der Schwung|/ʃvʊŋ/|Die Kampagne gewinnt an Schwung.|Schwung
+team member|das Teammitglied|/ˈtiːmˌmɪtɡliːt/|Jedes Teammitglied hat eine andere Aufgabe.|Teammitglied
+bulk order|die Großbestellung|/ˈɡʁoːsbəˌʃtɛlʊŋ/|Eine Schule gab eine Großbestellung für Stifte auf.|Großbestellung
+attempt|der Versuch|/fɛɐ̯ˈzuːx/|Es war sein erster Versuch, den Berg zu besteigen.|Versuch
+administer|verwalten|/fɛɐ̯ˈvaltn̩/|Die Stadt verwaltet den Park.|verwaltet
+tax form|das Steuerformular|/ˈʃtɔɪ̯ɐfɔʁmuˌlaːɐ̯/|Gestern Abend füllte ich das Steuerformular aus.|Steuerformular
+retailer|der Einzelhändler|/ˈaɪ̯nt͡sl̩ˌhɛndlɐ/|Der Einzelhändler verkauft Schuhe online.|Einzelhändler
+hand truck|die Sackkarre|/ˈzakˌkaʁə/|Er bewegte die Kisten mit einer Sackkarre.|Sackkarre
+writing desk|der Sekretär|/zekʁeˈtɛːɐ̯/|Sie schrieb Briefe an ihrem Sekretär.|Sekretär
+web designer|der Webdesigner|/ˈvɛpdiˌzaɪ̯nɐ/|Ein Webdesigner gestaltete unsere neue Website.|Webdesigner
+internet access|der Internetzugang|/ˈɪntɐnɛtˌt͡suːɡaŋ/|Das Hotel bietet kostenlosen Internetzugang.|Internetzugang
+consignment|die Kommission|/kɔmɪˈsi̯oːn/|Der Laden verkauft gebrauchte Kleidung in Kommission.|Kommission
+hygiene|die Hygiene|/hyˈɡi̯eːnə/|In der Küche ist Hygiene wichtig.|Hygiene
+snack bar|der Imbiss|/ˈɪmbɪs/|Wir kauften Hotdogs am Imbiss.|Imbiss
+sales manager|der Verkaufsleiter|/fɛɐ̯ˈkaʊ̯fsˌlaɪ̯tɐ/|Der Verkaufsleiter setzte neue Ziele.|Verkaufsleiter
+flight crew|die Flugbesatzung|/ˈfluːkbəˌzat͡sʊŋ/|Die Flugbesatzung ging durch den Flughafen.|Flugbesatzung
+overnight delivery|die Expresszustellung|/ɛksˈpʁɛsˌt͡suːʃtɛlʊŋ/|Wir zahlten für die Expresszustellung.|Expresszustellung
+travel bag|die Reisetasche|/ˈʁaɪ̯zəˌtaʃə/|Sie packte ihre Reisetasche am Abend vorher.|Reisetasche
+exit sign|das Notausgangsschild|/ˈnoːtʔaʊ̯sɡaŋsˌʃɪlt/|Folgen Sie im Notfall dem Notausgangsschild.|Notausgangsschild
+contact information|die Kontaktdaten|/kɔnˈtaktˌdaːtn̩/|Bitte hinterlassen Sie Ihre Kontaktdaten.|Kontaktdaten
+lab assistant|der Laborassistent|/laˈboːɐ̯ʔasɪsˌtɛnt/|Der Laborassistent spülte die Reagenzgläser.|Laborassistent
+offset|ausgleichen|/ˈaʊ̯sˌɡlaɪ̯çn̩/|Höhere Umsätze glichen die steigenden Kosten aus.|glichen
+defect|der Fabrikationsfehler|/fabʁikaˈt͡si̯oːnsˌfeːlɐ/|Das Auto wurde wegen eines Fabrikationsfehlers zurückgerufen.|Fabrikationsfehlers
+occupancy|die Auslastung|/ˈaʊ̯sˌlastʊŋ/|Im Sommer ist die Auslastung der Hotels hoch.|Auslastung
+financial advisor|der Finanzberater|/fiˈnant͡sbəˌʁaːtɐ/|Mein Finanzberater half mir beim Sparen.|Finanzberater
+tourist spot|der Touristenort|/tuˈʁɪstn̩ˌʔɔʁt/|Die Brücke ist ein beliebter Touristenort.|Touristenort
+software update|das Softwareupdate|/ˈsɔftvɛːɐ̯ˌʔapdeɪ̯t/|Mein Handy braucht ein Softwareupdate.|Softwareupdate
+bar chart|das Balkendiagramm|/ˈbalkn̩diaˌɡʁam/|Das Balkendiagramm zeigt die Umsätze pro Monat.|Balkendiagramm
+pioneer|die Pionierin|/pi̯oˈniːʁɪn/|Sie war eine Pionierin der Informatik.|Pionierin
+plumbing|die Rohrleitungen|/ˈʁoːɐ̯ˌlaɪ̯tʊŋən/|Das alte Haus hat schlechte Rohrleitungen.|Rohrleitungen
+obligation|die Verpflichtung|/fɛɐ̯ˈpflɪçtʊŋ/|Sie haben keine Verpflichtung, etwas zu kaufen.|Verpflichtung
+engine oil|das Motoröl|/ˈmoːtoːɐ̯ˌʔøːl/|Der Mechaniker wechselte das Motoröl.|Motoröl
+peak|Hochsaison-|/ˈhoːxzɛˌzɔ̃ː/|In der Hochsaison sind Hotels teuer.|Hochsaison
+test drive|die Probefahrt|/ˈpʁoːbəˌfaːɐ̯t/|Ich machte eine Probefahrt mit dem Auto.|Probefahrt
+ticket price|der Eintrittspreis|/ˈaɪ̯ntʁɪt͡sˌpʁaɪ̯s/|Im Eintrittspreis ist ein Getränk enthalten.|Eintrittspreis
+bank statement|der Kontoauszug|/ˈkɔntoˌʔaʊ̯st͡suːk/|Prüf jeden Monat deinen Kontoauszug.|Kontoauszug
+used car|der Gebrauchtwagen|/ɡəˈbʁaʊ̯xtˌvaːɡn̩/|Er kaufte seinem Sohn einen Gebrauchtwagen.|Gebrauchtwagen
+diploma|das Abschlusszeugnis|/ˈapʃlʊsˌt͡sɔɪ̯knɪs/|Sie erhielt bei der Feier ihr Abschlusszeugnis.|Abschlusszeugnis
+fiscal|Haushalts-|/ˈhaʊ̯shalt͡s/|Das Haushaltsjahr beginnt im April.|Haushaltsjahr

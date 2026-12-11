@@ -5698,3 +5698,103 @@ location|a localização|/lokalizaˈsɐ̃w̃/|A loja tem uma ótima localizaçã
 compact|compacto|/kõˈpaktu/|Esta câmera compacta cabe no bolso.|compacta
 bottled water|a água engarrafada|/ˈaɡwɐ ẽɡaʁaˈfadɐ/|O hotel oferece água engarrafada grátis.|água engarrafada
 zip code|o CEP|/ˈsɛpi/|Não esqueça de escrever o CEP.|CEP
+opening ceremony|a cerimônia de abertura|/seɾiˈmonjɐ dʒi abeʁˈtuɾɐ/|O prefeito falou na cerimônia de abertura.|cerimônia de abertura
+analytical|analítico|/anaˈlitʃiku/|O trabalho exige fortes habilidades analíticas.|analíticas
+computer lab|o laboratório de informática|/laboɾaˈtɔɾju dʒi ĩfoʁˈmatʃikɐ/|Os alunos usam o laboratório de informática depois da aula.|laboratório de informática
+wholesaler|o atacadista|/atakaˈdʒistɐ/|A loja compra arroz de um atacadista.|atacadista
+project manager|o gerente de projeto|/ʒeˈɾẽtʃi dʒi pɾoˈʒɛtu/|O gerente de projeto conferiu o cronograma.|gerente de projeto
+rental fee|a taxa de aluguel|/ˈtaʃɐ dʒi aluˈɡɛw/|A taxa de aluguel da bicicleta é dez dólares por dia.|taxa de aluguel
+business plan|o plano de negócios|/ˈplɐnu dʒi neˈɡɔsjus/|Ela mostrou o plano de negócios ao banco.|plano de negócios
+heating system|o sistema de aquecimento|/sisˈtemɐ dʒi akesiˈmẽtu/|O prédio velho precisa de um sistema de aquecimento novo.|sistema de aquecimento
+phone bill|a conta de telefone|/ˈkõtɐ dʒi teleˈfoni/|Minha conta de telefone veio muito alta no mês passado.|conta de telefone
+chain store|a rede de lojas|/ˈʁedʒi dʒi ˈlɔʒɐs/|A rede de lojas tem 500 unidades no país.|rede de lojas
+water heater|o aquecedor de água|/akeseˈdoɾ dʒi ˈaɡwɐ/|O encanador consertou o aquecedor de água.|aquecedor de água
+stock market|a bolsa de valores|/ˈbowsɐ dʒi vaˈloɾis/|A bolsa de valores subiu hoje.|bolsa de valores
+intake|a ingestão|/ĩʒesˈtɐ̃w̃/|Os médicos dizem para reduzir a ingestão de sal.|ingestão
+data entry|a digitação de dados|/dʒiʒitaˈsɐ̃w dʒi ˈdadus/|Ele faz digitação de dados para um banco.|digitação de dados
+outdoor seating|as mesas ao ar livre|/ˈmezɐs aw aʁ ˈlivɾi/|O café tem mesas ao ar livre.|mesas ao ar livre
+bistro|o bistrô|/bisˈtɾo/|Almoçamos num pequeno bistrô.|bistrô
+prospect|a perspectiva|/peʁspekˈtʃivɐ/|Há pouca perspectiva de chuva hoje.|perspectiva
+contingency|a contingência|/kõtʃĩˈʒẽsjɐ/|Temos um plano para cada contingência.|contingência
+warehouse worker|o estoquista|/estoˈkistɐ/|O estoquista carregou o caminhão.|estoquista
+tuition|a mensalidade escolar|/mẽsaliˈdadʒi iskoˈlaɾ/|A mensalidade escolar sobe todo ano.|mensalidade escolar
+security desk|a portaria|/poʁtaˈɾiɐ/|Os visitantes devem se registrar na portaria.|portaria
+telephone line|a linha telefônica|/ˈliɲɐ teleˈfonikɐ/|A tempestade cortou a linha telefônica.|linha telefônica
+commitment|o comprometimento|/kõpɾometʃiˈmẽtu/|Obrigado pelo seu comprometimento com a equipe.|comprometimento
+wedding hall|o salão de festas de casamento|/saˈlɐ̃w dʒi ˈfɛstɐs dʒi kazaˈmẽtu/|Eles reservaram um salão de festas de casamento para junho.|salão de festas de casamento
+repair work|as obras de reparo|/ˈɔbɾɐs dʒi ʁeˈpaɾu/|As obras de reparo da ponte começam na segunda.|obras de reparo
+parking space|a vaga de estacionamento|/ˈvaɡɐ dʒi istasjonaˈmẽtu/|Achei uma vaga de estacionamento perto da porta.|vaga de estacionamento
+brand name|o nome da marca|/ˈnomi da ˈmaʁkɐ/|Muita gente só compra pelo nome da marca.|nome da marca
+room key|a chave do quarto|/ˈʃavi du ˈkwaʁtu/|Deixei a chave do quarto na recepção.|chave do quarto
+pharmaceutical|farmoquímico|/faʁmoˈkimiku/|Ele trabalha numa empresa do setor farmoquímico.|farmoquímico
+entry fee|a taxa de inscrição|/ˈtaʃɐ dʒi ĩskɾiˈsɐ̃w̃/|A corrida tem taxa de inscrição de 20 dólares.|taxa de inscrição
+round trip|a viagem de ida e volta|/viˈaʒẽj dʒi ˈidɐ i ˈvɔwtɐ/|A viagem de ida e volta leva seis horas.|viagem de ida e volta
+oversight|o descuido|/desˈkujdu/|O erro foi um descuido.|descuido
+membership fee|a taxa de associação|/ˈtaʃɐ dʒi asosjaˈsɐ̃w̃/|A taxa de associação do clube é paga anualmente.|taxa de associação
+work gloves|as luvas de trabalho|/ˈluvɐs dʒi tɾaˈbaʎu/|Use luvas de trabalho para carregar a madeira.|luvas de trabalho
+textile|o têxtil|/ˈteʃtʃiw/|A cidade é famosa pelos têxteis.|têxteis
+counterpart|o homólogo|/oˈmɔloɡu/|A ministra se reuniu com sua homóloga francesa.|homóloga
+school supplies|o material escolar|/mateɾiˈaw iskoˈlaɾ/|Compramos material escolar para o novo semestre.|material escolar
+housing market|o mercado imobiliário|/meʁˈkadu imobiliˈaɾju/|O mercado imobiliário está fraco este ano.|mercado imobiliário
+seat number|o número do assento|/ˈnumeɾu du aˈsẽtu/|O número do assento está no bilhete.|número do assento
+correction|a errata|/eˈʁatɐ/|O jornal publicou uma errata.|errata
+courtyard|o pátio interno|/ˈpatʃju ĩˈteʁnu/|O hotel tem um pátio interno tranquilo.|pátio interno
+publication|a publicação|/publikaˈsɐ̃w̃/|A revista é uma publicação mensal.|publicação
+branch office|a agência bancária|/aˈʒẽsjɐ bɐ̃ˈkaɾjɐ/|O banco abriu uma agência bancária em Quioto.|agência bancária
+shuttle service|o serviço de traslado|/seʁˈvisu dʒi tɾazˈladu/|O hotel oferece serviço de traslado ao aeroporto.|serviço de traslado
+sliding door|a porta de correr|/ˈpɔʁtɐ dʒi koˈʁeɾ/|Feche a porta de correr, por favor.|porta de correr
+clearance|a queima de estoque|/ˈkejmɐ dʒi isˈtɔki/|A loja está em queima de estoque.|queima de estoque
+stage manager|o contrarregra|/kõtɾaˈʁɛɡɾɐ/|O contrarregra chamou os atores.|contrarregra
+briefing|o briefing|/ˈbɾifĩ/|Os pilotos tiveram um briefing antes do voo.|briefing
+assembly line|a linha de montagem|/ˈliɲɐ dʒi mõˈtaʒẽj/|Robôs trabalham na linha de montagem.|linha de montagem
+banking|o setor bancário|/seˈtoɾ bɐ̃ˈkaɾju/|Ele trabalha no setor bancário há dez anos.|setor bancário
+work permit|a autorização de trabalho|/awtoɾizaˈsɐ̃w dʒi tɾaˈbaʎu/|Você precisa de autorização de trabalho para trabalhar neste país.|autorização de trabalho
+office space|o espaço comercial|/isˈpasu komeʁsiˈaw/|Procuramos espaço comercial no centro.|espaço comercial
+margin|a margem da página|/ˈmaʁʒẽj da ˈpaʒinɐ/|Escreva as anotações na margem da página.|margem da página
+storage space|o espaço de armazenamento|/isˈpasu dʒi aʁmazenaˈmẽtu/|Este apartamento tem muito espaço de armazenamento.|espaço de armazenamento
+discontinue|descontinuar|/deskõtʃinuˈaɾ/|A empresa descontinuou este modelo.|descontinuou
+tour bus|o ônibus de turismo|/ˈonibus dʒi tuˈɾizmu/|O ônibus de turismo parou no castelo.|ônibus de turismo
+store manager|o gerente da loja|/ʒeˈɾẽtʃi da ˈlɔʒɐ/|O gerente da loja abriu às nove.|gerente da loja
+discrepancy|a discrepância|/dʒiskɾeˈpɐ̃sjɐ/|Há uma discrepância entre os dois relatórios.|discrepância
+rest area|o posto de parada|/ˈpostu dʒi paˈɾadɐ/|Paramos num posto de parada na rodovia.|posto de parada
+terms and conditions|os termos e condições|/ˈteʁmus i kõdʒiˈsõjs/|Leia os termos e condições antes de aceitar.|termos e condições
+budget cut|o corte de orçamento|/ˈkɔʁtʃi dʒi oʁsaˈmẽtu/|A biblioteca fechou por causa do corte de orçamento.|corte de orçamento
+momentum|o impulso|/ĩˈpuwsu/|A campanha está ganhando impulso.|impulso
+team member|o membro da equipe|/ˈmẽbɾu da eˈkipi/|Cada membro da equipe tem uma tarefa diferente.|membro da equipe
+bulk order|o pedido em grande quantidade|/peˈdʒidu ẽj ˈɡɾɐ̃dʒi kwɐ̃tʃiˈdadʒi/|Uma escola fez um pedido em grande quantidade de lápis.|pedido em grande quantidade
+attempt|a tentativa|/tẽtaˈtʃivɐ/|Foi a primeira tentativa dele de subir a montanha.|tentativa
+administer|administrar|/adʒiministɾaɾ/|A prefeitura administra o parque.|administra
+tax form|o formulário de imposto|/foʁmuˈlaɾju dʒi ĩˈpostu/|Ontem à noite preenchi o formulário de imposto.|formulário de imposto
+retailer|o varejista|/vaɾeˈʒistɐ/|O varejista vende sapatos pela internet.|varejista
+hand truck|o carrinho de carga|/kaˈʁiɲu dʒi ˈkaʁɡɐ/|Ele levou as caixas no carrinho de carga.|carrinho de carga
+writing desk|a mesa de escrever|/ˈmezɐ dʒi iskɾeˈveɾ/|Ela escrevia cartas na mesa de escrever.|mesa de escrever
+web designer|o web designer|/wɛbi dʒiˈzajneʁ/|Um web designer fez nosso novo site.|web designer
+internet access|o acesso à internet|/aˈsɛsu a ĩteʁˈnɛtʃi/|O hotel oferece acesso à internet grátis.|acesso à internet
+consignment|a consignação|/kõsiɡnaˈsɐ̃w̃/|A loja vende roupas usadas em consignação.|consignação
+hygiene|a higiene|/iʒiˈeni/|A higiene é importante na cozinha.|higiene
+snack bar|o quiosque de lanches|/kiˈɔski dʒi ˈlɐ̃ʃis/|Compramos cachorro-quente no quiosque de lanches.|quiosque de lanches
+sales manager|o gerente de vendas|/ʒeˈɾẽtʃi dʒi ˈvẽdɐs/|O gerente de vendas definiu novas metas.|gerente de vendas
+flight crew|a tripulação de voo|/tɾipulaˈsɐ̃w dʒi ˈvo.u/|A tripulação de voo atravessou o aeroporto.|tripulação de voo
+overnight delivery|a entrega no dia seguinte|/ẽˈtɾeɡɐ nu ˈdʒiɐ seˈɡĩtʃi/|Pagamos pela entrega no dia seguinte.|entrega no dia seguinte
+travel bag|a bolsa de viagem|/ˈbowsɐ dʒi viˈaʒẽj/|Ela arrumou a bolsa de viagem na noite anterior.|bolsa de viagem
+exit sign|a placa de saída|/ˈplakɐ dʒi saˈidɐ/|Em emergência, siga a placa de saída.|placa de saída
+contact information|os dados de contato|/ˈdadus dʒi kõˈtatu/|Por favor, deixe seus dados de contato.|dados de contato
+lab assistant|o técnico de laboratório|/ˈtɛkniku dʒi laboɾaˈtɔɾju/|O técnico de laboratório lavou os tubos de ensaio.|técnico de laboratório
+offset|compensar|/kõpẽˈsaɾ/|O aumento das vendas compensou os custos.|compensou
+defect|o defeito|/deˈfejtu/|O carro foi recolhido por causa de um defeito.|defeito
+occupancy|a taxa de ocupação|/ˈtaʃɐ dʒi okupaˈsɐ̃w̃/|A taxa de ocupação dos hotéis é alta no verão.|taxa de ocupação
+financial advisor|o consultor financeiro|/kõsuwˈtoɾ finɐ̃ˈsejɾu/|Meu consultor financeiro me ajudou a poupar.|consultor financeiro
+tourist spot|o local turístico|/loˈkaw tuˈɾistʃiku/|A ponte é um local turístico popular.|local turístico
+software update|a atualização de software|/atwalizaˈsɐ̃w dʒi ˈsɔftʃiweʁ/|Meu celular precisa de uma atualização de software.|atualização de software
+bar chart|o gráfico de barras|/ˈɡɾafiku dʒi ˈbaʁɐs/|O gráfico de barras mostra as vendas por mês.|gráfico de barras
+pioneer|a pioneira|/pjoˈnejɾɐ/|Ela foi uma pioneira da computação.|pioneira
+plumbing|o encanamento|/ẽkanaˈmẽtu/|A casa velha tem encanamento ruim.|encanamento
+obligation|a obrigação|/obɾiɡaˈsɐ̃w̃/|Você não tem obrigação de comprar nada.|obrigação
+engine oil|o óleo do motor|/ˈɔlju du moˈtoɾ/|O mecânico trocou o óleo do motor.|óleo do motor
+peak|alta temporada|/ˈawtɐ tẽpoˈɾadɐ/|Os hotéis são caros na alta temporada.|alta temporada
+test drive|o test drive|/ˈtɛstʃi ˈdɾajvi/|Fiz um test drive com o carro.|test drive
+ticket price|o preço do ingresso|/ˈpɾesu du ĩˈɡɾɛsu/|O preço do ingresso inclui uma bebida.|preço do ingresso
+bank statement|o extrato bancário|/esˈtɾatu bɐ̃ˈkaɾju/|Confira seu extrato bancário todo mês.|extrato bancário
+used car|o carro usado|/ˈkaʁu uˈzadu/|Ele comprou um carro usado para o filho.|carro usado
+diploma|o diploma|/dʒiˈplomɐ/|Ela recebeu o diploma na cerimônia.|diploma
+fiscal|fiscal|/fisˈkaw/|O ano fiscal começa em abril.|fiscal

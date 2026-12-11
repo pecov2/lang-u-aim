@@ -1,0 +1,100 @@
+opening ceremony|3|ab
+analytical|5|ad
+computer lab|3|pc
+wholesaler|4|pp
+project manager|4|pp
+rental fee|3|ab
+business plan|4|ab
+heating system|3|hm
+phone bill|3|hm
+chain store|3|pc
+water heater|3|hm
+stock market|4|ab
+intake|5|ab
+data entry|3|ab
+outdoor seating|3|pc
+bistro|3|pc
+prospect|4|ab
+contingency|5|ab
+warehouse worker|4|pp
+tuition|4|sc
+security desk|3|pc
+telephone line|4|hm
+commitment|4|ab
+wedding hall|3|pc
+repair work|4|ab
+parking space|3|pc
+brand name|4|ab
+room key|3|hm
+pharmaceutical|5|ad
+entry fee|3|ab
+round trip|3|tr
+oversight|5|ab
+membership fee|3|ab
+work gloves|3|cl
+textile|4|hm
+counterpart|5|pp
+school supplies|3|sc
+housing market|4|ab
+seat number|3|tr
+correction|4|ab
+courtyard|3|pc
+publication|4|ab
+branch office|4|pc
+shuttle service|4|tr
+sliding door|3|hm
+clearance|5|ab
+stage manager|4|pp
+briefing|4|ab
+assembly line|4|pc
+banking|4|ab
+work permit|4|ab
+office space|4|pc
+margin|5|ab
+storage space|4|pc
+discontinue|4|vb
+tour bus|3|tr
+store manager|3|pp
+discrepancy|5|ab
+rest area|3|tr
+terms and conditions|4|ab
+budget cut|4|ab
+momentum|5|ab
+team member|3|pp
+bulk order|4|ab
+attempt|3|ab
+administer|5|vb
+tax form|4|hm
+retailer|4|pp
+hand truck|3|hm
+writing desk|3|hm
+web designer|4|pp
+internet access|4|ab
+consignment|5|ab
+hygiene|4|ab
+snack bar|3|pc
+sales manager|4|pp
+flight crew|3|pp
+overnight delivery|4|ab
+travel bag|3|tr
+exit sign|3|pc
+contact information|3|ab
+lab assistant|4|pp
+offset|5|vb
+defect|4|ab
+occupancy|5|ab
+financial advisor|4|pp
+tourist spot|3|tr
+software update|4|ab
+bar chart|3|ab
+pioneer|5|ab
+plumbing|4|ab
+obligation|5|ab
+engine oil|3|tr
+peak|4|ad
+test drive|3|tr
+ticket price|3|ab
+bank statement|4|hm
+used car|3|tr
+diploma|4|sc
+fiscal|5|tm

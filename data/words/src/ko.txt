@@ -5698,3 +5698,103 @@ location|입지|ipji|그 가게는 입지가 아주 좋아.|입지가
 compact|소형의|sohyeongui|이 소형 카메라는 주머니에 들어가.|소형
 bottled water|생수|saengsu|호텔은 손님에게 생수를 무료로 줘.|생수를
 zip code|우편번호|upyeonbeonho|우편번호 쓰는 거 잊지 마.|우편번호
+opening ceremony|개회식|gaehoesik|시장이 개회식에서 인사를 했어.|개회식에서
+analytical|분석적인|bunseokjeogin|그 일에는 뛰어난 분석적 능력이 필요해.|분석적
+computer lab|컴퓨터실|keompyuteosil|학생들은 방과 후에 컴퓨터실을 써.|컴퓨터실을
+wholesaler|도매상|domaesang|그 가게는 도매상에게서 쌀을 들여와.|도매상에게서
+project manager|프로젝트 매니저|peurojekteu maenijeo|프로젝트 매니저가 일정을 확인했어.|프로젝트 매니저가
+rental fee|대여료|daeyeoryo|자전거 대여료는 하루 10달러야.|대여료는
+business plan|사업 계획서|saeop gyehoekseo|그녀는 은행에 사업 계획서를 보여 줬어.|사업 계획서를
+heating system|난방 시설|nanbang siseol|오래된 건물에는 새 난방 시설이 필요해.|난방 시설이
+phone bill|전화 요금|jeonhwa yogeum|지난달 전화 요금이 아주 많이 나왔어.|전화 요금이
+chain store|체인점|cheinjeom|그 체인점은 전국에 500개 매장이 있어.|체인점은
+water heater|온수기|onsugi|배관공이 온수기를 고쳤어.|온수기를
+stock market|주식 시장|jusik sijang|오늘 주식 시장이 올랐어.|주식 시장이
+intake|섭취량|seopchwiryang|의사들은 소금 섭취량을 줄여야 한다고 해.|섭취량을
+data entry|데이터 입력|deiteo imnyeok|그는 은행에서 데이터 입력을 해.|데이터 입력을
+outdoor seating|야외석|yaoeseok|그 카페에는 야외석이 있어.|야외석이
+bistro|비스트로|biseuteuro|작은 비스트로에서 점심을 먹었어.|비스트로에서
+prospect|가능성|ganeungseong|오늘은 비가 올 가능성이 거의 없어.|가능성이
+contingency|비상 사태|bisang satae|모든 비상 사태에 대비한 계획이 있어.|비상 사태에
+warehouse worker|창고 작업자|changgo jageopja|창고 작업자가 트럭에 짐을 실었어.|창고 작업자가
+tuition|수업료|sueomnyo|수업료는 해마다 올라.|수업료는
+security desk|보안 데스크|boan deseukeu|방문객은 보안 데스크에서 서명해야 해.|보안 데스크에서
+telephone line|전화선|jeonhwaseon|폭풍으로 전화선이 끊어졌어.|전화선이
+commitment|헌신|heonsin|팀에 대한 헌신에 감사해요.|헌신에
+wedding hall|예식장|yesikjang|두 사람은 6월에 예식장을 예약했어.|예식장을
+repair work|보수 공사|bosu gongsa|다리 보수 공사는 월요일에 시작해.|보수 공사는
+parking space|주차 공간|jucha gonggan|입구 근처에서 주차 공간을 찾았어.|주차 공간을
+brand name|브랜드명|beuraendeumyeong|브랜드명만 보고 사는 사람이 많아.|브랜드명만
+room key|객실 열쇠|gaeksil yeolsoe|객실 열쇠를 프런트에 맡겼어.|객실 열쇠를
+pharmaceutical|제약의|jeyagui|그는 제약 회사에서 일해.|제약
+entry fee|참가비|chamgabi|그 경주의 참가비는 20달러야.|참가비는
+round trip|왕복 여행|wangbok yeohaeng|왕복 여행에 여섯 시간 걸려.|왕복 여행에
+oversight|실수로 빠뜨림|silsuro ppatteurim|그 오류는 실수로 빠뜨린 탓이었어.|실수로 빠뜨린
+membership fee|회비|hoebi|그 클럽 회비는 1년에 한 번 내.|회비는
+work gloves|작업용 장갑|jageobyong janggap|나무를 옮길 때는 작업용 장갑을 껴.|작업용 장갑을
+textile|직물|jingmul|그 마을은 직물로 유명해.|직물로
+counterpart|상대역|sangdaeyeok|장관은 프랑스 측 상대역과 만났어.|상대역과
+school supplies|학용품|hagyongpum|새 학기 학용품을 샀어.|학용품을
+housing market|주택 시장|jutaek sijang|올해는 주택 시장이 부진해.|주택 시장이
+seat number|좌석 번호|jwaseok beonho|좌석 번호는 표에 적혀 있어.|좌석 번호는
+correction|정정|jeongjeong|신문이 정정 기사를 실었어.|정정
+courtyard|안뜰|antteul|그 호텔에는 조용한 안뜰이 있어.|안뜰이
+publication|간행물|ganhaengmul|그 잡지는 월간 간행물이야.|간행물이야
+branch office|지점|jijeom|그 은행은 교토에 지점을 열었어.|지점을
+shuttle service|셔틀 서비스|syeoteul seobiseu|호텔은 공항까지 셔틀 서비스를 운영해.|셔틀 서비스를
+sliding door|미닫이문|midajimun|미닫이문 좀 닫아 줘.|미닫이문
+clearance|재고 정리|jaego jeongni|그 가게는 재고 정리 세일 중이야.|재고 정리
+stage manager|무대 감독|mudae gamdok|무대 감독이 배우들을 불렀어.|무대 감독이
+briefing|브리핑|beuriping|조종사들은 비행 전에 브리핑을 받았어.|브리핑을
+assembly line|조립 라인|jorip rain|조립 라인에서 로봇이 일해.|조립 라인에서
+banking|은행업|eunhaengeop|그는 은행업에서 10년 동안 일했어.|은행업에서
+work permit|취업 허가증|chwieop heogajeung|이 나라에서 일하려면 취업 허가증이 필요해.|취업 허가증이
+office space|사무 공간|samu gonggan|시내에서 사무 공간을 찾고 있어.|사무 공간을
+margin|여백|yeobaek|메모는 여백에 써.|여백에
+storage space|수납공간|sunapgonggan|이 아파트에는 수납공간이 많아.|수납공간이
+discontinue|단종하다|danjonghada|회사는 이 모델을 단종했어.|단종했어
+tour bus|관광버스|gwangwangbeoseu|관광버스가 성 앞에 섰어.|관광버스가
+store manager|매장 점장|maejang jeomjang|매장 점장이 9시에 가게 문을 열었어.|매장 점장이
+discrepancy|불일치|burilchi|두 보고서 사이에 불일치가 있어.|불일치가
+rest area|휴게소|hyugeso|고속도로 휴게소에서 쉬었어.|휴게소에서
+terms and conditions|이용 약관|iyong yakgwan|동의하기 전에 이용 약관을 읽어.|이용 약관을
+budget cut|예산 삭감|yesan sakgam|그 도서관은 예산 삭감으로 문을 닫았어.|예산 삭감으로
+momentum|탄력|tallyeok|그 운동은 탄력을 받고 있어.|탄력을
+team member|팀원|timwon|팀원마다 맡은 일이 달라.|팀원마다
+bulk order|대량 주문|daeryang jumun|한 학교가 연필을 대량 주문했어.|대량 주문했어
+attempt|시도|sido|그건 그가 그 산에 오르는 첫 시도였어.|시도였어
+administer|관리 운영하다|gwalli unyeonghada|그 공원은 시가 관리 운영해.|관리 운영해
+tax form|세금 신고서|segeum singoseo|어젯밤 세금 신고서를 작성했어.|세금 신고서를
+retailer|소매업체|somaeeopche|그 소매업체는 인터넷으로 신발을 팔아.|소매업체는
+hand truck|손수레|sonsure|그는 손수레로 상자를 옮겼어.|손수레로
+writing desk|글 쓰는 책상|geul sseuneun chaeksang|그녀는 글 쓰는 책상에서 편지를 썼어.|글 쓰는 책상에서
+web designer|웹 디자이너|wep dijaineo|웹 디자이너가 새 사이트를 만들었어.|웹 디자이너가
+internet access|인터넷 연결|inteonet yeongyeol|그 호텔은 무료 인터넷 연결을 제공해.|인터넷 연결을
+consignment|위탁 판매|witak panmae|그 가게는 헌 옷을 위탁 판매해.|위탁 판매해
+hygiene|위생|wisaeng|주방에서는 위생이 중요해.|위생이
+snack bar|매점|maejeom|매점에서 핫도그를 샀어.|매점에서
+sales manager|영업 부장|yeongeop bujang|영업 부장이 새 목표를 정했어.|영업 부장이
+flight crew|승무원단|seungmuwondan|승무원단이 공항을 걸어서 지나갔어.|승무원단이
+overnight delivery|익일 배송|igil baesong|익일 배송 요금을 냈어.|익일 배송
+travel bag|여행용 가방|yeohaengyong gabang|그녀는 전날 밤에 여행용 가방을 쌌어.|여행용 가방을
+exit sign|비상구 표시|bisanggu pyosi|비상시에는 비상구 표시를 따라가.|비상구 표시를
+contact information|연락처|yeollakcheo|연락처를 남겨 주세요.|연락처를
+lab assistant|실험 조교|silheom jogyo|실험 조교가 시험관을 씻었어.|실험 조교가
+offset|상쇄하다|sangswaehada|매출 증가가 비용 상승을 상쇄했어.|상쇄했어
+defect|결함|gyeolham|그 차는 결함 때문에 회수됐어.|결함
+occupancy|객실 가동률|gaeksil gadongnyul|여름에는 호텔 객실 가동률이 높아.|객실 가동률이
+financial advisor|재무 상담사|jaemu sangdamsa|재무 상담사가 저축을 도와줬어.|재무 상담사가
+tourist spot|관광 명소|gwangwang myeongso|그 다리는 인기 관광 명소야.|관광 명소야
+software update|소프트웨어 업데이트|sopeuteuweeo eopdeiteu|내 폰은 소프트웨어 업데이트가 필요해.|소프트웨어 업데이트가
+bar chart|막대그래프|makdaegeuraepeu|막대그래프는 월별 매출을 보여 줘.|막대그래프는
+pioneer|선구자|seonguja|그녀는 컴퓨터 과학의 선구자였어.|선구자였어
+plumbing|배관|baegwan|그 낡은 집은 배관이 나빠.|배관이
+obligation|구매 의무|gumae uimu|구매 의무는 없어요.|구매 의무는
+engine oil|엔진 오일|enjin oil|정비사가 엔진 오일을 갈았어.|엔진 오일을
+peak|성수기의|seongsugiui|성수기에는 호텔이 비싸.|성수기에는
+test drive|시승|siseung|그 차를 시승해 봤어.|시승해
+ticket price|입장권 가격|ipjanggwon gagyeok|입장권 가격에 음료가 포함돼 있어.|입장권 가격에
+bank statement|은행 거래 내역서|eunhaeng georae naeyeokseo|매달 은행 거래 내역서를 확인해.|은행 거래 내역서를
+used car|중고차|junggocha|그는 아들에게 중고차를 사 줬어.|중고차를
+diploma|졸업장|joreopjang|그녀는 식에서 졸업장을 받았어.|졸업장을
+fiscal|회계의|hoegyeui|회계 연도는 4월에 시작해.|회계

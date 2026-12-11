@@ -5698,3 +5698,103 @@ location|l'emplacement|/ɑ̃.plas.mɑ̃/|Le magasin a un excellent emplacement.|
 compact|compact|/kɔ̃.pakt/|Cet appareil photo compact tient dans la poche.|compact
 bottled water|l'eau en bouteille|/o ɑ̃ bu.tɛj/|L'hôtel offre de l'eau en bouteille aux clients.|eau en bouteille
 zip code|le code postal|/kɔd pɔs.tal/|N'oublie pas d'écrire le code postal.|code postal
+opening ceremony|la cérémonie d'ouverture|/se.ʁe.mɔ.ni du.vɛʁ.tyʁ/|Le maire a parlé à la cérémonie d'ouverture.|cérémonie d'ouverture
+analytical|analytique|/a.na.li.tik/|Le poste exige de solides compétences analytiques.|analytiques
+computer lab|la salle informatique|/sal ɛ̃.fɔʁ.ma.tik/|Les élèves utilisent la salle informatique après les cours.|salle informatique
+wholesaler|le grossiste|/ɡʁo.sist/|Le magasin achète le riz chez un grossiste.|grossiste
+project manager|le chef de projet|/ʃɛf də pʁɔ.ʒɛ/|Le chef de projet a vérifié le calendrier.|chef de projet
+rental fee|le prix de location|/pʁi də lɔ.ka.sjɔ̃/|Le prix de location du vélo est de dix dollars par jour.|prix de location
+business plan|le plan d'affaires|/plɑ̃ da.fɛʁ/|Elle a montré son plan d'affaires à la banque.|plan d'affaires
+heating system|le chauffage|/ʃo.faʒ/|Le vieil immeuble a besoin d'un nouveau chauffage.|chauffage
+phone bill|la facture de téléphone|/fak.tyʁ də te.le.fɔn/|Ma facture de téléphone était très élevée le mois dernier.|facture de téléphone
+chain store|la chaîne de magasins|/ʃɛn də ma.ɡa.zɛ̃/|La chaîne de magasins compte 500 boutiques dans le pays.|chaîne de magasins
+water heater|le chauffe-eau|/ʃof.o/|Le plombier a réparé le chauffe-eau.|chauffe-eau
+stock market|le marché boursier|/maʁ.ʃe buʁ.sje/|Le marché boursier a monté aujourd'hui.|marché boursier
+intake|l'apport|/a.pɔʁ/|Les médecins disent qu'il faut réduire l'apport en sel.|apport
+data entry|la saisie de données|/se.zi də dɔ.ne/|Il fait de la saisie de données pour une banque.|saisie de données
+outdoor seating|la terrasse|/tɛ.ʁas/|Le café a une terrasse.|terrasse
+bistro|le bistrot|/bis.tʁo/|Nous avons déjeuné dans un petit bistrot.|bistrot
+prospect|la perspective|/pɛʁ.spɛk.tiv/|Il y a peu de perspective de pluie aujourd'hui.|perspective
+contingency|l'imprévu|/ɛ̃.pʁe.vy/|Nous avons un plan pour chaque imprévu.|imprévu
+warehouse worker|le magasinier|/ma.ɡa.zi.nje/|Le magasinier a chargé le camion.|magasinier
+tuition|les frais de scolarité|/fʁɛ də skɔ.la.ʁi.te/|Les frais de scolarité augmentent chaque année.|frais de scolarité
+security desk|le poste de sécurité|/pɔst də se.ky.ʁi.te/|Les visiteurs doivent signer au poste de sécurité.|poste de sécurité
+telephone line|la ligne téléphonique|/liɲ te.le.fɔ.nik/|La tempête a coupé la ligne téléphonique.|ligne téléphonique
+commitment|l'engagement|/ɑ̃.ɡaʒ.mɑ̃/|Merci pour ton engagement envers l'équipe.|engagement
+wedding hall|la salle de mariage|/sal də ma.ʁjaʒ/|Ils ont réservé une salle de mariage pour juin.|salle de mariage
+repair work|les travaux de réparation|/tʁa.vo də ʁe.pa.ʁa.sjɔ̃/|Les travaux de réparation du pont commencent lundi.|travaux de réparation
+parking space|la place de parking|/plas də paʁ.kiŋ/|J'ai trouvé une place de parking près de l'entrée.|place de parking
+brand name|le nom de marque|/nɔ̃ də maʁk/|Beaucoup de gens n'achètent que des noms de marque.|noms de marque
+room key|la clé de la chambre|/kle də la ʃɑ̃bʁ/|J'ai laissé la clé de la chambre à la réception.|clé de la chambre
+pharmaceutical|pharmaceutique|/faʁ.ma.sø.tik/|Il travaille dans une entreprise pharmaceutique.|pharmaceutique
+entry fee|les frais d'inscription|/fʁɛ dɛ̃s.kʁip.sjɔ̃/|La course a des frais d'inscription de 20 dollars.|frais d'inscription
+round trip|l'aller-retour|/a.le.ʁə.tuʁ/|L'aller-retour prend six heures.|aller-retour
+oversight|l'oubli|/u.bli/|L'erreur était un oubli.|oubli
+membership fee|la cotisation|/kɔ.ti.za.sjɔ̃/|La cotisation du club se paie chaque année.|cotisation
+work gloves|les gants de travail|/ɡɑ̃ də tʁa.vaj/|Mets des gants de travail pour porter le bois.|gants de travail
+textile|le textile|/tɛk.stil/|La ville est célèbre pour ses textiles.|textiles
+counterpart|l'homologue|/ɔ.mɔ.lɔɡ/|La ministre a rencontré son homologue française.|homologue
+school supplies|les fournitures scolaires|/fuʁ.ni.tyʁ skɔ.lɛʁ/|Nous avons acheté les fournitures scolaires pour la rentrée.|fournitures scolaires
+housing market|le marché immobilier|/maʁ.ʃe i.mɔ.bi.lje/|Le marché immobilier est calme cette année.|marché immobilier
+seat number|le numéro de siège|/ny.me.ʁo də sjɛʒ/|Ton numéro de siège est sur le billet.|numéro de siège
+correction|le rectificatif|/ʁɛk.ti.fi.ka.tif/|Le journal a publié un rectificatif.|rectificatif
+courtyard|la cour intérieure|/kuʁ ɛ̃.te.ʁjœʁ/|L'hôtel a une cour intérieure calme.|cour intérieure
+publication|la publication|/py.bli.ka.sjɔ̃/|Le magazine est une publication mensuelle.|publication
+branch office|l'agence locale|/a.ʒɑ̃s lɔ.kal/|La banque a ouvert une agence locale à Kyoto.|agence locale
+shuttle service|le service de navette|/sɛʁ.vis də na.vɛt/|L'hôtel propose un service de navette vers l'aéroport.|service de navette
+sliding door|la porte coulissante|/pɔʁt ku.li.sɑ̃t/|Ferme la porte coulissante, s'il te plaît.|porte coulissante
+clearance|la liquidation|/li.ki.da.sjɔ̃/|Le magasin fait une liquidation.|liquidation
+stage manager|le régisseur|/ʁe.ʒi.sœʁ/|Le régisseur a appelé les acteurs.|régisseur
+briefing|le briefing|/bʁi.fiŋ/|Les pilotes ont eu un briefing avant le vol.|briefing
+assembly line|la chaîne de montage|/ʃɛn də mɔ̃.taʒ/|Des robots travaillent sur la chaîne de montage.|chaîne de montage
+banking|le secteur bancaire|/sɛk.tœʁ bɑ̃.kɛʁ/|Il travaille dans le secteur bancaire depuis dix ans.|secteur bancaire
+work permit|le permis de travail|/pɛʁ.mi də tʁa.vaj/|Il faut un permis de travail pour travailler dans ce pays.|permis de travail
+office space|les bureaux à louer|/by.ʁo a lwe/|Nous cherchons des bureaux à louer en centre-ville.|bureaux à louer
+margin|la marge|/maʁʒ/|Écris tes notes dans la marge.|marge
+storage space|l'espace de rangement|/ɛs.pas də ʁɑ̃ʒ.mɑ̃/|Cet appartement a beaucoup d'espace de rangement.|espace de rangement
+discontinue|arrêter la fabrication|/a.ʁe.te la fa.bʁi.ka.sjɔ̃/|L'entreprise a arrêté la fabrication de ce modèle.|arrêté la fabrication
+tour bus|le car de tourisme|/kaʁ də tu.ʁism/|Le car de tourisme s'est arrêté au château.|car de tourisme
+store manager|le gérant du magasin|/ʒe.ʁɑ̃ dy ma.ɡa.zɛ̃/|Le gérant du magasin a ouvert à neuf heures.|gérant du magasin
+discrepancy|l'écart|/e.kaʁ/|Il y a un écart entre les deux rapports.|écart
+rest area|l'aire de repos|/ɛʁ də ʁə.po/|Nous nous sommes arrêtés sur une aire de repos.|aire de repos
+terms and conditions|les conditions générales|/kɔ̃.di.sjɔ̃ ʒe.ne.ʁal/|Lis les conditions générales avant d'accepter.|conditions générales
+budget cut|la coupe budgétaire|/kup byd.ʒe.tɛʁ/|La bibliothèque a fermé à cause des coupes budgétaires.|coupes budgétaires
+momentum|l'essor|/e.sɔʁ/|La campagne prend de l'essor.|essor
+team member|le membre de l'équipe|/mɑ̃bʁ də le.kip/|Chaque membre de l'équipe a une tâche différente.|membre de l'équipe
+bulk order|la commande en gros|/kɔ.mɑ̃d ɑ̃ ɡʁo/|Une école a passé une commande en gros de crayons.|commande en gros
+attempt|la tentative|/tɑ̃.ta.tiv/|C'était sa première tentative pour gravir la montagne.|tentative
+administer|administrer|/ad.mi.nis.tʁe/|La ville administre le parc.|administre
+tax form|la déclaration d'impôts|/de.kla.ʁa.sjɔ̃ dɛ̃.po/|J'ai rempli ma déclaration d'impôts hier soir.|déclaration d'impôts
+retailer|le détaillant|/de.ta.jɑ̃/|Le détaillant vend des chaussures en ligne.|détaillant
+hand truck|le diable|/djabl/|Il a déplacé les cartons avec un diable.|diable
+writing desk|le bureau d'écriture|/by.ʁo de.kʁi.tyʁ/|Elle écrivait des lettres à son bureau d'écriture.|bureau d'écriture
+web designer|le concepteur web|/kɔ̃.sɛp.tœʁ wɛb/|Un concepteur web a créé notre nouveau site.|concepteur web
+internet access|l'accès à Internet|/ak.sɛ a ɛ̃.tɛʁ.nɛt/|L'hôtel offre l'accès à Internet gratuit.|accès à Internet
+consignment|le dépôt-vente|/de.po.vɑ̃t/|La boutique vend des vêtements d'occasion en dépôt-vente.|dépôt-vente
+hygiene|l'hygiène|/i.ʒjɛn/|L'hygiène est importante en cuisine.|hygiène
+snack bar|le snack-bar|/snak.baʁ/|Nous avons acheté des hot-dogs au snack-bar.|snack-bar
+sales manager|le responsable des ventes|/ʁɛs.pɔ̃.sabl de vɑ̃t/|Le responsable des ventes a fixé de nouveaux objectifs.|responsable des ventes
+flight crew|le personnel navigant|/pɛʁ.sɔ.nɛl na.vi.ɡɑ̃/|Le personnel navigant a traversé l'aéroport.|personnel navigant
+overnight delivery|la livraison express|/li.vʁɛ.zɔ̃ ɛks.pʁɛs/|Nous avons payé la livraison express.|livraison express
+travel bag|le sac de voyage|/sak də vwa.jaʒ/|Elle a fait son sac de voyage la veille.|sac de voyage
+exit sign|le panneau de sortie|/pa.no də sɔʁ.ti/|En cas d'urgence, suivez le panneau de sortie.|panneau de sortie
+contact information|les coordonnées|/ko.ɔʁ.dɔ.ne/|Veuillez laisser vos coordonnées.|coordonnées
+lab assistant|l'assistant de laboratoire|/a.sis.tɑ̃ də la.bɔ.ʁa.twaʁ/|L'assistant de laboratoire a lavé les éprouvettes.|assistant de laboratoire
+offset|compenser|/kɔ̃.pɑ̃.se/|La hausse des ventes a compensé les coûts.|compensé
+defect|le défaut|/de.fo/|La voiture a été rappelée à cause d'un défaut.|défaut
+occupancy|le taux d'occupation|/to dɔ.ky.pa.sjɔ̃/|Le taux d'occupation des hôtels est élevé en été.|taux d'occupation
+financial advisor|le conseiller en patrimoine|/kɔ̃.se.je ɑ̃ pa.tʁi.mwan/|Mon conseiller en patrimoine m'a aidé à épargner.|conseiller en patrimoine
+tourist spot|le site touristique|/sit tu.ʁis.tik/|Le pont est un site touristique populaire.|site touristique
+software update|la mise à jour logicielle|/miz a ʒuʁ lɔ.ʒi.sjɛl/|Mon téléphone a besoin d'une mise à jour logicielle.|mise à jour logicielle
+bar chart|le diagramme en barres|/dja.ɡʁam ɑ̃ baʁ/|Le diagramme en barres montre les ventes par mois.|diagramme en barres
+pioneer|la pionnière|/pjɔ.njɛʁ/|C'était une pionnière de l'informatique.|pionnière
+plumbing|la plomberie|/plɔ̃.bʁi/|La vieille maison a une mauvaise plomberie.|plomberie
+obligation|l'obligation|/ɔ.bli.ɡa.sjɔ̃/|Vous n'avez aucune obligation d'acheter.|obligation
+engine oil|l'huile moteur|/ɥil mɔ.tœʁ/|Le mécanicien a changé l'huile moteur.|huile moteur
+peak|haute saison|/ot sɛ.zɔ̃/|Les hôtels sont chers en haute saison.|haute saison
+test drive|l'essai routier|/e.sɛ ʁu.tje/|J'ai fait un essai routier de la voiture.|essai routier
+ticket price|le prix du billet|/pʁi dy bi.jɛ/|Le prix du billet comprend une boisson.|prix du billet
+bank statement|le relevé bancaire|/ʁəl.ve bɑ̃.kɛʁ/|Vérifie ton relevé bancaire chaque mois.|relevé bancaire
+used car|la voiture d'occasion|/vwa.tyʁ dɔ.ka.zjɔ̃/|Il a acheté une voiture d'occasion à son fils.|voiture d'occasion
+diploma|le diplôme|/di.plom/|Elle a reçu son diplôme à la cérémonie.|diplôme
+fiscal|fiscal|/fis.kal/|L'année fiscale commence en avril.|fiscale
