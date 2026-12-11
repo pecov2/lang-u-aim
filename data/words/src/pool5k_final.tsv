@@ -528,7 +528,7 @@ n	destination
 n	hula hoop
 n	diary
 n	solar eclipse
-n	dimension
+n	smoke detector
 n	disaster
 n	discount
 n	discovery
@@ -570,7 +570,7 @@ n	explanation
 n	explosion
 n	expression
 n	extent
-n	facility
+n	french toast
 n	factor
 n	roller skates
 n	faith
@@ -597,7 +597,7 @@ n	foundation
 n	fraction
 n	paper towel
 n	freedom
-n	frequency
+n	bar code
 n	friendship
 n	race track
 n	fund
@@ -645,7 +645,7 @@ n	impression
 n	improvement
 n	incident
 n	independence
-n	index
+n	window frame
 n	individual
 n	snow boots
 n	train ticket
@@ -655,7 +655,7 @@ n	injury
 n	inquiry
 n	insight
 n	inspiration
-n	instance
+n	curtain rod
 n	instinct
 n	institution
 n	instruction
@@ -713,7 +713,7 @@ n	means
 n	media
 n	membership
 n	mercy
-n	merit
+n	changing table
 n	method
 n	minimum
 n	minister
@@ -735,7 +735,7 @@ n	negotiation
 n	lighthouse keeper
 n	network
 n	nightmare
-n	norm
+n	pacifier
 n	notion
 n	novel
 n	nursery
@@ -778,7 +778,7 @@ n	payment
 n	t-shirt
 n	penalty
 n	percentage
-n	perception
+n	bib
 n	performance
 n	permission
 n	personality
@@ -800,7 +800,7 @@ n	poison
 n	pole
 n	policy
 n	trash bag
-n	portion
+n	kite string
 n	portrait
 n	position
 n	mouse pad
@@ -823,7 +823,7 @@ n	priest
 n	principle
 n	priority
 n	privacy
-n	privilege
+n	paper hat
 n	procedure
 n	corn dog
 n	production
@@ -849,7 +849,7 @@ n	flip phone
 n	front yard
 n	rank
 n	cat bed
-n	ratio
+n	snow fort
 n	reaction
 n	reality
 n	recognition
@@ -875,7 +875,7 @@ n	resource
 n	rain gutter
 n	bus stop sign
 n	revenue
-n	revolution
+n	milk can
 n	ink bottle
 n	rival
 n	green bean
@@ -902,7 +902,7 @@ n	desk lamp
 n	sense
 n	flea market
 n	sentence
-n	sequence
+n	towel rack
 n	series
 n	servant
 n	session
@@ -941,7 +941,7 @@ n	stability
 n	staff
 n	stage
 n	stain
-n	stake
+n	fried egg
 n	toy box
 n	statement
 n	status
@@ -1030,7 +1030,7 @@ n	wealth
 n	wedding
 n	welfare
 n	wildlife
-n	willingness
+n	cookie cutter
 n	lightning rod
 n	workshop
 n	worship
@@ -1041,7 +1041,7 @@ n	ink pad
 n	mole hill
 v	accompany
 v	accumulate
-v	accuse
+n	steam train
 v	acknowledge
 v	acquire
 n	safety goggles
@@ -1060,11 +1060,11 @@ n	ice floe
 v	applaud
 n	set square
 v	appreciate
-v	approach
+n	gold medal
 v	approve
 n	paint roller
 v	arrest
-v	ascend
+n	bird watcher
 n	scratching post
 v	assert
 n	sports day
@@ -1076,7 +1076,7 @@ n	test paper
 v	attach
 v	attain
 v	authorize
-v	await
+n	bullet train
 v	boast
 v	bond
 v	boost
@@ -1088,11 +1088,11 @@ n	sugar bowl
 n	baby tooth
 v	cease
 n	back door
-v	cite
+n	cake stand
 v	clarify
 v	cling
 v	coincide
-v	collaborate
+n	gingerbread man
 n	fire hydrant
 n	spray can
 n	fly swatter
@@ -1103,7 +1103,7 @@ v	compensate
 v	compile
 v	complement
 n	jelly bean
-v	comprehend
+n	measuring spoon
 v	compromise
 n	tree ring
 v	concede
@@ -1115,7 +1115,7 @@ v	conduct
 n	boarding pass
 v	confine
 v	confirm
-v	conform
+n	juice box
 n	garage door
 v	conquer
 v	consent
@@ -1127,9 +1127,9 @@ n	safety vest
 n	willow tree
 v	contemplate
 v	contend
-v	contradict
+n	cereal box
 v	contribute
-v	convert
+n	fruit basket
 v	convey
 n	fence post
 v	cooperate
@@ -1143,7 +1143,7 @@ n	apple tree
 v	cure
 n	answer sheet
 v	deceive
-v	declare
+n	farm gate
 n	tool belt
 n	washing line
 n	overpass
@@ -1152,11 +1152,11 @@ n	lunch break
 v	deny
 n	mashed potatoes
 v	deprive
-v	derive
+n	place card
 n	baggage claim
 n	bridge tower
 n	butcher shop
-v	determine
+n	award ceremony
 v	devise
 v	devote
 v	diagnose
@@ -1170,10 +1170,10 @@ v	discharge
 v	disclose
 v	discourage
 n	shoe store
-v	dispatch
+n	houseboat
 v	dispose
 v	dispute
-v	distinguish
+n	red carpet
 v	distort
 v	distract
 n	measuring cup
@@ -1188,11 +1188,11 @@ n	tooth fairy
 n	orange tree
 v	embarrass
 n	reading glasses
-v	emerge
+n	goat cheese
 n	glue stick
 n	egg timer
 n	pet shop
-v	enclose
+n	picnic blanket
 n	class photo
 n	floor lamp
 n	peanut butter
@@ -1201,7 +1201,7 @@ n	hair tie
 n	olive tree
 v	enlarge
 v	enrich
-v	enroll
+n	lemon slice
 n	coloring book
 v	entertain
 v	envy
@@ -1213,11 +1213,11 @@ n	pork chop
 v	exaggerate
 n	rose bush
 n	world map
-v	excuse
+n	movie star
 v	execute
 n	picture book
 n	oven mitt
-v	expel
+n	corn cob
 v	explode
 v	exploit
 v	expose
@@ -1231,7 +1231,7 @@ v	flourish
 v	fluctuate
 v	forbid
 v	formulate
-v	foster
+n	strawberry field
 v	found
 v	frustrate
 n	treetop
@@ -1250,7 +1250,7 @@ v	imitate
 v	immigrate
 v	implement
 v	imply
-v	impose
+n	fruit bowl
 v	impress
 v	imprison
 v	incline
@@ -1260,7 +1260,7 @@ v	induce
 v	indulge
 v	infect
 v	inherit
-v	inhibit
+n	garden path
 v	initiate
 v	inject
 v	innovate
@@ -1278,7 +1278,7 @@ n	paper boat
 v	interact
 n	jewelry box
 v	interpret
-v	intervene
+n	stepping stone
 v	invest
 n	phone case
 n	soda
@@ -1304,7 +1304,7 @@ n	castle gate
 v	negotiate
 v	neglect
 v	nominate
-v	nurture
+n	park ranger
 n	eye drops
 v	occupy
 n	truck driver
@@ -1324,7 +1324,7 @@ v	owe
 n	school uniform
 v	pause
 v	penetrate
-v	perceive
+n	stop sign
 v	persist
 v	plead
 v	pledge
@@ -1334,15 +1334,15 @@ v	pose
 n	tackle box
 n	sunflower seed
 v	preserve
-v	prevail
+n	vegetable garden
 v	proceed
 v	prohibit
 v	prolong
-v	promote
+n	egg basket
 n	sippy cup
 n	vinegar
 v	prosper
-v	provoke
+n	pumpkin patch
 n	rag doll
 n	locker room
 v	qualify
@@ -1352,7 +1352,7 @@ v	radiate
 v	reassure
 n	water lily
 v	rebuild
-v	recall
+n	film crew
 v	recite
 v	reclaim
 v	reconcile
@@ -1378,7 +1378,7 @@ v	renovate
 n	toilet paper
 v	repel
 n	wedding cake
-v	reproduce
+n	news anchor
 n	food truck
 n	bell pepper
 v	reside
@@ -1406,7 +1406,7 @@ v	scrape
 n	bug bite
 n	wild flower
 n	wedding ring
-v	shatter
+n	apple juice
 v	shuffle
 n	revolving door
 v	simulate
@@ -1447,7 +1447,7 @@ n	first aid kit
 v	testify
 n	stone wall
 v	tighten
-v	tolerate
+n	weather map
 n	bus shelter
 v	transmit
 v	transplant
@@ -1522,7 +1522,7 @@ n	ant hill
 a	charming
 a	chemical
 n	sports car
-a	chronic
+n	circus tent
 n	gas pump
 a	classic
 n	log cabin
@@ -1547,7 +1547,7 @@ a	consecutive
 a	conservative
 a	considerable
 a	consistent
-a	constant
+n	ticket booth
 n	car wash
 a	contemporary
 n	road work
@@ -1566,7 +1566,7 @@ a	crucial
 a	cultural
 a	current
 a	customary
-a	decent
+n	popcorn machine
 a	decisive
 a	deliberate
 n	toll gate
@@ -1594,7 +1594,7 @@ a	eager
 a	economic
 a	educational
 n	race car
-a	efficient
+n	bumper car
 a	elaborate
 a	elegant
 a	eligible
@@ -1633,7 +1633,7 @@ a	feasible
 a	federal
 a	festive
 n	bus terminal
-a	financial
+n	parade float
 a	flawless
 a	flexible
 a	fluent
@@ -1653,7 +1653,7 @@ a	gifted
 a	global
 n	temple gate
 a	gradual
-a	grave
+n	marching band
 a	greedy
 a	gross
 a	handy
@@ -1701,7 +1701,7 @@ n	car horn
 n	pig pen
 a	injured
 n	air mattress
-a	innovative
+n	lantern festival
 n	litter box
 a	inspiring
 n	blue whale
@@ -1720,7 +1720,7 @@ a	invaluable
 a	irregular
 a	irrelevant
 a	irresistible
-a	isolated
+n	kite festival
 a	joyful
 n	hamster wheel
 n	crossroads
@@ -1735,7 +1735,7 @@ n	camper van
 a	literal
 a	literary
 a	lively
-a	logical
+n	pumpkin pie
 n	bird cage
 a	magnetic
 a	magnificent
@@ -1778,7 +1778,7 @@ a	neutral
 a	nimble
 a	noble
 a	notable
-a	noticeable
+n	tea field
 a	numerous
 a	nutritious
 a	obedient
@@ -1834,7 +1834,7 @@ a	primitive
 a	principal
 a	prior
 a	probable
-a	productive
+n	hay bale
 a	profitable
 a	profound
 a	progressive
@@ -1856,7 +1856,7 @@ n	license plate
 a	reliable
 n	toll road
 n	chef hat
-a	remarkable
+n	water trough
 a	repetitive
 a	representative
 a	residential
@@ -1881,7 +1881,7 @@ a	scarce
 a	scenic
 a	scientific
 a	seasonal
-a	secondary
+n	well bucket
 a	sensible
 a	sensitive
 a	sentimental
@@ -1902,7 +1902,7 @@ a	solitary
 a	sophisticated
 a	spacious
 a	spectacular
-a	spiritual
+n	feed bucket
 a	spontaneous
 n	lily pad
 a	static
@@ -1949,7 +1949,7 @@ a	tranquil
 n	rabbit hutch
 a	trivial
 a	troublesome
-a	trustworthy
+n	cat tree
 n	pine tree
 a	unanimous
 a	unbearable
@@ -1976,7 +1976,7 @@ a	vague
 a	valid
 a	valuable
 a	variable
-a	verbal
+n	gift tag
 a	versatile
 a	viable
 n	oak tree
@@ -2084,7 +2084,7 @@ d	strictly
 n	barber shop
 d	subsequently
 d	substantially
-d	successfully
+n	observatory
 d	sufficiently
 d	surely
 d	surprisingly
@@ -2179,7 +2179,7 @@ n	surf shop
 n	chopsticks
 n	cinnamon
 n	clipboard
-n	cloak
+n	cherry tomato
 n	clothesline
 n	cockpit
 n	collar
@@ -2394,7 +2394,7 @@ n	rice cooker
 n	commuter
 n	barbecue
 n	kick stand
-n	hydrant
+n	candy apple
 n	siren
 n	prescription
 n	vitamin

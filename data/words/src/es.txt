@@ -4498,3 +4498,103 @@ luggage tag|la etiqueta de equipaje|/e.tiˈke.ta ðe e.kiˈpa.xe/|Escribe tu nom
 cruise ship|el crucero|/kɾuˈθe.ɾo/|El crucero salió del puerto.|crucero
 tension|la tensión|/tenˈsjon/|Se notaba la tensión en la sala.|tensión
 tribe|la tribu|/ˈtɾi.βu/|La tribu vive junto al río.|tribu
+wound|la herida|/eˈɾi.ða/|La enfermera limpió la herida.|herida
+miner|el minero|/miˈne.ɾo/|El minero lleva una lámpara en el casco.|minero
+tenant|el inquilino|/iŋ.kiˈli.no/|Un nuevo inquilino se mudó al piso.|inquilino
+bead|el abalorio|/a.βaˈlo.ɾjo/|Ensartó un abalorio en el hilo.|abalorio
+cherry tomato|el tomate cherry|/toˈma.te ˈtʃe.ri/|Puse tomates cherry en la ensalada.|tomates cherry
+filter|el filtro|/ˈfil.tɾo/|Cambia el filtro de la jarra.|filtro
+lever|la palanca|/paˈlaŋ.ka/|Tira de la palanca para arrancar la máquina.|palanca
+podium|el podio|/ˈpo.ðjo/|Los ganadores subieron al podio.|podio
+speedometer|el velocímetro|/be.loˈθi.me.tɾo/|El velocímetro marca 60.|velocímetro
+candy apple|la manzana de caramelo|/manˈθa.na ðe ka.ɾaˈme.lo/|Se comió una manzana de caramelo roja.|manzana de caramelo
+platter|la fuente de servir|/ˈfwen.te ðe seɾˈβiɾ/|Sirvió el pescado en una gran fuente de servir.|fuente de servir
+embassy|la embajada|/em.baˈxa.ða/|Conseguimos los visados en la embajada.|embajada
+steam train|el tren de vapor|/tɾen de βaˈpoɾ/|El tren de vapor echaba humo blanco.|tren de vapor
+gold medal|la medalla de oro|/meˈða.ʎa ðe ˈo.ɾo/|Ganó la medalla de oro.|medalla de oro
+bullet train|el tren bala|/tɾen ˈba.la/|Fuimos a Tokio en el tren bala.|tren bala
+gingerbread man|el hombre de jengibre|/ˈom.bɾe ðe xeŋˈxi.βɾe/|Decoramos un hombre de jengibre con glaseado.|hombre de jengibre
+conduct|dirigir|/di.ɾiˈxiɾ/|Ella dirige la orquesta del colegio.|dirige
+fruit basket|el cesto de fruta|/ˈθes.to ðe ˈfɾu.ta/|El cesto de fruta está lleno de manzanas.|cesto de fruta
+farm gate|la cancela de la granja|/kanˈθe.la ðe la ˈɡɾaŋ.xa/|Cierra la cancela de la granja al pasar.|cancela de la granja
+award ceremony|la entrega de premios|/enˈtɾe.ɣa ðe ˈpɾe.mjos/|Aplaudimos en la entrega de premios.|entrega de premios
+red carpet|la alfombra roja|/alˈfom.bɾa ˈro.xa/|Los actores caminaron por la alfombra roja.|alfombra roja
+goat cheese|el queso de cabra|/ˈke.so ðe ˈka.βɾa/|Esta ensalada lleva queso de cabra.|queso de cabra
+lemon slice|la rodaja de limón|/roˈða.xa ðe liˈmon/|Pon una rodaja de limón en el té.|rodaja de limón
+movie star|la estrella de cine|/esˈtɾe.ʎa ðe ˈθi.ne/|La estrella de cine firmó mi cuaderno.|estrella de cine
+forbid|prohibir|/pɾo.iˈβiɾ/|Los perros están prohibidos en este parque.|prohibidos
+hesitate|vacilar|/ba.θiˈlaɾ/|Vaciló antes de saltar a la piscina.|Vaciló
+insert|introducir|/in.tɾo.ðuˈθiɾ/|Introduce la tarjeta en la ranura.|Introduce
+interpret|interpretar|/in.teɾ.pɾeˈtaɾ/|Mi amigo me interpretó en España.|interpretó
+meditate|meditar|/me.ðiˈtaɾ/|Medita todas las mañanas.|Medita
+neglect|descuidar|/des.kwiˈðaɾ/|No descuides tus plantas.|descuides
+overhear|oír por casualidad|/oˈiɾ poɾ ka.swa.liˈðað/|Oí su secreto por casualidad.|Oí
+egg basket|la cesta de huevos|/ˈθes.ta ðe ˈwe.βos/|Pon los huevos en la cesta de huevos.|cesta de huevos
+film crew|el equipo de rodaje|/eˈki.po ðe roˈða.xe/|Un equipo de rodaje vino a nuestro pueblo.|equipo de rodaje
+rehearse|ensayar|/en.saˈʝaɾ/|La banda ensayó para el concierto.|ensayó
+news anchor|el presentador de noticias|/pɾe.sen.taˈðoɾ ðe noˈti.θjas/|El presentador de noticias da las noticias a las siete.|presentador de noticias
+reunite|reencontrarse|/re.en.konˈtɾaɾ.se/|El perro perdido se reencontró con su dueño.|reencontró
+apple juice|el zumo de manzana|/ˈθu.mo ðe manˈθa.na/|¿Me das un vaso de zumo de manzana?|zumo de manzana
+stammer|tartamudear|/taɾ.ta.mu.ðeˈaɾ/|Tartamudeó al decir hola.|Tartamudeó
+supervise|supervisar|/su.peɾ.βiˈsaɾ/|Una maestra supervisa a los niños en el almuerzo.|supervisa
+weather map|el mapa del tiempo|/ˈma.pa ðel ˈtjem.po/|El mapa del tiempo muestra lluvia en el norte.|mapa del tiempo
+withdraw|sacar dinero|/saˈkaɾ ðiˈne.ɾo/|Saqué algo de dinero del cajero.|Saqué
+agricultural|agrícola|/aˈɣɾi.ko.la/|El tractor es una máquina agrícola.|agrícola
+attentive|atento|/aˈten.to/|Los alumnos estaban atentos en clase.|atentos
+circus tent|la carpa del circo|/ˈkaɾ.pa ðel ˈθiɾ.ko/|La carpa del circo tiene rayas rojas y blancas.|carpa del circo
+ticket booth|la boletería|/bo.le.teˈɾi.a/|Compra las entradas en la boletería.|boletería
+popcorn machine|la máquina de palomitas|/ˈma.ki.na ðe pa.loˈmi.tas/|La máquina de palomitas huele muy bien.|máquina de palomitas
+disastrous|desastroso|/de.sasˈtɾo.so/|El pastel fue un desastroso desastre.|desastroso
+bumper car|el coche de choque|/ˈko.tʃe ðe ˈtʃo.ke/|Chocamos los coches de choque y nos reímos.|coches de choque
+parade float|la carroza|/kaˈro.θa/|Pasó una enorme carroza con forma de dragón.|carroza
+marching band|la banda de música|/ˈban.da ðe ˈmu.si.ka/|La banda de música tocó en la calle.|banda de música
+illegal|ilegal|/i.leˈɣal/|Aparcar aquí es ilegal.|ilegal
+lantern festival|el festival de faroles|/fes.tiˈβal de faˈɾo.les/|Cientos de faroles brillaron en el festival de faroles.|festival de faroles
+kite festival|el festival de cometas|/fes.tiˈβal de koˈme.tas/|El cielo se llenó de cometas en el festival de cometas.|festival de cometas
+pumpkin pie|el pastel de calabaza|/pasˈtel de ka.laˈβa.θa/|La abuela horneó un pastel de calabaza.|pastel de calabaza
+medieval|medieval|/me.ðjeˈβal/|Visitamos un castillo medieval.|medieval
+tea field|la plantación de té|/plan.taˈθjon de te/|La plantación de té es verde y ordenada.|plantación de té
+passionate|apasionado|/a.pa.sjoˈna.ðo/|Es un aficionado al fútbol apasionado.|apasionado
+hay bale|la paca de heno|/ˈpa.ka ðe ˈe.no/|Los niños se subieron a una paca de heno.|paca de heno
+water trough|el abrevadero|/a.βɾe.βaˈðe.ɾo/|El caballo bebió del abrevadero.|abrevadero
+well bucket|el cubo del pozo|/ˈku.βo ðel ˈpo.θo/|Sube el cubo del pozo con la cuerda.|cubo del pozo
+feed bucket|el cubo de pienso|/ˈku.βo ðe ˈpjen.so/|Las cabras corrieron hacia el cubo de pienso.|cubo de pienso
+cat tree|el rascador para gatos|/ras.kaˈðoɾ ˈpa.ɾa ˈɣa.tos/|El gato subió a lo alto del rascador para gatos.|rascador para gatos
+gift tag|la etiqueta de regalo|/e.tiˈke.ta ðe reˈɣa.lo/|Escribe un nombre en la etiqueta de regalo.|etiqueta de regalo
+observatory|el observatorio|/oβ.seɾ.βaˈto.ɾjo/|En el observatorio hay un gran telescopio.|observatorio
+smoke detector|el detector de humo|/de.tekˈtoɾ ðe ˈu.mo/|El detector de humo pitó.|detector de humo
+french toast|la torrija|/toˈri.xa/|Desayunamos torrijas.|torrijas
+bar code|el código de barras|/ˈko.ði.ɣo ðe ˈβa.ras/|La cajera escaneó el código de barras.|código de barras
+window frame|el marco de la ventana|/ˈmaɾ.ko ðe la βenˈta.na/|Pintó el marco de la ventana de blanco.|marco de la ventana
+curtain rod|la barra de cortina|/ˈba.ra ðe koɾˈti.na/|Cuelga la cortina en la barra de cortina.|barra de cortina
+jury|el jurado|/xuˈɾa.ðo/|El jurado escuchó con atención.|jurado
+changing table|el cambiador|/kam.bjaˈðoɾ/|Papá puso al bebé en el cambiador.|cambiador
+pacifier|el chupete|/tʃuˈpe.te/|El bebé se durmió con el chupete.|chupete
+occupation|la ocupación|/o.ku.paˈθjon/|Escribe tu ocupación en el formulario.|ocupación
+bib|el babero|/baˈβe.ɾo/|El babero del bebé está lleno de comida.|babero
+kite string|el hilo de la cometa|/ˈi.lo ðe la koˈme.ta/|Sujeta fuerte el hilo de la cometa.|hilo de la cometa
+paper hat|el gorro de papel|/ˈɡo.ro ðe paˈpel/|Hicimos gorros de papel con periódico.|gorros de papel
+snow fort|el fuerte de nieve|/ˈfweɾ.te ðe ˈnje.βe/|Construimos un fuerte de nieve en el jardín.|fuerte de nieve
+region|la región|/reˈxjon/|Esta región es famosa por sus naranjas.|región
+milk can|la lechera|/leˈtʃe.ɾa/|El granjero llenó la lechera.|lechera
+towel rack|el toallero|/to.aˈʎe.ɾo/|Cuelga la toalla en el toallero.|toallero
+fried egg|el huevo frito|/ˈwe.βo ˈfɾi.to/|Quiero un huevo frito sobre el arroz.|huevo frito
+territory|el territorio|/te.riˈto.ɾjo/|El león protege su territorio.|territorio
+cookie cutter|el cortador de galletas|/koɾ.taˈðoɾ ðe ɣaˈʎe.tas/|Usa el cortador de galletas de estrella.|cortador de galletas
+bird watcher|el observador de aves|/oβ.seɾ.βaˈðoɾ ðe ˈa.βes/|El observador de aves miró por los prismáticos.|observador de aves
+cake stand|el soporte para tartas|/soˈpoɾ.te ˈpa.ɾa ˈtaɾ.tas/|Las magdalenas están en un soporte para tartas.|soporte para tartas
+measuring spoon|la cuchara medidora|/kuˈtʃa.ɾa me.ðiˈðo.ɾa/|Usa una cuchara medidora para la sal.|cuchara medidora
+juice box|el brik de zumo|/bɾik de ˈθu.mo/|Metí un brik de zumo en la bolsa del almuerzo.|brik de zumo
+cereal box|la caja de cereales|/ˈka.xa ðe θe.ɾeˈa.les/|La caja de cereales está casi vacía.|caja de cereales
+place card|la tarjeta de mesa|/taɾˈxe.ta ðe ˈme.sa/|Busca tu tarjeta de mesa.|tarjeta de mesa
+houseboat|la casa flotante|/ˈka.sa floˈtan.te/|Viven en una casa flotante en el río.|casa flotante
+picnic blanket|la manta de pícnic|/ˈman.ta ðe ˈpik.nik/|Extiende la manta de pícnic en la hierba.|manta de pícnic
+corn cob|la mazorca|/maˈθoɾ.ka/|Se comió una mazorca con mantequilla.|mazorca
+strawberry field|el campo de fresas|/ˈkam.po ðe ˈfɾe.sas/|Cogimos fresas en el campo de fresas.|campo de fresas
+fruit bowl|el frutero|/fɾuˈte.ɾo/|Hay plátanos en el frutero.|frutero
+garden path|el sendero del jardín|/senˈde.ɾo ðel xaɾˈðin/|Las flores bordean el sendero del jardín.|sendero del jardín
+stepping stone|la pasadera|/pa.saˈðe.ɾa/|Cruza el estanque por las pasaderas.|pasaderas
+park ranger|el guardaparques|/ɡwaɾ.ðaˈpaɾ.kes/|El guardaparques nos enseñó el sendero.|guardaparques
+stop sign|la señal de stop|/seˈɲal de es.ˈtop/|El coche paró en la señal de stop.|señal de stop
+vegetable garden|el huerto|/ˈweɾ.to/|La abuela cultiva zanahorias en el huerto.|huerto
+pumpkin patch|el campo de calabazas|/ˈkam.po ðe ka.laˈβa.θas/|Elegimos una gran calabaza en el campo de calabazas.|campo de calabazas

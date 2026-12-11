@@ -1,0 +1,100 @@
+wound|3|hm
+miner|4|pp
+tenant|4|pp
+bead|3|ar
+cherry tomato|2|fd
+filter|4|hm
+lever|4|tm
+podium|4|sp
+speedometer|4|tr
+candy apple|3|fd
+platter|4|fd
+embassy|4|pc
+steam train|3|tr
+gold medal|2|sp
+bullet train|2|tr
+gingerbread man|3|fd
+conduct|4|vb
+fruit basket|2|fd
+farm gate|3|pc
+award ceremony|3|pc
+red carpet|3|pc
+goat cheese|3|fd
+lemon slice|2|fd
+movie star|3|pp
+forbid|4|vb
+hesitate|4|vb
+insert|4|vb
+interpret|4|vb
+meditate|4|vb
+neglect|4|vb
+overhear|4|vb
+egg basket|3|fd
+film crew|3|pp
+rehearse|4|vb
+news anchor|3|pp
+reunite|4|vb
+apple juice|2|fd
+stammer|4|vb
+supervise|4|vb
+weather map|3|wx
+withdraw|4|vb
+agricultural|4|ad
+attentive|4|ad
+circus tent|3|pc
+ticket booth|3|pc
+popcorn machine|3|fd
+disastrous|4|ad
+bumper car|3|pc
+parade float|3|pc
+marching band|3|ar
+illegal|4|ad
+lantern festival|3|pc
+kite festival|3|pc
+pumpkin pie|3|fd
+medieval|4|ad
+tea field|3|pl
+passionate|4|ad
+hay bale|3|pl
+water trough|3|an
+well bucket|3|hm
+feed bucket|3|an
+cat tree|3|an
+gift tag|3|hm
+observatory|4|sc
+smoke detector|3|hm
+french toast|2|fd
+bar code|3|pc
+window frame|3|hm
+curtain rod|3|hm
+jury|4|pp
+changing table|3|hm
+pacifier|3|hm
+occupation|4|ab
+bib|3|cl
+kite string|3|pc
+paper hat|2|ar
+snow fort|3|wx
+region|4|ab
+milk can|3|fd
+towel rack|3|hm
+fried egg|2|fd
+territory|4|ab
+cookie cutter|3|hm
+bird watcher|3|pp
+cake stand|3|hm
+measuring spoon|3|hm
+juice box|2|fd
+cereal box|2|fd
+place card|3|pc
+houseboat|3|tr
+picnic blanket|3|pc
+corn cob|2|fd
+strawberry field|3|pl
+fruit bowl|2|fd
+garden path|3|pl
+stepping stone|3|pl
+park ranger|3|pp
+stop sign|2|tr
+vegetable garden|3|pl
+pumpkin patch|3|pl

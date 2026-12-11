@@ -4498,3 +4498,103 @@ luggage tag|l'étiquette à bagages|/e.ti.kɛt a ba.ɡaʒ/|Écris ton nom sur l'
 cruise ship|le paquebot|/pak.bo/|Le paquebot a quitté le port.|paquebot
 tension|la tension|/tɑ̃.sjɔ̃/|On sentait la tension dans la pièce.|tension
 tribe|la tribu|/tʁi.by/|La tribu vit près de la rivière.|tribu
+wound|la plaie|/plɛ/|L'infirmière a nettoyé la plaie.|plaie
+miner|le mineur de fond|/mi.nœʁ də fɔ̃/|Le mineur de fond porte une lampe sur son casque.|mineur de fond
+tenant|le locataire|/lɔ.ka.tɛʁ/|Un nouveau locataire a emménagé.|locataire
+bead|la perle|/pɛʁl/|Elle a enfilé une perle sur le fil.|perle
+cherry tomato|la tomate cerise|/tɔ.mat sə.ʁiz/|J'ai mis des tomates cerises dans la salade.|tomates cerises
+filter|le filtre|/filtʁ/|Change le filtre de la carafe.|filtre
+lever|le levier|/lə.vje/|Tire le levier pour démarrer la machine.|levier
+podium|le podium|/pɔ.djɔm/|Les gagnants sont montés sur le podium.|podium
+speedometer|le compteur de vitesse|/kɔ̃.tœʁ də vi.tɛs/|Le compteur de vitesse indique 60.|compteur de vitesse
+candy apple|la pomme d'amour|/pɔm da.muʁ/|Elle a mangé une pomme d'amour rouge.|pomme d'amour
+platter|le plat de service|/pla də sɛʁ.vis/|Elle a servi le poisson sur un grand plat de service.|plat de service
+embassy|l'ambassade|/ɑ̃.ba.sad/|Nous avons obtenu nos visas à l'ambassade.|ambassade
+steam train|le train à vapeur|/tʁɛ̃ a va.pœʁ/|Le train à vapeur crachait de la fumée blanche.|train à vapeur
+gold medal|la médaille d'or|/me.daj dɔʁ/|Elle a gagné la médaille d'or.|médaille d'or
+bullet train|le train à grande vitesse|/tʁɛ̃ a ɡʁɑ̃d vi.tɛs/|Nous sommes allés à Tokyo en train à grande vitesse.|train à grande vitesse
+gingerbread man|le bonhomme en pain d'épices|/bɔ.nɔm ɑ̃ pɛ̃ de.pis/|Nous avons décoré un bonhomme en pain d'épices.|bonhomme en pain d'épices
+conduct|diriger|/di.ʁi.ʒe/|Elle dirige l'orchestre de l'école.|dirige
+fruit basket|la corbeille de fruits|/kɔʁ.bɛj də fʁɥi/|La corbeille de fruits est pleine de pommes.|corbeille de fruits
+farm gate|la barrière de la ferme|/ba.ʁjɛʁ də la fɛʁm/|Ferme la barrière de la ferme derrière toi.|barrière de la ferme
+award ceremony|la remise des prix|/ʁə.miz de pʁi/|Nous avons applaudi à la remise des prix.|remise des prix
+red carpet|le tapis rouge|/ta.pi ʁuʒ/|Les acteurs ont marché sur le tapis rouge.|tapis rouge
+goat cheese|le fromage de chèvre|/fʁɔ.maʒ də ʃɛvʁ/|Cette salade contient du fromage de chèvre.|fromage de chèvre
+lemon slice|la rondelle de citron|/ʁɔ̃.dɛl də si.tʁɔ̃/|Mets une rondelle de citron dans le thé.|rondelle de citron
+movie star|la star de cinéma|/staʁ də si.ne.ma/|La star de cinéma a signé mon cahier.|star de cinéma
+forbid|interdire|/ɛ̃.tɛʁ.diʁ/|Les chiens sont interdits dans ce parc.|interdits
+hesitate|hésiter|/e.zi.te/|Elle a hésité avant de sauter dans la piscine.|hésité
+insert|insérer|/ɛ̃.se.ʁe/|Insère la carte dans la fente.|Insère
+interpret|interpréter|/ɛ̃.tɛʁ.pʁe.te/|Mon ami a interprété pour moi en Espagne.|interprété
+meditate|méditer|/me.di.te/|Il médite tous les matins.|médite
+neglect|négliger|/ne.ɡli.ʒe/|Ne néglige pas tes plantes.|néglige
+overhear|entendre par hasard|/ɑ̃.tɑ̃dʁ paʁ a.zaʁ/|J'ai entendu par hasard leur secret.|entendu par hasard
+egg basket|le panier à œufs|/pa.nje a ø/|Mets les œufs dans le panier à œufs.|panier à œufs
+film crew|l'équipe de tournage|/e.kip də tuʁ.naʒ/|Une équipe de tournage est venue dans notre ville.|équipe de tournage
+rehearse|faire une répétition|/fɛʁ yn ʁe.pe.ti.sjɔ̃/|Le groupe a fait une répétition pour le concert.|fait une répétition
+news anchor|le présentateur du journal|/pʁe.zɑ̃.ta.tœʁ dy ʒuʁ.nal/|Le présentateur du journal lit les nouvelles à sept heures.|présentateur du journal
+reunite|retrouver|/ʁə.tʁu.ve/|Le chien perdu a retrouvé son maître.|retrouvé
+apple juice|le jus de pomme|/ʒy də pɔm/|Je peux avoir un verre de jus de pomme ?|jus de pomme
+stammer|bégayer|/be.ɡɛ.je/|Il a bégayé en disant bonjour.|bégayé
+supervise|encadrer|/ɑ̃.ka.dʁe/|Une maîtresse encadre les enfants au déjeuner.|encadre
+weather map|la carte météo|/kaʁt me.te.o/|La carte météo montre de la pluie au nord.|carte météo
+withdraw|retirer de l'argent|/ʁə.ti.ʁe də laʁ.ʒɑ̃/|J'ai retiré de l'argent au distributeur.|retiré de l'argent
+agricultural|agricole|/a.ɡʁi.kɔl/|Le tracteur est une machine agricole.|agricole
+attentive|attentif|/a.tɑ̃.tif/|Les élèves étaient attentifs en classe.|attentifs
+circus tent|le chapiteau|/ʃa.pi.to/|Le chapiteau a des rayures rouges et blanches.|chapiteau
+ticket booth|le guichet|/ɡi.ʃɛ/|Achète les billets au guichet.|guichet
+popcorn machine|la machine à pop-corn|/ma.ʃin a pɔp.kɔʁn/|La machine à pop-corn sent très bon.|machine à pop-corn
+disastrous|désastreux|/de.zas.tʁø/|Le gâteau a été un résultat désastreux.|désastreux
+bumper car|l'auto tamponneuse|/o.to tɑ̃.pɔ.nøz/|Nous avons cogné les autos tamponneuses en riant.|autos tamponneuses
+parade float|le char de défilé|/ʃaʁ də de.fi.le/|Un énorme char de défilé en forme de dragon est passé.|char de défilé
+marching band|la fanfare|/fɑ̃.faʁ/|La fanfare a joué dans la rue.|fanfare
+illegal|illégal|/i.le.ɡal/|Se garer ici est illégal.|illégal
+lantern festival|la fête des lanternes|/fɛt de lɑ̃.tɛʁn/|Des centaines de lanternes brillaient à la fête des lanternes.|fête des lanternes
+kite festival|la fête du cerf-volant|/fɛt dy sɛʁ.vɔ.lɑ̃/|Le ciel était plein à la fête du cerf-volant.|fête du cerf-volant
+pumpkin pie|la tarte à la citrouille|/taʁt a la si.tʁuj/|Mamie a fait une tarte à la citrouille.|tarte à la citrouille
+medieval|médiéval|/me.dje.val/|Nous avons visité un château médiéval.|médiéval
+tea field|la plantation de thé|/plɑ̃.ta.sjɔ̃ də te/|La plantation de thé est verte et bien rangée.|plantation de thé
+passionate|passionné|/pa.sjɔ.ne/|C'est un fan de foot passionné.|passionné
+hay bale|la botte de foin|/bɔt də fwɛ̃/|Les enfants ont grimpé sur une botte de foin.|botte de foin
+water trough|l'abreuvoir|/a.bʁœ.vwaʁ/|Le cheval a bu à l'abreuvoir.|abreuvoir
+well bucket|le seau du puits|/so dy pɥi/|Remonte le seau du puits avec la corde.|seau du puits
+feed bucket|le seau de nourriture|/so də nu.ʁi.tyʁ/|Les chèvres ont couru vers le seau de nourriture.|seau de nourriture
+cat tree|l'arbre à chat|/aʁbʁ a ʃa/|Le chat est monté en haut de l'arbre à chat.|arbre à chat
+gift tag|l'étiquette cadeau|/e.ti.kɛt ka.do/|Écris un nom sur l'étiquette cadeau.|étiquette cadeau
+observatory|l'observatoire|/ɔp.sɛʁ.va.twaʁ/|Il y a un grand télescope à l'observatoire.|observatoire
+smoke detector|le détecteur de fumée|/de.tɛk.tœʁ də fy.me/|Le détecteur de fumée a sonné.|détecteur de fumée
+french toast|le pain perdu|/pɛ̃ pɛʁ.dy/|Nous avons mangé du pain perdu au petit déjeuner.|pain perdu
+bar code|le code-barres|/kɔd.baʁ/|Le caissier a scanné le code-barres.|code-barres
+window frame|le cadre de fenêtre|/kadʁ də fə.nɛtʁ/|Il a peint le cadre de fenêtre en blanc.|cadre de fenêtre
+curtain rod|la tringle à rideaux|/tʁɛ̃ɡl a ʁi.do/|Accroche le rideau à la tringle à rideaux.|tringle à rideaux
+jury|le jury|/ʒy.ʁi/|Le jury a écouté attentivement.|jury
+changing table|la table à langer|/tabl a lɑ̃.ʒe/|Papa a posé le bébé sur la table à langer.|table à langer
+pacifier|la tétine|/te.tin/|Le bébé s'est endormi avec sa tétine.|tétine
+occupation|la profession|/pʁɔ.fɛ.sjɔ̃/|Écris ta profession sur le formulaire.|profession
+bib|le bavoir|/ba.vwaʁ/|Le bavoir du bébé est couvert de nourriture.|bavoir
+kite string|la ficelle du cerf-volant|/fi.sɛl dy sɛʁ.vɔ.lɑ̃/|Tiens bien la ficelle du cerf-volant.|ficelle du cerf-volant
+paper hat|le chapeau en papier|/ʃa.po ɑ̃ pa.pje/|Nous avons fait des chapeaux en papier avec du journal.|chapeaux en papier
+snow fort|le fort de neige|/fɔʁ də nɛʒ/|Nous avons construit un fort de neige dans le jardin.|fort de neige
+region|la région|/ʁe.ʒjɔ̃/|Cette région est célèbre pour ses oranges.|région
+milk can|le bidon de lait|/bi.dɔ̃ də lɛ/|Le fermier a rempli le bidon de lait.|bidon de lait
+towel rack|le porte-serviettes|/pɔʁt.sɛʁ.vjɛt/|Accroche ta serviette au porte-serviettes.|porte-serviettes
+fried egg|l'œuf au plat|/œf o pla/|Je veux un œuf au plat sur mon riz.|œuf au plat
+territory|le territoire|/tɛ.ʁi.twaʁ/|Le lion garde son territoire.|territoire
+cookie cutter|l'emporte-pièce|/ɑ̃.pɔʁt.pjɛs/|Utilise l'emporte-pièce en étoile.|emporte-pièce
+bird watcher|l'ornithologue amateur|/ɔʁ.ni.tɔ.lɔɡ a.ma.tœʁ/|L'ornithologue amateur regardait aux jumelles.|ornithologue amateur
+cake stand|le présentoir à gâteaux|/pʁe.zɑ̃.twaʁ a ɡɑ.to/|Les cupcakes sont sur un présentoir à gâteaux.|présentoir à gâteaux
+measuring spoon|la cuillère doseuse|/kɥi.jɛʁ do.zøz/|Utilise une cuillère doseuse pour le sel.|cuillère doseuse
+juice box|la brique de jus|/bʁik də ʒy/|J'ai mis une brique de jus dans mon sac.|brique de jus
+cereal box|la boîte de céréales|/bwat də se.ʁe.al/|La boîte de céréales est presque vide.|boîte de céréales
+place card|le marque-place|/maʁk.plas/|Trouve ton marque-place sur la table.|marque-place
+houseboat|la péniche|/pe.niʃ/|Ils habitent sur une péniche.|péniche
+picnic blanket|la nappe de pique-nique|/nap də pik.nik/|Étends la nappe de pique-nique sur l'herbe.|nappe de pique-nique
+corn cob|l'épi de maïs|/e.pi də ma.is/|Il a mangé un épi de maïs au beurre.|épi de maïs
+strawberry field|le champ de fraises|/ʃɑ̃ də fʁɛz/|Nous avons cueilli des fraises dans le champ de fraises.|champ de fraises
+fruit bowl|la coupe à fruits|/kup a fʁɥi/|Il y a des bananes dans la coupe à fruits.|coupe à fruits
+garden path|l'allée du jardin|/a.le dy ʒaʁ.dɛ̃/|Des fleurs bordent l'allée du jardin.|allée du jardin
+stepping stone|la pierre de gué|/pjɛʁ də ɡe/|Traverse l'étang sur les pierres de gué.|pierres de gué
+park ranger|le garde forestier|/ɡaʁd fɔ.ʁɛs.tje/|Le garde forestier nous a montré le sentier.|garde forestier
+stop sign|le panneau stop|/pa.no stɔp/|La voiture s'est arrêtée au panneau stop.|panneau stop
+vegetable garden|le potager|/pɔ.ta.ʒe/|Mamie fait pousser des carottes dans son potager.|potager
+pumpkin patch|le champ de citrouilles|/ʃɑ̃ də si.tʁuj/|Nous avons choisi une grosse citrouille au champ de citrouilles.|champ de citrouilles

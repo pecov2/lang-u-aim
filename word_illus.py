@@ -15919,6 +15919,414 @@ def _(): return z5_wall("#3A4256") + table2_(0, GROUND, 200, 40) + fig(-100, GRO
 @sc("tribe")
 def _(): return k_sky("#FFE8A8", "#C9A06B", 40) + S(ed(-30, 60, 150, 10), "#5EB4E8") + "".join(S(f"M{x-30} 40L{x} -30L{x+30} 40Z", "#C68B59") + ln(f"M{x} -30l-8 -14M{x} -30l8 -14", 3, "#8B5A3C") for x in (-120, 40)) + "".join(fig(x, GROUND, .7, "stand", c, "smile") for x, c in [(-50, RED), (110, O), (150, Y)]) + campfire_(40, 56, .5)
 
+# ---- 46回目 ----
+def k_train_car(x, y, w, col, win="#BFE6FF"):
+    return S(rd(x - w / 2, y - 60, w, 50, 8), col) + "".join(S(rd(x - w / 2 + 10 + i * 30, y - 50, 22, 18, 3), win) for i in range(int((w - 14) // 30))) + S(cd(x - w / 2 + 20, y - 6, 8), B) + S(cd(x + w / 2 - 20, y - 6, 8), B)
+
+
+def k_field_rows(gy, col1, col2, n=6):
+    return "".join(S(f"M-174 {gy + i * (70 - gy) / n}H174V{gy + (i + 1) * (70 - gy) / n}H-174Z", col1 if i % 2 == 0 else col2) for i in range(n))
+
+
+@sc("wound")
+def _(): return z5_wall("#EAF6F0") + fig(-60, GROUND, 1.1, "stand", Y, "sad", kid=True) + S(rd(-90, 20, 18, 10, 3), "#E8807A") + fig(70, GROUND, 1.1, "give", "#FFFFFF", "smile", flip=True) + S(rd(10, -10, 30, 14, 4), "#FFFFFF") + S(rd(120, -100, 40, 40, 4), "#FFFFFF") + S(rd(134, -94, 12, 28, 0), RED) + S(rd(126, -86, 28, 12, 0), RED)
+
+
+@sc("miner")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#3A2E28") + S("M-174 -131H174V-90Q0 -70 -174 -90Z", "#5A4A3A") + fig(-20, GROUND, 1.1, "hold", "#F28C2E", "smile") + S(f"M-44 -74Q-20 -104 4 -74Z", Y) + S(cd(-20, -80, 6), "#FFF1B8") + S("M-14 -80L80 -110V-50Z", "#FFF1B8").replace("<path", '<path opacity=".3"') + ln("M40 -30L80 30", 4, "#8B5A3C") + S("M70 20l30 -6l-10 20Z", "#9AA1B0") + "".join(S(cd(x, y, 6), "#7FC4F4") for x, y in [(120, -20), (140, 0)])
+
+
+@sc("tenant")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 50) + building(-60, 60, 160, 180, "#E8D2B0") + fig(70, GROUND, 1, "hold", G, "smile", flip=True) + S(rd(90, -10, 50, 40, 2), "#C68B59") + ln("M90 6h50", 3, "#E8C890")
+
+
+@sc("bead")
+def _(): return table2_(0, GROUND, 320, 40) + ln("M-140 -60Q0 20 140 -60", 2, B) + "".join(S(cd(-140 + i * 28, -60 + 80 * (1 - ((i * 28 - 140) / 140) ** 2) * .5, 9), c) for i, c in zip(range(11), [RED, Y, BLUE, G, P, O] * 2)) + "".join(S(cd(x, 10, 7), c) for x, c in [(-60, RED), (-40, BLUE), (40, Y), (60, G)])
+
+
+@sc("cherry tomato")
+def _(): return table2_(0, GROUND, 300, 40) + bowl(0, 10, 1.4, "#FFFFFF", "#9BD08A") + "".join(S(cd(x, y, 10), RED) + S(f"M{x-4} {y-9}l4 3l4 -3", "none") for x, y in [(-30, -20), (-10, -26), (12, -22), (30, -16), (0, -12), (-20, -8)]) + "".join(S(cd(x, 30, 10), RED) for x in (110, 128))
+
+
+@sc("filter")
+def _(): return table2_(0, GROUND, 300, 40) + S(rd(-60, -110, 100, 130, 14), "#BFE6FF").replace("<path", '<path opacity=".8"') + S(rd(-50, -60, 80, 74, 6), "#7FC4F4") + S(rd(-30, -100, 40, 60, 6), "#FFFFFF") + "".join(S(cd(-18 + (i % 2) * 16, -90 + i * 10, 3), "#C9CED8") for i in range(5)) + S(rd(90, -60, 40, 60, 6), "#FFFFFF") + "".join(S(cd(98 + (i % 2) * 16, -50 + i * 10, 3), "#9AA1B0") for i in range(4)) + arrow(40, -40, 80, -40, O, 6)
+
+
+@sc("lever")
+def _(): return z5_wall("#EAF0FF") + S(rd(-110, -60, 140, 130, 6), "#5A6178") + S(cd(-40, 0, 24), "#C9CED8") + S(cd(-70, -30, 6), G) + S(cd(-50, -30, 6), "#9AA1B0") + S(rd(30, -10, 30, 20, 2), "#3A4256") + ln("M45 0L90 -80", 8, "#9AA1B0") + S(cd(90, -80, 12), RED) + hand(100, -70, 18, "#FFE3C8") + arrow(120, -100, 120, -40, O, 6)
+
+
+@sc("podium")
+def _(): return z5_wall("#EAF0FF") + S(rd(-40, 0, 80, 70, 0), Y) + S(rd(-120, 20, 80, 50, 0), "#C9CED8") + S(rd(40, 30, 80, 40, 0), "#C9A06A") + txt(0, 50, "1", 30, B) + txt(-80, 56, "2", 26, B) + txt(80, 62, "3", 24, B) + fig(0, 0, .9, "up", RED, "smile") + fig(-80, 20, .8, "wave", BLUE, "smile") + fig(80, 30, .8, "wave", G, "smile")
+
+
+@sc("speedometer")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#2E3650") + S(cd(0, 10, 100), "#1A1726") + "".join(ln(f"M{f(80*math.cos(a))} {f(10+80*math.sin(a))}l{f(10*math.cos(a))} {f(10*math.sin(a))}", 3, "#FFFFFF") for a in [math.pi * (0.8 + i * 0.14) for i in range(11)]) + ln("M0 10L-46 -40", 5, RED) + S(cd(0, 10, 10), "#9AA1B0") + txt(0, 70, "60", 24, "#FFFFFF")
+
+
+@sc("candy apple")
+def _(): return k_sky("#22305A", "#3A4256", 50) + "".join(lantern_(x, -100, .5) for x in (-130, 130)) + S(cd(0, -10, 50), "#D9302C") + S(cd(-16, -26, 12), "#FF8A8A").replace("<path", '<path opacity=".6"') + ln("M0 -60V-120", 6, "#C9A06A") + S("M-30 34Q0 50 30 34Q0 44 -30 34Z", "#B02020") + hand(0, -120, 18, "#FFE3C8")
+
+
+@sc("platter")
+def _(): return table2_(0, GROUND, 320, 40) + S(ed(0, -6, 130, 24), "#FFFFFF") + S(ed(0, -10, 110, 16), "#EAF0FF") + fish(-10, -16, 1.4, "#9AA1B0") + "".join(S(cd(x, -10, 6), c) for x, c in [(60, Y), (76, G), (-80, RED)])
+
+
+@sc("embassy")
+def _(): return k_sky("#CDEBFA", "#D7DCE4", 50) + S(rd(-120, -60, 240, 120, 0), "#F4EBDD") + S("M-130 -60L0 -110L130 -60Z", "#C9CED8") + "".join(S(rd(x, -50, 14, 100, 0), "#FFFFFF") for x in range(-100, 110, 40)) + k_flagpole(-150, 60, RED, 140, "#FFFFFF") + k_flagpole(150, 60, BLUE, 140, Y) + k_passport(0, 30, .5)
+
+
+@sc("steam train")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + S(rd(-174, 50, 348, 8, 0), "#6E4428") + S(rd(-120, -40, 140, 70, 6), "#2A2A2A") + S(rd(-40, -80, 60, 110, 4), "#2A2A2A") + S(rd(-30, -70, 40, 30, 3), "#BFE6FF") + S(rd(-110, -70, 24, 30, 2), "#2A2A2A") + "".join(S(cd(x, 40, r), "#5A1A1A") for x, r in [(-90, 16), (-50, 16), (0, 16)]) + S("M20 30L40 50H-130L-120 30Z", RED) + "".join(S(cd(x, y, r), "#FFFFFF") for x, y, r in [(-98, -86, 14), (-80, -106, 18), (-50, -120, 22)]) + k_train_car(100, 50, 120, RED)
+
+
+@sc("gold medal")
+def _(): return z5_wall("#EAF0FF") + fig(0, GROUND, 1.2, "up", BLUE, "smile") + ln("M-10 -2L0 12L10 -2", 4, RED) + S(cd(0, 22, 12), Y) + star(0, 22, 7, "#E8B43A") + "".join(sparkle(x, y, 8) for x, y in [(-60, -80), (60, -90)])
+
+
+@sc("bullet train")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 30) + k_mountain(80, 30, 140, 90) + S(rd(-174, 50, 348, 6, 0), "#5A6178") + S("M-174 0H60Q150 0 170 46H-174Z", "#FFFFFF") + S("M-174 30H170V46H-174Z", "#3A7BD5") + S("M80 6Q140 8 150 30H90Z", "#2A3A5A") + "".join(S(rd(x, 10, 26, 14, 3), "#2A3A5A") for x in range(-160, 60, 40)) + lines_fast(-174, -20, 1, 40, 12)
+
+
+@sc("gingerbread man")
+def _(): return table2_(0, GROUND, 300, 40) + S("M-14 -110a20 20 0 1 1 28 0l30 10q10 10 -4 18l-24 -4v28l20 40q2 12 -12 10l-24 -30l-24 30q-14 2 -12 -10l20 -40v-28l-24 4q-14 -8 -4 -18Z", "#C68B4A") + dot(-8, -118, 3) + dot(8, -118, 3) + ln("M-8 -108q8 6 16 0", 2, "#FFFFFF") + "".join(S(cd(0, y, 4), c) for y, c in [(-80, RED), (-64, G), (-48, RED)]) + ln("M-34 -96q4 -4 8 0M26 -96q4 -4 8 0", 2, "#FFFFFF")
+
+
+@sc("conduct")
+def _(): return z5_wall("#2E3650") + S(rd(-30, 20, 60, 50, 2), "#8B5A3C") + fig(0, 20, 1, "up", "#1A1726", "smile") + baton_(30, -70, .6, -40) + "".join(fig(x, GROUND + 20, .6, "hold", c, "smile", flip=x > 0) for x, c in [(-140, RED), (-100, G), (100, BLUE), (140, Y)]) + "".join(txt(x, y, "♪", 20, Y) for x, y in [(-60, -80), (60, -90)])
+
+
+@sc("fruit basket")
+def _(): return table2_(0, GROUND, 300, 40) + S(f"M-80 -20H80L64 40H-64Z", "#C9A06A") + "".join(ln(f"M{x} -20l-6 60", 2, "#8B6A3A") for x in range(-60, 80, 20)) + ln("M-70 -20Q0 -110 70 -20", 5, "#8B6A3A") + "".join(S(cd(x, y, 14), c) for x, y, c in [(-50, -26, RED), (-22, -32, RED), (8, -28, "#9BD08A"), (36, -30, RED), (58, -24, O)])
+
+
+@sc("farm gate")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 30) + barn_(110, 30, .8) + ln("M-150 70V-10M-30 70V-10", 8, "#8B5A3C") + "".join(ln(f"M-150 {y}H-30", 5, "#C68B59") for y in (0, 20, 40)) + ln("M-150 40L-30 0", 5, "#C68B59") + fig(20, GROUND, .9, "hold", G, "smile") + k_fence(-174, -160, 30)
+
+
+@sc("award ceremony")
+def _(): return z5_wall("#2E3650") + S(rd(-174, 20, 348, 50, 0), "#8B2A2A") + S(rd(-60, 0, 120, 20, 0), "#C9A06A") + fig(-30, 0, .8, "give", "#1A1726", "smile") + fig(30, 0, .8, "hold", RED, "smile", flip=True) + trophy_(10, -40, .5) + "".join(fig(x, GROUND + 30, .6, "up", c, "smile") for x, c in [(-140, BLUE), (-100, G), (100, Y), (140, P)]) + S(cd(0, -131, 80), "#FFF1B8").replace("<path", '<path opacity=".2"')
+
+
+@sc("red carpet")
+def _(): return z5_wall("#2E3650") + S("M-30 -20H30L90 70H-90Z", RED) + fig(0, 20, .9, "wave", "#E8B43A", "smile", hair="#6E4428") + "".join(fig(x, GROUND, .7, "hold", c, "open") + camera(x + (20 if x < 0 else -20), -20, .4) for x, c in [(-140, "#5A6178"), (140, "#5A6178")]) + "".join(sparkle(x, y, 8, "#FFFFFF") for x, y in [(-80, -80), (90, -60)])
+
+
+@sc("goat cheese")
+def _(): return table2_(0, GROUND, 300, 40) + S(rd(-70, -40, 90, 40, 18), "#FFFFFF") + S(rd(-70, -40, 30, 40, 0), "#F4F4F0") + ln("M-60 -30l4 6M-30 -20l4 6", 2, "#D9D9D0") + goat_(100, 30, .8) + bowl(-10, 30, .8, "#FFFFFF", "#9BD08A")
+
+
+@sc("lemon slice")
+def _(): return table2_(0, GROUND, 300, 40) + cup(-30, 30, 1.2, "#F2B06A", True) + S(cd(60, -10, 30), Y) + S(cd(60, -10, 24), "#FFF1A8") + "".join(ln(f"M60 -10l{f(22*math.cos(a))} {f(22*math.sin(a))}", 2, "#F2C12E") for a in [i * 1.047 for i in range(6)])
+
+
+@sc("movie star")
+def _(): return z5_wall("#2E3650") + star(0, -100, 20, Y) + fig(-50, GROUND, 1.1, "give", "#E8B43A", "smile", hair="#6E4428") + fig(70, GROUND, .9, "hold", BLUE, "open", kid=True, flip=True) + S(rd(20, -30, 34, 40, 2), "#FFFFFF") + ln("M26 -14q6 -10 12 0t12 0", 2, B)
+
+
+@sc("forbid")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + ln("M-30 70V-40", 5, "#5A6178") + S(cd(-30, -70, 36), "#FFFFFF") + dog_(-30, -60, .5) + ln("M-30 -70m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0M-51 -91L-9 -49", 6, RED) + tree(120, -10, 1) + dog_(100, GROUND, .8)
+
+
+@sc("hesitate")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#DDEFFF") + S(rd(-174, 10, 348, 60, 0), "#5EB4E8") + S(rd(-174, -10, 120, 20, 0), "#FFFFFF") + fig(-90, -10, 1, "stand", RED, "sad", kid=True) + txt(-50, -100, "?", 28, B) + sweat(-60, -80) + z5_wavy(0, 30, 120, "#FFFFFF")
+
+
+@sc("insert")
+def _(): return z5_wall("#EAF0FF") + S(rd(-80, -110, 160, 180, 8), "#5A6178") + S(rd(-60, -90, 120, 60, 3), "#BFE6FF") + S(rd(-40, 0, 80, 8, 2), "#1A1726") + S(rd(-30, -36, 60, 36, 4), BLUE).replace("<path", '<path transform="rotate(0)"') + S(rd(-20, -30, 16, 12, 2), Y) + hand(0, -50, 18, "#FFE3C8") + arrow(60, -50, 60, -10, O, 6)
+
+
+@sc("interpret")
+def _(): return z5_wall("#FFF1DC") + fig(-110, GROUND, 1, "point", BLUE, "open") + fig(0, GROUND, 1, "stand", G, "smile") + fig(110, GROUND, 1, "wave", RED, "smile", flip=True) + S(rd(-110, -130, 50, 30, 8), "#FFFFFF") + txt(-85, -108, "こんにちは", 9, B) + S(rd(70, -130, 60, 30, 8), "#FFFFFF") + txt(100, -108, "¡Hola!", 12, B) + arrow(-50, -110, 60, -110, O, 5)
+
+
+@sc("meditate")
+def _(): return z5_wall("#EAF6F0") + S(ed(0, 60, 80, 10), "#9BD08A") + S(f"M-50 60Q-50 30 0 30Q50 30 50 60Z", "#7A5A9E") + S(rd(-20, -20, 40, 50, 14), "#7A5A9E") + S(cd(0, -40, 18), "#FFE3C8") + S(cd(0, -50, 16), B) + S(cd(0, -36, 14), "#FFE3C8") + ln("M-8 -38h5M3 -38h5", 2, B) + ln("M-20 10L-50 40M20 10L50 40", 6, "#FFE3C8") + "".join(ln(f"M{x} -90q10 -10 20 0", 2, "#9BD08A") for x in (-80, 60))
+
+
+@sc("neglect")
+def _(): return z5_wall("#F4EBDD") + S(f"M-60 10H60L50 70H-50Z", "#C1653E") + ln("M0 10Q-10 -40 -40 -50M0 10Q10 -30 40 -40M0 10V-70", 3, "#8B6A3A") + "".join(z5_leaf(x, y, .6, r, "#C9A06A") for x, y, r in [(-40, -50, 40), (40, -40, -40), (0, -70, 0)]) + "".join(z5_leaf(x, 66, .5, 90, "#C9A06A") for x in (-100, 90)) + S(cd(130, -100, 30), "#FFFFFF") + ln("M130 -126V-74", 2, B) + wall_clock(130, -100, .35, 0, 0)
+
+
+@sc("overhear")
+def _(): return z5_wall("#EAF0FF") + S(rd(-20, -131, 20, 201, 0), "#C9A06A") + fig(-110, GROUND, 1, "stand", BLUE, "open", kid=True) + hand(-80, -76, 14, "#FFE3C8") + fig(60, GROUND, .9, "point", RED, "smile") + fig(130, GROUND, .9, "stand", G, "smile", flip=True) + S(rd(60, -130, 60, 28, 8), "#FFFFFF") + txt(90, -110, "…", 20, B)
+
+
+@sc("egg basket")
+def _(): return k_sky("#CDEBFA", "#C9A06B", 50) + S(f"M-70 0H70L56 60H-56Z", "#C9A06A") + "".join(ln(f"M{x} 0l-4 60", 2, "#8B6A3A") for x in range(-50, 60, 20)) + ln("M-60 0Q0 -80 60 0", 5, "#8B6A3A") + "".join(S(ed(x, -6, 14, 18), c) for x, c in [(-40, "#FFFFFF"), (-14, "#F4D9B8"), (14, "#FFFFFF"), (40, "#F4D9B8")]) + chicken_(130, 60, .8)
+
+
+@sc("film crew")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 50) + camera2_(-90, -10, 1) + ln("M-100 20L-120 70M-90 20V70M-80 20L-60 70", 3, "#3A3A3A") + fig(-130, GROUND, .8, "hold", "#3A3A3A", "smile") + ln("M10 -100L60 -80", 3, "#5A6178") + S(cd(66, -78, 8), "#5A6178") + fig(20, GROUND, .8, "up", O, "smile") + fig(120, GROUND, .9, "wave", RED, "open", flip=True)
+
+
+@sc("rehearse")
+def _(): return z5_wall("#3A3A5A") + S(rd(-174, 30, 348, 40, 0), "#8B5A3C") + guitar_(-90, 20, .8) + fig(-90, 30, .9, "hold", RED, "smile") + drum_(10, 30, .6) + fig(90, 30, .9, "up", G, "open") + k_mic(60, 0, .6) + "".join(txt(x, -100, "♪", 20, Y) for x in (-40, 30))
+
+
+@sc("news anchor")
+def _(): return z5_wall("#2E5A8A") + S(rd(-120, -110, 240, 70, 4), "#1A2A4A") + "".join(ln(f"M-100 {y}h200", 2, "#3A5A8A") for y in (-90, -70)) + fig(0, 40, 1, "hold", "#2E3650", "smile") + S(rd(-110, 10, 220, 60, 4), "#C9CED8") + S(rd(-110, 10, 220, 10, 0), RED) + z5_sheet(-30, 0, 30, 20) + k_mic(50, 0, .4)
+
+
+@sc("reunite")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + fig(-40, GROUND, 1.1, "give", BLUE, "smile", kid=True) + dog_(40, GROUND, 1, "#D9A066") + heart(0, -90, .45, P) + "".join(heart(x, y, .2, P) for x, y in [(-40, -110), (40, -110)]) + S(rd(110, -80, 50, 60, 2), "#FFFFFF") + dog_(135, -36, .25) + txt(135, -68, "?", 14, B)
+
+
+@sc("apple juice")
+def _(): return table2_(0, GROUND, 300, 40) + glass_(-30, 20, 1.3, "#F2C86A") + S(cd(70, -10, 30), RED) + S(f"M70 -40q4 -10 12 -12", "none") + ln("M70 -40q2 -10 8 -14", 3, "#6E4428") + z5_leaf(82, -50, .5, 20) + ln("M-30 -40l10 -40", 4, "#FFFFFF")
+
+
+@sc("stammer")
+def _(): return z5_wall("#FFF1DC") + fig(-40, GROUND, 1.1, "stand", BLUE, "sad", kid=True) + S(rd(-20, -130, 140, 40, 10), "#FFFFFF") + txt(50, -102, "H-h-hello", 18, B) + sweat(-10, -80) + fig(130, GROUND, .9, "stand", P, "smile", kid=True, flip=True)
+
+
+@sc("supervise")
+def _(): return z5_wall("#FFF1DC") + table2_(0, GROUND, 240, 40) + "".join(fig(x, 30, .6, "hold", c, "smile", kid=True) for x, c in [(-70, RED), (-20, Y), (30, G)]) + "".join(S(ed(x, 26, 14, 5), "#FFFFFF") for x in (-60, -10, 40)) + fig(120, GROUND, 1.1, "stand", "#7A5A9E", "smile", flip=True)
+
+
+@sc("weather map")
+def _(): return z5_wall("#EAF0FF") + S(rd(-140, -110, 230, 170, 4), "#9CD8F5") + S(blob(-30, -20, 60, random.Random(8), .35), "#9BD08A") + cloud(-40, -70, .5, "#9AA1B0") + "".join(ln(f"M{x} -50l-4 10", 2, BLUE) for x in (-50, -40, -30)) + sun_(20, 10, 12) + fig(130, GROUND, 1, "point", "#2E3650", "smile", flip=True)
+
+
+@sc("withdraw")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 50) + S(rd(-100, -110, 120, 180, 6), "#5A6178") + S(rd(-86, -96, 92, 50, 3), "#BFE6FF") + "".join(S(rd(-80 + c * 22, -36 + r * 14, 16, 10, 2), "#C9CED8") for c in range(3) for r in range(3)) + S(rd(-70, 20, 60, 8, 2), "#1A1726") + z5_bill(-40, 34, .6) + fig(80, GROUND, 1.1, "hold", G, "smile", flip=True) + z5_bill(40, -10, .6)
+
+
+@sc("agricultural")
+def _(): return k_sky("#CDEBFA", "#C9A06B", 20) + k_field_rows(20, "#9BD08A", "#8B6A4A") + tractor_(0, 60, 1.2) + sun_(120, -100, 20)
+
+
+@sc("attentive")
+def _(): return z5_wall("#EAF0FF") + S(rd(-150, -110, 160, 90, 4), "#2E5A3A") + fig(-100, GROUND, .9, "point", "#2E3650", "smile") + "".join(fig(x, GROUND, .7, "stand", c, "open", kid=True, flip=True) for x, c in [(40, RED), (90, Y), (140, BLUE)]) + "".join(S(cd(x, -100, 4), "#FFFFFF") for x in ()) + "".join(txt(x, -70, "!", 18, O) for x in (40, 90, 140))
+
+
+@sc("circus tent")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 50) + "".join(S(f"M{-130 + i * 26} 60L0 -100L{-104 + i * 26} 60Z", RED if i % 2 == 0 else "#FFFFFF") for i in range(10)) + S("M-40 60Q0 -20 40 60Z", "#3A2A22") + flag_(0, -100, .6, Y) + "".join(S(f"M{x} -40l20 -20", "none") for x in ())
+
+
+@sc("ticket booth")
+def _(): return k_sky("#CDEBFA", "#D7DCE4", 50) + S(rd(-70, -60, 140, 120, 4), "#C9302C") + S("M-80 -60L0 -110L80 -60Z", Y) + S(rd(-50, -40, 100, 50, 3), "#BFE6FF") + fig(0, 10, .7, "give", BLUE, "smile") + S(rd(-60, 10, 120, 6, 0), "#8B2A2A") + fig(120, GROUND, .9, "hold", G, "smile", flip=True) + S(rd(76, -10, 26, 14, 2), Y)
+
+
+@sc("popcorn machine")
+def _(): return z5_wall("#FFF1DC") + S(rd(-70, -110, 140, 120, 6), "#BFE6FF").replace("<path", '<path opacity=".8"') + S(rd(-80, -120, 160, 16, 4), RED) + S(rd(-80, 10, 160, 50, 4), RED) + "".join(S(cd(x, y, 8), "#FFF6D8") for x, y in [(-50, -10), (-30, -20), (-10, -12), (10, -24), (30, -14), (50, -20), (-40, -36), (0, -40), (40, -38), (20, -54)]) + S(rd(-20, -100, 40, 20, 3), "#9AA1B0") + ln("M-80 60V70M80 60V70", 6, "#5A6178")
+
+
+@sc("disastrous")
+def _(): return z5_wall("#FFF1DC") + table2_(0, GROUND, 240, 40) + S("M-60 30Q-70 -10 -40 -20L-20 0L0 -30L30 -10L60 -20Q70 10 60 30Z", "#C68B4A") + S("M-40 -20Q0 10 40 -14", "none") + "".join(S(cd(x, y, 6), "#FFFFFF") for x, y in [(-30, -10), (10, -20), (40, -4)]) + "".join(S(cd(x, 34, 5), "#C68B4A") for x in (-90, 80, 100)) + fig(130, GROUND, .9, "stand", BLUE, "sad", flip=True) + ln("M-20 -60q4 -14 0 -26M10 -60q4 -14 0 -26", 3, "#5A6178")
+
+
+@sc("bumper car")
+def _(): return z5_wall("#3A3A5A") + S(rd(-174, 30, 348, 40, 0), "#5A6178") + "".join(S(rd(x - 40, 0, 80, 40, 14), c) + S(rd(x - 44, 30, 88, 10, 5), "#1A1726") + ln(f"M{x} 0V-100", 2, "#C9CED8") + fig(x, 20, .55, "up", "#FFFFFF", "open") for x, c in [(-70, RED), (60, BLUE)]) + star(0, -10, 14, Y)
+
+
+@sc("parade float")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 50) + S(rd(-120, 0, 240, 40, 4), "#3A9EC2") + S(f"M-90 0Q-80 -60 -40 -60Q-20 -100 20 -80Q60 -110 80 -60Q110 -60 100 0Z", G) + S(cd(80, -70, 16), G) + dot(84, -74, 3) + "".join(S(cd(x, 46, 10), "#1A1726") for x in (-90, -30, 30, 90)) + "".join(S(cd(x, y, 4), c) for x, y, c in [(-60, -110, RED), (0, -120, Y), (60, -110, P)])
+
+
+@sc("marching band")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 50) + "".join(fig(x, GROUND, .8, "walk", RED, "smile") for x in (-120, -40, 40, 120)) + drum_(-80, 40, .4) + "".join(txt(x, -100, "♪", 20, B) for x in (-80, 0, 80))
+
+
+@sc("illegal")
+def _(): return k_sky("#CDEBFA", "#9AA1B0", 40) + ln("M-110 70V-40", 5, "#5A6178") + S(cd(-110, -70, 34), "#3A7BD5") + S(cd(-110, -70, 28), RED) + S(cd(-110, -70, 22), "#3A7BD5") + ln("M-126 -86L-94 -54", 6, RED) + car_(40, 60, 1, Y) + S(rd(70, -20, 40, 30, 2), "#FFFFFF").replace("<path", '<path transform="rotate(-10 90 -5)"') + txt(90, 0, "✕", 20, RED)
+
+
+@sc("lantern festival")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#1A2450") + "".join(S(rd(x - 12, y - 16, 24, 32, 10), O) + S(rd(x - 8, y - 10, 16, 20, 6), "#FFD27A") for x, y in [(-130, -90), (-70, -110), (-10, -80), (50, -100), (110, -70), (-100, -40), (20, -40), (140, -110)]) + S("M-174 40Q0 20 174 40V70H-174Z", "#2A3A6A") + "".join(fig(x, GROUND, .6, "up", c, "smile") for x, c in [(-60, RED), (60, BLUE)])
+
+
+@sc("kite festival")
+def _(): return k_sky("#9CD8F5", "#9BD08A", 40) + "".join(kite_(x, y, s) for x, y, s in [(-100, -90, .6), (0, -110, .7), (100, -80, .6), (-40, -50, .5), (60, -40, .5)]) + "".join(fig(x, GROUND, .6, "up", c, "smile", kid=True) for x, c in [(-120, RED), (-20, Y), (80, BLUE)])
+
+
+@sc("pumpkin pie")
+def _(): return table2_(0, GROUND, 300, 40) + S(ed(0, 6, 100, 26), "#C68B4A") + S(ed(0, 0, 88, 20), "#E8833A") + S("M0 0L80 -10A88 20 0 0 1 60 14Z", "#FFFFFF").replace("<path", '<path opacity="0"') + "".join(ln(f"M0 0L{f(88*math.cos(a))} {f(20*math.sin(a))}", 1.5, "#C9692A") for a in [i * 1.047 for i in range(6)]) + S(cd(-20, -6, 8), "#FFFFFF")
+
+
+@sc("medieval")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + castle_(-40, 60, 1.6, "#B8BEC8") + fig(110, GROUND, 1, "hold", "#9AA1B0", "flat") + ln("M140 -60V60", 3, "#8B5A3C") + flag_(140, -60, .5, RED)
+
+
+@sc("tea field")
+def _(): return k_sky("#CDEBFA", "#7DBE6A", -10) + "".join(S(f"M-174 {y}Q0 {y - 14} 174 {y}V{y + 14}Q0 {y} -174 {y + 14}Z", "#3E9A5A") for y in range(-10, 70, 22)) + k_mountain(0, -10, 200, 80) + fig(110, GROUND, .8, "hold", BLUE, "smile")
+
+
+@sc("passionate")
+def _(): return z5_wall("#5FAE5A") + fig(0, GROUND, 1.3, "up", RED, "open") + flag_(-60, -40, .6, RED) + "".join(S(f"M{x} {y}q-6 -16 0 -28q6 12 6 18q-2 -10 6 -16q4 18 -12 26Z", O) for x, y in [(-120, 30), (120, 30), (-140, -40), (140, -30)])
+
+
+@sc("hay bale")
+def _(): return k_sky("#CDEBFA", "#E8C890", 40) + S(rd(-80, -20, 160, 80, 30), "#E8C060") + "".join(ln(f"M{x} -16v72", 2, "#C9A040") for x in range(-60, 70, 20)) + fig(-20, -20, .7, "up", RED, "smile", kid=True) + fig(40, -20, .7, "wave", BLUE, "smile", kid=True)
+
+
+@sc("water trough")
+def _(): return k_sky("#CDEBFA", "#C9A06B", 50) + S(rd(-60, 10, 140, 40, 4), "#8B6A4A") + S(rd(-54, 14, 128, 10, 2), "#5EB4E8") + ln("M-50 50V70M70 50V70", 5, "#6E4428") + horse(-90, 60, 1)
+
+
+@sc("well bucket")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + well_(0, 60, 1.2) + bucket_(40, -20, .6) + ln("M40 -60V-90", 2, "#8B6A3A") + hand(-60, -40, 18, "#FFE3C8")
+
+
+@sc("feed bucket")
+def _(): return k_sky("#CDEBFA", "#C9A06B", 50) + bucket_(0, 60, 1) + "".join(S(cd(x, 4, 4), "#E8C060") for x in (-10, 0, 10)) + goat_(-90, GROUND, .9) + goat_(100, GROUND, .8)
+
+
+@sc("cat tree")
+def _(): return z5_wall("#FFF1DC") + S(rd(-60, 50, 120, 20, 4), "#C9A06A") + S(rd(-10, -100, 20, 150, 0), "#E8D2A0") + "".join(ln(f"M-10 {y}h20", 1.5, "#C9A06A") for y in range(-90, 50, 8)) + S(rd(-60, -10, 70, 14, 4), "#C9A06A") + S(rd(0, -60, 70, 14, 4), "#C9A06A") + S(rd(-50, -110, 100, 14, 4), "#C9A06A") + kitten_(10, -110, .8)
+
+
+@sc("gift tag")
+def _(): return z5_wall("#FFF1DC") + S(rd(-110, -40, 120, 100, 4), "#3A9EC2") + S(rd(-60, -40, 20, 100, 0), RED) + S(rd(-110, -4, 120, 20, 0), RED) + ln("M-50 -40Q0 -80 40 -60", 2, B) + S("M40 -80H120V-30H40L20 -55Z", "#FFF1B8") + S(cd(34, -55, 4), "#FFFFFF") + ln("M54 -60h50M54 -48h36", 3, "#9AA1B0")
+
+
+@sc("observatory")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#1A2450") + "".join(star(x, y, r, Y) for x, y, r in [(-120, -100, 4), (-60, -80, 3), (60, -110, 5), (130, -70, 3), (0, -120, 3)]) + S(rd(-60, -10, 120, 80, 0), "#D7DCE4") + S("M-60 -10A60 60 0 0 1 60 -10Z", "#C9CED8") + S("M-8 -70L60 -110l8 10L0 -60Z", "#5A6178") + S(rd(-174, 60, 348, 10, 0), "#3A4256")
+
+
+@sc("smoke detector")
+def _(): return z5_wall("#F4EBDD") + S(rd(-174, -131, 348, 20, 0), "#FFFFFF") + S(ed(0, -104, 40, 12), "#FFFFFF") + S(cd(0, -100, 30), "#FFFFFF") + S(cd(14, -100, 4), RED) + "".join(ln(f"M{x} -80q6 10 0 20", 2, B) for x in (-30, 30)) + S("M-60 60Q-80 0 -40 -20Q-30 -60 0 -50Q20 -70 30 -40", "none") + S(blob(-40, 10, 30, random.Random(3), .3), "#C9CED8") + S(blob(-10, -20, 22, random.Random(4), .3), "#C9CED8") + pot_(-50, 60, .6)
+
+
+@sc("french toast")
+def _(): return table2_(0, GROUND, 300, 40) + plate(0, 20, 1.2) + S(rd(-50, -20, 70, 50, 10), "#E8A54A") + S(rd(-20, -30, 70, 50, 10), "#E8B060") + S(rd(0, -40, 20, 10, 2), "#FFF1A8") + "".join(S(cd(x, y, 6), RED) for x, y in [(-60, 10), (60, 6)]) + ln("M10 -30q10 20 -10 40", 4, "#C9692A")
+
+
+@sc("bar code")
+def _(): return z5_wall("#EAF0FF") + S(rd(-110, -70, 220, 120, 6), "#FFFFFF") + "".join(S(rd(-90 + i * 9, -50, (2, 4, 1, 3)[i % 4], 70, 0), B, 0) for i in range(20)) + txt(0, 40, "4 901234 567894", 14, B) + S("M120 -60L60 -10L60 10L120 -30Z", RED).replace("<path", '<path opacity=".5"') + ln("M-100 -10H100", 2, RED)
+
+
+@sc("window frame")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#F4D9B8") + S(rd(-90, -110, 180, 160, 0), "#FFFFFF") + S(rd(-76, -96, 72, 64, 0), "#BFE6FF") + S(rd(4, -96, 72, 64, 0), "#BFE6FF") + S(rd(-76, -22, 72, 62, 0), "#BFE6FF") + S(rd(4, -22, 72, 62, 0), "#BFE6FF") + fig(130, GROUND, 1, "hold", O, "smile", flip=True) + ln("M100 -10L80 -30", 4, "#8B5A3C") + S(rd(74, -40, 12, 14, 2), "#FFFFFF")
+
+
+@sc("curtain rod")
+def _(): return z5_wall("#EAF0FF") + ln("M-150 -110H150", 6, "#8B5A3C") + S(cd(-150, -110, 8), "#8B5A3C") + S(cd(150, -110, 8), "#8B5A3C") + S(rd(-100, -70, 200, 120, 2), "#BFE6FF") + S("M-140 -106H-60Q-70 -20 -60 60H-140Z", "#E8807A") + S("M140 -106H60Q70 -20 60 60H140Z", "#E8807A") + "".join(S(cd(x, -110, 5), "#C9A06A") for x in (-130, -110, -90, -70, 70, 90, 110, 130))
+
+
+@sc("jury")
+def _(): return z5_wall("#F4EBDD") + S(rd(-160, -20, 200, 90, 0), "#8B5A3C") + "".join(fig(x, y, .55, "stand", c, "flat") for x, y, c in [(-140, -20, BLUE), (-100, -20, G), (-60, -20, RED), (-20, -20, Y), (-140, 30, P), (-100, 30, O), (-60, 30, "#5A6178")]) + S(rd(-170, 20, 210, 50, 0), "#A06A40") + fig(110, GROUND, 1, "point", "#1A1726", "open", flip=True)
+
+
+@sc("changing table")
+def _(): return z5_wall("#FFE9EE") + S(rd(-100, -10, 140, 20, 4), "#FFFFFF") + S(rd(-100, 10, 140, 60, 0), "#F4D9B8") + "".join(S(rd(-90 + i * 46, 20, 36, 40, 3), "#FFFFFF") for i in range(3)) + k_baby(-30, -20, .9) + fig(110, GROUND, 1.1, "give", BLUE, "smile", flip=True)
+
+
+@sc("pacifier")
+def _(): return z5_wall("#EAF4FF") + S(rd(-110, -10, 220, 70, 10), "#FFFFFF") + S(cd(-40, 0, 26), "#FFE3C8") + S(cd(-40, -14, 22), "#6E4428").replace("<path", '<path transform="translate(0 -4)"') + S(cd(-40, -2, 22), "#FFE3C8") + ln("M-50 -6h6M-36 -6h6", 2, B) + S(ed(-40, 10, 14, 8), "#F28CA8") + S(cd(-40, 10, 4), "#E06A8C") + S(rd(-20, 6, 120, 40, 10), "#BFE6FF") + zz(60, -60, .8)
+
+
+@sc("occupation")
+def _(): return z5_wall("#EAF0FF") + z5_sheet(-30, -110, 140, 170) + "".join(ln(f"M-14 {y}h40", 3, B) + S(rd(36, y - 8, 60, 14, 2), "#FFFFFF") for y in (-80, -50)) + ln("M-14 -20h40", 3, B) + S(rd(36, -28, 60, 14, 2), "#FFF1B8") + "".join(fig(x, GROUND, .55, "stand", c, "smile") for x, c in [(-150, "#FFFFFF"), (-110, "#3A7BD5"), (150, "#F28C2E")]) + pencil_(90, -30, .6, -30)
+
+
+@sc("bib")
+def _(): return z5_wall("#FFF1DC") + highchair_(0, GROUND, 1.2) + k_baby(0, -20, 1) + S("M-20 -10Q0 -16 20 -10L24 30Q0 40 -24 30Z", "#7FC4F4") + "".join(S(cd(x, y, 4), c) for x, y, c in [(-6, 4, O), (8, 14, G), (-10, 20, O)]) + bowl(80, 10, .6, "#FFFFFF", O)
+
+
+@sc("kite string")
+def _(): return k_sky("#9CD8F5", "#9BD08A", 40) + kite_(90, -90, .9) + ln("M-60 -20Q20 -40 80 -70", 2, B) + fig(-80, GROUND, 1.1, "hold", RED, "smile", kid=True) + S(cd(-60, -18, 8), "#FFFFFF")
+
+
+@sc("paper hat")
+def _(): return z5_wall("#EAF0FF") + "".join(fig(x, GROUND, .9, "stand", c, "smile", kid=True) + S(f"M{x-24} {-16}L{x} {-58}L{x+24} {-16}Z", "#FFFFFF") + ln(f"M{x-16} -30h32M{x-10} -40h20", 1.5, "#9AA1B0") for x, c in [(-90, RED), (0, BLUE), (90, G)])
+
+
+@sc("snow fort")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#C9D6E4") + S(rd(-174, 30, 348, 40, 0), "#FFFFFF") + "".join(S(rd(-120 + (i % 6) * 40 + (i // 6 % 2) * 20, 30 - (i // 6 + 1) * 26, 38, 24, 6), "#FFFFFF") for i in range(15)) + fig(10, -20, .7, "up", RED, "smile", kid=True) + "".join(S(cd(x, y, 10), "#FFFFFF") for x, y in [(130, 40), (150, 46)]) + "".join(snowflake(x, y, 7) for x, y in [(-120, -100), (100, -110)])
+
+
+@sc("region")
+def _(): return z5_wall("#EAF0FF") + S(rd(-150, -110, 220, 170, 4), "#9CD8F5") + S(blob(-60, -30, 70, random.Random(11), .3), "#C9E8A8") + S("M-60 -80Q-20 -100 0 -60Q10 -20 -40 0Q-80 -20 -60 -80Z", O) + "".join(S(cd(x, y, 6), O) for x, y in [(-50, -50), (-30, -40)]) + S(cd(120, -10, 26), O) + S(cd(120, -10, 20), "#F8A848") + z5_leaf(126, -40, .5, 20)
+
+
+@sc("milk can")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + S(f"M-30 60V-20Q-30 -40 -14 -46V-70H14V-46Q30 -40 30 -20V60Z", "#C9CED8") + S(rd(-20, -80, 40, 12, 3), "#9AA1B0") + ln("M-30 0h60", 3, "#9AA1B0") + cow(-110, GROUND, .8) + fig(110, GROUND, 1, "hold", "#4A6A3A", "smile", flip=True)
+
+
+@sc("towel rack")
+def _(): return z5_wall("#EAF6F0") + ln("M-100 -60H100", 6, "#C9CED8") + S(cd(-100, -60, 8), "#9AA1B0") + S(cd(100, -60, 8), "#9AA1B0") + S(rd(-80, -64, 70, 100, 4), "#F28CA8") + S(rd(10, -64, 70, 80, 4), "#7FC4F4") + ln("M-80 20h70M10 0h70", 3, "#FFFFFF")
+
+
+@sc("fried egg")
+def _(): return table2_(0, GROUND, 300, 40) + bowl(0, 30, 1.4, "#FFFFFF", "#FFFFFF") + S(blob(0, -16, 46, random.Random(6), .2), "#FFFFFF") + S(cd(4, -16, 16), "#F2B42E") + S(cd(-2, -22, 5), "#FFE08A")
+
+
+@sc("territory")
+def _(): return k_sky("#FFE8A8", "#E8C890", 20) + S(ed(0, 40, 160, 34), "#D9B870") + ln("M-160 40a160 34 0 1 0 320 0a160 34 0 1 0 -320 0", 3, O).replace('stroke-width', 'stroke-dasharray="10 8" stroke-width') + lion_(0, 50, 1.2) + "".join(S(cd(x, y, 0), "none") for x, y in ())
+
+
+@sc("cookie cutter")
+def _(): return table2_(0, GROUND, 320, 40) + S(rd(-140, -20, 280, 30, 6), "#F2D59A") + star(-40, -30, 30, "#9AA1B0", 4) + star(-40, -30, 26, "#F2D59A", 0) + hand(-40, -70, 18, "#FFE3C8") + star(60, -6, 22, "#E8B070") + star(110, -4, 16, "#E8B070")
+
+
+@sc("bird watcher")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + tree(110, -20, 1.4) + bird(100, -90, 1, BLUE) + fig(-70, GROUND, 1.1, "hold", "#4A6A3A", "smile") + binoculars_(-56, -14, .6)
+
+
+@sc("cake stand")
+def _(): return table2_(0, GROUND, 300, 40) + ln("M0 30V-100", 4, "#C9A06A") + S(ed(0, 30, 70, 10), "#FFFFFF") + S(ed(0, -40, 50, 8), "#FFFFFF") + "".join(cupcake_(x, y, .5) for x, y in [(-40, 24), (0, 24), (40, 24), (-20, -46), (20, -46)])
+
+
+@sc("measuring spoon")
+def _(): return table2_(0, GROUND, 300, 40) + "".join(S(ed(x, -10, r, r * .5), "#C9CED8") + ln(f"M{x+r} -10h{40}", 5, "#C9CED8") for x, r in [(-90, 22), (-20, 16), (40, 12)]) + S(ed(-90, -12, 16, 6), "#FFFFFF") + S(rd(90, -60, 40, 70, 6), "#FFFFFF") + txt(110, -20, "S", 20, BLUE)
+
+
+@sc("juice box")
+def _(): return table2_(0, GROUND, 300, 40) + S(rd(-40, -60, 60, 90, 2), O) + S(rd(-40, -60, 60, 20, 0), "#F2C12E") + S(cd(-10, -10, 16), "#FFB060") + ln("M10 -60L24 -100", 4, "#FFFFFF") + S(rd(60, -10, 80, 40, 10), "#3A9EC2") + ln("M70 -10Q100 -40 130 -10", 4, "#3A9EC2")
+
+
+@sc("cereal box")
+def _(): return table2_(0, GROUND, 300, 40) + S(rd(-110, -110, 90, 140, 3), "#F28C2E") + S(cd(-65, -50, 26), "#FFFFFF") + "".join(S(cd(-65 + dx, -50 + dy, 5), "#E8B060") for dx, dy in [(-8, -6), (6, -2), (0, 8)]) + S(rd(-100, -100, 70, 16, 3), "#FFF1B8") + bowl(60, 20, 1.1, "#FFFFFF", "#FFFFFF") + "".join(S(cd(x, 4, 5), "#E8B060") for x in (40, 54, 68, 82))
+
+
+@sc("place card")
+def _(): return table2_(0, GROUND, 340, 40) + "".join(plate(x, 10, .6) + S(f"M{x-24} -16L{x-20} -40H{x+20}L{x+24} -16Z", "#FFFFFF") + ln(f"M{x-12} -28h24", 2, B) for x in (-100, 0, 100)) + heart(0, -70, .2, P)
+
+
+@sc("houseboat")
+def _(): return S(rd(-174, -131, 348, 261, 0), "#CDEBFA") + z5_water(30, "#3A9EC2") + S("M-120 20H120L100 50H-100Z", "#6E4428") + S(rd(-90, -50, 180, 70, 0), "#F4E3C8") + S("M-100 -50L0 -90L100 -50Z", RED) + S(rd(-70, -30, 34, 26, 2), "#BFE6FF") + S(rd(30, -36, 30, 56, 2), "#8B5A3C") + tree(-150, -20, .9)
+
+
+@sc("picnic blanket")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 0) + S("M-140 30L-80 -20H100L150 30Z", "#FFFFFF") + "".join(S(f"M{-140 + i * 36.6 + (j * 7)} {30 - j * 12.5}l36.6 0l7 -12.5l-36.6 0Z", RED) for i in range(8) for j in range(4) if (i + j) % 2 == 0) + basket_(-40, 0, .7) + plate(50, 10, .5)
+
+
+@sc("corn cob")
+def _(): return table2_(0, GROUND, 300, 40) + S("M-100 -10Q-110 -40 -70 -44H80Q110 -40 100 -10Q110 20 80 24H-70Q-110 20 -100 -10Z", "#F2C12E") + "".join(S(cd(x, y, 5), "#FFE070", 0) for x in range(-80, 90, 12) for y in (-30, -16, -2, 12)) + S("M80 -44L130 -60L120 -10Z", "#9BD08A") + S("M80 24L130 30L110 -10Z", "#7DBE6A")
+
+
+@sc("strawberry field")
+def _(): return k_sky("#CDEBFA", "#7DBE6A", 0) + "".join(S(f"M-174 {y}H174V{y + 10}H-174Z", "#8B6A4A") for y in (10, 36, 62)) + "".join(strawberry_(x, y, .5) for x in range(-150, 170, 50) for y in (6, 32)) + fig(110, -20, .8, "hold", P, "smile", kid=True) + basket_(70, -10, .4)
+
+
+@sc("fruit bowl")
+def _(): return table2_(0, GROUND, 300, 40) + S("M-80 0Q-80 50 0 50Q80 50 80 0Z", "#3A9EC2") + banana(-20, -16, 1.2) + S(cd(40, -10, 16), RED) + S(cd(-50, -6, 14), O) + grapes_(20, -20, .6)
+
+
+@sc("garden path")
+def _(): return k_sky("#CDEBFA", "#9BD08A", -20) + S("M-40 70Q-20 0 20 -20H40Q10 0 40 70Z", "#E8D2A0") + "".join(z5_flower(x, y, .6, c) for x, y, c in [(-80, 60, RED), (-70, 20, Y), (-50, -10, P), (80, 60, P), (70, 20, RED), (60, -10, Y), (-110, 40, "#B48CE0"), (110, 40, "#FFFFFF")]) + mini_house(30, -40, .6, "#FFFFFF", RED)
+
+
+@sc("stepping stone")
+def _(): return k_sky("#CDEBFA", "#9BD08A", -20) + S(ed(0, 30, 160, 40), "#5EB4E8") + "".join(S(ed(x, y, 20, 10), "#9AA1B0") for x, y in [(-120, 50), (-70, 36), (-20, 30), (30, 26), (80, 20), (130, 10)]) + fig(-20, 24, .8, "walk", O, "smile", kid=True)
+
+
+@sc("park ranger")
+def _(): return k_sky("#CDEBFA", "#7DBE6A", 40) + "".join(tree(x, -10, 1.1) for x in (-140, 140)) + fig(-20, GROUND, 1.1, "point", "#6A7A3A", "smile") + fig(100, GROUND, .8, "stand", RED, "smile", kid=True) + S(rd(40, -40, 40, 30, 2), "#8B5A3C") + ln("M60 -10V70", 4, "#8B5A3C")
+
+
+@sc("stop sign")
+def _(): return k_sky("#CDEBFA", "#5A6178", 30) + ln("M-80 70V-30", 5, "#9AA1B0") + S("M-100 -110H-60L-40 -90V-50L-60 -30H-100L-120 -50V-90Z", RED) + S("M-96 -102H-64L-48 -86V-54L-64 -38H-96L-112 -54V-86Z", "none") + car_(60, 60, 1, BLUE) + S(rd(-30, 56, 30, 6, 0), "#FFFFFF")
+
+
+@sc("vegetable garden")
+def _(): return k_sky("#CDEBFA", "#8B6A4A", 10) + "".join(S(rd(-150 + i * 100, 20, 80, 40, 4), "#6E4428") for i in range(3)) + "".join(carrot(x, 20, .5) for x in (-130, -100)) + "".join(S(cd(x, 24, 12), "#3E9A5A") for x in (-30, 0)) + "".join(S(cd(x, 24, 8), RED) + z5_leaf(x, 10, .4) for x in (70, 100)) + fig(130, 10, .8, "hold", "#7A5A9E", "smile", hair="#DDDDDD", flip=True)
+
+
+@sc("pumpkin patch")
+def _(): return k_sky("#CDEBFA", "#7DBE6A", 20) + "".join(pumpkin_(x, y, s) for x, y, s in [(-120, 50, .6), (-40, 60, .9), (60, 40, .6), (130, 60, .7)]) + ln("M-150 50Q-80 30 0 50T150 50", 3, "#3E9A5A") + fig(10, GROUND, .9, "hold", O, "smile", kid=True)
+
 
 # ---------- シンプルな絵柄(ことばラボ) ----------
 SIMPLE = True

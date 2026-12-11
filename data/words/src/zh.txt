@@ -4498,3 +4498,103 @@ luggage tag|行李牌|xínglipái|在行李牌上写名字。|行李牌
 cruise ship|游轮|yóulún|游轮离开了港口。|游轮
 tension|紧张气氛|jǐnzhāng qìfēn|房间里的紧张气氛能感觉到。|紧张气氛
 tribe|部落|bùluò|那个部落住在河边。|部落
+wound|伤口|shāngkǒu|护士清洗了伤口。|伤口
+miner|矿工|kuànggōng|矿工的头盔上有一盏灯。|矿工
+tenant|租户|zūhù|一位新租户搬进了公寓。|租户
+bead|珠子|zhūzi|她把一颗珠子穿到绳子上。|珠子
+cherry tomato|小番茄|xiǎo fānqié|我在沙拉里放了小番茄。|小番茄
+filter|滤芯|lǜxīn|换一下水壶的滤芯。|滤芯
+lever|操纵杆|cāozònggǎn|拉动操纵杆启动机器。|操纵杆
+podium|领奖台|lǐngjiǎngtái|获胜者站上了领奖台。|领奖台
+speedometer|速度表|sùdùbiǎo|速度表显示六十。|速度表
+candy apple|糖苹果|táng píngguǒ|她吃了一个红色的糖苹果。|糖苹果
+platter|大盘子|dà pánzi|她把鱼盛在一个大盘子里端上来。|大盘子
+embassy|大使馆|dàshǐguǎn|我们在大使馆拿到了签证。|大使馆
+steam train|蒸汽火车|zhēngqì huǒchē|蒸汽火车喷出白烟。|蒸汽火车
+gold medal|金牌|jīnpái|她获得了金牌。|金牌
+bullet train|子弹头列车|zǐdàntóu lièchē|我们坐子弹头列车去了东京。|子弹头列车
+gingerbread man|姜饼人|jiāngbǐngrén|我们用糖霜装饰了姜饼人。|姜饼人
+conduct|执棒|zhíbàng|她为学校的管弦乐队执棒。|执棒
+fruit basket|果篮|guǒlán|果篮里装满了苹果。|果篮
+farm gate|农场大门|nóngchǎng dàmén|过去以后把农场大门关上。|农场大门
+award ceremony|颁奖典礼|bānjiǎng diǎnlǐ|我们在颁奖典礼上鼓掌。|颁奖典礼
+red carpet|红毯|hóngtǎn|演员们走上了红毯。|红毯
+goat cheese|山羊奶酪|shānyáng nǎilào|这份沙拉里有山羊奶酪。|山羊奶酪
+lemon slice|柠檬片|níngméngpiàn|在茶里放一片柠檬片。|柠檬片
+movie star|电影明星|diànyǐng míngxīng|电影明星在我的本子上签了名。|电影明星
+forbid|禁止|jìnzhǐ|这个公园禁止带狗。|禁止
+hesitate|犹豫|yóuyù|她跳进泳池前犹豫了一下。|犹豫
+insert|插入|chārù|把卡插入卡槽。|插入
+interpret|口译|kǒuyì|在西班牙朋友给我做口译。|口译
+meditate|冥想|míngxiǎng|他每天早上冥想。|冥想
+neglect|疏于照顾|shūyú zhàogù|别疏于照顾你的植物。|疏于照顾
+overhear|无意中听到|wúyì zhōng tīngdào|我无意中听到了他们的秘密。|无意中听到
+egg basket|鸡蛋篮|jīdànlán|把鸡蛋放进鸡蛋篮里。|鸡蛋篮
+film crew|摄制组|shèzhìzǔ|一个摄制组来到了我们镇。|摄制组
+rehearse|排练|páiliàn|乐队为音乐会排练。|排练
+news anchor|新闻主播|xīnwén zhǔbō|新闻主播七点播报新闻。|新闻主播
+reunite|团聚|tuánjù|走失的狗和主人团聚了。|团聚
+apple juice|苹果汁|píngguǒzhī|我可以喝一杯苹果汁吗?|苹果汁
+stammer|结巴|jiēba|他打招呼时结巴了。|结巴
+supervise|看管|kānguǎn|午饭时老师看管孩子们。|看管
+weather map|天气图|tiānqìtú|天气图显示北方有雨。|天气图
+withdraw|取款|qǔkuǎn|我在ATM上取了一些钱。|取
+agricultural|农业的|nóngyè de|拖拉机是农业机械。|农业
+attentive|专心的|zhuānxīn de|学生们上课时很专心。|专心
+circus tent|马戏团帐篷|mǎxìtuán zhàngpeng|马戏团帐篷有红白条纹。|马戏团帐篷
+ticket booth|售票亭|shòupiàotíng|在售票亭买票。|售票亭
+popcorn machine|爆米花机|bàomǐhuājī|爆米花机散发着香味。|爆米花机
+disastrous|灾难性的|zāinànxìng de|蛋糕弄成了灾难性的一团糟。|灾难性
+bumper car|碰碰车|pèngpengchē|我们开碰碰车互相撞,笑个不停。|碰碰车
+parade float|花车|huāchē|一辆巨大的龙形花车开过。|花车
+marching band|军乐队|jūnyuèduì|军乐队在街上演奏。|军乐队
+illegal|违法的|wéifǎ de|在这里停车是违法的。|违法
+lantern festival|灯会|dēnghuì|灯会上几百盏灯笼闪闪发光。|灯会
+kite festival|风筝节|fēngzhengjié|风筝节上天空飞满了风筝。|风筝节
+pumpkin pie|南瓜派|nánguāpài|奶奶烤了一个南瓜派。|南瓜派
+medieval|中世纪的|zhōngshìjì de|我们参观了一座中世纪的城堡。|中世纪
+tea field|茶园|cháyuán|茶园绿油油的,很整齐。|茶园
+passionate|狂热的|kuángrè de|他是一个狂热的球迷。|狂热
+hay bale|干草捆|gāncǎokǔn|孩子们爬到了干草捆上。|干草捆
+water trough|饮水槽|yǐnshuǐcáo|马喝了饮水槽里的水。|饮水槽
+well bucket|井桶|jǐngtǒng|用绳子把井桶拉上来。|井桶
+feed bucket|饲料桶|sìliàotǒng|山羊们跑向饲料桶。|饲料桶
+cat tree|猫爬架|māopájià|猫爬到了猫爬架的顶上。|猫爬架
+gift tag|礼物卡片|lǐwù kǎpiàn|在礼物卡片上写名字。|礼物卡片
+observatory|天文台|tiānwéntái|天文台里有一架大望远镜。|天文台
+smoke detector|烟雾探测器|yānwù tàncèqì|烟雾探测器嘀嘀响了。|烟雾探测器
+french toast|法式吐司|fǎshì tǔsī|我们早餐吃了法式吐司。|法式吐司
+bar code|条形码|tiáoxíngmǎ|收银员扫了条形码。|条形码
+window frame|窗框|chuāngkuàng|他把窗框漆成白色。|窗框
+curtain rod|窗帘杆|chuāngliángǎn|把窗帘挂到窗帘杆上。|窗帘杆
+jury|陪审团|péishěntuán|陪审团认真地听着。|陪审团
+changing table|尿布台|niàobùtái|爸爸把宝宝放在尿布台上。|尿布台
+pacifier|安抚奶嘴|ānfǔ nǎizuǐ|宝宝含着安抚奶嘴睡着了。|安抚奶嘴
+occupation|职业|zhíyè|在表格上写你的职业。|职业
+bib|围嘴|wéizuǐ|宝宝的围嘴上全是饭。|围嘴
+kite string|风筝线|fēngzhengxiàn|抓紧风筝线。|风筝线
+paper hat|纸帽子|zhǐ màozi|我们用报纸做了纸帽子。|纸帽子
+snow fort|雪堡|xuěbǎo|我们在院子里堆了一座雪堡。|雪堡
+region|地域|dìyù|这个地域以橘子出名。|地域
+milk can|奶桶|nǎitǒng|农夫把奶桶装满了。|奶桶
+towel rack|毛巾架|máojīnjià|把毛巾挂在毛巾架上。|毛巾架
+fried egg|煎蛋|jiāndàn|我想在米饭上放一个煎蛋。|煎蛋
+territory|领地|lǐngdì|狮子守护着自己的领地。|领地
+cookie cutter|饼干模具|bǐnggān mújù|用星形饼干模具。|饼干模具
+bird watcher|观鸟者|guānniǎozhě|观鸟者用双筒望远镜看。|观鸟者
+cake stand|蛋糕架|dàngāojià|纸杯蛋糕摆在蛋糕架上。|蛋糕架
+measuring spoon|量勺|liángsháo|用量勺量盐。|量勺
+juice box|盒装果汁|hézhuāng guǒzhī|我在饭袋里放了一盒盒装果汁。|盒装果汁
+cereal box|麦片盒|màipiànhé|麦片盒几乎空了。|麦片盒
+place card|席位卡|xíwèikǎ|在桌上找你的席位卡。|席位卡
+houseboat|船屋|chuánwū|他们住在河上的船屋里。|船屋
+picnic blanket|野餐垫|yěcāndiàn|把野餐垫铺在草地上。|野餐垫
+corn cob|玉米棒|yùmǐbàng|他吃了一根抹了黄油的玉米棒。|玉米棒
+strawberry field|草莓园|cǎoméiyuán|我们在草莓园摘了草莓。|草莓园
+fruit bowl|果盘|guǒpán|果盘里有香蕉。|果盘
+garden path|花园小径|huāyuán xiǎojìng|花园小径两旁开满了花。|花园小径
+stepping stone|踏脚石|tàjiǎoshí|踩着踏脚石过池塘。|踏脚石
+park ranger|公园管理员|gōngyuán guǎnlǐyuán|公园管理员给我们指了路。|公园管理员
+stop sign|停车标志|tíngchē biāozhì|车在停车标志前停下了。|停车标志
+vegetable garden|菜园|càiyuán|奶奶在菜园里种胡萝卜。|菜园
+pumpkin patch|南瓜地|nánguādì|我们在南瓜地里挑了一个大橙色南瓜。|南瓜地

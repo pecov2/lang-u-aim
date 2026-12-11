@@ -4498,3 +4498,103 @@ luggage tag|l'etichetta per bagagli|/etiˈketta per baˈɡaʎʎi/|Scrivi il nome
 cruise ship|la nave da crociera|/ˈnaːve da kroˈtʃɛːra/|La nave da crociera ha lasciato il porto.|nave da crociera
 tension|la tensione|/tenˈsjoːne/|Si sentiva la tensione nella stanza.|tensione
 tribe|la tribù|/triˈbu/|La tribù vive vicino al fiume.|tribù
+wound|la piaga|/ˈpjaːɡa/|L'infermiera ha pulito la piaga.|piaga
+miner|il minatore|/minaˈtoːre/|Il minatore porta una lampada sul casco.|minatore
+tenant|l'inquilino|/inkwiˈliːno/|Un nuovo inquilino si è trasferito nell'appartamento.|inquilino
+bead|la perlina|/perˈliːna/|Ha infilato una perlina sul filo.|perlina
+cherry tomato|il pomodorino|/pomodoˈriːno/|Ho messo i pomodorini nell'insalata.|pomodorini
+filter|il filtro|/ˈfiltro/|Cambia il filtro della caraffa.|filtro
+lever|la leva|/ˈlɛːva/|Tira la leva per avviare la macchina.|leva
+podium|il podio|/ˈpɔːdjo/|I vincitori sono saliti sul podio.|podio
+speedometer|il tachimetro|/taˈkiːmetro/|Il tachimetro segna 60.|tachimetro
+candy apple|la mela caramellata|/ˈmɛːla karamelˈlaːta/|Ha mangiato una mela caramellata rossa.|mela caramellata
+platter|il vassoio da portata|/vasˈsoːjo da porˈtaːta/|Ha servito il pesce su un grande vassoio da portata.|vassoio da portata
+embassy|l'ambasciata|/ambaʃˈʃaːta/|Abbiamo ottenuto i visti all'ambasciata.|ambasciata
+steam train|il treno a vapore|/ˈtrɛːno a vaˈpoːre/|Il treno a vapore sbuffava fumo bianco.|treno a vapore
+gold medal|la medaglia d'oro|/meˈdaʎʎa ˈdɔːro/|Ha vinto la medaglia d'oro.|medaglia d'oro
+bullet train|il treno proiettile|/ˈtrɛːno proˈjɛttile/|Siamo andati a Tokyo col treno proiettile.|treno proiettile
+gingerbread man|l'omino di pan di zenzero|/oˈmiːno di pan di ˈdzɛndzero/|Abbiamo decorato un omino di pan di zenzero.|omino di pan di zenzero
+conduct|dirigere|/diˈriːdʒere/|Lei dirige l'orchestra della scuola.|dirige
+fruit basket|il cesto di frutta|/ˈtʃesto di ˈfrutta/|Il cesto di frutta è pieno di mele.|cesto di frutta
+farm gate|il cancello della fattoria|/kanˈtʃɛllo ˈdella fattoˈriːa/|Chiudi il cancello della fattoria dietro di te.|cancello della fattoria
+award ceremony|la premiazione|/premjatˈtsjoːne/|Abbiamo applaudito alla premiazione.|premiazione
+red carpet|il tappeto rosso|/tapˈpeːto ˈrosso/|Gli attori hanno sfilato sul tappeto rosso.|tappeto rosso
+goat cheese|il formaggio di capra|/forˈmaddʒo di ˈkaːpra/|Questa insalata ha il formaggio di capra.|formaggio di capra
+lemon slice|la fetta di limone|/ˈfetta di liˈmoːne/|Metti una fetta di limone nel tè.|fetta di limone
+movie star|la star del cinema|/star del ˈtʃiːnema/|La star del cinema ha firmato il mio quaderno.|star del cinema
+forbid|vietare|/vjeˈtaːre/|I cani sono vietati in questo parco.|vietati
+hesitate|esitare|/eziˈtaːre/|Ha esitato prima di tuffarsi in piscina.|esitato
+insert|inserire|/inseˈriːre/|Inserisci la carta nella fessura.|Inserisci
+interpret|fare da interprete|/ˈfaːre da inˈtɛrprete/|Il mio amico mi ha fatto da interprete in Spagna.|fatto da interprete
+meditate|meditare|/mediˈtaːre/|Medita ogni mattina.|Medita
+neglect|trascurare|/traskuˈraːre/|Non trascurare le tue piante.|trascurare
+overhear|origliare|/oriʎˈʎaːre/|Ho origliato il loro segreto.|origliato
+egg basket|il cestino delle uova|/tʃesˈtiːno ˈdelle ˈwɔːva/|Metti le uova nel cestino delle uova.|cestino delle uova
+film crew|la troupe cinematografica|/ˈtruːpe tʃinematoˈɡraːfika/|Una troupe cinematografica è arrivata in città.|troupe cinematografica
+rehearse|fare le prove|/ˈfaːre le ˈprɔːve/|La band ha fatto le prove per il concerto.|fatto le prove
+news anchor|il conduttore del telegiornale|/kondutˈtoːre del teledʒorˈnaːle/|Il conduttore del telegiornale legge le notizie alle sette.|conduttore del telegiornale
+reunite|ricongiungersi|/rikonˈdʒundʒersi/|Il cane smarrito si è ricongiunto al padrone.|ricongiunto
+apple juice|il succo di mela|/ˈsukko di ˈmeːla/|Posso avere un bicchiere di succo di mela?|succo di mela
+stammer|balbettare|/balbetˈtaːre/|Ha balbettato quando ha detto ciao.|balbettato
+supervise|sorvegliare|/sorveʎˈʎaːre/|Una maestra sorveglia i bambini a pranzo.|sorveglia
+weather map|la mappa meteo|/ˈmappa ˈmɛːteo/|La mappa meteo mostra pioggia al nord.|mappa meteo
+withdraw|prelevare|/preleˈvaːre/|Ho prelevato dei soldi al bancomat.|prelevato
+agricultural|agricolo|/aˈɡriːkolo/|Il trattore è una macchina agricola.|agricola
+attentive|partecipe|/parˈteːtʃipe/|Gli studenti erano partecipi in classe.|partecipi
+circus tent|il tendone del circo|/tenˈdoːne del ˈtʃirko/|Il tendone del circo ha strisce rosse e bianche.|tendone del circo
+ticket booth|la biglietteria|/biʎʎetteˈriːa/|Compra i biglietti alla biglietteria.|biglietteria
+popcorn machine|la macchina dei popcorn|/ˈmakkina dei ˈpɔpkorn/|La macchina dei popcorn ha un buon profumo.|macchina dei popcorn
+disastrous|disastroso|/dizasˈtroːzo/|La torta è stata un pasticcio disastroso.|disastroso
+bumper car|l'autoscontro|/autosˈkontro/|Ci siamo scontrati con gli autoscontri ridendo.|autoscontri
+parade float|il carro allegorico|/ˈkarro alleˈɡɔːriko/|È passato un enorme carro allegorico a forma di drago.|carro allegorico
+marching band|la banda musicale|/ˈbanda muziˈkaːle/|La banda musicale ha suonato per strada.|banda musicale
+illegal|illegale|/illeˈɡaːle/|Parcheggiare qui è illegale.|illegale
+lantern festival|la festa delle lanterne|/ˈfɛsta ˈdelle lanˈtɛrne/|Centinaia di lanterne brillavano alla festa delle lanterne.|festa delle lanterne
+kite festival|la festa degli aquiloni|/ˈfɛsta ˈdeʎʎi akwiˈloːni/|Il cielo era pieno alla festa degli aquiloni.|festa degli aquiloni
+pumpkin pie|la torta di zucca|/ˈtorta di ˈtsukka/|La nonna ha fatto una torta di zucca.|torta di zucca
+medieval|medievale|/medjeˈvaːle/|Abbiamo visitato un castello medievale.|medievale
+tea field|la piantagione di tè|/pjantaˈdʒoːne di tɛ/|La piantagione di tè è verde e ordinata.|piantagione di tè
+passionate|accanito|/akkaˈniːto/|È un tifoso di calcio accanito.|accanito
+hay bale|la balla di fieno|/ˈballa di ˈfjɛːno/|I bambini si sono arrampicati su una balla di fieno.|balla di fieno
+water trough|l'abbeveratoio|/abbeveraˈtoːjo/|Il cavallo ha bevuto all'abbeveratoio.|abbeveratoio
+well bucket|il secchio del pozzo|/ˈsekkjo del ˈpottso/|Tira su il secchio del pozzo con la corda.|secchio del pozzo
+feed bucket|il secchio del mangime|/ˈsekkjo del manˈdʒiːme/|Le capre sono corse al secchio del mangime.|secchio del mangime
+cat tree|il tiragraffi a torre|/tiraˈɡraffi a ˈtorre/|Il gatto è salito in cima al tiragraffi a torre.|tiragraffi a torre
+gift tag|il bigliettino regalo|/biʎʎetˈtiːno reˈɡaːlo/|Scrivi un nome sul bigliettino regalo.|bigliettino regalo
+observatory|l'osservatorio|/osservaˈtɔːrjo/|Nell'osservatorio c'è un grande telescopio.|osservatorio
+smoke detector|il rilevatore di fumo|/rilevaˈtoːre di ˈfuːmo/|Il rilevatore di fumo ha suonato.|rilevatore di fumo
+french toast|il pane francese dolce|/ˈpaːne franˈtʃeːze ˈdoltʃe/|A colazione abbiamo mangiato pane francese dolce.|pane francese dolce
+bar code|il codice a barre|/ˈkɔːditʃe a ˈbarre/|La cassiera ha scansionato il codice a barre.|codice a barre
+window frame|il telaio della finestra|/teˈlaːjo ˈdella fiˈnɛstra/|Ha dipinto di bianco il telaio della finestra.|telaio della finestra
+curtain rod|il bastone per tende|/basˈtoːne per ˈtɛnde/|Appendi la tenda al bastone per tende.|bastone per tende
+jury|la giuria|/dʒuˈriːa/|La giuria ha ascoltato con attenzione.|giuria
+changing table|il fasciatoio|/faʃʃaˈtoːjo/|Papà ha messo il bimbo sul fasciatoio.|fasciatoio
+pacifier|il ciuccio|/ˈtʃuttʃo/|Il bimbo si è addormentato col ciuccio.|ciuccio
+occupation|la professione|/profesˈsjoːne/|Scrivi la tua professione sul modulo.|professione
+bib|il bavaglino|/bavaʎˈʎiːno/|Il bavaglino del bimbo è pieno di cibo.|bavaglino
+kite string|il filo dell'aquilone|/ˈfiːlo dellakwiˈloːne/|Tieni forte il filo dell'aquilone.|filo dell'aquilone
+paper hat|il cappello di carta|/kapˈpɛllo di ˈkarta/|Abbiamo fatto cappelli di carta col giornale.|cappelli di carta
+snow fort|il forte di neve|/ˈfɔrte di ˈneːve/|Abbiamo costruito un forte di neve in giardino.|forte di neve
+region|la regione|/reˈdʒoːne/|Questa regione è famosa per le arance.|regione
+milk can|il bidone del latte|/biˈdoːne del ˈlatte/|Il contadino ha riempito il bidone del latte.|bidone del latte
+towel rack|il portasciugamani|/portaʃʃuɡaˈmaːni/|Appendi l'asciugamano al portasciugamani.|portasciugamani
+fried egg|l'uovo all'occhio di bue|/ˈwɔːvo alˈlɔkkjo di ˈbuːe/|Voglio un uovo all'occhio di bue sul riso.|uovo all'occhio di bue
+territory|il territorio|/territˈtɔːrjo/|Il leone difende il suo territorio.|territorio
+cookie cutter|la formina per biscotti|/forˈmiːna per bisˈkɔtti/|Usa la formina per biscotti a stella.|formina per biscotti
+bird watcher|il birdwatcher|/bɜːdˈwɔtʃer/|Il birdwatcher guardava col binocolo.|birdwatcher
+cake stand|l'alzata per dolci|/alˈtsaːta per ˈdoltʃi/|I cupcake sono su un'alzata per dolci.|alzata per dolci
+measuring spoon|il cucchiaio dosatore|/kukˈkjaːjo dozaˈtoːre/|Usa il cucchiaio dosatore per il sale.|cucchiaio dosatore
+juice box|il succo in brick|/ˈsukko in brik/|Ho messo un succo in brick nella borsa del pranzo.|succo in brick
+cereal box|la scatola di cereali|/ˈskaːtola di tʃereˈaːli/|La scatola di cereali è quasi vuota.|scatola di cereali
+place card|il segnaposto|/seɲɲaˈposto/|Trova il tuo segnaposto sul tavolo.|segnaposto
+houseboat|la casa galleggiante|/ˈkaːza ɡalledˈdʒante/|Vivono in una casa galleggiante sul fiume.|casa galleggiante
+picnic blanket|la coperta da picnic|/koˈpɛrta da ˈpiknik/|Stendi la coperta da picnic sull'erba.|coperta da picnic
+corn cob|la pannocchia|/panˈnɔkkja/|Ha mangiato una pannocchia col burro.|pannocchia
+strawberry field|il campo di fragole|/ˈkampo di ˈfraːɡole/|Abbiamo raccolto fragole nel campo di fragole.|campo di fragole
+fruit bowl|la fruttiera|/frutˈtjɛːra/|Ci sono banane nella fruttiera.|fruttiera
+garden path|il vialetto del giardino|/vjaˈletto del dʒarˈdiːno/|I fiori costeggiano il vialetto del giardino.|vialetto del giardino
+stepping stone|la pietra da guado|/ˈpjɛːtra da ˈɡwaːdo/|Attraversa lo stagno sulle pietre da guado.|pietre da guado
+park ranger|la guardia del parco|/ˈɡwardja del ˈparko/|La guardia del parco ci ha mostrato il sentiero.|guardia del parco
+stop sign|il segnale di stop|/seɲˈɲaːle di stɔp/|L'auto si è fermata al segnale di stop.|segnale di stop
+vegetable garden|l'orto|/ˈɔrto/|La nonna coltiva carote nell'orto.|orto
+pumpkin patch|il campo di zucche|/ˈkampo di ˈtsukke/|Abbiamo scelto una grande zucca nel campo di zucche.|campo di zucche

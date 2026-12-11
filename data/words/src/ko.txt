@@ -4498,3 +4498,103 @@ luggage tag|수하물 태그|suhamul taegeu|수하물 태그에 이름을 써.|�
 cruise ship|크루즈선|keurujeuseon|크루즈선이 항구를 떠났어.|크루즈선이
 tension|긴장감|ginjanggam|방 안의 긴장감이 느껴졌어.|긴장감이
 tribe|부족|bujok|그 부족은 강가에 살아.|부족은
+wound|상처|sangcheo|간호사가 상처를 깨끗이 닦았어.|상처를
+miner|광부|gwangbu|광부는 헬멧에 램프를 달고 있어.|광부는
+tenant|세입자|seipja|새 세입자가 아파트로 이사 왔어.|세입자가
+bead|비즈|bijeu|그녀는 끈에 비즈를 꿰었어.|비즈를
+cherry tomato|방울토마토|bangultomato|샐러드에 방울토마토를 넣었어.|방울토마토를
+filter|필터|pilteo|정수기 필터를 갈아.|필터를
+lever|레버|rebeo|레버를 당겨서 기계를 켜.|레버를
+podium|시상대|sisangdae|우승자들이 시상대에 섰어.|시상대에
+speedometer|속도계|sokdogye|속도계가 60을 가리키고 있어.|속도계가
+candy apple|사과 사탕|sagwa satang|그녀는 빨간 사과 사탕을 먹었어.|사과 사탕을
+platter|큰 접시|keun jeopsi|그녀는 큰 접시에 생선을 담아 냈어.|큰 접시에
+embassy|대사관|daesagwan|대사관에서 비자를 받았어.|대사관에서
+steam train|증기 기관차|jeunggi gigwancha|증기 기관차가 하얀 연기를 뿜었어.|증기 기관차가
+gold medal|금메달|geummedal|그녀는 금메달을 땄어.|금메달을
+bullet train|고속 열차|gosok yeolcha|고속 열차를 타고 도쿄에 갔어.|고속 열차를
+gingerbread man|진저브레드맨|jinjeobeuredeumaen|아이싱으로 진저브레드맨을 꾸몄어.|진저브레드맨을
+conduct|지휘하다|jihwihada|그녀는 학교 오케스트라를 지휘해.|지휘해
+fruit basket|과일 바구니|gwail baguni|과일 바구니에 사과가 가득해.|과일 바구니에
+farm gate|농장 문|nongjang mun|지나가면 농장 문을 닫아.|농장 문을
+award ceremony|시상식|sisangsik|시상식에서 박수를 쳤어.|시상식에서
+red carpet|레드카펫|redeukapet|배우들이 레드카펫을 걸었어.|레드카펫을
+goat cheese|염소 치즈|yeomso chijeu|이 샐러드에는 염소 치즈가 들어 있어.|염소 치즈가
+lemon slice|레몬 조각|remon jogak|홍차에 레몬 조각을 넣어.|레몬 조각을
+movie star|영화배우|yeonghwabaeu|영화배우가 내 공책에 사인해 줬어.|영화배우가
+forbid|금지하다|geumjihada|이 공원에서는 개가 금지되어 있어.|금지되어
+hesitate|망설이다|mangseorida|그녀는 수영장에 뛰어들기 전에 망설였어.|망설였어
+insert|끼워 넣다|kkiwo neota|카드를 투입구에 끼워 넣어.|끼워 넣어
+interpret|통역하다|tongyeokada|스페인에서 친구가 통역해 줬어.|통역해
+meditate|명상하다|myeongsanghada|그는 매일 아침 명상해.|명상해
+neglect|방치하다|bangchihada|식물을 방치하지 마.|방치하지
+overhear|엿듣다|yeotdeutda|그들의 비밀을 우연히 엿들었어.|엿들었어
+egg basket|달걀 바구니|dalgyal baguni|달걀을 달걀 바구니에 담아.|달걀 바구니에
+film crew|촬영팀|chwaryeongtim|촬영팀이 우리 마을에 왔어.|촬영팀이
+rehearse|리허설하다|riheoseolhada|밴드가 콘서트 리허설을 했어.|리허설을
+news anchor|뉴스 앵커|nyuseu aengkeo|뉴스 앵커가 7시에 뉴스를 전해.|뉴스 앵커가
+reunite|다시 만나다|dasi mannada|길 잃은 개가 주인과 다시 만났어.|다시 만났어
+apple juice|사과 주스|sagwa juseu|사과 주스 한 잔 마셔도 돼?|사과 주스
+stammer|말을 더듬다|mareul deodeumtta|그는 인사할 때 말을 더듬었어.|더듬었어
+supervise|감독하다|gamdokada|점심시간에는 선생님이 아이들을 감독해.|감독해
+weather map|일기도|ilgido|일기도에는 북쪽에 비가 표시돼 있어.|일기도에는
+withdraw|인출하다|inchulhada|ATM에서 돈을 조금 인출했어.|인출했어
+agricultural|농업의|nongeobui|트랙터는 농업용 기계야.|농업용
+attentive|주의 깊은|juui gipeun|학생들은 수업 중에 주의 깊게 들었어.|주의 깊게
+circus tent|서커스 천막|seokeoseu cheonmak|서커스 천막은 빨강 하양 줄무늬야.|서커스 천막은
+ticket booth|매표소|maepyoso|매표소에서 표를 사.|매표소에서
+popcorn machine|팝콘 기계|papkon gigye|팝콘 기계에서 좋은 냄새가 나.|팝콘 기계에서
+disastrous|참담한|chamdamhan|케이크가 참담하게 엉망이 됐어.|참담하게
+bumper car|범퍼카|beompeoka|범퍼카를 부딪치며 웃었어.|범퍼카를
+parade float|퍼레이드 차|peoreideu cha|거대한 용 모양 퍼레이드 차가 지나갔어.|퍼레이드 차가
+marching band|행진 악대|haengjin akdae|행진 악대가 거리에서 연주했어.|행진 악대가
+illegal|불법의|bulbeobui|여기에 주차하는 건 불법이야.|불법이야
+lantern festival|등불 축제|deungbul chukje|등불 축제에서 수백 개의 등불이 빛났어.|등불 축제에서
+kite festival|연 축제|yeon chukje|연 축제에서 하늘이 연으로 가득했어.|연 축제에서
+pumpkin pie|호박 파이|hobak pai|할머니가 호박 파이를 구우셨어.|호박 파이를
+medieval|중세의|jungseui|중세의 성을 방문했어.|중세의
+tea field|차밭|chabat|차밭은 푸르고 가지런해.|차밭은
+passionate|열정적인|yeoljeongjeogin|그는 열정적인 축구 팬이야.|열정적인
+hay bale|건초 뭉치|geoncho mungchi|아이들이 건초 뭉치 위로 올라갔어.|건초 뭉치
+water trough|물통|multong|말이 물통의 물을 마셨어.|물통의
+well bucket|두레박|durebak|밧줄로 두레박을 끌어 올려.|두레박을
+feed bucket|사료 통|saryo tong|염소들이 사료 통으로 달려갔어.|사료 통으로
+cat tree|캣타워|kaettawo|고양이가 캣타워 꼭대기에 올라갔어.|캣타워
+gift tag|선물 태그|seonmul taegeu|선물 태그에 이름을 써.|선물 태그에
+observatory|천문대|cheonmundae|천문대에는 큰 망원경이 있어.|천문대에는
+smoke detector|화재 감지기|hwajae gamjigi|화재 감지기가 삐 하고 울렸어.|화재 감지기가
+french toast|프렌치토스트|peurenchitoseuteu|아침으로 프렌치토스트를 먹었어.|프렌치토스트를
+bar code|바코드|bakodeu|계산원이 바코드를 찍었어.|바코드를
+window frame|창틀|changteul|그는 창틀을 하얗게 칠했어.|창틀을
+curtain rod|커튼봉|keoteunbong|커튼을 커튼봉에 걸어.|커튼봉에
+jury|배심원단|baesimwondan|배심원단은 주의 깊게 들었어.|배심원단은
+changing table|기저귀 교환대|gijeogwi gyohwandae|아빠가 아기를 기저귀 교환대에 눕혔어.|기저귀 교환대에
+pacifier|쪽쪽이|jjokjjogi|아기가 쪽쪽이를 물고 잠들었어.|쪽쪽이를
+occupation|직업|jigeop|양식에 직업을 써.|직업을
+bib|턱받이|teokbaji|아기 턱받이가 음식투성이야.|턱받이가
+kite string|연줄|yeonjul|연줄을 꽉 잡아.|연줄을
+paper hat|종이 모자|jongi moja|신문지로 종이 모자를 만들었어.|종이 모자를
+snow fort|눈 요새|nun yosae|마당에 눈 요새를 만들었어.|눈 요새를
+region|지방|jibang|이 지방은 귤로 유명해.|지방은
+milk can|우유 통|uyu tong|농부가 우유 통을 가득 채웠어.|우유 통을
+towel rack|수건걸이|sugeongeori|수건을 수건걸이에 걸어.|수건걸이에
+fried egg|달걀 프라이|dalgyal peurai|밥 위에 달걀 프라이를 올리고 싶어.|달걀 프라이를
+territory|영역|yeongyeok|사자는 자기 영역을 지켜.|영역을
+cookie cutter|쿠키 틀|kuki teul|별 모양 쿠키 틀을 써.|쿠키 틀을
+bird watcher|탐조가|tamjoga|탐조가가 쌍안경을 들여다봤어.|탐조가가
+cake stand|케이크 스탠드|keikeu seutaendeu|컵케이크가 케이크 스탠드에 놓여 있어.|케이크 스탠드에
+measuring spoon|계량스푼|gyeryangseupun|소금은 계량스푼으로 재.|계량스푼으로
+juice box|팩 주스|paek juseu|도시락 가방에 팩 주스를 넣었어.|팩 주스를
+cereal box|시리얼 상자|siriel sangja|시리얼 상자가 거의 비었어.|시리얼 상자가
+place card|자리 이름표|jari ireumpyo|테이블에서 네 자리 이름표를 찾아.|자리 이름표를
+houseboat|하우스보트|hauseuboteu|그들은 강 위 하우스보트에서 살아.|하우스보트에서
+picnic blanket|돗자리|dotjari|잔디밭에 돗자리를 펴.|돗자리를
+corn cob|옥수수 한 자루|oksusu han jaru|그는 버터 바른 옥수수 한 자루를 먹었어.|옥수수 한 자루를
+strawberry field|딸기밭|ttalgibat|딸기밭에서 딸기를 땄어.|딸기밭에서
+fruit bowl|과일 그릇|gwail geureut|과일 그릇에 바나나가 있어.|과일 그릇에
+garden path|정원 오솔길|jeongwon osolgil|정원 오솔길을 따라 꽃이 늘어서 있어.|정원 오솔길을
+stepping stone|징검돌|jinggeomdol|징검돌을 밟고 연못을 건너.|징검돌을
+park ranger|공원 관리인|gongwon gwalliin|공원 관리인이 길을 알려 줬어.|공원 관리인이
+stop sign|정지 표지판|jeongji pyojipan|차가 정지 표지판에서 멈췄어.|정지 표지판에서
+vegetable garden|텃밭|teotbat|할머니는 텃밭에서 당근을 키우셔.|텃밭에서
+pumpkin patch|호박밭|hobakbat|호박밭에서 큰 주황색 호박을 골랐어.|호박밭에서
