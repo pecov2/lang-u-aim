@@ -6098,3 +6098,103 @@ summer sale|les soldes d'été|/sɔld de.te/|Les soldes d'été commencent vendr
 surcharge|le supplément|/sy.ple.mɑ̃/|Il y a un supplément pour les taxis de nuit.|supplément
 box seat|la loge|/lɔʒ/|Nous avons vu l'opéra depuis une loge.|loge
 traffic report|le point circulation|/pwɛ̃ siʁ.ky.la.sjɔ̃/|Le point circulation disait que l'autoroute était chargée.|point circulation
+product demo|la démonstration de produit|/de.mɔ̃s.tʁa.sjɔ̃ də pʁɔ.dɥi/|Le vendeur a fait une démonstration de produit au salon.|démonstration de produit
+stage lighting|l'éclairage de scène|/e.klɛ.ʁaʒ də sɛn/|L'éclairage de scène est devenu bleu pour la dernière chanson.|éclairage de scène
+seasonal menu|la carte de saison|/kaʁt də sɛ.zɔ̃/|Le café propose une nouvelle carte de saison pour l'automne.|carte de saison
+outdoor market|le marché en plein air|/maʁ.ʃe ɑ̃ plɛ.n‿ɛʁ/|Nous avons acheté des légumes au marché en plein air.|marché en plein air
+staff entrance|l'entrée du personnel|/ɑ̃.tʁe dy pɛʁ.sɔ.nɛl/|Les employés utilisent l'entrée du personnel à l'arrière.|entrée du personnel
+resourceful|débrouillard|/de.bʁu.jaʁ/|Elle est débrouillarde et règle vite les problèmes.|débrouillarde
+contingent|conditionnel|/kɔ̃.di.sjɔ.nɛl/|L'accord est conditionnel à l'accord de la banque.|conditionnel
+boarding time|l'heure d'embarquement|/œʁ dɑ̃.baʁ.kə.mɑ̃/|Notre heure d'embarquement est 10 h 30.|heure d'embarquement
+interior designer|le décorateur d'intérieur|/de.kɔ.ʁa.tœʁ dɛ̃.te.ʁjœʁ/|Un décorateur d'intérieur a choisi les couleurs du bureau.|décorateur d'intérieur
+unavailable|indisponible|/ɛ̃.dis.pɔ.nibl/|Le directeur est indisponible cet après-midi.|indisponible
+deferred|différé|/di.fe.ʁe/|Vous pouvez choisir le paiement différé.|différé
+formulate|élaborer|/e.la.bɔ.ʁe/|L'équipe a élaboré une nouvelle stratégie.|élaboré
+usher|l'ouvreur|/u.vʁœʁ/|Un ouvreur nous a conduits à nos places.|ouvreur
+holiday season|les fêtes de fin d'année|/fɛt də fɛ̃ da.ne/|Les magasins sont bondés pendant les fêtes de fin d'année.|fêtes de fin d'année
+marketing department|le service marketing|/sɛʁ.vis maʁ.kə.tiŋ/|Le service marketing a fait une nouvelle affiche.|service marketing
+production schedule|le planning de production|/pla.niŋ də pʁɔ.dyk.sjɔ̃/|L'usine a modifié son planning de production.|planning de production
+pastry|la viennoiserie|/vjɛ.nwaz.ʁi/|Elle a acheté une viennoiserie à la boulangerie.|viennoiserie
+box lunch|le panier-repas|/pa.nje.ʁə.pa/|À midi, chaque ouvrier a reçu un panier-repas.|panier-repas
+hostess|l'hôtesse|/o.tɛs/|L'hôtesse a accueilli chaque invité à la porte.|hôtesse
+accounts receivable|les créances clients|/kʁe.ɑ̃s kli.jɑ̃/|Elle gère les créances clients de l'entreprise.|créances clients
+lunch rush|le coup de feu du midi|/ku də fø dy mi.di/|Le café embauche du renfort pour le coup de feu du midi.|coup de feu du midi
+operating cost|les frais d'exploitation|/fʁɛ dɛk.splwa.ta.sjɔ̃/|Les panneaux solaires ont réduit nos frais d'exploitation.|frais d'exploitation
+loading zone|l'aire de livraison|/ɛʁ də li.vʁɛ.zɔ̃/|Les camions ne peuvent s'arrêter que sur l'aire de livraison.|aire de livraison
+music festival|le festival de musique|/fɛs.ti.val də my.zik/|Des milliers de gens sont allés au festival de musique.|festival de musique
+trade magazine|la revue professionnelle|/ʁə.vy pʁɔ.fɛ.sjɔ.nɛl/|Notre nouveau produit est paru dans une revue professionnelle.|revue professionnelle
+ferry ride|la traversée en ferry|/tʁa.vɛʁ.se ɑ̃ fe.ʁi/|La traversée en ferry jusqu'à l'île dure une heure.|traversée en ferry
+award winner|le lauréat|/lɔ.ʁe.a/|Le lauréat a brandi le trophée.|lauréat
+punctually|ponctuellement|/pɔ̃k.tɥɛl.mɑ̃/|La réunion a commencé ponctuellement à neuf heures.|ponctuellement
+night tour|la visite nocturne|/vi.zit nɔk.tyʁn/|Nous avons fait une visite nocturne de la vieille ville.|visite nocturne
+late checkout|le départ tardif|/de.paʁ taʁ.dif/|J'ai demandé un départ tardif à l'hôtel.|départ tardif
+exercise bike|le vélo d'appartement|/ve.lo da.paʁ.tə.mɑ̃/|Il fait du vélo d'appartement chaque matin.|vélo d'appartement
+proficiency|la maîtrise|/mɛ.tʁiz/|Le poste exige la maîtrise de l'anglais.|maîtrise
+visitor center|le centre d'accueil des visiteurs|/sɑ̃tʁ da.kœj de vi.zi.tœʁ/|Prends une carte des sentiers au centre d'accueil des visiteurs.|centre d'accueil des visiteurs
+transcript|le relevé de notes|/ʁəl.ve də nɔt/|Envoie ton relevé de notes avec la candidature.|relevé de notes
+login page|la page de connexion|/paʒ də kɔ.nɛk.sjɔ̃/|Va sur la page de connexion et saisis ton mot de passe.|page de connexion
+business card holder|le porte-cartes|/pɔʁt.kaʁt/|Il a sorti une carte de son porte-cartes.|porte-cartes
+decisive|décidé|/de.si.de/|Un bon chef est décidé.|décidé
+text alert|l'alerte SMS|/a.lɛʁt ɛs.ɛm.ɛs/|J'ai reçu une alerte SMS quand mon colis est arrivé.|alerte SMS
+employee badge|le badge d'employé|/badʒ dɑ̃.plwa.je/|Montre ton badge d'employé à l'entrée.|badge d'employé
+visitor parking|le parking visiteurs|/paʁ.kiŋ vi.zi.tœʁ/|Utilisez le parking visiteurs près de l'entrée.|parking visiteurs
+business class|la classe affaires|/klas a.fɛʁ/|Le président a voyagé en classe affaires.|classe affaires
+newcomer|le nouveau venu|/nu.vo və.ny/|Le nouveau venu s'est vite fait des amis au travail.|nouveau venu
+refrain|s'abstenir|/sap.stə.niʁ/|Veuillez vous abstenir de parler pendant le spectacle.|abstenir
+drink menu|la carte des boissons|/kaʁt de bwa.sɔ̃/|Le serveur nous a donné la carte des boissons.|carte des boissons
+lunch special|la formule déjeuner|/fɔʁ.myl de.ʒœ.ne/|La formule déjeuner est servie avec une soupe.|formule déjeuner
+come up with|avoir une idée|/a.vwaʁ yn i.de/|Elle a eu une excellente idée.|a eu une excellente idée
+expenditure|la dépense publique|/de.pɑ̃s py.blik/|La ville a réduit la dépense publique pour les routes.|dépense publique
+compartment|le compartiment|/kɔ̃.paʁ.ti.mɑ̃/|Mets ton sac dans le compartiment du haut.|compartiment
+regular price|le prix normal|/pʁi nɔʁ.mal/|Le prix normal est de cinquante dollars, mais aujourd'hui c'est trente.|prix normal
+meat counter|le rayon boucherie|/ʁɛ.jɔ̃ buʃ.ʁi/|J'ai acheté du poulet au rayon boucherie.|rayon boucherie
+flight delay|le retard du vol|/ʁə.taʁ dy vɔl/|Le retard du vol était dû à la neige.|retard du vol
+sales quota|le quota de ventes|/kɔ.ta də vɑ̃t/|Il a atteint son quota de ventes du mois.|quota de ventes
+graphic designer|le graphiste|/ɡʁa.fist/|Un graphiste a créé notre nouveau logo.|graphiste
+storefront|la devanture|/də.vɑ̃.tyʁ/|Ils ont peint la devanture en bleu vif.|devanture
+sound engineer|l'ingénieur du son|/ɛ̃.ʒe.njœʁ dy sɔ̃/|L'ingénieur du son a vérifié les micros.|ingénieur du son
+spontaneous|spontané|/spɔ̃.ta.ne/|Le public a éclaté en applaudissements spontanés.|spontanés
+civil engineer|l'ingénieur civil|/ɛ̃.ʒe.njœʁ si.vil/|Un ingénieur civil a conçu le nouveau pont.|ingénieur civil
+publicly|publiquement|/py.blik.mɑ̃/|L'entreprise s'est excusée publiquement.|publiquement
+editorial|l'éditorial|/e.di.tɔ.ʁjal/|L'éditorial du journal a critiqué le projet.|éditorial
+price range|la gamme de prix|/ɡam də pʁi/|Quelle est ta gamme de prix pour un nouvel ordinateur ?|gamme de prix
+tentatively|provisoirement|/pʁɔ.vi.zwaʁ.mɑ̃/|La réunion est fixée provisoirement à lundi.|provisoirement
+accordingly|en conséquence|/ɑ̃ kɔ̃.se.kɑ̃s/|Les prix ont augmenté, nous avons donc modifié le budget en conséquence.|en conséquence
+abolish|abolir|/a.bɔ.liʁ/|L'entreprise a aboli le code vestimentaire.|aboli
+restaurant review|la critique gastronomique|/kʁi.tik ɡas.tʁɔ.nɔ.mik/|J'ai lu une critique gastronomique avant d'y aller.|critique gastronomique
+capitalize|tirer parti|/ti.ʁe paʁ.ti/|Le magasin a tiré parti du beau temps.|tiré parti
+retention|la fidélisation|/fi.de.li.za.sjɔ̃/|La hausse des salaires a amélioré la fidélisation du personnel.|fidélisation
+mediator|le médiateur|/me.dja.tœʁ/|Un médiateur a aidé les deux parties à s'entendre.|médiateur
+proprietary|développé en interne|/de.vlɔ.pe ɑ̃ ɛ̃.tɛʁn/|L'entreprise utilise un logiciel développé en interne.|développé en interne
+retirement party|le pot de départ à la retraite|/po də de.paʁ a la ʁə.tʁɛt/|Nous avons organisé un pot de départ à la retraite pour notre chef.|pot de départ à la retraite
+insurer|l'assureur|/a.sy.ʁœʁ/|L'assureur a payé les réparations de la voiture.|assureur
+software engineer|l'ingénieur logiciel|/ɛ̃.ʒe.njœʁ lɔ.ʒi.sjɛl/|L'ingénieur logiciel a corrigé le bug.|ingénieur logiciel
+officially|officiellement|/ɔ.fi.sjɛl.mɑ̃/|La nouvelle bibliothèque a officiellement ouvert aujourd'hui.|officiellement
+purchasing department|le service des achats|/sɛʁ.vis de za.ʃa/|Envoie la commande au service des achats.|service des achats
+museum guide|le guide du musée|/ɡid dy my.ze/|Le guide du musée a expliqué la vieille carte.|guide du musée
+rent increase|la hausse de loyer|/os də lwa.je/|Les locataires se sont plaints de la hausse de loyer.|hausse de loyer
+delivery address|l'adresse de livraison|/a.dʁɛs də li.vʁɛ.zɔ̃/|Vérifiez votre adresse de livraison.|adresse de livraison
+industry trend|la tendance du secteur|/tɑ̃.dɑ̃s dy sɛk.tœʁ/|Le rapport explique la dernière tendance du secteur.|tendance du secteur
+retiree|la personne retraitée|/pɛʁ.sɔn ʁə.tʁɛ.te/|La personne retraitée passe ses journées au jardin.|personne retraitée
+bankrupt|en faillite|/ɑ̃ fa.jit/|La vieille boutique a fait faillite l'an dernier.|faillite
+wedding reception|la réception de mariage|/ʁe.sɛp.sjɔ̃ də ma.ʁjaʒ/|La réception de mariage a eu lieu dans un jardin.|réception de mariage
+farm stand|le stand de la ferme|/stɑ̃d də la fɛʁm/|Nous avons acheté du maïs au stand de la ferme au bord de la route.|stand de la ferme
+oil painting|la peinture à l'huile|/pɛ̃.tyʁ a lɥil/|Une vieille peinture à l'huile est accrochée dans le couloir.|peinture à l'huile
+billing address|l'adresse de facturation|/a.dʁɛs də fak.ty.ʁa.sjɔ̃/|Saisis l'adresse de facturation de ta carte.|adresse de facturation
+salad bar|le bar à salades|/baʁ a sa.lad/|Le restaurant a un grand bar à salades.|bar à salades
+order confirmation|la confirmation de commande|/kɔ̃.fiʁ.ma.sjɔ̃ də kɔ.mɑ̃d/|J'ai reçu la confirmation de commande par e-mail.|confirmation de commande
+account manager|le chargé de clientèle|/ʃaʁ.ʒe də kli.jɑ̃.tɛl/|Notre chargé de clientèle nous rend visite chaque mois.|chargé de clientèle
+kids menu|le menu enfant|/mə.ny ɑ̃.fɑ̃/|Le restaurant propose un menu enfant avec de petits burgers.|menu enfant
+front page|la une|/yn/|La nouvelle était à la une.|une
+steel beam|la poutre en acier|/putʁ ɑ̃ a.sje/|La grue a soulevé la poutre en acier.|poutre en acier
+assembly instructions|la notice de montage|/nɔ.tis də mɔ̃.taʒ/|Suis attentivement la notice de montage.|notice de montage
+data center|le centre de données|/sɑ̃tʁ də dɔ.ne/|L'entreprise a construit un nouveau centre de données.|centre de données
+luggage storage|la consigne à bagages|/kɔ̃.siɲ a ba.ɡaʒ/|Nous avons laissé nos sacs à la consigne à bagages.|consigne à bagages
+shopping street|la rue commerçante|/ʁy kɔ.mɛʁ.sɑ̃t/|La rue commerçante est animée le week-end.|rue commerçante
+seat cushion|la galette de chaise|/ɡa.lɛt də ʃɛz/|Elle a mis une galette de chaise sur la chaise dure.|galette de chaise
+product design|la conception du produit|/kɔ̃.sɛp.sjɔ̃ dy pʁɔ.dɥi/|La conception du produit a remporté un prix.|conception du produit
+breakfast buffet|le petit-déjeuner buffet|/pə.ti.de.ʒœ.ne by.fɛ/|L'hôtel sert le petit-déjeuner buffet jusqu'à dix heures.|petit-déjeuner buffet
+tour operator|le voyagiste|/vwa.ja.ʒist/|Le voyagiste a annulé l'excursion en bateau.|voyagiste
+consequently|par conséquent|/paʁ kɔ̃.se.kɑ̃/|Il a beaucoup plu ; par conséquent, le match a été annulé.|par conséquent
+video message|le message vidéo|/me.saʒ vi.de.o/|Le président a envoyé un message vidéo à tout le personnel.|message vidéo
+prohibitive|prohibitif|/pʁɔ.i.bi.tif/|Le coût de la réparation était prohibitif.|prohibitif

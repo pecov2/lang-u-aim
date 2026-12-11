@@ -6098,3 +6098,103 @@ summer sale|여름 세일|yeoreum seil|여름 세일은 금요일에 시작해.|
 surcharge|할증료|haljeungnyo|심야 택시에는 할증료가 붙어.|할증료가
 box seat|박스석|bakseuseok|박스석에서 오페라를 봤어.|박스석에서
 traffic report|교통 정보|gyotong jeongbo|교통 정보에 따르면 고속도로가 막혔대.|교통 정보에
+product demo|제품 시연|jepum siyeon|판매원이 박람회에서 제품 시연을 했어.|제품 시연을
+stage lighting|무대 조명|mudae jomyeong|마지막 곡에서 무대 조명이 파랗게 바뀌었어.|무대 조명이
+seasonal menu|계절 메뉴|gyejeol menyu|그 카페에 새 가을 계절 메뉴가 나왔어.|계절 메뉴가
+outdoor market|노천 시장|nocheon sijang|노천 시장에서 채소를 샀어.|노천 시장에서
+staff entrance|직원 출입구|jigwon churipgu|직원들은 뒤쪽 직원 출입구를 이용해.|직원 출입구를
+resourceful|수완이 좋은|suwani joeun|그녀는 수완이 좋아서 문제를 빨리 해결해.|수완이 좋아서
+contingent|조건부의|jogeonbuui|그 거래는 은행 승인이 조건이야.|조건
+boarding time|탑승 시각|tapseung sigak|탑승 시각은 10시 30분이야.|탑승 시각은
+interior designer|인테리어 디자이너|interieo dijaineo|인테리어 디자이너가 사무실 색을 골랐어.|인테리어 디자이너가
+unavailable|시간이 안 되는|sigani an doeneun|부장님은 오늘 오후에 시간이 안 돼.|시간이 안 돼
+deferred|연기된|yeongidoen|후불 결제를 선택할 수 있어.|후불
+formulate|수립하다|suripada|팀은 새 전략을 수립했어.|수립했어
+usher|안내원|annaewon|안내원이 우리를 자리로 안내했어.|안내원이
+holiday season|연말연시|yeonmallyeonsi|연말연시에는 가게가 붐벼.|연말연시에는
+marketing department|마케팅부|maketingbu|마케팅부가 새 포스터를 만들었어.|마케팅부가
+production schedule|생산 일정|saengsan iljeong|공장은 생산 일정을 바꿨어.|생산 일정을
+pastry|페이스트리|peiseuteuri|그녀는 빵집에서 페이스트리를 샀어.|페이스트리를
+box lunch|도시락|dosirak|정오에 작업자마다 도시락을 받았어.|도시락을
+hostess|안주인|anjuin|안주인이 문에서 손님을 한 명씩 맞이했어.|안주인이
+accounts receivable|매출 채권|maechul chaegwon|그녀는 회사의 매출 채권을 관리해.|매출 채권을
+lunch rush|점심 러시|jeomsim reosi|그 카페는 점심 러시 때문에 직원을 더 뽑아.|점심 러시
+operating cost|운영비|unyeongbi|태양광 패널 덕에 운영비가 줄었어.|운영비가
+loading zone|하역 구역|hayeok guyeok|트럭은 하역 구역에만 세울 수 있어.|하역 구역에만
+music festival|음악 축제|eumak chukje|수천 명이 음악 축제에 갔어.|음악 축제에
+trade magazine|업계 잡지|eopgye japji|우리 신제품이 업계 잡지에 실렸어.|업계 잡지에
+ferry ride|페리 승선|peri seungseon|섬까지 페리로 한 시간 걸려.|페리로
+award winner|수상자|susangja|수상자가 트로피를 들어 올렸어.|수상자가
+punctually|정각에|jeonggage|회의는 9시 정각에 시작했어.|정각에
+night tour|야간 투어|yagan tueo|구시가지 야간 투어에 참가했어.|야간 투어에
+late checkout|레이트 체크아웃|reiteu chekeuaut|호텔에 레이트 체크아웃을 부탁했어.|레이트 체크아웃을
+exercise bike|실내 자전거|silnae jajeongeo|그는 매일 아침 실내 자전거를 타.|실내 자전거를
+proficiency|능숙함|neungsukam|그 일에는 영어 능숙함이 필요해.|능숙함이
+visitor center|방문자 센터|bangmunja senteo|방문자 센터에서 등산로 지도를 받아.|방문자 센터에서
+transcript|성적 증명서|seongjeok jeungmyeongseo|지원서와 함께 성적 증명서를 보내.|성적 증명서를
+login page|로그인 페이지|rogeuin peiji|로그인 페이지에서 비밀번호를 입력해.|로그인 페이지에서
+business card holder|명함 지갑|myeongham jigap|그는 명함 지갑에서 명함을 한 장 꺼냈어.|명함 지갑에서
+decisive|결단력 있는|gyeoldannyeok inneun|좋은 리더는 결단력이 있어.|결단력이
+text alert|문자 알림|munja allim|소포가 도착했을 때 문자 알림을 받았어.|문자 알림을
+employee badge|사원증|sawonjeung|정문에서 사원증을 보여 줘.|사원증을
+visitor parking|방문객 주차장|bangmungaek juchajang|입구 근처 방문객 주차장을 이용해 주세요.|방문객 주차장을
+business class|비즈니스석|bijeuniseuseok|사장은 비즈니스석으로 이동했어.|비즈니스석으로
+newcomer|신참|sincham|신참은 직장에서 금세 친구를 사귀었어.|신참은
+refrain|삼가다|samgada|공연 중에는 잡담을 삼가 주세요.|삼가
+drink menu|음료 메뉴|eumnyo menyu|웨이터가 음료 메뉴를 건네줬어.|음료 메뉴를
+lunch special|점심 특선|jeomsim teukseon|점심 특선에는 수프가 나와.|점심 특선에는
+come up with|생각해 내다|saenggakae naeda|그녀는 멋진 아이디어를 생각해 냈어.|생각해 냈어
+expenditure|지출|jichul|시는 도로 지출을 줄였어.|지출을
+compartment|수납칸|sunapkan|가방은 머리 위 수납칸에 넣어.|수납칸에
+regular price|정가|jeongga|정가는 50달러인데 오늘은 30달러야.|정가는
+meat counter|정육 코너|jeongyuk koneo|정육 코너에서 닭고기를 샀어.|정육 코너에서
+flight delay|항공편 지연|hanggongpyeon jiyeon|항공편 지연은 눈 때문이었어.|항공편 지연은
+sales quota|판매 할당량|panmae haldangnyang|그는 이번 달 판매 할당량을 채웠어.|판매 할당량을
+graphic designer|그래픽 디자이너|geuraepik dijaineo|그래픽 디자이너가 새 로고를 만들었어.|그래픽 디자이너가
+storefront|가게 앞면|gage ammyeon|그들은 가게 앞면을 밝은 파란색으로 칠했어.|가게 앞면을
+sound engineer|음향 기사|eumhyang gisa|음향 기사가 마이크를 점검했어.|음향 기사가
+spontaneous|자발적인|jabaljeogin|관객석에서 자발적인 박수가 터졌어.|자발적인
+civil engineer|토목 기사|tomok gisa|토목 기사가 새 다리를 설계했어.|토목 기사가
+publicly|공개적으로|gonggaejeogeuro|회사가 공개적으로 사과했어.|공개적으로
+editorial|사설|saseol|신문 사설이 그 계획을 비판했어.|사설이
+price range|가격대|gagyeokdae|새 노트북은 어느 가격대를 생각해?|가격대를
+tentatively|잠정적으로|jamjeongjeogeuro|회의는 잠정적으로 월요일로 잡혔어.|잠정적으로
+accordingly|그에 맞춰|geue matchwo|물가가 올라서 그에 맞춰 예산을 바꿨어.|그에 맞춰
+abolish|폐지하다|pyejihada|회사는 복장 규정을 폐지했어.|폐지했어
+restaurant review|식당 평가|sikdang pyeongga|가기 전에 식당 평가를 읽었어.|식당 평가를
+capitalize|기회로 삼다|gihoero samda|그 가게는 따뜻한 날씨를 기회로 삼았어.|기회로 삼았어
+retention|인재 유지|injae yuji|급여를 올리자 인재 유지율이 좋아졌어.|인재 유지율이
+mediator|중재자|jungjaeja|중재자가 양측의 합의를 도왔어.|중재자가
+proprietary|독자 개발의|dokja gaebarui|그 회사는 독자 개발 소프트웨어를 써.|독자 개발
+retirement party|퇴임 기념 파티|toeim ginyeom pati|상사의 퇴임 기념 파티를 열었어.|퇴임 기념 파티를
+insurer|보험사|boheomsa|보험사가 차 수리비를 냈어.|보험사가
+software engineer|소프트웨어 엔지니어|sopeuteuweeo enjinieo|소프트웨어 엔지니어가 버그를 고쳤어.|소프트웨어 엔지니어가
+officially|공식적으로|gongsikjeogeuro|새 도서관이 오늘 공식적으로 개관했어.|공식적으로
+purchasing department|구매부|gumaebu|주문서를 구매부로 보내.|구매부로
+museum guide|박물관 해설사|bangmulgwan haeseolsa|박물관 해설사가 옛 지도를 설명했어.|박물관 해설사가
+rent increase|임대료 인상|imdaeryo insang|세입자들은 임대료 인상에 불만을 말했어.|임대료 인상에
+delivery address|배송지 주소|baesongji juso|배송지 주소를 확인해 주세요.|배송지 주소를
+industry trend|업계 동향|eopgye donghyang|그 보고서는 최신 업계 동향을 설명해.|업계 동향을
+retiree|은퇴자|euntoeja|그 은퇴자는 정원 일을 하며 지내.|은퇴자는
+bankrupt|파산한|pasanhan|그 오래된 가게는 작년에 파산했어.|파산했어
+wedding reception|결혼 피로연|gyeolhon piroyeon|결혼 피로연은 정원에서 열렸어.|결혼 피로연은
+farm stand|농산물 직판장|nongsanmul jikpanjang|길가 농산물 직판장에서 옥수수를 샀어.|농산물 직판장에서
+oil painting|유화|yuhwa|복도에 오래된 유화가 걸려 있어.|유화가
+billing address|청구지 주소|cheongguji juso|카드의 청구지 주소를 입력해.|청구지 주소를
+salad bar|샐러드 바|saelleodeu ba|그 식당에는 큰 샐러드 바가 있어.|샐러드 바가
+order confirmation|주문 확인서|jumun hwaginseo|이메일로 주문 확인서를 받았어.|주문 확인서를
+account manager|고객 담당자|gogaek damdangja|우리 고객 담당자는 매달 방문해.|고객 담당자는
+kids menu|어린이 메뉴|eorini menyu|그 식당에는 작은 햄버거가 있는 어린이 메뉴가 있어.|어린이 메뉴가
+front page|1면|ilmyeon|그 뉴스는 1면에 실렸어.|1면에
+steel beam|철골 빔|cheolgol bim|크레인이 철골 빔을 들어 올렸어.|철골 빔을
+assembly instructions|조립 설명서|jorip seolmyeongseo|조립 설명서를 잘 따라 해.|조립 설명서를
+data center|데이터 센터|deiteo senteo|회사가 새 데이터 센터를 지었어.|데이터 센터를
+luggage storage|짐 보관소|jim bogwanso|짐 보관소에 가방을 맡겼어.|짐 보관소에
+shopping street|상점가|sangjeomga|상점가는 주말에 붐벼.|상점가는
+seat cushion|방석|bangseok|그녀는 딱딱한 의자에 방석을 깔았어.|방석을
+product design|제품 디자인|jepum dijain|그 제품 디자인이 상을 받았어.|제품 디자인이
+breakfast buffet|조식 뷔페|josik bwipe|호텔은 10시까지 조식 뷔페를 제공해.|조식 뷔페를
+tour operator|여행 업체|yeohaeng eopche|여행 업체가 배 여행을 취소했어.|여행 업체가
+consequently|결과적으로|gyeolgwajeogeuro|비가 많이 왔고, 결과적으로 경기가 취소됐어.|결과적으로
+video message|영상 메시지|yeongsang mesiji|사장이 전 직원에게 영상 메시지를 보냈어.|영상 메시지를
+prohibitive|엄두가 안 날 만큼 비싼|eomduga an nal mankeum bissan|수리비가 엄두가 안 날 만큼 비쌌어.|엄두가 안 날 만큼

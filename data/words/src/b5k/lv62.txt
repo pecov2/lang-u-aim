@@ -1,0 +1,100 @@
+product demo|4|ab
+stage lighting|3|pc
+seasonal menu|3|fd
+outdoor market|3|pc
+staff entrance|4|pc
+resourceful|4|ad
+contingent|5|ad
+boarding time|3|tr
+interior designer|4|pp
+unavailable|4|ad
+deferred|5|ad
+formulate|5|vb
+usher|4|pp
+holiday season|3|tm
+marketing department|4|ab
+production schedule|4|ab
+pastry|3|fd
+box lunch|3|fd
+hostess|4|pp
+accounts receivable|4|ab
+lunch rush|3|fd
+operating cost|4|ab
+loading zone|4|tr
+music festival|3|pc
+trade magazine|4|ab
+ferry ride|3|tr
+award winner|3|pp
+punctually|4|ad
+night tour|3|tr
+late checkout|3|tr
+exercise bike|3|hm
+proficiency|5|ab
+visitor center|3|pc
+transcript|5|ab
+login page|3|ab
+business card holder|4|cl
+decisive|5|ad
+text alert|3|ab
+employee badge|3|cl
+visitor parking|3|tr
+business class|3|tr
+newcomer|4|pp
+refrain|5|vb
+drink menu|3|fd
+lunch special|3|fd
+come up with|4|vb
+expenditure|5|ab
+compartment|4|ab
+regular price|3|ab
+meat counter|3|fd
+flight delay|3|tr
+sales quota|4|ab
+graphic designer|4|pp
+storefront|4|pc
+sound engineer|4|pp
+spontaneous|4|ad
+civil engineer|4|pp
+publicly|4|ad
+editorial|4|ab
+price range|4|ab
+tentatively|4|ad
+accordingly|5|ad
+abolish|5|vb
+restaurant review|4|ab
+capitalize|5|vb
+retention|5|ab
+mediator|5|pp
+proprietary|5|ad
+retirement party|4|pc
+insurer|4|pp
+software engineer|4|pp
+officially|4|ad
+purchasing department|4|ab
+museum guide|4|pp
+rent increase|4|ab
+delivery address|4|ab
+industry trend|4|ab
+retiree|4|pp
+bankrupt|4|ad
+wedding reception|3|pc
+farm stand|3|fd
+oil painting|3|hm
+billing address|4|ab
+salad bar|3|fd
+order confirmation|4|ab
+account manager|4|pp
+kids menu|3|fd
+front page|3|ab
+steel beam|4|pc
+assembly instructions|4|ab
+data center|4|pc
+luggage storage|3|tr
+shopping street|3|pc
+seat cushion|3|hm
+product design|4|ab
+breakfast buffet|3|fd
+tour operator|4|pp
+consequently|5|ad
+video message|4|ab
+prohibitive|5|ad
