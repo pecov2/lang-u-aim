@@ -1,0 +1,100 @@
+bungalow|4|tr
+serial number|4|pc
+alliance|5|ab
+medical staff|4|hm
+mechanical pencil|4|sc
+meticulous|5|ad
+intermediate|3|ad
+layout|3|ab
+consistently|5|ad
+fabric softener|4|hm
+lender|4|ps
+thrift shop|4|ps
+generator|3|bd
+manually|3|ad
+medical bill|4|hm
+handling fee|4|ps
+junk mail|4|pc
+watch strap|3|cl
+sophisticated|5|ad
+local business|4|ps
+training room|3|pc
+greeting card|3|pc
+overwhelm|4|vb
+exponential|5|ad
+attendance policy|4|pc
+distribution center|4|pc
+ensure|4|vb
+sugar packet|4|fd
+deliberately|4|ad
+skillfully|4|ad
+postal scale|5|pc
+elevator button|3|bd
+automatic door|3|bd
+legally|4|ad
+respectfully|4|ad
+maintenance department|4|pc
+commemorate|5|vb
+contact list|3|pc
+folding table|3|hm
+detect|3|vb
+travel kit|4|tr
+bleach|4|hm
+broadband|4|pc
+satisfaction|3|ab
+back office|4|pc
+prestigious|5|ad
+conform|5|vb
+token|5|ps
+twin room|3|tr
+ballroom|4|tr
+door prize|4|pc
+escalate|5|vb
+data plan|4|pc
+lumber|5|bd
+first aid|3|hm
+shortlist|5|pc
+transparency|5|ab
+comparable|4|ad
+community event|4|ab
+wear out|4|vb
+desk organizer|4|pc
+machine operator|4|pc
+keyboard tray|4|pc
+radio show|3|pc
+monitor stand|4|pc
+information session|4|pc
+handlebar|3|tr
+filing system|4|pc
+bank account|3|ps
+squeegee|5|hm
+advance notice|4|pc
+dental appointment|3|hm
+disclosure|5|ab
+privilege|4|ab
+pergola|5|bd
+employee benefits|4|pc
+supervision|4|ab
+book launch|4|pc
+dehumidifier|5|hm
+contract terms|4|pc
+memory card|3|pc
+checked baggage|4|tr
+coffee urn|5|fd
+tactic|5|ab
+kiosk|4|ps
+registration fee|4|ps
+cobblestone|5|tr
+sandwich board|5|ps
+bike lock|3|tr
+online form|3|pc
+lost luggage|3|tr
+breach|5|ab
+remarkably|4|ad
+family business|4|ps
+monthly report|4|pc
+breakfast menu|3|fd
+addendum|5|pc
+withdrawal fee|4|ps
+counter space|4|hm
+air vent|4|bd

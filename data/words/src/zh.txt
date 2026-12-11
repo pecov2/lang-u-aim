@@ -7198,3 +7198,103 @@ makeup bag|化妆包|huàzhuāngbāo|她把口红放在化妆包里。|化妆包
 drinking water|饮用水|yǐnyòngshuǐ|去远足要带足饮用水。|饮用水
 willingly|乐意地|lèyì de|她乐意地帮邻居搬家。|乐意
 coherent|条理清楚的|tiáolǐ qīngchu de|她的报告清晰而有条理。|有条理
+bungalow|平房|píngfáng|我们在海边租了一间小平房。|平房
+serial number|序列号|xùlièhào|序列号在打印机的背面。|序列号
+alliance|联盟|liánméng|这两家航空公司结成了联盟。|联盟
+medical staff|医务人员|yīwù rényuán|医务人员工作了一整夜。|医务人员
+mechanical pencil|自动铅笔|zìdòng qiānbǐ|我总是用自动铅笔记笔记。|自动铅笔
+meticulous|一丝不苟的|yìsī bùgǒu de|她核对每个数字都一丝不苟。|一丝不苟
+intermediate|中级的|zhōngjí de|我在上中级西班牙语课。|中级
+layout|布局|bùjú|我们改变了办公室的布局。|布局
+consistently|始终|shǐzhōng|他始终准时到达。|始终
+fabric softener|衣物柔顺剂|yīwù róushùnjì|最后一次漂洗时加入衣物柔顺剂。|衣物柔顺剂
+lender|贷款方|dàikuǎnfāng|贷款方批准了我们的房贷。|贷款方
+thrift shop|二手店|èrshǒudiàn|这件夹克是在二手店买的。|二手店
+generator|发电机|fādiànjī|那家医院有一台备用发电机。|发电机
+manually|手动|shǒudòng|我们手动输入了数据。|手动
+medical bill|医疗账单|yīliáo zhàngdān|她的保险支付了医疗账单。|医疗账单
+handling fee|手续处理费|shǒuxù chǔlǐfèi|每个包裹都要收手续处理费。|手续处理费
+junk mail|垃圾邮件|lājī yóujiàn|我的信箱里塞满了垃圾邮件。|垃圾邮件
+watch strap|表带|biǎodài|那条表带是皮的。|表带
+sophisticated|先进的|xiānjìn de|那家工厂使用先进的机器。|先进
+local business|本地商家|běndì shāngjiā|请支持本地商家。|本地商家
+training room|培训室|péixùnshì|新员工在培训室集合。|培训室
+greeting card|贺卡|hèkǎ|她在我生日时给我寄了一张贺卡。|贺卡
+overwhelm|压垮|yākuǎ|工作量把他压垮了。|压垮
+exponential|指数级的|zhǐshùjí de|那家公司实现了指数级的增长。|指数级
+attendance policy|考勤制度|kǎoqín zhìdù|开始前请阅读考勤制度。|考勤制度
+distribution center|配送中心|pèisòng zhōngxīn|商品从我们的配送中心发出。|配送中心
+ensure|确保|quèbǎo|请确保所有的门都锁好了。|确保
+sugar packet|糖包|tángbāo|他往红茶里放了两包糖包。|糖包
+deliberately|故意|gùyì|他故意让门开着。|故意
+skillfully|熟练地|shúliàn de|厨师熟练地切好了鱼。|熟练
+postal scale|邮件秤|yóujiànchèng|把信封放在邮件秤上称一下。|邮件秤
+elevator button|电梯按钮|diàntī ànniǔ|按一下十楼的电梯按钮。|电梯按钮
+automatic door|自动门|zìdòngmén|我们走进去时自动门开了。|自动门
+legally|合法地|héfǎ de|要合法驾驶必须年满十八岁。|合法
+respectfully|恭敬地|gōngjìng de|学生们恭敬地鞠了一躬。|恭敬
+maintenance department|维修部|wéixiūbù|灯坏了请打电话给维修部。|维修部
+commemorate|纪念|jìniàn|这座雕像纪念城市的创建者。|纪念
+contact list|联系人列表|liánxìrén lièbiǎo|把她的号码加到联系人列表里。|联系人列表
+folding table|折叠桌|zhédiézhuō|我们在花园里摆了一张折叠桌。|折叠桌
+detect|检测|jiǎncè|这个报警器能很快检测到烟雾。|检测
+travel kit|旅行套装|lǚxíng tàozhuāng|旅行套装里有小牙刷和牙膏。|旅行套装
+bleach|漂白剂|piǎobáijì|不要把漂白剂和其他清洁剂混在一起。|漂白剂
+broadband|宽带|kuāndài|那家酒店每个房间都提供免费宽带。|宽带
+satisfaction|满意度|mǎnyìdù|客户满意度是我们的首要任务。|满意度
+back office|后勤部门|hòuqín bùmén|她在后勤部门负责工资核算。|后勤部门
+prestigious|名牌的|míngpái de|他毕业于一所名牌大学。|名牌
+conform|符合|fúhé|所有产品都必须符合安全标准。|符合
+token|代币|dàibì|用洗车机需要代币。|代币
+twin room|双床房|shuāngchuángfáng|我们订了两晚双床房。|双床房
+ballroom|宴会大厅|yànhuì dàtīng|颁奖晚宴在酒店宴会大厅举行。|宴会大厅
+door prize|抽奖奖品|chōujiǎng jiǎngpǐn|她在会议上抽中了抽奖奖品。|抽奖奖品
+escalate|上报|shàngbào|如果问题继续，就上报给经理。|上报
+data plan|流量套餐|liúliàng tàocān|我的流量套餐每月十个G。|流量套餐
+lumber|木材|mùcái|卡车运来了盖新房的木材。|木材
+first aid|急救|jíjiù|救护车来之前她给他做了急救。|急救
+shortlist|候选名单|hòuxuǎn míngdān|候选名单上有三名候选人。|候选名单
+transparency|透明度|tòumíngdù|公众希望政府提高透明度。|透明度
+comparable|相当的|xiāngdāng de|这两家酒店的价格相当。|相当
+community event|社区活动|shèqū huódòng|图书馆每个月都举办社区活动。|社区活动
+wear out|磨破|mópò|我的鞋穿了一年就磨破了。|磨破
+desk organizer|桌面收纳盒|zhuōmiàn shōunàhé|把笔放在桌面收纳盒里。|桌面收纳盒
+machine operator|机器操作员|jīqì cāozuòyuán|机器操作员检查了控制面板。|机器操作员
+keyboard tray|键盘托|jiànpántuō|把桌子下面的键盘托拉出来。|键盘托
+radio show|电台节目|diàntái jiémù|她主持一档早间电台节目。|电台节目
+monitor stand|显示器支架|xiǎnshìqì zhījià|显示器支架能把屏幕升到与眼睛平齐。|显示器支架
+information session|说明会|shuōmínghuì|那家公司在为学生举办说明会。|说明会
+handlebar|车把|chēbǎ|用双手握住车把。|车把
+filing system|文件归档系统|wénjiàn guīdàng xìtǒng|新的文件归档系统让文件很容易找到。|文件归档系统
+bank account|银行账户|yínháng zhànghù|工资会打到你的银行账户里。|银行账户
+squeegee|刮水器|guāshuǐqì|清洁工用刮水器擦了玻璃。|刮水器
+advance notice|提前通知|tíqián tōngzhī|请提前两周通知我们。|提前两周通知
+dental appointment|牙医预约|yáyī yùyuē|我三点有牙医预约。|牙医预约
+disclosure|信息公开|xìnxī gōngkāi|法律要求所有费用信息公开。|信息公开
+privilege|特权|tèquán|能和您一起工作是一种特权。|特权
+pergola|葡萄架|pútaojià|花园的葡萄架上长满了葡萄。|葡萄架
+employee benefits|员工福利|yuángōng fúlì|那家公司提供很好的员工福利。|员工福利
+supervision|看护|kānhù|孩子们必须在大人的看护下游泳。|看护
+book launch|新书发布会|xīnshū fābùhuì|作者在新书发布会上签名售书。|新书发布会
+dehumidifier|除湿机|chúshījī|我们在地下室开着除湿机。|除湿机
+contract terms|合同条款|hétong tiáokuǎn|签字前请仔细阅读合同条款。|合同条款
+memory card|存储卡|cúnchǔkǎ|相机的存储卡满了。|存储卡
+checked baggage|托运行李|tuōyùn xíngli|每位乘客可以有一件托运行李。|托运行李
+coffee urn|大容量咖啡桶|dà róngliàng kāfēitǒng|会议开始前把大容量咖啡桶装满。|大容量咖啡桶
+tactic|战术|zhànshù|降价是一种聪明的销售战术。|战术
+kiosk|自助终端|zìzhù zhōngduān|可以在自助终端打印票。|自助终端
+registration fee|注册费|zhùcèfèi|研讨会的注册费是五十美元。|注册费
+cobblestone|鹅卵石路面|éluǎnshí lùmiàn|那条老街铺着鹅卵石路面。|鹅卵石路面
+sandwich board|立式广告牌|lìshì guǎnggàopái|咖啡馆在人行道上摆了一块立式广告牌。|立式广告牌
+bike lock|自行车锁|zìxíngchē suǒ|别忘了锁上自行车锁。|自行车锁
+online form|在线表格|zàixiàn biǎogé|申请请填写在线表格。|在线表格
+lost luggage|遗失行李|yíshī xíngli|遗失行李请到航空公司柜台登记。|遗失行李
+breach|违规|wéiguī|把密码告诉别人属于违规。|违规
+remarkably|出奇地|chūqí de|新手机出奇地薄。|出奇
+family business|家族企业|jiāzú qǐyè|那家面包店是家族企业。|家族企业
+monthly report|月度报告|yuèdù bàogào|请在周五前提交月度报告。|月度报告
+breakfast menu|早餐菜单|zǎocān càidān|松饼在早餐菜单上。|早餐菜单
+addendum|补充条款|bǔchōng tiáokuǎn|合同附上了补充条款。|补充条款
+withdrawal fee|取款手续费|qǔkuǎn shǒuxùfèi|那台ATM收两美元的取款手续费。|取款手续费
+counter space|台面空间|táimiàn kōngjiān|这个厨房的台面空间很大。|台面空间
+air vent|出风口|chūfēngkǒu|出风口在吹冷风。|出风口

@@ -7198,3 +7198,103 @@ makeup bag|화장품 파우치|hwajangpum pauchi|그녀는 립스틱을 화장�
 drinking water|식수|siksu|하이킹에 식수를 충분히 가져가.|식수를
 willingly|기꺼이|gikkeoi|그녀는 기꺼이 이웃의 이사를 도왔어.|기꺼이
 coherent|일관성 있는|ilgwanseong inneun|그녀의 보고서는 명확하고 일관성이 있었어.|일관성이
+bungalow|방갈로|banggallo|우리는 해변 근처의 작은 방갈로를 빌렸어.|방갈로를
+serial number|일련번호|illyeonbeonho|일련번호는 프린터 뒷면에 있어.|일련번호는
+alliance|동맹|dongmaeng|두 항공사가 동맹을 맺었어.|동맹을
+medical staff|의료진|uiryojin|의료진은 밤새 일했어.|의료진은
+mechanical pencil|샤프|syapeu|나는 항상 샤프로 메모를 해.|샤프로
+meticulous|꼼꼼한|kkomkkomhan|그녀는 모든 숫자를 꼼꼼하게 확인해.|꼼꼼하게
+intermediate|중급의|junggeubui|나는 중급 스페인어 수업을 듣고 있어.|중급
+layout|배치|baechi|우리는 사무실 배치를 바꿨어.|배치를
+consistently|한결같이|hangyeolgachi|그는 한결같이 제시간에 와.|한결같이
+fabric softener|섬유 유연제|seomyu yuyeonje|마지막 헹굼 때 섬유 유연제를 넣어.|섬유 유연제를
+lender|대출 기관|daechul gigwan|대출 기관이 우리 주택 대출을 승인했어.|대출 기관이
+thrift shop|중고품 가게|jung-gopum gage|이 재킷은 중고품 가게에서 샀어.|중고품 가게에서
+generator|발전기|baljeongi|그 병원에는 예비 발전기가 있어.|발전기가
+manually|수동으로|sudong-euro|우리는 데이터를 수동으로 입력했어.|수동으로
+medical bill|병원비|byeongwonbi|그녀의 보험으로 병원비가 지불됐어.|병원비가
+handling fee|취급 수수료|chwigeup susuryo|소포 한 개마다 취급 수수료가 붙어.|취급 수수료가
+junk mail|광고 우편물|gwanggo upyeonmul|우편함이 광고 우편물로 가득해.|광고 우편물로
+watch strap|시곗줄|sigyetjul|그 시곗줄은 가죽으로 되어 있어.|시곗줄은
+sophisticated|최첨단의|choecheomdanui|그 공장은 최첨단 기계를 사용해.|최첨단
+local business|지역 가게|jiyeok gage|지역 가게들을 응원해 주세요.|지역 가게들을
+training room|연수실|yeonsusil|신입 사원은 연수실에 모여.|연수실에
+greeting card|축하 카드|chukha kadeu|그녀가 내 생일에 축하 카드를 보내 줬어.|축하 카드를
+overwhelm|압도하다|apdohada|일의 양에 그는 압도당했어.|압도당했어
+exponential|기하급수적인|gihageupsujeogin|그 회사는 기하급수적인 성장을 이뤘어.|기하급수적인
+attendance policy|근태 규정|geuntae gyujeong|시작하기 전에 근태 규정을 읽어 주세요.|근태 규정을
+distribution center|물류 센터|mullyu senteo|상품은 우리 물류 센터에서 발송돼.|물류 센터에서
+ensure|반드시 ~하게 하다|bandeusi hage hada|모든 문이 반드시 잠기게 해 주세요.|반드시
+sugar packet|스틱 설탕|seutik seoltang|그는 홍차에 스틱 설탕을 두 개 넣었어.|스틱 설탕을
+deliberately|일부러|ilbureo|그는 일부러 문을 열어 두었어.|일부러
+skillfully|능숙하게|neungsukhage|셰프가 능숙하게 생선을 손질했어.|능숙하게
+postal scale|우편 저울|upyeon jeoul|봉투를 우편 저울에 달아 봐.|우편 저울에
+elevator button|엘리베이터 버튼|ellibeiteo beoteun|10층 엘리베이터 버튼을 눌러.|엘리베이터 버튼을
+automatic door|자동문|jadongmun|우리가 들어가자 자동문이 열렸어.|자동문이
+legally|합법적으로|hapbeopjeogeuro|합법적으로 운전하려면 18세 이상이어야 해.|합법적으로
+respectfully|정중하게|jeongjunghage|학생들이 정중하게 인사했어.|정중하게
+maintenance department|시설 관리부|siseol gwallibu|고장 난 조명은 시설 관리부에 전화해.|시설 관리부에
+commemorate|기념하다|ginyeomhada|그 동상은 도시의 창립자를 기념해.|기념해
+contact list|연락처 목록|yeollakcheo mongnok|그녀의 번호를 연락처 목록에 추가해.|연락처 목록에
+folding table|접이식 테이블|jeobisik teibeul|우리는 정원에 접이식 테이블을 펼쳤어.|접이식 테이블을
+detect|감지하다|gamjihada|그 경보기는 연기를 빨리 감지해.|감지해
+travel kit|여행용 세트|yeohaengyong seteu|여행용 세트에는 작은 칫솔과 치약이 들어 있어.|여행용 세트에는
+bleach|표백제|pyobaekje|표백제를 다른 세제와 섞지 마.|표백제를
+broadband|초고속 인터넷|chogosok inteonet|그 호텔은 모든 객실에서 무료 초고속 인터넷을 제공해.|초고속 인터넷을
+satisfaction|만족|manjok|고객 만족이 우리의 최우선 과제야.|만족이
+back office|백오피스|baegopiseu|그녀는 백오피스에서 급여 계산을 맡고 있어.|백오피스에서
+prestigious|명문의|myeongmunui|그는 명문 대학을 졸업했어.|명문
+conform|부합하다|buhaphada|모든 제품은 안전 기준에 부합해야 해.|부합해야
+token|토큰|tokeun|세차기를 쓰려면 토큰이 필요해.|토큰이
+twin room|트윈룸|teuwinrum|우리는 트윈룸을 2박 예약했어.|트윈룸을
+ballroom|무도회장|mudohoejang|시상식 만찬은 호텔 무도회장에서 열려.|무도회장에서
+door prize|경품|gyeongpum|그녀는 학회에서 경품에 당첨됐어.|경품에
+escalate|상부에 보고하다|sangbue bogohada|문제가 계속되면 매니저에게 상부 보고해.|상부 보고해
+data plan|데이터 요금제|deiteo yogeumje|내 데이터 요금제는 한 달에 10기가야.|데이터 요금제는
+lumber|목재|mokjae|트럭이 새 집을 지을 목재를 배달했어.|목재를
+first aid|응급 처치|eunggeup cheochi|구급차가 올 때까지 그녀가 응급 처치를 했어.|응급 처치를
+shortlist|최종 후보 명단|choejong hubo myeongdan|최종 후보 명단에 후보 세 명이 올라 있어.|최종 후보 명단에
+transparency|투명성|tumyeongseong|국민은 정부에 더 많은 투명성을 원해.|투명성을
+comparable|비슷한 수준의|biseutan sujunui|그 두 호텔은 요금이 비슷한 수준이야.|비슷한 수준이야
+community event|지역 행사|jiyeok haengsa|도서관에서는 매달 지역 행사를 열어.|지역 행사를
+wear out|닳다|dalta|내 신발은 1년 만에 닳았어.|닳았어
+desk organizer|책상 정리함|chaeksang jeongniham|펜은 책상 정리함에 넣어 둬.|책상 정리함에
+machine operator|기계 조작원|gigye jojagwon|기계 조작원이 조작판을 점검했어.|기계 조작원이
+keyboard tray|키보드 받침대|kibodeu batchimdae|책상 아래 키보드 받침대를 빼 봐.|키보드 받침대를
+radio show|라디오 프로그램|radio peurogeuraem|그녀는 아침 라디오 프로그램을 진행해.|라디오 프로그램을
+monitor stand|모니터 받침대|moniteo batchimdae|모니터 받침대로 화면을 눈높이까지 올릴 수 있어.|모니터 받침대로
+information session|설명회|seolmyeonghoe|그 회사는 학생 대상 설명회를 열고 있어.|설명회를
+handlebar|핸들|haendeul|두 손으로 핸들을 잡아.|핸들을
+filing system|서류 정리 체계|seoryu jeongni chegye|새 서류 정리 체계 덕분에 서류를 찾기 쉬워졌어.|서류 정리 체계
+bank account|은행 계좌|eunhaeng gyejwa|월급은 당신의 은행 계좌로 입금돼요.|은행 계좌로
+squeegee|스퀴지|seukwiji|청소부가 스퀴지로 유리를 닦았어.|스퀴지로
+advance notice|사전 통지|sajeon tongji|2주 전에 사전 통지를 부탁드립니다.|사전 통지를
+dental appointment|치과 예약|chigwa yeyak|3시에 치과 예약이 있어.|치과 예약이
+disclosure|공개|gonggae|법은 모든 수수료의 공개를 요구해.|공개를
+privilege|특권|teukgwon|당신과 함께 일하는 건 특권이에요.|특권이에요
+pergola|퍼걸러|peogeolleo|정원의 퍼걸러 위로 포도가 자라.|퍼걸러
+employee benefits|직원 복지|jigwon bokji|그 회사는 직원 복지가 좋아.|직원 복지가
+supervision|감독|gamdok|아이들은 어른의 감독 아래 수영해야 해.|감독
+book launch|출간 기념회|chulgan ginyeomhoe|저자는 출간 기념회에서 책에 사인했어.|출간 기념회에서
+dehumidifier|제습기|jeseupgi|지하실에서는 제습기를 돌려.|제습기를
+contract terms|계약 조건|gyeyak jogeon|서명하기 전에 계약 조건을 꼼꼼히 읽어.|계약 조건을
+memory card|메모리 카드|memori kadeu|카메라의 메모리 카드가 꽉 찼어.|메모리 카드가
+checked baggage|위탁 수하물|witak suhamul|승객 1인당 위탁 수하물은 1개까지 가능해.|위탁 수하물은
+coffee urn|대용량 커피 디스펜서|daeyongnyang keopi diseupenseo|회의 시작 전에 대용량 커피 디스펜서를 채워 둬.|대용량 커피 디스펜서를
+tactic|전술|jeonsul|가격 인하는 영리한 판매 전술이었어.|전술이었어
+kiosk|키오스크|kioseukeu|티켓은 키오스크에서 출력할 수 있어.|키오스크에서
+registration fee|등록비|deungnokbi|세미나 등록비는 50달러야.|등록비는
+cobblestone|자갈 포장돌|jagal pojangdol|그 오래된 거리는 자갈 포장돌로 포장되어 있어.|자갈 포장돌로
+sandwich board|입간판|ipganpan|카페가 인도에 입간판을 내놓았어.|입간판을
+bike lock|자전거 자물쇠|jajeongeo jamulsoe|자전거 자물쇠 채우는 거 잊지 마.|자전거 자물쇠
+online form|온라인 양식|ollain yangsik|지원하려면 온라인 양식을 작성하세요.|온라인 양식을
+lost luggage|분실 수하물|bunsil suhamul|분실 수하물은 항공사 카운터에 신고해.|분실 수하물은
+breach|위반|wiban|비밀번호를 알려 주는 것은 사내 규정 위반이야.|위반이야
+remarkably|놀라울 정도로|nollaul jeongdoro|새 휴대폰은 놀라울 정도로 얇아.|놀라울 정도로
+family business|가족 경영|gajok gyeongyeong|그 빵집은 가족 경영이야.|가족 경영이야
+monthly report|월간 보고서|wolgan bogoseo|금요일까지 월간 보고서를 제출해.|월간 보고서를
+breakfast menu|아침 메뉴|achim menyu|팬케이크는 아침 메뉴에 있어.|아침 메뉴에
+addendum|부속 조항|busok johang|계약서에 부속 조항이 첨부됐어.|부속 조항이
+withdrawal fee|출금 수수료|chulgeum susuryo|그 ATM은 2달러의 출금 수수료가 붙어.|출금 수수료가
+counter space|조리대 공간|joridae gonggan|이 부엌은 조리대 공간이 넓어.|조리대 공간이
+air vent|통풍구|tongpunggu|통풍구에서 찬 바람이 나오고 있어.|통풍구에서
