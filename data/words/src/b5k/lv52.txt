@@ -1,0 +1,100 @@
+cargo|3|tr
+photocopier|3|hm
+lease|3|ab
+procure|5|vb
+specify|4|vb
+reserve|3|vb
+builder|3|pp
+toner|4|hm
+rating|3|ab
+honor|3|ab
+acclaim|5|ab
+postage|3|hm
+expense|3|ab
+bonus|3|pp
+operate|3|vb
+proceed|4|vb
+refund|3|ab
+merger|5|ab
+dispute|4|ab
+exhibit|3|ab
+loading dock|4|pc
+broker|5|pp
+execute|4|vb
+letterhead|5|hm
+modify|3|vb
+caterer|5|pp
+conveyor|5|hm
+forum|4|ab
+cubicle|5|pc
+demand|3|ab
+timesheet|5|pp
+verify|3|vb
+comply|5|vb
+break room|3|pc
+lodging|4|pc
+voucher|3|hm
+valid|3|ad
+workstation|4|hm
+sales clerk|3|pp
+conference room|3|pc
+janitor|4|pp
+tracking number|4|ab
+logo|3|ab
+secure|4|vb
+grocery|3|fd
+shredder|4|hm
+due date|3|tm
+quota|5|ab
+floor plan|4|hm
+backup|3|ab
+pallet|5|hm
+utility|4|hm
+closure|4|ab
+notable|5|ad
+fire drill|3|sc
+revise|4|vb
+clause|5|ab
+grant|4|ab
+pension|4|pp
+resume|3|pp
+advisor|4|pp
+headset|3|hm
+shuttle|3|tr
+time clock|4|hm
+overdue|4|ad
+layoff|5|ab
+utilize|5|vb
+petty cash|5|ab
+pursue|4|vb
+lanyard|5|cl
+sector|4|ab
+intern|3|pp
+seminar|3|sc
+showroom|4|pc
+inflation|5|ab
+milestone|4|ab
+associate|4|pp
+exclusive|4|ad
+boarding|3|tr
+committee|3|ab
+extensive|4|ad
+blueprint|4|hm
+prominent|5|ad
+help desk|4|pc
+thorough|4|ad
+awning|5|pc
+donation|3|ab
+premiere|4|ab
+competent|4|ad
+initiate|5|vb
+disclose|5|vb
+mailroom|5|pc
+consumer|3|pp
+appliance|3|hm
+component|3|hm
+prototype|4|hm
+broadcast|4|vb
+training|3|sc
+deduction|5|ab
+landmark|3|pc

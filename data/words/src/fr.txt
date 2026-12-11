@@ -5098,3 +5098,103 @@ inquiry|la demande de renseignements|/də.mɑ̃d də ʁɑ̃.sɛɲ.mɑ̃/|Nous av
 fixture|l'appareil fixe|/a.pa.ʁɛj fiks/|Le nouvel appareil fixe d'éclairage est dans le couloir.|appareil fixe
 undergo|subir|/sy.biʁ/|Le bâtiment va subir des réparations la semaine prochaine.|subir
 sustain|maintenir|/mɛ̃t.niʁ/|Nous voulons maintenir cette croissance.|maintenir
+cargo|la cargaison|/kaʁ.ɡɛ.zɔ̃/|Le navire a déchargé sa cargaison au port.|cargaison
+photocopier|la photocopieuse|/fɔ.to.kɔ.pjøz/|La photocopieuse n'a plus de papier.|photocopieuse
+lease|le bail|/baj/|Nous avons signé un bail de deux ans pour le bureau.|bail
+procure|se procurer|/sə pʁɔ.ky.ʁe/|Nous devons nous procurer plus d'ordinateurs pour les nouveaux.|procurer
+specify|préciser|/pʁe.si.ze/|Merci de préciser la taille souhaitée.|préciser
+reserve|réserver|/ʁe.zɛʁ.ve/|Je voudrais réserver une table pour quatre.|réserver
+builder|l'entrepreneur en bâtiment|/ɑ̃.tʁə.pʁə.nœʁ ɑ̃ bɑ.ti.mɑ̃/|L'entrepreneur en bâtiment a fini la maison en six mois.|entrepreneur en bâtiment
+toner|le toner|/tɔ.nɛʁ/|L'imprimante a besoin de toner neuf.|toner
+rating|le classement|/klas.mɑ̃/|L'hôtel a un classement de cinq étoiles.|classement
+honor|l'honneur|/ɔ.nœʁ/|C'est un honneur de recevoir ce prix.|honneur
+acclaim|les éloges|/le.z‿e.lɔʒ/|Son nouveau film a reçu de nombreux éloges.|éloges
+postage|l'affranchissement|/a.fʁɑ̃.ʃis.mɑ̃/|Combien coûte l'affranchissement de cette lettre ?|affranchissement
+expense|la dépense|/de.pɑ̃s/|Gardez les reçus de chaque dépense de voyage.|dépense
+bonus|la prime|/pʁim/|Tout le monde a reçu une prime en fin d'année.|prime
+operate|faire fonctionner|/fɛʁ fɔ̃k.sjɔ.ne/|Seul le personnel formé peut faire fonctionner cette machine.|faire fonctionner
+proceed|se rendre|/sə ʁɑ̃dʁ/|Veuillez vous rendre à la porte cinq.|rendre
+refund|le remboursement|/ʁɑ̃.buʁs.mɑ̃/|J'ai demandé le remboursement du grille-pain cassé.|remboursement
+merger|la fusion|/fy.zjɔ̃/|La fusion a créé la plus grande banque du pays.|fusion
+dispute|le litige|/li.tiʒ/|Les deux entreprises ont réglé leur litige.|litige
+exhibit|l'objet exposé|/ɔb.ʒɛ ɛk.spo.ze/|Ne touchez pas les objets exposés.|objets exposés
+loading dock|le quai de chargement|/ke də ʃaʁʒ.mɑ̃/|Le camion a reculé jusqu'au quai de chargement.|quai de chargement
+broker|le courtier|/kuʁ.tje/|Un courtier nous a aidés à acheter l'immeuble.|courtier
+execute|exécuter|/ɛɡ.ze.ky.te/|L'équipe va exécuter le plan la semaine prochaine.|exécuter
+letterhead|le papier à en-tête|/pa.pje a ɑ̃.tɛt/|Imprime la lettre sur du papier à en-tête.|papier à en-tête
+modify|modifier|/mɔ.di.fje/|Nous avons dû modifier le design.|modifier
+caterer|le traiteur|/tʁɛ.tœʁ/|Le traiteur a apporté à manger pour 100 invités.|traiteur
+conveyor|le tapis roulant|/ta.pi ʁu.lɑ̃/|Les cartons avançaient sur le tapis roulant.|tapis roulant
+forum|le forum|/fɔ.ʁɔm/|La ville a organisé un forum sur le nouveau parc.|forum
+cubicle|le box de bureau|/bɔks də by.ʁo/|Mon bureau est dans un petit box de bureau.|box de bureau
+demand|la demande|/də.mɑ̃d/|Il y a une forte demande de voitures électriques.|demande
+timesheet|la feuille de temps|/fœj də tɑ̃/|Remplis ta feuille de temps chaque vendredi.|feuille de temps
+verify|authentifier|/o.tɑ̃.ti.fje/|Veuillez authentifier votre adresse e-mail.|authentifier
+comply|se conformer|/sə kɔ̃.fɔʁ.me/|Tout le personnel doit se conformer aux règles de sécurité.|conformer
+break room|la salle de pause|/sal də poz/|Nous avons déjeuné dans la salle de pause.|salle de pause
+lodging|l'hébergement|/e.bɛʁ.ʒə.mɑ̃/|Le prix comprend les repas et l'hébergement.|hébergement
+voucher|le bon d'achat|/bɔ̃ da.ʃa/|Ce bon d'achat donne droit à un café gratuit.|bon d'achat
+valid|valable|/va.labl/|Le billet est valable un mois.|valable
+workstation|le poste de travail|/pɔst də tʁa.vaj/|Chaque employé a un poste de travail avec deux écrans.|poste de travail
+sales clerk|le vendeur|/vɑ̃.dœʁ/|Un vendeur m'a aidé à trouver ma taille.|vendeur
+conference room|la salle de réunion|/sal də ʁe.y.njɔ̃/|La réunion a lieu dans la salle de réunion B.|salle de réunion
+janitor|le concierge d'immeuble|/kɔ̃.sjɛʁʒ di.mœbl/|Le concierge d'immeuble nettoie les sols chaque soir.|concierge d'immeuble
+tracking number|le numéro de suivi|/ny.me.ʁo də sɥi.vi/|Entrez le numéro de suivi pour retrouver votre colis.|numéro de suivi
+logo|le logo|/lo.ɡo/|Le logo de l'entreprise est un oiseau bleu.|logo
+secure|décrocher|/de.kʁɔ.ʃe/|Nous avons beaucoup travaillé pour décrocher le contrat.|décrocher
+grocery|les provisions|/pʁɔ.vi.zjɔ̃/|J'achète mes provisions le samedi.|provisions
+shredder|le déchiqueteur|/de.ʃik.tœʁ/|Mets les vieux documents dans le déchiqueteur.|déchiqueteur
+due date|la date d'échéance|/dat de.ʃe.ɑ̃s/|La date d'échéance de cette facture est le 10 mai.|date d'échéance
+quota|le quota|/kɔ.ta/|Il a atteint son quota de ventes en début de mois.|quota
+floor plan|le plan d'étage|/plɑ̃ de.taʒ/|Le plan d'étage montre trois chambres.|plan d'étage
+backup|la sauvegarde|/sov.ɡaʁd/|Fais toujours une sauvegarde de tes fichiers.|sauvegarde
+pallet|la palette de manutention|/pa.lɛt də ma.ny.tɑ̃.sjɔ̃/|Le chariot a soulevé une palette de manutention.|palette de manutention
+utility|les charges|/ʃaʁʒ/|Le loyer comprend l'eau et les autres charges.|charges
+closure|la fermeture|/fɛʁ.mə.tyʁ/|La fermeture de la route durera deux jours.|fermeture
+notable|notable|/nɔ.tabl/|Il y a eu une hausse notable des ventes.|notable
+fire drill|l'exercice d'évacuation|/ɛɡ.zɛʁ.sis de.va.kɥa.sjɔ̃/|Il y a eu un exercice d'évacuation ce matin.|exercice d'évacuation
+revise|remanier|/ʁə.ma.nje/|Nous devons remanier le planning.|remanier
+clause|la clause|/kloz/|Lis chaque clause avant de signer.|clause
+grant|la subvention|/syb.vɑ̃.sjɔ̃/|L'école a reçu une subvention pour de nouveaux ordinateurs.|subvention
+pension|la retraite|/ʁə.tʁɛt/|Mon grand-père vit de sa retraite.|retraite
+resume|le CV|/se.ve/|Merci d'envoyer votre CV par e-mail.|CV
+advisor|le conseiller financier|/kɔ̃.se.je fi.nɑ̃.sje/|La banque a un conseiller financier.|conseiller financier
+headset|le casque-micro|/kask.mi.kʁo/|L'opératrice portait un casque-micro.|casque-micro
+shuttle|la navette|/na.vɛt/|Une navette gratuite va à l'aéroport.|navette
+time clock|la pointeuse|/pwɛ̃.tøz/|Passe à la pointeuse en arrivant.|pointeuse
+overdue|échu|/e.ʃy/|Ce livre de bibliothèque est échu.|échu
+layoff|le licenciement|/li.sɑ̃s.mɑ̃/|L'usine a annoncé le licenciement de 50 ouvriers.|licenciement
+utilize|exploiter|/ɛk.splwa.te/|Nous exploitons des panneaux solaires pour économiser l'énergie.|exploitons
+petty cash|la petite caisse|/pə.tit kɛs/|Nous avons payé les timbres avec la petite caisse.|petite caisse
+pursue|se lancer dans|/sə lɑ̃.se dɑ̃/|Elle est partie pour se lancer dans une carrière musicale.|lancer dans
+lanyard|le cordon porte-badge|/kɔʁ.dɔ̃ pɔʁt.badʒ/|Il porte son badge sur un cordon porte-badge.|cordon porte-badge
+sector|le secteur|/sɛk.tœʁ/|Elle travaille dans le secteur de l'énergie.|secteur
+intern|le stagiaire|/sta.ʒjɛʁ/|Le stagiaire nous a aidés pour l'enquête.|stagiaire
+seminar|le séminaire|/se.mi.nɛʁ/|J'ai assisté à un séminaire de marketing.|séminaire
+showroom|la salle d'exposition|/sal dɛk.spo.zi.sjɔ̃/|Nous avons regardé des voitures dans la salle d'exposition.|salle d'exposition
+inflation|l'inflation|/ɛ̃.fla.sjɔ̃/|L'inflation a rendu la nourriture plus chère.|inflation
+milestone|l'étape marquante|/e.tap maʁ.kɑ̃t/|Notre 100e magasin a été une étape marquante.|étape marquante
+associate|l'associé|/a.sɔ.sje/|Elle m'a présenté son associé.|associé
+exclusive|exclusif|/ɛk.sky.zif/|Les membres ont des réductions exclusives.|exclusives
+boarding|l'embarquement|/ɑ̃.baʁ.kə.mɑ̃/|L'embarquement commence à 10 h 30.|embarquement
+committee|le comité|/kɔ.mi.te/|Le comité va voter sur le projet.|comité
+extensive|étendu|/e.tɑ̃.dy/|La tempête a causé des dégâts étendus.|étendus
+blueprint|le plan d'architecte|/plɑ̃ daʁ.ʃi.tɛkt/|L'architecte nous a montré le plan d'architecte.|plan d'architecte
+prominent|éminent|/e.mi.nɑ̃/|Un éminent médecin a donné la conférence.|éminent
+help desk|le service d'assistance|/sɛʁ.vis da.sis.tɑ̃s/|Appelle le service d'assistance si ton ordinateur tombe en panne.|service d'assistance
+thorough|minutieux|/mi.ny.sjø/|Le mécanicien a fait une vérification minutieuse.|minutieuse
+awning|l'auvent|/o.vɑ̃/|Nous nous sommes assis sous l'auvent du café.|auvent
+donation|le don|/dɔ̃/|Ils ont fait un don à l'hôpital.|don
+premiere|la première|/pʁə.mjɛʁ/|Beaucoup de stars sont venues à la première du film.|première
+competent|compétent|/kɔ̃.pe.tɑ̃/|Nous avons besoin d'un traducteur compétent.|compétent
+initiate|mettre en place|/mɛtʁ ɑ̃ plas/|La ville va mettre en place un programme de recyclage.|mettre en place
+disclose|divulguer|/di.vyl.ɡe/|L'entreprise n'a pas divulgué le prix.|divulgué
+mailroom|le service courrier|/sɛʁ.vis ku.ʁje/|Les lettres sont triées au service courrier.|service courrier
+consumer|le consommateur|/kɔ̃.sɔ.ma.tœʁ/|Les consommateurs veulent des prix plus bas.|consommateurs
+appliance|l'appareil électroménager|/a.pa.ʁɛj e.lɛk.tʁo.me.na.ʒe/|Le magasin vend des appareils électroménagers.|appareils électroménagers
+component|le composant|/kɔ̃.po.zɑ̃/|Cette machine compte plus de 500 composants.|composants
+prototype|le prototype|/pʁɔ.tɔ.tip/|Les ingénieurs ont testé le prototype.|prototype
+broadcast|diffuser|/di.fy.ze/|La chaîne va diffuser le match en direct.|diffuser
+training|la formation|/fɔʁ.ma.sjɔ̃/|Les nouveaux reçoivent deux semaines de formation.|formation
+deduction|la retenue|/ʁə.tə.ny/|Les impôts sont une retenue sur le salaire.|retenue
+landmark|le site emblématique|/sit ɑ̃.ble.ma.tik/|La tour est un site emblématique célèbre.|site emblématique

@@ -5098,3 +5098,103 @@ inquiry|die Anfrage|/ˈanˌfʁaːɡə/|Wir haben eine Anfrage zu unseren Preisen
 fixture|die Leuchte|/ˈlɔɪ̯çtə/|Die neue Leuchte ist im Flur.|Leuchte
 undergo|unterzogen werden|/ʊntɐˈt͡soːɡn̩ ˈveːɐ̯dn̩/|Das Gebäude wird nächste Woche einer Reparatur unterzogen.|unterzogen
 sustain|aufrechterhalten|/ˈaʊ̯fʁɛçtʔɛɐ̯ˌhaltn̩/|Wir wollen dieses Wachstum aufrechterhalten.|aufrechterhalten
+cargo|die Ladung|/ˈlaːdʊŋ/|Das Schiff löschte seine Ladung im Hafen.|Ladung
+photocopier|der Kopierer|/koˈpiːʁɐ/|Der Kopierer hat kein Papier mehr.|Kopierer
+lease|der Mietvertrag|/ˈmiːtfɛɐ̯ˌtʁaːk/|Wir unterschrieben einen Mietvertrag über zwei Jahre für das Büro.|Mietvertrag
+procure|beschaffen|/bəˈʃafn̩/|Wir müssen mehr Laptops für neue Mitarbeiter beschaffen.|beschaffen
+specify|spezifizieren|/ʃpet͡sifiˈt͡siːʁən/|Bitte spezifizieren Sie die gewünschte Größe.|spezifizieren
+reserve|reservieren|/ʁezɛʁˈviːʁən/|Ich möchte einen Tisch für vier reservieren.|reservieren
+builder|der Bauunternehmer|/ˈbaʊ̯ʔʊntɐˌneːmɐ/|Der Bauunternehmer stellte das Haus in sechs Monaten fertig.|Bauunternehmer
+toner|der Toner|/ˈtoːnɐ/|Der Drucker braucht neuen Toner.|Toner
+rating|die Bewertung|/bəˈveːɐ̯tʊŋ/|Das Hotel hat eine Fünf-Sterne-Bewertung.|Fünf-Sterne-Bewertung
+honor|die Ehre|/ˈeːʁə/|Es ist eine Ehre, diesen Preis zu bekommen.|Ehre
+acclaim|der Beifall der Kritik|/ˈbaɪ̯fal deːɐ̯ kʁiˈtiːk/|Ihr neuer Film erhielt großen Beifall der Kritik.|Beifall der Kritik
+postage|das Porto|/ˈpɔʁto/|Wie viel kostet das Porto für diesen Brief?|Porto
+expense|die Ausgabe|/ˈaʊ̯sˌɡaːbə/|Bewahre die Quittungen für jede Reiseausgabe auf.|Reiseausgabe
+bonus|die Prämie|/ˈpʁɛːmi̯ə/|Alle bekamen am Jahresende eine Prämie.|Prämie
+operate|bedienen|/bəˈdiːnən/|Nur geschultes Personal darf diese Maschine bedienen.|bedienen
+proceed|sich begeben|/zɪç bəˈɡeːbn̩/|Bitte begeben Sie sich zu Gate fünf.|begeben
+refund|die Rückerstattung|/ˈʁʏkʔɛɐ̯ˌʃtatʊŋ/|Ich bat um eine Rückerstattung für den kaputten Toaster.|Rückerstattung
+merger|die Fusion|/fuˈzi̯oːn/|Die Fusion schuf die größte Bank des Landes.|Fusion
+dispute|der Rechtsstreit|/ˈʁɛçt͡sˌʃtʁaɪ̯t/|Die beiden Firmen legten ihren Rechtsstreit bei.|Rechtsstreit
+exhibit|das Ausstellungsstück|/ˈaʊ̯sʃtɛlʊŋsˌʃtʏk/|Bitte berühren Sie die Ausstellungsstücke nicht.|Ausstellungsstücke
+loading dock|die Laderampe|/ˈlaːdəˌʁampə/|Der Lastwagen setzte an die Laderampe zurück.|Laderampe
+broker|der Makler|/ˈmaːklɐ/|Ein Makler half uns, das Gebäude zu kaufen.|Makler
+execute|umsetzen|/ˈʊmˌzɛt͡sn̩/|Das Team wird den Plan nächste Woche umsetzen.|umsetzen
+letterhead|das Briefpapier mit Firmenkopf|/ˈbʁiːfpaˌpiːɐ̯ mɪt ˈfɪʁmənˌkɔpf/|Druck den Brief auf Briefpapier mit Firmenkopf.|Briefpapier mit Firmenkopf
+modify|abändern|/ˈapˌʔɛndɐn/|Wir mussten das Design abändern.|abändern
+caterer|der Partyservice|/ˈpaːɐ̯tizœʁvɪs/|Der Partyservice brachte Essen für 100 Gäste.|Partyservice
+conveyor|das Förderband|/ˈfœʁdɐˌbant/|Die Kisten fuhren auf dem Förderband.|Förderband
+forum|das Forum|/ˈfoːʁʊm/|Die Stadt veranstaltete ein Forum zum neuen Park.|Forum
+cubicle|die Arbeitsnische|/ˈaʁbaɪ̯t͡sˌniːʃə/|Mein Schreibtisch steht in einer kleinen Arbeitsnische.|Arbeitsnische
+demand|die Nachfrage|/ˈnaːxˌfʁaːɡə/|Es gibt eine hohe Nachfrage nach E-Autos.|Nachfrage
+timesheet|der Stundenzettel|/ˈʃtʊndn̩ˌt͡sɛtl̩/|Füll jeden Freitag deinen Stundenzettel aus.|Stundenzettel
+verify|verifizieren|/veʁifiˈt͡siːʁən/|Bitte verifizieren Sie Ihre E-Mail-Adresse.|verifizieren
+comply|einhalten|/ˈaɪ̯nˌhaltn̩/|Alle Mitarbeiter müssen die Sicherheitsregeln einhalten.|einhalten
+break room|der Pausenraum|/ˈpaʊ̯zn̩ˌʁaʊ̯m/|Wir aßen im Pausenraum zu Mittag.|Pausenraum
+lodging|die Unterkunft|/ˈʊntɐˌkʊnft/|Der Preis umfasst Essen und Unterkunft.|Unterkunft
+voucher|der Bon|/bɔŋ/|Dieser Bon gilt für einen Gratiskaffee.|Bon
+valid|gültig|/ˈɡʏltɪç/|Die Fahrkarte ist einen Monat gültig.|gültig
+workstation|der Arbeitsplatz|/ˈaʁbaɪ̯t͡sˌplat͡s/|Jeder Mitarbeiter hat einen Arbeitsplatz mit zwei Bildschirmen.|Arbeitsplatz
+sales clerk|der Verkäufer|/fɛɐ̯ˈkɔɪ̯fɐ/|Ein Verkäufer half mir, meine Größe zu finden.|Verkäufer
+conference room|der Besprechungsraum|/bəˈʃpʁɛçʊŋsˌʁaʊ̯m/|Das Treffen ist im Besprechungsraum B.|Besprechungsraum
+janitor|der Hausmeister|/ˈhaʊ̯sˌmaɪ̯stɐ/|Der Hausmeister putzt jeden Abend die Böden.|Hausmeister
+tracking number|die Sendungsnummer|/ˈzɛndʊŋsˌnʊmɐ/|Gib die Sendungsnummer ein, um dein Paket zu finden.|Sendungsnummer
+logo|das Logo|/ˈloːɡo/|Das Logo der Firma ist ein blauer Vogel.|Logo
+secure|sichern|/ˈzɪçɐn/|Wir arbeiteten hart, um uns den Auftrag zu sichern.|sichern
+grocery|die Lebensmittel|/ˈleːbn̩sˌmɪtl̩/|Ich kaufe meine Lebensmittel am Samstag.|Lebensmittel
+shredder|der Aktenvernichter|/ˈaktn̩fɛɐ̯ˌnɪçtɐ/|Steck alte Unterlagen in den Aktenvernichter.|Aktenvernichter
+due date|das Fälligkeitsdatum|/ˈfɛlɪçkaɪ̯t͡sˌdaːtʊm/|Das Fälligkeitsdatum dieser Rechnung ist der 10. Mai.|Fälligkeitsdatum
+quota|das Verkaufsziel|/fɛɐ̯ˈkaʊ̯fsˌt͡siːl/|Er erreichte sein Verkaufsziel früh im Monat.|Verkaufsziel
+floor plan|der Grundriss|/ˈɡʁʊntˌʁɪs/|Der Grundriss zeigt drei Schlafzimmer.|Grundriss
+backup|die Sicherungskopie|/ˈzɪçəʁʊŋsˌkoːpiː/|Mach immer eine Sicherungskopie deiner Dateien.|Sicherungskopie
+pallet|die Transportpalette|/tʁansˈpɔʁtpaˌlɛtə/|Der Gabelstapler hob eine Transportpalette mit Kisten.|Transportpalette
+utility|die Nebenkosten|/ˈneːbn̩ˌkɔstn̩/|Die Miete enthält Wasser und andere Nebenkosten.|Nebenkosten
+closure|die Sperrung|/ˈʃpɛʁʊŋ/|Die Sperrung der Straße dauert zwei Tage.|Sperrung
+notable|bemerkenswert|/bəˈmɛʁkn̩sˌveːɐ̯t/|Es gab einen bemerkenswerten Anstieg der Verkäufe.|bemerkenswerten
+fire drill|die Feueralarmübung|/ˈfɔɪ̯ɐʔaˌlaʁmʔyːbʊŋ/|Heute Morgen gab es eine Feueralarmübung.|Feueralarmübung
+revise|überarbeiten|/yːbɐˈʔaʁbaɪ̯tn̩/|Wir müssen den Zeitplan überarbeiten.|überarbeiten
+clause|die Klausel|/ˈklaʊ̯zl̩/|Lies jede Klausel, bevor du unterschreibst.|Klausel
+grant|der Zuschuss|/ˈt͡suːˌʃʊs/|Die Schule bekam einen Zuschuss für neue Computer.|Zuschuss
+pension|die Rente|/ˈʁɛntə/|Mein Opa lebt von seiner Rente.|Rente
+resume|der Lebenslauf|/ˈleːbn̩sˌlaʊ̯f/|Bitte schicken Sie Ihren Lebenslauf per E-Mail.|Lebenslauf
+advisor|der Berater|/bəˈʁaːtɐ/|Die Bank hat einen Finanzberater.|Finanzberater
+headset|das Headset|/ˈhɛtsɛt/|Die Telefonistin trug ein Headset.|Headset
+shuttle|der Shuttlebus|/ˈʃatl̩ˌbʊs/|Ein kostenloser Shuttlebus fährt zum Flughafen.|Shuttlebus
+time clock|die Stechuhr|/ˈʃtɛçˌʔuːɐ̯/|Stempel bei Ankunft an der Stechuhr.|Stechuhr
+overdue|überfällig|/ˈyːbɐˌfɛlɪç/|Dieses Bibliotheksbuch ist überfällig.|überfällig
+layoff|die Entlassung|/ɛntˈlasʊŋ/|Die Fabrik kündigte die Entlassung von 50 Arbeitern an.|Entlassung
+utilize|einsetzen|/ˈaɪ̯nˌzɛt͡sn̩/|Wir setzen Solarmodule ein, um Energie zu sparen.|setzen
+petty cash|die Handkasse|/ˈhantˌkasə/|Wir bezahlten die Briefmarken aus der Handkasse.|Handkasse
+pursue|verfolgen|/fɛɐ̯ˈfɔlɡn̩/|Sie kündigte, um eine Musikkarriere zu verfolgen.|verfolgen
+lanyard|das Umhängeband|/ˈʊmhɛŋəˌbant/|Er trägt seinen Ausweis an einem Umhängeband.|Umhängeband
+sector|die Branche|/ˈbʁɑ̃ːʃə/|Sie arbeitet in der Energiebranche.|Energiebranche
+intern|der Praktikant|/pʁaktiˈkant/|Der Praktikant half uns bei der Umfrage.|Praktikant
+seminar|das Seminar|/zemiˈnaːɐ̯/|Ich besuchte ein Seminar über Marketing.|Seminar
+showroom|der Ausstellungsraum|/ˈaʊ̯sʃtɛlʊŋsˌʁaʊ̯m/|Wir sahen uns neue Autos im Ausstellungsraum an.|Ausstellungsraum
+inflation|die Inflation|/ɪnflaˈt͡si̯oːn/|Die Inflation machte Lebensmittel teurer.|Inflation
+milestone|der Meilenstein|/ˈmaɪ̯lənˌʃtaɪ̯n/|Unser hundertster Laden war ein großer Meilenstein.|Meilenstein
+associate|der Geschäftspartner|/ɡəˈʃɛft͡sˌpaʁtnɐ/|Sie stellte mir ihren Geschäftspartner vor.|Geschäftspartner
+exclusive|exklusiv|/ɛkskluˈziːf/|Mitglieder bekommen exklusive Rabatte.|exklusive
+boarding|das Boarding|/ˈbɔːɐ̯dɪŋ/|Das Boarding beginnt um 10:30 Uhr.|Boarding
+committee|der Ausschuss|/ˈaʊ̯sˌʃʊs/|Der Ausschuss wird über den Plan abstimmen.|Ausschuss
+extensive|umfangreich|/ˈʊmfaŋˌʁaɪ̯ç/|Der Sturm verursachte umfangreiche Schäden.|umfangreiche
+blueprint|der Bauplan|/ˈbaʊ̯ˌplaːn/|Der Architekt zeigte uns den Bauplan.|Bauplan
+prominent|prominent|/pʁomiˈnɛnt/|Ein prominenter Arzt hielt den Vortrag.|prominenter
+help desk|der Helpdesk|/ˈhɛlpdɛsk/|Ruf den Helpdesk an, wenn dein Computer kaputt ist.|Helpdesk
+thorough|eingehend|/ˈaɪ̯nˌɡeːənt/|Der Mechaniker prüfte das Auto eingehend.|eingehend
+awning|die Markise|/maʁˈkiːzə/|Wir saßen unter der Markise des Cafés.|Markise
+donation|die Spende|/ˈʃpɛndə/|Sie machten eine Spende an das Krankenhaus.|Spende
+premiere|die Premiere|/pʁəˈmi̯eːʁə/|Viele Stars kamen zur Premiere des Films.|Premiere
+competent|kompetent|/kɔmpeˈtɛnt/|Wir brauchen einen kompetenten Übersetzer.|kompetenten
+initiate|einleiten|/ˈaɪ̯nˌlaɪ̯tn̩/|Die Stadt wird ein Recyclingprogramm einleiten.|einleiten
+disclose|offenlegen|/ˈɔfn̩ˌleːɡn̩/|Die Firma legte den Preis nicht offen.|legte
+mailroom|die Poststelle|/ˈpɔstˌʃtɛlə/|Die Briefe werden in der Poststelle sortiert.|Poststelle
+consumer|der Verbraucher|/fɛɐ̯ˈbʁaʊ̯xɐ/|Die Verbraucher wollen niedrigere Preise.|Verbraucher
+appliance|das Haushaltsgerät|/ˈhaʊ̯shalt͡sɡəˌʁɛːt/|Der Laden verkauft Küchen-Haushaltsgeräte.|Küchen-Haushaltsgeräte
+component|das Bauteil|/ˈbaʊ̯ˌtaɪ̯l/|Diese Maschine hat über 500 Bauteile.|Bauteile
+prototype|der Prototyp|/pʁotoˈtyːp/|Die Ingenieure testeten den Prototyp.|Prototyp
+broadcast|übertragen|/yːbɐˈtʁaːɡn̩/|Der Sender wird das Spiel live übertragen.|übertragen
+training|die Schulung|/ˈʃuːlʊŋ/|Neue Mitarbeiter erhalten zwei Wochen Schulung.|Schulung
+deduction|der Abzug|/ˈapˌt͡suːk/|Steuern sind ein Abzug vom Lohn.|Abzug
+landmark|das Wahrzeichen|/ˈvaːɐ̯ˌt͡saɪ̯çn̩/|Der Turm ist ein berühmtes Wahrzeichen.|Wahrzeichen

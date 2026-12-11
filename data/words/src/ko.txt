@@ -5098,3 +5098,103 @@ inquiry|문의|munui|가격에 관한 문의를 받았어.|문의를
 fixture|붙박이 설비|butbagi seolbi|새 조명 설비는 복도에 있어.|조명 설비는
 undergo|거치다|geochida|그 건물은 다음 주에 수리를 거쳐.|거쳐
 sustain|유지하다|yujihada|우리는 이 성장을 유지하고 싶어.|유지하고
+cargo|화물선 짐|hwamulseon jim|배가 항구에서 화물선 짐을 내렸어.|화물선 짐을
+photocopier|복사기|boksagi|복사기 용지가 떨어졌어.|복사기
+lease|임대 계약|imdae gyeyak|사무실 2년 임대 계약에 서명했어.|임대 계약에
+procure|조달하다|jodalhada|신입 사원용 노트북을 더 조달해야 해.|조달해야
+specify|명시하다|myeongsihada|원하시는 크기를 명시해 주세요.|명시해
+reserve|예약하다|yeyakada|네 명 자리를 예약하고 싶어요.|예약하고
+builder|건축업자|geonchugeopja|건축업자가 여섯 달 만에 집을 완성했어.|건축업자가
+toner|토너|toneo|프린터에 새 토너가 필요해.|토너가
+rating|등급|deunggeup|그 호텔은 별 다섯 개 등급이야.|등급이야
+honor|영광|yeonggwang|이 상을 받게 되어 영광입니다.|영광입니다
+acclaim|찬사|chansa|그녀의 새 영화는 폭넓은 찬사를 받았어.|찬사를
+postage|우편 요금|upyeon yogeum|이 편지의 우편 요금은 얼마예요?|우편 요금은
+expense|경비|gyeongbi|출장 경비는 영수증을 전부 챙겨 둬.|경비는
+bonus|상여금|sangyeogeum|연말에 모두 상여금을 받았어.|상여금을
+operate|작동시키다|jakdongsikida|교육받은 직원만 이 기계를 작동시킬 수 있어.|작동시킬
+proceed|향하다|hyanghada|5번 탑승구로 향해 주세요.|향해
+refund|환불|hwanbul|고장 난 토스터를 환불해 달라고 했어.|환불해
+merger|합병|hapbyeong|그 합병으로 국내 최대 은행이 생겼어.|합병으로
+dispute|분쟁|bunjaeng|두 회사는 분쟁을 해결했어.|분쟁을
+exhibit|전시품|jeonsipum|전시품을 만지지 마세요.|전시품을
+loading dock|하역장|hayeokjang|트럭이 하역장으로 후진했어.|하역장으로
+broker|중개인|junggaein|중개인이 건물 구입을 도와줬어.|중개인이
+execute|실행하다|silhaenghada|팀은 다음 주에 그 계획을 실행해.|실행해
+letterhead|회사 편지지|hoesa pyeonjiji|편지는 회사 편지지에 인쇄해.|회사 편지지에
+modify|수정하다|sujeonghada|디자인을 수정해야 했어.|수정해야
+caterer|출장 요리업자|chuljang yorieopja|출장 요리업자가 손님 100명분 음식을 가져왔어.|출장 요리업자가
+conveyor|컨베이어 벨트|keonbeieo belteu|상자들이 컨베이어 벨트를 따라 움직였어.|컨베이어 벨트를
+forum|공개 토론회|gonggae toronhoe|시는 새 공원에 관한 공개 토론회를 열었어.|공개 토론회를
+cubicle|칸막이 자리|kanmagi jari|내 책상은 작은 칸막이 자리에 있어.|칸막이 자리에
+demand|수요|suyo|전기차 수요가 높아.|수요가
+timesheet|근무 시간표|geunmu siganpyo|매주 금요일에 근무 시간표를 작성해.|근무 시간표를
+verify|인증하다|injeunghada|이메일 주소를 인증해 주세요.|인증해
+comply|준수하다|junsuhada|전 직원은 안전 규칙을 준수해야 해.|준수해야
+break room|휴게실|hyugesil|휴게실에서 점심을 먹었어.|휴게실에서
+lodging|숙박|sukbak|요금에는 식사와 숙박이 포함돼 있어.|숙박이
+voucher|교환권|gyohwangwon|이 교환권으로 커피 한 잔이 무료야.|교환권으로
+valid|유효한|yuhyohan|표는 한 달 동안 유효해.|유효해
+workstation|작업 공간|jageop gonggan|직원마다 화면이 두 개인 작업 공간이 있어.|작업 공간이
+sales clerk|판매원|panmaewon|판매원이 내 치수를 찾는 걸 도와줬어.|판매원이
+conference room|회의실|hoeuisil|회의는 B 회의실에서 해.|회의실에서
+janitor|건물 청소부|geonmul cheongsobu|건물 청소부가 매일 밤 바닥을 닦아.|건물 청소부가
+tracking number|운송장 번호|unsongjang beonho|운송장 번호를 입력하면 택배 위치를 알 수 있어.|운송장 번호를
+logo|로고|rogo|그 회사의 로고는 파란 새야.|로고는
+secure|따내다|ttanaeda|계약을 따내려고 열심히 일했어.|따내려고
+grocery|식료품|singnyopum|나는 토요일에 식료품을 사.|식료품을
+shredder|문서 파쇄기|munseo paswaegi|오래된 서류는 문서 파쇄기에 넣어.|문서 파쇄기에
+due date|납부 기한|nappu gihan|이 청구서의 납부 기한은 5월 10일이야.|납부 기한은
+quota|할당량|haldangnyang|그는 이번 달 판매 할당량을 일찍 채웠어.|할당량을
+floor plan|평면도|pyeongmyeondo|평면도에는 침실이 세 개 있어.|평면도에는
+backup|백업|baegeop|파일 백업을 항상 해 둬.|백업을
+pallet|화물 팔레트|hwamul palleteu|지게차가 상자를 실은 화물 팔레트를 들어 올렸어.|화물 팔레트를
+utility|공공요금|gonggongyogeum|집세에 수도 같은 공공요금이 포함돼 있어.|공공요금이
+closure|폐쇄|pyeswae|도로 폐쇄는 이틀 동안 계속돼.|폐쇄는
+notable|주목할 만한|jumokal manhan|매출에 주목할 만한 증가가 있었어.|주목할 만한
+fire drill|소방 훈련|sobang hullyeon|오늘 아침에 소방 훈련이 있었어.|소방 훈련이
+revise|재검토하다|jaegeomtohada|일정을 재검토해야 해.|재검토해야
+clause|조항|johang|서명하기 전에 모든 조항을 읽어.|조항을
+grant|보조금|bojogeum|학교는 새 컴퓨터를 위한 보조금을 받았어.|보조금을
+pension|연금|yeongeum|할아버지는 연금으로 생활하셔.|연금으로
+resume|이력서|iryeokseo|이력서를 이메일로 보내 주세요.|이력서를
+advisor|고문|gomun|그 은행에는 재무 고문이 있어.|고문이
+headset|헤드셋|hedeuset|상담원은 헤드셋을 쓰고 있었어.|헤드셋을
+shuttle|셔틀버스|syeoteulbeoseu|공항까지 무료 셔틀버스가 다녀.|셔틀버스가
+time clock|출퇴근 기록기|chultoegeun girokgi|도착하면 출퇴근 기록기에 찍어.|출퇴근 기록기에
+overdue|기한이 지난|gihani jinan|이 도서관 책은 반납 기한이 지났어.|기한이 지났어
+layoff|정리 해고|jeongni haego|공장은 50명 정리 해고를 발표했어.|정리 해고를
+utilize|활용하다|hwaryonghada|에너지를 아끼려고 태양광 패널을 활용해.|활용해
+petty cash|소액 현금|soaek hyeongeum|우표 값은 소액 현금에서 냈어.|소액 현금에서
+pursue|추구하다|chuguhada|그녀는 음악의 길을 추구하려고 회사를 그만뒀어.|추구하려고
+lanyard|목걸이 줄|mokgeori jul|그는 사원증을 목걸이 줄에 걸고 다녀.|목걸이 줄에
+sector|업계|eopgye|그녀는 에너지 업계에서 일해.|업계에서
+intern|인턴|inteon|인턴이 조사를 도와줬어.|인턴이
+seminar|세미나|semina|마케팅 세미나에 참가했어.|세미나에
+showroom|전시장|jeonsijang|전시장에서 새 차를 구경했어.|전시장에서
+inflation|물가 상승|mulga sangseung|물가 상승으로 음식이 비싸졌어.|물가 상승으로
+milestone|획기적 사건|hoekgijeok sageon|100호점은 획기적 사건이었어.|획기적 사건이었어
+associate|동업자|dongeopja|그녀는 사업 동업자를 나에게 소개했어.|동업자를
+exclusive|독점의|dokjeomui|회원은 독점 할인을 받아.|독점
+boarding|탑승|tapseung|탑승은 10시 30분에 시작해.|탑승은
+committee|위원회|wiwonhoe|위원회가 그 계획을 표결할 거야.|위원회가
+extensive|광범위한|gwangbeomwihan|폭풍이 광범위한 피해를 줬어.|광범위한
+blueprint|설계도|seolgyedo|건축가가 설계도를 보여 줬어.|설계도를
+prominent|저명한|jeomyeonghan|저명한 의사가 강연을 했어.|저명한
+help desk|헬프데스크|helpeudeseukeu|컴퓨터가 고장 나면 헬프데스크에 전화해.|헬프데스크에
+thorough|철저한|cheoljeohan|정비사는 차를 철저하게 점검했어.|철저하게
+awning|차양|chayang|카페 차양 아래에 앉았어.|차양
+donation|기부|gibu|그들은 병원에 기부를 했어.|기부를
+premiere|개봉 시사회|gaebong sisahoe|영화 시사회에 많은 스타가 왔어.|시사회에
+competent|실력 있는|sillyeok inneun|실력 있는 번역가가 필요해.|실력 있는
+initiate|착수하다|chaksuhada|시는 재활용 계획에 착수할 거야.|착수할
+disclose|공표하다|gongpyohada|회사는 가격을 공표하지 않았어.|공표하지
+mailroom|우편물실|upyeonmulsil|편지는 우편물실에서 분류돼.|우편물실에서
+consumer|소비자|sobija|소비자들은 더 낮은 가격을 원해.|소비자들은
+appliance|가전제품|gajeonjepum|그 가게는 주방 가전제품을 팔아.|가전제품을
+component|부품|bupum|이 기계에는 500개가 넘는 부품이 있어.|부품이
+prototype|시제품|sijepum|기술자들이 시제품을 시험했어.|시제품을
+broadcast|방송하다|bangsonghada|그 방송국은 경기를 생방송할 거야.|생방송할
+training|연수|yeonsu|신입 사원은 2주 동안 연수를 받아.|연수를
+deduction|공제|gongje|세금은 월급에서 공제돼.|공제돼
+landmark|명소|myeongso|그 탑은 유명한 명소야.|명소야

@@ -5098,3 +5098,103 @@ inquiry|查询|cháxún|我们收到了一个关于价格的查询。|查询
 fixture|固定装置|gùdìng zhuāngzhì|新的照明固定装置在走廊里。|固定装置
 undergo|经受|jīngshòu|那栋楼下周要经受一次大修。|经受
 sustain|维持|wéichí|我们希望维持这种增长。|维持
+cargo|船货|chuánhuò|船在港口卸下了船货。|船货
+photocopier|复印机|fùyìnjī|复印机没纸了。|复印机
+lease|租约|zūyuē|我们签了办公室两年的租约。|租约
+procure|采购|cǎigòu|我们需要为新员工采购更多笔记本电脑。|采购
+specify|注明|zhùmíng|请注明您想要的尺寸。|注明
+reserve|订位|dìngwèi|我想订位，四个人。|订位
+builder|建筑商|jiànzhùshāng|建筑商六个月就把房子建好了。|建筑商
+toner|墨粉|mòfěn|打印机需要新的墨粉。|墨粉
+rating|评级|píngjí|那家酒店是五星评级。|评级
+honor|荣幸|róngxìng|获得这个奖是我的荣幸。|荣幸
+acclaim|赞誉|zànyù|她的新电影获得了广泛赞誉。|赞誉
+postage|邮费|yóufèi|这封信的邮费是多少？|邮费
+expense|开支|kāizhī|每一笔差旅开支都要保留收据。|开支
+bonus|奖金|jiǎngjīn|年底每个人都拿到了奖金。|奖金
+operate|操作|cāozuò|只有受过培训的员工才能操作这台机器。|操作
+proceed|前往|qiánwǎng|请前往五号登机口。|前往
+refund|退款|tuìkuǎn|我要求退款，因为烤面包机坏了。|退款
+merger|合并|hébìng|这次合并产生了全国最大的银行。|合并
+dispute|纠纷|jiūfēn|两家公司解决了纠纷。|纠纷
+exhibit|展品|zhǎnpǐn|请勿触摸展品。|展品
+loading dock|装卸台|zhuāngxiètái|卡车倒车到装卸台前。|装卸台
+broker|经纪人|jīngjìrén|一位经纪人帮我们买下了这栋楼。|经纪人
+execute|执行|zhíxíng|团队下周执行这个计划。|执行
+letterhead|公司信笺|gōngsī xìnjiān|把信打印在公司信笺上。|公司信笺
+modify|修改|xiūgǎi|我们不得不修改设计。|修改
+caterer|餐饮承办商|cānyǐn chéngbànshāng|餐饮承办商送来了一百位客人的食物。|餐饮承办商
+conveyor|传送带|chuánsòngdài|箱子沿着传送带移动。|传送带
+forum|论坛|lùntán|市里就新公园举办了一场论坛。|论坛
+cubicle|隔间|géjiān|我的桌子在一个小隔间里。|隔间
+demand|市场需求|shìchǎng xūqiú|电动汽车的市场需求很大。|市场需求
+timesheet|工时表|gōngshíbiǎo|每周五填写工时表。|工时表
+verify|验证|yànzhèng|请验证你的电子邮箱地址。|验证
+comply|遵守|zūnshǒu|所有员工都必须遵守安全规定。|遵守
+break room|员工休息室|yuángōng xiūxishì|我们在员工休息室吃了午饭。|员工休息室
+lodging|住宿|zhùsù|费用包括餐食和住宿。|住宿
+voucher|兑换券|duìhuànquàn|这张兑换券可以免费换一杯咖啡。|兑换券
+valid|有效的|yǒuxiào de|车票一个月内有效。|有效
+workstation|工作台|gōngzuòtái|每个员工都有一个带两个屏幕的工作台。|工作台
+sales clerk|售货员|shòuhuòyuán|售货员帮我找到了合适的尺码。|售货员
+conference room|会议室|huìyìshì|会议在B会议室举行。|会议室
+janitor|勤杂工|qínzágōng|勤杂工每天晚上拖地。|勤杂工
+tracking number|快递单号|kuàidì dānhào|输入快递单号就能查到包裹。|快递单号
+logo|标识|biāoshí|那家公司的标识是一只蓝鸟。|标识
+secure|争取到|zhēngqǔ dào|我们努力工作争取到了合同。|争取到
+grocery|食品杂货|shípǐn záhuò|我星期六买食品杂货。|食品杂货
+shredder|碎纸机|suìzhǐjī|把旧文件放进碎纸机。|碎纸机
+due date|付款截止日|fùkuǎn jiézhǐrì|这张账单的付款截止日是5月10日。|付款截止日
+quota|定额|dìng'é|他这个月提前完成了销售定额。|定额
+floor plan|户型图|hùxíngtú|户型图上有三间卧室。|户型图
+backup|备份|bèifèn|一定要给文件做备份。|备份
+pallet|货盘|huòpán|叉车举起了一个装满箱子的货盘。|货盘
+utility|水电费|shuǐdiànfèi|房租包括水电费等费用。|水电费
+closure|封闭|fēngbì|道路封闭将持续两天。|封闭
+notable|显著的|xiǎnzhù de|销售额有显著的增长。|显著
+fire drill|消防演习|xiāofáng yǎnxí|今天早上进行了消防演习。|消防演习
+revise|修订|xiūdìng|我们需要修订日程。|修订
+clause|条款|tiáokuǎn|签字前把每一条条款都读一遍。|条款
+grant|拨款|bōkuǎn|学校获得了一笔购买新电脑的拨款。|拨款
+pension|养老金|yǎnglǎojīn|爷爷靠养老金生活。|养老金
+resume|简历|jiǎnlì|请用电子邮件发送简历。|简历
+advisor|顾问|gùwèn|那家银行有一位财务顾问。|顾问
+headset|耳麦|ěrmài|接线员戴着耳麦。|耳麦
+shuttle|班车|bānchē|有免费班车开往机场。|班车
+time clock|打卡机|dǎkǎjī|到了以后在打卡机上打卡。|打卡机
+overdue|过期的|guòqī de|这本图书馆的书过期了。|过期
+layoff|裁员|cáiyuán|工厂宣布裁员五十人。|裁员
+utilize|利用|lìyòng|我们利用太阳能电池板来节约能源。|利用
+petty cash|零用现金|língyòng xiànjīn|邮票钱是从零用现金里付的。|零用现金
+pursue|追求|zhuīqiú|她辞职去追求音乐事业。|追求
+lanyard|挂绳|guàshéng|他用挂绳把工作证挂在脖子上。|挂绳
+sector|行业|hángyè|她在能源行业工作。|行业
+intern|实习生|shíxíshēng|实习生帮我们做了调查。|实习生
+seminar|研讨会|yántǎohuì|我参加了一个营销研讨会。|研讨会
+showroom|展厅|zhǎntīng|我们在展厅看了新车。|展厅
+inflation|通货膨胀|tōnghuò péngzhàng|通货膨胀让食品变贵了。|通货膨胀
+milestone|里程碑|lǐchéngbēi|第一百家店是一个重要的里程碑。|里程碑
+associate|合作伙伴|hézuò huǒbàn|她把她的生意合作伙伴介绍给我。|合作伙伴
+exclusive|独家的|dújiā de|会员可以享受独家折扣。|独家
+boarding|检票登机|jiǎnpiào dēngjī|检票登机在十点半开始。|检票登机
+committee|委员会|wěiyuánhuì|委员会将对这个计划进行表决。|委员会
+extensive|大范围的|dà fànwéi de|暴风雨造成了大范围的破坏。|大范围
+blueprint|蓝图|lántú|建筑师给我们看了蓝图。|蓝图
+prominent|著名的|zhùmíng de|一位著名的医生做了演讲。|著名
+help desk|服务台|fúwùtái|电脑坏了就打给服务台。|服务台
+thorough|彻底的|chèdǐ de|技师对车做了彻底的检查。|彻底
+awning|遮阳篷|zhēyángpéng|我们坐在咖啡馆的遮阳篷下。|遮阳篷
+donation|捐赠|juānzèng|他们向医院做了捐赠。|捐赠
+premiere|首映|shǒuyìng|很多明星来参加了电影首映。|首映
+competent|称职的|chènzhí de|我们需要一位称职的翻译。|称职
+initiate|启动|qǐdòng|市里将启动一项回收计划。|启动
+disclose|披露|pīlù|公司没有披露价格。|披露
+mailroom|收发室|shōufāshì|信件在收发室分拣。|收发室
+consumer|消费者|xiāofèizhě|消费者希望价格更低。|消费者
+appliance|家用电器|jiāyòng diànqì|那家店卖厨房家用电器。|家用电器
+component|零件|língjiàn|这台机器有五百多个零件。|零件
+prototype|原型|yuánxíng|工程师们测试了原型。|原型
+broadcast|转播|zhuǎnbō|电视台将现场转播比赛。|转播
+training|培训|péixùn|新员工接受两周的培训。|培训
+deduction|扣除|kòuchú|税款是从工资中扣除的。|扣除
+landmark|地标|dìbiāo|那座塔是著名的地标。|地标

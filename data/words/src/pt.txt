@@ -5098,3 +5098,103 @@ inquiry|a consulta|/kõˈsuwtɐ/|Recebemos uma consulta sobre nossos preços.|co
 fixture|o ponto de luz|/ˈpõtu dʒi ˈlus/|O novo ponto de luz está no corredor.|ponto de luz
 undergo|passar por|/paˈsaɾ puɾ/|O prédio vai passar por reparos na semana que vem.|passar por
 sustain|sustentar|/sustẽˈtaɾ/|Queremos sustentar este crescimento.|sustentar
+cargo|a carga|/ˈkaʁɡɐ/|O navio descarregou a carga no porto.|carga
+photocopier|a copiadora|/kopiaˈdoɾɐ/|A copiadora está sem papel.|copiadora
+lease|o contrato de locação|/kõˈtɾatu dʒi lokaˈsɐ̃w̃/|Assinamos um contrato de locação de dois anos para o escritório.|contrato de locação
+procure|providenciar|/pɾovidẽsiˈaɾ/|Precisamos providenciar mais notebooks para os novos funcionários.|providenciar
+specify|especificar|/espesifiˈkaɾ/|Por favor, especifique o tamanho desejado.|especifique
+reserve|reservar|/ʁezeʁˈvaɾ/|Gostaria de reservar uma mesa para quatro.|reservar
+builder|o construtor|/kõstɾuˈtoɾ/|O construtor terminou a casa em seis meses.|construtor
+toner|o toner|/ˈtoneʁ/|A impressora precisa de toner novo.|toner
+rating|a classificação|/klasifikaˈsɐ̃w̃/|O hotel tem classificação de cinco estrelas.|classificação
+honor|a honra|/ˈõʁɐ/|É uma honra receber este prêmio.|honra
+acclaim|a aclamação|/aklamaˈsɐ̃w̃/|O novo filme dela teve grande aclamação.|aclamação
+postage|a postagem|/posˈtaʒẽj/|Quanto custa a postagem desta carta?|postagem
+expense|a despesa|/desˈpezɐ/|Guarde os recibos de cada despesa de viagem.|despesa
+bonus|o bônus|/ˈbonus/|Todos receberam um bônus no fim do ano.|bônus
+operate|operar|/opeˈɾaɾ/|Só funcionários treinados podem operar esta máquina.|operar
+proceed|dirigir-se|/dʒiɾiˈʒiʁsi/|Por favor, dirijam-se ao portão cinco.|dirijam-se
+refund|o reembolso|/ʁeẽˈbowsu/|Pedi o reembolso da torradeira quebrada.|reembolso
+merger|a fusão|/fuˈzɐ̃w̃/|A fusão criou o maior banco do país.|fusão
+dispute|a disputa|/dʒisˈputɐ/|As duas empresas resolveram a disputa.|disputa
+exhibit|a peça exposta|/ˈpɛsɐ esˈpostɐ/|Não toquem nas peças expostas.|peças expostas
+loading dock|a doca de carga|/ˈdɔkɐ dʒi ˈkaʁɡɐ/|O caminhão deu ré até a doca de carga.|doca de carga
+broker|o intermediário|/ĩteʁmeˈdʒjaɾju/|Um intermediário nos ajudou a comprar o prédio.|intermediário
+execute|executar|/ezekuˈtaɾ/|A equipe vai executar o plano na semana que vem.|executar
+letterhead|o papel timbrado|/paˈpɛw tʃĩˈbɾadu/|Imprima a carta em papel timbrado.|papel timbrado
+modify|modificar|/modʒifiˈkaɾ/|Tivemos que modificar o design.|modificar
+caterer|o serviço de bufê|/seʁˈvisu dʒi buˈfe/|O serviço de bufê trouxe comida para 100 convidados.|serviço de bufê
+conveyor|a esteira transportadora|/esˈtejɾɐ tɾɐ̃spoʁtaˈdoɾɐ/|As caixas andavam pela esteira transportadora.|esteira transportadora
+forum|o fórum|/ˈfɔɾũ/|A cidade fez um fórum sobre o novo parque.|fórum
+cubicle|a baia de trabalho|/ˈbajɐ dʒi tɾaˈbaʎu/|Minha mesa fica numa pequena baia de trabalho.|baia de trabalho
+demand|a demanda|/deˈmɐ̃dɐ/|Há muita demanda por carros elétricos.|demanda
+timesheet|a folha de ponto|/ˈfoʎɐ dʒi ˈpõtu/|Preencha a folha de ponto toda sexta-feira.|folha de ponto
+verify|verificar|/veɾifiˈkaɾ/|Por favor, verifique seu endereço de e-mail.|verifique
+comply|acatar|/akaˈtaɾ/|Todos devem acatar as regras de segurança.|acatar
+break room|a sala de descanso|/ˈsalɐ dʒi desˈkɐ̃su/|Almoçamos na sala de descanso.|sala de descanso
+lodging|a hospedagem|/ospeˈdaʒẽj/|O preço inclui refeições e hospedagem.|hospedagem
+voucher|o voucher|/ˈvawtʃeʁ/|Este voucher dá direito a um café grátis.|voucher
+valid|válido|/ˈvalidu/|A passagem é válida por um mês.|válida
+workstation|a estação de trabalho|/estaˈsɐ̃w dʒi tɾaˈbaʎu/|Cada funcionário tem uma estação de trabalho com duas telas.|estação de trabalho
+sales clerk|o vendedor|/vẽdeˈdoɾ/|Um vendedor me ajudou a achar meu tamanho.|vendedor
+conference room|a sala de reuniões|/ˈsalɐ dʒi ʁewniˈõjs/|A reunião é na sala de reuniões B.|sala de reuniões
+janitor|o zelador|/zelaˈdoɾ/|O zelador limpa o chão toda noite.|zelador
+tracking number|o código de rastreio|/ˈkɔdʒiɡu dʒi ʁasˈtɾeju/|Digite o código de rastreio para achar sua encomenda.|código de rastreio
+logo|o logotipo|/loɡoˈtʃipu/|O logotipo da empresa é um pássaro azul.|logotipo
+secure|garantir|/ɡaɾɐ̃ˈtʃiɾ/|Trabalhamos muito para garantir o contrato.|garantir
+grocery|os mantimentos|/mɐ̃tʃiˈmẽtus/|Compro os mantimentos no sábado.|mantimentos
+shredder|o fragmentador|/fɾaɡmẽtaˈdoɾ/|Coloque os papéis velhos no fragmentador.|fragmentador
+due date|a data de vencimento|/ˈdatɐ dʒi vẽsiˈmẽtu/|A data de vencimento desta conta é 10 de maio.|data de vencimento
+quota|a cota|/ˈkɔtɐ/|Ele bateu a cota de vendas no início do mês.|cota
+floor plan|a planta baixa|/ˈplɐ̃tɐ ˈbajʃɐ/|A planta baixa mostra três quartos.|planta baixa
+backup|o backup|/beˈkapi/|Sempre faça um backup dos seus arquivos.|backup
+pallet|o palete|/paˈlɛtʃi/|A empilhadeira levantou um palete de caixas.|palete
+utility|as contas de consumo|/ˈkõtɐs dʒi kõˈsumu/|O aluguel inclui água e outras contas de consumo.|contas de consumo
+closure|o fechamento|/feʃaˈmẽtu/|O fechamento da estrada vai durar dois dias.|fechamento
+notable|notável|/noˈtavew/|Houve um aumento notável nas vendas.|notável
+fire drill|o simulado de incêndio|/simuˈladu dʒi ĩˈsẽdʒju/|Hoje de manhã tivemos um simulado de incêndio.|simulado de incêndio
+revise|reformular|/ʁefoʁmuˈlaɾ/|Precisamos reformular a programação.|reformular
+clause|a cláusula|/ˈklawzulɐ/|Leia cada cláusula antes de assinar.|cláusula
+grant|o subsídio|/subˈsidʒju/|A escola recebeu um subsídio para computadores novos.|subsídio
+pension|a aposentadoria|/apozẽtaˈdoɾiɐ/|Meu avô vive da aposentadoria.|aposentadoria
+resume|o currículo|/kuˈʁikulu/|Envie seu currículo por e-mail.|currículo
+advisor|o assessor|/aseˈsoɾ/|O banco tem um assessor financeiro.|assessor
+headset|o headset|/ˈhɛdʒisɛtʃi/|A atendente usava um headset.|headset
+shuttle|o ônibus de traslado|/ˈonibus dʒi tɾazˈladu/|Há um ônibus de traslado grátis até o aeroporto.|ônibus de traslado
+time clock|o relógio de ponto|/ʁeˈlɔʒju dʒi ˈpõtu/|Bata o ponto no relógio de ponto ao chegar.|relógio de ponto
+overdue|em atraso|/ẽj aˈtɾazu/|Este livro da biblioteca está em atraso.|em atraso
+layoff|a demissão|/demiˈsɐ̃w̃/|A fábrica anunciou a demissão de 50 operários.|demissão
+utilize|utilizar|/utʃiliˈzaɾ/|Utilizamos painéis solares para economizar energia.|Utilizamos
+petty cash|o caixa pequeno|/ˈkajʃɐ peˈkenu/|Pagamos os selos com o caixa pequeno.|caixa pequeno
+pursue|perseguir|/peʁseˈɡiɾ/|Ela saiu para perseguir uma carreira na música.|perseguir
+lanyard|o cordão de crachá|/koʁˈdɐ̃w dʒi kɾaˈʃa/|Ele usa o crachá num cordão de crachá.|cordão de crachá
+sector|o setor|/seˈtoɾ/|Ela trabalha no setor de energia.|setor
+intern|o estagiário|/estaˈʒjaɾju/|O estagiário nos ajudou com a pesquisa.|estagiário
+seminar|o seminário|/semiˈnaɾju/|Participei de um seminário de marketing.|seminário
+showroom|o showroom|/ʃoˈʁũ/|Vimos carros novos no showroom.|showroom
+inflation|a inflação|/ĩflaˈsɐ̃w̃/|A inflação deixou a comida mais cara.|inflação
+milestone|o marco|/ˈmaʁku/|A centésima loja foi um grande marco.|marco
+associate|o sócio|/ˈsɔsju/|Ela me apresentou ao seu sócio.|sócio
+exclusive|exclusivo|/eskluˈzivu/|Os sócios recebem descontos exclusivos.|exclusivos
+boarding|o embarque|/ẽˈbaʁki/|O embarque começa às 10h30.|embarque
+committee|o comitê|/komiˈte/|O comitê vai votar o plano.|comitê
+extensive|extenso|/esˈtẽsu/|A tempestade causou danos extensos.|extensos
+blueprint|a planta|/ˈplɐ̃tɐ/|O arquiteto nos mostrou a planta.|planta
+prominent|renomado|/ʁenoˈmadu/|Um médico renomado deu a palestra.|renomado
+help desk|o suporte técnico|/suˈpɔʁtʃi ˈtɛkniku/|Ligue para o suporte técnico se o computador quebrar.|suporte técnico
+thorough|minucioso|/minusiˈozu/|O mecânico fez uma revisão minuciosa do carro.|minuciosa
+awning|o toldo|/ˈtowdu/|Sentamos debaixo do toldo do café.|toldo
+donation|a doação|/doaˈsɐ̃w̃/|Eles fizeram uma doação ao hospital.|doação
+premiere|a estreia|/esˈtɾɛjɐ/|Muitas estrelas foram à estreia do filme.|estreia
+competent|competente|/kõpeˈtẽtʃi/|Precisamos de um tradutor competente.|competente
+initiate|iniciar|/inisiˈaɾ/|A cidade vai iniciar um programa de reciclagem.|iniciar
+disclose|divulgar|/dʒivuwˈɡaɾ/|A empresa não divulgou o preço.|divulgou
+mailroom|a sala de correspondência|/ˈsalɐ dʒi koʁespõˈdẽsjɐ/|As cartas são separadas na sala de correspondência.|sala de correspondência
+consumer|o consumidor|/kõsumiˈdoɾ/|Os consumidores querem preços mais baixos.|consumidores
+appliance|o eletrodoméstico|/eletɾodoˈmɛstʃiku/|A loja vende eletrodomésticos de cozinha.|eletrodomésticos
+component|o componente|/kõpoˈnẽtʃi/|Esta máquina tem mais de 500 componentes.|componentes
+prototype|o protótipo|/pɾoˈtɔtʃipu/|Os engenheiros testaram o protótipo.|protótipo
+broadcast|televisionar|/televizjoˈnaɾ/|A emissora vai televisionar o jogo ao vivo.|televisionar
+training|o treinamento|/tɾejnaˈmẽtu/|Os novos funcionários recebem duas semanas de treinamento.|treinamento
+deduction|a dedução|/deduˈsɐ̃w̃/|Os impostos são uma dedução do salário.|dedução
+landmark|o ponto turístico|/ˈpõtu tuˈɾistʃiku/|A torre é um ponto turístico famoso.|ponto turístico

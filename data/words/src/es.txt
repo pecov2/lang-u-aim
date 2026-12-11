@@ -5098,3 +5098,103 @@ inquiry|la consulta|/konˈsul.ta/|Recibimos una consulta sobre nuestros precios.
 fixture|el accesorio fijo|/ak.θeˈso.ɾjo ˈfi.xo/|El nuevo accesorio fijo de luz está en el pasillo.|accesorio fijo
 undergo|someterse a|/so.meˈteɾ.se a/|El edificio se someterá a reparaciones la próxima semana.|someterá
 sustain|mantener|/man.teˈneɾ/|Queremos mantener este crecimiento.|mantener
+cargo|el cargamento|/kaɾ.ɣaˈmen.to/|El barco descargó su cargamento en el puerto.|cargamento
+photocopier|la fotocopiadora|/fo.to.ko.pjaˈðo.ɾa/|La fotocopiadora no tiene papel.|fotocopiadora
+lease|el contrato de arrendamiento|/konˈtɾa.to ðe a.ren.daˈmjen.to/|Firmamos un contrato de arrendamiento de dos años para la oficina.|contrato de arrendamiento
+procure|abastecerse de|/a.βas.teˈθeɾ.se ðe/|Tenemos que abastecernos de más portátiles para el personal nuevo.|abastecernos
+specify|especificar|/es.pe.θi.fiˈkaɾ/|Por favor, especifique la talla que desea.|especifique
+reserve|reservar|/re.seɾˈβaɾ/|Quisiera reservar una mesa para cuatro.|reservar
+builder|el constructor|/kons.tɾukˈtoɾ/|El constructor terminó la casa en seis meses.|constructor
+toner|el tóner|/ˈto.neɾ/|La impresora necesita tóner nuevo.|tóner
+rating|la valoración|/ba.lo.ɾaˈθjon/|El hotel tiene una valoración de cinco estrellas.|valoración
+honor|el honor|/oˈnoɾ/|Es un honor recibir este premio.|honor
+acclaim|la aclamación|/a.kla.maˈθjon/|Su nueva película recibió una amplia aclamación.|aclamación
+postage|el franqueo|/fɾaŋˈke.o/|¿Cuánto es el franqueo de esta carta?|franqueo
+expense|el gasto|/ˈɡas.to/|Guarda los recibos de cada gasto de viaje.|gasto
+bonus|la prima|/ˈpɾi.ma/|Todos recibieron una prima a fin de año.|prima
+operate|manejar|/ma.neˈxaɾ/|Solo el personal formado puede manejar esta máquina.|manejar
+proceed|dirigirse|/di.ɾiˈxiɾ.se/|Por favor, diríjanse a la puerta cinco.|diríjanse
+refund|el reembolso|/re.emˈbol.so/|Pedí el reembolso de la tostadora rota.|reembolso
+merger|la fusión|/fuˈsjon/|La fusión creó el mayor banco del país.|fusión
+dispute|la disputa|/disˈpu.ta/|Las dos empresas resolvieron su disputa.|disputa
+exhibit|la pieza expuesta|/ˈpje.θa eksˈpwes.ta/|No toquen las piezas expuestas.|piezas expuestas
+loading dock|el muelle de carga|/ˈmwe.ʎe ðe ˈkaɾ.ɣa/|El camión retrocedió hasta el muelle de carga.|muelle de carga
+broker|el intermediario|/in.teɾ.meˈðja.ɾjo/|Un intermediario nos ayudó a comprar el edificio.|intermediario
+execute|ejecutar|/e.xe.kuˈtaɾ/|El equipo ejecutará el plan la próxima semana.|ejecutará
+letterhead|el papel con membrete|/paˈpel kon memˈbɾe.te/|Imprime la carta en papel con membrete.|papel con membrete
+modify|modificar|/mo.ði.fiˈkaɾ/|Tuvimos que modificar el diseño.|modificar
+caterer|el proveedor de catering|/pɾo.βeˈðoɾ ðe ˈka.te.ɾin/|El proveedor de catering trajo comida para 100 invitados.|proveedor de catering
+conveyor|la cinta transportadora|/ˈθin.ta tɾans.poɾ.taˈðo.ɾa/|Las cajas avanzaban por la cinta transportadora.|cinta transportadora
+forum|el foro|/ˈfo.ɾo/|La ciudad organizó un foro sobre el nuevo parque.|foro
+cubicle|el cubículo|/kuˈβi.ku.lo/|Mi escritorio está en un pequeño cubículo.|cubículo
+demand|la demanda|/deˈman.da/|Hay mucha demanda de coches eléctricos.|demanda
+timesheet|la hoja de horas|/ˈo.xa ðe ˈo.ɾas/|Rellena tu hoja de horas cada viernes.|hoja de horas
+verify|verificar|/be.ɾi.fiˈkaɾ/|Por favor, verifique su correo electrónico.|verifique
+comply|acatar|/a.kaˈtaɾ/|Todo el personal debe acatar las normas de seguridad.|acatar
+break room|la sala de descanso|/ˈsa.la ðe desˈkan.so/|Comimos en la sala de descanso.|sala de descanso
+lodging|el alojamiento|/a.lo.xaˈmjen.to/|El precio incluye comidas y alojamiento.|alojamiento
+voucher|el vale|/ˈba.le/|Este vale sirve para un café gratis.|vale
+valid|válido|/ˈba.li.ðo/|El billete es válido durante un mes.|válido
+workstation|el puesto de trabajo|/ˈpwes.to ðe tɾaˈβa.xo/|Cada empleado tiene un puesto de trabajo con dos pantallas.|puesto de trabajo
+sales clerk|el dependiente|/de.penˈdjen.te/|Un dependiente me ayudó a encontrar mi talla.|dependiente
+conference room|la sala de reuniones|/ˈsa.la ðe re.uˈnjo.nes/|La reunión es en la sala de reuniones B.|sala de reuniones
+janitor|el conserje|/konˈseɾ.xe/|El conserje limpia el suelo todas las noches.|conserje
+tracking number|el número de seguimiento|/ˈnu.me.ɾo ðe se.ɣiˈmjen.to/|Introduce el número de seguimiento para localizar tu paquete.|número de seguimiento
+logo|el logotipo|/lo.ɣoˈti.po/|El logotipo de la empresa es un pájaro azul.|logotipo
+secure|conseguir|/kon.seˈɣiɾ/|Trabajamos mucho para conseguir el contrato.|conseguir
+grocery|los comestibles|/ko.mesˈti.βles/|Compro los comestibles el sábado.|comestibles
+shredder|la trituradora de papel|/tɾi.tu.ɾaˈðo.ɾa ðe paˈpel/|Mete los papeles viejos en la trituradora de papel.|trituradora de papel
+due date|la fecha de vencimiento|/ˈfe.tʃa ðe ben.θiˈmjen.to/|La fecha de vencimiento de esta factura es el 10 de mayo.|fecha de vencimiento
+quota|la cuota|/ˈkwo.ta/|Cumplió su cuota de ventas a principios de mes.|cuota
+floor plan|el plano de planta|/ˈpla.no ðe ˈplan.ta/|El plano de planta muestra tres dormitorios.|plano de planta
+backup|la copia de seguridad|/ˈko.pja ðe se.ɣu.ɾiˈðað/|Haz siempre una copia de seguridad de tus archivos.|copia de seguridad
+pallet|el palé|/paˈle/|La carretilla levantó un palé de cajas.|palé
+utility|los servicios básicos|/seɾˈβi.θjos ˈβa.si.kos/|El alquiler incluye el agua y otros servicios básicos.|servicios básicos
+closure|el cierre|/ˈθje.re/|El cierre de la carretera durará dos días.|cierre
+notable|notable|/noˈta.βle/|Hubo un aumento notable de las ventas.|notable
+fire drill|el simulacro de incendio|/si.muˈla.kɾo ðe inˈθen.djo/|Esta mañana hubo un simulacro de incendio.|simulacro de incendio
+revise|revisar|/re.βiˈsaɾ/|Tenemos que revisar el calendario.|revisar
+clause|la cláusula|/ˈklau̯.su.la/|Lee cada cláusula antes de firmar.|cláusula
+grant|la subvención|/suβ.βenˈθjon/|La escuela recibió una subvención para ordenadores nuevos.|subvención
+pension|la pensión|/penˈsjon/|Mi abuelo vive de su pensión.|pensión
+resume|el currículum|/kuˈri.ku.lum/|Envíe su currículum por correo electrónico.|currículum
+advisor|el asesor|/a.seˈsoɾ/|El banco tiene un asesor financiero.|asesor
+headset|los auriculares con micrófono|/au̯.ɾi.kuˈla.ɾes kon miˈkɾo.fo.no/|La operadora llevaba auriculares con micrófono.|auriculares con micrófono
+shuttle|el autobús lanzadera|/au̯.toˈβus lan.θaˈðe.ɾa/|Hay un autobús lanzadera gratis al aeropuerto.|autobús lanzadera
+time clock|el reloj de fichar|/reˈlox ðe fiˈtʃaɾ/|Ficha en el reloj de fichar al llegar.|reloj de fichar
+overdue|atrasado en la entrega|/a.tɾaˈsa.ðo en la enˈtɾe.ɣa/|Este libro de la biblioteca está atrasado en la entrega.|atrasado en la entrega
+layoff|el despido|/desˈpi.ðo/|La fábrica anunció el despido de 50 trabajadores.|despido
+utilize|aprovechar|/a.pɾo.βeˈtʃaɾ/|Aprovechamos paneles solares para ahorrar energía.|Aprovechamos
+petty cash|la caja chica|/ˈka.xa ˈtʃi.ka/|Pagamos los sellos con la caja chica.|caja chica
+pursue|dedicarse a|/de.ðiˈkaɾ.se a/|Dejó el trabajo para dedicarse a la música.|dedicarse
+lanyard|la cinta para el cuello|/ˈθin.ta ˈpa.ɾa el ˈkwe.ʎo/|Lleva la tarjeta en una cinta para el cuello.|cinta para el cuello
+sector|el rubro|/ˈru.βɾo/|Trabaja en el rubro de la energía.|rubro
+intern|el becario|/beˈka.ɾjo/|El becario nos ayudó con la encuesta.|becario
+seminar|el seminario|/se.miˈna.ɾjo/|Asistí a un seminario de marketing.|seminario
+showroom|la sala de exposición|/ˈsa.la ðe eks.po.siˈθjon/|Vimos coches nuevos en la sala de exposición.|sala de exposición
+inflation|la inflación|/in.flaˈθjon/|La inflación encareció la comida.|inflación
+milestone|el hito|/ˈi.to/|La tienda número 100 fue un gran hito.|hito
+associate|el socio|/ˈso.θjo/|Me presentó a su socio de negocios.|socio
+exclusive|exclusivo|/eks.kluˈsi.βo/|Los socios reciben descuentos exclusivos.|exclusivos
+boarding|el embarque|/emˈbaɾ.ke/|El embarque empieza a las diez y media.|embarque
+committee|el comité|/ko.miˈte/|El comité votará el plan.|comité
+extensive|extenso|/eksˈten.so/|La tormenta causó daños extensos.|extensos
+blueprint|el plano del edificio|/ˈpla.no ðel e.ðiˈfi.θjo/|El arquitecto nos enseñó el plano del edificio.|plano del edificio
+prominent|destacado|/des.taˈka.ðo/|Un médico destacado dio la charla.|destacado
+help desk|el servicio de asistencia|/seɾˈβi.θjo ðe a.sisˈten.θja/|Llama al servicio de asistencia si se rompe tu ordenador.|servicio de asistencia
+thorough|minucioso|/mi.nuˈθjo.so/|El mecánico hizo una revisión minuciosa del coche.|minuciosa
+awning|el toldo|/ˈtol.do/|Nos sentamos bajo el toldo del café.|toldo
+donation|el donativo|/do.naˈti.βo/|Hicieron un donativo al hospital.|donativo
+premiere|el estreno|/esˈtɾe.no/|Muchas estrellas vinieron al estreno de la película.|estreno
+competent|competente|/kom.peˈten.te/|Necesitamos un traductor competente.|competente
+initiate|poner en marcha|/poˈneɾ em ˈmaɾ.tʃa/|La ciudad pondrá en marcha un programa de reciclaje.|pondrá en marcha
+disclose|divulgar|/di.βulˈɣaɾ/|La empresa no divulgó el precio.|divulgó
+mailroom|la sala de correo|/ˈsa.la ðe koˈre.o/|Las cartas se clasifican en la sala de correo.|sala de correo
+consumer|el consumidor|/kon.su.miˈðoɾ/|Los consumidores quieren precios más bajos.|consumidores
+appliance|el electrodoméstico|/e.lek.tɾo.ðoˈmes.ti.ko/|La tienda vende electrodomésticos de cocina.|electrodomésticos
+component|el componente|/kom.poˈnen.te/|Esta máquina tiene más de 500 componentes.|componentes
+prototype|el prototipo|/pɾo.toˈti.po/|Los ingenieros probaron el prototipo.|prototipo
+broadcast|retransmitir|/re.tɾans.miˈtiɾ/|La cadena retransmitirá el partido en directo.|retransmitirá
+training|la formación|/foɾ.maˈθjon/|El personal nuevo recibe dos semanas de formación.|formación
+deduction|la deducción|/de.ðukˈθjon/|Los impuestos son una deducción del sueldo.|deducción
+landmark|el monumento emblemático|/mo.nuˈmen.to em.bleˈma.ti.ko/|La torre es un monumento emblemático famoso.|monumento emblemático

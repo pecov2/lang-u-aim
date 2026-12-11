@@ -5098,3 +5098,103 @@ inquiry|la richiesta di informazioni|/riˈkjɛsta di informatˈtsjoːni/|Abbiamo
 fixture|l'impianto fisso|/imˈpjanto ˈfisso/|Il nuovo impianto fisso di luce è nel corridoio.|impianto fisso
 undergo|subire|/suˈbiːre/|L'edificio subirà riparazioni la prossima settimana.|subirà
 sustain|preservare|/prezerˈvaːre/|Vogliamo preservare questa crescita.|preservare
+cargo|il carico|/ˈkaːriko/|La nave ha scaricato il carico al porto.|carico
+photocopier|la fotocopiatrice|/fotokopjaˈtriːtʃe/|La fotocopiatrice è senza carta.|fotocopiatrice
+lease|il contratto d'affitto|/konˈtratto dafˈfitto/|Abbiamo firmato un contratto d'affitto di due anni per l'ufficio.|contratto d'affitto
+procure|procurare|/prokuˈraːre/|Dobbiamo procurare altri portatili per i nuovi assunti.|procurare
+specify|specificare|/spetʃifiˈkaːre/|Specifichi la taglia che desidera.|Specifichi
+reserve|prenotare|/prenoˈtaːre/|Vorrei prenotare un tavolo per quattro.|prenotare
+builder|il costruttore|/kostrutˈtoːre/|Il costruttore ha finito la casa in sei mesi.|costruttore
+toner|il toner|/ˈtɔner/|La stampante ha bisogno di toner nuovo.|toner
+rating|la valutazione|/valutatˈtsjoːne/|L'albergo ha una valutazione di cinque stelle.|valutazione
+honor|l'onore|/oˈnoːre/|È un onore ricevere questo premio.|onore
+acclaim|il plauso|/ˈplauzo/|Il suo nuovo film ha ottenuto ampio plauso.|plauso
+postage|l'affrancatura|/affrankaˈtuːra/|Quanto costa l'affrancatura di questa lettera?|affrancatura
+expense|la spesa|/ˈspeːsa/|Conserva le ricevute di ogni spesa di viaggio.|spesa
+bonus|il premio di produzione|/ˈprɛːmjo di produtˈtsjoːne/|Tutti hanno ricevuto un premio di produzione a fine anno.|premio di produzione
+operate|azionare|/attsjoˈnaːre/|Solo il personale formato può azionare questa macchina.|azionare
+proceed|recarsi|/reˈkarsi/|Si prega di recarsi al gate cinque.|recarsi
+refund|il rimborso|/rimˈborso/|Ho chiesto il rimborso del tostapane rotto.|rimborso
+merger|la fusione|/fuˈzjoːne/|La fusione ha creato la più grande banca del paese.|fusione
+dispute|la controversia|/kontroˈvɛrsja/|Le due aziende hanno risolto la controversia.|controversia
+exhibit|il pezzo esposto|/ˈpɛttso esˈposto/|Non toccate i pezzi esposti.|pezzi esposti
+loading dock|la banchina di carico|/baŋˈkiːna di ˈkaːriko/|Il camion ha fatto retromarcia fino alla banchina di carico.|banchina di carico
+broker|l'intermediario|/intermeˈdjaːrjo/|Un intermediario ci ha aiutato a comprare l'edificio.|intermediario
+execute|eseguire|/ezeˈɡwiːre/|La squadra eseguirà il piano la prossima settimana.|eseguirà
+letterhead|la carta intestata|/ˈkarta intesˈtaːta/|Stampa la lettera su carta intestata.|carta intestata
+modify|modificare|/modifiˈkaːre/|Abbiamo dovuto modificare il design.|modificare
+caterer|il servizio catering|/serˈvittsjo ˈkaterinɡ/|Il servizio catering ha portato cibo per 100 ospiti.|servizio catering
+conveyor|il nastro trasportatore|/ˈnastro trasportaˈtoːre/|Le scatole scorrevano sul nastro trasportatore.|nastro trasportatore
+forum|il forum|/ˈfɔːrum/|Il comune ha organizzato un forum sul nuovo parco.|forum
+cubicle|il cubicolo|/kuˈbiːkolo/|La mia scrivania è in un piccolo cubicolo.|cubicolo
+demand|la domanda di mercato|/doˈmanda di ˈmerkato/|C'è molta domanda di mercato per le auto elettriche.|domanda di mercato
+timesheet|il foglio presenze|/ˈfɔʎʎo preˈzɛntse/|Compila il foglio presenze ogni venerdì.|foglio presenze
+verify|verificare|/verifiˈkaːre/|Si prega di verificare il suo indirizzo email.|verificare
+comply|attenersi|/atteˈnersi/|Tutto il personale deve attenersi alle norme di sicurezza.|attenersi
+break room|la sala relax|/ˈsaːla reˈlaks/|Abbiamo pranzato nella sala relax.|sala relax
+lodging|l'alloggio|/alˈlɔddʒo/|Il prezzo comprende pasti e alloggio.|alloggio
+voucher|il voucher|/ˈvautʃer/|Questo voucher vale un caffè gratis.|voucher
+valid|valido|/ˈvaːlido/|Il biglietto è valido per un mese.|valido
+workstation|la postazione di lavoro|/postatˈtsjoːne di laˈvoːro/|Ogni dipendente ha una postazione di lavoro con due schermi.|postazione di lavoro
+sales clerk|il commesso|/komˈmesso/|Un commesso mi ha aiutato a trovare la taglia.|commesso
+conference room|la sala riunioni|/ˈsaːla riuˈnjoːni/|La riunione è nella sala riunioni B.|sala riunioni
+janitor|il bidello|/biˈdɛllo/|Il bidello pulisce i pavimenti ogni sera.|bidello
+tracking number|il numero di tracciamento|/ˈnuːmero di trattʃaˈmento/|Inserisci il numero di tracciamento per trovare il pacco.|numero di tracciamento
+logo|il logo|/ˈlɔːɡo/|Il logo dell'azienda è un uccello blu.|logo
+secure|aggiudicarsi|/addʒudiˈkarsi/|Abbiamo lavorato sodo per aggiudicarci il contratto.|aggiudicarci
+grocery|la spesa alimentare|/ˈspeːsa alimenˈtaːre/|Faccio la spesa alimentare il sabato.|spesa alimentare
+shredder|il distruggidocumenti|/distruddʒidokuˈmenti/|Metti i vecchi documenti nel distruggidocumenti.|distruggidocumenti
+due date|la data di scadenza|/ˈdaːta di skaˈdɛntsa/|La data di scadenza di questa bolletta è il 10 maggio.|data di scadenza
+quota|la quota di vendita|/ˈkwɔːta di ˈvendita/|Ha raggiunto la quota di vendita a inizio mese.|quota di vendita
+floor plan|la planimetria|/planimeˈtriːa/|La planimetria mostra tre camere da letto.|planimetria
+backup|il backup|/ˈbɛkap/|Fai sempre un backup dei tuoi file.|backup
+pallet|il bancale|/baŋˈkaːle/|Il muletto ha sollevato un bancale di scatole.|bancale
+utility|le utenze|/uˈtɛntse/|L'affitto comprende l'acqua e le altre utenze.|utenze
+closure|la chiusura|/kjuˈzuːra/|La chiusura della strada durerà due giorni.|chiusura
+notable|notevole|/noˈteːvole/|C'è stato un notevole aumento delle vendite.|notevole
+fire drill|l'esercitazione antincendio|/ezertʃitatˈtsjoːne antinˈtʃɛndjo/|Stamattina c'è stata un'esercitazione antincendio.|esercitazione antincendio
+revise|rivedere|/riveˈdeːre/|Dobbiamo rivedere il programma.|rivedere
+clause|la clausola|/ˈklauzola/|Leggi ogni clausola prima di firmare.|clausola
+grant|la sovvenzione|/sovvenˈtsjoːne/|La scuola ha ricevuto una sovvenzione per nuovi computer.|sovvenzione
+pension|la pensione|/penˈsjoːne/|Mio nonno vive con la pensione.|pensione
+resume|il curriculum|/kurˈrikulum/|Invii il suo curriculum per email.|curriculum
+advisor|il consulente|/konsuˈlɛnte/|La banca ha un consulente finanziario.|consulente
+headset|le cuffie con microfono|/ˈkuffje kon miˈkrɔːfono/|L'operatrice portava le cuffie con microfono.|cuffie con microfono
+shuttle|la navetta|/naˈvetta/|C'è una navetta gratuita per l'aeroporto.|navetta
+time clock|il marcatempo|/markaˈtɛmpo/|Timbra al marcatempo quando arrivi.|marcatempo
+overdue|scaduto|/skaˈduːto/|Questo libro della biblioteca è scaduto.|scaduto
+layoff|il licenziamento|/litʃentsjaˈmento/|La fabbrica ha annunciato il licenziamento di 50 operai.|licenziamento
+utilize|sfruttare|/sfrutˈtaːre/|Sfruttiamo i pannelli solari per risparmiare energia.|Sfruttiamo
+petty cash|la cassa piccola|/ˈkassa ˈpikkola/|Abbiamo pagato i francobolli con la cassa piccola.|cassa piccola
+pursue|intraprendere|/intraˈprɛndere/|Si è licenziata per intraprendere la carriera musicale.|intraprendere
+lanyard|il laccetto portabadge|/latˈtʃetto portaˈbɛdʒ/|Porta il tesserino su un laccetto portabadge.|laccetto portabadge
+sector|il comparto|/komˈparto/|Lavora nel comparto energetico.|comparto
+intern|lo stagista|/staˈdʒista/|Lo stagista ci ha aiutato con il sondaggio.|stagista
+seminar|il seminario|/semiˈnaːrjo/|Ho partecipato a un seminario di marketing.|seminario
+showroom|lo showroom|/ʃoˈrum/|Abbiamo guardato auto nuove nello showroom.|showroom
+inflation|l'inflazione|/inflatˈtsjoːne/|L'inflazione ha reso il cibo più caro.|inflazione
+milestone|la pietra miliare|/ˈpjɛːtra miˈljaːre/|Il centesimo negozio è stato una pietra miliare.|pietra miliare
+associate|il socio d'affari|/ˈsɔːtʃo dafˈfaːri/|Mi ha presentato il suo socio d'affari.|socio d'affari
+exclusive|esclusivo|/eskluˈziːvo/|I soci ricevono sconti esclusivi.|esclusivi
+boarding|l'imbarco|/imˈbarko/|L'imbarco inizia alle 10:30.|imbarco
+committee|il comitato|/komiˈtaːto/|Il comitato voterà sul piano.|comitato
+extensive|esteso|/esˈteːzo/|La tempesta ha causato danni estesi.|estesi
+blueprint|il progetto architettonico|/proˈdʒɛtto arkitetˈtɔːniko/|L'architetto ci ha mostrato il progetto architettonico.|progetto architettonico
+prominent|illustre|/ilˈlustre/|Un illustre medico ha tenuto la conferenza.|illustre
+help desk|l'help desk|/ɛlp dɛsk/|Chiama l'help desk se il computer si guasta.|help desk
+thorough|accurato|/akkuˈraːto/|Il meccanico ha fatto un controllo accurato dell'auto.|accurato
+awning|la tenda da sole|/ˈtɛnda da ˈsoːle/|Ci siamo seduti sotto la tenda da sole del bar.|tenda da sole
+donation|la donazione|/donatˈtsjoːne/|Hanno fatto una donazione all'ospedale.|donazione
+premiere|l'anteprima|/anteˈpriːma/|Molte star sono venute all'anteprima del film.|anteprima
+competent|competente|/kompeˈtɛnte/|Ci serve un traduttore competente.|competente
+initiate|avviare|/avviˈaːre/|Il comune avvierà un programma di riciclo.|avvierà
+disclose|divulgare|/divulˈɡaːre/|L'azienda non ha divulgato il prezzo.|divulgato
+mailroom|l'ufficio posta interno|/ufˈfiːtʃo ˈpɔsta inˈtɛrno/|Le lettere vengono smistate nell'ufficio posta interno.|ufficio posta interno
+consumer|il consumatore|/konsumaˈtoːre/|I consumatori vogliono prezzi più bassi.|consumatori
+appliance|l'elettrodomestico|/elettrodoˈmɛstiko/|Il negozio vende elettrodomestici da cucina.|elettrodomestici
+component|il componente|/kompoˈnɛnte/|Questa macchina ha più di 500 componenti.|componenti
+prototype|il prototipo|/proˈtɔːtipo/|Gli ingegneri hanno testato il prototipo.|prototipo
+broadcast|trasmettere in diretta|/trazˈmettere in diˈrɛtta/|L'emittente trasmetterà in diretta la partita.|trasmetterà in diretta
+training|la formazione|/formatˈtsjoːne/|I nuovi assunti ricevono due settimane di formazione.|formazione
+deduction|la trattenuta|/tratteˈnuːta/|Le tasse sono una trattenuta sullo stipendio.|trattenuta
+landmark|il simbolo della città|/ˈsimbolo ˌdella tʃitˈta/|La torre è il simbolo della città.|simbolo della città
