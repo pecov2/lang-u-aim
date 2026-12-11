@@ -5998,3 +5998,103 @@ advance|预支|yùzhī|他请求预支工资。|预支
 server room|机房|jīfáng|机房保持低温。|机房
 residential area|住宅区|zhùzháiqū|那所学校在一个安静的住宅区里。|住宅区
 discount code|优惠码|yōuhuìmǎ|输入优惠码可以便宜百分之十。|优惠码
+yoga class|瑜伽课|yújiā kè|她每周二去上瑜伽课。|瑜伽课
+booking site|预订网站|yùdìng wǎngzhàn|我在预订网站上找到了便宜的酒店。|预订网站
+wine list|酒单|jiǔdān|服务员拿来了酒单。|酒单
+cooking oil|食用油|shíyòngyóu|在锅里热一点食用油。|食用油
+marathon runner|马拉松选手|mǎlāsōng xuǎnshǒu|一名马拉松选手跑过我们家门前。|马拉松选手
+glitch|小故障|xiǎo gùzhàng|电脑小故障导致航班延误。|小故障
+late payment|逾期付款|yúqī fùkuǎn|逾期付款要收手续费。|逾期付款
+return address|寄件人地址|jìjiànrén dìzhǐ|在信封上写上寄件人地址。|寄件人地址
+follow up|跟进|gēnjìn|我明天会发邮件跟进。|跟进
+temporary worker|临时工|línshígōng|旺季时我们雇了一名临时工。|临时工
+set aside|留出|liúchū|我每个月留出一些钱。|留出
+direct flight|直飞航班|zhífēi hángbān|我们乘坐了飞往巴黎的直飞航班。|直飞航班
+promptly|及时地|jíshí de|工作人员及时地回答了我的问题。|及时地
+rain check|改天再约|gǎitiān zài yuē|晚饭能改天再约吗？|改天再约
+camping site|露营地|lùyíngdì|我们在露营地搭起了帐篷。|露营地
+security check|安检|ānjiǎn|过安检时把笔记本电脑拿出来。|安检
+dental checkup|牙科检查|yákē jiǎnchá|我下周有牙科检查。|牙科检查
+trade agreement|贸易协定|màoyì xiédìng|两国签署了贸易协定。|贸易协定
+vacation request|休假申请|xiūjià shēnqǐng|上司批准了我的休假申请。|休假申请
+inaugural|就职的|jiùzhí de|新市长发表了就职演说。|就职
+fall behind|落后|luòhòu|因为下雨，我们落后于计划了。|落后
+sign in|签到|qiāndào|所有访客都必须在前台签到。|签到
+operational|投入运营的|tóurù yùnyíng de|新工厂现在已投入运营。|投入运营
+art supplies|美术用品|měishù yòngpǐn|那家店卖颜料和其他美术用品。|美术用品
+welcome speech|欢迎辞|huānyíngcí|总裁向新员工致欢迎辞。|欢迎辞
+history museum|历史博物馆|lìshǐ bówùguǎn|历史博物馆里有古代的刀剑。|历史博物馆
+news article|新闻报道|xīnwén bàodào|我读了一篇关于新机场的新闻报道。|新闻报道
+travel expenses|差旅费|chāilǚfèi|公司支付我的差旅费。|差旅费
+dance floor|舞池|wǔchí|大家都走进了舞池。|舞池
+customer data|客户数据|kèhù shùjù|我们把客户数据保存在安全的系统里。|客户数据
+store opening|开业|kāiyè|新店开业前排起了长队。|开业
+service center|维修中心|wéixiū zhōngxīn|我把坏了的手机拿到了维修中心。|维修中心
+skyline|天际线|tiānjìxiàn|夜晚的城市天际线很美。|天际线
+filing clerk|文件管理员|wénjiàn guǎnlǐyuán|文件管理员整理了文件夹。|文件管理员
+outdoor concert|露天音乐会|lùtiān yīnyuèhuì|我们去了公园里的露天音乐会。|露天音乐会
+narrow down|缩小范围|suōxiǎo fànwéi|我们把候选人缩小到三位。|缩小
+market value|市值|shìzhí|那栋房子的市值上涨了。|市值
+consensus|共识|gòngshí|团队就这个计划达成了共识。|共识
+dinner party|晚宴|wǎnyàn|我们为邻居们办了一场晚宴。|晚宴
+architect firm|建筑设计事务所|jiànzhù shèjì shìwùsuǒ|一家建筑设计事务所设计了新图书馆。|建筑设计事务所
+rose garden|玫瑰园|méiguiyuán|玫瑰园里花开得正盛。|玫瑰园
+museum ticket|博物馆门票|bówùguǎn ménpiào|保留好博物馆门票，进二楼要用。|博物馆门票
+advisable|可取的|kěqǔ de|提早预订是可取的。|可取
+dietitian|营养师|yíngyǎngshī|营养师制定了健康的餐单。|营养师
+move-in date|入住日期|rùzhù rìqī|我们的入住日期是三月一日。|入住日期
+home delivery|送货上门|sònghuò shàngmén|那家店提供免费送货上门。|送货上门
+leave request|请假单|qǐngjiàdān|请假单要提前两周提交。|请假单
+customary|习惯上的|xíguàn shàng de|带礼物去是习惯上的做法。|习惯上
+successor|继任者|jìrènzhě|她离职前培训了继任者。|继任者
+overnight stay|一晚住宿|yī wǎn zhùsù|价格包含一晚住宿。|一晚住宿
+focus group|焦点小组|jiāodiǎn xiǎozǔ|焦点小组试吃了新零食。|焦点小组
+installation fee|安装费|ānzhuāngfèi|空调不收安装费。|安装费
+grievance|申诉|shēnsù|工人们向工会提出了申诉。|申诉
+outperform|胜过|shèngguò|新型号胜过了旧型号。|胜过
+debit|借记|jièjì|那笔借记出现在我的银行对账单上。|借记
+glass bottle|玻璃瓶|bōlipíng|把玻璃瓶放进回收箱。|玻璃瓶
+rotation|轮班|lúnbān|护士们轮班工作。|轮班
+staff schedule|排班表|páibānbiǎo|店长贴出了下周的排班表。|排班表
+driving test|驾照考试|jiàzhào kǎoshì|他今天通过了驾照考试。|驾照考试
+concert ticket|演唱会门票|yǎnchànghuì ménpiào|我在网上买了两张演唱会门票。|演唱会门票
+subscriber|订户|dìnghù|那本杂志有很多订户。|订户
+upscale|高档的|gāodàng de|他们在市中心开了一家高档餐厅。|高档
+office lease|办公室租约|bàngōngshì zūyuē|我们的办公室租约三月到期。|办公室租约
+attest|作证|zuòzhèng|许多顾客都能为它的品质作证。|作证
+leather bag|皮包|píbāo|他拿着一个棕色皮包。|皮包
+branch manager|分店经理|fēndiàn jīnglǐ|分店经理迎接了顾客。|分店经理
+upholstery|椅面布料|yǐmiàn bùliào|椅子的椅面布料破了。|椅面布料
+procurement|采购工作|cǎigòu gōngzuò|她负责采购工作，购买材料。|采购工作
+originally|原本|yuánběn|那栋楼原本是一家银行。|原本
+commuter train|通勤列车|tōngqín lièchē|通勤列车非常拥挤。|通勤列车
+stakeholder|利益相关者|lìyì xiāngguānzhě|项目开始前我们见了所有利益相关者。|利益相关者
+mailing list|邮件列表|yóujiàn lièbiǎo|请把我加入邮件列表。|邮件列表
+mail order|邮购|yóugòu|这双靴子是邮购买的。|邮购
+cooking show|烹饪节目|pēngrèn jiémù|我妈妈每天早上看烹饪节目。|烹饪节目
+ticket inspector|查票员|chápiàoyuán|查票员检查了我们的票。|查票员
+impending|即将来临的|jíjiāng láilín de|大家都担心即将来临的暴风雨。|即将来临
+city park|市立公园|shìlì gōngyuán|我们在市立公园野餐。|市立公园
+principal|校长|xiàozhǎng|校长对学生们讲了话。|校长
+advertising space|广告版面|guǎnggào bǎnmiàn|我们买了报纸的广告版面。|广告版面
+store hours|门店营业时间|méndiàn yíngyè shíjiān|门店营业时间贴在门上。|门店营业时间
+showcase|展示|zhǎnshì|那个博览会展示新产品。|展示
+help center|帮助中心|bāngzhù zhōngxīn|答案请查看帮助中心。|帮助中心
+local government|地方政府|dìfāng zhèngfǔ|地方政府建了一座新公园。|地方政府
+seminar room|研讨室|yántǎoshì|研讨会在B研讨室举行。|研讨室
+deviate|偏离|piānlí|我们不能偏离计划。|偏离
+user account|用户账户|yònghù zhànghù|创建用户账户来保存订单。|用户账户
+sales pitch|推销说辞|tuīxiāo shuōcí|推销员说了一大段推销说辞。|推销说辞
+dairy product|乳制品|rǔzhìpǐn|奶酪是一种受欢迎的乳制品。|乳制品
+train conductor|列车员|lièchēyuán|列车员广播了下一站。|列车员
+work boots|工作靴|gōngzuòxuē|他在工地穿工作靴。|工作靴
+press release|新闻稿|xīnwéngǎo|公司发布了关于合并的新闻稿。|新闻稿
+price comparison|比价|bǐjià|我购物前会用比价网站。|比价
+reportedly|据报道|jù bàodào|据报道，那位歌手要来日本。|据报道
+bike courier|自行车快递员|zìxíngchē kuàidìyuán|自行车快递员送来了文件。|自行车快递员
+sales region|销售区域|xiāoshòu qūyù|我们的销售区域覆盖三个城市。|销售区域
+fax number|传真号码|chuánzhēn hàomǎ|请在表格上写下传真号码。|传真号码
+summer sale|夏季促销|xiàjì cùxiāo|夏季促销周五开始。|夏季促销
+surcharge|附加费|fùjiāfèi|深夜打车要收附加费。|附加费
+box seat|包厢座位|bāoxiāng zuòwèi|我们在包厢座位上看了歌剧。|包厢座位
+traffic report|路况报道|lùkuàng bàodào|路况报道说高速公路很堵。|路况报道

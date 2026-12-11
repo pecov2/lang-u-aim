@@ -5998,3 +5998,103 @@ advance|der Vorschuss|/ˈfoːɐ̯ˌʃʊs/|Er bat um einen Vorschuss auf sein Geh
 server room|der Serverraum|/ˈsœːɐ̯vɐˌʁaʊ̯m/|Der Serverraum wird kühl gehalten.|Serverraum
 residential area|das Wohngebiet|/ˈvoːnɡəˌbiːt/|Die Schule liegt in einem ruhigen Wohngebiet.|Wohngebiet
 discount code|der Rabattcode|/ʁaˈbatˌkoːt/|Gib den Rabattcode ein, um zehn Prozent zu sparen.|Rabattcode
+yoga class|der Yogakurs|/ˈjoːɡaˌkʊʁs/|Sie geht jeden Dienstag zu einem Yogakurs.|Yogakurs
+booking site|das Buchungsportal|/ˈbuːxʊŋspɔʁˌtaːl/|Ich fand ein günstiges Hotel auf einem Buchungsportal.|Buchungsportal
+wine list|die Weinkarte|/ˈvaɪ̯nˌkaʁtə/|Der Kellner brachte uns die Weinkarte.|Weinkarte
+cooking oil|das Speiseöl|/ˈʃpaɪ̯zəˌʔøːl/|Erhitze etwas Speiseöl in der Pfanne.|Speiseöl
+marathon runner|der Marathonläufer|/ˈmaʁatɔnˌlɔɪ̯fɐ/|Ein Marathonläufer lief an unserem Haus vorbei.|Marathonläufer
+glitch|die Panne|/ˈpanə/|Eine Computerpanne verzögerte den Flug.|Computerpanne
+late payment|der Zahlungsverzug|/ˈt͡saːlʊŋsfɛɐ̯ˌt͡suːk/|Bei Zahlungsverzug fällt eine Gebühr an.|Zahlungsverzug
+return address|der Absender|/ˈapˌzɛndɐ/|Schreib den Absender auf den Umschlag.|Absender
+follow up|nachfassen|/ˈnaːxˌfasn̩/|Ich fasse morgen per E-Mail nach.|fasse
+temporary worker|die Aushilfskraft|/ˈaʊ̯shɪlfsˌkʁaft/|Für die Hauptsaison stellten wir eine Aushilfskraft ein.|Aushilfskraft
+set aside|beiseitelegen|/baɪ̯ˈzaɪ̯təˌleːɡn̩/|Ich lege jeden Monat etwas Geld beiseite.|beiseite
+direct flight|der Direktflug|/diˈʁɛktˌfluːk/|Wir nahmen einen Direktflug nach Paris.|Direktflug
+promptly|umgehend|/ˈʊmˌɡeːənt/|Das Personal beantwortete meine Frage umgehend.|umgehend
+rain check|ein andermal|/aɪ̯n ˈandɐmaːl/|Können wir das Abendessen auf ein andermal verschieben?|ein andermal
+camping site|der Campingplatz|/ˈkɛmpɪŋˌplat͡s/|Wir bauten das Zelt auf dem Campingplatz auf.|Campingplatz
+security check|die Sicherheitskontrolle|/ˈzɪçɐhaɪ̯t͡skɔnˌtʁɔlə/|Nimm den Laptop bei der Sicherheitskontrolle heraus.|Sicherheitskontrolle
+dental checkup|die Zahnkontrolle|/ˈt͡saːnkɔnˌtʁɔlə/|Nächste Woche habe ich eine Zahnkontrolle.|Zahnkontrolle
+trade agreement|das Handelsabkommen|/ˈhandl̩sʔapˌkɔmən/|Die beiden Länder unterzeichneten ein Handelsabkommen.|Handelsabkommen
+vacation request|der Urlaubsantrag|/ˈuːɐ̯laʊ̯psˌʔantʁaːk/|Mein Chef genehmigte meinen Urlaubsantrag.|Urlaubsantrag
+inaugural|Antritts-|/ˈantʁɪt͡s/|Die neue Bürgermeisterin hielt ihre Antrittsrede.|Antrittsrede
+fall behind|in Verzug geraten|/ɪn fɛɐ̯ˈt͡suːk ɡəˈʁaːtn̩/|Wegen des Regens gerieten wir in Verzug.|in Verzug
+sign in|sich eintragen|/zɪç ˈaɪ̯nˌtʁaːɡn̩/|Alle Besucher müssen sich am Empfang eintragen.|eintragen
+operational|betriebsbereit|/bəˈtʁiːpsbəˌʁaɪ̯t/|Die neue Fabrik ist jetzt betriebsbereit.|betriebsbereit
+art supplies|der Künstlerbedarf|/ˈkʏnstlɐbəˌdaʁf/|Der Laden verkauft Farben und anderen Künstlerbedarf.|Künstlerbedarf
+welcome speech|die Begrüßungsrede|/bəˈɡʁyːsʊŋsˌʁeːdə/|Der Präsident hielt eine Begrüßungsrede für die Neuen.|Begrüßungsrede
+history museum|das Geschichtsmuseum|/ɡəˈʃɪçt͡smuˌzeːʊm/|Das Geschichtsmuseum hat alte Schwerter.|Geschichtsmuseum
+news article|der Zeitungsartikel|/ˈt͡saɪ̯tʊŋsʔaʁˌtiːkl̩/|Ich las einen Zeitungsartikel über den neuen Flughafen.|Zeitungsartikel
+travel expenses|die Reisekosten|/ˈʁaɪ̯zəˌkɔstn̩/|Die Firma zahlt meine Reisekosten.|Reisekosten
+dance floor|die Tanzfläche|/ˈtant͡sˌflɛçə/|Alle gingen auf die Tanzfläche.|Tanzfläche
+customer data|die Kundendaten|/ˈkʊndn̩ˌdaːtn̩/|Wir speichern die Kundendaten in einem sicheren System.|Kundendaten
+store opening|die Ladeneröffnung|/ˈlaːdn̩ʔɛɐ̯ˌʔœfnʊŋ/|Zur Ladeneröffnung bildete sich eine lange Schlange.|Ladeneröffnung
+service center|das Servicecenter|/ˈsœːɐ̯vɪsˌsɛntɐ/|Ich brachte das kaputte Handy ins Servicecenter.|Servicecenter
+skyline|die Skyline|/ˈskaɪ̯laɪ̯n/|Die Skyline der Stadt ist nachts wunderschön.|Skyline
+filing clerk|der Registraturangestellte|/ʁeɡɪstʁaˈtuːɐ̯ʔanɡəˌʃtɛltə/|Der Registraturangestellte sortierte die Ordner.|Registraturangestellte
+outdoor concert|das Open-Air-Konzert|/ˈoʊ̯pn̩ʔɛːɐ̯kɔnˌt͡sɛʁt/|Wir gingen zu einem Open-Air-Konzert im Park.|Open-Air-Konzert
+narrow down|eingrenzen|/ˈaɪ̯nˌɡʁɛnt͡sn̩/|Wir grenzten die Liste auf drei Kandidaten ein.|grenzten
+market value|der Marktwert|/ˈmaʁktˌveːɐ̯t/|Der Marktwert des Hauses ist gestiegen.|Marktwert
+consensus|der Konsens|/kɔnˈzɛns/|Das Team erzielte einen Konsens über den Plan.|Konsens
+dinner party|die Abendgesellschaft|/ˈaːbn̩tɡəˌzɛlʃaft/|Wir gaben eine Abendgesellschaft für die Nachbarn.|Abendgesellschaft
+architect firm|das Architekturbüro|/aʁçitɛkˈtuːɐ̯byˌʁoː/|Ein Architekturbüro entwarf die neue Bibliothek.|Architekturbüro
+rose garden|der Rosengarten|/ˈʁoːzn̩ˌɡaʁtn̩/|Der Rosengarten steht in voller Blüte.|Rosengarten
+museum ticket|die Museumskarte|/muˈzeːʊmsˌkaʁtə/|Behalte die Museumskarte für den zweiten Stock.|Museumskarte
+advisable|ratsam|/ˈʁaːtzaːm/|Es ist ratsam, früh zu buchen.|ratsam
+dietitian|der Ernährungsberater|/ɛɐ̯ˈnɛːʁʊŋsbəˌʁaːtɐ/|Der Ernährungsberater plante gesunde Mahlzeiten.|Ernährungsberater
+move-in date|der Einzugstermin|/ˈaɪ̯nt͡suːkstɛʁˌmiːn/|Unser Einzugstermin ist der 1. März.|Einzugstermin
+home delivery|die Lieferung nach Hause|/ˈliːfəʁʊŋ naːx ˈhaʊ̯zə/|Der Laden bietet kostenlose Lieferung nach Hause.|Lieferung nach Hause
+leave request|der Freistellungsantrag|/ˈfʁaɪ̯ʃtɛlʊŋsˌʔantʁaːk/|Reiche den Freistellungsantrag zwei Wochen vorher ein.|Freistellungsantrag
+customary|herkömmlich|/ˈheːɐ̯kœmlɪç/|Es ist herkömmlich, ein Geschenk mitzubringen.|herkömmlich
+successor|der Nachfolger|/ˈnaːxˌfɔlɡɐ/|Sie schulte ihren Nachfolger, bevor sie ging.|Nachfolger
+overnight stay|die Übernachtung|/yːbɐˈnaxtʊŋ/|Der Preis beinhaltet eine Übernachtung.|Übernachtung
+focus group|die Fokusgruppe|/ˈfoːkʊsˌɡʁʊpə/|Eine Fokusgruppe testete den neuen Snack.|Fokusgruppe
+installation fee|die Installationsgebühr|/ɪnstalaˈt͡si̯oːnsɡəˌbyːɐ̯/|Für die Klimaanlage gibt es keine Installationsgebühr.|Installationsgebühr
+grievance|die Beschwerde beim Betriebsrat|/bəˈʃveːɐ̯də baɪ̯m bəˈtʁiːpsʁaːt/|Die Arbeiter reichten eine Beschwerde beim Betriebsrat ein.|Beschwerde beim Betriebsrat
+outperform|leistungsmäßig übertreffen|/ˈlaɪ̯stʊŋsˌmɛːsɪç yːbɐˈtʁɛfn̩/|Das neue Modell übertraf das alte leistungsmäßig.|leistungsmäßig
+debit|die Abbuchung|/ˈapˌbuːxʊŋ/|Die Abbuchung stand auf meinem Kontoauszug.|Abbuchung
+glass bottle|die Glasflasche|/ˈɡlaːsˌflaʃə/|Wirf die Glasflasche in den Recyclingbehälter.|Glasflasche
+rotation|der Wechsel|/ˈvɛksl̩/|Die Pflegekräfte arbeiten im Wechsel.|Wechsel
+staff schedule|der Dienstplan|/ˈdiːnstˌplaːn/|Der Leiter hängte den Dienstplan für nächste Woche aus.|Dienstplan
+driving test|die Fahrprüfung|/ˈfaːɐ̯ˌpʁyːfʊŋ/|Er hat heute die Fahrprüfung bestanden.|Fahrprüfung
+concert ticket|die Konzertkarte|/kɔnˈt͡sɛʁtˌkaʁtə/|Ich kaufte online zwei Konzertkarten.|Konzertkarten
+subscriber|der Abonnent|/aboˈnɛnt/|Die Zeitschrift hat viele Abonnenten.|Abonnenten
+upscale|gehoben|/ɡəˈhoːbn̩/|Sie eröffneten ein gehobenes Restaurant in der Stadt.|gehobenes
+office lease|der Büromietvertrag|/byˈʁoːmiːtfɛɐ̯ˌtʁaːk/|Unser Büromietvertrag endet im März.|Büromietvertrag
+attest|bezeugen|/bəˈt͡sɔɪ̯ɡn̩/|Viele Kunden können die Qualität bezeugen.|bezeugen
+leather bag|die Ledertasche|/ˈleːdɐˌtaʃə/|Er trägt eine braune Ledertasche.|Ledertasche
+branch manager|der Zweigstellenleiter|/ˈt͡svaɪ̯kʃtɛlənˌlaɪ̯tɐ/|Der Zweigstellenleiter begrüßte die Kunden.|Zweigstellenleiter
+upholstery|der Polsterbezug|/ˈpɔlstɐbəˌt͡suːk/|Der Polsterbezug des Stuhls ist zerrissen.|Polsterbezug
+procurement|die Beschaffung|/bəˈʃafʊŋ/|Sie arbeitet in der Beschaffung und kauft Material.|Beschaffung
+originally|ursprünglich|/ˈuːɐ̯ʃpʁʏŋlɪç/|Das Gebäude war ursprünglich eine Bank.|ursprünglich
+commuter train|der Pendlerzug|/ˈpɛndlɐˌt͡suːk/|Der Pendlerzug war sehr voll.|Pendlerzug
+stakeholder|der Interessenvertreter|/ɪntəˈʁɛsn̩fɛɐ̯ˌtʁeːtɐ/|Wir trafen vor dem Projekt alle Interessenvertreter.|Interessenvertreter
+mailing list|der Verteiler|/fɛɐ̯ˈtaɪ̯lɐ/|Bitte nehmen Sie mich in Ihren Verteiler auf.|Verteiler
+mail order|der Versandhandel|/fɛɐ̯ˈzantˌhandl̩/|Ich kaufte diese Stiefel im Versandhandel.|Versandhandel
+cooking show|die Kochsendung|/ˈkɔxˌzɛndʊŋ/|Meine Mutter sieht jeden Morgen eine Kochsendung.|Kochsendung
+ticket inspector|der Fahrkartenkontrolleur|/ˈfaːɐ̯kaʁtn̩kɔntʁɔˌløːɐ̯/|Der Fahrkartenkontrolleur prüfte unsere Fahrkarten.|Fahrkartenkontrolleur
+impending|drohend|/ˈdʁoːənt/|Alle sorgten sich wegen des drohenden Sturms.|drohenden
+city park|der Stadtpark|/ˈʃtatˌpaʁk/|Wir machten ein Picknick im Stadtpark.|Stadtpark
+principal|der Schulleiter|/ˈʃuːlˌlaɪ̯tɐ/|Der Schulleiter sprach zu den Schülern.|Schulleiter
+advertising space|die Anzeigenfläche|/ˈant͡saɪ̯ɡn̩ˌflɛçə/|Wir kauften Anzeigenfläche in der Zeitung.|Anzeigenfläche
+store hours|die Ladenöffnungszeiten|/ˈlaːdn̩ʔœfnʊŋsˌt͡saɪ̯tn̩/|Die Ladenöffnungszeiten hängen an der Tür.|Ladenöffnungszeiten
+showcase|zur Schau stellen|/t͡suːɐ̯ ʃaʊ̯ ˈʃtɛlən/|Die Messe stellt neue Produkte zur Schau.|zur Schau
+help center|das Hilfecenter|/ˈhɪlfəˌsɛntɐ/|Antworten finden Sie in unserem Hilfecenter.|Hilfecenter
+local government|die Kommunalverwaltung|/kɔmuˈnaːlfɛɐ̯ˌvaltʊŋ/|Die Kommunalverwaltung baute einen neuen Park.|Kommunalverwaltung
+seminar room|der Seminarraum|/zemiˈnaːɐ̯ˌʁaʊ̯m/|Der Workshop findet im Seminarraum B statt.|Seminarraum
+deviate|abweichen|/ˈapˌvaɪ̯çn̩/|Wir dürfen nicht vom Plan abweichen.|abweichen
+user account|das Benutzerkonto|/bəˈnʊt͡sɐˌkɔnto/|Erstelle ein Benutzerkonto, um deine Bestellung zu speichern.|Benutzerkonto
+sales pitch|das Verkaufsgespräch|/fɛɐ̯ˈkaʊ̯fsɡəˌʃpʁɛːç/|Der Verkäufer führte ein langes Verkaufsgespräch.|Verkaufsgespräch
+dairy product|das Milchprodukt|/ˈmɪlçpʁoˌdʊkt/|Käse ist ein beliebtes Milchprodukt.|Milchprodukt
+train conductor|der Zugbegleiter|/ˈt͡suːkbəˌɡlaɪ̯tɐ/|Der Zugbegleiter sagte die nächste Station an.|Zugbegleiter
+work boots|die Arbeitsstiefel|/ˈaʁbaɪ̯t͡sˌʃtiːfl̩/|Auf der Baustelle trägt er Arbeitsstiefel.|Arbeitsstiefel
+press release|die Pressemitteilung|/ˈpʁɛsəmɪtˌtaɪ̯lʊŋ/|Die Firma gab eine Pressemitteilung zur Fusion heraus.|Pressemitteilung
+price comparison|der Preisvergleich|/ˈpʁaɪ̯sfɛɐ̯ˌɡlaɪ̯ç/|Vor dem Einkauf nutze ich eine Seite für Preisvergleich.|Preisvergleich
+reportedly|angeblich|/ˈanɡeːplɪç/|Der Sänger kommt angeblich nach Japan.|angeblich
+bike courier|der Fahrradkurier|/ˈfaːɐ̯ʁaːtkuˌʁiːɐ̯/|Ein Fahrradkurier lieferte die Unterlagen.|Fahrradkurier
+sales region|das Vertriebsgebiet|/fɛɐ̯ˈtʁiːpsɡəˌbiːt/|Unser Vertriebsgebiet umfasst drei Städte.|Vertriebsgebiet
+fax number|die Faxnummer|/ˈfaksˌnʊmɐ/|Bitte tragen Sie Ihre Faxnummer ins Formular ein.|Faxnummer
+summer sale|der Sommerschlussverkauf|/ˈzɔmɐˌʃlʊsfɛɐ̯kaʊ̯f/|Der Sommerschlussverkauf beginnt am Freitag.|Sommerschlussverkauf
+surcharge|der Zuschlag|/ˈt͡suːˌʃlaːk/|Für Taxis spät in der Nacht gibt es einen Zuschlag.|Zuschlag
+box seat|die Loge|/ˈloːʒə/|Wir sahen die Oper aus einer Loge.|Loge
+traffic report|die Verkehrsmeldung|/fɛɐ̯ˈkeːɐ̯sˌmɛldʊŋ/|Laut Verkehrsmeldung war die Autobahn voll.|Verkehrsmeldung

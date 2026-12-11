@@ -1,0 +1,100 @@
+yoga class|3|pc
+booking site|3|ab
+wine list|3|fd
+cooking oil|3|fd
+marathon runner|3|pp
+glitch|4|ab
+late payment|4|ab
+return address|3|ab
+follow up|4|vb
+temporary worker|4|pp
+set aside|4|vb
+direct flight|3|tr
+promptly|4|ad
+rain check|4|ab
+camping site|3|pc
+security check|4|tr
+dental checkup|3|bd
+trade agreement|4|ab
+vacation request|4|ab
+inaugural|5|ad
+fall behind|4|vb
+sign in|4|vb
+operational|5|ad
+art supplies|4|ab
+welcome speech|4|ab
+history museum|3|pc
+news article|3|ab
+travel expenses|4|ab
+dance floor|3|pc
+customer data|4|ab
+store opening|3|pc
+service center|3|pc
+skyline|4|pc
+filing clerk|4|pp
+outdoor concert|3|pc
+narrow down|4|vb
+market value|4|ab
+consensus|5|ab
+dinner party|3|ab
+architect firm|4|ab
+rose garden|3|pc
+museum ticket|3|pc
+advisable|4|ad
+dietitian|4|pp
+move-in date|4|ab
+home delivery|3|hm
+leave request|4|ab
+customary|5|ad
+successor|4|ab
+overnight stay|4|tr
+focus group|4|ab
+installation fee|4|ab
+grievance|5|ab
+outperform|5|vb
+debit|5|ab
+glass bottle|3|hm
+rotation|5|ab
+staff schedule|3|tm
+driving test|3|tr
+concert ticket|3|pc
+subscriber|4|ab
+upscale|4|ad
+office lease|4|ab
+attest|5|vb
+leather bag|3|cl
+branch manager|4|pp
+upholstery|5|ab
+procurement|5|ab
+originally|4|ad
+commuter train|3|tr
+stakeholder|5|ab
+mailing list|4|ab
+mail order|3|ab
+cooking show|3|hm
+ticket inspector|4|pp
+impending|5|ad
+city park|3|pc
+principal|4|pp
+advertising space|4|ab
+store hours|3|tm
+showcase|4|vb
+help center|3|pc
+local government|4|pp
+seminar room|3|pc
+deviate|5|vb
+user account|3|ab
+sales pitch|4|ab
+dairy product|3|fd
+train conductor|3|pp
+work boots|3|cl
+press release|4|ab
+price comparison|4|ab
+reportedly|5|ad
+bike courier|4|pp
+sales region|4|ab
+fax number|3|ab
+summer sale|3|pc
+surcharge|5|ab
+box seat|3|pc
+traffic report|3|tr

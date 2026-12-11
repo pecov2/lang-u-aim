@@ -5998,3 +5998,103 @@ advance|l'avance|/a.vɑ̃s/|Il a demandé une avance sur son salaire.|avance
 server room|la salle des serveurs|/sal de sɛʁ.vœʁ/|La salle des serveurs est maintenue au froid.|salle des serveurs
 residential area|le quartier résidentiel|/kaʁ.tje ʁe.zi.dɑ̃.sjɛl/|L'école est dans un quartier résidentiel calme.|quartier résidentiel
 discount code|le code promo|/kɔd pʁɔ.mo/|Saisis le code promo pour économiser dix pour cent.|code promo
+yoga class|le cours de yoga|/kuʁ də jɔ.ɡa/|Elle va à un cours de yoga tous les mardis.|cours de yoga
+booking site|le site de réservation|/sit də ʁe.zɛʁ.va.sjɔ̃/|J'ai trouvé un hôtel pas cher sur un site de réservation.|site de réservation
+wine list|la carte des vins|/kaʁt de vɛ̃/|Le serveur nous a apporté la carte des vins.|carte des vins
+cooking oil|l'huile de cuisson|/ɥil də kɥi.sɔ̃/|Fais chauffer un peu d'huile de cuisson dans la poêle.|huile de cuisson
+marathon runner|le marathonien|/ma.ʁa.tɔ.njɛ̃/|Un marathonien est passé devant chez nous.|marathonien
+glitch|le bug|/bœɡ/|Un bug informatique a retardé le vol.|bug
+late payment|le retard de paiement|/ʁə.taʁ də pɛ.mɑ̃/|Il y a des frais en cas de retard de paiement.|retard de paiement
+return address|l'adresse de l'expéditeur|/a.dʁɛs də lɛk.spe.di.tœʁ/|Écris l'adresse de l'expéditeur sur l'enveloppe.|adresse de l'expéditeur
+follow up|relancer|/ʁə.lɑ̃.se/|Je vous relancerai par e-mail demain.|relancerai
+temporary worker|l'intérimaire|/ɛ̃.te.ʁi.mɛʁ/|Nous avons embauché un intérimaire pour la haute saison.|intérimaire
+set aside|mettre de côté|/mɛtʁ də ko.te/|Je mets de l'argent de côté chaque mois.|de côté
+direct flight|le vol direct|/vɔl di.ʁɛkt/|Nous avons pris un vol direct pour Paris.|vol direct
+promptly|promptement|/pʁɔ̃p.tə.mɑ̃/|Le personnel a répondu promptement à ma question.|promptement
+rain check|une autre fois|/yn otʁ fwa/|On peut faire le dîner une autre fois ?|une autre fois
+camping site|le terrain de camping|/tɛ.ʁɛ̃ də kɑ̃.piŋ/|Nous avons planté la tente au terrain de camping.|terrain de camping
+security check|le contrôle de sécurité|/kɔ̃.tʁol də se.ky.ʁi.te/|Sors ton ordinateur au contrôle de sécurité.|contrôle de sécurité
+dental checkup|le contrôle dentaire|/kɔ̃.tʁol dɑ̃.tɛʁ/|J'ai un contrôle dentaire la semaine prochaine.|contrôle dentaire
+trade agreement|l'accord commercial|/a.kɔʁ kɔ.mɛʁ.sjal/|Les deux pays ont signé un accord commercial.|accord commercial
+vacation request|la demande de congé|/də.mɑ̃d də kɔ̃.ʒe/|Mon chef a approuvé ma demande de congé.|demande de congé
+inaugural|inaugural|/i.no.ɡy.ʁal/|La nouvelle maire a prononcé son discours inaugural.|inaugural
+fall behind|prendre du retard|/pʁɑ̃dʁ dy ʁə.taʁ/|Nous avons pris du retard à cause de la pluie.|pris du retard
+sign in|émarger|/e.maʁ.ʒe/|Tous les visiteurs doivent émarger à l'accueil.|émarger
+operational|opérationnel|/ɔ.pe.ʁa.sjɔ.nɛl/|La nouvelle usine est maintenant opérationnelle.|opérationnelle
+art supplies|les fournitures d'art|/fuʁ.ni.tyʁ daʁ/|Le magasin vend de la peinture et d'autres fournitures d'art.|fournitures d'art
+welcome speech|le discours de bienvenue|/dis.kuʁ də bjɛ̃v.ny/|Le président a fait un discours de bienvenue aux nouveaux employés.|discours de bienvenue
+history museum|le musée d'histoire|/my.ze dis.twaʁ/|Le musée d'histoire a de vieilles épées.|musée d'histoire
+news article|l'article de presse|/aʁ.tikl də pʁɛs/|J'ai lu un article de presse sur le nouvel aéroport.|article de presse
+travel expenses|les frais de déplacement|/fʁɛ də de.plas.mɑ̃/|L'entreprise paie mes frais de déplacement.|frais de déplacement
+dance floor|la piste de danse|/pist də dɑ̃s/|Tout le monde est allé sur la piste de danse.|piste de danse
+customer data|les données clients|/dɔ.ne kli.jɑ̃/|Nous gardons les données clients dans un système sûr.|données clients
+store opening|l'ouverture du magasin|/u.vɛʁ.tyʁ dy ma.ɡa.zɛ̃/|Une longue file s'est formée pour l'ouverture du magasin.|ouverture du magasin
+service center|le service après-vente|/sɛʁ.vis a.pʁɛ.vɑ̃t/|J'ai apporté mon téléphone cassé au service après-vente.|service après-vente
+skyline|la ligne d'horizon|/liɲ dɔ.ʁi.zɔ̃/|La ligne d'horizon de la ville est belle la nuit.|ligne d'horizon
+filing clerk|l'employé aux archives|/ɑ̃.plwa.je o zaʁ.ʃiv/|L'employé aux archives a classé les dossiers.|employé aux archives
+outdoor concert|le concert en plein air|/kɔ̃.sɛʁ ɑ̃ plɛ.n‿ɛʁ/|Nous sommes allés à un concert en plein air dans le parc.|concert en plein air
+narrow down|affiner|/a.fi.ne/|Nous avons affiné la liste à trois candidats.|affiné
+market value|la valeur marchande|/va.lœʁ maʁ.ʃɑ̃d/|La valeur marchande de la maison a augmenté.|valeur marchande
+consensus|le consensus|/kɔ̃.sɛ̃.sys/|L'équipe est parvenue à un consensus sur le projet.|consensus
+dinner party|le dîner entre amis|/di.ne ɑ̃.tʁ‿a.mi/|Nous avons organisé un dîner entre amis pour les voisins.|dîner entre amis
+architect firm|le cabinet d'architectes|/ka.bi.nɛ daʁ.ʃi.tɛkt/|Un cabinet d'architectes a conçu la nouvelle bibliothèque.|cabinet d'architectes
+rose garden|la roseraie|/ʁoz.ʁɛ/|La roseraie est en pleine floraison.|roseraie
+museum ticket|le billet du musée|/bi.jɛ dy my.ze/|Garde ton billet du musée pour entrer au deuxième étage.|billet du musée
+advisable|conseillé|/kɔ̃.se.je/|Il est conseillé de réserver tôt.|conseillé
+dietitian|le diététicien|/dje.te.ti.sjɛ̃/|Le diététicien a prévu des repas sains.|diététicien
+move-in date|la date d'emménagement|/dat dɑ̃.me.naʒ.mɑ̃/|Notre date d'emménagement est le 1er mars.|date d'emménagement
+home delivery|la livraison à domicile|/li.vʁɛ.zɔ̃ a dɔ.mi.sil/|Le magasin propose la livraison à domicile gratuite.|livraison à domicile
+leave request|la demande d'absence|/də.mɑ̃d dap.sɑ̃s/|Dépose ta demande d'absence deux semaines à l'avance.|demande d'absence
+customary|d'usage|/dy.zaʒ/|Il est d'usage d'apporter un cadeau.|d'usage
+successor|le successeur|/syk.se.sœʁ/|Elle a formé son successeur avant de partir.|successeur
+overnight stay|la nuitée|/nɥi.te/|Le prix comprend une nuitée.|nuitée
+focus group|le groupe de discussion|/ɡʁup də dis.ky.sjɔ̃/|Un groupe de discussion a testé le nouveau snack.|groupe de discussion
+installation fee|les frais d'installation|/fʁɛ dɛ̃s.ta.la.sjɔ̃/|Il n'y a pas de frais d'installation pour le climatiseur.|frais d'installation
+grievance|le grief|/ɡʁi.jɛf/|Les ouvriers ont déposé un grief auprès du syndicat.|grief
+outperform|surpasser|/syʁ.pa.se/|Le nouveau modèle a surpassé l'ancien.|surpassé
+debit|le débit|/de.bi/|Le débit figurait sur mon relevé bancaire.|débit
+glass bottle|la bouteille en verre|/bu.tɛj ɑ̃ vɛʁ/|Mets la bouteille en verre dans le bac de recyclage.|bouteille en verre
+rotation|la rotation|/ʁɔ.ta.sjɔ̃/|Les infirmières travaillent en rotation.|rotation
+staff schedule|le planning du personnel|/pla.niŋ dy pɛʁ.sɔ.nɛl/|Le responsable a affiché le planning du personnel de la semaine prochaine.|planning du personnel
+driving test|l'examen du permis|/ɛɡ.za.mɛ̃ dy pɛʁ.mi/|Il a réussi l'examen du permis aujourd'hui.|examen du permis
+concert ticket|le billet de concert|/bi.jɛ də kɔ̃.sɛʁ/|J'ai acheté deux billets de concert en ligne.|billets de concert
+subscriber|l'abonné à un magazine|/a.bɔ.ne a œ̃ ma.ɡa.zin/|Le magazine compte beaucoup d'abonnés.|abonnés
+upscale|haut de gamme|/o də ɡam/|Ils ont ouvert un restaurant haut de gamme en ville.|haut de gamme
+office lease|le bail commercial|/baj kɔ.mɛʁ.sjal/|Notre bail commercial se termine en mars.|bail commercial
+attest|témoigner|/te.mwa.ɲe/|Beaucoup de clients peuvent témoigner de la qualité.|témoigner
+leather bag|le sac en cuir|/sak ɑ̃ kɥiʁ/|Il porte un sac en cuir marron.|sac en cuir
+branch manager|le directeur d'agence|/di.ʁɛk.tœʁ da.ʒɑ̃s/|Le directeur d'agence a accueilli les clients.|directeur d'agence
+upholstery|le revêtement|/ʁə.vɛt.mɑ̃/|Le revêtement de la chaise est déchiré.|revêtement
+procurement|les achats|/a.ʃa/|Elle travaille aux achats et commande les matériaux.|achats
+originally|à l'origine|/a lɔ.ʁi.ʒin/|Le bâtiment était à l'origine une banque.|à l'origine
+commuter train|le train de banlieue|/tʁɛ̃ də bɑ̃.ljø/|Le train de banlieue était bondé.|train de banlieue
+stakeholder|la partie prenante|/paʁ.ti pʁə.nɑ̃t/|Nous avons rencontré toutes les parties prenantes avant le projet.|parties prenantes
+mailing list|la liste de diffusion|/list də di.fy.zjɔ̃/|Ajoutez-moi à votre liste de diffusion, s'il vous plaît.|liste de diffusion
+mail order|la vente par correspondance|/vɑ̃t paʁ kɔ.ʁɛs.pɔ̃.dɑ̃s/|J'ai acheté ces bottes en vente par correspondance.|vente par correspondance
+cooking show|l'émission culinaire|/e.mi.sjɔ̃ ky.li.nɛʁ/|Ma mère regarde une émission culinaire chaque matin.|émission culinaire
+ticket inspector|le contrôleur|/kɔ̃.tʁo.lœʁ/|Le contrôleur a vérifié nos billets.|contrôleur
+impending|imminent|/i.mi.nɑ̃/|Tout le monde s'inquiétait de la tempête imminente.|imminente
+city park|le jardin public|/ʒaʁ.dɛ̃ py.blik/|Nous avons pique-niqué au jardin public.|jardin public
+principal|le proviseur|/pʁɔ.vi.zœʁ/|Le proviseur a parlé aux élèves.|proviseur
+advertising space|l'espace publicitaire|/ɛs.pas py.bli.si.tɛʁ/|Nous avons acheté de l'espace publicitaire dans le journal.|espace publicitaire
+store hours|les horaires du magasin|/ɔ.ʁɛʁ dy ma.ɡa.zɛ̃/|Les horaires du magasin sont affichés sur la porte.|horaires du magasin
+showcase|présenter en vitrine|/pʁe.zɑ̃.te ɑ̃ vi.tʁin/|Le salon présente en vitrine les nouveaux produits.|présente en vitrine
+help center|le centre d'aide|/sɑ̃tʁ dɛd/|Consultez notre centre d'aide pour trouver des réponses.|centre d'aide
+local government|la collectivité locale|/kɔ.lɛk.ti.vi.te lɔ.kal/|La collectivité locale a construit un nouveau parc.|collectivité locale
+seminar room|la salle de séminaire|/sal də se.mi.nɛʁ/|L'atelier a lieu dans la salle de séminaire B.|salle de séminaire
+deviate|dévier|/de.vje/|Nous ne pouvons pas dévier du plan.|dévier
+user account|le compte utilisateur|/kɔ̃t y.ti.li.za.tœʁ/|Crée un compte utilisateur pour enregistrer ta commande.|compte utilisateur
+sales pitch|l'argumentaire de vente|/aʁ.ɡy.mɑ̃.tɛʁ də vɑ̃t/|Le vendeur a fait un long argumentaire de vente.|argumentaire de vente
+dairy product|le produit laitier|/pʁɔ.dɥi lɛ.tje/|Le fromage est un produit laitier populaire.|produit laitier
+train conductor|le chef de train|/ʃɛf də tʁɛ̃/|Le chef de train a annoncé le prochain arrêt.|chef de train
+work boots|les chaussures de sécurité|/ʃo.syʁ də se.ky.ʁi.te/|Il porte des chaussures de sécurité sur le chantier.|chaussures de sécurité
+press release|le communiqué de presse|/kɔ.my.ni.ke də pʁɛs/|L'entreprise a publié un communiqué de presse sur la fusion.|communiqué de presse
+price comparison|la comparaison de prix|/kɔ̃.pa.ʁɛ.zɔ̃ də pʁi/|J'utilise un site de comparaison de prix avant d'acheter.|comparaison de prix
+reportedly|selon certaines sources|/sə.lɔ̃ sɛʁ.tɛn suʁs/|Selon certaines sources, le chanteur viendra au Japon.|Selon certaines sources
+bike courier|le coursier à vélo|/kuʁ.sje a ve.lo/|Un coursier à vélo a livré les documents.|coursier à vélo
+sales region|le secteur de vente|/sɛk.tœʁ də vɑ̃t/|Notre secteur de vente couvre trois villes.|secteur de vente
+fax number|le numéro de fax|/ny.me.ʁo də faks/|Écrivez votre numéro de fax sur le formulaire.|numéro de fax
+summer sale|les soldes d'été|/sɔld de.te/|Les soldes d'été commencent vendredi.|soldes d'été
+surcharge|le supplément|/sy.ple.mɑ̃/|Il y a un supplément pour les taxis de nuit.|supplément
+box seat|la loge|/lɔʒ/|Nous avons vu l'opéra depuis une loge.|loge
+traffic report|le point circulation|/pwɛ̃ siʁ.ky.la.sjɔ̃/|Le point circulation disait que l'autoroute était chargée.|point circulation

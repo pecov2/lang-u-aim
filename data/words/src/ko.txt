@@ -5998,3 +5998,103 @@ advance|가불|gabul|그는 월급 가불을 부탁했어.|가불을
 server room|서버실|seobeosil|서버실은 차갑게 유지돼.|서버실은
 residential area|주택가|jutaekga|그 학교는 조용한 주택가에 있어.|주택가에
 discount code|할인 코드|harin kodeu|할인 코드를 입력하면 10퍼센트 싸져.|할인 코드를
+yoga class|요가 교실|yoga gyosil|그녀는 매주 화요일에 요가 교실에 다녀.|요가 교실에
+booking site|예약 사이트|yeyak saiteu|예약 사이트에서 싼 호텔을 찾았어.|예약 사이트에서
+wine list|와인 리스트|wain riseuteu|웨이터가 와인 리스트를 가져왔어.|와인 리스트를
+cooking oil|식용유|sigyongyu|프라이팬에 식용유를 조금 데워.|식용유를
+marathon runner|마라톤 선수|maraton seonsu|마라톤 선수가 우리 집 앞을 지나갔어.|마라톤 선수가
+glitch|시스템 결함|siseutem gyeolham|컴퓨터 시스템 결함으로 비행기가 지연됐어.|시스템 결함으로
+late payment|연체|yeonche|연체하면 수수료가 붙어.|연체하면
+return address|보내는 사람 주소|bonaeneun saram juso|봉투에 보내는 사람 주소를 써.|보내는 사람 주소를
+follow up|후속 연락을 하다|husok yeollageul hada|내일 이메일로 후속 연락을 할게요.|후속 연락을
+temporary worker|파견 직원|pagyeon jigwon|성수기에 파견 직원을 고용했어.|파견 직원을
+set aside|따로 떼어 두다|ttaro tteeo duda|매달 돈을 조금 따로 떼어 둬.|따로 떼어
+direct flight|직항편|jikangpyeon|우리는 파리행 직항편을 탔어.|직항편을
+promptly|신속하게|sinsokage|직원이 내 질문에 신속하게 답했어.|신속하게
+rain check|다음 기회|daeum gihoe|저녁은 다음 기회로 미뤄도 될까?|다음 기회로
+camping site|캠핑장|kaempingjang|캠핑장에 텐트를 쳤어.|캠핑장에
+security check|보안 검색|boan geomsaek|보안 검색에서는 노트북을 꺼내.|보안 검색에서는
+dental checkup|치과 검진|chigwa geomjin|다음 주에 치과 검진이 있어.|치과 검진이
+trade agreement|무역 협정|muyeok hyeopjeong|두 나라는 무역 협정에 서명했어.|무역 협정에
+vacation request|휴가 신청|hyuga sincheong|상사가 내 휴가 신청을 승인했어.|휴가 신청을
+inaugural|취임의|chwiimui|새 시장이 취임 연설을 했어.|취임
+fall behind|뒤처지다|dwicheojida|비 때문에 일정보다 뒤처졌어.|뒤처졌어
+sign in|방명록에 서명하다|bangmyeongnoge seomyeonghada|방문객은 모두 접수처에서 방명록에 서명해야 해.|방명록에 서명해야
+operational|가동 중인|gadong jungin|새 공장은 이제 가동 중이야.|가동 중이야
+art supplies|미술 용품|misul yongpum|그 가게는 물감과 다른 미술 용품을 팔아.|미술 용품을
+welcome speech|환영사|hwanyeongsa|사장이 신입 사원들에게 환영사를 했어.|환영사를
+history museum|역사 박물관|yeoksa bangmulgwan|역사 박물관에는 옛 칼이 있어.|역사 박물관에는
+news article|뉴스 기사|nyuseu gisa|새 공항에 관한 뉴스 기사를 읽었어.|뉴스 기사를
+travel expenses|출장비|chuljangbi|회사가 내 출장비를 내 줘.|출장비를
+dance floor|댄스 플로어|daenseu peulloeo|모두가 댄스 플로어로 나갔어.|댄스 플로어로
+customer data|고객 데이터|gogaek deiteo|고객 데이터는 안전한 시스템에 보관해.|고객 데이터는
+store opening|개점|gaejeom|개점을 기다리는 긴 줄이 생겼어.|개점을
+service center|서비스 센터|seobiseu senteo|고장 난 휴대폰을 서비스 센터에 가져갔어.|서비스 센터에
+skyline|스카이라인|seukairain|밤의 도시 스카이라인은 아름다워.|스카이라인은
+filing clerk|문서 정리 담당|munseo jeongni damdang|문서 정리 담당이 폴더를 정리했어.|문서 정리 담당이
+outdoor concert|야외 콘서트|yaoe konseoteu|공원의 야외 콘서트에 갔어.|야외 콘서트에
+narrow down|범위를 좁히다|beomwireul jopida|후보를 세 명으로 좁혔어.|좁혔어
+market value|시장 가치|sijang gachi|그 집의 시장 가치가 올랐어.|시장 가치가
+consensus|의견 일치|uigyeon ilchi|팀은 그 계획에 대해 의견 일치를 봤어.|의견 일치를
+dinner party|저녁 모임|jeonyeok moim|이웃을 초대해 저녁 모임을 열었어.|저녁 모임을
+architect firm|건축 설계 사무소|geonchuk seolgye samuso|건축 설계 사무소가 새 도서관을 설계했어.|건축 설계 사무소가
+rose garden|장미 정원|jangmi jeongwon|장미 정원은 꽃이 활짝 피었어.|장미 정원은
+museum ticket|박물관 입장권|bangmulgwan ipjanggwon|2층에 들어가려면 박물관 입장권을 갖고 있어.|박물관 입장권을
+advisable|바람직한|baramjikan|일찍 예약하는 것이 바람직해.|바람직해
+dietitian|영양사|yeongyangsa|영양사가 건강한 식단을 짰어.|영양사가
+move-in date|입주일|ipjuil|우리 입주일은 3월 1일이야.|입주일은
+home delivery|택배 배달|taekbae baedal|그 가게는 무료로 택배 배달을 해 줘.|택배 배달을
+leave request|휴가원|hyugawon|휴가원은 2주 전에 제출해.|휴가원은
+customary|관례적인|gwallyejeogin|선물을 가져가는 것이 관례야.|관례야
+successor|후임자|huimja|그녀는 떠나기 전에 후임자를 가르쳤어.|후임자를
+overnight stay|1박|ilbak|요금에 1박 숙박이 포함돼 있어.|1박
+focus group|포커스 그룹|pokeoseu geurup|포커스 그룹이 새 과자를 시식했어.|포커스 그룹이
+installation fee|설치비|seolchibi|에어컨 설치비는 들지 않아.|설치비는
+grievance|고충 신청|gochung sincheong|노동자들은 노조에 고충 신청을 했어.|고충 신청을
+outperform|능가하다|nenggahada|새 모델이 옛 모델을 능가했어.|능가했어
+debit|출금 내역|chulgeum naeyeok|그 출금 내역이 통장 명세서에 찍혀 있었어.|출금 내역이
+glass bottle|유리병|yuribyeong|유리병은 재활용함에 넣어.|유리병은
+rotation|순환 근무|sunhwan geunmu|간호사들은 순환 근무로 일해.|순환 근무로
+staff schedule|근무표|geunmupyo|점장이 다음 주 근무표를 붙였어.|근무표를
+driving test|운전면허 시험|unjeonmyeonheo siheom|그는 오늘 운전면허 시험에 합격했어.|운전면허 시험에
+concert ticket|콘서트 표|konseoteu pyo|인터넷으로 콘서트 표를 두 장 샀어.|콘서트 표를
+subscriber|구독자|gudokja|그 잡지는 구독자가 많아.|구독자가
+upscale|고급스러운|gogeupseureoun|그들은 시내에 고급스러운 레스토랑을 열었어.|고급스러운
+office lease|사무실 임대 계약|samusil imdae gyeyak|사무실 임대 계약은 3월에 끝나.|사무실 임대 계약은
+attest|증언하다|jeungeonhada|많은 손님이 그 품질을 증언할 수 있어.|증언할
+leather bag|가죽 가방|gajuk gabang|그는 갈색 가죽 가방을 들고 다녀.|가죽 가방을
+branch manager|지점장|jijeomjang|지점장이 손님들을 맞이했어.|지점장이
+upholstery|의자 덮개|uija deopgae|의자 덮개가 찢어졌어.|의자 덮개가
+procurement|구매 조달|gumae jodal|그녀는 구매 조달 부서에서 자재를 사.|구매 조달
+originally|원래|wollae|그 건물은 원래 은행이었어.|원래
+commuter train|통근 열차|tonggeun yeolcha|통근 열차는 아주 붐볐어.|통근 열차는
+stakeholder|이해관계자|ihaegwangyeja|사업 전에 모든 이해관계자를 만났어.|이해관계자를
+mailing list|메일링 리스트|meilling riseuteu|저를 메일링 리스트에 추가해 주세요.|메일링 리스트에
+mail order|통신 판매|tongsin panmae|이 부츠는 통신 판매로 샀어.|통신 판매로
+cooking show|요리 프로그램|yori peurogeuraem|엄마는 매일 아침 요리 프로그램을 봐.|요리 프로그램을
+ticket inspector|검표원|geompyowon|검표원이 우리 표를 확인했어.|검표원이
+impending|임박한|imbakan|모두가 임박한 폭풍을 걱정했어.|임박한
+city park|시립 공원|sirip gongwon|시립 공원에서 소풍을 했어.|시립 공원에서
+principal|교장|gyojang|교장 선생님이 학생들에게 말씀하셨어.|교장
+advertising space|광고 지면|gwanggo jimyeon|신문의 광고 지면을 샀어.|광고 지면을
+store hours|매장 영업시간|maejang yeongeopsigan|매장 영업시간은 문에 붙어 있어.|매장 영업시간은
+showcase|선보이다|seonboida|그 박람회에서는 신제품을 선보여.|선보여
+help center|고객 지원 센터|gogaek jiwon senteo|답은 고객 지원 센터에서 찾아보세요.|고객 지원 센터에서
+local government|지방 자치 단체|jibang jachi danche|지방 자치 단체가 새 공원을 만들었어.|지방 자치 단체가
+seminar room|세미나실|seminasil|연수는 세미나실 B에서 열려.|세미나실
+deviate|벗어나다|beoseonada|계획에서 벗어날 수는 없어.|벗어날
+user account|사용자 계정|sayongja gyejeong|주문을 저장하려면 사용자 계정을 만드세요.|사용자 계정을
+sales pitch|판매 권유|panmae gwonyu|판매원은 긴 판매 권유를 했어.|판매 권유를
+dairy product|유제품|yujepum|치즈는 인기 있는 유제품이야.|유제품이야
+train conductor|열차 승무원|yeolcha seungmuwon|열차 승무원이 다음 역을 안내했어.|열차 승무원이
+work boots|작업화|jageopwa|그는 공사 현장에서 작업화를 신어.|작업화를
+press release|보도 자료|bodo jaryo|회사가 합병에 관한 보도 자료를 냈어.|보도 자료를
+price comparison|가격 비교|gagyeok bigyo|쇼핑 전에 가격 비교 사이트를 이용해.|가격 비교
+reportedly|보도에 따르면|bodoe ttareumyeon|보도에 따르면 그 가수가 일본에 온대.|보도에 따르면
+bike courier|자전거 퀵서비스 기사|jajeongeo kwikseobiseu gisa|자전거 퀵서비스 기사가 서류를 배달했어.|자전거 퀵서비스 기사가
+sales region|판매 지역|panmae jiyeok|우리 판매 지역은 세 도시에 걸쳐 있어.|판매 지역은
+fax number|팩스 번호|paekseu beonho|양식에 팩스 번호를 적어 주세요.|팩스 번호를
+summer sale|여름 세일|yeoreum seil|여름 세일은 금요일에 시작해.|여름 세일은
+surcharge|할증료|haljeungnyo|심야 택시에는 할증료가 붙어.|할증료가
+box seat|박스석|bakseuseok|박스석에서 오페라를 봤어.|박스석에서
+traffic report|교통 정보|gyotong jeongbo|교통 정보에 따르면 고속도로가 막혔대.|교통 정보에

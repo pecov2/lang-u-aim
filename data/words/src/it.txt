@@ -5998,3 +5998,103 @@ advance|l'acconto sullo stipendio|/akˈkonto ˈsullo stiˈpɛndjo/|Ha chiesto un
 server room|la sala server|/ˈsaːla ˈsɛrver/|La sala server è mantenuta fredda.|sala server
 residential area|la zona residenziale|/ˈdzɔːna rezidenˈtsjaːle/|La scuola è in una zona residenziale tranquilla.|zona residenziale
 discount code|il codice sconto|/ˈkɔːditʃe ˈskonto/|Inserisci il codice sconto per risparmiare il dieci per cento.|codice sconto
+yoga class|la lezione di yoga|/letˈtsjoːne di ˈjɔːɡa/|Va a lezione di yoga ogni martedì.|lezione di yoga
+booking site|il sito di prenotazione|/ˈsiːto di prenotatˈtsjoːne/|Ho trovato un hotel economico su un sito di prenotazione.|sito di prenotazione
+wine list|la carta dei vini|/ˈkarta dei ˈviːni/|Il cameriere ci ha portato la carta dei vini.|carta dei vini
+cooking oil|l'olio da cucina|/ˈɔːljo da kuˈtʃiːna/|Scalda un po' di olio da cucina nella padella.|olio da cucina
+marathon runner|il maratoneta|/maratoˈnɛːta/|Un maratoneta è passato davanti a casa nostra.|maratoneta
+glitch|l'intoppo|/inˈtɔppo/|Un intoppo informatico ha ritardato il volo.|intoppo
+late payment|il ritardo nel pagamento|/riˈtardo nel paɡaˈmento/|C'è una penale per il ritardo nel pagamento.|ritardo nel pagamento
+return address|l'indirizzo del mittente|/indiˈrittso del mitˈtɛnte/|Scrivi l'indirizzo del mittente sulla busta.|indirizzo del mittente
+follow up|fare un follow-up|/ˈfaːre un ˈfɔllo ˈap/|Domani farò un follow-up via email.|follow-up
+temporary worker|il lavoratore interinale|/lavoraˈtoːre interiˈnaːle/|Abbiamo assunto un lavoratore interinale per l'alta stagione.|lavoratore interinale
+set aside|mettere da parte|/ˈmettere da ˈparte/|Metto da parte un po' di soldi ogni mese.|da parte
+direct flight|il volo diretto|/ˈvoːlo diˈrɛtto/|Abbiamo preso un volo diretto per Parigi.|volo diretto
+promptly|tempestivamente|/tempestivaˈmente/|Il personale ha risposto tempestivamente alla mia domanda.|tempestivamente
+rain check|un'altra volta|/unˈaltra ˈvɔlta/|Possiamo fare la cena un'altra volta?|un'altra volta
+camping site|il campeggio|/kamˈpeddʒo/|Abbiamo montato la tenda al campeggio.|campeggio
+security check|il controllo di sicurezza|/konˈtrɔllo di sikuˈrettsa/|Togli il portatile al controllo di sicurezza.|controllo di sicurezza
+dental checkup|il controllo dal dentista|/konˈtrɔllo dal denˈtista/|La settimana prossima ho un controllo dal dentista.|controllo dal dentista
+trade agreement|l'accordo commerciale|/akˈkɔrdo kommerˈtʃaːle/|I due paesi hanno firmato un accordo commerciale.|accordo commerciale
+vacation request|la richiesta di ferie|/riˈkjɛːsta di ˈfɛːrje/|Il capo ha approvato la mia richiesta di ferie.|richiesta di ferie
+inaugural|inaugurale|/inauɡuˈraːle/|La nuova sindaca ha tenuto il discorso inaugurale.|inaugurale
+fall behind|restare indietro|/resˈtaːre inˈdjɛːtro/|Siamo rimasti indietro a causa della pioggia.|indietro
+sign in|firmare all'ingresso|/firˈmaːre allinˈɡrɛsso/|Tutti i visitatori devono firmare all'ingresso.|firmare all'ingresso
+operational|operativo|/operaˈtiːvo/|La nuova fabbrica è ora operativa.|operativa
+art supplies|il materiale artistico|/mateˈrjaːle arˈtistiko/|Il negozio vende colori e altro materiale artistico.|materiale artistico
+welcome speech|il discorso di benvenuto|/disˈkorso di benveˈnuːto/|Il presidente ha fatto un discorso di benvenuto ai nuovi.|discorso di benvenuto
+history museum|il museo di storia|/muˈzɛːo di ˈstɔːrja/|Il museo di storia ha spade antiche.|museo di storia
+news article|l'articolo di giornale|/arˈtiːkolo di dʒorˈnaːle/|Ho letto un articolo di giornale sul nuovo aeroporto.|articolo di giornale
+travel expenses|le spese di viaggio|/ˈspeːze di ˈvjaddʒo/|L'azienda paga le mie spese di viaggio.|spese di viaggio
+dance floor|la pista da ballo|/ˈpista da ˈballo/|Tutti sono andati sulla pista da ballo.|pista da ballo
+customer data|i dati dei clienti|/ˈdaːti dei kliˈɛnti/|Conserviamo i dati dei clienti in un sistema sicuro.|dati dei clienti
+store opening|l'apertura del negozio|/aperˈtuːra del neˈɡɔttsjo/|Si è formata una lunga fila per l'apertura del negozio.|apertura del negozio
+service center|il centro di assistenza tecnica|/ˈtʃɛntro di assisˈtɛntsa ˈtɛknika/|Ho portato il telefono rotto al centro di assistenza tecnica.|centro di assistenza tecnica
+skyline|lo skyline|/ˈskailain/|Lo skyline della città è bellissimo di notte.|skyline
+filing clerk|l'addetto all'archivio|/adˈdetto allarˈkiːvjo/|L'addetto all'archivio ha ordinato le cartelle.|addetto all'archivio
+outdoor concert|il concerto all'aperto|/konˈtʃɛrto allaˈpɛrto/|Siamo andati a un concerto all'aperto nel parco.|concerto all'aperto
+narrow down|restringere|/resˈtrindʒere/|Abbiamo ristretto la lista a tre candidati.|ristretto
+market value|il valore di mercato|/vaˈloːre di merˈkaːto/|Il valore di mercato della casa è salito.|valore di mercato
+consensus|l'accordo unanime|/akˈkɔrdo uˈnaːnime/|Il team ha raggiunto un accordo unanime sul piano.|accordo unanime
+dinner party|la cena tra amici|/ˈtʃeːna tra aˈmiːtʃi/|Abbiamo fatto una cena tra amici per i vicini.|cena tra amici
+architect firm|lo studio di architettura|/ˈstuːdjo di arkitetˈtuːra/|Uno studio di architettura ha progettato la nuova biblioteca.|studio di architettura
+rose garden|il giardino delle rose|/dʒarˈdiːno ˈdelle ˈrɔːze/|Il giardino delle rose è in piena fioritura.|giardino delle rose
+museum ticket|il biglietto del museo|/biʎˈʎetto del muˈzɛːo/|Conserva il biglietto del museo per entrare al secondo piano.|biglietto del museo
+advisable|consigliabile|/konsiʎˈʎaːbile/|È consigliabile prenotare presto.|consigliabile
+dietitian|il dietologo|/djeˈtɔːloɡo/|Il dietologo ha pianificato pasti sani.|dietologo
+move-in date|la data del trasloco|/ˈdaːta del trazˈlɔːko/|La data del trasloco è il 1° marzo.|data del trasloco
+home delivery|la consegna a domicilio|/konˈseɲɲa a domiˈtʃiːljo/|Il negozio offre la consegna a domicilio gratuita.|consegna a domicilio
+leave request|la domanda di permesso|/doˈmanda di perˈmesso/|Presenta la domanda di permesso due settimane prima.|domanda di permesso
+customary|consuetudinario|/konswetudiˈnaːrjo/|È consuetudinario portare un regalo.|consuetudinario
+successor|il successore|/suttʃesˈsoːre/|Ha formato il suo successore prima di andarsene.|successore
+overnight stay|il pernottamento|/pernottaˈmento/|Il prezzo include un pernottamento.|pernottamento
+focus group|il focus group|/ˈfɔːkus ɡrup/|Un focus group ha provato il nuovo snack.|focus group
+installation fee|il costo di installazione|/ˈkɔsto di installatˈtsjoːne/|Non c'è costo di installazione per il condizionatore.|costo di installazione
+grievance|la vertenza|/verˈtɛntsa/|I lavoratori hanno aperto una vertenza con il sindacato.|vertenza
+outperform|superare in prestazioni|/supeˈraːre in prestatˈtsjoːni/|Il nuovo modello ha superato in prestazioni il vecchio.|superato in prestazioni
+debit|l'addebito|/adˈdeːbito/|L'addebito compariva sul mio estratto conto.|addebito
+glass bottle|la bottiglia di vetro|/botˈtiʎʎa di ˈveːtro/|Metti la bottiglia di vetro nel bidone del riciclo.|bottiglia di vetro
+rotation|la turnazione|/turnatˈtsjoːne/|Le infermiere lavorano a turnazione.|turnazione
+staff schedule|il prospetto dei turni|/prosˈpɛtto dei ˈturni/|Il responsabile ha appeso il prospetto dei turni della settimana prossima.|prospetto dei turni
+driving test|l'esame di guida|/eˈzaːme di ˈɡwiːda/|Oggi ha superato l'esame di guida.|esame di guida
+concert ticket|il biglietto del concerto|/biʎˈʎetto del konˈtʃɛrto/|Ho comprato online due biglietti del concerto.|biglietti del concerto
+subscriber|l'abbonato|/abboˈnaːto/|La rivista ha molti abbonati.|abbonati
+upscale|di alta gamma|/di ˈalta ˈɡamma/|Hanno aperto un ristorante di alta gamma in centro.|di alta gamma
+office lease|l'affitto dell'ufficio|/afˈfitto dellufˈfiːtʃo/|Il contratto d'affitto dell'ufficio scade a marzo.|affitto dell'ufficio
+attest|attestare|/attesˈtaːre/|Molti clienti possono attestare la qualità.|attestare
+leather bag|la borsa di pelle|/ˈborsa di ˈpɛlle/|Porta una borsa di pelle marrone.|borsa di pelle
+branch manager|il direttore di filiale|/diretˈtoːre di fiˈljaːle/|Il direttore di filiale ha accolto i clienti.|direttore di filiale
+upholstery|la tappezzeria|/tappettseˈriːa/|La tappezzeria della sedia è strappata.|tappezzeria
+procurement|l'approvvigionamento|/approvvidʒonaˈmento/|Lavora nell'approvvigionamento e acquista i materiali.|approvvigionamento
+originally|originariamente|/oridʒinarjaˈmente/|L'edificio era originariamente una banca.|originariamente
+commuter train|il treno dei pendolari|/ˈtrɛːno dei pendoˈlaːri/|Il treno dei pendolari era affollatissimo.|treno dei pendolari
+stakeholder|il portatore di interessi|/portaˈtoːre di inteˈrɛssi/|Abbiamo incontrato tutti i portatori di interessi prima del progetto.|portatori di interessi
+mailing list|la mailing list|/ˈmeilinɡ list/|Per favore, aggiungetemi alla mailing list.|mailing list
+mail order|la vendita per corrispondenza|/ˈvendita per korrispondˈdɛntsa/|Ho comprato questi stivali con la vendita per corrispondenza.|vendita per corrispondenza
+cooking show|il programma di cucina|/proˈɡramma di kuˈtʃiːna/|Mia madre guarda un programma di cucina ogni mattina.|programma di cucina
+ticket inspector|il controllore|/kontrolˈloːre/|Il controllore ha controllato i nostri biglietti.|controllore
+impending|incombente|/iŋkomˈbɛnte/|Tutti erano preoccupati per la tempesta incombente.|incombente
+city park|il parco comunale|/ˈparko komuˈnaːle/|Abbiamo fatto un picnic nel parco comunale.|parco comunale
+principal|il preside|/ˈprɛːside/|Il preside ha parlato agli studenti.|preside
+advertising space|lo spazio pubblicitario|/ˈspaːtsjo pubblitʃiˈtaːrjo/|Abbiamo comprato spazio pubblicitario sul giornale.|spazio pubblicitario
+store hours|l'orario del negozio|/oˈraːrjo del neˈɡɔttsjo/|L'orario del negozio è affisso sulla porta.|orario del negozio
+showcase|mettere in vetrina|/ˈmettere in veˈtriːna/|La fiera mette in vetrina i nuovi prodotti.|mette in vetrina
+help center|il centro assistenza|/ˈtʃɛntro assisˈtɛntsa/|Visitate il nostro centro assistenza per le risposte.|centro assistenza
+local government|l'amministrazione locale|/amministratˈtsjoːne loˈkaːle/|L'amministrazione locale ha costruito un nuovo parco.|amministrazione locale
+seminar room|l'aula seminari|/ˈaːula semiˈnaːri/|Il workshop si tiene nell'aula seminari B.|aula seminari
+deviate|deviare|/deviˈaːre/|Non possiamo deviare dal piano.|deviare
+user account|l'account utente|/akˈkaunt uˈtɛnte/|Crea un account utente per salvare l'ordine.|account utente
+sales pitch|il discorso di vendita|/disˈkorso di ˈvendita/|Il venditore ha fatto un lungo discorso di vendita.|discorso di vendita
+dairy product|il latticino|/lattiˈtʃiːno/|Il formaggio è un latticino molto amato.|latticino
+train conductor|il capotreno|/kapoˈtrɛːno/|Il capotreno ha annunciato la prossima fermata.|capotreno
+work boots|gli scarponi da lavoro|/skarˈpoːni da laˈvoːro/|In cantiere porta gli scarponi da lavoro.|scarponi da lavoro
+press release|il comunicato stampa|/komuniˈkaːto ˈstampa/|L'azienda ha diffuso un comunicato stampa sulla fusione.|comunicato stampa
+price comparison|il confronto prezzi|/konˈfronto ˈprɛttsi/|Uso un sito di confronto prezzi prima di comprare.|confronto prezzi
+reportedly|a quanto si dice|/a ˈkwanto si ˈdiːtʃe/|A quanto si dice, il cantante verrà in Giappone.|A quanto si dice
+bike courier|il pony express in bici|/ˈpɔːni eksˈprɛs in ˈbitʃi/|Un pony express in bici ha consegnato i documenti.|pony express in bici
+sales region|l'area di vendita|/ˈaːrea di ˈvendita/|La nostra area di vendita copre tre città.|area di vendita
+fax number|il numero di fax|/ˈnuːmero di faks/|Scriva il numero di fax sul modulo.|numero di fax
+summer sale|i saldi estivi|/ˈsaldi esˈtiːvi/|I saldi estivi iniziano venerdì.|saldi estivi
+surcharge|la maggiorazione|/maddʒoratˈtsjoːne/|C'è una maggiorazione per i taxi notturni.|maggiorazione
+box seat|il posto in palco|/ˈposto in ˈpalko/|Abbiamo visto l'opera da un posto in palco.|posto in palco
+traffic report|il notiziario sul traffico|/notitˈtsjaːrjo sul ˈtraffiko/|Il notiziario sul traffico diceva che l'autostrada era congestionata.|notiziario sul traffico
