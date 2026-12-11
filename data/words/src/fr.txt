@@ -5398,3 +5398,103 @@ expense report|la note de frais|/nɔt də fʁɛ/|Joins les reçus à la note de 
 sponsorship|le parrainage|/pa.ʁɛ.naʒ/|Le festival a obtenu le parrainage d'une banque.|parrainage
 replacement|le produit de remplacement|/pʁɔ.dɥi də ʁɑ̃.plas.mɑ̃/|Le magasin a envoyé un produit de remplacement pour la lampe cassée.|produit de remplacement
 conference call|la conférence téléphonique|/kɔ̃.fe.ʁɑ̃s te.le.fɔ.nik/|Nous avons eu une conférence téléphonique avec le bureau de Tokyo.|conférence téléphonique
+delivery truck|le camion de livraison|/ka.mjɔ̃ də li.vʁɛ.zɔ̃/|Un camion de livraison s'est arrêté devant le magasin.|camion de livraison
+connecting|de correspondance|/də kɔ.ʁɛs.pɔ̃.dɑ̃s/|J'ai raté mon vol de correspondance à Dubaï.|de correspondance
+sales target|l'objectif de ventes|/ɔb.ʒɛk.tif də vɑ̃t/|Notre équipe a atteint son objectif de ventes ce mois-ci.|objectif de ventes
+water cooler|la fontaine à eau|/fɔ̃.tɛn a o/|Nous avons bavardé près de la fontaine à eau.|fontaine à eau
+consistent|constant|/kɔ̃s.tɑ̃/|Le restaurant sert une cuisine de qualité constante.|constante
+renovation|la rénovation|/ʁe.nɔ.va.sjɔ̃/|L'hôtel est fermé pour rénovation.|rénovation
+submission|la soumission|/su.mi.sjɔ̃/|La date limite de soumission est le 1er mai.|soumission
+incomplete|incomplet|/ɛ̃.kɔ̃.plɛ/|Votre formulaire est incomplet.|incomplet
+satisfactory|satisfaisant|/sa.tis.fə.zɑ̃/|Les résultats du test étaient satisfaisants.|satisfaisants
+permanently|définitivement|/de.fi.ni.tiv.mɑ̃/|La vieille usine a fermé définitivement.|définitivement
+rush hour|l'heure de pointe|/œʁ də pwɛ̃t/|Les trains sont bondés à l'heure de pointe.|heure de pointe
+chairperson|le président de séance|/pʁe.zi.dɑ̃ də se.ɑ̃s/|Le président de séance a ouvert la réunion.|président de séance
+wake-up call|le réveil téléphonique|/ʁe.vɛj te.le.fɔ.nik/|J'ai demandé à l'hôtel un réveil téléphonique à six heures.|réveil téléphonique
+convention|le congrès|/kɔ̃.ɡʁɛ/|Des milliers de dentistes sont venus au congrès.|congrès
+association|l'association|/a.sɔ.sja.sjɔ̃/|Il a rejoint l'association des commerçants du quartier.|association
+user manual|le manuel d'utilisation|/ma.nɥɛl dy.ti.li.za.sjɔ̃/|Lis le manuel d'utilisation avant d'allumer la machine.|manuel d'utilisation
+entrepreneur|l'entrepreneur|/ɑ̃.tʁə.pʁə.nœʁ/|Le jeune entrepreneur a créé trois sociétés.|entrepreneur
+housekeeping|le service d'étage|/sɛʁ.vis de.taʒ/|Appelle le service d'étage pour avoir plus de serviettes.|service d'étage
+substitute|le remplaçant|/ʁɑ̃.pla.sɑ̃/|Aujourd'hui, un remplaçant a fait cours.|remplaçant
+accounting|la comptabilité|/kɔ̃.ta.bi.li.te/|Elle travaille au service de comptabilité.|comptabilité
+playwright|la dramaturge|/dʁa.ma.tyʁʒ/|La dramaturge a regardé sa pièce du dernier rang.|dramaturge
+folding chair|la chaise pliante|/ʃɛz pli.jɑ̃t/|Nous avons installé cinquante chaises pliantes dans la salle.|chaises pliantes
+step stool|le marchepied|/maʁʃ.pje/|Elle est montée sur un marchepied pour atteindre l'étagère.|marchepied
+subscription|l'abonnement au magazine|/a.bɔn.mɑ̃ o ma.ɡa.zin/|J'ai un abonnement au magazine de cuisine.|abonnement au magazine
+food stall|le stand de nourriture|/stɑ̃d də nu.ʁi.tyʁ/|Nous avons mangé des nouilles à un stand de nourriture.|stand de nourriture
+delivery date|la date de livraison|/dat də li.vʁɛ.zɔ̃/|La date de livraison est vendredi prochain.|date de livraison
+pedestrian|le piéton|/pje.tɔ̃/|La voiture s'est arrêtée pour un piéton.|piéton
+manufacturing|l'industrie manufacturière|/ɛ̃.dys.tʁi ma.ny.fak.ty.ʁjɛʁ/|Beaucoup de gens ici travaillent dans l'industrie manufacturière.|industrie manufacturière
+representative|le représentant|/ʁə.pʁe.zɑ̃.tɑ̃/|Un représentant commercial est venu au bureau.|représentant
+productive|productif|/pʁɔ.dyk.tif/|Nous avons eu une réunion productive.|productive
+presentation|la présentation|/pʁe.zɑ̃.ta.sjɔ̃/|Il a fait une présentation sur le nouveau projet.|présentation
+previously|auparavant|/o.pa.ʁa.vɑ̃/|Elle travaillait auparavant à Paris.|auparavant
+demonstration|la démonstration|/de.mɔ̃s.tʁa.sjɔ̃/|Le chef a fait une démonstration de cuisine.|démonstration
+comprehensive|exhaustif|/ɛɡ.zo.stif/|Le livre offre un guide exhaustif de Kyoto.|exhaustif
+landscaping|l'aménagement paysager|/a.me.naʒ.mɑ̃ pe.i.za.ʒe/|L'aménagement paysager autour du bureau est magnifique.|aménagement paysager
+compatible|compatible|/kɔ̃.pa.tibl/|Ce chargeur est compatible avec mon téléphone.|compatible
+cooperation|la coopération|/ko.ɔ.pe.ʁa.sjɔ̃/|Merci de votre coopération.|coopération
+accessible|accessible|/ak.se.sibl/|Le bâtiment est accessible en fauteuil roulant.|accessible
+withdrawal|le retrait|/ʁə.tʁɛ/|J'ai fait un retrait au distributeur.|retrait
+sick leave|le congé maladie|/kɔ̃.ʒe ma.la.di/|Il est en congé maladie cette semaine.|congé maladie
+outstanding|remarquable|/ʁə.maʁ.kabl/|Elle a reçu un prix pour son travail remarquable.|remarquable
+job title|l'intitulé de poste|/ɛ̃.ti.ty.le də pɔst/|Écris ton nom et ton intitulé de poste sur le formulaire.|intitulé de poste
+approximately|environ|/ɑ̃.vi.ʁɔ̃/|Le trajet dure environ deux heures.|environ
+sightseeing|la visite touristique|/vi.zit tu.ʁis.tik/|Nous avons fait une visite touristique de Rome.|visite touristique
+office manager|le chef de bureau|/ʃɛf də by.ʁo/|Le chef de bureau a commandé de nouveaux bureaux.|chef de bureau
+announcement|l'annonce|/a.nɔ̃s/|Le PDG a fait une annonce importante.|annonce
+refreshment|les rafraîchissements|/ʁa.fʁɛ.ʃis.mɑ̃/|Des rafraîchissements seront servis après la conférence.|rafraîchissements
+bank teller|le guichetier|/ɡiʃ.tje/|Le guichetier a compté l'argent.|guichetier
+safe deposit box|le coffre-fort à la banque|/kɔfʁ.fɔʁ a la bɑ̃k/|Elle garde ses bijoux dans un coffre-fort à la banque.|coffre-fort à la banque
+identification|la pièce d'identité|/pjɛs di.dɑ̃.ti.te/|Veuillez montrer une pièce d'identité à l'accueil.|pièce d'identité
+resignation|la démission|/de.mi.sjɔ̃/|Il a remis sa démission.|démission
+facilitate|faciliter|/fa.si.li.te/|Le nouveau pont facilitera le commerce.|facilitera
+late fee|les frais de retard|/fʁɛ də ʁə.taʁ/|J'ai payé des frais de retard pour le livre de la bibliothèque.|frais de retard
+intermission|l'entracte|/ɑ̃.tʁakt/|Nous avons acheté des boissons pendant l'entracte.|entracte
+arrangement|les dispositions|/dis.po.zi.sjɔ̃/|J'ai pris des dispositions pour le voyage.|dispositions
+exchange rate|le taux de change|/to də ʃɑ̃ʒ/|Vérifie le taux de change avant de partir.|taux de change
+seating chart|le plan de table|/plɑ̃ də tabl/|Regarde le plan de table pour trouver ta place.|plan de table
+specification|le cahier des charges|/ka.je de ʃaʁʒ/|La machine a été construite selon notre cahier des charges.|cahier des charges
+cancellation|l'annulation|/a.ny.la.sjɔ̃/|L'annulation du vol a gêné tout le monde.|annulation
+initiative|l'initiative|/i.ni.sja.tiv/|Elle a pris l'initiative de régler le problème elle-même.|initiative
+distribution|la distribution|/dis.tʁi.by.sjɔ̃/|L'entreprise gère la distribution dans toute l'Asie.|distribution
+confirmation|la confirmation|/kɔ̃.fiʁ.ma.sjɔ̃/|Vous recevrez un e-mail de confirmation.|confirmation
+innovation|l'innovation|/i.nɔ.va.sjɔ̃/|L'entreprise est connue pour son innovation.|innovation
+night shift|l'équipe de nuit|/e.kip də nɥi/|Les infirmières de l'équipe de nuit travaillent jusqu'au matin.|équipe de nuit
+construction|la construction|/kɔ̃s.tʁyk.sjɔ̃/|La nouvelle gare est en construction.|construction
+assignment|l'affectation|/a.fɛk.ta.sjɔ̃/|La prochaine affectation du journaliste est au Brésil.|affectation
+prioritize|prioriser|/pʁi.jɔ.ʁi.ze/|Priorise les tâches les plus urgentes.|Priorise
+attraction|l'attraction|/a.tʁak.sjɔ̃/|Le château est la principale attraction de la ville.|attraction
+reschedule|reprogrammer|/ʁə.pʁɔ.ɡʁa.me/|Peut-on reprogrammer la réunion à jeudi ?|reprogrammer
+partnership|le partenariat|/paʁ.tə.na.ʁja/|Les deux sociétés ont formé un partenariat.|partenariat
+paper tray|le bac à papier|/bak a pa.pje/|Le bac à papier est vide.|bac à papier
+achievement|la réussite|/ʁe.y.sit/|Gagner ce prix a été une belle réussite.|réussite
+perishable|périssable|/pe.ʁi.sabl/|Garde les aliments périssables au frigo.|périssables
+streamline|rationaliser|/ʁa.sjɔ.na.li.ze/|Nous avons rationalisé le processus de commande.|rationalisé
+installment|la mensualité|/mɑ̃.sɥa.li.te/|Je paie la télé par mensualités.|mensualités
+storage room|le débarras|/de.ba.ʁa/|Mets les cartons dans le débarras.|débarras
+guest room|la chambre d'hôtel|/ʃɑ̃bʁ do.tɛl/|L'hôtel compte deux cents chambres d'hôtel.|chambres d'hôtel
+innovative|innovant|/i.nɔ.vɑ̃/|Ils ont conçu un robot innovant.|innovant
+visitor badge|le badge visiteur|/badʒ vi.zi.tœʁ/|Porte ce badge visiteur dans le bâtiment.|badge visiteur
+fundraiser|la collecte de fonds|/kɔ.lɛkt də fɔ̃/|L'école a organisé une collecte de fonds pour de nouveaux livres.|collecte de fonds
+auditorium|l'auditorium|/o.di.tɔ.ʁjɔm/|La cérémonie aura lieu dans l'auditorium.|auditorium
+applicable|applicable|/a.pli.kabl/|La réduction est applicable à tous les articles.|applicable
+acknowledge|accuser réception|/a.ky.ze ʁe.sɛp.sjɔ̃/|Merci d'accuser réception de cet e-mail.|accuser réception
+inconvenient|peu pratique|/pø pʁa.tik/|Lundi, c'est peu pratique pour vous ?|peu pratique
+pay stub|la fiche de paie|/fiʃ də pɛ/|Vérifie tes heures sur ta fiche de paie.|fiche de paie
+travel insurance|l'assurance voyage|/a.sy.ʁɑ̃s vwa.jaʒ/|Prends une assurance voyage avant de partir.|assurance voyage
+pay raise|l'augmentation de salaire|/oɡ.mɑ̃.ta.sjɔ̃ də sa.lɛʁ/|Elle a demandé une augmentation de salaire à son chef.|augmentation de salaire
+requirement|l'exigence|/ɛɡ.zi.ʒɑ̃s/|Le permis de conduire est une exigence pour ce poste.|exigence
+headquarters|le siège social|/sjɛʒ sɔ.sjal/|Le siège social de l'entreprise est à Tokyo.|siège social
+orientation|la journée d'intégration|/ʒuʁ.ne dɛ̃.te.ɡʁa.sjɔ̃/|Les nouveaux employés suivent une journée d'intégration lundi.|journée d'intégration
+double room|la chambre double|/ʃɑ̃bʁ dubl/|Nous avons réservé une chambre double pour deux nuits.|chambre double
+informative|instructif|/ɛ̃s.tʁyk.tif/|La visite du musée était très instructive.|instructive
+affordable|abordable|/a.bɔʁ.dabl/|Ils vendent des meubles abordables.|abordables
+information desk|le bureau d'information|/by.ʁo dɛ̃.fɔʁ.ma.sjɔ̃/|Demande un plan au bureau d'information.|bureau d'information
+decoration|la décoration|/de.kɔ.ʁa.sjɔ̃/|Nous avons installé les décorations pour la fête.|décorations
+business hours|les heures d'ouverture|/œʁ du.vɛʁ.tyʁ/|Nos heures d'ouverture sont de neuf à cinq heures.|heures d'ouverture
+spreadsheet|le tableur|/ta.blœʁ/|Il a saisi les chiffres dans un tableur.|tableur
+consultant|le consultant|/kɔ̃.syl.tɑ̃/|L'entreprise a engagé un consultant.|consultant
+retirement|le départ à la retraite|/de.paʁ a la ʁə.tʁɛt/|Nous avons fêté son départ à la retraite.|départ à la retraite
+annual report|le rapport annuel|/ʁa.pɔʁ a.nɥɛl/|Le rapport annuel montre de gros bénéfices.|rapport annuel

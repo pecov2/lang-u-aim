@@ -5398,3 +5398,103 @@ expense report|경비 보고서|gyeongbi bogoseo|경비 보고서에 영수증�
 sponsorship|후원|huwon|그 축제는 은행의 후원을 받았어.|후원을
 replacement|교환품|gyohwanpum|가게가 깨진 램프의 교환품을 보내 줬어.|교환품을
 conference call|전화 회의|jeonhwa hoeui|도쿄 사무소와 전화 회의를 했어.|전화 회의를
+delivery truck|배송 트럭|baesong teureok|배송 트럭이 가게 앞에 섰어.|배송 트럭이
+connecting|환승하는|hwanseunghaneun|두바이에서 환승 비행기를 놓쳤어.|환승
+sales target|매출 목표|maechul mokpyo|이번 달 우리 팀은 매출 목표를 달성했어.|매출 목표를
+water cooler|정수기|jeongsugi|정수기 옆에서 수다를 떨었어.|정수기
+consistent|한결같은|hangyeolgateun|그 식당은 한결같은 품질의 음식을 내.|한결같은
+renovation|리모델링|rimodelling|그 호텔은 리모델링 때문에 휴업 중이야.|리모델링
+submission|제출|jechul|제출 마감은 5월 1일이야.|제출
+incomplete|미완성의|miwanseongui|네 서류는 빠진 데가 있어서 미완성이야.|미완성이야
+satisfactory|만족스러운|manjokseureoun|검사 결과는 만족스러웠어.|만족스러웠어
+permanently|영구히|yeongguhi|낡은 공장은 영구히 문을 닫았어.|영구히
+rush hour|출퇴근 시간|chultoegeun sigan|출퇴근 시간에는 전철이 붐벼.|출퇴근 시간에는
+chairperson|의장|uijang|의장이 회의를 시작했어.|의장이
+wake-up call|모닝콜|moningkol|호텔에 6시 모닝콜을 부탁했어.|모닝콜을
+convention|총회|chonghoe|수천 명의 치과 의사가 그 총회에 왔어.|총회에
+association|협회|hyeophoe|그는 지역 상공 협회에 가입했어.|협회에
+user manual|사용 설명서|sayong seolmyeongseo|기계를 켜기 전에 사용 설명서를 읽어.|사용 설명서를
+entrepreneur|기업가|gieopga|그 젊은 기업가는 회사를 세 개나 세웠어.|기업가는
+housekeeping|객실 관리부|gaeksil gwallibu|수건이 더 필요하면 객실 관리부에 전화해.|객실 관리부에
+substitute|대체 인력|daeche illyeok|오늘은 대체 인력 선생님이 수업했어.|대체 인력
+accounting|경리|gyeongni|그녀는 경리부에서 일해.|경리부에서
+playwright|극작가|geukjakga|극작가는 뒷줄에서 자기 연극을 봤어.|극작가는
+folding chair|접이 의자|jeobi uija|홀에 접이 의자를 50개 놓았어.|접이 의자를
+step stool|발판|balpan|그녀는 선반에 손이 닿게 발판에 올라섰어.|발판에
+subscription|정기 구독|jeonggi gudok|요리 잡지를 정기 구독하고 있어.|정기 구독하고
+food stall|포장마차|pojangmacha|포장마차에서 국수를 먹었어.|포장마차에서
+delivery date|납기일|napgiil|납기일은 다음 주 금요일이야.|납기일은
+pedestrian|보행자|bohaengja|차가 보행자 때문에 멈췄어.|보행자
+manufacturing|제조업|jejoeop|이 마을 사람들은 대부분 제조업에서 일해.|제조업에서
+representative|담당자|damdangja|영업 담당자가 우리 사무실에 왔어.|담당자가
+productive|생산적인|saengsanjeogin|생산적인 회의였어.|생산적인
+presentation|프레젠테이션|peurejenteisyeon|그는 새 계획에 대해 프레젠테이션을 했어.|프레젠테이션을
+previously|이전에|ijeone|그녀는 이전에 파리에서 일했어.|이전에
+demonstration|시연|siyeon|셰프가 요리 시연을 했어.|시연을
+comprehensive|종합적인|jonghapjeogin|그 책은 교토를 종합적으로 안내해.|종합적으로
+landscaping|조경|jogyeong|회사 주변 조경이 아름다워.|조경이
+compatible|호환되는|hohwandoeneun|이 충전기는 내 휴대폰과 호환돼.|호환돼
+cooperation|협조|hyeopjo|협조해 주셔서 감사합니다.|협조해
+accessible|이용하기 쉬운|iyonghagi swiun|그 건물은 휠체어로도 이용하기 쉬워.|이용하기 쉬워
+withdrawal|인출|inchul|ATM에서 돈을 인출했어.|인출했어
+sick leave|병가|byeongga|그는 이번 주에 병가를 냈어.|병가를
+outstanding|뛰어난|ttwieonan|그녀는 뛰어난 업무 성과로 상을 받았어.|뛰어난
+job title|직함|jikam|양식에 이름과 직함을 써.|직함을
+approximately|대략|daeryak|그 여행은 대략 두 시간 걸려.|대략
+sightseeing|관광|gwangwang|로마에서 관광을 했어.|관광을
+office manager|사무장|samujang|사무장이 새 책상을 주문했어.|사무장이
+announcement|발표|balpyo|사장님이 중요한 발표를 했어.|발표를
+refreshment|다과|dagwa|강연 후에 다과가 나와.|다과가
+bank teller|은행 창구 직원|eunhaeng changgu jigwon|은행 창구 직원이 돈을 셌어.|은행 창구 직원이
+safe deposit box|대여 금고|daeyeo geumgo|그녀는 보석을 대여 금고에 보관해.|대여 금고에
+identification|신분증|sinbunjeung|접수처에서 신분증을 보여 주세요.|신분증을
+resignation|사직서|sajikseo|그는 사직서를 냈어.|사직서를
+facilitate|촉진하다|chokjinhada|새 다리는 무역을 촉진할 거야.|촉진할
+late fee|연체료|yeonchenyo|도서관 책 연체료를 냈어.|연체료를
+intermission|막간|makgan|막간에 음료를 샀어.|막간에
+arrangement|사전 준비|sajeon junbi|여행 사전 준비를 했어.|사전 준비를
+exchange rate|환율|hwanyul|여행 전에 환율을 확인해.|환율을
+seating chart|좌석 배치도|jwaseok baechido|좌석 배치도를 보고 네 테이블을 찾아.|좌석 배치도를
+specification|사양|sayang|그 기계는 우리 사양대로 만들어졌어.|사양대로
+cancellation|결항|gyeolhang|항공편 결항으로 모두 곤란해졌어.|결항으로
+initiative|주도성|judoseong|그녀는 주도성을 발휘해 직접 문제를 고쳤어.|주도성을
+distribution|유통|yutong|그 회사는 아시아 전역의 유통을 맡고 있어.|유통을
+confirmation|확인|hwagin|확인 메일이 갈 거예요.|확인
+innovation|혁신|hyeoksin|그 회사는 혁신으로 유명해.|혁신으로
+night shift|야간 근무|yagan geunmu|야간 근무 간호사는 아침까지 일해.|야간 근무
+construction|건설|geonseol|새 역은 건설 중이야.|건설
+assignment|담당 업무|damdang eommu|그 기자의 다음 담당 업무는 브라질이야.|담당 업무는
+prioritize|우선시하다|useonsihada|가장 급한 일을 우선시해.|우선시해
+attraction|볼거리|bolgeori|그 성은 그 도시의 최고 볼거리야.|볼거리야
+reschedule|일정을 바꾸다|iljeongeul bakkuda|회의 일정을 목요일로 바꿀 수 있어요?|일정을 목요일로 바꿀
+partnership|제휴|jehyu|두 회사가 제휴를 맺었어.|제휴를
+paper tray|용지함|yongjiham|용지함이 비었어.|용지함이
+achievement|업적|eopjeok|그 상을 받은 건 큰 업적이었어.|업적이었어
+perishable|상하기 쉬운|sanghagi swiun|상하기 쉬운 음식은 냉장고에 넣어.|상하기 쉬운
+streamline|간소화하다|gansohwahada|주문 절차를 간소화했어.|간소화했어
+installment|할부|halbu|TV 값을 매달 할부로 내고 있어.|할부로
+storage room|창고방|changgobang|상자는 창고방에 넣어.|창고방에
+guest room|객실|gaeksil|그 호텔에는 객실이 200개 있어.|객실이
+innovative|혁신적인|hyeoksinjeogin|그들은 혁신적인 로봇을 설계했어.|혁신적인
+visitor badge|방문객 출입증|bangmungaek churipjeung|건물 안에서는 이 방문객 출입증을 달아.|방문객 출입증을
+fundraiser|모금 행사|mogeum haengsa|학교가 새 책을 위한 모금 행사를 열었어.|모금 행사를
+auditorium|대강당|daegangdang|식은 대강당에서 열려.|대강당에서
+applicable|적용되는|jeogyongdoeneun|그 할인은 모든 상품에 적용돼.|적용돼
+acknowledge|수신을 확인하다|susineul hwaginhada|이 메일의 수신을 확인해 주세요.|수신을 확인해
+inconvenient|불편한|bulpyeonhan|월요일은 불편하세요?|불편하세요
+pay stub|급여 명세서|geubyeo myeongseseo|급여 명세서에서 근무 시간을 확인해.|급여 명세서에서
+travel insurance|여행자 보험|yeohaengja boheom|여행 전에 여행자 보험에 들어.|여행자 보험에
+pay raise|임금 인상|imgeum insang|그녀는 상사에게 임금 인상을 요청했어.|임금 인상을
+requirement|요건|yogeon|운전면허가 이 일의 요건이야.|요건이야
+headquarters|본사|bonsa|그 회사의 본사는 도쿄에 있어.|본사는
+orientation|오리엔테이션|orienteisyeon|신입 사원은 월요일에 오리엔테이션에 참석해.|오리엔테이션에
+double room|더블룸|deobeullum|더블룸을 2박 예약했어.|더블룸을
+informative|유익한|yuikan|박물관 견학은 아주 유익했어.|유익했어
+affordable|저렴한|jeoryeomhan|거기는 저렴한 가구를 팔아.|저렴한
+information desk|안내소|annaeso|지도는 안내소에서 받아.|안내소에서
+decoration|장식|jangsik|파티 장식을 했어.|장식을
+business hours|영업시간|yeongeopsigan|저희 영업시간은 9시부터 5시까지입니다.|영업시간은
+spreadsheet|스프레드시트|seupeuredeusiteu|그는 숫자를 스프레드시트에 입력했어.|스프레드시트에
+consultant|컨설턴트|keonseolteonteu|회사는 컨설턴트를 고용했어.|컨설턴트를
+retirement|퇴직|toejik|그의 퇴직 축하 파티를 했어.|퇴직
+annual report|연차 보고서|yeoncha bogoseo|연차 보고서에는 높은 이익이 나와 있어.|연차 보고서에는

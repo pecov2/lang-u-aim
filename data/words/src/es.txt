@@ -5398,3 +5398,103 @@ expense report|el informe de gastos|/inˈfoɾ.me ðe ˈɣas.tos/|Adjunta los rec
 sponsorship|el patrocinio|/pa.tɾoˈθi.njo/|El festival recibió el patrocinio de un banco.|patrocinio
 replacement|el repuesto|/reˈpwes.to/|La tienda envió un repuesto de la lámpara rota.|repuesto
 conference call|la llamada en conferencia|/ˈʎa.ma.ða en kon.feˈɾen.θja/|Tuvimos una llamada en conferencia con la oficina de Tokio.|llamada en conferencia
+delivery truck|el camión de reparto|/kaˈmjon de reˈpaɾ.to/|Un camión de reparto paró delante de la tienda.|camión de reparto
+connecting|de conexión|/de ko.nekˈsjon/|Perdí el vuelo de conexión en Dubái.|de conexión
+sales target|el objetivo de ventas|/oβ.xeˈti.βo ðe ˈβen.tas/|Nuestro equipo alcanzó el objetivo de ventas este mes.|objetivo de ventas
+water cooler|el dispensador de agua|/dis.pen.saˈðoɾ ðe ˈa.ɣwa/|Charlamos junto al dispensador de agua.|dispensador de agua
+consistent|constante|/konsˈtan.te/|El restaurante sirve comida de calidad constante.|constante
+renovation|la reforma|/reˈfoɾ.ma/|El hotel está cerrado por reforma.|reforma
+submission|la entrega de trabajos|/enˈtɾe.ɣa ðe tɾaˈβa.xos/|El plazo de entrega de trabajos es el 1 de mayo.|entrega de trabajos
+incomplete|incompleto|/iŋ.komˈple.to/|Su formulario está incompleto.|incompleto
+satisfactory|satisfactorio|/sa.tis.fakˈto.ɾjo/|Los resultados de la prueba fueron satisfactorios.|satisfactorios
+permanently|definitivamente|/de.fi.ni.ti.βaˈmen.te/|La vieja fábrica cerró definitivamente.|definitivamente
+rush hour|la hora punta|/ˈo.ɾa ˈpun.ta/|Los trenes van llenos en hora punta.|hora punta
+chairperson|el presidente de la reunión|/pɾe.siˈðen.te ðe la re.uˈnjon/|El presidente de la reunión abrió la sesión.|presidente de la reunión
+wake-up call|la llamada despertador|/ˈʎa.ma.ða ðes.peɾ.taˈðoɾ/|Pedí al hotel una llamada despertador a las seis.|llamada despertador
+convention|la convención|/kom.benˈθjon/|Miles de dentistas vinieron a la convención.|convención
+association|la asociación|/a.so.θjaˈθjon/|Se unió a la asociación local de comerciantes.|asociación
+user manual|el manual de usuario|/maˈnwal de u.suˈa.ɾjo/|Lee el manual de usuario antes de encender la máquina.|manual de usuario
+entrepreneur|el emprendedor|/em.pɾen.deˈðoɾ/|El joven emprendedor fundó tres empresas.|emprendedor
+housekeeping|el servicio de limpieza|/seɾˈβi.θjo ðe limˈpje.θa/|Llama al servicio de limpieza para pedir más toallas.|servicio de limpieza
+substitute|el suplente|/suˈplen.te/|Hoy nos dio clase un suplente.|suplente
+accounting|la contabilidad|/kon.ta.βi.liˈðað/|Trabaja en el departamento de contabilidad.|contabilidad
+playwright|la dramaturga|/dɾa.maˈtuɾ.ɣa/|La dramaturga vio su obra desde la última fila.|dramaturga
+folding chair|la silla plegable|/ˈsi.ʎa pleˈɣa.βle/|Pusimos cincuenta sillas plegables en la sala.|sillas plegables
+step stool|el taburete escalera|/ta.βuˈɾe.te es.kaˈle.ɾa/|Se subió al taburete escalera para llegar al estante.|taburete escalera
+subscription|la suscripción|/sus.kɾipˈθjon/|Tengo una suscripción a una revista de cocina.|suscripción
+food stall|el puesto de comida|/ˈpwes.to ðe koˈmi.ða/|Comimos fideos en un puesto de comida.|puesto de comida
+delivery date|la fecha de entrega|/ˈfe.tʃa ðe enˈtɾe.ɣa/|La fecha de entrega es el próximo viernes.|fecha de entrega
+pedestrian|el peatón|/pe.aˈton/|El coche paró para un peatón.|peatón
+manufacturing|la industria manufacturera|/inˈdus.tɾja ma.nu.fak.tuˈɾe.ɾa/|Mucha gente de este pueblo trabaja en la industria manufacturera.|industria manufacturera
+representative|el representante|/re.pɾe.senˈtan.te/|Un representante de ventas visitó nuestra oficina.|representante
+productive|productivo|/pɾo.ðukˈti.βo/|Tuvimos una reunión productiva.|productiva
+presentation|la presentación|/pɾe.sen.taˈθjon/|Hizo una presentación sobre el nuevo plan.|presentación
+previously|anteriormente|/an.te.ɾjoɾˈmen.te/|Anteriormente trabajó en París.|Anteriormente
+demonstration|la demostración|/de.mos.tɾaˈθjon/|El chef hizo una demostración de cocina.|demostración
+comprehensive|exhaustivo|/ek.sau̯sˈti.βo/|El libro ofrece una guía exhaustiva de Kioto.|exhaustiva
+landscaping|el paisajismo|/pai̯.saˈxis.mo/|El paisajismo alrededor de la oficina es precioso.|paisajismo
+compatible|compatible|/kom.paˈti.βle/|Este cargador es compatible con mi teléfono.|compatible
+cooperation|la colaboración|/ko.la.βo.ɾaˈθjon/|Gracias por su colaboración.|colaboración
+accessible|accesible|/ak.θeˈsi.βle/|El edificio es accesible en silla de ruedas.|accesible
+withdrawal|la retirada de efectivo|/re.tiˈɾa.ða ðe e.fekˈti.βo/|Hice una retirada de efectivo en el cajero.|retirada de efectivo
+sick leave|la baja por enfermedad|/ˈba.xa poɾ en.feɾ.meˈðað/|Está de baja por enfermedad esta semana.|baja por enfermedad
+outstanding|sobresaliente|/so.βɾe.saˈljen.te/|Ganó un premio por su trabajo sobresaliente.|sobresaliente
+job title|el cargo|/ˈkaɾ.ɣo/|Escribe tu nombre y tu cargo en el formulario.|cargo
+approximately|aproximadamente|/a.pɾok.si.ma.ðaˈmen.te/|El viaje dura aproximadamente dos horas.|aproximadamente
+sightseeing|las visitas turísticas|/bi.ˈsi.tas tuˈɾis.ti.kas/|Hicimos visitas turísticas en Roma.|visitas turísticas
+office manager|el jefe de oficina|/ˈxe.fe ðe o.fiˈθi.na/|El jefe de oficina pidió escritorios nuevos.|jefe de oficina
+announcement|el anuncio oficial|/aˈnun.θjo o.fiˈθjal/|El presidente hizo un anuncio oficial importante.|anuncio oficial
+refreshment|el refrigerio|/re.fɾiˈxe.ɾjo/|Se servirá un refrigerio después de la charla.|refrigerio
+bank teller|el cajero del banco|/kaˈxe.ɾo ðel ˈβaŋ.ko/|El cajero del banco contó el dinero.|cajero del banco
+safe deposit box|la caja de seguridad|/ˈka.xa ðe se.ɣu.ɾiˈðað/|Guarda sus joyas en una caja de seguridad.|caja de seguridad
+identification|la identificación|/i.ðen.ti.fi.kaˈθjon/|Muestre una identificación en el mostrador.|identificación
+resignation|la dimisión|/di.miˈsjon/|Presentó su dimisión.|dimisión
+facilitate|facilitar|/fa.θi.liˈtaɾ/|El nuevo puente facilitará el comercio.|facilitará
+late fee|el recargo por retraso|/reˈkaɾ.ɣo poɾ reˈtɾa.so/|Pagué un recargo por retraso del libro de la biblioteca.|recargo por retraso
+intermission|el entreacto|/en.tɾeˈak.to/|Compramos bebidas durante el entreacto.|entreacto
+arrangement|los preparativos|/pɾe.pa.ɾaˈti.βos/|Hice los preparativos del viaje.|preparativos
+exchange rate|el tipo de cambio|/ˈti.po ðe ˈkam.bjo/|Consulta el tipo de cambio antes de viajar.|tipo de cambio
+seating chart|el plano de mesas|/ˈpla.no ðe ˈme.sas/|Mira el plano de mesas para encontrar tu mesa.|plano de mesas
+specification|la especificación|/es.pe.θi.fi.kaˈθjon/|La máquina se fabricó según nuestras especificaciones.|especificaciones
+cancellation|la cancelación|/kan.θe.laˈθjon/|La cancelación del vuelo molestó a todos.|cancelación
+initiative|la iniciativa|/i.ni.θjaˈti.βa/|Tuvo iniciativa y arregló el problema ella misma.|iniciativa
+distribution|la distribución|/dis.tɾi.βuˈθjon/|La empresa se encarga de la distribución en toda Asia.|distribución
+confirmation|la confirmación|/kom.fiɾ.maˈθjon/|Recibirá un correo de confirmación.|confirmación
+innovation|la innovación|/in.no.βaˈθjon/|La empresa es conocida por su innovación.|innovación
+night shift|el turno de noche|/ˈtuɾ.no ðe ˈno.tʃe/|Las enfermeras del turno de noche trabajan hasta la mañana.|turno de noche
+construction|la construcción|/kons.tɾukˈθjon/|La nueva estación está en construcción.|construcción
+assignment|el encargo|/eŋˈkaɾ.ɣo/|El próximo encargo del periodista es en Brasil.|encargo
+prioritize|priorizar|/pɾi.o.ɾiˈθaɾ/|Prioriza las tareas más urgentes.|Prioriza
+attraction|la atracción turística|/a.tɾakˈθjon tuˈɾis.ti.ka/|El castillo es la principal atracción turística de la ciudad.|atracción turística
+reschedule|reprogramar|/re.pɾo.ɣɾaˈmaɾ/|¿Podemos reprogramar la reunión para el jueves?|reprogramar
+partnership|la asociación empresarial|/a.so.θjaˈθjon em.pɾe.saˈɾjal/|Las dos empresas formaron una asociación empresarial.|asociación empresarial
+paper tray|la bandeja de papel|/banˈde.xa ðe paˈpel/|La bandeja de papel está vacía.|bandeja de papel
+achievement|el logro|/ˈlo.ɣɾo/|Ganar el premio fue un gran logro.|logro
+perishable|perecedero|/pe.ɾe.θeˈðe.ɾo/|Guarda los alimentos perecederos en la nevera.|perecederos
+streamline|agilizar trámites|/a.xi.liˈθaɾ ˈtɾa.mi.tes/|Agilizamos los trámites de pedido.|Agilizamos los trámites
+installment|el plazo|/ˈpla.θo/|Pago la tele en plazos mensuales.|plazos
+storage room|el trastero|/tɾasˈte.ɾo/|Pon las cajas en el trastero.|trastero
+guest room|la habitación de hotel|/a.βi.taˈθjon de oˈtel/|El hotel tiene doscientas habitaciones de hotel.|habitaciones de hotel
+innovative|innovador|/in.no.βaˈðoɾ/|Diseñaron un robot innovador.|innovador
+visitor badge|la acreditación de visitante|/a.kɾe.ði.taˈθjon de βi.siˈtan.te/|Lleva esta acreditación de visitante en el edificio.|acreditación de visitante
+fundraiser|el evento benéfico|/eˈβen.to βeˈne.fi.ko/|La escuela organizó un evento benéfico para comprar libros.|evento benéfico
+auditorium|el auditorio|/au̯.ðiˈto.ɾjo/|La ceremonia será en el auditorio.|auditorio
+applicable|aplicable|/a.pliˈka.βle/|El descuento es aplicable a todos los artículos.|aplicable
+acknowledge|acusar recibo|/a.kuˈsaɾ reˈθi.βo/|Por favor, acuse recibo de este correo.|acuse recibo
+inconvenient|inconveniente|/iŋ.kom.beˈnjen.te/|¿El lunes le resulta inconveniente?|inconveniente
+pay stub|el recibo de nómina|/reˈθi.βo ðe ˈno.mi.na/|Revisa tus horas en el recibo de nómina.|recibo de nómina
+travel insurance|el seguro de viaje|/seˈɣu.ɾo ðe ˈβja.xe/|Contrata un seguro de viaje antes de salir.|seguro de viaje
+pay raise|el aumento de sueldo|/au̯ˈmen.to ðe ˈswel.ðo/|Pidió a su jefe un aumento de sueldo.|aumento de sueldo
+requirement|el requisito|/re.kiˈsi.to/|El carné de conducir es un requisito para este trabajo.|requisito
+headquarters|la sede central|/ˈse.ðe θenˈtɾal/|La sede central de la empresa está en Tokio.|sede central
+orientation|la jornada de orientación|/xoɾˈna.ða ðe o.ɾjen.taˈθjon/|Los nuevos empleados asisten a una jornada de orientación el lunes.|jornada de orientación
+double room|la habitación doble|/a.βi.taˈθjon ˈdo.βle/|Reservamos una habitación doble para dos noches.|habitación doble
+informative|instructivo|/ins.tɾukˈti.βo/|La visita al museo fue muy instructiva.|instructiva
+affordable|asequible|/a.seˈki.βle/|Venden muebles asequibles.|asequibles
+information desk|el mostrador de información|/mos.tɾaˈðoɾ ðe in.foɾ.maˈθjon/|Pide un mapa en el mostrador de información.|mostrador de información
+decoration|los adornos|/aˈðoɾ.nos/|Pusimos los adornos para la fiesta.|adornos
+business hours|el horario comercial|/oˈɾa.ɾjo ko.meɾˈθjal/|Nuestro horario comercial es de nueve a cinco.|horario comercial
+spreadsheet|la hoja de cálculo|/ˈo.xa ðe ˈkal.ku.lo/|Introdujo los números en una hoja de cálculo.|hoja de cálculo
+consultant|el consultor|/kon.sulˈtoɾ/|La empresa contrató a un consultor.|consultor
+retirement|la jubilación|/xu.βi.laˈθjon/|Hicimos una fiesta por su jubilación.|jubilación
+annual report|el informe anual|/inˈfoɾ.me aˈnwal/|El informe anual muestra grandes beneficios.|informe anual

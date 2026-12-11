@@ -5398,3 +5398,103 @@ expense report|报销单|bàoxiāodān|把收据附在报销单上。|报销单
 sponsorship|赞助|zànzhù|那个节日得到了一家银行的赞助。|赞助
 replacement|替换品|tìhuànpǐn|商店寄来了坏灯的替换品。|替换品
 conference call|电话会议|diànhuà huìyì|我们和东京办事处开了电话会议。|电话会议
+delivery truck|送货卡车|sònghuò kǎchē|一辆送货卡车停在商店前面。|送货卡车
+connecting|转机的|zhuǎnjī de|我在迪拜错过了转机的航班。|转机
+sales target|销售目标|xiāoshòu mùbiāo|这个月我们团队完成了销售目标。|销售目标
+water cooler|饮水机|yǐnshuǐjī|我们在饮水机旁聊天。|饮水机
+consistent|始终如一的|shǐzhōng rúyī de|那家餐厅的菜品质量始终如一。|始终如一
+renovation|装修|zhuāngxiū|那家酒店因装修暂停营业。|装修
+submission|提交|tíjiāo|提交截止日期是5月1日。|提交
+incomplete|不完整的|bù wánzhěng de|你的表格不完整。|不完整
+satisfactory|令人满意的|lìng rén mǎnyì de|检测结果令人满意。|令人满意
+permanently|永久地|yǒngjiǔ de|那座旧工厂永久关闭了。|永久
+rush hour|高峰时间|gāofēng shíjiān|高峰时间电车很挤。|高峰时间
+chairperson|主席|zhǔxí|主席宣布会议开始。|主席
+wake-up call|叫醒服务|jiàoxǐng fúwù|我请酒店六点提供叫醒服务。|叫醒服务
+convention|大会|dàhuì|成千上万的牙医来参加了那次大会。|大会
+association|协会|xiéhuì|他加入了当地的商业协会。|协会
+user manual|使用说明书|shǐyòng shuōmíngshū|开机器前请先读使用说明书。|使用说明书
+entrepreneur|企业家|qǐyèjiā|那位年轻的企业家创办了三家公司。|企业家
+housekeeping|客房部|kèfángbù|需要毛巾的话请打电话给客房部。|客房部
+substitute|代课老师|dàikè lǎoshī|今天是代课老师给我们上课。|代课老师
+accounting|会计工作|kuàijì gōngzuò|她在公司负责会计工作。|会计工作
+playwright|剧作家|jùzuòjiā|剧作家在后排观看自己的戏。|剧作家
+folding chair|折叠椅|zhédiéyǐ|我们在大厅里摆了五十把折叠椅。|折叠椅
+step stool|踏脚凳|tàjiǎodèng|她站上踏脚凳去够架子。|踏脚凳
+subscription|订阅服务|dìngyuè fúwù|我有一份烹饪杂志的订阅服务。|订阅服务
+food stall|小吃摊|xiǎochītān|我们在小吃摊吃了面。|小吃摊
+delivery date|交货日期|jiāohuò rìqī|交货日期是下周五。|交货日期
+pedestrian|行人|xíngrén|汽车为行人停了下来。|行人
+manufacturing|制造业|zhìzàoyè|这个镇上很多人在制造业工作。|制造业
+representative|销售代表|xiāoshòu dàibiǎo|一位销售代表来了我们公司。|销售代表
+productive|有成效的|yǒu chéngxiào de|我们开了一次有成效的会议。|有成效
+presentation|演示|yǎnshì|他就新计划做了演示。|演示
+previously|以前|yǐqián|她以前在巴黎工作。|以前
+demonstration|示范|shìfàn|厨师做了烹饪示范。|示范
+comprehensive|全面的|quánmiàn de|这本书全面介绍了京都。|全面
+landscaping|园林绿化|yuánlín lǜhuà|公司周围的园林绿化很漂亮。|园林绿化
+compatible|兼容的|jiānróng de|这个充电器和我的手机兼容。|兼容
+cooperation|配合|pèihé|感谢您的配合。|配合
+accessible|无障碍的|wú zhàng'ài de|那栋楼对轮椅是无障碍的。|无障碍
+withdrawal|提款|tíkuǎn|我在自动取款机上办了一笔提款。|提款
+sick leave|病假|bìngjià|他这周请了病假。|病假
+outstanding|杰出的|jiéchū de|她因杰出的工作获奖。|杰出
+job title|职位名称|zhíwèi míngchēng|在表上写下你的名字和职位名称。|职位名称
+approximately|大约|dàyuē|这段路程大约需要两个小时。|大约
+sightseeing|观光|guānguāng|我们在罗马观光。|观光
+office manager|办公室主任|bàngōngshì zhǔrèn|办公室主任订购了新桌子。|办公室主任
+announcement|公告|gōnggào|总裁发布了一项重要公告。|公告
+refreshment|茶点|chádiǎn|讲座后会提供茶点。|茶点
+bank teller|银行柜员|yínháng guìyuán|银行柜员数了钱。|银行柜员
+safe deposit box|保险箱|bǎoxiǎnxiāng|她把珠宝存放在银行保险箱里。|保险箱
+identification|身份证件|shēnfèn zhèngjiàn|请在前台出示身份证件。|身份证件
+resignation|辞呈|cíchéng|他递交了辞呈。|辞呈
+facilitate|促进|cùjìn|新桥将促进贸易。|促进
+late fee|滞纳金|zhìnàjīn|我交了图书馆书的滞纳金。|滞纳金
+intermission|幕间休息|mùjiān xiūxi|幕间休息时我们买了饮料。|幕间休息
+arrangement|安排|ānpái|我做好了旅行的安排。|安排
+exchange rate|汇率|huìlǜ|旅行前查一下汇率。|汇率
+seating chart|座位表|zuòwèibiǎo|看座位表找你的桌子。|座位表
+specification|规格|guīgé|那台机器是按我们的规格制造的。|规格
+cancellation|航班取消|hángbān qǔxiāo|航班取消让大家都很为难。|航班取消
+initiative|主动性|zhǔdòngxìng|她发挥主动性，自己解决了问题。|主动性
+distribution|分销|fēnxiāo|那家公司负责整个亚洲的分销。|分销
+confirmation|确认函|quèrènhán|你会收到一封确认函邮件。|确认函
+innovation|创新|chuàngxīn|那家公司以创新闻名。|创新
+night shift|夜班|yèbān|上夜班的护士工作到早上。|夜班
+construction|建设|jiànshè|新车站正在建设中。|建设
+assignment|派驻任务|pàizhù rènwu|那位记者的下一个派驻任务在巴西。|派驻任务
+prioritize|优先处理|yōuxiān chǔlǐ|优先处理最紧急的工作。|优先处理
+attraction|景点|jǐngdiǎn|那座城堡是这座城市的主要景点。|景点
+reschedule|改期|gǎiqī|会议可以改期到星期四吗？|改期
+partnership|合作关系|hézuò guānxi|两家公司建立了合作关系。|合作关系
+paper tray|纸盒|zhǐhé|纸盒空了。|纸盒
+achievement|成就|chéngjiù|获得那个奖是一项了不起的成就。|成就
+perishable|易腐的|yìfǔ de|易腐的食品要放进冰箱。|易腐
+streamline|精简|jīngjiǎn|我们精简了订货流程。|精简
+installment|分期付款|fēnqī fùkuǎn|我按月分期付款买电视。|分期付款
+storage room|储藏室|chǔcángshì|把箱子放进储藏室。|储藏室
+guest room|客房|kèfáng|那家酒店有两百间客房。|客房
+innovative|创新的|chuàngxīn de|他们设计了一个创新的机器人。|创新的
+visitor badge|访客证|fǎngkèzhèng|在楼里请戴上这个访客证。|访客证
+fundraiser|募捐活动|mùjuān huódòng|学校为买新书举办了募捐活动。|募捐活动
+auditorium|礼堂|lǐtáng|典礼将在礼堂举行。|礼堂
+applicable|适用的|shìyòng de|这个折扣适用于所有商品。|适用
+acknowledge|确认收到|quèrèn shōudào|请确认收到这封邮件。|确认收到
+inconvenient|不方便的|bù fāngbiàn de|星期一对你来说不方便吗？|不方便
+pay stub|工资单|gōngzīdān|在工资单上核对你的工时。|工资单
+travel insurance|旅行保险|lǚxíng bǎoxiǎn|旅行前买份旅行保险。|旅行保险
+pay raise|加薪|jiāxīn|她向上司要求加薪。|加薪
+requirement|必备条件|bìbèi tiáojiàn|驾照是这份工作的必备条件。|必备条件
+headquarters|总部|zǒngbù|那家公司的总部在东京。|总部
+orientation|入职培训|rùzhí péixùn|新员工周一参加入职培训。|入职培训
+double room|双人房|shuāngrénfáng|我们订了两晚的双人房。|双人房
+informative|增长见识的|zēngzhǎng jiànshi de|博物馆参观很能增长见识。|增长见识
+affordable|实惠的|shíhuì de|那里卖价格实惠的家具。|实惠
+information desk|问讯处|wènxùnchù|地图可以在问讯处领取。|问讯处
+decoration|装饰品|zhuāngshìpǐn|我们为派对挂上了装饰品。|装饰品
+business hours|营业时间|yíngyè shíjiān|我们的营业时间是九点到五点。|营业时间
+spreadsheet|电子表格|diànzǐ biǎogé|他把数字输入了电子表格。|电子表格
+consultant|咨询顾问|zīxún gùwèn|公司聘请了一位咨询顾问。|咨询顾问
+retirement|退休生活|tuìxiū shēnghuó|我们为他开始退休生活办了一场聚会。|退休生活
+annual report|年度报告|niándù bàogào|年度报告显示利润很高。|年度报告

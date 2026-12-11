@@ -1,0 +1,100 @@
+delivery truck|3|tr
+connecting|4|ad
+sales target|4|ab
+water cooler|3|hm
+consistent|4|ad
+renovation|4|ab
+submission|5|ab
+incomplete|4|ad
+satisfactory|4|ad
+permanently|4|tm
+rush hour|3|tm
+chairperson|4|pp
+wake-up call|3|tr
+convention|4|ab
+association|4|ab
+user manual|3|hm
+entrepreneur|4|pp
+housekeeping|4|pp
+substitute|4|pp
+accounting|4|ab
+playwright|4|pp
+folding chair|3|hm
+step stool|3|hm
+subscription|4|ab
+food stall|3|fd
+delivery date|4|tm
+pedestrian|4|pp
+manufacturing|4|ab
+representative|4|pp
+productive|4|ad
+presentation|3|ab
+previously|4|tm
+demonstration|4|ab
+comprehensive|5|ad
+landscaping|4|ab
+compatible|4|ad
+cooperation|4|ab
+accessible|4|ad
+withdrawal|4|ab
+sick leave|3|ab
+outstanding|4|ad
+job title|4|ab
+approximately|4|ad
+sightseeing|3|tr
+office manager|4|pp
+announcement|3|ab
+refreshment|4|fd
+bank teller|3|pp
+safe deposit box|4|hm
+identification|4|ab
+resignation|4|ab
+facilitate|5|vb
+late fee|3|ab
+intermission|4|ab
+arrangement|4|ab
+exchange rate|4|tr
+seating chart|4|hm
+specification|5|ab
+cancellation|3|ab
+initiative|5|ab
+distribution|4|ab
+confirmation|3|ab
+innovation|4|ab
+night shift|3|tm
+construction|4|ab
+assignment|4|ab
+prioritize|4|vb
+attraction|4|tr
+reschedule|4|vb
+partnership|4|ab
+paper tray|3|hm
+achievement|4|ab
+perishable|5|ad
+streamline|5|vb
+installment|5|ab
+storage room|3|pc
+guest room|3|pc
+innovative|4|ad
+visitor badge|4|hm
+fundraiser|4|ab
+auditorium|4|pc
+applicable|5|ad
+acknowledge|5|vb
+inconvenient|4|ad
+pay stub|3|hm
+travel insurance|3|tr
+pay raise|3|ab
+requirement|4|ab
+headquarters|4|pc
+orientation|4|ab
+double room|3|tr
+informative|4|ad
+affordable|4|ad
+information desk|3|pc
+decoration|3|ab
+business hours|3|tm
+spreadsheet|4|hm
+consultant|4|pp
+retirement|4|ab
+annual report|4|hm
