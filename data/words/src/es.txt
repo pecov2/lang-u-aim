@@ -7598,3 +7598,103 @@ student discount|el descuento para estudiantes|/desˈkwen.to ˈpa.ɾa es.tuˈðj
 hospitable|hospitalario|/os.pi.taˈla.ɾjo/|Los vecinos del pueblo fueron muy hospitalarios.|hospitalarios
 gift receipt|el tique regalo|/ˈti.ke reˈɣa.lo/|¿Me pone un tique regalo?|tique regalo
 extended warranty|la garantía extendida|/ɡa.ɾanˈti.a eks.tenˈdi.ða/|Compré la garantía extendida para el portátil.|garantía extendida
+remote|remoto|/reˈmo.to/|Viven en un pueblo remoto.|remoto
+lenient|indulgente|/in.dulˈxen.te/|El profesor es indulgente con los deberes.|indulgente
+logical|lógico|/ˈlo.xi.ko/|Ese es el siguiente paso lógico.|lógico
+sterile|estéril|/esˈte.ɾil/|La enfermera usó un vendaje estéril.|estéril
+superior|mejor que|/meˈxoɾ ke/|Este modelo es mejor que el antiguo.|mejor que
+partial|parcial|/paɾˈθjal/|Recibimos un reembolso parcial.|parcial
+input|la aportación|/a.poɾ.taˈθjon/|Gracias por tu aportación.|aportación
+maximum|el máximo|/ˈmak.si.mo/|La sala admite un máximo de diez personas.|máximo
+majority|la mayoría|/ma.ʝoˈɾi.a/|La mayoría del personal votó a favor.|mayoría
+exception|la excepción|/eks.θepˈθjon/|Vinieron todos, con una excepción.|excepción
+framework|el marco|/ˈmaɾ.ko/|Necesitamos un marco claro para el proyecto.|marco
+interval|el intervalo|/inˈteɾ.βa.lo/|Los autobuses pasan a intervalos de diez minutos.|intervalos
+clarity|la claridad|/kla.ɾiˈðað/|Escribe con claridad, por favor.|claridad
+discipline|la disciplina|/dis.θiˈpli.na/|Correr cada día requiere disciplina.|disciplina
+mechanism|el mecanismo|/me.kaˈnis.mo/|El reloj tiene un mecanismo sencillo.|mecanismo
+responsive|receptivo|/re.θepˈti.βo/|El equipo de soporte es muy receptivo.|receptivo
+specialized|especializado|/es.pe.θja.liˈθa.ðo/|El trabajo requiere conocimientos especializados.|especializados
+influential|influyente|/in.fluˈʝen.te/|Es una escritora influyente.|influyente
+ethical|ético|/ˈe.ti.ko/|La empresa sigue prácticas comerciales éticas.|éticas
+bias|el sesgo|/ˈses.ɣo/|Los resultados de la encuesta muestran un claro sesgo.|sesgo
+minority|la minoría|/mi.noˈɾi.a/|Solo una minoría no estuvo de acuerdo.|minoría
+summit|la cima|/ˈθi.ma/|Llegamos a la cima al mediodía.|cima
+whereabouts|el paradero|/pa.ɾaˈðe.ɾo/|Su paradero sigue siendo desconocido.|paradero
+literacy|la alfabetización|/al.fa.βe.ti.θaˈθjon/|La organización promueve la alfabetización infantil.|alfabetización
+lottery|la lotería|/lo.teˈɾi.a/|Le tocó la lotería la semana pasada.|lotería
+chore|la tarea doméstica|/taˈɾe.a ðoˈmes.ti.ka/|Fregar los platos es la tarea doméstica que menos me gusta.|tarea doméstica
+caption|el pie de foto|/pje ðe ˈfo.to/|Añade un pie de foto corto debajo de la imagen.|pie de foto
+plot|el argumento|/aɾ.ɣuˈmen.to/|La película tiene un argumento sencillo.|argumento
+irrelevant|irrelevante|/i.re.leˈβan.te/|Esa pregunta es irrelevante para el tema.|irrelevante
+inaccurate|inexacto|/i.nekˈsak.to/|El mapa era inexacto.|inexacto
+inconsistent|desigual|/de.siˈɣwal/|La calidad del servicio es desigual.|desigual
+refreshing|refrescante|/re.fɾesˈkan.te/|Una bebida fría es refrescante en un día caluroso.|refrescante
+unused|sin usar|/sin uˈsaɾ/|Puedes devolver artículos sin usar en 30 días.|sin usar
+impromptu|improvisado|/im.pɾo.βiˈsa.ðo/|Dio un discurso improvisado.|improvisado
+intact|intacto|/inˈtak.to/|El paquete llegó intacto.|intacto
+subtle|sutil|/suˈtil/|Hay una diferencia sutil entre los dos colores.|sutil
+bulky|voluminoso|/bo.lu.miˈno.so/|La caja es demasiado voluminosa para llevarla solo.|voluminosa
+accustomed|habituado|/a.βiˈtwa.ðo/|Estoy habituado a trabajar hasta tarde.|habituado
+collective|colectivo|/ko.lekˈti.βo/|Fue un esfuerzo colectivo de todo el equipo.|colectivo
+precedent|el precedente|/pɾe.θeˈðen.te/|Esta decisión sentará un precedente.|precedente
+deploy|implantar|/im.planˈtaɾ/|Vamos a implantar el nuevo software la semana que viene.|implantar
+debug|depurar|/de.puˈɾaɾ/|Tardé horas en depurar el programa.|depurar
+audible|audible|/au̯ˈði.βle/|Su voz apenas era audible.|audible
+rearrange|reorganizar|/re.oɾ.ɣa.niˈθaɾ/|Vamos a reorganizar los escritorios.|reorganizar
+redesign|rediseñar|/re.ði.seˈɲaɾ/|Piensan rediseñar el sitio web.|rediseñar
+rephrase|reformular|/re.foɾ.muˈlaɾ/|Déjame reformular la pregunta.|reformular
+sanitize|desinfectar|/de.sin.fekˈtaɾ/|Desinfecta tus manos antes de entrar.|Desinfecta
+synchronize|sincronizar|/sin.kɾo.niˈθaɾ/|Sincroniza el móvil con el ordenador.|Sincroniza
+ventilate|ventilar|/ben.tiˈlaɾ/|Abre las ventanas para ventilar la habitación.|ventilar
+detachable|desmontable|/des.monˈta.βle/|La chaqueta tiene una capucha desmontable.|desmontable
+pinpoint|precisar|/pɾe.θiˈsaɾ/|¿Puedes precisar la causa del problema?|precisar
+downgrade|bajar de categoría|/baˈxaɾ ðe ka.te.ɣoˈɾi.a/|Tuve que bajar de categoría mi plan de móvil.|bajar de categoría
+abbreviate|abreviar|/a.βɾeˈβjaɾ/|Puedes abreviar "Monday" como "Mon."|abreviar
+annotate|hacer anotaciones|/aˈθeɾ a.no.taˈθjo.nes/|Por favor, haz anotaciones en el borrador.|haz anotaciones
+dilute|diluir|/di.luˈiɾ/|Diluye el zumo con agua.|Diluye
+enrich|enriquecer|/en.ri.keˈθeɾ/|Viajar puede enriquecer tu vida.|enriquecer
+flatten|aplastar|/a.plasˈtaɾ/|Aplasta las cajas antes de reciclarlas.|Aplasta
+lubricate|lubricar|/lu.βɾiˈkaɾ/|Lubrica la cadena una vez al mes.|Lubrica
+patrol|patrullar|/pa.tɾuˈʎaɾ/|Los guardias patrullan el edificio por la noche.|patrullan
+pave|pavimentar|/pa.βi.menˈtaɾ/|El ayuntamiento va a pavimentar la calle el mes que viene.|pavimentar
+plow|arar|/aˈɾaɾ/|El agricultor ara el campo en primavera.|ara
+ration|racionar|/ra.θjoˈnaɾ/|Tuvimos que racionar el agua durante el viaje.|racionar
+coffee table|la mesa de centro|/ˈme.sa ðe ˈθen.tɾo/|Pon las revistas en la mesa de centro.|mesa de centro
+recliner|el sillón reclinable|/siˈʎon re.kliˈna.βle/|El abuelo se durmió en su sillón reclinable.|sillón reclinable
+futon|el futón|/fuˈton/|Dormimos en un futón en el suelo.|futón
+headboard|el cabecero|/ka.βeˈθe.ɾo/|La cama tiene un cabecero de madera.|cabecero
+sideboard|el aparador|/a.pa.ɾaˈðoɾ/|Los platos están en el aparador.|aparador
+dimmer switch|el regulador de luz|/re.ɣu.laˈðoɾ ðe luθ/|Gira el regulador de luz para suavizarla.|regulador de luz
+screen door|la puerta mosquitera|/ˈpweɾ.ta mos.kiˈte.ɾa/|Cierra la puerta mosquitera para que no entren bichos.|puerta mosquitera
+illegible|ilegible|/i.leˈxi.βle/|Su letra es ilegible.|ilegible
+house number|el número de la casa|/ˈnu.me.ɾo ðe la ˈka.sa/|No veía el número de la casa en la oscuridad.|número de la casa
+pocketknife|la navaja|/naˈβa.xa/|Cortó la cuerda con una navaja.|navaja
+spirit level|el nivel de burbuja|/niˈβel ðe βuɾˈβu.xa/|Usa un nivel de burbuja para colgar recta la repisa.|nivel de burbuja
+mallet|el mazo|/ˈma.θo/|Clava las estacas de la tienda con un mazo.|mazo
+drill bit|la broca|/ˈbɾo.ka/|Cambia la broca para hacer un agujero más pequeño.|broca
+circular saw|la sierra circular|/ˈsje.ra θiɾ.kuˈlaɾ/|Cortó la tabla con una sierra circular.|sierra circular
+duct tape|la cinta americana|/ˈsin.ta a.me.ɾiˈka.na/|Arregló la bolsa con cinta americana.|cinta americana
+caulk|la masilla selladora|/maˈsi.ʎa se.ʎaˈðo.ɾa/|Sella la junta de la bañera con masilla selladora.|masilla selladora
+putty knife|la espátula de masillar|/esˈpa.tu.la ðe ma.siˈʎaɾ/|Extiende la masilla con una espátula de masillar.|espátula de masillar
+dilemma|el dilema|/diˈle.ma/|Se enfrentó a un dilema difícil.|dilema
+controversy|la polémica|/poˈle.mi.ka/|La nueva norma causó mucha polémica.|polémica
+misunderstanding|el malentendido|/ma.len.tenˈdi.ðo/|Fue solo un malentendido.|malentendido
+objection|la objeción|/oβ.xeˈθjon/|¿Alguien tiene alguna objeción?|objeción
+verdict|el veredicto|/be.ɾeˈðik.to/|El jurado llegó a un veredicto.|veredicto
+masterpiece|la obra maestra|/ˈo.βɾa maˈes.tɾa/|Este cuadro es una obra maestra.|obra maestra
+monopoly|el monopolio|/mo.noˈpo.ljo/|La empresa tiene el monopolio del mercado.|monopolio
+niche|el nicho de mercado|/ˈni.tʃo ðe meɾˈka.ðo/|La tienda encontró un nicho de mercado en snacks veganos.|nicho de mercado
+nuisance|la molestia|/moˈles.tja/|El ruido es una verdadera molestia.|molestia
+loophole|el resquicio legal|/resˈki.θjo leˈɣal/|Encontraron un resquicio legal en las normas.|resquicio legal
+hierarchy|la jerarquía|/xe.ɾaɾˈki.a/|La empresa tiene una jerarquía estricta.|jerarquía
+friction|la fricción|/fɾikˈθjon/|Hubo fricción entre los dos equipos.|fricción
+bottleneck|el cuello de botella|/ˈkwe.ʎo ðe βoˈte.ʎa/|La línea de embalaje es el cuello de botella.|cuello de botella
+disclaimer|el descargo de responsabilidad|/desˈkaɾ.ɣo ðe res.pon.sa.βi.liˈðað/|Lee el descargo de responsabilidad antes de firmar.|descargo de responsabilidad
+formality|la mera formalidad|/ˈme.ɾa foɾ.ma.liˈðað/|La entrevista es una mera formalidad.|mera formalidad
+expedition|la expedición|/eks.pe.ðiˈθjon/|Partieron en una expedición al Ártico.|expedición
+deputy|el subdirector|/suβ.ði.ɾekˈtoɾ/|El subdirector dirigirá la reunión.|subdirector
+dignity|la dignidad|/diɣ.niˈðað/|Trata a cada cliente con dignidad.|dignidad
+ambiguity|la ambigüedad|/am.bi.ɣweˈðað/|El contrato tiene cierta ambigüedad.|ambigüedad
+analogy|la analogía|/a.na.loˈxi.a/|Usó una analogía sencilla para explicarlo.|analogía
+irony|la ironía|/i.ɾoˈni.a/|La ironía es que el cuartel de bomberos se quemó.|ironía

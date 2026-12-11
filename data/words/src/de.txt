@@ -7598,3 +7598,103 @@ student discount|der Studentenrabatt|/ʃtuˈdɛntn̩ʁaˌbat/|Zeig deinen Auswei
 hospitable|gastfreundlich|/ˈɡastˌfʁɔɪ̯ntlɪç/|Die Dorfbewohner waren sehr gastfreundlich.|gastfreundlich
 gift receipt|der Geschenkbeleg|/ɡəˈʃɛŋkbəˌleːk/|Können Sie einen Geschenkbeleg beilegen?|Geschenkbeleg
 extended warranty|die Garantieverlängerung|/ɡaʁanˈtiːfɛɐ̯ˌlɛŋəʁʊŋ/|Ich habe eine Garantieverlängerung für den Laptop gekauft.|Garantieverlängerung
+remote|abgelegen|/ˈapɡəˌleːɡn̩/|Sie wohnen in einem abgelegenen Dorf.|abgelegenen
+lenient|nachsichtig|/ˈnaːxˌzɪçtɪç/|Der Lehrer ist bei Hausaufgaben nachsichtig.|nachsichtig
+logical|logisch|/ˈloːɡɪʃ/|Das ist der logische nächste Schritt.|logische
+sterile|steril|/ʃteˈʁiːl/|Die Krankenschwester benutzte einen sterilen Verband.|sterilen
+superior|besser als|/ˈbɛsɐ als/|Dieses Modell ist besser als das alte.|besser als
+partial|Teil-|taɪ̯l|Wir bekamen eine Teilerstattung.|Teilerstattung
+input|der Beitrag|/ˈbaɪ̯ˌtʁaːk/|Danke für deinen Beitrag.|Beitrag
+maximum|das Maximum|/ˈmaksimʊm/|Der Raum fasst ein Maximum von zehn Personen.|Maximum
+majority|die Mehrheit|/ˈmeːɐ̯haɪ̯t/|Die Mehrheit der Mitarbeiter stimmte dafür.|Mehrheit
+exception|die Ausnahme|/ˈaʊ̯sˌnaːmə/|Alle kamen, mit einer Ausnahme.|Ausnahme
+framework|der Rahmen|/ˈʁaːmən/|Wir brauchen einen klaren Rahmen für das Projekt.|Rahmen
+interval|der Abstand|/ˈapˌʃtant/|Die Busse fahren im Abstand von zehn Minuten.|Abstand
+clarity|die Klarheit|/ˈklaːɐ̯haɪ̯t/|Bitte schreiben Sie mit Klarheit.|Klarheit
+discipline|die Disziplin|/dɪstsiˈpliːn/|Jeden Tag zu laufen erfordert Disziplin.|Disziplin
+mechanism|der Mechanismus|/meçaˈnɪsmʊs/|Die Uhr hat einen einfachen Mechanismus.|Mechanismus
+responsive|reaktionsschnell|/ʁeakˈtsi̯oːnsˌʃnɛl/|Das Support-Team ist sehr reaktionsschnell.|reaktionsschnell
+specialized|spezialisiert|/ʃpetsi̯aliˈziːɐ̯t/|Die Stelle erfordert spezialisierte Fähigkeiten.|spezialisierte
+influential|einflussreich|/ˈaɪ̯nflʊsˌʁaɪ̯ç/|Sie ist eine einflussreiche Autorin.|einflussreiche
+ethical|ethisch|/ˈeːtɪʃ/|Die Firma folgt ethischen Geschäftspraktiken.|ethischen
+bias|die Verzerrung|/fɛɐ̯ˈtsɛʁʊŋ/|Die Umfrageergebnisse zeigen eine deutliche Verzerrung.|Verzerrung
+minority|die Minderheit|/ˈmɪndɐhaɪ̯t/|Nur eine Minderheit war dagegen.|Minderheit
+summit|der Gipfel|/ˈɡɪpfl̩/|Wir erreichten den Gipfel am Mittag.|Gipfel
+whereabouts|der Aufenthaltsort|/ˈaʊ̯fʔɛnthaltsˌʔɔʁt/|Sein Aufenthaltsort ist noch unbekannt.|Aufenthaltsort
+literacy|die Lese- und Schreibfähigkeit|/ˈleːzə ʊnt ˈʃʁaɪ̯pfɛːɪçkaɪ̯t/|Der Verein fördert die Lese- und Schreibfähigkeit von Kindern.|Lese- und Schreibfähigkeit
+lottery|die Lotterie|/lɔtəˈʁiː/|Er hat letzte Woche in der Lotterie gewonnen.|Lotterie
+chore|die Hausarbeit|/ˈhaʊ̯sʔaʁbaɪ̯t/|Abwaschen ist die Hausarbeit, die ich am wenigsten mag.|Hausarbeit
+caption|die Bildunterschrift|/ˈbɪltʔʊntɐˌʃʁɪft/|Füge unter dem Foto eine kurze Bildunterschrift hinzu.|Bildunterschrift
+plot|die Handlung|/ˈhandlʊŋ/|Der Film hat eine einfache Handlung.|Handlung
+irrelevant|belanglos|/bəˈlaŋloːs/|Diese Frage ist für das Thema belanglos.|belanglos
+inaccurate|ungenau|/ˈʊnɡəˌnaʊ̯/|Die Karte war ungenau.|ungenau
+inconsistent|uneinheitlich|/ˈʊnʔaɪ̯nhaɪ̯tlɪç/|Die Qualität des Service ist uneinheitlich.|uneinheitlich
+refreshing|erfrischend|/ɛɐ̯ˈfʁɪʃn̩t/|Ein kaltes Getränk ist an einem heißen Tag erfrischend.|erfrischend
+unused|unbenutzt|/ˈʊnbəˌnʊtst/|Unbenutzte Artikel können Sie innerhalb von 30 Tagen zurückgeben.|Unbenutzte
+impromptu|aus dem Stegreif|/aʊ̯s deːm ˈʃteːkʁaɪ̯f/|Er hielt eine Rede aus dem Stegreif.|aus dem Stegreif
+intact|unversehrt|/ˈʊnfɛɐ̯ˌzeːɐ̯t/|Das Paket kam unversehrt an.|unversehrt
+subtle|subtil|/zʊpˈtiːl/|Zwischen den beiden Farben gibt es einen subtilen Unterschied.|subtilen
+bulky|sperrig|/ˈʃpɛʁɪç/|Die Kiste ist zu sperrig, um sie allein zu tragen.|sperrig
+accustomed|gewöhnt|/ɡəˈvøːnt/|Ich bin gewöhnt, lange zu arbeiten.|gewöhnt
+collective|gemeinsam|/ɡəˈmaɪ̯nzaːm/|Es war eine gemeinsame Leistung des ganzen Teams.|gemeinsame
+precedent|der Präzedenzfall|/pʁɛtseˈdɛntsˌfal/|Diese Entscheidung schafft einen Präzedenzfall.|Präzedenzfall
+deploy|einführen|/ˈaɪ̯nˌfyːʁən/|Wir werden die neue Software nächste Woche einführen.|einführen
+debug|debuggen|/diˈbaɡn̩/|Es dauerte Stunden, das Programm zu debuggen.|debuggen
+audible|hörbar|/ˈhøːɐ̯baːɐ̯/|Seine Stimme war kaum hörbar.|hörbar
+rearrange|umstellen|/ˈʊmˌʃtɛlən/|Lass uns die Schreibtische umstellen.|umstellen
+redesign|neu gestalten|/nɔɪ̯ ɡəˈʃtaltn̩/|Sie planen, die Website neu zu gestalten.|neu zu gestalten
+rephrase|umformulieren|/ˈʊmfɔʁmuˌliːʁən/|Lass mich die Frage umformulieren.|umformulieren
+sanitize|desinfizieren|/dɛsʔɪnfiˈtsiːʁən/|Bitte desinfizieren Sie vor dem Eintreten die Hände.|desinfizieren
+synchronize|synchronisieren|/zʏnkʁoniˈziːʁən/|Synchronisiere dein Handy mit dem Computer.|Synchronisiere
+ventilate|lüften|/ˈlʏftn̩/|Öffne die Fenster, um das Zimmer zu lüften.|lüften
+detachable|abnehmbar|/ˈapneːmbaːɐ̯/|Die Jacke hat eine abnehmbare Kapuze.|abnehmbare
+pinpoint|genau bestimmen|/ɡəˈnaʊ̯ bəˈʃtɪmən/|Kannst du die Ursache des Problems genau bestimmen?|genau bestimmen
+downgrade|herabstufen|/hɛˈʁapˌʃtuːfn̩/|Ich musste meinen Handytarif herabstufen.|herabstufen
+abbreviate|abkürzen|/ˈapˌkʏʁtsn̩/|Man kann „Monday" mit „Mon." abkürzen.|abkürzen
+annotate|mit Anmerkungen versehen|/mɪt ˈanˌmɛʁkʊŋən fɛɐ̯ˈzeːən/|Bitte versehen Sie den Entwurf mit Anmerkungen.|mit Anmerkungen
+dilute|verdünnen|/fɛɐ̯ˈdʏnən/|Verdünne den Saft mit Wasser.|Verdünne
+enrich|bereichern|/bəˈʁaɪ̯çɐn/|Reisen kann dein Leben bereichern.|bereichern
+flatten|flach drücken|/flax ˈdʁʏkn̩/|Drück die Kartons flach, bevor du sie recycelst.|flach
+lubricate|ölen|/ˈøːlən/|Öl die Kette einmal im Monat.|Öl
+patrol|patrouillieren|/patʁʊlˈjiːʁən/|Nachts patrouillieren Wachleute im Gebäude.|patrouillieren
+pave|pflastern|/ˈpflastɐn/|Die Stadt wird die Straße nächsten Monat pflastern.|pflastern
+plow|pflügen|/ˈpflyːɡn̩/|Der Bauer pflügt im Frühling das Feld.|pflügt
+ration|rationieren|/ʁatsi̯oˈniːʁən/|Wir mussten auf der Reise das Wasser rationieren.|rationieren
+coffee table|der Couchtisch|/ˈkaʊ̯tʃˌtɪʃ/|Leg die Zeitschriften auf den Couchtisch.|Couchtisch
+recliner|der Fernsehsessel|/ˈfɛʁnzeːˌzɛsl̩/|Opa ist in seinem Fernsehsessel eingeschlafen.|Fernsehsessel
+futon|der Futon|/ˈfuːtɔn/|Wir schlafen auf einem Futon am Boden.|Futon
+headboard|das Kopfteil|/ˈkɔpfˌtaɪ̯l/|Das Bett hat ein Kopfteil aus Holz.|Kopfteil
+sideboard|die Anrichte|/ˈanˌʁɪçtə/|Die Teller sind in der Anrichte.|Anrichte
+dimmer switch|der Dimmer|/ˈdɪmɐ/|Dreh am Dimmer, um das Licht zu dämpfen.|Dimmer
+screen door|die Fliegengittertür|/ˈfliːɡn̩ɡɪtɐˌtyːɐ̯/|Mach die Fliegengittertür zu, damit keine Insekten reinkommen.|Fliegengittertür
+illegible|unleserlich|/ˈʊnleːzɐlɪç/|Seine Handschrift ist unleserlich.|unleserlich
+house number|die Hausnummer|/ˈhaʊ̯sˌnʊmɐ/|Im Dunkeln konnte ich die Hausnummer nicht sehen.|Hausnummer
+pocketknife|das Taschenmesser|/ˈtaʃn̩ˌmɛsɐ/|Er schnitt das Seil mit einem Taschenmesser durch.|Taschenmesser
+spirit level|die Wasserwaage|/ˈvasɐˌvaːɡə/|Nimm eine Wasserwaage, um das Regal gerade aufzuhängen.|Wasserwaage
+mallet|der Holzhammer|/ˈhɔltsˌhamɐ/|Schlag die Heringe mit einem Holzhammer ein.|Holzhammer
+drill bit|der Bohrer|/ˈboːʁɐ/|Wechsle den Bohrer für ein kleineres Loch.|Bohrer
+circular saw|die Kreissäge|/ˈkʁaɪ̯sˌzɛːɡə/|Er schnitt das Brett mit einer Kreissäge.|Kreissäge
+duct tape|das Gewebeband|/ɡəˈveːbəˌbant/|Er reparierte die Tasche mit Gewebeband.|Gewebeband
+caulk|die Fugendichtmasse|/ˈfuːɡn̩dɪçtˌmasə/|Dichte die Fuge an der Badewanne mit Fugendichtmasse ab.|Fugendichtmasse
+putty knife|der Spachtel|/ˈʃpaxtl̩/|Verteil die Masse mit einem Spachtel.|Spachtel
+dilemma|das Dilemma|/diˈlɛma/|Sie stand vor einem schwierigen Dilemma.|Dilemma
+controversy|die Kontroverse|/kɔntʁoˈvɛʁzə/|Die neue Regel löste eine heftige Kontroverse aus.|Kontroverse
+misunderstanding|das Missverständnis|/ˈmɪsfɛɐ̯ˌʃtɛntnɪs/|Es war nur ein Missverständnis.|Missverständnis
+objection|der Einwand|/ˈaɪ̯nˌvant/|Hat jemand einen Einwand?|Einwand
+verdict|das Urteil|/ˈʊʁˌtaɪ̯l/|Die Geschworenen fällten ihr Urteil.|Urteil
+masterpiece|das Meisterwerk|/ˈmaɪ̯stɐˌvɛʁk/|Dieses Gemälde ist ein Meisterwerk.|Meisterwerk
+monopoly|das Monopol|/monoˈpoːl/|Die Firma hat ein Monopol auf dem Markt.|Monopol
+niche|die Marktnische|/ˈmaʁktˌniːʃə/|Der Laden fand eine Marktnische bei veganen Snacks.|Marktnische
+nuisance|das Ärgernis|/ˈɛʁɡɐnɪs/|Der Lärm ist ein echtes Ärgernis.|Ärgernis
+loophole|das Schlupfloch|/ˈʃlʊpfˌlɔx/|Sie fanden ein Schlupfloch in den Regeln.|Schlupfloch
+hierarchy|die Hierarchie|/hi̯eʁaʁˈçiː/|Die Firma hat eine strenge Hierarchie.|Hierarchie
+friction|die Reibereien|/ʁaɪ̯bəˈʁaɪ̯ən/|Es gab Reibereien zwischen den beiden Teams.|Reibereien
+bottleneck|der Engpass|/ˈɛŋˌpas/|Die Verpackungslinie ist der Engpass.|Engpass
+disclaimer|der Haftungsausschluss|/ˈhaftʊŋsˌʔaʊ̯sʃlʊs/|Lies den Haftungsausschluss, bevor du unterschreibst.|Haftungsausschluss
+formality|die reine Formsache|/ˈʁaɪ̯nə ˈfɔʁmˌzaxə/|Das Gespräch ist eine reine Formsache.|reine Formsache
+expedition|die Expedition|/ɛkspediˈtsi̯oːn/|Sie brachen zu einer Expedition in die Arktis auf.|Expedition
+deputy|der Stellvertreter|/ˈʃtɛlfɛɐ̯ˌtʁeːtɐ/|Der Stellvertreter des Filialleiters leitet die Sitzung.|Stellvertreter
+dignity|die Würde|/ˈvʏʁdə/|Behandle jeden Kunden mit Würde.|Würde
+ambiguity|die Mehrdeutigkeit|/ˈmeːɐ̯dɔɪ̯tɪçkaɪ̯t/|Der Vertrag enthält eine gewisse Mehrdeutigkeit.|Mehrdeutigkeit
+analogy|die Analogie|/analoˈɡiː/|Er erklärte es mit einer einfachen Analogie.|Analogie
+irony|die Ironie|/iʁoˈniː/|Die Ironie ist, dass die Feuerwache abbrannte.|Ironie

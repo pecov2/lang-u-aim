@@ -7598,3 +7598,103 @@ student discount|학생 할인|haksaeng harin|학생증을 보여 주면 학생 
 hospitable|손님을 환대하는|sonnimeul hwandaehaneun|마을 사람들은 손님을 아주 환대했어.|환대했어
 gift receipt|선물용 영수증|seonmuryong yeongsujeung|선물용 영수증도 넣어 주실 수 있어요?|선물용 영수증도
 extended warranty|연장 보증|yeonjang bojeung|노트북 연장 보증에 가입했어.|연장 보증에
+remote|외딴|oettan|그들은 외딴 마을에 살아.|외딴
+lenient|관대한|gwandaehan|그 선생님은 숙제에 관대해.|관대해
+logical|논리적인|nollijeogin|그게 논리적인 다음 단계야.|논리적인
+sterile|멸균된|myeolgyundoen|간호사가 멸균된 붕대를 썼어.|멸균된
+superior|더 우수한|deo usuhan|이 모델이 예전 것보다 더 우수해.|더 우수해
+partial|일부의|ilbuui|우리는 일부 환불을 받았어.|일부
+input|의견 제시|uigyeon jesi|의견 제시해 주셔서 감사합니다.|의견 제시
+maximum|최대|choedae|그 방은 최대 10명까지 들어가.|최대
+majority|대다수|daedasu|직원 대다수가 찬성했어.|대다수가
+exception|예외|yeoe|한 명을 예외로 모두 왔어.|예외로
+framework|틀|teul|이 프로젝트엔 명확한 틀이 필요해.|틀이
+interval|간격|gangyeok|버스는 10분 간격으로 다녀.|간격으로
+clarity|명료함|myeongnyoham|명료함을 갖춰 써 주세요.|명료함을
+discipline|규율|gyuyul|매일 달리려면 규율이 필요해.|규율이
+mechanism|구조|gujo|그 시계는 구조가 단순해.|구조가
+responsive|대응이 빠른|daeeungi ppareun|고객 지원팀은 대응이 아주 빨라.|대응이 아주 빨라
+specialized|전문적인|jeonmunjeogin|그 일엔 전문적인 기술이 필요해.|전문적인
+influential|영향력 있는|yeonghyangnyeok inneun|그녀는 영향력 있는 작가야.|영향력 있는
+ethical|윤리적인|yullijeogin|그 회사는 윤리적인 상관행을 따라.|윤리적인
+bias|편향|pyeonhyang|조사 결과에 뚜렷한 편향이 있어.|편향이
+minority|소수|sosu|반대한 건 소수뿐이었어.|소수뿐이었어
+summit|정상|jeongsang|우리는 정오에 정상에 도착했어.|정상에
+whereabouts|행방|haengbang|그의 행방은 아직 알 수 없어.|행방은
+literacy|읽고 쓰는 능력|ilkko sseuneun neungnyeok|그 단체는 아이들의 읽고 쓰는 능력을 키워.|읽고 쓰는 능력을
+lottery|복권|bokgwon|그는 지난주 복권에 당첨됐어.|복권에
+chore|집안일|jibanil|설거지는 내가 제일 싫어하는 집안일이야.|집안일이야
+caption|사진 설명|sajin seolmyeong|사진 아래에 짧은 사진 설명을 달아.|사진 설명을
+plot|줄거리|julgeori|그 영화는 줄거리가 단순해.|줄거리가
+irrelevant|무관한|mugwanhan|그 질문은 주제와 무관해.|무관해
+inaccurate|부정확한|bujeonghwakan|그 지도는 부정확했어.|부정확했어
+inconsistent|일관성 없는|ilgwanseong eomneun|서비스 품질이 일관성 없어.|일관성 없어
+refreshing|기분을 상쾌하게 하는|gibuneul sangkwaehage haneun|더운 날 차가운 음료는 기분을 상쾌하게 해.|기분을 상쾌하게
+unused|사용하지 않은|sayonghaji aneun|사용하지 않은 물건은 30일 안에 반품할 수 있어.|사용하지 않은
+impromptu|즉석의|jeukseogui|그는 즉석 연설을 했어.|즉석
+intact|멀쩡한|meoljjeonghan|소포가 멀쩡하게 도착했어.|멀쩡하게
+subtle|미묘한|mimyohan|두 색에는 미묘한 차이가 있어.|미묘한
+bulky|부피가 큰|bupiga keun|그 상자는 부피가 커서 혼자 못 옮겨.|부피가 커서
+accustomed|익숙한|iksukan|나는 늦게까지 일하는 데 익숙해.|익숙해
+collective|공동의|gongdongui|그건 팀 전체의 공동 노력이었어.|공동
+precedent|선례|seollye|이 결정은 선례를 남길 거야.|선례를
+deploy|도입하다|doipada|다음 주에 새 소프트웨어를 도입할 거야.|도입할
+debug|디버그하다|dibeogeuhada|그 프로그램을 디버그하는 데 몇 시간 걸렸어.|디버그하는
+audible|들리는|deullineun|그의 목소리는 거의 들리지 않았어.|들리지
+rearrange|배치를 바꾸다|baechireul bakkuda|책상 배치를 바꾸자.|배치를 바꾸자
+redesign|다시 디자인하다|dasi dijainhada|그들은 웹사이트를 다시 디자인할 계획이야.|다시 디자인할
+rephrase|바꿔 말하다|bakkwo malhada|질문을 바꿔 말해 볼게요.|바꿔 말해
+sanitize|소독하다|sodokada|들어가기 전에 손을 소독해 주세요.|소독해
+synchronize|동기화하다|donggihwahada|휴대폰을 컴퓨터와 동기화해.|동기화해
+ventilate|환기하다|hwangihada|창문을 열어 방을 환기해.|환기해
+detachable|분리할 수 있는|bunrihal su inneun|이 재킷은 후드를 분리할 수 있어.|분리할 수 있어
+pinpoint|정확히 찾아내다|jeonghwaki chajanaeda|문제의 원인을 정확히 찾아낼 수 있어요?|정확히 찾아낼
+downgrade|등급을 낮추다|deunggeubeul natchuda|휴대폰 요금제 등급을 낮춰야 했어.|등급을 낮춰야
+abbreviate|줄여 쓰다|juryeo sseuda|"Monday"는 "Mon."으로 줄여 쓸 수 있어.|줄여 쓸
+annotate|주석을 달다|juseogeul dalda|원고에 의견으로 주석을 달아 주세요.|주석을 달아
+dilute|묽게 하다|mulke hada|주스를 물로 묽게 해.|묽게 해
+enrich|풍요롭게 하다|pungyoropge hada|여행은 삶을 풍요롭게 해.|풍요롭게 해
+flatten|납작하게 하다|napjakage hada|재활용 전에 상자를 납작하게 접어.|납작하게
+lubricate|기름을 치다|gireumeul chida|한 달에 한 번 체인에 기름을 쳐.|기름을 쳐
+patrol|순찰하다|sunchalhada|밤에는 경비원들이 건물을 순찰해.|순찰해
+pave|도로를 포장하다|doroleul pojanghada|시가 다음 달에 그 도로를 포장할 거야.|도로를 포장할
+plow|밭을 갈다|bateul galda|농부는 봄에 밭을 갈아.|밭을 갈아
+ration|아껴 쓰다|akkyeo sseuda|여행 중엔 물을 아껴 써야 했어.|아껴 써야
+coffee table|거실 탁자|geosil takja|잡지는 거실 탁자 위에 놔.|거실 탁자
+recliner|리클라이너|rikeullaineo|할아버지가 리클라이너에서 잠드셨어.|리클라이너에서
+futon|요|yo|우리는 바닥에 깐 요에서 자.|요에서
+headboard|침대 머리판|chimdae meoripan|그 침대에는 나무 침대 머리판이 있어.|침대 머리판이
+sideboard|그릇장|geureutjang|접시는 그릇장 안에 있어.|그릇장
+dimmer switch|조광 스위치|jogwang seuwichi|조광 스위치를 돌려서 불빛을 약하게 해.|조광 스위치를
+screen door|방충문|bangchungmun|벌레가 못 들어오게 방충문을 닫아.|방충문을
+illegible|알아보기 힘든|araboki himdeun|그의 글씨는 알아보기 힘들어.|알아보기 힘들어
+house number|집 번호|jip beonho|어두워서 집 번호가 안 보였어.|집 번호가
+pocketknife|주머니칼|jumeonikal|그는 주머니칼로 밧줄을 잘랐어.|주머니칼로
+spirit level|수평계|supyeonggye|선반을 똑바로 달려면 수평계를 써.|수평계를
+mallet|나무망치|namumangchi|나무망치로 텐트 말뚝을 박아.|나무망치로
+drill bit|드릴 날|deuril nal|작은 구멍을 내려면 드릴 날을 바꿔.|드릴 날을
+circular saw|원형 톱|wonhyeong top|그는 원형 톱으로 판자를 잘랐어.|원형 톱으로
+duct tape|덕트 테이프|deokteu teipeu|그는 덕트 테이프로 가방을 고쳤어.|덕트 테이프로
+caulk|실리콘 코킹|sillikon koking|욕조 주변 틈을 실리콘 코킹으로 막아.|실리콘 코킹으로
+putty knife|퍼티 나이프|peoti naipeu|퍼티 나이프로 메우개를 펴 발라.|퍼티 나이프로
+dilemma|딜레마|dillema|그녀는 어려운 딜레마에 빠졌어.|딜레마에
+controversy|논란|nollan|새 규칙은 큰 논란을 불러일으켰어.|논란을
+misunderstanding|오해|ohae|그건 그냥 오해였어.|오해였어
+objection|이의|iui|이의 있으신 분 계세요?|이의
+verdict|평결|pyeonggyeol|배심원단이 평결을 내렸어.|평결을
+masterpiece|걸작|geoljak|이 그림은 걸작이야.|걸작이야
+monopoly|독점|dokjeom|그 회사가 시장을 독점하고 있어.|독점하고
+niche|틈새시장|teumsaesijang|그 가게는 비건 과자에서 틈새시장을 찾았어.|틈새시장을
+nuisance|골칫거리|golchitgeori|그 소음은 정말 골칫거리야.|골칫거리야
+loophole|허점|heojeom|그들은 규칙의 허점을 찾아냈어.|허점을
+hierarchy|위계|wigye|그 회사는 위계가 엄격해.|위계가
+friction|마찰|machal|두 팀 사이에 마찰이 있었어.|마찰이
+bottleneck|병목|byeongmok|포장 라인이 병목이야.|병목이야
+disclaimer|면책 조항|myeonchaek johang|서명하기 전에 면책 조항을 읽어.|면책 조항을
+formality|형식적인 절차|hyeongsikjeogin jeolcha|면접은 형식적인 절차일 뿐이야.|형식적인 절차일
+expedition|탐험|tamheom|그들은 북극 탐험을 떠났어.|탐험을
+deputy|부책임자|bucheagimja|부책임자인 부점장이 회의를 진행할 거야.|부책임자인
+dignity|존엄성|joneomseong|모든 고객을 존엄성 있게 대해.|존엄성
+ambiguity|모호함|mohoham|그 계약에는 모호함이 좀 있어.|모호함이
+analogy|비유|biyu|그는 쉬운 비유로 그걸 설명했어.|비유로
+irony|아이러니|aireoni|아이러니하게도 소방서가 불에 탔어.|아이러니하게도

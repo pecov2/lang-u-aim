@@ -1,0 +1,100 @@
+remote|3|ad
+lenient|5|ad
+logical|3|ad
+sterile|5|ad
+superior|3|ad
+partial|3|ad
+input|3|ab
+maximum|3|ab
+majority|3|ab
+exception|3|ab
+framework|4|ab
+interval|3|ab
+clarity|4|ab
+discipline|4|ab
+mechanism|4|ab
+responsive|4|ad
+specialized|4|ad
+influential|4|ad
+ethical|4|ad
+bias|5|ab
+minority|4|ab
+summit|4|ab
+whereabouts|5|ab
+literacy|5|ab
+lottery|3|ab
+chore|3|hm
+caption|3|ab
+plot|3|ab
+irrelevant|4|ad
+inaccurate|4|ad
+inconsistent|4|ad
+refreshing|4|ad
+unused|3|ad
+impromptu|5|ad
+intact|4|ad
+subtle|4|ad
+bulky|4|ad
+accustomed|4|ad
+collective|4|ad
+precedent|5|ab
+deploy|5|vb
+debug|5|vb
+audible|4|ad
+rearrange|4|vb
+redesign|4|vb
+rephrase|4|vb
+sanitize|4|vb
+synchronize|5|vb
+ventilate|5|vb
+detachable|4|ad
+pinpoint|4|vb
+downgrade|4|vb
+abbreviate|5|vb
+annotate|5|vb
+dilute|4|vb
+enrich|4|vb
+flatten|3|vb
+lubricate|5|vb
+patrol|4|vb
+pave|4|vb
+plow|4|vb
+ration|4|vb
+coffee table|3|hm
+recliner|4|hm
+futon|3|hm
+headboard|4|hm
+sideboard|4|hm
+dimmer switch|4|hm
+screen door|4|hm
+illegible|4|ad
+house number|3|hm
+pocketknife|4|hm
+spirit level|4|hm
+mallet|4|hm
+drill bit|4|hm
+circular saw|4|hm
+duct tape|4|hm
+caulk|5|hm
+putty knife|5|hm
+dilemma|5|ab
+controversy|4|ab
+misunderstanding|3|ab
+objection|4|ab
+verdict|5|ab
+masterpiece|3|ab
+monopoly|5|ab
+niche|5|ab
+nuisance|4|ab
+loophole|5|ab
+hierarchy|5|ab
+friction|4|ab
+bottleneck|4|ab
+disclaimer|5|ab
+formality|5|ab
+expedition|4|tr
+deputy|5|ab
+dignity|5|ab
+ambiguity|5|ab
+analogy|5|ab
+irony|5|ab

@@ -7598,3 +7598,103 @@ student discount|lo sconto studenti|/ˈskonto stuˈdɛnti/|Mostra il tesserino p
 hospitable|ospitale|/ospiˈtaːle/|Gli abitanti del villaggio sono stati molto ospitali.|ospitali
 gift receipt|lo scontrino regalo|/skonˈtriːno reˈɡaːlo/|Può mettere uno scontrino regalo?|scontrino regalo
 extended warranty|l'estensione di garanzia|/lestenˈsjoːne di ɡaˈrantsja/|Ho preso l'estensione di garanzia per il portatile.|estensione di garanzia
+remote|sperduto|/sperˈduːto/|Vivono in un paese sperduto.|sperduto
+lenient|indulgente|/indulˈdʒɛnte/|Il professore è indulgente con i compiti.|indulgente
+logical|logico|/ˈlɔːdʒiko/|È il passo logico successivo.|logico
+sterile|sterile|/ˈstɛːrile/|L'infermiera ha usato una benda sterile.|sterile
+superior|migliore di|/miʎˈʎoːre di/|Questo modello è migliore di quello vecchio.|migliore di
+partial|parziale|/parˈtsjaːle/|Abbiamo ricevuto un rimborso parziale.|parziale
+input|il contributo|/kontriˈbuːto/|Grazie per il tuo contributo.|contributo
+maximum|il massimo|/ˈmassimo/|La stanza ospita al massimo dieci persone.|massimo
+majority|la maggioranza|/maddʒoˈrantsa/|La maggioranza del personale ha votato sì.|maggioranza
+exception|l'eccezione|/lettʃetˈtsjoːne/|Sono venuti tutti, con un'eccezione.|eccezione
+framework|il quadro|/ˈkwaːdro/|Ci serve un quadro chiaro per il progetto.|quadro
+interval|l'intervallo di tempo|/linterˈvallo di ˈtɛmpo/|Gli autobus passano con un intervallo di tempo di dieci minuti.|intervallo di tempo
+clarity|la chiarezza|/kjaˈrettsa/|Per favore, scrivi con chiarezza.|chiarezza
+discipline|la disciplina|/diʃʃiˈpliːna/|Correre ogni giorno richiede disciplina.|disciplina
+mechanism|il meccanismo|/mekkaˈnizmo/|L'orologio ha un meccanismo semplice.|meccanismo
+responsive|reattivo|/reatˈtiːvo/|Il team di assistenza è molto reattivo.|reattivo
+specialized|specializzato|/spetʃalidˈdzaːto/|Il lavoro richiede competenze specializzate.|specializzate
+influential|influente|/influˈɛnte/|È una scrittrice influente.|influente
+ethical|etico|/ˈɛːtiko/|L'azienda segue pratiche commerciali etiche.|etiche
+bias|la distorsione|/distorˈsjoːne/|I risultati del sondaggio mostrano una chiara distorsione.|distorsione
+minority|la minoranza|/minoˈrantsa/|Solo una minoranza era contraria.|minoranza
+summit|la vetta|/ˈvetta/|Abbiamo raggiunto la vetta a mezzogiorno.|vetta
+whereabouts|l'ubicazione|/lubikatˈtsjoːne/|La sua ubicazione è ancora sconosciuta.|ubicazione
+literacy|l'alfabetizzazione|/lalfabetiddzatˈtsjoːne/|L'associazione promuove l'alfabetizzazione dei bambini.|alfabetizzazione
+lottery|la lotteria|/lotteˈriːa/|Ha vinto alla lotteria la settimana scorsa.|lotteria
+chore|la faccenda|/fatˈtʃɛnda/|Lavare i piatti è la faccenda che odio di più.|faccenda
+caption|la didascalia|/didasˈkaːlja/|Aggiungi una breve didascalia sotto la foto.|didascalia
+plot|la trama|/ˈtraːma/|Il film ha una trama semplice.|trama
+irrelevant|irrilevante|/irrileˈvante/|Quella domanda è irrilevante per l'argomento.|irrilevante
+inaccurate|impreciso|/impreˈtʃiːzo/|La mappa era imprecisa.|imprecisa
+inconsistent|incostante|/inkosˈtante/|La qualità del servizio è incostante.|incostante
+refreshing|rinfrescante|/rinfresˈkante/|Una bevanda fredda è rinfrescante in una giornata calda.|rinfrescante
+unused|inutilizzato|/inutilidˈdzaːto/|Puoi restituire gli articoli inutilizzati entro 30 giorni.|inutilizzati
+impromptu|improvvisato|/improvviˈzaːto/|Ha fatto un discorso improvvisato.|improvvisato
+intact|intatto|/inˈtatto/|Il pacco è arrivato intatto.|intatto
+subtle|sfumato|/sfuˈmaːto/|C'è una differenza sfumata tra i due colori.|sfumata
+bulky|ingombrante|/iŋɡomˈbrante/|La scatola è troppo ingombrante da portare da solo.|ingombrante
+accustomed|abituato|/abituˈaːto/|Sono abituato a lavorare fino a tardi.|abituato
+collective|collettivo|/kolletˈtiːvo/|È stato uno sforzo collettivo di tutta la squadra.|collettivo
+precedent|il precedente giuridico|/pretʃeˈdɛnte dʒuˈriːdiko/|Questa decisione creerà un precedente giuridico.|precedente giuridico
+deploy|implementare|/implemenˈtaːre/|Implementeremo il nuovo software la prossima settimana.|Implementeremo
+debug|correggere i bug|/korˈreddʒere i baɡ/|Ci sono volute ore per correggere i bug del programma.|correggere i bug
+audible|udibile|/uˈdiːbile/|La sua voce era appena udibile.|udibile
+rearrange|risistemare|/risistemaːre/|Risistemiamo le scrivanie.|Risistemiamo
+redesign|riprogettare|/riprodʒetˈtaːre/|Pensano di riprogettare il sito web.|riprogettare
+rephrase|riformulare|/riformuˈlaːre/|Lasciami riformulare la domanda.|riformulare
+sanitize|igienizzare|/idʒenidˈdzaːre/|Igienizza le mani prima di entrare.|Igienizza
+synchronize|sincronizzare|/siŋkronidˈdzaːre/|Sincronizza il telefono con il computer.|Sincronizza
+ventilate|arieggiare|/arjedˈdʒaːre/|Apri le finestre per arieggiare la stanza.|arieggiare
+detachable|staccabile|/stakˈkaːbile/|La giacca ha un cappuccio staccabile.|staccabile
+pinpoint|localizzare con precisione|/lokalidˈdzaːre kon preˈtʃizjoːne/|Riesci a localizzare con precisione la causa del problema?|localizzare con precisione
+downgrade|declassare|/deklasˈsaːre/|Ho dovuto declassare il mio piano telefonico.|declassare
+abbreviate|abbreviare|/abbreˈvjaːre/|Puoi abbreviare "Monday" in "Mon."|abbreviare
+annotate|postillare|/postilˈlaːre/|Per favore, postilla la bozza con i tuoi commenti.|postilla
+dilute|diluire|/diluˈiːre/|Diluisci il succo con l'acqua.|Diluisci
+enrich|arricchire|/arrikˈkiːre/|Viaggiare può arricchire la vita.|arricchire
+flatten|appiattire|/appjatˈtiːre/|Appiattisci le scatole prima di riciclarle.|Appiattisci
+lubricate|lubrificare|/lubrifiˈkaːre/|Lubrifica la catena una volta al mese.|Lubrifica
+patrol|pattugliare|/pattuʎˈʎaːre/|Di notte le guardie pattugliano l'edificio.|pattugliano
+pave|asfaltare|/asfalˈtaːre/|Il comune asfalterà la strada il mese prossimo.|asfalterà
+plow|arare|/aˈraːre/|Il contadino ara il campo in primavera.|ara
+ration|razionare|/rattsjoˈnaːre/|Abbiamo dovuto razionare l'acqua durante il viaggio.|razionare
+coffee table|il tavolino da salotto|/tavoˈliːno da saˈlɔtto/|Metti le riviste sul tavolino da salotto.|tavolino da salotto
+recliner|la poltrona reclinabile|/polˈtroːna reklinaˈbiːle/|Il nonno si è addormentato sulla poltrona reclinabile.|poltrona reclinabile
+futon|il futon|/ˈfuːton/|Dormiamo su un futon sul pavimento.|futon
+headboard|la testiera|/tesˈtjɛːra/|Il letto ha una testiera di legno.|testiera
+sideboard|la madia|/ˈmaːdja/|I piatti sono nella madia.|madia
+dimmer switch|il regolatore di luce|/regolaˈtoːre di ˈluːtʃe/|Gira il regolatore di luce per attenuarla.|regolatore di luce
+screen door|la porta zanzariera|/ˈpɔrta dzandzaˈrjɛːra/|Chiudi la porta zanzariera per non far entrare gli insetti.|porta zanzariera
+illegible|illeggibile|/illedˈdʒiːbile/|La sua calligrafia è illeggibile.|illeggibile
+house number|il numero civico|/ˈnuːmero ˈtʃiːviko/|Al buio non vedevo il numero civico.|numero civico
+pocketknife|il coltellino|/koltelˈliːno/|Ha tagliato la corda con un coltellino.|coltellino
+spirit level|la livella a bolla|/liˈvɛlla a ˈbolla/|Usa una livella a bolla per montare dritta la mensola.|livella a bolla
+mallet|il mazzuolo|/matˈtswɔːlo/|Pianta i picchetti della tenda con un mazzuolo.|mazzuolo
+drill bit|la punta del trapano|/ˈpunta del ˈtraːpano/|Cambia la punta del trapano per un foro più piccolo.|punta del trapano
+circular saw|la sega circolare|/ˈseːɡa tʃirkoˈlaːre/|Ha tagliato l'asse con una sega circolare.|sega circolare
+duct tape|il nastro americano|/ˈnastro ameriˈkaːno/|Ha riparato la borsa con il nastro americano.|nastro americano
+caulk|il sigillante|/sidʒilˈlante/|Chiudi la fessura intorno alla vasca con il sigillante.|sigillante
+putty knife|la spatola per stucco|/ˈspaːtola per ˈstukko/|Stendi lo stucco con una spatola per stucco.|spatola per stucco
+dilemma|il dilemma|/diˈlɛmma/|Si è trovata davanti a un dilemma difficile.|dilemma
+controversy|la polemica|/poˈlɛːmika/|La nuova regola ha suscitato molte polemiche.|polemiche
+misunderstanding|il malinteso|/malinˈteːzo/|Era solo un malinteso.|malinteso
+objection|l'obiezione|/objetˈtsjoːne/|Qualcuno ha un'obiezione?|obiezione
+verdict|il verdetto|/verˈdetto/|La giuria ha emesso il verdetto.|verdetto
+masterpiece|il capolavoro|/kapolaˈvoːro/|Questo quadro è un capolavoro.|capolavoro
+monopoly|il monopolio|/monoˈpɔːljo/|L'azienda ha il monopolio del mercato.|monopolio
+niche|la nicchia di mercato|/ˈnikkja di merˈkaːto/|Il negozio ha trovato una nicchia di mercato negli snack vegani.|nicchia di mercato
+nuisance|il fastidio|/fasˈtiːdjo/|Il rumore è un vero fastidio.|fastidio
+loophole|la scappatoia|/skappaˈtoːja/|Hanno trovato una scappatoia nelle regole.|scappatoia
+hierarchy|la gerarchia|/dʒerarˈkiːa/|L'azienda ha una gerarchia rigida.|gerarchia
+friction|l'attrito|/latˈtriːto/|C'è stato attrito tra le due squadre.|attrito
+bottleneck|il collo di bottiglia|/ˈkɔllo di botˈtiʎʎa/|La linea di imballaggio è il collo di bottiglia.|collo di bottiglia
+disclaimer|la clausola di esclusione di responsabilità|/ˈklaːuzola di eskluˈzjoːne di responsabiliˈta/|Leggi la clausola di esclusione di responsabilità prima di firmare.|clausola di esclusione di responsabilità
+formality|la pura formalità|/ˈpuːra formaliˈta/|Il colloquio è una pura formalità.|pura formalità
+expedition|la spedizione esplorativa|/speditˈtsjoːne esploraˈtiːva/|Sono partiti per una spedizione esplorativa nell'Artico.|spedizione esplorativa
+deputy|il vice|/ˈviːtʃe/|Il vice direttore guiderà la riunione.|vice
+dignity|la dignità|/diɲɲiˈta/|Tratta ogni cliente con dignità.|dignità
+ambiguity|l'ambiguità|/lambiɡuiˈta/|Il contratto presenta una certa ambiguità.|ambiguità
+analogy|l'analogia|/lanaloˈdʒiːa/|Ha usato una semplice analogia per spiegarlo.|analogia
+irony|l'ironia|/liroˈniːa/|L'ironia è che la caserma dei pompieri è bruciata.|ironia

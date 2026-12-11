@@ -7598,3 +7598,103 @@ student discount|学生优惠|xuéshēng yōuhuì|出示学生证可以享受学
 hospitable|好客的|hàokè de|村民们非常好客。|好客
 gift receipt|礼品收据|lǐpǐn shōujù|能放一张礼品收据吗？|礼品收据
 extended warranty|延长保修|yáncháng bǎoxiū|我给笔记本电脑买了延长保修。|延长保修
+remote|偏远的|piānyuǎn de|他们住在一个偏远的村子里。|偏远
+lenient|宽松的|kuānsōng de|那位老师对作业要求很宽松。|宽松
+logical|合乎逻辑的|héhū luójí de|这是合乎逻辑的下一步。|合乎逻辑
+sterile|无菌的|wújūn de|护士用了无菌的绷带。|无菌
+superior|更优越的|gèng yōuyuè de|这款型号比旧款更优越。|更优越
+partial|部分的|bùfen de|我们收到了部分退款。|部分
+input|建议和反馈|jiànyì hé fǎnkuì|谢谢你的建议和反馈。|建议和反馈
+maximum|最多|zuìduō|那个房间最多容纳十人。|最多
+majority|大多数|dàduōshù|大多数员工投了赞成票。|大多数
+exception|例外|lìwài|除了一个例外，大家都来了。|例外
+framework|框架|kuàngjià|这个项目需要一个清晰的框架。|框架
+interval|间隔|jiàngé|公交车每隔十分钟一班，间隔很规律。|间隔
+clarity|清晰|qīngxī|请写得清晰。|清晰
+discipline|自律|zìlǜ|每天跑步需要自律。|自律
+mechanism|机械装置|jīxiè zhuāngzhì|那个钟的机械装置很简单。|机械装置
+responsive|反应迅速的|fǎnyìng xùnsù de|客服团队反应非常迅速。|反应非常迅速
+specialized|专业的|zhuānyè de|这份工作需要专业的技能。|专业
+influential|有影响力的|yǒu yǐngxiǎnglì de|她是一位有影响力的作家。|有影响力
+ethical|合乎道德的|héhū dàodé de|那家公司遵循合乎道德的经营方式。|合乎道德
+bias|偏差|piānchā|调查结果有明显的偏差。|偏差
+minority|少数|shǎoshù|只有少数人反对。|少数
+summit|山顶|shāndǐng|我们中午到达了山顶。|山顶
+whereabouts|下落|xiàluò|他的下落仍然不明。|下落
+literacy|读写能力|dúxiě nénglì|那个组织帮助提高儿童的读写能力。|读写能力
+lottery|彩票|cǎipiào|他上周中了彩票。|彩票
+chore|家务活|jiāwùhuó|洗碗是我最讨厌的家务活。|家务活
+caption|图片说明|túpiàn shuōmíng|在照片下面加一句简短的图片说明。|图片说明
+plot|情节|qíngjié|那部电影的情节很简单。|情节
+irrelevant|无关的|wúguān de|那个问题和主题无关。|无关
+inaccurate|不准确的|bù zhǔnquè de|那张地图不准确。|不准确
+inconsistent|不稳定的|bù wěndìng de|服务质量不稳定。|不稳定
+refreshing|提神的|tíshén de|热天喝冷饮很提神。|提神
+unused|未使用的|wèi shǐyòng de|未使用的商品可在三十天内退货。|未使用
+impromptu|即兴的|jíxìng de|他做了一场即兴演讲。|即兴
+intact|完好无损的|wánhǎo wúsǔn de|包裹完好无损地到了。|完好无损
+subtle|细微的|xìwēi de|两种颜色之间有细微的差别。|细微
+bulky|笨重的|bènzhòng de|那个箱子太笨重，一个人搬不动。|笨重
+accustomed|习惯的|xíguàn de|我习惯了工作到很晚。|习惯
+collective|集体的|jítǐ de|那是整个团队的集体努力。|集体
+precedent|先例|xiānlì|这个决定将开创先例。|先例
+deploy|部署|bùshǔ|我们下周部署新软件。|部署
+debug|调试|tiáoshì|调试那个程序花了好几个小时。|调试
+audible|听得见的|tīngdejiàn de|他的声音几乎听不见。|听不见
+rearrange|重新摆放|chóngxīn bǎifàng|我们把桌子重新摆放一下吧。|重新摆放
+redesign|重新设计|chóngxīn shèjì|他们打算重新设计网站。|重新设计
+rephrase|换个说法|huàn ge shuōfǎ|让我换个说法问这个问题。|换个说法
+sanitize|消毒|xiāodú|进入前请给双手消毒。|消毒
+synchronize|同步|tóngbù|把手机和电脑同步。|同步
+ventilate|通风|tōngfēng|开窗让房间通风。|通风
+detachable|可拆卸的|kě chāixiè de|这件夹克的帽子是可拆卸的。|可拆卸
+pinpoint|准确找出|zhǔnquè zhǎochū|你能准确找出问题的原因吗？|准确找出
+downgrade|降级|jiàngjí|我不得不把手机套餐降级。|降级
+abbreviate|缩写|suōxiě|“Monday”可以缩写成“Mon.”。|缩写
+annotate|批注|pīzhù|请在草稿上批注你的意见。|批注
+dilute|稀释|xīshì|用水把果汁稀释一下。|稀释
+enrich|使丰富|shǐ fēngfù|旅行能使人生丰富。|使人生丰富
+flatten|压平|yāpíng|回收前先把箱子压平。|压平
+lubricate|上油|shàngyóu|每个月给链条上一次油。|上一次油
+patrol|巡逻|xúnluó|夜里保安在大楼里巡逻。|巡逻
+pave|铺路面|pū lùmiàn|市里下个月给那条路铺路面。|铺路面
+plow|耕地|gēngdì|农民春天耕地。|耕地
+ration|定量分配|dìngliàng fēnpèi|旅途中我们只得定量分配饮水。|定量分配
+coffee table|茶几|chájī|把杂志放在茶几上。|茶几
+recliner|可躺式沙发椅|kě tǎng shì shāfāyǐ|爷爷在可躺式沙发椅上睡着了。|可躺式沙发椅
+futon|日式床垫|rìshì chuángdiàn|我们睡在铺在地上的日式床垫上。|日式床垫
+headboard|床头板|chuángtóubǎn|那张床有木制床头板。|床头板
+sideboard|餐具柜|cānjùguì|盘子在餐具柜里。|餐具柜
+dimmer switch|调光开关|tiáoguāng kāiguān|转动调光开关把灯光调暗。|调光开关
+screen door|纱门|shāmén|关上纱门，别让虫子进来。|纱门
+illegible|难以辨认的|nányǐ biànrèn de|他的字迹难以辨认。|难以辨认
+house number|门牌号|ménpáihào|天太黑，看不清门牌号。|门牌号
+pocketknife|折叠刀|zhédiédāo|他用折叠刀割断了绳子。|折叠刀
+spirit level|水平仪|shuǐpíngyí|用水平仪把架子装正。|水平仪
+mallet|木槌|mùchuí|用木槌把帐篷钉敲进去。|木槌
+drill bit|钻头|zuàntóu|换个钻头打小一点的孔。|钻头
+circular saw|圆锯|yuánjù|他用圆锯锯开了木板。|圆锯
+duct tape|布基胶带|bùjī jiāodài|他用布基胶带修好了包。|布基胶带
+caulk|填缝剂|tiánfèngjì|用填缝剂封住浴缸周围的缝隙。|填缝剂
+putty knife|腻子刀|nìzidāo|用腻子刀把填料抹开。|腻子刀
+dilemma|两难|liǎngnán|她陷入了两难的境地。|两难
+controversy|争议|zhēngyì|新规定引起了很大争议。|争议
+misunderstanding|误会|wùhuì|那只是一场误会。|误会
+objection|异议|yìyì|有人有异议吗？|异议
+verdict|裁决|cáijué|陪审团作出了裁决。|裁决
+masterpiece|杰作|jiézuò|这幅画是杰作。|杰作
+monopoly|垄断|lǒngduàn|那家公司垄断了市场。|垄断
+niche|利基市场|lìjī shìchǎng|那家店在纯素零食中找到了利基市场。|利基市场
+nuisance|讨厌的事|tǎoyàn de shì|那噪音真是件讨厌的事。|讨厌的事
+loophole|漏洞|lòudòng|他们发现了规则的漏洞。|漏洞
+hierarchy|等级制度|děngjí zhìdù|那家公司的等级制度很严格。|等级制度
+friction|摩擦|mócā|两个团队之间有摩擦。|摩擦
+bottleneck|瓶颈|píngjǐng|包装线是瓶颈。|瓶颈
+disclaimer|免责声明|miǎnzé shēngmíng|签字前请阅读免责声明。|免责声明
+formality|走过场|zǒu guòchǎng|面试只是走过场。|走过场
+expedition|探险之旅|tànxiǎn zhī lǚ|他们踏上了北极探险之旅。|探险之旅
+deputy|副|fù|副店长将主持会议。|副店长
+dignity|尊严|zūnyán|要尊重每位顾客的尊严。|尊严
+ambiguity|含糊之处|hánhu zhī chù|那份合同有些含糊之处。|含糊之处
+analogy|类比|lèibǐ|他用一个简单的类比来解释。|类比
+irony|讽刺|fěngcì|讽刺的是，消防站被烧毁了。|讽刺

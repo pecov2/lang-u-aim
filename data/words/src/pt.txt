@@ -7598,3 +7598,103 @@ student discount|o desconto de estudante|/dʒisˈkõtu dʒi istuˈdɐ̃tʃi/|Mos
 hospitable|hospitaleiro|/ospitaˈlejɾu/|Os moradores da vila foram muito hospitaleiros.|hospitaleiros
 gift receipt|a nota de troca|/ˈnɔtɐ dʒi ˈtɾɔkɐ/|Pode incluir a nota de troca?|nota de troca
 extended warranty|a garantia estendida|/ɡaɾɐ̃ˈtʃiɐ istẽˈdʒidɐ/|Comprei garantia estendida para o notebook.|garantia estendida
+remote|remoto|/ʁeˈmɔtu/|Eles moram num vilarejo remoto.|remoto
+lenient|tolerante|/toleˈɾɐ̃tʃi/|O professor é tolerante com a lição de casa.|tolerante
+logical|lógico|/ˈlɔʒiku/|Esse é o próximo passo lógico.|lógico
+sterile|estéril|/isˈtɛɾiw/|A enfermeira usou uma atadura estéril.|estéril
+superior|superior|/supeɾiˈoʁ/|Este modelo é superior ao antigo.|superior
+partial|parcial|/paʁsiˈaw/|Recebemos um reembolso parcial.|parcial
+input|a contribuição|/kõtɾibuiˈsɐ̃w/|Obrigado pela sua contribuição.|contribuição
+maximum|o máximo|/ˈmasimu/|A sala comporta no máximo dez pessoas.|máximo
+majority|a maioria|/majoˈɾiɐ/|A maioria dos funcionários votou a favor.|maioria
+exception|a exceção|/eseˈsɐ̃w/|Todos vieram, com uma exceção.|exceção
+framework|a estrutura|/istɾuˈtuɾɐ/|Precisamos de uma estrutura clara para o projeto.|estrutura
+interval|o intervalo de tempo|/ĩteʁˈvalu dʒi ˈtẽpu/|Os ônibus passam com intervalo de tempo de dez minutos.|intervalo de tempo
+clarity|a clareza|/klaˈɾezɐ/|Escreva com clareza, por favor.|clareza
+discipline|a disciplina|/dʒisiˈplinɐ/|Correr todo dia exige disciplina.|disciplina
+mechanism|o mecanismo|/mekaˈnizmu/|O relógio tem um mecanismo simples.|mecanismo
+responsive|ágil no atendimento|/ˈaʒiw nu atẽdʒiˈmẽtu/|A equipe de suporte é muito ágil no atendimento.|ágil no atendimento
+specialized|especializado|/ispesjaliˈzadu/|O trabalho exige habilidades especializadas.|especializadas
+influential|influente|/ĩfluˈẽtʃi/|Ela é uma escritora influente.|influente
+ethical|ético|/ˈɛtʃiku/|A empresa segue práticas comerciais éticas.|éticas
+bias|o viés|/viˈɛs/|Os resultados da pesquisa mostram um viés claro.|viés
+minority|a minoria|/minoˈɾiɐ/|Só uma minoria discordou.|minoria
+summit|o cume|/ˈkumi/|Chegamos ao cume ao meio-dia.|cume
+whereabouts|o paradeiro|/paɾaˈdejɾu/|O paradeiro dele ainda é desconhecido.|paradeiro
+literacy|a alfabetização|/awfabetʃizaˈsɐ̃w/|A organização promove a alfabetização infantil.|alfabetização
+lottery|a loteria|/loteˈɾiɐ/|Ele ganhou na loteria semana passada.|loteria
+chore|a tarefa doméstica|/taˈɾɛfɐ doˈmɛstʃikɐ/|Lavar a louça é a tarefa doméstica de que menos gosto.|tarefa doméstica
+caption|a legenda da foto|/leˈʒẽdɐ da ˈfɔtu/|Coloque uma legenda da foto curta embaixo.|legenda da foto
+plot|o enredo|/ẽˈʁedu/|O filme tem um enredo simples.|enredo
+irrelevant|irrelevante|/iʁeleˈvɐ̃tʃi/|Essa pergunta é irrelevante para o tema.|irrelevante
+inaccurate|impreciso|/ĩpɾeˈsizu/|O mapa era impreciso.|impreciso
+inconsistent|inconsistente|/ĩkõsisˈtẽtʃi/|A qualidade do serviço é inconsistente.|inconsistente
+refreshing|refrescante|/ʁefɾesˈkɐ̃tʃi/|Uma bebida gelada é refrescante num dia quente.|refrescante
+unused|sem uso|/sẽj ˈuzu/|Você pode devolver itens sem uso em 30 dias.|sem uso
+impromptu|improvisado|/ĩpɾoviˈzadu/|Ele fez um discurso improvisado.|improvisado
+intact|intacto|/ĩˈtaktu/|O pacote chegou intacto.|intacto
+subtle|sutil|/suˈtʃiw/|Há uma diferença sutil entre as duas cores.|sutil
+bulky|volumoso|/voluˈmozu/|A caixa é volumosa demais para carregar sozinho.|volumosa
+accustomed|acostumado|/akostuˈmadu/|Estou acostumado a trabalhar até tarde.|acostumado
+collective|coletivo|/koleˈtʃivu/|Foi um esforço coletivo de toda a equipe.|coletivo
+precedent|o precedente|/pɾeseˈdẽtʃi/|Essa decisão vai abrir um precedente.|precedente
+deploy|implantar|/ĩplɐ̃ˈtaʁ/|Vamos implantar o novo software semana que vem.|implantar
+debug|depurar|/depuˈɾaʁ/|Levei horas para depurar o programa.|depurar
+audible|audível|/awˈdʒivew/|A voz dele mal era audível.|audível
+rearrange|reorganizar|/ʁeoʁɡɐniˈzaʁ/|Vamos reorganizar as mesas.|reorganizar
+redesign|redesenhar|/ʁedezeˈɲaʁ/|Eles planejam redesenhar o site.|redesenhar
+rephrase|dizer de outro jeito|/dʒiˈzeʁ dʒi ˈowtɾu ˈʒejtu/|Deixe-me dizer a pergunta de outro jeito.|de outro jeito
+sanitize|higienizar|/iʒjeniˈzaʁ/|Higienize as mãos antes de entrar.|Higienize
+synchronize|sincronizar|/sĩkɾoniˈzaʁ/|Sincronize o celular com o computador.|Sincronize
+ventilate|arejar|/aɾeˈʒaʁ/|Abra as janelas para arejar o quarto.|arejar
+detachable|removível|/ʁemoˈvivew/|A jaqueta tem um capuz removível.|removível
+pinpoint|identificar com precisão|/idẽtʃifiˈkaʁ kõ pɾesiˈzɐ̃w/|Você consegue identificar com precisão a causa do problema?|identificar com precisão
+downgrade|rebaixar|/ʁebajˈʃaʁ/|Tive que rebaixar meu plano de celular.|rebaixar
+abbreviate|abreviar|/abɾeviˈaʁ/|Dá para abreviar "Monday" como "Mon."|abreviar
+annotate|fazer anotações|/faˈzeʁ anotaˈsõjs/|Por favor, faça anotações no rascunho.|faça anotações
+dilute|diluir|/dʒiluˈiʁ/|Dilua o suco com água.|Dilua
+enrich|enriquecer|/ẽʁikeˈseʁ/|Viajar pode enriquecer sua vida.|enriquecer
+flatten|achatar|/aʃaˈtaʁ/|Achate as caixas antes de reciclar.|Achate
+lubricate|lubrificar|/lubɾifiˈkaʁ/|Lubrifique a corrente uma vez por mês.|Lubrifique
+patrol|patrulhar|/patɾuˈʎaʁ/|À noite, os guardas patrulham o prédio.|patrulham
+pave|pavimentar|/pavimẽˈtaʁ/|A prefeitura vai pavimentar a rua no mês que vem.|pavimentar
+plow|arar|/aˈɾaʁ/|O agricultor ara o campo na primavera.|ara
+ration|racionar|/ʁasjoˈnaʁ/|Tivemos que racionar a água durante a viagem.|racionar
+coffee table|a mesa de centro|/ˈmezɐ dʒi ˈsẽtɾu/|Coloque as revistas na mesa de centro.|mesa de centro
+recliner|a poltrona reclinável|/powˈtɾonɐ ʁekliˈnavew/|O vovô dormiu na poltrona reclinável.|poltrona reclinável
+futon|o futon|/fuˈtõ/|Dormimos num futon no chão.|futon
+headboard|a cabeceira|/kabeˈsejɾɐ/|A cama tem uma cabeceira de madeira.|cabeceira
+sideboard|o aparador|/apaɾaˈdoʁ/|Os pratos estão no aparador.|aparador
+dimmer switch|o dimmer|/ˈdʒimeʁ/|Gire o dimmer para suavizar a luz.|dimmer
+screen door|a porta de tela|/ˈpɔʁtɐ dʒi ˈtɛlɐ/|Feche a porta de tela para os insetos não entrarem.|porta de tela
+illegible|ilegível|/ileˈʒivew/|A letra dele é ilegível.|ilegível
+house number|o número da casa|/ˈnumeɾu da ˈkazɐ/|Não consegui ver o número da casa no escuro.|número da casa
+pocketknife|o canivete|/kɐniˈvɛtʃi/|Ele cortou a corda com um canivete.|canivete
+spirit level|o nível de bolha|/ˈnivew dʒi ˈboʎɐ/|Use um nível de bolha para pendurar a prateleira reta.|nível de bolha
+mallet|o martelo de borracha|/maʁˈtɛlu dʒi boˈʁaʃɐ/|Crave as estacas da barraca com um martelo de borracha.|martelo de borracha
+drill bit|a broca|/ˈbɾɔkɐ/|Troque a broca para fazer um furo menor.|broca
+circular saw|a serra circular|/ˈsɛʁɐ siʁkuˈlaʁ/|Ele cortou a tábua com uma serra circular.|serra circular
+duct tape|a fita silver tape|/ˈfitɐ ˈsiwveʁ ˈtejpi/|Ele consertou a bolsa com fita silver tape.|fita silver tape
+caulk|o selante|/seˈlɐ̃tʃi/|Vede a fresta em volta da banheira com selante.|selante
+putty knife|a espátula de massa|/isˈpatulɐ dʒi ˈmasɐ/|Espalhe a massa com uma espátula de massa.|espátula de massa
+dilemma|o dilema|/dʒiˈlemɐ/|Ela enfrentou um dilema difícil.|dilema
+controversy|a polêmica|/poˈlemikɐ/|A nova regra causou muita polêmica.|polêmica
+misunderstanding|o mal-entendido|/maw ẽtẽˈdʒidu/|Foi só um mal-entendido.|mal-entendido
+objection|a objeção|/obʒeˈsɐ̃w/|Alguém tem alguma objeção?|objeção
+verdict|o veredito|/veɾeˈdʒitu/|O júri chegou a um veredito.|veredito
+masterpiece|a obra-prima|/ˈɔbɾɐ ˈpɾimɐ/|Este quadro é uma obra-prima.|obra-prima
+monopoly|o monopólio|/monoˈpɔliu/|A empresa tem o monopólio do mercado.|monopólio
+niche|o nicho|/ˈniʃu/|A loja encontrou um nicho em lanches veganos.|nicho
+nuisance|o incômodo|/ĩˈkomodu/|O barulho é um verdadeiro incômodo.|incômodo
+loophole|a brecha|/ˈbɾɛʃɐ/|Eles acharam uma brecha nas regras.|brecha
+hierarchy|a hierarquia|/jeɾaʁˈkiɐ/|A empresa tem uma hierarquia rígida.|hierarquia
+friction|o atrito|/aˈtɾitu/|Houve atrito entre as duas equipes.|atrito
+bottleneck|o gargalo|/ɡaʁˈɡalu/|A linha de embalagem é o gargalo.|gargalo
+disclaimer|o aviso de isenção de responsabilidade|/aˈvizu dʒi izẽˈsɐ̃w dʒi ʁespõsabiliˈdadʒi/|Leia o aviso de isenção de responsabilidade antes de assinar.|aviso de isenção de responsabilidade
+formality|a mera formalidade|/ˈmɛɾɐ foʁmaliˈdadʒi/|A entrevista é uma mera formalidade.|mera formalidade
+expedition|a expedição|/ispedʒiˈsɐ̃w/|Eles partiram numa expedição ao Ártico.|expedição
+deputy|o vice|/ˈvisi/|O vice-gerente vai conduzir a reunião.|vice
+dignity|a dignidade|/dʒiɡniˈdadʒi/|Trate cada cliente com dignidade.|dignidade
+ambiguity|a ambiguidade|/ɐ̃biɡwiˈdadʒi/|O contrato tem certa ambiguidade.|ambiguidade
+analogy|a analogia|/analoˈʒiɐ/|Ele usou uma analogia simples para explicar.|analogia
+irony|a ironia|/iɾoˈniɐ/|A ironia é que o quartel dos bombeiros pegou fogo.|ironia

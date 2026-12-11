@@ -7598,3 +7598,103 @@ student discount|la réduction étudiante|/ʁe.dyk.sjɔ̃ e.ty.djɑ̃t/|Montre t
 hospitable|hospitalier|/ɔs.pi.ta.lje/|Les habitants du village ont été très hospitaliers.|hospitaliers
 gift receipt|le ticket cadeau|/ti.kɛ ka.do/|Vous pouvez ajouter un ticket cadeau ?|ticket cadeau
 extended warranty|l'extension de garantie|/lɛk.stɑ̃.sjɔ̃ də ɡa.ʁɑ̃.ti/|J'ai pris une extension de garantie pour l'ordinateur.|extension de garantie
+remote|isolé|/i.zɔ.le/|Ils vivent dans un village isolé.|isolé
+lenient|indulgent|/ɛ̃.dyl.ʒɑ̃/|Le professeur est indulgent pour les devoirs.|indulgent
+logical|logique|/lɔ.ʒik/|C'est l'étape logique suivante.|logique
+sterile|stérile|/ste.ʁil/|L'infirmière a utilisé un pansement stérile.|stérile
+superior|supérieur|/sy.pe.ʁjœʁ/|Ce modèle est supérieur à l'ancien.|supérieur
+partial|partiel|/paʁ.sjɛl/|Nous avons reçu un remboursement partiel.|partiel
+input|la contribution|/kɔ̃.tʁi.by.sjɔ̃/|Merci pour ta contribution.|contribution
+maximum|le maximum|/mak.si.mɔm/|La salle accueille dix personnes au maximum.|maximum
+majority|la majorité|/ma.ʒɔ.ʁi.te/|La majorité du personnel a voté pour.|majorité
+exception|l'exception|/lɛk.sɛp.sjɔ̃/|Tout le monde est venu, à une exception près.|exception
+framework|le cadre|/kadʁ/|Il nous faut un cadre clair pour le projet.|cadre
+interval|l'intervalle|/lɛ̃.tɛʁ.val/|Les bus passent à intervalles de dix minutes.|intervalles
+clarity|la clarté|/klaʁ.te/|Écrivez avec clarté, s'il vous plaît.|clarté
+discipline|la discipline|/di.si.plin/|Courir chaque jour demande de la discipline.|discipline
+mechanism|le mécanisme|/me.ka.nism/|L'horloge a un mécanisme simple.|mécanisme
+responsive|réactif|/ʁe.ak.tif/|L'équipe d'assistance est très réactive.|réactive
+specialized|spécialisé|/spe.sja.li.ze/|Le poste exige des compétences spécialisées.|spécialisées
+influential|influent|/ɛ̃.fly.ɑ̃/|C'est une écrivaine influente.|influente
+ethical|éthique|/e.tik/|L'entreprise suit des pratiques commerciales éthiques.|éthiques
+bias|le biais|/bjɛ/|Les résultats de l'enquête montrent un net biais.|biais
+minority|la minorité|/mi.nɔ.ʁi.te/|Seule une minorité n'était pas d'accord.|minorité
+summit|le sommet|/sɔ.mɛ/|Nous avons atteint le sommet à midi.|sommet
+whereabouts|l'endroit où il se trouve|/lɑ̃.dʁwa u il sə tʁuv/|On ignore toujours l'endroit où il se trouve.|l'endroit où il se trouve
+literacy|l'alphabétisation|/lal.fa.be.ti.za.sjɔ̃/|L'association soutient l'alphabétisation des enfants.|alphabétisation
+lottery|la loterie|/lɔ.tʁi/|Il a gagné à la loterie la semaine dernière.|loterie
+chore|la corvée|/kɔʁ.ve/|Faire la vaisselle est la corvée que je déteste le plus.|corvée
+caption|la légende|/le.ʒɑ̃d/|Ajoute une courte légende sous la photo.|légende
+plot|l'intrigue|/lɛ̃.tʁiɡ/|Le film a une intrigue simple.|intrigue
+irrelevant|hors sujet|/ɔʁ sy.ʒɛ/|Cette question est hors sujet.|hors sujet
+inaccurate|inexact|/i.nɛɡ.zakt/|La carte était inexacte.|inexacte
+inconsistent|inégal|/i.ne.ɡal/|La qualité du service est inégale.|inégale
+refreshing|rafraîchissant|/ʁa.fʁɛ.ʃi.sɑ̃/|Une boisson fraîche est rafraîchissante quand il fait chaud.|rafraîchissante
+unused|inutilisé|/i.ny.ti.li.ze/|Vous pouvez retourner les articles inutilisés sous 30 jours.|inutilisés
+impromptu|impromptu|/ɛ̃.pʁɔ̃p.ty/|Il a fait un discours impromptu.|impromptu
+intact|intact|/ɛ̃.takt/|Le colis est arrivé intact.|intact
+subtle|subtil|/syp.til/|Il y a une différence subtile entre les deux couleurs.|subtile
+bulky|encombrant|/ɑ̃.kɔ̃.bʁɑ̃/|La boîte est trop encombrante pour la porter seul.|encombrante
+accustomed|accoutumé|/a.ku.ty.me/|Je suis accoutumé à travailler tard.|accoutumé
+collective|collectif|/kɔ.lɛk.tif/|C'était un effort collectif de toute l'équipe.|collectif
+precedent|le précédent juridique|/pʁe.se.dɑ̃ ʒy.ʁi.dik/|Cette décision créera un précédent juridique.|précédent juridique
+deploy|déployer|/de.plwa.je/|Nous allons déployer le nouveau logiciel la semaine prochaine.|déployer
+debug|déboguer|/de.bɔ.ɡe/|Il a fallu des heures pour déboguer le programme.|déboguer
+audible|audible|/o.dibl/|Sa voix était à peine audible.|audible
+rearrange|réaménager|/ʁe.a.me.na.ʒe/|Réaménageons les bureaux.|Réaménageons
+redesign|repenser|/ʁə.pɑ̃.se/|Ils prévoient de repenser le design du site.|repenser
+rephrase|reformuler|/ʁə.fɔʁ.my.le/|Laissez-moi reformuler la question.|reformuler
+sanitize|désinfecter|/de.zɛ̃.fɛk.te/|Désinfectez-vous les mains avant d'entrer.|Désinfectez
+synchronize|synchroniser|/sɛ̃.kʁɔ.ni.ze/|Synchronise ton téléphone avec ton ordinateur.|Synchronise
+ventilate|aérer|/a.e.ʁe/|Ouvre les fenêtres pour aérer la pièce.|aérer
+detachable|amovible|/a.mɔ.vibl/|La veste a une capuche amovible.|amovible
+pinpoint|cerner|/sɛʁ.ne/|Peux-tu cerner la cause du problème ?|cerner
+downgrade|rétrograder|/ʁe.tʁɔ.ɡʁa.de/|J'ai dû rétrograder mon forfait mobile.|rétrograder
+abbreviate|abréger|/a.bʁe.ʒe/|On peut abréger « Monday » en « Mon. ».|abréger
+annotate|annoter|/a.nɔ.te/|Merci d'annoter le brouillon avec vos remarques.|annoter
+dilute|diluer|/di.lɥe/|Dilue le jus avec de l'eau.|Dilue
+enrich|enrichir|/ɑ̃.ʁi.ʃiʁ/|Voyager peut enrichir ta vie.|enrichir
+flatten|aplatir|/a.pla.tiʁ/|Aplatis les cartons avant de les recycler.|Aplatis
+lubricate|lubrifier|/ly.bʁi.fje/|Lubrifie la chaîne une fois par mois.|Lubrifie
+patrol|patrouiller|/pa.tʁu.je/|Les gardiens patrouillent dans l'immeuble la nuit.|patrouillent
+pave|paver|/pa.ve/|La ville va paver la route le mois prochain.|paver
+plow|labourer|/la.bu.ʁe/|Le fermier laboure le champ au printemps.|laboure
+ration|rationner|/ʁa.sjɔ.ne/|Nous avons dû rationner l'eau pendant le voyage.|rationner
+coffee table|la table basse|/tabl bɑs/|Pose les magazines sur la table basse.|table basse
+recliner|le fauteuil inclinable|/fo.tœj ɛ̃.kli.nabl/|Papi s'est endormi dans son fauteuil inclinable.|fauteuil inclinable
+futon|le futon|/fy.tɔ̃/|Nous dormons sur un futon par terre.|futon
+headboard|la tête de lit|/tɛt də li/|Le lit a une tête de lit en bois.|tête de lit
+sideboard|le bahut|/ba.y/|Les assiettes sont dans le bahut.|bahut
+dimmer switch|le variateur|/va.ʁja.tœʁ/|Tourne le variateur pour adoucir la lumière.|variateur
+screen door|la porte moustiquaire|/pɔʁt mus.ti.kɛʁ/|Ferme la porte moustiquaire pour empêcher les insectes d'entrer.|porte moustiquaire
+illegible|illisible|/i.li.zibl/|Son écriture est illisible.|illisible
+house number|le numéro de maison|/ny.me.ʁo də mɛ.zɔ̃/|Je ne voyais pas le numéro de maison dans le noir.|numéro de maison
+pocketknife|le canif|/ka.nif/|Il a coupé la corde avec un canif.|canif
+spirit level|le niveau à bulle|/ni.vo a byl/|Utilise un niveau à bulle pour poser l'étagère droite.|niveau à bulle
+mallet|le maillet|/ma.jɛ/|Enfonce les piquets de la tente avec un maillet.|maillet
+drill bit|le foret|/fɔ.ʁɛ/|Change le foret pour un trou plus petit.|foret
+circular saw|la scie circulaire|/si siʁ.ky.lɛʁ/|Il a coupé la planche avec une scie circulaire.|scie circulaire
+duct tape|le ruban adhésif toilé|/ʁy.bɑ̃ a.de.zif twa.le/|Il a réparé le sac avec du ruban adhésif toilé.|ruban adhésif toilé
+caulk|le mastic d'étanchéité|/mas.tik de.tɑ̃.ʃe.i.te/|Bouche l'espace autour de la baignoire avec du mastic d'étanchéité.|mastic d'étanchéité
+putty knife|le couteau à enduire|/ku.to a ɑ̃.dɥiʁ/|Étale l'enduit avec un couteau à enduire.|couteau à enduire
+dilemma|le dilemme|/di.lɛm/|Elle a fait face à un dilemme difficile.|dilemme
+controversy|la polémique|/pɔ.le.mik/|La nouvelle règle a suscité une vive polémique.|polémique
+misunderstanding|le malentendu|/ma.lɑ̃.tɑ̃.dy/|C'était juste un malentendu.|malentendu
+objection|l'objection|/lɔb.ʒɛk.sjɔ̃/|Quelqu'un a-t-il une objection ?|objection
+verdict|le verdict|/vɛʁ.dikt/|Le jury a rendu son verdict.|verdict
+masterpiece|le chef-d'œuvre|/ʃɛ.dœvʁ/|Ce tableau est un chef-d'œuvre.|chef-d'œuvre
+monopoly|le monopole|/mɔ.nɔ.pɔl/|L'entreprise a le monopole du marché.|monopole
+niche|la niche commerciale|/niʃ kɔ.mɛʁ.sjal/|La boutique a trouvé une niche commerciale dans les en-cas végans.|niche commerciale
+nuisance|la nuisance|/nɥi.zɑ̃s/|Le bruit est une vraie nuisance.|nuisance
+loophole|la faille|/faj/|Ils ont trouvé une faille dans le règlement.|faille
+hierarchy|la hiérarchie|/je.ʁaʁ.ʃi/|L'entreprise a une hiérarchie stricte.|hiérarchie
+friction|les frictions|/fʁik.sjɔ̃/|Il y a eu des frictions entre les deux équipes.|frictions
+bottleneck|le goulot d'étranglement|/ɡu.lo de.tʁɑ̃.ɡlə.mɑ̃/|La ligne d'emballage est le goulot d'étranglement.|goulot d'étranglement
+disclaimer|la clause de non-responsabilité|/kloz də nɔ̃.ʁɛs.pɔ̃.sa.bi.li.te/|Lisez la clause de non-responsabilité avant de signer.|clause de non-responsabilité
+formality|la simple formalité|/sɛ̃pl fɔʁ.ma.li.te/|L'entretien n'est qu'une simple formalité.|simple formalité
+expedition|l'expédition scientifique|/lɛk.spe.di.sjɔ̃ sjɑ̃.ti.fik/|Ils sont partis en expédition scientifique dans l'Arctique.|expédition scientifique
+deputy|l'adjoint|/la.dʒwɛ̃/|Le directeur adjoint animera la réunion.|adjoint
+dignity|la dignité|/di.ɲi.te/|Traitez chaque client avec dignité.|dignité
+ambiguity|l'ambiguïté|/lɑ̃.bi.ɡɥi.te/|Le contrat présente une certaine ambiguïté.|ambiguïté
+analogy|l'analogie|/la.na.lɔ.ʒi/|Il a utilisé une analogie simple pour l'expliquer.|analogie
+irony|l'ironie|/li.ʁɔ.ni/|L'ironie, c'est que la caserne de pompiers a brûlé.|ironie
