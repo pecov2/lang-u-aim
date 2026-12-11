@@ -7298,3 +7298,103 @@ addendum|补充条款|bǔchōng tiáokuǎn|合同附上了补充条款。|补充
 withdrawal fee|取款手续费|qǔkuǎn shǒuxùfèi|那台ATM收两美元的取款手续费。|取款手续费
 counter space|台面空间|táimiàn kōngjiān|这个厨房的台面空间很大。|台面空间
 air vent|出风口|chūfēngkǒu|出风口在吹冷风。|出风口
+paramedic|急救员|jíjiùyuán|急救员五分钟内就到了。|急救员
+suffice|够用|gòuyòng|一封简短的邮件就够用了。|够用
+tolerance|容忍|róngrěn|我们学校对欺凌零容忍。|容忍
+pesticide|农药|nóngyào|这些蔬菜是不用农药种植的。|农药
+run low|快用完|kuài yòngwán|打印纸快用完了。|快用完
+steel mill|钢铁厂|gāngtiěchǎng|我父亲在钢铁厂工作了三十年。|钢铁厂
+ward|病房|bìngfáng|她在儿童病房当护士。|病房
+glove compartment|手套箱|shǒutàoxiāng|车辆说明书在手套箱里。|手套箱
+enclosure|围场|wéichǎng|狮子生活在一个很大的围场里。|围场
+background check|背景调查|bèijǐng diàochá|所有新员工都必须通过背景调查。|背景调查
+tax return|纳税申报|nàshuì shēnbào|我在网上完成了纳税申报。|纳税申报
+debit card|借记卡|jièjìkǎ|这里可以用借记卡付款。|借记卡
+gas cap|油箱盖|yóuxiānggài|别忘了盖上油箱盖。|油箱盖
+validity|有效期|yǒuxiàoqī|旅行前请确认护照的有效期。|有效期
+fuel gauge|油量表|yóuliàngbiǎo|油量表显示油箱快空了。|油量表
+cyclist|骑车人|qíchērén|骑车人在红灯前停了下来。|骑车人
+shareholders meeting|股东大会|gǔdōng dàhuì|股东大会将在六月召开。|股东大会
+newly|新近|xīnjìn|那家新近开业的咖啡馆总是很忙。|新近
+air freshener|空气清新剂|kōngqì qīngxīnjì|那辆出租车有柠檬空气清新剂的味道。|空气清新剂
+exchange program|交流项目|jiāoliú xiàngmù|她参加了德国的交流项目。|交流项目
+sunroof|汽车天窗|qìchē tiānchuāng|打开汽车天窗，享受新鲜空气吧。|汽车天窗
+mainstream|主流的|zhǔliú de|电动汽车正在成为主流。|主流
+stand by|待命|dàimìng|请待命，等候进一步指示。|待命
+beam|横梁|héngliáng|一根木横梁撑着屋顶。|横梁
+popularity|人气|rénqì|这款游戏的人气越来越高。|人气
+seat pocket|座椅口袋|zuòyǐ kǒudai|安全须知在您前方的座椅口袋里。|座椅口袋
+insurance claim|保险理赔|bǎoxiǎn lǐpéi|事故后他申请了保险理赔。|保险理赔
+attendance|出席人数|chūxí rénshù|会议的出席人数很少。|出席人数
+solidify|巩固|gǒnggù|这笔交易巩固了我们在亚洲的地位。|巩固
+regional manager|区域经理|qūyù jīnglǐ|区域经理每个月都会走访各门店。|区域经理
+audit report|审计报告|shěnjì bàogào|审计报告没有发现任何问题。|审计报告
+lifeboat|救生艇|jiùshēngtǐng|那艘船载有足够所有人用的救生艇。|救生艇
+negligible|微不足道的|wēi bù zú dào de|价格差异微不足道。|微不足道
+marketing director|市场总监|shìchǎng zǒngjiān|市场总监发布了新的宣传活动。|市场总监
+downpour|倾盆大雨|qīngpén dàyǔ|我们遇上了一场突如其来的倾盆大雨。|倾盆大雨
+porthole|舷窗|xiánchuāng|透过舷窗可以看到大海。|舷窗
+disrupt|扰乱|rǎoluàn|暴风雨扰乱了火车运行。|扰乱
+suspension|停运|tíngyùn|公交停运持续了两天。|停运
+weather forecast|天气预报|tiānqì yùbào|天气预报说明天会下雪。|天气预报
+gangway|舷梯|xiántī|乘客们走上舷梯登船。|舷梯
+free gift|赠品|zèngpǐn|今天每位顾客都能得到赠品。|赠品
+lecture hall|阶梯教室|jiētī jiàoshì|这间阶梯教室能容纳三百名学生。|阶梯教室
+binder|活页夹|huóyèjiā|把笔记夹在活页夹里。|活页夹
+recall|召回|zhàohuí|那家公司召回了有缺陷的取暖器。|召回
+reserved parking|专用停车位|zhuānyòng tíngchēwèi|这里是访客专用停车位。|专用停车位
+closing date|受理截止日|shòulǐ jiézhǐrì|申请的受理截止日是五月三十一日。|受理截止日
+translation service|翻译服务|fānyì fúwù|我们的说明书使用翻译服务。|翻译服务
+physically|体力上|tǐlì shang|这份工作体力上很辛苦。|体力上
+precaution|预防措施|yùfáng cuòshī|作为预防措施，我们备份了所有文件。|预防措施
+duty-free|免税的|miǎnshuì de|我在免税店买了香水。|免税
+frost|霜|shuāng|今天早上车窗上结了霜。|霜
+column|专栏|zhuānlán|她每周为报纸写专栏。|专栏
+appendix|附录|fùlù|数据表在附录里。|附录
+bibliography|参考文献|cānkǎo wénxiàn|把所有出处都列在参考文献里。|参考文献
+volunteer program|志愿者项目|zhìyuànzhě xiàngmù|那家医院为学生开设了志愿者项目。|志愿者项目
+termination|解除|jiěchú|合同的解除出乎意料。|解除
+clear the table|收拾餐桌|shōushi cānzhuō|晚饭后服务员收拾了餐桌。|收拾了餐桌
+flooring|地板材料|dìbǎn cáiliào|我们为客厅选了木质地板材料。|地板材料
+sufficiently|充分地|chōngfèn de|房间充分地暖和了。|充分
+restoration|修缮|xiūshàn|旧教堂的修缮花了两年时间。|修缮
+service charge|服务费|fúwùfèi|账单上会加收百分之十的服务费。|服务费
+swerve|急转弯|jí zhuǎnwān|司机为了避开一只狗急转弯。|急转弯
+employment agency|职业介绍所|zhíyè jièshàosuǒ|她通过职业介绍所找到了工作。|职业介绍所
+boat rental|租船|zūchuán|租船每小时二十美元。|租船
+electronically|以电子方式|yǐ diànzǐ fāngshì|请以电子方式提交报告。|以电子方式
+moor|系泊|xìbó|他们把船系泊在码头。|系泊
+humidity|湿度|shīdù|七月的湿度很高。|湿度
+city planning|城市规划|chéngshì guīhuà|他在大学学习城市规划。|城市规划
+plywood|胶合板|jiāohébǎn|工人们用胶合板封住了窗户。|胶合板
+drywall|石膏板|shígāobǎn|新墙是用石膏板做的。|石膏板
+nomination|奖项提名|jiǎngxiàng tímíng|这部电影获得了五项奖项提名。|奖项提名
+font|字体|zìtǐ|标题用大一点的字体。|字体
+emerging|新兴的|xīnxīng de|那家公司正在进军新兴市场。|新兴
+typo|错别字|cuòbiézì|第二行有个错别字。|错别字
+regionally|因地区而|yīn dìqū ér|价格因地区而异。|因地区而
+water the plants|浇花|jiāohuā|我不在的时候请帮我浇花。|浇花
+router|路由器|lùyóuqì|网速慢的话就重启路由器。|路由器
+inadequate|不够用的|búgòu yòng de|停车场对大型活动来说不够用。|不够用
+departure time|出发时间|chūfā shíjiān|出发时间改到了九点四十分。|出发时间
+adaptable|能随机应变的|néng suíjī yìngbiàn de|优秀的员工能随机应变，适应变化。|随机应变
+shipping department|发货部|fāhuòbù|发货部每天下午发出订单。|发货部
+glossary|术语表|shùyǔbiǎo|难懂的术语在术语表里有解释。|术语表
+dash cam|行车记录仪|xíngchē jìlùyí|行车记录仪拍下了事故。|行车记录仪
+excavator|挖掘机|wājuéjī|挖掘机正在为地基挖坑。|挖掘机
+acclaimed|备受赞誉的|bèishòu zànyù de|那家餐厅由一位备受赞誉的厨师经营。|备受赞誉
+deli|熟食店|shúshídiàn|我在熟食店买了三明治。|熟食店
+consist of|由……组成|yóu…zǔchéng|这个团队由五名工程师组成。|组成
+prescription bottle|处方药瓶|chǔfāng yàopíng|看一下处方药瓶上的标签。|处方药瓶
+operating room|手术室|shǒushùshì|病人被送进了手术室。|手术室
+sales report|销售报告|xiāoshòu bàogào|销售报告显示五月增长强劲。|销售报告
+excessive|过度的|guòdù de|避免过度用纸。|过度
+parking brake|手刹|shǒushā|在坡道上一定要拉手刹。|手刹
+incorporate|融入|róngrù|我们把客户意见融入了设计。|融入
+drastic|大刀阔斧的|dàdāo kuòfǔ de|那家公司采取了大刀阔斧的措施削减成本。|大刀阔斧
+full-time job|全职工作|quánzhí gōngzuò|他终于找到了一份全职工作。|全职工作
+taxpayer|纳税人|nàshuìrén|新桥是用纳税人的钱建的。|纳税人
+startup cost|启动资金|qǐdòng zījīn|开咖啡馆的启动资金很高。|启动资金
+descend|降低高度|jiàngdī gāodù|飞机开始朝机场降低高度。|降低高度
+bill payment|缴费|jiǎofèi|可以在便利店缴费。|缴费
+hazard lights|双闪灯|shuāngshǎndēng|车坏了就打开双闪灯。|双闪灯

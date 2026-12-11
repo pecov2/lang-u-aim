@@ -1,0 +1,100 @@
+paramedic|3|hm
+suffice|4|vb
+tolerance|5|ab
+pesticide|5|sc
+run low|4|vb
+steel mill|5|bd
+ward|3|hm
+glove compartment|4|tr
+enclosure|5|pc
+background check|4|pc
+tax return|3|ps
+debit card|3|ps
+gas cap|4|tr
+validity|5|ab
+fuel gauge|4|tr
+cyclist|3|tr
+shareholders meeting|4|pc
+newly|3|ad
+air freshener|3|tr
+exchange program|4|sc
+sunroof|3|tr
+mainstream|4|ad
+stand by|3|vb
+beam|5|bd
+popularity|3|ab
+seat pocket|4|tr
+insurance claim|4|ps
+attendance|3|ab
+solidify|5|vb
+regional manager|4|pc
+audit report|4|pc
+lifeboat|4|tr
+negligible|5|ad
+marketing director|4|pc
+downpour|4|wx
+porthole|5|tr
+disrupt|4|vb
+suspension|5|ab
+weather forecast|3|wx
+gangway|5|tr
+free gift|3|ps
+lecture hall|3|sc
+binder|3|pc
+recall|4|vb
+reserved parking|4|tr
+closing date|4|pc
+translation service|4|pc
+physically|3|ad
+precaution|5|ab
+duty-free|3|tr
+frost|4|wx
+column|3|pc
+appendix|5|pc
+bibliography|5|sc
+volunteer program|4|ab
+termination|5|ab
+clear the table|3|hm
+flooring|4|bd
+sufficiently|4|ad
+restoration|5|ab
+service charge|4|ps
+swerve|5|tr
+employment agency|4|pc
+boat rental|4|tr
+electronically|4|ad
+moor|5|tr
+humidity|4|wx
+city planning|4|bd
+plywood|5|bd
+drywall|5|bd
+nomination|4|ab
+font|3|pc
+emerging|5|ad
+typo|3|pc
+regionally|5|ad
+water the plants|3|hm
+router|3|pc
+inadequate|5|ad
+departure time|3|tr
+adaptable|4|ad
+shipping department|4|pc
+glossary|5|sc
+dash cam|4|tr
+excavator|5|bd
+acclaimed|5|ad
+deli|3|fd
+consist of|4|vb
+prescription bottle|4|hm
+operating room|3|hm
+sales report|3|pc
+excessive|5|ad
+parking brake|4|tr
+incorporate|5|vb
+drastic|5|ad
+full-time job|3|pc
+taxpayer|4|ps
+startup cost|4|ps
+descend|4|vb
+bill payment|4|ps
+hazard lights|3|tr
