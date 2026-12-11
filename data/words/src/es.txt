@@ -6698,3 +6698,103 @@ dominant|dominante|/do.miˈnan.te/|La empresa es dominante en el mercado de móv
 campus tour|la visita al campus|/biˈsi.ta al ˈkam.pus/|Los estudiantes guiaron una visita al campus.|visita al campus
 advisory|el aviso|/aˈβi.so/|Hoy hay aviso por calor.|aviso
 motel|el motel|/moˈtel/|Nos quedamos en un motel junto a la autopista.|motel
+contact lens|la lentilla|/lenˈti.ʎa/|Ella usa lentillas en lugar de gafas.|lentillas
+fertilizer|el fertilizante|/feɾ.ti.liˈθan.te/|El agricultor echó fertilizante en el campo.|fertilizante
+reconfigure|reconfigurar|/re.kon.fi.ɣuˈɾaɾ/|El técnico reconfiguró la red de la oficina.|reconfiguró
+tape dispenser|el portarrollos de cinta|/poɾ.taˈro.ʎos ðe ˈθin.ta/|El portarrollos de cinta está en el escritorio, junto a la impresora.|portarrollos de cinta
+webcam|la cámara web|/ˈka.ma.ɾa ˈweβ/|Comprueba la cámara web antes de la videollamada.|cámara web
+paper jam|el atasco de papel|/aˈtas.ko ðe paˈpel/|Hay otro atasco de papel en la fotocopiadora.|atasco de papel
+timeline|el cronograma|/kɾo.noˈɣɾa.ma/|El gerente compartió el cronograma del proyecto con el equipo.|cronograma
+unanimously|por unanimidad|/poɾ u.na.ni.miˈðað/|La junta aprobó el plan por unanimidad.|por unanimidad
+invaluable|inestimable|/i.nes.tiˈma.βle/|Su consejo fue inestimable para nuestro equipo.|inestimable
+sales staff|el personal de ventas|/peɾ.soˈnal de ˈβen.tas/|El personal de ventas lleva uniforme azul.|personal de ventas
+thoughtfully|con consideración|/kon kon.si.ðe.ɾaˈθjon/|Con consideración, él le sostuvo la puerta a la señora mayor.|Con consideración
+architecture|la arquitectura|/aɾ.ki.tekˈtu.ɾa/|Los turistas vienen a ver la antigua arquitectura de la ciudad.|arquitectura
+networking event|el evento de networking|/eˈβen.to ðe ˈnet.woɾ.kin/|Conocí a muchos clientes nuevos en el evento de networking.|evento de networking
+evacuation plan|el plan de evacuación|/plan de e.βa.kwaˈθjon/|El plan de evacuación está colgado junto al ascensor.|plan de evacuación
+social media|las redes sociales|/ˈre.ðes soˈθja.les/|La empresa anunció la rebaja en las redes sociales.|redes sociales
+customer service department|el departamento de atención al cliente|/de.paɾ.taˈmen.to ðe a.tenˈθjon al ˈkljen.te/|Llame al departamento de atención al cliente si necesita ayuda.|departamento de atención al cliente
+demolition|la demolición|/de.mo.liˈθjon/|La demolición de la vieja fábrica empieza la próxima semana.|demolición
+design firm|el estudio de diseño|/esˈtu.ðjo ðe ðiˈse.ɲo/|Trabaja en un pequeño estudio de diseño del centro.|estudio de diseño
+IT department|el departamento de informática|/de.paɾ.taˈmen.to ðe in.foɾˈma.ti.ka/|Pide al departamento de informática que arregle tu portátil.|departamento de informática
+potluck|la comida compartida|/koˈmi.ða kom.paɾˈti.ða/|Todos llevaron un plato a la comida compartida de la oficina.|comida compartida
+status report|el informe de situación|/inˈfoɾ.me ðe si.twaˈθjon/|Envíeme un informe de situación cada viernes.|informe de situación
+front row|la primera fila|/pɾiˈme.ɾa ˈfi.la/|Nos sentamos en la primera fila del concierto.|primera fila
+relatively|relativamente|/re.la.ti.βaˈmen.te/|El hotel es relativamente barato para esta zona.|relativamente
+shift worker|el trabajador por turnos|/tɾa.βa.xaˈðoɾ poɾ ˈtuɾ.nos/|El trabajador por turnos vuelve a casa a las siete de la mañana.|trabajador por turnos
+power cord|el cable de alimentación|/ˈka.βle ðe a.li.men.taˈθjon/|Me dejé el cable de alimentación del portátil en casa.|cable de alimentación
+internet bill|la factura de internet|/fakˈtu.ɾa ðe in.teɾˈnet/|Pago la factura de internet en línea cada mes.|factura de internet
+transition|la transición|/tɾan.siˈθjon/|La transición al nuevo software fue bien.|transición
+city tour|el recorrido por la ciudad|/re.koˈri.ðo poɾ la θjuˈðað/|El primer día hicimos un recorrido por la ciudad.|recorrido por la ciudad
+casserole|el guiso al horno|/ˈɡi.so al ˈoɾ.no/|Hizo un guiso al horno de pollo para la cena.|guiso al horno
+body shop|el taller de chapa|/taˈʎeɾ ðe ˈtʃa.pa/|Después del accidente llevé el coche al taller de chapa.|taller de chapa
+progress report|el informe de avance|/inˈfoɾ.me ðe aˈβan.θe/|El equipo presentó un informe de avance en la reunión.|informe de avance
+wine glass|la copa de vino|/ˈko.pa ðe ˈβi.no/|El camarero llenó mi copa de vino.|copa de vino
+air filter|el filtro de aire|/ˈfil.tɾo ðe ˈai̯.ɾe/|Conviene cambiar el filtro de aire cada tres meses.|filtro de aire
+irrigation|el riego|/ˈre.ɣo/|Esta granja usa agua del río para el riego.|riego
+running shoes|las zapatillas de correr|/θa.paˈti.ʎas ðe koˈreɾ/|Compré zapatillas de correr nuevas para el maratón.|zapatillas de correr
+newsletter|el boletín informativo|/bo.leˈtin in.foɾ.maˈti.βo/|La empresa envía un boletín informativo a sus clientes cada mes.|boletín informativo
+instrumental|decisivo|/de.θiˈsi.βo/|Ella fue decisiva para conseguir el contrato.|decisiva
+early bird|el madrugador|/ma.ðɾu.ɣaˈðoɾ/|Mi padre es madrugador y se levanta a las cinco.|madrugador
+variable|variable|/baˈɾja.βle/|El tiempo en la montaña es variable.|variable
+produce section|la sección de frutas y verduras|/sekˈθjon de ˈfɾu.tas i βeɾˈðu.ɾas/|Encontrará los plátanos en la sección de frutas y verduras.|sección de frutas y verduras
+poultry|las aves de corral|/ˈa.βes ðe koˈral/|Ese mercado vende aves de corral frescas.|aves de corral
+mutually|mutuamente|/mu.twaˈmen.te/|Encontramos una hora mutuamente conveniente para reunirnos.|mutuamente
+requisition|la solicitud de material|/so.li.θiˈtuð ðe ma.teˈɾjal/|Rellene una solicitud de material para pedir más papel.|solicitud de material
+birth rate|la natalidad|/na.ta.liˈðað/|La natalidad del país está bajando.|natalidad
+sales meeting|la reunión de ventas|/re.uˈnjon de ˈβen.tas/|La reunión de ventas empieza el lunes a las nueve.|reunión de ventas
+warranty card|la tarjeta de garantía|/taɾˈxe.ta ðe ɣa.ɾanˈti.a/|Guarde la tarjeta de garantía en un lugar seguro.|tarjeta de garantía
+eye doctor|el oftalmólogo|/of.talˈmo.lo.ɣo/|El oftalmólogo me revisó la vista.|oftalmólogo
+living expenses|el coste de vida|/ˈkos.te ðe ˈβi.ða/|El coste de vida en la ciudad es muy alto.|coste de vida
+plummet|desplomarse|/des.ploˈmaɾ.se/|Las acciones de la empresa se desplomaron ayer.|desplomaron
+landfill|el vertedero|/beɾ.teˈðe.ɾo/|Esa basura termina en el vertedero.|vertedero
+compose|componer|/kom.poˈneɾ/|Compuso una canción para el aniversario de la empresa.|Compuso
+roofer|el techador|/te.tʃaˈðoɾ/|El techador arregló el tejado después de la tormenta.|techador
+expiration date|la fecha de caducidad|/ˈfe.tʃa ðe ka.ðu.θiˈðað/|Mira la fecha de caducidad de la leche.|fecha de caducidad
+outlet mall|el centro outlet|/ˈθen.tɾo ˈau̯t.let/|Compramos zapatos baratos en el centro outlet.|centro outlet
+aviation|la aviación|/a.βjaˈθjon/|Lleva veinte años trabajando en la aviación.|aviación
+rally|la concentración|/kon.θen.tɾaˈθjon/|Miles de personas acudieron a la concentración en el parque.|concentración
+curtain call|el saludo final|/saˈlu.ðo fiˈnal/|Los actores se inclinaron en el saludo final.|saludo final
+petition|la petición|/pe.tiˈθjon/|Muchos vecinos firmaron una petición para salvar el parque.|petición
+preference|la preferencia|/pɾe.feˈɾen.θja/|¿Tiene preferencia por un asiento de ventanilla?|preferencia
+remittance|la remesa|/reˈme.sa/|Hemos recibido su remesa esta mañana.|remesa
+suitably|adecuadamente|/a.ðe.kwa.ðaˈmen.te/|Por favor, vístase adecuadamente para la entrevista.|adecuadamente
+welder|el soldador|/sol.daˈðoɾ/|El soldador se puso la careta y unió las placas de acero.|soldador
+paramount|primordial|/pɾi.moɾˈðjal/|En esta fábrica la seguridad es primordial.|primordial
+attendance record|el registro de asistencia|/reˈxis.tɾo ðe a.sisˈten.θja/|Este año tiene un registro de asistencia perfecto.|registro de asistencia
+clothing store|la tienda de ropa|/ˈtjen.da ðe ˈro.pa/|Abrió una nueva tienda de ropa en la calle Mayor.|tienda de ropa
+mailing address|la dirección postal|/di.ɾekˈθjon posˈtal/|Escriba su dirección postal en el formulario.|dirección postal
+team building|la cohesión de equipo|/ko.eˈsjon de eˈki.po/|Fuimos de excursión como actividad de cohesión de equipo.|cohesión de equipo
+define|definir|/de.fiˈniɾ/|Primero tenemos que definir los objetivos del proyecto.|definir
+engagement|el compromiso matrimonial|/kom.pɾoˈmi.so ma.tɾi.moˈnjal/|Anunciaron su compromiso matrimonial en la fiesta.|compromiso matrimonial
+realign|realinear|/re.a.li.neˈaɾ/|El mecánico realineó las ruedas de mi coche.|realineó
+subsidize|subvencionar|/suβ.βen.θjoˈnaɾ/|El ayuntamiento subvenciona los billetes de autobús para estudiantes.|subvenciona
+biannual|semestral|/se.mesˈtɾal/|Las rebajas semestrales empiezan en junio y en diciembre.|semestrales
+soup bowl|el plato hondo|/ˈpla.to ˈon.do/|Sirvió la sopa caliente en el plato hondo.|plato hondo
+sea wall|el rompeolas|/rom.peˈo.las/|Las olas rompían contra el rompeolas.|rompeolas
+professionally|profesionalmente|/pɾo.fe.sjo.nalˈmen.te/|Toca el piano profesionalmente.|profesionalmente
+digitize|digitalizar|/di.xi.ta.liˈθaɾ/|La biblioteca está digitalizando sus libros antiguos.|digitalizando
+biweekly|quincenal|/kin.θeˈnal/|Tenemos una reunión quincenal los lunes.|quincenal
+garnish|adornar|/a.ðoɾˈnaɾ/|El chef adornó el pescado con limón.|adornó
+dramatically|drásticamente|/ˈdɾas.ti.kaˌmen.te/|Las ventas aumentaron drásticamente el mes pasado.|drásticamente
+key rack|el colgador de llaves|/kol.ɣaˈðoɾ ðe ˈʎa.βes/|Cuelga las llaves en el colgador de llaves junto a la puerta.|colgador de llaves
+binding|vinculante|/bin.kuˈlan.te/|Una vez firmado, el contrato es vinculante.|vinculante
+study group|el grupo de estudio|/ˈɡɾu.po ðe esˈtu.ðjo/|Me uní a un grupo de estudio para preparar el examen.|grupo de estudio
+security policy|la política de seguridad|/poˈli.ti.ka ðe se.ɣu.ɾiˈðað/|Todos los empleados deben seguir la política de seguridad.|política de seguridad
+energy saving|el ahorro de energía|/aˈo.ro ðe e.neɾˈxi.a/|Apagar las luces es una forma sencilla de ahorro de energía.|ahorro de energía
+engine room|la sala de máquinas|/ˈsa.la ðe ˈma.ki.nas/|El maquinista trabaja en la sala de máquinas del barco.|sala de máquinas
+welcome kit|el kit de bienvenida|/kit de βjem.beˈni.ða/|Los nuevos empleados reciben un kit de bienvenida el primer día.|kit de bienvenida
+help wanted|se busca personal|/se ˈβus.ka peɾ.soˈnal/|En la ventana de la cafetería hay un cartel de «se busca personal».|se busca personal
+reception area|la zona de recepción|/ˈθo.na ðe re.θepˈθjon/|Por favor, espere en la zona de recepción.|zona de recepción
+social event|el evento social|/eˈβen.to soˈθjal/|La empresa organiza un evento social cada verano.|evento social
+utility room|el cuarto de servicio|/ˈkwaɾ.to ðe seɾˈβi.θjo/|La lavadora está en el cuarto de servicio.|cuarto de servicio
+automatically|automáticamente|/au̯.toˈma.ti.kaˌmen.te/|Las puertas se abren automáticamente.|automáticamente
+fraud|el fraude|/ˈfɾau̯.ðe/|El banco advirtió a sus clientes del fraude con tarjetas de crédito.|fraude
+plant manager|el jefe de planta|/ˈxe.fe ðe ˈplan.ta/|El jefe de planta nos enseñó la fábrica.|jefe de planta
+importer|el importador|/im.poɾ.taˈðoɾ/|La empresa es un gran importador de café.|importador
+archway|el arco de paso|/ˈaɾ.ko ðe ˈpa.so/|Pasamos bajo un viejo arco de paso de piedra.|arco de paso
+ideally|idealmente|/i.ðe.alˈmen.te/|Idealmente, la reunión debería terminar antes del mediodía.|Idealmente
+part-time job|el trabajo de media jornada|/tɾaˈβa.xo ðe ˈme.ðja xoɾˈna.ða/|Tiene un trabajo de media jornada en una panadería.|trabajo de media jornada
+fund manager|el gestor de fondos|/xesˈtoɾ ðe ˈfon.dos/|El gestor de fondos invierte dinero para sus clientes.|gestor de fondos
+successfully|con éxito|/kon ˈek.si.to/|El cohete fue lanzado con éxito.|con éxito
+inevitable|inevitable|/i.ne.βiˈta.βle/|Algunos retrasos son inevitables durante las obras.|inevitables

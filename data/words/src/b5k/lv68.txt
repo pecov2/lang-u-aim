@@ -1,0 +1,100 @@
+contact lens|3|bd
+fertilizer|4|pc
+reconfigure|4|vb
+tape dispenser|4|sc
+webcam|3|sc
+paper jam|4|sc
+timeline|4|tm
+unanimously|5|ad
+invaluable|5|ad
+sales staff|4|pp
+thoughtfully|4|ad
+architecture|4|pc
+networking event|4|sc
+evacuation plan|4|sc
+social media|3|sc
+customer service department|4|sc
+demolition|4|pc
+design firm|4|sc
+IT department|4|sc
+potluck|3|fd
+status report|4|sc
+front row|3|pc
+relatively|4|ad
+shift worker|4|pp
+power cord|3|hm
+internet bill|4|hm
+transition|4|ab
+city tour|3|tr
+casserole|4|fd
+body shop|4|tr
+progress report|4|sc
+wine glass|3|fd
+air filter|4|hm
+irrigation|5|pc
+running shoes|3|cl
+newsletter|4|ab
+instrumental|5|ad
+early bird|3|pp
+variable|5|ad
+produce section|4|fd
+poultry|4|fd
+mutually|5|ad
+requisition|5|sc
+birth rate|4|ab
+sales meeting|4|sc
+warranty card|4|ab
+eye doctor|3|pp
+living expenses|4|hm
+plummet|5|vb
+landfill|4|pc
+compose|4|vb
+roofer|4|pp
+expiration date|3|fd
+outlet mall|3|pc
+aviation|4|tr
+rally|4|pc
+curtain call|4|pc
+petition|4|ab
+preference|4|ab
+remittance|5|ab
+suitably|5|ad
+welder|4|pp
+paramount|5|ad
+attendance record|4|sc
+clothing store|3|cl
+mailing address|4|hm
+team building|4|sc
+define|4|vb
+engagement|4|pp
+realign|5|vb
+subsidize|5|vb
+biannual|5|ad
+soup bowl|3|fd
+sea wall|4|pc
+professionally|4|ad
+digitize|4|vb
+biweekly|4|ad
+garnish|4|vb
+dramatically|4|ad
+key rack|3|hm
+binding|5|ad
+study group|3|sc
+security policy|4|sc
+energy saving|4|hm
+engine room|4|tr
+welcome kit|4|sc
+help wanted|4|sc
+reception area|4|sc
+social event|4|sc
+utility room|4|hm
+automatically|4|ad
+fraud|4|ab
+plant manager|4|pp
+importer|4|pp
+archway|4|pc
+ideally|4|ad
+part-time job|3|sc
+fund manager|4|pp
+successfully|4|ad
+inevitable|5|ad

@@ -6698,3 +6698,103 @@ dominant|占主导地位的|zhàn zhǔdǎo dìwèi de|那家公司在手机市�
 campus tour|校园参观|xiàoyuán cānguān|学生带访客进行了校园参观。|校园参观
 advisory|预警|yùjǐng|今天发布了高温预警。|预警
 motel|汽车旅馆|qìchē lǚguǎn|我们住在公路边的汽车旅馆。|汽车旅馆
+contact lens|隐形眼镜|yǐnxíng yǎnjìng|她戴隐形眼镜，不戴普通眼镜。|隐形眼镜
+fertilizer|肥料|féiliào|农民在田里撒了肥料。|肥料
+reconfigure|重新配置|chóngxīn pèizhì|技术员重新配置了办公室的网络。|重新配置
+tape dispenser|胶带座|jiāodài zuò|胶带座在打印机旁边的桌子上。|胶带座
+webcam|网络摄像头|wǎngluò shèxiàngtóu|视频会议前请检查一下网络摄像头。|网络摄像头
+paper jam|卡纸|kǎzhǐ|复印机又卡纸了。|卡纸
+timeline|时间表|shíjiānbiǎo|经理和团队分享了项目的时间表。|时间表
+unanimously|一致|yízhì|董事会一致通过了这个计划。|一致
+invaluable|极其宝贵的|jíqí bǎoguì de|她的建议对我们团队极其宝贵。|极其宝贵
+sales staff|销售人员|xiāoshòu rényuán|销售人员穿蓝色制服。|销售人员
+thoughtfully|体贴地|tǐtiē de|他体贴地为那位老太太扶着门。|体贴地
+architecture|建筑|jiànzhù|游客们来看这座城市的古老建筑。|建筑
+networking event|交流会|jiāoliúhuì|我在交流会上认识了很多新客户。|交流会
+evacuation plan|疏散计划|shūsàn jìhuà|疏散计划贴在电梯旁边。|疏散计划
+social media|社交媒体|shèjiāo méitǐ|那家公司在社交媒体上宣布了促销。|社交媒体
+customer service department|客户服务部|kèhù fúwù bù|需要帮助请致电客户服务部。|客户服务部
+demolition|拆迁|chāiqiān|旧工厂的拆迁工作下周开始。|拆迁
+design firm|设计公司|shèjì gōngsī|她在市中心一家小设计公司工作。|设计公司
+IT department|IT部门|IT bùmén|笔记本电脑坏了就找IT部门修。|IT部门
+potluck|百家宴|bǎijiāyàn|大家都给公司的百家宴带了一道菜。|百家宴
+status report|状态报告|zhuàngtài bàogào|请每周五给我发一份状态报告。|状态报告
+front row|第一排|dì yī pái|我们在音乐会上坐在第一排。|第一排
+relatively|相对|xiāngduì|就这个地区来说，那家酒店相对便宜。|相对
+shift worker|倒班工人|dǎobān gōngrén|那个倒班工人早上七点下班回家。|倒班工人
+power cord|电源线|diànyuánxiàn|我把笔记本电脑的电源线落在家里了。|电源线
+internet bill|网费账单|wǎngfèi zhàngdān|我每个月在网上付网费账单。|网费账单
+transition|过渡|guòdù|向新软件的过渡进行得很顺利。|过渡
+city tour|市内观光游|shìnèi guānguāng yóu|第一天我们参加了市内观光游。|市内观光游
+casserole|砂锅焗菜|shāguō jú cài|她晚饭烤了一道鸡肉砂锅焗菜。|砂锅焗菜
+body shop|钣金店|bǎnjīn diàn|事故后我把车送到了钣金店。|钣金店
+progress report|进度报告|jìndù bàogào|团队在会上做了进度报告。|进度报告
+wine glass|葡萄酒杯|pútaojiǔ bēi|服务员给我的葡萄酒杯斟满了酒。|葡萄酒杯
+air filter|空气滤网|kōngqì lǜwǎng|空气滤网最好每三个月换一次。|空气滤网
+irrigation|灌溉|guàngài|这个农场用河水灌溉。|灌溉
+running shoes|跑鞋|pǎoxié|我为了马拉松买了一双新跑鞋。|跑鞋
+newsletter|简讯|jiǎnxùn|那家公司每个月给客户发简讯。|简讯
+instrumental|起关键作用的|qǐ guānjiàn zuòyòng de|她在赢得这份合同上起了关键作用。|起了关键作用
+early bird|早起的人|zǎoqǐ de rén|我父亲是个早起的人，五点就起床。|早起的人
+variable|多变的|duōbiàn de|山里的天气多变。|多变
+produce section|果蔬区|guǒshū qū|香蕉在果蔬区。|果蔬区
+poultry|禽肉|qínròu|那个市场卖新鲜的禽肉。|禽肉
+mutually|双方|shuāngfāng|我们找到了双方都方便的见面时间。|双方
+requisition|领用申请单|lǐngyòng shēnqǐngdān|要订购更多纸张，请填写领用申请单。|领用申请单
+birth rate|出生率|chūshēnglǜ|那个国家的出生率在下降。|出生率
+sales meeting|销售会议|xiāoshòu huìyì|销售会议周一九点开始。|销售会议
+warranty card|保修卡|bǎoxiūkǎ|请把保修卡放在安全的地方。|保修卡
+eye doctor|眼科医生|yǎnkē yīshēng|眼科医生给我检查了视力。|眼科医生
+living expenses|生活费|shēnghuófèi|那座城市的生活费很高。|生活费
+plummet|暴跌|bàodiē|那家公司的股价昨天暴跌。|暴跌
+landfill|垃圾填埋场|lājī tiánmáichǎng|那些垃圾最后都进了垃圾填埋场。|垃圾填埋场
+compose|作曲|zuòqǔ|他为公司的纪念日作了一首曲子。|作了一首曲子
+roofer|屋顶工|wūdǐng gōng|暴风雨过后，屋顶工修好了屋顶。|屋顶工
+expiration date|保质期|bǎozhìqī|看一下牛奶的保质期。|保质期
+outlet mall|奥特莱斯|àotèláisī|我们在奥特莱斯买了便宜的鞋子。|奥特莱斯
+aviation|航空业|hángkōngyè|他在航空业工作了二十年。|航空业
+rally|集会|jíhuì|数千人参加了公园里的集会。|集会
+curtain call|谢幕|xièmù|演员们在谢幕时鞠躬。|谢幕
+petition|请愿书|qǐngyuànshū|许多居民在保护公园的请愿书上签了名。|请愿书
+preference|偏好|piānhào|您对靠窗的座位有偏好吗？|偏好
+remittance|汇款|huìkuǎn|今天早上我们收到了您的汇款。|汇款
+suitably|得体地|détǐ de|面试请穿着得体。|得体
+welder|焊工|hàngōng|焊工戴着面罩把钢板焊在一起。|焊工
+paramount|首要的|shǒuyào de|在这家工厂，安全是首要的。|首要
+attendance record|出勤记录|chūqín jìlù|她今年的出勤记录是全勤。|出勤记录
+clothing store|服装店|fúzhuāng diàn|主街上新开了一家服装店。|服装店
+mailing address|邮寄地址|yóujì dìzhǐ|请在表格上写下邮寄地址。|邮寄地址
+team building|团队建设|tuánduì jiànshè|我们去远足，作为团队建设活动。|团队建设
+define|明确|míngquè|首先我们需要明确项目的目标。|明确
+engagement|订婚|dìnghūn|他们在派对上宣布了订婚。|订婚
+realign|重新校准|chóngxīn jiàozhǔn|修车工重新校准了我车的车轮。|重新校准
+subsidize|资助|zīzhù|市政府资助学生的公交票。|资助
+biannual|一年两次的|yì nián liǎng cì de|一年两次的大减价在六月和十二月开始。|一年两次的
+soup bowl|汤碗|tāngwǎn|她把热汤倒进了汤碗。|汤碗
+sea wall|防波堤|fángbōdī|海浪拍打着防波堤。|防波堤
+professionally|专业地|zhuānyè de|她是专业的钢琴演奏家。|专业
+digitize|数字化|shùzìhuà|那家图书馆正在把旧书数字化。|数字化
+biweekly|隔周的|gézhōu de|周一有隔周的会议。|隔周的
+garnish|点缀|diǎnzhuì|厨师用柠檬点缀了鱼。|点缀
+dramatically|大幅地|dàfú de|上个月销售额大幅增长。|大幅
+key rack|钥匙架|yàoshi jià|把钥匙挂在门边的钥匙架上。|钥匙架
+binding|有约束力的|yǒu yuēshùlì de|一旦签字，这份合同就有约束力。|有约束力
+study group|学习小组|xuéxí xiǎozǔ|为了准备考试，我加入了一个学习小组。|学习小组
+security policy|安全政策|ānquán zhèngcè|所有员工都必须遵守安全政策。|安全政策
+energy saving|节能|jiénéng|关灯是一种简单的节能方法。|节能
+engine room|轮机舱|lúnjīcāng|轮机员在船的轮机舱里工作。|轮机舱
+welcome kit|入职礼包|rùzhí lǐbāo|新员工第一天会收到入职礼包。|入职礼包
+help wanted|招聘中|zhāopìn zhōng|咖啡馆的窗户上贴着“招聘中”的告示。|招聘中
+reception area|接待区|jiēdài qū|请在接待区等候。|接待区
+social event|联谊活动|liányì huódòng|那家公司每年夏天举办联谊活动。|联谊活动
+utility room|杂物间|záwùjiān|洗衣机在杂物间里。|杂物间
+automatically|自动地|zìdòng de|门会自动打开。|自动
+fraud|诈骗|zhàpiàn|银行提醒客户注意信用卡诈骗。|诈骗
+plant manager|厂长|chǎngzhǎng|厂长带我们参观了工厂。|厂长
+importer|进口商|jìnkǒushāng|那家公司是一家大型咖啡进口商。|进口商
+archway|拱道|gǒngdào|我们穿过了一条古老的石拱道。|石拱道
+ideally|理想情况下|lǐxiǎng qíngkuàng xià|理想情况下，会议应该在中午前结束。|理想情况下
+part-time job|兼职|jiānzhí|他在一家面包店做兼职。|兼职
+fund manager|基金经理|jījīn jīnglǐ|基金经理为客户投资。|基金经理
+successfully|成功地|chénggōng de|火箭成功地发射了。|成功地
+inevitable|不可避免的|bù kě bìmiǎn de|施工期间一些延误是不可避免的。|不可避免

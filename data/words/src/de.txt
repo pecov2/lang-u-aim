@@ -6698,3 +6698,103 @@ dominant|marktbeherrschend|/ˈmaʁktbəˌhɛʁʃn̩t/|Die Firma ist auf dem Hand
 campus tour|die Campusführung|/ˈkampʊsˌfyːʁʊŋ/|Studierende leiteten eine Campusführung für Besucher.|Campusführung
 advisory|die Hitzewarnung|/ˈhɪt͡səˌvaʁnʊŋ/|Heute gilt eine Hitzewarnung.|Hitzewarnung
 motel|das Motel|/moˈtɛl/|Wir übernachteten in einem Motel an der Autobahn.|Motel
+contact lens|die Kontaktlinse|/kɔnˈtaktˌlɪnzə/|Sie trägt Kontaktlinsen statt einer Brille.|Kontaktlinsen
+fertilizer|der Dünger|/ˈdʏŋɐ/|Der Bauer streute Dünger auf das Feld.|Dünger
+reconfigure|neu konfigurieren|/nɔɪ̯ kɔnfiɡuˈriːʁən/|Der Techniker hat das Büronetzwerk neu konfiguriert.|neu konfiguriert
+tape dispenser|der Klebebandabroller|/ˈkleːbəbantˌʔapʁɔlɐ/|Der Klebebandabroller steht auf dem Schreibtisch neben dem Drucker.|Klebebandabroller
+webcam|die Webcam|/ˈvɛpkɛm/|Prüfen Sie Ihre Webcam vor der Videokonferenz.|Webcam
+paper jam|der Papierstau|/paˈpiːɐ̯ʃtaʊ̯/|Im Kopierer ist schon wieder ein Papierstau.|Papierstau
+timeline|der Zeitplan|/ˈtsaɪ̯tˌplaːn/|Der Manager teilte den Zeitplan des Projekts mit dem Team.|Zeitplan
+unanimously|einhellig|/ˈaɪ̯nhɛlɪç/|Der Vorstand hat den Plan einhellig genehmigt.|einhellig
+invaluable|unschätzbar|/ʊnˈʃɛtsbaːɐ̯/|Ihr Rat war für unser Team unschätzbar.|unschätzbar
+sales staff|das Verkaufspersonal|/fɛɐ̯ˈkaʊ̯fspɛʁzoˌnaːl/|Das Verkaufspersonal trägt blaue Uniformen.|Verkaufspersonal
+thoughtfully|rücksichtsvoll|/ˈʁʏkzɪçtsfɔl/|Er hielt der älteren Frau rücksichtsvoll die Tür auf.|rücksichtsvoll
+architecture|die Architektur|/aʁçitɛkˈtuːɐ̯/|Touristen kommen, um die alte Architektur der Stadt zu sehen.|Architektur
+networking event|die Networking-Veranstaltung|/ˈnɛtvœːɐ̯kɪŋ fɛɐ̯ˈʔanʃtaltʊŋ/|Ich habe auf der Networking-Veranstaltung viele neue Kunden kennengelernt.|Networking-Veranstaltung
+evacuation plan|der Evakuierungsplan|/evakuˈiːʁʊŋsˌplaːn/|Der Evakuierungsplan hängt neben dem Aufzug.|Evakuierungsplan
+social media|die sozialen Medien|/zoˈtsi̯aːlən ˈmeːdi̯ən/|Die Firma hat den Ausverkauf in den sozialen Medien angekündigt.|sozialen Medien
+customer service department|die Kundendienstabteilung|/ˈkʊndn̩diːnstʔapˌtaɪ̯lʊŋ/|Rufen Sie bei Fragen die Kundendienstabteilung an.|Kundendienstabteilung
+demolition|der Abriss|/ˈapʁɪs/|Der Abriss der alten Fabrik beginnt nächste Woche.|Abriss
+design firm|das Designbüro|/diˈzaɪ̯nbyˌʁoː/|Sie arbeitet in einem kleinen Designbüro in der Innenstadt.|Designbüro
+IT department|die IT-Abteilung|/aɪ̯ˈtiːʔapˌtaɪ̯lʊŋ/|Bitte die IT-Abteilung, deinen Laptop zu reparieren.|IT-Abteilung
+potluck|das Mitbringbuffet|/ˈmɪtbʁɪŋbyˌfeː/|Jeder hat ein Gericht zum Mitbringbuffet im Büro mitgebracht.|Mitbringbuffet
+status report|der Statusbericht|/ˈʃtaːtʊsbəˌʁɪçt/|Schicken Sie mir bitte jeden Freitag einen Statusbericht.|Statusbericht
+front row|die erste Reihe|/ˈeːɐ̯stə ˈʁaɪ̯ə/|Wir saßen beim Konzert in der ersten Reihe.|ersten Reihe
+relatively|relativ|/ʁelaˈtiːf/|Das Hotel ist für diese Gegend relativ günstig.|relativ
+shift worker|der Schichtarbeiter|/ˈʃɪçtʔaʁbaɪ̯tɐ/|Der Schichtarbeiter geht um sieben Uhr morgens nach Hause.|Schichtarbeiter
+power cord|das Netzkabel|/ˈnɛtsˌkaːbl̩/|Ich habe das Netzkabel meines Laptops zu Hause vergessen.|Netzkabel
+internet bill|die Internetrechnung|/ˈɪntɐnɛtˌʁɛçnʊŋ/|Ich bezahle meine Internetrechnung jeden Monat online.|Internetrechnung
+transition|der Übergang|/ˈyːbɐɡaŋ/|Der Übergang zur neuen Software verlief reibungslos.|Übergang
+city tour|die Stadtrundfahrt|/ˈʃtatʁʊntˌfaːɐ̯t/|Am ersten Tag haben wir eine Stadtrundfahrt gemacht.|Stadtrundfahrt
+casserole|der Auflauf|/ˈaʊ̯fˌlaʊ̯f/|Sie hat zum Abendessen einen Hähnchenauflauf gebacken.|Hähnchenauflauf
+body shop|die Karosseriewerkstatt|/kaʁɔsəˈʁiːvɛʁkʃtat/|Nach dem Unfall brachte ich mein Auto in die Karosseriewerkstatt.|Karosseriewerkstatt
+progress report|der Fortschrittsbericht|/ˈfɔʁtʃʁɪtsbəˌʁɪçt/|Das Team gab in der Besprechung einen Fortschrittsbericht.|Fortschrittsbericht
+wine glass|das Weinglas|/ˈvaɪ̯nˌɡlaːs/|Der Kellner füllte mein Weinglas.|Weinglas
+air filter|der Luftfilter|/ˈlʊftˌfɪltɐ/|Man sollte den Luftfilter alle drei Monate wechseln.|Luftfilter
+irrigation|die Bewässerung|/bəˈvɛsəʁʊŋ/|Dieser Hof nutzt Flusswasser für die Bewässerung.|Bewässerung
+running shoes|die Laufschuhe|/ˈlaʊ̯fˌʃuːə/|Ich habe neue Laufschuhe für den Marathon gekauft.|Laufschuhe
+newsletter|der Newsletter|/ˈnjuːsˌlɛtɐ/|Die Firma schickt ihren Kunden jeden Monat einen Newsletter.|Newsletter
+instrumental|maßgeblich|/ˈmaːsɡeːplɪç/|Sie war maßgeblich daran beteiligt, den Auftrag zu gewinnen.|maßgeblich
+early bird|der Frühaufsteher|/ˈfʁyːʔaʊ̯fˌʃteːɐ/|Mein Vater ist ein Frühaufsteher und steht um fünf auf.|Frühaufsteher
+variable|wechselhaft|/ˈvɛksl̩haft/|Das Wetter in den Bergen ist wechselhaft.|wechselhaft
+produce section|die Obst- und Gemüseabteilung|/oːpst ʊnt ɡəˈmyːzəʔapˌtaɪ̯lʊŋ/|Bananen finden Sie in der Obst- und Gemüseabteilung.|Obst- und Gemüseabteilung
+poultry|das Geflügel|/ɡəˈflyːɡl̩/|Dieser Markt verkauft frisches Geflügel.|Geflügel
+mutually|beiderseitig|/ˈbaɪ̯dɐˌzaɪ̯tɪç/|Wir haben eine beiderseitig passende Zeit für ein Treffen gefunden.|beiderseitig
+requisition|die Materialanforderung|/mateˈʁi̯aːlʔanˌfɔʁdəʁʊŋ/|Füllen Sie eine Materialanforderung aus, um mehr Papier zu bestellen.|Materialanforderung
+birth rate|die Geburtenrate|/ɡəˈbuːɐ̯tn̩ˌʁaːtə/|Die Geburtenrate des Landes sinkt.|Geburtenrate
+sales meeting|das Vertriebsmeeting|/fɛɐ̯ˈtʁiːpsˌmiːtɪŋ/|Das Vertriebsmeeting beginnt am Montag um neun.|Vertriebsmeeting
+warranty card|der Garantieschein|/ɡaʁanˈtiːʃaɪ̯n/|Bewahren Sie den Garantieschein an einem sicheren Ort auf.|Garantieschein
+eye doctor|der Augenarzt|/ˈaʊ̯ɡn̩ˌʔaʁtst/|Der Augenarzt hat meine Sehkraft untersucht.|Augenarzt
+living expenses|die Lebenshaltungskosten|/ˈleːbn̩shaltʊŋsˌkɔstn̩/|Die Lebenshaltungskosten in der Stadt sind sehr hoch.|Lebenshaltungskosten
+plummet|abstürzen|/ˈapˌʃtʏʁtsn̩/|Der Aktienkurs der Firma ist gestern abgestürzt.|abgestürzt
+landfill|die Mülldeponie|/ˈmʏldepoˌniː/|Dieser Müll landet auf der Mülldeponie.|Mülldeponie
+compose|komponieren|/kɔmpoˈniːʁən/|Er hat ein Lied zum Firmenjubiläum komponiert.|komponiert
+roofer|der Dachdecker|/ˈdaxˌdɛkɐ/|Der Dachdecker hat das Dach nach dem Sturm repariert.|Dachdecker
+expiration date|das Haltbarkeitsdatum|/ˈhaltbaːɐ̯kaɪ̯tsˌdaːtʊm/|Prüf das Haltbarkeitsdatum der Milch.|Haltbarkeitsdatum
+outlet mall|das Outlet-Center|/ˈaʊ̯tlɛtˌsɛntɐ/|Wir haben im Outlet-Center günstige Schuhe gekauft.|Outlet-Center
+aviation|die Luftfahrt|/ˈlʊftˌfaːɐ̯t/|Er arbeitet seit zwanzig Jahren in der Luftfahrt.|Luftfahrt
+rally|die Kundgebung|/ˈkʊntˌɡeːbʊŋ/|Tausende Menschen nahmen an der Kundgebung im Park teil.|Kundgebung
+curtain call|der Schlussapplaus|/ˈʃlʊsʔaˌplaʊ̯s/|Die Schauspieler verbeugten sich beim Schlussapplaus.|Schlussapplaus
+petition|die Petition|/petiˈtsi̯oːn/|Viele Anwohner haben eine Petition zur Rettung des Parks unterschrieben.|Petition
+preference|die Vorliebe|/ˈfoːɐ̯ˌliːbə/|Haben Sie eine Vorliebe für einen Fensterplatz?|Vorliebe
+remittance|die Geldsendung|/ˈɡɛltˌzɛndʊŋ/|Wir haben Ihre Geldsendung heute Morgen erhalten.|Geldsendung
+suitably|der Situation entsprechend|/deːɐ̯ zituaˈtsi̯oːn ɛntˈʃpʁɛçn̩t/|Bitte kleiden Sie sich für das Vorstellungsgespräch der Situation entsprechend.|der Situation entsprechend
+welder|der Schweißer|/ˈʃvaɪ̯sɐ/|Der Schweißer setzte seine Maske auf und verband die Stahlplatten.|Schweißer
+paramount|oberste Priorität haben|/ˈoːbɐstə pʁi̯oʁiˈtɛːt ˈhaːbn̩/|In dieser Fabrik hat Sicherheit oberste Priorität.|oberste Priorität
+attendance record|die Anwesenheitsliste|/ˈanveːzn̩haɪ̯tsˌlɪstə/|Ihre Anwesenheitsliste ist dieses Jahr lückenlos.|Anwesenheitsliste
+clothing store|das Bekleidungsgeschäft|/bəˈklaɪ̯dʊŋsɡəˌʃɛft/|In der Hauptstraße hat ein neues Bekleidungsgeschäft eröffnet.|Bekleidungsgeschäft
+mailing address|die Postanschrift|/ˈpɔstʔanˌʃʁɪft/|Bitte tragen Sie Ihre Postanschrift in das Formular ein.|Postanschrift
+team building|das Teambuilding|/ˈtiːmˌbɪldɪŋ/|Wir sind als Teambuilding-Aktivität wandern gegangen.|Teambuilding
+define|festlegen|/ˈfɛstˌleːɡn̩/|Zuerst müssen wir die Ziele des Projekts festlegen.|festlegen
+engagement|die Verlobung|/fɛɐ̯ˈloːbʊŋ/|Sie haben ihre Verlobung auf der Party bekannt gegeben.|Verlobung
+realign|neu ausrichten|/nɔɪ̯ ˈaʊ̯sˌʁɪçtn̩/|Der Mechaniker hat die Räder meines Autos neu ausgerichtet.|neu ausgerichtet
+subsidize|bezuschussen|/bəˈtsuːʃʊsn̩/|Die Stadt bezuschusst Busfahrkarten für Studenten.|bezuschusst
+biannual|halbjährlich|/ˈhalpˌjɛːɐ̯lɪç/|Der halbjährliche Ausverkauf beginnt im Juni und im Dezember.|halbjährliche
+soup bowl|der Suppenteller|/ˈzʊpn̩ˌtɛlɐ/|Sie goss die heiße Suppe in den Suppenteller.|Suppenteller
+sea wall|die Ufermauer|/ˈuːfɐˌmaʊ̯ɐ/|Die Wellen schlugen gegen die Ufermauer.|Ufermauer
+professionally|beruflich|/bəˈʁuːflɪç/|Sie spielt beruflich Klavier.|beruflich
+digitize|digitalisieren|/diɡitaliˈziːʁən/|Die Bibliothek digitalisiert ihre alten Bücher.|digitalisiert
+biweekly|zweiwöchentlich|/ˈtsvaɪ̯ˌvœçn̩tlɪç/|Wir haben montags eine zweiwöchentliche Besprechung.|zweiwöchentliche
+garnish|garnieren|/ɡaʁˈniːʁən/|Der Koch garnierte den Fisch mit Zitrone.|garnierte
+dramatically|drastisch|/ˈdʁastɪʃ/|Der Umsatz ist letzten Monat drastisch gestiegen.|drastisch
+key rack|das Schlüsselbrett|/ˈʃlʏsl̩ˌbʁɛt/|Häng deine Schlüssel an das Schlüsselbrett neben der Tür.|Schlüsselbrett
+binding|verbindlich|/fɛɐ̯ˈbɪntlɪç/|Sobald Sie unterschreiben, ist der Vertrag verbindlich.|verbindlich
+study group|die Lerngruppe|/ˈlɛʁnˌɡʁʊpə/|Ich bin einer Lerngruppe beigetreten, um mich auf die Prüfung vorzubereiten.|Lerngruppe
+security policy|die Sicherheitsrichtlinie|/ˈzɪçɐhaɪ̯tsˌʁɪçtliːni̯ə/|Alle Mitarbeiter müssen die Sicherheitsrichtlinie befolgen.|Sicherheitsrichtlinie
+energy saving|das Energiesparen|/enɛʁˈɡiːˌʃpaːʁən/|Licht ausschalten ist eine einfache Art des Energiesparens.|Energiesparens
+engine room|der Maschinenraum|/maˈʃiːnənˌʁaʊ̯m/|Der Maschinist arbeitet im Maschinenraum des Schiffes.|Maschinenraum
+welcome kit|das Willkommenspaket|/vɪlˈkɔmənspaˌkeːt/|Neue Mitarbeiter bekommen am ersten Tag ein Willkommenspaket.|Willkommenspaket
+help wanted|Aushilfe gesucht|/ˈaʊ̯sˌhɪlfə ɡəˈzuːxt/|Im Fenster des Cafés hängt ein Schild „Aushilfe gesucht“.|Aushilfe gesucht
+reception area|der Empfangsbereich|/ɛmˈpfaŋsbəˌʁaɪ̯ç/|Bitte warten Sie im Empfangsbereich.|Empfangsbereich
+social event|die gesellige Veranstaltung|/ɡəˈzɛlɪɡə fɛɐ̯ˈʔanʃtaltʊŋ/|Die Firma veranstaltet jeden Sommer eine gesellige Veranstaltung.|gesellige Veranstaltung
+utility room|der Hauswirtschaftsraum|/ˈhaʊ̯svɪʁtʃaftsˌʁaʊ̯m/|Die Waschmaschine steht im Hauswirtschaftsraum.|Hauswirtschaftsraum
+automatically|von selbst|/fɔn ˈzɛlpst/|Die Türen öffnen sich von selbst.|von selbst
+fraud|der Betrug|/bəˈtʁuːk/|Die Bank warnte ihre Kunden vor Kreditkartenbetrug.|Kreditkartenbetrug
+plant manager|der Werksleiter|/ˈvɛʁksˌlaɪ̯tɐ/|Der Werksleiter hat uns durch die Fabrik geführt.|Werksleiter
+importer|der Importeur|/ɪmpɔʁˈtøːɐ̯/|Die Firma ist ein großer Importeur von Kaffee.|Importeur
+archway|der Torbogen|/ˈtoːɐ̯ˌboːɡn̩/|Wir gingen durch einen alten steinernen Torbogen.|Torbogen
+ideally|idealerweise|/ideˈaːlɐˌvaɪ̯zə/|Idealerweise sollte die Besprechung bis Mittag zu Ende sein.|Idealerweise
+part-time job|der Nebenjob|/ˈneːbn̩ˌdʒɔp/|Er hat einen Nebenjob in einer Bäckerei.|Nebenjob
+fund manager|der Fondsmanager|/ˈfɔ̃ːsˌmɛnɪdʒɐ/|Der Fondsmanager legt Geld für seine Kunden an.|Fondsmanager
+successfully|mit Erfolg|/mɪt ɛɐ̯ˈfɔlk/|Die Rakete wurde mit Erfolg gestartet.|mit Erfolg
+inevitable|unvermeidlich|/ʊnfɛɐ̯ˈmaɪ̯tlɪç/|Einige Verzögerungen sind während der Bauarbeiten unvermeidlich.|unvermeidlich

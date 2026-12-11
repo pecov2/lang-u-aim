@@ -6698,3 +6698,103 @@ dominant|지배적인|jibaejeogin|그 회사는 휴대폰 시장에서 지배적
 campus tour|캠퍼스 투어|kaempeoseu tueo|학생들이 방문객에게 캠퍼스 투어를 안내했어.|캠퍼스 투어를
 advisory|주의보|juuibo|오늘 폭염 주의보가 내려졌어.|주의보가
 motel|모텔|motel|고속도로 옆 모텔에 묵었어.|모텔에
+contact lens|콘택트렌즈|kontaekteurenjeu|그녀는 안경 대신 콘택트렌즈를 껴.|콘택트렌즈를
+fertilizer|비료|biryo|농부가 밭에 비료를 뿌렸어.|비료를
+reconfigure|재설정하다|jaeseoljeonghada|기술자가 사무실 네트워크를 재설정했어.|재설정했어
+tape dispenser|테이프 커터|teipeu keoteo|테이프 커터는 프린터 옆 책상 위에 있어.|테이프 커터는
+webcam|웹캠|wepkaem|화상 회의 전에 웹캠을 확인하세요.|웹캠을
+paper jam|용지 걸림|yongji geollim|복사기에 또 용지 걸림이 생겼어.|용지 걸림이
+timeline|일정표|iljeongpyo|부장님이 팀에 프로젝트 일정표를 공유했어.|일정표를
+unanimously|만장일치로|manjangilchiro|이사회가 그 계획을 만장일치로 승인했어.|만장일치로
+invaluable|매우 귀중한|maeu gwijunghan|그녀의 조언은 우리 팀에 매우 귀중했어.|매우 귀중했어
+sales staff|판매 직원|panmae jigwon|판매 직원들은 파란 유니폼을 입어.|판매 직원들은
+thoughtfully|배려 깊게|baeryeo gipge|그는 배려 깊게 할머니를 위해 문을 잡아 줬어.|배려 깊게
+architecture|건축|geonchuk|관광객들은 이 도시의 오래된 건축을 보러 와.|건축을
+networking event|교류회|gyoryuhoe|교류회에서 새 고객을 많이 만났어.|교류회에서
+evacuation plan|대피 계획|daepi gyehoek|대피 계획은 엘리베이터 옆에 붙어 있어.|대피 계획은
+social media|소셜 미디어|sosyeol midieo|그 회사는 소셜 미디어로 세일을 알렸어.|소셜 미디어로
+customer service department|고객 서비스부|gogaek seobiseubu|도움이 필요하시면 고객 서비스부에 전화해 주세요.|고객 서비스부에
+demolition|철거|cheolgeo|오래된 공장의 철거는 다음 주에 시작돼.|철거는
+design firm|디자인 사무소|dijain samuso|그녀는 시내의 작은 디자인 사무소에서 일해.|디자인 사무소에서
+IT department|IT 부서|aiti buseo|노트북 수리는 IT 부서에 부탁해.|IT 부서에
+potluck|포트럭 파티|poteureok pati|회사 포트럭 파티에 모두가 요리를 하나씩 가져왔어.|포트럭 파티에
+status report|현황 보고서|hyeonhwang bogoseo|매주 금요일에 현황 보고서를 보내 주세요.|현황 보고서를
+front row|맨 앞줄|maen apjul|우리는 콘서트에서 맨 앞줄에 앉았어.|맨 앞줄에
+relatively|비교적|bigyojeok|그 호텔은 이 지역치고 비교적 싸.|비교적
+shift worker|교대 근무자|gyodae geunmuja|그 교대 근무자는 아침 7시에 퇴근해.|교대 근무자는
+power cord|전원 코드|jeonwon kodeu|노트북 전원 코드를 집에 두고 왔어.|전원 코드를
+internet bill|인터넷 요금 고지서|inteonet yogeum gojiseo|매달 인터넷 요금 고지서를 온라인으로 내.|인터넷 요금 고지서를
+transition|전환|jeonhwan|새 소프트웨어로의 전환은 순조롭게 진행됐어.|전환은
+city tour|시내 관광 투어|sinae gwangwang tueo|첫날에 우리는 시내 관광 투어에 참가했어.|시내 관광 투어에
+casserole|캐서롤|kaeseorol|그녀는 저녁으로 치킨 캐서롤을 구웠어.|캐서롤을
+body shop|차체 수리점|chache surijeom|사고 후에 차를 차체 수리점에 맡겼어.|차체 수리점에
+progress report|진척 보고|jincheok bogo|팀은 회의에서 진척 보고를 했어.|진척 보고를
+wine glass|와인 잔|wain jan|웨이터가 내 와인 잔을 채워 줬어.|와인 잔을
+air filter|에어 필터|eeo pilteo|에어 필터는 3개월마다 바꾸는 게 좋아.|에어 필터는
+irrigation|관개|gwangae|이 농장은 관개에 강물을 사용해.|관개에
+running shoes|러닝화|reoninghwa|마라톤을 위해 새 러닝화를 샀어.|러닝화를
+newsletter|뉴스레터|nyuseureteo|그 회사는 매달 고객에게 뉴스레터를 보내.|뉴스레터를
+instrumental|중요한 역할을 하는|jungyohan yeokhareul haneun|그녀는 그 계약을 따내는 데 중요한 역할을 했어.|중요한 역할을 했어
+early bird|아침형 인간|achimhyeong ingan|우리 아버지는 아침형 인간이라 5시에 일어나.|아침형 인간이라
+variable|변하기 쉬운|byeonhagi swiun|산의 날씨는 변하기 쉬워.|변하기 쉬워
+produce section|청과 코너|cheonggwa koneo|바나나는 청과 코너에 있어요.|청과 코너에
+poultry|가금류|gageumnyu|그 시장에서는 신선한 가금류를 팔아.|가금류를
+mutually|서로|seoro|우리는 서로 편한 만날 시간을 찾았어.|서로
+requisition|물품 청구서|mulpum cheongguseo|용지를 더 주문하려면 물품 청구서를 작성하세요.|물품 청구서를
+birth rate|출생률|chulsaengnyul|그 나라의 출생률은 떨어지고 있어.|출생률은
+sales meeting|영업 회의|yeongeop hoeui|영업 회의는 월요일 9시에 시작해.|영업 회의는
+warranty card|보증서|bojeungseo|보증서는 안전한 곳에 보관하세요.|보증서는
+eye doctor|안과 의사|angwa uisa|안과 의사가 내 시력을 검사했어.|안과 의사가
+living expenses|생활비|saenghwalbi|그 도시의 생활비는 아주 비싸.|생활비는
+plummet|폭락하다|pongnakada|그 회사 주가가 어제 폭락했어.|폭락했어
+landfill|쓰레기 매립지|sseuregi maeripji|그 쓰레기는 결국 쓰레기 매립지로 가.|쓰레기 매립지로
+compose|작곡하다|jakgokada|그는 회사 기념일을 위해 곡을 작곡했어.|작곡했어
+roofer|지붕 수리공|jibung surigong|지붕 수리공이 폭풍 후 지붕을 고쳤어.|지붕 수리공이
+expiration date|유통기한|yutonggihan|우유 유통기한을 확인해.|유통기한을
+outlet mall|아웃렛 몰|aunnet mol|아웃렛 몰에서 싼 신발을 샀어.|아웃렛 몰에서
+aviation|항공업|hanggongeop|그는 20년 동안 항공업에서 일해 왔어.|항공업에서
+rally|집회|jiphoe|수천 명이 공원 집회에 참가했어.|집회에
+curtain call|커튼콜|keoteunkol|배우들이 커튼콜에서 인사했어.|커튼콜에서
+petition|청원서|cheongwonseo|많은 주민이 공원을 지키기 위한 청원서에 서명했어.|청원서에
+preference|선호|seonho|창가 자리에 대한 선호가 있으세요?|선호가
+remittance|송금액|songgeumaek|오늘 아침 송금액을 받았습니다.|송금액을
+suitably|알맞게|almatge|면접에 알맞게 옷을 입고 오세요.|알맞게
+welder|용접공|yongjeopgong|용접공이 마스크를 쓰고 철판을 이어 붙였어.|용접공이
+paramount|가장 중요한|gajang jungyohan|이 공장에서는 안전이 가장 중요해.|가장 중요해
+attendance record|출근 기록|chulgeun girok|그녀는 올해 출근 기록이 개근이야.|출근 기록이
+clothing store|옷 가게|ot gage|메인 거리에 새 옷 가게가 문을 열었어.|옷 가게가
+mailing address|우편 주소|upyeon juso|양식에 우편 주소를 적어 주세요.|우편 주소를
+team building|팀워크 다지기|timwokeu dajigi|팀워크 다지기 활동으로 하이킹을 갔어.|팀워크 다지기
+define|명확히 하다|myeonghwaki hada|먼저 프로젝트의 목표를 명확히 해야 해.|명확히 해야
+engagement|약혼|yakon|두 사람은 파티에서 약혼을 발표했어.|약혼을
+realign|다시 정렬하다|dasi jeongnyeolhada|정비사가 내 차 바퀴를 다시 정렬했어.|다시 정렬했어
+subsidize|보조금을 주다|bojogeumeul juda|시는 학생 버스표에 보조금을 줘.|보조금을 줘
+biannual|연 2회의|yeon ihoeui|연 2회의 세일은 6월과 12월에 시작해.|연 2회의
+soup bowl|국그릇|gukgeureut|그녀는 국그릇에 뜨거운 수프를 담았어.|국그릇에
+sea wall|방파제|bangpaje|파도가 방파제에 부딪혔어.|방파제에
+professionally|프로로|peuroro|그녀는 프로로 피아노를 연주해.|프로로
+digitize|디지털화하다|dijiteolhwahada|그 도서관은 오래된 책을 디지털화하고 있어.|디지털화하고
+biweekly|격주의|gyeokjuui|월요일에 격주 회의가 있어.|격주
+garnish|곁들이다|gyeotdeurida|셰프가 생선에 레몬을 곁들였어.|곁들였어
+dramatically|극적으로|geukjeogeuro|지난달 매출이 극적으로 늘었어.|극적으로
+key rack|열쇠걸이|yeolsoegeori|열쇠는 문 옆 열쇠걸이에 걸어 둬.|열쇠걸이에
+binding|구속력 있는|gusongnyeok inneun|서명하면 그 계약은 구속력이 있어.|구속력이
+study group|스터디 모임|seuteodi moim|시험 준비를 위해 스터디 모임에 들어갔어.|스터디 모임에
+security policy|보안 방침|boan bangchim|모든 직원은 보안 방침을 따라야 해.|보안 방침을
+energy saving|에너지 절약|eneoji jeoryak|불을 끄는 것은 간단한 에너지 절약 방법이야.|에너지 절약
+engine room|기관실|gigwansil|기관사는 배의 기관실에서 일해.|기관실에서
+welcome kit|웰컴 키트|welkeom kiteu|신입 사원은 첫날 웰컴 키트를 받아.|웰컴 키트를
+help wanted|직원 구함|jigwon guham|카페 창문에 직원 구함 안내문이 붙어 있어.|직원 구함
+reception area|접수 공간|jeopsu gonggan|접수 공간에서 기다려 주세요.|접수 공간에서
+social event|친목 행사|chinmok haengsa|그 회사는 매년 여름 친목 행사를 열어.|친목 행사를
+utility room|다용도실|dayongdosil|세탁기는 다용도실에 있어.|다용도실에
+automatically|자동으로|jadongeuro|문이 자동으로 열려.|자동으로
+fraud|사기 행위|sagi haengwi|은행은 고객에게 신용카드 사기 행위를 조심하라고 경고했어.|사기 행위를
+plant manager|공장장|gongjangjang|공장장이 공장을 안내해 줬어.|공장장이
+importer|수입업자|suibeopja|그 회사는 커피의 대형 수입업자야.|수입업자야
+archway|아치형 통로|achihyeong tongno|우리는 오래된 돌 아치형 통로를 지나갔어.|아치형 통로를
+ideally|이상적으로는|isangjeogeuroneun|이상적으로는 회의가 정오까지 끝나야 해.|이상적으로는
+part-time job|아르바이트|areubaiteu|그는 빵집에서 아르바이트를 해.|아르바이트를
+fund manager|펀드 매니저|peondeu maenijeo|펀드 매니저는 고객을 위해 돈을 투자해.|펀드 매니저는
+successfully|성공적으로|seonggongjeogeuro|로켓은 성공적으로 발사됐어.|성공적으로
+inevitable|피할 수 없는|pihal su eomneun|공사 중에는 어느 정도 지연은 피할 수 없어.|피할 수 없어
