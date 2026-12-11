@@ -1,0 +1,100 @@
+paternity leave|4|sc
+porch light|4|hm
+cordially|5|ad
+economist|4|pp
+wellness program|4|sc
+wholesale price|4|ab
+application fee|4|ab
+grace period|4|ab
+fraction|5|ab
+aspiring|4|ad
+admirable|4|ad
+tax advisor|4|pp
+growth rate|4|ab
+benefits package|4|sc
+subscription fee|4|ab
+jumper cables|4|tr
+nationwide|4|ad
+footnote|4|sc
+keyboard shortcut|4|sc
+beforehand|4|ad
+business school|4|sc
+free shipping|3|ab
+coincidence|3|ab
+flowchart|4|sc
+musician|3|pp
+endurance|4|ab
+training manual|4|sc
+org chart|4|sc
+dental plan|4|sc
+auction|4|ab
+trademark|4|ab
+feasibility|5|ab
+reusable bag|3|hm
+science fair|3|sc
+toll-free number|4|sc
+charging cable|3|hm
+laptop stand|4|sc
+accuracy|4|ab
+dress rehearsal|4|pc
+specialist|4|pp
+standing room|4|pc
+cornerstone|4|pc
+designated|4|ad
+civic|5|ad
+letter tray|4|sc
+closing ceremony|4|pc
+track record|4|ab
+farmhouse|4|pc
+craftsmanship|5|ab
+simulation|4|ab
+redemption|5|ab
+purchase|4|ab
+consumer goods|4|ab
+buffer|5|ab
+cookbook|3|fd
+paralegal|5|pp
+awareness|4|ab
+livestock|4|pc
+press kit|4|sc
+fishery|4|pc
+staff room|4|sc
+fire door|4|hm
+circuit breaker|4|hm
+translation|4|ab
+supply list|4|sc
+bargain bin|4|ab
+sawmill|4|pc
+bike shop|3|pc
+quarry|4|pc
+national holiday|3|tm
+hourly rate|4|ab
+oil rig|4|pc
+encore|3|pc
+enthusiasm|4|ab
+pipeline|4|pc
+handyman|4|pp
+bricklayer|4|pp
+product manager|4|pp
+intention|4|ab
+top floor|3|hm
+apartment complex|4|hm
+depreciation|5|ab
+car insurance|4|ab
+supply room|4|sc
+sculptor|4|pp
+manhole|4|pc
+dairy farm|4|pc
+lavish|5|ad
+train station|3|tr
+paperweight|4|sc
+refund request|4|ab
+scrutiny|5|ab
+collector|4|pp
+standing desk|4|sc
+studio apartment|4|hm
+garbage disposal|4|hm
+reference number|4|ab
+pressure washer|4|hm
+training course|4|sc
+hedge trimmer|4|hm

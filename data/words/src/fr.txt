@@ -6798,3 +6798,103 @@ part-time job|le petit boulot|/pə.ti bu.lo/|Il a un petit boulot dans une boula
 fund manager|le gestionnaire de fonds|/ʒɛs.tjɔ.nɛʁ də fɔ̃/|Le gestionnaire de fonds investit de l'argent pour ses clients.|gestionnaire de fonds
 successfully|avec succès|/a.vɛk syk.sɛ/|La fusée a été lancée avec succès.|avec succès
 inevitable|inévitable|/i.ne.vi.tabl/|Certains retards sont inévitables pendant les travaux.|inévitables
+paternity leave|le congé de paternité|/kɔ̃.ʒe də pa.tɛʁ.ni.te/|Il a pris un congé de paternité après la naissance de sa fille.|congé de paternité
+porch light|la lumière du porche|/ly.mjɛʁ dy pɔʁʃ/|Laisse la lumière du porche allumée pour les invités.|lumière du porche
+cordially|cordialement|/kɔʁ.djal.mɑ̃/|Vous êtes cordialement invité à notre fête d'ouverture.|cordialement
+economist|l'économiste|/le.kɔ.nɔ.mist/|L'économiste prévoit une hausse des prix l'année prochaine.|économiste
+wellness program|le programme bien-être|/pʁɔ.ɡʁam bjɛ̃.nɛtʁ/|Notre entreprise propose un programme bien-être avec des cours de yoga gratuits.|programme bien-être
+wholesale price|le prix de gros|/pʁi də ɡʁo/|Les magasins achètent la marchandise au prix de gros.|prix de gros
+application fee|les frais de dossier|/fʁɛ də dɔ.sje/|Les frais de dossier sont de trente dollars.|frais de dossier
+grace period|le délai de grâce|/de.lɛ də ɡʁɑs/|Vous avez un délai de grâce de dix jours pour payer la facture.|délai de grâce
+fraction|une fraction|/fʁak.sjɔ̃/|Le nouveau téléphone coûte une fraction de l'ancien prix.|fraction
+aspiring|en herbe|/ɑ̃.n‿ɛʁb/|C'est une actrice en herbe.|en herbe
+admirable|admirable|/ad.mi.ʁabl/|Son honnêteté est admirable.|admirable
+tax advisor|le conseiller fiscal|/kɔ̃.se.je fis.kal/|J'ai demandé à un conseiller fiscal de m'aider pour ma déclaration.|conseiller fiscal
+growth rate|le taux de croissance|/to də kʁwa.sɑ̃s/|Le taux de croissance du pays était de trois pour cent.|taux de croissance
+benefits package|les avantages sociaux|/a.vɑ̃.taʒ so.sjo/|Le poste offre de bons avantages sociaux.|avantages sociaux
+subscription fee|le prix de l'abonnement|/pʁi də la.bɔn.mɑ̃/|Le prix de l'abonnement au magazine est de dix dollars par mois.|prix de l'abonnement
+jumper cables|les câbles de démarrage|/kɑbl də de.ma.ʁaʒ/|Nous avons démarré la voiture avec des câbles de démarrage.|câbles de démarrage
+nationwide|à l'échelle nationale|/a le.ʃɛl na.sjɔ.nal/|L'entreprise a lancé une campagne à l'échelle nationale.|à l'échelle nationale
+footnote|la note de bas de page|/nɔt də ba də paʒ/|La source figure dans une note de bas de page.|note de bas de page
+keyboard shortcut|le raccourci clavier|/ʁa.kuʁ.si kla.vje/|Utilise ce raccourci clavier pour enregistrer le fichier.|raccourci clavier
+beforehand|au préalable|/o pʁe.a.labl/|Si vous êtes en retard, appelez-nous au préalable.|au préalable
+business school|l'école de commerce|/le.kɔl də kɔ.mɛʁs/|Elle a étudié le marketing en école de commerce.|école de commerce
+free shipping|la livraison gratuite|/li.vʁɛ.zɔ̃ ɡʁa.tɥit/|Cette boutique en ligne propose la livraison gratuite sur toutes les commandes.|livraison gratuite
+coincidence|la coïncidence|/kɔ.ɛ̃.si.dɑ̃s/|Quelle coïncidence de te voir ici !|coïncidence
+flowchart|l'organigramme de processus|/lɔʁ.ɡa.ni.ɡʁam də pʁɔ.sɛ.sys/|L'organigramme de processus montre chaque étape.|organigramme de processus
+musician|l'instrumentiste|/lɛ̃s.tʁy.mɑ̃.tist/|Un instrumentiste jouait du violon dans la rue.|instrumentiste
+endurance|l'endurance|/lɑ̃.dy.ʁɑ̃s/|Courir un marathon demande beaucoup d'endurance.|endurance
+training manual|le manuel de formation|/ma.nɥɛl də fɔʁ.ma.sjɔ̃/|Chaque nouvel employé reçoit un manuel de formation.|manuel de formation
+org chart|l'organigramme|/lɔʁ.ɡa.ni.ɡʁam/|L'organigramme montre qui rend compte à qui.|organigramme
+dental plan|l'assurance dentaire|/la.sy.ʁɑ̃s dɑ̃.tɛʁ/|Notre assurance dentaire couvre deux contrôles par an.|assurance dentaire
+auction|la vente aux enchères|/vɑ̃t o.z‿ɑ̃.ʃɛʁ/|Le tableau a été vendu lors d'une vente aux enchères.|vente aux enchères
+trademark|la marque déposée|/maʁk de.po.ze/|L'entreprise a enregistré son logo comme marque déposée.|marque déposée
+feasibility|la faisabilité|/fə.za.bi.li.te/|Nous étudions la faisabilité du projet.|faisabilité
+reusable bag|le sac réutilisable|/sak ʁe.y.ti.li.zabl/|J'apporte toujours un sac réutilisable au supermarché.|sac réutilisable
+science fair|l'exposition scientifique|/lɛk.spo.zi.sjɔ̃ sjɑ̃.ti.fik/|Mon fils a gagné un prix à l'exposition scientifique.|exposition scientifique
+toll-free number|le numéro vert|/ny.me.ʁo vɛʁ/|Appelez notre numéro vert pour obtenir de l'aide.|numéro vert
+charging cable|le câble de recharge|/kɑbl də ʁə.ʃaʁʒ/|Tu peux me prêter ton câble de recharge ?|câble de recharge
+laptop stand|le support d'ordinateur portable|/sy.pɔʁ dɔʁ.di.na.tœʁ pɔʁ.tabl/|J'ai acheté un support d'ordinateur portable pour ne plus avoir mal au cou.|support d'ordinateur portable
+accuracy|l'exactitude|/lɛɡ.zak.ti.tyd/|Vérifiez l'exactitude de ces chiffres.|exactitude
+dress rehearsal|la répétition générale|/ʁe.pe.ti.sjɔ̃ ʒe.ne.ʁal/|Les acteurs ont mis leurs costumes pour la répétition générale.|répétition générale
+specialist|le spécialiste|/spe.sja.list/|Mon médecin m'a envoyé chez un spécialiste du cœur.|spécialiste
+standing room|les places debout|/plas də.bu/|Il ne restait que des places debout pour le concert.|places debout
+cornerstone|la première pierre|/pʁə.mjɛʁ pjɛʁ/|Le maire a posé la première pierre de la nouvelle bibliothèque.|première pierre
+designated|prévu à cet effet|/pʁe.vy a sɛ.t‿e.fɛ/|Merci de fumer uniquement dans l'espace prévu à cet effet.|prévu à cet effet
+civic|civique|/si.vik/|Voter est un devoir civique important.|civique
+letter tray|la corbeille à courrier|/kɔʁ.bɛj a ku.ʁje/|Posez les documents à signer dans la corbeille à courrier.|corbeille à courrier
+closing ceremony|la cérémonie de clôture|/se.ʁe.mɔ.ni də klo.tyʁ/|Des feux d'artifice ont illuminé le ciel lors de la cérémonie de clôture.|cérémonie de clôture
+track record|les antécédents|/ɑ̃.te.se.dɑ̃/|L'entreprise a de bons antécédents en matière de sécurité.|antécédents
+farmhouse|la maison de ferme|/mɛ.zɔ̃ də fɛʁm/|Nous avons logé dans une vieille maison de ferme à la campagne.|maison de ferme
+craftsmanship|le savoir-faire artisanal|/sa.vwaʁ.fɛʁ aʁ.ti.za.nal/|Cette table montre un beau savoir-faire artisanal.|savoir-faire artisanal
+simulation|la simulation|/si.my.la.sjɔ̃/|Les pilotes s'entraînent avec une simulation de vol.|simulation
+redemption|l'échange|/le.ʃɑ̃ʒ/|Le bon est valable pour un échange jusqu'en mai.|échange
+purchase|l'achat|/la.ʃa/|Conservez le ticket de votre achat.|achat
+consumer goods|les biens de consommation|/bjɛ̃ də kɔ̃.sɔ.ma.sjɔ̃/|L'usine fabrique des biens de consommation comme le savon.|biens de consommation
+buffer|la marge de sécurité|/maʁʒ də se.ky.ʁi.te/|Nous avons ajouté deux jours comme marge de sécurité.|marge de sécurité
+cookbook|le livre de cuisine|/livʁ də kɥi.zin/|J'ai trouvé cette recette dans un vieux livre de cuisine.|livre de cuisine
+paralegal|l'assistant juridique|/la.sis.tɑ̃ ʒy.ʁi.dik/|L'assistant juridique a préparé les documents pour l'avocat.|assistant juridique
+awareness|la sensibilisation|/sɑ̃.si.bi.li.za.sjɔ̃/|La campagne a renforcé la sensibilisation au recyclage.|sensibilisation
+livestock|le bétail|/be.taj/|Le fermier nourrit le bétail tous les matins.|bétail
+press kit|le dossier de presse|/do.sje də pʁɛs/|Les journalistes ont reçu un dossier de presse lors de l'événement.|dossier de presse
+fishery|la pêcherie|/pɛʃ.ʁi/|L'économie de la ville dépend de la pêcherie.|pêcherie
+staff room|la salle des professeurs|/sal de pʁɔ.fɛ.sœʁ/|Les enseignants déjeunent dans la salle des professeurs.|salle des professeurs
+fire door|la porte coupe-feu|/pɔʁt kup.fø/|Gardez la porte coupe-feu fermée en permanence.|porte coupe-feu
+circuit breaker|le disjoncteur|/dis.ʒɔ̃k.tœʁ/|La lumière s'est éteinte quand le disjoncteur a sauté.|disjoncteur
+translation|la traduction|/tʁa.dyk.sjɔ̃/|La traduction du manuel a pris une semaine.|traduction
+supply list|la liste de fournitures|/list də fuʁ.ni.tyʁ/|L'école nous a envoyé la liste de fournitures pour la rentrée.|liste de fournitures
+bargain bin|le bac des soldes|/bak de sɔld/|J'ai trouvé ce DVD dans le bac des soldes pour un dollar.|bac des soldes
+sawmill|la scierie|/si.ʁi/|Les troncs sont découpés en planches à la scierie.|scierie
+bike shop|le magasin de vélos|/ma.ɡa.zɛ̃ də ve.lo/|J'ai apporté mon vélo au magasin de vélos pour réparer le pneu.|magasin de vélos
+quarry|la carrière de pierre|/ka.ʁjɛʁ də pjɛʁ/|La pierre du bâtiment provient d'une carrière de pierre locale.|carrière de pierre
+national holiday|le jour férié national|/ʒuʁ fe.ʁje na.sjɔ.nal/|Les banques sont fermées les jours fériés nationaux.|jours fériés nationaux
+hourly rate|le tarif horaire|/ta.ʁif ɔ.ʁɛʁ/|Le tarif horaire du plombier est de cinquante dollars.|tarif horaire
+oil rig|la plateforme pétrolière|/plat.fɔʁm pe.tʁɔ.ljɛʁ/|Il travaille sur une plateforme pétrolière en mer.|plateforme pétrolière
+encore|le bis|/bis/|Le groupe a joué deux chansons en bis.|bis
+enthusiasm|l'enthousiasme|/lɑ̃.tu.zjasm/|Elle parle de son travail avec enthousiasme.|enthousiasme
+pipeline|le gazoduc|/ɡa.zɔ.dyk/|Le gazoduc transporte du gaz à travers le pays.|gazoduc
+handyman|l'homme à tout faire|/lɔm a tu fɛʁ/|Nous avons appelé un homme à tout faire pour réparer l'étagère cassée.|homme à tout faire
+bricklayer|le maçon|/ma.sɔ̃/|Le maçon a construit un mur autour du jardin.|maçon
+product manager|le chef de produit|/ʃɛf də pʁɔ.dɥi/|Le chef de produit a présenté le nouveau téléphone.|chef de produit
+intention|l'intention|/lɛ̃.tɑ̃.sjɔ̃/|Je n'ai aucune intention de déménager.|intention
+top floor|le dernier étage|/dɛʁ.nje e.taʒ/|Le restaurant est au dernier étage de l'immeuble.|dernier étage
+apartment complex|le complexe résidentiel|/kɔ̃.plɛks ʁe.zi.dɑ̃.sjɛl/|Le nouveau complexe résidentiel a une piscine et une salle de sport.|complexe résidentiel
+depreciation|la dépréciation|/de.pʁe.sja.sjɔ̃/|Une voiture neuve perd de la valeur à cause de la dépréciation.|dépréciation
+car insurance|l'assurance auto|/la.sy.ʁɑ̃s o.to/|J'ai renouvelé mon assurance auto la semaine dernière.|assurance auto
+supply room|la réserve de fournitures|/ʁe.zɛʁv də fuʁ.ni.tyʁ/|Va chercher du papier dans la réserve de fournitures.|réserve de fournitures
+sculptor|le sculpteur|/skyl.tœʁ/|Le sculpteur a réalisé une statue de cheval.|sculpteur
+manhole|le regard d'égout|/ʁə.ɡaʁ de.ɡu/|Les ouvriers ont ouvert un regard d'égout dans la rue.|regard d'égout
+dairy farm|la ferme laitière|/fɛʁm le.tjɛʁ/|Le lait vient d'une ferme laitière voisine.|ferme laitière
+lavish|fastueux|/fas.tɥø/|Ils ont offert un dîner fastueux aux invités.|fastueux
+train station|la gare ferroviaire|/ɡaʁ fe.ʁɔ.vjɛʁ/|L'hôtel est près de la gare ferroviaire.|gare ferroviaire
+paperweight|le presse-papier|/pʁɛs.pa.pje/|Mets le presse-papier pour que les feuilles ne s'envolent pas.|presse-papier
+refund request|la demande de remboursement|/də.mɑ̃d də ʁɑ̃.buʁs.mɑ̃/|Votre demande de remboursement a été acceptée.|demande de remboursement
+scrutiny|l'examen minutieux|/lɛɡ.za.mɛ̃ mi.ny.sjø/|La nouvelle loi fait l'objet d'un examen minutieux du public.|examen minutieux
+collector|le collectionneur|/kɔ.lɛk.sjɔ.nœʁ/|C'est un collectionneur de vieilles pièces.|collectionneur
+standing desk|le bureau debout|/by.ʁo də.bu/|Il travaille debout à un bureau debout.|bureau debout
+studio apartment|l'appartement d'une pièce|/la.paʁ.tə.mɑ̃ dyn pjɛs/|Elle habite un petit appartement d'une pièce en centre-ville.|appartement d'une pièce
+garbage disposal|le broyeur d'évier|/bʁwa.jœʁ de.vje/|Ne mets pas d'os dans le broyeur d'évier.|broyeur d'évier
+reference number|le numéro de référence|/ny.me.ʁo də ʁe.fe.ʁɑ̃s/|Veuillez nous indiquer votre numéro de référence.|numéro de référence
+pressure washer|le nettoyeur haute pression|/nɛ.twa.jœʁ ot pʁɛ.sjɔ̃/|Il a nettoyé l'allée avec un nettoyeur haute pression.|nettoyeur haute pression
+training course|le stage de formation|/staʒ də fɔʁ.ma.sjɔ̃/|Je me suis inscrit à un stage de formation aux premiers secours.|stage de formation
+hedge trimmer|le taille-haie|/taj.ɛ/|Mon voisin taille sa haie avec un taille-haie.|taille-haie

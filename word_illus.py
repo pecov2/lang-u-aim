@@ -25266,6 +25266,406 @@ def _(): return k_sky("#22305A", "#5A6178", 60) + rocket_(0, -60, 1.2, 0) + "".j
 @sc("inevitable")
 def _(): return k_road(30) + k_cones_lane(-40, 40) + bulldozer_(60, 40, .7) + "".join(car_(x, 60, .4, c) for x, c in [(-150, RED), (-110, BLUE)]) + wall_clock(-130, -90, .4, 60, 0) + sweat(-120, -40)
 
+# ---- 69回目 ----
+@sc("paternity leave")
+def _(): return z5_wall("#F4EBDD") + fig(-40, GROUND, 1.1, "hold", BLUE, "smile") + k_baby(-20, -10, .6) + stroller_(90, 40, .7) + cal12_(120, -60, .5) + heart(-40, -110, .4, RED)
+
+
+@sc("porch light")
+def _(): return k_sky("#22305A", "#5A6178", 70) + crescent(-130, -100, .5) + S(rd(-100, -60, 200, 130), "#F4E1C8") + door_(0, 70, .8) + S(cd(60, -40, 12), Y) + S(cd(60, -40, 30), "#FFF3B0") + S(cd(60, -40, 12), Y) + fig(-140, GROUND, .7, "walk", O, "smile")
+
+
+@sc("cordially")
+def _(): return z5_wall("#F6E9EE") + envelope(-60, -40, 1.3) + heart(-60, -40, .5, RED) + fig(80, GROUND, 1, "wave", "#22305A", "smile", flip=True) + bowtie_(80, 20, .3)
+
+
+@sc("economist")
+def _(): return k_officebg() + S(rd(-160, -110, 170, 120, 3), "#FFFFFF") + k_graph(-80, -60, .7) + k_arrow(-40, -20, 0, -60, G, 4) + fig(90, GROUND, 1.1, "point", "#22305A", "smile", flip=True)
+
+
+@sc("wellness program")
+def _(): return z5_wall("#EAF6F3") + "".join(fig(x, GROUND, .8, "up", c, "smile") for x, c in [(-120, P), (-40, G), (40, BLUE), (120, O)]) + S(rd(-174, 60, 348, 10), "#7FB0A0") + heart(0, -110, .5, RED)
+
+
+@sc("wholesale price")
+def _(): return z5_wall("#E8EEF5") + "".join(k_cardbox(x, y, 60, 40, "#C68B59") for x, y in [(-130, 40), (-70, 40), (-100, 0)]) + k_tag(-100, -50, .6, "$1", G) + k_arrow(-20, -10, 40, -10, O, 4) + k_shopfront(110, 120, RED, "#FFFFFF") + k_tag(110, -100, .5, "$2", Y)
+
+
+@sc("application fee")
+def _(): return k_officebg() + k_doc(-60, -30, 1.1) + k_fpen(-30, 0, .5) + k_arrow(0, -30, 40, -30, O, 3) + k_banknote(90, -30, .7) + num(90, 10, "$30", 14, G)
+
+
+@sc("grace period")
+def _(): return z5_wall("#F4EBDD") + k_doc(-100, -30, .8) + num(-100, 10, "$", 16, RED) + cal12_(40, 10, .8) + S(rd(20, -40, 60, 30, 3), "#BFE6FF") + k_arrow(-50, -30, 0, -30, O, 3) + hourglass_(140, -20, .6)
+
+
+@sc("fraction")
+def _(): return z5_wall("#EAF2FB") + S(cd(-60, -30, 60), "#DDDDDD") + S("M-60 -30V-90A60 60 0 0 1 -30 -82Z", RED) + k_bigphone(80, -20, .7) + k_tag(80, -100, .5, "$", G)
+
+
+@sc("aspiring")
+def _(): return z5_wall("#1A2234") + S(rd(-174, 30, 348, 40), "#8B5A3C") + fig(-40, GROUND, 1, "hold", P, "smile") + k_doc(-10, -20, .4) + S("M60 -120L140 30H-20Z", "#FFF3B0") + star(60, -100, 12, Y)
+
+
+@sc("admirable")
+def _(): return z5_wall("#EAF2FB") + fig(-60, GROUND, 1, "hold", G, "smile") + wallet_(-20, 10, .5) + fig(70, GROUND, 1, "stand", O, "smile", flip=True) + "".join(heart(x, y, .3, RED) for x, y in [(100, -90), (130, -110)]) + star(-60, -110, 12, Y)
+
+
+@sc("tax advisor")
+def _(): return k_officebg() + fig(-70, 20, 1, "point", "#22305A", "smile") + fig(70, 20, 1, "stand", O, "smile", flip=True) + k_desk(0, 50, 260) + k_doc(0, 0, .5) + num(0, 10, "%", 12, RED)
+
+
+@sc("growth rate")
+def _(): return z5_wall("#EAF2FB") + k_bars(-140, 40, [30, 45, 60, 80, 100], [G] * 5, 34, 12) + k_arrow(-130, 0, 60, -90, RED, 4) + num(120, -60, "3%", 22, G)
+
+
+@sc("benefits package")
+def _(): return k_officebg() + k_cardbox(-40, 30, 120, 60, BLUE) + "".join(S(cd(x, -40, 14), c) for x, c in [(-80, G), (-40, RED), (0, Y)]) + heart(-80, -40, .25, "#FFFFFF") + k_check(0, -40, 6, "#FFFFFF") + fig(120, GROUND, 1, "up", O, "smile", flip=True)
+
+
+@sc("subscription fee")
+def _(): return z5_wall("#F6F1E6") + k_newspaper(-60, -20, .9) + cal12_(40, 0, .5) + k_arrow(60, -40, 100, -40, O, 3) + z5_coins(130, -30, 3, 8)
+
+
+@sc("jumper cables")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + car_(-100, 40, .8, RED) + car_(100, 40, .8, BLUE) + ln("M-50 -10Q0 40 50 -10", 4, RED) + ln("M-40 -10Q0 30 40 -10", 4, "#22305A") + k_battery(0, -80, .5, 0, G)
+
+
+@sc("nationwide")
+def _(): return z5_wall("#EAF2FB") + S("M-140 -60Q-120 -110 -40 -100Q40 -120 100 -80Q150 -40 120 20Q60 60 -20 40Q-120 50 -140 -60Z", "#9BD08A") + "".join(S(cd(x, y, 8), RED) for x, y in [(-100, -60), (-30, -80), (40, -60), (90, -20), (-60, 10), (20, 10)]) + k_megaphone(140, 40, .5)
+
+
+@sc("footnote")
+def _(): return z5_wall("#F6F1E6") + S(rd(-90, -120, 180, 190, 3), "#FFFFFF") + "".join(S(rd(-70, -100 + i * 16, 140, 6, 2), "#C9CED8") for i in range(7)) + num(72, -70, "1", 10, RED) + ln("M-70 20H70", 1, "#9AA1B0") + num(-60, 40, "1", 10, RED) + S(rd(-50, 36, 100, 5, 2), "#C9CED8") + magnifier_(80, 40, .6)
+
+
+@sc("keyboard shortcut")
+def _(): return k_officebg() + laptop(-70, 20, .9) + "".join(S(rd(x, -10, 50, 40, 6), "#FFFFFF") + num(x + 25, 10, t, 14, "#22305A") for x, t in [(30, "Ctrl"), (100, "S")]) + num(90, 10, "+", 14, "#22305A")
+
+
+@sc("beforehand")
+def _(): return z5_wall("#F4EBDD") + k_bigphone(-80, -20, .8) + cal12_(20, 0, .6) + k_arrow(-40, -60, 0, -60, O, 3) + wall_clock(120, -60, .6, 30, 0) + fig(130, GROUND, .8, "walk", O, "sad", flip=True)
+
+
+@sc("business school")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + building(-20, 40, 220, 110, "#C9A27A", "") + "".join(fig(x, GROUND, .7, "hold", "#22305A", "smile") for x in (110, 150)) + k_bag(130, 40, .2) + k_graph(-20, -100, .4)
+
+
+@sc("free shipping")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + k_truckbox(-60, 40, .9, BLUE) + k_tag(100, -60, .8, "$0", G) + box(110, 30, .6)
+
+
+@sc("coincidence")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + fig(-60, GROUND, 1, "wave", O, "open") + fig(60, GROUND, 1, "wave", P, "open", flip=True) + "".join(num(x, -100, "!", 20, RED) for x in (-60, 60))
+
+
+@sc("flowchart")
+def _(): return k_officebg() + S(rd(-160, -115, 320, 150, 4), "#FFFFFF") + S(rd(-140, -100, 60, 30, 6), BLUE) + k_arrow(-80, -85, -40, -85, "#5A6178", 2) + S("M0 -110L40 -85L0 -60L-40 -85Z", Y) + k_arrow(40, -85, 80, -85, "#5A6178", 2) + S(rd(80, -100, 60, 30, 6), G) + k_arrow(0, -60, 0, -30, "#5A6178", 2) + S(rd(-30, -30, 60, 30, 6), RED)
+
+
+@sc("musician")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + fig(-20, GROUND, 1.1, "hold", BLUE, "smile") + violin_(10, -30, .7) + "".join(note(x, y, .4, "#22305A") for x, y in [(60, -90), (90, -70)]) + S(ed(-80, 50, 30, 8), "#22305A") + z5_coins(-80, 40, 2, 6)
+
+
+@sc("endurance")
+def _(): return k_road(40) + fig(-20, GROUND, 1, "walk", O, "open") + sweat(0, -70) + num(-20, 10, "42", 10, "#22305A") + k_flagpole(140, 40, G, 80) + wall_clock(-130, -90, .5, 210, 120)
+
+
+@sc("training manual")
+def _(): return k_officebg() + k_book_open(-50, -20, 1.2) + "".join(S(rd(-90 + i * 0, -50 + i * 14, 30, 5, 2), "#9AA1B0") for i in range(3)) + fig(90, GROUND, 1, "hold", O, "smile", flip=True) + k_badge(90, 0, .25, Y)
+
+
+@sc("org chart")
+def _(): return k_officebg() + S(rd(-30, -115, 60, 28, 4), "#22305A") + ln("M0 -87V-70M-100 -70H100M-100 -70V-55M0 -70V-55M100 -70V-55", 2, "#5A6178") + "".join(S(rd(x - 30, -55, 60, 26, 4), BLUE) for x in (-100, 0, 100)) + ln("M-100 -29V-10M-130 -10H-70M-130 -10V5M-70 -10V5", 2, "#5A6178") + "".join(S(rd(x - 22, 5, 44, 22, 4), "#9CC8F0") for x in (-130, -70)) + "".join(k_icon_person(x, y, .3, "#FFFFFF") for x, y in [(0, -101), (-100, -42), (0, -42), (100, -42)])
+
+
+@sc("dental plan")
+def _(): return z5_wall("#EAF6F3") + S("M-90 -40Q-60 -60 -30 -40Q-20 0 -40 40Q-50 20 -60 20Q-70 20 -80 40Q-100 0 -90 -40Z", "#FFFFFF") + shield_(40, -40, .8) + k_check(40, -40, 14, "#FFFFFF") + k_card(120, -40, .5, BLUE)
+
+
+@sc("auction")
+def _(): return z5_wall("#F4EBDD") + k_painting(0, -70, 100, 70, 0) + fig(110, GROUND, 1, "hold", "#22305A", "open", flip=True) + gavel_(80, -10, .6) + "".join(fig(x, GROUND, .7, "up", c, "smile") for x, c in [(-150, O), (-100, P), (-50, G)]) + S(rd(-110, -50, 20, 20, 3), "#FFFFFF")
+
+
+@sc("trademark")
+def _(): return z5_wall("#EAF2FB") + S(cd(-40, -40, 50), RED) + star(-40, -40, 24, "#FFFFFF") + S(cd(30, -80, 14), "none") + ln("M30 -80m-14 0a14 14 0 1 0 28 0a14 14 0 1 0 -28 0", 3, "#22305A") + num(30, -76, "®", 14, "#22305A") + k_doc(110, -20, .6) + k_stamp_mark(120, 10, .4, RED)
+
+
+@sc("feasibility")
+def _(): return k_officebg() + S(rd(-160, -110, 160, 110, 3), "#E8F0FF") + S("M-140 -30L-120 -80H-40L-20 -30Z", "#9CC8F0") + "".join(ln(f"M{x} -30V-80", 1, "#3C64C8") for x in (-110, -80, -50)) + magnifier_(-40, -10, .6) + fig(90, GROUND, 1, "point", "#22305A", "open", flip=True) + k_check(130, -110, 10, G)
+
+
+@sc("reusable bag")
+def _(): return z5_wall("#F3E9DA") + S("M-80 -30H20L10 50H-70Z", "#7FB069") + ln("M-60 -30Q-30 -80 0 -30", 4, "#5A8040") + k_loaf(-40, -30, .4) + fig(110, GROUND, 1, "hold", O, "smile", flip=True)
+
+
+@sc("science fair")
+def _(): return z5_wall("#EAF2FB") + "".join(S(rd(x, -20, 90, 60, 3), "#FFFFFF") + S(rd(x, -40, 90, 20, 3), c) for x, c in [(-160, BLUE), (60, G)]) + microscope_(-115, 10, .4) + z5_atom(105, 0, 14, BLUE) + fig(-10, GROUND, .8, "up", O, "smile", kid=True) + trophy_(-10, -100, .4)
+
+
+@sc("toll-free number")
+def _(): return z5_wall("#EAF2FB") + k_phone_desk(-60, 10, 1) + S(rd(10, -60, 140, 40, 6), "#FFFFFF") + num(80, -35, "0120", 16, G) + k_tag(80, 10, .5, "$0", G)
+
+
+@sc("charging cable")
+def _(): return z5_wall("#F4EBDD") + k_bigphone(-60, -10, .8) + ln("M-60 60Q0 80 40 40T120 20", 4, "#FFFFFF") + ln("M-60 60Q0 80 40 40T120 20", 2, "#9AA1B0") + plug_(130, 20, .5) + k_battery(-60, -100, .4, 0, G)
+
+
+@sc("laptop stand")
+def _(): return k_officebg() + k_desk(0, 50, 260) + S("M-50 20L-30 -10H30L50 20Z", "#9AA1B0") + laptop(0, -20, .8) + fig(120, 20, 1, "sit", O, "smile", flip=True)
+
+
+@sc("accuracy")
+def _(): return z5_wall("#EAF2FB") + "".join(S(cd(-60, -30, r), c) for r, c in [(60, RED), (45, "#FFFFFF"), (30, RED), (15, "#FFFFFF")]) + S(cd(-60, -30, 6), Y) + ln("M-60 -30L40 -80", 3, "#5A6178") + k_check(100, -40, 16, G)
+
+
+@sc("dress rehearsal")
+def _(): return z5_wall("#1A2234") + S(rd(-174, 30, 348, 40), "#8B5A3C") + "".join(fig(x, 30, .8, "up", c, "open") for x, c in [(-60, P), (20, Y)]) + crown_(20, -60, .3) + S(rd(80, 40, 90, 40, 2), "#5A6178") + fig(120, GROUND + 10, .5, "point", "#22305A", "smile") + k_film(150, -80, .4)
+
+
+@sc("specialist")
+def _(): return z5_wall("#EAF6F3") + heart(-80, -60, 1.2, RED) + fig(20, GROUND, 1.1, "point", "#FFFFFF", "smile") + S(cd(20, 0, 8), "none") + ln("M10 -30Q20 0 30 -30", 3, "#22305A") + fig(120, GROUND, .9, "sit", O, "smile", flip=True)
+
+
+@sc("standing room")
+def _(): return z5_wall("#1A2234") + S(rd(-174, -90, 348, 30), "#8B5A3C") + fig(0, -90, .45, "up", RED, "open") + "".join(S(rd(x, -10, 34, 30, 4), "#B03A3A") for x in range(-160, 170, 40)) + "".join(fig(x, GROUND, .7, "stand", c, "smile") for x, c in [(-130, BLUE), (-70, Y), (-10, G), (50, P), (110, O)])
+
+
+@sc("cornerstone")
+def _(): return k_sky("#CDEBFA", "#C9A27A", 50) + S(rd(-40, 0, 80, 50, 2), "#B8A88A") + num(0, 30, "2026", 14, "#5A6178") + k_crane(110, 40, .6) + fig(-110, GROUND, 1, "point", "#22305A", "smile") + S(rd(-60, 46, 120, 10), "#9AA1B0")
+
+
+@sc("designated")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + S(rd(-160, -10, 120, 70, 4), "none") + ln("M-160 -10h120v70h-120z", 3, Y) + S(rd(-120, -60, 40, 40, 6), "#FFFFFF") + num(-100, -36, "P", 20, BLUE) + car_(-100, 40, .5, RED) + fig(100, GROUND, 1, "point", O, "smile", flip=True)
+
+
+@sc("civic")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + building(-80, 40, 160, 110, "#F4F1EA", "") + k_flagpole(40, -40, BLUE, 60) + S(rd(60, -20, 60, 60, 3), "#FFFFFF") + S(rd(80, -26, 20, 6), "#22305A") + fig(140, GROUND, .8, "hold", O, "smile", flip=True) + k_doc(100, -50, .3)
+
+
+@sc("letter tray")
+def _(): return k_officebg() + k_desk(0, 50, 260) + "".join(S(rd(-70, y, 100, 12, 2), "#9AA1B0") + S(rd(-60, y - 6, 80, 6), "#FFFFFF") for y in (0, -24)) + k_fpen(60, 10, .5) + fig(130, GROUND, .9, "hold", "#22305A", "smile", flip=True)
+
+
+@sc("closing ceremony")
+def _(): return k_sky("#1A2234", "#5FA868", 40) + stadium_(0, 30, 1) + "".join(k_spark_burst(x, y, 18, c) for x, y, c in [(-100, -100, Y), (0, -110, RED), (100, -95, P)]) + flag_(0, -50, .3, BLUE)
+
+
+@sc("track record")
+def _(): return k_officebg() + "".join(trophy_(x, -60, .4) for x in (-130, -90, -50)) + S(rd(-160, -30, 140, 8), "#8B5A3C") + k_bars(10, 40, [30, 50, 70, 90], [G] * 4, 26, 8) + k_check(130, -100, 12, G)
+
+
+@sc("farmhouse")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + S("M-90 -20L-20 -80L50 -20Z", "#8B5A3C") + S(rd(-80, -20, 120, 70), "#F4E1C8") + door_(-20, 50, .5) + barn_(120, 40, .5) + sheep_(60, 50, .4)
+
+
+@sc("craftsmanship")
+def _(): return z5_wall("#F6F1E6") + table2_(-40, GROUND, 200, 30) + S(rd(-140, -10, 200, 20, 4), "#C68B59") + fig(110, GROUND, 1, "hold", "#8B5A3C", "smile", flip=True) + hammer_(80, -20, .5) + sparkle(-40, -40, 10)
+
+
+@sc("simulation")
+def _(): return z5_wall("#1A2234") + S(rd(-160, -110, 320, 110, 6), "#5EB4E8") + plane(0, -60, .8) + k_mountain(80, -10, 120, 40, "#7FB069") + fig(0, GROUND, 1, "hold", BLUE, "open") + S(rd(-40, 20, 80, 20, 4), "#5A6178")
+
+
+@sc("redemption")
+def _(): return z5_wall("#F3E9DA") + k_ticket_card(-90, -30, 1.1) + num(-90, -30, "%", 16, RED) + k_arrow(-30, -30, 20, -30, O, 4) + cup(80, -20, .8) + k_check(130, -90, 12, G)
+
+
+@sc("purchase")
+def _(): return z5_wall("#F3E9DA") + shopbag_(-60, 30, 1) + S(rd(20, -80, 60, 90, 2), "#FFFFFF") + "".join(S(rd(30, -70 + i * 14, 40, 5, 2), "#C9CED8") for i in range(4)) + num(50, 0, "$", 14, G) + fig(140, GROUND, .9, "hold", P, "smile", flip=True)
+
+
+@sc("consumer goods")
+def _(): return z5_wall("#F6F1E6") + "".join(S(rd(-170, y, 340, 6), "#8B5A3C") for y in (-50, 20)) + "".join(S(rd(x, -90, 28, 40, 4), c) for x, c in [(-150, BLUE), (-110, P), (-70, Y), (-30, G), (10, O), (50, BLUE), (90, RED), (130, P)]) + "".join(S(rd(x, -20, 30, 40, 4), c) for x, c in [(-150, Y), (-100, G), (-50, RED), (0, BLUE), (50, O), (100, G)])
+
+
+@sc("buffer")
+def _(): return k_officebg() + S(rd(-150, -80, 300, 60, 4), "#FFFFFF") + S(rd(-140, -70, 200, 40, 4), BLUE) + S(rd(60, -70, 80, 40, 4), "#BFE6FF") + k_flagpole(140, -20, RED, 60) + fig(0, GROUND, .9, "point", "#22305A", "smile")
+
+
+@sc("cookbook")
+def _(): return z5_wall("#F3E9DA") + k_book_open(-40, -20, 1.2) + cake(-70, -40, .3) + bowl(-10, -30, .5, RED) + pot_(110, 40, .6) + fig(150, GROUND, .8, "hold", "#FFFFFF", "smile", flip=True)
+
+
+@sc("paralegal")
+def _(): return k_officebg() + fig(-80, GROUND, 1, "hold", G, "smile") + "".join(k_doc(-30 + i * 6, -40 + i * 6, .5) for i in range(3)) + fig(90, GROUND, 1.1, "stand", "#22305A", "smile", flip=True) + gavel_(130, -100, .4)
+
+
+@sc("awareness")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + k_megaphone(-80, -40, 1) + "".join(k_bin(x, 40, 36) for x in (20, 70)) + k_spiral(45, -80, .5) + "".join(fig(x, GROUND, .6, "point", c, "open") for x, c in [(130, O), (160, P)])
+
+
+@sc("livestock")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + cow(-80, 30, .8) + sheep_(30, 40, .7) + chicken_(90, 50, .4) + fig(150, GROUND, .8, "hold", G, "smile", flip=True) + bucket_(120, 50, .4)
+
+
+@sc("press kit")
+def _(): return z5_wall("#EAF2FB") + S(rd(-110, -60, 120, 90, 4), "#3C64C8") + k_doc(-70, -30, .5) + k_badge(-20, -20, .25, Y) + camera(80, -30, .6) + fig(140, GROUND, .8, "hold", O, "smile", flip=True)
+
+
+@sc("fishery")
+def _(): return k_sky("#CDEBFA", "#5EB4E8", 30) + boat(-40, 20, 1.1) + "".join(fish(x, 60, .5, "#9CC8F0") for x in (40, 90, 140)) + ln("M-20 -30L60 50", 2, "#5A6178") + seagull_(100, -90, .4)
+
+
+@sc("staff room")
+def _(): return z5_wall("#EAF2FB") + board2_(-60, -60, 160, 80, "#2F5D4A") + table2_(0, GROUND, 260, 30) + "".join(fig(x, 20, .7, "hold", c, "smile") for x, c in [(-90, "#9AA1B0"), (-20, BLUE), (50, P)]) + "".join(cup(x, 30, .3) for x in (-60, 10)) + k_book_open(100, 30, .4)
+
+
+@sc("fire door")
+def _(): return z5_wall("#E8EEF5") + S(rd(-70, -110, 140, 180, 4), RED) + S(rd(-60, -100, 120, 160, 4), "#C03030") + ln("M-50 -10H50", 6, "#C9CED8") + S(rd(-30, -80, 60, 30, 3), "#FFFFFF") + S("M0 -76q-10 12 0 22q10 -10 0 -22Z", O) + S(rd(100, -110, 40, 30, 3), G) + k_icon_person(120, -95, .3, "#FFFFFF")
+
+
+@sc("circuit breaker")
+def _(): return z5_wall("#F4EBDD") + S(rd(-110, -100, 120, 150, 4), "#C9CED8") + "".join(S(rd(-95 + c * 28, -85 + r * 40, 20, 30, 3), "#FFFFFF") + S(rd(-91 + c * 28, -80 + r * 40 + (12 if (r, c) == (1, 2) else 0), 12, 12, 2), (RED if (r, c) == (1, 2) else "#5A6178")) for r in range(3) for c in range(4)) + lightning_(80, -80, .5) + lamp_(110, 40, .6) + fig(150, GROUND, .8, "point", O, "sad", flip=True)
+
+
+@sc("translation")
+def _(): return z5_wall("#F6F1E6") + k_doc(-90, -30, 1) + num(-90, -40, "A", 18, BLUE) + k_arrow(-40, -30, 20, -30, O, 4) + k_doc(80, -30, 1) + num(80, -40, "あ", 18, RED)
+
+
+@sc("supply list")
+def _(): return z5_wall("#EAF2FB") + S(rd(-140, -110, 100, 150, 3), "#FFFFFF") + "".join(k_check(-125, -90 + i * 28, 6, G) + S(rd(-110, -94 + i * 28, 60, 6, 2), "#9AA1B0") for i in range(5)) + pencil_(20, -40, .6) + k_book_open(90, -20, .5)
+
+
+@sc("bargain bin")
+def _(): return z5_wall("#F6F1E6") + S("M-100 0H60L50 60H-90Z", "#3C64C8") + "".join(S(rd(x, y, 30, 22, 3), c) for x, y, c in [(-80, -14, RED), (-50, -20, Y), (-20, -12, G), (10, -18, P)]) + k_tag(-20, -70, .7, "$1", RED) + fig(130, GROUND, 1, "hold", O, "smile", flip=True)
+
+
+@sc("sawmill")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + building(-80, 40, 140, 90, "#C68B59", "") + "".join(log_(x, 40, .5) for x in (40, 70)) + "".join(S(rd(110, y, 60, 8, 1), "#E8C590") for y in (20, 30, 40)) + S(cd(-80, -10, 30), "#C9CED8") + "".join(ln(f"M-80 -10l{dx} {dy}", 2, "#5A6178") for dx, dy in [(28, 0), (-28, 0), (0, 28), (0, -28)])
+
+
+@sc("bike shop")
+def _(): return z5_wall("#F6F1E6") + "".join(bike(x, 40, .6, c) for x, c in [(-120, RED), (-30, BLUE)]) + wrench_(60, -60, .5) + fig(120, GROUND, 1, "hold", "#3A4A6A", "smile", flip=True) + S(cd(80, 30, 24), "none") + ln("M56 30a24 24 0 1 0 48 0a24 24 0 1 0 -48 0", 4, "#22305A")
+
+
+@sc("quarry")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 70) + S("M-174 -40L-120 -40L-100 0L-40 0L-20 40L60 40L80 0L130 0L150 -40H174V70H-174Z", "#B8A88A") + dumptruck_(0, 40, .5) + "".join(S(rd(x, 25, 14, 12, 2), "#9AA1B0") for x in (-100, -80, 100)) + k_crane(130, 0, .4)
+
+
+@sc("national holiday")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + building(-80, 40, 120, 100, "#F4F1EA", "") + S(rd(-110, -20, 60, 30, 3), "#22305A") + k_cross(-80, -5, 10, RED, 3) + cal12_(80, 0, .7) + S(rd(58, -50, 20, 14, 2), RED) + k_flagpole(140, -30, RED, 50)
+
+
+@sc("hourly rate")
+def _(): return z5_wall("#F4EBDD") + wall_clock(-80, -50, 1, 0, 0) + k_arrow(-20, -50, 30, -50, O, 4) + k_banknote(90, -50, .8) + num(90, -10, "$50", 14, G) + fig(140, GROUND, .8, "hold", "#3A4A6A", "smile", flip=True) + wrench_(110, 20, .4)
+
+
+@sc("oil rig")
+def _(): return k_sky("#CDEBFA", "#3C78B4", 30) + "".join(ln(f"M{x} 30V-20", 6, "#5A6178") for x in (-60, 60)) + S(rd(-80, -40, 160, 24), "#9AA1B0") + S("M-20 -40L0 -120L20 -40Z", "none") + ln("M-20 -40L0 -120L20 -40M-14 -60H14M-8 -90H8", 3, RED) + wave_(-130, 50, .6) + wave_(130, 50, .6)
+
+
+@sc("encore")
+def _(): return z5_wall("#1A2234") + S(rd(-174, -20, 348, 30), "#8B5A3C") + fig(-40, -20, .6, "up", RED, "open") + guitar_(10, -50, .4) + "".join(fig(x, GROUND, .6, "up", c, "open") for x, c in [(-130, BLUE), (-60, Y), (10, G), (80, P), (140, O)]) + "".join(heart(x, y, .3, RED) for x, y in [(-100, -110), (60, -100)])
+
+
+@sc("enthusiasm")
+def _(): return k_officebg() + fig(-40, GROUND, 1.1, "up", P, "open") + "".join(sparkle(x, y, 8) for x, y in [(-90, -100), (10, -110), (-60, -130)]) + S(rd(50, -90, 110, 70, 3), "#FFFFFF") + k_graph(105, -55, .5)
+
+
+@sc("pipeline")
+def _(): return k_sky("#CDEBFA", "#E8D8C0", 30) + ln("M-174 20H-40Q-20 20 -20 0V-20H174", 16, "#9AA1B0") + ln("M-174 20H-40Q-20 20 -20 0V-20H174", 10, "#C9CED8") + "".join(S(rd(x, -28, 6, 16), "#5A6178") for x in (40, 100)) + k_dial(-100, -10, 12, 30) + k_arrow(120, -50, 160, -50, O, 3)
+
+
+@sc("handyman")
+def _(): return z5_wall("#F4EBDD") + S(rd(-140, -60, 100, 10), "#8B5A3C") + S("M-140 -50L-120 -30H-110L-130 -50Z", "#8B5A3C") + fig(20, GROUND, 1, "hold", "#3A4A6A", "smile") + toolbox_(100, 40, .6) + hammer_(50, -30, .5) + wrench_(120, -20, .4)
+
+
+@sc("bricklayer")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + "".join(S(rd(-160 + c * 30 + (15 if r % 2 else 0), 40 - r * 16, 28, 14, 1), "#B5513A") for r in range(5) for c in range(5 - r // 2)) + fig(100, GROUND, 1, "hold", O, "smile", flip=True) + S("M60 -20l20 -6l4 10l-20 6Z", "#9AA1B0")
+
+
+@sc("product manager")
+def _(): return z5_wall("#1A2234") + S(rd(-174, 30, 348, 40), "#5A6178") + k_bigphone(-50, -40, 1.2) + "".join(sparkle(x, y, 8) for x, y in [(-100, -100), (0, -110)]) + fig(90, 30, 1, "point", "#22305A", "smile", flip=True) + k_mic(60, -10, .4)
+
+
+@sc("intention")
+def _(): return z5_wall("#F4EBDD") + building(-80, 40, 100, 90, "#F4E1C8", "") + fig(60, GROUND, 1, "stand", O, "smile") + k_truckbox(140, 40, .4, BLUE) + k_cross(140, -10, 24, RED, 5) + heart(-80, -100, .4, RED)
+
+
+@sc("top floor")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 70) + building(0, 70, 120, 230, "#9AA1B0", "") + S(rd(-60, -160, 120, 50), "#F2C78A") + "".join(fig(x, -110, .3, "stand", c, "smile") for x, c in [(-30, O), (10, P)]) + k_arrow(110, 20, 110, -110, RED, 4)
+
+
+@sc("apartment complex")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + "".join(building(x, 40, 80, h, "#F4E1C8", "") for x, h in [(-120, 160), (-20, 140), (80, 170)]) + S(rd(10, 50, 140, 20, 6), "#5EB4E8") + k_ftree(150, .3)
+
+
+@sc("depreciation")
+def _(): return z5_wall("#EAF2FB") + car_(-80, 40, .9, RED) + k_tag(-80, -60, .6, "$$$", G) + k_arrow(-20, -40, 40, 10, RED, 4) + car_(100, 40, .7, "#9A5050") + k_tag(100, -40, .5, "$", RED)
+
+
+@sc("car insurance")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + car_(-30, 40, 1.1, BLUE) + shield_(-30, -80, .7, G) + k_check(-30, -80, 12, "#FFFFFF") + k_doc(110, -30, .7) + k_fpen(130, 0, .4)
+
+
+@sc("supply room")
+def _(): return z5_wall("#E8EEF5") + "".join(S(rd(-170, y, 220, 6), "#8B5A3C") for y in (-60, -10, 40)) + "".join(k_cardbox(x, -60, 40, 30, "#C68B59") for x in (-140, -90)) + "".join(S(rd(x, -40, 30, 30, 2), "#FFFFFF") for x in (-50, -10)) + "".join(S(rd(x, 10, 24, 30, 2), c) for x, c in [(-150, BLUE), (-120, Y), (-90, RED)]) + fig(120, GROUND, 1, "hold", O, "smile", flip=True)
+
+
+@sc("sculptor")
+def _(): return z5_wall("#F6F1E6") + S(rd(-110, 10, 100, 60, 2), "#C9CED8") + horse(-60, -20, .8, "#DDDDDD") + fig(80, GROUND, 1, "hold", "#8B5A3C", "smile", flip=True) + hammer_(40, -30, .5)
+
+
+@sc("manhole")
+def _(): return k_road(10) + S(ed(-20, 40, 50, 14), "#5A6178") + S(ed(60, 30, 50, 14), "#22305A") + k_cones_lane(130, 30) + fig(-110, GROUND, 1, "point", O, "open") + ladder_(60, 40, 40, .4)
+
+
+@sc("dairy farm")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + barn_(-100, 40, .7) + cow(30, 30, .8) + cow(120, 40, .6) + carton(-20, -60, .5)
+
+
+@sc("lavish")
+def _(): return z5_wall("#5A1A2A") + chandelier_(0, -110, .7) + table2_(0, GROUND, 300, 30) + cake(-90, 0, .5) + plate(0, 20, 1.2) + fish(0, 10, .6, "#E8A070") + "".join(glass_(x, 0, .4, "#B03A5B") for x in (70, 110)) + k_cork_bottle(140, -40, .4)
+
+
+@sc("train station")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + building(-40, 40, 240, 110, "#C9A27A", "") + wall_clock(-40, -60, .6, 0, 60) + S(rd(-80, 0, 80, 40, 20), "#8B5A3C") + fig(130, GROUND, .8, "walk", O, "smile") + suitcase_(150, 50, .3)
+
+
+@sc("paperweight")
+def _(): return k_officebg() + k_desk(0, 50, 260) + "".join(S(rd(-80 + i * 3, -10 - i * 3, 100, 6, 1), "#FFFFFF") for i in range(4)) + S("M-50 -22A20 20 0 0 1 -10 -22Z", "#5EB4E8") + S(cd(-30, -24, 16), "#9CC8F0") + window_(110, -60, 60, 60) + ln("M90 -60l-20 5M90 -50l-20 5", 2, "#9AA1B0")
+
+
+@sc("refund request")
+def _(): return z5_wall("#F3E9DA") + k_doc(-90, -30, 1) + k_arrow(-40, -30, 10, -30, O, 3) + z5_coins(50, -20, 3, 8) + k_arrow(80, -10, 120, -10, G, 3) + fig(150, GROUND, .8, "hold", O, "smile", flip=True) + k_check(-90, -60, 10, G)
+
+
+@sc("scrutiny")
+def _(): return z5_wall("#EAF2FB") + k_doc(-20, -30, 1.1) + magnifier_(30, -10, 1) + "".join(fig(x, GROUND, .6, "point", c, "open") for x, c in [(-140, O), (-100, BLUE), (120, P), (160, G)])
+
+
+@sc("collector")
+def _(): return z5_wall("#F6F1E6") + S(rd(-150, -100, 160, 120, 4), "#5A1A2A") + "".join(S(cd(-130 + c * 30, -80 + r * 30, 10), Y) for r in range(4) for c in range(5)) + magnifier_(60, -20, .7) + fig(130, GROUND, 1, "hold", "#9AA1B0", "smile", hair="#DDDDDD", flip=True)
+
+
+@sc("standing desk")
+def _(): return k_officebg() + fig(0, GROUND, 1.1, "hold", BLUE, "smile") + S(rd(-60, -20, 120, 10), "#C68B59") + ln("M-50 -10V70M50 -10V70", 5, "#5A6178") + laptop(0, -30, .6)
+
+
+@sc("studio apartment")
+def _(): return z5_wall("#F4EBDD") + k_bed(-90, 40, .6, "#FFFFFF") + table2_(20, GROUND, 80, 30) + fridge_(120, 40, .5) + window_(10, -70, 60, 50)
+
+
+@sc("garbage disposal")
+def _(): return z5_wall("#E8EEF5") + S(rd(-140, -10, 280, 20), "#C9CED8") + S(ed(0, -10, 40, 8), "#5A6178") + S(rd(-20, 10, 40, 50, 4), "#9AA1B0") + "".join(S(cd(x, -20, 5), c) for x, c in [(-10, O), (5, G), (15, RED)]) + bone_(80, -30, .4) + k_cross(80, -30, 20, RED, 4)
+
+
+@sc("reference number")
+def _(): return z5_wall("#EAF2FB") + k_phone_desk(-90, 10, .8) + S(rd(-20, -70, 170, 50, 6), "#FFFFFF") + k_tag(65, -42, 1, "0421", BLUE)
+
+
+@sc("pressure washer")
+def _(): return k_sky("#CDEBFA", "#C9CED8", 50) + fig(-60, GROUND, 1, "hold", "#3A4A6A", "open") + S(rd(-140, 20, 50, 40, 4), Y) + ln("M-40 -10L40 40", 4, "#5A6178") + "".join(ln(f"M40 40l{dx} 20", 2, "#9CC8F0") for dx in (10, 20, 30)) + S(rd(40, 56, 130, 14), "#7A8299") + S(rd(100, 56, 70, 14), "#C9CED8")
+
+
+@sc("training course")
+def _(): return z5_wall("#EAF2FB") + board2_(-20, -60, 200, 90, "#2F5D4A") + S(rd(-40, -90, 40, 40, 4), "#FFFFFF") + S(rd(-30, -76, 20, 12), RED) + S(rd(-26, -80, 12, 20), RED) + "".join(fig(x, GROUND, .7, "hold", c, "smile") for x, c in [(-140, O), (-80, P), (60, G)]) + fig(140, GROUND, .9, "point", "#22305A", "smile", flip=True)
+
+
+@sc("hedge trimmer")
+def _(): return k_sky("#CDEBFA", "#9BD08A", 40) + hedge_(-60, 40, 200, 70) + fig(110, GROUND, 1, "hold", G, "open", flip=True) + S(rd(10, -20, 70, 12, 3), Y) + ln("M10 -14H-40", 6, "#9AA1B0") + "".join(z5_leaf(x, -30, .3) for x in (-30, -10))
+
 
 # ---------- シンプルな絵柄(ことばラボ) ----------
 SIMPLE = True

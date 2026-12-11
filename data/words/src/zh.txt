@@ -6798,3 +6798,103 @@ part-time job|兼职|jiānzhí|他在一家面包店做兼职。|兼职
 fund manager|基金经理|jījīn jīnglǐ|基金经理为客户投资。|基金经理
 successfully|成功地|chénggōng de|火箭成功地发射了。|成功地
 inevitable|不可避免的|bù kě bìmiǎn de|施工期间一些延误是不可避免的。|不可避免
+paternity leave|陪产假|péichǎnjià|女儿出生后，他休了陪产假。|陪产假
+porch light|门廊灯|ménláng dēng|为客人把门廊灯开着吧。|门廊灯
+cordially|诚挚地|chéngzhì de|诚挚地邀请您参加我们的开业派对。|诚挚地
+economist|经济学家|jīngjìxuéjiā|那位经济学家预计明年物价会上涨。|经济学家
+wellness program|健康促进计划|jiànkāng cùjìn jìhuà|我们公司有一个提供免费瑜伽课的健康促进计划。|健康促进计划
+wholesale price|批发价|pīfājià|商店以批发价进货。|批发价
+application fee|申请费|shēnqǐngfèi|申请费是三十美元。|申请费
+grace period|宽限期|kuānxiànqī|付账单有十天的宽限期。|宽限期
+fraction|零头|língtóu|新手机的价格只是以前的零头。|零头
+aspiring|立志成为|lìzhì chéngwéi|她立志成为一名演员。|立志成为
+admirable|令人钦佩的|lìng rén qīnpèi de|他的诚实令人钦佩。|令人钦佩
+tax advisor|税务顾问|shuìwù gùwèn|我请税务顾问帮我报税。|税务顾问
+growth rate|增长率|zēngzhǎnglǜ|那个国家的增长率是百分之三。|增长率
+benefits package|福利待遇|fúlì dàiyù|那份工作有很好的福利待遇。|福利待遇
+subscription fee|订阅费|dìngyuèfèi|那本杂志的订阅费是每月十美元。|订阅费
+jumper cables|搭电线|dādiànxiàn|我们用搭电线把车发动了。|搭电线
+nationwide|全国性的|quánguóxìng de|那家公司发起了一场全国性的宣传活动。|全国性
+footnote|脚注|jiǎozhù|出处写在脚注里。|脚注
+keyboard shortcut|快捷键|kuàijiéjiàn|用这个快捷键保存文件。|快捷键
+beforehand|事先|shìxiān|如果您会迟到，请事先打电话。|事先
+business school|商学院|shāngxuéyuàn|她在商学院学了市场营销。|商学院
+free shipping|包邮|bāoyóu|这家网店所有订单都包邮。|包邮
+coincidence|巧合|qiǎohé|在这里遇见你，真是巧合！|巧合
+flowchart|流程图|liúchéngtú|流程图显示了工序的每一步。|流程图
+musician|音乐家|yīnyuèjiā|一位音乐家在街上拉小提琴。|音乐家
+endurance|耐力|nàilì|跑马拉松需要很强的耐力。|耐力
+training manual|培训手册|péixùn shǒucè|每位新员工都会拿到一本培训手册。|培训手册
+org chart|组织结构图|zǔzhī jiégòutú|组织结构图显示了谁向谁汇报。|组织结构图
+dental plan|牙科保险|yákē bǎoxiǎn|我们的牙科保险每年报销两次检查。|牙科保险
+auction|拍卖会|pāimàihuì|那幅画在拍卖会上卖掉了。|拍卖会
+trademark|商标|shāngbiāo|那家公司把标志注册为商标。|商标
+feasibility|可行性|kěxíngxìng|我们正在研究这个项目的可行性。|可行性
+reusable bag|环保袋|huánbǎodài|我去超市总是带环保袋。|环保袋
+science fair|科学展览会|kēxué zhǎnlǎnhuì|我儿子在科学展览会上获了奖。|科学展览会
+toll-free number|免费电话|miǎnfèi diànhuà|如需帮助，请拨打我们的免费电话。|免费电话
+charging cable|数据线|shùjùxiàn|能借我用一下你的数据线吗？|数据线
+laptop stand|笔记本电脑支架|bǐjìběn diànnǎo zhījià|为了不让脖子疼，我买了一个笔记本电脑支架。|笔记本电脑支架
+accuracy|准确性|zhǔnquèxìng|请核对这些数字的准确性。|准确性
+dress rehearsal|彩排|cǎipái|演员们在彩排时穿上了戏服。|彩排
+specialist|专科医生|zhuānkē yīshēng|我的医生把我转给了一位心脏专科医生。|专科医生
+standing room|站票|zhànpiào|那场音乐会只剩站票了。|站票
+cornerstone|奠基石|diànjīshí|市长为新图书馆放下了奠基石。|奠基石
+designated|指定的|zhǐdìng de|请只在指定的区域吸烟。|指定
+civic|公民的|gōngmín de|投票是一项重要的公民义务。|公民
+letter tray|文件盘|wénjiànpán|要签字的文件请放在文件盘里。|文件盘
+closing ceremony|闭幕式|bìmùshì|闭幕式上烟花照亮了夜空。|闭幕式
+track record|业绩记录|yèjì jìlù|这家公司在安全方面有良好的业绩记录。|业绩记录
+farmhouse|农舍|nóngshè|我们住在乡下的一座老农舍里。|农舍
+craftsmanship|工艺|gōngyì|这张桌子展现了精湛的工艺。|工艺
+simulation|模拟|mónǐ|飞行员通过飞行模拟进行练习。|模拟
+redemption|兑现|duìxiàn|这张优惠券五月前都可以兑现。|兑现
+purchase|所购商品|suǒ gòu shāngpǐn|请保留所购商品的收据。|所购商品
+consumer goods|消费品|xiāofèipǐn|那家工厂生产肥皂等消费品。|消费品
+buffer|缓冲|huǎnchōng|我们多加了两天作为缓冲。|缓冲
+cookbook|菜谱|càipǔ|我在一本旧菜谱里找到了这个食谱。|菜谱
+paralegal|律师助理|lǜshī zhùlǐ|律师助理为律师准备了文件。|律师助理
+awareness|意识|yìshí|这次活动提高了人们的回收意识。|意识
+livestock|牲畜|shēngchù|农夫每天早上喂牲畜。|牲畜
+press kit|新闻资料袋|xīnwén zīliàodài|记者们在活动上领到了新闻资料袋。|新闻资料袋
+fishery|渔业|yúyè|那个镇的经济依靠渔业。|渔业
+staff room|教师办公室|jiàoshī bàngōngshì|老师们在教师办公室吃午饭。|教师办公室
+fire door|防火门|fánghuǒmén|请始终保持防火门关闭。|防火门
+circuit breaker|断路器|duànlùqì|断路器跳闸后灯灭了。|断路器
+translation|翻译工作|fānyì gōngzuò|那本手册的翻译工作花了一周时间。|翻译工作
+supply list|用品清单|yòngpǐn qīngdān|学校给我们寄来了新学年的用品清单。|用品清单
+bargain bin|特价筐|tèjià kuāng|这张DVD是我在特价筐里花一美元找到的。|特价筐
+sawmill|锯木厂|jùmùchǎng|原木在锯木厂被锯成木板。|锯木厂
+bike shop|自行车店|zìxíngchē diàn|为了修轮胎，我把自行车送到了自行车店。|自行车店
+quarry|采石场|cǎishíchǎng|那座建筑的石头来自当地的采石场。|采石场
+national holiday|法定节假日|fǎdìng jiéjiàrì|银行在法定节假日休息。|法定节假日
+hourly rate|每小时费用|měi xiǎoshí fèiyòng|那位水管工每小时费用是五十美元。|每小时费用
+oil rig|石油钻井平台|shíyóu zuànjǐng píngtái|他在海上的石油钻井平台工作。|石油钻井平台
+encore|返场|fǎnchǎng|乐队返场演奏了两首歌。|返场
+enthusiasm|热忱|rèchén|她满怀热忱地谈论自己的工作。|热忱
+pipeline|输气管道|shūqì guǎndào|这条输气管道把天然气输送到全国。|输气管道
+handyman|杂活工|záhuógōng|我们请了个杂活工来修坏掉的架子。|杂活工
+bricklayer|砌砖工|qìzhuāngōng|砌砖工在花园周围砌了一道墙。|砌砖工
+product manager|产品经理|chǎnpǐn jīnglǐ|产品经理发布了新手机。|产品经理
+intention|打算|dǎsuàn|我完全没有搬家的打算。|打算
+top floor|顶层|dǐngcéng|那家餐厅在大楼的顶层。|顶层
+apartment complex|公寓小区|gōngyù xiǎoqū|新的公寓小区有游泳池和健身房。|公寓小区
+depreciation|折旧|zhéjiù|新车会因折旧而贬值。|折旧
+car insurance|车险|chēxiǎn|我上周续了车险。|车险
+supply room|物资室|wùzīshì|去物资室再拿些纸来。|物资室
+sculptor|雕塑家|diāosùjiā|那位雕塑家做了一尊马的雕像。|雕塑家
+manhole|检修井|jiǎnxiūjǐng|工人们打开了路上的检修井。|检修井
+dairy farm|奶牛场|nǎiniúchǎng|这牛奶来自附近的奶牛场。|奶牛场
+lavish|奢华的|shēhuá de|他们为客人举办了一场奢华的晚宴。|奢华
+train station|火车站|huǒchēzhàn|那家酒店在火车站附近。|火车站
+paperweight|镇纸|zhènzhǐ|用镇纸压住文件，免得被吹走。|镇纸
+refund request|退款申请|tuìkuǎn shēnqǐng|您的退款申请已获批准。|退款申请
+scrutiny|审视|shěnshì|这项新法律正受到公众的严格审视。|审视
+collector|收藏家|shōucángjiā|他是古钱币收藏家。|收藏家
+standing desk|站立式办公桌|zhànlìshì bàngōngzhuō|他站在站立式办公桌前工作。|站立式办公桌
+studio apartment|单间公寓|dānjiān gōngyù|她住在市中心的一间小单间公寓里。|单间公寓
+garbage disposal|厨余粉碎机|chúyú fěnsuìjī|别把骨头放进厨余粉碎机里。|厨余粉碎机
+reference number|参考编号|cānkǎo biānhào|请告诉我们您的参考编号。|参考编号
+pressure washer|高压清洗机|gāoyā qīngxǐjī|他用高压清洗机清洗了车道。|高压清洗机
+training course|培训课程|péixùn kèchéng|我报名参加了急救培训课程。|培训课程
+hedge trimmer|绿篱机|lǜlíjī|邻居用绿篱机修剪树篱。|绿篱机
