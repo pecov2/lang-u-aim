@@ -4198,3 +4198,103 @@ customs|la dogana|/doˈɡana/|Abbiamo passato la dogana all'aeroporto.|dogana
 ice tray|la vaschetta del ghiaccio|/vasˈketta del ˈɡjattʃo/|Riempi d'acqua la vaschetta del ghiaccio.|vaschetta del ghiaccio
 barrier|la barriera|/barˈrjɛra/|Una barriera blocca la strada.|barriera
 chemistry|la chimica|/ˈkimika/|Abbiamo fatto un esperimento nell'ora di chimica.|chimica
+context|il contesto|/konˈtɛsto/|Indovina la parola dal contesto.|contesto
+decade|il decennio|/deˈtʃɛnnjo/|Viviamo qui da un decennio.|decennio
+disaster|il disastro|/diˈzastro/|L'alluvione è stata un terribile disastro.|disastro
+dish towel|lo strofinaccio|/strofiˈnattʃo/|Asciuga i piatti con lo strofinaccio.|strofinaccio
+coffee maker|la macchina del caffè|/ˈmakkina del kafˈfɛ/|La macchina del caffè suona quando è pronta.|macchina del caffè
+wind chime|lo scacciapensieri a vento|/skattʃapenˈsjɛri a ˈvɛnto/|Lo scacciapensieri a vento suona nella brezza.|scacciapensieri a vento
+graduate|diplomarsi|/diploˈmarsi/|Mia sorella si diploma a marzo.|diploma
+horizon|l'orizzonte|/oridˈdzonte/|Il sole è tramontato sotto l'orizzonte.|orizzonte
+snow boots|i doposci|/dopoʃˈʃi/|Metti i doposci per giocare fuori.|doposci
+justice|la giustizia|/dʒusˈtittsja/|L'eroe combatte per la giustizia.|giustizia
+lifetime|la vita intera|/ˈvita inˈtɛra/|È stato il viaggio di una vita intera.|vita intera
+down jacket|il piumino|/pjuˈmino/|Il mio piumino è leggero e caldo.|piumino
+rocking horse|il cavallo a dondolo|/kaˈvallo a ˈdondolo/|Il bambino va sul cavallo a dondolo.|cavallo a dondolo
+organ|l'organo|/ˈɔrɡano/|Suona l'organo in chiesa.|organo
+passion|la passione|/pasˈsjone/|Ha una passione per la musica.|passione
+trash bag|il sacco della spazzatura|/ˈsakko ˈdella spattsaˈtura/|Chiudi il sacco della spazzatura e portalo fuori.|sacco della spazzatura
+production|la produzione|/produtˈtsjone/|La produzione di auto è aumentata quest'anno.|produzione
+quote|la citazione|/tʃitatˈtsjone/|Ho scritto una citazione famosa sul quaderno.|citazione
+resource|la risorsa|/riˈsorsa/|L'acqua è una risorsa preziosa.|risorsa
+scholar|lo studioso|/stuˈdjozo/|Il vecchio studioso ha letto molti libri.|studioso
+shame|il peccato|/pekˈkato/|È un peccato che abbia piovuto.|peccato
+toy box|la cesta dei giocattoli|/ˈtʃesta dei dʒokatˈtɔli/|Rimetti i giochi nella cesta dei giocattoli.|cesta dei giocattoli
+tank|la vasca|/ˈvaska/|I pesci nuotano in una grande vasca.|vasca
+trail|il sentiero|/senˈtjɛro/|Abbiamo camminato su un sentiero nel bosco.|sentiero
+wealth|la ricchezza|/rikˈkettsa/|Il re aveva una grande ricchezza.|ricchezza
+inspector|l'ispettore|/ispetˈtore/|L'ispettore ha controllato il ponte.|ispettore
+rubber stamp|il timbro|/ˈtimbro/|La maestra ha usato un timbro a stella.|timbro
+bait|l'esca|/ˈeska/|Metti l'esca sull'amo.|esca
+charcoal|la carbonella|/karboˈnɛlla/|Abbiamo grigliato il pesce sulla carbonella.|carbonella
+dashboard|il cruscotto|/krusˈkɔtto/|Si è accesa una spia sul cruscotto.|cruscotto
+hinge|il cardine|/ˈkardine/|Il cardine della porta cigola.|cardine
+pendant|il ciondolo|/ˈtʃondolo/|Indossa un ciondolo d'argento.|ciondolo
+compost bin|la compostiera|/kompoˈstjɛra/|Metti le bucce nella compostiera.|compostiera
+wreath|la ghirlanda|/ɡirˈlanda/|Una ghirlanda è appesa alla porta.|ghirlanda
+velvet|il velluto|/velˈluto/|La tenda è di velluto rosso.|velluto
+solar|fotovoltaico|/fotovolˈtaiko/|La casa usa energia fotovoltaica.|fotovoltaica
+ink pad|il tampone per timbri|/tamˈpone per ˈtimbri/|Prima premi il timbro sul tampone per timbri.|tampone per timbri
+ticket gate|il cancelletto|/kantʃelˈletto/|Passa la tessera al cancelletto.|cancelletto
+shower curtain|la tenda della doccia|/ˈtɛnda ˈdella ˈdottʃa/|Chiudi la tenda della doccia.|tenda della doccia
+baby tooth|il dente da latte|/ˈdɛnte da ˈlatte/|Oggi mi è caduto un dente da latte.|dente da latte
+compromise|scendere a compromessi|/ˈʃendere a kompromˈmessi/|Le due parti hanno accettato di scendere a compromessi.|scendere a compromessi
+safety vest|il giubbotto catarifrangente|/dʒubˈbɔtto katarifranˈdʒɛnte/|Gli operai indossano giubbotti catarifrangenti gialli.|giubbotti catarifrangenti
+hot water bottle|la borsa dell'acqua calda|/ˈborsa delˈlakkwa ˈkalda/|Dormo con la borsa dell'acqua calda.|borsa dell'acqua calda
+baggage claim|il ritiro bagagli|/riˈtiro baˈɡaʎʎi/|Abbiamo aspettato al ritiro bagagli.|ritiro bagagli
+tea cup|la tazza da tè|/ˈtattsa da tɛ/|Ha versato il tè in una tazza da tè.|tazza da tè
+tooth fairy|la fatina dei denti|/faˈtina dei ˈdɛnti/|La fatina dei denti ha lasciato una moneta.|fatina dei denti
+hair tie|l'elastico per capelli|/eˈlastiko per kaˈpelli/|Si è legata i capelli con un elastico per capelli.|elastico per capelli
+exaggerate|esagerare|/ezadʒeˈrare/|Esagera sempre le sue storie.|Esagera
+flatter|adulare|/aduˈlare/|Non adularmi!|adularmi
+bread knife|il coltello da pane|/kolˈtɛllo da ˈpaːne/|Taglia la pagnotta col coltello da pane.|coltello da pane
+infect|contagiare|/kontaˈdʒare/|Un raffreddore può contagiare tutta la classe.|contagiare
+paper boat|la barchetta di carta|/barˈketta di ˈkarta/|Abbiamo messo una barchetta di carta nello stagno.|barchetta di carta
+toy boat|la barchetta giocattolo|/barˈketta dʒokatˈtɔlo/|La barchetta giocattolo galleggia nella vasca.|barchetta giocattolo
+fishing net|la rete da pesca|/ˈreːte da ˈpeska/|I pescatori hanno tirato su la rete da pesca.|rete da pesca
+fishing line|la lenza|/ˈlɛntsa/|La lenza si è aggrovigliata.|lenza
+tackle box|la cassetta da pesca|/kasˈsetta da ˈpeska/|Il nonno ha aperto la cassetta da pesca.|cassetta da pesca
+reassure|rassicurare|/rassikuˈrare/|La maestra ha rassicurato lo studente nervoso.|rassicurato
+tissue box|la scatola dei fazzoletti|/ˈskatola dei fattsoˈletti/|La scatola dei fazzoletti è vuota.|scatola dei fazzoletti
+toilet paper|la carta igienica|/ˈkarta iˈdʒɛnika/|È finita la carta igienica.|carta igienica
+camping stove|il fornellino da campeggio|/fornelˈlino da kamˈpeddʒo/|Abbiamo cucinato i noodles sul fornellino da campeggio.|fornellino da campeggio
+bug bite|la puntura d'insetto|/punˈtura dinˈsɛtto/|Questa puntura d'insetto prude.|puntura d'insetto
+bath salt|i sali da bagno|/ˈsali da ˈbaɲɲo/|La mamma ha messo i sali da bagno nella vasca.|sali da bagno
+subscribe|abbonarsi|/abboˈnarsi/|Sono abbonato a una rivista di scienza.|abbonato
+first aid kit|la cassetta del pronto soccorso|/kasˈsetta del ˈpronto sokˈkorso/|Prendi la cassetta del pronto soccorso!|cassetta del pronto soccorso
+heating pad|il cuscinetto termico|/kuʃʃiˈnetto ˈtɛrmiko/|Metti il cuscinetto termico sulla schiena.|cuscinetto termico
+subway map|la mappa della metro|/ˈmappa ˈdella ˈmɛtro/|Controlla la mappa della metro prima di uscire.|mappa della metro
+artificial|artificiale|/artifiˈtʃale/|Questi fiori sono artificiali.|artificiali
+ceremonial|cerimoniale|/tʃerimoˈnjale/|Il re indossava un abito cerimoniale.|cerimoniale
+diving mask|la maschera da sub|/ˈmaskera da sub/|Mettiti la maschera da sub.|maschera da sub
+bike bell|il campanello della bici|/kampaˈnɛllo ˈdella ˈbitʃi/|Suona il campanello della bici.|campanello della bici
+training wheels|le rotelle|/roˈtɛlle/|La mia bici ha le rotelle.|rotelle
+economic|finanziario|/finanˈtsjarjo/|Il paese ha problemi finanziari.|finanziari
+sofa bed|il divano letto|/diˈvano ˈlɛtto/|L'ospite dorme sul divano letto.|divano letto
+sun hat|il cappello da sole|/kapˈpɛllo da ˈsole/|Metti un cappello da sole in spiaggia.|cappello da sole
+holy|sacro|/ˈsakro/|Questo è un luogo sacro.|sacro
+car horn|il clacson|/ˈklakson/|L'autista ha suonato il clacson.|clacson
+flat tire|la gomma a terra|/ˈɡomma a ˈtɛrra/|La mia bici ha la gomma a terra.|gomma a terra
+bean bag|il pouf a sacco|/puf a ˈsakko/|Sono sprofondato nel pouf a sacco.|pouf a sacco
+sewing machine|la macchina da cucire|/ˈmakkina da kuˈtʃire/|La nonna ha fatto un vestito con la macchina da cucire.|macchina da cucire
+monthly|mensile|/menˈsile/|Pago una quota mensile per la palestra.|mensile
+car key|la chiave della macchina|/ˈkjave ˈdella ˈmakkina/|Non trovo la chiave della macchina.|chiave della macchina
+pregnant|incinta|/inˈtʃinta/|Mia zia è incinta.|incinta
+license plate|la targa|/ˈtarɡa/|Annota la targa.|targa
+rewarding|gratificante|/ɡratifiˈkante/|Insegnare è un lavoro gratificante.|gratificante
+rear mirror|lo specchietto retrovisore|/spekˈkjetto retroviˈzore/|Guarda lo specchietto retrovisore prima di girare.|specchietto retrovisore
+car seat|il seggiolino auto|/seddʒoˈlino ˈauto/|Il bambino è nel seggiolino auto.|seggiolino auto
+steering wheel|il volante|/voˈlante/|Tieni il volante con due mani.|volante
+beach ball|il pallone da spiaggia|/palˈlone da ˈspjaddʒa/|Abbiamo lanciato il pallone da spiaggia in acqua.|pallone da spiaggia
+rain boots|gli stivali di gomma|/stiˈvali di ˈɡomma/|Mettiti gli stivali di gomma.|stivali di gomma
+sticker book|l'album di adesivi|/ˈalbum di adeˈzivi/|Ha attaccato una stella nell'album di adesivi.|album di adesivi
+sand bucket|il secchiello|/sekˈkjɛllo/|Riempi di sabbia il secchiello.|secchiello
+jigsaw piece|il pezzo del puzzle|/ˈpɛttso del ˈpaddzle/|Manca un pezzo del puzzle.|pezzo del puzzle
+contract|il contratto|/konˈtratto/|Firma il contratto qui.|contratto
+building blocks|i mattoncini|/mattonˈtʃini/|Il bimbo gioca con i mattoncini.|mattoncini
+toy soldier|il soldatino|/soldaˈtino/|Un soldatino è sulla mensola.|soldatino
+spinning top|la trottola|/ˈtrɔttola/|La trottola ha girato a lungo.|trottola
+ski mask|il passamontagna|/passamonˈtaɲɲa/|Indossava un passamontagna nella neve.|passamontagna
+water gun|la pistola ad acqua|/pisˈtɔla ad ˈakkwa/|D'estate giocavamo con le pistole ad acqua.|pistole ad acqua
+play mat|il tappeto gioco|/tapˈpeto ˈdʒɔko/|Il bimbo è sul tappeto gioco.|tappeto gioco
+bath towel|l'asciugamano da bagno|/aʃʃuɡaˈmano da ˈbaɲɲo/|Avvolgiti nell'asciugamano da bagno.|asciugamano da bagno

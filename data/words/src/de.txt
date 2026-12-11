@@ -4198,3 +4198,103 @@ customs|der Zoll|/t͡sɔl/|Wir gingen am Flughafen durch den Zoll.|Zoll
 ice tray|der Eiswürfelbehälter|/ˈaɪ̯svʏʁfl̩bəˌhɛltɐ/|Füll den Eiswürfelbehälter mit Wasser.|Eiswürfelbehälter
 barrier|die Absperrung|/ˈapˌʃpɛʁʊŋ/|Eine Absperrung blockiert die Straße.|Absperrung
 chemistry|die Chemie|/çeˈmiː/|Wir machten im Chemieunterricht ein Experiment.|Chemieunterricht
+context|der Zusammenhang|/t͡suˈzamənˌhaŋ/|Errate das Wort aus dem Zusammenhang.|Zusammenhang
+decade|das Jahrzehnt|/jaːɐ̯ˈt͡seːnt/|Wir wohnen seit einem Jahrzehnt hier.|Jahrzehnt
+disaster|die Katastrophe|/kataˈstʁoːfə/|Die Flut war eine schreckliche Katastrophe.|Katastrophe
+dish towel|das Geschirrtuch|/ɡəˈʃɪʁˌtuːx/|Trockne die Teller mit dem Geschirrtuch ab.|Geschirrtuch
+coffee maker|die Kaffeemaschine|/ˈkafemaˌʃiːnə/|Die Kaffeemaschine piept, wenn sie fertig ist.|Kaffeemaschine
+wind chime|das Windspiel|/ˈvɪntˌʃpiːl/|Das Windspiel klingt im Wind.|Windspiel
+graduate|den Abschluss machen|/ˈapʃlʊs/|Meine Schwester macht im März ihren Abschluss.|Abschluss
+horizon|der Horizont|/hoʁiˈt͡sɔnt/|Die Sonne ging unter dem Horizont unter.|Horizont
+snow boots|die Schneestiefel|/ˈʃneːˌʃtiːfl̩/|Zieh die Schneestiefel an zum Spielen.|Schneestiefel
+justice|die Gerechtigkeit|/ɡəˈʁɛçtɪçkaɪ̯t/|Der Held kämpft für Gerechtigkeit.|Gerechtigkeit
+lifetime|das ganze Leben|/ˈɡant͡sə ˈleːbn̩/|Es war die Reise für das ganze Leben.|ganze Leben
+down jacket|die Daunenjacke|/ˈdaʊ̯nənˌjakə/|Meine Daunenjacke ist leicht und warm.|Daunenjacke
+rocking horse|das Schaukelpferd|/ˈʃaʊ̯kl̩ˌpfeːɐ̯t/|Das Kind reitet auf dem Schaukelpferd.|Schaukelpferd
+organ|die Orgel|/ˈɔʁɡl̩/|Sie spielt in der Kirche Orgel.|Orgel
+passion|die Leidenschaft|/ˈlaɪ̯dn̩ʃaft/|Er hat eine Leidenschaft für Musik.|Leidenschaft
+trash bag|der Müllbeutel|/ˈmʏlˌbɔɪ̯tl̩/|Bind den Müllbeutel zu und bring ihn raus.|Müllbeutel
+production|die Produktion|/pʁodʊkˈt͡si̯oːn/|Die Autoproduktion stieg dieses Jahr.|Autoproduktion
+quote|das Zitat|/t͡siˈtaːt/|Ich schrieb ein berühmtes Zitat in mein Heft.|Zitat
+resource|die Ressource|/ʁɛˈsʊʁsə/|Wasser ist eine kostbare Ressource.|Ressource
+scholar|der Gelehrte|/ɡəˈleːɐ̯tə/|Der alte Gelehrte las viele Bücher.|Gelehrte
+shame|das Pech|/pɛç/|So ein Pech, dass es geregnet hat.|Pech
+toy box|die Spielzeugkiste|/ˈʃpiːlt͡sɔɪ̯kˌkɪstə/|Räum die Spielsachen in die Spielzeugkiste.|Spielzeugkiste
+tank|der Wassertank|/ˈvasɐˌtaŋk/|Die Fische schwimmen in einem großen Wassertank.|Wassertank
+trail|der Pfad|/pfaːt/|Wir wanderten auf einem Waldpfad.|Waldpfad
+wealth|der Reichtum|/ˈʁaɪ̯çtuːm/|Der König hatte großen Reichtum.|Reichtum
+inspector|der Prüfer|/ˈpʁyːfɐ/|Der Prüfer kontrollierte die Brücke.|Prüfer
+rubber stamp|der Stempel|/ˈʃtɛmpl̩/|Die Lehrerin benutzte einen Sternstempel.|Sternstempel
+bait|der Köder|/ˈkøːdɐ/|Steck den Köder an den Haken.|Köder
+charcoal|die Holzkohle|/ˈhɔlt͡sˌkoːlə/|Wir grillten Fisch über Holzkohle.|Holzkohle
+dashboard|das Armaturenbrett|/aʁmaˈtuːʁənˌbʁɛt/|Im Armaturenbrett ging eine Lampe an.|Armaturenbrett
+hinge|das Scharnier|/ʃaʁˈniːɐ̯/|Das Türscharnier quietscht.|Türscharnier
+pendant|der Kettenanhänger|/ˈkɛtn̩ʔanˌhɛŋɐ/|Sie trägt einen silbernen Kettenanhänger.|Kettenanhänger
+compost bin|der Komposter|/kɔmˈpɔstɐ/|Wirf die Schalen in den Komposter.|Komposter
+wreath|der Türkranz|/ˈtyːɐ̯ˌkʁant͡s/|Ein Türkranz hängt an der Tür.|Türkranz
+velvet|der Samt|/zamt/|Der Vorhang ist aus rotem Samt.|Samt
+solar|Solar-|/zoˈlaːɐ̯/|Das Haus nutzt Solarenergie.|Solarenergie
+ink pad|das Stempelkissen|/ˈʃtɛmpl̩ˌkɪsn̩/|Drück den Stempel zuerst aufs Stempelkissen.|Stempelkissen
+ticket gate|die Fahrkartensperre|/ˈfaːɐ̯kaʁtn̩ˌʃpɛʁə/|Halte die Karte an die Fahrkartensperre.|Fahrkartensperre
+shower curtain|der Duschvorhang|/ˈdʊʃˌfoːɐ̯haŋ/|Zieh den Duschvorhang zu.|Duschvorhang
+baby tooth|der Milchzahn|/ˈmɪlçˌt͡saːn/|Heute ist mein Milchzahn ausgefallen.|Milchzahn
+compromise|einen Kompromiss schließen|/kɔmpʁoˈmɪs/|Beide Seiten einigten sich auf einen Kompromiss.|Kompromiss
+safety vest|die Warnweste|/ˈvaʁnˌvɛstə/|Die Arbeiter tragen gelbe Warnwesten.|Warnwesten
+hot water bottle|die Wärmflasche|/ˈvɛʁmˌflaʃə/|Ich schlafe mit einer Wärmflasche.|Wärmflasche
+baggage claim|die Gepäckausgabe|/ɡəˈpɛkʔaʊ̯sˌɡaːbə/|Wir warteten an der Gepäckausgabe.|Gepäckausgabe
+tea cup|die Teetasse|/ˈteːˌtasə/|Sie goss Tee in eine Teetasse.|Teetasse
+tooth fairy|die Zahnfee|/ˈt͡saːnˌfeː/|Die Zahnfee hat eine Münze dagelassen.|Zahnfee
+hair tie|das Haargummi|/ˈhaːɐ̯ˌɡʊmi/|Sie band ihre Haare mit einem Haargummi zusammen.|Haargummi
+exaggerate|übertreiben|/yːbɐˈtʁaɪ̯bn̩/|Er übertreibt immer bei seinen Geschichten.|übertreibt
+flatter|schmeicheln|/ˈʃmaɪ̯çl̩n/|Schmeichle mir nicht!|Schmeichle
+bread knife|das Brotmesser|/ˈbʁoːtˌmɛsɐ/|Schneid das Brot mit dem Brotmesser.|Brotmesser
+infect|anstecken|/ˈanˌʃtɛkn̩/|Eine Erkältung kann die ganze Klasse anstecken.|anstecken
+paper boat|das Papierschiff|/paˈpiːɐ̯ˌʃɪf/|Wir ließen ein Papierschiff auf dem Teich schwimmen.|Papierschiff
+toy boat|das Spielzeugboot|/ˈʃpiːlt͡sɔɪ̯kˌboːt/|Das Spielzeugboot schwimmt in der Badewanne.|Spielzeugboot
+fishing net|das Fischernetz|/ˈfɪʃɐˌnɛt͡s/|Die Fischer zogen das Fischernetz ein.|Fischernetz
+fishing line|die Angelschnur|/ˈaŋl̩ˌʃnuːɐ̯/|Die Angelschnur hat sich verheddert.|Angelschnur
+tackle box|der Angelkasten|/ˈaŋl̩ˌkastn̩/|Opa öffnete seinen Angelkasten.|Angelkasten
+reassure|gut zureden|/ɡuːt ˈt͡suːˌʁeːdn̩/|Die Lehrerin redete dem nervösen Schüler gut zu.|redete
+tissue box|die Taschentuchbox|/ˈtaʃn̩tuːxˌbɔks/|Die Taschentuchbox ist leer.|Taschentuchbox
+toilet paper|das Toilettenpapier|/toaˈlɛtn̩paˌpiːɐ̯/|Das Toilettenpapier ist alle.|Toilettenpapier
+camping stove|der Campingkocher|/ˈkɛmpɪŋˌkɔxɐ/|Wir kochten Nudeln auf dem Campingkocher.|Campingkocher
+bug bite|der Insektenstich|/ɪnˈzɛktn̩ˌʃtɪç/|Dieser Insektenstich juckt.|Insektenstich
+bath salt|das Badesalz|/ˈbaːdəˌzalt͡s/|Mama gab Badesalz ins Wasser.|Badesalz
+subscribe|abonnieren|/abɔˈniːʁən/|Ich habe eine Wissenschaftszeitschrift abonniert.|abonniert
+first aid kit|der Verbandskasten|/fɛɐ̯ˈbant͡sˌkastn̩/|Hol den Verbandskasten!|Verbandskasten
+heating pad|das Heizkissen|/ˈhaɪ̯t͡sˌkɪsn̩/|Leg dir ein Heizkissen auf den Rücken.|Heizkissen
+subway map|der U-Bahn-Plan|/ˈuːbaːnˌplaːn/|Sieh dir vorher den U-Bahn-Plan an.|U-Bahn-Plan
+artificial|künstlich|/ˈkʏnstlɪç/|Diese Blumen sind künstlich.|künstlich
+ceremonial|zeremoniell|/t͡seʁemoˈni̯ɛl/|Der König trug ein zeremonielles Gewand.|zeremonielles
+diving mask|die Taucherbrille|/ˈtaʊ̯xɐˌbʁɪlə/|Setz deine Taucherbrille auf.|Taucherbrille
+bike bell|die Fahrradklingel|/ˈfaːʁaːtˌklɪŋl̩/|Klingel mit der Fahrradklingel.|Fahrradklingel
+training wheels|die Stützräder|/ˈʃtʏt͡sˌʁɛːdɐ/|Mein Fahrrad hat Stützräder.|Stützräder
+economic|wirtschaftlich|/ˈvɪʁtʃaftlɪç/|Das Land hat wirtschaftliche Probleme.|wirtschaftliche
+sofa bed|das Schlafsofa|/ˈʃlaːfˌzoːfa/|Der Gast schläft auf dem Schlafsofa.|Schlafsofa
+sun hat|der Sonnenhut|/ˈzɔnənˌhuːt/|Trag am Strand einen Sonnenhut.|Sonnenhut
+holy|heilig|/ˈhaɪ̯lɪç/|Das ist ein heiliger Ort.|heiliger
+car horn|die Hupe|/ˈhuːpə/|Der Fahrer drückte auf die Hupe.|Hupe
+flat tire|der Platten|/ˈplatn̩/|Mein Fahrrad hat einen Platten.|Platten
+bean bag|der Sitzsack|/ˈzɪt͡sˌzak/|Ich versank im Sitzsack.|Sitzsack
+sewing machine|die Nähmaschine|/ˈnɛːmaˌʃiːnə/|Oma nähte ein Kleid mit der Nähmaschine.|Nähmaschine
+monthly|monatlich|/ˈmoːnatlɪç/|Ich zahle einen monatlichen Beitrag fürs Fitnessstudio.|monatlichen
+car key|der Autoschlüssel|/ˈaʊ̯toˌʃlʏsl̩/|Ich finde meinen Autoschlüssel nicht.|Autoschlüssel
+pregnant|schwanger|/ˈʃvaŋɐ/|Meine Tante ist schwanger.|schwanger
+license plate|das Nummernschild|/ˈnʊmɐnˌʃɪlt/|Schreib das Nummernschild auf.|Nummernschild
+rewarding|lohnend|/ˈloːnənt/|Unterrichten ist eine lohnende Arbeit.|lohnende
+rear mirror|der Rückspiegel|/ˈʁʏkˌʃpiːɡl̩/|Schau vor dem Abbiegen in den Rückspiegel.|Rückspiegel
+car seat|der Kindersitz|/ˈkɪndɐˌzɪt͡s/|Das Baby sitzt im Kindersitz.|Kindersitz
+steering wheel|das Lenkrad|/ˈlɛŋkˌʁaːt/|Halte das Lenkrad mit beiden Händen.|Lenkrad
+beach ball|der Wasserball|/ˈvasɐˌbal/|Wir warfen uns im Wasser einen Wasserball zu.|Wasserball
+rain boots|die Gummistiefel|/ˈɡʊmiˌʃtiːfl̩/|Zieh deine Gummistiefel an.|Gummistiefel
+sticker book|das Stickerheft|/ˈstɪkɐˌhɛft/|Sie klebte einen Stern in ihr Stickerheft.|Stickerheft
+sand bucket|der Sandeimer|/ˈzantˌʔaɪ̯mɐ/|Füll den Sandeimer mit Sand.|Sandeimer
+jigsaw piece|das Puzzleteil|/ˈpʊzl̩ˌtaɪ̯l/|Ein Puzzleteil fehlt.|Puzzleteil
+contract|der Vertrag|/fɛɐ̯ˈtʁaːk/|Unterschreib den Vertrag hier.|Vertrag
+building blocks|die Bauklötze|/ˈbaʊ̯ˌklœt͡sə/|Das Baby spielt mit Bauklötzen.|Bauklötzen
+toy soldier|der Zinnsoldat|/ˈt͡sɪnzɔlˌdaːt/|Ein Zinnsoldat steht auf dem Regal.|Zinnsoldat
+spinning top|der Kreisel|/ˈkʁaɪ̯zl̩/|Der Kreisel drehte sich lange.|Kreisel
+ski mask|die Sturmhaube|/ˈʃtʊʁmˌhaʊ̯bə/|Er trug im Schnee eine Sturmhaube.|Sturmhaube
+water gun|die Wasserpistole|/ˈvasɐpɪsˌtoːlə/|Im Sommer spielten wir mit Wasserpistolen.|Wasserpistolen
+play mat|die Spielmatte|/ˈʃpiːlˌmatə/|Das Baby liegt auf der Spielmatte.|Spielmatte
+bath towel|das Badetuch|/ˈbaːdəˌtuːx/|Wickel dich in das Badetuch.|Badetuch

@@ -1,0 +1,100 @@
+context|/ˈkɑːntekst/|文脈|n|Guess the word from the context.|文脈から単語の意味を推測して。|
+decade|/ˈdekeɪd/|10年間|n|We have lived here for a decade.|私たちはここに10年住んでいる。|
+disaster|/dɪˈzæstər/|災害|n|The flood was a terrible disaster.|その洪水はひどい災害だった。|
+dish towel|/ˈdɪʃ ˌtaʊəl/|ふきん|n|Dry the plates with a dish towel.|ふきんで皿をふいて。|
+coffee maker|/ˈkɔːfi ˌmeɪkər/|コーヒーメーカー|n|The coffee maker beeps when it's ready.|コーヒーメーカーはできるとピッと鳴る。|
+wind chime|/ˈwɪnd tʃaɪm/|風鈴|n|The wind chime rings in the breeze.|風鈴がそよ風に鳴っている。|
+graduate|/ˈɡrædʒueɪt/|卒業する|v|My sister will graduate in March.|姉は3月に卒業する。|
+horizon|/həˈraɪzn/|地平線|n|The sun set below the horizon.|太陽が地平線の下に沈んだ。|
+snow boots|/ˈsnoʊ buːts/|スノーブーツ|n|Wear snow boots to play outside.|外で遊ぶときはスノーブーツを履いて。|
+justice|/ˈdʒʌstɪs/|正義|n|The hero fights for justice.|そのヒーローは正義のために戦う。|
+lifetime|/ˈlaɪftaɪm/|生涯|n|It was the trip of a lifetime.|それは一生に一度の旅だった。|
+down jacket|/ˈdaʊn ˌdʒækɪt/|ダウンジャケット|n|My down jacket is light and warm.|私のダウンジャケットは軽くて暖かい。|
+rocking horse|/ˈrɑːkɪŋ hɔːrs/|揺り木馬|n|The child rides a rocking horse.|子どもが揺り木馬に乗っている。|
+organ|/ˈɔːrɡən/|パイプオルガン|n|She plays the organ at church.|彼女は教会でオルガンを弾く。|
+passion|/ˈpæʃn/|情熱|n|He has a passion for music.|彼は音楽に情熱を持っている。|
+trash bag|/ˈtræʃ bæɡ/|ゴミ袋|n|Tie the trash bag and take it out.|ゴミ袋をしばって出して。|
+production|/prəˈdʌkʃn/|生産|n|Car production rose this year.|今年は自動車の生産が増えた。|
+quote|/kwoʊt/|引用文|n|I wrote a famous quote in my notebook.|有名な名言をノートに書いた。|
+resource|/ˈriːsɔːrs/|資源|n|Water is a precious resource.|水は貴重な資源だ。|
+scholar|/ˈskɑːlər/|学者|n|The old scholar read many books.|年老いた学者は多くの本を読んだ。|
+shame|/ʃeɪm/|残念なこと|n|It's a shame it rained.|雨が降ったのは残念だ。|
+toy box|/ˈtɔɪ bɑːks/|おもちゃ箱|n|Put your toys back in the toy box.|おもちゃをおもちゃ箱に戻して。|
+tank|/tæŋk/|水槽|n|The fish swim in a big tank.|魚が大きな水槽で泳いでいる。|
+trail|/treɪl/|小道|n|We hiked along a forest trail.|森の小道をハイキングした。|
+wealth|/welθ/|富|n|The king had great wealth.|王は莫大な富を持っていた。|
+inspector|/ɪnˈspektər/|検査官|n|The inspector checked the bridge.|検査官が橋を点検した。|
+rubber stamp|/ˌrʌbər ˈstæmp/|ゴム印|n|The teacher used a star rubber stamp.|先生は星のスタンプを押した。|
+bait|/beɪt/|えさ(釣り)|n|Put bait on the hook.|釣り針にえさをつけて。|
+charcoal|/ˈtʃɑːrkoʊl/|炭|n|We grilled fish over charcoal.|炭火で魚を焼いた。|
+dashboard|/ˈdæʃbɔːrd/|ダッシュボード|n|A light came on in the dashboard.|ダッシュボードにランプがついた。|
+hinge|/hɪndʒ/|ちょうつがい|n|The door hinge squeaks.|ドアのちょうつがいがきしむ。|
+pendant|/ˈpendənt/|ペンダント|n|She wears a silver pendant.|彼女は銀のペンダントをつけている。|
+compost bin|/ˈkɑːmpoʊst bɪn/|堆肥箱|n|Put the peels in the compost bin.|皮を堆肥箱に入れて。|
+wreath|/riːθ/|リース|n|A wreath hangs on the door.|ドアにリースが掛かっている。|
+velvet|/ˈvelvɪt/|ベルベット|n|The curtain is made of red velvet.|そのカーテンは赤いベルベットでできている。|
+solar|/ˈsoʊlər/|太陽の|a|The house uses solar energy.|その家は太陽エネルギーを使っている。|
+ink pad|/ˈɪŋk pæd/|スタンプ台|n|Press the stamp on the ink pad first.|まずスタンプ台にはんこを押しつけて。|
+ticket gate|/ˈtɪkɪt ɡeɪt/|改札口|n|Touch your card at the ticket gate.|改札口でカードをタッチして。|
+shower curtain|/ˈʃaʊər ˌkɜːrtn/|シャワーカーテン|n|Close the shower curtain.|シャワーカーテンを閉めて。|
+baby tooth|/ˈbeɪbi tuːθ/|乳歯|n|My baby tooth came out today.|今日乳歯が抜けた。|
+compromise|/ˈkɑːmprəmaɪz/|歩み寄る|v|The two sides agreed to compromise.|両者は歩み寄ることに合意した。|
+safety vest|/ˈseɪfti vest/|安全ベスト|n|The workers wear yellow safety vests.|作業員は黄色い安全ベストを着ている。|safety vests
+hot water bottle|/ˌhɑːt ˈwɔːtər ˌbɑːtl/|湯たんぽ|n|I sleep with a hot water bottle.|湯たんぽを抱えて寝る。|
+baggage claim|/ˈbæɡɪdʒ kleɪm/|手荷物受取所|n|We waited at baggage claim.|手荷物受取所で待った。|
+tea cup|/ˈtiː kʌp/|ティーカップ|n|She poured tea into a tea cup.|彼女はティーカップに紅茶を注いだ。|
+tooth fairy|/ˈtuːθ ˌferi/|歯の妖精|n|The tooth fairy left a coin.|歯の妖精がコインを置いていった。|
+hair tie|/ˈher taɪ/|ヘアゴム|n|She tied her hair with a hair tie.|彼女はヘアゴムで髪を結んだ。|
+exaggerate|/ɪɡˈzædʒəreɪt/|大げさに言う|v|He always exaggerates his stories.|彼はいつも話を大げさにする。|exaggerates
+flatter|/ˈflætər/|お世辞を言う|v|Don't flatter me!|お世辞はやめてよ!|
+bread knife|/ˈbred naɪf/|パン切りナイフ|n|Cut the loaf with a bread knife.|パン切りナイフでパンを切って。|
+infect|/ɪnˈfekt/|感染させる|v|A cold can infect the whole class.|風邪はクラス全体にうつることがある。|
+paper boat|/ˌpeɪpər ˈboʊt/|紙の船|n|We floated a paper boat on the pond.|池に紙の船を浮かべた。|
+toy boat|/ˌtɔɪ ˈboʊt/|おもちゃの船|n|The toy boat floats in the bath.|おもちゃの船がお風呂に浮かんでいる。|
+fishing net|/ˈfɪʃɪŋ net/|漁網|n|The fishermen pulled in the fishing net.|漁師たちが網を引き上げた。|
+fishing line|/ˈfɪʃɪŋ laɪn/|釣り糸|n|The fishing line got tangled.|釣り糸がからまった。|
+tackle box|/ˈtækl bɑːks/|釣り道具箱|n|Grandpa opened his tackle box.|祖父は釣り道具箱を開けた。|
+reassure|/ˌriːəˈʃʊr/|安心させる|v|The teacher reassured the nervous student.|先生は緊張している生徒を安心させた。|reassured
+tissue box|/ˈtɪʃuː bɑːks/|ティッシュ箱|n|The tissue box is empty.|ティッシュの箱が空だ。|
+toilet paper|/ˈtɔɪlət ˌpeɪpər/|トイレットペーパー|n|We are out of toilet paper.|トイレットペーパーが切れている。|
+camping stove|/ˈkæmpɪŋ stoʊv/|キャンプ用コンロ|n|We cooked noodles on a camping stove.|キャンプ用コンロで麺を作った。|
+bug bite|/ˈbʌɡ baɪt/|虫刺され|n|This bug bite is itchy.|この虫刺されがかゆい。|
+bath salt|/ˈbæθ sɔːlt/|入浴剤|n|Mom put bath salts in the tub.|母が湯船に入浴剤を入れた。|bath salts
+subscribe|/səbˈskraɪb/|定期購読する|v|I subscribe to a science magazine.|科学雑誌を定期購読している。|
+first aid kit|/ˌfɜːrst ˈeɪd kɪt/|救急箱|n|Get the first aid kit!|救急箱を持ってきて!|
+heating pad|/ˈhiːtɪŋ pæd/|温熱パッド|n|Put a heating pad on your back.|背中に温熱パッドを当てて。|
+subway map|/ˈsʌbweɪ mæp/|地下鉄路線図|n|Check the subway map before you go.|行く前に地下鉄路線図を確認して。|
+artificial|/ˌɑːrtɪˈfɪʃl/|人工の|a|These flowers are artificial.|この花は造花だ。|
+ceremonial|/ˌserɪˈmoʊniəl/|儀式の|a|The king wore a ceremonial robe.|王は儀式用の衣装を着ていた。|
+diving mask|/ˈdaɪvɪŋ mæsk/|水中マスク|n|Put on your diving mask.|水中マスクをつけて。|
+bike bell|/ˈbaɪk bel/|自転車のベル|n|Ring your bike bell.|自転車のベルを鳴らして。|
+training wheels|/ˈtreɪnɪŋ wiːlz/|補助輪|n|My bike has training wheels.|私の自転車には補助輪がついている。|
+economic|/ˌiːkəˈnɑːmɪk/|経済の|a|The country has economic problems.|その国は経済問題を抱えている。|
+sofa bed|/ˈsoʊfə bed/|ソファーベッド|n|Our guest sleeps on the sofa bed.|お客さんはソファーベッドで寝る。|
+sun hat|/ˈsʌn hæt/|日よけ帽|n|Wear a sun hat at the beach.|浜辺では日よけ帽をかぶって。|
+holy|/ˈhoʊli/|神聖な|a|This is a holy place.|ここは神聖な場所だ。|
+car horn|/ˈkɑːr hɔːrn/|クラクション|n|The driver honked the car horn.|運転手がクラクションを鳴らした。|
+flat tire|/ˌflæt ˈtaɪər/|パンク|n|My bike has a flat tire.|自転車がパンクした。|
+bean bag|/ˈbiːn bæɡ/|ビーズクッション|n|I sank into the bean bag.|ビーズクッションに沈みこんだ。|
+sewing machine|/ˈsoʊɪŋ məˌʃiːn/|ミシン|n|Grandma made a dress with her sewing machine.|祖母はミシンでワンピースを作った。|
+monthly|/ˈmʌnθli/|毎月の|a|I pay a monthly fee for the gym.|ジムの月会費を払っている。|
+car key|/ˈkɑːr kiː/|車のかぎ|n|I can't find my car key.|車のかぎが見つからない。|
+pregnant|/ˈpreɡnənt/|妊娠している|a|My aunt is pregnant.|おばは妊娠している。|
+license plate|/ˈlaɪsns pleɪt/|ナンバープレート|n|Write down the license plate.|ナンバープレートを書き留めて。|
+rewarding|/rɪˈwɔːrdɪŋ/|やりがいのある|a|Teaching is a rewarding job.|教えることはやりがいのある仕事だ。|
+rear mirror|/ˌrɪr ˈmɪrər/|バックミラー|n|Check the rear mirror before you turn.|曲がる前にバックミラーを確認して。|
+car seat|/ˈkɑːr siːt/|チャイルドシート|n|The baby sits in a car seat.|赤ちゃんはチャイルドシートに座っている。|
+steering wheel|/ˈstɪrɪŋ wiːl/|ハンドル|n|Hold the steering wheel with both hands.|両手でハンドルを握って。|
+beach ball|/ˈbiːtʃ bɔːl/|ビーチボール|n|We threw a beach ball in the water.|水の中でビーチボールを投げ合った。|
+rain boots|/ˈreɪn buːts/|長靴|n|Put on your rain boots.|長靴を履いて。|
+sticker book|/ˈstɪkər bʊk/|シール帳|n|She put a star in her sticker book.|彼女はシール帳に星を貼った。|
+sand bucket|/ˈsænd ˌbʌkɪt/|砂遊びバケツ|n|Fill the sand bucket with sand.|バケツに砂を入れて。|
+jigsaw piece|/ˈdʒɪɡsɔː piːs/|パズルのピース|n|One jigsaw piece is missing.|パズルのピースが1つ足りない。|
+contract|/ˈkɑːntrækt/|契約書|n|Sign the contract here.|ここに契約書のサインをして。|
+building blocks|/ˈbɪldɪŋ blɑːks/|積み木|n|The baby plays with building blocks.|赤ちゃんが積み木で遊んでいる。|
+toy soldier|/ˌtɔɪ ˈsoʊldʒər/|おもちゃの兵隊|n|A toy soldier stands on the shelf.|棚におもちゃの兵隊が立っている。|
+spinning top|/ˈspɪnɪŋ tɑːp/|こま|n|The spinning top spun for a long time.|こまが長い間回っていた。|
+ski mask|/ˈskiː mæsk/|目出し帽|n|He wore a ski mask in the snow.|彼は雪の中で目出し帽をかぶった。|
+water gun|/ˈwɔːtər ɡʌn/|水鉄砲|n|We played with water guns in summer.|夏に水鉄砲で遊んだ。|water guns
+play mat|/ˈpleɪ mæt/|プレイマット|n|The baby lies on a play mat.|赤ちゃんがプレイマットに寝ている。|
+bath towel|/ˈbæθ ˌtaʊəl/|バスタオル|n|Wrap yourself in a bath towel.|バスタオルで体を包んで。|

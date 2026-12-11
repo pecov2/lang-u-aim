@@ -4198,3 +4198,103 @@ customs|la aduana|/aˈðwa.na/|Pasamos la aduana en el aeropuerto.|aduana
 ice tray|la cubitera|/ku.βiˈte.ɾa/|Llena la cubitera de agua.|cubitera
 barrier|la barrera|/baˈre.ɾa/|Una barrera bloquea la carretera.|barrera
 chemistry|la química|/ˈki.mi.ka/|Hicimos un experimento en clase de química.|química
+context|el contexto|/konˈteks.to/|Adivina la palabra por el contexto.|contexto
+decade|la década|/ˈde.ka.ða/|Llevamos una década viviendo aquí.|década
+disaster|el desastre|/deˈsas.tɾe/|La inundación fue un terrible desastre.|desastre
+dish towel|el paño de cocina|/ˈpa.ɲo ðe koˈθi.na/|Seca los platos con un paño de cocina.|paño de cocina
+coffee maker|la cafetera|/ka.feˈte.ɾa/|La cafetera pita cuando está lista.|cafetera
+wind chime|el carillón de viento|/ka.ɾiˈʎon de ˈβjen.to/|El carillón de viento suena con la brisa.|carillón de viento
+graduate|graduarse|/ɡɾaˈðwaɾ.se/|Mi hermana se gradúa en marzo.|gradúa
+horizon|el horizonte|/o.ɾiˈθon.te/|El sol se puso bajo el horizonte.|horizonte
+snow boots|las botas de nieve|/ˈbo.tas ðe ˈnje.βe/|Ponte las botas de nieve para jugar fuera.|botas de nieve
+justice|la justicia|/xusˈti.θja/|El héroe lucha por la justicia.|justicia
+lifetime|la vida entera|/ˈbi.ða enˈte.ɾa/|Fue el viaje de mi vida entera.|vida entera
+down jacket|el plumífero|/pluˈmi.fe.ɾo/|Mi plumífero es ligero y caliente.|plumífero
+rocking horse|el caballito balancín|/ka.βaˈʎi.to βa.lanˈθin/|El niño se monta en el caballito balancín.|caballito balancín
+organ|el órgano|/ˈoɾ.ɣa.no/|Ella toca el órgano en la iglesia.|órgano
+passion|la pasión|/paˈsjon/|Tiene pasión por la música.|pasión
+trash bag|la bolsa de basura|/ˈbol.sa ðe βaˈsu.ɾa/|Ata la bolsa de basura y sácala.|bolsa de basura
+production|la producción|/pɾo.ðukˈθjon/|La producción de coches aumentó este año.|producción
+quote|la frase célebre|/ˈfɾa.se ˈθe.le.βɾe/|Escribí una frase célebre en mi cuaderno.|frase célebre
+resource|el recurso|/reˈkuɾ.so/|El agua es un recurso valioso.|recurso
+scholar|el erudito|/e.ɾuˈði.to/|El viejo erudito leyó muchos libros.|erudito
+shame|la lástima|/ˈlas.ti.ma/|Es una lástima que lloviera.|lástima
+toy box|el baúl de juguetes|/baˈul de xuˈɣe.tes/|Guarda los juguetes en el baúl de juguetes.|baúl de juguetes
+tank|el tanque|/ˈtaŋ.ke/|Los peces nadan en un gran tanque.|tanque
+trail|el sendero|/senˈde.ɾo/|Caminamos por un sendero del bosque.|sendero
+wealth|la riqueza|/riˈke.θa/|El rey tenía una gran riqueza.|riqueza
+inspector|el inspector|/ins.pekˈtoɾ/|El inspector revisó el puente.|inspector
+rubber stamp|el sello de goma|/ˈse.ʎo ðe ˈɣo.ma/|La maestra usó un sello de goma de estrella.|sello de goma
+bait|el cebo|/ˈθe.βo/|Pon el cebo en el anzuelo.|cebo
+charcoal|el carbón vegetal|/kaɾˈβon be.xeˈtal/|Asamos pescado con carbón vegetal.|carbón vegetal
+dashboard|el salpicadero|/sal.pi.kaˈðe.ɾo/|Se encendió una luz en el salpicadero.|salpicadero
+hinge|la bisagra|/biˈsa.ɣɾa/|La bisagra de la puerta chirría.|bisagra
+pendant|el colgante|/kolˈɣan.te/|Lleva un colgante de plata.|colgante
+compost bin|la compostera|/kom.posˈte.ɾa/|Echa las cáscaras en la compostera.|compostera
+wreath|la corona navideña|/koˈɾo.na na.βiˈðe.ɲa/|Una corona navideña cuelga en la puerta.|corona navideña
+velvet|el terciopelo|/teɾ.θjoˈpe.lo/|La cortina es de terciopelo rojo.|terciopelo
+solar|solar|/soˈlaɾ/|La casa usa energía solar.|solar
+ink pad|la almohadilla de tinta|/al.mo.aˈði.ʎa ðe ˈtin.ta/|Primero presiona el sello en la almohadilla de tinta.|almohadilla de tinta
+ticket gate|el control de billetes|/konˈtɾol de βiˈʎe.tes/|Pasa la tarjeta en el control de billetes.|control de billetes
+shower curtain|la cortina de ducha|/koɾˈti.na ðe ˈðu.tʃa/|Cierra la cortina de ducha.|cortina de ducha
+baby tooth|el diente de leche|/ˈdjen.te ðe ˈle.tʃe/|Hoy se me cayó un diente de leche.|diente de leche
+compromise|transigir|/tɾan.siˈxiɾ/|Las dos partes acordaron transigir.|transigir
+safety vest|el chaleco reflectante|/tʃaˈle.ko re.flekˈtan.te/|Los obreros llevan chalecos reflectantes amarillos.|chalecos reflectantes
+hot water bottle|la bolsa de agua caliente|/ˈbol.sa ðe ˈa.ɣwa kaˈljen.te/|Duermo con una bolsa de agua caliente.|bolsa de agua caliente
+baggage claim|la recogida de equipajes|/re.koˈxi.ða ðe e.kiˈpa.xes/|Esperamos en la recogida de equipajes.|recogida de equipajes
+tea cup|la taza de té|/ˈta.θa ðe te/|Sirvió té en una taza de té.|taza de té
+tooth fairy|el ratoncito Pérez|/ra.tonˈθi.to ˈpe.ɾeθ/|El ratoncito Pérez dejó una moneda.|ratoncito Pérez
+hair tie|la goma del pelo|/ˈɡo.ma ðel ˈpe.lo/|Se recogió el pelo con una goma del pelo.|goma del pelo
+exaggerate|exagerar|/ek.sa.xeˈɾaɾ/|Siempre exagera sus historias.|exagera
+flatter|adular|/a.ðuˈlaɾ/|¡No me adules!|adules
+bread knife|el cuchillo de pan|/kuˈtʃi.ʎo ðe pan/|Corta la barra con el cuchillo de pan.|cuchillo de pan
+infect|contagiar|/kon.taˈxjaɾ/|Un resfriado puede contagiar a toda la clase.|contagiar
+paper boat|el barco de papel|/ˈbaɾ.ko ðe paˈpel/|Pusimos un barco de papel en el estanque.|barco de papel
+toy boat|el barquito de juguete|/baɾˈki.to ðe xuˈɣe.te/|El barquito de juguete flota en la bañera.|barquito de juguete
+fishing net|la red de pesca|/red de ˈpes.ka/|Los pescadores sacaron la red de pesca.|red de pesca
+fishing line|el sedal|/seˈðal/|El sedal se enredó.|sedal
+tackle box|la caja de pesca|/ˈka.xa ðe ˈpes.ka/|El abuelo abrió su caja de pesca.|caja de pesca
+reassure|dar ánimos|/daɾ ˈa.ni.mos/|La profesora dio ánimos al alumno nervioso.|dio ánimos
+tissue box|la caja de pañuelos|/ˈka.xa ðe paˈɲwe.los/|La caja de pañuelos está vacía.|caja de pañuelos
+toilet paper|el papel higiénico|/paˈpel iˈxje.ni.ko/|Se acabó el papel higiénico.|papel higiénico
+camping stove|el hornillo de camping|/oɾˈni.ʎo ðe ˈkam.pin/|Cocinamos fideos en el hornillo de camping.|hornillo de camping
+bug bite|la picadura|/pi.kaˈðu.ɾa/|Esta picadura me pica.|picadura
+bath salt|las sales de baño|/ˈsa.les ðe ˈβa.ɲo/|Mamá echó sales de baño en la bañera.|sales de baño
+subscribe|suscribirse|/sus.kɾiˈβiɾ.se/|Estoy suscrito a una revista de ciencia.|suscrito
+first aid kit|el botiquín|/bo.tiˈkin/|¡Trae el botiquín!|botiquín
+heating pad|la almohadilla térmica|/al.mo.aˈði.ʎa ˈteɾ.mi.ka/|Ponte la almohadilla térmica en la espalda.|almohadilla térmica
+subway map|el plano del metro|/ˈpla.no ðel ˈme.tɾo/|Mira el plano del metro antes de salir.|plano del metro
+artificial|artificial|/aɾ.ti.fiˈθjal/|Estas flores son artificiales.|artificiales
+ceremonial|ceremonial|/θe.ɾe.moˈnjal/|El rey llevaba una túnica ceremonial.|ceremonial
+diving mask|las gafas de buceo|/ˈɡa.fas ðe βuˈθe.o/|Ponte las gafas de buceo.|gafas de buceo
+bike bell|el timbre de la bici|/ˈtim.bɾe ðe la ˈβi.θi/|Toca el timbre de la bici.|timbre de la bici
+training wheels|los ruedines|/rweˈði.nes/|Mi bici tiene ruedines.|ruedines
+economic|económico|/e.koˈno.mi.ko/|El país tiene problemas económicos.|económicos
+sofa bed|el sofá cama|/soˈfa ˈka.ma/|El invitado duerme en el sofá cama.|sofá cama
+sun hat|la pamela|/paˈme.la/|Ponte una pamela en la playa.|pamela
+holy|sagrado|/saˈɣɾa.ðo/|Este es un lugar sagrado.|sagrado
+car horn|el claxon|/ˈklak.son/|El conductor tocó el claxon.|claxon
+flat tire|el pinchazo|/pinˈtʃa.θo/|Mi bici tiene un pinchazo.|pinchazo
+bean bag|el puf|/puf/|Me hundí en el puf.|puf
+sewing machine|la máquina de coser|/ˈma.ki.na ðe koˈseɾ/|La abuela hizo un vestido con la máquina de coser.|máquina de coser
+monthly|mensual|/menˈswal/|Pago una cuota mensual del gimnasio.|mensual
+car key|la llave del coche|/ˈʎa.βe ðel ˈko.tʃe/|No encuentro la llave del coche.|llave del coche
+pregnant|embarazada|/em.ba.ɾaˈθa.ða/|Mi tía está embarazada.|embarazada
+license plate|la matrícula|/maˈtɾi.ku.la/|Apunta la matrícula.|matrícula
+rewarding|gratificante|/ɡɾa.ti.fiˈkan.te/|Enseñar es un trabajo gratificante.|gratificante
+rear mirror|el retrovisor|/re.tɾo.βiˈsoɾ/|Mira el retrovisor antes de girar.|retrovisor
+car seat|la silla de coche|/ˈsi.ʎa ðe ˈko.tʃe/|El bebé va en la silla de coche.|silla de coche
+steering wheel|el volante|/boˈlan.te/|Sujeta el volante con las dos manos.|volante
+beach ball|la pelota de playa|/peˈlo.ta ðe ˈpla.ʝa/|Nos lanzamos una pelota de playa en el agua.|pelota de playa
+rain boots|las botas de agua|/ˈbo.tas ðe ˈa.ɣwa/|Ponte las botas de agua.|botas de agua
+sticker book|el álbum de pegatinas|/ˈal.βum de pe.ɣaˈti.nas/|Puso una estrella en su álbum de pegatinas.|álbum de pegatinas
+sand bucket|el cubo de playa|/ˈku.βo ðe ˈpla.ʝa/|Llena de arena el cubo de playa.|cubo de playa
+jigsaw piece|la pieza del puzle|/ˈpje.θa ðel ˈpu.θle/|Falta una pieza del puzle.|pieza del puzle
+contract|el contrato|/konˈtɾa.to/|Firma el contrato aquí.|contrato
+building blocks|los bloques de construcción|/ˈblo.kes ðe kons.tɾukˈθjon/|El bebé juega con bloques de construcción.|bloques de construcción
+toy soldier|el soldadito de juguete|/sol.daˈði.to ðe xuˈɣe.te/|Hay un soldadito de juguete en la estantería.|soldadito de juguete
+spinning top|la peonza|/peˈon.θa/|La peonza giró mucho tiempo.|peonza
+ski mask|el pasamontañas|/pa.sa.monˈta.ɲas/|Llevaba un pasamontañas en la nieve.|pasamontañas
+water gun|la pistola de agua|/pisˈto.la ðe ˈa.ɣwa/|Jugamos con pistolas de agua en verano.|pistolas de agua
+play mat|la alfombra de juegos|/alˈfom.bɾa ðe ˈxwe.ɣos/|El bebé está en la alfombra de juegos.|alfombra de juegos
+bath towel|la toalla de baño|/toˈa.ʎa ðe ˈβa.ɲo/|Envuélvete en la toalla de baño.|toalla de baño

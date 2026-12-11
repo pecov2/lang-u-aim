@@ -4198,3 +4198,103 @@ customs|la douane|/dwan/|Nous avons passé la douane à l'aéroport.|douane
 ice tray|le bac à glaçons|/bak a ɡla.sɔ̃/|Remplis le bac à glaçons d'eau.|bac à glaçons
 barrier|la barrière|/ba.ʁjɛʁ/|Une barrière bloque la route.|barrière
 chemistry|la chimie|/ʃi.mi/|Nous avons fait une expérience en cours de chimie.|chimie
+context|le contexte|/kɔ̃.tɛkst/|Devine le mot grâce au contexte.|contexte
+decade|la décennie|/de.se.ni/|Nous vivons ici depuis une décennie.|décennie
+disaster|la catastrophe|/ka.ta.stʁɔf/|L'inondation a été une terrible catastrophe.|catastrophe
+dish towel|le torchon|/tɔʁ.ʃɔ̃/|Essuie les assiettes avec un torchon.|torchon
+coffee maker|la cafetière|/kaf.tjɛʁ/|La cafetière bipe quand c'est prêt.|cafetière
+wind chime|le carillon à vent|/ka.ʁi.jɔ̃ a vɑ̃/|Le carillon à vent tinte dans la brise.|carillon à vent
+graduate|obtenir son diplôme|/ɔp.tə.niʁ sɔ̃ di.plom/|Ma sœur obtient son diplôme en mars.|obtient son diplôme
+horizon|l'horizon|/ɔ.ʁi.zɔ̃/|Le soleil s'est couché sous l'horizon.|horizon
+snow boots|les après-ski|/a.pʁɛ.ski/|Mets tes après-ski pour jouer dehors.|après-ski
+justice|la justice|/ʒys.tis/|Le héros se bat pour la justice.|justice
+lifetime|la vie entière|/vi ɑ̃.tjɛʁ/|C'était le voyage de toute une vie entière.|vie entière
+down jacket|la doudoune|/du.dun/|Ma doudoune est légère et chaude.|doudoune
+rocking horse|le cheval à bascule|/ʃə.val a bas.kyl/|L'enfant monte sur le cheval à bascule.|cheval à bascule
+organ|l'orgue|/ɔʁɡ/|Elle joue de l'orgue à l'église.|orgue
+passion|la passion|/pa.sjɔ̃/|Il a une passion pour la musique.|passion
+trash bag|le sac poubelle|/sak pu.bɛl/|Ferme le sac poubelle et sors-le.|sac poubelle
+production|la production|/pʁɔ.dyk.sjɔ̃/|La production de voitures a augmenté cette année.|production
+quote|la citation|/si.ta.sjɔ̃/|J'ai écrit une citation célèbre dans mon cahier.|citation
+resource|la ressource|/ʁə.suʁs/|L'eau est une ressource précieuse.|ressource
+scholar|le savant|/sa.vɑ̃/|Le vieux savant a lu beaucoup de livres.|savant
+shame|le dommage|/dɔ.maʒ/|C'est dommage qu'il ait plu.|dommage
+toy box|le coffre à jouets|/kɔfʁ a ʒwɛ/|Range tes jouets dans le coffre à jouets.|coffre à jouets
+tank|le bassin|/ba.sɛ̃/|Les poissons nagent dans un grand bassin.|bassin
+trail|le sentier|/sɑ̃.tje/|Nous avons marché sur un sentier en forêt.|sentier
+wealth|la richesse|/ʁi.ʃɛs/|Le roi avait une grande richesse.|richesse
+inspector|l'inspecteur|/ɛ̃s.pɛk.tœʁ/|L'inspecteur a contrôlé le pont.|inspecteur
+rubber stamp|le tampon encreur|/tɑ̃.pɔ̃ ɑ̃.kʁœʁ/|La maîtresse a utilisé un tampon encreur étoile.|tampon encreur
+bait|l'appât|/a.pɑ/|Mets l'appât sur l'hameçon.|appât
+charcoal|le charbon de bois|/ʃaʁ.bɔ̃ də bwa/|Nous avons grillé du poisson au charbon de bois.|charbon de bois
+dashboard|le tableau de bord|/ta.blo də bɔʁ/|Un voyant s'est allumé sur le tableau de bord.|tableau de bord
+hinge|la charnière|/ʃaʁ.njɛʁ/|La charnière de la porte grince.|charnière
+pendant|le pendentif|/pɑ̃.dɑ̃.tif/|Elle porte un pendentif en argent.|pendentif
+compost bin|le composteur|/kɔ̃.pɔs.tœʁ/|Mets les épluchures dans le composteur.|composteur
+wreath|la couronne de porte|/ku.ʁɔn də pɔʁt/|Une couronne de porte est accrochée.|couronne de porte
+velvet|le velours|/və.luʁ/|Le rideau est en velours rouge.|velours
+solar|solaire|/sɔ.lɛʁ/|La maison utilise l'énergie solaire.|solaire
+ink pad|le tampon à encre|/tɑ̃.pɔ̃ a ɑ̃kʁ/|Appuie d'abord sur le tampon à encre.|tampon à encre
+ticket gate|le portillon|/pɔʁ.ti.jɔ̃/|Passe ta carte au portillon.|portillon
+shower curtain|le rideau de douche|/ʁi.do də duʃ/|Ferme le rideau de douche.|rideau de douche
+baby tooth|la dent de lait|/dɑ̃ də lɛ/|Ma dent de lait est tombée aujourd'hui.|dent de lait
+compromise|faire un compromis|/fɛʁ œ̃ kɔ̃.pʁɔ.mi/|Les deux camps ont accepté de faire un compromis.|faire un compromis
+safety vest|le gilet de sécurité|/ʒi.lɛ də se.ky.ʁi.te/|Les ouvriers portent des gilets de sécurité jaunes.|gilets de sécurité
+hot water bottle|la bouillotte|/bu.jɔt/|Je dors avec une bouillotte.|bouillotte
+baggage claim|la livraison des bagages|/li.vʁɛ.zɔ̃ de ba.ɡaʒ/|Nous avons attendu à la livraison des bagages.|livraison des bagages
+tea cup|la tasse à thé|/tas a te/|Elle a versé du thé dans une tasse à thé.|tasse à thé
+tooth fairy|la petite souris|/pə.tit su.ʁi/|La petite souris a laissé une pièce.|petite souris
+hair tie|l'élastique à cheveux|/e.las.tik a ʃə.vø/|Elle s'est attaché les cheveux avec un élastique à cheveux.|élastique à cheveux
+exaggerate|exagérer|/ɛɡ.za.ʒe.ʁe/|Il exagère toujours ses histoires.|exagère
+flatter|flatter|/fla.te/|Ne me flatte pas !|flatte
+bread knife|le couteau à pain|/ku.to a pɛ̃/|Coupe la miche avec le couteau à pain.|couteau à pain
+infect|contaminer|/kɔ̃.ta.mi.ne/|Un rhume peut contaminer toute la classe.|contaminer
+paper boat|le bateau en papier|/ba.to ɑ̃ pa.pje/|Nous avons fait flotter un bateau en papier.|bateau en papier
+toy boat|le bateau jouet|/ba.to ʒwɛ/|Le bateau jouet flotte dans le bain.|bateau jouet
+fishing net|le filet de pêche|/fi.lɛ də pɛʃ/|Les pêcheurs ont remonté le filet de pêche.|filet de pêche
+fishing line|la ligne de pêche|/liɲ də pɛʃ/|La ligne de pêche s'est emmêlée.|ligne de pêche
+tackle box|la boîte de pêche|/bwat də pɛʃ/|Papi a ouvert sa boîte de pêche.|boîte de pêche
+reassure|rassurer|/ʁa.sy.ʁe/|La maîtresse a rassuré l'élève nerveux.|rassuré
+tissue box|la boîte de mouchoirs|/bwat də mu.ʃwaʁ/|La boîte de mouchoirs est vide.|boîte de mouchoirs
+toilet paper|le papier toilette|/pa.pje twa.lɛt/|Il n'y a plus de papier toilette.|papier toilette
+camping stove|le réchaud de camping|/ʁe.ʃo də kɑ̃.piŋ/|Nous avons cuit des nouilles sur le réchaud de camping.|réchaud de camping
+bug bite|la piqûre d'insecte|/pi.kyʁ dɛ̃.sɛkt/|Cette piqûre d'insecte me gratte.|piqûre d'insecte
+bath salt|les sels de bain|/sɛl də bɛ̃/|Maman a mis des sels de bain dans la baignoire.|sels de bain
+subscribe|s'abonner|/sa.bɔ.ne/|Je suis abonné à un magazine scientifique.|abonné
+first aid kit|la trousse de secours|/tʁus də sə.kuʁ/|Va chercher la trousse de secours !|trousse de secours
+heating pad|le coussin chauffant|/ku.sɛ̃ ʃo.fɑ̃/|Mets un coussin chauffant sur ton dos.|coussin chauffant
+subway map|le plan du métro|/plɑ̃ dy me.tʁo/|Regarde le plan du métro avant de partir.|plan du métro
+artificial|artificiel|/aʁ.ti.fi.sjɛl/|Ces fleurs sont artificielles.|artificielles
+ceremonial|de cérémonie|/də se.ʁe.mɔ.ni/|Le roi portait une robe de cérémonie.|de cérémonie
+diving mask|le masque de plongée|/mask də plɔ̃.ʒe/|Mets ton masque de plongée.|masque de plongée
+bike bell|la sonnette de vélo|/sɔ.nɛt də ve.lo/|Fais sonner ta sonnette de vélo.|sonnette de vélo
+training wheels|les petites roues|/pə.tit ʁu/|Mon vélo a des petites roues.|petites roues
+economic|économique|/e.kɔ.nɔ.mik/|Le pays a des problèmes économiques.|économiques
+sofa bed|le canapé-lit|/ka.na.pe.li/|L'invité dort sur le canapé-lit.|canapé-lit
+sun hat|le chapeau de soleil|/ʃa.po də sɔ.lɛj/|Mets un chapeau de soleil à la plage.|chapeau de soleil
+holy|sacré|/sa.kʁe/|C'est un lieu sacré.|sacré
+car horn|le klaxon|/klak.sɔn/|Le conducteur a donné un coup de klaxon.|klaxon
+flat tire|le pneu crevé|/pnø kʁə.ve/|Mon vélo a un pneu crevé.|pneu crevé
+bean bag|le pouf poire|/puf pwaʁ/|Je me suis enfoncé dans le pouf poire.|pouf poire
+sewing machine|la machine à coudre|/ma.ʃin a kudʁ/|Mamie a fait une robe à la machine à coudre.|machine à coudre
+monthly|mensuel|/mɑ̃.sɥɛl/|Je paie un abonnement mensuel à la salle.|mensuel
+car key|la clé de voiture|/kle də vwa.tyʁ/|Je ne trouve pas ma clé de voiture.|clé de voiture
+pregnant|enceinte|/ɑ̃.sɛ̃t/|Ma tante est enceinte.|enceinte
+license plate|la plaque d'immatriculation|/plak di.ma.tʁi.ky.la.sjɔ̃/|Note la plaque d'immatriculation.|plaque d'immatriculation
+rewarding|gratifiant|/ɡʁa.ti.fjɑ̃/|Enseigner est un métier gratifiant.|gratifiant
+rear mirror|le rétroviseur|/ʁe.tʁo.vi.zœʁ/|Regarde le rétroviseur avant de tourner.|rétroviseur
+car seat|le siège auto|/sjɛʒ o.to/|Le bébé est dans le siège auto.|siège auto
+steering wheel|le volant|/vɔ.lɑ̃/|Tiens le volant à deux mains.|volant
+beach ball|le ballon de plage|/ba.lɔ̃ də plaʒ/|Nous avons lancé un ballon de plage dans l'eau.|ballon de plage
+rain boots|les bottes de pluie|/bɔt də plɥi/|Mets tes bottes de pluie.|bottes de pluie
+sticker book|le cahier d'autocollants|/ka.je do.to.kɔ.lɑ̃/|Elle a collé une étoile dans son cahier d'autocollants.|cahier d'autocollants
+sand bucket|le seau de plage|/so də plaʒ/|Remplis le seau de plage de sable.|seau de plage
+jigsaw piece|la pièce de puzzle|/pjɛs də pœzl/|Il manque une pièce de puzzle.|pièce de puzzle
+contract|le contrat|/kɔ̃.tʁa/|Signe le contrat ici.|contrat
+building blocks|les cubes|/kyb/|Le bébé joue avec des cubes.|cubes
+toy soldier|le soldat de plomb|/sɔl.da də plɔ̃/|Un soldat de plomb est sur l'étagère.|soldat de plomb
+spinning top|la toupie|/tu.pi/|La toupie a tourné longtemps.|toupie
+ski mask|la cagoule|/ka.ɡul/|Il portait une cagoule dans la neige.|cagoule
+water gun|le pistolet à eau|/pis.tɔ.lɛ a o/|Nous avons joué aux pistolets à eau en été.|pistolets à eau
+play mat|le tapis d'éveil|/ta.pi de.vɛj/|Le bébé est allongé sur le tapis d'éveil.|tapis d'éveil
+bath towel|la serviette de bain|/sɛʁ.vjɛt də bɛ̃/|Enveloppe-toi dans la serviette de bain.|serviette de bain

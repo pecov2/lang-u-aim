@@ -4198,3 +4198,103 @@ customs|세관|segwan|공항에서 세관을 통과했어.|세관을
 ice tray|얼음틀|eoreumteul|얼음틀에 물을 채워.|얼음틀에
 barrier|차단막|chadanmak|차단막이 도로를 막고 있어.|차단막이
 chemistry|화학|hwahak|화학 시간에 실험을 했어.|화학
+context|문맥|munmaek|문맥으로 단어 뜻을 추측해 봐.|문맥으로
+decade|10년|sim nyeon|우리는 여기서 10년을 살았어.|10년을
+disaster|재해|jaehae|그 홍수는 끔찍한 재해였어.|재해였어
+dish towel|행주|haengju|행주로 접시를 닦아.|행주로
+coffee maker|커피 메이커|keopi meikeo|커피 메이커는 다 되면 삐 소리가 나.|커피 메이커는
+wind chime|풍경|punggyeong|풍경이 산들바람에 울려.|풍경이
+graduate|졸업하다|joreopada|언니는 3월에 졸업해.|졸업해
+horizon|지평선|jipyeongseon|해가 지평선 아래로 졌어.|지평선
+snow boots|방한화|banghanhwa|밖에서 놀 때는 방한화를 신어.|방한화를
+justice|정의|jeongui|그 영웅은 정의를 위해 싸워.|정의를
+lifetime|평생|pyeongsaeng|그건 평생 한 번뿐인 여행이었어.|평생
+down jacket|패딩|paeding|내 패딩은 가볍고 따뜻해.|패딩은
+rocking horse|흔들 목마|heundeul mongma|아이가 흔들 목마를 타고 있어.|흔들 목마를
+organ|오르간|oreugan|그녀는 교회에서 오르간을 연주해.|오르간을
+passion|열정|yeoljeong|그는 음악에 열정이 있어.|열정이
+trash bag|쓰레기봉투|sseuregibongtu|쓰레기봉투를 묶어서 내놔.|쓰레기봉투를
+production|생산|saengsan|올해 자동차 생산이 늘었어.|생산이
+quote|명언|myeongeon|공책에 유명한 명언을 적었어.|명언을
+resource|자원|jawon|물은 귀중한 자원이야.|자원이야
+scholar|학자|hakja|나이 든 학자는 많은 책을 읽었어.|학자는
+shame|아쉬운 일|aswiun il|비가 와서 아쉬웠어.|아쉬웠어
+toy box|장난감 상자|jangnangam sangja|장난감을 장난감 상자에 다시 넣어.|장난감 상자에
+tank|수조|sujo|물고기들이 큰 수조에서 헤엄쳐.|수조에서
+trail|오솔길|osolgil|숲속 오솔길을 따라 하이킹했어.|오솔길을
+wealth|부|bu|왕은 막대한 부를 가지고 있었어.|부를
+inspector|점검원|jeomgeomwon|점검원이 다리를 점검했어.|점검원이
+rubber stamp|고무도장|gomudojang|선생님이 별 고무도장을 찍었어.|고무도장을
+bait|미끼|mikki|낚싯바늘에 미끼를 끼워.|미끼를
+charcoal|숯|sut|숯불에 생선을 구웠어.|숯불에
+dashboard|계기판|gyegipan|계기판에 불이 들어왔어.|계기판에
+hinge|경첩|gyeongcheop|문 경첩이 삐걱거려.|경첩이
+pendant|펜던트|pendeonteu|그녀는 은 펜던트를 하고 있어.|펜던트를
+compost bin|퇴비통|toebitong|껍질은 퇴비통에 넣어.|퇴비통에
+wreath|리스|riseu|문에 리스가 걸려 있어.|리스가
+velvet|벨벳|belbet|그 커튼은 빨간 벨벳으로 만들어졌어.|벨벳으로
+solar|태양의|taeyangui|그 집은 태양 에너지를 사용해.|태양
+ink pad|스탬프 패드|seutaempeu paedeu|먼저 도장을 스탬프 패드에 눌러.|스탬프 패드에
+ticket gate|개찰구|gaechalgu|개찰구에서 카드를 찍어.|개찰구에서
+shower curtain|샤워 커튼|syawo keoteun|샤워 커튼을 닫아.|샤워 커튼을
+baby tooth|젖니|jeonni|오늘 젖니가 빠졌어.|젖니가
+compromise|타협하다|tahyeopada|양측은 타협하기로 했어.|타협하기로
+safety vest|안전 조끼|anjeon jokki|작업자들은 노란 안전 조끼를 입어.|안전 조끼를
+hot water bottle|보온 물주머니|boon muljumeoni|보온 물주머니를 안고 자.|보온 물주머니를
+baggage claim|수하물 찾는 곳|suhamul channeun got|수하물 찾는 곳에서 기다렸어.|수하물 찾는 곳에서
+tea cup|찻잔|chatjan|그녀는 찻잔에 차를 따랐어.|찻잔에
+tooth fairy|이빨 요정|ippal yojeong|이빨 요정이 동전을 두고 갔어.|이빨 요정이
+hair tie|머리끈|meorikkeun|그녀는 머리끈으로 머리를 묶었어.|머리끈으로
+exaggerate|과장하다|gwajanghada|그는 항상 이야기를 과장해.|과장해
+flatter|아첨하다|acheomhada|나한테 아첨하지 마!|아첨하지
+bread knife|빵칼|ppangkal|빵칼로 빵을 잘라.|빵칼로
+infect|감염시키다|gamyeomsikida|감기는 반 전체를 감염시킬 수 있어.|감염시킬
+paper boat|종이배|jongibae|연못에 종이배를 띄웠어.|종이배를
+toy boat|장난감 배|jangnangam bae|장난감 배가 욕조에 떠 있어.|장난감 배가
+fishing net|어망|eomang|어부들이 어망을 끌어올렸어.|어망을
+fishing line|낚싯줄|naksitjul|낚싯줄이 엉켰어.|낚싯줄이
+tackle box|낚시 도구함|naksi doguham|할아버지가 낚시 도구함을 열었어.|낚시 도구함을
+reassure|안심시키다|ansimsikida|선생님이 긴장한 학생을 안심시켰어.|안심시켰어
+tissue box|휴지 상자|hyuji sangja|휴지 상자가 비었어.|휴지 상자가
+toilet paper|화장지|hwajangji|화장지가 다 떨어졌어.|화장지가
+camping stove|캠핑 버너|kaemping beoneo|캠핑 버너로 라면을 끓였어.|캠핑 버너로
+bug bite|벌레 물린 자국|beolle mullin jaguk|이 벌레 물린 자국이 가려워.|벌레 물린 자국이
+bath salt|입욕제|ibyokje|엄마가 욕조에 입욕제를 넣었어.|입욕제를
+subscribe|구독하다|gudokada|과학 잡지를 구독하고 있어.|구독하고
+first aid kit|구급상자|gugeupsangja|구급상자 가져와!|구급상자
+heating pad|찜질 패드|jjimjil paedeu|등에 찜질 패드를 대.|찜질 패드를
+subway map|지하철 노선도|jihacheol noseondo|가기 전에 지하철 노선도를 확인해.|지하철 노선도를
+artificial|인공의|ingongui|이 꽃들은 조화야.|조화야
+ceremonial|의식용의|uisigyongui|왕은 의식용 예복을 입었어.|의식용
+diving mask|수경|sugyeong|수경을 써.|수경을
+bike bell|자전거 벨|jajeongeo bel|자전거 벨을 울려.|자전거 벨을
+training wheels|보조 바퀴|bojo bakwi|내 자전거에는 보조 바퀴가 달려 있어.|보조 바퀴가
+economic|경제적인|gyeongjejeogin|그 나라는 경제 문제를 안고 있어.|경제
+sofa bed|소파 베드|sopa bedeu|손님은 소파 베드에서 자.|소파 베드에서
+sun hat|챙 넓은 모자|chaeng neolbeun moja|해변에서는 챙 넓은 모자를 써.|챙 넓은 모자를
+holy|신성한|sinseonghan|여기는 신성한 곳이야.|신성한
+car horn|경적|gyeongjeok|운전자가 경적을 울렸어.|경적을
+flat tire|펑크|peongkeu|자전거 바퀴에 펑크가 났어.|펑크가
+bean bag|빈백|binbaek|빈백에 푹 파묻혔어.|빈백에
+sewing machine|재봉틀|jaebongteul|할머니는 재봉틀로 원피스를 만들었어.|재봉틀로
+monthly|매달의|maedarui|헬스장 월 회비를 내.|월
+car key|자동차 열쇠|jadongcha yeolsoe|자동차 열쇠를 못 찾겠어.|자동차 열쇠를
+pregnant|임신한|imsinhan|이모는 임신했어.|임신했어
+license plate|번호판|beonhopan|번호판을 적어 둬.|번호판을
+rewarding|보람 있는|boram inneun|가르치는 일은 보람 있는 일이야.|보람 있는
+rear mirror|백미러|baengmireo|돌기 전에 백미러를 확인해.|백미러를
+car seat|카시트|kasiteu|아기가 카시트에 앉아 있어.|카시트에
+steering wheel|운전대|unjeondae|두 손으로 운전대를 잡아.|운전대를
+beach ball|비치볼|bichibol|물속에서 비치볼을 던졌어.|비치볼을
+rain boots|레인부츠|reinbucheu|레인부츠를 신어.|레인부츠를
+sticker book|스티커북|seutikeobuk|그녀는 스티커북에 별을 붙였어.|스티커북에
+sand bucket|모래 놀이 양동이|morae nori yangdongi|모래 놀이 양동이에 모래를 담아.|모래 놀이 양동이에
+jigsaw piece|퍼즐 조각|peojeul jogak|퍼즐 조각이 하나 없어.|퍼즐 조각이
+contract|계약서|gyeyakseo|여기에 계약서 서명을 해.|계약서
+building blocks|블록 장난감|beullok jangnangam|아기가 블록 장난감을 가지고 놀아.|블록 장난감을
+toy soldier|장난감 병정|jangnangam byeongjeong|선반에 장난감 병정이 서 있어.|장난감 병정이
+spinning top|팽이|paengi|팽이가 오랫동안 돌았어.|팽이가
+ski mask|방한 마스크|banghan maseukeu|그는 눈 속에서 방한 마스크를 썼어.|방한 마스크를
+water gun|물총|mulchong|여름에 물총을 가지고 놀았어.|물총을
+play mat|놀이 매트|nori maeteu|아기가 놀이 매트에 누워 있어.|놀이 매트에
+bath towel|목욕 수건|mogyok sugeon|목욕 수건으로 몸을 감싸.|목욕 수건으로

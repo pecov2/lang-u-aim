@@ -105,7 +105,7 @@ n	tour
 n	customs
 n	visa
 n	sheet
-n	duvet
+n	rain boots
 n	bulb
 n	cable
 n	keyhole
@@ -429,7 +429,7 @@ n	advertisement
 n	agreement
 n	ambition
 n	ice tray
-n	anger
+n	sticker book
 n	angle
 n	anniversary
 n	anxiety
@@ -447,7 +447,7 @@ n	authority
 n	average
 n	star map
 n	barrier
-n	basis
+n	sand bucket
 n	behavior
 n	belief
 n	benefit
@@ -475,7 +475,7 @@ n	chapter
 n	charity
 n	chemistry
 n	citizen
-n	claim
+n	jigsaw piece
 n	prince
 n	clue
 n	collection
@@ -513,7 +513,7 @@ n	video game
 n	debt
 n	decade
 n	decision
-n	defeat
+n	building blocks
 n	definition
 n	degree
 n	delight
@@ -536,7 +536,7 @@ n	discussion
 n	vending machine
 n	display
 n	distance
-n	district
+n	toy soldier
 n	document
 n	draft
 n	drama
@@ -551,8 +551,8 @@ n	emotion
 n	empire
 n	northern lights
 n	engineer
-n	enthusiasm
-n	entry
+n	dish towel
+n	spinning top
 n	equipment
 n	stencil
 n	estate
@@ -574,8 +574,8 @@ n	facility
 n	factor
 n	roller skates
 n	faith
-n	fame
-n	fare
+n	coffee maker
+n	ski mask
 n	fault
 n	favor
 n	feature
@@ -589,10 +589,10 @@ n	brick wall
 n	toy car
 n	skateboard ramp
 n	milky way
-n	forecast
+n	wind chime
 n	form
 n	format
-n	fortune
+n	water gun
 n	foundation
 n	fraction
 n	frame
@@ -609,7 +609,7 @@ n	gesture
 n	apple pie
 n	grade
 n	graduate
-n	grain
+n	play mat
 n	grammar
 n	grant
 n	graph
@@ -630,7 +630,7 @@ n	hesitation
 n	highlight
 n	hint
 n	horizon
-n	horror
+n	bath towel
 n	host
 n	household
 n	housing
@@ -647,7 +647,7 @@ n	incident
 n	independence
 n	index
 n	individual
-n	infant
+n	snow boots
 n	infection
 n	inflation
 n	influence
@@ -705,7 +705,7 @@ n	banana split
 n	margin
 n	marriage
 n	mass
-n	master
+n	down jacket
 n	material
 n	maximum
 n	mayor
@@ -722,7 +722,7 @@ n	miracle
 n	mission
 n	chicken soup
 n	model
-n	motion
+n	rocking horse
 n	motivation
 n	motive
 n	movement
@@ -799,7 +799,7 @@ n	poetry
 n	poison
 n	pole
 n	policy
-n	politics
+n	trash bag
 n	portion
 n	portrait
 n	position
@@ -942,7 +942,7 @@ n	staff
 n	stage
 n	stain
 n	stake
-n	standard
+n	toy box
 n	statement
 n	status
 n	stock
@@ -1037,7 +1037,7 @@ n	worship
 n	wound
 n	youth
 n	zone
-v	abandon
+n	ink pad
 v	accelerate
 v	accompany
 v	accumulate
@@ -1055,7 +1055,7 @@ v	amaze
 v	amuse
 v	announce
 v	annoy
-v	anticipate
+n	ticket gate
 v	appeal
 v	applaud
 v	appoint
@@ -1070,7 +1070,7 @@ v	assert
 n	sports day
 n	window seat
 n	grilled cheese
-v	associate
+n	shower curtain
 v	assume
 v	assure
 v	attach
@@ -1085,7 +1085,7 @@ n	flight attendant
 v	bully
 v	bump
 n	sugar bowl
-v	cast
+n	baby tooth
 v	cease
 v	cherish
 v	cite
@@ -1123,7 +1123,7 @@ n	field trip
 v	consist
 v	console
 n	lemon tart
-v	consult
+n	safety vest
 v	consume
 v	contemplate
 v	contend
@@ -1138,7 +1138,7 @@ n	umbrella stand
 v	correspond
 v	counsel
 n	maple syrup
-v	crush
+n	hot water bottle
 v	cultivate
 v	cure
 v	dare
@@ -1153,7 +1153,7 @@ v	deny
 n	mashed potatoes
 v	deprive
 v	derive
-v	descend
+n	baggage claim
 v	deserve
 v	detect
 v	determine
@@ -1165,7 +1165,7 @@ v	differ
 v	digest
 n	night light
 n	onion rings
-v	discard
+n	tea cup
 v	discharge
 v	disclose
 v	discourage
@@ -1184,7 +1184,7 @@ v	drain
 v	dwell
 v	edit
 n	orange juice
-v	elect
+n	tooth fairy
 v	eliminate
 v	embarrass
 v	embrace
@@ -1197,7 +1197,7 @@ n	class photo
 n	floor lamp
 n	peanut butter
 v	enforce
-v	engage
+n	hair tie
 v	enhance
 v	enlarge
 v	enrich
@@ -1239,7 +1239,7 @@ v	generate
 v	govern
 n	cuckoo clock
 v	grind
-v	grip
+n	bread knife
 v	groan
 v	halt
 v	hesitate
@@ -1274,7 +1274,7 @@ n	grandfather clock
 v	insult
 v	insure
 v	integrate
-v	intend
+n	paper boat
 v	interact
 v	interfere
 v	interpret
@@ -1286,7 +1286,7 @@ v	isolate
 v	justify
 n	address book
 v	linger
-v	locate
+n	toy boat
 v	maintain
 v	manipulate
 v	maximize
@@ -1299,7 +1299,7 @@ n	toy store
 v	monitor
 n	sticky note
 v	multiply
-v	murmur
+n	fishing net
 v	navigate
 v	negotiate
 v	neglect
@@ -1312,7 +1312,7 @@ v	offend
 v	omit
 n	control tower
 v	oppose
-v	opt
+n	fishing line
 v	originate
 v	overcome
 v	overflow
@@ -1331,7 +1331,7 @@ v	pledge
 n	notepad
 v	ponder
 v	pose
-v	possess
+n	tackle box
 v	postpone
 v	preserve
 v	prevail
@@ -1362,7 +1362,7 @@ v	refer
 v	refine
 v	reform
 n	salad bowl
-v	refund
+n	tissue box
 v	regain
 v	register
 v	regulate
@@ -1375,7 +1375,7 @@ v	relieve
 n	gym class
 v	renew
 v	renovate
-v	repay
+n	toilet paper
 v	repel
 v	represent
 v	reproduce
@@ -1388,7 +1388,7 @@ n	stamp album
 v	resort
 n	sesame seeds
 v	restrain
-v	restrict
+n	camping stove
 v	resume
 v	retain
 v	retire
@@ -1403,7 +1403,7 @@ v	rotate
 v	satisfy
 v	scan
 v	scrape
-v	secure
+n	bug bite
 v	seek
 v	seize
 v	shatter
@@ -1414,7 +1414,7 @@ v	skim
 n	art class
 n	price list
 v	soothe
-v	spare
+n	bath salt
 v	specialize
 v	specify
 v	speculate
@@ -1443,7 +1443,7 @@ v	swear
 v	swell
 v	sympathize
 v	tempt
-v	terminate
+n	first aid kit
 v	testify
 v	thrive
 v	tighten
@@ -1461,7 +1461,7 @@ v	upgrade
 v	urge
 v	utilize
 n	shrimp tempura
-v	vary
+n	heating pad
 v	venture
 v	verify
 v	violate
@@ -1476,7 +1476,7 @@ a	acceptable
 a	accidental
 n	plastic bag
 a	adjacent
-a	advanced
+n	subway map
 a	adverse
 a	affordable
 a	aggressive
@@ -1535,7 +1535,7 @@ a	comparable
 a	compatible
 a	competent
 a	competitive
-a	complex
+n	diving mask
 a	complicated
 a	comprehensive
 a	compulsory
@@ -1559,7 +1559,7 @@ n	sudoku
 a	corporate
 n	steamed bun
 a	countless
-a	courageous
+n	bike bell
 a	credible
 a	critical
 a	crucial
@@ -1576,7 +1576,7 @@ a	desperate
 a	destructive
 a	detailed
 n	sugar cube
-a	diligent
+n	training wheels
 a	diplomatic
 a	disabled
 a	disastrous
@@ -1627,7 +1627,7 @@ n	sweet potato
 a	extreme
 a	fabulous
 a	faint
-a	faithful
+n	sofa bed
 a	favorable
 a	feasible
 a	federal
@@ -1648,7 +1648,7 @@ n	tomato sauce
 a	fundamental
 a	furious
 a	genetic
-a	genuine
+n	sun hat
 a	gifted
 a	global
 a	glorious
@@ -1697,7 +1697,7 @@ a	inferior
 a	infinite
 a	influential
 a	informal
-a	informative
+n	car horn
 a	initial
 a	injured
 a	inner
@@ -1712,7 +1712,7 @@ a	intensive
 a	intentional
 a	interactive
 a	interior
-a	intermediate
+n	flat tire
 a	internal
 a	intimate
 a	intricate
@@ -1729,7 +1729,7 @@ a	legal
 n	turnstile
 a	legitimate
 n	whipped cream
-a	lifelong
+n	bean bag
 a	likely
 a	limited
 a	literal
@@ -1745,7 +1745,7 @@ a	manual
 a	marine
 a	marvelous
 n	candy cane
-a	mature
+n	sewing machine
 a	meaningful
 a	mechanical
 a	medical
@@ -1794,7 +1794,7 @@ a	oral
 a	organic
 a	orderly
 a	outgoing
-a	outstanding
+n	car key
 a	overdue
 n	ice pack
 a	overweight
@@ -1852,7 +1852,7 @@ a	rebellious
 n	waiting room
 a	refined
 a	regional
-a	relevant
+n	license plate
 a	reliable
 a	religious
 a	reluctant
@@ -1895,7 +1895,7 @@ a	skeptical
 a	skilled
 n	carry-on bag
 a	slender
-a	sloppy
+n	rear mirror
 a	sociable
 a	sole
 a	solitary
@@ -1935,7 +1935,7 @@ a	systematic
 n	fire station
 a	tedious
 a	temporary
-a	tense
+n	car seat
 a	theoretical
 a	thorough
 a	thoughtful
@@ -1967,7 +1967,7 @@ a	unlikely
 a	unnecessary
 a	unpleasant
 a	unpredictable
-a	unstable
+n	steering wheel
 a	unusual
 a	unwilling
 a	useless
@@ -2004,7 +2004,7 @@ d	alike
 d	apparently
 d	approximately
 d	basically
-d	closely
+n	beach ball
 d	commonly
 d	consequently
 d	considerably
@@ -2128,7 +2128,7 @@ n	performer
 n	philosopher
 n	suspenders
 n	baking tray
-n	politician
+n	rubber stamp
 n	president
 n	producer
 n	programmer
@@ -2257,7 +2257,7 @@ n	sandbag
 n	sawdust
 n	scaffold
 n	scanner
-n	shaker
+n	compost bin
 n	shoelace
 n	sieve
 n	skewer

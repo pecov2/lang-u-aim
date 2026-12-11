@@ -4198,3 +4198,103 @@ customs|a alfândega|/awˈfɐ̃deɡɐ/|Passamos pela alfândega no aeroporto.|al
 ice tray|a forminha de gelo|/foʁˈmĩɲɐ dʒi ˈʒelu/|Encha a forminha de gelo com água.|forminha de gelo
 barrier|a barreira|/baˈʁejɾɐ/|Uma barreira bloqueia a estrada.|barreira
 chemistry|a química|/ˈkimikɐ/|Fizemos um experimento na aula de química.|química
+context|o contexto|/kõˈtestu/|Adivinhe a palavra pelo contexto.|contexto
+decade|a década|/ˈdɛkadɐ/|Moramos aqui há uma década.|década
+disaster|o desastre|/deˈzastɾi/|A enchente foi um desastre terrível.|desastre
+dish towel|o pano de prato|/ˈpɐnu dʒi ˈpɾatu/|Seque os pratos com o pano de prato.|pano de prato
+coffee maker|a cafeteira|/kafeˈtejɾɐ/|A cafeteira apita quando está pronta.|cafeteira
+wind chime|o sino dos ventos|/ˈsinu duz ˈvẽtus/|O sino dos ventos toca com a brisa.|sino dos ventos
+graduate|formar-se|/foʁˈmaʁsi/|Minha irmã se forma em março.|forma
+horizon|o horizonte|/oɾiˈzõtʃi/|O sol se pôs no horizonte.|horizonte
+snow boots|as botas de neve|/ˈbɔtɐz dʒi ˈnɛvi/|Calce as botas de neve para brincar lá fora.|botas de neve
+justice|a justiça|/ʒusˈtʃisɐ/|O herói luta pela justiça.|justiça
+lifetime|a vida inteira|/ˈvidɐ ĩˈtejɾɐ/|Foi a viagem da vida inteira.|vida inteira
+down jacket|a jaqueta de plumas|/ʒaˈketɐ dʒi ˈplumɐs/|Minha jaqueta de plumas é leve e quente.|jaqueta de plumas
+rocking horse|o cavalinho de balanço|/kavaˈlĩɲu dʒi baˈlɐ̃su/|A criança brinca no cavalinho de balanço.|cavalinho de balanço
+organ|o órgão|/ˈɔʁɡɐ̃w/|Ela toca órgão na igreja.|órgão
+passion|a paixão|/pajˈʃɐ̃w/|Ele tem paixão pela música.|paixão
+trash bag|o saco de lixo|/ˈsaku dʒi ˈliʃu/|Amarre o saco de lixo e leve para fora.|saco de lixo
+production|a produção|/pɾoduˈsɐ̃w/|A produção de carros aumentou este ano.|produção
+quote|a citação|/sitaˈsɐ̃w/|Escrevi uma citação famosa no caderno.|citação
+resource|o recurso natural|/ʁeˈkuʁsu natuˈɾaw/|A água é um recurso natural precioso.|recurso natural
+scholar|o estudioso|/istudʒiˈozu/|O velho estudioso leu muitos livros.|estudioso
+shame|a lástima|/ˈlastʃimɐ/|Que lástima que choveu.|lástima
+toy box|a caixa de brinquedos|/ˈkajʃɐ dʒi bɾĩˈkedus/|Guarde os brinquedos na caixa de brinquedos.|caixa de brinquedos
+tank|o tanque|/ˈtɐ̃ki/|Os peixes nadam num tanque grande.|tanque
+trail|a trilha|/ˈtɾiʎɐ/|Fizemos uma caminhada numa trilha na floresta.|trilha
+wealth|a riqueza|/ʁiˈkezɐ/|O rei tinha uma grande riqueza.|riqueza
+inspector|o inspetor|/ĩspeˈtoɾ/|O inspetor verificou a ponte.|inspetor
+rubber stamp|o carimbo|/kaˈɾĩbu/|A professora usou um carimbo de estrela.|carimbo
+bait|a isca|/ˈiskɐ/|Coloque a isca no anzol.|isca
+charcoal|o carvão|/kaʁˈvɐ̃w/|Assamos peixe no carvão.|carvão
+dashboard|o painel do carro|/pajˈnɛw du ˈkaʁu/|Acendeu uma luz no painel do carro.|painel do carro
+hinge|a dobradiça|/dobɾaˈdʒisɐ/|A dobradiça da porta range.|dobradiça
+pendant|o pingente|/pĩˈʒẽtʃi/|Ela usa um pingente de prata.|pingente
+compost bin|a composteira|/kõposˈtejɾɐ/|Coloque as cascas na composteira.|composteira
+wreath|a guirlanda|/ɡiʁˈlɐ̃dɐ/|Uma guirlanda está pendurada na porta.|guirlanda
+velvet|o veludo|/veˈludu/|A cortina é de veludo vermelho.|veludo
+solar|solar|/soˈlaɾ/|A casa usa energia solar.|solar
+ink pad|a almofada de carimbo|/awmoˈfadɐ dʒi kaˈɾĩbu/|Primeiro aperte o carimbo na almofada de carimbo.|almofada de carimbo
+ticket gate|a roleta do metrô|/ʁoˈletɐ du meˈtɾo/|Passe o cartão na roleta do metrô.|roleta do metrô
+shower curtain|a cortina do chuveiro|/koʁˈtʃinɐ du ʃuˈvejɾu/|Feche a cortina do chuveiro.|cortina do chuveiro
+baby tooth|o dente de leite|/ˈdẽtʃi dʒi ˈlejtʃi/|Meu dente de leite caiu hoje.|dente de leite
+compromise|chegar a um meio-termo|/ʃeˈɡaɾ a ũ ˈmeju ˈteʁmu/|Os dois lados concordaram em chegar a um meio-termo.|chegar a um meio-termo
+safety vest|o colete refletivo|/koˈletʃi ʁefleˈtʃivu/|Os operários usam coletes refletivos amarelos.|coletes refletivos
+hot water bottle|a bolsa de água quente|/ˈbowsɐ dʒi ˈaɡwɐ ˈkẽtʃi/|Durmo com uma bolsa de água quente.|bolsa de água quente
+baggage claim|a esteira de bagagens|/isˈtejɾɐ dʒi baˈɡaʒẽjs/|Esperamos na esteira de bagagens.|esteira de bagagens
+tea cup|a xícara de chá|/ˈʃikaɾɐ dʒi ˈʃa/|Ela serviu chá numa xícara de chá.|xícara de chá
+tooth fairy|a fada do dente|/ˈfadɐ du ˈdẽtʃi/|A fada do dente deixou uma moeda.|fada do dente
+hair tie|o elástico de cabelo|/eˈlastʃiku dʒi kaˈbelu/|Ela prendeu o cabelo com um elástico de cabelo.|elástico de cabelo
+exaggerate|exagerar|/ezaʒeˈɾaɾ/|Ele sempre exagera suas histórias.|exagera
+flatter|bajular|/baʒuˈlaɾ/|Não me bajule!|bajule
+bread knife|a faca de pão|/ˈfakɐ dʒi ˈpɐ̃w/|Corte o pão com a faca de pão.|faca de pão
+infect|contagiar|/kõtaʒiˈaɾ/|Um resfriado pode contagiar a turma toda.|contagiar
+paper boat|o barquinho de papel|/baʁˈkĩɲu dʒi paˈpɛw/|Colocamos um barquinho de papel no lago.|barquinho de papel
+toy boat|o barco de brinquedo|/ˈbaʁku dʒi bɾĩˈkedu/|O barco de brinquedo flutua na banheira.|barco de brinquedo
+fishing net|a rede de pesca|/ˈʁedʒi dʒi ˈpɛskɐ/|Os pescadores puxaram a rede de pesca.|rede de pesca
+fishing line|a linha de pesca|/ˈʎĩɲɐ dʒi ˈpɛskɐ/|A linha de pesca embaraçou.|linha de pesca
+tackle box|a caixa de pesca|/ˈkajʃɐ dʒi ˈpɛskɐ/|O vovô abriu a caixa de pesca.|caixa de pesca
+reassure|tranquilizar|/tɾɐ̃kiliˈzaɾ/|A professora tranquilizou o aluno nervoso.|tranquilizou
+tissue box|a caixa de lenços|/ˈkajʃɐ dʒi ˈlẽsus/|A caixa de lenços está vazia.|caixa de lenços
+toilet paper|o papel higiênico|/paˈpɛw iʒiˈeniku/|Acabou o papel higiênico.|papel higiênico
+camping stove|o fogareiro|/foɡaˈɾejɾu/|Cozinhamos macarrão no fogareiro.|fogareiro
+bug bite|a picada de inseto|/piˈkadɐ dʒi ĩˈsɛtu/|Esta picada de inseto coça.|picada de inseto
+bath salt|os sais de banho|/ˈsajz dʒi ˈbɐɲu/|A mamãe colocou sais de banho na banheira.|sais de banho
+subscribe|assinar|/asiˈnaɾ/|Eu assino uma revista de ciência.|assino
+first aid kit|o kit de primeiros socorros|/ˈkitʃi dʒi pɾiˈmejɾus soˈkɔʁus/|Pegue o kit de primeiros socorros!|kit de primeiros socorros
+heating pad|a almofada térmica|/awmoˈfadɐ ˈtɛʁmikɐ/|Coloque a almofada térmica nas costas.|almofada térmica
+subway map|o mapa do metrô|/ˈmapɐ du meˈtɾo/|Confira o mapa do metrô antes de sair.|mapa do metrô
+artificial|artificial|/aʁtʃifisiˈaw/|Estas flores são artificiais.|artificiais
+ceremonial|cerimonial|/seɾimoniˈaw/|O rei usava um manto cerimonial.|cerimonial
+diving mask|a máscara de mergulho|/ˈmaskaɾɐ dʒi meʁˈɡuʎu/|Coloque a máscara de mergulho.|máscara de mergulho
+bike bell|a campainha da bicicleta|/kɐ̃paˈĩɲɐ dɐ bisiˈklɛtɐ/|Toque a campainha da bicicleta.|campainha da bicicleta
+training wheels|as rodinhas|/ʁoˈdʒĩɲɐs/|Minha bicicleta tem rodinhas.|rodinhas
+economic|econômico|/ekoˈnomiku/|O país tem problemas econômicos.|econômicos
+sofa bed|o sofá-cama|/soˈfa ˈkɐmɐ/|A visita dorme no sofá-cama.|sofá-cama
+sun hat|o chapéu de sol|/ʃaˈpɛw dʒi ˈsɔw/|Use chapéu de sol na praia.|chapéu de sol
+holy|sagrado|/saˈɡɾadu/|Este é um lugar sagrado.|sagrado
+car horn|a buzina|/buˈzinɐ/|O motorista tocou a buzina.|buzina
+flat tire|o pneu furado|/ˈpnew fuˈɾadu/|Minha bicicleta está com o pneu furado.|pneu furado
+bean bag|o pufe|/ˈpufi/|Afundei no pufe.|pufe
+sewing machine|a máquina de costura|/ˈmakinɐ dʒi kosˈtuɾɐ/|A vovó fez um vestido na máquina de costura.|máquina de costura
+monthly|mensal|/mẽˈsaw/|Pago uma taxa mensal da academia.|mensal
+car key|a chave do carro|/ˈʃavi du ˈkaʁu/|Não acho a chave do carro.|chave do carro
+pregnant|grávida|/ˈɡɾavidɐ/|Minha tia está grávida.|grávida
+license plate|a placa do carro|/ˈplakɐ du ˈkaʁu/|Anote a placa do carro.|placa do carro
+rewarding|gratificante|/ɡɾatʃifiˈkɐ̃tʃi/|Ensinar é um trabalho gratificante.|gratificante
+rear mirror|o retrovisor|/ʁetɾoviˈzoɾ/|Olhe o retrovisor antes de virar.|retrovisor
+car seat|a cadeirinha do carro|/kadejˈɾĩɲɐ du ˈkaʁu/|O bebê está na cadeirinha do carro.|cadeirinha do carro
+steering wheel|o volante|/voˈlɐ̃tʃi/|Segure o volante com as duas mãos.|volante
+beach ball|a bola de praia|/ˈbɔlɐ dʒi ˈpɾajɐ/|Jogamos a bola de praia na água.|bola de praia
+rain boots|as galochas|/ɡaˈlɔʃɐs/|Calce as galochas.|galochas
+sticker book|o álbum de figurinhas|/ˈawbũ dʒi fiɡuˈɾĩɲɐs/|Ela colou uma estrela no álbum de figurinhas.|álbum de figurinhas
+sand bucket|o baldinho de praia|/bawˈdʒĩɲu dʒi ˈpɾajɐ/|Encha o baldinho de praia com areia.|baldinho de praia
+jigsaw piece|a peça do quebra-cabeça|/ˈpɛsɐ du ˈkɛbɾɐ kaˈbesɐ/|Falta uma peça do quebra-cabeça.|peça do quebra-cabeça
+contract|o contrato|/kõˈtɾatu/|Assine o contrato aqui.|contrato
+building blocks|os bloquinhos de montar|/bloˈkĩɲuz dʒi mõˈtaɾ/|O bebê brinca com bloquinhos de montar.|bloquinhos de montar
+toy soldier|o soldadinho de brinquedo|/sowdaˈdʒĩɲu dʒi bɾĩˈkedu/|Há um soldadinho de brinquedo na prateleira.|soldadinho de brinquedo
+spinning top|o pião|/piˈɐ̃w/|O pião girou por muito tempo.|pião
+ski mask|a balaclava|/balaˈklavɐ/|Ele usava uma balaclava na neve.|balaclava
+water gun|a pistola de água|/pisˈtɔlɐ dʒi ˈaɡwɐ/|No verão brincamos de pistola de água.|pistola de água
+play mat|o tapete de atividades|/taˈpetʃi dʒi atʃiviˈdadʒis/|O bebê está no tapete de atividades.|tapete de atividades
+bath towel|a toalha de banho|/toˈaʎɐ dʒi ˈbɐɲu/|Enrole-se na toalha de banho.|toalha de banho

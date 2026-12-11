@@ -1,0 +1,100 @@
+context|4|ab
+decade|4|ab
+disaster|4|wx
+dish towel|3|hm
+coffee maker|3|hm
+wind chime|3|hm
+graduate|4|vb
+horizon|4|ps
+snow boots|3|cl
+justice|4|ab
+lifetime|4|ab
+down jacket|3|cl
+rocking horse|3|hm
+organ|4|ar
+passion|4|ab
+trash bag|3|hm
+production|4|ab
+quote|4|ab
+resource|4|ab
+scholar|4|pp
+shame|4|ab
+toy box|3|hm
+tank|3|hm
+trail|3|pl
+wealth|4|ab
+inspector|4|pp
+rubber stamp|3|sc
+bait|3|sp
+charcoal|3|hm
+dashboard|4|tr
+hinge|3|hm
+pendant|3|cl
+compost bin|3|hm
+wreath|3|hm
+velvet|4|cl
+solar|4|ad
+ink pad|3|sc
+ticket gate|3|tr
+shower curtain|3|hm
+baby tooth|3|bd
+compromise|4|vb
+safety vest|3|cl
+hot water bottle|3|hm
+baggage claim|3|tr
+tea cup|3|hm
+tooth fairy|3|fa
+hair tie|3|hm
+exaggerate|4|vb
+flatter|4|vb
+bread knife|3|hm
+infect|4|vb
+paper boat|3|hm
+toy boat|3|hm
+fishing net|3|sp
+fishing line|3|sp
+tackle box|3|sp
+reassure|4|vb
+tissue box|3|hm
+toilet paper|3|hm
+camping stove|3|sp
+bug bite|3|bd
+bath salt|3|hm
+subscribe|4|vb
+first aid kit|3|hm
+heating pad|3|hm
+subway map|3|tr
+artificial|4|ad
+ceremonial|4|ad
+diving mask|3|sp
+bike bell|3|tr
+training wheels|3|tr
+economic|4|ad
+sofa bed|3|hm
+sun hat|3|cl
+holy|4|ad
+car horn|3|tr
+flat tire|3|tr
+bean bag|3|hm
+sewing machine|3|hm
+monthly|4|ad
+car key|3|tr
+pregnant|4|bd
+license plate|3|tr
+rewarding|4|ad
+rear mirror|3|tr
+car seat|3|tr
+steering wheel|3|tr
+beach ball|3|sp
+rain boots|3|cl
+sticker book|3|hm
+sand bucket|3|sp
+jigsaw piece|3|hm
+contract|4|ab
+building blocks|3|hm
+toy soldier|3|hm
+spinning top|3|hm
+ski mask|3|cl
+water gun|3|sp
+play mat|3|hm
+bath towel|3|hm

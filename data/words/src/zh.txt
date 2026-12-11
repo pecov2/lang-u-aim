@@ -4198,3 +4198,103 @@ customs|海关|hǎiguān|我们在机场通过了海关。|海关
 ice tray|冰格|bīnggé|往冰格里加水。|冰格
 barrier|路障|lùzhàng|路障挡住了道路。|路障
 chemistry|化学|huàxué|我们在化学课上做了实验。|化学
+context|上下文|shàngxiàwén|根据上下文猜单词的意思。|上下文
+decade|十年|shí nián|我们在这里住了十年。|十年
+disaster|灾难|zāinàn|那场洪水是一场可怕的灾难。|灾难
+dish towel|洗碗布|xǐwǎnbù|用洗碗布把盘子擦干。|洗碗布
+coffee maker|咖啡机|kāfēijī|咖啡机煮好时会嘀一声。|咖啡机
+wind chime|风铃|fēnglíng|风铃在微风中响着。|风铃
+graduate|毕业|bìyè|姐姐三月毕业。|毕业
+horizon|地平线|dìpíngxiàn|太阳落到地平线下了。|地平线
+snow boots|雪地靴|xuědìxuē|出去玩时穿上雪地靴。|雪地靴
+justice|正义|zhèngyì|那位英雄为正义而战。|正义
+lifetime|一辈子|yībèizi|那是一辈子只有一次的旅行。|一辈子
+down jacket|羽绒服|yǔróngfú|我的羽绒服又轻又暖和。|羽绒服
+rocking horse|摇摇木马|yáoyáo mùmǎ|孩子骑着摇摇木马。|摇摇木马
+organ|管风琴|guǎnfēngqín|她在教堂弹管风琴。|管风琴
+passion|热情|rèqíng|他对音乐充满热情。|热情
+trash bag|垃圾袋|lājīdài|把垃圾袋系好拿出去。|垃圾袋
+production|产量|chǎnliàng|今年汽车产量增加了。|产量
+quote|名言|míngyán|我把一句名言写在笔记本上。|名言
+resource|资源|zīyuán|水是宝贵的资源。|资源
+scholar|学者|xuézhě|老学者读了很多书。|学者
+shame|遗憾|yíhàn|下雨了真遗憾。|遗憾
+toy box|玩具箱|wánjùxiāng|把玩具放回玩具箱。|玩具箱
+tank|水箱|shuǐxiāng|鱼在大水箱里游。|水箱
+trail|小径|xiǎojìng|我们沿着森林小径徒步。|小径
+wealth|财富|cáifù|国王拥有巨大的财富。|财富
+inspector|检查员|jiǎncháyuán|检查员检查了桥梁。|检查员
+rubber stamp|印章|yìnzhāng|老师盖了一个星星印章。|印章
+bait|鱼饵|yú'ěr|把鱼饵挂在鱼钩上。|鱼饵
+charcoal|木炭|mùtàn|我们用木炭烤了鱼。|木炭
+dashboard|仪表盘|yíbiǎopán|仪表盘上亮起了一盏灯。|仪表盘
+hinge|合页|héyè|门的合页吱吱作响。|合页
+pendant|吊坠|diàozhuì|她戴着一个银吊坠。|吊坠
+compost bin|堆肥箱|duīféixiāng|把果皮放进堆肥箱。|堆肥箱
+wreath|花环|huāhuán|门上挂着一个花环。|花环
+velvet|天鹅绒|tiān'éróng|那窗帘是用红色天鹅绒做的。|天鹅绒
+solar|太阳能的|tàiyángnéng de|那座房子使用太阳能。|太阳能
+ink pad|印台|yìntái|先把印章按在印台上。|印台
+ticket gate|检票口|jiǎnpiàokǒu|在检票口刷卡。|检票口
+shower curtain|浴帘|yùlián|拉上浴帘。|浴帘
+baby tooth|乳牙|rǔyá|我的乳牙今天掉了。|乳牙
+compromise|妥协|tuǒxié|双方同意妥协。|妥协
+safety vest|安全背心|ānquán bèixīn|工人们穿着黄色的安全背心。|安全背心
+hot water bottle|热水袋|rèshuǐdài|我抱着热水袋睡觉。|热水袋
+baggage claim|行李提取处|xíngli tíqǔchù|我们在行李提取处等着。|行李提取处
+tea cup|茶杯|chábēi|她把茶倒进茶杯里。|茶杯
+tooth fairy|牙仙子|yá xiānzǐ|牙仙子留下了一枚硬币。|牙仙子
+hair tie|发圈|fàquān|她用发圈扎起了头发。|发圈
+exaggerate|夸张|kuāzhāng|他总是夸张自己的故事。|夸张
+flatter|奉承|fèngcheng|别奉承我!|奉承
+bread knife|面包刀|miànbāodāo|用面包刀切面包。|面包刀
+infect|传染|chuánrǎn|感冒会传染全班。|传染
+paper boat|纸船|zhǐchuán|我们在池塘里放了一只纸船。|纸船
+toy boat|玩具船|wánjùchuán|玩具船在浴缸里漂着。|玩具船
+fishing net|渔网|yúwǎng|渔民们把渔网拉了上来。|渔网
+fishing line|钓鱼线|diàoyúxiàn|钓鱼线缠在一起了。|钓鱼线
+tackle box|钓具箱|diàojùxiāng|爷爷打开了钓具箱。|钓具箱
+reassure|使安心|shǐ ānxīn|老师让紧张的学生安心了。|安心
+tissue box|纸巾盒|zhǐjīnhé|纸巾盒空了。|纸巾盒
+toilet paper|卫生纸|wèishēngzhǐ|卫生纸用完了。|卫生纸
+camping stove|野营炉|yěyínglú|我们用野营炉煮了面。|野营炉
+bug bite|虫咬包|chóngyǎobāo|这个虫咬包很痒。|虫咬包
+bath salt|浴盐|yùyán|妈妈往浴缸里放了浴盐。|浴盐
+subscribe|订阅|dìngyuè|我订阅了一本科学杂志。|订阅
+first aid kit|急救箱|jíjiùxiāng|快拿急救箱来!|急救箱
+heating pad|电热垫|diànrèdiàn|把电热垫放在背上。|电热垫
+subway map|地铁线路图|dìtiě xiànlùtú|出发前看看地铁线路图。|地铁线路图
+artificial|人造的|rénzào de|这些花是人造的。|人造
+ceremonial|礼仪的|lǐyí de|国王穿着礼仪长袍。|礼仪
+diving mask|潜水面罩|qiánshuǐ miànzhào|戴上潜水面罩。|潜水面罩
+bike bell|车铃|chēlíng|按一下车铃。|车铃
+training wheels|辅助轮|fǔzhùlún|我的自行车有辅助轮。|辅助轮
+economic|经济的|jīngjì de|那个国家有经济问题。|经济
+sofa bed|沙发床|shāfāchuáng|客人睡在沙发床上。|沙发床
+sun hat|太阳帽|tàiyángmào|在海滩戴上太阳帽。|太阳帽
+holy|神圣的|shénshèng de|这里是神圣的地方。|神圣
+car horn|汽车喇叭|qìchē lǎba|司机按响了汽车喇叭。|汽车喇叭
+flat tire|爆胎|bàotāi|我的自行车爆胎了。|爆胎
+bean bag|懒人沙发|lǎnrén shāfā|我陷进了懒人沙发里。|懒人沙发
+sewing machine|缝纫机|féngrènjī|奶奶用缝纫机做了一条连衣裙。|缝纫机
+monthly|每月的|měiyuè de|我付健身房的每月会费。|每月
+car key|车钥匙|chē yàoshi|我找不到车钥匙了。|车钥匙
+pregnant|怀孕的|huáiyùn de|我阿姨怀孕了。|怀孕
+license plate|车牌|chēpái|记下车牌。|车牌
+rewarding|有意义的|yǒu yìyì de|教书是有意义的工作。|有意义
+rear mirror|后视镜|hòushìjìng|转弯前看一下后视镜。|后视镜
+car seat|儿童安全座椅|értóng ānquán zuòyǐ|宝宝坐在儿童安全座椅上。|儿童安全座椅
+steering wheel|方向盘|fāngxiàngpán|双手握住方向盘。|方向盘
+beach ball|沙滩球|shātānqiú|我们在水里扔沙滩球。|沙滩球
+rain boots|雨鞋|yǔxié|穿上雨鞋。|雨鞋
+sticker book|贴纸本|tiēzhǐběn|她在贴纸本上贴了一颗星星。|贴纸本
+sand bucket|沙滩桶|shātāntǒng|把沙子装进沙滩桶里。|沙滩桶
+jigsaw piece|拼图块|pīntúkuài|少了一块拼图块。|拼图块
+contract|合同|hétong|在这里签合同。|合同
+building blocks|积木|jīmù|宝宝在玩积木。|积木
+toy soldier|玩具士兵|wánjù shìbīng|架子上站着一个玩具士兵。|玩具士兵
+spinning top|陀螺|tuóluó|陀螺转了很久。|陀螺
+ski mask|滑雪面罩|huáxuě miànzhào|他在雪中戴着滑雪面罩。|滑雪面罩
+water gun|水枪|shuǐqiāng|夏天我们玩水枪。|水枪
+play mat|游戏垫|yóuxìdiàn|宝宝躺在游戏垫上。|游戏垫
+bath towel|浴巾|yùjīn|用浴巾裹住身体。|浴巾
