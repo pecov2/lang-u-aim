@@ -546,3 +546,11 @@ body.wc-open{overflow:hidden}
 .fc-fa{display:flex;gap:8px;justify-content:center;margin:-4px 0 14px}
 .fc-fa .fc-hint{margin:0}
 .say.fc-say{width:auto;height:auto;display:inline-block;border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:700}
+/* フラッシュカード: 次々めくる + 覚えたは別ボタン */
+.fc-acts .fc-mk{flex:0 0 34%;border:2px solid #2E8B57;background:#fff;color:#2E8B57;border-radius:14px;padding:10px;font-weight:900;font-size:1rem;transition:transform .08s,background .12s,color .12s}
+.fc-acts .fc-mk.on{background:#2E8B57;color:#fff}
+.fc-acts .fc-mk.pop{transform:scale(1.07)}
+.fc-acts .fc-mk:active{transform:scale(.96)}
+.fc-acts .fc-nx{flex:1}
+.fc-mk small,.fc-nx small{display:block;font-size:.7rem;opacity:.7;font-weight:700}
+@media (hover:none){.fc-mk small,.fc-nx small{display:none}}
