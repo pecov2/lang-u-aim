@@ -6498,3 +6498,103 @@ security deposit|임대 보증금|imdae bojeunggeum|임대 보증금은 돌려�
 wind turbine|풍력 터빈|pungnyeok teobin|언덕 위에서 풍력 터빈이 돌고 있어.|풍력 터빈이
 arrival hall|입국장|ipgukjang|언니가 입국장에서 나를 기다렸어.|입국장에서
 energy drink|에너지 음료|eneoji eumnyo|그는 경기 전에 에너지 음료를 마셨어.|에너지 음료를
+finance department|재무부|jaemubu|재무부가 예산을 승인했어.|재무부가
+backdrop|배경막|baegyeongmak|가수는 파란 배경막 앞에 섰어.|배경막
+public speaking|대중 연설|daejung yeonseol|그녀는 대중 연설 수업을 들었어.|대중 연설
+research department|연구부|yeongubu|그는 연구부에서 일해.|연구부에서
+express train|급행열차|geupaengnyeolcha|급행열차는 여기에 서지 않아.|급행열차는
+team meeting|팀 회의|tim hoeui|매주 금요일에 팀 회의가 있어.|팀 회의가
+loft|로프트|ropeuteu|그 화가는 시내의 로프트에 살아.|로프트에
+container ship|컨테이너선|keonteineoseon|컨테이너선이 항구에 도착했어.|컨테이너선이
+copyright|저작권|jeojakgwon|작가가 그 책의 저작권을 갖고 있어.|저작권을
+alternate|번갈아 하다|beongara hada|두 간호사가 야간 근무를 번갈아 해.|번갈아 해
+duplex|2세대 주택|ise-dae jutaek|그들은 2세대 주택의 절반을 빌려 살아.|2세대 주택의
+respectively|각각|gakgak|톰과 에이미는 각각 20살과 25살이야.|각각
+repair cost|수리비|suribi|수리비가 예상보다 비쌌어.|수리비가
+online shopping|온라인 쇼핑|ollain syoping|온라인 쇼핑 덕분에 시간을 많이 아껴.|온라인 쇼핑
+promoter|공연 기획자|gongyeon gihoekja|콘서트 기획자가 표를 매진시켰어.|기획자가
+reading list|추천 도서 목록|chucheon doseo mongnok|선생님이 여름 추천 도서 목록을 주셨어.|추천 도서 목록을
+illustrate|삽화를 그리다|saphwareul geurida|그녀는 동화책에 삽화를 그렸어.|삽화를 그렸어
+purchase price|구입 가격|guip gagyeok|구입 가격에는 세금이 포함돼.|구입 가격에는
+meal plan|식사 플랜|siksa peullaen|기숙사는 학생용 식사 플랜을 제공해.|식사 플랜을
+aftermath|여파|yeopa|홍수의 여파 속에서 자원봉사자들이 도왔어.|여파
+customization|맞춤 제작|matchum jejak|그 가게는 운동화 맞춤 제작을 해 줘.|맞춤 제작을
+wish list|위시리스트|wisiriseuteu|새 자전거가 위시리스트에 있어.|위시리스트에
+new hire|신입 사원|sinip sawon|신입 사원은 월요일부터 출근해.|신입 사원은
+shelving|선반 설비|seonban seolbi|차고에 금속 선반 설비를 달았어.|선반 설비를
+event staff|행사 요원|haengsa yowon|행사 요원들은 노란 셔츠를 입었어.|행사 요원들은
+health care worker|의료 종사자|uiryo jongsaja|언니는 의료 종사자야.|의료 종사자야
+inclement|악천후의|akcheonhuui|악천후로 경기가 취소됐어.|악천후로
+guitarist|기타리스트|gitariseuteu|그 밴드의 기타리스트가 노래도 불렀어.|기타리스트가
+transaction fee|거래 수수료|georae susuryo|은행은 소액의 거래 수수료를 받아.|거래 수수료를
+photocopy|복사하다|boksahada|이 페이지 좀 복사해 줘.|복사해
+play area|놀이 공간|nori gonggan|그 쇼핑몰에는 아이들 놀이 공간이 있어.|놀이 공간이
+access code|출입 코드|churip kodeu|문을 열려면 출입 코드를 입력해.|출입 코드를
+company policy|회사 방침|hoesa bangchim|회사 방침상 실내는 금연이야.|회사 방침상
+property manager|건물 관리 업자|geonmul gwalli eopja|히터가 고장 나면 건물 관리 업자에게 전화해.|건물 관리 업자에게
+company website|회사 홈페이지|hoesa hompeiji|채용 공고는 회사 홈페이지에 있어.|회사 홈페이지에
+skeptical|회의적인|hoeuijeogin|그 계획에 회의적인 투자자도 있었어.|회의적인
+free parking|무료 주차|muryo jucha|그 쇼핑몰은 주말에 무료 주차야.|무료 주차야
+hotel manager|호텔 지배인|hotel jibaein|호텔 지배인이 소음에 대해 사과했어.|호텔 지배인이
+farm worker|농장 일꾼|nongjang ilkkun|농장 일꾼들이 사과를 땄어.|농장 일꾼들이
+department head|부서장|buseojang|부서장이 신청서에 서명했어.|부서장이
+digital camera|디지털카메라|dijiteolkamera|디지털카메라로 사진을 찍었어.|디지털카메라로
+incident report|사고 보고서|sago bogoseo|경비원이 사고 보고서를 썼어.|사고 보고서를
+auto parts|자동차 부품|jadongcha bupum|그 공장은 자동차 부품을 만들어.|자동차 부품을
+budget report|예산 보고서|yesan bogoseo|예산 보고서 마감은 금요일이야.|예산 보고서
+email account|이메일 계정|imeil gyejeong|새 이메일 계정을 만들었어.|이메일 계정을
+respondent|응답자|eungdapja|응답자 대부분이 새 디자인을 좋아했어.|응답자
+booth number|부스 번호|buseu beonho|저희 부스 번호는 12번입니다.|부스 번호는
+proportionally|비례하여|biryehayeo|비용에 비례하여 가격이 올랐어.|비례하여
+cocktail|칵테일|kakteil|그녀는 바에서 칵테일을 주문했어.|칵테일을
+airline ticket|항공권|hanggonggwon|온라인으로 항공권을 예매했어.|항공권을
+registration desk|등록 접수처|deungnok jeopsucheo|등록 접수처에서 이름표를 받으세요.|등록 접수처에서
+brand image|브랜드 이미지|beuraendeu imiji|그 광고로 브랜드 이미지가 좋아졌어.|브랜드 이미지가
+flat rate|정액 요금|jeongaek yogeum|배송비는 정액 요금으로 5달러야.|정액 요금으로
+assertive|단호한|danhohan|협상에서는 단호하게 주장해.|단호하게
+feedback form|의견 양식|uigyeon yangsik|의견 양식을 작성해 주세요.|의견 양식을
+consortium|컨소시엄|keonsosieom|은행 컨소시엄이 다리에 자금을 댔어.|컨소시엄이
+arbitration|중재|jungjae|그 분쟁은 중재에 회부됐어.|중재에
+event space|행사 공간|haengsa gonggan|그 호텔은 행사 공간을 대여해.|행사 공간을
+borrower|차용인|chayongin|차용인은 1년 안에 대출을 갚아야 해.|차용인은
+prohibition|금지|geumji|여기서는 흡연이 금지돼 있어.|금지돼
+beverage cart|음료 카트|eumnyo kateu|음료 카트가 통로로 왔어.|음료 카트가
+adjustable|조절 가능한|jojeol ganeunghan|이 책상은 높이 조절이 가능해.|조절이
+nightly|매일 밤의|maeil bamui|그 호텔에서는 매일 밤 쇼가 있어.|매일 밤
+dock worker|항만 노동자|hangman nodongja|항만 노동자들이 배의 짐을 내렸어.|항만 노동자들이
+charging station|충전소|chungjeonso|전기차 충전소가 있어.|충전소가
+conveniently|편리하게|pyeollihage|그 호텔은 역 근처 편리한 곳에 있어.|편리한
+sandwich shop|샌드위치 가게|saendeuwichi gage|샌드위치 가게에서 점심을 먹었어.|샌드위치 가게에서
+objectively|객관적으로|gaekgwanjeogeuro|데이터를 객관적으로 보도록 해.|객관적으로
+glassware|유리 식기|yuri sikgi|유리 식기는 손으로 씻어.|유리 식기는
+usage|사용량|sayongnyang|이번 달 물 사용량이 줄었어.|사용량이
+engineering department|기술부|gisulbu|기술부가 그 기계를 시험했어.|기술부가
+virtual tour|가상 투어|gasang tueo|온라인으로 박물관 가상 투어를 할 수 있어.|가상 투어를
+tree planting|나무 심기|namu simgi|마을에서 공원에 나무 심기 행사를 했어.|나무 심기
+budget proposal|예산안|yesanan|이사회가 예산안을 검토할 거야.|예산안을
+country club|컨트리클럽|keonteurikeulleop|그들은 컨트리클럽에서 골프를 쳐.|컨트리클럽에서
+unemployment rate|실업률|sireomnyul|작년에 실업률이 떨어졌어.|실업률이
+engineering firm|엔지니어링 회사|enjinieoring hoesa|엔지니어링 회사가 그 다리를 설계했어.|엔지니어링 회사가
+head chef|주방장|jubangjang|주방장이 새 요리를 만들었어.|주방장이
+social worker|사회복지사|sahoebokjisa|사회복지사가 매주 그 가족을 방문해.|사회복지사가
+walkway|보행로|bohaengno|두 건물은 지붕 있는 보행로로 이어져 있어.|보행로로
+training program|연수 프로그램|yeonsu peurogeuraem|신입은 2주 연수 프로그램에 참여해.|연수 프로그램에
+initially|처음에는|cheoeumeneun|처음에는 그 프로젝트 인원이 세 명이었어.|처음에는
+camping gear|캠핑 장비|kaemping jangbi|캠핑 장비를 차에 실었어.|캠핑 장비를
+cancellation policy|취소 규정|chwiso gyujeong|저희 취소 규정을 읽어 주세요.|취소 규정을
+scenario|시나리오|sinario|최악의 시나리오에서는 손해를 볼 거야.|시나리오에서는
+look over|검토해 보다|geomtohae boda|내 보고서 좀 검토해 줄래?|검토해
+networking|인맥 쌓기|inmaek ssaki|그 파티는 인맥 쌓기의 좋은 기회야.|인맥 쌓기의
+documentation|관련 서류|gwallyeon seoryu|소득 관련 서류를 가져와 주세요.|관련 서류를
+bureaucracy|관료주의|gwallyojuui|관료주의 때문에 사업이 늦어졌어.|관료주의
+foreign currency|외화|oehwa|공항에서 외화를 살 수 있어.|외화를
+corporate event|기업 행사|gieop haengsa|그 호텔에서는 기업 행사가 많이 열려.|기업 행사가
+auto repair|자동차 정비|jadongcha jeongbi|그는 자동차 정비소를 운영해.|자동차 정비소를
+conference center|컨벤션 센터|keonbensyeon senteo|그 컨벤션 센터에는 회의실이 열 개 있어.|컨벤션 센터에는
+donut shop|도넛 가게|doneot gage|회사 근처에 새 도넛 가게가 생겼어.|도넛 가게가
+newspaper ad|신문 광고|sinmun gwanggo|세일 신문 광고를 냈어.|신문 광고를
+pricing policy|가격 정책|gagyeok jeongchaek|그 가게는 가격 정책을 바꿨어.|가격 정책을
+public relations|대외 홍보|daeoe hongbo|그녀는 대기업에서 대외 홍보 일을 해.|대외 홍보
+customer loyalty|고객 충성도|gogaek chungseongdo|좋은 서비스는 고객 충성도를 높여.|고객 충성도를
+government office|관공서|gwangongseo|관공서에서 서류를 받았어.|관공서에서
+ad campaign|광고 캠페인|gwanggo kaempein|광고 캠페인은 다음 주에 시작해.|광고 캠페인은

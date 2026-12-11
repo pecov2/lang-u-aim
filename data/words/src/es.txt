@@ -6498,3 +6498,103 @@ security deposit|el depósito de garantía|/deˈpo.si.to ðe ɣa.ɾanˈti.a/|Le 
 wind turbine|el aerogenerador|/a.e.ɾo.xe.ne.ɾaˈðoɾ/|Un aerogenerador gira en la colina.|aerogenerador
 arrival hall|la sala de llegadas|/ˈsa.la ðe ʎeˈɣa.ðas/|Mi hermana me esperó en la sala de llegadas.|sala de llegadas
 energy drink|la bebida energética|/beˈβi.ða e.neɾˈxe.ti.ka/|Se tomó una bebida energética antes del partido.|bebida energética
+finance department|el departamento de finanzas|/de.paɾ.taˈmen.to ðe fiˈnan.θas/|El departamento de finanzas aprobó el presupuesto.|departamento de finanzas
+backdrop|el telón de fondo|/teˈlon de ˈfon.do/|La cantante se puso delante de un telón de fondo azul.|telón de fondo
+public speaking|la oratoria|/o.ɾaˈto.ɾja/|Hizo un curso de oratoria.|oratoria
+research department|el departamento de investigación|/de.paɾ.taˈmen.to ðe im.bes.ti.ɣaˈθjon/|Trabaja en el departamento de investigación.|departamento de investigación
+express train|el tren expreso|/tɾen eksˈpɾe.so/|El tren expreso no para aquí.|tren expreso
+team meeting|la reunión de equipo|/re.uˈnjon de eˈki.po/|Tenemos reunión de equipo cada viernes.|reunión de equipo
+loft|el loft|/loft/|El artista vive en un loft del centro.|loft
+container ship|el buque portacontenedores|/ˈbu.ke poɾ.ta.kon.teˈne.ðo.ɾes/|Un buque portacontenedores llegó al puerto.|buque portacontenedores
+copyright|los derechos de autor|/deˈɾe.tʃos ðe awˈtoɾ/|El autor tiene los derechos de autor del libro.|derechos de autor
+alternate|turnarse|/tuɾˈnaɾ.se/|Las dos enfermeras se turnan el turno de noche.|turnan
+duplex|el dúplex|/ˈdu.pleks/|Alquilan la mitad de un dúplex.|dúplex
+respectively|respectivamente|/res.pek.ti.βaˈmen.te/|Tom y Amy tienen 20 y 25 años, respectivamente.|respectivamente
+repair cost|el coste de reparación|/ˈkos.te ðe re.pa.ɾaˈθjon/|El coste de reparación fue mayor de lo esperado.|coste de reparación
+online shopping|las compras en línea|/ˈkom.pɾas en ˈli.ne.a/|Las compras en línea me ahorran mucho tiempo.|compras en línea
+promoter|el promotor|/pɾo.moˈtoɾ/|El promotor del concierto vendió todas las entradas.|promotor
+reading list|la lista de lecturas|/ˈlis.ta ðe lekˈtu.ɾas/|La profesora nos dio una lista de lecturas para el verano.|lista de lecturas
+illustrate|ilustrar|/i.lusˈtɾaɾ/|Ilustró un libro infantil.|Ilustró
+purchase price|el precio de compra|/ˈpɾe.θjo ðe ˈkom.pɾa/|El precio de compra incluye impuestos.|precio de compra
+meal plan|el plan de comidas|/plan de koˈmi.ðas/|La residencia ofrece un plan de comidas para estudiantes.|plan de comidas
+aftermath|las secuelas|/seˈkwe.las/|Los voluntarios ayudaron tras las secuelas de la inundación.|secuelas
+customization|la personalización|/peɾ.so.na.li.θaˈθjon/|La tienda ofrece la personalización de zapatillas.|personalización
+wish list|la lista de deseos|/ˈlis.ta ðe ðeˈse.os/|Una bici nueva está en mi lista de deseos.|lista de deseos
+new hire|el nuevo empleado|/ˈnwe.βo em.pleˈa.ðo/|El nuevo empleado empieza el lunes.|nuevo empleado
+shelving|las estanterías|/es.tan.teˈɾi.as/|Pusimos estanterías metálicas en el garaje.|estanterías
+event staff|el personal del evento|/peɾ.soˈnal del eˈβen.to/|El personal del evento llevaba camisetas amarillas.|personal del evento
+health care worker|el trabajador sanitario|/tɾa.βa.xaˈðoɾ sa.niˈta.ɾjo/|Mi hermana es trabajadora sanitaria.|trabajadora sanitaria
+inclement|inclemente|/in.kleˈmen.te/|El partido se suspendió por el tiempo inclemente.|inclemente
+guitarist|el guitarrista|/ɡi.taˈris.ta/|El guitarrista de la banda también cantó.|guitarrista
+transaction fee|la comisión por transacción|/ko.miˈsjon poɾ tɾan.sakˈθjon/|El banco cobra una pequeña comisión por transacción.|comisión por transacción
+photocopy|fotocopiar|/fo.to.koˈpjaɾ/|Por favor, fotocopia esta página.|fotocopia
+play area|la zona infantil|/ˈθo.na im.fanˈtil/|El centro comercial tiene una zona infantil.|zona infantil
+access code|el código de acceso|/ˈko.ði.ɣo ðe akˈθe.so/|Introduce el código de acceso para abrir la puerta.|código de acceso
+company policy|la política de la empresa|/poˈli.ti.ka ðe la emˈpɾe.sa/|La política de la empresa no permite fumar dentro.|política de la empresa
+property manager|el administrador de fincas|/að.mi.nis.tɾaˈðoɾ ðe ˈfiŋ.kas/|Llama al administrador de fincas si se rompe la calefacción.|administrador de fincas
+company website|la web de la empresa|/weβ de la emˈpɾe.sa/|Las ofertas de empleo están en la web de la empresa.|web de la empresa
+skeptical|escéptico|/esˈθep.ti.ko/|Algunos inversores eran escépticos sobre el plan.|escépticos
+free parking|el aparcamiento gratuito|/a.paɾ.kaˈmjen.to ɣɾaˈtwi.to/|El centro comercial tiene aparcamiento gratuito los fines de semana.|aparcamiento gratuito
+hotel manager|el gerente del hotel|/xeˈɾen.te ðel oˈtel/|El gerente del hotel se disculpó por el ruido.|gerente del hotel
+farm worker|el jornalero|/xoɾ.naˈle.ɾo/|Los jornaleros recogieron las manzanas.|jornaleros
+department head|el jefe de departamento|/ˈxe.fe ðe ðe.paɾ.taˈmen.to/|El jefe de departamento firmó la solicitud.|jefe de departamento
+digital camera|la cámara digital|/ˈka.ma.ɾa ði.xiˈtal/|Hice las fotos con una cámara digital.|cámara digital
+incident report|el informe de incidentes|/imˈfoɾ.me ðe in.θiˈðen.tes/|El guardia redactó un informe de incidentes.|informe de incidentes
+auto parts|las autopartes|/aw.toˈpaɾ.tes/|La fábrica produce autopartes.|autopartes
+budget report|el informe presupuestario|/imˈfoɾ.me pɾe.su.pwesˈta.ɾjo/|El informe presupuestario vence el viernes.|informe presupuestario
+email account|la cuenta de correo|/ˈkwen.ta ðe koˈre.o/|Abrí una nueva cuenta de correo.|cuenta de correo
+respondent|el encuestado|/eŋ.kwesˈta.ðo/|La mayoría de los encuestados prefirió el nuevo diseño.|encuestados
+booth number|el número de stand|/ˈnu.me.ɾo ðe esˈtand/|Nuestro número de stand es el 12.|número de stand
+proportionally|proporcionalmente|/pɾo.poɾ.θjo.nalˈmen.te/|Los precios subieron proporcionalmente a los costes.|proporcionalmente
+cocktail|el cóctel|/ˈkok.tel/|Pidió un cóctel en el bar.|cóctel
+airline ticket|el billete de avión|/biˈʎe.te ðe aˈβjon/|Compré el billete de avión en línea.|billete de avión
+registration desk|el mostrador de inscripción|/mos.tɾaˈðoɾ ðe ins.kɾipˈθjon/|Recoja su credencial en el mostrador de inscripción.|mostrador de inscripción
+brand image|la imagen de marca|/iˈma.xen de ˈmaɾ.ka/|El anuncio mejoró nuestra imagen de marca.|imagen de marca
+flat rate|la tarifa plana|/taˈɾi.fa ˈpla.na/|El envío tiene una tarifa plana de cinco dólares.|tarifa plana
+assertive|asertivo|/a.seɾˈti.βo/|Sé asertivo en la negociación.|asertivo
+feedback form|el formulario de opinión|/foɾ.muˈla.ɾjo ðe o.piˈnjon/|Por favor, rellene el formulario de opinión.|formulario de opinión
+consortium|el consorcio|/konˈsoɾ.θjo/|Un consorcio de bancos financió el puente.|consorcio
+arbitration|el arbitraje|/aɾ.βiˈtɾa.xe/|La disputa se llevó a arbitraje.|arbitraje
+event space|el espacio para eventos|/esˈpa.θjo ˈpa.ɾa eˈβen.tos/|El hotel alquila su espacio para eventos.|espacio para eventos
+borrower|el prestatario|/pɾes.taˈta.ɾjo/|El prestatario debe devolver el préstamo en un año.|prestatario
+prohibition|la prohibición|/pɾo.i.βiˈθjon/|Aquí hay una prohibición de fumar.|prohibición
+beverage cart|el carrito de bebidas|/kaˈri.to ðe βeˈβi.ðas/|El carrito de bebidas pasó por el pasillo.|carrito de bebidas
+adjustable|regulable|/re.ɣuˈla.βle/|Esta mesa tiene altura regulable.|regulable
+nightly|todas las noches|/ˈto.ðas las ˈno.tʃes/|El hotel ofrece un espectáculo todas las noches.|todas las noches
+dock worker|el estibador|/es.ti.βaˈðoɾ/|Los estibadores descargaron el barco.|estibadores
+charging station|la estación de carga|/es.taˈθjon de ˈkaɾ.ɣa/|Hay una estación de carga para coches eléctricos.|estación de carga
+conveniently|convenientemente|/kom.be.njen.teˈmen.te/|El hotel está convenientemente situado cerca de la estación.|convenientemente
+sandwich shop|la bocadillería|/bo.ka.ði.ʎeˈɾi.a/|Comimos en una bocadillería.|bocadillería
+objectively|objetivamente|/oβ.xe.ti.βaˈmen.te/|Intenta mirar los datos objetivamente.|objetivamente
+glassware|la cristalería|/kɾis.ta.leˈɾi.a/|Lava la cristalería a mano.|cristalería
+usage|el consumo|/konˈsu.mo/|Nuestro consumo de agua bajó este mes.|consumo
+engineering department|el departamento de ingeniería|/de.paɾ.taˈmen.to ðe in.xe.njeˈɾi.a/|El departamento de ingeniería probó la máquina.|departamento de ingeniería
+virtual tour|el recorrido virtual|/re.koˈri.ðo βiɾˈtwal/|Puedes hacer un recorrido virtual del museo en línea.|recorrido virtual
+tree planting|la plantación de árboles|/plan.taˈθjon de ˈaɾ.βo.les/|El pueblo organizó una plantación de árboles en el parque.|plantación de árboles
+budget proposal|la propuesta de presupuesto|/pɾoˈpwes.ta ðe pɾe.suˈpwes.to/|La junta revisará la propuesta de presupuesto.|propuesta de presupuesto
+country club|el club de campo|/klub de ˈkam.po/|Juegan al golf en un club de campo.|club de campo
+unemployment rate|la tasa de desempleo|/ˈta.sa ðe ðe.semˈple.o/|La tasa de desempleo bajó el año pasado.|tasa de desempleo
+engineering firm|la empresa de ingeniería|/emˈpɾe.sa ðe in.xe.njeˈɾi.a/|Una empresa de ingeniería diseñó el puente.|empresa de ingeniería
+head chef|el jefe de cocina|/ˈxe.fe ðe koˈθi.na/|El jefe de cocina creó un plato nuevo.|jefe de cocina
+social worker|el trabajador social|/tɾa.βa.xaˈðoɾ soˈθjal/|Un trabajador social visita a la familia cada semana.|trabajador social
+walkway|el paso peatonal cubierto|/ˈpa.so pe.a.toˈnal kuˈβjeɾ.to/|Un paso peatonal cubierto une los dos edificios.|paso peatonal cubierto
+training program|el programa de formación|/pɾoˈɣɾa.ma ðe foɾ.maˈθjon/|El personal nuevo hace un programa de formación de dos semanas.|programa de formación
+initially|inicialmente|/i.ni.θjalˈmen.te/|Inicialmente, el proyecto tenía tres miembros.|Inicialmente
+camping gear|el equipo de acampada|/eˈki.po ðe a.kamˈpa.ða/|Metimos el equipo de acampada en el coche.|equipo de acampada
+cancellation policy|la política de cancelación|/poˈli.ti.ka ðe kan.θe.laˈθjon/|Lea nuestra política de cancelación.|política de cancelación
+scenario|el supuesto|/suˈpwes.to/|En el peor de los supuestos, perderemos dinero.|supuestos
+look over|echar un vistazo a|/eˈtʃaɾ um bisˈta.θo a/|¿Puedes echar un vistazo a mi informe?|echar un vistazo a
+networking|el networking|/ˈnet.woɾ.kin/|La fiesta es una buena ocasión para el networking.|networking
+documentation|la documentación|/do.ku.men.taˈθjon/|Traiga la documentación de sus ingresos.|documentación
+bureaucracy|la burocracia|/bu.ɾoˈkɾa.θja/|La burocracia retrasó el proyecto.|burocracia
+foreign currency|la moneda extranjera|/moˈne.ða eks.tɾanˈxe.ɾa/|Puedes comprar moneda extranjera en el aeropuerto.|moneda extranjera
+corporate event|el evento corporativo|/eˈβen.to koɾ.po.ɾaˈti.βo/|El hotel acoge muchos eventos corporativos.|eventos corporativos
+auto repair|la reparación de coches|/re.pa.ɾaˈθjon de ˈko.tʃes/|Tiene un taller de reparación de coches.|reparación de coches
+conference center|el centro de conferencias|/ˈθen.tɾo ðe kon.feˈɾen.θjas/|El centro de conferencias tiene diez salas.|centro de conferencias
+donut shop|la tienda de dónuts|/ˈtjen.da ðe ˈðo.nuts/|Abrió una tienda de dónuts cerca de mi oficina.|tienda de dónuts
+newspaper ad|el anuncio en el periódico|/aˈnun.θjo en el peˈɾjo.ði.ko/|Pusimos un anuncio en el periódico para la oferta.|anuncio en el periódico
+pricing policy|la política de precios|/poˈli.ti.ka ðe ˈpɾe.θjos/|La tienda cambió su política de precios.|política de precios
+public relations|las relaciones públicas|/re.laˈθjo.nes ˈpu.βli.kas/|Trabaja en relaciones públicas para una gran empresa.|relaciones públicas
+customer loyalty|la fidelidad del cliente|/fi.ðe.liˈðað ðel kliˈen.te/|Un buen servicio aumenta la fidelidad del cliente.|fidelidad del cliente
+government office|la oficina del gobierno|/o.fiˈθi.na ðel ɣoˈβjeɾ.no/|Recogí el formulario en una oficina del gobierno.|oficina del gobierno
+ad campaign|la campaña publicitaria|/kamˈpa.ɲa pu.βli.θiˈta.ɾja/|La campaña publicitaria empieza la semana que viene.|campaña publicitaria

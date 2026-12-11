@@ -6498,3 +6498,103 @@ security deposit|o depósito-caução|/deˈpɔzitu kawˈsɐ̃w̃/|Você vai rece
 wind turbine|a turbina eólica|/tuʁˈbinɐ eˈɔlikɐ/|Uma turbina eólica gira no morro.|turbina eólica
 arrival hall|o saguão de desembarque|/saˈɡwɐ̃w dʒi dezẽˈbaʁki/|Minha irmã me esperou no saguão de desembarque.|saguão de desembarque
 energy drink|o energético|/eneʁˈʒɛtʃiku/|Ele tomou um energético antes do jogo.|energético
+finance department|o departamento financeiro|/depaʁtaˈmẽtu finɐ̃ˈsejɾu/|O departamento financeiro aprovou o orçamento.|departamento financeiro
+backdrop|o pano de fundo|/ˈpɐnu dʒi ˈfũdu/|A cantora ficou diante de um pano de fundo azul.|pano de fundo
+public speaking|a oratória|/oɾaˈtɔɾjɐ/|Ela fez um curso de oratória.|oratória
+research department|o departamento de pesquisa|/depaʁtaˈmẽtu dʒi pesˈkizɐ/|Ele trabalha no departamento de pesquisa.|departamento de pesquisa
+express train|o trem expresso|/tɾẽj isˈpɾɛsu/|O trem expresso não para aqui.|trem expresso
+team meeting|a reunião do time|/ʁewniˈɐ̃w du ˈtʃĩ/|Temos reunião do time toda sexta.|reunião do time
+loft|o loft|/ˈlɔftʃi/|O artista mora num loft no centro.|loft
+container ship|o navio porta-contêineres|/naˈviu ˈpɔʁtɐ kõˈtejneɾis/|Um navio porta-contêineres chegou ao porto.|navio porta-contêineres
+copyright|os direitos autorais|/dʒiˈɾejtuz awtoˈɾajs/|O autor tem os direitos autorais do livro.|direitos autorais
+alternate|revezar-se|/ʁeveˈzaʁ si/|As duas enfermeiras se revezam nos plantões noturnos.|revezam
+duplex|a casa geminada|/ˈkazɐ ʒemiˈnadɐ/|Eles alugam metade de uma casa geminada.|casa geminada
+respectively|respectivamente|/ʁespekˌtʃivɐˈmẽtʃi/|Tom e Amy têm, respectivamente, 20 e 25 anos.|respectivamente
+repair cost|o custo do conserto|/ˈkustu du kõˈseʁtu/|O custo do conserto foi maior que o esperado.|custo do conserto
+online shopping|as compras online|/ˈkõpɾɐz õˈlajni/|As compras online me poupam muito tempo.|compras online
+promoter|o promotor de shows|/pɾomoˈtoɾ dʒi ˈʃows/|O promotor de shows vendeu todos os ingressos.|promotor de shows
+reading list|a lista de leituras|/ˈlistɐ dʒi lejˈtuɾɐs/|A professora nos deu uma lista de leituras de férias.|lista de leituras
+illustrate|ilustrar|/ilusˈtɾaɾ/|Ela ilustrou um livro infantil.|ilustrou
+purchase price|o preço de compra|/ˈpɾesu dʒi ˈkõpɾɐ/|O preço de compra inclui impostos.|preço de compra
+meal plan|o plano de refeições|/ˈplɐnu dʒi ʁefejˈsõjs/|O alojamento oferece um plano de refeições.|plano de refeições
+aftermath|as consequências|/kõseˈkwẽsjɐs/|Voluntários ajudaram nas consequências da enchente.|consequências
+customization|a personalização|/peʁsonalizaˈsɐ̃w̃/|A loja oferece a personalização de tênis.|personalização
+wish list|a lista de desejos|/ˈlistɐ dʒi deˈzeʒus/|Uma bicicleta nova está na minha lista de desejos.|lista de desejos
+new hire|o recém-contratado|/ʁeˈsẽj kõtɾaˈtadu/|O recém-contratado começa na segunda.|recém-contratado
+shelving|as prateleiras|/pɾateˈlejɾɐs/|Instalamos prateleiras de metal na garagem.|prateleiras
+event staff|a equipe do evento|/eˈkipi du eˈvẽtu/|A equipe do evento usava camisetas amarelas.|equipe do evento
+health care worker|o profissional de saúde|/pɾofisjoˈnaw dʒi saˈudʒi/|Minha irmã é profissional de saúde.|profissional de saúde
+inclement|inclemente|/ĩkleˈmẽtʃi/|O jogo foi cancelado pelo tempo inclemente.|inclemente
+guitarist|o guitarrista|/ɡitaˈʁistɐ/|O guitarrista da banda também cantou.|guitarrista
+transaction fee|a taxa de transação|/ˈtaʃɐ dʒi tɾɐ̃zaˈsɐ̃w̃/|O banco cobra uma pequena taxa de transação.|taxa de transação
+photocopy|xerocar|/ʃeɾoˈkaɾ/|Por favor, xeroque esta página.|xeroque
+play area|o espaço kids|/isˈpasu ˈkidʒis/|O shopping tem um espaço kids.|espaço kids
+access code|o código de acesso|/ˈkɔdʒiɡu dʒi aˈsɛsu/|Digite o código de acesso para abrir a porta.|código de acesso
+company policy|a política da empresa|/poˈlitʃikɐ da ẽˈpɾezɐ/|A política da empresa proíbe fumar dentro.|política da empresa
+property manager|o síndico|/ˈsĩdʒiku/|Ligue para o síndico se o aquecedor quebrar.|síndico
+company website|o site da empresa|/ˈsajtʃi da ẽˈpɾezɐ/|As vagas estão no site da empresa.|site da empresa
+skeptical|cético|/ˈsɛtʃiku/|Alguns investidores estavam céticos quanto ao plano.|céticos
+free parking|o estacionamento gratuito|/istasjonaˈmẽtu ɡɾaˈtujtu/|O shopping tem estacionamento gratuito nos fins de semana.|estacionamento gratuito
+hotel manager|o gerente do hotel|/ʒeˈɾẽtʃi du oˈtɛw/|O gerente do hotel pediu desculpas pelo barulho.|gerente do hotel
+farm worker|o trabalhador rural|/tɾabaʎaˈdoɾ ʁuˈɾaw/|Os trabalhadores rurais colheram as maçãs.|trabalhadores rurais
+department head|o chefe de departamento|/ˈʃɛfi dʒi depaʁtaˈmẽtu/|O chefe de departamento assinou o pedido.|chefe de departamento
+digital camera|a câmera digital|/ˈkɐmeɾɐ dʒiʒiˈtaw/|Tirei as fotos com uma câmera digital.|câmera digital
+incident report|o boletim de ocorrência|/boleˈtʃĩ dʒi okoˈʁẽsjɐ/|O vigia preencheu um boletim de ocorrência.|boletim de ocorrência
+auto parts|as autopeças|/awtoˈpɛsɐs/|A fábrica produz autopeças.|autopeças
+budget report|o relatório orçamentário|/ʁelaˈtɔɾju oʁsamẽˈtaɾju/|O relatório orçamentário vence na sexta.|relatório orçamentário
+email account|a conta de e-mail|/ˈkõtɐ dʒi iˈmejw/|Criei uma nova conta de e-mail.|conta de e-mail
+respondent|o entrevistado|/ĩtɾevisˈtadu/|A maioria dos entrevistados gostou do novo design.|entrevistados
+booth number|o número do estande|/ˈnumeɾu du isˈtɐ̃dʒi/|O número do estande é 12.|número do estande
+proportionally|proporcionalmente|/pɾopoʁsjonawˈmẽtʃi/|Os preços subiram proporcionalmente aos custos.|proporcionalmente
+cocktail|o coquetel|/kokeˈtɛw/|Ela pediu um coquetel no bar.|coquetel
+airline ticket|a passagem aérea|/paˈsaʒẽj aˈɛɾjɐ/|Comprei a passagem aérea pela internet.|passagem aérea
+registration desk|o balcão de inscrições|/bawˈkɐ̃w dʒi ĩskɾiˈsõjs/|Retire seu crachá no balcão de inscrições.|balcão de inscrições
+brand image|a imagem da marca|/iˈmaʒẽj da ˈmaʁkɐ/|O anúncio melhorou a imagem da marca.|imagem da marca
+flat rate|a taxa fixa|/ˈtaʃɐ ˈfiksɐ/|O frete tem uma taxa fixa de cinco dólares.|taxa fixa
+assertive|assertivo|/aseʁˈtʃivu/|Seja assertivo na negociação.|assertivo
+feedback form|o formulário de avaliação|/foʁmuˈlaɾju dʒi avaljaˈsɐ̃w̃/|Por favor, preencha o formulário de avaliação.|formulário de avaliação
+consortium|o consórcio|/kõˈsɔʁsju/|Um consórcio de bancos financiou a ponte.|consórcio
+arbitration|a arbitragem|/aʁbiˈtɾaʒẽj/|A disputa foi para arbitragem.|arbitragem
+event space|o espaço para eventos|/isˈpasu ˈpaɾɐ eˈvẽtus/|O hotel aluga seu espaço para eventos.|espaço para eventos
+borrower|o mutuário|/mutuˈaɾju/|O mutuário deve pagar o empréstimo em um ano.|mutuário
+prohibition|a proibição|/pɾojbiˈsɐ̃w̃/|Aqui há proibição de fumar.|proibição
+beverage cart|o carrinho de bebidas|/kaˈʁiɲu dʒi beˈbidɐs/|O carrinho de bebidas passou pelo corredor.|carrinho de bebidas
+adjustable|ajustável|/aʒusˈtavew/|Esta mesa tem altura ajustável.|ajustável
+nightly|toda noite|/ˈtodɐ ˈnojtʃi/|O hotel tem um show toda noite.|toda noite
+dock worker|o estivador|/istʃivaˈdoɾ/|Os estivadores descarregaram o navio.|estivadores
+charging station|o eletroposto|/eletɾoˈpostu/|Há um eletroposto para carros elétricos.|eletroposto
+conveniently|convenientemente|/kõvenjẽtʃiˈmẽtʃi/|O hotel fica convenientemente perto da estação.|convenientemente
+sandwich shop|a casa de sanduíches|/ˈkazɐ dʒi sɐ̃duˈiʃis/|Almoçamos numa casa de sanduíches.|casa de sanduíches
+objectively|objetivamente|/obʒeˌtʃivɐˈmẽtʃi/|Tente ver os dados objetivamente.|objetivamente
+glassware|os copos e taças|/ˈkɔpuz i ˈtasɐs/|Lave os copos e taças à mão.|copos e taças
+usage|o consumo|/kõˈsumu/|Nosso consumo de água caiu este mês.|consumo
+engineering department|o departamento de engenharia|/depaʁtaˈmẽtu dʒi ẽʒeɲaˈɾiɐ/|O departamento de engenharia testou a máquina.|departamento de engenharia
+virtual tour|o tour virtual|/ˈtuʁ viʁtuˈaw/|Dá para fazer um tour virtual do museu online.|tour virtual
+tree planting|o plantio de árvores|/plɐ̃ˈtʃiu dʒi ˈaʁvoɾis/|A cidade fez um plantio de árvores no parque.|plantio de árvores
+budget proposal|a proposta orçamentária|/pɾoˈpɔstɐ oʁsamẽˈtaɾjɐ/|A diretoria vai analisar a proposta orçamentária.|proposta orçamentária
+country club|o clube de campo|/ˈklubi dʒi ˈkɐ̃pu/|Eles jogam golfe num clube de campo.|clube de campo
+unemployment rate|a taxa de desemprego|/ˈtaʃɐ dʒi dezẽˈpɾeɡu/|A taxa de desemprego caiu no ano passado.|taxa de desemprego
+engineering firm|a empresa de engenharia|/ẽˈpɾezɐ dʒi ẽʒeɲaˈɾiɐ/|Uma empresa de engenharia projetou a ponte.|empresa de engenharia
+head chef|o chef de cozinha|/ˈʃɛfi dʒi koˈziɲɐ/|O chef de cozinha criou um prato novo.|chef de cozinha
+social worker|o assistente social|/asisˈtẽtʃi sosiˈaw/|Um assistente social visita a família toda semana.|assistente social
+walkway|a passagem coberta|/paˈsaʒẽj koˈbɛʁtɐ/|Uma passagem coberta liga os dois prédios.|passagem coberta
+training program|o programa de treinamento|/pɾoˈɡɾɐmɐ dʒi tɾejnɐˈmẽtu/|Os novos fazem um programa de treinamento de duas semanas.|programa de treinamento
+initially|inicialmente|/inisjawˈmẽtʃi/|Inicialmente, o projeto tinha três membros.|Inicialmente
+camping gear|o equipamento de camping|/ekipaˈmẽtu dʒi kɐ̃ˈpĩ/|Colocamos o equipamento de camping no carro.|equipamento de camping
+cancellation policy|a política de cancelamento|/poˈlitʃikɐ dʒi kɐ̃selaˈmẽtu/|Leia nossa política de cancelamento.|política de cancelamento
+scenario|o cenário|/seˈnaɾju/|No pior cenário, vamos perder dinheiro.|cenário
+look over|dar uma olhada em|/daʁ ˈumɐ oˈʎadɐ ẽj/|Pode dar uma olhada em meu relatório?|dar uma olhada em
+networking|o networking|/netˈwɔʁkĩ/|A festa é uma boa chance de networking.|networking
+documentation|a documentação|/dokumẽtaˈsɐ̃w̃/|Traga a documentação da sua renda.|documentação
+bureaucracy|a burocracia|/buɾokɾaˈsiɐ/|A burocracia atrasou o projeto.|burocracia
+foreign currency|a moeda estrangeira|/moˈɛdɐ istɾɐ̃ˈʒejɾɐ/|Dá para comprar moeda estrangeira no aeroporto.|moeda estrangeira
+corporate event|o evento corporativo|/eˈvẽtu koʁpoɾaˈtʃivu/|O hotel recebe muitos eventos corporativos.|eventos corporativos
+auto repair|o conserto de carros|/kõˈseʁtu dʒi ˈkaʁus/|Ele tem uma oficina de conserto de carros.|conserto de carros
+conference center|o centro de conferências|/ˈsẽtɾu dʒi kõfeˈɾẽsjɐs/|O centro de conferências tem dez salas.|centro de conferências
+donut shop|a loja de donuts|/ˈlɔʒɐ dʒi ˈdonɐts/|Abriu uma loja de donuts perto do escritório.|loja de donuts
+newspaper ad|o anúncio de jornal|/aˈnũsju dʒi ʒoʁˈnaw/|Publicamos um anúncio de jornal da promoção.|anúncio de jornal
+pricing policy|a política de preços|/poˈlitʃikɐ dʒi ˈpɾesus/|A loja mudou sua política de preços.|política de preços
+public relations|as relações públicas|/ʁelaˈsõjs ˈpublikɐs/|Ela trabalha com relações públicas numa grande empresa.|relações públicas
+customer loyalty|a fidelidade do cliente|/fideliˈdadʒi du kliˈẽtʃi/|Um bom atendimento aumenta a fidelidade do cliente.|fidelidade do cliente
+government office|a repartição pública|/ʁepaʁtʃiˈsɐ̃w ˈpublikɐ/|Peguei o formulário numa repartição pública.|repartição pública
+ad campaign|a campanha publicitária|/kɐ̃ˈpɐɲɐ publisiˈtaɾjɐ/|A campanha publicitária começa semana que vem.|campanha publicitária

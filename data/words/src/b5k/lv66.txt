@@ -1,0 +1,100 @@
+finance department|4|pc
+backdrop|3|pc
+public speaking|3|ps
+research department|4|pc
+express train|3|tr
+team meeting|3|pp
+loft|3|hm
+container ship|3|tr
+copyright|4|ab
+alternate|4|vb
+duplex|4|hm
+respectively|5|ad
+repair cost|3|ab
+online shopping|3|sc
+promoter|4|pp
+reading list|3|sc
+illustrate|4|vb
+purchase price|4|ab
+meal plan|3|fd
+aftermath|5|ab
+customization|4|ab
+wish list|3|sc
+new hire|3|pp
+shelving|4|hm
+event staff|3|pp
+health care worker|4|pp
+inclement|5|wx
+guitarist|3|pp
+transaction fee|4|ab
+photocopy|3|vb
+play area|3|pc
+access code|3|ab
+company policy|4|ab
+property manager|4|pp
+company website|3|ab
+skeptical|4|ad
+free parking|3|tr
+hotel manager|3|pp
+farm worker|3|pp
+department head|4|pp
+digital camera|3|hm
+incident report|4|ab
+auto parts|3|tr
+budget report|4|ab
+email account|3|ab
+respondent|4|ab
+booth number|3|ab
+proportionally|5|ad
+cocktail|3|fd
+airline ticket|3|tr
+registration desk|3|pc
+brand image|4|ab
+flat rate|4|ab
+assertive|4|ad
+feedback form|4|ab
+consortium|5|ab
+arbitration|5|ab
+event space|4|ab
+borrower|4|pp
+prohibition|4|ab
+beverage cart|3|fd
+adjustable|4|ad
+nightly|3|ad
+dock worker|4|pp
+charging station|3|tr
+conveniently|4|ad
+sandwich shop|3|fd
+objectively|4|ad
+glassware|4|hm
+usage|4|ab
+engineering department|4|pc
+virtual tour|3|tr
+tree planting|3|pc
+budget proposal|4|ab
+country club|3|pc
+unemployment rate|4|ab
+engineering firm|4|pc
+head chef|3|pp
+social worker|4|pp
+walkway|3|pc
+training program|4|ab
+initially|4|ad
+camping gear|3|cl
+cancellation policy|4|ab
+scenario|5|ab
+look over|4|vb
+networking|4|ab
+documentation|4|ab
+bureaucracy|5|ab
+foreign currency|3|tr
+corporate event|4|ab
+auto repair|4|tr
+conference center|4|pc
+donut shop|3|fd
+newspaper ad|4|ab
+pricing policy|4|ab
+public relations|4|ab
+customer loyalty|4|ab
+government office|4|pc
+ad campaign|4|ab

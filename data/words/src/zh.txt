@@ -6498,3 +6498,103 @@ security deposit|租房押金|zūfáng yājīn|您的租房押金会退还给您
 wind turbine|风力涡轮机|fēnglì wōlúnjī|山上有一台风力涡轮机在转。|风力涡轮机
 arrival hall|到达大厅|dàodá dàtīng|姐姐在到达大厅等我。|到达大厅
 energy drink|能量饮料|néngliàng yǐnliào|他赛前喝了一罐能量饮料。|能量饮料
+finance department|财务部|cáiwùbù|财务部批准了预算。|财务部
+backdrop|背景幕|bèijǐngmù|歌手站在蓝色背景幕前。|背景幕
+public speaking|公开演讲|gōngkāi yǎnjiǎng|她上了一门公开演讲课。|公开演讲
+research department|研究部|yánjiūbù|他在研究部工作。|研究部
+express train|快车|kuàichē|快车不在这里停。|快车
+team meeting|团队会议|tuánduì huìyì|我们每周五开团队会议。|团队会议
+loft|阁楼公寓|gélóu gōngyù|那位画家住在市中心的阁楼公寓里。|阁楼公寓
+container ship|集装箱船|jízhuāngxiāng chuán|一艘集装箱船抵达了港口。|集装箱船
+copyright|版权|bǎnquán|作者拥有这本书的版权。|版权
+alternate|轮流|lúnliú|两位护士轮流上夜班。|轮流
+duplex|双拼住宅|shuāngpīn zhùzhái|他们租了一栋双拼住宅的一半。|双拼住宅
+respectively|分别|fēnbié|汤姆和艾米分别是二十岁和二十五岁。|分别
+repair cost|修理费|xiūlǐfèi|修理费比预期的高。|修理费
+online shopping|网购|wǎnggòu|网购为我节省了很多时间。|网购
+promoter|演出承办人|yǎnchū chéngbànrén|演唱会的演出承办人卖光了所有门票。|演出承办人
+reading list|阅读书目|yuèdú shūmù|老师给了我们暑期阅读书目。|阅读书目
+illustrate|画插图|huà chātú|她为一本童书画了插图。|画了插图
+purchase price|购买价格|gòumǎi jiàgé|购买价格含税。|购买价格
+meal plan|餐食计划|cānshí jìhuà|宿舍为学生提供餐食计划。|餐食计划
+aftermath|灾后|zāihòu|洪水灾后，志愿者前来帮忙。|灾后
+customization|个性化定制|gèxìnghuà dìngzhì|那家店提供运动鞋个性化定制服务。|个性化定制
+wish list|心愿单|xīnyuàndān|新自行车在我的心愿单上。|心愿单
+new hire|新员工|xīn yuángōng|新员工周一开始上班。|新员工
+shelving|置物架|zhìwùjià|我们在车库里装了金属置物架。|置物架
+event staff|活动工作人员|huódòng gōngzuò rényuán|活动工作人员穿着黄色衬衫。|活动工作人员
+health care worker|医护人员|yīhù rényuán|我姐姐是医护人员。|医护人员
+inclement|恶劣的|èliè de|比赛因恶劣天气取消了。|恶劣
+guitarist|吉他手|jítāshǒu|乐队的吉他手也唱了歌。|吉他手
+transaction fee|交易手续费|jiāoyì shǒuxùfèi|银行收取少量交易手续费。|交易手续费
+photocopy|复印|fùyìn|请帮我复印这一页。|复印
+play area|儿童游乐区|értóng yóulèqū|商场里有儿童游乐区。|儿童游乐区
+access code|访问代码|fǎngwèn dàimǎ|输入访问代码开门。|访问代码
+company policy|公司规定|gōngsī guīdìng|公司规定室内禁止吸烟。|公司规定
+property manager|物业经理|wùyè jīnglǐ|暖气坏了就给物业经理打电话。|物业经理
+company website|公司官网|gōngsī guānwǎng|招聘信息登在公司官网上。|公司官网
+skeptical|怀疑的|huáiyí de|有些投资者对该计划持怀疑态度。|怀疑
+free parking|免费停车|miǎnfèi tíngchē|那家商场周末免费停车。|免费停车
+hotel manager|酒店经理|jiǔdiàn jīnglǐ|酒店经理为噪音道了歉。|酒店经理
+farm worker|农场工人|nóngchǎng gōngrén|农场工人摘了苹果。|农场工人
+department head|部门负责人|bùmén fùzérén|部门负责人在申请书上签了字。|部门负责人
+digital camera|数码相机|shùmǎ xiàngjī|我用数码相机拍了照片。|数码相机
+incident report|事故报告|shìgù bàogào|保安写了一份事故报告。|事故报告
+auto parts|汽车零件|qìchē língjiàn|那家工厂生产汽车零件。|汽车零件
+budget report|预算报告|yùsuàn bàogào|预算报告周五截止。|预算报告
+email account|电子邮箱账户|diànzǐ yóuxiāng zhànghù|我开了一个新的电子邮箱账户。|电子邮箱账户
+respondent|受访者|shòufǎngzhě|大多数受访者喜欢新设计。|受访者
+booth number|展位号|zhǎnwèihào|我们的展位号是十二号。|展位号
+proportionally|按比例|àn bǐlì|价格按比例随成本上涨。|按比例
+cocktail|鸡尾酒|jīwěijiǔ|她在酒吧点了一杯鸡尾酒。|鸡尾酒
+airline ticket|机票|jīpiào|我在网上订了机票。|机票
+registration desk|报到处|bàodàochù|请在报到处领取名牌。|报到处
+brand image|品牌形象|pǐnpái xíngxiàng|那则广告提升了我们的品牌形象。|品牌形象
+flat rate|统一费率|tǒngyī fèilǜ|运费统一费率为五美元。|统一费率
+assertive|敢于坚持主张的|gǎnyú jiānchí zhǔzhāng de|谈判时要敢于坚持主张。|敢于坚持主张
+feedback form|意见表|yìjiànbiǎo|请填写意见表。|意见表
+consortium|财团|cáituán|一个银行财团为大桥出资。|财团
+arbitration|仲裁|zhòngcái|这场纠纷提交了仲裁。|仲裁
+event space|活动场地|huódòng chǎngdì|那家酒店出租活动场地。|活动场地
+borrower|借款人|jièkuǎnrén|借款人必须在一年内还清贷款。|借款人
+prohibition|禁令|jìnlìng|这里有禁烟令。|禁烟令
+beverage cart|饮料车|yǐnliàochē|饮料车沿着过道推了过来。|饮料车
+adjustable|可调节的|kě tiáojié de|这张桌子的高度可调节。|可调节
+nightly|每晚的|měi wǎn de|那家酒店每晚都有演出。|每晚
+dock worker|码头工人|mǎtóu gōngrén|码头工人卸下了船上的货物。|码头工人
+charging station|充电站|chōngdiànzhàn|这里有电动车充电站。|充电站
+conveniently|便利地|biànlì de|那家酒店位于车站附近，交通便利。|便利
+sandwich shop|三明治店|sānmíngzhì diàn|我们在三明治店吃了午饭。|三明治店
+objectively|客观地|kèguān de|试着客观地看待数据。|客观
+glassware|玻璃器皿|bōli qìmǐn|玻璃器皿要用手洗。|玻璃器皿
+usage|用量|yòngliàng|这个月我们的用水量下降了。|用水量
+engineering department|工程部|gōngchéngbù|工程部测试了那台机器。|工程部
+virtual tour|虚拟导览|xūnǐ dǎolǎn|你可以在网上进行博物馆虚拟导览。|虚拟导览
+tree planting|植树|zhíshù|镇上在公园里举行了植树活动。|植树
+budget proposal|预算提案|yùsuàn tí'àn|董事会将审议预算提案。|预算提案
+country club|乡村俱乐部|xiāngcūn jùlèbù|他们在乡村俱乐部打高尔夫。|乡村俱乐部
+unemployment rate|失业率|shīyèlǜ|去年失业率下降了。|失业率
+engineering firm|工程公司|gōngchéng gōngsī|一家工程公司设计了那座桥。|工程公司
+head chef|主厨|zhǔchú|主厨创作了一道新菜。|主厨
+social worker|社工|shègōng|一名社工每周探访那家人。|社工
+walkway|人行通道|rénxíng tōngdào|两栋楼由一条有顶的人行通道相连。|人行通道
+training program|培训项目|péixùn xiàngmù|新员工参加为期两周的培训项目。|培训项目
+initially|起初|qǐchū|起初这个项目只有三名成员。|起初
+camping gear|露营装备|lùyíng zhuāngbèi|我们把露营装备装上了车。|露营装备
+cancellation policy|取消政策|qǔxiāo zhèngcè|请阅读我们的取消政策。|取消政策
+scenario|情况|qíngkuàng|在最坏的情况下，我们会亏钱。|情况
+look over|过目|guòmù|你能帮我过目一下报告吗？|过目
+networking|拓展人脉|tuòzhǎn rénmài|那个派对是拓展人脉的好机会。|拓展人脉
+documentation|相关材料|xiāngguān cáiliào|请带上收入相关材料。|相关材料
+bureaucracy|官僚作风|guānliáo zuòfēng|官僚作风拖慢了项目。|官僚作风
+foreign currency|外币|wàibì|在机场可以买外币。|外币
+corporate event|企业活动|qǐyè huódòng|那家酒店举办很多企业活动。|企业活动
+auto repair|汽车修理|qìchē xiūlǐ|他经营一家汽车修理店。|汽车修理
+conference center|会议中心|huìyì zhōngxīn|那个会议中心有十间会议室。|会议中心
+donut shop|甜甜圈店|tiántiánquān diàn|公司附近开了一家新的甜甜圈店。|甜甜圈店
+newspaper ad|报纸广告|bàozhǐ guǎnggào|我们为促销登了报纸广告。|报纸广告
+pricing policy|定价策略|dìngjià cèlüè|那家店改变了定价策略。|定价策略
+public relations|公共关系|gōnggòng guānxì|她在一家大公司做公共关系工作。|公共关系
+customer loyalty|顾客忠诚度|gùkè zhōngchéngdù|好的服务能提高顾客忠诚度。|顾客忠诚度
+government office|政府机关|zhèngfǔ jīguān|我在政府机关领了表格。|政府机关
+ad campaign|广告活动|guǎnggào huódòng|广告活动下周开始。|广告活动
