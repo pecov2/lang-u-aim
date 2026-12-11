@@ -6398,3 +6398,103 @@ cold storage|冷藏|lěngcáng|鱼被冷藏保存。|冷藏
 forklift driver|叉车司机|chāchē sījī|叉车司机搬走了箱子。|叉车司机
 house wine|餐厅自酿葡萄酒|cāntīng zìniàng pútaojiǔ|我们点了一杯餐厅自酿葡萄酒。|餐厅自酿葡萄酒
 country road|乡间小路|xiāngjiān xiǎolù|我们开车行驶在安静的乡间小路上。|乡间小路
+tennis court|网球场|wǎngqiúchǎng|我们订了周日的网球场。|网球场
+storage unit|储物间|chǔwùjiān|我们把旧家具放在租的储物间里。|储物间
+apartment building|公寓楼|gōngyùlóu|她住在一栋公寓楼的五楼。|公寓楼
+group discount|团体优惠|tuántǐ yōuhuì|十人以上的团体可享受团体优惠。|团体优惠
+train delay|列车晚点|lièchē wǎndiǎn|列车晚点让我上班迟到了。|列车晚点
+visa application|签证申请|qiānzhèng shēnqǐng|我的签证申请获批了。|签证申请
+ride share|网约车|wǎngyuēchē|我们坐网约车去了音乐会。|网约车
+stabilize|稳定|wěndìng|假期后价格稳定了。|稳定
+project team|项目组|xiàngmùzǔ|项目组每周一开会。|项目组
+brisk|兴旺的|xīngwàng de|今天雨伞卖得很兴旺。|兴旺
+night bus|夜班公交|yèbān gōngjiāo|我错过了末班车，坐了夜班公交。|夜班公交
+signage|标识系统|biāoshí xìtǒng|新的标识系统帮助游客找到出口。|标识系统
+banner ad|横幅广告|héngfú guǎnggào|我们在新闻网站上投放了横幅广告。|横幅广告
+photo shoot|写真拍摄|xiězhēn pāishè|模特提前到了写真拍摄现场。|写真拍摄
+control panel|控制面板|kòngzhì miànbǎn|按控制面板上的绿色按钮。|控制面板
+guest speaker|特邀演讲嘉宾|tèyāo yǎnjiǎng jiābīn|今天的特邀演讲嘉宾是一位名厨。|特邀演讲嘉宾
+wheelchair ramp|轮椅坡道|lúnyǐ pōdào|图书馆加建了轮椅坡道。|轮椅坡道
+dining room|饭厅|fàntīng|我们在饭厅吃晚饭。|饭厅
+legal department|法务部|fǎwùbù|法务部审查了合同。|法务部
+sound check|试音|shìyīn|乐队在演出前试音。|试音
+equity|股权|gǔquán|投资者持有公司一半的股权。|股权
+car ferry|汽车渡轮|qìchē dùlún|我们把车开上汽车渡轮去了岛上。|汽车渡轮
+financial report|财务报告|cáiwù bàogào|公司公布了财务报告。|财务报告
+pay phone|公用电话|gōngyòng diànhuà|车站附近有一部公用电话。|公用电话
+business district|商务区|shāngwùqū|我们公司在商务区。|商务区
+customer complaint|顾客投诉|gùkè tóusù|经理处理了每一个顾客投诉。|顾客投诉
+grand prize|头奖|tóujiǎng|她在比赛中获得了头奖。|头奖
+phrase book|旅游会话手册|lǚyóu huìhuà shǒucè|旅行时我带着旅游会话手册。|旅游会话手册
+coin locker|投币寄存柜|tóubì jìcúnguì|我把包放进了投币寄存柜。|投币寄存柜
+fashion show|时装秀|shízhuāngxiù|时装秀七点开始。|时装秀
+hotel safe|客房保险箱|kèfáng bǎoxiǎnxiāng|把护照放进客房保险箱。|客房保险箱
+bus route|公交线路|gōngjiāo xiànlù|一条新的公交线路通往机场。|公交线路
+supply chain|供应链|gōngyìngliàn|暴风雨打击了供应链。|供应链
+hotel reservation|酒店预订|jiǔdiàn yùdìng|我做了五月的酒店预订。|酒店预订
+turnover|人员流动率|rényuán liúdònglǜ|那家公司员工流动率很高。|流动率
+post office box|邮政信箱|yóuzhèng xìnxiāng|请把表格寄到我们的邮政信箱。|邮政信箱
+sporting goods|体育用品|tǐyù yòngpǐn|他在体育用品区工作。|体育用品
+blood pressure|血压|xuèyā|护士给我量了血压。|血压
+gift basket|礼品篮|lǐpǐnlán|我们给客户送了一个水果礼品篮。|礼品篮
+same-day delivery|当日达|dāngrìdá|当日达请在中午前下单。|当日达
+accounting department|会计部|kuàijìbù|请把收据交给会计部。|会计部
+lecture notes|课堂笔记|kètáng bǐjì|我借了她的课堂笔记。|课堂笔记
+food bank|食物银行|shíwù yínháng|我们向食物银行捐了罐头。|食物银行
+mobile app|手机应用|shǒujī yìngyòng|您可以用我们的手机应用点咖啡。|手机应用
+attribute|归功于|guīgōng yú|她把成功归功于努力。|归功于
+confirmation email|确认邮件|quèrèn yóujiàn|您收到确认邮件了吗？|确认邮件
+ceiling light|吸顶灯|xīdǐngdēng|厨房的吸顶灯坏了。|吸顶灯
+dealership|汽车经销店|qìchē jīngxiāodiàn|我们在本地汽车经销店买的车。|汽车经销店
+herb garden|香草园|xiāngcǎoyuán|主厨在香草园里种罗勒。|香草园
+honorary|荣誉的|róngyù de|他获得了荣誉学位。|荣誉
+dessert menu|甜点菜单|tiándiǎn càidān|能给我看看甜点菜单吗？|甜点菜单
+panel discussion|小组讨论|xiǎozǔ tǎolùn|四位专家参加了小组讨论。|小组讨论
+raffle ticket|抽奖券|chōujiǎngquàn|我买了五张抽奖券。|抽奖券
+safety test|安全测试|ānquán cèshì|新车通过了安全测试。|安全测试
+concession|让步|ràngbù|双方都做出了让步。|让步
+persistent|持续不断的|chíxù búduàn de|我一直持续不断地咳嗽。|持续不断
+personal information|个人信息|gèrén xìnxī|千万不要在网上分享个人信息。|个人信息
+shopping basket|购物篮|gòuwùlán|她把牛奶放进了购物篮。|购物篮
+house call|出诊|chūzhěn|医生上门出诊了。|出诊
+set meal|套餐|tàocān|我点了鱼套餐。|套餐
+password reset|重置密码|chóngzhì mìmǎ|重置密码请点击这里。|重置密码
+endorsement|代言合约|dàiyán héyuē|那位网球选手签了代言合约。|代言合约
+influx|涌入|yǒngrù|夏天大批游客涌入那个小镇。|涌入
+factory worker|工厂工人|gōngchǎng gōngrén|我父亲曾是工厂工人。|工厂工人
+spare part|备件|bèijiàn|店里订购了机器的备件。|备件
+remote work|远程办公|yuǎnchéng bàngōng|现在很多公司允许远程办公。|远程办公
+drop-off point|投放点|tóufàngdiǎn|请把箱子放在投放点。|投放点
+money-back guarantee|退款保证|tuìkuǎn bǎozhèng|该产品附有退款保证。|退款保证
+room upgrade|房型升级|fángxíng shēngjí|酒店免费给我们做了房型升级。|房型升级
+harbor cruise|港湾游船|gǎngwān yóuchuán|我们在日落时坐了港湾游船。|港湾游船
+refundable|可退款的|kě tuìkuǎn de|这张票不可退款。|退款
+catering company|餐饮公司|cānyǐn gōngsī|餐饮公司送来了会议午餐。|餐饮公司
+client meeting|客户会议|kèhù huìyì|我两点有客户会议。|客户会议
+selective|选拔严格的|xuǎnbá yángé de|那所大学选拔非常严格。|选拔非常严格
+incidental|附带的|fùdài de|酒店要求为附带费用交押金。|附带
+amendment|修正案|xiūzhèng'àn|董事会批准了规章修正案。|修正案
+eye exam|视力检查|shìlì jiǎnchá|考驾照需要做视力检查。|视力检查
+study abroad|留学|liúxué|她打算去加拿大留学。|留学
+bread maker|面包机|miànbāojī|我们用面包机做新鲜面包。|面包机
+book club|读书会|dúshūhuì|我们的读书会每月聚一次。|读书会
+projector screen|投影幕布|tóuyǐng mùbù|请把投影幕布放下来。|投影幕布
+loyalty program|会员积分计划|huìyuán jīfēn jìhuà|加入会员积分计划来积攒积分。|会员积分计划
+sustainable|可持续的|kě chíxù de|那个农场使用可持续的方法。|可持续
+account balance|账户余额|zhànghù yú'é|请在网上查看账户余额。|账户余额
+pilot license|飞行执照|fēixíng zhízhào|他去年拿到了飞行执照。|飞行执照
+expense account|报销账户|bàoxiāo zhànghù|她用报销账户付了晚餐钱。|报销账户
+company anniversary|公司周年纪念日|gōngsī zhōunián jìniànrì|我们在公司周年纪念日开了派对。|公司周年纪念日
+ticket agent|票务员|piàowùyuán|票务员帮我打印了登机牌。|票务员
+insurance agent|保险代理人|bǎoxiǎn dàilǐrén|出事后给你的保险代理人打电话。|保险代理人
+head count|清点人数|qīngdiǎn rénshù|老师在车上清点了人数。|清点了人数
+bank loan|银行贷款|yínháng dàikuǎn|他们用银行贷款开了咖啡馆。|银行贷款
+time card|考勤卡|kǎoqínkǎ|别忘了打考勤卡。|考勤卡
+flagship|旗舰店|qíjiàndiàn|那个品牌的旗舰店在第五大道。|旗舰店
+free trial|免费试用|miǎnfèi shìyòng|那个应用提供三十天免费试用。|免费试用
+anniversary sale|周年庆促销|zhōuniánqìng cùxiāo|那家店的周年庆促销今天开始。|周年庆促销
+prompt|迅速的|xùnsù de|感谢您迅速付款。|迅速
+security deposit|租房押金|zūfáng yājīn|您的租房押金会退还给您。|租房押金
+wind turbine|风力涡轮机|fēnglì wōlúnjī|山上有一台风力涡轮机在转。|风力涡轮机
+arrival hall|到达大厅|dàodá dàtīng|姐姐在到达大厅等我。|到达大厅
+energy drink|能量饮料|néngliàng yǐnliào|他赛前喝了一罐能量饮料。|能量饮料

@@ -6398,3 +6398,103 @@ cold storage|a câmara fria|/ˈkɐmaɾɐ ˈfɾiɐ/|O peixe fica guardado na câm
 forklift driver|o operador de empilhadeira|/opeɾaˈdoɾ dʒi ĩpiʎaˈdejɾɐ/|O operador de empilhadeira moveu as caixas.|operador de empilhadeira
 house wine|o vinho da casa|/ˈviɲu da ˈkazɐ/|Pedimos uma taça do vinho da casa.|vinho da casa
 country road|a estrada rural|/isˈtɾadɐ ʁuˈɾaw/|Dirigimos por uma estrada rural tranquila.|estrada rural
+tennis court|a quadra de tênis|/ˈkwadɾɐ dʒi ˈtenis/|Reservamos uma quadra de tênis para domingo.|quadra de tênis
+storage unit|o box de armazenagem|/ˈbɔks dʒi aʁmazeˈnaʒẽj/|Guardamos os móveis velhos num box de armazenagem.|box de armazenagem
+apartment building|o prédio de apartamentos|/ˈpɾɛdʒju dʒi apaʁtaˈmẽtus/|Ela mora no quinto andar de um prédio de apartamentos.|prédio de apartamentos
+group discount|o desconto para grupos|/dʒisˈkõtu ˈpaɾɐ ˈɡɾupus/|Grupos de dez têm desconto para grupos.|desconto para grupos
+train delay|o atraso do trem|/aˈtɾazu du ˈtɾẽj/|O atraso do trem me fez chegar tarde ao trabalho.|atraso do trem
+visa application|o pedido de visto|/peˈdʒidu dʒi ˈvistu/|Meu pedido de visto foi aprovado.|pedido de visto
+ride share|a carona compartilhada|/kaˈɾonɐ kõpaʁtʃiˈʎadɐ/|Fomos ao show de carona compartilhada.|carona compartilhada
+stabilize|estabilizar-se|/istabiliˈzaʁ si/|Os preços se estabilizaram depois do feriado.|estabilizaram
+project team|a equipe do projeto|/eˈkipi du pɾoˈʒɛtu/|A equipe do projeto se reúne toda segunda.|equipe do projeto
+brisk|aquecido|/akeˈsidu/|A venda de guarda-chuvas estava aquecida hoje.|aquecida
+night bus|o ônibus noturno|/ˈonibus noˈtuʁnu/|Perdi o último trem e peguei o ônibus noturno.|ônibus noturno
+signage|a sinalização|/sinalizaˈsɐ̃w̃/|A nova sinalização ajuda a achar a saída.|sinalização
+banner ad|o anúncio em banner|/aˈnũsju ẽj ˈbɐ̃neʁ/|Colocamos um anúncio em banner no site de notícias.|anúncio em banner
+photo shoot|a sessão de fotos|/seˈsɐ̃w dʒi ˈfɔtus/|A modelo chegou cedo à sessão de fotos.|sessão de fotos
+control panel|o painel de controle|/pajˈnɛw dʒi kõˈtɾoli/|Aperte o botão verde no painel de controle.|painel de controle
+guest speaker|o palestrante convidado|/palesˈtɾɐ̃tʃi kõviˈdadu/|Nosso palestrante convidado é um chef famoso.|palestrante convidado
+wheelchair ramp|a rampa para cadeirantes|/ˈʁɐ̃pɐ ˈpaɾɐ kadejˈɾɐ̃tʃis/|A biblioteca instalou uma rampa para cadeirantes.|rampa para cadeirantes
+dining room|a sala de jantar|/ˈsalɐ dʒi ʒɐ̃ˈtaɾ/|Jantamos na sala de jantar.|sala de jantar
+legal department|o departamento jurídico|/depaʁtaˈmẽtu ʒuˈɾidʒiku/|O departamento jurídico conferiu o contrato.|departamento jurídico
+sound check|a passagem de som|/paˈsaʒẽj dʒi ˈsõ/|A banda fez a passagem de som antes do show.|passagem de som
+equity|o patrimônio líquido|/patɾiˈmonju ˈlikidu/|Os investidores têm metade do patrimônio líquido.|patrimônio líquido
+car ferry|a balsa de carros|/ˈbawsɐ dʒi ˈkaʁus/|Levamos o carro à ilha na balsa de carros.|balsa de carros
+financial report|o relatório financeiro|/ʁelaˈtɔɾju finɐ̃ˈsejɾu/|A empresa publicou seu relatório financeiro.|relatório financeiro
+pay phone|o orelhão|/oɾeˈʎɐ̃w̃/|Há um orelhão perto da estação.|orelhão
+business district|o centro empresarial|/ˈsẽtɾu ẽpɾezaɾiˈaw/|Nosso escritório fica no centro empresarial.|centro empresarial
+customer complaint|a reclamação de cliente|/ʁeklamaˈsɐ̃w dʒi kliˈẽtʃi/|O gerente respondeu a cada reclamação de cliente.|reclamação de cliente
+grand prize|o grande prêmio|/ˈɡɾɐ̃dʒi ˈpɾemju/|Ela ganhou o grande prêmio do concurso.|grande prêmio
+phrase book|o guia de conversação|/ˈɡiɐ dʒi kõveʁsaˈsɐ̃w̃/|Levo um guia de conversação quando viajo.|guia de conversação
+coin locker|o armário automático|/aʁˈmaɾju awtoˈmatʃiku/|Deixei minha bolsa num armário automático.|armário automático
+fashion show|o desfile de moda|/dʒisˈfili dʒi ˈmɔdɐ/|O desfile de moda começa às sete.|desfile de moda
+hotel safe|o cofre do quarto|/ˈkɔfɾi du ˈkwaʁtu/|Guarde o passaporte no cofre do quarto.|cofre do quarto
+bus route|a linha de ônibus|/ˈliɲɐ dʒi ˈonibus/|Uma nova linha de ônibus vai até o aeroporto.|linha de ônibus
+supply chain|a cadeia de suprimentos|/kaˈdejɐ dʒi supɾiˈmẽtus/|A tempestade afetou a cadeia de suprimentos.|cadeia de suprimentos
+hotel reservation|a reserva de hotel|/ʁeˈzɛʁvɐ dʒi oˈtɛw/|Fiz uma reserva de hotel para maio.|reserva de hotel
+turnover|a rotatividade|/ʁotatʃiviˈdadʒi/|A empresa tem alta rotatividade de funcionários.|rotatividade
+post office box|a caixa postal|/ˈkajʃɐ posˈtaw/|Envie o formulário para nossa caixa postal.|caixa postal
+sporting goods|os artigos esportivos|/aʁˈtʃiɡuz ispoʁˈtʃivus/|Ele trabalha na seção de artigos esportivos.|artigos esportivos
+blood pressure|a pressão arterial|/pɾeˈsɐ̃w aʁteɾiˈaw/|A enfermeira mediu minha pressão arterial.|pressão arterial
+gift basket|a cesta de presente|/ˈsestɐ dʒi pɾeˈzẽtʃi/|Mandamos ao cliente uma cesta de presente com frutas.|cesta de presente
+same-day delivery|a entrega no mesmo dia|/ẽˈtɾeɡɐ nu ˈmezmu ˈdʒiɐ/|Peça até o meio-dia para entrega no mesmo dia.|entrega no mesmo dia
+accounting department|o departamento de contabilidade|/depaʁtaˈmẽtu dʒi kõtabiliˈdadʒi/|Envie os recibos ao departamento de contabilidade.|departamento de contabilidade
+lecture notes|as anotações de aula|/anotaˈsõjz dʒi ˈawlɐ/|Peguei emprestadas as anotações de aula dela.|anotações de aula
+food bank|o banco de alimentos|/ˈbɐ̃ku dʒi aliˈmẽtus/|Doamos enlatados ao banco de alimentos.|banco de alimentos
+mobile app|o aplicativo de celular|/aplikaˈtʃivu dʒi seluˈlaɾ/|Você pode pedir café pelo nosso aplicativo de celular.|aplicativo de celular
+attribute|creditar|/kɾediˈtaɾ/|Ela credita seu sucesso ao trabalho duro.|credita
+confirmation email|o e-mail de confirmação|/iˈmejw dʒi kõfiʁmaˈsɐ̃w̃/|Você recebeu o e-mail de confirmação?|e-mail de confirmação
+ceiling light|a luminária de teto|/luminaˈɾiɐ dʒi ˈtetu/|A luminária de teto da cozinha está quebrada.|luminária de teto
+dealership|a revendedora de carros|/ʁevẽdeˈdoɾɐ dʒi ˈkaʁus/|Compramos o carro numa revendedora de carros.|revendedora de carros
+herb garden|a horta de ervas|/ˈɔʁtɐ dʒi ˈɛʁvɐs/|O chef planta manjericão na horta de ervas.|horta de ervas
+honorary|honorário|/onoˈɾaɾju/|Ele recebeu um título honorário.|honorário
+dessert menu|o cardápio de sobremesas|/kaʁˈdapju dʒi sobɾeˈmezɐs/|Posso ver o cardápio de sobremesas?|cardápio de sobremesas
+panel discussion|o painel de debate|/pajˈnɛw dʒi deˈbatʃi/|Quatro especialistas participaram do painel de debate.|painel de debate
+raffle ticket|o bilhete de rifa|/biˈʎetʃi dʒi ˈʁifɐ/|Comprei cinco bilhetes de rifa.|bilhetes de rifa
+safety test|o teste de segurança|/ˈtɛstʃi dʒi seɡuˈɾɐ̃sɐ/|O carro novo passou no teste de segurança.|teste de segurança
+concession|a concessão|/kõseˈsɐ̃w̃/|Os dois lados fizeram uma concessão.|concessão
+persistent|persistente|/peʁsisˈtẽtʃi/|Estou com uma tosse persistente.|persistente
+personal information|os dados pessoais|/ˈdaduz pesoˈajs/|Nunca compartilhe seus dados pessoais na internet.|dados pessoais
+shopping basket|a cesta de compras|/ˈsestɐ dʒi ˈkõpɾɐs/|Ela pôs o leite na cesta de compras.|cesta de compras
+house call|a consulta domiciliar|/kõˈsuwtɐ domisiˈljaɾ/|O médico fez uma consulta domiciliar.|consulta domiciliar
+set meal|o prato feito|/ˈpɾatu ˈfejtu/|Pedi o prato feito de peixe.|prato feito
+password reset|a redefinição de senha|/ʁedefiniˈsɐ̃w dʒi ˈsẽɲɐ/|Clique aqui para a redefinição de senha.|redefinição de senha
+endorsement|o contrato de patrocínio|/kõˈtɾatu dʒi patɾoˈsinju/|O tenista assinou um contrato de patrocínio.|contrato de patrocínio
+influx|o afluxo|/aˈfluksu/|A cidade teve um afluxo de turistas no verão.|afluxo
+factory worker|o operário de fábrica|/opeˈɾaɾju dʒi ˈfabɾikɐ/|Meu pai era operário de fábrica.|operário de fábrica
+spare part|a peça de reposição|/ˈpɛsɐ dʒi ʁepoziˈsɐ̃w̃/|A loja encomendou uma peça de reposição para a máquina.|peça de reposição
+remote work|o trabalho remoto|/tɾaˈbaʎu ʁeˈmɔtu/|Muitas empresas agora permitem o trabalho remoto.|trabalho remoto
+drop-off point|o ponto de coleta|/ˈpõtu dʒi koˈlɛtɐ/|Deixe a caixa no ponto de coleta.|ponto de coleta
+money-back guarantee|a garantia de devolução do dinheiro|/ɡaɾɐ̃ˈtʃiɐ dʒi devoluˈsɐ̃w du dʒiˈɲejɾu/|O produto tem garantia de devolução do dinheiro.|garantia de devolução do dinheiro
+room upgrade|o upgrade de quarto|/apˈɡɾejdʒi dʒi ˈkwaʁtu/|O hotel nos deu um upgrade de quarto grátis.|upgrade de quarto
+harbor cruise|o passeio pelo porto|/paˈseju pelu ˈpoʁtu/|Fizemos um passeio pelo porto ao pôr do sol.|passeio pelo porto
+refundable|reembolsável|/ʁeẽbowˈsavew/|Este ingresso não é reembolsável.|reembolsável
+catering company|a empresa de bufê|/ẽˈpɾezɐ dʒi buˈfe/|Uma empresa de bufê trouxe o almoço da reunião.|empresa de bufê
+client meeting|a reunião com cliente|/ʁewniˈɐ̃w kõ kliˈẽtʃi/|Tenho uma reunião com cliente às duas.|reunião com cliente
+selective|seletivo|/seleˈtʃivu/|Essa universidade é muito seletiva.|seletiva
+incidental|eventual|/eveˈtuaw/|O hotel pede um depósito para despesas eventuais.|eventuais
+amendment|a emenda|/eˈmẽdɐ/|O conselho aprovou uma emenda às regras.|emenda
+eye exam|o exame de vista|/eˈzɐmi dʒi ˈvistɐ/|Para a carteira de motorista é preciso um exame de vista.|exame de vista
+study abroad|estudar no exterior|/istuˈdaʁ nu isteɾiˈoɾ/|Ela planeja estudar no exterior, no Canadá.|estudar no exterior
+bread maker|a máquina de pão|/ˈmakinɐ dʒi ˈpɐ̃w̃/|Fazemos pão fresco na máquina de pão.|máquina de pão
+book club|o clube do livro|/ˈklubi du ˈlivɾu/|Nosso clube do livro se reúne uma vez por mês.|clube do livro
+projector screen|a tela de projeção|/ˈtɛlɐ dʒi pɾoʒeˈsɐ̃w̃/|Abaixe a tela de projeção, por favor.|tela de projeção
+loyalty program|o programa de fidelidade|/pɾoˈɡɾɐmɐ dʒi fideliˈdadʒi/|Participe do nosso programa de fidelidade para juntar pontos.|programa de fidelidade
+sustainable|sustentável|/sustẽˈtavew/|A fazenda usa métodos sustentáveis.|sustentáveis
+account balance|o saldo da conta|/ˈsawdu da ˈkõtɐ/|Confira o saldo da conta pela internet.|saldo da conta
+pilot license|o brevê de piloto|/bɾeˈve dʒi piˈlotu/|Ele tirou o brevê de piloto no ano passado.|brevê de piloto
+expense account|a conta de despesas|/ˈkõtɐ dʒi desˈpezɐs/|Ela pagou o jantar com a conta de despesas.|conta de despesas
+company anniversary|o aniversário da empresa|/aniveʁˈsaɾju da ẽˈpɾezɐ/|Fizemos uma festa no aniversário da empresa.|aniversário da empresa
+ticket agent|o atendente de bilheteria|/atẽˈdẽtʃi dʒi biʎeteˈɾiɐ/|O atendente de bilheteria imprimiu meu cartão de embarque.|atendente de bilheteria
+insurance agent|o corretor de seguros|/koʁeˈtoɾ dʒi seˈɡuɾus/|Ligue para o seu corretor de seguros após o acidente.|corretor de seguros
+head count|a contagem de pessoas|/kõˈtaʒẽj dʒi peˈsoɐs/|A professora fez a contagem de pessoas no ônibus.|contagem de pessoas
+bank loan|o empréstimo bancário|/ẽˈpɾɛstʃimu bɐ̃ˈkaɾju/|Eles abriram o café com um empréstimo bancário.|empréstimo bancário
+time card|o cartão de ponto|/kaʁˈtɐ̃w dʒi ˈpõtu/|Não esqueça de bater o cartão de ponto.|cartão de ponto
+flagship|a loja-conceito|/ˈlɔʒɐ kõˈsejtu/|A loja-conceito da marca fica na Quinta Avenida.|loja-conceito
+free trial|o teste grátis|/ˈtɛstʃi ˈɡɾatʃis/|O aplicativo oferece um teste grátis de 30 dias.|teste grátis
+anniversary sale|a liquidação de aniversário|/likidaˈsɐ̃w dʒi aniveʁˈsaɾju/|A liquidação de aniversário da loja começa hoje.|liquidação de aniversário
+prompt|sem demora|/sẽj deˈmɔɾɐ/|Obrigado pelo pagamento sem demora.|sem demora
+security deposit|o depósito-caução|/deˈpɔzitu kawˈsɐ̃w̃/|Você vai receber o depósito-caução de volta.|depósito-caução
+wind turbine|a turbina eólica|/tuʁˈbinɐ eˈɔlikɐ/|Uma turbina eólica gira no morro.|turbina eólica
+arrival hall|o saguão de desembarque|/saˈɡwɐ̃w dʒi dezẽˈbaʁki/|Minha irmã me esperou no saguão de desembarque.|saguão de desembarque
+energy drink|o energético|/eneʁˈʒɛtʃiku/|Ele tomou um energético antes do jogo.|energético

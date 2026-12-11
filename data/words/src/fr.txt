@@ -6398,3 +6398,103 @@ cold storage|l'entrepôt frigorifique|/ɑ̃.tʁə.po fʁi.ɡɔ.ʁi.fik/|Le poiss
 forklift driver|le cariste|/ka.ʁist/|Le cariste a déplacé les cartons.|cariste
 house wine|le vin maison|/vɛ̃ mɛ.zɔ̃/|Nous avons commandé un verre de vin maison.|vin maison
 country road|la route de campagne|/ʁut də kɑ̃.paɲ/|Nous avons roulé sur une route de campagne tranquille.|route de campagne
+tennis court|le terrain de tennis|/tɛ.ʁɛ̃ də te.nis/|Nous avons réservé un terrain de tennis pour dimanche.|terrain de tennis
+storage unit|le box de stockage|/bɔks də stɔ.kaʒ/|Nous gardons les vieux meubles dans un box de stockage.|box de stockage
+apartment building|l'immeuble d'habitation|/i.mœbl da.bi.ta.sjɔ̃/|Elle habite au cinquième étage d'un immeuble d'habitation.|immeuble d'habitation
+group discount|le tarif de groupe|/ta.ʁif də ɡʁup/|Les groupes de dix ont droit au tarif de groupe.|tarif de groupe
+train delay|le retard de train|/ʁə.taʁ də tʁɛ̃/|Un retard de train m'a mis en retard au travail.|retard de train
+visa application|la demande de visa|/də.mɑ̃d də vi.za/|Ma demande de visa a été acceptée.|demande de visa
+ride share|le VTC partagé|/ve.te.se paʁ.ta.ʒe/|Nous sommes allés au concert en VTC partagé.|VTC partagé
+stabilize|se stabiliser|/sə sta.bi.li.ze/|Les prix se sont stabilisés après les vacances.|stabilisés
+project team|l'équipe projet|/e.kip pʁɔ.ʒɛ/|L'équipe projet se réunit chaque lundi.|équipe projet
+brisk|soutenu|/sut.ny/|Les ventes de parapluies ont été soutenues aujourd'hui.|soutenues
+night bus|le bus de nuit|/bys də nɥi/|J'ai raté le dernier train et j'ai pris le bus de nuit.|bus de nuit
+signage|la signalétique|/si.ɲa.le.tik/|La nouvelle signalétique aide à trouver la sortie.|signalétique
+banner ad|la bannière publicitaire|/ba.njɛʁ py.bli.si.tɛʁ/|Nous avons mis une bannière publicitaire sur le site d'info.|bannière publicitaire
+photo shoot|la séance photo|/se.ɑ̃s fɔ.to/|Le mannequin est arrivé tôt à la séance photo.|séance photo
+control panel|le tableau de commande|/ta.blo də kɔ.mɑ̃d/|Appuie sur le bouton vert du tableau de commande.|tableau de commande
+guest speaker|l'intervenant invité|/ɛ̃.tɛʁ.və.nɑ̃ ɛ̃.vi.te/|Notre intervenant invité est un chef célèbre.|intervenant invité
+wheelchair ramp|la rampe pour fauteuils roulants|/ʁɑ̃p puʁ fo.tœj ʁu.lɑ̃/|La bibliothèque a ajouté une rampe pour fauteuils roulants.|rampe pour fauteuils roulants
+dining room|la salle à manger|/sal a mɑ̃.ʒe/|Nous dînons dans la salle à manger.|salle à manger
+legal department|le service juridique|/sɛʁ.vis ʒy.ʁi.dik/|Le service juridique a vérifié le contrat.|service juridique
+sound check|la balance|/ba.lɑ̃s/|Le groupe a fait la balance avant le concert.|balance
+equity|les fonds propres|/fɔ̃ pʁɔpʁ/|Les investisseurs détiennent la moitié des fonds propres.|fonds propres
+car ferry|le bac pour voitures|/bak puʁ vwa.tyʁ/|Nous avons pris le bac pour voitures jusqu'à l'île.|bac pour voitures
+financial report|le rapport financier|/ʁa.pɔʁ fi.nɑ̃.sje/|L'entreprise a publié son rapport financier.|rapport financier
+pay phone|le téléphone public|/te.le.fɔn py.blik/|Il y a un téléphone public près de la gare.|téléphone public
+business district|le quartier d'affaires|/kaʁ.tje da.fɛʁ/|Notre bureau est dans le quartier d'affaires.|quartier d'affaires
+customer complaint|la réclamation client|/ʁe.kla.ma.sjɔ̃ kli.jɑ̃/|Le gérant a traité chaque réclamation client.|réclamation client
+grand prize|le grand prix|/ɡʁɑ̃ pʁi/|Elle a remporté le grand prix du concours.|grand prix
+phrase book|le guide de conversation|/ɡid də kɔ̃.vɛʁ.sa.sjɔ̃/|J'emporte un guide de conversation en voyage.|guide de conversation
+coin locker|la consigne automatique|/kɔ̃.siɲ o.to.ma.tik/|J'ai laissé mon sac dans une consigne automatique.|consigne automatique
+fashion show|le défilé de mode|/de.fi.le də mɔd/|Le défilé de mode commence à sept heures.|défilé de mode
+hotel safe|le coffre-fort de la chambre|/kɔfʁ fɔʁ də la ʃɑ̃bʁ/|Mets ton passeport dans le coffre-fort de la chambre.|coffre-fort de la chambre
+bus route|la ligne de bus|/liɲ də bys/|Une nouvelle ligne de bus va à l'aéroport.|ligne de bus
+supply chain|la chaîne d'approvisionnement|/ʃɛn da.pʁɔ.vi.zjɔn.mɑ̃/|La tempête a perturbé la chaîne d'approvisionnement.|chaîne d'approvisionnement
+hotel reservation|la réservation d'hôtel|/ʁe.zɛʁ.va.sjɔ̃ do.tɛl/|J'ai fait une réservation d'hôtel pour mai.|réservation d'hôtel
+turnover|le taux de rotation|/to də ʁɔ.ta.sjɔ̃/|L'entreprise a un fort taux de rotation du personnel.|taux de rotation
+post office box|la boîte postale|/bwat pɔs.tal/|Envoyez le formulaire à notre boîte postale.|boîte postale
+sporting goods|les articles de sport|/aʁ.tikl də spɔʁ/|Il travaille au rayon des articles de sport.|articles de sport
+blood pressure|la tension artérielle|/tɑ̃.sjɔ̃ aʁ.te.ʁjɛl/|L'infirmière a pris ma tension artérielle.|tension artérielle
+gift basket|le panier cadeau|/pa.nje ka.do/|Nous avons envoyé un panier cadeau de fruits au client.|panier cadeau
+same-day delivery|la livraison le jour même|/li.vʁɛ.zɔ̃ lə ʒuʁ mɛm/|Commandez avant midi pour la livraison le jour même.|livraison le jour même
+accounting department|le service comptable|/sɛʁ.vis kɔ̃.tabl/|Envoyez les reçus au service comptable.|service comptable
+lecture notes|les notes de cours|/nɔt də kuʁ/|J'ai emprunté ses notes de cours.|notes de cours
+food bank|la banque alimentaire|/bɑ̃k a.li.mɑ̃.tɛʁ/|Nous avons donné des conserves à la banque alimentaire.|banque alimentaire
+mobile app|l'application mobile|/a.pli.ka.sjɔ̃ mɔ.bil/|Vous pouvez commander un café avec notre application mobile.|application mobile
+attribute|mettre sur le compte de|/mɛtʁ syʁ lə kɔ̃t də/|Elle met son succès sur le compte du travail.|met son succès sur le compte
+confirmation email|l'e-mail de confirmation|/i.mɛl də kɔ̃.fiʁ.ma.sjɔ̃/|Avez-vous reçu l'e-mail de confirmation ?|e-mail de confirmation
+ceiling light|le plafonnier|/pla.fɔ.nje/|Le plafonnier de la cuisine est cassé.|plafonnier
+dealership|la concession automobile|/kɔ̃.sɛ.sjɔ̃ o.to.mɔ.bil/|Nous avons acheté la voiture dans une concession automobile.|concession automobile
+herb garden|le jardin d'herbes|/ʒaʁ.dɛ̃ dɛʁb/|Le chef fait pousser du basilic dans son jardin d'herbes.|jardin d'herbes
+honorary|honorifique|/ɔ.nɔ.ʁi.fik/|Il a reçu un diplôme honorifique.|honorifique
+dessert menu|la carte des desserts|/kaʁt de de.sɛʁ/|Puis-je voir la carte des desserts ?|carte des desserts
+panel discussion|la table ronde|/tabl ʁɔ̃d/|Quatre experts ont participé à la table ronde.|table ronde
+raffle ticket|le billet de tombola|/bi.jɛ də tɔ̃.bɔ.la/|J'ai acheté cinq billets de tombola.|billets de tombola
+safety test|le test de sécurité|/tɛst də se.ky.ʁi.te/|La nouvelle voiture a réussi le test de sécurité.|test de sécurité
+concession|la concession|/kɔ̃.sɛ.sjɔ̃/|Les deux parties ont fait une concession.|concession
+persistent|persistant|/pɛʁ.sis.tɑ̃/|J'ai une toux persistante.|persistante
+personal information|les données personnelles|/dɔ.ne pɛʁ.sɔ.nɛl/|Ne partagez jamais vos données personnelles en ligne.|données personnelles
+shopping basket|le panier de courses|/pa.nje də kuʁs/|Elle a mis le lait dans son panier de courses.|panier de courses
+house call|la visite à domicile|/vi.zit a dɔ.mi.sil/|Le médecin a fait une visite à domicile.|visite à domicile
+set meal|la formule repas|/fɔʁ.myl ʁə.pa/|J'ai commandé la formule repas au poisson.|formule repas
+password reset|la réinitialisation du mot de passe|/ʁe.i.ni.sja.li.za.sjɔ̃ dy mo də pas/|Cliquez ici pour la réinitialisation du mot de passe.|réinitialisation du mot de passe
+endorsement|le contrat de sponsoring|/kɔ̃.tʁa də spɔ̃.sɔ.ʁiŋ/|Le joueur de tennis a signé un contrat de sponsoring.|contrat de sponsoring
+influx|l'afflux|/a.fly/|La ville a connu un afflux de touristes en été.|afflux
+factory worker|l'ouvrier d'usine|/u.vʁi.je dy.zin/|Mon père était ouvrier d'usine.|ouvrier d'usine
+spare part|la pièce détachée|/pjɛs de.ta.ʃe/|Le magasin a commandé une pièce détachée pour la machine.|pièce détachée
+remote work|le télétravail|/te.le.tʁa.vaj/|Beaucoup d'entreprises autorisent désormais le télétravail.|télétravail
+drop-off point|le point de dépôt|/pwɛ̃ də de.po/|Laissez le carton au point de dépôt.|point de dépôt
+money-back guarantee|la garantie satisfait ou remboursé|/ɡa.ʁɑ̃.ti sa.tis.fɛ u ʁɑ̃.buʁ.se/|Le produit est vendu avec la garantie satisfait ou remboursé.|garantie satisfait ou remboursé
+room upgrade|le surclassement de chambre|/syʁ.klas.mɑ̃ də ʃɑ̃bʁ/|L'hôtel nous a offert un surclassement de chambre.|surclassement de chambre
+harbor cruise|la croisière dans le port|/kʁwa.zjɛʁ dɑ̃ lə pɔʁ/|Nous avons fait une croisière dans le port au coucher du soleil.|croisière dans le port
+refundable|remboursable|/ʁɑ̃.buʁ.sabl/|Ce billet n'est pas remboursable.|remboursable
+catering company|l'entreprise de restauration|/ɑ̃.tʁə.pʁiz də ʁɛs.tɔ.ʁa.sjɔ̃/|Une entreprise de restauration a apporté le déjeuner de la réunion.|entreprise de restauration
+client meeting|le rendez-vous client|/ʁɑ̃.de.vu kli.jɑ̃/|J'ai un rendez-vous client à quatorze heures.|rendez-vous client
+selective|sélectif|/se.lɛk.tif/|Cette université est très sélective.|sélective
+incidental|les frais annexes|/fʁɛ a.nɛks/|L'hôtel demande une caution pour les frais annexes.|frais annexes
+amendment|l'amendement|/a.mɑ̃d.mɑ̃/|Le conseil a approuvé un amendement au règlement.|amendement
+eye exam|l'examen de la vue|/ɛɡ.za.mɛ̃ də la vy/|Pour le permis, il faut un examen de la vue.|examen de la vue
+study abroad|étudier à l'étranger|/e.ty.dje a le.tʁɑ̃.ʒe/|Elle compte étudier à l'étranger, au Canada.|étudier à l'étranger
+bread maker|la machine à pain|/ma.ʃin a pɛ̃/|Nous faisons du pain frais avec la machine à pain.|machine à pain
+book club|le club de lecture|/klœb də lɛk.tyʁ/|Notre club de lecture se réunit une fois par mois.|club de lecture
+projector screen|l'écran de projection|/e.kʁɑ̃ də pʁɔ.ʒɛk.sjɔ̃/|Descendez l'écran de projection, s'il vous plaît.|écran de projection
+loyalty program|le programme de fidélité|/pʁɔ.ɡʁam də fi.de.li.te/|Rejoignez notre programme de fidélité pour gagner des points.|programme de fidélité
+sustainable|durable|/dy.ʁabl/|La ferme utilise des méthodes durables.|durables
+account balance|le solde du compte|/sɔld dy kɔ̃t/|Consultez le solde du compte en ligne.|solde du compte
+pilot license|la licence de pilote|/li.sɑ̃s də pi.lɔt/|Il a obtenu sa licence de pilote l'an dernier.|licence de pilote
+expense account|le compte de frais|/kɔ̃t də fʁɛ/|Elle a payé le dîner avec son compte de frais.|compte de frais
+company anniversary|l'anniversaire de l'entreprise|/a.ni.vɛʁ.sɛʁ də lɑ̃.tʁə.pʁiz/|Nous avons fait une fête pour l'anniversaire de l'entreprise.|anniversaire de l'entreprise
+ticket agent|l'agent de billetterie|/a.ʒɑ̃ də bi.jɛt.ʁi/|L'agent de billetterie a imprimé ma carte d'embarquement.|agent de billetterie
+insurance agent|l'agent d'assurances|/a.ʒɑ̃ da.sy.ʁɑ̃s/|Appelle ton agent d'assurances après l'accident.|agent d'assurances
+head count|le comptage des présents|/kɔ̃.taʒ de pʁe.zɑ̃/|La maîtresse a fait le comptage des présents dans le bus.|comptage des présents
+bank loan|le prêt bancaire|/pʁɛ bɑ̃.kɛʁ/|Ils ont ouvert le café grâce à un prêt bancaire.|prêt bancaire
+time card|la carte de pointage|/kaʁt də pwɛ̃.taʒ/|N'oublie pas de passer ta carte de pointage.|carte de pointage
+flagship|le magasin phare|/ma.ɡa.zɛ̃ faʁ/|Le magasin phare de la marque est sur la Cinquième Avenue.|magasin phare
+free trial|l'essai gratuit|/e.sɛ ɡʁa.tɥi/|L'appli propose un essai gratuit de 30 jours.|essai gratuit
+anniversary sale|les soldes anniversaire|/sɔld a.ni.vɛʁ.sɛʁ/|Les soldes anniversaire du magasin commencent aujourd'hui.|soldes anniversaire
+prompt|prompt|/pʁɔ̃/|Merci pour votre paiement prompt.|prompt
+security deposit|le dépôt de garantie|/de.po də ɡa.ʁɑ̃.ti/|Votre dépôt de garantie vous sera rendu.|dépôt de garantie
+wind turbine|l'éolienne|/e.ɔ.ljɛn/|Une éolienne tourne sur la colline.|éolienne
+arrival hall|le hall des arrivées|/ol de.z‿a.ʁi.ve/|Ma sœur m'a attendu dans le hall des arrivées.|hall des arrivées
+energy drink|la boisson énergisante|/bwa.sɔ̃ e.nɛʁ.ʒi.zɑ̃t/|Il a bu une boisson énergisante avant le match.|boisson énergisante

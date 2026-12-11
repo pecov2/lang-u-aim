@@ -6398,3 +6398,103 @@ cold storage|das Kühlhaus|/ˈkyːlˌhaʊ̯s/|Der Fisch lagert im Kühlhaus.|Kü
 forklift driver|der Staplerfahrer|/ˈʃtaːplɐˌfaːʁɐ/|Der Staplerfahrer bewegte die Kisten.|Staplerfahrer
 house wine|der Hauswein|/ˈhaʊ̯sˌvaɪ̯n/|Wir bestellten ein Glas Hauswein.|Hauswein
 country road|die Landstraße|/ˈlantˌʃtʁaːsə/|Wir fuhren eine ruhige Landstraße entlang.|Landstraße
+tennis court|der Tennisplatz|/ˈtɛnɪsˌplat͡s/|Wir haben für Sonntag einen Tennisplatz gebucht.|Tennisplatz
+storage unit|das Lagerabteil|/ˈlaːɡɐʔapˌtaɪ̯l/|Alte Möbel lagern wir in einem Lagerabteil.|Lagerabteil
+apartment building|das Wohnhaus|/ˈvoːnˌhaʊ̯s/|Sie wohnt im fünften Stock eines Wohnhauses.|Wohnhauses
+group discount|der Gruppenrabatt|/ˈɡʁʊpn̩ʁaˌbat/|Gruppen ab zehn Personen bekommen Gruppenrabatt.|Gruppenrabatt
+train delay|die Zugverspätung|/ˈt͡suːkfɛɐ̯ˌʃpɛːtʊŋ/|Wegen einer Zugverspätung kam ich zu spät zur Arbeit.|Zugverspätung
+visa application|der Visumantrag|/ˈviːzʊmʔanˌtʁaːk/|Mein Visumantrag wurde genehmigt.|Visumantrag
+ride share|die Mitfahrgelegenheit|/ˈmɪtfaːɐ̯ɡəˌleːɡn̩haɪ̯t/|Wir fuhren mit einer Mitfahrgelegenheit zum Konzert.|Mitfahrgelegenheit
+stabilize|sich stabilisieren|/zɪç ʃtabiliˈziːʁən/|Nach den Feiertagen stabilisierten sich die Preise.|stabilisierten
+project team|das Projektteam|/pʁoˈjɛktˌtiːm/|Das Projektteam trifft sich jeden Montag.|Projektteam
+brisk|rege|/ˈʁeːɡə/|Der Verkauf von Schirmen war heute rege.|rege
+night bus|der Nachtbus|/ˈnaxtˌbʊs/|Ich verpasste den letzten Zug und nahm den Nachtbus.|Nachtbus
+signage|die Beschilderung|/bəˈʃɪldəʁʊŋ/|Die neue Beschilderung hilft Besuchern, den Ausgang zu finden.|Beschilderung
+banner ad|die Bannerwerbung|/ˈbɛnɐˌvɛʁbʊŋ/|Wir schalteten Bannerwerbung auf der Nachrichtenseite.|Bannerwerbung
+photo shoot|das Fotoshooting|/ˈfoːtoˌʃuːtɪŋ/|Das Model kam früh zum Fotoshooting.|Fotoshooting
+control panel|das Bedienfeld|/bəˈdiːnˌfɛlt/|Drück den grünen Knopf am Bedienfeld.|Bedienfeld
+guest speaker|der Gastredner|/ˈɡastˌʁeːdnɐ/|Unser Gastredner ist ein berühmter Koch.|Gastredner
+wheelchair ramp|die Rollstuhlrampe|/ˈʁɔlʃtuːlˌʁampə/|Die Bibliothek baute eine Rollstuhlrampe.|Rollstuhlrampe
+dining room|das Esszimmer|/ˈɛsˌt͡sɪmɐ/|Wir essen im Esszimmer zu Abend.|Esszimmer
+legal department|die Rechtsabteilung|/ˈʁɛçt͡sʔapˌtaɪ̯lʊŋ/|Die Rechtsabteilung prüfte den Vertrag.|Rechtsabteilung
+sound check|der Soundcheck|/ˈsaʊ̯ntˌtʃɛk/|Die Band machte vor der Show einen Soundcheck.|Soundcheck
+equity|das Eigenkapital|/ˈaɪ̯ɡn̩kapiˌtaːl/|Die Investoren besitzen die Hälfte des Eigenkapitals.|Eigenkapitals
+car ferry|die Autofähre|/ˈaʊ̯toˌfɛːʁə/|Wir fuhren mit dem Auto auf der Autofähre zur Insel.|Autofähre
+financial report|der Finanzbericht|/fiˈnant͡sbəˌʁɪçt/|Die Firma veröffentlichte ihren Finanzbericht.|Finanzbericht
+pay phone|das Münztelefon|/ˈmʏnt͡steleˌfoːn/|Am Bahnhof gibt es ein Münztelefon.|Münztelefon
+business district|das Geschäftsviertel|/ɡəˈʃɛft͡sˌfɪʁtl̩/|Unser Büro liegt im Geschäftsviertel.|Geschäftsviertel
+customer complaint|die Kundenbeschwerde|/ˈkʊndn̩bəˌʃveːɐ̯də/|Der Leiter beantwortete jede Kundenbeschwerde.|Kundenbeschwerde
+grand prize|der Hauptpreis|/ˈhaʊ̯ptˌpʁaɪ̯s/|Sie gewann den Hauptpreis im Wettbewerb.|Hauptpreis
+phrase book|der Sprachführer|/ˈʃpʁaːxˌfyːʁɐ/|Auf Reisen habe ich einen Sprachführer dabei.|Sprachführer
+coin locker|das Münzschließfach|/ˈmʏnt͡sˌʃliːsfax/|Ich ließ meine Tasche in einem Münzschließfach.|Münzschließfach
+fashion show|die Modenschau|/ˈmoːdn̩ˌʃaʊ̯/|Die Modenschau beginnt um sieben.|Modenschau
+hotel safe|der Zimmersafe|/ˈt͡sɪmɐˌseɪ̯f/|Leg deinen Pass in den Zimmersafe.|Zimmersafe
+bus route|die Buslinie|/ˈbʊsˌliːni̯ə/|Eine neue Buslinie fährt zum Flughafen.|Buslinie
+supply chain|die Lieferkette|/ˈliːfɐˌkɛtə/|Der Sturm traf die Lieferkette.|Lieferkette
+hotel reservation|die Hotelbuchung|/hoˈtɛlˌbuːxʊŋ/|Ich habe eine Hotelbuchung für Mai gemacht.|Hotelbuchung
+turnover|die Fluktuation|/flʊktuaˈt͡si̯oːn/|Die Firma hat eine hohe Fluktuation.|Fluktuation
+post office box|das Postfach|/ˈpɔstˌfax/|Schicken Sie das Formular an unser Postfach.|Postfach
+sporting goods|die Sportartikel|/ˈʃpɔʁtʔaʁˌtiːkl̩/|Er arbeitet in der Abteilung für Sportartikel.|Sportartikel
+blood pressure|der Blutdruck|/ˈbluːtˌdʁʊk/|Die Pflegerin maß meinen Blutdruck.|Blutdruck
+gift basket|der Geschenkkorb|/ɡəˈʃɛŋkˌkɔʁp/|Wir schickten dem Kunden einen Geschenkkorb mit Obst.|Geschenkkorb
+same-day delivery|die Lieferung am selben Tag|/ˈliːfəʁʊŋ am ˈzɛlbn̩ taːk/|Bestellen Sie bis Mittag für die Lieferung am selben Tag.|Lieferung am selben Tag
+accounting department|die Buchhaltungsabteilung|/ˈbuːxhaltʊŋsʔapˌtaɪ̯lʊŋ/|Schicken Sie die Belege an die Buchhaltungsabteilung.|Buchhaltungsabteilung
+lecture notes|die Vorlesungsnotizen|/ˈfoːɐ̯leːzʊŋsnoˌtiːt͡sn̩/|Ich lieh mir ihre Vorlesungsnotizen.|Vorlesungsnotizen
+food bank|die Lebensmittelbank|/ˈleːbn̩smɪtl̩ˌbaŋk/|Wir spendeten Konserven an die Lebensmittelbank.|Lebensmittelbank
+mobile app|die Handy-App|/ˈhɛndiˌʔɛp/|Mit unserer Handy-App können Sie Kaffee bestellen.|Handy-App
+attribute|zuschreiben|/ˈt͡suːˌʃʁaɪ̯bn̩/|Sie schreibt ihren Erfolg harter Arbeit zu.|schreibt
+confirmation email|die Bestätigungsmail|/bəˈʃtɛːtɪɡʊŋsˌmeɪ̯l/|Haben Sie die Bestätigungsmail bekommen?|Bestätigungsmail
+ceiling light|die Deckenlampe|/ˈdɛkn̩ˌlampə/|Die Deckenlampe in der Küche ist kaputt.|Deckenlampe
+dealership|das Autohaus|/ˈaʊ̯toˌhaʊ̯s/|Wir kauften das Auto bei einem Autohaus in der Nähe.|Autohaus
+herb garden|der Kräutergarten|/ˈkʁɔɪ̯tɐˌɡaʁtn̩/|Der Koch zieht Basilikum in seinem Kräutergarten.|Kräutergarten
+honorary|ehrenhalber|/ˈeːʁənˌhalbɐ/|Er erhielt einen Doktortitel ehrenhalber.|ehrenhalber
+dessert menu|die Dessertkarte|/dɛˈsɛːɐ̯ˌkaʁtə/|Kann ich die Dessertkarte sehen?|Dessertkarte
+panel discussion|die Podiumsdiskussion|/ˈpoːdi̯ʊmsdɪskʊˌsi̯oːn/|Vier Experten nahmen an der Podiumsdiskussion teil.|Podiumsdiskussion
+raffle ticket|das Los|/loːs/|Ich habe fünf Lose gekauft.|Lose
+safety test|der Sicherheitstest|/ˈzɪçɐhaɪ̯t͡sˌtɛst/|Das neue Auto bestand den Sicherheitstest.|Sicherheitstest
+concession|das Zugeständnis|/ˈt͡suːɡəˌʃtɛntnɪs/|Beide Seiten machten ein Zugeständnis.|Zugeständnis
+persistent|hartnäckig|/ˈhaʁtˌnɛkɪç/|Ich habe einen hartnäckigen Husten.|hartnäckigen
+personal information|die persönlichen Daten|/pɛʁˈzøːnlɪçn̩ ˈdaːtn̩/|Teile nie deine persönlichen Daten im Netz.|persönlichen Daten
+shopping basket|der Einkaufskorb|/ˈaɪ̯nkaʊ̯fsˌkɔʁp/|Sie legte die Milch in den Einkaufskorb.|Einkaufskorb
+house call|der Hausbesuch|/ˈhaʊ̯sbəˌzuːx/|Der Arzt machte einen Hausbesuch.|Hausbesuch
+set meal|das Menü|/meˈnyː/|Ich bestellte das Fischmenü.|Fischmenü
+password reset|das Zurücksetzen des Passworts|/t͡suˈʁʏkˌzɛt͡sn̩ dɛs ˈpasvɔʁt͡s/|Klicken Sie hier zum Zurücksetzen des Passworts.|Zurücksetzen des Passworts
+endorsement|der Werbevertrag|/ˈvɛʁbəfɛɐ̯ˌtʁaːk/|Der Tennisspieler unterschrieb einen Werbevertrag.|Werbevertrag
+influx|der Zustrom|/ˈt͡suːˌʃtʁoːm/|Im Sommer erlebte die Stadt einen Zustrom von Touristen.|Zustrom
+factory worker|der Fabrikarbeiter|/faˈbʁiːkʔaʁˌbaɪ̯tɐ/|Mein Vater war Fabrikarbeiter.|Fabrikarbeiter
+spare part|das Ersatzteil|/ɛɐ̯ˈzat͡sˌtaɪ̯l/|Der Laden bestellte ein Ersatzteil für die Maschine.|Ersatzteil
+remote work|die Fernarbeit|/ˈfɛʁnʔaʁˌbaɪ̯t/|Viele Firmen erlauben jetzt Fernarbeit.|Fernarbeit
+drop-off point|die Abgabestelle|/ˈapɡaːbəˌʃtɛlə/|Stellen Sie die Kiste an der Abgabestelle ab.|Abgabestelle
+money-back guarantee|die Geld-zurück-Garantie|/ˈɡɛlt t͡suˈʁʏk ɡaʁanˈtiː/|Das Produkt hat eine Geld-zurück-Garantie.|Geld-zurück-Garantie
+room upgrade|das Zimmer-Upgrade|/ˈt͡sɪmɐˌʔapɡʁeɪ̯t/|Das Hotel gab uns ein kostenloses Zimmer-Upgrade.|Zimmer-Upgrade
+harbor cruise|die Hafenrundfahrt|/ˈhaːfn̩ˌʁʊntfaːɐ̯t/|Bei Sonnenuntergang machten wir eine Hafenrundfahrt.|Hafenrundfahrt
+refundable|erstattungsfähig|/ɛɐ̯ˈʃtatʊŋsˌfɛːɪç/|Dieses Ticket ist nicht erstattungsfähig.|erstattungsfähig
+catering company|der Cateringservice|/ˈkeɪ̯təʁɪŋˌzœʁvɪs/|Ein Cateringservice brachte das Mittagessen für das Meeting.|Cateringservice
+client meeting|der Kundentermin|/ˈkʊndn̩tɛʁˌmiːn/|Ich habe um zwei einen Kundentermin.|Kundentermin
+selective|wählerisch|/ˈvɛːləʁɪʃ/|Die Universität ist bei der Aufnahme sehr wählerisch.|wählerisch
+incidental|Neben-|/ˈneːbn̩/|Das Hotel verlangt eine Kaution für Nebenkosten.|Nebenkosten
+amendment|die Änderung|/ˈɛndəʁʊŋ/|Der Vorstand billigte eine Änderung der Regeln.|Änderung
+eye exam|der Sehtest|/ˈzeːˌtɛst/|Für den Führerschein braucht man einen Sehtest.|Sehtest
+study abroad|im Ausland studieren|/ɪm ˈaʊ̯slant ʃtuˈdiːʁən/|Sie will in Kanada im Ausland studieren.|im Ausland studieren
+bread maker|der Brotbackautomat|/ˈbʁoːtbakʔaʊ̯toˌmaːt/|Wir backen frisches Brot im Brotbackautomat.|Brotbackautomat
+book club|der Buchclub|/ˈbuːxˌklʊp/|Unser Buchclub trifft sich einmal im Monat.|Buchclub
+projector screen|die Projektionsleinwand|/pʁojɛkˈt͡si̯oːnsˌlaɪ̯nvant/|Bitte ziehen Sie die Projektionsleinwand herunter.|Projektionsleinwand
+loyalty program|das Treueprogramm|/ˈtʁɔɪ̯əpʁoˌɡʁam/|Machen Sie bei unserem Treueprogramm mit und sammeln Sie Punkte.|Treueprogramm
+sustainable|nachhaltig|/ˈnaːxˌhaltɪç/|Der Hof arbeitet mit nachhaltigen Methoden.|nachhaltigen
+account balance|der Kontostand|/ˈkɔntoˌʃtant/|Prüfen Sie Ihren Kontostand online.|Kontostand
+pilot license|der Pilotenschein|/piˈloːtn̩ˌʃaɪ̯n/|Er machte letztes Jahr den Pilotenschein.|Pilotenschein
+expense account|das Spesenkonto|/ˈʃpeːzn̩ˌkɔnto/|Sie bezahlte das Abendessen über das Spesenkonto.|Spesenkonto
+company anniversary|das Firmenjubiläum|/ˈfɪʁmənjubiˌlɛːʊm/|Zum Firmenjubiläum gab es eine Feier.|Firmenjubiläum
+ticket agent|der Schaltermitarbeiter|/ˈʃaltɐmɪtʔaʁˌbaɪ̯tɐ/|Der Schaltermitarbeiter druckte meine Bordkarte.|Schaltermitarbeiter
+insurance agent|der Versicherungsvertreter|/fɛɐ̯ˈzɪçəʁʊŋsfɛɐ̯ˌtʁeːtɐ/|Ruf nach dem Unfall deinen Versicherungsvertreter an.|Versicherungsvertreter
+head count|das Durchzählen|/ˈdʊʁçˌt͡sɛːlən/|Die Lehrerin machte im Bus ein Durchzählen.|Durchzählen
+bank loan|der Bankkredit|/ˈbaŋkkʁeˌdiːt/|Sie eröffneten das Café mit einem Bankkredit.|Bankkredit
+time card|die Stempelkarte|/ˈʃtɛmpl̩ˌkaʁtə/|Vergiss nicht, die Stempelkarte zu stempeln.|Stempelkarte
+flagship|der Flagship-Store|/ˈflɛkʃɪpˌʃtoːɐ̯/|Der Flagship-Store der Marke liegt an der Fifth Avenue.|Flagship-Store
+free trial|die kostenlose Testphase|/ˈkɔstn̩loːzə ˈtɛstˌfaːzə/|Die App bietet eine 30-tägige kostenlose Testphase.|kostenlose Testphase
+anniversary sale|der Jubiläumsverkauf|/jubiˈlɛːʊmsfɛɐ̯ˌkaʊ̯f/|Der Jubiläumsverkauf des Ladens beginnt heute.|Jubiläumsverkauf
+prompt|prompt|/pʁɔmpt/|Danke für Ihre prompte Zahlung.|prompte
+security deposit|die Mietkaution|/ˈmiːtkaʊ̯ˌt͡si̯oːn/|Sie bekommen Ihre Mietkaution zurück.|Mietkaution
+wind turbine|die Windkraftanlage|/ˈvɪntkʁaftʔanˌlaːɡə/|Auf dem Hügel dreht sich eine Windkraftanlage.|Windkraftanlage
+arrival hall|die Ankunftshalle|/ˈankʊnft͡sˌhalə/|Meine Schwester wartete in der Ankunftshalle auf mich.|Ankunftshalle
+energy drink|der Energydrink|/ˈɛnɐdʒiˌdʁɪŋk/|Er trank vor dem Spiel einen Energydrink.|Energydrink

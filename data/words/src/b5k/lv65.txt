@@ -1,0 +1,100 @@
+tennis court|3|pc
+storage unit|3|pc
+apartment building|3|hm
+group discount|3|ab
+train delay|3|tr
+visa application|4|tr
+ride share|3|tr
+stabilize|4|vb
+project team|3|pp
+brisk|4|ad
+night bus|3|tr
+signage|4|ab
+banner ad|4|ab
+photo shoot|3|pc
+control panel|4|hm
+guest speaker|4|pp
+wheelchair ramp|4|pc
+dining room|3|hm
+legal department|4|pc
+sound check|4|pc
+equity|5|ab
+car ferry|3|tr
+financial report|4|ab
+pay phone|3|pc
+business district|4|pc
+customer complaint|4|ab
+grand prize|3|ab
+phrase book|3|tr
+coin locker|3|tr
+fashion show|3|pc
+hotel safe|3|tr
+bus route|3|tr
+supply chain|4|ab
+hotel reservation|3|tr
+turnover|5|ab
+post office box|4|pc
+sporting goods|3|sc
+blood pressure|4|bd
+gift basket|3|fd
+same-day delivery|3|ab
+accounting department|4|pc
+lecture notes|3|sc
+food bank|3|pc
+mobile app|3|ab
+attribute|5|vb
+confirmation email|3|ab
+ceiling light|3|hm
+dealership|4|ab
+herb garden|3|hm
+honorary|5|ad
+dessert menu|3|fd
+panel discussion|4|ab
+raffle ticket|3|ab
+safety test|4|ab
+concession|5|ab
+persistent|4|ad
+personal information|4|ab
+shopping basket|3|sc
+house call|3|pp
+set meal|3|fd
+password reset|3|ab
+endorsement|5|ab
+influx|5|ab
+factory worker|3|pp
+spare part|3|ab
+remote work|3|ab
+drop-off point|4|ab
+money-back guarantee|4|ab
+room upgrade|3|tr
+harbor cruise|3|tr
+refundable|4|ad
+catering company|4|fd
+client meeting|4|ab
+selective|4|ad
+incidental|5|ad
+amendment|5|ab
+eye exam|3|bd
+study abroad|3|vb
+bread maker|3|hm
+book club|3|pc
+projector screen|3|hm
+loyalty program|4|ab
+sustainable|4|ad
+account balance|4|ab
+pilot license|4|tr
+expense account|4|ab
+company anniversary|3|ab
+ticket agent|4|pp
+insurance agent|4|pp
+head count|4|ab
+bank loan|3|ab
+time card|3|ab
+flagship|5|ab
+free trial|3|ab
+anniversary sale|3|ab
+prompt|4|ad
+security deposit|4|ab
+wind turbine|4|pc
+arrival hall|3|tr
+energy drink|3|fd

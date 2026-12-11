@@ -6398,3 +6398,103 @@ cold storage|냉장 보관|naengjang bogwan|생선은 냉장 보관되고 있어
 forklift driver|지게차 기사|jigecha gisa|지게차 기사가 상자를 옮겼어.|지게차 기사가
 house wine|하우스 와인|hauseu wain|하우스 와인을 잔으로 주문했어.|하우스 와인을
 country road|시골길|sigolgil|우리는 조용한 시골길을 차로 달렸어.|시골길을
+tennis court|테니스 코트|teniseu koteu|일요일에 테니스 코트를 예약했어.|테니스 코트를
+storage unit|개인 창고|gaein changgo|오래된 가구는 개인 창고에 보관해.|개인 창고에
+apartment building|아파트 건물|apateu geonmul|그녀는 아파트 건물 5층에 살아.|아파트 건물
+group discount|단체 할인|danche harin|10명 이상 단체는 단체 할인을 받아.|단체 할인을
+train delay|열차 지연|yeolcha jiyeon|열차 지연으로 회사에 늦었어.|열차 지연으로
+visa application|비자 신청|bija sincheong|내 비자 신청이 승인됐어.|비자 신청이
+ride share|승차 공유|seungcha gongyu|콘서트에는 승차 공유 서비스로 갔어.|승차 공유
+stabilize|안정되다|anjeongdoeda|휴가 후 가격이 안정됐어.|안정됐어
+project team|프로젝트 팀|peurojekteu tim|프로젝트 팀은 매주 월요일에 모여.|프로젝트 팀은
+brisk|활발한|hwalbalhan|오늘은 우산 판매가 활발했어.|활발했어
+night bus|심야 버스|simya beoseu|막차를 놓쳐서 심야 버스를 탔어.|심야 버스를
+signage|안내 표지판|annae pyojipan|새 안내 표지판 덕분에 방문객이 출구를 쉽게 찾아.|안내 표지판
+banner ad|배너 광고|baeneo gwanggo|뉴스 사이트에 배너 광고를 냈어.|배너 광고를
+photo shoot|화보 촬영|hwabo chwaryeong|모델은 화보 촬영에 일찍 도착했어.|화보 촬영에
+control panel|조작판|jojakpan|조작판의 초록 버튼을 눌러.|조작판의
+guest speaker|초청 연사|chocheong yeonsa|오늘 초청 연사는 유명한 셰프야.|초청 연사는
+wheelchair ramp|휠체어 경사로|hwilcheeo gyeongsaro|도서관에 휠체어 경사로가 생겼어.|휠체어 경사로가
+dining room|식당방|sikdangbang|저녁은 식당방에서 먹어.|식당방에서
+legal department|법무팀|beopmutim|법무팀이 계약서를 확인했어.|법무팀이
+sound check|사운드 체크|saundeu chekeu|밴드는 공연 전에 사운드 체크를 했어.|사운드 체크를
+equity|자기 자본|jagi jabon|투자자들이 회사 자기 자본의 절반을 갖고 있어.|자기 자본의
+car ferry|카페리|kaperi|카페리에 차를 싣고 섬으로 갔어.|카페리에
+financial report|재무 보고서|jaemu bogoseo|회사가 재무 보고서를 공개했어.|재무 보고서를
+pay phone|공중전화|gongjungjeonhwa|역 근처에 공중전화가 있어.|공중전화가
+business district|업무 지구|eommu jigu|우리 회사는 업무 지구에 있어.|업무 지구에
+customer complaint|고객 불만|gogaek bulman|매니저는 모든 고객 불만에 응대했어.|고객 불만에
+grand prize|대상|daesang|그녀는 대회에서 대상을 탔어.|대상을
+phrase book|여행 회화집|yeohaeng hoehwajip|여행할 때는 여행 회화집을 들고 다녀.|여행 회화집을
+coin locker|물품 보관함|mulpum bogwanham|가방을 물품 보관함에 맡겼어.|물품 보관함에
+fashion show|패션쇼|paesyeonsyo|패션쇼는 7시에 시작해.|패션쇼는
+hotel safe|객실 금고|gaeksil geumgo|여권은 객실 금고에 넣어 둬.|객실 금고에
+bus route|버스 노선|beoseu noseon|새 버스 노선이 공항까지 가.|버스 노선이
+supply chain|공급망|gonggeummang|폭풍이 공급망에 타격을 줬어.|공급망에
+hotel reservation|호텔 예약|hotel yeyak|5월 호텔 예약을 했어.|호텔 예약을
+turnover|이직률|ijingnyul|그 회사는 직원 이직률이 높아.|이직률이
+post office box|사서함|saseoham|양식은 저희 사서함으로 보내 주세요.|사서함으로
+sporting goods|스포츠 용품|seupocheu yongpum|그는 스포츠 용품 매장에서 일해.|스포츠 용품
+blood pressure|혈압|hyeorap|간호사가 내 혈압을 쟀어.|혈압을
+gift basket|선물 바구니|seonmul baguni|고객에게 과일 선물 바구니를 보냈어.|선물 바구니를
+same-day delivery|당일 배송|dangil baesong|당일 배송은 정오까지 주문하세요.|당일 배송은
+accounting department|경리부|gyeongribu|영수증은 경리부로 보내 주세요.|경리부로
+lecture notes|강의 노트|gangui noteu|그녀의 강의 노트를 빌렸어.|강의 노트를
+food bank|푸드뱅크|pudeubaengkeu|푸드뱅크에 통조림을 기부했어.|푸드뱅크에
+mobile app|모바일 앱|mobail aep|저희 모바일 앱으로 커피를 주문할 수 있어요.|모바일 앱으로
+attribute|덕분으로 돌리다|deokbuneuro dollida|그녀는 성공을 노력 덕분으로 돌려.|덕분으로 돌려
+confirmation email|확인 메일|hwagin meil|확인 메일 받으셨어요?|확인 메일
+ceiling light|천장 조명|cheonjang jomyeong|부엌의 천장 조명이 고장 났어.|천장 조명이
+dealership|자동차 대리점|jadongcha daerijeom|차는 지역 자동차 대리점에서 샀어.|자동차 대리점에서
+herb garden|허브 텃밭|heobeu teotbat|셰프는 허브 텃밭에서 바질을 길러.|허브 텃밭에서
+honorary|명예의|myeongye-ui|그는 명예 학위를 받았어.|명예
+dessert menu|디저트 메뉴|dijeoteu menyu|디저트 메뉴 좀 보여 주시겠어요?|디저트 메뉴
+panel discussion|패널 토론|paeneol toron|전문가 네 명이 패널 토론에 참여했어.|패널 토론에
+raffle ticket|추첨권|chucheomgwon|추첨권을 다섯 장 샀어.|추첨권을
+safety test|안전 시험|anjeon siheom|새 차는 안전 시험을 통과했어.|안전 시험을
+concession|양보|yangbo|양측이 양보했어.|양보했어
+persistent|끈질긴|kkeunjilgin|끈질긴 기침이 계속돼.|끈질긴
+personal information|개인 정보|gaein jeongbo|온라인에서 개인 정보를 절대 공유하지 마.|개인 정보를
+shopping basket|쇼핑 바구니|syoping baguni|그녀는 우유를 쇼핑 바구니에 넣었어.|쇼핑 바구니에
+house call|왕진|wangjin|의사가 왕진을 왔어.|왕진을
+set meal|정식|jeongsik|생선 정식을 주문했어.|정식을
+password reset|비밀번호 재설정|bimilbeonho jaeseoljeong|비밀번호 재설정은 여기를 클릭하세요.|비밀번호 재설정은
+endorsement|광고 모델 계약|gwanggo model gyeyak|그 테니스 선수는 광고 모델 계약을 맺었어.|광고 모델 계약을
+influx|유입|yuip|여름에 그 마을에 관광객이 유입됐어.|유입됐어
+factory worker|공장 노동자|gongjang nodongja|아버지는 공장 노동자였어.|공장 노동자였어
+spare part|예비 부품|yebi bupum|가게에서 기계의 예비 부품을 주문했어.|예비 부품을
+remote work|원격 근무|wongyeok geunmu|이제 많은 회사가 원격 근무를 허용해.|원격 근무를
+drop-off point|수거 장소|sugeo jangso|상자는 수거 장소에 두세요.|수거 장소에
+money-back guarantee|환불 보증|hwanbul bojeung|그 상품에는 환불 보증이 있어.|환불 보증이
+room upgrade|객실 업그레이드|gaeksil eopgeureideu|호텔이 무료로 객실 업그레이드를 해 줬어.|객실 업그레이드를
+harbor cruise|항구 유람|hanggu yuram|해 질 녘에 항구 유람선을 탔어.|항구 유람선을
+refundable|환불 가능한|hwanbul ganeunghan|이 표는 환불이 안 돼.|환불이
+catering company|출장 요리 업체|chuljang yori eopche|출장 요리 업체가 회의 점심을 가져왔어.|출장 요리 업체가
+client meeting|고객 미팅|gogaek miting|2시에 고객 미팅이 있어.|고객 미팅이
+selective|선발이 까다로운|seonbari kkadaroun|그 대학은 선발이 아주 까다로워.|까다로워
+incidental|부수적인|busujeogin|호텔은 부수적인 비용에 대한 보증금을 요구해.|부수적인
+amendment|개정안|gaejeongan|이사회가 규칙 개정안을 승인했어.|개정안을
+eye exam|시력 검사|siryeok geomsa|운전면허를 따려면 시력 검사가 필요해.|시력 검사가
+study abroad|유학하다|yuhakada|그녀는 캐나다로 유학할 계획이야.|유학할
+bread maker|제빵기|jeppanggi|제빵기로 갓 구운 빵을 만들어.|제빵기로
+book club|독서 모임|dokseo moim|우리 독서 모임은 한 달에 한 번 모여.|독서 모임은
+projector screen|프로젝터 스크린|peurojekteo seukeurin|프로젝터 스크린을 내려 주세요.|프로젝터 스크린을
+loyalty program|포인트 적립 프로그램|pointeu jeongnip peurogeuraem|포인트 적립 프로그램에 가입해서 포인트를 모으세요.|포인트 적립 프로그램에
+sustainable|지속 가능한|jisok ganeunghan|그 농장은 지속 가능한 방법을 써.|지속 가능한
+account balance|계좌 잔액|gyejwa janaek|계좌 잔액은 온라인으로 확인하세요.|계좌 잔액은
+pilot license|조종사 자격증|jojongsa jagyeokjeung|그는 작년에 조종사 자격증을 땄어.|조종사 자격증을
+expense account|업무 경비|eommu gyeongbi|그녀는 업무 경비로 저녁값을 냈어.|업무 경비로
+company anniversary|창립 기념일|changnip ginyeomil|창립 기념일에 파티를 열었어.|창립 기념일에
+ticket agent|발권 직원|balgwon jigwon|발권 직원이 탑승권을 출력해 줬어.|발권 직원이
+insurance agent|보험 설계사|boheom seolgyesa|사고 후에는 보험 설계사에게 전화해.|보험 설계사에게
+head count|인원 점검|inwon jeomgeom|선생님이 버스에서 인원 점검을 했어.|인원 점검을
+bank loan|은행 대출|eunhaeng daechul|그들은 은행 대출로 카페를 열었어.|은행 대출로
+time card|출퇴근 카드|chultoegeun kadeu|출퇴근 카드 찍는 거 잊지 마.|출퇴근 카드
+flagship|플래그십 스토어|peullaegeusip seuto-eo|그 브랜드의 플래그십 스토어는 5번가에 있어.|플래그십 스토어는
+free trial|무료 체험|muryo cheheom|그 앱은 30일 무료 체험을 제공해.|무료 체험을
+anniversary sale|창립 기념 세일|changnip ginyeom seil|그 가게의 창립 기념 세일이 오늘 시작해.|창립 기념 세일이
+prompt|신속한|sinsokan|신속한 지불에 감사드립니다.|신속한
+security deposit|임대 보증금|imdae bojeunggeum|임대 보증금은 돌려받을 거예요.|임대 보증금은
+wind turbine|풍력 터빈|pungnyeok teobin|언덕 위에서 풍력 터빈이 돌고 있어.|풍력 터빈이
+arrival hall|입국장|ipgukjang|언니가 입국장에서 나를 기다렸어.|입국장에서
+energy drink|에너지 음료|eneoji eumnyo|그는 경기 전에 에너지 음료를 마셨어.|에너지 음료를
