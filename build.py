@@ -1001,9 +1001,11 @@ const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input
 const ZH=D.lang==='zh',HAN=/\p{Script=Han}/u,WRE=/[\p{L}\p{M}\p{N}]+(?:['’\-][\p{L}\p{M}\p{N}]+)*/gu;
 const DICT=new Set();let ML=1;if(ZH)D.words.forEach(w=>[w.w,w.f].forEach(x=>{if(x&&x.length>1&&x.length<=6&&[...x].every(c=>HAN.test(c))){DICT.add(x);ML=Math.max(ML,x.length)}}));
 const seg=s=>{const r=[];let i=0;while(i<s.length){let n=1;if(HAN.test(s[i]))for(let k=Math.min(ML,s.length-i);k>1;k--){if(DICT.has(s.substr(i,k))){n=k;break}}r.push([i,i+n]);i+=n}return r};
+const SG=ZH&&window.Intl&&Intl.Segmenter?new Intl.Segmenter('zh-CN',{granularity:'word'}):null,cut=s=>{if(!SG)return seg(s);const a=[...SG.segment(s)].map(x=>[x.index,x.index+x.segment.length]),r=[];
+ for(let i=0;i<a.length;){let k=Math.min(a.length,i+4);for(;k>i+1;k--)if(DICT.has(s.slice(a[i][0],a[k-1][1])))break;r.push([a[i][0],a[k-1][1]]);i=k}return r};   /* ブラウザの区切りに、単語リストの語(冲浪板など)をつなぎ直す */
 const TK=new Map();
 function toks(w){if(TK.has(w.id))return TK.get(w.id);const s=w.e,out=[];let p=0;const push=(a,b,x)=>{if(b>a)out.push({t:s.slice(a,b),a,b,w:x})};
- for(const m of s.matchAll(WRE)){const a=m.index,b=a+m[0].length;push(p,a,false);if(ZH&&HAN.test(m[0]))seg(m[0]).forEach(([x,y])=>push(a+x,a+y,true));else push(a,b,true);p=b}
+ for(const m of s.matchAll(WRE)){const a=m.index,b=a+m[0].length;push(p,a,false);if(ZH&&HAN.test(m[0]))cut(m[0]).forEach(([x,y])=>push(a+x,a+y,true));else push(a,b,true);p=b}
  push(p,s.length,false);TK.set(w.id,out);return out}
 const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','iu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','iu');
