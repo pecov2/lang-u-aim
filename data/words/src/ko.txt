@@ -4798,3 +4798,103 @@ black tea|홍차|hongcha|나는 우유 넣은 홍차를 좋아해.|홍차를
 metropolitan|대도시의|daedosiui|도쿄는 거대한 대도시권이야.|대도시권
 herbal tea|허브차|heobeucha|허브차를 마시면 마음이 편해져.|허브차를
 obsolete|구식의|gusigui|이 낡은 전화기는 구식이야.|구식이야
+exam room|진찰실|jinchalsil|간호사가 나를 진찰실로 안내했어.|진찰실로
+globe stand|지구본 받침대|jigubon batchimdae|지구본이 받침대 위에서 돌아가.|받침대
+primitive|원시적인|wonsijeogin|사람들은 한때 원시적인 오두막에 살았어.|원시적인
+home run|홈런|homeon|그녀는 마지막 회에 홈런을 쳤어.|홈런을
+lane rope|코스 로프|koseu ropeu|코스 로프 가까이에서 헤엄쳐.|코스 로프
+pine forest|소나무 숲|sonamu sup|길은 어두운 소나무 숲을 지나가.|소나무 숲을
+talk show|토크쇼|tokeusyo|그 가수는 토크쇼에 나왔어.|토크쇼에
+wax seal|봉랍|bongnap|그 오래된 편지에는 빨간 봉랍이 있었어.|봉랍이
+security gate|보안 검색대|boan geomsaekdae|우리는 보안 검색대를 통과했어.|보안 검색대를
+departure board|출발 안내판|chulbal annaepan|출발 안내판에서 탑승구를 확인해.|출발 안내판에서
+synthetic|합성의|hapseongui|이 재킷은 합성 섬유로 만들어졌어.|합성
+aisle seat|통로 쪽 좌석|tongno jjok jwaseok|나는 항상 통로 쪽 좌석을 부탁해.|통로 쪽 좌석을
+tire pump|자전거 펌프|jajeongeo peompeu|자전거에 자전거 펌프를 써.|자전거 펌프를
+car jack|자동차 잭|jadongcha jaek|아빠가 자동차 잭으로 차를 들어 올렸어.|자동차 잭으로
+vulnerable|취약한|chwiyakan|새끼 새는 고양이에게 취약해.|취약해
+slow cooker|슬로 쿠커|seullo kukeo|스튜가 슬로 쿠커에서 하루 종일 익었어.|슬로 쿠커에서
+pressure cooker|압력솥|amnyeoksot|콩은 압력솥에서 빨리 익어.|압력솥에서
+food processor|푸드 프로세서|pudeu peuroseseo|푸드 프로세서로 양파를 다져.|푸드 프로세서로
+hand mixer|핸드 믹서|haendeu mikseo|핸드 믹서로 생크림을 휘핑해.|핸드 믹서로
+shoe horn|구둣주걱|gudutjugeok|꽉 끼는 신발은 구둣주걱을 써서 신어.|구둣주걱을
+lint roller|돌돌이 테이프|doldori teipeu|돌돌이 테이프로 고양이 털을 떼어 냈어.|돌돌이 테이프로
+morning dew|아침 이슬|achim iseul|풀이 아침 이슬로 반짝였어.|아침 이슬로
+drinking fountain|음수대|eumsudae|아이들이 음수대에서 물을 마셨어.|음수대에서
+plastic cup|플라스틱 컵|peullaseutik keop|주스를 플라스틱 컵에 따라.|플라스틱 컵에
+side dish|반찬|banchan|반찬으로 샐러드를 먹었어.|반찬으로
+bath toy|목욕 장난감|mogyok jangnangam|아기가 목욕 장난감을 가지고 놀아.|목욕 장난감을
+expansion|확장|hwakjang|공원 확장에 2년이 걸렸어.|확장에
+foundation|기초|gicho|인부들이 집의 기초를 부었어.|기초를
+toy plane|장난감 비행기|jangnangam bihaenggi|동생이 장난감 비행기를 방 건너편으로 던졌어.|장난감 비행기를
+shower head|샤워기 헤드|syawogi hedeu|샤워기 헤드에서 물이 뿜어져 나와.|샤워기 헤드에서
+hair gel|헤어 젤|heeo jel|그는 헤어 젤로 머리를 손질했어.|헤어 젤로
+face cream|얼굴 크림|eolgul keurim|그녀는 매일 밤 얼굴 크림을 발라.|얼굴 크림을
+hand cream|핸드크림|haendeukeurim|손이 건조해서 핸드크림을 써.|핸드크림을
+observation|관찰|gwanchal|우리는 달 관찰 기록을 적었어.|관찰
+parliament|국회|gukhoe|국회는 큰 회의장에서 열려.|국회는
+lip balm|립밤|ripbam|추운 날에는 립밤을 발라.|립밤을
+ear plug|이어플러그|ieopeulleogeu|나는 비행기에서 이어플러그를 끼고 자.|이어플러그를
+arm sling|팔 걸이 붕대|pal geori bungdae|그는 넘어진 뒤 팔 걸이 붕대를 했어.|팔 걸이 붕대를
+leg cast|다리 깁스|dari gipseu|친구들이 그녀의 다리 깁스에 글을 썼어.|다리 깁스에
+hospital bed|병원 침대|byeongwon chimdae|할아버지가 병원 침대에서 쉬셨어.|병원 침대에서
+blood test|혈액 검사|hyeoraek geomsa|의사가 혈액 검사를 지시했어.|혈액 검사를
+eye chart|시력표|siryeokpyo|시력표의 글자를 읽어 봐.|시력표의
+surplus|잉여|ingyeo|농장은 남은 잉여 사과를 팔았어.|잉여
+gym mat|체조 매트|chejo maeteu|체조 매트 위에서 앞구르기를 했어.|체조 매트
+balance beam|평균대|pyeonggyundae|그녀는 평균대를 건너갔어.|평균대를
+climbing rope|등반 밧줄|deungban batjul|그는 등반 밧줄 꼭대기까지 올라갔어.|등반 밧줄
+climbing wall|인공 암벽|ingong ambyeok|아이들이 인공 암벽을 경주하듯 올라갔어.|인공 암벽을
+weather station|기상 관측소|gisang gwancheukso|기상 관측소는 바람과 비를 측정해.|기상 관측소는
+ski boot|스키 부츠|seuki bucheu|이 스키 부츠는 무거워.|스키 부츠는
+hockey stick|하키 스틱|haki seutik|그는 하키 스틱을 휘둘렀어.|하키 스틱을
+hockey puck|하키 퍽|haki peok|하키 퍽이 얼음 위로 미끄러졌어.|하키 퍽이
+distort|왜곡하다|waegokada|휜 거울은 얼굴을 왜곡해.|왜곡해
+erect|세우다|seuda|광장에 동상을 세울 거야.|세울
+leather jacket|가죽 재킷|gajuk jaekit|그녀는 검은 가죽 재킷을 입고 있었어.|가죽 재킷을
+cricket bat|크리켓 배트|keuriket baeteu|그는 나무 크리켓 배트를 들고 있었어.|크리켓 배트를
+badminton racket|배드민턴 라켓|baedeuminteon raket|내 배드민턴 라켓은 아주 가벼워.|배드민턴 라켓은
+shuttlecock|셔틀콕|syeoteulkok|셔틀콕을 네트 너머로 쳐.|셔틀콕을
+merge|합류하다|hamnyuhada|두 강이 마을 근처에서 합류해.|합류해
+golf cart|골프 카트|golpeu kateu|우리는 골프 카트를 타고 다음 홀로 갔어.|골프 카트를
+golf course|골프장|golpeujang|골프장은 푸르고 넓어.|골프장은
+race horse|경주마|gyeongjuma|그 경주마는 아주 빨리 달렸어.|경주마는
+sleep mask|수면 안대|sumyeon andae|빛을 막으려고 수면 안대를 써.|수면 안대를
+school play|학예회 연극|hagyehoe yeongeuk|그녀는 학예회 연극에서 나무 역할을 했어.|학예회 연극에서
+math test|수학 시험|suhak siheom|수학 시험에서 만점을 받았어.|수학 시험에서
+pencil holder|연필꽂이|yeonpilkkoji|펜을 연필꽂이에 꽂아.|연필꽂이에
+castle wall|성벽|seongbyeok|병사들이 성벽 위에 서 있었어.|성벽
+binder clip|집게 클립|jipge keullip|집게 클립으로 서류를 집어 둬.|집게 클립으로
+hole punch|펀치|peonchi|펀치로 구멍 두 개를 뚫어.|펀치로
+peach tree|복숭아나무|boksunganamu|복숭아나무에 분홍 꽃이 가득해.|복숭아나무에
+bleak|황량한|hwangnyanghan|겨울 들판은 황량해 보였어.|황량해
+birthday cake|생일 케이크|saengil keikeu|그녀는 생일 케이크의 초를 불어 껐어.|생일 케이크의
+gift shop|기념품 가게|ginyeompum gage|기념품 가게에서 그림엽서를 샀어.|기념품 가게에서
+magic show|마술 쇼|masul syo|아이들은 마술 쇼를 아주 좋아했어.|마술 쇼를
+water tower|급수탑|geupsutap|마을의 급수탑은 언덕 위에 서 있어.|급수탑은
+juggling ball|저글링 공|jeogeulling gong|그는 저글링 공 세 개를 던져 올렸어.|저글링 공
+face paint|페이스 페인팅|peiseu peinting|그녀는 볼에 페이스 페인팅으로 나비를 그렸어.|페이스 페인팅으로
+water balloon|물풍선|mulpungseon|그는 동생에게 물풍선을 던졌어.|물풍선을
+cherry tree|벚나무|beonnamu|우리는 벚나무 아래에서 소풍을 했어.|벚나무
+maple tree|단풍나무|danpungnamu|단풍나무는 가을에 빨개져.|단풍나무는
+idle|놀고 있는|nolgo inneun|기계들은 주말 내내 놀고 있었어.|놀고
+dentist chair|치과 의자|chigwa uija|치과 의자에 앉아서 입을 크게 벌렸어.|치과 의자에
+main dish|메인 요리|mein yori|오늘 저녁 메인 요리는 통닭구이야.|메인 요리는
+intricate|복잡하게 얽힌|bokjapage eolkin|그 깔개에는 복잡하게 얽힌 무늬가 있어.|복잡하게 얽힌
+school concert|학교 음악회|hakgyo eumakhoe|학교 음악회에서 북을 쳤어.|학교 음악회에서
+koi pond|잉어 연못|ingeo yeonmot|잉어 연못의 물고기에게 먹이를 줬어.|잉어 연못의
+nimble|날렵한|nallyeopan|날렵한 고양이가 담장 위로 뛰어올랐어.|날렵한
+sticker chart|칭찬 스티커판|chingchan seutikeopan|그는 칭찬 스티커판에 별을 하나 받았어.|칭찬 스티커판에
+circus ring|서커스 무대|seokeoseu mudae|광대가 서커스 무대로 뛰어 들어왔어.|서커스 무대로
+balloon animal|풍선 동물|pungseon dongmul|광대가 나에게 풍선 동물을 만들어 줬어.|풍선 동물을
+paper doll|종이 인형|jongi inhyeong|그녀는 종이 인형을 오려 냈어.|종이 인형을
+ice fishing|얼음낚시|eoreumnakksi|우리는 얼어붙은 호수로 얼음낚시를 갔어.|얼음낚시를
+denim jacket|청재킷|cheongjaekit|그는 파란 청재킷을 입고 있었어.|청재킷을
+lemon tree|레몬 나무|remon namu|우리 레몬 나무에는 레몬이 많이 열렸어.|레몬 나무에는
+scarce|부족한|bujokan|사막에서는 물이 부족해.|부족해
+bamboo forest|대나무 숲|daenamu sup|조용한 대나무 숲을 걸었어.|대나무 숲을
+sunflower field|해바라기 밭|haebaragi bat|해바라기 밭은 밝은 노란색이었어.|해바라기 밭은
+corn maze|옥수수밭 미로|oksusubat miro|우리는 옥수수밭 미로에서 길을 잃었어.|옥수수밭 미로에서
+egg hunt|달걀 찾기|dalgyal chatgi|아이들이 달걀 찾기에서 달걀 열 개를 찾았어.|달걀 찾기에서
+flag pole|국기 게양대|gukgi gyeyangdae|국기 게양대에 깃발을 올렸어.|국기 게양대에
+stone bridge|돌다리|doldari|오래된 돌다리가 강을 가로질러 놓여 있어.|돌다리가

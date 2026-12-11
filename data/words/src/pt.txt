@@ -4798,3 +4798,103 @@ black tea|o chá preto|/ˈʃa ˈpɾetu/|Gosto de chá preto com leite.|chá pret
 metropolitan|metropolitano|/metɾopoliˈtɐnu/|Tóquio é uma enorme região metropolitana.|metropolitana
 herbal tea|o chá de ervas|/ˈʃa dʒi ˈɛʁvɐs/|O chá de ervas me ajuda a relaxar.|chá de ervas
 obsolete|obsoleto|/obsoˈletu/|Este telefone velho está obsoleto.|obsoleto
+exam room|o consultório|/kõsuwˈtɔɾju/|A enfermeira me levou ao consultório.|consultório
+globe stand|o suporte do globo|/suˈpɔɾtʃi du ˈɡlobu/|O globo gira no seu suporte.|suporte
+primitive|primitivo|/pɾimiˈtʃivu/|As pessoas viviam em cabanas primitivas.|primitivas
+home run|o home run|/ˈhowmi ˈʁɐ̃/|Ela fez um home run na última entrada.|home run
+lane rope|a raia flutuante|/ˈʁajɐ flutuˈɐ̃tʃi/|Nade perto da raia flutuante.|raia flutuante
+pine forest|o pinheiral|/piɲejˈɾaw/|O caminho atravessa um pinheiral escuro.|pinheiral
+talk show|o programa de entrevistas|/pɾoˈɡɾɐmɐ dʒi ẽtɾeˈvistɐs/|O cantor apareceu num programa de entrevistas.|programa de entrevistas
+wax seal|o selo de cera|/ˈselu dʒi ˈseɾɐ/|A carta antiga tinha um selo de cera vermelho.|selo de cera
+security gate|o portão de segurança|/poɾˈtɐ̃w dʒi seɡuˈɾɐ̃sɐ/|Passamos pelo portão de segurança.|portão de segurança
+departure board|o painel de partidas|/pajˈnɛw dʒi paɾˈtʃidɐs/|Veja o painel de partidas para achar o portão.|painel de partidas
+synthetic|sintético|/sĩˈtɛtʃiku/|Esta jaqueta é de tecido sintético.|sintético
+aisle seat|o assento do corredor|/aˈsẽtu du koʁeˈdoɾ/|Eu sempre peço um assento do corredor.|assento do corredor
+tire pump|a bomba de ar|/ˈbõbɐ dʒi aɾ/|Use a bomba de ar na sua bicicleta.|bomba de ar
+car jack|o macaco de carro|/maˈkaku dʒi ˈkaʁu/|O papai levantou o carro com o macaco de carro.|macaco de carro
+vulnerable|vulnerável|/vuwneˈɾavew/|Os filhotes de pássaro são vulneráveis aos gatos.|vulneráveis
+slow cooker|a panela de cozimento lento|/paˈnɛlɐ dʒi koziˈmẽtu ˈlẽtu/|O ensopado cozinhou o dia todo na panela de cozimento lento.|panela de cozimento lento
+pressure cooker|a panela de pressão|/paˈnɛlɐ dʒi pɾeˈsɐ̃w/|O feijão cozinha rápido na panela de pressão.|panela de pressão
+food processor|o processador de alimentos|/pɾosesaˈdoɾ dʒi aliˈmẽtus/|Pique as cebolas no processador de alimentos.|processador de alimentos
+hand mixer|a batedeira de mão|/bateˈdejɾɐ dʒi ˈmɐ̃w̃/|Bata o creme com a batedeira de mão.|batedeira de mão
+shoe horn|a calçadeira|/kawsaˈdejɾɐ/|Use uma calçadeira para sapatos apertados.|calçadeira
+lint roller|o rolo tira-pelos|/ˈʁolu ˈtʃiɾɐ ˈpelus/|Tirei os pelos do gato com o rolo tira-pelos.|rolo tira-pelos
+morning dew|o orvalho da manhã|/oɾˈvaʎu da maˈɲɐ̃/|A grama brilhava com o orvalho da manhã.|orvalho da manhã
+drinking fountain|o bebedouro público|/bebeˈdowɾu ˈpubliku/|As crianças beberam no bebedouro público.|bebedouro público
+plastic cup|o copo de plástico|/ˈkɔpu dʒi ˈplastʃiku/|Coloque o suco nos copos de plástico.|copos de plástico
+side dish|o acompanhamento|/akõpɐɲaˈmẽtu/|Comemos salada como acompanhamento.|acompanhamento
+bath toy|o brinquedo de banho|/bɾĩˈkedu dʒi ˈbɐ̃ɲu/|O bebê brinca com um brinquedo de banho.|brinquedo de banho
+expansion|a ampliação|/ɐ̃pliaˈsɐ̃w̃/|A ampliação do parque levou dois anos.|ampliação
+foundation|a fundação|/fũdaˈsɐ̃w̃/|Os operários fizeram a fundação da casa.|fundação
+toy plane|o avião de brinquedo|/aviˈɐ̃w dʒi bɾĩˈkedu/|Meu irmão jogou o avião de brinquedo pelo quarto.|avião de brinquedo
+shower head|a cabeça do chuveiro|/kaˈbesɐ du ʃuˈvejɾu/|A água sai da cabeça do chuveiro.|cabeça do chuveiro
+hair gel|o gel de cabelo|/ʒɛw dʒi kaˈbelu/|Ele arrumou o cabelo com gel de cabelo.|gel de cabelo
+face cream|o creme facial|/ˈkɾemi faˈsjaw/|Ela passa creme facial toda noite.|creme facial
+hand cream|o creme para as mãos|/ˈkɾemi ˈpaɾɐ az ˈmɐ̃w̃s/|Minhas mãos estão secas, então uso creme para as mãos.|creme para as mãos
+observation|a observação|/obseʁvaˈsɐ̃w̃/|Anotamos a nossa observação da lua.|observação
+parliament|o parlamento|/paʁlaˈmẽtu/|O parlamento se reúne num grande salão.|parlamento
+lip balm|o protetor labial|/pɾoteˈtoɾ labiˈaw/|Passe protetor labial no frio.|protetor labial
+ear plug|o protetor auricular|/pɾoteˈtoɾ awɾikuˈlaɾ/|Durmo com protetores auriculares no avião.|protetores auriculares
+arm sling|a tipoia|/tʃiˈpɔjɐ/|Ele usou uma tipoia depois da queda.|tipoia
+leg cast|o gesso na perna|/ˈʒesu na ˈpɛʁnɐ/|Os amigos assinaram o gesso na perna dela.|gesso na perna
+hospital bed|a cama de hospital|/ˈkɐmɐ dʒi ospiˈtaw/|O vovô descansou numa cama de hospital.|cama de hospital
+blood test|o exame de sangue|/eˈzɐmi dʒi ˈsɐ̃ɡi/|O médico pediu um exame de sangue.|exame de sangue
+eye chart|a tabela de visão|/taˈbɛlɐ dʒi viˈzɐ̃w̃/|Leia as letras da tabela de visão.|tabela de visão
+surplus|o excedente|/eseˈdẽtʃi/|A fazenda vendeu o excedente de maçãs.|excedente
+gym mat|o colchonete|/kowʃoˈnɛtʃi/|Fizemos cambalhotas no colchonete.|colchonete
+balance beam|a trave de equilíbrio|/ˈtɾavi dʒi ekiˈlibɾju/|Ela atravessou a trave de equilíbrio.|trave de equilíbrio
+climbing rope|a corda de escalar|/ˈkɔʁdɐ dʒi eskaˈlaɾ/|Ele subiu até o topo da corda de escalar.|corda de escalar
+climbing wall|o muro de escalada|/ˈmuɾu dʒi eskaˈladɐ/|As crianças subiram correndo o muro de escalada.|muro de escalada
+weather station|a estação meteorológica|/estaˈsɐ̃w meteoɾoˈlɔʒikɐ/|A estação meteorológica mede o vento e a chuva.|estação meteorológica
+ski boot|a bota de esqui|/ˈbɔtɐ dʒi esˈki/|Estas botas de esqui são pesadas.|botas de esqui
+hockey stick|o taco de hóquei|/ˈtaku dʒi ˈɔkej/|Ele balançou o taco de hóquei.|taco de hóquei
+hockey puck|o disco de hóquei|/ˈdʒisku dʒi ˈɔkej/|O disco de hóquei deslizou no gelo.|disco de hóquei
+distort|distorcer|/dʒistoʁˈseɾ/|Espelhos curvos distorcem o rosto.|distorcem
+erect|erguer|/eʁˈɡeɾ/|Vão erguer uma estátua na praça.|erguer
+leather jacket|a jaqueta de couro|/ʒaˈketɐ dʒi ˈkowɾu/|Ela usava uma jaqueta de couro preta.|jaqueta de couro
+cricket bat|o taco de críquete|/ˈtaku dʒi ˈkɾiketʃi/|Ele segurava um taco de críquete de madeira.|taco de críquete
+badminton racket|a raquete de badminton|/ʁaˈkɛtʃi dʒi ˈbɛdʒmĩtõ/|Minha raquete de badminton é muito leve.|raquete de badminton
+shuttlecock|a peteca|/peˈtɛkɐ/|Mande a peteca por cima da rede.|peteca
+merge|confluir|/kõfluˈiɾ/|Dois rios confluem perto da cidade.|confluem
+golf cart|o carrinho de golfe|/kaˈʁĩɲu dʒi ˈɡowfi/|Fomos de carrinho de golfe até o próximo buraco.|carrinho de golfe
+golf course|o campo de golfe|/ˈkɐ̃pu dʒi ˈɡowfi/|O campo de golfe é verde e amplo.|campo de golfe
+race horse|o cavalo de corrida|/kaˈvalu dʒi koˈʁidɐ/|O cavalo de corrida correu muito rápido.|cavalo de corrida
+sleep mask|a máscara de dormir|/ˈmaskaɾɐ dʒi doʁˈmiɾ/|Uso uma máscara de dormir para bloquear a luz.|máscara de dormir
+school play|a peça da escola|/ˈpɛsɐ da isˈkɔlɐ/|Ela fez o papel de árvore na peça da escola.|peça da escola
+math test|a prova de matemática|/ˈpɾɔvɐ dʒi mateˈmatʃikɐ/|Tirei nota máxima na prova de matemática.|prova de matemática
+pencil holder|o porta-lápis|/ˈpɔʁtɐ ˈlapis/|Coloque as canetas no porta-lápis.|porta-lápis
+castle wall|a muralha do castelo|/muˈɾaʎɐ du kasˈtɛlu/|Os soldados estavam na muralha do castelo.|muralha do castelo
+binder clip|o prendedor de papel|/pɾẽdeˈdoɾ dʒi paˈpɛw/|Prenda as folhas com um prendedor de papel.|prendedor de papel
+hole punch|o furador|/fuɾaˈdoɾ/|Faça dois furos com o furador.|furador
+peach tree|o pessegueiro|/peseˈɡejɾu/|O pessegueiro está cheio de flores cor-de-rosa.|pessegueiro
+bleak|desolado|/dezoˈladu/|O campo de inverno parecia desolado.|desolado
+birthday cake|o bolo de aniversário|/ˈbolu dʒi aniveʁˈsaɾju/|Ela apagou as velas do bolo de aniversário.|bolo de aniversário
+gift shop|a loja de presentes|/ˈlɔʒɐ dʒi pɾeˈzẽtʃis/|Compramos cartões-postais na loja de presentes.|loja de presentes
+magic show|o show de mágica|/ˈʃow dʒi ˈmaʒikɐ/|As crianças adoraram o show de mágica.|show de mágica
+water tower|a caixa-d'água|/ˈkajʃɐ ˈdaɡwɐ/|A caixa-d'água da cidade fica num morro.|caixa-d'água
+juggling ball|a bola de malabares|/ˈbɔlɐ dʒi malaˈbaɾis/|Ele jogou três bolas de malabares.|bolas de malabares
+face paint|a pintura facial|/pĩˈtuɾɐ faˈsjaw/|Ela tem uma borboleta de pintura facial na bochecha.|pintura facial
+water balloon|o balão de água|/baˈlɐ̃w dʒi ˈaɡwɐ/|Ele jogou um balão de água no irmão.|balão de água
+cherry tree|a cerejeira|/seɾeˈʒejɾɐ/|Fizemos um piquenique debaixo da cerejeira.|cerejeira
+maple tree|o bordo|/ˈboʁdu/|O bordo fica vermelho no outono.|bordo
+idle|parado|/paˈɾadu/|As máquinas ficaram paradas o fim de semana todo.|paradas
+dentist chair|a cadeira de dentista|/kaˈdejɾɐ dʒi dẽˈtʃistɐ/|Sentei na cadeira de dentista e abri a boca.|cadeira de dentista
+main dish|o prato principal|/ˈpɾatu pɾĩsiˈpaw/|O prato principal hoje é frango assado.|prato principal
+intricate|intrincado|/ĩtɾĩˈkadu/|O tapete tem um desenho intrincado.|intrincado
+school concert|o concerto da escola|/kõˈseʁtu da isˈkɔlɐ/|Toquei tambor no concerto da escola.|concerto da escola
+koi pond|o lago de carpas|/ˈlaɡu dʒi ˈkaʁpɐs/|Demos comida aos peixes do lago de carpas.|lago de carpas
+nimble|ágil|/ˈaʒiw/|O gato ágil pulou na cerca.|ágil
+sticker chart|o quadro de adesivos|/ˈkwadɾu dʒi adeˈzivus/|Ele ganhou uma estrela no quadro de adesivos.|quadro de adesivos
+circus ring|o picadeiro|/pikaˈdejɾu/|O palhaço entrou correndo no picadeiro.|picadeiro
+balloon animal|o bicho de balão|/ˈbiʃu dʒi baˈlɐ̃w̃/|O palhaço fez um bicho de balão para mim.|bicho de balão
+paper doll|a boneca de papel|/boˈnɛkɐ dʒi paˈpɛw/|Ela recortou uma boneca de papel.|boneca de papel
+ice fishing|a pesca no gelo|/ˈpɛskɐ nu ˈʒelu/|Fomos fazer pesca no gelo no lago congelado.|pesca no gelo
+denim jacket|a jaqueta jeans|/ʒaˈketɐ ˈdʒĩs/|Ele usava uma jaqueta jeans azul.|jaqueta jeans
+lemon tree|o limoeiro|/limoˈejɾu/|Nosso limoeiro tem muitos limões.|limoeiro
+scarce|escasso|/esˈkasu/|A água é escassa no deserto.|escassa
+bamboo forest|a floresta de bambu|/floˈɾɛstɐ dʒi bɐ̃ˈbu/|Caminhamos por uma floresta de bambu tranquila.|floresta de bambu
+sunflower field|o campo de girassóis|/ˈkɐ̃pu dʒi ʒiɾaˈsɔjs/|O campo de girassóis era amarelo vivo.|campo de girassóis
+corn maze|o labirinto de milho|/labiˈɾĩtu dʒi ˈmiʎu/|Nós nos perdemos no labirinto de milho.|labirinto de milho
+egg hunt|a caça aos ovos|/ˈkasɐ awz ˈɔvus/|As crianças acharam dez ovos na caça aos ovos.|caça aos ovos
+flag pole|o mastro da bandeira|/ˈmastɾu da bɐ̃ˈdejɾɐ/|Eles hastearam a bandeira no mastro da bandeira.|mastro da bandeira
+stone bridge|a ponte de pedra|/ˈpõtʃi dʒi ˈpɛdɾɐ/|Uma velha ponte de pedra atravessa o rio.|ponte de pedra

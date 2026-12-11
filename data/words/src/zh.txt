@@ -4798,3 +4798,103 @@ black tea|红茶|hóngchá|我喜欢加牛奶的红茶。|红茶
 metropolitan|大都市的|dàdūshì de|东京是一个巨大的大都市圈。|大都市
 herbal tea|花草茶|huācǎochá|喝花草茶让我放松。|花草茶
 obsolete|过时的|guòshí de|这部旧电话已经过时了。|过时
+exam room|诊室|zhěnshì|护士把我带到了诊室。|诊室
+globe stand|地球仪支架|dìqiúyí zhījià|地球仪在支架上转动。|支架
+primitive|原始的|yuánshǐ de|人们曾经住在原始的小屋里。|原始的
+home run|本垒打|běnlěidǎ|她在最后一局打出了本垒打。|本垒打
+lane rope|泳道线|yǒngdàoxiàn|靠近泳道线游。|泳道线
+pine forest|松林|sōnglín|小路穿过一片幽暗的松林。|松林
+talk show|脱口秀|tuōkǒuxiù|那位歌手上了脱口秀。|脱口秀
+wax seal|火漆印|huǒqīyìn|那封旧信上有一个红色的火漆印。|火漆印
+security gate|安检门|ānjiǎnmén|我们走过了安检门。|安检门
+departure board|出发信息屏|chūfā xìnxīpíng|看出发信息屏确认登机口。|出发信息屏
+synthetic|合成的|héchéng de|这件夹克是用合成面料做的。|合成
+aisle seat|靠过道的座位|kào guòdào de zuòwèi|我总是要靠过道的座位。|靠过道的座位
+tire pump|打气筒|dǎqìtǒng|给自行车用打气筒打气。|打气筒
+car jack|千斤顶|qiānjīndǐng|爸爸用千斤顶把车顶了起来。|千斤顶
+vulnerable|脆弱的|cuìruò de|雏鸟面对猫很脆弱。|脆弱
+slow cooker|慢炖锅|màndùnguō|炖菜在慢炖锅里煮了一整天。|慢炖锅
+pressure cooker|高压锅|gāoyāguō|豆子用高压锅煮得很快。|高压锅
+food processor|食物料理机|shíwù liàolǐjī|用食物料理机把洋葱切碎。|食物料理机
+hand mixer|手持打蛋器|shǒuchí dǎdànqì|用手持打蛋器打发奶油。|手持打蛋器
+shoe horn|鞋拔子|xiébázi|穿紧的鞋要用鞋拔子。|鞋拔子
+lint roller|粘毛滚筒|zhānmáo gǔntǒng|我用粘毛滚筒粘掉了猫毛。|粘毛滚筒
+morning dew|晨露|chénlù|草地上的晨露闪闪发光。|晨露
+drinking fountain|饮水台|yǐnshuǐtái|孩子们在饮水台喝了水。|饮水台
+plastic cup|塑料杯|sùliàobēi|把果汁倒进塑料杯里。|塑料杯
+side dish|配菜|pèicài|我们吃了沙拉作为配菜。|配菜
+bath toy|洗澡玩具|xǐzǎo wánjù|宝宝在玩洗澡玩具。|洗澡玩具
+expansion|扩建|kuòjiàn|公园的扩建花了两年。|扩建
+foundation|地基|dìjī|工人们浇筑了房子的地基。|地基
+toy plane|玩具飞机|wánjù fēijī|弟弟把玩具飞机扔到了房间另一头。|玩具飞机
+shower head|花洒|huāsǎ|水从花洒里喷出来。|花洒
+hair gel|发型啫喱|fàxíng zhělí|他用发型啫喱做了发型。|发型啫喱
+face cream|面霜|miànshuāng|她每天晚上都擦面霜。|面霜
+hand cream|护手霜|hùshǒushuāng|我的手很干，所以用护手霜。|护手霜
+observation|观察记录|guānchá jìlù|我们写下了对月亮的观察记录。|观察记录
+parliament|国会|guóhuì|国会在一个大厅里开会。|国会
+lip balm|润唇膏|rùnchúngāo|天冷时擦润唇膏。|润唇膏
+ear plug|耳塞|ěrsāi|我在飞机上戴着耳塞睡觉。|耳塞
+arm sling|手臂吊带|shǒubì diàodài|他摔倒后戴上了手臂吊带。|手臂吊带
+leg cast|腿部石膏|tuǐbù shígāo|朋友们在她的腿部石膏上签了名。|腿部石膏
+hospital bed|病床|bìngchuáng|爷爷躺在病床上休息。|病床
+blood test|验血|yànxuè|医生要求验血。|验血
+eye chart|视力表|shìlìbiǎo|读一下视力表上的字母。|视力表
+surplus|剩余|shèngyú|农场卖掉了剩余的苹果。|剩余
+gym mat|体操垫|tǐcāodiàn|我们在体操垫上做了前滚翻。|体操垫
+balance beam|平衡木|pínghéngmù|她走过了平衡木。|平衡木
+climbing rope|攀爬绳|pānpáshéng|他爬到了攀爬绳的顶端。|攀爬绳
+climbing wall|攀岩墙|pānyánqiáng|孩子们比赛爬攀岩墙。|攀岩墙
+weather station|气象站|qìxiàngzhàn|气象站测量风和雨。|气象站
+ski boot|滑雪靴|huáxuěxuē|这双滑雪靴很重。|滑雪靴
+hockey stick|冰球杆|bīngqiúgān|他挥动了冰球杆。|冰球杆
+hockey puck|冰球|bīngqiú|冰球在冰面上滑过。|冰球
+distort|扭曲|niǔqū|弯曲的镜子会扭曲你的脸。|扭曲
+erect|竖立|shùlì|他们将在广场上竖立一座雕像。|竖立
+leather jacket|皮夹克|píjiākè|她穿着一件黑色皮夹克。|皮夹克
+cricket bat|板球拍|bǎnqiúpāi|他拿着一支木制板球拍。|板球拍
+badminton racket|羽毛球拍|yǔmáoqiúpāi|我的羽毛球拍很轻。|羽毛球拍
+shuttlecock|羽毛球|yǔmáoqiú|把羽毛球打过网。|羽毛球
+merge|汇合|huìhé|两条河在镇子附近汇合。|汇合
+golf cart|高尔夫球车|gāo'ěrfū qiúchē|我们坐高尔夫球车去了下一个洞。|高尔夫球车
+golf course|高尔夫球场|gāo'ěrfū qiúchǎng|高尔夫球场又绿又宽。|高尔夫球场
+race horse|赛马|sàimǎ|那匹赛马跑得非常快。|赛马
+sleep mask|睡眠眼罩|shuìmián yǎnzhào|我戴睡眠眼罩来挡光。|睡眠眼罩
+school play|学校话剧|xuéxiào huàjù|她在学校话剧里演了一棵树。|学校话剧
+math test|数学考试|shùxué kǎoshì|我数学考试得了满分。|数学考试
+pencil holder|笔筒|bǐtǒng|把笔放进笔筒里。|笔筒
+castle wall|城墙|chéngqiáng|士兵们站在城墙上。|城墙
+binder clip|长尾夹|chángwěijiā|用长尾夹夹住文件。|长尾夹
+hole punch|打孔器|dǎkǒngqì|用打孔器打两个孔。|打孔器
+peach tree|桃树|táoshù|桃树开满了粉红色的花。|桃树
+bleak|荒凉的|huāngliáng de|冬天的田野看起来很荒凉。|荒凉
+birthday cake|生日蛋糕|shēngrì dàngāo|她吹灭了生日蛋糕上的蜡烛。|生日蛋糕
+gift shop|礼品店|lǐpǐndiàn|我们在礼品店买了明信片。|礼品店
+magic show|魔术表演|móshù biǎoyǎn|孩子们非常喜欢魔术表演。|魔术表演
+water tower|水塔|shuǐtǎ|镇上的水塔立在山坡上。|水塔
+juggling ball|杂耍球|záshuǎqiú|他抛起了三个杂耍球。|杂耍球
+face paint|脸部彩绘|liǎnbù cǎihuì|她脸颊上有一只脸部彩绘的蝴蝶。|脸部彩绘
+water balloon|水气球|shuǐqìqiú|他朝弟弟扔了一个水气球。|水气球
+cherry tree|樱花树|yīnghuāshù|我们在樱花树下野餐。|樱花树
+maple tree|枫树|fēngshù|枫树在秋天会变红。|枫树
+idle|闲置的|xiánzhì de|机器整个周末都闲置着。|闲置
+dentist chair|牙科椅|yákēyǐ|我坐在牙科椅上张大了嘴。|牙科椅
+main dish|主菜|zhǔcài|今晚的主菜是烤鸡。|主菜
+intricate|错综复杂的|cuòzōng fùzá de|那块地毯上有错综复杂的图案。|错综复杂
+school concert|学校音乐会|xuéxiào yīnyuèhuì|我在学校音乐会上打了鼓。|学校音乐会
+koi pond|锦鲤池|jǐnlǐchí|我们给锦鲤池里的鱼喂了食。|锦鲤池
+nimble|敏捷的|mǐnjié de|敏捷的猫跳上了篱笆。|敏捷
+sticker chart|贴纸奖励表|tiēzhǐ jiǎnglìbiǎo|他在贴纸奖励表上得了一颗星。|贴纸奖励表
+circus ring|马戏场|mǎxìchǎng|小丑跑进了马戏场。|马戏场
+balloon animal|气球动物|qìqiú dòngwù|小丑给我做了一个气球动物。|气球动物
+paper doll|纸娃娃|zhǐwáwa|她剪下了一个纸娃娃。|纸娃娃
+ice fishing|冰钓|bīngdiào|我们去结冰的湖上冰钓了。|冰钓
+denim jacket|牛仔夹克|niúzǎi jiākè|他穿着一件蓝色牛仔夹克。|牛仔夹克
+lemon tree|柠檬树|níngméngshù|我家的柠檬树结了很多柠檬。|柠檬树
+scarce|稀少的|xīshǎo de|沙漠里水很稀少。|稀少
+bamboo forest|竹林|zhúlín|我们走过一片安静的竹林。|竹林
+sunflower field|向日葵田|xiàngrìkuí tián|向日葵田一片明黄。|向日葵田
+corn maze|玉米迷宫|yùmǐ mígōng|我们在玉米迷宫里迷路了。|玉米迷宫
+egg hunt|找彩蛋|zhǎo cǎidàn|孩子们在找彩蛋游戏里找到了十个蛋。|找彩蛋
+flag pole|国旗杆|guóqígān|他们把旗子升到了国旗杆顶上。|国旗杆
+stone bridge|石桥|shíqiáo|一座古老的石桥横跨河面。|石桥

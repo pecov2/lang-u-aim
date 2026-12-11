@@ -4798,3 +4798,103 @@ black tea|der Schwarztee|/ˈʃvaʁt͡sˌteː/|Ich mag Schwarztee mit Milch.|Schw
 metropolitan|großstädtisch|/ˈɡʁoːsˌʃtɛːtɪʃ/|Tokio ist ein riesiger großstädtischer Raum.|großstädtischer
 herbal tea|der Kräutertee|/ˈkʁɔɪ̯tɐˌteː/|Kräutertee hilft mir beim Entspannen.|Kräutertee
 obsolete|veraltet|/fɛɐ̯ˈʔaltət/|Dieses alte Telefon ist veraltet.|veraltet
+exam room|das Untersuchungszimmer|/ʊntɐˈzuːxʊŋsˌt͡sɪmɐ/|Die Krankenschwester brachte mich ins Untersuchungszimmer.|Untersuchungszimmer
+globe stand|der Globusständer|/ˈɡloːbʊsˌʃtɛndɐ/|Der Globus dreht sich auf seinem Globusständer.|Globusständer
+primitive|primitiv|/pʁimiˈtiːf/|Die Menschen lebten einst in primitiven Hütten.|primitiven
+home run|der Homerun|/ˈhoːmran/|Sie schlug im letzten Inning einen Homerun.|Homerun
+lane rope|die Schwimmleine|/ˈʃvɪmˌlaɪ̯nə/|Schwimm nah an der Schwimmleine.|Schwimmleine
+pine forest|der Kiefernwald|/ˈkiːfɐnˌvalt/|Der Weg führt durch einen dunklen Kiefernwald.|Kiefernwald
+talk show|die Talkshow|/ˈtɔːkʃoʊ̯/|Der Sänger trat in einer Talkshow auf.|Talkshow
+wax seal|das Wachssiegel|/ˈvaksˌziːɡl̩/|Der alte Brief hatte ein rotes Wachssiegel.|Wachssiegel
+security gate|die Sicherheitsschleuse|/ˈzɪçɐhaɪ̯t͡sˌʃlɔɪ̯zə/|Wir gingen durch die Sicherheitsschleuse.|Sicherheitsschleuse
+departure board|die Abflugtafel|/ˈapfluːkˌtaːfl̩/|Sieh auf der Abflugtafel nach unserem Gate.|Abflugtafel
+synthetic|synthetisch|/zʏnˈteːtɪʃ/|Diese Jacke ist aus synthetischem Stoff.|synthetischem
+aisle seat|der Gangplatz|/ˈɡaŋˌplat͡s/|Ich frage immer nach einem Gangplatz.|Gangplatz
+tire pump|die Luftpumpe|/ˈlʊftˌpʊmpə/|Benutz die Luftpumpe für dein Fahrrad.|Luftpumpe
+car jack|der Wagenheber|/ˈvaːɡn̩ˌheːbɐ/|Papa hob das Auto mit dem Wagenheber an.|Wagenheber
+vulnerable|verwundbar|/fɛɐ̯ˈvʊntbaːɐ̯/|Küken sind für Katzen verwundbar.|verwundbar
+slow cooker|der Schongarer|/ˈʃoːnˌɡaːʁɐ/|Der Eintopf garte den ganzen Tag im Schongarer.|Schongarer
+pressure cooker|der Schnellkochtopf|/ˈʃnɛlkɔxˌtɔpf/|Bohnen garen schnell im Schnellkochtopf.|Schnellkochtopf
+food processor|die Küchenmaschine|/ˈkʏçn̩maˌʃiːnə/|Zerkleinere die Zwiebeln in der Küchenmaschine.|Küchenmaschine
+hand mixer|der Handmixer|/ˈhantˌmɪksɐ/|Schlag die Sahne mit dem Handmixer.|Handmixer
+shoe horn|der Schuhlöffel|/ˈʃuːˌlœfl̩/|Nimm einen Schuhlöffel für enge Schuhe.|Schuhlöffel
+lint roller|die Fusselrolle|/ˈfʊsl̩ˌʁɔlə/|Ich entfernte die Katzenhaare mit einer Fusselrolle.|Fusselrolle
+morning dew|der Morgentau|/ˈmɔʁɡn̩ˌtaʊ̯/|Das Gras glitzerte vom Morgentau.|Morgentau
+drinking fountain|der Trinkbrunnen|/ˈtʁɪŋkˌbʁʊnən/|Die Kinder tranken am Trinkbrunnen.|Trinkbrunnen
+plastic cup|der Plastikbecher|/ˈplastɪkˌbɛçɐ/|Gieß den Saft in Plastikbecher.|Plastikbecher
+side dish|die Beilage|/ˈbaɪ̯ˌlaːɡə/|Wir hatten Salat als Beilage.|Beilage
+bath toy|das Badespielzeug|/ˈbaːdəˌʃpiːlt͡sɔɪ̯k/|Das Baby spielt mit einem Badespielzeug.|Badespielzeug
+expansion|die Erweiterung|/ɛɐ̯ˈvaɪ̯təʁʊŋ/|Die Erweiterung des Parks dauerte zwei Jahre.|Erweiterung
+foundation|das Fundament|/fʊndaˈmɛnt/|Die Arbeiter gossen das Fundament des Hauses.|Fundament
+toy plane|das Spielzeugflugzeug|/ˈʃpiːlt͡sɔɪ̯kˌfluːkt͡sɔɪ̯k/|Mein Bruder warf sein Spielzeugflugzeug durchs Zimmer.|Spielzeugflugzeug
+shower head|der Duschkopf|/ˈdʊʃˌkɔpf/|Wasser spritzt aus dem Duschkopf.|Duschkopf
+hair gel|das Haargel|/ˈhaːɐ̯ˌɡeːl/|Er stylte seine Haare mit Haargel.|Haargel
+face cream|die Gesichtscreme|/ɡəˈzɪçt͡sˌkʁeːm/|Sie trägt jeden Abend Gesichtscreme auf.|Gesichtscreme
+hand cream|die Handcreme|/ˈhantˌkʁeːm/|Meine Hände sind trocken, also nehme ich Handcreme.|Handcreme
+observation|die Beobachtung|/bəˈʔoːbaxtʊŋ/|Wir schrieben unsere Beobachtung des Mondes auf.|Beobachtung
+parliament|das Parlament|/paʁlaˈmɛnt/|Das Parlament tagt in einem großen Saal.|Parlament
+lip balm|der Lippenbalsam|/ˈlɪpn̩ˌbalzaːm/|Trag bei Kälte Lippenbalsam auf.|Lippenbalsam
+ear plug|der Ohrstöpsel|/ˈoːɐ̯ˌʃtœpsl̩/|Im Flugzeug schlafe ich mit Ohrstöpseln.|Ohrstöpseln
+arm sling|die Armschlinge|/ˈaʁmˌʃlɪŋə/|Nach dem Sturz trug er eine Armschlinge.|Armschlinge
+leg cast|der Beingips|/ˈbaɪ̯nˌɡɪps/|Ihre Freunde unterschrieben auf ihrem Beingips.|Beingips
+hospital bed|das Krankenbett|/ˈkʁaŋkn̩ˌbɛt/|Opa ruhte in einem Krankenbett.|Krankenbett
+blood test|die Blutuntersuchung|/ˈbluːtʔʊntɐˌzuːxʊŋ/|Der Arzt ordnete eine Blutuntersuchung an.|Blutuntersuchung
+eye chart|die Sehtafel|/ˈzeːˌtaːfl̩/|Lies die Buchstaben auf der Sehtafel.|Sehtafel
+surplus|der Überschuss|/ˈyːbɐˌʃʊs/|Der Hof verkaufte seinen Überschuss an Äpfeln.|Überschuss
+gym mat|die Turnmatte|/ˈtʊʁnˌmatə/|Wir machten Purzelbäume auf der Turnmatte.|Turnmatte
+balance beam|der Schwebebalken|/ˈʃveːbəˌbalkn̩/|Sie lief über den Schwebebalken.|Schwebebalken
+climbing rope|das Klettertau|/ˈklɛtɐˌtaʊ̯/|Er kletterte bis zum Ende des Klettertaus.|Klettertaus
+climbing wall|die Kletterwand|/ˈklɛtɐˌvant/|Die Kinder kletterten um die Wette die Kletterwand hoch.|Kletterwand
+weather station|die Wetterstation|/ˈvɛtɐʃtaˌt͡si̯oːn/|Die Wetterstation misst Wind und Regen.|Wetterstation
+ski boot|der Skischuh|/ˈʃiːˌʃuː/|Diese Skischuhe sind schwer.|Skischuhe
+hockey stick|der Hockeyschläger|/ˈhɔkiˌʃlɛːɡɐ/|Er schwang seinen Hockeyschläger.|Hockeyschläger
+hockey puck|der Puck|/pʊk/|Der Puck rutschte über das Eis.|Puck
+distort|verzerren|/fɛɐ̯ˈt͡sɛʁən/|Gewölbte Spiegel verzerren dein Gesicht.|verzerren
+erect|errichten|/ɛɐ̯ˈʁɪçtn̩/|Sie werden auf dem Platz eine Statue errichten.|errichten
+leather jacket|die Lederjacke|/ˈleːdɐˌjakə/|Sie trug eine schwarze Lederjacke.|Lederjacke
+cricket bat|der Cricketschläger|/ˈkʁɪkətˌʃlɛːɡɐ/|Er hielt einen hölzernen Cricketschläger.|Cricketschläger
+badminton racket|der Badmintonschläger|/ˈbɛtmɪntn̩ˌʃlɛːɡɐ/|Mein Badmintonschläger ist sehr leicht.|Badmintonschläger
+shuttlecock|der Federball|/ˈfeːdɐˌbal/|Schlag den Federball über das Netz.|Federball
+merge|zusammenfließen|/t͡suˈzamənˌfliːsn̩/|Zwei Flüsse fließen nahe der Stadt zusammen.|fließen
+golf cart|das Golfcart|/ˈɡɔlfˌkaːɐ̯t/|Wir fuhren mit dem Golfcart zum nächsten Loch.|Golfcart
+golf course|der Golfplatz|/ˈɡɔlfˌplat͡s/|Der Golfplatz ist grün und weit.|Golfplatz
+race horse|das Rennpferd|/ˈʁɛnˌpfeːɐ̯t/|Das Rennpferd lief sehr schnell.|Rennpferd
+sleep mask|die Schlafmaske|/ˈʃlaːfˌmaskə/|Ich trage eine Schlafmaske gegen das Licht.|Schlafmaske
+school play|das Schultheater|/ˈʃuːlteˌaːtɐ/|Sie spielte einen Baum im Schultheater.|Schultheater
+math test|die Mathearbeit|/ˈmatəˌʔaʁbaɪ̯t/|Ich habe in der Mathearbeit die volle Punktzahl bekommen.|Mathearbeit
+pencil holder|der Stifthalter|/ˈʃtɪftˌhaltɐ/|Steck deine Stifte in den Stifthalter.|Stifthalter
+castle wall|die Burgmauer|/ˈbʊʁkˌmaʊ̯ɐ/|Soldaten standen auf der Burgmauer.|Burgmauer
+binder clip|die Foldback-Klammer|/ˈfoʊ̯ldbɛkˌklamɐ/|Halte die Blätter mit einer Foldback-Klammer zusammen.|Foldback-Klammer
+hole punch|der Locher|/ˈlɔxɐ/|Mach mit dem Locher zwei Löcher.|Locher
+peach tree|der Pfirsichbaum|/ˈpfɪʁzɪçˌbaʊ̯m/|Der Pfirsichbaum ist voller rosa Blüten.|Pfirsichbaum
+bleak|trostlos|/ˈtʁoːstloːs/|Das Feld im Winter sah trostlos aus.|trostlos
+birthday cake|die Geburtstagstorte|/ɡəˈbuːɐ̯tstaːksˌtɔʁtə/|Sie blies die Kerzen auf ihrer Geburtstagstorte aus.|Geburtstagstorte
+gift shop|der Geschenkladen|/ɡəˈʃɛŋkˌlaːdn̩/|Wir kauften Postkarten im Geschenkladen.|Geschenkladen
+magic show|die Zaubershow|/ˈt͡saʊ̯bɐˌʃoː/|Die Kinder liebten die Zaubershow.|Zaubershow
+water tower|der Wasserturm|/ˈvasɐˌtʊʁm/|Der Wasserturm der Stadt steht auf einem Hügel.|Wasserturm
+juggling ball|der Jonglierball|/ʒɔŋˈliːɐ̯ˌbal/|Er warf drei Jonglierbälle hoch.|Jonglierbälle
+face paint|die Kinderschminke|/ˈkɪndɐˌʃmɪŋkə/|Sie hat einen Schmetterling aus Kinderschminke auf der Wange.|Kinderschminke
+water balloon|die Wasserbombe|/ˈvasɐˌbɔmbə/|Er warf eine Wasserbombe auf seinen Bruder.|Wasserbombe
+cherry tree|der Kirschbaum|/ˈkɪʁʃˌbaʊ̯m/|Wir machten ein Picknick unter dem Kirschbaum.|Kirschbaum
+maple tree|der Ahorn|/ˈaːhɔʁn/|Der Ahorn wird im Herbst rot.|Ahorn
+idle|stillstehend|/ˈʃtɪlˌʃteːənt/|Die Maschinen waren das ganze Wochenende stillstehend.|stillstehend
+dentist chair|der Zahnarztstuhl|/ˈt͡saːnʔaːɐ̯t͡stˌʃtuːl/|Ich setzte mich auf den Zahnarztstuhl und machte weit auf.|Zahnarztstuhl
+main dish|das Hauptgericht|/ˈhaʊ̯ptɡəˌʁɪçt/|Das Hauptgericht heute Abend ist Brathähnchen.|Hauptgericht
+intricate|verschlungen|/fɛɐ̯ˈʃlʊŋən/|Der Teppich hat ein verschlungenes Muster.|verschlungenes
+school concert|das Schulkonzert|/ˈʃuːlkɔnˌt͡sɛʁt/|Ich spielte beim Schulkonzert Trommel.|Schulkonzert
+koi pond|der Koiteich|/ˈkɔɪ̯ˌtaɪ̯ç/|Wir fütterten die Fische im Koiteich.|Koiteich
+nimble|flink|/flɪŋk/|Die flinke Katze sprang auf den Zaun.|flinke
+sticker chart|die Belohnungstafel|/bəˈloːnʊŋsˌtaːfl̩/|Er bekam einen Stern auf seiner Belohnungstafel.|Belohnungstafel
+circus ring|die Manege|/maˈneːʒə/|Der Clown rannte in die Manege.|Manege
+balloon animal|das Ballontier|/baˈlɔŋˌtiːɐ̯/|Der Clown machte mir ein Ballontier.|Ballontier
+paper doll|die Anziehpuppe aus Papier|/ˈant͡siːˌpʊpə aʊ̯s paˈpiːɐ̯/|Sie schnitt eine Anziehpuppe aus Papier aus.|Anziehpuppe aus Papier
+ice fishing|das Eisangeln|/ˈaɪ̯sˌʔaŋl̩n/|Wir gingen zum Eisangeln auf den zugefrorenen See.|Eisangeln
+denim jacket|die Jeansjacke|/ˈd͡ʒiːnsˌjakə/|Er trug eine blaue Jeansjacke.|Jeansjacke
+lemon tree|der Zitronenbaum|/t͡siˈtʁoːnənˌbaʊ̯m/|Unser Zitronenbaum hat viele Zitronen.|Zitronenbaum
+scarce|spärlich|/ˈʃpɛːɐ̯lɪç/|Wasser ist in der Wüste nur spärlich vorhanden.|spärlich
+bamboo forest|der Bambuswald|/ˈbambʊsˌvalt/|Wir gingen durch einen stillen Bambuswald.|Bambuswald
+sunflower field|das Sonnenblumenfeld|/ˈzɔnənbluːmənˌfɛlt/|Das Sonnenblumenfeld war leuchtend gelb.|Sonnenblumenfeld
+corn maze|das Maislabyrinth|/ˈmaɪ̯slabyˌʁɪnt/|Wir verirrten uns im Maislabyrinth.|Maislabyrinth
+egg hunt|die Eiersuche|/ˈaɪ̯ɐˌzuːxə/|Die Kinder fanden bei der Eiersuche zehn Eier.|Eiersuche
+flag pole|der Fahnenmast|/ˈfaːnənˌmast/|Sie hissten die Flagge am Fahnenmast.|Fahnenmast
+stone bridge|die Steinbrücke|/ˈʃtaɪ̯nˌbʁʏkə/|Eine alte Steinbrücke führt über den Fluss.|Steinbrücke

@@ -4798,3 +4798,103 @@ black tea|le thé noir|/te nwaʁ/|J'aime le thé noir avec du lait.|thé noir
 metropolitan|métropolitain|/me.tʁɔ.pɔ.li.tɛ̃/|Tokyo est une immense zone métropolitaine.|métropolitaine
 herbal tea|la tisane|/ti.zan/|La tisane m'aide à me détendre.|tisane
 obsolete|obsolète|/ɔp.sɔ.lɛt/|Ce vieux téléphone est obsolète.|obsolète
+exam room|la salle d'examen|/sal dɛɡ.za.mɛ̃/|L'infirmière m'a conduit à la salle d'examen.|salle d'examen
+globe stand|le support de globe|/sy.pɔʁ də ɡlɔb/|Le globe tourne sur son support.|support
+primitive|primitif|/pʁi.mi.tif/|Les gens vivaient dans des huttes primitives.|primitives
+home run|le coup de circuit|/ku də siʁ.kɥi/|Elle a frappé un coup de circuit à la dernière manche.|coup de circuit
+lane rope|la ligne d'eau|/liɲ do/|Nage près de la ligne d'eau.|ligne d'eau
+pine forest|la pinède|/pi.nɛd/|Le chemin traverse une pinède sombre.|pinède
+talk show|le talk-show|/tɔk ʃo/|Le chanteur est passé dans un talk-show.|talk-show
+wax seal|le cachet de cire|/ka.ʃɛ də siʁ/|La vieille lettre avait un cachet de cire rouge.|cachet de cire
+security gate|le portique de sécurité|/pɔʁ.tik də se.ky.ʁi.te/|Nous sommes passés par le portique de sécurité.|portique de sécurité
+departure board|le tableau des départs|/ta.blo de de.paʁ/|Regarde le tableau des départs pour la porte.|tableau des départs
+synthetic|synthétique|/sɛ̃.te.tik/|Cette veste est en tissu synthétique.|synthétique
+aisle seat|le siège côté couloir|/sjɛʒ ko.te ku.lwaʁ/|Je demande toujours un siège côté couloir.|siège côté couloir
+tire pump|la pompe à vélo|/pɔ̃p a ve.lo/|Utilise la pompe à vélo pour ton vélo.|pompe à vélo
+car jack|le cric|/kʁik/|Papa a soulevé la voiture avec le cric.|cric
+vulnerable|vulnérable|/vyl.ne.ʁabl/|Les oisillons sont vulnérables face aux chats.|vulnérables
+slow cooker|la mijoteuse|/mi.ʒɔ.tøz/|Le ragoût a cuit toute la journée dans la mijoteuse.|mijoteuse
+pressure cooker|l'autocuiseur|/o.to.kɥi.zœʁ/|Les haricots cuisent vite dans l'autocuiseur.|autocuiseur
+food processor|le robot culinaire|/ʁɔ.bo ky.li.nɛʁ/|Hache les oignons au robot culinaire.|robot culinaire
+hand mixer|le batteur électrique|/ba.tœʁ e.lɛk.tʁik/|Fouette la crème avec le batteur électrique.|batteur électrique
+shoe horn|le chausse-pied|/ʃos.pje/|Utilise un chausse-pied pour les chaussures serrées.|chausse-pied
+lint roller|la brosse adhésive|/bʁɔs a.de.ziv/|J'ai enlevé les poils de chat avec une brosse adhésive.|brosse adhésive
+morning dew|la rosée du matin|/ʁo.ze dy ma.tɛ̃/|L'herbe brillait de rosée du matin.|rosée du matin
+drinking fountain|la fontaine à boire|/fɔ̃.tɛn a bwaʁ/|Les enfants ont bu à la fontaine à boire.|fontaine à boire
+plastic cup|le gobelet en plastique|/ɡɔ.blɛ ɑ̃ plas.tik/|Verse le jus dans des gobelets en plastique.|gobelets en plastique
+side dish|l'accompagnement|/a.kɔ̃.paɲ.mɑ̃/|Nous avons mangé une salade en accompagnement.|accompagnement
+bath toy|le jouet de bain|/ʒwɛ də bɛ̃/|Le bébé joue avec un jouet de bain.|jouet de bain
+expansion|l'agrandissement|/a.ɡʁɑ̃.dis.mɑ̃/|L'agrandissement du parc a pris deux ans.|agrandissement
+foundation|les fondations|/fɔ̃.da.sjɔ̃/|Les ouvriers ont coulé les fondations de la maison.|fondations
+toy plane|l'avion jouet|/a.vjɔ̃ ʒwɛ/|Mon frère a lancé son avion jouet à travers la pièce.|avion jouet
+shower head|le pommeau de douche|/pɔ.mo də duʃ/|L'eau jaillit du pommeau de douche.|pommeau de douche
+hair gel|le gel coiffant|/ʒɛl kwa.fɑ̃/|Il s'est coiffé avec du gel coiffant.|gel coiffant
+face cream|la crème pour le visage|/kʁɛm puʁ lə vi.zaʒ/|Elle met de la crème pour le visage chaque soir.|crème pour le visage
+hand cream|la crème pour les mains|/kʁɛm puʁ le mɛ̃/|J'ai les mains sèches, alors j'utilise de la crème pour les mains.|crème pour les mains
+observation|l'observation|/ɔp.sɛʁ.va.sjɔ̃/|Nous avons noté notre observation de la lune.|observation
+parliament|le parlement|/paʁ.lə.mɑ̃/|Le parlement se réunit dans une grande salle.|parlement
+lip balm|le baume à lèvres|/bom a lɛvʁ/|Mets du baume à lèvres quand il fait froid.|baume à lèvres
+ear plug|le bouchon d'oreille|/bu.ʃɔ̃ dɔ.ʁɛj/|Je dors avec des bouchons d'oreille dans l'avion.|bouchons d'oreille
+arm sling|le bandage en écharpe|/bɑ̃.daʒ ɑ̃ e.ʃaʁp/|Il portait un bandage en écharpe après sa chute.|bandage en écharpe
+leg cast|le plâtre à la jambe|/plɑtʁ a la ʒɑ̃b/|Ses amis ont signé son plâtre à la jambe.|plâtre à la jambe
+hospital bed|le lit d'hôpital|/li dɔ.pi.tal/|Grand-père s'est reposé dans un lit d'hôpital.|lit d'hôpital
+blood test|la prise de sang|/pʁiz də sɑ̃/|Le médecin a demandé une prise de sang.|prise de sang
+eye chart|le tableau d'acuité visuelle|/ta.blo da.kɥi.te vi.zɥɛl/|Lis les lettres du tableau d'acuité visuelle.|tableau d'acuité visuelle
+surplus|le surplus|/syʁ.ply/|La ferme a vendu son surplus de pommes.|surplus
+gym mat|le tapis de gym|/ta.pi də ʒim/|Nous avons fait des roulades sur le tapis de gym.|tapis de gym
+balance beam|la poutre|/putʁ/|Elle a traversé la poutre.|poutre
+climbing rope|la corde à grimper|/kɔʁd a ɡʁɛ̃.pe/|Il est monté en haut de la corde à grimper.|corde à grimper
+climbing wall|le mur d'escalade|/myʁ dɛs.ka.lad/|Les enfants ont escaladé le mur d'escalade en courant.|mur d'escalade
+weather station|la station météo|/sta.sjɔ̃ me.te.o/|La station météo mesure le vent et la pluie.|station météo
+ski boot|la chaussure de ski|/ʃo.syʁ də ski/|Ces chaussures de ski sont lourdes.|chaussures de ski
+hockey stick|la crosse de hockey|/kʁɔs də ɔ.kɛ/|Il a balancé sa crosse de hockey.|crosse de hockey
+hockey puck|le palet|/pa.lɛ/|Le palet a glissé sur la glace.|palet
+distort|déformer|/de.fɔʁ.me/|Les miroirs courbes déforment le visage.|déforment
+erect|ériger|/e.ʁi.ʒe/|Ils vont ériger une statue sur la place.|ériger
+leather jacket|le blouson en cuir|/blu.zɔ̃ ɑ̃ kɥiʁ/|Elle portait un blouson en cuir noir.|blouson en cuir
+cricket bat|la batte de cricket|/bat də kʁi.kɛt/|Il tenait une batte de cricket en bois.|batte de cricket
+badminton racket|la raquette de badminton|/ʁa.kɛt də bad.min.tɔn/|Ma raquette de badminton est très légère.|raquette de badminton
+shuttlecock|le volant de badminton|/vɔ.lɑ̃ də bad.min.tɔn/|Envoie le volant de badminton par-dessus le filet.|volant de badminton
+merge|se rejoindre|/sə ʁə.ʒwɛ̃dʁ/|Deux rivières se rejoignent près de la ville.|rejoignent
+golf cart|la voiturette de golf|/vwa.ty.ʁɛt də ɡɔlf/|Nous avons pris la voiturette de golf jusqu'au trou suivant.|voiturette de golf
+golf course|le terrain de golf|/tɛ.ʁɛ̃ də ɡɔlf/|Le terrain de golf est vert et vaste.|terrain de golf
+race horse|le cheval de course|/ʃə.val də kuʁs/|Le cheval de course a couru très vite.|cheval de course
+sleep mask|le masque de sommeil|/mask də sɔ.mɛj/|Je porte un masque de sommeil contre la lumière.|masque de sommeil
+school play|le spectacle de l'école|/spɛk.takl də le.kɔl/|Elle jouait un arbre dans le spectacle de l'école.|spectacle de l'école
+math test|le contrôle de maths|/kɔ̃.tʁol də mat/|J'ai eu la note maximale au contrôle de maths.|contrôle de maths
+pencil holder|le pot à crayons|/po a kʁɛ.jɔ̃/|Mets tes stylos dans le pot à crayons.|pot à crayons
+castle wall|le rempart|/ʁɑ̃.paʁ/|Les soldats se tenaient sur le rempart.|rempart
+binder clip|la pince à dessin|/pɛ̃s a de.sɛ̃/|Tiens les feuilles avec une pince à dessin.|pince à dessin
+hole punch|la perforatrice|/pɛʁ.fɔ.ʁa.tʁis/|Fais deux trous avec la perforatrice.|perforatrice
+peach tree|le pêcher|/pe.ʃe/|Le pêcher est couvert de fleurs roses.|pêcher
+bleak|morne|/mɔʁn/|Le champ d'hiver avait l'air morne.|morne
+birthday cake|le gâteau d'anniversaire|/ɡɑ.to da.ni.vɛʁ.sɛʁ/|Elle a soufflé les bougies de son gâteau d'anniversaire.|gâteau d'anniversaire
+gift shop|la boutique de souvenirs|/bu.tik də su.və.niʁ/|Nous avons acheté des cartes à la boutique de souvenirs.|boutique de souvenirs
+magic show|le spectacle de magie|/spɛk.takl də ma.ʒi/|Les enfants ont adoré le spectacle de magie.|spectacle de magie
+water tower|le château d'eau|/ʃɑ.to do/|Le château d'eau de la ville se dresse sur une colline.|château d'eau
+juggling ball|la balle de jonglage|/bal də ʒɔ̃.ɡlaʒ/|Il a lancé trois balles de jonglage.|balles de jonglage
+face paint|le maquillage pour enfants|/ma.ki.jaʒ puʁ ɑ̃.fɑ̃/|Elle a un papillon en maquillage pour enfants sur la joue.|maquillage pour enfants
+water balloon|la bombe à eau|/bɔ̃b a o/|Il a lancé une bombe à eau sur son frère.|bombe à eau
+cherry tree|le cerisier|/sə.ʁi.zje/|Nous avons pique-niqué sous le cerisier.|cerisier
+maple tree|l'érable|/e.ʁabl/|L'érable devient rouge en automne.|érable
+idle|à l'arrêt|/a la.ʁɛ/|Les machines sont restées à l'arrêt tout le week-end.|à l'arrêt
+dentist chair|le fauteuil du dentiste|/fo.tœj dy dɑ̃.tist/|Je me suis assis dans le fauteuil du dentiste et j'ai ouvert grand.|fauteuil du dentiste
+main dish|le plat principal|/pla pʁɛ̃.si.pal/|Le plat principal ce soir est du poulet rôti.|plat principal
+intricate|complexe|/kɔ̃.plɛks/|Le tapis a un motif complexe.|complexe
+school concert|le concert de l'école|/kɔ̃.sɛʁ də le.kɔl/|J'ai joué du tambour au concert de l'école.|concert de l'école
+koi pond|le bassin à carpes|/ba.sɛ̃ a kaʁp/|Nous avons nourri les poissons du bassin à carpes.|bassin à carpes
+nimble|agile|/a.ʒil/|Le chat agile a sauté sur la clôture.|agile
+sticker chart|le tableau à gommettes|/ta.blo a ɡɔ.mɛt/|Il a gagné une étoile sur son tableau à gommettes.|tableau à gommettes
+circus ring|la piste de cirque|/pist də siʁk/|Le clown a couru sur la piste de cirque.|piste de cirque
+balloon animal|l'animal en ballon|/a.ni.mal ɑ̃ ba.lɔ̃/|Le clown m'a fait un animal en ballon.|animal en ballon
+paper doll|la poupée en papier|/pu.pe ɑ̃ pa.pje/|Elle a découpé une poupée en papier.|poupée en papier
+ice fishing|la pêche sur glace|/pɛʃ syʁ ɡlas/|Nous sommes allés à la pêche sur glace sur le lac gelé.|pêche sur glace
+denim jacket|la veste en jean|/vɛst ɑ̃ dʒin/|Il portait une veste en jean bleue.|veste en jean
+lemon tree|le citronnier|/si.tʁɔ.nje/|Notre citronnier a beaucoup de citrons.|citronnier
+scarce|peu abondant|/pø a.bɔ̃.dɑ̃/|L'eau est peu abondante dans le désert.|peu abondante
+bamboo forest|la forêt de bambous|/fɔ.ʁɛ də bɑ̃.bu/|Nous avons marché dans une forêt de bambous paisible.|forêt de bambous
+sunflower field|le champ de tournesols|/ʃɑ̃ də tuʁ.nə.sɔl/|Le champ de tournesols était jaune vif.|champ de tournesols
+corn maze|le labyrinthe de maïs|/la.bi.ʁɛ̃t də ma.is/|Nous nous sommes perdus dans le labyrinthe de maïs.|labyrinthe de maïs
+egg hunt|la chasse aux œufs|/ʃas o.zø/|Les enfants ont trouvé dix œufs à la chasse aux œufs.|chasse aux œufs
+flag pole|le mât de drapeau|/mɑ də dʁa.po/|Ils ont hissé le drapeau en haut du mât de drapeau.|mât de drapeau
+stone bridge|le pont de pierre|/pɔ̃ də pjɛʁ/|Un vieux pont de pierre traverse la rivière.|pont de pierre

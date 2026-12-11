@@ -4798,3 +4798,103 @@ black tea|il tè nero|/tɛ ˈneːro/|Mi piace il tè nero col latte.|tè nero
 metropolitan|metropolitano|/metropoliˈtaːno/|Tokyo è un'enorme area metropolitana.|metropolitana
 herbal tea|la tisana|/tiˈzaːna/|La tisana mi aiuta a rilassarmi.|tisana
 obsolete|obsoleto|/obsoˈlɛːto/|Questo vecchio telefono è obsoleto.|obsoleto
+exam room|l'ambulatorio|/ambulaˈtɔːrjo/|L'infermiera mi ha accompagnato in ambulatorio.|ambulatorio
+globe stand|il supporto del mappamondo|/supˈpɔrto del mappaˈmondo/|Il mappamondo gira sul suo supporto.|supporto
+primitive|primitivo|/primiˈtiːvo/|Un tempo la gente viveva in capanne primitive.|primitive
+home run|il fuoricampo|/fwɔriˈkampo/|Ha battuto un fuoricampo all'ultimo inning.|fuoricampo
+lane rope|la corsia galleggiante|/korˈsiːa ɡalledˈdʒante/|Nuota vicino alla corsia galleggiante.|corsia galleggiante
+pine forest|la pineta|/piˈneːta/|Il sentiero attraversa una pineta scura.|pineta
+talk show|il talk show|/tɔk ʃow/|Il cantante è apparso in un talk show.|talk show
+wax seal|il sigillo di ceralacca|/siˈdʒillo di ˌtʃeraˈlakka/|La vecchia lettera aveva un sigillo di ceralacca rosso.|sigillo di ceralacca
+security gate|il varco di sicurezza|/ˈvarko di sikuˈrettsa/|Siamo passati dal varco di sicurezza.|varco di sicurezza
+departure board|il tabellone delle partenze|/tabelˈloːne ˌdelle parˈtɛntse/|Controlla il tabellone delle partenze per il gate.|tabellone delle partenze
+synthetic|sintetico|/sinˈtɛːtiko/|Questa giacca è di tessuto sintetico.|sintetico
+aisle seat|il posto lato corridoio|/ˈposto ˈlaːto korriˈdoːjo/|Chiedo sempre un posto lato corridoio.|posto lato corridoio
+tire pump|la pompa per bici|/ˈpompa per ˈbiːtʃi/|Usa la pompa per bici sulla tua bicicletta.|pompa per bici
+car jack|il cric|/krik/|Papà ha sollevato l'auto con il cric.|cric
+vulnerable|vulnerabile|/vulneˈraːbile/|I pulcini sono vulnerabili ai gatti.|vulnerabili
+slow cooker|la pentola a cottura lenta|/ˈpentola a kotˈtuːra ˈlɛnta/|Lo stufato ha cotto tutto il giorno nella pentola a cottura lenta.|pentola a cottura lenta
+pressure cooker|la pentola a pressione|/ˈpentola a presˈsjoːne/|I fagioli cuociono in fretta nella pentola a pressione.|pentola a pressione
+food processor|il robot da cucina|/roˈbɔ da kuˈtʃiːna/|Trita le cipolle nel robot da cucina.|robot da cucina
+hand mixer|lo sbattitore elettrico|/zbattiˈtoːre eˈlɛttriko/|Monta la panna con lo sbattitore elettrico.|sbattitore elettrico
+shoe horn|il calzascarpe|/kaltsasˈkarpe/|Usa un calzascarpe per le scarpe strette.|calzascarpe
+lint roller|il rullo levapelucchi|/ˈrullo levapeˈlukki/|Ho tolto i peli del gatto con il rullo levapelucchi.|rullo levapelucchi
+morning dew|la rugiada del mattino|/ruˈdʒaːda del matˈtiːno/|L'erba brillava di rugiada del mattino.|rugiada del mattino
+drinking fountain|la fontanella|/fontaˈnɛlla/|I bambini hanno bevuto alla fontanella.|fontanella
+plastic cup|il bicchiere di plastica|/bikˈkjɛːre di ˈplastika/|Versa il succo nei bicchieri di plastica.|bicchieri di plastica
+side dish|il piatto di contorno|/ˈpjatto di konˈtorno/|Abbiamo mangiato insalata come piatto di contorno.|piatto di contorno
+bath toy|il gioco da bagnetto|/ˈdʒɔːko da baɲˈɲetto/|Il bimbo gioca con un gioco da bagnetto.|gioco da bagnetto
+expansion|l'ampliamento|/ampljaˈmento/|L'ampliamento del parco è durato due anni.|ampliamento
+foundation|le fondamenta|/fondaˈmenta/|Gli operai hanno gettato le fondamenta della casa.|fondamenta
+toy plane|l'aeroplanino giocattolo|/aeroplaˈniːno dʒoˈkattolo/|Mio fratello ha lanciato l'aeroplanino giocattolo per la stanza.|aeroplanino giocattolo
+shower head|il soffione della doccia|/sofˈfjoːne ˌdella ˈdottʃa/|L'acqua esce dal soffione della doccia.|soffione della doccia
+hair gel|il gel per capelli|/dʒɛl per kaˈpelli/|Si è sistemato i capelli con il gel per capelli.|gel per capelli
+face cream|la crema viso|/ˈkrɛːma ˈviːzo/|Mette la crema viso ogni sera.|crema viso
+hand cream|la crema per le mani|/ˈkrɛːma per le ˈmaːni/|Ho le mani secche, quindi uso la crema per le mani.|crema per le mani
+observation|l'osservazione|/osservatˈtsjoːne/|Abbiamo annotato la nostra osservazione della luna.|osservazione
+parliament|il parlamento|/parlaˈmento/|Il parlamento si riunisce in una grande sala.|parlamento
+lip balm|il burrocacao|/burrokaˈkaːo/|Metti il burrocacao quando fa freddo.|burrocacao
+ear plug|il tappo per le orecchie|/ˈtappo per le oˈrekkje/|In aereo dormo con i tappi per le orecchie.|tappi per le orecchie
+arm sling|il tutore a fascia|/tuˈtoːre a ˈfaʃʃa/|Dopo la caduta portava il braccio nel tutore a fascia.|tutore a fascia
+leg cast|il gesso alla gamba|/ˈdʒesso ˌalla ˈɡamba/|Gli amici hanno firmato il suo gesso alla gamba.|gesso alla gamba
+hospital bed|il letto d'ospedale|/ˈlɛtto dospeˈdaːle/|Il nonno riposava in un letto d'ospedale.|letto d'ospedale
+blood test|l'esame del sangue|/eˈzaːme del ˈsaŋɡwe/|Il medico ha prescritto un esame del sangue.|esame del sangue
+eye chart|la tabella ottica|/taˈbɛlla ˈɔttika/|Leggi le lettere sulla tabella ottica.|tabella ottica
+surplus|l'eccedenza|/ettʃeˈdɛntsa/|La fattoria ha venduto l'eccedenza di mele.|eccedenza
+gym mat|il materassino|/materasˈsiːno/|Abbiamo fatto capriole sul materassino.|materassino
+balance beam|la trave|/ˈtraːve/|Ha attraversato la trave.|trave
+climbing rope|la fune|/ˈfuːne/|È salito in cima alla fune.|fune
+climbing wall|la parete d'arrampicata|/paˈreːte darrampiˈkaːta/|I bambini hanno fatto a gara sulla parete d'arrampicata.|parete d'arrampicata
+weather station|la stazione meteorologica|/statˈtsjoːne meteoroˈlɔːdʒika/|La stazione meteorologica misura vento e pioggia.|stazione meteorologica
+ski boot|lo scarpone da sci|/skarˈpoːne da ʃi/|Questi scarponi da sci sono pesanti.|scarponi da sci
+hockey stick|la mazza da hockey|/ˈmattsa da ˈɔkei/|Ha fatto oscillare la mazza da hockey.|mazza da hockey
+hockey puck|il disco da hockey|/ˈdisko da ˈɔkei/|Il disco da hockey è scivolato sul ghiaccio.|disco da hockey
+distort|distorcere|/disˈtɔrtʃere/|Gli specchi curvi distorcono il viso.|distorcono
+erect|erigere|/eˈriːdʒere/|Erigeranno una statua nella piazza.|Erigeranno
+leather jacket|il giubbotto di pelle|/dʒubˈbɔtto di ˈpɛlle/|Indossava un giubbotto di pelle nero.|giubbotto di pelle
+cricket bat|la mazza da cricket|/ˈmattsa da ˈkrikket/|Teneva una mazza da cricket di legno.|mazza da cricket
+badminton racket|la racchetta da badminton|/rakˈketta da ˈbɛdminton/|La mia racchetta da badminton è leggerissima.|racchetta da badminton
+shuttlecock|il volano|/voˈlaːno/|Manda il volano oltre la rete.|volano
+merge|confluire|/konfluˈiːre/|Due fiumi confluiscono vicino al paese.|confluiscono
+golf cart|il golf cart|/ɡɔlf kart/|Siamo andati alla buca successiva con il golf cart.|golf cart
+golf course|il campo da golf|/ˈkampo da ɡɔlf/|Il campo da golf è verde e ampio.|campo da golf
+race horse|il cavallo da corsa|/kaˈvallo da ˈkorsa/|Il cavallo da corsa ha corso velocissimo.|cavallo da corsa
+sleep mask|la mascherina per dormire|/maskeˈriːna per dorˈmiːre/|Porto la mascherina per dormire contro la luce.|mascherina per dormire
+school play|la recita scolastica|/ˈrɛːtʃita skoˈlastika/|Faceva l'albero nella recita scolastica.|recita scolastica
+math test|la verifica di matematica|/veˈriːfika di mateˈmaːtika/|Ho preso il massimo nella verifica di matematica.|verifica di matematica
+pencil holder|il portapenne|/portaˈpenne/|Metti le penne nel portapenne.|portapenne
+castle wall|le mura del castello|/le ˈmuːra del kasˈtɛllo/|I soldati stavano sulle mura del castello.|mura del castello
+binder clip|la molletta fermacarte|/molˈletta fermaˈkarte/|Tieni i fogli con una molletta fermacarte.|molletta fermacarte
+hole punch|il perforatore|/perforaˈtoːre/|Fai due buchi con il perforatore.|perforatore
+peach tree|il pesco|/ˈpesko/|Il pesco è pieno di fiori rosa.|pesco
+bleak|desolato|/dezoˈlaːto/|Il campo d'inverno sembrava desolato.|desolato
+birthday cake|la torta di compleanno|/ˈtorta di kompleˈanno/|Ha spento le candeline sulla torta di compleanno.|torta di compleanno
+gift shop|il negozio di articoli da regalo|/neˈɡɔttsjo di arˈtiːkoli da reˈɡaːlo/|Abbiamo comprato cartoline al negozio di articoli da regalo.|negozio di articoli da regalo
+magic show|lo spettacolo di magia|/spetˈtaːkolo di maˈdʒiːa/|Ai bambini è piaciuto tanto lo spettacolo di magia.|spettacolo di magia
+water tower|la torre dell'acqua|/ˈtorre delˈlakkwa/|La torre dell'acqua del paese sta su una collina.|torre dell'acqua
+juggling ball|la pallina da giocoliere|/palˈliːna da dʒokoˈljɛːre/|Ha lanciato tre palline da giocoliere.|palline da giocoliere
+face paint|il trucco per il viso|/ˈtrukko per il ˈviːzo/|Ha una farfalla di trucco per il viso sulla guancia.|trucco per il viso
+water balloon|il gavettone|/ɡavetˈtoːne/|Ha tirato un gavettone a suo fratello.|gavettone
+cherry tree|il ciliegio|/tʃiˈljɛːdʒo/|Abbiamo fatto un picnic sotto il ciliegio.|ciliegio
+maple tree|l'acero|/ˈaːtʃero/|L'acero diventa rosso in autunno.|acero
+idle|inattivo|/inatˈtiːvo/|Le macchine sono rimaste inattive tutto il fine settimana.|inattive
+dentist chair|la poltrona del dentista|/polˈtroːna del denˈtista/|Mi sono seduto sulla poltrona del dentista e ho aperto la bocca.|poltrona del dentista
+main dish|il piatto principale|/ˈpjatto printʃiˈpaːle/|Il piatto principale stasera è pollo arrosto.|piatto principale
+intricate|intricato|/intriˈkaːto/|Il tappeto ha un motivo intricato.|intricato
+school concert|il concerto scolastico|/konˈtʃɛrto skoˈlastiko/|Ho suonato il tamburo al concerto scolastico.|concerto scolastico
+koi pond|lo stagno delle carpe|/ˈstaɲɲo ˌdelle ˈkarpe/|Abbiamo dato da mangiare ai pesci dello stagno delle carpe.|stagno delle carpe
+nimble|agile|/ˈaːdʒile/|Il gatto agile è saltato sulla staccionata.|agile
+sticker chart|la tabella degli adesivi|/taˈbɛlla ˌdeʎʎi adeˈziːvi/|Ha guadagnato una stella sulla tabella degli adesivi.|tabella degli adesivi
+circus ring|la pista del circo|/ˈpista del ˈtʃirko/|Il pagliaccio è entrato di corsa nella pista del circo.|pista del circo
+balloon animal|l'animale di palloncino|/aniˈmaːle di pallonˈtʃiːno/|Il pagliaccio mi ha fatto un animale di palloncino.|animale di palloncino
+paper doll|la bambola di carta|/ˈbambola di ˈkarta/|Ha ritagliato una bambola di carta.|bambola di carta
+ice fishing|la pesca sul ghiaccio|/ˈpeska sul ˈɡjattʃo/|Siamo andati a fare pesca sul ghiaccio sul lago gelato.|pesca sul ghiaccio
+denim jacket|la giacca di jeans|/ˈdʒakka di dʒins/|Indossava una giacca di jeans blu.|giacca di jeans
+lemon tree|l'albero di limone|/ˈalbero di liˈmoːne/|Il nostro albero di limone ha tanti frutti.|albero di limone
+scarce|scarso|/ˈskarso/|L'acqua è scarsa nel deserto.|scarsa
+bamboo forest|il bosco di bambù|/ˈbɔsko di bamˈbu/|Abbiamo camminato in un bosco di bambù silenzioso.|bosco di bambù
+sunflower field|il campo di girasoli|/ˈkampo di dʒiraˈsoːli/|Il campo di girasoli era giallo acceso.|campo di girasoli
+corn maze|il labirinto di mais|/labiˈrinto di ˈmais/|Ci siamo persi nel labirinto di mais.|labirinto di mais
+egg hunt|la caccia alle uova|/ˈkattʃa ˌalle ˈwɔːva/|I bambini hanno trovato dieci uova nella caccia alle uova.|caccia alle uova
+flag pole|l'asta della bandiera|/ˈasta ˌdella banˈdjɛːra/|Hanno issato la bandiera sull'asta della bandiera.|asta della bandiera
+stone bridge|il ponte di pietra|/ˈponte di ˈpjɛːtra/|Un vecchio ponte di pietra attraversa il fiume.|ponte di pietra

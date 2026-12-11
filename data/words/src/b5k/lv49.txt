@@ -1,0 +1,100 @@
+exam room|3|hm
+globe stand|3|sc
+primitive|4|ad
+home run|3|sp
+lane rope|3|sp
+pine forest|3|pl
+talk show|3|ar
+wax seal|3|pp
+security gate|3|tr
+departure board|3|tr
+synthetic|4|ad
+aisle seat|3|tr
+tire pump|3|tr
+car jack|3|tr
+vulnerable|4|ad
+slow cooker|3|hm
+pressure cooker|3|hm
+food processor|3|hm
+hand mixer|3|hm
+shoe horn|3|cl
+lint roller|3|hm
+morning dew|3|wx
+drinking fountain|3|pl
+plastic cup|3|hm
+side dish|3|fd
+bath toy|3|hm
+expansion|4|ab
+foundation|4|pl
+toy plane|3|hm
+shower head|3|hm
+hair gel|3|bd
+face cream|3|bd
+hand cream|3|bd
+observation|4|sc
+parliament|4|ss
+lip balm|3|bd
+ear plug|3|bd
+arm sling|3|bd
+leg cast|3|bd
+hospital bed|3|bd
+blood test|3|bd
+eye chart|3|bd
+surplus|4|ab
+gym mat|3|sp
+balance beam|3|sp
+climbing rope|3|sp
+climbing wall|3|sp
+weather station|3|wx
+ski boot|3|sp
+hockey stick|3|sp
+hockey puck|3|sp
+distort|4|vb
+erect|4|vb
+leather jacket|3|cl
+cricket bat|3|sp
+badminton racket|3|sp
+shuttlecock|3|sp
+merge|4|vb
+golf cart|3|sp
+golf course|3|sp
+race horse|3|an
+sleep mask|3|hm
+school play|3|sc
+math test|3|sc
+pencil holder|3|sc
+castle wall|3|pl
+binder clip|3|sc
+hole punch|3|sc
+peach tree|3|pl
+bleak|4|ad
+birthday cake|3|fd
+gift shop|3|pl
+magic show|3|ar
+water tower|3|pl
+juggling ball|3|ar
+face paint|3|ar
+water balloon|3|sp
+cherry tree|3|pl
+maple tree|3|pl
+idle|4|ad
+dentist chair|3|bd
+main dish|3|fd
+intricate|4|ad
+school concert|3|sc
+koi pond|3|pl
+nimble|4|ad
+sticker chart|3|sc
+circus ring|3|ar
+balloon animal|3|ar
+paper doll|3|ar
+ice fishing|3|sp
+denim jacket|3|cl
+lemon tree|3|pl
+scarce|4|ad
+bamboo forest|3|pl
+sunflower field|3|pl
+corn maze|3|pl
+egg hunt|3|sp
+flag pole|3|pl
+stone bridge|3|pl
