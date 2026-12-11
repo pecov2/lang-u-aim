@@ -5498,3 +5498,103 @@ spreadsheet|电子表格|diànzǐ biǎogé|他把数字输入了电子表格。|
 consultant|咨询顾问|zīxún gùwèn|公司聘请了一位咨询顾问。|咨询顾问
 retirement|退休生活|tuìxiū shēnghuó|我们为他开始退休生活办了一场聚会。|退休生活
 annual report|年度报告|niándù bàogào|年度报告显示利润很高。|年度报告
+appraise|估价|gūjià|一位专家给那枚旧戒指估了价。|估了价
+demolish|拆除|chāichú|旧工厂下个月就要拆除了。|拆除
+period|期间|qījiān|促销期间很短。|期间
+handout|讲义|jiǎngyì|开会前请先读讲义。|讲义
+dimension|尺寸|chǐcun|买沙发前先确认尺寸。|尺寸
+empower|授权|shòuquán|经理授权团队自己做决定。|授权
+deposit slip|存款单|cúnkuǎndān|在银行填一张存款单。|存款单
+safety rules|安全守则|ānquán shǒuzé|在工厂里要遵守安全守则。|安全守则
+flight number|航班号|hángbānhào|在屏幕上确认你的航班号。|航班号
+waiting list|等候名单|děnghòu míngdān|我们在等桌的等候名单上。|等候名单
+standardize|统一规格|tǒngyī guīgé|公司统一了办公电脑的规格。|统一
+drawback|缺点|quēdiǎn|那家酒店唯一的缺点是噪音。|缺点
+equipment rental|器材租赁|qìcái zūlìn|那家滑雪店提供器材租赁。|器材租赁
+phone number|电话号码|diànhuà hàomǎ|在这里写下你的电话号码。|电话号码
+outreach|社区服务|shèqū fúwù|图书馆为老年人开展社区服务。|社区服务
+call center|呼叫中心|hūjiào zhōngxīn|她在呼叫中心接电话。|呼叫中心
+auto shop|汽车修理厂|qìchē xiūlǐchǎng|我把车送到汽车修理厂了。|汽车修理厂
+refund policy|退款政策|tuìkuǎn zhèngcè|那家店的退款政策写在收据上。|退款政策
+dining area|用餐区|yòngcānqū|酒店的用餐区在二楼。|用餐区
+proximity|邻近|línjìn|那家酒店邻近车站，很方便。|邻近
+slot|空档|kòngdàng|三点有一个空档。|空档
+hourly|每小时的|měi xiǎoshí de|公交车每小时一班。|每小时
+loan officer|信贷员|xìndàiyuán|信贷员给我们讲解了利率。|信贷员
+consultation|咨询面谈|zīxún miàntán|与律师的首次咨询面谈是免费的。|咨询面谈
+appointment book|预约簿|yùyuēbù|前台查看了预约簿。|预约簿
+marketing plan|营销计划|yíngxiāo jìhuà|团队提出了新的营销计划。|营销计划
+leisure|闲暇|xiánxiá|他把闲暇时间用来钓鱼。|闲暇
+online store|网店|wǎngdiàn|这双鞋是在网店买的。|网店
+boarding area|候机区|hòujīqū|乘客们在候机区等候。|候机区
+proof|证明文件|zhèngmíng wénjiàn|开户请带上地址证明文件。|证明文件
+floor manager|楼面经理|lóumiàn jīnglǐ|找楼面经理帮忙吧。|楼面经理
+incur|招致|zhāozhì|太晚取消会招致手续费。|招致
+dental|牙科的|yákē de|我明天有个牙科预约。|牙科
+hotel staff|酒店员工|jiǔdiàn yuángōng|酒店员工帮我们搬了行李。|酒店员工
+maintenance crew|维修队|wéixiūduì|维修队修好了屋顶。|维修队
+suit jacket|西装外套|xīzhuāng wàitào|他把西装外套挂在椅子上。|西装外套
+answering machine|电话答录机|diànhuà dálùjī|我在她的电话答录机上留了言。|电话答录机
+year-end party|年终聚会|niánzhōng jùhuì|我们的年终聚会在下周五。|年终聚会
+front entrance|正门|zhèngmén|我们在正门见。|正门
+mandate|强制规定|qiángzhì guīdìng|法律强制规定所有乘客系安全带。|强制规定
+caution|谨慎|jǐnshèn|地板湿滑，请谨慎行走。|谨慎
+product line|产品线|chǎnpǐnxiàn|那家公司在产品线中加入了鞋子。|产品线
+printing press|印刷机|yìnshuājī|那台旧印刷机还能用。|印刷机
+deadline extension|延期交付|yánqī jiāofù|他申请了延期交付。|延期交付
+kitchen staff|厨房员工|chúfáng yuángōng|厨房员工做了两百人的午餐。|厨房员工
+ink|墨水|mòshuǐ|笔没墨水了。|墨水
+debate|辩论|biànlùn|候选人们在电视上进行了辩论。|辩论
+dine|用餐|yòngcān|我们在一家法国餐厅用餐。|用餐
+annual leave|年假|niánjià|我还剩十天年假。|年假
+drawing board|绘图板|huìtúbǎn|建筑师在绘图板前工作。|绘图板
+supplement|营养补充剂|yíngyǎng bǔchōngjì|她每天早上吃维生素营养补充剂。|营养补充剂
+health inspector|卫生检查员|wèishēng jiǎncháyuán|卫生检查员检查了厨房。|卫生检查员
+cost estimate|费用估算|fèiyòng gūsuàn|施工方给我们发来了费用估算。|费用估算
+baggage allowance|行李额度|xíngli édù|行李额度是二十三公斤。|行李额度
+internship|实习|shíxí|她在银行实习过。|实习
+cater|承办酒席|chéngbàn jiǔxí|一家本地餐馆承办了婚礼酒席。|承办
+design team|设计团队|shèjì tuánduì|设计团队画了新标志。|设计团队
+commodity|大宗商品|dàzōng shāngpǐn|咖啡是巴西重要的大宗商品。|大宗商品
+emission|排放|páifàng|电动公交减少了碳排放。|排放
+cash payment|现金付款|xiànjīn fùkuǎn|这家店只接受现金付款。|现金付款
+liaison|联络人|liánluòrén|她是我们和东京办事处的联络人。|联络人
+contract worker|合同工|hétonggōng|他在工厂当合同工。|合同工
+payment method|支付方式|zhīfù fāngshì|结账时选择支付方式。|支付方式
+senior|资深的|zīshēn de|她是一名资深工程师。|资深
+online banking|网上银行|wǎngshàng yínháng|我用网上银行付账单。|网上银行
+photo ID|带照片的证件|dài zhàopiàn de zhèngjiàn|登机需要带照片的证件。|带照片的证件
+accommodate|容纳|róngnà|那个大厅可容纳三百人。|容纳
+cover charge|入场消费|rùchǎng xiāofèi|那家爵士酒吧要收入场消费。|入场消费
+control room|控制室|kòngzhìshì|工程师们在控制室里看屏幕。|控制室
+reference|推荐信|tuījiànxìn|我以前的上司给我写了推荐信。|推荐信
+tally|计票|jìpiào|会后我们进行了计票。|计票
+tour group|旅行团|lǚxíngtuán|旅行团跟着导游的小旗走。|旅行团
+redeem|使用兑换券|shǐyòng duìhuànquàn|这张优惠券可在任何门店使用兑换。|使用兑换
+grocery store|杂货店|záhuòdiàn|我在杂货店买了牛奶。|杂货店
+interview panel|面试小组|miànshì xiǎozǔ|面试小组问了我五个问题。|面试小组
+client list|客户名单|kèhù míngdān|我们的客户名单里有三家银行。|客户名单
+relevant|相关的|xiāngguān de|请附上所有相关的文件。|相关
+garden center|园艺中心|yuányì zhōngxīn|我们在园艺中心买了种子。|园艺中心
+technical support|技术支持|jìshù zhīchí|打印机坏了就打电话给技术支持。|技术支持
+inventory list|库存清单|kùcún qīngdān|下单前先查看库存清单。|库存清单
+hiring manager|招聘经理|zhāopìn jīnglǐ|招聘经理给我回了电话。|招聘经理
+claim form|索赔表|suǒpéibiǎo|为丢失的包填写索赔表。|索赔表
+markup|加价|jiājià|那家店加价百分之三十。|加价
+tutorial|教程|jiàochéng|看视频教程学习这个应用。|教程
+account number|账号|zhànghào|在表格上写下你的账号。|账号
+savings account|储蓄账户|chǔxù zhànghù|我给儿子开了一个储蓄账户。|储蓄账户
+human resources|人力资源部|rénlì zīyuánbù|休假天数去问人力资源部。|人力资源部
+monthly fee|月费|yuèfèi|那家健身房的月费是五十美元。|月费
+retail store|零售店|língshòudiàn|她在市中心经营一家零售店。|零售店
+part-time|兼职的|jiānzhí de|他在咖啡馆做兼职工作。|兼职
+invoice number|发票号码|fāpiào hàomǎ|付款时请注明发票号码。|发票号码
+deteriorate|恶化|èhuà|下雨后路况恶化了。|恶化
+energy bill|能源账单|néngyuán zhàngdān|冬天的能源账单很高。|能源账单
+interest rate|利率|lìlǜ|银行提高了利率。|利率
+rebate|返现|fǎnxiàn|这台冰箱有五十美元返现。|返现
+building permit|建筑许可证|jiànzhù xǔkězhèng|加盖房间需要建筑许可证。|建筑许可证
+voice mail|语音留言|yǔyīn liúyán|我给你留了语音留言。|语音留言
+loan application|贷款申请|dàikuǎn shēnqǐng|银行批准了她的贷款申请。|贷款申请
+research lab|研究室|yánjiūshì|她在研究室工作。|研究室
+premier|顶级的|dǐngjí de|那是这座城市的顶级酒店。|顶级

@@ -5498,3 +5498,103 @@ spreadsheet|스프레드시트|seupeuredeusiteu|그는 숫자를 스프레드시
 consultant|컨설턴트|keonseolteonteu|회사는 컨설턴트를 고용했어.|컨설턴트를
 retirement|퇴직|toejik|그의 퇴직 축하 파티를 했어.|퇴직
 annual report|연차 보고서|yeoncha bogoseo|연차 보고서에는 높은 이익이 나와 있어.|연차 보고서에는
+appraise|감정하다|gamjeonghada|전문가가 오래된 반지를 감정했어.|감정했어
+demolish|철거하다|cheolgeohada|낡은 공장은 다음 달에 철거될 거야.|철거될
+period|기간|gigan|세일 기간은 짧아.|기간은
+handout|유인물|yuinmul|회의 전에 유인물을 읽어 주세요.|유인물을
+dimension|치수|chisu|사기 전에 소파 치수를 확인해.|치수를
+empower|권한을 주다|gwonhaneul juda|부장은 팀에 결정할 권한을 줬어.|권한을 줬어
+deposit slip|입금표|ipgeumpyo|은행에서 입금표를 작성해.|입금표를
+safety rules|안전 수칙|anjeon suchik|공장에서는 안전 수칙을 지켜.|안전 수칙을
+flight number|항공편 번호|hanggongpyeon beonho|화면에서 항공편 번호를 확인해.|항공편 번호를
+waiting list|대기 명단|daegi myeongdan|우리는 테이블 대기 명단에 올라 있어.|대기 명단에
+standardize|표준화하다|pyojunhwahada|회사는 사무용 컴퓨터를 표준화했어.|표준화했어
+drawback|결점|gyeoljeom|그 호텔의 유일한 결점은 소음이야.|결점은
+equipment rental|장비 대여|jangbi daeyeo|그 스키 가게는 장비 대여를 해.|장비 대여를
+phone number|전화번호|jeonhwabeonho|여기에 전화번호를 써.|전화번호를
+outreach|지역 봉사 활동|jiyeok bongsa hwaldong|도서관은 노인을 위한 지역 봉사 활동을 해.|지역 봉사 활동을
+call center|콜센터|kolsenteo|그녀는 콜센터에서 전화를 받아.|콜센터에서
+auto shop|정비소|jeongbiso|차를 정비소에 맡겼어.|정비소에
+refund policy|환불 규정|hwanbul gyujeong|그 가게의 환불 규정은 영수증에 있어.|환불 규정은
+dining area|식사 공간|siksa gonggan|호텔 식사 공간은 2층에 있어.|식사 공간은
+proximity|가까움|gakkaum|그 호텔은 역과 가까워서 편리해.|가까워서
+slot|시간대 자리|sigandae jari|3시에 빈 시간대 자리가 있어.|시간대 자리가
+hourly|매시간의|maesiganui|버스는 매시간 출발해.|매시간
+loan officer|대출 담당자|daechul damdangja|대출 담당자가 금리를 설명해 줬어.|대출 담당자가
+consultation|상담|sangdam|변호사와의 첫 상담은 무료야.|상담은
+appointment book|예약 장부|yeyak jangbu|접수원이 예약 장부를 확인했어.|예약 장부를
+marketing plan|마케팅 계획|maketing gyehoek|팀이 새 마케팅 계획을 발표했어.|마케팅 계획을
+leisure|여가|yeoga|그는 여가 시간을 낚시로 보내.|여가
+online store|온라인 쇼핑몰|onlain syopingmol|이 신발은 온라인 쇼핑몰에서 샀어.|온라인 쇼핑몰에서
+boarding area|탑승 대기실|tapseung daegisil|승객들은 탑승 대기실에서 기다렸어.|탑승 대기실에서
+proof|증빙 서류|jeungbing seoryu|계좌를 만들려면 주소 증빙 서류를 가져와.|증빙 서류를
+floor manager|매장 책임자|maejang chaegimja|매장 책임자에게 도움을 요청해.|매장 책임자에게
+incur|물게 되다|mulge doeda|늦게 취소하면 수수료를 물게 돼.|물게 돼
+dental|치과의|chigwaui|내일 치과 예약이 있어.|치과
+hotel staff|호텔 직원|hotel jigwon|호텔 직원이 가방을 옮겨 줬어.|호텔 직원이
+maintenance crew|보수 작업반|bosu jageopban|보수 작업반이 지붕을 고쳤어.|보수 작업반이
+suit jacket|양복 상의|yangbok sangui|그는 양복 상의를 의자에 걸었어.|양복 상의를
+answering machine|자동 응답기|jadong eungdapgi|그녀의 자동 응답기에 메시지를 남겼어.|자동 응답기에
+year-end party|송년회|songnyeonhoe|우리 송년회는 다음 주 금요일이야.|송년회는
+front entrance|정문|jeongmun|정문에서 만나자.|정문에서
+mandate|의무화하다|uimuhwahada|법은 모든 승객에게 안전벨트를 의무화하고 있어.|의무화하고
+caution|조심|josim|젖은 바닥에서는 조심해.|조심해
+product line|제품군|jepumgun|그 회사는 제품군에 신발을 추가했어.|제품군에
+printing press|인쇄기|inswaegi|오래된 인쇄기는 아직도 돌아가.|인쇄기는
+deadline extension|마감 연장|magam yeonjang|그는 마감 연장을 요청했어.|마감 연장을
+kitchen staff|주방 직원|jubang jigwon|주방 직원들이 200명분의 점심을 만들었어.|주방 직원들이
+ink|잉크|ingkeu|펜의 잉크가 다 떨어졌어.|잉크가
+debate|후보 토론|hubo toron|후보들이 TV에서 후보 토론을 했어.|후보 토론을
+dine|식사하다|siksahada|프랑스 식당에서 식사했어.|식사했어
+annual leave|연차 휴가|yeoncha hyuga|연차 휴가가 열흘 남았어.|연차 휴가가
+drawing board|제도판|jedopan|건축가는 제도판 앞에서 작업했어.|제도판
+supplement|보충제|bochungje|그녀는 매일 아침 비타민 보충제를 먹어.|보충제를
+health inspector|위생 검사관|wisaeng geomsagwan|위생 검사관이 주방을 점검했어.|위생 검사관이
+cost estimate|비용 견적|biyong gyeonjeok|시공업체가 비용 견적을 보내왔어.|비용 견적을
+baggage allowance|수하물 허용량|suhamul heoyongnyang|수하물 허용량은 23킬로그램이야.|수하물 허용량은
+internship|인턴십|inteonsip|그녀는 은행에서 인턴십을 했어.|인턴십을
+cater|출장 요리를 맡다|chuljang yorireul matda|동네 식당이 결혼식 출장 요리를 맡았어.|출장 요리를 맡았어
+design team|디자인 팀|dijain tim|디자인 팀이 새 로고를 그렸어.|디자인 팀이
+commodity|원자재 상품|wonjajae sangpum|커피는 브라질의 중요한 원자재 상품이야.|원자재 상품이야
+emission|배출|baechul|전기 버스는 탄소 배출을 줄여.|배출을
+cash payment|현금 결제|hyeongeum gyeolje|이 가게는 현금 결제만 받아.|현금 결제만
+liaison|연락 담당자|yeollak damdangja|그녀가 도쿄 사무소와의 연락 담당자야.|연락 담당자야
+contract worker|계약직|gyeyakjik|그는 공장에서 계약직으로 일해.|계약직으로
+payment method|결제 방법|gyeolje bangbeop|계산할 때 결제 방법을 골라.|결제 방법을
+senior|선임의|seonimui|그녀는 선임 기술자야.|선임
+online banking|인터넷 뱅킹|inteonet baengking|청구서는 인터넷 뱅킹으로 내.|인터넷 뱅킹으로
+photo ID|사진이 있는 신분증|sajini inneun sinbunjeung|비행기를 타려면 사진이 있는 신분증이 필요해.|사진이 있는 신분증이
+accommodate|수용하다|suyonghada|그 홀은 300명을 수용할 수 있어.|수용할
+cover charge|입장료 겸 자릿세|ipjangnyo gyeom jaritse|그 재즈 바에는 입장료 겸 자릿세가 있어.|입장료 겸 자릿세가
+control room|관제실|gwanjesil|기술자들이 관제실에서 화면을 보고 있어.|관제실에서
+reference|추천서|chucheonseo|전 상사가 추천서를 써 줬어.|추천서를
+tally|집계하다|jipgyehada|회의 후에 표를 집계했어.|집계했어
+tour group|단체 관광객|danche gwangwanggaek|단체 관광객이 가이드의 깃발을 따라갔어.|단체 관광객이
+redeem|교환하다|gyohwanhada|이 쿠폰은 어느 매장에서나 교환할 수 있어.|교환할
+grocery store|식료품점|singnyopumjeom|식료품점에서 우유를 샀어.|식료품점에서
+interview panel|면접관들|myeonjeopgwandeul|면접관들이 나에게 다섯 가지를 물었어.|면접관들이
+client list|고객 명단|gogaek myeongdan|우리 고객 명단에는 은행이 세 곳 있어.|고객 명단에는
+relevant|관련된|gwallyeondoen|관련된 서류를 모두 첨부해.|관련된
+garden center|원예용품점|wonyeyongpumjeom|원예용품점에서 씨앗을 샀어.|원예용품점에서
+technical support|기술 지원|gisul jiwon|프린터가 고장 나면 기술 지원에 전화해.|기술 지원에
+inventory list|재고 목록|jaego mongnok|주문하기 전에 재고 목록을 확인해.|재고 목록을
+hiring manager|채용 담당자|chaeyong damdangja|채용 담당자가 다시 전화를 줬어.|채용 담당자가
+claim form|청구서 양식|cheongguseo yangsik|잃어버린 가방에 대한 청구서 양식을 작성해.|청구서 양식을
+markup|이윤 폭|iyun pok|그 가게는 30퍼센트의 이윤 폭을 붙여.|이윤 폭을
+tutorial|사용법 안내|sayongbeop annae|앱을 익히려면 사용법 안내 영상을 봐.|사용법 안내
+account number|계좌 번호|gyejwa beonho|양식에 계좌 번호를 써.|계좌 번호를
+savings account|저축 예금 계좌|jeochuk yegeum gyejwa|아들을 위해 저축 예금 계좌를 만들었어.|저축 예금 계좌를
+human resources|인사과|insagwa|휴가 일수는 인사과에 물어봐.|인사과에
+monthly fee|월 이용료|wol iyongnyo|그 헬스장의 월 이용료는 50달러야.|월 이용료는
+retail store|소매점|somaejeom|그녀는 시내에서 소매점을 운영해.|소매점을
+part-time|시간제의|siganjeui|그는 카페에서 시간제로 일해.|시간제로
+invoice number|청구서 번호|cheongguseo beonho|지불할 때 청구서 번호를 적어 주세요.|청구서 번호를
+deteriorate|악화되다|akwadoeda|비가 온 뒤 도로 상태가 악화됐어.|악화됐어
+energy bill|에너지 요금 고지서|eneoji yogeum gojiseo|겨울에는 에너지 요금 고지서가 많이 나왔어.|에너지 요금 고지서가
+interest rate|금리|geumni|은행이 금리를 올렸어.|금리를
+rebate|환급금|hwangeupgeum|이 냉장고는 50달러 환급금을 받을 수 있어.|환급금을
+building permit|건축 허가|geonchuk heoga|방을 늘리려면 건축 허가가 필요해.|건축 허가가
+voice mail|음성 메시지|eumseong mesiji|음성 메시지를 남겼어.|음성 메시지를
+loan application|대출 신청서|daechul sincheongseo|은행이 그녀의 대출 신청서를 승인했어.|대출 신청서를
+research lab|연구실|yeongusil|그녀는 연구실에서 일해.|연구실에서
+premier|최고급의|choegogeubui|거기는 그 도시의 최고급 호텔이야.|최고급

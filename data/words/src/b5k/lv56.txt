@@ -1,0 +1,100 @@
+appraise|5|vb
+demolish|4|vb
+period|4|tm
+handout|3|hm
+dimension|4|ab
+empower|5|vb
+deposit slip|4|hm
+safety rules|3|ab
+flight number|3|tr
+waiting list|3|ab
+standardize|5|vb
+drawback|4|ab
+equipment rental|3|ab
+phone number|3|ab
+outreach|5|ab
+call center|3|pc
+auto shop|3|pc
+refund policy|3|ab
+dining area|3|pc
+proximity|5|ab
+slot|4|ab
+hourly|3|tm
+loan officer|4|pp
+consultation|4|ab
+appointment book|3|hm
+marketing plan|4|ab
+leisure|3|ab
+online store|3|pc
+boarding area|3|tr
+proof|4|ab
+floor manager|4|pp
+incur|5|vb
+dental|3|ad
+hotel staff|3|pp
+maintenance crew|4|pp
+suit jacket|3|cl
+answering machine|3|hm
+year-end party|3|ab
+front entrance|3|pc
+mandate|5|vb
+caution|4|ab
+product line|4|ab
+printing press|4|hm
+deadline extension|4|tm
+kitchen staff|3|pp
+ink|3|hm
+debate|4|ab
+dine|4|vb
+annual leave|3|tm
+drawing board|4|hm
+supplement|4|ab
+health inspector|4|pp
+cost estimate|4|ab
+baggage allowance|3|tr
+internship|3|ab
+cater|4|vb
+design team|4|pp
+commodity|5|ab
+emission|4|ab
+cash payment|3|ab
+liaison|5|pp
+contract worker|4|pp
+payment method|3|ab
+senior|3|ad
+online banking|3|ab
+photo ID|3|hm
+accommodate|4|vb
+cover charge|4|ab
+control room|4|pc
+reference|4|ab
+tally|5|vb
+tour group|3|tr
+redeem|4|vb
+grocery store|3|pc
+interview panel|4|pp
+client list|4|hm
+relevant|4|ad
+garden center|3|pc
+technical support|4|ab
+inventory list|4|hm
+hiring manager|4|pp
+claim form|4|hm
+markup|5|ab
+tutorial|4|ab
+account number|3|ab
+savings account|3|ab
+human resources|4|ab
+monthly fee|3|ab
+retail store|3|pc
+part-time|3|ad
+invoice number|4|ab
+deteriorate|5|vb
+energy bill|3|hm
+interest rate|4|ab
+rebate|4|ab
+building permit|4|hm
+voice mail|3|hm
+loan application|4|hm
+research lab|3|pc
+premier|4|ad

@@ -5498,3 +5498,103 @@ spreadsheet|die Tabellenkalkulation|/taˈbɛlənkalkuˌlaːt͡si̯oːn/|Er gab d
 consultant|der Unternehmensberater|/ʊntɐˈneːmənsbəˌʁaːtɐ/|Die Firma stellte einen Unternehmensberater ein.|Unternehmensberater
 retirement|der Ruhestand|/ˈʁuːəˌʃtant/|Wir feierten seinen Eintritt in den Ruhestand.|Ruhestand
 annual report|der Jahresbericht|/ˈjaːʁəsbəˌʁɪçt/|Der Jahresbericht zeigt hohe Gewinne.|Jahresbericht
+appraise|schätzen lassen|/ˈʃɛt͡sn̩ ˈlasn̩/|Ein Experte schätzte den alten Ring.|schätzte
+demolish|abreißen|/ˈapˌʁaɪ̯sn̩/|Die alte Fabrik wird nächsten Monat abgerissen.|abgerissen
+period|der Zeitraum|/ˈt͡saɪ̯tˌʁaʊ̯m/|Der Ausverkauf läuft nur einen kurzen Zeitraum.|Zeitraum
+handout|das Handout|/ˈhɛntʔaʊ̯t/|Bitte lesen Sie das Handout vor dem Treffen.|Handout
+dimension|die Abmessungen|/ˈapˌmɛsʊŋən/|Prüf die Abmessungen des Sofas vor dem Kauf.|Abmessungen
+empower|befähigen|/bəˈfɛːɪɡn̩/|Die Chefin befähigte ihr Team, Entscheidungen zu treffen.|befähigte
+deposit slip|der Einzahlungsbeleg|/ˈaɪ̯nt͡saːlʊŋsbəˌleːk/|Füll bei der Bank einen Einzahlungsbeleg aus.|Einzahlungsbeleg
+safety rules|die Sicherheitsvorschriften|/ˈzɪçɐhaɪ̯t͡sˌfoːɐ̯ʃʁɪftn̩/|Halte in der Fabrik die Sicherheitsvorschriften ein.|Sicherheitsvorschriften
+flight number|die Flugnummer|/ˈfluːkˌnʊmɐ/|Prüf deine Flugnummer auf dem Bildschirm.|Flugnummer
+waiting list|die Warteliste|/ˈvaʁtəˌlɪstə/|Wir stehen auf der Warteliste für einen Tisch.|Warteliste
+standardize|vereinheitlichen|/fɛɐ̯ˈʔaɪ̯nhaɪ̯tlɪçn̩/|Die Firma vereinheitlichte ihre Bürocomputer.|vereinheitlichte
+drawback|der Nachteil|/ˈnaːxˌtaɪ̯l/|Der einzige Nachteil des Hotels ist der Lärm.|Nachteil
+equipment rental|der Geräteverleih|/ɡəˈʁɛːtəfɛɐ̯ˌlaɪ̯/|Der Skiladen bietet einen Geräteverleih an.|Geräteverleih
+phone number|die Telefonnummer|/teleˈfoːnˌnʊmɐ/|Schreib hier deine Telefonnummer auf.|Telefonnummer
+outreach|die Gemeindearbeit|/ɡəˈmaɪ̯ndəˌʔaʁbaɪ̯t/|Die Bibliothek macht Gemeindearbeit für Senioren.|Gemeindearbeit
+call center|das Callcenter|/ˈkɔːlˌsɛntɐ/|Sie nimmt in einem Callcenter Anrufe entgegen.|Callcenter
+auto shop|die Autowerkstatt|/ˈaʊ̯toˌvɛʁkʃtat/|Ich brachte mein Auto in die Autowerkstatt.|Autowerkstatt
+refund policy|die Erstattungsrichtlinie|/ɛɐ̯ˈʃtatʊŋsˌʁɪçtliːni̯ə/|Die Erstattungsrichtlinie des Ladens steht auf dem Kassenbon.|Erstattungsrichtlinie
+dining area|der Essbereich|/ˈɛsbəˌʁaɪ̯ç/|Der Essbereich des Hotels ist im ersten Stock.|Essbereich
+proximity|die Nähe|/ˈnɛːə/|Die Nähe des Hotels zum Bahnhof ist praktisch.|Nähe
+slot|der freie Termin|/ˈfʁaɪ̯ə tɛʁˈmiːn/|Um drei Uhr gibt es einen freien Termin.|freien Termin
+hourly|stündlich|/ˈʃtʏntlɪç/|Die Busse fahren stündlich ab.|stündlich
+loan officer|der Kreditberater|/kʁeˈdiːtbəˌʁaːtɐ/|Der Kreditberater erklärte die Zinsen.|Kreditberater
+consultation|die Beratung|/bəˈʁaːtʊŋ/|Die erste Beratung beim Anwalt ist kostenlos.|Beratung
+appointment book|der Terminkalender|/tɛʁˈmiːnkaˌlɛndɐ/|Die Empfangsdame sah im Terminkalender nach.|Terminkalender
+marketing plan|der Marketingplan|/ˈmaʁkətɪŋˌplaːn/|Das Team stellte einen neuen Marketingplan vor.|Marketingplan
+leisure|die Freizeit|/ˈfʁaɪ̯ˌt͡saɪ̯t/|Er verbringt seine Freizeit mit Angeln.|Freizeit
+online store|der Onlineshop|/ˈɔnlaɪ̯nˌʃɔp/|Ich kaufte diese Schuhe in einem Onlineshop.|Onlineshop
+boarding area|der Wartebereich am Gate|/ˈvaʁtəbəˌʁaɪ̯ç am ɡeːt/|Die Fluggäste warteten im Wartebereich am Gate.|Wartebereich am Gate
+proof|der Beleg|/bəˈleːk/|Bring einen Beleg für deine Adresse, um ein Konto zu eröffnen.|Beleg
+floor manager|der Abteilungsleiter|/apˈtaɪ̯lʊŋsˌlaɪ̯tɐ/|Bitte den Abteilungsleiter um Hilfe.|Abteilungsleiter
+incur|anfallen|/ˈanˌfalən/|Bei später Stornierung fällt eine Gebühr an.|fällt
+dental|zahnärztlich|/ˈt͡saːnʔɛːɐ̯t͡stlɪç/|Ich habe morgen einen zahnärztlichen Termin.|zahnärztlichen
+hotel staff|das Hotelpersonal|/hoˈtɛlpɛʁzoˌnaːl/|Das Hotelpersonal trug unser Gepäck.|Hotelpersonal
+maintenance crew|der Wartungstrupp|/ˈvaʁtʊŋsˌtʁʊp/|Der Wartungstrupp reparierte das Dach.|Wartungstrupp
+suit jacket|das Sakko|/ˈzako/|Er hängte sein Sakko über den Stuhl.|Sakko
+answering machine|der Anrufbeantworter|/ˈanʁuːfbəˌʔantvɔʁtɐ/|Ich sprach ihr auf den Anrufbeantworter.|Anrufbeantworter
+year-end party|die Jahresabschlussfeier|/ˈjaːʁəsʔapʃlʊsˌfaɪ̯ɐ/|Unsere Jahresabschlussfeier ist nächsten Freitag.|Jahresabschlussfeier
+front entrance|der Haupteingang|/ˈhaʊ̯ptˌʔaɪ̯nɡaŋ/|Treffen wir uns am Haupteingang.|Haupteingang
+mandate|gesetzlich vorschreiben|/ɡəˈzɛt͡slɪç ˈfoːɐ̯ˌʃʁaɪ̯bn̩/|Das Gesetz schreibt allen Fahrgästen den Gurt vor; er ist gesetzlich vorgeschrieben.|gesetzlich vorgeschrieben
+caution|die Vorsicht|/ˈfoːɐ̯ˌzɪçt/|Vorsicht auf dem nassen Boden.|Vorsicht
+product line|die Produktpalette|/pʁoˈdʊktpaˌlɛtə/|Die Firma nahm Schuhe in ihre Produktpalette auf.|Produktpalette
+printing press|die Druckerpresse|/ˈdʁʊkɐˌpʁɛsə/|Die alte Druckerpresse funktioniert noch.|Druckerpresse
+deadline extension|die Fristverlängerung|/ˈfʁɪstfɛɐ̯ˌlɛŋəʁʊŋ/|Er bat um eine Fristverlängerung.|Fristverlängerung
+kitchen staff|das Küchenpersonal|/ˈkʏçn̩pɛʁzoˌnaːl/|Das Küchenpersonal kochte Mittagessen für 200 Leute.|Küchenpersonal
+ink|die Tinte|/ˈtɪntə/|Der Stift hat keine Tinte mehr.|Tinte
+debate|die Debatte|/deˈbatə/|Die Kandidaten führten eine Debatte im Fernsehen.|Debatte
+dine|speisen|/ˈʃpaɪ̯zn̩/|Wir speisten in einem französischen Restaurant.|speisten
+annual leave|der Jahresurlaub|/ˈjaːʁəsˌʔuːɐ̯laʊ̯p/|Ich habe noch zehn Tage Jahresurlaub.|Jahresurlaub
+drawing board|das Zeichenbrett|/ˈt͡saɪ̯çn̩ˌbʁɛt/|Der Architekt arbeitete am Zeichenbrett.|Zeichenbrett
+supplement|das Nahrungsergänzungsmittel|/ˈnaːʁʊŋsʔɛɐ̯ˌɡɛnt͡sʊŋsmɪtl̩/|Sie nimmt jeden Morgen ein Nahrungsergänzungsmittel.|Nahrungsergänzungsmittel
+health inspector|der Lebensmittelkontrolleur|/ˈleːbn̩smɪtl̩kɔntʁɔˌløːɐ̯/|Ein Lebensmittelkontrolleur prüfte die Küche.|Lebensmittelkontrolleur
+cost estimate|die Kostenschätzung|/ˈkɔstn̩ˌʃɛt͡sʊŋ/|Der Bauunternehmer schickte uns eine Kostenschätzung.|Kostenschätzung
+baggage allowance|das Freigepäck|/ˈfʁaɪ̯ɡəˌpɛk/|Das Freigepäck beträgt 23 Kilo.|Freigepäck
+internship|das Praktikum|/ˈpʁaktikʊm/|Sie machte ein Praktikum bei einer Bank.|Praktikum
+cater|bewirten|/bəˈvɪʁtn̩/|Ein Restaurant aus der Gegend bewirtete die Hochzeit.|bewirtete
+design team|das Designteam|/diˈzaɪ̯nˌtiːm/|Das Designteam zeichnete ein neues Logo.|Designteam
+commodity|der Rohstoff|/ˈʁoːˌʃtɔf/|Kaffee ist in Brasilien ein wichtiger Rohstoff.|Rohstoff
+emission|der Ausstoß|/ˈaʊ̯sˌʃtoːs/|Elektrobusse senken den CO2-Ausstoß.|CO2-Ausstoß
+cash payment|die Barzahlung|/ˈbaːɐ̯ˌt͡saːlʊŋ/|Dieser Laden nimmt nur Barzahlung.|Barzahlung
+liaison|die Ansprechpartnerin|/ˈanʃpʁɛçˌpaʁtnəʁɪn/|Sie ist unsere Ansprechpartnerin für das Büro in Tokio.|Ansprechpartnerin
+contract worker|der Zeitarbeiter|/ˈt͡saɪ̯tˌʔaʁbaɪ̯tɐ/|Er arbeitet als Zeitarbeiter in der Fabrik.|Zeitarbeiter
+payment method|die Zahlungsart|/ˈt͡saːlʊŋsˌʔaːɐ̯t/|Wähle an der Kasse eine Zahlungsart.|Zahlungsart
+senior|leitend|/ˈlaɪ̯tn̩t/|Sie ist leitende Ingenieurin.|leitende
+online banking|das Onlinebanking|/ˈɔnlaɪ̯nˌbɛŋkɪŋ/|Ich bezahle Rechnungen per Onlinebanking.|Onlinebanking
+photo ID|der Lichtbildausweis|/ˈlɪçtbɪltʔaʊ̯sˌvaɪ̯s/|Zum Einsteigen brauchst du einen Lichtbildausweis.|Lichtbildausweis
+accommodate|fassen|/ˈfasn̩/|Der Saal kann 300 Gäste fassen.|fassen
+cover charge|das Gedeck|/ɡəˈdɛk/|Die Jazzbar verlangt ein Gedeck.|Gedeck
+control room|der Kontrollraum|/kɔnˈtʁɔlˌʁaʊ̯m/|Ingenieure beobachten die Bildschirme im Kontrollraum.|Kontrollraum
+reference|das Empfehlungsschreiben|/ɛmˈpfeːlʊŋsˌʃʁaɪ̯bn̩/|Mein alter Chef schrieb mir ein Empfehlungsschreiben.|Empfehlungsschreiben
+tally|auszählen|/ˈaʊ̯sˌt͡sɛːlən/|Wir zählten nach dem Treffen die Stimmen aus.|zählten
+tour group|die Reisegruppe|/ˈʁaɪ̯zəˌɡʁʊpə/|Eine Reisegruppe folgte der Fahne des Reiseleiters.|Reisegruppe
+redeem|einlösen|/ˈaɪ̯nˌløːzn̩/|Du kannst diesen Gutschein in jedem Laden einlösen.|einlösen
+grocery store|das Lebensmittelgeschäft|/ˈleːbn̩smɪtl̩ɡəˌʃɛft/|Ich kaufte Milch im Lebensmittelgeschäft.|Lebensmittelgeschäft
+interview panel|die Auswahlkommission|/ˈaʊ̯sfaːlkɔmɪˌsi̯oːn/|Die Auswahlkommission stellte mir fünf Fragen.|Auswahlkommission
+client list|die Kundenliste|/ˈkʊndn̩ˌlɪstə/|Unsere Kundenliste umfasst drei Banken.|Kundenliste
+relevant|relevant|/ʁeleˈvant/|Fügen Sie alle relevanten Dokumente bei.|relevanten
+garden center|das Gartencenter|/ˈɡaʁtn̩ˌsɛntɐ/|Wir kauften Samen im Gartencenter.|Gartencenter
+technical support|der technische Support|/ˈtɛçnɪʃə zʊˈpɔʁt/|Ruf den technischen Support an, wenn der Drucker kaputtgeht.|technischen Support
+inventory list|die Bestandsliste|/bəˈʃtant͡sˌlɪstə/|Prüf die Bestandsliste, bevor du bestellst.|Bestandsliste
+hiring manager|der Personalverantwortliche|/pɛʁzoˈnaːlfɛɐ̯ˌʔantvɔʁtlɪçə/|Der Personalverantwortliche rief mich zurück.|Personalverantwortliche
+claim form|das Schadensformular|/ˈʃaːdn̩sfɔʁmuˌlaːɐ̯/|Füll für die verlorene Tasche ein Schadensformular aus.|Schadensformular
+markup|der Preisaufschlag|/ˈpʁaɪ̯sʔaʊ̯fˌʃlaːk/|Der Laden rechnet einen Preisaufschlag von 30 Prozent.|Preisaufschlag
+tutorial|das Tutorial|/tjuˈtɔːʁi̯əl/|Sieh dir das Videotutorial an, um die App zu lernen.|Videotutorial
+account number|die Kontonummer|/ˈkɔntoˌnʊmɐ/|Schreib deine Kontonummer auf das Formular.|Kontonummer
+savings account|das Sparkonto|/ˈʃpaːɐ̯ˌkɔnto/|Ich eröffnete ein Sparkonto für meinen Sohn.|Sparkonto
+human resources|die Personalabteilung|/pɛʁzoˈnaːlʔapˌtaɪ̯lʊŋ/|Frag die Personalabteilung nach deinen Urlaubstagen.|Personalabteilung
+monthly fee|die Monatsgebühr|/ˈmoːnat͡sɡəˌbyːɐ̯/|Das Fitnessstudio kostet 50 Dollar Monatsgebühr.|Monatsgebühr
+retail store|das Einzelhandelsgeschäft|/ˈaɪ̯nt͡sl̩handl̩sɡəˌʃɛft/|Sie leitet ein Einzelhandelsgeschäft in der Innenstadt.|Einzelhandelsgeschäft
+part-time|Teilzeit-|/ˈtaɪ̯lˌt͡saɪ̯t/|Er hat einen Teilzeitjob in einem Café.|Teilzeitjob
+invoice number|die Rechnungsnummer|/ˈʁɛçnʊŋsˌnʊmɐ/|Geben Sie bei der Zahlung die Rechnungsnummer an.|Rechnungsnummer
+deteriorate|sich verschlechtern|/zɪç fɛɐ̯ˈʃlɛçtɐn/|Die Straße verschlechterte sich nach dem Regen.|verschlechterte
+energy bill|die Energierechnung|/enɛʁˈɡiːˌʁɛçnʊŋ/|Unsere Energierechnung war im Winter hoch.|Energierechnung
+interest rate|der Zinssatz|/ˈt͡sɪnsˌzat͡s/|Die Bank erhöhte den Zinssatz.|Zinssatz
+rebate|die Rückvergütung|/ˈʁʏkfɛɐ̯ˌɡyːtʊŋ/|Auf diesen Kühlschrank gibt es 50 Dollar Rückvergütung.|Rückvergütung
+building permit|die Baugenehmigung|/ˈbaʊ̯ɡəˌneːmɪɡʊŋ/|Für ein Zimmer mehr brauchen wir eine Baugenehmigung.|Baugenehmigung
+voice mail|die Sprachnachricht|/ˈʃpʁaːxˌnaːxʁɪçt/|Ich habe dir eine Sprachnachricht hinterlassen.|Sprachnachricht
+loan application|der Kreditantrag|/kʁeˈdiːtʔanˌtʁaːk/|Die Bank genehmigte ihren Kreditantrag.|Kreditantrag
+research lab|das Forschungslabor|/ˈfɔʁʃʊŋslaˌboːɐ̯/|Sie arbeitet in einem Forschungslabor.|Forschungslabor
+premier|erstklassig|/ˈeːɐ̯stˌklasɪç/|Es ist das erstklassige Hotel der Stadt.|erstklassige

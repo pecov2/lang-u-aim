@@ -5498,3 +5498,103 @@ spreadsheet|le tableur|/ta.blœʁ/|Il a saisi les chiffres dans un tableur.|tabl
 consultant|le consultant|/kɔ̃.syl.tɑ̃/|L'entreprise a engagé un consultant.|consultant
 retirement|le départ à la retraite|/de.paʁ a la ʁə.tʁɛt/|Nous avons fêté son départ à la retraite.|départ à la retraite
 annual report|le rapport annuel|/ʁa.pɔʁ a.nɥɛl/|Le rapport annuel montre de gros bénéfices.|rapport annuel
+appraise|estimer la valeur|/ɛs.ti.me la va.lœʁ/|Un expert a estimé la valeur de la vieille bague.|estimé la valeur
+demolish|démolir|/de.mɔ.liʁ/|Ils vont démolir la vieille usine le mois prochain.|démolir
+period|la période|/pe.ʁjɔd/|Les soldes durent une courte période.|période
+handout|le document distribué|/dɔ.ky.mɑ̃ dis.tʁi.by.e/|Lisez le document distribué avant la réunion.|document distribué
+dimension|les dimensions|/di.mɑ̃.sjɔ̃/|Vérifie les dimensions du canapé avant de l'acheter.|dimensions
+empower|responsabiliser|/ʁɛs.pɔ̃.sa.bi.li.ze/|La directrice a responsabilisé son équipe.|responsabilisé
+deposit slip|le bordereau de dépôt|/bɔʁ.də.ʁo də de.po/|Remplis un bordereau de dépôt à la banque.|bordereau de dépôt
+safety rules|les consignes de sécurité|/kɔ̃.siɲ də se.ky.ʁi.te/|Respecte les consignes de sécurité à l'usine.|consignes de sécurité
+flight number|le numéro de vol|/ny.me.ʁo də vɔl/|Vérifie ton numéro de vol sur l'écran.|numéro de vol
+waiting list|la liste d'attente|/list da.tɑ̃t/|Nous sommes sur la liste d'attente pour une table.|liste d'attente
+standardize|standardiser|/stɑ̃.daʁ.di.ze/|L'entreprise a standardisé ses ordinateurs.|standardisé
+drawback|l'inconvénient|/ɛ̃.kɔ̃.ve.njɑ̃/|Le seul inconvénient de l'hôtel, c'est le bruit.|inconvénient
+equipment rental|la location de matériel|/lɔ.ka.sjɔ̃ də ma.te.ʁjɛl/|Le magasin de ski propose la location de matériel.|location de matériel
+phone number|le numéro de téléphone|/ny.me.ʁo də te.le.fɔn/|Écris ton numéro de téléphone ici.|numéro de téléphone
+outreach|l'action de proximité|/ak.sjɔ̃ də pʁɔk.si.mi.te/|La bibliothèque mène une action de proximité pour les seniors.|action de proximité
+call center|le centre d'appels|/sɑ̃tʁ da.pɛl/|Elle répond au téléphone dans un centre d'appels.|centre d'appels
+auto shop|le garage automobile|/ɡa.ʁaʒ o.tɔ.mɔ.bil/|J'ai emmené ma voiture au garage automobile.|garage automobile
+refund policy|la politique de remboursement|/pɔ.li.tik də ʁɑ̃.buʁs.mɑ̃/|La politique de remboursement du magasin est sur le ticket.|politique de remboursement
+dining area|l'espace repas|/ɛs.pas ʁə.pa/|L'espace repas de l'hôtel est au premier étage.|espace repas
+proximity|la proximité|/pʁɔk.si.mi.te/|La proximité de l'hôtel avec la gare est pratique.|proximité
+slot|le créneau|/kʁe.no/|Il y a un créneau libre à trois heures.|créneau
+hourly|toutes les heures|/tut le.z‿œʁ/|Les bus partent toutes les heures.|toutes les heures
+loan officer|le chargé de prêts|/ʃaʁ.ʒe də pʁɛ/|Le chargé de prêts a expliqué les taux.|chargé de prêts
+consultation|la consultation|/kɔ̃.syl.ta.sjɔ̃/|La première consultation avec l'avocat est gratuite.|consultation
+appointment book|le carnet de rendez-vous|/kaʁ.nɛ də ʁɑ̃.de.vu/|La réceptionniste a consulté le carnet de rendez-vous.|carnet de rendez-vous
+marketing plan|le plan marketing|/plɑ̃ maʁ.ke.tiŋ/|L'équipe a présenté un nouveau plan marketing.|plan marketing
+leisure|les loisirs|/lwa.ziʁ/|Il consacre ses loisirs à la pêche.|loisirs
+online store|la boutique en ligne|/bu.tik ɑ̃ liɲ/|J'ai acheté ces chaussures dans une boutique en ligne.|boutique en ligne
+boarding area|la salle d'embarquement|/sal dɑ̃.baʁ.kə.mɑ̃/|Les passagers ont attendu dans la salle d'embarquement.|salle d'embarquement
+proof|le justificatif|/ʒys.ti.fi.ka.tif/|Apportez un justificatif de domicile pour ouvrir un compte.|justificatif
+floor manager|le chef de rayon|/ʃɛf də ʁɛ.jɔ̃/|Demande de l'aide au chef de rayon.|chef de rayon
+incur|encourir|/ɑ̃.ku.ʁiʁ/|Vous encourrez des frais si vous annulez tard.|encourrez
+dental|dentaire|/dɑ̃.tɛʁ/|J'ai un rendez-vous dentaire demain.|dentaire
+hotel staff|le personnel de l'hôtel|/pɛʁ.sɔ.nɛl də lo.tɛl/|Le personnel de l'hôtel a porté nos bagages.|personnel de l'hôtel
+maintenance crew|l'équipe d'entretien|/e.kip dɑ̃.tʁə.tjɛ̃/|L'équipe d'entretien a réparé le toit.|équipe d'entretien
+suit jacket|la veste de costume|/vɛst də kɔs.tym/|Il a accroché sa veste de costume à la chaise.|veste de costume
+answering machine|le répondeur|/ʁe.pɔ̃.dœʁ/|J'ai laissé un message sur son répondeur.|répondeur
+year-end party|la fête de fin d'année|/fɛt də fɛ̃ da.ne/|Notre fête de fin d'année est vendredi prochain.|fête de fin d'année
+front entrance|l'entrée principale|/ɑ̃.tʁe pʁɛ̃.si.pal/|Retrouvons-nous à l'entrée principale.|entrée principale
+mandate|imposer par la loi|/ɛ̃.po.ze paʁ la lwa/|Le port de la ceinture est imposé par la loi à tous les passagers.|imposé par la loi
+caution|la prudence|/pʁy.dɑ̃s/|Faites preuve de prudence sur le sol mouillé.|prudence
+product line|la gamme de produits|/ɡam də pʁɔ.dɥi/|L'entreprise a ajouté des chaussures à sa gamme de produits.|gamme de produits
+printing press|la presse d'imprimerie|/pʁɛs dɛ̃.pʁim.ʁi/|La vieille presse d'imprimerie fonctionne encore.|presse d'imprimerie
+deadline extension|le report d'échéance|/ʁə.pɔʁ de.ʃe.ɑ̃s/|Il a demandé un report d'échéance.|report d'échéance
+kitchen staff|le personnel de cuisine|/pɛʁ.sɔ.nɛl də kɥi.zin/|Le personnel de cuisine a préparé le déjeuner de 200 personnes.|personnel de cuisine
+ink|l'encre|/ɑ̃kʁ/|Le stylo n'a plus d'encre.|encre
+debate|le débat|/de.ba/|Les candidats ont tenu un débat à la télé.|débat
+dine|prendre un repas|/pʁɑ̃dʁ œ̃ ʁə.pa/|Nous avons pris un repas dans un restaurant français.|pris un repas
+annual leave|les congés annuels|/kɔ̃.ʒe a.nɥɛl/|Il me reste dix jours de congés annuels.|congés annuels
+drawing board|la planche à dessin|/plɑ̃ʃ a de.sɛ̃/|L'architecte travaillait à sa planche à dessin.|planche à dessin
+supplement|le complément alimentaire|/kɔ̃.ple.mɑ̃ a.li.mɑ̃.tɛʁ/|Elle prend un complément alimentaire chaque matin.|complément alimentaire
+health inspector|l'inspecteur sanitaire|/ɛ̃s.pɛk.tœʁ sa.ni.tɛʁ/|Un inspecteur sanitaire a contrôlé la cuisine.|inspecteur sanitaire
+cost estimate|l'estimation des coûts|/ɛs.ti.ma.sjɔ̃ de ku/|L'entrepreneur nous a envoyé une estimation des coûts.|estimation des coûts
+baggage allowance|la franchise bagages|/fʁɑ̃.ʃiz ba.ɡaʒ/|La franchise bagages est de 23 kilos.|franchise bagages
+internship|le stage en entreprise|/staʒ ɑ̃ nɑ̃.tʁə.pʁiz/|Elle a fait un stage en entreprise dans une banque.|stage en entreprise
+cater|assurer le traiteur|/a.sy.ʁe lə tʁɛ.tœʁ/|Un restaurant du coin a assuré le traiteur du mariage.|assuré le traiteur
+design team|l'équipe de conception|/e.kip də kɔ̃.sɛp.sjɔ̃/|L'équipe de conception a dessiné un nouveau logo.|équipe de conception
+commodity|la matière première|/ma.tjɛʁ pʁə.mjɛʁ/|Le café est une matière première importante au Brésil.|matière première
+emission|l'émission|/e.mi.sjɔ̃/|Les bus électriques réduisent les émissions de carbone.|émissions
+cash payment|le paiement en espèces|/pɛ.mɑ̃ ɑ̃ nɛs.pɛs/|Ce magasin n'accepte que le paiement en espèces.|paiement en espèces
+liaison|l'agent de liaison|/a.ʒɑ̃ də ljɛ.zɔ̃/|Elle est notre agent de liaison avec le bureau de Tokyo.|agent de liaison
+contract worker|le contractuel|/kɔ̃.tʁak.tɥɛl/|Il travaille comme contractuel à l'usine.|contractuel
+payment method|le mode de paiement|/mɔd də pɛ.mɑ̃/|Choisis un mode de paiement à la caisse.|mode de paiement
+senior|confirmé|/kɔ̃.fiʁ.me/|Elle est ingénieure confirmée.|confirmée
+online banking|la banque en ligne|/bɑ̃k ɑ̃ liɲ/|Je paie mes factures par la banque en ligne.|banque en ligne
+photo ID|la pièce d'identité avec photo|/pjɛs di.dɑ̃.ti.te a.vɛk fo.to/|Il faut une pièce d'identité avec photo pour embarquer.|pièce d'identité avec photo
+accommodate|avoir une capacité de|/a.vwaʁ yn ka.pa.si.te də/|La salle a une capacité de 300 invités.|a une capacité de
+cover charge|le droit d'entrée|/dʁwa dɑ̃.tʁe/|Le bar de jazz demande un droit d'entrée.|droit d'entrée
+control room|la salle de contrôle|/sal də kɔ̃.tʁol/|Les ingénieurs surveillent les écrans dans la salle de contrôle.|salle de contrôle
+reference|la lettre de recommandation|/lɛtʁ də ʁə.kɔ.mɑ̃.da.sjɔ̃/|Mon ancien chef m'a écrit une lettre de recommandation.|lettre de recommandation
+tally|dépouiller|/de.pu.je/|Nous avons dépouillé les votes après la réunion.|dépouillé
+tour group|le groupe de touristes|/ɡʁup də tu.ʁist/|Un groupe de touristes a suivi le drapeau du guide.|groupe de touristes
+redeem|utiliser un bon|/y.ti.li.ze œ̃ bɔ̃/|Tu peux utiliser ce bon dans n'importe quel magasin.|utiliser ce bon
+grocery store|l'épicerie|/e.pis.ʁi/|J'ai acheté du lait à l'épicerie.|épicerie
+interview panel|le jury d'entretien|/ʒy.ʁi dɑ̃.tʁə.tjɛ̃/|Le jury d'entretien m'a posé cinq questions.|jury d'entretien
+client list|le fichier clients|/fi.ʃje kli.jɑ̃/|Notre fichier clients compte trois banques.|fichier clients
+relevant|pertinent|/pɛʁ.ti.nɑ̃/|Joignez tous les documents pertinents.|pertinents
+garden center|la jardinerie|/ʒaʁ.di.nʁi/|Nous avons acheté des graines à la jardinerie.|jardinerie
+technical support|l'assistance technique|/a.sis.tɑ̃s tɛk.nik/|Appelle l'assistance technique si l'imprimante tombe en panne.|assistance technique
+inventory list|la liste des stocks|/list de stɔk/|Vérifie la liste des stocks avant de commander.|liste des stocks
+hiring manager|le responsable du recrutement|/ʁɛs.pɔ̃.sabl dy ʁə.kʁyt.mɑ̃/|Le responsable du recrutement m'a rappelé.|responsable du recrutement
+claim form|le formulaire de réclamation|/fɔʁ.my.lɛʁ də ʁe.kla.ma.sjɔ̃/|Remplis un formulaire de réclamation pour le sac perdu.|formulaire de réclamation
+markup|la marge bénéficiaire|/maʁʒ be.ne.fi.sjɛʁ/|Le magasin applique une marge bénéficiaire de 30 pour cent.|marge bénéficiaire
+tutorial|le tutoriel|/ty.tɔ.ʁjɛl/|Regarde le tutoriel vidéo pour apprendre l'appli.|tutoriel
+account number|le numéro de compte|/ny.me.ʁo də kɔ̃t/|Écris ton numéro de compte sur le formulaire.|numéro de compte
+savings account|le compte épargne|/kɔ̃t e.paʁɲ/|J'ai ouvert un compte épargne pour mon fils.|compte épargne
+human resources|les ressources humaines|/ʁə.suʁs y.mɛn/|Demande aux ressources humaines pour tes congés.|ressources humaines
+monthly fee|l'abonnement mensuel|/a.bɔn.mɑ̃ mɑ̃.sɥɛl/|La salle de sport a un abonnement mensuel de 50 dollars.|abonnement mensuel
+retail store|le magasin de détail|/ma.ɡa.zɛ̃ də de.taj/|Elle gère un magasin de détail en ville.|magasin de détail
+part-time|à temps partiel|/a tɑ̃ paʁ.sjɛl/|Il a un emploi à temps partiel dans un café.|à temps partiel
+invoice number|le numéro de facture|/ny.me.ʁo də fak.tyʁ/|Indiquez le numéro de facture avec votre paiement.|numéro de facture
+deteriorate|se dégrader|/sə de.ɡʁa.de/|La route s'est dégradée après la pluie.|dégradée
+energy bill|la facture d'énergie|/fak.tyʁ de.nɛʁ.ʒi/|Notre facture d'énergie était élevée en hiver.|facture d'énergie
+interest rate|le taux d'intérêt|/to dɛ̃.te.ʁɛ/|La banque a relevé son taux d'intérêt.|taux d'intérêt
+rebate|la remise différée|/ʁə.miz di.fe.ʁe/|Ce frigo donne droit à une remise différée de 50 dollars.|remise différée
+building permit|le permis de construire|/pɛʁ.mi də kɔ̃s.tʁɥiʁ/|Il faut un permis de construire pour ajouter une pièce.|permis de construire
+voice mail|la messagerie vocale|/me.saʒ.ʁi vɔ.kal/|Je t'ai laissé un message sur ta messagerie vocale.|messagerie vocale
+loan application|la demande de prêt|/də.mɑ̃d də pʁɛ/|La banque a approuvé sa demande de prêt.|demande de prêt
+research lab|le laboratoire de recherche|/la.bɔ.ʁa.twaʁ də ʁə.ʃɛʁʃ/|Elle travaille dans un laboratoire de recherche.|laboratoire de recherche
+premier|de premier ordre|/də pʁə.mje ʁ‿ɔʁdʁ/|C'est l'hôtel de premier ordre de la ville.|de premier ordre

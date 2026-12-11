@@ -5498,3 +5498,103 @@ spreadsheet|la hoja de cálculo|/ˈo.xa ðe ˈkal.ku.lo/|Introdujo los números 
 consultant|el consultor|/kon.sulˈtoɾ/|La empresa contrató a un consultor.|consultor
 retirement|la jubilación|/xu.βi.laˈθjon/|Hicimos una fiesta por su jubilación.|jubilación
 annual report|el informe anual|/inˈfoɾ.me aˈnwal/|El informe anual muestra grandes beneficios.|informe anual
+appraise|tasar|/taˈsaɾ/|Un experto tasó el anillo antiguo.|tasó
+demolish|derribar|/de.riˈβaɾ/|Derribarán la vieja fábrica el mes que viene.|Derribarán
+period|el periodo|/peˈɾi.o.ðo/|La oferta dura un periodo corto.|periodo
+handout|el folleto informativo|/foˈʎe.to in.foɾ.maˈti.βo/|Lea el folleto informativo antes de la reunión.|folleto informativo
+dimension|las medidas|/meˈði.ðas/|Comprueba las medidas del sofá antes de comprarlo.|medidas
+empower|empoderar|/em.po.ðeˈɾaɾ/|La gerente empoderó a su equipo para decidir.|empoderó
+deposit slip|la ficha de depósito|/ˈfi.tʃa ðe deˈpo.si.to/|Rellena una ficha de depósito en el banco.|ficha de depósito
+safety rules|las normas de seguridad|/ˈnoɾ.mas ðe se.ɣu.ɾiˈðað/|Cumple las normas de seguridad en la fábrica.|normas de seguridad
+flight number|el número de vuelo|/ˈnu.me.ɾo ðe ˈβwe.lo/|Comprueba tu número de vuelo en la pantalla.|número de vuelo
+waiting list|la lista de espera|/ˈlis.ta ðe esˈpe.ɾa/|Estamos en la lista de espera para una mesa.|lista de espera
+standardize|estandarizar|/es.tan.da.ɾiˈθaɾ/|La empresa estandarizó sus ordenadores.|estandarizó
+drawback|la desventaja|/des.βenˈta.xa/|La única desventaja del hotel es el ruido.|desventaja
+equipment rental|el alquiler de equipos|/alˈki.leɾ ðe eˈki.pos/|La tienda de esquí ofrece alquiler de equipos.|alquiler de equipos
+phone number|el número de teléfono|/ˈnu.me.ɾo ðe teˈle.fo.no/|Escribe aquí tu número de teléfono.|número de teléfono
+outreach|la labor comunitaria|/laˈβoɾ ko.mu.niˈta.ɾja/|La biblioteca hace labor comunitaria para mayores.|labor comunitaria
+call center|el centro de llamadas|/ˈθen.tɾo ðe ʎaˈma.ðas/|Atiende teléfonos en un centro de llamadas.|centro de llamadas
+auto shop|el taller mecánico|/taˈʎeɾ meˈka.ni.ko/|Llevé el coche al taller mecánico.|taller mecánico
+refund policy|la política de reembolso|/poˈli.ti.ka ðe re.emˈbol.so/|La política de reembolso de la tienda está en el recibo.|política de reembolso
+dining area|la zona de comedor|/ˈθo.na ðe ko.meˈðoɾ/|La zona de comedor del hotel está en la segunda planta.|zona de comedor
+proximity|la cercanía|/θeɾ.kaˈni.a/|La cercanía del hotel a la estación es práctica.|cercanía
+slot|el turno disponible|/ˈtuɾ.no ðis.poˈni.βle/|Hay un turno disponible a las tres.|turno disponible
+hourly|cada hora|/ˈka.ða ˈo.ɾa/|Los autobuses salen cada hora.|cada hora
+loan officer|el agente de préstamos|/aˈxen.te ðe ˈpɾes.ta.mos/|El agente de préstamos explicó los tipos de interés.|agente de préstamos
+consultation|la primera consulta profesional|/konˈsul.ta pɾo.fe.sjoˈnal/|La primera consulta profesional con el abogado es gratis.|consulta profesional
+appointment book|la agenda de citas|/aˈxen.da ðe ˈθi.tas/|La recepcionista revisó la agenda de citas.|agenda de citas
+marketing plan|el plan de marketing|/plan de ˈmaɾ.ke.tin/|El equipo presentó un nuevo plan de marketing.|plan de marketing
+leisure|el ocio|/ˈo.θjo/|Pasa su tiempo de ocio pescando.|ocio
+online store|la tienda en línea|/ˈtjen.da en ˈli.ne.a/|Compré estos zapatos en una tienda en línea.|tienda en línea
+boarding area|la sala de embarque|/ˈsa.la ðe emˈbaɾ.ke/|Los pasajeros esperaron en la sala de embarque.|sala de embarque
+proof|el justificante|/xus.ti.fiˈkan.te/|Trae un justificante de domicilio para abrir la cuenta.|justificante
+floor manager|el encargado de planta|/eŋ.kaɾˈɣa.ðo ðe ˈplan.ta/|Pide ayuda al encargado de planta.|encargado de planta
+incur|incurrir en|/iŋ.kuˈriɾ en/|Incurrirá en un cargo si cancela tarde.|Incurrirá en
+dental|dental|/denˈtal/|Mañana tengo una cita dental.|dental
+hotel staff|el personal del hotel|/peɾ.soˈnal del oˈtel/|El personal del hotel llevó nuestras maletas.|personal del hotel
+maintenance crew|el equipo de mantenimiento|/eˈki.po ðe man.te.niˈmjen.to/|El equipo de mantenimiento arregló el tejado.|equipo de mantenimiento
+suit jacket|la americana|/a.me.ɾiˈka.na/|Colgó la americana en la silla.|americana
+answering machine|el contestador automático|/kon.tes.taˈðoɾ au̯.toˈma.ti.ko/|Dejé un mensaje en su contestador automático.|contestador automático
+year-end party|la cena de fin de año|/ˈθe.na ðe fin de ˈa.ɲo/|Nuestra cena de fin de año es el viernes que viene.|cena de fin de año
+front entrance|la entrada principal|/enˈtɾa.ða pɾin.θiˈpal/|Nos vemos en la entrada principal.|entrada principal
+mandate|imponer por ley|/im.poˈneɾ poɾ lei/|La ley impone por ley el cinturón a todos los pasajeros.|impone por ley
+caution|la precaución|/pɾe.kau̯ˈθjon/|Ten precaución en el suelo mojado.|precaución
+product line|la línea de productos|/ˈli.ne.a ðe pɾoˈðuk.tos/|La empresa añadió zapatos a su línea de productos.|línea de productos
+printing press|la imprenta|/imˈpɾen.ta/|La vieja imprenta todavía funciona.|imprenta
+deadline extension|la prórroga del plazo|/ˈpɾo.ro.ɣa ðel ˈpla.θo/|Pidió una prórroga del plazo.|prórroga del plazo
+kitchen staff|el personal de cocina|/peɾ.soˈnal de koˈθi.na/|El personal de cocina preparó comida para 200 personas.|personal de cocina
+ink|la tinta|/ˈtin.ta/|El bolígrafo se quedó sin tinta.|tinta
+debate|el debate electoral|/deˈβa.te e.lek.toˈɾal/|Los candidatos celebraron un debate electoral en la televisión.|debate electoral
+dine|cenar|/θeˈnaɾ/|Cenamos en un restaurante francés.|Cenamos
+annual leave|las vacaciones anuales|/ba.kaˈθjo.nes aˈnwa.les/|Me quedan diez días de vacaciones anuales.|vacaciones anuales
+drawing board|el tablero de dibujo|/taˈβle.ɾo ðe ðiˈβu.xo/|El arquitecto trabajaba en su tablero de dibujo.|tablero de dibujo
+supplement|el suplemento|/su.pleˈmen.to/|Toma un suplemento vitamínico cada mañana.|suplemento
+health inspector|el inspector de sanidad|/ins.pekˈtoɾ ðe sa.niˈðað/|Un inspector de sanidad revisó la cocina.|inspector de sanidad
+cost estimate|la estimación de costes|/es.ti.maˈθjon de ˈkos.tes/|El constructor nos envió una estimación de costes.|estimación de costes
+baggage allowance|el equipaje permitido|/e.kiˈpa.xe peɾ.miˈti.ðo/|El equipaje permitido es de 23 kilos.|equipaje permitido
+internship|las prácticas|/ˈpɾak.ti.kas/|Hizo prácticas en un banco.|prácticas
+cater|servir el banquete|/seɾˈβiɾ el baŋˈke.te/|Un restaurante local sirvió el banquete de la boda.|sirvió el banquete
+design team|el equipo de diseño|/eˈki.po ðe ðiˈse.ɲo/|El equipo de diseño dibujó un logotipo nuevo.|equipo de diseño
+commodity|la materia prima|/maˈte.ɾja ˈpɾi.ma/|El café es una materia prima importante en Brasil.|materia prima
+emission|la emisión|/e.miˈsjon/|Los autobuses eléctricos reducen las emisiones de carbono.|emisiones
+cash payment|el pago en efectivo|/ˈpa.ɣo en e.fekˈti.βo/|Esta tienda solo acepta pago en efectivo.|pago en efectivo
+liaison|la enlace|/enˈla.θe/|Ella es nuestra enlace con la oficina de Tokio.|enlace
+contract worker|el trabajador temporal|/tɾa.βa.xaˈðoɾ tem.poˈɾal/|Trabaja como trabajador temporal en la fábrica.|trabajador temporal
+payment method|el método de pago|/ˈme.to.ðo ðe ˈpa.ɣo/|Elige un método de pago al pagar.|método de pago
+senior|sénior|/ˈse.njoɾ/|Es ingeniera sénior.|sénior
+online banking|la banca en línea|/ˈbaŋ.ka en ˈli.ne.a/|Pago mis facturas con la banca en línea.|banca en línea
+photo ID|el documento con foto|/do.kuˈmen.to kon ˈfo.to/|Necesitas un documento con foto para embarcar.|documento con foto
+accommodate|albergar|/al.βeɾˈɣaɾ/|La sala puede albergar a 300 invitados.|albergar
+cover charge|el cubierto|/kuˈβjeɾ.to/|El bar de jazz cobra cubierto.|cubierto
+control room|la sala de control|/ˈsa.la ðe konˈtɾol/|Los ingenieros vigilan las pantallas en la sala de control.|sala de control
+reference|la carta de referencia|/ˈkaɾ.ta ðe re.feˈɾen.θja/|Mi antiguo jefe me escribió una carta de referencia.|carta de referencia
+tally|contabilizar|/kon.ta.βi.liˈθaɾ/|Contabilizamos los votos tras la reunión.|Contabilizamos
+tour group|el grupo turístico|/ˈɡɾu.po tuˈɾis.ti.ko/|Un grupo turístico siguió la bandera del guía.|grupo turístico
+redeem|canjear|/kaŋ.xeˈaɾ/|Puedes canjear este cupón en cualquier tienda.|canjear
+grocery store|la tienda de comestibles|/ˈtjen.da ðe ko.mesˈti.βles/|Compré leche en la tienda de comestibles.|tienda de comestibles
+interview panel|el tribunal de selección|/tɾi.βuˈnal de se.lekˈθjon/|El tribunal de selección me hizo cinco preguntas.|tribunal de selección
+client list|la cartera de clientes|/kaɾˈte.ɾa ðe ˈkljen.tes/|Nuestra cartera de clientes incluye tres bancos.|cartera de clientes
+relevant|pertinente|/peɾ.tiˈnen.te/|Adjunta todos los documentos pertinentes.|pertinentes
+garden center|el vivero|/biˈβe.ɾo/|Compramos semillas en el vivero.|vivero
+technical support|el soporte técnico|/soˈpoɾ.te ˈtek.ni.ko/|Llama al soporte técnico si la impresora se rompe.|soporte técnico
+inventory list|la lista de existencias|/ˈlis.ta ðe ek.sisˈten.θjas/|Revisa la lista de existencias antes de pedir.|lista de existencias
+hiring manager|el responsable de contratación|/res.ponˈsa.βle ðe kon.tɾa.taˈθjon/|El responsable de contratación me devolvió la llamada.|responsable de contratación
+claim form|el formulario de reclamación|/foɾ.muˈla.ɾjo ðe re.kla.maˈθjon/|Rellena un formulario de reclamación por la maleta perdida.|formulario de reclamación
+markup|el margen de beneficio|/ˈmaɾ.xen de βe.neˈfi.θjo/|La tienda aplica un margen de beneficio del 30 por ciento.|margen de beneficio
+tutorial|el tutorial|/tu.toˈɾjal/|Mira el tutorial en vídeo para aprender la aplicación.|tutorial
+account number|el número de cuenta|/ˈnu.me.ɾo ðe ˈkwen.ta/|Escribe tu número de cuenta en el formulario.|número de cuenta
+savings account|la cuenta de ahorros|/ˈkwen.ta ðe aˈo.ros/|Abrí una cuenta de ahorros para mi hijo.|cuenta de ahorros
+human resources|recursos humanos|/reˈkuɾ.sos uˈma.nos/|Pregunta a recursos humanos por tus vacaciones.|recursos humanos
+monthly fee|la cuota mensual|/ˈkwo.ta menˈswal/|El gimnasio tiene una cuota mensual de 50 dólares.|cuota mensual
+retail store|la tienda minorista|/ˈtjen.da mi.noˈɾis.ta/|Dirige una tienda minorista en el centro.|tienda minorista
+part-time|a tiempo parcial|/a ˈtjem.po paɾˈθjal/|Tiene un trabajo a tiempo parcial en un café.|a tiempo parcial
+invoice number|el número de factura|/ˈnu.me.ɾo ðe fakˈtu.ɾa/|Incluya el número de factura con el pago.|número de factura
+deteriorate|deteriorarse|/de.te.ɾjoˈɾaɾ.se/|La carretera se deterioró después de la lluvia.|deterioró
+energy bill|la factura de energía|/fakˈtu.ɾa ðe e.neɾˈxi.a/|La factura de energía fue alta en invierno.|factura de energía
+interest rate|el tipo de interés|/ˈti.po ðe in.teˈɾes/|El banco subió el tipo de interés.|tipo de interés
+rebate|el reembolso parcial|/re.emˈbol.so paɾˈθjal/|Esta nevera tiene un reembolso parcial de 50 dólares.|reembolso parcial
+building permit|la licencia de obra|/liˈθen.θja ðe ˈo.βɾa/|Necesitamos una licencia de obra para añadir una habitación.|licencia de obra
+voice mail|el mensaje de voz|/menˈsa.xe ðe βoθ/|Te dejé un mensaje de voz.|mensaje de voz
+loan application|la solicitud de préstamo|/so.li.θiˈtuð ðe ˈpɾes.ta.mo/|El banco aprobó su solicitud de préstamo.|solicitud de préstamo
+research lab|el laboratorio de investigación|/la.βo.ɾaˈto.ɾjo ðe im.bes.ti.ɣaˈθjon/|Trabaja en un laboratorio de investigación.|laboratorio de investigación
+premier|de primer nivel|/de pɾiˈmeɾ niˈβel/|Es el hotel de primer nivel de la ciudad.|de primer nivel
