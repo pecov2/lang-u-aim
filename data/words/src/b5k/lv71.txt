@@ -1,0 +1,100 @@
+interfere|4|vb
+diagnosis|3|hm
+street sweeper|4|pc
+crowd barrier|4|pc
+discounted|3|ad
+seniority|5|sc
+software company|4|sc
+annual meeting|4|sc
+drop cloth|5|hm
+cup holder|3|tr
+support staff|4|pp
+educate|4|vb
+mark down|4|vb
+caution tape|4|pc
+budget meeting|4|sc
+deserve|4|vb
+noticeably|4|ad
+facilities manager|4|pp
+tie clip|4|cl
+stand mixer|4|fd
+exporter|4|pp
+certified|4|ad
+pest control|4|hm
+cufflinks|4|cl
+clerical|5|ad
+muffin tin|4|fd
+masking tape|4|hm
+range hood|4|hm
+sales office|4|sc
+sincerely|4|ad
+reasonably|4|ad
+hiring committee|4|sc
+prerequisite|5|sc
+card reader|4|sc
+impartial|5|ad
+insurance policy|4|ab
+demonstrate|4|vb
+favorably|4|ad
+preservation|4|ab
+negotiable|4|ad
+business center|4|sc
+food poisoning|4|hm
+draw up|4|vb
+intuitive|4|ad
+optimal|4|ad
+principle|4|ab
+chronological|4|ad
+customer survey|4|sc
+combine|4|vb
+humidifier|4|hm
+outsourcing|4|sc
+homeowner|4|pp
+fast food|3|fd
+road worker|4|pp
+lemon squeezer|4|fd
+confer|5|vb
+wet floor sign|4|pc
+gravy boat|5|fd
+introduction|4|ab
+cable tie|4|hm
+insulation|4|hm
+exemplary|5|ad
+pavilion|4|pc
+aggregate|5|ad
+wine rack|4|fd
+business model|4|sc
+crowbar|4|hm
+special event|3|pc
+brokerage|5|ab
+cocktail shaker|4|fd
+security guard|3|pp
+bread box|4|fd
+privately|4|ad
+office complex|4|pc
+sanitation|4|hm
+garlic press|4|fd
+hot water|3|hm
+knife block|4|fd
+brewery|4|pc
+stir stick|4|fd
+partially|4|ad
+appoint|4|vb
+sandpaper|4|hm
+preside|5|vb
+prevail|5|vb
+price gun|4|sc
+cash discount|4|ab
+strictly|4|ad
+dining table|3|hm
+personal assistant|4|pp
+retail price|4|ab
+doggy bag|4|fd
+technical problem|4|sc
+financially|4|ad
+ultimately|4|ad
+liquidate|5|vb
+chisel|4|hm
+unusually|4|ad
+ice cream shop|3|fd
+drummer|3|pp
