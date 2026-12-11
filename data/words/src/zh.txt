@@ -4998,3 +4998,103 @@ repeatedly|反复地|fǎnfù de|鸟反复地撞向窗户。|反复
 piggyback ride|背着走|bēizhe zǒu|爸爸背着我走回了家。|背着
 pillow fight|枕头大战|zhěntou dàzhàn|我们在过夜派对上打了一场枕头大战。|枕头大战
 toilet brush|马桶刷|mǎtǒngshuā|用马桶刷刷马桶。|马桶刷
+dietary|饮食的|yǐnshí de|如有饮食方面的需求，请告诉我们。|饮食
+bid|投标|tóubiāo|我们公司参加了新合同的投标。|投标
+startup|初创公司|chūchuàng gōngsī|她在一家小型科技初创公司工作。|初创公司
+convert|改造|gǎizào|他们计划把旧工厂改造成办公室。|改造
+crop|庄稼|zhuāngjia|农民们今年提早收割了庄稼。|庄稼
+exceed|超过|chāoguò|这个月的销售额超过了目标。|超过
+nominee|提名者|tímíngzhě|提名者一个接一个地走上了舞台。|提名者
+retail|零售业|língshòuyè|他在零售业工作了十年。|零售业
+treasurer|司库|sīkù|俱乐部的司库负责管钱。|司库
+perk|福利|fúlì|免费午餐是这份工作的一项好福利。|福利
+payroll|工资发放|gōngzī fāfàng|工资发放部门在周五发工资。|工资发放
+certificate|结业证书|jiéyè zhèngshū|培训后每个人都拿到了结业证书。|结业证书
+mentor|导师|dǎoshī|第一年我的导师帮了我。|导师
+keynote|主题演讲|zhǔtí yǎnjiǎng|首席执行官在会议上做了主题演讲。|主题演讲
+suite|套房|tàofáng|酒店给了我们一间大套房。|套房
+endorse|代言|dàiyán|一位著名运动员将为新鞋代言。|代言
+unveil|推出|tuīchū|那家公司今天推出新车。|推出
+outage|停电|tíngdiàn|停电让所有电脑都停了。|停电
+agent|代理人|dàilǐrén|我们的旅行代理人订好了酒店。|代理人
+device|设备|shèbèi|请关闭所有电子设备。|设备
+porter|行李员|xínglǐyuán|行李员把我们的包送到了房间。|行李员
+realtor|房产经纪人|fángchǎn jīngjìrén|房产经纪人带我们看了三套房子。|房产经纪人
+reject|否决|fǒujué|经理可能会否决这个计划。|否决
+diner|小餐馆|xiǎo cānguǎn|我们在一家小餐馆吃了早餐。|小餐馆
+coordinator|协调员|xiétiáoyuán|活动协调员核对了宾客名单。|协调员
+curator|策展人|cèzhǎnrén|策展人逐一讲解了每幅画。|策展人
+prolong|延长|yáncháng|别延长会议。|延长
+expire|到期|dàoqī|我的护照下个月到期。|到期
+obtain|取得|qǔdé|在这里停车必须取得许可。|取得
+audit|审计|shěnjì|审计没有发现账目上的错误。|审计
+consent|应允|yīngyǔn|拍照前我们需要你的应允。|应允
+clinic|诊所|zhěnsuǒ|诊所九点开门。|诊所
+agenda|议程|yìchéng|议程上的第一项是预算。|议程
+memo|备忘录|bèiwànglù|经理给全体员工发了备忘录。|备忘录
+bargain|便宜货|piányi huò|这件夹克真是便宜货。|便宜货
+lounge|休息室|xiūxishì|我们在机场休息室等着。|休息室
+dismiss|解散|jiěsàn|老师会早点解散全班。|解散
+freight|货物|huòwù|那列火车把货物运往全国。|货物
+valet|代客泊车员|dàikè bóchēyuán|酒店的代客泊车员帮我们停了车。|代客泊车员
+deficit|赤字|chìzì|那家公司去年出现了赤字。|赤字
+renewal|续期|xùqī|我的执照很快就要续期了。|续期
+credential|资格证件|zīgé zhèngjiàn|请在入口出示资格证件。|资格证件
+consult|咨询|zīxún|你应该咨询一下医生。|咨询
+toll|通行费|tōngxíngfèi|我们付了通行费才过的桥。|通行费
+claim|索赔|suǒpéi|她在事故后提出了保险索赔。|索赔
+stipend|津贴|jīntiē|实习生每月领取少量津贴。|津贴
+stable|稳定的|wěndìng de|今年物价很稳定。|稳定
+shift|班次|bāncì|这周我上夜班这个班次。|班次
+adjust|调整|tiáozhěng|你可以调整椅子的高度。|调整
+novice|新手|xīnshǒu|这门课是给新手上的。|新手
+decline|下降|xiàjiàng|这个月销售额下降了。|下降
+fax|传真|chuánzhēn|请用传真发送表格。|传真
+utensil|厨具|chújù|把厨具一件件放回抽屉。|厨具
+detour|绕道|ràodào|路封了，所以我们绕道走。|绕道
+patron|常客|chángkè|咖啡馆给每位常客送了一块饼干。|常客
+venue|场地|chǎngdì|音乐会的场地是一个公园。|场地
+advise|劝|quàn|我劝你早点出发。|劝
+enable|使能够|shǐ nénggòu|新软件将使我们能够更快地工作。|使我们能够
+delayed|延误的|yánwù de|我们的航班延误了两个小时。|延误
+annual|年度的|niándù de|年度会议在六月举行。|年度
+waive|免除|miǎnchú|银行这次会免除手续费。|免除
+funding|资金|zījīn|这个项目需要更多资金。|资金
+crucial|关键的|guānjiàn de|这次会议对这笔交易很关键。|关键
+inquire|询问|xúnwèn|我打电话询问价格。|询问
+fulfill|履行|lǚxíng|我们总是履行对客户的承诺。|履行
+asset|资产|zīchǎn|员工是我们最大的资产。|资产
+nonprofit|非营利组织|fēi yínglì zǔzhī|她在一个帮助动物的非营利组织做志愿者。|非营利组织
+promote|提拔|tíbá|公司将提拔她为经理。|提拔
+premium|保险费|bǎoxiǎnfèi|今年我的保险费涨了。|保险费
+analyst|分析师|fēnxīshī|分析师研究了销售数据。|分析师
+webinar|网络研讨会|wǎngluò yántǎohuì|三百多人参加了网络研讨会。|网络研讨会
+ongoing|进行中的|jìnxíng zhōng de|维修正在进行中。|进行中
+publish|出版|chūbǎn|她的书将在五月出版。|出版
+rental|租赁|zūlìn|我们在机场取了租赁的汽车。|租赁
+gadget|小玩意|xiǎo wányìr|他很喜欢新的厨房小玩意。|小玩意
+commerce|商业|shāngyè|这个港口是商业中心。|商业
+assess|评估|pínggū|一位专家来评估损失。|评估
+panelist|讨论嘉宾|tǎolùn jiābīn|每位讨论嘉宾都回答了观众的一个问题。|讨论嘉宾
+stock|库存|kùcún|那件商品没有库存了。|库存
+assign|分派|fēnpài|经理会给我们每人分派任务。|分派
+auditor|审计员|shěnjìyuán|审计员核对了每一张收据。|审计员
+damaged|损坏的|sǔnhuài de|箱子送到时已经损坏了。|损坏
+agency|代理公司|dàilǐ gōngsī|她在一家广告代理公司工作。|代理公司
+draft|草稿|cǎogǎo|请读一下报告的初稿草稿。|草稿
+amenity|便利设施|biànlì shèshī|那家酒店有游泳池等便利设施。|便利设施
+vacancy|空房|kōngfáng|汽车旅馆的招牌显示有空房。|空房
+enhance|提升|tíshēng|好的照明能提升房间的效果。|提升
+tariff|关税|guānshuì|政府提高了进口汽车的关税。|关税
+seating|座席|zuòxí|那个大厅有两百个座席。|座席
+ledger|账本|zhàngběn|会计把这笔销售记进了账本。|账本
+compile|汇编|huìbiān|请汇编一份客户名单。|汇编
+restore|修复|xiūfù|工人们将修复那座老建筑。|修复
+archive|档案室|dàng'ànshì|旧记录保存在档案室里。|档案室
+fare|车费|chēfèi|公交车费是两美元。|车费
+layover|中转停留|zhōngzhuǎn tíngliú|我们在迪拜中转停留了三个小时。|中转停留
+opening|空缺|kòngquē|销售团队有一个空缺。|空缺
+inquiry|查询|cháxún|我们收到了一个关于价格的查询。|查询
+fixture|固定装置|gùdìng zhuāngzhì|新的照明固定装置在走廊里。|固定装置
+undergo|经受|jīngshòu|那栋楼下周要经受一次大修。|经受
+sustain|维持|wéichí|我们希望维持这种增长。|维持

@@ -4998,3 +4998,103 @@ repeatedly|반복해서|banbokaeseo|새가 반복해서 창문에 부딪혔어.|
 piggyback ride|업기|eopgi|아빠가 집까지 나를 업어 줬어.|업어
 pillow fight|베개 싸움|begae ssaum|파자마 파티에서 베개 싸움을 했어.|베개 싸움을
 toilet brush|변기 솔|byeongi sol|변기 솔로 변기를 닦아.|변기 솔로
+dietary|식사의|siksaui|식사와 관련된 요청이 있으면 알려 주세요.|식사와 관련된
+bid|입찰|ipchal|우리 회사는 새 계약에 입찰했어.|입찰
+startup|스타트업|seutateueop|그녀는 작은 IT 스타트업에서 일해.|스타트업에서
+convert|개조하다|gaejohada|오래된 공장을 사무실로 개조할 계획이야.|개조할
+crop|농작물|nongjangmul|농부들은 올해 농작물을 일찍 수확했어.|농작물을
+exceed|넘다|neomtta|이번 달 매출이 목표를 넘었어.|넘었어
+nominee|후보|hubo|후보가 한 명씩 무대에 올랐어.|후보가
+retail|소매업|somaeeop|그는 10년 동안 소매업에서 일했어.|소매업에서
+treasurer|회계 담당|hoegye damdang|동아리 회계 담당이 돈을 관리해.|회계 담당이
+perk|특전|teukjeon|무료 점심은 이 일의 좋은 특전이야.|특전이야
+payroll|급여 지급|geubyeo jigeup|급여 지급 담당 부서는 금요일에 월급을 줘.|급여 지급
+certificate|수료증|suryojeung|연수 후에 모두 수료증을 받았어.|수료증을
+mentor|멘토|mento|첫해에 멘토가 나를 도와줬어.|멘토가
+keynote|기조연설|gijoyeonseol|CEO가 회의에서 기조연설을 했어.|기조연설을
+suite|스위트룸|seuwiteurum|호텔이 큰 스위트룸을 내줬어.|스위트룸을
+endorse|홍보하다|hongbohada|유명한 선수가 새 신발을 홍보할 거야.|홍보할
+unveil|공개하다|gonggaehada|그 회사는 오늘 신차를 공개해.|공개해
+outage|정전|jeongjeon|정전으로 모든 컴퓨터가 멈췄어.|정전으로
+agent|대리인|daerin|우리 여행사 담당 대리인이 호텔을 예약했어.|대리인이
+device|기기|gigi|모든 전자 기기의 전원을 꺼 주세요.|기기의
+porter|짐꾼|jimkkun|짐꾼이 가방을 방까지 옮겨 줬어.|짐꾼이
+realtor|부동산 중개인|budongsan junggaein|부동산 중개인이 집을 세 채 보여 줬어.|부동산 중개인이
+reject|거절하다|geojeolhada|부장님이 그 계획을 거절할지도 몰라.|거절할지도
+diner|간이식당|ganisikdang|작은 간이식당에서 아침을 먹었어.|간이식당에서
+coordinator|진행 담당자|jinhaeng damdangja|행사 진행 담당자가 손님 명단을 확인했어.|진행 담당자가
+curator|큐레이터|kyureiteo|큐레이터가 그림을 하나씩 설명했어.|큐레이터가
+prolong|질질 끌다|jiljil kkeulda|회의를 질질 끌지 마.|질질 끌지
+expire|만료되다|mallyodoeda|내 여권은 다음 달에 만료돼.|만료돼
+obtain|얻다|eotta|여기 주차하려면 허가를 얻어야 해.|얻어야
+audit|회계 감사|hoegye gamsa|회계 감사에서 장부의 오류는 발견되지 않았어.|회계 감사에서
+consent|동의|dongi|사진을 찍기 전에 당신의 동의가 필요해.|동의가
+clinic|의원|uiwon|의원은 9시에 문을 열어.|의원은
+agenda|안건|angeon|첫 번째 안건은 예산이야.|안건은
+memo|회람|hoeram|부장님이 전 직원에게 회람을 보냈어.|회람을
+bargain|싼 물건|ssan mulgeon|이 재킷은 정말 싼 물건이었어.|싼 물건이었어
+lounge|라운지|raunji|공항 라운지에서 기다렸어.|라운지에서
+dismiss|해산시키다|haesansikida|선생님이 반을 일찍 해산시킬 거야.|해산시킬
+freight|화물|hwamul|그 열차는 전국으로 화물을 날라.|화물을
+valet|발레파킹 직원|ballepaking jigwon|호텔 발레파킹 직원이 차를 주차해 줬어.|발레파킹 직원이
+deficit|적자|jeokja|그 회사는 작년에 적자였어.|적자였어
+renewal|갱신|gaengsin|면허 갱신이 곧 다가와.|갱신이
+credential|자격 증명서|jagyeok jeungmyeongseo|입구에서 자격 증명서를 보여 주세요.|자격 증명서를
+consult|상담하다|sangdamhada|의사와 상담하는 게 좋겠어.|상담하는
+toll|통행료|tonghaengnyo|다리를 건너려고 통행료를 냈어.|통행료를
+claim|청구|cheonggu|그녀는 사고 후 보험금 청구를 했어.|청구를
+stipend|수당|sudang|인턴은 매달 적은 수당을 받아.|수당을
+stable|안정된|anjeongdoen|올해는 물가가 안정돼 있어.|안정돼
+shift|교대 근무|gyodae geunmu|이번 주에 나는 야간 교대 근무야.|교대 근무야
+adjust|조절하다|jojeolhada|의자 높이를 조절할 수 있어.|조절할
+novice|초보자|choboja|이 수업은 초보자용이야.|초보자용이야
+decline|감소|gamso|이번 달에 매출 감소가 있었어.|감소가
+fax|팩스|paekseu|서류를 팩스로 보내 주세요.|팩스로
+utensil|주방 도구|jubang dogu|주방 도구는 하나씩 서랍에 넣어.|주방 도구는
+detour|우회로|uhoero|길이 막혀서 우회로로 갔어.|우회로로
+patron|단골손님|dangolsonnim|카페는 단골손님마다 쿠키를 하나씩 줬어.|단골손님마다
+venue|개최지|gaechoeji|콘서트 개최지는 공원이야.|개최지는
+advise|조언하다|joeonhada|일찍 출발하라고 조언할게.|조언할게
+enable|가능하게 하다|ganeunghage hada|새 소프트웨어가 더 빨리 일하는 걸 가능하게 해.|가능하게 해
+delayed|지연된|jiyeondoen|우리 비행기는 두 시간 지연됐어.|지연됐어
+annual|연례의|yeollyeui|연례 총회는 6월에 열려.|연례
+waive|면제하다|myeonjehada|은행이 이번에는 수수료를 면제해 줄 거야.|면제해
+funding|자금|jageum|그 프로젝트는 자금이 더 필요해.|자금이
+crucial|결정적인|gyeoljeongjeogin|이 회의는 거래에 결정적이야.|결정적이야
+inquire|문의하다|munuihada|가격을 문의하려고 전화했어.|문의하려고
+fulfill|이행하다|ihaenghada|우리는 고객과의 약속을 항상 이행해.|이행해
+asset|자산|jasan|직원은 우리의 가장 큰 자산이야.|자산이야
+nonprofit|비영리 단체|biyeongni danche|그녀는 동물을 돕는 비영리 단체에서 봉사해.|비영리 단체에서
+promote|승진시키다|seungjinsikida|회사는 그녀를 부장으로 승진시킬 거야.|승진시킬
+premium|보험료|boheomnyo|올해 보험료가 올랐어.|보험료가
+analyst|분석가|bunseokga|분석가가 매출 자료를 살펴봤어.|분석가가
+webinar|웨비나|webina|300명 넘게 웨비나에 참가했어.|웨비나에
+ongoing|진행 중인|jinhaeng jungin|수리는 진행 중이야.|진행 중이야
+publish|출판하다|chulpanhada|그녀의 책은 5월에 출판될 거야.|출판될
+rental|렌털|rentel|공항에서 렌터카를 빌렸어.|렌터카를
+gadget|신기한 도구|singihan dogu|그는 새로운 부엌 도구를 아주 좋아해.|도구를
+commerce|상업|sangeop|그 항구는 상업의 중심지야.|상업의
+assess|평가하다|pyeonggahada|전문가가 피해를 평가하러 왔어.|평가하러
+panelist|토론자|toronja|토론자들이 각자 청중의 질문에 답했어.|토론자들이
+stock|재고|jaego|그 상품은 재고가 없어.|재고가
+assign|배정하다|baejeonghada|부장님이 우리 한 명 한 명에게 업무를 배정할 거야.|배정할
+auditor|감사관|gamsagwan|감사관이 영수증을 전부 확인했어.|감사관이
+damaged|파손된|pasondoen|상자가 파손된 채로 도착했어.|파손된
+agency|대행사|daehaengsa|그녀는 광고 대행사에서 일해.|대행사에서
+draft|초안|choan|보고서 초안을 읽어 주세요.|초안을
+amenity|편의 시설|pyeonui siseol|그 호텔에는 수영장 같은 편의 시설이 있어.|편의 시설이
+vacancy|빈방|binbang|모텔 간판에 빈방 있음이라고 쓰여 있어.|빈방
+enhance|돋보이게 하다|dotboige hada|좋은 조명은 방을 돋보이게 해.|돋보이게 해
+tariff|관세|gwanse|정부가 수입차 관세를 올렸어.|관세를
+seating|좌석|jwaseok|그 홀에는 200명분의 좌석이 있어.|좌석이
+ledger|장부|jangbu|회계사가 매출을 장부에 적었어.|장부에
+compile|작성하다|jakseonghada|고객 목록을 작성해 주세요.|작성해
+restore|복원하다|bogwonhada|작업자들이 오래된 건물을 복원할 거야.|복원할
+archive|기록 보관소|girok bogwanso|오래된 기록은 기록 보관소에 보관돼.|기록 보관소에
+fare|승차 요금|seungcha yogeum|버스 승차 요금은 2달러야.|승차 요금은
+layover|경유 대기|gyeongyu daegi|두바이에서 3시간 경유 대기가 있었어.|경유 대기가
+opening|공석|gongseok|영업팀에 공석이 하나 있어.|공석이
+inquiry|문의|munui|가격에 관한 문의를 받았어.|문의를
+fixture|붙박이 설비|butbagi seolbi|새 조명 설비는 복도에 있어.|조명 설비는
+undergo|거치다|geochida|그 건물은 다음 주에 수리를 거쳐.|거쳐
+sustain|유지하다|yujihada|우리는 이 성장을 유지하고 싶어.|유지하고

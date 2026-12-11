@@ -4998,3 +4998,103 @@ repeatedly|repetidamente|/re.pe.ti.ðaˈmen.te/|El pájaro chocó repetidamente 
 piggyback ride|el caballito|/ka.βaˈʎi.to/|Papá me llevó a caballito hasta casa.|caballito
 pillow fight|la guerra de almohadas|/ˈɡe.ra ðe al.moˈa.ðas/|Hicimos una guerra de almohadas en la fiesta de pijamas.|guerra de almohadas
 toilet brush|la escobilla del váter|/es.koˈβi.ʎa ðel ˈβa.teɾ/|Limpia el inodoro con la escobilla del váter.|escobilla del váter
+dietary|alimentario|/a.li.menˈta.ɾjo/|Díganos si tiene necesidades alimentarias.|alimentarias
+bid|la oferta|/oˈfeɾ.ta/|Nuestra empresa presentó una oferta para el nuevo contrato.|oferta
+startup|la empresa emergente|/emˈpɾe.sa e.meɾˈxen.te/|Trabaja en una pequeña empresa emergente tecnológica.|empresa emergente
+convert|convertir|/kom.beɾˈtiɾ/|Planean convertir la vieja fábrica en oficinas.|convertir
+crop|la cosecha|/koˈse.tʃa/|Los agricultores recogieron la cosecha antes este año.|cosecha
+exceed|sobrepasar|/so.βɾe.paˈsaɾ/|Las ventas de este mes sobrepasan nuestro objetivo.|sobrepasan
+nominee|el nominado|/no.miˈna.ðo/|Cada nominado subió al escenario.|nominado
+retail|el comercio minorista|/koˈmeɾ.θjo mi.noˈɾis.ta/|Ha trabajado diez años en el comercio minorista.|comercio minorista
+treasurer|el tesorero|/te.soˈɾe.ɾo/|El tesorero del club lleva las cuentas.|tesorero
+perk|la ventaja|/benˈta.xa/|El almuerzo gratis es una buena ventaja de este trabajo.|ventaja
+payroll|la nómina|/ˈno.mi.na/|El departamento de nómina paga al personal el viernes.|nómina
+certificate|el certificado|/θeɾ.ti.fiˈka.ðo/|Todos recibieron un certificado tras la formación.|certificado
+mentor|el mentor|/menˈtoɾ/|Mi mentor me ayudó el primer año.|mentor
+keynote|la conferencia inaugural|/kon.feˈɾen.θja i.nau̯.ɣuˈɾal/|El director dio la conferencia inaugural del congreso.|conferencia inaugural
+suite|la suite|/swit/|El hotel nos dio una suite grande.|suite
+endorse|respaldar|/res.palˈdaɾ/|Un atleta famoso va a respaldar las zapatillas nuevas.|respaldar
+unveil|desvelar|/des.βeˈlaɾ/|La empresa desvelará hoy su nuevo coche.|desvelará
+outage|el apagón|/a.paˈɣon/|Un apagón paró todos los ordenadores.|apagón
+agent|el agente|/aˈxen.te/|Nuestro agente de viajes reservó el hotel.|agente
+device|el dispositivo|/dis.po.siˈti.βo/|Apaguen todos los dispositivos electrónicos.|dispositivos
+porter|el mozo de equipajes|/ˈmo.θo ðe e.kiˈpa.xes/|Un mozo de equipajes llevó las maletas a la habitación.|mozo de equipajes
+realtor|el agente inmobiliario|/aˈxen.te in.mo.βiˈlja.ɾjo/|Nuestro agente inmobiliario nos enseñó tres casas.|agente inmobiliario
+reject|rechazar|/re.tʃaˈθaɾ/|Puede que el gerente rechace el plan.|rechace
+diner|la casa de comidas|/ˈka.sa ðe koˈmi.ðas/|Desayunamos en una pequeña casa de comidas.|casa de comidas
+coordinator|el coordinador|/ko.oɾ.ði.naˈðoɾ/|El coordinador del evento revisó la lista de invitados.|coordinador
+curator|el conservador|/kon.seɾ.βaˈðoɾ/|El conservador explicó cada cuadro.|conservador
+prolong|alargar|/a.laɾˈɣaɾ/|No alargues la reunión.|alargues
+expire|caducar|/ka.ðuˈkaɾ/|Mi pasaporte caduca el mes que viene.|caduca
+obtain|obtener|/oβ.teˈneɾ/|Hay que obtener un permiso para aparcar aquí.|obtener
+audit|la auditoría|/au̯.ði.toˈɾi.a/|La auditoría no encontró errores en las cuentas.|auditoría
+consent|el consentimiento|/kon.sen.tiˈmjen.to/|Necesitamos su consentimiento antes de hacer fotos.|consentimiento
+clinic|la clínica|/ˈkli.ni.ka/|La clínica abre a las nueve.|clínica
+agenda|el orden del día|/ˈoɾ.ðen del ˈdi.a/|El primer punto del orden del día es el presupuesto.|orden del día
+memo|el memorando|/me.moˈɾan.do/|El gerente envió un memorando a todo el personal.|memorando
+bargain|la ganga|/ˈɡaŋ.ɡa/|Esta chaqueta fue una auténtica ganga.|ganga
+lounge|la sala VIP|/ˈsa.la βiˈaj.pi/|Esperamos en la sala VIP del aeropuerto.|sala VIP
+dismiss|dejar salir|/deˈxaɾ saˈliɾ/|La maestra dejará salir a la clase temprano.|dejará salir
+freight|la mercancía|/meɾ.kanˈθi.a/|El tren lleva mercancía por todo el país.|mercancía
+valet|el aparcacoches|/a.paɾ.kaˈko.tʃes/|El aparcacoches del hotel aparcó nuestro coche.|aparcacoches
+deficit|el déficit|/ˈde.fi.θit/|La empresa tuvo déficit el año pasado.|déficit
+renewal|la renovación|/re.no.βaˈθjon/|La renovación de mi licencia es pronto.|renovación
+credential|la credencial|/kɾe.ðenˈθjal/|Muestre sus credenciales en la entrada.|credenciales
+consult|asesorarse|/a.se.soˈɾaɾ.se/|Deberías asesorarte con un médico.|asesorarte
+toll|la tasa de peaje|/ˈta.sa ðe peˈa.xe/|Pagamos la tasa de peaje para cruzar el puente.|tasa de peaje
+claim|la reclamación|/re.kla.maˈθjon/|Presentó una reclamación al seguro tras el accidente.|reclamación
+stipend|el estipendio|/es.tiˈpen.djo/|Los becarios reciben un pequeño estipendio mensual.|estipendio
+stable|estable|/esˈta.βle/|Los precios han estado estables este año.|estables
+shift|el turno|/ˈtuɾ.no/|Esta semana trabajo el turno de noche.|turno
+adjust|ajustar|/a.xusˈtaɾ/|Puedes ajustar la altura de la silla.|ajustar
+novice|el principiante|/pɾin.θiˈpjan.te/|Esta clase es para principiantes.|principiantes
+decline|el descenso|/desˈθen.so/|Hubo un descenso en las ventas este mes.|descenso
+fax|el fax|/faks/|Envíe el formulario por fax.|fax
+utensil|el utensilio|/u.tenˈsi.ljo/|Guarda cada utensilio en el cajón.|utensilio
+detour|el desvío|/desˈβi.o/|La carretera estaba cerrada, así que tomamos un desvío.|desvío
+patron|el cliente habitual|/kliˈen.te a.βiˈtwal/|La cafetería regaló una galleta a cada cliente habitual.|cliente habitual
+venue|el lugar del evento|/luˈɣaɾ ðel eˈβen.to/|El lugar del evento para el concierto es un parque.|lugar del evento
+advise|aconsejar|/a.kon.seˈxaɾ/|Te aconsejo salir temprano.|aconsejo
+enable|posibilitar|/po.si.βi.liˈtaɾ/|El nuevo programa posibilitará trabajar más rápido.|posibilitará
+delayed|retrasado|/re.tɾaˈsa.ðo/|Nuestro vuelo salió retrasado dos horas.|retrasado
+annual|anual|/aˈnwal/|La reunión anual se celebra en junio.|anual
+waive|eximir de|/ek.siˈmiɾ ðe/|El banco nos eximirá de la comisión esta vez.|eximirá
+funding|la financiación|/fi.nan.θjaˈθjon/|El proyecto necesita más financiación.|financiación
+crucial|crucial|/kɾuˈθjal/|Esta reunión es crucial para el acuerdo.|crucial
+inquire|informarse|/in.foɾˈmaɾ.se/|Llamé para informarme sobre el precio.|informarme
+fulfill|cumplir con|/kumˈpliɾ kon/|Siempre cumplimos con nuestras promesas a los clientes.|cumplimos con
+asset|la baza|/ˈba.θa/|Nuestro personal es nuestra mayor baza.|baza
+nonprofit|la organización sin ánimo de lucro|/oɾ.ɣa.ni.θaˈθjon sin ˈa.ni.mo ðe ˈlu.kɾo/|Es voluntaria en una organización sin ánimo de lucro que ayuda a animales.|organización sin ánimo de lucro
+promote|ascender|/as.θenˈdeɾ/|La empresa la va a ascender a gerente.|ascender
+premium|la prima del seguro|/ˈpɾi.ma ðel seˈɣu.ɾo/|La prima del seguro subió este año.|prima del seguro
+analyst|el analista|/a.naˈlis.ta/|El analista estudió los datos de ventas.|analista
+webinar|el seminario web|/se.miˈna.ɾjo weβ/|Más de 300 personas se unieron al seminario web.|seminario web
+ongoing|en curso|/en ˈkuɾ.so/|Las reparaciones están en curso.|en curso
+publish|sacar a la luz|/saˈkaɾ a la luθ/|Van a sacar a la luz su libro en mayo.|sacar a la luz
+rental|el alquiler|/al.kiˈleɾ/|Recogimos un coche de alquiler en el aeropuerto.|alquiler
+gadget|el artilugio|/aɾ.tiˈlu.xjo/|Le encantan los artilugios de cocina nuevos.|artilugios
+commerce|el comercio|/koˈmeɾ.θjo/|El puerto es un centro de comercio.|comercio
+assess|evaluar|/e.βaˈlwaɾ/|Vino un experto a evaluar los daños.|evaluar
+panelist|el panelista|/pa.neˈlis.ta/|Cada panelista respondió una pregunta del público.|panelista
+stock|las existencias|/ek.sisˈten.θjas/|Ese artículo no tiene existencias.|existencias
+assign|encargar|/eŋ.kaɾˈɣaɾ/|El gerente nos va a encargar una tarea a cada uno.|encargar
+auditor|el auditor|/au̯.ðiˈtoɾ/|El auditor revisó cada recibo.|auditor
+damaged|dañado|/daˈɲa.ðo/|La caja llegó dañada.|dañada
+agency|la agencia|/aˈxen.θja/|Trabaja en una agencia de publicidad.|agencia
+draft|el borrador|/bo.raˈðoɾ/|Lea el primer borrador del informe.|borrador
+amenity|la comodidad|/ko.mo.ðiˈðað/|El hotel tiene piscina y otras comodidades.|comodidades
+vacancy|la habitación libre|/a.βi.taˈθjon ˈli.βɾe/|El letrero del motel dice que hay habitación libre.|habitación libre
+enhance|realzar|/re.alˈθaɾ/|Una buena iluminación puede realzar la habitación.|realzar
+tariff|el arancel|/a.ɾanˈθel/|El gobierno subió el arancel a los coches importados.|arancel
+seating|el aforo|/aˈfo.ɾo/|La sala tiene aforo para 200 personas.|aforo
+ledger|el libro de contabilidad|/ˈli.βɾo ðe kon.ta.βi.liˈðað/|El contable anotó la venta en el libro de contabilidad.|libro de contabilidad
+compile|elaborar|/e.la.βoˈɾaɾ/|Por favor, elabore una lista de clientes.|elabore
+restore|restaurar|/res.tau̯ˈɾaɾ/|Los obreros van a restaurar el viejo edificio.|restaurar
+archive|el archivo histórico|/aɾˈtʃi.βo isˈto.ɾi.ko/|Los registros antiguos se guardan en el archivo histórico.|archivo histórico
+fare|el pasaje|/paˈsa.xe/|El pasaje del autobús cuesta dos dólares.|pasaje
+layover|la escala|/esˈka.la/|Tuvimos una escala de tres horas en Dubái.|escala
+opening|la vacante|/baˈkan.te/|Hay una vacante en el equipo de ventas.|vacante
+inquiry|la consulta|/konˈsul.ta/|Recibimos una consulta sobre nuestros precios.|consulta
+fixture|el accesorio fijo|/ak.θeˈso.ɾjo ˈfi.xo/|El nuevo accesorio fijo de luz está en el pasillo.|accesorio fijo
+undergo|someterse a|/so.meˈteɾ.se a/|El edificio se someterá a reparaciones la próxima semana.|someterá
+sustain|mantener|/man.teˈneɾ/|Queremos mantener este crecimiento.|mantener

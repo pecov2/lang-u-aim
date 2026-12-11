@@ -4998,3 +4998,103 @@ repeatedly|à plusieurs reprises|/a ply.zjœʁ ʁə.pʁiz/|L'oiseau a heurté la
 piggyback ride|le dos|/do/|Papa m'a porté sur son dos jusqu'à la maison.|dos
 pillow fight|la bataille d'oreillers|/ba.taj dɔ.ʁɛ.je/|Nous avons fait une bataille d'oreillers à la soirée pyjama.|bataille d'oreillers
 toilet brush|la brosse à toilettes|/bʁɔs a twa.lɛt/|Nettoie les toilettes avec la brosse à toilettes.|brosse à toilettes
+dietary|alimentaire|/a.li.mɑ̃.tɛʁ/|Indiquez-nous vos besoins alimentaires.|alimentaires
+bid|l'offre|/ɔfʁ/|Notre entreprise a fait une offre pour le nouveau contrat.|offre
+startup|la start-up|/staʁ.tœp/|Elle travaille dans une petite start-up technologique.|start-up
+convert|convertir|/kɔ̃.vɛʁ.tiʁ/|Ils prévoient de convertir la vieille usine en bureaux.|convertir
+crop|la récolte|/ʁe.kɔlt/|Les agriculteurs ont rentré la récolte plus tôt cette année.|récolte
+exceed|dépasser|/de.pa.se/|Les ventes de ce mois dépassent notre objectif.|dépassent
+nominee|le nommé|/nɔ.me/|Chaque nommé est monté sur scène.|nommé
+retail|le commerce de détail|/kɔ.mɛʁs də de.taj/|Il travaille dans le commerce de détail depuis dix ans.|commerce de détail
+treasurer|le trésorier|/tʁe.zɔ.ʁje/|Le trésorier du club gère l'argent.|trésorier
+perk|l'avantage|/a.vɑ̃.taʒ/|Le déjeuner gratuit est un bel avantage de ce poste.|avantage
+payroll|la paie|/pɛ/|Le service de la paie verse les salaires le vendredi.|paie
+certificate|le certificat|/sɛʁ.ti.fi.ka/|Tout le monde a reçu un certificat après la formation.|certificat
+mentor|le mentor|/mɛ̃.tɔʁ/|Mon mentor m'a aidé la première année.|mentor
+keynote|le discours d'ouverture|/dis.kuʁ du.vɛʁ.tyʁ/|Le PDG a prononcé le discours d'ouverture.|discours d'ouverture
+suite|la suite|/sɥit/|L'hôtel nous a donné une grande suite.|suite
+endorse|parrainer|/pa.ʁɛ.ne/|Un athlète célèbre va parrainer les nouvelles chaussures.|parrainer
+unveil|dévoiler|/de.vwa.le/|L'entreprise va dévoiler sa nouvelle voiture aujourd'hui.|dévoiler
+outage|la panne de courant|/pan də ku.ʁɑ̃/|Une panne de courant a arrêté tous les ordinateurs.|panne de courant
+agent|l'agent|/a.ʒɑ̃/|Notre agent de voyages a réservé l'hôtel.|agent
+device|l'appareil|/a.pa.ʁɛj/|Veuillez éteindre tous les appareils électroniques.|appareils
+porter|le porteur|/pɔʁ.tœʁ/|Un porteur a monté nos bagages dans la chambre.|porteur
+realtor|l'agent immobilier|/a.ʒɑ̃ i.mɔ.bi.lje/|Notre agent immobilier nous a montré trois maisons.|agent immobilier
+reject|rejeter|/ʁəʒ.te/|Le directeur risque de rejeter le projet.|rejeter
+diner|le petit restaurant|/pə.ti ʁɛs.to.ʁɑ̃/|Nous avons pris le petit-déjeuner dans un petit restaurant.|petit restaurant
+coordinator|le coordinateur|/ko.ɔʁ.di.na.tœʁ/|Le coordinateur de l'événement a vérifié la liste des invités.|coordinateur
+curator|le conservateur|/kɔ̃.sɛʁ.va.tœʁ/|Le conservateur a expliqué chaque tableau.|conservateur
+prolong|prolonger|/pʁɔ.lɔ̃.ʒe/|Ne prolonge pas la réunion.|prolonge
+expire|expirer|/ɛk.spi.ʁe/|Mon passeport expire le mois prochain.|expire
+obtain|obtenir|/ɔp.tə.niʁ/|Il faut obtenir un permis pour se garer ici.|obtenir
+audit|l'audit|/o.dit/|L'audit n'a trouvé aucune erreur dans les comptes.|audit
+consent|le consentement|/kɔ̃.sɑ̃t.mɑ̃/|Nous avons besoin de votre consentement avant de prendre des photos.|consentement
+clinic|la clinique|/kli.nik/|La clinique ouvre à neuf heures.|clinique
+agenda|l'ordre du jour|/ɔʁdʁ dy ʒuʁ/|Le premier point de l'ordre du jour est le budget.|ordre du jour
+memo|la note de service|/nɔt də sɛʁ.vis/|Le directeur a envoyé une note de service à tout le personnel.|note de service
+bargain|la bonne affaire|/bɔn a.fɛʁ/|Cette veste était une vraie bonne affaire.|bonne affaire
+lounge|le salon VIP|/sa.lɔ̃ vi.aj.pi/|Nous avons attendu dans le salon VIP de l'aéroport.|salon VIP
+dismiss|libérer|/li.be.ʁe/|La maîtresse va libérer la classe plus tôt.|libérer
+freight|le fret|/fʁɛt/|Le train transporte du fret à travers le pays.|fret
+valet|le voiturier|/vwa.ty.ʁje/|Le voiturier de l'hôtel a garé notre voiture.|voiturier
+deficit|le déficit|/de.fi.sit/|L'entreprise était en déficit l'an dernier.|déficit
+renewal|le renouvellement|/ʁə.nu.vɛl.mɑ̃/|Le renouvellement de mon permis arrive bientôt.|renouvellement
+credential|l'accréditation|/a.kʁe.di.ta.sjɔ̃/|Montrez votre accréditation à l'entrée.|accréditation
+consult|consulter|/kɔ̃.syl.te/|Tu devrais consulter un médecin.|consulter
+toll|la taxe de péage|/taks də pe.aʒ/|Nous avons payé la taxe de péage pour traverser le pont.|taxe de péage
+claim|la demande d'indemnisation|/də.mɑ̃d dɛ̃.dɛm.ni.za.sjɔ̃/|Elle a fait une demande d'indemnisation après l'accident.|demande d'indemnisation
+stipend|l'indemnité|/ɛ̃.dɛm.ni.te/|Les stagiaires reçoivent une petite indemnité mensuelle.|indemnité
+stable|stabilisé|/sta.bi.li.ze/|Les prix sont restés stabilisés cette année.|stabilisés
+shift|le roulement|/ʁul.mɑ̃/|Cette semaine, je suis dans le roulement de nuit.|roulement
+adjust|régler|/ʁe.ɡle/|Tu peux régler la hauteur de la chaise.|régler
+novice|le novice|/nɔ.vis/|Ce cours est pour les novices.|novices
+decline|la baisse|/bɛs/|Il y a eu une baisse des ventes ce mois-ci.|baisse
+fax|le fax|/faks/|Envoyez le formulaire par fax.|fax
+utensil|l'ustensile|/ys.tɑ̃.sil/|Range chaque ustensile dans le tiroir.|ustensile
+detour|le détour|/de.tuʁ/|La route était fermée, alors nous avons fait un détour.|détour
+patron|l'habitué|/a.bi.tɥe/|Le café a offert un biscuit à chaque habitué.|habitué
+venue|le lieu|/ljø/|Le lieu du concert est un parc.|lieu
+advise|conseiller|/kɔ̃.se.je/|Je te conseille de partir tôt.|conseille
+enable|permettre|/pɛʁ.mɛtʁ/|Le nouveau logiciel va nous permettre de travailler plus vite.|permettre
+delayed|retardé|/ʁə.taʁ.de/|Notre vol a été retardé de deux heures.|retardé
+annual|annuel|/a.nɥɛl/|La réunion annuelle a lieu en juin.|annuelle
+waive|renoncer à|/ʁə.nɔ̃.se a/|La banque va renoncer aux frais cette fois.|renoncer
+funding|le financement|/fi.nɑ̃s.mɑ̃/|Le projet a besoin de plus de financement.|financement
+crucial|crucial|/kʁy.sjal/|Cette réunion est cruciale pour l'accord.|cruciale
+inquire|se renseigner|/sə ʁɑ̃.se.ɲe/|J'ai appelé pour me renseigner sur le prix.|renseigner
+fulfill|honorer|/ɔ.nɔ.ʁe/|Nous honorons toujours nos promesses envers les clients.|honorons
+asset|l'atout|/a.tu/|Notre personnel est notre plus grand atout.|atout
+nonprofit|l'association à but non lucratif|/a.sɔ.sja.sjɔ̃ a by nɔ̃ ly.kʁa.tif/|Elle est bénévole dans une association à but non lucratif pour les animaux.|association à but non lucratif
+promote|promouvoir|/pʁɔ.mu.vwaʁ/|L'entreprise va la promouvoir directrice.|promouvoir
+premium|la prime d'assurance|/pʁim da.sy.ʁɑ̃s/|Ma prime d'assurance a augmenté cette année.|prime d'assurance
+analyst|l'analyste|/a.na.list/|L'analyste a étudié les chiffres de vente.|analyste
+webinar|le webinaire|/we.bi.nɛʁ/|Plus de 300 personnes ont suivi le webinaire.|webinaire
+ongoing|en cours|/ɑ̃ kuʁ/|Les réparations sont en cours.|en cours
+publish|faire paraître|/fɛʁ pa.ʁɛtʁ/|Ils vont faire paraître son livre en mai.|faire paraître
+rental|la location|/lɔ.ka.sjɔ̃/|Nous avons pris une voiture de location à l'aéroport.|location
+gadget|le gadget|/ɡa.dʒɛt/|Il adore les nouveaux gadgets de cuisine.|gadgets
+commerce|les échanges commerciaux|/le.z‿e.ʃɑ̃ʒ kɔ.mɛʁ.sjo/|Le port est un centre des échanges commerciaux.|échanges commerciaux
+assess|expertiser|/ɛks.pɛʁ.ti.ze/|Un expert est venu expertiser les dégâts.|expertiser
+panelist|l'intervenant|/ɛ̃.tɛʁ.və.nɑ̃/|Chaque intervenant a répondu à une question du public.|intervenant
+stock|le stock|/stɔk/|Cet article est en rupture de stock.|stock
+assign|confier|/kɔ̃.fje/|Le directeur va nous confier une tâche à chacun.|confier
+auditor|l'auditeur|/o.di.tœʁ/|L'auditeur a vérifié chaque reçu.|auditeur
+damaged|endommagé|/ɑ̃.dɔ.ma.ʒe/|Le carton est arrivé endommagé.|endommagé
+agency|l'agence|/a.ʒɑ̃s/|Elle travaille dans une agence de publicité.|agence
+draft|le brouillon|/bʁu.jɔ̃/|Lisez le premier brouillon du rapport.|brouillon
+amenity|l'équipement|/e.kip.mɑ̃/|L'hôtel a une piscine et d'autres équipements.|équipements
+vacancy|la chambre libre|/ʃɑ̃bʁ libʁ/|Le panneau du motel indique une chambre libre.|chambre libre
+enhance|mettre en valeur|/mɛtʁ ɑ̃ va.lœʁ/|Un bon éclairage peut mettre en valeur la pièce.|mettre en valeur
+tariff|le droit de douane|/dʁwa də dwan/|Le gouvernement a augmenté le droit de douane sur les voitures importées.|droit de douane
+seating|les places assises|/plas a.siz/|La salle compte 200 places assises.|places assises
+ledger|le registre comptable|/ʁə.ʒistʁ kɔ̃.tabl/|Le comptable a inscrit la vente dans le registre comptable.|registre comptable
+compile|compiler|/kɔ̃.pi.le/|Merci de compiler une liste de nos clients.|compiler
+restore|restaurer|/ʁɛs.to.ʁe/|Les ouvriers vont restaurer le vieux bâtiment.|restaurer
+archive|les archives|/aʁ.ʃiv/|Les anciens dossiers sont conservés aux archives.|archives
+fare|le tarif|/ta.ʁif/|Le tarif du bus est de deux dollars.|tarif
+layover|l'escale|/ɛs.kal/|Nous avons eu une escale de trois heures à Dubaï.|escale
+opening|le poste vacant|/pɔst va.kɑ̃/|Il y a un poste vacant dans l'équipe commerciale.|poste vacant
+inquiry|la demande de renseignements|/də.mɑ̃d də ʁɑ̃.sɛɲ.mɑ̃/|Nous avons reçu une demande de renseignements sur nos prix.|demande de renseignements
+fixture|l'appareil fixe|/a.pa.ʁɛj fiks/|Le nouvel appareil fixe d'éclairage est dans le couloir.|appareil fixe
+undergo|subir|/sy.biʁ/|Le bâtiment va subir des réparations la semaine prochaine.|subir
+sustain|maintenir|/mɛ̃t.niʁ/|Nous voulons maintenir cette croissance.|maintenir

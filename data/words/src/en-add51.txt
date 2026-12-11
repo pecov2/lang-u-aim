@@ -1,0 +1,100 @@
+dietary|/ˈdaɪəteri/|食事の|a|Please tell us about any dietary needs.|食事に関するご要望があればお知らせください。|
+bid|/bɪd/|入札|n|Our company made a bid for the new contract.|当社は新しい契約に入札した。|
+startup|/ˈstɑːrtʌp/|新興企業|n|She works at a small tech startup.|彼女は小さなIT系の新興企業で働いている。|
+convert|/kənˈvɜːrt/|変える|v|They plan to convert the old factory into offices.|古い工場をオフィスに改装する予定だ。|
+crop|/krɑːp/|作物|n|The farmers harvested their crop early this year.|農家は今年、作物を早めに収穫した。|
+exceed|/ɪkˈsiːd/|上回る|v|Sales this month exceed our goal.|今月の売上は目標を上回っている。|
+nominee|/ˌnɑːmɪˈniː/|候補者|n|Each nominee walked onto the stage.|候補者が一人ずつ舞台に上がった。|
+retail|/ˈriːteɪl/|小売り|n|He has worked in retail for ten years.|彼は小売業で10年働いている。|
+treasurer|/ˈtreʒərər/|会計係|n|The club treasurer keeps track of the money.|クラブの会計係がお金を管理している。|
+perk|/pɜːrk/|特典|n|Free lunch is a nice perk of this job.|無料の昼食はこの仕事のうれしい特典だ。|
+payroll|/ˈpeɪroʊl/|給与支払い|n|The payroll department pays staff on Friday.|給与課は金曜日に給料を支払う。|
+certificate|/sərˈtɪfɪkət/|修了証|n|Everyone got a certificate after the training.|研修の後、全員が修了証をもらった。|
+mentor|/ˈmentɔːr/|指導者|n|My mentor helped me in my first year.|最初の年は指導者が私を助けてくれた。|
+keynote|/ˈkiːnoʊt/|基調講演|n|The CEO gave the keynote at the conference.|会議でCEOが基調講演をした。|
+suite|/swiːt/|スイートルーム|n|The hotel gave us a large suite.|ホテルは大きなスイートルームを用意してくれた。|
+endorse|/ɪnˈdɔːrs/|推薦する|v|A famous athlete will endorse the new shoes.|有名な選手が新しい靴を推薦する。|
+unveil|/ʌnˈveɪl/|発表する|v|The company will unveil its new car today.|その会社は今日新車を発表する。|
+outage|/ˈaʊtɪdʒ/|停電|n|A power outage stopped all the computers.|停電でコンピューターがすべて止まった。|
+agent|/ˈeɪdʒənt/|代理人|n|Our travel agent booked the hotel.|旅行代理店の担当者がホテルを予約した。|
+device|/dɪˈvaɪs/|機器|n|Please turn off all electronic devices.|電子機器の電源をすべてお切りください。|devices
+porter|/ˈpɔːrtər/|荷物運搬係|n|A porter carried our bags to the room.|荷物運搬係がかばんを部屋まで運んだ。|
+realtor|/ˈriːəltər/|不動産業者|n|Our realtor showed us three houses.|不動産業者が家を3軒見せてくれた。|
+reject|/rɪˈdʒekt/|却下する|v|The manager may reject the plan.|部長はその計画を却下するかもしれない。|
+diner|/ˈdaɪnər/|食堂|n|We ate breakfast at a small diner.|小さな食堂で朝食を食べた。|
+coordinator|/koʊˈɔːrdɪneɪtər/|取りまとめ役|n|The event coordinator checked the guest list.|イベントの取りまとめ役が招待客の名簿を確認した。|
+curator|/kjʊˈreɪtər/|学芸員|n|The curator explained each painting.|学芸員が一枚一枚の絵を説明した。|
+prolong|/prəˈlɔːŋ/|長引かせる|v|Don't prolong the meeting.|会議を長引かせないで。|
+expire|/ɪkˈspaɪər/|期限が切れる|v|My passport will expire next month.|私のパスポートは来月期限が切れる。|
+obtain|/əbˈteɪn/|得る|v|You must obtain a permit to park here.|ここに駐車するには許可を得る必要がある。|
+audit|/ˈɔːdɪt/|監査|n|The audit found no errors in the accounts.|監査で帳簿に誤りは見つからなかった。|
+consent|/kənˈsent/|同意|n|We need your consent before we take photos.|写真を撮る前にあなたの同意が必要だ。|
+clinic|/ˈklɪnɪk/|診療所|n|The clinic opens at nine.|診療所は9時に開く。|
+agenda|/əˈdʒendə/|議題|n|The first item on the agenda is the budget.|議題の最初は予算だ。|
+memo|/ˈmemoʊ/|社内連絡|n|The manager sent a memo to all staff.|部長が全社員に社内連絡を送った。|
+bargain|/ˈbɑːrɡən/|お買い得品|n|This jacket was a real bargain.|この上着は本当にお買い得だった。|
+lounge|/laʊndʒ/|ラウンジ|n|We waited in the airport lounge.|空港のラウンジで待った。|
+dismiss|/dɪsˈmɪs/|解散させる|v|The teacher will dismiss the class early.|先生はクラスを早めに解散させるだろう。|
+freight|/freɪt/|貨物|n|The train carries freight across the country.|その列車は国中に貨物を運ぶ。|
+valet|/væˈleɪ/|駐車係|n|The valet parked our car at the hotel.|ホテルの駐車係が車をとめてくれた。|
+deficit|/ˈdefɪsɪt/|赤字|n|The company had a deficit last year.|その会社は昨年赤字だった。|
+renewal|/rɪˈnuːəl/|更新|n|The renewal of my license is due soon.|免許の更新がもうすぐだ。|
+credential|/krəˈdenʃl/|資格証明|n|Show your credentials at the entrance.|入り口で資格証明を見せてください。|credentials
+consult|/kənˈsʌlt/|相談する|v|You should consult a doctor.|医者に相談したほうがいい。|
+toll|/toʊl/|通行料|n|We paid a toll to cross the bridge.|橋を渡るのに通行料を払った。|
+claim|/kleɪm/|請求|n|She made an insurance claim after the accident.|彼女は事故の後、保険金を請求した。|
+stipend|/ˈstaɪpend/|手当|n|Interns receive a small monthly stipend.|研修生は毎月少額の手当を受け取る。|
+stable|/ˈsteɪbl/|安定した|a|Prices have been stable this year.|今年は物価が安定している。|
+shift|/ʃɪft/|勤務時間帯|n|I work the night shift this week.|今週は夜勤だ。|
+adjust|/əˈdʒʌst/|(高さなどを)調節する|v|You can adjust the height of the chair.|いすの高さを調整できる。|
+novice|/ˈnɑːvɪs/|初心者|n|This class is for novices.|このクラスは初心者向けだ。|novices
+decline|/dɪˈklaɪn/|減少|n|There was a decline in sales this month.|今月は売上が減少した。|
+fax|/fæks/|ファックス|n|Please send the form by fax.|書類をファックスで送ってください。|
+utensil|/juːˈtensl/|調理器具|n|Put each utensil back in the drawer.|調理器具は一つずつ引き出しに戻して。|
+detour|/ˈdiːtʊr/|回り道|n|The road was closed, so we took a detour.|道路が閉鎖されていたので回り道をした。|
+patron|/ˈpeɪtrən/|常連客|n|The cafe gave each patron a free cookie.|カフェは常連客一人ひとりにクッキーを配った。|
+venue|/ˈvenjuː/|会場|n|The venue for the concert is a park.|コンサートの会場は公園だ。|
+advise|/ədˈvaɪz/|助言する|v|I advise you to leave early.|早めに出発することをおすすめします。|
+enable|/ɪˈneɪbl/|可能にする|v|The new software will enable us to work faster.|新しいソフトでもっと速く作業できるようになる。|
+delayed|/dɪˈleɪd/|遅れた|a|Our flight was delayed by two hours.|私たちの便は2時間遅れた。|
+annual|/ˈænjuəl/|年に一度の|a|The annual meeting is held in June.|年次総会は6月に開かれる。|
+waive|/weɪv/|免除する|v|The bank will waive the fee this time.|銀行は今回手数料を免除してくれる。|
+funding|/ˈfʌndɪŋ/|資金|n|The project needs more funding.|その計画にはもっと資金が必要だ。|
+crucial|/ˈkruːʃl/|極めて重要な|a|This meeting is crucial for the deal.|この会議は取引にとって極めて重要だ。|
+inquire|/ɪnˈkwaɪər/|問い合わせる|v|I called to inquire about the price.|値段を問い合わせるために電話した。|
+fulfill|/fʊlˈfɪl/|果たす|v|We always fulfill our promises to customers.|私たちは顧客との約束を必ず果たす。|
+asset|/ˈæset/|資産|n|Our staff are our greatest asset.|社員は私たちの最大の財産だ。|
+nonprofit|/ˌnɑːnˈprɑːfɪt/|非営利団体|n|She volunteers at a nonprofit that helps animals.|彼女は動物を助ける非営利団体でボランティアをしている。|
+promote|/prəˈmoʊt/|昇進させる|v|The company will promote her to manager.|会社は彼女を部長に昇進させる。|
+premium|/ˈpriːmiəm/|保険料|n|My insurance premium went up this year.|今年は保険料が上がった。|
+analyst|/ˈænəlɪst/|分析担当者|n|The analyst studied the sales data.|分析担当者が売上データを調べた。|
+webinar|/ˈwebɪnɑːr/|オンラインセミナー|n|Over 300 people joined the webinar.|300人以上がオンラインセミナーに参加した。|
+ongoing|/ˈɑːnɡoʊɪŋ/|進行中の|a|The repairs are ongoing.|修理は進行中だ。|
+publish|/ˈpʌblɪʃ/|出版する|v|They will publish her book in May.|彼女の本は5月に出版される。|
+rental|/ˈrentl/|レンタル|n|We picked up a rental car at the airport.|空港でレンタカーを借りた。|
+gadget|/ˈɡædʒɪt/|小道具|n|He loves new kitchen gadgets.|彼は新しい台所の小道具が大好きだ。|gadgets
+commerce|/ˈkɑːmɜːrs/|商業|n|The port is a center of commerce.|その港は商業の中心地だ。|
+assess|/əˈses/|評価する|v|An expert came to assess the damage.|専門家が被害を評価しに来た。|
+panelist|/ˈpænəlɪst/|討論者|n|Each panelist answered a question from the audience.|討論者がそれぞれ聴衆の質問に答えた。|
+stock|/stɑːk/|在庫|n|That item is out of stock.|その商品は在庫切れだ。|
+assign|/əˈsaɪn/|(仕事を)任せる|v|The manager will assign each of us a task.|部長が一人ひとりに仕事を割り当てる。|
+auditor|/ˈɔːdɪtər/|監査役|n|The auditor checked every receipt.|監査役がすべての領収書を確認した。|
+damaged|/ˈdæmɪdʒd/|破損した|a|The box arrived damaged.|箱は破損した状態で届いた。|
+agency|/ˈeɪdʒənsi/|代理店|n|She works for an advertising agency.|彼女は広告代理店で働いている。|
+draft|/dræft/|下書き|n|Please read the first draft of the report.|報告書の最初の下書きを読んでください。|
+amenity|/əˈmenəti/|設備|n|The hotel has a pool and other amenities.|そのホテルにはプールなどの設備がある。|amenities
+vacancy|/ˈveɪkənsi/|空室|n|The motel sign says there is a vacancy.|モーテルの看板には空室ありと出ている。|
+enhance|/ɪnˈhæns/|引き立てる|v|Good lighting can enhance the room.|良い照明は部屋の印象を高める。|
+tariff|/ˈtærɪf/|関税|n|The government raised the tariff on imported cars.|政府は輸入車にかかる関税を引き上げた。|
+seating|/ˈsiːtɪŋ/|座席数|n|The hall has seating for 200 people.|そのホールには200人分の座席がある。|
+ledger|/ˈledʒər/|帳簿|n|The accountant wrote the sale in the ledger.|会計士が売上を帳簿に記入した。|
+compile|/kəmˈpaɪl/|まとめる|v|Please compile a list of our clients.|顧客の一覧をまとめてください。|
+restore|/rɪˈstɔːr/|修復する|v|Workers will restore the old building.|作業員が古い建物を修復する。|
+archive|/ˈɑːrkaɪv/|保管庫|n|Old records are kept in the archive.|古い記録は保管庫にしまってある。|
+fare|/fer/|運賃|n|The bus fare is two dollars.|バスの運賃は2ドルだ。|
+layover|/ˈleɪoʊvər/|乗り継ぎ待ち|n|We had a three-hour layover in Dubai.|ドバイで3時間の乗り継ぎ待ちがあった。|
+opening|/ˈoʊpnɪŋ/|欠員|n|There is an opening in the sales team.|営業チームに欠員がある。|
+inquiry|/ˈɪnkwəri/|問い合わせ|n|We received an inquiry about our prices.|価格についての問い合わせを受けた。|
+fixture|/ˈfɪkstʃər/|備え付け設備|n|The new light fixture is in the hallway.|新しい照明器具は廊下にある。|
+undergo|/ˌʌndərˈɡoʊ/|受ける|v|The building will undergo repairs next week.|その建物は来週修理を受ける。|
+sustain|/səˈsteɪn/|維持する|v|We want to sustain this growth.|この成長を維持したい。|

@@ -4998,3 +4998,103 @@ repeatedly|repetidamente|/ʁepetʃidaˈmẽtʃi/|O pássaro bateu repetidamente 
 piggyback ride|o cavalinho|/kavaˈlĩɲu/|O papai me levou de cavalinho até em casa.|cavalinho
 pillow fight|a guerra de travesseiros|/ˈɡɛʁɐ dʒi tɾaveˈsejɾus/|Fizemos uma guerra de travesseiros na festa do pijama.|guerra de travesseiros
 toilet brush|a escova sanitária|/isˈkovɐ sɐniˈtaɾjɐ/|Limpe o vaso com a escova sanitária.|escova sanitária
+dietary|dietético|/dʒieˈtɛtʃiku/|Informe-nos sobre necessidades dietéticas.|dietéticas
+bid|a proposta|/pɾoˈpɔstɐ/|Nossa empresa fez uma proposta para o novo contrato.|proposta
+startup|a startup|/ˈstaʁtapi/|Ela trabalha numa pequena startup de tecnologia.|startup
+convert|converter|/kõveʁˈteɾ/|Eles planejam converter a velha fábrica em escritórios.|converter
+crop|a colheita|/koˈʎejtɐ/|Os agricultores fizeram a colheita mais cedo este ano.|colheita
+exceed|ultrapassar|/uwtɾapaˈsaɾ/|As vendas deste mês ultrapassam a nossa meta.|ultrapassam
+nominee|o indicado|/ĩdʒiˈkadu/|Cada indicado subiu ao palco.|indicado
+retail|o varejo|/vaˈɾeʒu/|Ele trabalha no varejo há dez anos.|varejo
+treasurer|o tesoureiro|/tezowˈɾejɾu/|O tesoureiro do clube controla o dinheiro.|tesoureiro
+perk|a regalia|/ʁeɡaˈliɐ/|O almoço grátis é uma boa regalia deste emprego.|regalia
+payroll|a folha de pagamento|/ˈfoʎɐ dʒi paɡaˈmẽtu/|O setor de folha de pagamento paga na sexta-feira.|folha de pagamento
+certificate|o certificado|/seʁtʃifiˈkadu/|Todos receberam um certificado após o treinamento.|certificado
+mentor|o mentor|/mẽˈtoɾ/|Meu mentor me ajudou no primeiro ano.|mentor
+keynote|a palestra principal|/paˈlɛstɾɐ pɾĩsiˈpaw/|O diretor deu a palestra principal da conferência.|palestra principal
+suite|a suíte|/suˈitʃi/|O hotel nos deu uma suíte grande.|suíte
+endorse|endossar|/ẽdoˈsaɾ/|Um atleta famoso vai endossar os novos tênis.|endossar
+unveil|desvendar|/dezvẽˈdaɾ/|A empresa vai desvendar hoje o seu novo carro.|desvendar
+outage|o apagão|/apaˈɡɐ̃w̃/|Um apagão parou todos os computadores.|apagão
+agent|o agente|/aˈʒẽtʃi/|Nosso agente de viagens reservou o hotel.|agente
+device|o dispositivo|/dʒispoziˈtʃivu/|Por favor, desliguem todos os dispositivos eletrônicos.|dispositivos
+porter|o carregador de malas|/kaʁeɡaˈdoɾ dʒi ˈmalɐs/|Um carregador de malas levou as bolsas ao quarto.|carregador de malas
+realtor|o corretor de imóveis|/koʁeˈtoɾ dʒi iˈmɔvejs/|Nosso corretor de imóveis mostrou três casas.|corretor de imóveis
+reject|rejeitar|/ʁeʒejˈtaɾ/|O gerente pode rejeitar o plano.|rejeitar
+diner|a lanchonete|/lɐ̃ʃoˈnɛtʃi/|Tomamos café da manhã numa pequena lanchonete.|lanchonete
+coordinator|o coordenador|/koordenaˈdoɾ/|O coordenador do evento conferiu a lista de convidados.|coordenador
+curator|o curador|/kuɾaˈdoɾ/|O curador explicou cada quadro.|curador
+prolong|prolongar|/pɾolõˈɡaɾ/|Não prolongue a reunião.|prolongue
+expire|expirar|/espiˈɾaɾ/|Meu passaporte vai expirar no mês que vem.|expirar
+obtain|obter|/obˈteɾ/|É preciso obter uma licença para estacionar aqui.|obter
+audit|a auditoria|/awdʒitoˈɾiɐ/|A auditoria não encontrou erros nas contas.|auditoria
+consent|o consentimento|/kõsẽtʃiˈmẽtu/|Precisamos do seu consentimento antes de tirar fotos.|consentimento
+clinic|a clínica|/ˈklinikɐ/|A clínica abre às nove.|clínica
+agenda|a pauta|/ˈpawtɐ/|O primeiro item da pauta é o orçamento.|pauta
+memo|o memorando|/memoˈɾɐ̃du/|O gerente mandou um memorando a todos os funcionários.|memorando
+bargain|a pechincha|/peˈʃĩʃɐ/|Esta jaqueta foi uma verdadeira pechincha.|pechincha
+lounge|a sala VIP|/ˈsalɐ viˈajpi/|Esperamos na sala VIP do aeroporto.|sala VIP
+dismiss|dispensar|/dʒispẽˈsaɾ/|A professora vai dispensar a turma mais cedo.|dispensar
+freight|o frete|/ˈfɾɛtʃi/|O trem leva frete pelo país todo.|frete
+valet|o manobrista|/manoˈbɾistɐ/|O manobrista do hotel estacionou nosso carro.|manobrista
+deficit|o déficit|/ˈdɛfisitʃi/|A empresa teve déficit no ano passado.|déficit
+renewal|a renovação|/ʁenovaˈsɐ̃w̃/|A renovação da minha carteira é em breve.|renovação
+credential|a credencial|/kɾedẽsiˈaw/|Mostre sua credencial na entrada.|credencial
+consult|aconselhar-se|/akõseˈʎaʁsi/|Você deveria se aconselhar com um médico.|aconselhar
+toll|a taxa de pedágio|/ˈtaʃɐ dʒi peˈdaʒju/|Pagamos a taxa de pedágio para atravessar a ponte.|taxa de pedágio
+claim|o pedido de indenização|/peˈdʒidu dʒi ĩdenizaˈsɐ̃w̃/|Ela fez um pedido de indenização depois do acidente.|pedido de indenização
+stipend|a bolsa-auxílio|/ˈbowsɐ awˈsiliu/|Os estagiários recebem uma pequena bolsa-auxílio mensal.|bolsa-auxílio
+stable|estável|/isˈtavew/|Os preços ficaram estáveis este ano.|estáveis
+shift|o turno|/ˈtuʁnu/|Esta semana trabalho no turno da noite.|turno
+adjust|ajustar|/aʒusˈtaɾ/|Você pode ajustar a altura da cadeira.|ajustar
+novice|o principiante|/pɾĩsiˈpjɐ̃tʃi/|Esta aula é para principiantes.|principiantes
+decline|a queda|/ˈkɛdɐ/|Houve uma queda nas vendas este mês.|queda
+fax|o fax|/ˈfaks/|Envie o formulário por fax.|fax
+utensil|o utensílio|/utẽˈsilju/|Guarde cada utensílio na gaveta.|utensílio
+detour|o desvio|/dezˈviu/|A estrada estava fechada, então pegamos um desvio.|desvio
+patron|o freguês|/fɾeˈɡes/|O café deu um biscoito a cada freguês.|freguês
+venue|o local do evento|/loˈkaw du eˈvẽtu/|O local do evento do show é um parque.|local do evento
+advise|aconselhar|/akõseˈʎaɾ/|Eu te aconselho a sair cedo.|aconselho
+enable|possibilitar|/posibiliˈtaɾ/|O novo software vai possibilitar um trabalho mais rápido.|possibilitar
+delayed|com atraso|/kõ aˈtɾazu/|Nosso voo saiu com atraso de duas horas.|com atraso
+annual|anual|/anuˈaw/|A reunião anual acontece em junho.|anual
+waive|isentar|/izẽˈtaɾ/|O banco vai isentar a taxa desta vez.|isentar
+funding|o financiamento|/finɐ̃sjaˈmẽtu/|O projeto precisa de mais financiamento.|financiamento
+crucial|crucial|/kɾusiˈaw/|Esta reunião é crucial para o negócio.|crucial
+inquire|informar-se|/ĩfoʁˈmaʁsi/|Liguei para me informar sobre o preço.|informar
+fulfill|cumprir|/kũˈpɾiɾ/|Sempre cumprimos nossas promessas aos clientes.|cumprimos
+asset|o trunfo|/ˈtɾũfu/|Nossos funcionários são o nosso maior trunfo.|trunfo
+nonprofit|a ONG|/ˈɔ ˈɛni ˈʒe/|Ela é voluntária numa ONG que ajuda animais.|ONG
+promote|promover|/pɾomoˈveɾ/|A empresa vai promovê-la a gerente.|promovê-la
+premium|o prêmio do seguro|/ˈpɾemju du seˈɡuɾu/|O prêmio do seguro subiu este ano.|prêmio do seguro
+analyst|o analista|/anaˈlistɐ/|O analista estudou os dados de vendas.|analista
+webinar|o webinar|/webiˈnaɾ/|Mais de 300 pessoas participaram do webinar.|webinar
+ongoing|em andamento|/ẽj ɐ̃daˈmẽtu/|Os reparos estão em andamento.|em andamento
+publish|publicar|/publiˈkaɾ/|Vão publicar o livro dela em maio.|publicar
+rental|o aluguel|/aluˈɡɛw/|Pegamos um carro de aluguel no aeroporto.|aluguel
+gadget|a engenhoca|/ẽʒeˈɲɔkɐ/|Ele adora engenhocas novas para a cozinha.|engenhocas
+commerce|o comércio|/koˈmɛʁsju/|O porto é um centro de comércio.|comércio
+assess|avaliar|/avaliˈaɾ/|Um especialista veio avaliar os danos.|avaliar
+panelist|o debatedor|/debateˈdoɾ/|Cada debatedor respondeu a uma pergunta da plateia.|debatedor
+stock|o estoque|/isˈtɔki/|Esse item está sem estoque.|estoque
+assign|designar|/deziɡˈnaɾ/|O gerente vai designar uma tarefa para cada um.|designar
+auditor|o auditor|/awdʒiˈtoɾ/|O auditor conferiu cada recibo.|auditor
+damaged|danificado|/danifiˈkadu/|A caixa chegou danificada.|danificada
+agency|a agência|/aˈʒẽsjɐ/|Ela trabalha numa agência de publicidade.|agência
+draft|o rascunho|/ʁasˈkũɲu/|Leia o primeiro rascunho do relatório.|rascunho
+amenity|a comodidade|/komodʒiˈdadʒi/|O hotel tem piscina e outras comodidades.|comodidades
+vacancy|o quarto vago|/ˈkwaʁtu ˈvaɡu/|A placa do motel diz que há quarto vago.|quarto vago
+enhance|realçar|/ʁeawˈsaɾ/|Uma boa iluminação pode realçar o ambiente.|realçar
+tariff|a tarifa alfandegária|/taˈɾifɐ awfɐ̃deˈɡaɾjɐ/|O governo aumentou a tarifa alfandegária sobre carros importados.|tarifa alfandegária
+seating|os assentos|/aˈsẽtus/|O salão tem assentos para 200 pessoas.|assentos
+ledger|o livro-razão|/ˈlivɾu ʁaˈzɐ̃w̃/|O contador anotou a venda no livro-razão.|livro-razão
+compile|compilar|/kõpiˈlaɾ/|Por favor, compile uma lista dos clientes.|compile
+restore|revitalizar|/ʁevitaliˈzaɾ/|Os operários vão revitalizar o prédio antigo.|revitalizar
+archive|o arquivo morto|/aʁˈkivu ˈmoʁtu/|Os registros antigos ficam no arquivo morto.|arquivo morto
+fare|a tarifa|/taˈɾifɐ/|A tarifa do ônibus é de dois dólares.|tarifa
+layover|a escala|/isˈkalɐ/|Tivemos uma escala de três horas em Dubai.|escala
+opening|a vaga|/ˈvaɡɐ/|Há uma vaga na equipe de vendas.|vaga
+inquiry|a consulta|/kõˈsuwtɐ/|Recebemos uma consulta sobre nossos preços.|consulta
+fixture|o ponto de luz|/ˈpõtu dʒi ˈlus/|O novo ponto de luz está no corredor.|ponto de luz
+undergo|passar por|/paˈsaɾ puɾ/|O prédio vai passar por reparos na semana que vem.|passar por
+sustain|sustentar|/sustẽˈtaɾ/|Queremos sustentar este crescimento.|sustentar
