@@ -4398,3 +4398,103 @@ myth|神话|shénhuà|我们读了一个希腊神话。|神话
 origin|起源|qǐyuán|这个词的起源是什么?|起源
 penalty|点球|diǎnqiú|裁判判了点球。|点球
 telephone pole|电线杆|diànxiàngān|一只乌鸦站在电线杆上。|电线杆
+professional|职业的|zhíyè de|她是一名职业歌手。|职业
+front yard|前院|qiányuàn|孩子们在前院玩。|前院
+bus stop sign|公交站牌|gōngjiāo zhànpái|在公交站牌旁边等着。|公交站牌
+sculpture|雕塑|diāosù|公园里有一座石雕塑。|雕塑
+sibling|兄弟姐妹|xiōngdì jiěmèi|我有两个兄弟姐妹。|兄弟姐妹
+storage|储物|chǔwù|旧玩具放在储物箱里。|储物
+school bus|校车|xiàochē|黄色的校车来了。|校车
+school bag|书包|shūbāo|今天书包很重。|书包
+worship|礼拜|lǐbài|人们在寺庙里礼拜。|礼拜
+merchant|商人|shāngrén|那个商人卖丝绸和香料。|商人
+publisher|出版社|chūbǎnshè|出版社印了她的第一本书。|出版社
+school gate|校门|xiàomén|我们在校门口见吧。|校门
+cinnamon|肉桂|ròuguì|在吐司上撒点肉桂。|肉桂
+driveway|车道|chēdào|车停在房前的车道上。|车道
+school yard|校园操场|xiàoyuán cāochǎng|我们在校园操场上玩捉人游戏。|校园操场
+plank|木板|mùbǎn|他把一块木板钉在篱笆上。|木板
+skewer|签子|qiānzi|把肉穿在签子上。|签子
+kick stand|脚撑|jiǎochēng|下车前把脚撑放下来。|脚撑
+appetizer|开胃菜|kāiwèicài|我们点了汤作为开胃菜。|开胃菜
+invoice|发票|fāpiào|商店给我寄来了发票。|发票
+accompany|陪同|péitóng|我陪同你去车站。|陪同
+set square|三角尺|sānjiǎochǐ|用三角尺画线。|三角尺
+test paper|试卷|shìjuàn|在试卷上写名字。|试卷
+clarify|澄清|chéngqīng|你能澄清一下这个问题吗?|澄清
+conclude|结束|jiéshù|她用一个笑话结束了演讲。|结束
+contribute|捐|juān|每个人都捐了一些硬币。|捐
+answer sheet|答题卡|dátíkǎ|在答题卡上涂圆圈。|答题卡
+butcher shop|肉店|ròudiàn|我们在肉店买了香肠。|肉店
+shoe store|鞋店|xiédiàn|我在鞋店试穿了靴子。|鞋店
+reading glasses|老花镜|lǎohuājìng|爷爷需要老花镜。|老花镜
+enlarge|放大|fàngdà|你能把这张照片放大吗?|放大
+world map|世界地图|shìjiè dìtú|在世界地图上找日本。|世界地图
+flourish|茂盛|màoshèng|植物在阳光下长得很茂盛。|茂盛
+time capsule|时间胶囊|shíjiān jiāonáng|我们在学校埋了一个时间胶囊。|时间胶囊
+inject|注射|zhùshè|兽医注射了药。|注射
+jewelry box|首饰盒|shǒushìhé|她把戒指放在首饰盒里。|首饰盒
+gift box|礼盒|lǐhé|礼盒上有一个大蝴蝶结。|礼盒
+negotiate|谈判|tánpàn|他们谈判了价格。|谈判
+cargo ship|货船|huòchuán|货船运载着许多集装箱。|货船
+preserve|保存|bǎocún|我们把水果做成果酱保存。|保存
+rebuild|重建|chóngjiàn|他们重建了那座旧桥。|重建
+fruit stand|水果摊|shuǐguǒtān|水果摊在卖新鲜的甜瓜。|水果摊
+wedding cake|婚礼蛋糕|hūnlǐ dàngāo|婚礼蛋糕有五层。|婚礼蛋糕
+retreat|撤退|chètuì|士兵们撤退到山丘上。|撤退
+wedding ring|结婚戒指|jiéhūn jièzhi|他戴着金色的结婚戒指。|结婚戒指
+wedding dress|婚纱|hūnshā|新娘穿着白色婚纱。|婚纱
+subtract|减去|jiǎnqù|十减去三。|减去
+tighten|拧紧|nǐngjǐn|用螺丝刀拧紧螺丝。|拧紧
+birthday party|生日聚会|shēngrì jùhuì|星期天来参加我的生日聚会吧。|生日聚会
+aggressive|好斗的|hàodòu de|那条狗很好斗,小心点。|好斗
+speed bump|减速带|jiǎnsùdài|在减速带前减速。|减速带
+sports car|跑车|pǎochē|他开一辆红色跑车。|跑车
+confidential|机密的|jīmì de|这份文件是机密的。|机密
+cultural|文化的|wénhuà de|我们去了一个文化节。|文化
+disabled|残疾的|cánjí de|这是残疾人专用停车位。|残疾
+race car|赛车|sàichē|赛车在赛道上飞驰。|赛车
+bus terminal|公交总站|gōngjiāo zǒngzhàn|公交车从公交总站出发。|公交总站
+gradual|平缓的|pínghuǎn de|到湖边有一段平缓的斜坡。|平缓
+humble|简朴的|jiǎnpǔ de|他们住在一间简朴的小房子里。|简朴
+air mattress|充气床垫|chōngqì chuángdiàn|我们在帐篷里睡充气床垫。|充气床垫
+irregular|不规则的|bù guīzé de|那块岩石形状不规则。|不规则
+camper van|房车|fángchē|我们开着房车旅行。|房车
+train driver|火车司机|huǒchē sījī|火车司机向我们挥手。|火车司机
+ski slope|滑雪道|huáxuědào|滑雪道上覆盖着雪。|滑雪道
+bowling ball|保龄球|bǎolíngqiú|这个保龄球很重。|保龄球
+golf ball|高尔夫球|gāo'ěrfūqiú|高尔夫球滚进了洞里。|高尔夫球
+chef hat|厨师帽|chúshīmào|厨师戴着高高的厨师帽。|厨师帽
+scenic|风景优美的|fēngjǐng yōuměi de|我们走了一条沿海风景优美的路。|风景优美
+golf club|高尔夫球杆|gāo'ěrfū qiúgān|他挥动了高尔夫球杆。|高尔夫球杆
+troublesome|麻烦的|máfan de|这个结很麻烦。|麻烦
+oil tanker|油轮|yóulún|一艘巨大的油轮驶过。|油轮
+barber shop|理发店|lǐfàdiàn|爸爸在理发店剪了头发。|理发店
+planetarium|天文馆|tiānwénguǎn|我们在天文馆看了星星。|天文馆
+anxiety|焦虑|jiāolǜ|她考试前感到焦虑。|焦虑
+basketball hoop|篮筐|lánkuāng|他把球投进了篮筐。|篮筐
+comparison|对照|duìzhào|看看这个大小的对照。|对照
+council|议会|yìhuì|镇议会每个月开会。|议会
+hair salon|美发店|měifàdiàn|妈妈去了美发店。|美发店
+baseball bat|棒球棒|bàngqiúbàng|他用棒球棒击球。|棒球棒
+finish line|终点线|zhōngdiǎnxiàn|她第一个冲过终点线。|终点线
+feedback|反馈|fǎnkuì|老师给了我有用的反馈。|反馈
+race track|赛马场|sàimǎchǎng|马在赛马场上奔跑。|赛马场
+gratitude|谢意|xièyì|他鞠躬表示谢意。|谢意
+phone booth|电话亭|diànhuàtíng|拐角处有一个电话亭。|电话亭
+inspiration|灵感|línggǎn|大海给了她写歌的灵感。|灵感
+lane|行车道|xíngchēdào|公交车在左边的行车道上。|行车道
+literature|文学|wénxué|她学习英国文学。|文学
+membership|会员资格|huìyuán zīgé|我有健身房的会员资格。|会员资格
+lighthouse keeper|灯塔看守人|dēngtǎ kānshǒurén|灯塔看守人每晚都爬楼梯。|灯塔看守人
+outfit|穿搭|chuāndā|我喜欢你今天的穿搭。|穿搭
+percentage|百分比|bǎifēnbǐ|班里喜欢猫的百分比是多少?|百分比
+trophy case|奖杯柜|jiǎngbēiguì|奖杯柜里摆满了奖杯。|奖杯柜
+bike rack|自行车架|zìxíngchējià|把自行车锁在自行车架上。|自行车架
+cat bed|猫窝|māowō|猫在猫窝里睡觉。|猫窝
+ink bottle|墨水瓶|mòshuǐpíng|把笔蘸进墨水瓶里。|墨水瓶
+sketchbook|素描本|sùmiáoběn|她在素描本上画了一只鸟。|素描本
+luggage tag|行李牌|xínglipái|在行李牌上写名字。|行李牌
+cruise ship|游轮|yóulún|游轮离开了港口。|游轮
+tension|紧张气氛|jǐnzhāng qìfēn|房间里的紧张气氛能感觉到。|紧张气氛
+tribe|部落|bùluò|那个部落住在河边。|部落

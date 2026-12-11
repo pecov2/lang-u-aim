@@ -1,0 +1,100 @@
+professional|4|ab
+front yard|3|hm
+bus stop sign|3|tr
+sculpture|4|ar
+sibling|3|pp
+storage|4|hm
+school bus|2|sc
+school bag|2|sc
+worship|4|vb
+merchant|4|pp
+publisher|4|pp
+school gate|2|sc
+cinnamon|3|fd
+driveway|3|hm
+school yard|2|sc
+plank|4|tm
+skewer|4|fd
+kick stand|3|tr
+appetizer|4|fd
+invoice|4|ab
+accompany|4|vb
+set square|3|sc
+test paper|2|sc
+clarify|4|vb
+conclude|4|vb
+contribute|4|vb
+answer sheet|3|sc
+butcher shop|3|pc
+shoe store|2|pc
+reading glasses|3|cl
+enlarge|4|vb
+world map|2|sc
+flourish|4|vb
+time capsule|3|sc
+inject|4|vb
+jewelry box|3|hm
+gift box|2|hm
+negotiate|4|vb
+cargo ship|3|tr
+preserve|4|vb
+rebuild|4|vb
+fruit stand|3|fd
+wedding cake|3|fd
+retreat|4|vb
+wedding ring|3|cl
+wedding dress|3|cl
+subtract|3|vb
+tighten|4|vb
+birthday party|2|pc
+aggressive|4|ad
+speed bump|3|tr
+sports car|3|tr
+confidential|4|ad
+cultural|4|ad
+disabled|4|ad
+race car|3|tr
+bus terminal|3|tr
+gradual|4|ad
+humble|4|ad
+air mattress|3|hm
+irregular|4|ad
+camper van|3|tr
+train driver|3|pp
+ski slope|3|sp
+bowling ball|3|sp
+golf ball|3|sp
+chef hat|3|cl
+scenic|4|ad
+golf club|3|sp
+troublesome|4|ad
+oil tanker|3|tr
+barber shop|3|pc
+planetarium|3|sc
+anxiety|4|ab
+basketball hoop|3|sp
+comparison|4|ab
+council|4|ab
+hair salon|3|pc
+baseball bat|2|sp
+finish line|3|sp
+feedback|4|ab
+race track|3|sp
+gratitude|4|ab
+phone booth|3|pc
+inspiration|4|ab
+lane|4|tr
+literature|4|sc
+membership|4|ab
+lighthouse keeper|3|pp
+outfit|3|cl
+percentage|4|sc
+trophy case|3|sp
+bike rack|3|tr
+cat bed|3|hm
+ink bottle|3|sc
+sketchbook|3|ar
+luggage tag|3|tr
+cruise ship|3|tr
+tension|4|ab
+tribe|4|pp

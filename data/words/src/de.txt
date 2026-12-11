@@ -4398,3 +4398,103 @@ myth|der Mythos|/ˈmyːtɔs/|Wir lasen einen griechischen Mythos.|Mythos
 origin|der Ursprung|/ˈuːɐ̯ʃpʁʊŋ/|Was ist der Ursprung dieses Wortes?|Ursprung
 penalty|der Elfmeter|/ɛlfˈmeːtɐ/|Der Schiedsrichter gab einen Elfmeter.|Elfmeter
 telephone pole|der Telefonmast|/teleˈfoːnˌmast/|Eine Krähe saß auf dem Telefonmast.|Telefonmast
+professional|professionell|/pʁofɛsi̯oˈnɛl/|Sie ist eine professionelle Sängerin.|professionelle
+front yard|der Vorgarten|/ˈfoːɐ̯ˌɡaʁtn̩/|Die Kinder spielen im Vorgarten.|Vorgarten
+bus stop sign|das Haltestellenschild|/ˈhaltəʃtɛlənˌʃɪlt/|Warte beim Haltestellenschild.|Haltestellenschild
+sculpture|die Skulptur|/skʊlpˈtuːɐ̯/|Im Park steht eine Steinskulptur.|Steinskulptur
+sibling|das Geschwister|/ɡəˈʃvɪstɐ/|Ich habe zwei Geschwister.|Geschwister
+storage|die Aufbewahrung|/ˈaʊ̯fbəˌvaːʁʊŋ/|Alte Spielsachen sind in Aufbewahrungsboxen.|Aufbewahrungsboxen
+school bus|der Schulbus|/ˈʃuːlˌbʊs/|Der gelbe Schulbus ist da.|Schulbus
+school bag|die Schultasche|/ˈʃuːlˌtaʃə/|Meine Schultasche ist heute schwer.|Schultasche
+worship|anbeten|/ˈanˌbeːtn̩/|Die Menschen beten im Tempel an.|beten
+merchant|der Kaufmann|/ˈkaʊ̯fˌman/|Der Kaufmann verkaufte Seide und Gewürze.|Kaufmann
+publisher|der Verlag|/fɛɐ̯ˈlaːk/|Der Verlag druckte ihr erstes Buch.|Verlag
+school gate|das Schultor|/ˈʃuːlˌtoːɐ̯/|Treffen wir uns am Schultor.|Schultor
+cinnamon|der Zimt|/t͡sɪmt/|Streu Zimt auf den Toast.|Zimt
+driveway|die Einfahrt|/ˈaɪ̯nˌfaːɐ̯t/|Das Auto steht in der Einfahrt.|Einfahrt
+school yard|der Schulhof|/ˈʃuːlˌhoːf/|Wir spielen Fangen auf dem Schulhof.|Schulhof
+plank|das Brett|/bʁɛt/|Er nagelte ein Holzbrett an den Zaun.|Holzbrett
+skewer|der Spieß|/ʃpiːs/|Steck das Fleisch auf einen Spieß.|Spieß
+kick stand|der Seitenständer|/ˈzaɪ̯tn̩ˌʃtɛndɐ/|Klapp den Seitenständer aus, bevor du absteigst.|Seitenständer
+appetizer|die Vorspeise|/ˈfoːɐ̯ˌʃpaɪ̯zə/|Wir bestellten Suppe als Vorspeise.|Vorspeise
+invoice|die Abrechnung|/ˈapˌʁɛçnʊŋ/|Der Laden schickte mir eine Abrechnung.|Abrechnung
+accompany|begleiten|/bəˈɡlaɪ̯tn̩/|Ich begleite dich zum Bahnhof.|begleite
+set square|das Geodreieck|/ˈɡeːoˌdʁaɪ̯ʔɛk/|Zieh die Linie mit dem Geodreieck.|Geodreieck
+test paper|das Prüfungsblatt|/ˈpʁyːfʊŋsˌblat/|Schreib deinen Namen auf das Prüfungsblatt.|Prüfungsblatt
+clarify|klären|/ˈklɛːʁən/|Kannst du die Frage klären?|klären
+conclude|abrunden|/ˈapˌʁʊndn̩/|Sie rundete ihre Rede mit einem Witz ab.|rundete
+contribute|beitragen|/ˈbaɪ̯ˌtʁaːɡn̩/|Jeder trug ein paar Münzen bei.|trug
+answer sheet|der Antwortbogen|/ˈantvɔʁtˌboːɡn̩/|Füll die Kreise auf dem Antwortbogen aus.|Antwortbogen
+butcher shop|die Metzgerei|/mɛt͡sɡəˈʁaɪ̯/|Wir kauften Würstchen in der Metzgerei.|Metzgerei
+shoe store|das Schuhgeschäft|/ˈʃuːɡəˌʃɛft/|Ich probierte Stiefel im Schuhgeschäft an.|Schuhgeschäft
+reading glasses|die Lesebrille|/ˈleːzəˌbʁɪlə/|Opa braucht eine Lesebrille.|Lesebrille
+enlarge|vergrößern|/fɛɐ̯ˈɡʁøːsɐn/|Kannst du dieses Foto vergrößern?|vergrößern
+world map|die Weltkarte|/ˈvɛltˌkaʁtə/|Finde Japan auf der Weltkarte.|Weltkarte
+flourish|gedeihen|/ɡəˈdaɪ̯ən/|Die Pflanzen gedeihen in der Sonne.|gedeihen
+time capsule|die Zeitkapsel|/ˈt͡saɪ̯tˌkapsl̩/|Wir haben eine Zeitkapsel in der Schule vergraben.|Zeitkapsel
+inject|injizieren|/ɪnjiˈt͡siːʁən/|Der Tierarzt injizierte das Medikament.|injizierte
+jewelry box|das Schmuckkästchen|/ˈʃmʊkˌkɛstçən/|Sie bewahrt ihre Ringe im Schmuckkästchen auf.|Schmuckkästchen
+gift box|die Geschenkbox|/ɡəˈʃɛŋkˌbɔks/|Die Geschenkbox hat eine große Schleife.|Geschenkbox
+negotiate|verhandeln|/fɛɐ̯ˈhandl̩n/|Sie verhandelten über den Preis.|verhandelten
+cargo ship|das Frachtschiff|/ˈfʁaxtˌʃɪf/|Das Frachtschiff trägt viele Container.|Frachtschiff
+preserve|einmachen|/ˈaɪ̯nˌmaxn̩/|Wir machen Obst als Marmelade ein.|machen
+rebuild|wieder aufbauen|/ˈviːdɐ ˈaʊ̯fˌbaʊ̯ən/|Sie haben die alte Brücke wieder aufgebaut.|wieder aufgebaut
+fruit stand|der Obststand|/ˈoːpstˌʃtant/|Der Obststand verkauft frische Melonen.|Obststand
+wedding cake|die Hochzeitstorte|/ˈhɔxt͡saɪ̯t͡sˌtɔʁtə/|Die Hochzeitstorte hat fünf Stockwerke.|Hochzeitstorte
+retreat|sich zurückziehen|/zɪç t͡suˈʁʏkˌt͡siːən/|Die Soldaten zogen sich auf den Hügel zurück.|zogen
+wedding ring|der Ehering|/ˈeːəˌʁɪŋ/|Er trägt einen goldenen Ehering.|Ehering
+wedding dress|das Brautkleid|/ˈbʁaʊ̯tˌklaɪ̯t/|Die Braut trug ein weißes Brautkleid.|Brautkleid
+subtract|subtrahieren|/zʊptʁaˈhiːʁən/|Subtrahiere drei von zehn.|Subtrahiere
+tighten|festziehen|/ˈfɛstˌt͡siːən/|Zieh die Schraube mit dem Schraubenzieher fest.|fest
+birthday party|die Geburtstagsparty|/ɡəˈbuːɐ̯t͡staːksˌpaːɐ̯ti/|Komm am Sonntag zu meiner Geburtstagsparty.|Geburtstagsparty
+aggressive|aggressiv|/aɡʁɛˈsiːf/|Der Hund ist aggressiv, pass auf.|aggressiv
+speed bump|die Bodenschwelle|/ˈboːdn̩ˌʃvɛlə/|Fahr langsam vor der Bodenschwelle.|Bodenschwelle
+sports car|der Sportwagen|/ˈʃpɔʁtˌvaːɡn̩/|Er fährt einen roten Sportwagen.|Sportwagen
+confidential|vertraulich|/fɛɐ̯ˈtʁaʊ̯lɪç/|Diese Akte ist vertraulich.|vertraulich
+cultural|kulturell|/kʊltuˈʁɛl/|Wir gingen zu einem kulturellen Fest.|kulturellen
+disabled|behindert|/bəˈhɪndɐt/|Das ist ein Parkplatz für behinderte Menschen.|behinderte
+race car|der Rennwagen|/ˈʁɛnˌvaːɡn̩/|Der Rennwagen raste über die Strecke.|Rennwagen
+bus terminal|der Busbahnhof|/ˈbʊsbaːnˌhoːf/|Der Bus fährt am Busbahnhof ab.|Busbahnhof
+gradual|sacht|/zaxt/|Es gibt einen sachten Hang zum See.|sachten
+humble|bescheiden|/bəˈʃaɪ̯dn̩/|Sie wohnen in einem bescheidenen Häuschen.|bescheidenen
+air mattress|die Luftmatratze|/ˈlʊftmaˌtʁat͡sə/|Wir schliefen im Zelt auf einer Luftmatratze.|Luftmatratze
+irregular|unregelmäßig|/ˈʊnʁeːɡl̩ˌmɛːsɪç/|Der Felsen hat eine unregelmäßige Form.|unregelmäßige
+camper van|das Wohnmobil|/ˈvoːnmoˌbiːl/|Wir reisten im Wohnmobil.|Wohnmobil
+train driver|der Lokführer|/ˈlɔkˌfyːʁɐ/|Der Lokführer winkte uns zu.|Lokführer
+ski slope|die Skipiste|/ˈʃiːˌpɪstə/|Die Skipiste ist voller Schnee.|Skipiste
+bowling ball|die Bowlingkugel|/ˈboːlɪŋˌkuːɡl̩/|Diese Bowlingkugel ist sehr schwer.|Bowlingkugel
+golf ball|der Golfball|/ˈɡɔlfˌbal/|Der Golfball rollte ins Loch.|Golfball
+chef hat|die Kochmütze|/ˈkɔxˌmʏt͡sə/|Der Koch trägt eine hohe Kochmütze.|Kochmütze
+scenic|malerisch|/ˈmaːləʁɪʃ/|Wir fuhren eine malerische Straße an der Küste.|malerische
+golf club|der Golfschläger|/ˈɡɔlfˌʃlɛːɡɐ/|Er schwang den Golfschläger.|Golfschläger
+troublesome|lästig|/ˈlɛstɪç/|Dieser Knoten ist lästig.|lästig
+oil tanker|der Öltanker|/ˈøːlˌtaŋkɐ/|Ein riesiger Öltanker fuhr vorbei.|Öltanker
+barber shop|der Herrenfriseur|/ˈhɛʁənfʁiˌzøːɐ̯/|Papa ließ sich beim Herrenfriseur die Haare schneiden.|Herrenfriseur
+planetarium|das Planetarium|/planeˈtaːʁiʊm/|Wir sahen die Sterne im Planetarium.|Planetarium
+anxiety|die Unruhe|/ˈʊnˌʁuːə/|Sie spürte Unruhe vor der Prüfung.|Unruhe
+basketball hoop|der Basketballkorb|/ˈbaːskətbalˌkɔʁp/|Er warf den Ball in den Basketballkorb.|Basketballkorb
+comparison|der Vergleich|/fɛɐ̯ˈɡlaɪ̯ç/|Sieh dir diesen Größenvergleich an.|Größenvergleich
+council|der Gemeinderat|/ɡəˈmaɪ̯ndəˌʁaːt/|Der Gemeinderat tagt jeden Monat.|Gemeinderat
+hair salon|der Friseursalon|/fʁiˈzøːɐ̯zaˌlɔ̃ː/|Mama ging in den Friseursalon.|Friseursalon
+baseball bat|der Baseballschläger|/ˈbeːsbɔːlˌʃlɛːɡɐ/|Er schlug den Ball mit dem Baseballschläger.|Baseballschläger
+finish line|die Ziellinie|/ˈt͡siːlˌliːni̯ə/|Sie überquerte als Erste die Ziellinie.|Ziellinie
+feedback|die Rückmeldung|/ˈʁʏkˌmɛldʊŋ/|Die Lehrerin gab mir eine hilfreiche Rückmeldung.|Rückmeldung
+race track|die Rennbahn|/ˈʁɛnˌbaːn/|Die Pferde laufen auf der Rennbahn.|Rennbahn
+gratitude|die Dankbarkeit|/ˈdaŋkbaːɐ̯kaɪ̯t/|Er verbeugte sich aus Dankbarkeit.|Dankbarkeit
+phone booth|die Telefonzelle|/teleˈfoːnˌt͡sɛlə/|An der Ecke steht eine Telefonzelle.|Telefonzelle
+inspiration|die Inspiration|/ɪnspiʁaˈt͡si̯oːn/|Das Meer gab ihr Inspiration für das Lied.|Inspiration
+lane|die Fahrspur|/ˈfaːɐ̯ˌʃpuːɐ̯/|Der Bus ist auf der linken Fahrspur.|Fahrspur
+literature|die Literatur|/lɪtəʁaˈtuːɐ̯/|Sie studiert englische Literatur.|Literatur
+membership|die Mitgliedschaft|/ˈmɪtɡliːtʃaft/|Ich habe eine Mitgliedschaft im Fitnessstudio.|Mitgliedschaft
+lighthouse keeper|der Leuchtturmwärter|/ˈlɔɪ̯çttʊʁmˌvɛʁtɐ/|Der Leuchtturmwärter steigt jede Nacht die Treppe hinauf.|Leuchtturmwärter
+outfit|das Outfit|/ˈaʊ̯tfɪt/|Dein Outfit heute gefällt mir.|Outfit
+percentage|der Prozentsatz|/pʁoˈt͡sɛntˌzat͡s/|Welcher Prozentsatz der Klasse mag Katzen?|Prozentsatz
+trophy case|die Pokalvitrine|/poˈkaːlviˌtʁiːnə/|Die Pokalvitrine ist voller Pokale.|Pokalvitrine
+bike rack|der Fahrradständer|/ˈfaːɐ̯ʁaːtˌʃtɛndɐ/|Schließ dein Rad am Fahrradständer an.|Fahrradständer
+cat bed|das Katzenbett|/ˈkat͡sn̩ˌbɛt/|Die Katze schläft in ihrem Katzenbett.|Katzenbett
+ink bottle|das Tintenfass|/ˈtɪntn̩ˌfas/|Tauch die Feder ins Tintenfass.|Tintenfass
+sketchbook|der Skizzenblock|/ˈskɪt͡sn̩ˌblɔk/|Sie zeichnete einen Vogel in ihren Skizzenblock.|Skizzenblock
+luggage tag|der Kofferanhänger|/ˈkɔfɐʔanˌhɛŋɐ/|Schreib deinen Namen auf den Kofferanhänger.|Kofferanhänger
+cruise ship|das Kreuzfahrtschiff|/ˈkʁɔɪ̯t͡sfaːɐ̯tˌʃɪf/|Das Kreuzfahrtschiff verließ den Hafen.|Kreuzfahrtschiff
+tension|die Spannung|/ˈʃpanʊŋ/|Man spürte die Spannung im Raum.|Spannung
+tribe|der Stamm|/ʃtam/|Der Stamm lebt am Fluss.|Stamm

@@ -4398,3 +4398,103 @@ myth|il mito|/ˈmito/|Abbiamo letto un mito greco.|mito
 origin|l'origine|/oˈridʒine/|Qual è l'origine di questa parola?|origine
 penalty|il rigore|/riˈɡore/|L'arbitro ha dato un rigore.|rigore
 telephone pole|il palo del telefono|/ˈpalo del teˈlɛfono/|Un corvo era sul palo del telefono.|palo del telefono
+professional|professionista|/professjoˈnista/|È una cantante professionista.|professionista
+front yard|il cortile davanti|/korˈtile daˈvanti/|I bambini giocano nel cortile davanti.|cortile davanti
+bus stop sign|il cartello della fermata|/karˈtɛllo ˈdella ferˈmata/|Aspetta vicino al cartello della fermata.|cartello della fermata
+sculpture|la scultura|/skulˈtura/|C'è una scultura di pietra nel parco.|scultura
+sibling|il fratello o la sorella|/fraˈtɛllo o la soˈrɛlla/|Ho due fratelli.|fratelli
+storage|il portaoggetti|/portaodˈdʒɛtti/|Teniamo i vecchi giocattoli nelle scatole portaoggetti.|portaoggetti
+school bus|lo scuolabus|/skwɔlaˈbus/|È arrivato lo scuolabus giallo.|scuolabus
+school bag|la cartella|/karˈtɛlla/|Oggi la mia cartella è pesante.|cartella
+worship|venerare|/veneˈrare/|La gente venera gli dèi nel tempio.|venera
+merchant|il mercante|/merˈkante/|Il mercante vendeva seta e spezie.|mercante
+publisher|la casa editrice|/ˈkaːza ediˈtritʃe/|La casa editrice ha stampato il suo primo libro.|casa editrice
+school gate|il cancello della scuola|/kanˈtʃɛllo ˈdella ˈskwɔla/|Ci vediamo al cancello della scuola.|cancello della scuola
+cinnamon|la cannella|/kanˈnɛlla/|Spolvera la cannella sul toast.|cannella
+driveway|il vialetto|/vjaˈletto/|L'auto è parcheggiata nel vialetto.|vialetto
+school yard|il cortile della scuola|/korˈtile ˈdella ˈskwɔla/|Giochiamo ad acchiapparella nel cortile della scuola.|cortile della scuola
+plank|l'asse|/ˈasse/|Ha inchiodato un'asse di legno al recinto.|asse
+skewer|lo spiedino|/spjeˈdino/|Metti la carne su uno spiedino.|spiedino
+kick stand|il cavalletto della bici|/kavalˈletto ˈdella ˈbiːtʃi/|Abbassa il cavalletto della bici prima di scendere.|cavalletto della bici
+appetizer|l'antipasto|/antiˈpasto/|Abbiamo ordinato una zuppa come antipasto.|antipasto
+invoice|la fattura|/fatˈtura/|Il negozio mi ha mandato una fattura.|fattura
+accompany|venire con|/veˈniːre kon/|Vengo con te alla stazione.|Vengo con
+set square|la squadretta|/skwaˈdretta/|Traccia la linea con la squadretta.|squadretta
+test paper|il foglio del compito|/ˈfɔʎʎo del ˈkompito/|Scrivi il nome sul foglio del compito.|foglio del compito
+clarify|chiarire|/kjaˈrire/|Puoi chiarire la domanda?|chiarire
+conclude|concludere|/konˈkludere/|Ha concluso il discorso con una battuta.|concluso
+contribute|contribuire|/kontribuˈire/|Tutti hanno contribuito con qualche moneta.|contribuito
+answer sheet|il foglio delle risposte|/ˈfɔʎʎo ˈdelle risˈposte/|Riempi i cerchi sul foglio delle risposte.|foglio delle risposte
+butcher shop|la macelleria|/matʃelleˈria/|Abbiamo comprato salsicce in macelleria.|macelleria
+shoe store|il negozio di scarpe|/neˈɡɔttsjo di ˈskarpe/|Ho provato degli stivali al negozio di scarpe.|negozio di scarpe
+reading glasses|gli occhiali da lettura|/okˈkjaːli da letˈtura/|Il nonno ha bisogno di occhiali da lettura.|occhiali da lettura
+enlarge|ingrandire|/inɡranˈdire/|Puoi ingrandire questa foto?|ingrandire
+world map|il planisfero|/planisˈfɛːro/|Trova il Giappone sul planisfero.|planisfero
+flourish|prosperare|/prospeˈrare/|Le piante prosperano al sole.|prosperano
+time capsule|la capsula del tempo|/ˈkapsula del ˈtɛmpo/|Abbiamo sepolto una capsula del tempo a scuola.|capsula del tempo
+inject|iniettare|/injetˈtare/|Il veterinario ha iniettato il farmaco.|iniettato
+jewelry box|il portagioie|/portaˈdʒɔːje/|Tiene gli anelli nel portagioie.|portagioie
+gift box|la scatola regalo|/ˈskatola reˈɡalo/|La scatola regalo ha un grande fiocco.|scatola regalo
+negotiate|negoziare|/neɡotˈtsjare/|Hanno negoziato il prezzo.|negoziato
+cargo ship|la nave cargo|/ˈnaːve ˈkarɡo/|La nave cargo trasporta molti container.|nave cargo
+preserve|conservare|/konserˈvare/|Conserviamo la frutta come marmellata.|Conserviamo
+rebuild|ricostruire|/rikosˈtrwire/|Hanno ricostruito il vecchio ponte.|ricostruito
+fruit stand|la bancarella della frutta|/bankaˈrɛlla ˈdella ˈfrutta/|La bancarella della frutta vende meloni freschi.|bancarella della frutta
+wedding cake|la torta nuziale|/ˈtorta nutˈtsjale/|La torta nuziale ha cinque piani.|torta nuziale
+retreat|ritirarsi|/ritiˈrarsi/|I soldati si sono ritirati sulla collina.|ritirati
+wedding ring|la fede nuziale|/ˈfeːde nutˈtsjale/|Porta una fede nuziale d'oro.|fede nuziale
+wedding dress|l'abito da sposa|/ˈabito da ˈspɔːza/|La sposa indossava un abito da sposa bianco.|abito da sposa
+subtract|sottrarre|/sotˈtrarre/|Sottrai tre da dieci.|Sottrai
+tighten|stringere|/ˈstrindʒere/|Stringi la vite con il cacciavite.|Stringi
+birthday party|la festa di compleanno|/ˈfɛsta di kompleˈanno/|Vieni alla mia festa di compleanno domenica.|festa di compleanno
+aggressive|aggressivo|/aɡɡresˈsivo/|Quel cane è aggressivo, attento.|aggressivo
+speed bump|il dosso|/ˈdɔsso/|Rallenta prima del dosso.|dosso
+sports car|l'auto sportiva|/ˈauto sporˈtiva/|Guida un'auto sportiva rossa.|auto sportiva
+confidential|riservato|/rizerˈvato/|Questo fascicolo è riservato.|riservato
+cultural|culturale|/kultuˈrale/|Siamo andati a un festival culturale.|culturale
+disabled|disabile|/diˈzaːbile/|È un parcheggio per persone disabili.|disabili
+race car|l'auto da corsa|/ˈauto da ˈkorsa/|L'auto da corsa sfrecciava sulla pista.|auto da corsa
+bus terminal|il terminal degli autobus|/ˈtɛrminal ˈdeʎʎi ˈautobus/|L'autobus parte dal terminal degli autobus.|terminal degli autobus
+gradual|graduale|/ɡraduˈale/|C'è un pendio graduale fino al lago.|graduale
+humble|umile|/ˈuːmile/|Vivono in una casetta umile.|umile
+air mattress|il materassino gonfiabile|/materasˈsino ɡonˈfjaːbile/|Abbiamo dormito su un materassino gonfiabile.|materassino gonfiabile
+irregular|irregolare|/irreɡoˈlare/|La roccia ha una forma irregolare.|irregolare
+camper van|il camper|/ˈkamper/|Abbiamo viaggiato in camper.|camper
+train driver|il macchinista|/makkiˈnista/|Il macchinista ci ha salutato.|macchinista
+ski slope|la pista da sci|/ˈpista da ʃi/|La pista da sci è coperta di neve.|pista da sci
+bowling ball|la palla da bowling|/ˈpalla da ˈbouliŋɡ/|Questa palla da bowling è pesantissima.|palla da bowling
+golf ball|la pallina da golf|/palˈlina da ɡɔlf/|La pallina da golf è rotolata nella buca.|pallina da golf
+chef hat|il cappello da cuoco|/kapˈpɛllo da ˈkwɔːko/|Il cuoco porta un alto cappello da cuoco.|cappello da cuoco
+scenic|panoramico|/panoˈramiko/|Abbiamo preso una strada panoramica lungo la costa.|panoramica
+golf club|la mazza da golf|/ˈmattsa da ɡɔlf/|Ha fatto oscillare la mazza da golf.|mazza da golf
+troublesome|fastidioso|/fastiˈdjoːzo/|Questo nodo è fastidioso.|fastidioso
+oil tanker|la petroliera|/petroˈljɛːra/|Un'enorme petroliera è passata.|petroliera
+barber shop|la barberia|/barbeˈria/|Papà si è tagliato i capelli in barberia.|barberia
+planetarium|il planetario|/planeˈtaːrjo/|Abbiamo visto le stelle al planetario.|planetario
+anxiety|l'ansia|/ˈansja/|Ha provato ansia prima dell'esame.|ansia
+basketball hoop|il canestro|/kaˈnɛstro/|Ha tirato la palla nel canestro.|canestro
+comparison|il confronto|/konˈfronto/|Guarda questo confronto di dimensioni.|confronto
+council|il consiglio comunale|/konˈsiʎʎo komuˈnale/|Il consiglio comunale si riunisce ogni mese.|consiglio comunale
+hair salon|il salone di parrucchiere|/saˈloːne di parrukˈkjɛːre/|La mamma è andata al salone di parrucchiere.|salone di parrucchiere
+baseball bat|la mazza da baseball|/ˈmattsa da ˈbeizbol/|Ha colpito la palla con una mazza da baseball.|mazza da baseball
+finish line|il traguardo|/traˈɡwardo/|Ha tagliato il traguardo per prima.|traguardo
+feedback|il riscontro|/risˈkontro/|L'insegnante mi ha dato un riscontro utile.|riscontro
+race track|l'ippodromo|/ipˈpɔːdromo/|I cavalli corrono nell'ippodromo.|ippodromo
+gratitude|la gratitudine|/ɡratiˈtuːdine/|Si è inchinato in segno di gratitudine.|gratitudine
+phone booth|la cabina telefonica|/kaˈbina teleˈfɔːnika/|C'è una cabina telefonica all'angolo.|cabina telefonica
+inspiration|l'ispirazione|/ispiratˈtsjone/|Il mare le ha dato l'ispirazione per la canzone.|ispirazione
+lane|la corsia di marcia|/korˈsia di ˈmartʃa/|L'autobus è nella corsia di marcia di sinistra.|corsia di marcia
+literature|la letteratura|/letteraˈtura/|Studia letteratura inglese.|letteratura
+membership|l'iscrizione|/iskritˈtsjone/|Ho l'iscrizione in palestra.|iscrizione
+lighthouse keeper|il guardiano del faro|/ɡwarˈdjaːno del ˈfaːro/|Il guardiano del faro sale le scale ogni notte.|guardiano del faro
+outfit|l'outfit|/ˈautfit/|Mi piace il tuo outfit di oggi.|outfit
+percentage|la percentuale|/perʃentuˈale/|Quale percentuale della classe ama i gatti?|percentuale
+trophy case|la bacheca dei trofei|/baˈkɛːka dei troˈfɛi/|La bacheca dei trofei è piena di coppe.|bacheca dei trofei
+bike rack|la rastrelliera|/rastrelˈljɛːra/|Lega la bici alla rastrelliera.|rastrelliera
+cat bed|la cuccia per gatti|/ˈkuttʃa per ˈɡatti/|Il gatto dorme nella cuccia per gatti.|cuccia per gatti
+ink bottle|il calamaio|/kalaˈmaːjo/|Intingi la penna nel calamaio.|calamaio
+sketchbook|l'album da disegno|/ˈalbum da diˈzeɲɲo/|Ha disegnato un uccello sull'album da disegno.|album da disegno
+luggage tag|l'etichetta per bagagli|/etiˈketta per baˈɡaʎʎi/|Scrivi il nome sull'etichetta per bagagli.|etichetta per bagagli
+cruise ship|la nave da crociera|/ˈnaːve da kroˈtʃɛːra/|La nave da crociera ha lasciato il porto.|nave da crociera
+tension|la tensione|/tenˈsjoːne/|Si sentiva la tensione nella stanza.|tensione
+tribe|la tribù|/triˈbu/|La tribù vive vicino al fiume.|tribù

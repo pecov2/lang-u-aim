@@ -4398,3 +4398,103 @@ myth|el mito|/ˈmi.to/|Leímos un mito griego.|mito
 origin|la procedencia|/pɾo.θeˈðen.θja/|¿Cuál es la procedencia de esta palabra?|procedencia
 penalty|el penalti|/peˈnal.ti/|El árbitro pitó un penalti.|penalti
 telephone pole|el poste de teléfono|/ˈpos.te ðe teˈle.fo.no/|Un cuervo se posó en el poste de teléfono.|poste de teléfono
+professional|profesional|/pɾo.fe.sjoˈnal/|Es una cantante profesional.|profesional
+front yard|el jardín delantero|/xaɾˈðin de.lanˈte.ɾo/|Los niños juegan en el jardín delantero.|jardín delantero
+bus stop sign|el cartel de la parada|/kaɾˈtel de la paˈɾa.ða/|Espera junto al cartel de la parada.|cartel de la parada
+sculpture|la escultura|/es.kulˈtu.ɾa/|Hay una escultura de piedra en el parque.|escultura
+sibling|los hermanos|/eɾˈma.nos/|Tengo dos hermanos.|hermanos
+storage|el almacenaje|/al.ma.θeˈna.xe/|Guardamos juguetes viejos en cajas de almacenaje.|almacenaje
+school bus|el autobús escolar|/aw.toˈβus es.koˈlaɾ/|Llegó el autobús escolar amarillo.|autobús escolar
+school bag|la cartera escolar|/kaɾˈte.ɾa es.koˈlaɾ/|Hoy mi cartera escolar pesa mucho.|cartera escolar
+worship|rendir culto|/renˈdiɾ ˈkul.to/|La gente rinde culto en el templo.|rinde culto
+merchant|el mercader|/meɾ.kaˈðeɾ/|El mercader vendía seda y especias.|mercader
+publisher|la editorial|/e.ði.toˈɾjal/|La editorial imprimió su primer libro.|editorial
+school gate|la puerta del colegio|/ˈpweɾ.ta ðel koˈle.xjo/|Nos vemos en la puerta del colegio.|puerta del colegio
+cinnamon|la canela|/kaˈne.la/|Echa canela sobre la tostada.|canela
+driveway|la entrada de coches|/enˈtɾa.ða ðe ˈko.tʃes/|El coche está en la entrada de coches.|entrada de coches
+school yard|el patio del colegio|/ˈpa.tjo ðel koˈle.xjo/|Jugamos al pillapilla en el patio del colegio.|patio del colegio
+plank|el tablón|/taˈβlon/|Clavó un tablón de madera en la valla.|tablón
+skewer|la brocheta|/bɾoˈtʃe.ta/|Pon la carne en una brocheta.|brocheta
+kick stand|la pata de cabra|/ˈpa.ta ðe ˈka.βɾa/|Baja la pata de cabra antes de bajarte.|pata de cabra
+appetizer|el entrante|/enˈtɾan.te/|Pedimos sopa de entrante.|entrante
+invoice|la factura|/fakˈtu.ɾa/|La tienda me envió una factura.|factura
+accompany|acompañar|/a.kom.paˈɲaɾ/|Te acompañaré a la estación.|acompañaré
+set square|la escuadra|/esˈkwa.ðɾa/|Traza la línea con la escuadra.|escuadra
+test paper|la hoja del examen|/ˈo.xa ðel ekˈsa.men/|Escribe tu nombre en la hoja del examen.|hoja del examen
+clarify|aclarar|/a.klaˈɾaɾ/|¿Puedes aclarar la pregunta?|aclarar
+conclude|concluir|/koŋˈklwiɾ/|Concluyó su discurso con un chiste.|Concluyó
+contribute|contribuir|/kon.tɾiˈβwiɾ/|Todos contribuyeron con algunas monedas.|contribuyeron
+answer sheet|la hoja de respuestas|/ˈo.xa ðe resˈpwes.tas/|Rellena los círculos de la hoja de respuestas.|hoja de respuestas
+butcher shop|la carnicería|/kaɾ.ni.θeˈɾi.a/|Compramos salchichas en la carnicería.|carnicería
+shoe store|la zapatería|/θa.pa.teˈɾi.a/|Me probé unas botas en la zapatería.|zapatería
+reading glasses|las gafas de lectura|/ˈɡa.fas ðe lekˈtu.ɾa/|El abuelo necesita gafas de lectura.|gafas de lectura
+enlarge|ampliar|/am.pliˈaɾ/|¿Puedes ampliar esta foto?|ampliar
+world map|el mapamundi|/ma.paˈmun.di/|Busca Japón en el mapamundi.|mapamundi
+flourish|prosperar|/pɾos.peˈɾaɾ/|Las plantas prosperan al sol.|prosperan
+time capsule|la cápsula del tiempo|/ˈkap.su.la ðel ˈtjem.po/|Enterramos una cápsula del tiempo en el colegio.|cápsula del tiempo
+inject|inyectar|/in.ʝekˈtaɾ/|El veterinario inyectó la medicina.|inyectó
+jewelry box|el joyero|/xoˈʝe.ɾo/|Guarda sus anillos en el joyero.|joyero
+gift box|la caja de regalo|/ˈka.xa ðe reˈɣa.lo/|La caja de regalo tiene un gran lazo.|caja de regalo
+negotiate|negociar|/ne.ɣoˈθjaɾ/|Negociaron el precio.|Negociaron
+cargo ship|el buque de carga|/ˈbu.ke ðe ˈkaɾ.ɣa/|El buque de carga lleva muchos contenedores.|buque de carga
+preserve|conservar|/kon.seɾˈβaɾ/|Conservamos la fruta en mermelada.|Conservamos
+rebuild|reconstruir|/re.kons.tɾuˈiɾ/|Reconstruyeron el viejo puente.|Reconstruyeron
+fruit stand|el puesto de fruta|/ˈpwes.to ðe ˈfɾu.ta/|El puesto de fruta vende melones frescos.|puesto de fruta
+wedding cake|la tarta nupcial|/ˈtaɾ.ta nupˈθjal/|La tarta nupcial tiene cinco pisos.|tarta nupcial
+retreat|retirarse|/re.tiˈɾaɾ.se/|Los soldados se retiraron a la colina.|retiraron
+wedding ring|la alianza|/a.liˈan.θa/|Lleva una alianza de oro.|alianza
+wedding dress|el vestido de novia|/besˈti.ðo ðe ˈno.βja/|La novia llevaba un vestido de novia blanco.|vestido de novia
+subtract|restar|/resˈtaɾ/|Resta tres a diez.|Resta
+tighten|apretar|/a.pɾeˈtaɾ/|Aprieta el tornillo con el destornillador.|Aprieta
+birthday party|la fiesta de cumpleaños|/ˈfjes.ta ðe kum.pleˈa.ɲos/|Ven a mi fiesta de cumpleaños el domingo.|fiesta de cumpleaños
+aggressive|agresivo|/a.ɣɾeˈsi.βo/|Ese perro es agresivo, ten cuidado.|agresivo
+speed bump|el resalto|/reˈsal.to/|Frena antes del resalto.|resalto
+sports car|el deportivo|/de.poɾˈti.βo/|Conduce un deportivo rojo.|deportivo
+confidential|confidencial|/kon.fi.ðenˈθjal/|Este archivo es confidencial.|confidencial
+cultural|cultural|/kul.tuˈɾal/|Fuimos a un festival cultural.|cultural
+disabled|discapacitado|/dis.ka.pa.θiˈta.ðo/|Es un aparcamiento para personas discapacitadas.|discapacitadas
+race car|el coche de carreras|/ˈko.tʃe ðe kaˈre.ɾas/|El coche de carreras recorrió la pista.|coche de carreras
+bus terminal|la terminal de autobuses|/teɾ.miˈnal de aw.toˈβu.ses/|El autobús sale de la terminal de autobuses.|terminal de autobuses
+gradual|gradual|/ɡɾa.ðuˈal/|Hay una pendiente gradual hasta el lago.|gradual
+humble|humilde|/uˈmil.de/|Viven en una casita humilde.|humilde
+air mattress|el colchón hinchable|/kolˈtʃon inˈtʃa.βle/|Dormimos en un colchón hinchable en la tienda.|colchón hinchable
+irregular|irregular|/i.re.ɣuˈlaɾ/|La roca tiene una forma irregular.|irregular
+camper van|la autocaravana|/aw.to.ka.ɾaˈβa.na/|Viajamos en autocaravana.|autocaravana
+train driver|el maquinista|/ma.kiˈnis.ta/|El maquinista nos saludó con la mano.|maquinista
+ski slope|la pista de esquí|/ˈpis.ta ðe esˈki/|La pista de esquí está cubierta de nieve.|pista de esquí
+bowling ball|la bola de bolos|/ˈbo.la ðe ˈβo.los/|Esta bola de bolos pesa mucho.|bola de bolos
+golf ball|la pelota de golf|/peˈlo.ta ðe ɡolf/|La pelota de golf entró en el hoyo.|pelota de golf
+chef hat|el gorro de cocinero|/ˈgo.ro ðe ko.θiˈne.ɾo/|El cocinero lleva un gorro de cocinero alto.|gorro de cocinero
+scenic|pintoresco|/pin.toˈɾes.ko/|Tomamos una carretera pintoresca por la costa.|pintoresca
+golf club|el palo de golf|/ˈpa.lo ðe ɡolf/|Balanceó el palo de golf.|palo de golf
+troublesome|engorroso|/eŋ.ɡoˈro.so/|Este nudo es engorroso.|engorroso
+oil tanker|el petrolero|/pe.tɾoˈle.ɾo/|Un enorme petrolero pasó navegando.|petrolero
+barber shop|la barbería|/baɾ.βeˈɾi.a/|Papá se cortó el pelo en la barbería.|barbería
+planetarium|el planetario|/pla.neˈta.ɾjo/|Vimos las estrellas en el planetario.|planetario
+anxiety|la ansiedad|/an.sjeˈðað/|Sintió ansiedad antes del examen.|ansiedad
+basketball hoop|la canasta|/kaˈnas.ta/|Lanzó el balón a la canasta.|canasta
+comparison|la comparación|/kom.pa.ɾaˈθjon/|Mira esta comparación de tamaños.|comparación
+council|el concejo|/konˈθe.xo/|El concejo municipal se reúne cada mes.|concejo
+hair salon|la peluquería|/pe.lu.keˈɾi.a/|Mamá fue a la peluquería.|peluquería
+baseball bat|el bate de béisbol|/ˈba.te ðe ˈbejs.βol/|Golpeó la pelota con un bate de béisbol.|bate de béisbol
+finish line|la línea de meta|/ˈli.ne.a ðe ˈme.ta/|Cruzó la línea de meta la primera.|línea de meta
+feedback|los comentarios|/ko.menˈta.ɾjos/|El profesor me dio comentarios útiles.|comentarios
+race track|el hipódromo|/iˈpo.ðɾo.mo/|Los caballos corren por el hipódromo.|hipódromo
+gratitude|la gratitud|/ɡɾa.tiˈtuð/|Hizo una reverencia en señal de gratitud.|gratitud
+phone booth|la cabina telefónica|/kaˈβi.na te.leˈfo.ni.ka/|Hay una cabina telefónica en la esquina.|cabina telefónica
+inspiration|la inspiración|/ins.pi.ɾaˈθjon/|El mar le dio inspiración para la canción.|inspiración
+lane|el carril|/kaˈril/|El autobús está en el carril izquierdo.|carril
+literature|la literatura|/li.te.ɾaˈtu.ɾa/|Estudia literatura inglesa.|literatura
+membership|la membresía|/mem.bɾeˈsi.a/|Tengo una membresía del gimnasio.|membresía
+lighthouse keeper|el farero|/faˈɾe.ɾo/|El farero sube las escaleras cada noche.|farero
+outfit|el conjunto|/koŋˈxun.to/|Me gusta tu conjunto de hoy.|conjunto
+percentage|el porcentaje|/poɾ.θenˈta.xe/|¿Qué porcentaje de la clase prefiere los gatos?|porcentaje
+trophy case|la vitrina de trofeos|/biˈtɾi.na ðe tɾoˈfe.os/|La vitrina de trofeos está llena de copas.|vitrina de trofeos
+bike rack|el aparcabicis|/a.paɾ.kaˈβi.θis/|Ata la bici al aparcabicis.|aparcabicis
+cat bed|la cama para gatos|/ˈka.ma ˈpa.ɾa ˈɣa.tos/|El gato duerme en su cama para gatos.|cama para gatos
+ink bottle|el tintero|/tinˈte.ɾo/|Moja la pluma en el tintero.|tintero
+sketchbook|el cuaderno de dibujo|/kwaˈðeɾ.no ðe ðiˈβu.xo/|Dibujó un pájaro en su cuaderno de dibujo.|cuaderno de dibujo
+luggage tag|la etiqueta de equipaje|/e.tiˈke.ta ðe e.kiˈpa.xe/|Escribe tu nombre en la etiqueta de equipaje.|etiqueta de equipaje
+cruise ship|el crucero|/kɾuˈθe.ɾo/|El crucero salió del puerto.|crucero
+tension|la tensión|/tenˈsjon/|Se notaba la tensión en la sala.|tensión
+tribe|la tribu|/ˈtɾi.βu/|La tribu vive junto al río.|tribu

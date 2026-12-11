@@ -4398,3 +4398,103 @@ myth|le mythe|/mit/|Nous avons lu un mythe grec.|mythe
 origin|l'origine|/ɔ.ʁi.ʒin/|Quelle est l'origine de ce mot ?|origine
 penalty|le penalty|/pe.nal.ti/|L'arbitre a sifflé un penalty.|penalty
 telephone pole|le poteau téléphonique|/pɔ.to te.le.fɔ.nik/|Un corbeau était posé sur le poteau téléphonique.|poteau téléphonique
+professional|professionnel|/pʁɔ.fɛ.sjɔ.nɛl/|C'est une chanteuse professionnelle.|professionnelle
+front yard|le jardin de devant|/ʒaʁ.dɛ̃ də də.vɑ̃/|Les enfants jouent dans le jardin de devant.|jardin de devant
+bus stop sign|le panneau d'arrêt de bus|/pa.no da.ʁɛ də bys/|Attends près du panneau d'arrêt de bus.|panneau d'arrêt de bus
+sculpture|la sculpture|/skyl.tyʁ/|Il y a une sculpture en pierre dans le parc.|sculpture
+sibling|le frère ou la sœur|/fʁɛʁ u la sœʁ/|J'ai deux frères et sœurs.|frères et sœurs
+storage|le rangement|/ʁɑ̃ʒ.mɑ̃/|On garde les vieux jouets dans des boîtes de rangement.|rangement
+school bus|le bus scolaire|/bys skɔ.lɛʁ/|Le bus scolaire jaune est là.|bus scolaire
+school bag|le cartable|/kaʁ.tabl/|Mon cartable est lourd aujourd'hui.|cartable
+worship|rendre un culte|/ʁɑ̃dʁ œ̃ kylt/|Les gens rendent un culte au temple.|rendent un culte
+merchant|le marchand|/maʁ.ʃɑ̃/|Le marchand vendait de la soie et des épices.|marchand
+publisher|la maison d'édition|/mɛ.zɔ̃ de.di.sjɔ̃/|La maison d'édition a imprimé son premier livre.|maison d'édition
+school gate|le portail de l'école|/pɔʁ.taj də le.kɔl/|Rendez-vous au portail de l'école.|portail de l'école
+cinnamon|la cannelle|/ka.nɛl/|Saupoudre de la cannelle sur le toast.|cannelle
+driveway|l'allée du garage|/a.le dy ɡa.ʁaʒ/|La voiture est garée dans l'allée du garage.|allée du garage
+school yard|la cour de récréation|/kuʁ də ʁe.kʁe.a.sjɔ̃/|On joue au chat dans la cour de récréation.|cour de récréation
+plank|la planche|/plɑ̃ʃ/|Il a cloué une planche en bois sur la clôture.|planche
+skewer|la brochette|/bʁɔ.ʃɛt/|Mets la viande sur une brochette.|brochette
+kick stand|la béquille de vélo|/be.kij də ve.lo/|Baisse la béquille de vélo avant de descendre.|béquille de vélo
+appetizer|le hors-d'œuvre|/ɔʁ.dœvʁ/|Nous avons pris une soupe en hors-d'œuvre.|hors-d'œuvre
+invoice|la facture|/fak.tyʁ/|Le magasin m'a envoyé une facture.|facture
+accompany|accompagner|/a.kɔ̃.pa.ɲe/|Je vais t'accompagner à la gare.|accompagner
+set square|l'équerre|/e.kɛʁ/|Trace la ligne avec l'équerre.|équerre
+test paper|la copie d'examen|/kɔ.pi dɛɡ.za.mɛ̃/|Écris ton nom sur la copie d'examen.|copie d'examen
+clarify|clarifier|/kla.ʁi.fje/|Peux-tu clarifier la question ?|clarifier
+conclude|conclure|/kɔ̃.klyʁ/|Elle a conclu son discours par une blague.|conclu
+contribute|contribuer|/kɔ̃.tʁi.bɥe/|Tout le monde a contribué quelques pièces.|contribué
+answer sheet|la feuille de réponses|/fœj də ʁe.pɔ̃s/|Remplis les cercles sur la feuille de réponses.|feuille de réponses
+butcher shop|la boucherie|/buʃ.ʁi/|Nous avons acheté des saucisses à la boucherie.|boucherie
+shoe store|le magasin de chaussures|/ma.ɡa.zɛ̃ də ʃo.syʁ/|J'ai essayé des bottes au magasin de chaussures.|magasin de chaussures
+reading glasses|les lunettes de lecture|/ly.nɛt də lɛk.tyʁ/|Papi a besoin de lunettes de lecture.|lunettes de lecture
+enlarge|agrandir|/a.ɡʁɑ̃.diʁ/|Peux-tu agrandir cette photo ?|agrandir
+world map|la carte du monde|/kaʁt dy mɔ̃d/|Trouve le Japon sur la carte du monde.|carte du monde
+flourish|s'épanouir|/se.pa.nwiʁ/|Les plantes s'épanouissent au soleil.|épanouissent
+time capsule|la capsule temporelle|/kap.syl tɑ̃.pɔ.ʁɛl/|Nous avons enterré une capsule temporelle à l'école.|capsule temporelle
+inject|injecter|/ɛ̃.ʒɛk.te/|Le vétérinaire a injecté le médicament.|injecté
+jewelry box|la boîte à bijoux|/bwat a bi.ʒu/|Elle range ses bagues dans la boîte à bijoux.|boîte à bijoux
+gift box|la boîte cadeau|/bwat ka.do/|La boîte cadeau a un gros ruban.|boîte cadeau
+negotiate|négocier|/ne.ɡɔ.sje/|Ils ont négocié le prix.|négocié
+cargo ship|le cargo|/kaʁ.ɡo/|Le cargo transporte beaucoup de conteneurs.|cargo
+preserve|conserver|/kɔ̃.sɛʁ.ve/|Nous conservons les fruits en confiture.|conservons
+rebuild|reconstruire|/ʁə.kɔ̃s.tʁɥiʁ/|Ils ont reconstruit le vieux pont.|reconstruit
+fruit stand|l'étal de fruits|/e.tal də fʁɥi/|L'étal de fruits vend des melons frais.|étal de fruits
+wedding cake|la pièce montée|/pjɛs mɔ̃.te/|La pièce montée a cinq étages.|pièce montée
+retreat|battre en retraite|/batʁ ɑ̃ ʁə.tʁɛt/|Les soldats ont battu en retraite vers la colline.|battu en retraite
+wedding ring|l'alliance|/a.ljɑ̃s/|Il porte une alliance en or.|alliance
+wedding dress|la robe de mariée|/ʁɔb də ma.ʁje/|La mariée portait une robe de mariée blanche.|robe de mariée
+subtract|soustraire|/sus.tʁɛʁ/|Soustrais trois de dix.|Soustrais
+tighten|serrer|/se.ʁe/|Serre la vis avec le tournevis.|Serre
+birthday party|la fête d'anniversaire|/fɛt da.ni.vɛʁ.sɛʁ/|Viens à ma fête d'anniversaire dimanche.|fête d'anniversaire
+aggressive|agressif|/a.ɡʁɛ.sif/|Ce chien est agressif, fais attention.|agressif
+speed bump|le dos-d'âne|/do.dɑn/|Ralentis avant le dos-d'âne.|dos-d'âne
+sports car|la voiture de sport|/vwa.tyʁ də spɔʁ/|Il conduit une voiture de sport rouge.|voiture de sport
+confidential|confidentiel|/kɔ̃.fi.dɑ̃.sjɛl/|Ce dossier est confidentiel.|confidentiel
+cultural|culturel|/kyl.ty.ʁɛl/|Nous sommes allés à un festival culturel.|culturel
+disabled|handicapé|/ɑ̃.di.ka.pe/|C'est une place pour les personnes handicapées.|handicapées
+race car|la voiture de course|/vwa.tyʁ də kuʁs/|La voiture de course a filé sur la piste.|voiture de course
+bus terminal|la gare routière|/ɡaʁ ʁu.tjɛʁ/|Le bus part de la gare routière.|gare routière
+gradual|graduel|/ɡʁa.dɥɛl/|Il y a une pente graduelle jusqu'au lac.|graduelle
+humble|modeste|/mɔ.dɛst/|Ils vivent dans une petite maison modeste.|modeste
+air mattress|le matelas gonflable|/mat.la ɡɔ̃.flabl/|Nous avons dormi sur un matelas gonflable.|matelas gonflable
+irregular|irrégulier|/i.ʁe.ɡy.lje/|Le rocher a une forme irrégulière.|irrégulière
+camper van|le camping-car|/kɑ̃.piŋ.kaʁ/|Nous avons voyagé en camping-car.|camping-car
+train driver|le conducteur de train|/kɔ̃.dyk.tœʁ də tʁɛ̃/|Le conducteur de train nous a fait signe.|conducteur de train
+ski slope|la piste de ski|/pist də ski/|La piste de ski est couverte de neige.|piste de ski
+bowling ball|la boule de bowling|/bul də bu.liŋ/|Cette boule de bowling est très lourde.|boule de bowling
+golf ball|la balle de golf|/bal də ɡɔlf/|La balle de golf a roulé dans le trou.|balle de golf
+chef hat|la toque|/tɔk/|Le cuisinier porte une grande toque.|toque
+scenic|pittoresque|/pi.tɔ.ʁɛsk/|Nous avons pris une route pittoresque le long de la côte.|pittoresque
+golf club|le club de golf|/klœb də ɡɔlf/|Il a balancé le club de golf.|club de golf
+troublesome|embêtant|/ɑ̃.bɛ.tɑ̃/|Ce nœud est embêtant.|embêtant
+oil tanker|le pétrolier|/pe.tʁɔ.lje/|Un énorme pétrolier est passé.|pétrolier
+barber shop|le salon de coiffure pour hommes|/sa.lɔ̃ də kwa.fyʁ puʁ ɔm/|Papa s'est fait couper les cheveux au salon de coiffure pour hommes.|salon de coiffure pour hommes
+planetarium|le planétarium|/pla.ne.ta.ʁjɔm/|Nous avons vu les étoiles au planétarium.|planétarium
+anxiety|l'anxiété|/ɑ̃k.sje.te/|Elle a ressenti de l'anxiété avant l'examen.|anxiété
+basketball hoop|le panier de basket|/pa.nje də bas.kɛt/|Il a lancé le ballon dans le panier de basket.|panier de basket
+comparison|la comparaison|/kɔ̃.pa.ʁɛ.zɔ̃/|Regarde cette comparaison de tailles.|comparaison
+council|le conseil municipal|/kɔ̃.sɛj my.ni.si.pal/|Le conseil municipal se réunit chaque mois.|conseil municipal
+hair salon|le salon de coiffure|/sa.lɔ̃ də kwa.fyʁ/|Maman est allée au salon de coiffure.|salon de coiffure
+baseball bat|la batte de baseball|/bat də bɛz.bol/|Il a frappé la balle avec une batte de baseball.|batte de baseball
+finish line|la ligne d'arrivée|/liɲ da.ʁi.ve/|Elle a franchi la ligne d'arrivée en premier.|ligne d'arrivée
+feedback|le retour|/ʁə.tuʁ/|Le professeur m'a fait un retour utile.|retour
+race track|l'hippodrome|/i.pɔ.dʁom/|Les chevaux courent sur l'hippodrome.|hippodrome
+gratitude|la gratitude|/ɡʁa.ti.tyd/|Il s'est incliné en signe de gratitude.|gratitude
+phone booth|la cabine téléphonique|/ka.bin te.le.fɔ.nik/|Il y a une cabine téléphonique au coin.|cabine téléphonique
+inspiration|l'inspiration|/ɛ̃s.pi.ʁa.sjɔ̃/|La mer lui a donné l'inspiration pour la chanson.|inspiration
+lane|la voie|/vwa/|Le bus est sur la voie de gauche.|voie
+literature|la littérature|/li.te.ʁa.tyʁ/|Elle étudie la littérature anglaise.|littérature
+membership|l'abonnement|/a.bɔn.mɑ̃/|J'ai un abonnement à la salle de sport.|abonnement
+lighthouse keeper|le gardien de phare|/ɡaʁ.djɛ̃ də faʁ/|Le gardien de phare monte l'escalier chaque soir.|gardien de phare
+outfit|la tenue|/tə.ny/|J'aime ta tenue aujourd'hui.|tenue
+percentage|le pourcentage|/puʁ.sɑ̃.taʒ/|Quel pourcentage de la classe aime les chats ?|pourcentage
+trophy case|la vitrine à trophées|/vi.tʁin a tʁɔ.fe/|La vitrine à trophées est pleine de coupes.|vitrine à trophées
+bike rack|le range-vélos|/ʁɑ̃ʒ.ve.lo/|Attache ton vélo au range-vélos.|range-vélos
+cat bed|le panier pour chat|/pa.nje puʁ ʃa/|Le chat dort dans son panier pour chat.|panier pour chat
+ink bottle|l'encrier|/ɑ̃.kʁi.je/|Trempe la plume dans l'encrier.|encrier
+sketchbook|le carnet de croquis|/kaʁ.nɛ də kʁɔ.ki/|Elle a dessiné un oiseau dans son carnet de croquis.|carnet de croquis
+luggage tag|l'étiquette à bagages|/e.ti.kɛt a ba.ɡaʒ/|Écris ton nom sur l'étiquette à bagages.|étiquette à bagages
+cruise ship|le paquebot|/pak.bo/|Le paquebot a quitté le port.|paquebot
+tension|la tension|/tɑ̃.sjɔ̃/|On sentait la tension dans la pièce.|tension
+tribe|la tribu|/tʁi.by/|La tribu vit près de la rivière.|tribu

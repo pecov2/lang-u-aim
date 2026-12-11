@@ -4398,3 +4398,103 @@ myth|신화|sinhwa|그리스 신화를 읽었어.|신화를
 origin|기원|giwon|이 단어의 기원은 뭐야?|기원은
 penalty|페널티|peneolti|심판이 페널티를 줬어.|페널티를
 telephone pole|전봇대|jeonbotdae|까마귀가 전봇대에 앉아 있었어.|전봇대에
+professional|프로의|peuroui|그녀는 프로 가수야.|프로
+front yard|앞마당|ammadang|아이들이 앞마당에서 놀고 있어.|앞마당에서
+bus stop sign|버스 정류장 표지판|beoseu jeongnyujang pyojipan|버스 정류장 표지판 옆에서 기다려.|버스 정류장 표지판
+sculpture|조각상|jogaksang|공원에 돌 조각상이 있어.|조각상이
+sibling|형제자매|hyeongjejamae|나는 형제자매가 두 명 있어.|형제자매가
+storage|수납|sunap|오래된 장난감은 수납 상자에 넣어 둬.|수납
+school bus|스쿨버스|seukulbeoseu|노란 스쿨버스가 왔어.|스쿨버스가
+school bag|학교 가방|hakgyo gabang|오늘은 학교 가방이 무거워.|학교 가방이
+worship|예배하다|yebaehada|사람들이 사원에서 예배해.|예배해
+merchant|상인|sangin|그 상인은 비단과 향신료를 팔았어.|상인은
+publisher|출판사|chulpansa|출판사가 그녀의 첫 책을 찍었어.|출판사가
+school gate|교문|gyomun|교문에서 만나자.|교문에서
+cinnamon|계피|gyepi|토스트에 계피 가루를 뿌려.|계피
+driveway|진입로|jinimno|차는 집 앞 진입로에 세워져 있어.|진입로에
+school yard|운동장|undongjang|운동장에서 술래잡기를 해.|운동장에서
+plank|널빤지|neolppanji|그는 울타리에 나무 널빤지를 박았어.|널빤지를
+skewer|꼬치|kkochi|고기를 꼬치에 꽂아.|꼬치에
+kick stand|자전거 스탠드|jajeongeo seutaendeu|내리기 전에 자전거 스탠드를 내려.|자전거 스탠드를
+appetizer|전채 요리|jeonchae yori|전채 요리로 수프를 시켰어.|전채 요리로
+invoice|청구서|cheongguseo|가게에서 청구서가 왔어.|청구서가
+accompany|동행하다|donghaenghada|역까지 동행해 줄게.|동행해
+set square|삼각자|samgakja|삼각자로 선을 그어.|삼각자로
+test paper|시험지|siheomji|시험지에 이름을 써.|시험지에
+clarify|분명히 하다|bunmyeonghi hada|질문을 분명히 해 줄래?|분명히
+conclude|마무리하다|mamurihada|그녀는 농담으로 연설을 마무리했어.|마무리했어
+contribute|기부하다|gibuhada|모두가 동전을 조금씩 기부했어.|기부했어
+answer sheet|답안지|dabanji|답안지의 동그라미를 칠해.|답안지의
+butcher shop|정육점|jeongyukjeom|정육점에서 소시지를 샀어.|정육점에서
+shoe store|신발 가게|sinbal gage|신발 가게에서 부츠를 신어 봤어.|신발 가게에서
+reading glasses|돋보기안경|dotbogiangyeong|할아버지는 돋보기안경이 필요해.|돋보기안경이
+enlarge|확대하다|hwakdaehada|이 사진을 확대할 수 있어?|확대할
+world map|세계 지도|segye jido|세계 지도에서 일본을 찾아봐.|세계 지도에서
+flourish|잘 자라다|jal jarada|식물은 햇빛 아래에서 잘 자라.|잘 자라
+time capsule|타임캡슐|taimkaepsyul|학교에 타임캡슐을 묻었어.|타임캡슐을
+inject|주사하다|jusahada|수의사가 약을 주사했어.|주사했어
+jewelry box|보석함|boseokham|그녀는 반지를 보석함에 보관해.|보석함에
+gift box|선물 상자|seonmul sangja|선물 상자에 큰 리본이 달려 있어.|선물 상자에
+negotiate|협상하다|hyeopsanghada|그들은 가격을 협상했어.|협상했어
+cargo ship|화물선|hwamulseon|화물선은 컨테이너를 많이 실어 날라.|화물선은
+preserve|보존하다|bojonhada|과일을 잼으로 만들어 보존해.|보존해
+rebuild|다시 짓다|dasi jitda|그들은 오래된 다리를 다시 지었어.|다시 지었어
+fruit stand|과일 노점|gwail nojeom|과일 노점에서 신선한 멜론을 팔아.|과일 노점에서
+wedding cake|웨딩 케이크|weding keikeu|웨딩 케이크는 5단이야.|웨딩 케이크는
+retreat|후퇴하다|hutoehada|병사들이 언덕으로 후퇴했어.|후퇴했어
+wedding ring|결혼반지|gyeolhonbanji|그는 금 결혼반지를 끼고 있어.|결혼반지를
+wedding dress|웨딩드레스|wedingdeureseu|신부는 하얀 웨딩드레스를 입었어.|웨딩드레스를
+subtract|빼다|ppaeda|10에서 3을 빼.|빼
+tighten|조이다|joida|드라이버로 나사를 조여.|조여
+birthday party|생일 파티|saengil pati|일요일에 내 생일 파티에 와.|생일 파티에
+aggressive|공격적인|gonggyeokjeogin|저 개는 공격적이니까 조심해.|공격적이니까
+speed bump|과속 방지턱|gwasok bangjiteok|과속 방지턱 앞에서 속도를 줄여.|과속 방지턱
+sports car|스포츠카|seupocheuka|그는 빨간 스포츠카를 타.|스포츠카를
+confidential|기밀의|gimirui|이 파일은 기밀이야.|기밀이야
+cultural|문화적인|munhwajeogin|문화 축제에 갔어.|문화
+disabled|장애가 있는|jangaega inneun|여기는 장애가 있는 사람을 위한 주차 공간이야.|장애가 있는
+race car|경주용 자동차|gyeongjuyong jadongcha|경주용 자동차가 트랙을 질주했어.|경주용 자동차가
+bus terminal|버스 터미널|beoseu teomineol|버스는 버스 터미널에서 출발해.|버스 터미널에서
+gradual|완만한|wanmanhan|호수까지 완만한 비탈이 있어.|완만한
+humble|소박한|sobakhan|그들은 소박한 작은 집에 살아.|소박한
+air mattress|에어매트|eeomaeteu|텐트에서 에어매트 위에서 잤어.|에어매트
+irregular|불규칙한|bulgyuchikan|그 바위는 모양이 불규칙해.|불규칙해
+camper van|캠핑카|kaempingka|캠핑카로 여행했어.|캠핑카로
+train driver|기관사|gigwansa|기관사가 우리에게 손을 흔들었어.|기관사가
+ski slope|스키장 슬로프|seukijang seullopeu|스키장 슬로프가 눈으로 덮였어.|스키장 슬로프가
+bowling ball|볼링공|bollinggong|이 볼링공은 정말 무거워.|볼링공은
+golf ball|골프공|golpeugong|골프공이 구멍으로 굴러 들어갔어.|골프공이
+chef hat|요리사 모자|yorisa moja|요리사는 높은 요리사 모자를 써.|요리사 모자를
+scenic|경치 좋은|gyeongchi joeun|해안을 따라 경치 좋은 길을 달렸어.|경치 좋은
+golf club|골프채|golpeuchae|그는 골프채를 휘둘렀어.|골프채를
+troublesome|골치 아픈|golchi apeun|이 매듭은 골치 아파.|골치 아파
+oil tanker|유조선|yujoseon|거대한 유조선이 지나갔어.|유조선이
+barber shop|이발소|ibalso|아빠는 이발소에서 머리를 잘랐어.|이발소에서
+planetarium|천체투영관|cheonchetuyeonggwan|천체투영관에서 별을 봤어.|천체투영관에서
+anxiety|불안|buran|그녀는 시험 전에 불안을 느꼈어.|불안을
+basketball hoop|농구 골대|nonggu goldae|그는 농구 골대에 공을 던져 넣었어.|농구 골대에
+comparison|비교|bigyo|이 크기 비교를 봐.|비교를
+council|의회|uihoe|마을 의회는 매달 열려.|의회는
+hair salon|미용실|miyongsil|엄마는 미용실에 갔어.|미용실에
+baseball bat|야구 방망이|yagu bangmangi|그는 야구 방망이로 공을 쳤어.|야구 방망이로
+finish line|결승선|gyeolseungseon|그녀가 가장 먼저 결승선을 통과했어.|결승선을
+feedback|피드백|pideubaek|선생님이 도움이 되는 피드백을 주셨어.|피드백을
+race track|경주로|gyeongjuro|말들이 경주로를 달려.|경주로를
+gratitude|감사|gamsa|그는 감사를 표하려고 고개를 숙였어.|감사를
+phone booth|공중전화 부스|gongjungjeonhwa buseu|모퉁이에 공중전화 부스가 있어.|공중전화 부스가
+inspiration|영감|yeonggam|바다가 그녀에게 노래의 영감을 줬어.|영감을
+lane|차선|chaseon|버스가 왼쪽 차선에 있어.|차선에
+literature|문학|munhak|그녀는 영문학을 공부해.|영문학을
+membership|회원권|hoewongwon|헬스장 회원권이 있어.|회원권이
+lighthouse keeper|등대지기|deungdaejigi|등대지기는 매일 밤 계단을 올라.|등대지기는
+outfit|옷차림|otcharim|오늘 옷차림 멋지다.|옷차림
+percentage|퍼센트|peosenteu|반에서 몇 퍼센트가 고양이를 좋아해?|퍼센트가
+trophy case|트로피 진열장|teuropi jinyeoljang|트로피 진열장이 컵으로 가득해.|트로피 진열장이
+bike rack|자전거 거치대|jajeongeo geochidae|자전거를 거치대에 잠가.|거치대에
+cat bed|고양이 침대|goyangi chimdae|고양이가 고양이 침대에서 자고 있어.|고양이 침대에서
+ink bottle|잉크병|ingkeubyeong|펜을 잉크병에 담가.|잉크병에
+sketchbook|스케치북|seukechibuk|그녀는 스케치북에 새를 그렸어.|스케치북에
+luggage tag|수하물 태그|suhamul taegeu|수하물 태그에 이름을 써.|수하물 태그에
+cruise ship|크루즈선|keurujeuseon|크루즈선이 항구를 떠났어.|크루즈선이
+tension|긴장감|ginjanggam|방 안의 긴장감이 느껴졌어.|긴장감이
+tribe|부족|bujok|그 부족은 강가에 살아.|부족은

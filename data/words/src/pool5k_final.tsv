@@ -418,7 +418,7 @@ n	truth
 n	value
 n	victory
 n	view
-n	ability
+n	planetarium
 n	absence
 n	access
 n	accident
@@ -449,7 +449,7 @@ n	star map
 n	barrier
 n	sand bucket
 n	behavior
-n	belief
+n	basketball hoop
 n	benefit
 n	bill
 n	birth
@@ -516,7 +516,7 @@ n	decision
 n	building blocks
 n	definition
 n	degree
-n	delight
+n	hair salon
 n	extension cord
 n	department
 n	departure
@@ -540,7 +540,7 @@ n	toy soldier
 n	document
 n	snow drift
 n	drama
-n	edge
+n	baseball bat
 n	edition
 n	education
 n	rice field
@@ -558,7 +558,7 @@ n	stencil
 n	bell tower
 n	evolution
 n	example
-n	exception
+n	finish line
 n	excitement
 n	exhibition
 n	existence
@@ -599,7 +599,7 @@ n	paper towel
 n	freedom
 n	frequency
 n	friendship
-n	function
+n	race track
 n	fund
 n	gap
 n	gender
@@ -633,7 +633,7 @@ n	horizon
 n	bath towel
 n	host
 n	church bell
-n	housing
+n	phone booth
 n	hunger
 n	identity
 n	diving board
@@ -732,7 +732,7 @@ n	nation
 n	navy
 n	necessity
 n	negotiation
-n	nerve
+n	lighthouse keeper
 n	network
 n	nightmare
 n	norm
@@ -805,7 +805,7 @@ n	portrait
 n	position
 n	mouse pad
 n	telephone pole
-n	potential
+n	trophy case
 n	pottery
 n	poverty
 n	powder
@@ -829,7 +829,7 @@ n	corn dog
 n	production
 n	wind farm
 n	professional
-n	profile
+n	bike rack
 n	progress
 n	ski lift
 n	property
@@ -846,9 +846,9 @@ n	quarter
 n	quote
 n	radio
 n	flip phone
-n	range
+n	front yard
 n	rank
-n	rate
+n	cat bed
 n	ratio
 n	reaction
 n	reality
@@ -873,10 +873,10 @@ n	resistance
 n	resolution
 n	resource
 n	rain gutter
-n	responsibility
+n	bus stop sign
 n	revenue
 n	revolution
-n	rhythm
+n	ink bottle
 n	rival
 n	green bean
 n	romance
@@ -897,7 +897,7 @@ n	script
 n	sculpture
 n	section
 n	sector
-n	security
+n	sketchbook
 n	desk lamp
 n	sense
 n	flea market
@@ -921,7 +921,7 @@ n	signature
 n	silence
 n	silk
 n	similarity
-n	site
+n	luggage tag
 n	situation
 n	slogan
 n	slope
@@ -947,7 +947,7 @@ n	statement
 n	status
 n	game controller
 n	storage
-n	strategy
+n	cruise ship
 n	strength
 n	stress
 n	stripe
@@ -972,7 +972,7 @@ n	target
 n	task
 n	tax
 n	hard drive
-n	technology
+n	school bus
 n	teenager
 n	temper
 n	tendency
@@ -1000,7 +1000,7 @@ n	trap
 n	treasure
 n	treatment
 n	trend
-n	trial
+n	school bag
 n	tribe
 n	trick
 n	triumph
@@ -1058,7 +1058,7 @@ v	annoy
 n	ticket gate
 n	ice floe
 v	applaud
-v	appoint
+n	set square
 v	appreciate
 v	approach
 v	approve
@@ -1072,7 +1072,7 @@ n	window seat
 n	grilled cheese
 n	shower curtain
 n	sea foam
-v	assure
+n	test paper
 v	attach
 v	attain
 v	authorize
@@ -1141,7 +1141,7 @@ n	maple syrup
 n	hot water bottle
 n	apple tree
 v	cure
-v	dare
+n	answer sheet
 v	deceive
 v	declare
 n	tool belt
@@ -1155,7 +1155,7 @@ v	deprive
 v	derive
 n	baggage claim
 n	bridge tower
-v	detect
+n	butcher shop
 v	determine
 v	devise
 v	devote
@@ -1169,7 +1169,7 @@ n	tea cup
 v	discharge
 v	disclose
 v	discourage
-v	dismiss
+n	shoe store
 v	dispatch
 v	dispose
 v	dispute
@@ -1187,7 +1187,7 @@ n	orange juice
 n	tooth fairy
 n	orange tree
 v	embarrass
-v	embrace
+n	reading glasses
 v	emerge
 n	glue stick
 n	egg timer
@@ -1212,7 +1212,7 @@ n	candle holder
 n	pork chop
 v	exaggerate
 n	rose bush
-v	exclude
+n	world map
 v	excuse
 v	execute
 n	picture book
@@ -1241,7 +1241,7 @@ n	cuckoo clock
 v	grind
 n	bread knife
 v	groan
-v	halt
+n	time capsule
 v	hesitate
 n	comic book
 v	illuminate
@@ -1276,7 +1276,7 @@ v	insure
 v	integrate
 n	paper boat
 v	interact
-v	interfere
+n	jewelry box
 v	interpret
 v	intervene
 v	invest
@@ -1289,7 +1289,7 @@ v	linger
 n	toy boat
 n	daisy chain
 v	manipulate
-v	maximize
+n	gift box
 v	mediate
 v	meditate
 v	merge
@@ -1315,7 +1315,7 @@ v	oppose
 n	fishing line
 v	originate
 n	four-leaf clover
-v	overflow
+n	cargo ship
 v	overhear
 n	baby bottle
 v	oversee
@@ -1365,7 +1365,7 @@ n	salad bowl
 n	tissue box
 n	sand dollar
 v	register
-v	regulate
+n	fruit stand
 v	rehearse
 v	reinforce
 n	ice cream truck
@@ -1377,7 +1377,7 @@ v	renew
 v	renovate
 n	toilet paper
 v	repel
-v	represent
+n	wedding cake
 v	reproduce
 n	food truck
 n	bell pepper
@@ -1405,7 +1405,7 @@ v	scan
 v	scrape
 n	bug bite
 n	wild flower
-v	seize
+n	wedding ring
 v	shatter
 v	shuffle
 n	revolving door
@@ -1419,7 +1419,7 @@ v	specialize
 v	specify
 v	speculate
 v	stabilize
-v	stall
+n	wedding dress
 v	stammer
 v	starve
 v	stimulate
@@ -1465,7 +1465,7 @@ n	heating pad
 v	venture
 v	verify
 v	violate
-v	wed
+n	birthday party
 v	withdraw
 v	withstand
 v	yield
@@ -1498,7 +1498,7 @@ a	approximate
 a	artificial
 n	clock tower
 a	assertive
-a	astonishing
+n	speed bump
 a	athletic
 a	attentive
 a	attractive
@@ -1521,7 +1521,7 @@ a	ceremonial
 n	ant hill
 a	charming
 a	chemical
-a	chief
+n	sports car
 a	chronic
 n	gas pump
 a	classic
@@ -1593,7 +1593,7 @@ a	dynamic
 a	eager
 a	economic
 a	educational
-a	effective
+n	race car
 a	efficient
 a	elaborate
 a	elegant
@@ -1632,7 +1632,7 @@ a	favorable
 a	feasible
 a	federal
 a	festive
-a	fictional
+n	bus terminal
 a	financial
 a	flawless
 a	flexible
@@ -1700,7 +1700,7 @@ a	informal
 n	car horn
 n	pig pen
 a	injured
-a	inner
+n	air mattress
 a	innovative
 n	litter box
 a	inspiring
@@ -1731,7 +1731,7 @@ a	legitimate
 n	whipped cream
 n	bean bag
 n	garden gnome
-a	limited
+n	camper van
 a	literal
 a	literary
 a	lively
@@ -1747,7 +1747,7 @@ a	marvelous
 n	candy cane
 n	sewing machine
 a	meaningful
-a	mechanical
+n	train driver
 a	medical
 a	medieval
 a	memorable
@@ -1765,7 +1765,7 @@ n	gingerbread house
 a	monthly
 n	delivery man
 a	mortal
-a	multiple
+n	ski slope
 a	musical
 a	mutual
 a	mysterious
@@ -1801,7 +1801,7 @@ a	overweight
 a	painful
 a	parallel
 a	partial
-a	particular
+n	bowling ball
 a	passionate
 a	passive
 a	peaceful
@@ -1829,7 +1829,7 @@ a	premature
 a	premium
 a	prestigious
 n	roof tile
-a	prime
+n	golf ball
 a	primitive
 a	principal
 a	prior
@@ -1855,7 +1855,7 @@ a	regional
 n	license plate
 a	reliable
 n	toll road
-a	reluctant
+n	chef hat
 a	remarkable
 a	repetitive
 a	representative
@@ -1897,7 +1897,7 @@ n	carry-on bag
 a	slender
 n	rear mirror
 n	fox den
-a	sole
+n	golf club
 a	solitary
 a	sophisticated
 a	spacious
@@ -1971,7 +1971,7 @@ n	steering wheel
 a	unusual
 a	unwilling
 a	useless
-a	vacant
+n	oil tanker
 a	vague
 a	valid
 a	valuable
@@ -2081,7 +2081,7 @@ d	somehow
 d	somewhat
 d	specifically
 d	strictly
-d	strongly
+n	barber shop
 d	subsequently
 d	substantially
 d	successfully
@@ -2158,7 +2158,7 @@ n	bait
 n	banner
 n	barrel
 n	window box
-n	beam
+n	school gate
 n	bead
 n	bolt
 n	bonfire
@@ -2219,7 +2219,7 @@ n	hinge
 n	hood
 n	incense
 n	javelin
-n	jigsaw
+n	school yard
 n	keychain
 n	lens
 n	lever
@@ -2393,7 +2393,7 @@ n	queue
 n	rice cooker
 n	commuter
 n	barbecue
-n	extinguisher
+n	kick stand
 n	hydrant
 n	siren
 n	prescription
