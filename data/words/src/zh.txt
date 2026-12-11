@@ -6898,3 +6898,103 @@ reference number|参考编号|cānkǎo biānhào|请告诉我们您的参考编�
 pressure washer|高压清洗机|gāoyā qīngxǐjī|他用高压清洗机清洗了车道。|高压清洗机
 training course|培训课程|péixùn kèchéng|我报名参加了急救培训课程。|培训课程
 hedge trimmer|绿篱机|lǜlíjī|邻居用绿篱机修剪树篱。|绿篱机
+air traffic controller|空中交通管制员|kōngzhōng jiāotōng guǎnzhìyuán|空中交通管制员在塔台上引导飞机。|空中交通管制员
+walkthrough|操作演示|cāozuò yǎnshì|培训师给我们做了新软件的操作演示。|操作演示
+upsell|推销更贵的商品|tuīxiāo gèng guì de shāngpǐn|店员想向我推销一台更大的电视。|推销
+error message|错误信息|cuòwù xìnxī|屏幕上出现了错误信息。|错误信息
+effectively|有效地|yǒuxiào de|她有效地管理自己的时间。|有效地
+kickoff|开工|kāigōng|项目下周一开工。|开工
+door frame|门框|ménkuàng|他的头撞到了门框上。|门框
+copilot|副驾驶|fùjiàshǐ|副驾驶向乘客们问好。|副驾驶
+incidentally|顺便问一下|shùnbiàn wèn yíxià|顺便问一下，你看见我的钥匙了吗？|顺便问一下
+hangar|机库|jīkù|那架飞机正在机库里维修。|机库
+red-eye flight|红眼航班|hóngyǎn hángbān|我坐红眼航班，早上六点到达。|红眼航班
+write-off|报废|bàofèi|事故后那辆车报废了。|报废
+windfall|意外之财|yìwài zhī cái|那家公司卖地得到了一笔意外之财。|意外之财
+immigration officer|移民官|yímínguān|移民官检查了我的护照。|移民官
+welcome party|欢迎会|huānyínghuì|我们为新员工举办了欢迎会。|欢迎会
+metal detector|金属探测器|jīnshǔ tàncèqì|请通过金属探测器。|金属探测器
+fax machine|传真机|chuánzhēnjī|现在还用传真机的公司很少。|传真机
+chat room|聊天室|liáotiānshì|学生们在网上聊天室里提问。|聊天室
+drop-down menu|下拉菜单|xiàlā càidān|请从下拉菜单中选择国家。|下拉菜单
+workflow|工作流程|gōngzuò liúchéng|新系统改善了我们的工作流程。|工作流程
+ATM|自动取款机|zìdòng qǔkuǎnjī|我在自动取款机上取了些现金。|自动取款机
+tip jar|小费罐|xiǎofèi guàn|她往小费罐里放了一美元。|小费罐
+self-checkout|自助收银台|zìzhù shōuyíntái|我在自助收银台付了食品的钱。|自助收银台
+neck pillow|颈枕|jǐngzhěn|长途飞行时有颈枕更容易入睡。|颈枕
+connecting flight|转机航班|zhuǎnjī hángbān|我差点儿错过了转机航班。|转机航班
+express lane|快速结账通道|kuàisù jiézhàng tōngdào|我只买了三样东西，所以走了快速结账通道。|快速结账通道
+station master|站长|zhànzhǎng|站长吹响了哨子。|站长
+platform number|站台号|zhàntái hào|在屏幕上确认一下站台号。|站台号
+luggage scale|行李秤|xínglichèng|我用行李秤称了行李箱。|行李秤
+money belt|防盗腰包|fángdào yāobāo|我把护照放在防盗腰包里。|防盗腰包
+seat assignment|座位分配|zuòwèi fēnpèi|座位分配在值机时进行。|座位分配
+travel adapter|旅行转换插头|lǚxíng zhuǎnhuàn chātóu|别忘了给充电器带旅行转换插头。|旅行转换插头
+excess baggage|超重行李|chāozhòng xíngli|我为超重行李付了五十美元。|超重行李
+sleeping car|卧铺车厢|wòpù chēxiāng|我们坐卧铺车厢连夜赶路。|卧铺车厢
+strategic|战略性的|zhànlüèxìng de|那家公司做出了向海外扩张的战略性决定。|战略性
+dining car|餐车车厢|cānchē chēxiāng|我们在餐车车厢里吃了午饭。|餐车车厢
+luggage rack|行李架|xínglijià|他把包放到了行李架上。|行李架
+oxygen mask|氧气面罩|yǎngqì miànzhào|空乘人员演示了氧气面罩的用法。|氧气面罩
+success rate|成功率|chénggōnglǜ|新疗法的成功率很高。|成功率
+intercom|对讲机|duìjiǎngjī|客人通过对讲机喊了我的名字。|对讲机
+bankruptcy|破产|pòchǎn|那家店破产后关门了。|破产
+response rate|回复率|huífùlǜ|那次调查的回复率是百分之四十。|回复率
+e-ticket|电子机票|diànzǐ jīpiào|请在登机口出示手机上的电子机票。|电子机票
+jet bridge|登机廊桥|dēngjī lángqiáo|乘客们通过登机廊桥走向飞机。|登机廊桥
+priority boarding|优先登机|yōuxiān dēngjī|带小孩的家庭可以优先登机。|优先登机
+gate number|登机口号|dēngjīkǒu hào|登机口号印在登机牌上。|登机口号
+employee discount|员工折扣|yuángōng zhékòu|员工可以享受百分之二十的员工折扣。|员工折扣
+laser pointer|激光笔|jīguāngbǐ|演讲者用激光笔指着图表。|激光笔
+read receipt|已读回执|yǐdú huízhí|我收到了已读回执，所以知道她打开了我的邮件。|已读回执
+staple remover|起钉器|qǐdīngqì|我用起钉器把页面拆开了。|起钉器
+privacy policy|隐私政策|yǐnsī zhèngcè|注册前请阅读我们的隐私政策。|隐私政策
+postmark|邮戳|yóuchuō|信上的邮戳显示是五月寄出的。|邮戳
+airmail|航空邮件|hángkōng yóujiàn|我用航空邮件寄了那封信。|航空邮件
+slot machine|老虎机|lǎohǔjī|他在老虎机上赢了五十美元。|老虎机
+partition|隔板|gébǎn|一块玻璃隔板把两张桌子隔开。|隔板
+enact|颁布|bānbù|政府颁布了新的税法。|颁布
+wine tour|酒庄之旅|jiǔzhuāng zhī lǚ|我们在山谷里参加了酒庄之旅。|酒庄之旅
+employee handbook|员工手册|yuángōng shǒucè|规定在员工手册里有说明。|员工手册
+tennis racket|网球拍|wǎngqiúpāi|她买了一副新网球拍。|网球拍
+evening class|夜校课程|yèxiào kèchéng|我下班后上西班牙语夜校课程。|夜校课程
+gross|税前的|shuìqián de|他的税前工资比到手的工资高。|税前
+plastic wrap|保鲜膜|bǎoxiānmó|用保鲜膜把碗盖上。|保鲜膜
+commentary|解说|jiěshuō|我们听了比赛的电台解说。|解说
+coffee grinder|磨豆机|módòujī|他每天早上用磨豆机磨咖啡豆。|磨豆机
+napkin holder|餐巾纸架|cānjīnzhǐ jià|从餐巾纸架里拿一张餐巾纸吧。|餐巾纸架
+graphic design|平面设计|píngmiàn shèjì|她在大学学的是平面设计。|平面设计
+sequel|续集|xùjí|那部电影的续集明年上映。|续集
+assistant manager|副经理|fùjīnglǐ|周日由副经理开店。|副经理
+restructure|重组|chóngzǔ|那家公司重组了销售部。|重组
+frequent flyer|常旅客|chánglǚkè|她是常旅客，可以使用机场贵宾室。|常旅客
+scrub brush|刷子|shuāzi|她用刷子擦洗地板。|刷子
+one-way ticket|单程票|dānchéngpiào|我买了一张去巴黎的单程票。|单程票
+pop-up window|弹出窗口|tánchū chuāngkǒu|请关闭弹出窗口以继续。|弹出窗口
+commendable|值得称赞的|zhíde chēngzàn de|他帮助别人的努力值得称赞。|值得称赞
+refrigerated truck|冷藏车|lěngcángchē|鲜鱼由冷藏车配送。|冷藏车
+tanker truck|油罐车|yóuguànchē|一辆油罐车把燃料运到了加油站。|油罐车
+video call|视频通话|shìpín tōnghuà|我每周和父母视频通话。|视频通话
+fire blanket|灭火毯|mièhuǒtǎn|锅着火时我用灭火毯盖住了它。|灭火毯
+group chat|群聊|qúnliáo|我在群聊里分享了照片。|群聊
+streaming service|流媒体平台|liúméitǐ píngtái|我们在流媒体平台上看电影。|流媒体平台
+training center|培训中心|péixùn zhōngxīn|新员工在培训中心待一周。|培训中心
+office worker|上班族|shàngbānzú|很多上班族在公园里吃午饭。|上班族
+noise level|噪音水平|zàoyīn shuǐpíng|十点以后请降低噪音水平。|噪音水平
+business casual|商务休闲装|shāngwù xiūxiánzhuāng|我们公司的着装要求是商务休闲装。|商务休闲装
+town meeting|居民大会|jūmín dàhuì|居民们在居民大会上讨论了新道路。|居民大会
+phase in|逐步推行|zhúbù tuīxíng|新规定将在两年内逐步推行。|逐步推行
+auto-reply|自动回复|zìdòng huífù|休假期间我设置了自动回复。|自动回复
+lab equipment|实验器材|shíyàn qìcái|学校买了新的实验器材。|实验器材
+paid leave|带薪休假|dàixīn xiūjià|员工每年有二十天的带薪休假。|带薪休假
+ratify|正式批准|zhèngshì pīzhǔn|两国正式批准了贸易协定。|正式批准
+search bar|搜索栏|sōusuǒlán|请在搜索栏中输入商品名称。|搜索栏
+QR code|二维码|èrwéimǎ|扫描二维码查看菜单。|二维码
+exhibitor|参展商|cānzhǎnshāng|两百多家参展商参加了展销会。|参展商
+lesson plan|教案|jiào'àn|老师写了一周的教案。|教案
+file name|文件名|wénjiànmíng|发送前请修改文件名。|文件名
+locally|本地|běndì|我们店的蔬菜全都是本地种植的。|本地
+download link|下载链接|xiàzài liànjiē|点击下载链接获取文件。|下载链接
+distinguish|区分|qūfēn|你能区分那对双胞胎吗？|区分
+water supply|供水|gōngshuǐ|供水中断了两个小时。|供水
+subway station|地铁站|dìtiězhàn|办公室就在地铁站旁边。|地铁站

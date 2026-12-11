@@ -6898,3 +6898,103 @@ reference number|die Vorgangsnummer|/ˈfoːɐ̯ɡaŋsˌnʊmɐ/|Bitte nennen Sie 
 pressure washer|der Hochdruckreiniger|/ˈhoːxdʁʊkˌʁaɪ̯nɪɡɐ/|Er hat die Einfahrt mit einem Hochdruckreiniger gesäubert.|Hochdruckreiniger
 training course|der Lehrgang|/ˈleːɐ̯ˌɡaŋ/|Ich habe mich für einen Lehrgang in Erster Hilfe angemeldet.|Lehrgang
 hedge trimmer|die Heckenschere|/ˈhɛknˌʃeːʁə/|Mein Nachbar schneidet seine Hecke mit einer Heckenschere.|Heckenschere
+air traffic controller|der Fluglotse|/ˈfluːkˌloːtsə/|Der Fluglotse leitet die Flugzeuge vom Tower aus.|Fluglotse
+walkthrough|die Schritt-für-Schritt-Vorführung|/ʃʁɪt fyːɐ̯ ʃʁɪt ˈfoːɐ̯ˌfyːʁʊŋ/|Der Trainer gab uns eine Schritt-für-Schritt-Vorführung der neuen Software.|Schritt-für-Schritt-Vorführung
+upsell|etwas Teureres andrehen|/ˈɛtvas ˈtɔɪ̯ʁəʁəs ˈanˌdʁeːən/|Der Verkäufer wollte mir etwas Teureres andrehen, einen größeren Fernseher.|etwas Teureres andrehen
+error message|die Fehlermeldung|/ˈfeːlɐˌmɛldʊŋ/|Auf dem Bildschirm erschien eine Fehlermeldung.|Fehlermeldung
+effectively|wirkungsvoll|/ˈvɪʁkʊŋsfɔl/|Sie teilt ihre Zeit wirkungsvoll ein.|wirkungsvoll
+kickoff|der Auftakt|/ˈaʊ̯fˌtakt/|Der Auftakt des Projekts ist nächsten Montag.|Auftakt
+door frame|der Türrahmen|/ˈtyːɐ̯ˌʁaːmən/|Er hat sich den Kopf am Türrahmen gestoßen.|Türrahmen
+copilot|der Kopilot|/ˈkoːpiˌloːt/|Der Kopilot begrüßte die Passagiere.|Kopilot
+incidentally|übrigens|/ˈyːbʁɪɡn̩s/|Übrigens, hast du meine Schlüssel gesehen?|Übrigens
+hangar|der Hangar|/ˈhaŋɡaːɐ̯/|Das Flugzeug wird im Hangar repariert.|Hangar
+red-eye flight|der Nachtflug|/ˈnaxtˌfluːk/|Ich habe einen Nachtflug genommen und bin um sechs Uhr morgens angekommen.|Nachtflug
+write-off|der Totalschaden|/toˈtaːlˌʃaːdn̩/|Nach dem Unfall war das Auto ein Totalschaden.|Totalschaden
+windfall|der unerwartete Geldsegen|/ˈʊnʔɛɐ̯vaʁtətə ˈɡɛltˌzeːɡn̩/|Die Firma bekam durch den Landverkauf einen unerwarteten Geldsegen.|unerwarteten Geldsegen
+immigration officer|der Grenzbeamte|/ˈɡʁɛntsbəˌʔamtə/|Der Grenzbeamte hat meinen Pass kontrolliert.|Grenzbeamte
+welcome party|die Willkommensfeier|/vɪlˈkɔmənsˌfaɪ̯ɐ/|Wir haben eine Willkommensfeier für die neuen Mitarbeiter veranstaltet.|Willkommensfeier
+metal detector|der Metalldetektor|/meˈtaldeˌtɛktoːɐ̯/|Bitte gehen Sie durch den Metalldetektor.|Metalldetektor
+fax machine|das Faxgerät|/ˈfaksɡəˌʁɛːt/|Nur wenige Büros benutzen noch ein Faxgerät.|Faxgerät
+chat room|der Chatroom|/ˈtʃɛtˌʁuːm/|Die Studenten stellen im Online-Chatroom Fragen.|Online-Chatroom
+drop-down menu|das Dropdown-Menü|/ˈdʁɔpdaʊ̯n meˈnyː/|Wählen Sie Ihr Land im Dropdown-Menü aus.|Dropdown-Menü
+workflow|der Arbeitsablauf|/ˈaʁbaɪ̯tsʔapˌlaʊ̯f/|Das neue System hat unseren Arbeitsablauf verbessert.|Arbeitsablauf
+ATM|der Geldautomat|/ˈɡɛltʔaʊ̯toˌmaːt/|Ich habe am Geldautomaten etwas Bargeld abgehoben.|Geldautomaten
+tip jar|das Trinkgeldglas|/ˈtʁɪŋkɡɛltˌɡlaːs/|Sie warf einen Dollar ins Trinkgeldglas.|Trinkgeldglas
+self-checkout|die Selbstbedienungskasse|/ˈzɛlpstbəˌdiːnʊŋsˌkasə/|Ich habe meine Einkäufe an der Selbstbedienungskasse bezahlt.|Selbstbedienungskasse
+neck pillow|das Nackenkissen|/ˈnaknˌkɪsn̩/|Ein Nackenkissen hilft beim Schlafen auf langen Flügen.|Nackenkissen
+connecting flight|der Anschlussflug|/ˈanʃlʊsˌfluːk/|Ich hätte fast meinen Anschlussflug verpasst.|Anschlussflug
+express lane|die Expresskasse|/ɛksˈpʁɛsˌkasə/|Ich bin zur Expresskasse gegangen, weil ich nur drei Artikel hatte.|Expresskasse
+station master|der Bahnhofsvorsteher|/ˈbaːnhoːfsˌfoːɐ̯ʃteːɐ/|Der Bahnhofsvorsteher pfiff in seine Pfeife.|Bahnhofsvorsteher
+platform number|die Gleisnummer|/ˈɡlaɪ̯sˌnʊmɐ/|Prüf die Gleisnummer auf der Anzeige.|Gleisnummer
+luggage scale|die Kofferwaage|/ˈkɔfɐˌvaːɡə/|Ich habe meinen Koffer mit einer Kofferwaage gewogen.|Kofferwaage
+money belt|der Geldgürtel|/ˈɡɛltˌɡʏʁtl̩/|Ich bewahre meinen Pass in einem Geldgürtel auf.|Geldgürtel
+seat assignment|die Sitzplatzzuweisung|/ˈzɪtsplatsˌtsuːvaɪ̯zʊŋ/|Die Sitzplatzzuweisung erfolgt beim Check-in.|Sitzplatzzuweisung
+travel adapter|der Reiseadapter|/ˈʁaɪ̯zəʔaˌdaptɐ/|Vergiss den Reiseadapter für dein Ladegerät nicht.|Reiseadapter
+excess baggage|das Übergepäck|/ˈyːbɐɡəˌpɛk/|Ich habe fünfzig Dollar für Übergepäck bezahlt.|Übergepäck
+sleeping car|der Schlafwagen|/ˈʃlaːfˌvaːɡn̩/|Wir sind über Nacht im Schlafwagen gefahren.|Schlafwagen
+strategic|strategisch|/ʃtʁaˈteːɡɪʃ/|Die Firma traf die strategische Entscheidung, ins Ausland zu expandieren.|strategische
+dining car|der Speisewagen|/ˈʃpaɪ̯zəˌvaːɡn̩/|Wir haben im Speisewagen zu Mittag gegessen.|Speisewagen
+luggage rack|die Gepäckablage|/ɡəˈpɛkʔapˌlaːɡə/|Er legte seine Tasche auf die Gepäckablage.|Gepäckablage
+oxygen mask|die Sauerstoffmaske|/ˈzaʊ̯ɐʃtɔfˌmaskə/|Die Flugbegleiterin zeigte, wie man die Sauerstoffmaske benutzt.|Sauerstoffmaske
+success rate|die Erfolgsquote|/ɛɐ̯ˈfɔlksˌkvoːtə/|Die neue Behandlung hat eine hohe Erfolgsquote.|Erfolgsquote
+intercom|die Gegensprechanlage|/ˈɡeːɡn̩ʃpʁɛçˌʔanlaːɡə/|Der Besucher rief mich über die Gegensprechanlage.|Gegensprechanlage
+bankruptcy|die Insolvenz|/ɪnzɔlˈvɛnts/|Das Geschäft schloss nach seiner Insolvenz.|Insolvenz
+response rate|die Rücklaufquote|/ˈʁʏklaʊ̯fˌkvoːtə/|Die Umfrage hatte eine Rücklaufquote von vierzig Prozent.|Rücklaufquote
+e-ticket|das E-Ticket|/ˈeːˌtɪkət/|Zeigen Sie am Gate das E-Ticket auf Ihrem Handy.|E-Ticket
+jet bridge|die Fluggastbrücke|/ˈfluːkɡastˌbʁʏkə/|Die Passagiere gingen über die Fluggastbrücke zum Flugzeug.|Fluggastbrücke
+priority boarding|das bevorzugte Boarding|/bəˈfoːɐ̯tsuːktə ˈbɔːʁdɪŋ/|Familien mit Kindern haben bevorzugtes Boarding.|bevorzugtes Boarding
+gate number|die Gate-Nummer|/ˈɡeɪ̯tˌnʊmɐ/|Die Gate-Nummer steht auf der Bordkarte.|Gate-Nummer
+employee discount|der Mitarbeiterrabatt|/ˈmɪtʔaʁbaɪ̯tɐʁaˌbat/|Das Personal bekommt zwanzig Prozent Mitarbeiterrabatt.|Mitarbeiterrabatt
+laser pointer|der Laserpointer|/ˈleːzɐˌpɔɪ̯ntɐ/|Der Redner zeigte mit einem Laserpointer auf die Grafik.|Laserpointer
+read receipt|die Lesebestätigung|/ˈleːzəbəˌʃtɛːtɪɡʊŋ/|Ich habe eine Lesebestätigung bekommen, also weiß ich, dass sie meine Mail geöffnet hat.|Lesebestätigung
+staple remover|der Klammerentferner|/ˈklamɐʔɛntˌfɛʁnɐ/|Ich habe die Seiten mit dem Klammerentferner getrennt.|Klammerentferner
+privacy policy|die Datenschutzerklärung|/ˈdaːtn̩ʃʊtsʔɛɐ̯ˌklɛːʁʊŋ/|Bitte lesen Sie vor der Anmeldung unsere Datenschutzerklärung.|Datenschutzerklärung
+postmark|der Poststempel|/ˈpɔstˌʃtɛmpl̩/|Der Poststempel zeigt, dass der Brief im Mai verschickt wurde.|Poststempel
+airmail|die Luftpost|/ˈlʊftˌpɔst/|Ich habe den Brief per Luftpost geschickt.|Luftpost
+slot machine|der Spielautomat|/ˈʃpiːlʔaʊ̯toˌmaːt/|Er hat an einem Spielautomaten fünfzig Dollar gewonnen.|Spielautomaten
+partition|die Trennwand|/ˈtʁɛnˌvant/|Eine gläserne Trennwand trennt die beiden Schreibtische.|Trennwand
+enact|verabschieden|/fɛɐ̯ˈʔapʃiːdn̩/|Die Regierung hat ein neues Steuergesetz verabschiedet.|verabschiedet
+wine tour|die Weinwanderung|/ˈvaɪ̯nˌvandəʁʊŋ/|Wir haben eine Weinwanderung im Tal gemacht.|Weinwanderung
+employee handbook|das Mitarbeiterhandbuch|/ˈmɪtʔaʁbaɪ̯tɐˌhantbuːx/|Die Regeln werden im Mitarbeiterhandbuch erklärt.|Mitarbeiterhandbuch
+tennis racket|der Tennisschläger|/ˈtɛnɪsˌʃlɛːɡɐ/|Sie hat einen neuen Tennisschläger gekauft.|Tennisschläger
+evening class|der Abendkurs|/ˈaːbn̩tˌkʊʁs/|Nach der Arbeit besuche ich einen Abendkurs in Spanisch.|Abendkurs
+gross|brutto|/ˈbʁʊto/|Sein Bruttogehalt ist höher als sein Nettogehalt.|Bruttogehalt
+plastic wrap|die Frischhaltefolie|/ˈfʁɪʃhaltəˌfoːli̯ə/|Deck die Schüssel mit Frischhaltefolie ab.|Frischhaltefolie
+commentary|die Reportage|/ʁepɔʁˈtaːʒə/|Wir haben die Radioreportage des Spiels gehört.|Radioreportage
+coffee grinder|die Kaffeemühle|/kaˈfeːˌmyːlə/|Er mahlt jeden Morgen die Bohnen mit einer Kaffeemühle.|Kaffeemühle
+napkin holder|der Serviettenhalter|/zɛʁˈvi̯ɛtn̩ˌhaltɐ/|Nimm eine Serviette aus dem Serviettenhalter.|Serviettenhalter
+graphic design|das Grafikdesign|/ˈɡʁaːfɪkdiˌzaɪ̯n/|Sie hat an der Uni Grafikdesign studiert.|Grafikdesign
+sequel|die Fortsetzung|/ˈfɔʁtˌzɛtsʊŋ/|Die Fortsetzung des Films kommt nächstes Jahr ins Kino.|Fortsetzung
+assistant manager|der stellvertretende Filialleiter|/ˈʃtɛlfɛɐ̯ˌtʁeːtn̩də fiˈli̯aːlˌlaɪ̯tɐ/|Sonntags öffnet der stellvertretende Filialleiter den Laden.|stellvertretende Filialleiter
+restructure|umstrukturieren|/ˈʊmʃtʁʊktuˌʁiːʁən/|Die Firma hat ihre Vertriebsabteilung umstrukturiert.|umstrukturiert
+frequent flyer|der Vielflieger|/ˈfiːlˌfliːɡɐ/|Sie ist Vielfliegerin und darf die Flughafenlounge benutzen.|Vielfliegerin
+scrub brush|die Scheuerbürste|/ˈʃɔɪ̯ɐˌbʏʁstə/|Sie schrubbte den Boden mit einer Scheuerbürste.|Scheuerbürste
+one-way ticket|das einfache Ticket|/ˈaɪ̯nfaxə ˈtɪkət/|Ich habe ein einfaches Ticket nach Paris gekauft.|einfaches Ticket
+pop-up window|das Pop-up-Fenster|/pɔpˈʔapˌfɛnstɐ/|Schließen Sie das Pop-up-Fenster, um fortzufahren.|Pop-up-Fenster
+commendable|lobenswert|/ˈloːbn̩sˌveːɐ̯t/|Sein Einsatz, anderen zu helfen, ist lobenswert.|lobenswert
+refrigerated truck|der Kühllaster|/ˈkyːlˌlastɐ/|Frischer Fisch wird mit einem Kühllaster geliefert.|Kühllaster
+tanker truck|der Tanklastwagen|/ˈtaŋkˌlastvaːɡn̩/|Ein Tanklastwagen brachte Treibstoff zur Tankstelle.|Tanklastwagen
+video call|der Videoanruf|/ˈviːdeoˌʔanʁuːf/|Ich spreche jede Woche per Videoanruf mit meinen Eltern.|Videoanruf
+fire blanket|die Löschdecke|/ˈlœʃˌdɛkə/|Als die Pfanne brannte, habe ich sie mit einer Löschdecke abgedeckt.|Löschdecke
+group chat|der Gruppenchat|/ˈɡʁʊpn̩ˌtʃɛt/|Ich habe die Fotos im Gruppenchat geteilt.|Gruppenchat
+streaming service|der Streamingdienst|/ˈstʁiːmɪŋˌdiːnst/|Wir schauen Filme über einen Streamingdienst.|Streamingdienst
+training center|das Schulungszentrum|/ˈʃuːlʊŋsˌtsɛntʁʊm/|Neue Mitarbeiter verbringen eine Woche im Schulungszentrum.|Schulungszentrum
+office worker|der Büroangestellte|/byˈʁoːʔanɡəˌʃtɛltə/|Viele Büroangestellte essen im Park zu Mittag.|Büroangestellte
+noise level|der Geräuschpegel|/ɡəˈʁɔɪ̯ʃˌpeːɡl̩/|Bitte halten Sie den Geräuschpegel nach zehn Uhr niedrig.|Geräuschpegel
+business casual|der Business-Casual-Stil|/ˈbɪznɪsˌkɛʒuəl ʃtiːl/|Im Büro gilt der Business-Casual-Stil.|Business-Casual-Stil
+town meeting|die Bürgerversammlung|/ˈbʏʁɡɐfɛɐ̯ˌzamlʊŋ/|Die Bewohner besprachen die neue Straße auf der Bürgerversammlung.|Bürgerversammlung
+phase in|schrittweise einführen|/ˈʃʁɪtvaɪ̯zə ˈaɪ̯nˌfyːʁən/|Die neuen Regeln werden über zwei Jahre schrittweise eingeführt.|schrittweise eingeführt
+auto-reply|die automatische Antwort|/aʊ̯toˈmaːtɪʃə ˈantvɔʁt/|Im Urlaub richte ich eine automatische Antwort ein.|automatische Antwort
+lab equipment|die Laborausstattung|/laˈboːɐ̯ʔaʊ̯sˌʃtatʊŋ/|Die Schule hat neue Laborausstattung gekauft.|Laborausstattung
+paid leave|der bezahlte Urlaub|/bəˈtsaːltə ˈuːɐ̯laʊ̯p/|Die Mitarbeiter haben zwanzig Tage bezahlten Urlaub im Jahr.|bezahlten Urlaub
+ratify|ratifizieren|/ʁatifiˈtsiːʁən/|Die beiden Länder haben das Handelsabkommen ratifiziert.|ratifiziert
+search bar|die Suchleiste|/ˈzuːxˌlaɪ̯stə/|Geben Sie den Produktnamen in die Suchleiste ein.|Suchleiste
+QR code|der QR-Code|/kuːˈʔɛʁkoːt/|Scannen Sie den QR-Code, um die Speisekarte zu sehen.|QR-Code
+exhibitor|der Aussteller|/ˈaʊ̯sˌʃtɛlɐ/|Über zweihundert Aussteller nahmen an der Messe teil.|Aussteller
+lesson plan|der Unterrichtsplan|/ˈʊntɐʁɪçtsˌplaːn/|Die Lehrerin hat den Unterrichtsplan für die Woche geschrieben.|Unterrichtsplan
+file name|der Dateiname|/daˈtaɪ̯ˌnaːmə/|Bitte ändern Sie den Dateinamen vor dem Senden.|Dateinamen
+locally|in der Region|/ɪn deːɐ̯ ʁeˈɡi̯oːn/|Unser gesamtes Gemüse wird in der Region angebaut.|in der Region
+download link|der Download-Link|/ˈdaʊ̯nloʊ̯tˌlɪŋk/|Klick auf den Download-Link, um die Datei zu bekommen.|Download-Link
+distinguish|auseinanderhalten|/aʊ̯sʔaɪ̯ˈnandɐˌhaltn̩/|Kannst du die Zwillinge auseinanderhalten?|auseinanderhalten
+water supply|die Wasserversorgung|/ˈvasɐfɛɐ̯ˌzɔʁɡʊŋ/|Die Wasserversorgung war zwei Stunden lang unterbrochen.|Wasserversorgung
+subway station|die U-Bahn-Station|/ˈuːbaːnʃtaˌtsi̯oːn/|Das Büro liegt neben der U-Bahn-Station.|U-Bahn-Station

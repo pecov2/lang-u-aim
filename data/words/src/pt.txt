@@ -6898,3 +6898,103 @@ reference number|o número de referência|/ˈnumeɾu dʒi ʁefeˈɾẽsjɐ/|Por 
 pressure washer|a lavadora de alta pressão|/lavaˈdoɾɐ dʒi ˈawtɐ pɾeˈsɐ̃w̃/|Ele limpou a entrada com uma lavadora de alta pressão.|lavadora de alta pressão
 training course|o curso de capacitação|/ˈkuʁsu dʒi kapasitaˈsɐ̃w̃/|Eu me inscrevi num curso de capacitação em primeiros socorros.|curso de capacitação
 hedge trimmer|o aparador de cerca viva|/apaɾaˈdoʁ dʒi ˈseʁkɐ ˈvivɐ/|Meu vizinho apara a cerca viva com um aparador de cerca viva.|aparador de cerca viva
+air traffic controller|o controlador de tráfego aéreo|/kõtɾolaˈdoʁ dʒi ˈtɾafeɡu aˈɛɾju/|O controlador de tráfego aéreo orienta os aviões a partir da torre.|controlador de tráfego aéreo
+walkthrough|a demonstração passo a passo|/demõstɾaˈsɐ̃w̃ ˈpasu a ˈpasu/|O instrutor fez uma demonstração passo a passo do novo software.|demonstração passo a passo
+upsell|empurrar um produto mais caro|/ẽpuˈʁaʁ ũ pɾoˈdutu majs ˈkaɾu/|O vendedor tentou me empurrar um produto mais caro, uma TV maior.|empurrar um produto mais caro
+error message|a mensagem de erro|/mẽˈsaʒẽj dʒi ˈeʁu/|Apareceu uma mensagem de erro na tela.|mensagem de erro
+effectively|eficazmente|/efikazˈmẽtʃi/|Ela administra o tempo eficazmente.|eficazmente
+kickoff|o pontapé inicial|/põtaˈpɛ iniˈsjaw/|O pontapé inicial do projeto é na próxima segunda.|pontapé inicial
+door frame|o batente da porta|/baˈtẽtʃi dɐ ˈpɔʁtɐ/|Ele bateu a cabeça no batente da porta.|batente da porta
+copilot|o copiloto|/kopiˈlotu/|O copiloto cumprimentou os passageiros.|copiloto
+incidentally|aliás|/aˈljajs/|Aliás, você viu minhas chaves?|Aliás
+hangar|o hangar|/ɐ̃ˈɡaʁ/|O avião está sendo consertado no hangar.|hangar
+red-eye flight|o voo noturno|/ˈvou noˈtuʁnu/|Peguei um voo noturno e cheguei às seis da manhã.|voo noturno
+write-off|a perda total|/ˈpeʁdɐ toˈtaw/|Depois do acidente, o carro deu perda total.|perda total
+windfall|o ganho inesperado|/ˈɡɐ̃ɲu inespeˈɾadu/|A empresa teve um ganho inesperado com a venda do terreno.|ganho inesperado
+immigration officer|o agente de imigração|/aˈʒẽtʃi dʒi imiɡɾaˈsɐ̃w̃/|O agente de imigração verificou meu passaporte.|agente de imigração
+welcome party|a festa de boas-vindas|/ˈfɛstɐ dʒi ˌboɐz ˈvĩdɐs/|Fizemos uma festa de boas-vindas para a nova equipe.|festa de boas-vindas
+metal detector|o detector de metais|/deteˈtoʁ dʒi meˈtajs/|Por favor, passe pelo detector de metais.|detector de metais
+fax machine|o aparelho de fax|/apaˈɾeʎu dʒi faks/|Poucos escritórios ainda usam aparelho de fax.|aparelho de fax
+chat room|a sala de bate-papo|/ˈsalɐ dʒi ˌbatʃi ˈpapu/|Os alunos fazem perguntas na sala de bate-papo on-line.|sala de bate-papo
+drop-down menu|o menu suspenso|/meˈnu susˈpẽsu/|Escolha o seu país no menu suspenso.|menu suspenso
+workflow|o fluxo de trabalho|/ˈfluksu dʒi tɾaˈbaʎu/|O novo sistema melhorou nosso fluxo de trabalho.|fluxo de trabalho
+ATM|o caixa eletrônico|/ˈkajʃɐ eleˈtɾoniku/|Saquei um pouco de dinheiro no caixa eletrônico.|caixa eletrônico
+tip jar|o pote de gorjetas|/ˈpɔtʃi dʒi ɡoʁˈʒetɐs/|Ela colocou um dólar no pote de gorjetas.|pote de gorjetas
+self-checkout|o caixa de autoatendimento|/ˈkajʃɐ dʒi awtoatẽdʒiˈmẽtu/|Paguei as compras no caixa de autoatendimento.|caixa de autoatendimento
+neck pillow|o travesseiro de pescoço|/tɾaveˈsejɾu dʒi pesˈkosu/|Um travesseiro de pescoço ajuda a dormir em voos longos.|travesseiro de pescoço
+connecting flight|o voo de conexão|/ˈvou dʒi konekˈsɐ̃w̃/|Quase perdi o voo de conexão.|voo de conexão
+express lane|o caixa rápido|/ˈkajʃɐ ˈʁapidu/|Usei o caixa rápido porque só tinha três itens.|caixa rápido
+station master|o chefe da estação|/ˈʃɛfi dɐ estaˈsɐ̃w̃/|O chefe da estação apitou.|chefe da estação
+platform number|o número da plataforma|/ˈnumeɾu dɐ plataˈfɔʁmɐ/|Confira o número da plataforma na tela.|número da plataforma
+luggage scale|a balança de bagagem|/baˈlɐ̃sɐ dʒi baˈɡaʒẽj/|Pesei a mala com uma balança de bagagem.|balança de bagagem
+money belt|a pochete de segurança|/poˈʃɛtʃi dʒi seɡuˈɾɐ̃sɐ/|Guardo o passaporte numa pochete de segurança.|pochete de segurança
+seat assignment|a marcação de assento|/maʁkaˈsɐ̃w̃ dʒi aˈsẽtu/|A marcação de assento é feita no check-in.|marcação de assento
+travel adapter|o adaptador de viagem|/adaptaˈdoʁ dʒi viˈaʒẽj/|Não esqueça o adaptador de viagem para o carregador.|adaptador de viagem
+excess baggage|o excesso de bagagem|/eˈsɛsu dʒi baˈɡaʒẽj/|Paguei cinquenta dólares por excesso de bagagem.|excesso de bagagem
+sleeping car|o vagão-leito|/vaˈɡɐ̃w̃ ˈlejtu/|Viajamos a noite toda no vagão-leito.|vagão-leito
+strategic|estratégico|/estɾaˈtɛʒiku/|A empresa tomou a decisão estratégica de se expandir no exterior.|estratégica
+dining car|o vagão-restaurante|/vaˈɡɐ̃w̃ ʁestawˈɾɐ̃tʃi/|Almoçamos no vagão-restaurante.|vagão-restaurante
+luggage rack|a prateleira de bagagem|/pɾateˈlejɾɐ dʒi baˈɡaʒẽj/|Ele colocou a bolsa na prateleira de bagagem.|prateleira de bagagem
+oxygen mask|a máscara de oxigênio|/ˈmaskaɾɐ dʒi oksiˈʒenju/|A comissária mostrou como usar a máscara de oxigênio.|máscara de oxigênio
+success rate|a taxa de sucesso|/ˈtaʃɐ dʒi suˈsɛsu/|O novo tratamento tem uma alta taxa de sucesso.|taxa de sucesso
+intercom|o interfone|/ĩteʁˈfoni/|A visita me chamou pelo interfone.|interfone
+bankruptcy|a falência|/faˈlẽsjɐ/|A loja fechou após a falência.|falência
+response rate|a taxa de resposta|/ˈtaʃɐ dʒi ʁesˈpɔstɐ/|A pesquisa teve uma taxa de resposta de quarenta por cento.|taxa de resposta
+e-ticket|o bilhete eletrônico|/biˈʎetʃi eleˈtɾoniku/|Mostre o bilhete eletrônico no celular no portão.|bilhete eletrônico
+jet bridge|a ponte de embarque|/ˈpõtʃi dʒi ẽˈbaʁki/|Os passageiros passaram pela ponte de embarque até o avião.|ponte de embarque
+priority boarding|o embarque prioritário|/ẽˈbaʁki pɾjoɾiˈtaɾju/|Famílias com crianças têm embarque prioritário.|embarque prioritário
+gate number|o número do portão|/ˈnumeɾu du poʁˈtɐ̃w̃/|O número do portão está impresso no cartão de embarque.|número do portão
+employee discount|o desconto para funcionários|/dʒisˈkõtu ˈpaɾɐ fũsjoˈnaɾjus/|A equipe tem desconto para funcionários de vinte por cento.|desconto para funcionários
+laser pointer|o apontador laser|/apõtaˈdoʁ ˈlejzeʁ/|O palestrante usou um apontador laser para mostrar o gráfico.|apontador laser
+read receipt|a confirmação de leitura|/kõfiʁmaˈsɐ̃w̃ dʒi lejˈtuɾɐ/|Recebi a confirmação de leitura, então sei que ela abriu meu e-mail.|confirmação de leitura
+staple remover|o extrator de grampos|/estɾaˈtoʁ dʒi ˈɡɾɐ̃pus/|Usei o extrator de grampos para separar as folhas.|extrator de grampos
+privacy policy|a política de privacidade|/poˈlitʃikɐ dʒi pɾivasiˈdadʒi/|Leia a nossa política de privacidade antes de se cadastrar.|política de privacidade
+postmark|o carimbo postal|/kaˈɾĩbu posˈtaw/|O carimbo postal mostra que a carta foi enviada em maio.|carimbo postal
+airmail|o correio aéreo|/koˈʁeju aˈɛɾju/|Mandei a carta por correio aéreo.|correio aéreo
+slot machine|o caça-níquel|/ˌkasɐ ˈnikew/|Ele ganhou cinquenta dólares no caça-níquel.|caça-níquel
+partition|a divisória|/dʒiviˈzɔɾjɐ/|Uma divisória de vidro separa as duas mesas.|divisória
+enact|promulgar|/pɾomuwˈɡaʁ/|O governo promulgou uma nova lei tributária.|promulgou
+wine tour|o roteiro do vinho|/ʁoˈtejɾu du ˈviɲu/|Fizemos o roteiro do vinho no vale.|roteiro do vinho
+employee handbook|o manual do funcionário|/manuˈaw du fũsjoˈnaɾju/|As regras estão explicadas no manual do funcionário.|manual do funcionário
+tennis racket|a raquete de tênis|/ʁaˈkɛtʃi dʒi ˈtenis/|Ela comprou uma raquete de tênis nova.|raquete de tênis
+evening class|a aula noturna|/ˈawlɐ noˈtuʁnɐ/|Depois do trabalho, faço uma aula noturna de espanhol.|aula noturna
+gross|bruto|/ˈbɾutu/|O salário bruto dele é maior do que o líquido.|bruto
+plastic wrap|o filme plástico|/ˈfiwmi ˈplastʃiku/|Cubra a tigela com filme plástico.|filme plástico
+commentary|a narração|/naʁaˈsɐ̃w̃/|Ouvimos a narração do jogo no rádio.|narração
+coffee grinder|o moedor de café|/moeˈdoʁ dʒi kaˈfɛ/|Ele mói os grãos com um moedor de café toda manhã.|moedor de café
+napkin holder|o porta-guardanapos|/ˌpɔʁtɐ ɡwaʁdɐˈnapus/|Pegue um guardanapo no porta-guardanapos.|porta-guardanapos
+graphic design|o design gráfico|/dʒiˈzajn ˈɡɾafiku/|Ela estudou design gráfico na faculdade.|design gráfico
+sequel|a continuação|/kõtʃinwaˈsɐ̃w̃/|A continuação do filme estreia no ano que vem.|continuação
+assistant manager|o gerente assistente|/ʒeˈɾẽtʃi asisˈtẽtʃi/|Aos domingos, o gerente assistente abre a loja.|gerente assistente
+restructure|reestruturar|/ʁeestɾutuˈɾaʁ/|A empresa reestruturou o departamento de vendas.|reestruturou
+frequent flyer|o passageiro frequente|/pasaˈʒejɾu fɾeˈkwẽtʃi/|Ela é passageira frequente e pode usar a sala VIP do aeroporto.|passageira frequente
+scrub brush|a escova de esfregar|/esˈkovɐ dʒi esfɾeˈɡaʁ/|Ela esfregou o chão com uma escova de esfregar.|escova de esfregar
+one-way ticket|a passagem só de ida|/paˈsaʒẽj sɔ dʒi ˈidɐ/|Comprei uma passagem só de ida para Paris.|passagem só de ida
+pop-up window|a janela pop-up|/ʒɐˈnɛlɐ pɔpˈapi/|Feche a janela pop-up para continuar.|janela pop-up
+commendable|louvável|/lowˈvavew/|O esforço dele para ajudar os outros é louvável.|louvável
+refrigerated truck|o caminhão frigorífico|/kamiˈɲɐ̃w̃ fɾiɡoˈɾifiku/|O peixe fresco é entregue em caminhão frigorífico.|caminhão frigorífico
+tanker truck|o caminhão-tanque|/kamiˈɲɐ̃w̃ ˈtɐ̃ki/|Um caminhão-tanque levou combustível ao posto.|caminhão-tanque
+video call|a chamada de vídeo|/ʃaˈmadɐ dʒi ˈvidʒju/|Falo com meus pais por chamada de vídeo toda semana.|chamada de vídeo
+fire blanket|o cobertor antichamas|/kobeʁˈtoʁ ɐ̃tʃiˈʃɐ̃mɐs/|Quando a frigideira pegou fogo, cobri com um cobertor antichamas.|cobertor antichamas
+group chat|o grupo de conversa|/ˈɡɾupu dʒi kõˈvɛʁsɐ/|Compartilhei as fotos no grupo de conversa.|grupo de conversa
+streaming service|o serviço de streaming|/seʁˈvisu dʒi ˈstɾimĩ/|Assistimos a filmes num serviço de streaming.|serviço de streaming
+training center|o centro de treinamento|/ˈsẽtɾu dʒi tɾejnɐˈmẽtu/|Os novos funcionários passam uma semana no centro de treinamento.|centro de treinamento
+office worker|o funcionário de escritório|/fũsjoˈnaɾju dʒi eskɾiˈtɔɾju/|Muitos funcionários de escritório almoçam no parque.|funcionários de escritório
+noise level|o nível de ruído|/ˈnivew dʒi ʁuˈidu/|Mantenha baixo o nível de ruído depois das dez.|nível de ruído
+business casual|o traje esporte fino|/ˈtɾaʒi esˈpɔʁtʃi ˈfinu/|O código de vestimenta do escritório é traje esporte fino.|traje esporte fino
+town meeting|a assembleia comunitária|/asẽˈblɛjɐ komuniˈtaɾjɐ/|Os moradores discutiram a nova estrada na assembleia comunitária.|assembleia comunitária
+phase in|implantar gradualmente|/ĩplɐ̃ˈtaʁ ɡɾadwawˈmẽtʃi/|As novas regras serão implantadas gradualmente ao longo de dois anos.|implantadas gradualmente
+auto-reply|a resposta automática|/ʁesˈpɔstɐ awtoˈmatʃikɐ/|Configuro uma resposta automática nas férias.|resposta automática
+lab equipment|o equipamento de laboratório|/ekipɐˈmẽtu dʒi laboɾaˈtɔɾju/|A escola comprou equipamento de laboratório novo.|equipamento de laboratório
+paid leave|as férias remuneradas|/ˈfɛɾjɐs ʁemuneˈɾadɐs/|Os funcionários têm vinte dias de férias remuneradas por ano.|férias remuneradas
+ratify|ratificar|/ʁatʃifiˈkaʁ/|Os dois países ratificaram o acordo comercial.|ratificaram
+search bar|a barra de pesquisa|/ˈbaʁɐ dʒi pesˈkizɐ/|Digite o nome do produto na barra de pesquisa.|barra de pesquisa
+QR code|o código QR|/ˈkɔdʒiɡu keˈɛʁi/|Escaneie o código QR para ver o cardápio.|código QR
+exhibitor|a empresa expositora|/ẽˈpɾezɐ ekspoziˈtoɾɐ/|Mais de duzentas empresas expositoras participaram da feira.|empresas expositoras
+lesson plan|o plano de aula|/ˈplɐnu dʒi ˈawlɐ/|A professora escreveu o plano de aula da semana.|plano de aula
+file name|o nome do arquivo|/ˈnomi du aʁˈkivu/|Mude o nome do arquivo antes de enviar.|nome do arquivo
+locally|localmente|/lokawˈmẽtʃi/|Todos os nossos legumes são cultivados localmente.|localmente
+download link|o link de download|/ˈlĩki dʒi dawnˈlowdʒi/|Clique no link de download para obter o arquivo.|link de download
+distinguish|distinguir|/dʒistʃĩˈɡiʁ/|Você consegue distinguir os gêmeos?|distinguir
+water supply|o abastecimento de água|/abastesiˈmẽtu dʒi ˈaɡwɐ/|O abastecimento de água foi cortado por duas horas.|abastecimento de água
+subway station|a estação de metrô|/estaˈsɐ̃w̃ dʒi meˈtɾo/|O escritório fica ao lado da estação de metrô.|estação de metrô

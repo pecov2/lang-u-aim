@@ -1,0 +1,100 @@
+air traffic controller|4|pp
+walkthrough|4|sc
+upsell|5|vb
+error message|3|sc
+effectively|4|ad
+kickoff|4|sc
+door frame|3|hm
+copilot|4|pp
+incidentally|5|ad
+hangar|4|tr
+red-eye flight|4|tr
+write-off|5|ab
+windfall|5|ab
+immigration officer|4|pp
+welcome party|4|sc
+metal detector|4|tr
+fax machine|4|sc
+chat room|3|sc
+drop-down menu|4|sc
+workflow|4|sc
+ATM|3|ab
+tip jar|3|fd
+self-checkout|4|pc
+neck pillow|3|tr
+connecting flight|4|tr
+express lane|4|pc
+station master|4|pp
+platform number|3|tr
+luggage scale|4|tr
+money belt|4|tr
+seat assignment|4|tr
+travel adapter|4|tr
+excess baggage|4|tr
+sleeping car|4|tr
+strategic|4|ad
+dining car|4|tr
+luggage rack|4|tr
+oxygen mask|4|tr
+success rate|4|ab
+intercom|3|hm
+bankruptcy|5|ab
+response rate|4|ab
+e-ticket|3|tr
+jet bridge|4|tr
+priority boarding|4|tr
+gate number|3|tr
+employee discount|4|sc
+laser pointer|4|sc
+read receipt|4|sc
+staple remover|4|sc
+privacy policy|4|sc
+postmark|4|sc
+airmail|4|sc
+slot machine|4|pc
+partition|4|sc
+enact|5|vb
+wine tour|4|tr
+employee handbook|4|sc
+tennis racket|3|pc
+evening class|4|sc
+gross|5|ad
+plastic wrap|4|fd
+commentary|4|pc
+coffee grinder|4|fd
+napkin holder|4|fd
+graphic design|4|sc
+sequel|4|pc
+assistant manager|4|pp
+restructure|4|vb
+frequent flyer|4|tr
+scrub brush|4|hm
+one-way ticket|3|tr
+pop-up window|4|sc
+commendable|5|ad
+refrigerated truck|4|tr
+tanker truck|4|tr
+video call|3|sc
+fire blanket|4|hm
+group chat|3|sc
+streaming service|4|pc
+training center|4|sc
+office worker|4|pp
+noise level|4|hm
+business casual|4|cl
+town meeting|4|pc
+phase in|5|vb
+auto-reply|4|sc
+lab equipment|4|sc
+paid leave|4|sc
+ratify|5|vb
+search bar|3|sc
+QR code|3|sc
+exhibitor|4|pp
+lesson plan|4|sc
+file name|3|sc
+locally|4|ad
+download link|4|sc
+distinguish|4|vb
+water supply|4|hm
+subway station|3|tr

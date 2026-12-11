@@ -6898,3 +6898,103 @@ reference number|조회 번호|johoe beonho|조회 번호를 알려 주세요.|�
 pressure washer|고압 세척기|goap sechoekgi|그는 고압 세척기로 진입로를 청소했어.|고압 세척기로
 training course|연수 과정|yeonsu gwajeong|응급 처치 연수 과정에 등록했어.|연수 과정에
 hedge trimmer|전동 울타리 가위|jeondong ultari gawi|이웃은 전동 울타리 가위로 생울타리를 깎아.|전동 울타리 가위로
+air traffic controller|항공 관제사|hanggong gwanjesa|항공 관제사는 관제탑에서 비행기를 안내해.|항공 관제사는
+walkthrough|시연 설명|siyeon seolmyeong|강사가 새 소프트웨어 시연 설명을 해 줬어.|시연 설명을
+upsell|더 비싼 상품을 권하다|deo bissan sangpumeul gwonhada|점원이 나한테 더 큰 TV를 권하려고 했어.|권하려고
+error message|오류 메시지|oryu mesiji|화면에 오류 메시지가 떴어.|오류 메시지가
+effectively|효과적으로|hyogwajeogeuro|그녀는 시간을 효과적으로 관리해.|효과적으로
+kickoff|착수|chaksu|프로젝트 착수는 다음 주 월요일이야.|착수는
+door frame|문틀|munteul|그는 문틀에 머리를 부딪혔어.|문틀에
+copilot|부기장|bugijang|부기장이 승객들에게 인사했어.|부기장이
+incidentally|그런데|geureonde|그런데 내 열쇠 못 봤어?|그런데
+hangar|격납고|gyeongnapgo|그 비행기는 격납고에서 수리 중이야.|격납고에서
+red-eye flight|야간 항공편|yagan hanggongpyeon|야간 항공편을 타고 아침 6시에 도착했어.|야간 항공편을
+write-off|전손|jeonson|사고 후에 그 차는 전손 처리됐어.|전손
+windfall|뜻밖의 수입|tteutbakkui suip|그 회사는 땅을 팔아 뜻밖의 수입을 얻었어.|뜻밖의 수입을
+immigration officer|입국 심사관|ipguk simsagwan|입국 심사관이 내 여권을 확인했어.|입국 심사관이
+welcome party|환영회|hwanyeonghoe|새 직원들을 위해 환영회를 열었어.|환영회를
+metal detector|금속 탐지기|geumsok tamjigi|금속 탐지기를 통과해 주세요.|금속 탐지기를
+fax machine|팩스기|paekseugi|지금도 팩스기를 쓰는 회사는 적어.|팩스기를
+chat room|채팅방|chaetingbang|학생들은 온라인 채팅방에서 질문해.|채팅방에서
+drop-down menu|드롭다운 메뉴|deurobdaun menyu|드롭다운 메뉴에서 나라를 선택하세요.|드롭다운 메뉴에서
+workflow|업무 흐름|eommu heureum|새 시스템으로 업무 흐름이 좋아졌어.|업무 흐름이
+ATM|현금 인출기|hyeongeum inchulgi|현금 인출기에서 현금을 좀 뽑았어.|현금 인출기에서
+tip jar|팁 통|tip tong|그녀는 팁 통에 1달러를 넣었어.|팁 통에
+self-checkout|셀프 계산대|selpeu gyesandae|장 본 것을 셀프 계산대에서 계산했어.|셀프 계산대에서
+neck pillow|목베개|mokbegae|긴 비행에서는 목베개가 있으면 잠들기 쉬워.|목베개가
+connecting flight|연결 항공편|yeongyeol hanggongpyeon|연결 항공편을 놓칠 뻔했어.|연결 항공편을
+express lane|소량 계산대|soryang gyesandae|물건이 세 개뿐이라 소량 계산대를 이용했어.|소량 계산대를
+station master|역장|yeokjang|역장이 호루라기를 불었어.|역장이
+platform number|승강장 번호|seunggangjang beonho|화면에서 승강장 번호를 확인해.|승강장 번호를
+luggage scale|휴대용 저울|hyudaeyong jeoul|휴대용 저울로 여행 가방 무게를 쟀어.|휴대용 저울로
+money belt|복대 지갑|bokdae jigap|여권은 복대 지갑에 넣어 둬.|복대 지갑에
+seat assignment|좌석 배정|jwaseok baejeong|좌석 배정은 체크인할 때 해.|좌석 배정은
+travel adapter|여행용 어댑터|yeohaengyong eodaepteo|충전기용 여행용 어댑터를 잊지 마.|여행용 어댑터를
+excess baggage|초과 수하물|chogwa suhamul|초과 수하물 요금으로 50달러를 냈어.|초과 수하물
+sleeping car|침대차|chimdaecha|우리는 침대차를 타고 밤새 이동했어.|침대차를
+strategic|전략적인|jeollyakjeogin|그 회사는 해외 진출이라는 전략적인 결정을 내렸어.|전략적인
+dining car|식당차|sikdangcha|우리는 식당차에서 점심을 먹었어.|식당차에서
+luggage rack|짐칸 선반|jimkan seonban|그는 가방을 짐칸 선반에 올렸어.|짐칸 선반에
+oxygen mask|산소마스크|sansomaseukeu|승무원이 산소마스크 사용법을 보여 줬어.|산소마스크
+success rate|성공률|seonggongnyul|새 치료법은 성공률이 높아.|성공률이
+intercom|인터폰|inteopon|손님이 인터폰으로 내 이름을 불렀어.|인터폰으로
+bankruptcy|파산|pasan|그 가게는 파산 후 문을 닫았어.|파산
+response rate|응답률|eungdamnyul|그 조사의 응답률은 40퍼센트였어.|응답률은
+e-ticket|전자 항공권|jeonja hanggonggwon|탑승구에서 휴대폰의 전자 항공권을 보여 주세요.|전자 항공권을
+jet bridge|탑승교|tapseunggyo|승객들은 탑승교를 지나 비행기로 갔어.|탑승교를
+priority boarding|우선 탑승|useon tapseung|아이를 동반한 가족은 우선 탑승을 할 수 있어.|우선 탑승을
+gate number|탑승구 번호|tapseunggu beonho|탑승구 번호는 탑승권에 인쇄되어 있어.|탑승구 번호는
+employee discount|직원 할인|jigwon harin|직원들은 20퍼센트 직원 할인을 받아.|직원 할인을
+laser pointer|레이저 포인터|reijeo pointeo|강연자는 레이저 포인터로 그래프를 가리켰어.|레이저 포인터로
+read receipt|수신 확인|susin hwagin|수신 확인이 와서 그녀가 내 메일을 열어 본 걸 알아.|수신 확인이
+staple remover|스테이플러 리무버|seuteipeulleo rimubeo|스테이플러 리무버로 페이지를 떼어 냈어.|스테이플러 리무버로
+privacy policy|개인정보 처리방침|gaeinjeongbo cheoribangchim|가입하기 전에 개인정보 처리방침을 읽어 주세요.|개인정보 처리방침을
+postmark|소인|soin|편지의 소인을 보면 5월에 보낸 걸 알 수 있어.|소인을
+airmail|항공 우편|hanggong upyeon|그 편지를 항공 우편으로 보냈어.|항공 우편으로
+slot machine|슬롯머신|seullonmeosin|그는 슬롯머신에서 50달러를 땄어.|슬롯머신에서
+partition|칸막이|kanmagi|유리 칸막이가 두 책상을 나누고 있어.|칸막이가
+enact|제정하다|jejeonghada|정부가 새 세법을 제정했어.|제정했어
+wine tour|와이너리 투어|waineori tueo|우리는 계곡에서 와이너리 투어를 했어.|와이너리 투어를
+employee handbook|직원 안내서|jigwon annaeseo|규칙은 직원 안내서에 설명되어 있어.|직원 안내서에
+tennis racket|테니스 라켓|teniseu raket|그녀는 새 테니스 라켓을 샀어.|테니스 라켓을
+evening class|야간 강좌|yagan gangjwa|퇴근 후에 스페인어 야간 강좌를 들어.|야간 강좌를
+gross|세전의|sejeonui|그의 세전 급여는 실수령액보다 많아.|세전
+plastic wrap|랩|raep|그릇에 랩을 씌워.|랩을
+commentary|중계 해설|junggye haeseol|우리는 경기 라디오 중계 해설을 들었어.|중계 해설을
+coffee grinder|커피 그라인더|keopi geuraindeo|그는 매일 아침 커피 그라인더로 원두를 갈아.|커피 그라인더로
+napkin holder|냅킨 꽂이|naepkin kkoji|냅킨 꽂이에서 냅킨을 하나 꺼내.|냅킨 꽂이에서
+graphic design|그래픽 디자인|geuraepik dijain|그녀는 대학에서 그래픽 디자인을 공부했어.|그래픽 디자인을
+sequel|속편|sokpyeon|그 영화의 속편은 내년에 개봉해.|속편은
+assistant manager|부점장|bujeomjang|일요일에는 부점장이 가게 문을 열어.|부점장이
+restructure|개편하다|gaepyeonhada|그 회사는 영업부를 개편했어.|개편했어
+frequent flyer|단골 탑승객|dangol tapseunggaek|그녀는 단골 탑승객이라 공항 라운지를 이용할 수 있어.|단골 탑승객이라
+scrub brush|청소 솔|cheongso sol|그녀는 청소 솔로 바닥을 문질렀어.|청소 솔로
+one-way ticket|편도 승차권|pyeondo seungchagwon|파리행 편도 승차권을 샀어.|편도 승차권을
+pop-up window|팝업 창|pabeop chang|계속하려면 팝업 창을 닫으세요.|팝업 창을
+commendable|칭찬할 만한|chingchanhal manhan|남을 도우려는 그의 노력은 칭찬할 만해.|칭찬할 만해
+refrigerated truck|냉장 트럭|naengjang teureok|신선한 생선은 냉장 트럭으로 배송돼.|냉장 트럭으로
+tanker truck|탱크로리|taengkeurori|탱크로리가 주유소에 연료를 싣고 왔어.|탱크로리가
+video call|영상 통화|yeongsang tonghwa|매주 영상 통화로 부모님과 이야기해.|영상 통화로
+fire blanket|소화 담요|sohwa damnyo|프라이팬에 불이 붙자 소화 담요로 덮었어.|소화 담요로
+group chat|단톡방|dantokbang|단톡방에 사진을 공유했어.|단톡방에
+streaming service|동영상 스트리밍 서비스|dongyeongsang seuteuriming seobiseu|우리는 동영상 스트리밍 서비스로 영화를 봐.|동영상 스트리밍 서비스로
+training center|연수원|yeonsuwon|신입 사원들은 연수원에서 일주일을 보내.|연수원에서
+office worker|회사원|hoesawon|많은 회사원들이 공원에서 점심을 먹어.|회사원들이
+noise level|소음 수준|soeum sujun|10시 이후에는 소음 수준을 낮춰 주세요.|소음 수준을
+business casual|비즈니스 캐주얼|bijeuniseu kaejueol|우리 회사 복장 규정은 비즈니스 캐주얼이야.|비즈니스 캐주얼이야
+town meeting|주민 회의|jumin hoeui|주민들은 주민 회의에서 새 도로에 대해 논의했어.|주민 회의에서
+phase in|단계적으로 도입하다|dangyejeogeuro doipada|새 규칙은 2년에 걸쳐 단계적으로 도입될 거야.|단계적으로 도입될
+auto-reply|자동 응답|jadong eungdap|휴가 중에는 자동 응답을 설정해 둬.|자동 응답을
+lab equipment|실험 기구|silheom gigu|학교에서 새 실험 기구를 샀어.|실험 기구를
+paid leave|유급 휴가|yugeup hyuga|직원들은 1년에 20일의 유급 휴가가 있어.|유급 휴가가
+ratify|비준하다|bijunhada|두 나라는 무역 협정을 비준했어.|비준했어
+search bar|검색창|geomsaekchang|검색창에 상품명을 입력하세요.|검색창에
+QR code|QR 코드|kyuareu kodeu|메뉴를 보려면 QR 코드를 스캔하세요.|QR 코드를
+exhibitor|출품자|chulpumja|200개가 넘는 출품자가 무역 박람회에 참가했어.|출품자가
+lesson plan|수업 계획서|sueop gyehoekseo|선생님은 한 주 분량의 수업 계획서를 썼어.|수업 계획서를
+file name|파일 이름|pail ireum|보내기 전에 파일 이름을 바꿔 주세요.|파일 이름을
+locally|현지에서|hyeonjieseo|우리 가게의 채소는 모두 현지에서 재배돼.|현지에서
+download link|다운로드 링크|daunnodeu ringkeu|파일을 받으려면 다운로드 링크를 클릭해.|다운로드 링크를
+distinguish|구별하다|gubyeolhada|그 쌍둥이를 구별할 수 있어?|구별할
+water supply|수돗물 공급|sudonmul gonggeup|수돗물 공급이 두 시간 동안 끊겼어.|수돗물 공급이
+subway station|지하철역|jihacheollyeok|사무실은 지하철역 바로 옆에 있어.|지하철역

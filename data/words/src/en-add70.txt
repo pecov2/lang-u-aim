@@ -1,0 +1,100 @@
+air traffic controller|/er ˈtræfɪk kənˈtroʊlər/|航空管制官|n|The air traffic controller guides planes from the tower.|航空管制官は塔から飛行機を誘導する。|
+walkthrough|/ˈwɔːkθruː/|手順の説明(実演)|n|The trainer gave us a walkthrough of the new software.|研修担当者が新しいソフトの手順を実演してくれた。|
+upsell|/ˈʌpsel/|より高い商品を勧める|v|The clerk tried to upsell me a bigger TV.|店員は私にもっと大きいテレビを勧めようとした。|
+error message|/ˈerər ˈmesɪdʒ/|エラーメッセージ|n|An error message appeared on the screen.|画面にエラーメッセージが表示された。|
+effectively|/ɪˈfektɪvli/|効果的に|d|She manages her time effectively.|彼女は時間を効果的に管理している。|
+kickoff|/ˈkɪkɔːf/|(事業などの)開始|n|The project kickoff is next Monday.|プロジェクトの開始は来週の月曜日だ。|
+door frame|/dɔːr freɪm/|ドア枠|n|He hit his head on the door frame.|彼はドア枠に頭をぶつけた。|
+copilot|/ˈkoʊpaɪlət/|副操縦士|n|The copilot greeted the passengers.|副操縦士が乗客にあいさつした。|
+incidentally|/ˌɪnsɪˈdentli/|ところで|d|Incidentally, have you seen my keys?|ところで、私の鍵を見なかった?|
+hangar|/ˈhæŋər/|格納庫|n|The plane is being repaired in the hangar.|その飛行機は格納庫で修理中だ。|
+red-eye flight|/ˈred aɪ flaɪt/|夜行便|n|I took a red-eye flight and arrived at six in the morning.|夜行便に乗って朝6時に着いた。|
+write-off|/ˈraɪt ɔːf/|全損(修理不能)|n|After the accident, the car was a write-off.|事故のあと、その車は全損になった。|
+windfall|/ˈwɪndfɔːl/|思いがけない収入|n|The company received a windfall from the sale of land.|その会社は土地の売却で思いがけない収入を得た。|
+immigration officer|/ˌɪmɪˈɡreɪʃn ˈɒfɪsər/|入国審査官|n|The immigration officer checked my passport.|入国審査官が私のパスポートを確認した。|
+welcome party|/ˈwelkəm ˈpɑːrti/|歓迎会|n|We held a welcome party for the new staff.|新しいスタッフのために歓迎会を開いた。|
+metal detector|/ˈmetl dɪˈtektər/|金属探知機|n|Please walk through the metal detector.|金属探知機を通ってください。|
+fax machine|/fæks məˈʃiːn/|ファクス機|n|Few offices still use a fax machine.|今でもファクス機を使う会社は少ない。|
+chat room|/tʃæt ruːm/|チャットルーム|n|Students ask questions in the online chat room.|学生はオンラインのチャットルームで質問する。|
+drop-down menu|/ˈdrɒp daʊn ˈmenjuː/|プルダウンメニュー|n|Choose your country from the drop-down menu.|プルダウンメニューから国を選んでください。|
+workflow|/ˈwɜːrkfloʊ/|作業の流れ|n|The new system improved our workflow.|新しいシステムで作業の流れがよくなった。|
+ATM|/ˌeɪ tiː ˈem/|現金自動預け払い機(ATM)|n|I took out some cash at the ATM.|ATMで現金を少し引き出した。|
+tip jar|/tɪp dʒɑːr/|チップ入れ|n|She put a dollar in the tip jar.|彼女はチップ入れに1ドル入れた。|
+self-checkout|/ˌself ˈtʃekaʊt/|セルフレジ|n|I paid for my groceries at the self-checkout.|食料品の代金をセルフレジで払った。|
+neck pillow|/nek ˈpɪloʊ/|ネックピロー|n|A neck pillow helps you sleep on long flights.|長いフライトではネックピローがあると眠りやすい。|
+connecting flight|/kəˈnektɪŋ flaɪt/|乗り継ぎ便|n|I almost missed my connecting flight.|乗り継ぎ便に乗り遅れるところだった。|
+express lane|/ɪkˈspres leɪn/|少数品目専用レジ|n|I used the express lane because I had only three items.|3点しかなかったので少数品目専用レジを使った。|
+station master|/ˈsteɪʃn ˈmæstər/|駅長|n|The station master blew his whistle.|駅長が笛を吹いた。|
+platform number|/ˈplætfɔːrm ˈnʌmbər/|番線(ホームの番号)|n|Check the platform number on the screen.|画面で番線を確認して。|
+luggage scale|/ˈlʌɡɪdʒ skeɪl/|荷物用はかり|n|I weighed my suitcase with a luggage scale.|荷物用はかりでスーツケースの重さを量った。|
+money belt|/ˈmʌni belt/|貴重品用ベルト(腹巻き型財布)|n|I keep my passport in a money belt.|パスポートは貴重品用ベルトに入れている。|
+seat assignment|/siːt əˈsaɪnmənt/|座席の割り当て|n|Seat assignment is done at check-in.|座席の割り当てはチェックイン時に行われる。|
+travel adapter|/ˈtrævl əˈdæptər/|旅行用変換プラグ|n|Don't forget a travel adapter for your charger.|充電器用の旅行用変換プラグを忘れないで。|
+excess baggage|/ˈekses ˈbæɡɪdʒ/|超過手荷物|n|I paid fifty dollars for excess baggage.|超過手荷物に50ドル払った。|
+sleeping car|/ˈsliːpɪŋ kɑːr/|寝台車|n|We traveled overnight in a sleeping car.|私たちは寝台車で一晩かけて移動した。|
+strategic|/strəˈtiːdʒɪk/|戦略的な|a|The company made a strategic decision to expand abroad.|その会社は海外に進出するという戦略的な決定をした。|
+dining car|/ˈdaɪnɪŋ kɑːr/|食堂車|n|We had lunch in the dining car.|私たちは食堂車で昼食をとった。|
+luggage rack|/ˈlʌɡɪdʒ ræk/|網棚(荷物棚)|n|He put his bag on the luggage rack.|彼はかばんを網棚に載せた。|
+oxygen mask|/ˈɒksɪdʒən mæsk/|酸素マスク|n|The flight attendant showed how to use the oxygen mask.|客室乗務員が酸素マスクの使い方を見せた。|
+success rate|/səkˈses reɪt/|成功率|n|The new treatment has a high success rate.|新しい治療法は成功率が高い。|
+intercom|/ˈɪntərkɒm/|インターホン|n|The visitor called my name over the intercom.|訪問者がインターホンで私の名前を呼んだ。|
+bankruptcy|/ˈbæŋkrʌptsi/|倒産(破産)|n|The store closed after its bankruptcy.|その店は倒産して閉店した。|
+response rate|/rɪˈspɒns reɪt/|回答率|n|The survey had a response rate of forty percent.|その調査の回答率は40パーセントだった。|
+e-ticket|/ˈiː tɪkɪt/|電子航空券(eチケット)|n|Show the e-ticket on your phone at the gate.|ゲートで電話のeチケットを見せてください。|
+jet bridge|/dʒet brɪdʒ/|搭乗橋(ボーディングブリッジ)|n|Passengers walked through the jet bridge to the plane.|乗客は搭乗橋を通って飛行機に向かった。|
+priority boarding|/praɪˈɒrəti ˈbɔːrdɪŋ/|優先搭乗|n|Families with children get priority boarding.|子ども連れの家族は優先搭乗ができる。|
+gate number|/ɡeɪt ˈnʌmbər/|搭乗口番号|n|The gate number is printed on your boarding pass.|搭乗口番号は搭乗券に印刷されている。|
+employee discount|/ɪmˈplɔɪiː ˈdɪskaʊnt/|社員割引|n|Staff get a twenty percent employee discount.|スタッフは20パーセントの社員割引を受けられる。|
+laser pointer|/ˈleɪzər ˈpɔɪntər/|レーザーポインター|n|The speaker used a laser pointer to show the chart.|講演者はレーザーポインターでグラフを示した。|
+read receipt|/riːd rɪˈsiːt/|開封確認|n|I got a read receipt, so I know she opened my email.|開封確認が来たので、彼女が私のメールを開いたとわかる。|
+staple remover|/ˈsteɪpl rɪˈmuːvər/|針はずし(ステープルリムーバー)|n|I used a staple remover to take the pages apart.|針はずしを使ってページをばらした。|
+privacy policy|/ˈpraɪvəsi ˈpɒləsi/|個人情報保護方針|n|Please read our privacy policy before you sign up.|登録の前に個人情報保護方針をお読みください。|
+postmark|/ˈpoʊstmɑːrk/|消印|n|The postmark on the letter shows it was sent in May.|手紙の消印を見ると5月に送られたとわかる。|
+airmail|/ˈermeɪl/|航空便|n|I sent the letter by airmail.|その手紙を航空便で送った。|
+slot machine|/slɒt məˈʃiːn/|スロットマシン|n|He won fifty dollars on a slot machine.|彼はスロットマシンで50ドル勝った。|
+partition|/pɑːrˈtɪʃn/|仕切り(間仕切り)|n|A glass partition separates the two desks.|ガラスの仕切りが2つの机を隔てている。|
+enact|/ɪˈnækt/|(法律を)制定する|v|The government enacted a new tax law.|政府は新しい税法を制定した。|enacted
+wine tour|/waɪn tʊr/|ワイナリー巡り|n|We went on a wine tour in the valley.|私たちは谷でワイナリー巡りをした。|
+employee handbook|/ɪmˈplɔɪiː ˈhændbʊk/|従業員ハンドブック|n|The rules are explained in the employee handbook.|規則は従業員ハンドブックに説明されている。|
+tennis racket|/ˈtenɪs ˈrækɪt/|テニスラケット|n|She bought a new tennis racket.|彼女は新しいテニスラケットを買った。|
+evening class|/ˈiːvnɪŋ klæs/|夜間講座|n|I take an evening class in Spanish after work.|仕事のあとスペイン語の夜間講座を受けている。|
+gross|/ɡroʊs/|総計の(税引き前の)|a|His gross salary is higher than his take-home pay.|彼の総支給額は手取りより多い。|
+plastic wrap|/ˈplæstɪk ræp/|食品用ラップ|n|Cover the bowl with plastic wrap.|ボウルに食品用ラップをかけて。|
+commentary|/ˈkɒmənteri/|実況(解説)|n|We listened to the radio commentary of the game.|私たちは試合のラジオ実況を聞いた。|
+coffee grinder|/ˈkɔːfi ˈɡraɪndər/|コーヒーミル|n|He grinds the beans with a coffee grinder every morning.|彼は毎朝コーヒーミルで豆をひく。|
+napkin holder|/ˈnæpkɪn ˈhoʊldər/|ナプキン立て|n|Take a napkin from the napkin holder.|ナプキン立てからナプキンを取って。|
+graphic design|/ˈɡræfɪk dɪˈzaɪn/|グラフィックデザイン|n|She studied graphic design in college.|彼女は大学でグラフィックデザインを学んだ。|
+sequel|/ˈsiːkwəl/|続編|n|The sequel to the movie comes out next year.|その映画の続編は来年公開される。|
+assistant manager|/əˈsɪstənt ˈmænɪdʒər/|副店長(副支配人)|n|The assistant manager opens the store on Sundays.|日曜日は副店長が店を開ける。|
+restructure|/riːˈstrʌktʃər/|再編する(立て直す)|v|The company restructured its sales department.|その会社は営業部を再編した。|restructured
+frequent flyer|/ˈfriːkwənt ˈflaɪər/|飛行機をよく利用する人|n|She is a frequent flyer, so she can use the airport lounge.|彼女は飛行機をよく利用するので空港ラウンジを使える。|
+scrub brush|/skrʌb brʌʃ/|たわし(掃除用ブラシ)|n|She cleaned the floor with a scrub brush.|彼女は掃除用ブラシで床をこすった。|
+one-way ticket|/ˌwʌn weɪ ˈtɪkɪt/|片道切符|n|I bought a one-way ticket to Paris.|パリ行きの片道切符を買った。|
+pop-up window|/ˈpɒp ʌp ˈwɪndoʊ/|ポップアップウィンドウ|n|Close the pop-up window to continue.|続けるにはポップアップウィンドウを閉じてください。|
+commendable|/kəˈmendəbl/|ほめるべき(感心な)|a|His effort to help others is commendable.|人を助けようとする彼の努力は感心だ。|
+refrigerated truck|/rɪˈfrɪdʒəreɪtɪd trʌk/|冷蔵トラック|n|Fresh fish is delivered in a refrigerated truck.|鮮魚は冷蔵トラックで配送される。|
+tanker truck|/ˈtæŋkər trʌk/|タンクローリー|n|A tanker truck brought fuel to the gas station.|タンクローリーがガソリンスタンドに燃料を運んできた。|
+video call|/ˈvɪdioʊ kɔːl/|ビデオ通話|n|I talk to my parents on a video call every week.|毎週ビデオ通話で両親と話す。|
+fire blanket|/ˈfaɪər ˈblæŋkɪt/|消火用ブランケット|n|When the pan caught fire, I covered it with a fire blanket.|フライパンに火がついたので消火用ブランケットでおおった。|
+group chat|/ɡruːp tʃæt/|グループチャット|n|I shared the photos in the group chat.|グループチャットで写真を共有した。|
+streaming service|/ˈstriːmɪŋ ˈsɜːrvɪs/|動画配信サービス|n|We watch movies on a streaming service.|私たちは動画配信サービスで映画を見る。|
+training center|/ˈtreɪnɪŋ ˈsentər/|研修センター|n|New employees spend a week at the training center.|新入社員は研修センターで1週間過ごす。|
+office worker|/ˈɒfɪs ˈwɜːrkər/|会社員(事務職)|n|Many office workers eat lunch in the park.|多くの会社員が公園で昼食をとる。|office workers
+noise level|/nɔɪz ˈlevl/|騒音レベル|n|Please keep the noise level down after ten.|10時以降は騒音レベルを抑えてください。|
+business casual|/ˈbɪznəs ˈkæʒuəl/|ビジネスカジュアル|n|The dress code at our office is business casual.|うちの会社の服装規定はビジネスカジュアルだ。|
+town meeting|/taʊn ˈmiːtɪŋ/|町民集会|n|Residents discussed the new road at the town meeting.|住民は町民集会で新しい道路について話し合った。|
+phase in|/feɪz ɪn/|段階的に導入する|v|The new rules will be phased in over two years.|新しい規則は2年かけて段階的に導入される。|phased in
+auto-reply|/ˈɔːtoʊ rɪplaɪ/|自動返信|n|I set an auto-reply while I'm on vacation.|休暇中は自動返信を設定している。|
+lab equipment|/læb ɪˈkwɪpmənt/|実験器具|n|The school bought new lab equipment.|学校は新しい実験器具を購入した。|
+paid leave|/peɪd liːv/|有給休暇|n|Employees get twenty days of paid leave a year.|社員は年に20日の有給休暇がある。|
+ratify|/ˈrætɪfaɪ/|批准する|v|The two countries ratified the trade agreement.|両国は貿易協定を批准した。|ratified
+search bar|/sɜːrtʃ bɑːr/|検索バー|n|Type the product name in the search bar.|検索バーに商品名を入力してください。|
+QR code|/ˌkjuː ˈɑːr koʊd/|QRコード|n|Scan the QR code to see the menu.|メニューを見るにはQRコードを読み取って。|
+exhibitor|/ɪɡˈzɪbɪtər/|出展者|n|More than two hundred exhibitors joined the trade show.|200を超える出展者が見本市に参加した。|exhibitors
+lesson plan|/ˈlesn plæn/|授業計画|n|The teacher wrote a lesson plan for the week.|先生は1週間分の授業計画を書いた。|
+file name|/faɪl neɪm/|ファイル名|n|Please change the file name before you send it.|送る前にファイル名を変えてください。|
+locally|/ˈloʊkəli/|地元で|d|All our vegetables are grown locally.|当店の野菜はすべて地元で育てられている。|
+download link|/ˈdaʊnloʊd lɪŋk/|ダウンロードリンク|n|Click the download link to get the file.|ファイルを入手するにはダウンロードリンクをクリックして。|
+distinguish|/dɪˈstɪŋɡwɪʃ/|見分ける|v|Can you distinguish the twins?|その双子を見分けられる?|
+water supply|/ˈwɔːtər səˈplaɪ/|水道(給水)|n|The water supply was cut off for two hours.|水道が2時間止まった。|
+subway station|/ˈsʌbweɪ ˈsteɪʃn/|地下鉄の駅|n|The office is next to the subway station.|オフィスは地下鉄の駅の隣にある。|

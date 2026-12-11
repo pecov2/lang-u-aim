@@ -6898,3 +6898,103 @@ reference number|el número de referencia|/ˈnu.me.ɾo ðe re.feˈɾen.θja/|Por
 pressure washer|la hidrolimpiadora|/i.ðɾo.lim.pjaˈðo.ɾa/|Limpió la entrada con una hidrolimpiadora.|hidrolimpiadora
 training course|el curso de formación|/ˈkuɾ.so ðe foɾ.maˈθjon/|Me apunté a un curso de formación en primeros auxilios.|curso de formación
 hedge trimmer|el cortasetos|/koɾ.taˈse.tos/|Mi vecino poda el seto con un cortasetos.|cortasetos
+air traffic controller|el controlador aéreo|/kon.tɾo.laˈðoɾ aˈe.ɾe.o/|El controlador aéreo guía a los aviones desde la torre.|controlador aéreo
+walkthrough|la demostración paso a paso|/de.mos.tɾaˈθjon ˈpa.so a ˈpa.so/|El formador nos hizo una demostración paso a paso del nuevo programa.|demostración paso a paso
+upsell|venderle algo más caro|/benˈdeɾ.le ˈal.ɣo mas ˈka.ɾo/|El dependiente intentó venderme algo más caro: una tele más grande.|venderme algo más caro
+error message|el mensaje de error|/menˈsa.xe ðe eˈroɾ/|Apareció un mensaje de error en la pantalla.|mensaje de error
+effectively|eficazmente|/e.fi.kaθˈmen.te/|Gestiona su tiempo eficazmente.|eficazmente
+kickoff|el arranque|/aˈran.ke/|El arranque del proyecto es el próximo lunes.|arranque
+door frame|el marco de la puerta|/ˈmaɾ.ko ðe la ˈpweɾ.ta/|Se golpeó la cabeza con el marco de la puerta.|marco de la puerta
+copilot|el copiloto|/ko.piˈlo.to/|El copiloto saludó a los pasajeros.|copiloto
+incidentally|por cierto|/poɾ ˈθjeɾ.to/|Por cierto, ¿has visto mis llaves?|Por cierto
+hangar|el hangar|/anˈɡaɾ/|El avión se está reparando en el hangar.|hangar
+red-eye flight|el vuelo nocturno|/ˈbwe.lo nokˈtuɾ.no/|Tomé un vuelo nocturno y llegué a las seis de la mañana.|vuelo nocturno
+write-off|el siniestro total|/siˈnjes.tɾo toˈtal/|Tras el accidente, el coche fue siniestro total.|siniestro total
+windfall|el ingreso inesperado|/inˈɡɾe.so i.nes.peˈɾa.ðo/|La empresa obtuvo un ingreso inesperado con la venta del terreno.|ingreso inesperado
+immigration officer|el agente de inmigración|/aˈxen.te ðe im.mi.ɣɾaˈθjon/|El agente de inmigración revisó mi pasaporte.|agente de inmigración
+welcome party|la fiesta de bienvenida|/ˈfjes.ta ðe βjem.beˈni.ða/|Organizamos una fiesta de bienvenida para el nuevo personal.|fiesta de bienvenida
+metal detector|el detector de metales|/de.tekˈtoɾ ðe meˈta.les/|Por favor, pase por el detector de metales.|detector de metales
+fax machine|la máquina de fax|/ˈma.ki.na ðe ˈfaks/|Pocas oficinas usan todavía la máquina de fax.|máquina de fax
+chat room|la sala de chat|/ˈsa.la ðe ˈtʃat/|Los estudiantes hacen preguntas en la sala de chat en línea.|sala de chat
+drop-down menu|el menú desplegable|/meˈnu ðes.pleˈɣa.βle/|Elija su país en el menú desplegable.|menú desplegable
+workflow|el flujo de trabajo|/ˈflu.xo ðe tɾaˈβa.xo/|El nuevo sistema mejoró nuestro flujo de trabajo.|flujo de trabajo
+ATM|el cajero automático|/kaˈxe.ɾo au̯.toˈma.ti.ko/|Saqué algo de dinero en el cajero automático.|cajero automático
+tip jar|el bote de propinas|/ˈbo.te ðe pɾoˈpi.nas/|Echó un dólar en el bote de propinas.|bote de propinas
+self-checkout|la caja de autoservicio|/ˈka.xa ðe au̯.to.seɾˈβi.θjo/|Pagué la compra en la caja de autoservicio.|caja de autoservicio
+neck pillow|la almohada de cuello|/al.moˈa.ða ðe ˈkwe.ʎo/|Una almohada de cuello ayuda a dormir en los vuelos largos.|almohada de cuello
+connecting flight|el vuelo de conexión|/ˈbwe.lo ðe ko.nekˈsjon/|Casi pierdo el vuelo de conexión.|vuelo de conexión
+express lane|la caja rápida|/ˈka.xa ˈra.pi.ða/|Usé la caja rápida porque solo llevaba tres artículos.|caja rápida
+station master|el jefe de estación|/ˈxe.fe ðe es.taˈθjon/|El jefe de estación tocó el silbato.|jefe de estación
+platform number|el número de andén|/ˈnu.me.ɾo ðe anˈden/|Comprueba el número de andén en la pantalla.|número de andén
+luggage scale|la báscula de equipaje|/ˈbas.ku.la ðe eˈki.pa.xe/|Pesé la maleta con una báscula de equipaje.|báscula de equipaje
+money belt|la riñonera de seguridad|/ri.ɲoˈne.ɾa ðe se.ɣu.ɾiˈðað/|Guardo el pasaporte en una riñonera de seguridad.|riñonera de seguridad
+seat assignment|la asignación de asiento|/a.siɣ.naˈθjon de aˈsjen.to/|La asignación de asiento se hace al facturar.|asignación de asiento
+travel adapter|el adaptador de viaje|/a.ðap.taˈðoɾ ðe ˈβja.xe/|No olvides el adaptador de viaje para el cargador.|adaptador de viaje
+excess baggage|el exceso de equipaje|/ekˈse.so ðe e.kiˈpa.xe/|Pagué cincuenta dólares por exceso de equipaje.|exceso de equipaje
+sleeping car|el coche cama|/ˈko.tʃe ˈka.ma/|Viajamos toda la noche en el coche cama.|coche cama
+strategic|estratégico|/es.tɾaˈte.xi.ko/|La empresa tomó la decisión estratégica de expandirse al extranjero.|estratégica
+dining car|el vagón restaurante|/baˈɣon res.tau̯ˈɾan.te/|Comimos en el vagón restaurante.|vagón restaurante
+luggage rack|el portaequipajes|/poɾ.ta.e.kiˈpa.xes/|Puso la bolsa en el portaequipajes.|portaequipajes
+oxygen mask|la mascarilla de oxígeno|/mas.kaˈɾi.ʎa ðe okˈsi.xe.no/|La azafata mostró cómo usar la mascarilla de oxígeno.|mascarilla de oxígeno
+success rate|la tasa de éxito|/ˈta.sa ðe ˈek.si.to/|El nuevo tratamiento tiene una alta tasa de éxito.|tasa de éxito
+intercom|el portero automático|/poɾˈte.ɾo au̯.toˈma.ti.ko/|La visita me llamó por el portero automático.|portero automático
+bankruptcy|la quiebra|/ˈkje.βɾa/|La tienda cerró tras su quiebra.|quiebra
+response rate|la tasa de respuesta|/ˈta.sa ðe resˈpwes.ta/|La encuesta tuvo una tasa de respuesta del cuarenta por ciento.|tasa de respuesta
+e-ticket|el billete electrónico|/biˈʎe.te e.lekˈtɾo.ni.ko/|Muestre el billete electrónico en su móvil en la puerta.|billete electrónico
+jet bridge|la pasarela de embarque|/pa.saˈɾe.la ðe emˈbaɾ.ke/|Los pasajeros cruzaron la pasarela de embarque hasta el avión.|pasarela de embarque
+priority boarding|el embarque prioritario|/emˈbaɾ.ke pɾi.o.ɾiˈta.ɾjo/|Las familias con niños tienen embarque prioritario.|embarque prioritario
+gate number|el número de puerta|/ˈnu.me.ɾo ðe ˈpweɾ.ta/|El número de puerta está impreso en la tarjeta de embarque.|número de puerta
+employee discount|el descuento para empleados|/desˈkwen.to ˈpa.ɾa em.pleˈa.ðos/|El personal tiene un descuento para empleados del veinte por ciento.|descuento para empleados
+laser pointer|el puntero láser|/punˈte.ɾo ˈla.seɾ/|El ponente usó un puntero láser para señalar el gráfico.|puntero láser
+read receipt|la confirmación de lectura|/kon.fiɾ.maˈθjon de lekˈtu.ɾa/|Recibí la confirmación de lectura, así que sé que abrió mi correo.|confirmación de lectura
+staple remover|el quitagrapas|/ki.taˈɣɾa.pas/|Usé el quitagrapas para separar las hojas.|quitagrapas
+privacy policy|la política de privacidad|/poˈli.ti.ka ðe pɾi.βa.θiˈðað/|Lea nuestra política de privacidad antes de registrarse.|política de privacidad
+postmark|el matasellos|/ma.taˈse.ʎos/|El matasellos de la carta indica que se envió en mayo.|matasellos
+airmail|el correo aéreo|/koˈre.o aˈe.ɾe.o/|Envié la carta por correo aéreo.|correo aéreo
+slot machine|la tragaperras|/tɾa.ɣaˈpe.ras/|Ganó cincuenta dólares en una tragaperras.|tragaperras
+partition|la mampara|/mamˈpa.ɾa/|Una mampara de cristal separa los dos escritorios.|mampara
+enact|promulgar|/pɾo.mulˈɣaɾ/|El Gobierno promulgó una nueva ley fiscal.|promulgó
+wine tour|la ruta del vino|/ˈru.ta ðel ˈβi.no/|Hicimos la ruta del vino por el valle.|ruta del vino
+employee handbook|el manual del empleado|/maˈnwal del em.pleˈa.ðo/|Las normas se explican en el manual del empleado.|manual del empleado
+tennis racket|la raqueta de tenis|/raˈke.ta ðe ˈte.nis/|Se compró una raqueta de tenis nueva.|raqueta de tenis
+evening class|la clase nocturna|/ˈkla.se nokˈtuɾ.na/|Después del trabajo voy a una clase nocturna de español.|clase nocturna
+gross|bruto|/ˈbɾu.to/|Su salario bruto es mayor que lo que cobra en mano.|bruto
+plastic wrap|el film transparente|/film tɾans.paˈɾen.te/|Cubre el bol con film transparente.|film transparente
+commentary|la retransmisión comentada|/re.tɾans.miˈsjon ko.menˈta.ða/|Escuchamos la retransmisión comentada del partido por la radio.|retransmisión comentada
+coffee grinder|el molinillo de café|/mo.liˈni.ʎo ðe kaˈfe/|Muele los granos con un molinillo de café cada mañana.|molinillo de café
+napkin holder|el servilletero|/seɾ.βi.ʎeˈte.ɾo/|Coge una servilleta del servilletero.|servilletero
+graphic design|el diseño gráfico|/diˈse.ɲo ˈɣɾa.fi.ko/|Estudió diseño gráfico en la universidad.|diseño gráfico
+sequel|la secuela|/seˈkwe.la/|La secuela de la película se estrena el año que viene.|secuela
+assistant manager|el subgerente|/suβ.xeˈɾen.te/|Los domingos el subgerente abre la tienda.|subgerente
+restructure|reestructurar|/re.es.tɾuk.tuˈɾaɾ/|La empresa reestructuró su departamento de ventas.|reestructuró
+frequent flyer|el viajero frecuente|/bjaˈxe.ɾo fɾeˈkwen.te/|Es viajera frecuente y puede usar la sala VIP del aeropuerto.|viajera frecuente
+scrub brush|el cepillo de fregar|/θeˈpi.ʎo ðe fɾeˈɣaɾ/|Fregó el suelo con un cepillo de fregar.|cepillo de fregar
+one-way ticket|el billete de ida|/biˈʎe.te ðe ˈi.ða/|Compré un billete de ida a París.|billete de ida
+pop-up window|la ventana emergente|/benˈta.na e.meɾˈxen.te/|Cierre la ventana emergente para continuar.|ventana emergente
+commendable|loable|/loˈa.βle/|Su esfuerzo por ayudar a los demás es loable.|loable
+refrigerated truck|el camión frigorífico|/kaˈmjon fɾi.ɣoˈɾi.fi.ko/|El pescado fresco se reparte en un camión frigorífico.|camión frigorífico
+tanker truck|el camión cisterna|/kaˈmjon θisˈteɾ.na/|Un camión cisterna llevó combustible a la gasolinera.|camión cisterna
+video call|la videollamada|/bi.ðe.o.ʎaˈma.ða/|Hablo con mis padres por videollamada cada semana.|videollamada
+fire blanket|la manta ignífuga|/ˈman.ta iɣˈni.fu.ɣa/|Cuando la sartén se prendió, la cubrí con una manta ignífuga.|manta ignífuga
+group chat|el chat de grupo|/tʃat de ˈɣɾu.po/|Compartí las fotos en el chat de grupo.|chat de grupo
+streaming service|la plataforma de streaming|/pla.taˈfoɾ.ma ðe esˈtɾi.min/|Vemos películas en una plataforma de streaming.|plataforma de streaming
+training center|el centro de formación|/ˈθen.tɾo ðe foɾ.maˈθjon/|Los nuevos empleados pasan una semana en el centro de formación.|centro de formación
+office worker|el oficinista|/o.fi.θiˈnis.ta/|Muchos oficinistas almuerzan en el parque.|oficinistas
+noise level|el nivel de ruido|/niˈβel de ˈrwi.ðo/|Mantenga bajo el nivel de ruido después de las diez.|nivel de ruido
+business casual|el estilo casual de oficina|/esˈti.lo kaˈswal de o.fiˈθi.na/|El código de vestimenta de la oficina es estilo casual de oficina.|estilo casual de oficina
+town meeting|la asamblea vecinal|/a.samˈble.a βe.θiˈnal/|Los vecinos hablaron de la nueva carretera en la asamblea vecinal.|asamblea vecinal
+phase in|implantar gradualmente|/im.planˈtaɾ ɡɾa.ðwalˈmen.te/|Las nuevas normas se implantarán gradualmente en dos años.|implantarán gradualmente
+auto-reply|la respuesta automática|/resˈpwes.ta au̯.toˈma.ti.ka/|Activo una respuesta automática mientras estoy de vacaciones.|respuesta automática
+lab equipment|el material de laboratorio|/ma.teˈɾjal de la.βo.ɾaˈto.ɾjo/|El colegio compró material de laboratorio nuevo.|material de laboratorio
+paid leave|las vacaciones pagadas|/ba.kaˈθjo.nes paˈɣa.ðas/|Los empleados tienen veinte días de vacaciones pagadas al año.|vacaciones pagadas
+ratify|ratificar|/ra.ti.fiˈkaɾ/|Los dos países ratificaron el acuerdo comercial.|ratificaron
+search bar|la barra de búsqueda|/ˈba.ra ðe ˈβus.ke.ða/|Escriba el nombre del producto en la barra de búsqueda.|barra de búsqueda
+QR code|el código QR|/ˈko.ði.ɣo ku ˈe.re/|Escanee el código QR para ver la carta.|código QR
+exhibitor|el expositor|/eks.po.siˈtoɾ/|Más de doscientos expositores participaron en la feria.|expositores
+lesson plan|el plan de clase|/plan de ˈkla.se/|La profesora escribió el plan de clase de la semana.|plan de clase
+file name|el nombre del archivo|/ˈnom.bɾe ðel aɾˈtʃi.βo/|Cambie el nombre del archivo antes de enviarlo.|nombre del archivo
+locally|localmente|/lo.kalˈmen.te/|Todas nuestras verduras se cultivan localmente.|localmente
+download link|el enlace de descarga|/enˈla.θe ðe ðesˈkaɾ.ɣa/|Haz clic en el enlace de descarga para obtener el archivo.|enlace de descarga
+distinguish|distinguir|/dis.tinˈɡiɾ/|¿Puedes distinguir a los gemelos?|distinguir
+water supply|el suministro de agua|/su.miˈnis.tɾo ðe ˈa.ɣwa/|El suministro de agua se cortó durante dos horas.|suministro de agua
+subway station|la estación de metro|/es.taˈθjon de ˈme.tɾo/|La oficina está junto a la estación de metro.|estación de metro
