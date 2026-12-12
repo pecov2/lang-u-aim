@@ -620,7 +620,8 @@ def home(posts, n, pages):
 {app_panels(WORDSETS) if WORDSETS else ''}</div></section>
 <section class="sec in" id="langs"><div class="sec-h" data-r><p class="kicker"><span>03</span>Languages</p><h2>言語から選ぶ</h2><p class="sec-l">英語のやり直しから、はじめての文字まで。</p></div><ol class="lrs">{langrows}</ol></section>
 <section class="sec in promise"><div class="sec-h" data-r><p class="kicker"><span>04</span>Our notes</p><h2>ことばラボの4つの約束</h2></div><ol class="pm">{prom}</ol></section>"""
-        return page(SITE["name"], top, path="/")
+        ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "alternateName": [SITE["logo"]], "url": SITE["url"] + "/"}
+        return page(SITE["name"], top, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     body = f"""<section class="l-head"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><span>新着記事</span></p><p class="kicker">Latest · Page {n}</p><h1>新着記事 <span class="l-pg">{n}/{pages}</span></h1></div></section>
 <section class="sec in">{rows(chunk) if chunk else '<p class="empty">記事を準備中です。</p>'}{pager(n, pages, "/")}</section>"""
     return page(f"新着記事 {n}ページ目", body, path=f"/page/{n}/")
