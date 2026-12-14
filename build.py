@@ -338,7 +338,7 @@ def footer():
   <div class="f-grid">
   <div class="f-about"><p class="f-catch">{esc(SITE['catch'])}</p><p>{esc(SITE['tagline'])}</p><p class="small">例文の音声は、お使いのブラウザの読み上げ機能を使っています。端末によって声や発音が変わることがあります。</p></div>
   <div><h2>Languages</h2><ul class="f-list f-2">{langs}</ul></div>
-  <div><h2>Apps</h2><ul class="f-list"><li><a href="/apps/">アプリ一覧</a></li><li><a href="/apps/listen-en/">例文聞き取りパズル</a></li><li><a href="/apps/flash-en/">イラストフラッシュカード</a></li><li><a href="/apps/words-en/">単語4択クイズ</a></li></ul>
+  <div><h2>Apps</h2><ul class="f-list"><li><a href="/apps/">アプリ一覧</a></li><li><a href="/apps/listen-en/">例文聞き取りパズル</a></li><li><a href="/apps/flash-en/">イラストフラッシュカード</a></li><li><a href="/apps/words-en/">イラスト英単語4択クイズ</a></li><li><a href="/apps/illust-eitango/">イラストで覚える英単語アプリの比較</a></li></ul>
   <h2>Info</h2><ul class="f-list"><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com</a></li>{sns}</ul></div>
   </div>
   <a class="f-word" href="/" aria-label="{esc(SITE['name'])} トップへ"><span class="f-w" aria-hidden="true">{word}</span></a>
@@ -509,7 +509,7 @@ def nfmt(n):
 APPS = [
     ("listen", "01", "LISTEN", "例文聞き取りパズル", "#1F9A8A", "例文の音声を聞いて、聞こえた単語をカードから順に選び、文を組み立てます。ゆっくり再生つき。", "文"),
     ("flash", "02", "FLIP", "イラストフラッシュカード", "#D9822B", "絵を見て単語を思い出し、タップでめくって確かめる。覚えた単語は4択クイズと同期します。", "語"),
-    ("words", "03", "CHOOSE", "単語イラスト4択クイズ", "#3D6AE0", "絵・意味・例文の3つの形で出題。まちがえた単語は少しあとにもう一度出ます。", "語"),
+    ("words", "03", "CHOOSE", "単語イラスト4択クイズ", "#3D6AE0", "全単語にイラストつき。絵・意味・例文の3つの形で出題し、まちがえた単語は少しあとにもう一度出ます。", "語"),
 ]
 
 
@@ -1094,19 +1094,128 @@ chk().then(ok=>{if(!ok)home()})})();
 </script>"""
 
 
+def _exam_names(key):
+    return [g for g, _c, _i in EXAMS.get(key, [])]
+
+
+def _ld(*objs):
+    import json
+    return "".join(f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>\n' for o in objs)
+
+
+def _crumbs(*items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE["url"] + u} for i, (n, u) in enumerate(items)]}
+
+
+def _faq(qa):
+    """見える Q&A(dl)と、同じ中身の FAQPage を返す。答えの HTML のタグは構造化データでは外す。"""
+    html = "".join(f"<h3>{esc(q)}</h3><p>{a}</p>" for q, a in qa)
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in qa]}
+    return html, ld
+
+
 def word_app_page(key, words, books=None):
     en, ja, hello, code, color, _ = LANGS[key]
     import json
     name = WORD_APP_TITLE[key]
+    n = len(words)
     data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS, "ps": POS_S, "books": books or []}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    title = f"{name}{len(words)}の四択クイズ"
+    h1 = f"イラストで覚える{name} 4択クイズ"
+    title = f"イラストで覚える{name}アプリ｜4択クイズ{nfmt(n)}語・無料"
+    exams = _exam_names(key)
+    ex_s = "・".join(exams)
+    ex_txt = f"{ex_s}のレベル別やテーマ別の単語帳" if key in ("en",) or exams[:1] != ["CEFRレベル"] else "レベル別(A1〜C1)やテーマ別の単語帳"
+    desc = (f"全{nfmt(n)}語にイラスト・例文・音声つき。{ex_txt}から、絵を見て4択で覚える無料の{'英' if key == 'en' else ja}単語アプリ。"
+            "インストール・登録なし、1日に覚える語数の制限もありません。")
     lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
-    body = app_head("words", key, title, f"基本の{name}を{len(words)}語。発音・例文・イラストつき。1回10語を、絵・意味・例文の3つの形でランダムに出題します。") + f"""
+    feats = [
+        ("全単語にイラスト", f"{nfmt(n)}語のすべてに、例文の場面を描いた絵がついています。絵と一緒に覚えるので、単語の意味が場面ごと残ります。"),
+        ("絵・意味・例文の3つの形で4択", "1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。"),
+        ("まちがえた単語はすぐ復習", "まちがえた問題は少しあとにもう一度出て、習得済みの単語もときどき復習で出ます。"),
+        ("音声と例文つき", "単語も例文も、タップで読み上げます(端末の読み上げ機能を使います)。発音記号もついています。"),
+        ("試験・テーマ別の単語帳", f"{ex_txt}から選べます。" if exams else "テーマ別の単語帳から選べます。"),
+        ("無料・登録なし・制限なし", "ブラウザで開くだけで使えます。1日に覚える語数の制限はなく、記録はこの端末に残り、ほかの端末にはリンクで引き継げます。"),
+    ]
+    feat_html = "<ul>" + "".join(f"<li><strong>{esc(t)}。</strong>{esc(d)}</li>" for t, d in feats) + "</ul>"
+    qa = [
+        (f"{name}のイラスト4択クイズは無料ですか？", f"はい。{nfmt(n)}語すべてを無料で使えます。会員登録やアプリのインストールはいりません。ページには広告が表示されます。"),
+        ("スマホでも使えますか？", "はい。iPhone・Android・パソコンのブラウザで使えます。ホーム画面に追加しておくと、すぐに開けます。"),
+        ("何語ずつ覚えますか？", "1回10語です。終わったら「次の10語へ」で続けられ、まちがえた単語だけをもう一度解くこともできます。1日に何回でも続けられます。"),
+    ]
+    if key == "en":
+        qa.insert(1, ("TANZAMのような、イラストで覚える英単語アプリを探しています。", 'ことばラボの4択クイズも、全単語にイラスト・例文・音声がついた英単語の練習アプリです。スマホアプリではなくブラウザで使う形で、無料で語数の制限がありません。くわしいちがいは<a href="/apps/illust-eitango/">TANZAMとことばラボのクイズのちがい</a>にまとめています。'))
+    faq_html, faq_ld = _faq(qa)
+    more = (f'<p>絵から単語を思い出す練習は<a href="/apps/flash-{key}/">イラストフラッシュカード</a>、例文を耳で聞き取る練習は<a href="/apps/listen-{key}/">例文聞き取りパズル</a>でできます。どちらも同じ{nfmt(n)}語で、覚えた記録はクイズと同期します。</p>')
+    body = app_head("words", key, h1, f"{name}{nfmt(n)}語。全単語にイラスト・例文・音声つきで、{ex_txt}から選べます。1回10語を、絵・意味・例文の3つの形でランダムに出題します。") + f"""
 <section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="qdata">{data}</script>
-<div id="qlist"><details class="q-list"><summary>収録している{len(words)}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>"""
-    return page(title, body, f"基本の{name}{len(words)}語を四択クイズで覚える無料アプリ。音声つき、まちがえた単語だけの復習もできます。", f"/apps/words-{key}/", fx=False) .replace("</body>", SYNC_JS + QUIZ_JS + "\n</body>")
+<div id="qlist"><details class="q-list"><summary>収録している{n}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>
+<article class="post static app-about"><div class="in p-wrap"><div class="p-body">
+<h2>イラストで覚える{esc(name)}クイズの特徴</h2>{feat_html}{more}
+<h2>よくある質問</h2>{faq_html}</div></div></article>"""
+    app_ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": h1, "url": f"{SITE['url']}/apps/words-{key}/",
+              "description": desc, "applicationCategory": "EducationalApplication", "operatingSystem": "Web ブラウザ(iPhone・Android・パソコン)",
+              "browserRequirements": "JavaScript が必要", "inLanguage": "ja", "isAccessibleForFree": True,
+              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
+              "featureList": [t for t, _d in feats], "educationalUse": "単語の暗記",
+              "about": {"@type": "Language", "name": ja}, "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/"}}
+    head = _ld(app_ld, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (h1, f"/apps/words-{key}/")), faq_ld)
+    return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", SYNC_JS + QUIZ_JS + "\n</body>")
 
+
+ILLUST_DATE = "2026-12-14"   # TANZAM の内容を App Store・Google Play で確かめた日
+
+
+def illust_page(sets):
+    """「TANZAM のようにイラストで覚えたい」人向けの案内と、ちがいの表。TANZAM は他社のアプリなので、ストアの説明にある事実だけを書く。"""
+    en = {w["id"]: w for w in sets.get("en", [])}
+    n = len(sets.get("en", []))
+    pics = "".join(f'<figure class="il-pic"><img src="/img/words/ex/{k}.svg" alt="{esc(en[k]["w"])}({esc(en[k]["m"])})の絵" width="160" height="120" loading="lazy">'
+                   f'<figcaption><b lang="en">{esc(en[k]["w"])}</b>{esc(en[k]["m"])}</figcaption></figure>' for k in ("cat", "coffee", "umbrella", "train") if k in en)
+    rows = [("使い方", "iPhone・Android のアプリ", "ブラウザで開くだけ(インストール不要)"),
+            ("イラスト", "全単語にイラスト", f"全{nfmt(n)}語にイラスト(例文の場面の絵)"),
+            ("例文・音声", "全単語に例文とネイティブ音声", "全単語に例文。音声は端末の読み上げ機能"),
+            ("覚え方", "忘却曲線にそった自動の復習、赤シートの暗記モード、手書きの書き取り、聞き流し", "絵・意味・例文の3つの形の4択。まちがえた単語は少しあとにもう一度、習得済みもときどき復習"),
+            ("単語帳", "TOEIC・英検・TOEFL・IELTS・大学受験・NGSL・NAWL など", "英検(5級〜1級)・TOEIC(600〜860点)・大学受験・TOEFL・IELTS・テーマ別"),
+            ("料金", "基本無料(無料プランは新しい単語が1日10語まで)。有料の Pro プランで無制限", "無料。登録なし、語数の制限なし(ページに広告あり)"),
+            ("英語以外", "英単語のアプリ", "韓国語・中国語・スペイン語など、同じ形で11言語")]
+    table = ('<table><thead><tr><th></th><th>TANZAM</th><th>ことばラボの4択クイズ</th></tr></thead><tbody>'
+             + "".join(f"<tr><th>{a}</th><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows) + "</tbody></table>")
+    qa = [("TANZAM とことばラボは関係がありますか？", "ありません。TANZAM は別の会社が提供しているアプリです。このページは、イラストで英単語を覚える方法を探している人のために、ことばラボがちがいをまとめたものです。"),
+          ("ことばラボのイラスト英単語クイズは本当に無料ですか？", f"はい。{nfmt(n)}語すべてを無料で使えます。会員登録はいりません。運営はページに表示される広告でまかなっています。"),
+          ("イラストは TANZAM と同じ絵ですか？", "いいえ。ことばラボの絵は、ことばラボの例文の場面に合わせて自分たちで用意したものです。"),
+          ("スマホでも使えますか？", "はい。iPhone・Android・パソコンのブラウザで使えます。記録はその端末に残り、ほかの端末にはリンクで引き継げます。"),
+          ("両方を使ってもいいですか？", "もちろんです。たとえば、アプリで覚えた単語を、ことばラボの4択で確かめるといった使い方もできます。")]
+    faq_html, faq_ld = _faq(qa)
+    inner = f"""<p class="small">TANZAM(タンザム)は別の会社が提供しているアプリで、ことばラボとは関係がありません。TANZAM の内容は、{fmt_date(ILLUST_DATE)}時点の <a href="https://apps.apple.com/jp/app/id1554699067" rel="noopener" target="_blank">App Store</a>・<a href="https://play.google.com/store/apps/details?id=com.tanzam" rel="noopener" target="_blank">Google Play</a> の説明をもとにしています。</p>
+<p>TANZAM は、全単語にイラストと例文がついた英単語アプリです。「絵で英単語を覚えたい」という人に向いています。ことばラボにも、全{nfmt(n)}語にイラスト・例文・音声がついた<a href="/apps/words-en/">英単語の4択クイズ</a>があり、ブラウザで無料のまま使えます。ここでは2つのちがいを、表で並べます。</p>
+<div class="il-pics">{pics}</div>
+<h2>TANZAM とことばラボのクイズのちがい</h2>{table}
+<h2>こんな人に合います</h2>
+<ul><li><strong>TANZAM が合いそうな人。</strong>スマホのアプリで、忘却曲線に合わせた復習や手書きの練習、聞き流しまで、ひとつで済ませたい人。</li>
+<li><strong>ことばラボのクイズが合いそうな人。</strong>インストールや登録をせずに今すぐ試したい人、1日に何語でも進めたい人、4択でテンポよく確かめたい人、英語以外の言語も同じ形で覚えたい人。</li></ul>
+<h2>ことばラボのイラスト英単語クイズの使い方</h2>
+<ol><li><a href="/apps/words-en/">英単語4択クイズ</a>を開きます。</li>
+<li>「単語帳」から、英検3級や TOEIC 600点など、目標に合うものを選びます。</li>
+<li>「はじめる」を押すと、10語ずつ、絵・意味・例文の3つの形で出題されます。</li>
+<li>絵から単語を思い出す練習は<a href="/apps/flash-en/">イラストフラッシュカード</a>、例文を耳で聞き取る練習は<a href="/apps/listen-en/">例文聞き取りパズル</a>でもできます。覚えた記録は同期します。</li></ol>
+<p class="hero-cta"><a class="btn" href="/apps/words-en/">イラスト英単語クイズをはじめる<span aria-hidden="true">→</span></a></p>
+<h2>よくある質問</h2>{faq_html}"""
+    title = "TANZAMのようにイラストで覚える英単語アプリ｜無料の4択クイズ"
+    h1 = "TANZAMのように、イラストで英単語を覚えたい人へ"
+    desc = (f"全単語にイラストがつく英単語アプリ TANZAM(タンザム)と、ことばラボの無料イラスト英単語4択クイズのちがいを表で比べました。"
+            f"ことばラボは全{nfmt(n)}語にイラスト・例文・音声つきで、ブラウザで使え、登録なし・語数の制限なしです。")
+    path = "/apps/illust-eitango/"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": desc, "datePublished": ILLUST_DATE, "dateModified": ILLUST_DATE,
+           "inLanguage": "ja", "mainEntityOfPage": SITE["url"] + path, "author": {"@type": "Organization", "name": SITE["author"]},
+           "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/"}}
+    body = (f'<section class="l-head"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><a href="/apps/">アプリ</a><span>イラストで覚える英単語</span></p>'
+            f'<p class="kicker">GUIDE · English</p><h1>{esc(h1)}</h1></div></section>'
+            f'<article class="post static illust-guide"><div class="in p-wrap"><div class="p-body">{inner}</div></div></article>')
+    head = _ld(art, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), ("イラストで覚える英単語", path)), faq_ld)
+    return page(title, body, desc, path, extra_head=head)
 
 
 def app_head(slug, key, title, desc):
@@ -1559,7 +1668,7 @@ def apps_index(sets, scenes=None):
     body = f"""<section class="l-head lh-apps-h"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><span>アプリ</span></p><p class="kicker"><span>{len(ks)}</span>Languages · Free</p>
 <h1 class="h-big"><span class="ln"><span>聞いて、めくって、</span></span><span class="ln"><span><em class="hl">選んで</em>覚える。</span></span></h1>
 <p class="lh-lead">記事で読んだことばを、手と耳で覚えるための無料アプリです。登録はいりません。記録はこの端末の中だけに残り、ほかの端末にはリンクで引き継げます。</p>
-<ol class="ah-steps">{steps}</ol></div></section>
+<ol class="ah-steps">{steps}</ol><p class="ah-guide"><a href="/apps/illust-eitango/">TANZAMのようにイラストで英単語を覚えたい人へ: ちがいの比較 →</a></p></div></section>
 <section class="dark dark-flat"><div class="in">{vs}{app_panels(sets, "h2")}</div></section>"""
     return page("アプリ", body, f"ことばラボの無料学習アプリ。{"動画シーン聞き取り・" if scenes else ""}例文聞き取りパズル・単語イラストフラッシュカード・単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
 
@@ -1631,6 +1740,9 @@ def build():
     if WORDSETS:
         write("/apps/", apps_index(WORDSETS, scenes))
         urls.append(("/apps/", None))
+        if "en" in WORDSETS:
+            write("/apps/illust-eitango/", illust_page(WORDSETS))
+            urls.append(("/apps/illust-eitango/", ILLUST_DATE))
     urls += [("/about/", None), ("/privacy/", None)]
     write("/feed.xml", feed(posts))
     write("/sitemap.xml", sitemap(urls))

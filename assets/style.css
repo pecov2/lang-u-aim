@@ -985,3 +985,18 @@ body.wc-open{overflow:hidden}
 .app-vs-ic{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/5;border-radius:10px;background:linear-gradient(135deg,#C2410C,#F59E0B);color:#fff;font-size:2rem;margin-bottom:8px}
 .app-vs .app-open::after{content:" ›"}
 @media (max-width:400px){.logo{gap:10px}.logo-ja{font-size:.94rem;letter-spacing:.04em;white-space:nowrap}header nav a{white-space:nowrap;padding:6px 6px}header nav{font-size:.78rem}.mast{letter-spacing:.06em}.mast span{white-space:nowrap}.mast span:last-child{display:none}.hero-stat small,.hero-stat span{font-size:.68rem}}
+/* イラスト英単語の案内ページ・クイズの説明 */
+.p-body a.btn{color:#fff;text-decoration:none}
+.p-body .hero-cta{margin:1.4em 0 .4em}
+.il-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:1.6em 0 2em}
+.il-pic{margin:0;background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:10px 10px 8px;text-align:center}
+.il-pic img{display:block;width:100%;height:auto}
+.il-pic figcaption{font-size:.82rem;line-height:1.4;margin-top:6px;color:var(--ink)}
+.il-pic figcaption b{display:block;font-size:1rem}
+.illust-guide .p-body table th:first-child{white-space:nowrap}
+.illust-guide .p-body table td{min-width:12em}
+.ah-guide{margin:22px 0 0;font-weight:700}
+.ah-guide a{color:inherit;text-underline-offset:4px}
+.app-about{padding-top:0}
+.app-about .p-body h2:first-child{margin-top:.6em}
+@media (max-width:640px){.il-pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
