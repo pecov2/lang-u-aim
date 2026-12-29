@@ -8,6 +8,7 @@
 """
 import hashlib, html, os, re, shutil, sys, unicodedata
 from datetime import datetime, timezone, timedelta
+from urllib.parse import quote
 
 try:
     import markdown, yaml
@@ -327,7 +328,7 @@ LOGO = (f'<span class="logo-b" aria-hidden="true">あ<i>A</i></span><span class=
 def header():
     return f"""<header class="site"><div class="in">
   <a class="logo" href="/" aria-label="{esc(SITE['name'])} トップへ">{LOGO}</a>
-  <nav aria-label="メイン"><a href="/#latest">記事</a><a href="/#langs">言語</a><a href="/apps/">アプリ</a><a href="/lang/study/">学び方</a><a href="/about/">About</a></nav>
+  <nav aria-label="メイン"><a href="/#langs">言語</a><a href="/#latest">記事</a><a href="/apps/">アプリ</a><a href="/apps/kurabe/">辞書</a><a href="/note/">ノート</a></nav>
 </div><span class="rp" aria-hidden="true"></span></header>"""
 
 
@@ -341,7 +342,7 @@ def footer():
   <div class="f-grid">
   <div class="f-about"><p class="f-catch">{esc(SITE['catch'])}</p><p>{esc(SITE['tagline'])}</p><p class="small">例文の音声は、お使いのブラウザの読み上げ機能を使っています。端末によって声や発音が変わることがあります。</p></div>
   <div><h2>Languages</h2><ul class="f-list f-2">{langs}</ul></div>
-  <div><h2>Apps</h2><ul class="f-list"><li><a href="/apps/">アプリ一覧</a></li><li><a href="/apps/listen-en/">例文聞き取りパズル</a></li><li><a href="/apps/flash-en/">イラストフラッシュカード</a></li><li><a href="/apps/words-en/">イラスト英単語4択クイズ</a></li><li><a href="/apps/illust-eitango/">イラストで覚える英単語アプリの比較</a></li></ul>
+  <div><h2>Apps</h2><ul class="f-list"><li><a href="/apps/">アプリ一覧</a></li><li><a href="/apps/kurabe/">11言語ことばくらべ(辞書)</a></li><li><a href="/note/">学習ノート</a></li><li><a href="/apps/words-en/">イラスト英単語4択クイズ</a></li><li><a href="/apps/illust-eitango/">イラストで覚える英単語アプリの比較</a></li></ul>
   <h2>Info</h2><ul class="f-list"><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com</a></li>{sns}</ul></div>
   </div>
   <a class="f-word" href="/" aria-label="{esc(SITE['name'])} トップへ"><span class="f-w" aria-hidden="true">{word}</span></a>
@@ -385,6 +386,8 @@ const sp=D.getElementById('spec');if(sp){const G=JSON.parse(D.getElementById('gd
  tabs.forEach((t,j)=>t.addEventListener('click',()=>show(j,true)));
  sp.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1),true);tabs[i].focus()}});
  $('.sp-play').addEventListener('click',()=>{auto=false;clearTimeout(tm)});show(0);loop()}
+/* 読んだ記事にしるし */
+try{const m=JSON.parse(localStorage.getItem('k-read')||'{}');D.querySelectorAll('a[href^="/posts/"]').forEach(a=>{if(m[a.getAttribute('href').split('/')[2]])a.classList.add('is-read')})}catch(_){}
 /* 新着の一覧: 指の位置に表紙を出す */
 const lst=D.querySelector('.rows');if(lst&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!RM){let x=0,y=0,cx=0,cy=0,run=false;
  const pv=D.createElement('div');pv.className='rv';lst.appendChild(pv);
@@ -394,7 +397,9 @@ const lst=D.querySelector('.rows');if(lst&&matchMedia('(hover:hover) and (pointe
  lst.addEventListener('pointerleave',()=>{pv.classList.remove('on');run=false})}
 /* 記事: 読んだ量と目次の現在地 */
 const body=D.querySelector('.p-body');if(body&&D.querySelector('.post')){const rp=D.querySelector('.rp');rp.style.setProperty('--c',getComputedStyle(D.querySelector('.post')).getPropertyValue('--c'));
- const upd=()=>{const r=body.getBoundingClientRect(),t=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/r.height));rp.style.setProperty('--p',t)};addEventListener('scroll',upd,{passive:true});upd();
+ const sl=(location.pathname.match(/\\/posts\\/([^/]+)/)||[])[1];let rd=false;
+ const upd=()=>{const r=body.getBoundingClientRect(),t=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/r.height));rp.style.setProperty('--p',t);
+  if(!rd&&sl&&r.bottom<innerHeight*1.15){rd=true;try{const m=JSON.parse(localStorage.getItem('k-read'))||{};if(!m[sl]){const d=new Date();m[sl]=Math.floor((d-d.getTimezoneOffset()*6e4)/864e5);localStorage.setItem('k-read',JSON.stringify(m))}}catch(_){}}};addEventListener('scroll',upd,{passive:true});upd();
  const links=[...D.querySelectorAll('.toc a')];if(links.length){const hs=links.map(a=>D.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);let last=-2;
   const cur=()=>{let c=-1;hs.forEach((h,j)=>{if(h.getBoundingClientRect().top<innerHeight*.3)c=j});if(c!==last){last=c;links.forEach((a,j)=>a.classList.toggle('cur',j===c))}};addEventListener('scroll',cur,{passive:true});cur()}}
 })();
@@ -547,7 +552,7 @@ def _demo(slug, sets):
             f'<p class="dm-opts">' + "".join(f'<span class="{"dm-ok" if o == w["m"] else ""}">{esc(o)}</span>' for o in opts) + '</p></div>')
 
 
-def app_panels(sets, h="h3"):
+def app_panels(sets, h="h3", short=False):
     ks = sorted(sets, key=lambda k: list(LANGS).index(k))
     out = []
     for slug, no, en, title, color, desc, unit in APPS:
@@ -558,7 +563,14 @@ def app_panels(sets, h="h3"):
 <div class="ap-demo" aria-hidden="true">{_demo(slug, sets)}</div>
 <div class="ap-txt"><p class="ap-no"><span>{no}</span>{en}</p><{h}><a href="/apps/{slug}-en/">{title}</a></{h}><p class="ap-d">{desc}</p>
 <p class="ap-stat"><span><b class="cnt" data-n="{len(ks)}">{len(ks)}</b>言語</span><span><b class="cnt" data-n="{n}">{nfmt(n)}</b>{unit}{'' if slug == 'letters' else 'ずつ'}</span><span>無料・登録なし</span></p>
-<p class="ap-lh">言語を選んではじめる</p><ul class="ap-langs">{langs}</ul></div></article>""")
+{f'<p class="ap-go"><a href="/apps/#app-{slug}">言語を選んではじめる →</a></p>' if short else f'<p class="ap-lh">言語を選んではじめる</p><ul class="ap-langs">{langs}</ul>'}</div></article>""")
+    en = {w["id"]: w for w in sets.get("en", [])}
+    kd = "".join(f'<li style="--i:{i};--lc:{LANGS[k][4]}"><small>{LANGS[k][1]}</small><b lang="{LANGS[k][3]}">{esc(next(w["w"] for w in sets[k] if w["id"] == "cat"))}</b></li>' for i, k in enumerate(ks[:6]))
+    out.append(f"""<article class="ap" style="--c:#C9A227" id="app-kurabe">
+<div class="ap-demo" aria-hidden="true"><div class="dm dm-kb"><img src="/img/words/ex/cat.svg" alt="" width="120" height="90" loading="lazy"><ul>{kd}</ul></div></div>
+<div class="ap-txt"><p class="ap-no"><span>06</span>COMPARE</p><{h}><a href="/apps/kurabe/">11言語ことばくらべ</a></{h}><p class="ap-d">1つのことばを{len(ks)}言語でならべて見る・聞く辞書です。日本語でも英語でも、外国語のつづりでも引けます。</p>
+<p class="ap-stat"><span><b class="cnt" data-n="{len(ks)}">{len(ks)}</b>言語</span><span><b class="cnt" data-n="{len(en)}">{nfmt(len(en))}</b>語</span><span>無料・登録なし</span></p>
+<p class="ap-go"><a href="/apps/kurabe/">辞書を開く →</a></p></div></article>""")
     return '<div class="aps">' + "".join(out) + "</div>"
 
 
@@ -609,7 +621,7 @@ def home(posts, n, pages):
             f'<span class="lr-g" lang="{esc(v[3] or "en")}" dir="auto">{esc(GREET[k][0] if k in GREET else v[2])}</span>'
             f'<span class="lr-n"><a class="lr-a" href="/lang/{k}/">{v[1]}</a><small>{v[0].title()}</small></span>'
             f'<span class="lr-d">{esc(v[5])}</span>'
-            f'<span class="lr-c"><b>{counts[k]}</b>本{"".join(f"<a href=\"/apps/{s}-{k}/\">{t}</a>" for s, t in (("listen", "聞く"), ("flash", "めくる"), ("words", "選ぶ"))) if k in WORDSETS else ""}</span>'
+            f'<span class="lr-c"><b>{counts[k]}</b>本{"".join(f"<a href=\"/apps/{s}-{k}/\">{t}</a>" for s, t in (("letters", "文字と音"), ("phrases", "ひとこと"), ("words", "単語"))) if k in WORDSETS else ""}</span>'
             f'<span class="lr-go" aria-hidden="true">→</span></div></li>' for i, (k, v) in enumerate(LANGS.items()))
         ids1 = ["apple", "cat", "water", "coffee", "train", "book", "rain", "music", "flower", "bread", "dog", "moon"]
         ids2 = ["friend", "umbrella", "tea", "sun", "bird", "house", "tree", "night", "fish", "milk", "shoe", "mountain"]
@@ -618,23 +630,24 @@ def home(posts, n, pages):
                    ("続けられる量で。", "1記事で覚えるのは、使える表現を数個だけ。"),
                    ("確かめてから書く。", "辞書・公的機関・信頼できる資料で確認し、記事の最後に参考にした情報をのせています。")]
         prom = "".join(f'<li data-r style="--i:{i}"><span class="pm-no">{i + 1}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></li>' for i, (t, d) in enumerate(promise))
-        top = f"""<section class="hero"><div class="in">
+        wb = json.dumps({k: [LANGS[k][1], LANGS[k][4]] for k in WORDSETS}, ensure_ascii=False, separators=(",", ":"))
+        top = f"""<div class="wb" id="wb" data-l="{esc(wb)}" hidden></div><section class="hero"><div class="in">
 <p class="mast"><span>Language notebook for grown-ups</span><span>No.{len(posts):03d} · {fmt_date(posts[0]['date']) if posts else ''}</span><span>{len([k for k in LANGS if k != 'study'])} languages</span></p>
 <div class="hero-g">
 <div class="hero-txt"><h1 class="h-big"><span class="ln"><span>ことばは、</span></span><span class="ln"><span>大人になってからでも</span></span><span class="ln"><span><em class="hl">育つ。</em></span></span></h1>
 <p class="lead">英語のやり直しも、はじめての韓国語やスペイン語も。大人の頭で、理屈から、ちゃんと続く形で。例文はタップすると、その場で音声が流れます。</p>
-<p class="hero-cta"><a class="btn" href="/apps/">アプリで練習する<span aria-hidden="true">→</span></a><a class="btn-l" href="#latest">新しい記事を読む</a></p>
+<p class="hero-cta"><a class="btn" href="#langs">言語を選んで始める<span aria-hidden="true">→</span></a><a class="btn-l" href="/apps/kurabe/">11言語の辞書を引く</a></p>
 <p class="hero-stat"><span><b class="cnt" data-n="{len(WORDSETS)}">{len(WORDSETS)}</b>言語のアプリ</span><span><b class="cnt" data-n="{nw}">{nfmt(nw)}</b>語 × 言語ごと</span><span><b class="cnt" data-n="{len(posts)}">{len(posts)}</b>本の記事</span></p></div>
 {spec}</div></div></section>
 <section class="tapes" aria-label="単語の見本(タップで読み上げ)">{tape(WORDSETS, ids1, 0)}{tape(WORDSETS, ids2, 5)}</section>
-<section class="sec in" id="latest"><div class="sec-h" data-r><p class="kicker"><span>01</span>Latest</p><h2>新しい記事</h2><p class="sec-l">毎日1本ずつ増えています。{'<a href="/feed.xml">RSS</a>' }</p></div>
+<section class="sec in" id="langs"><div class="sec-h" data-r><p class="kicker"><span>01</span>Languages</p><h2>言語から選ぶ</h2><p class="sec-l">どの言語も、文字と音から順に進める「道すじ」つき。</p></div><ol class="lrs">{langrows}</ol></section>
+<section class="sec in" id="latest"><div class="sec-h" data-r><p class="kicker"><span>02</span>Latest</p><h2>新しい記事</h2><p class="sec-l">毎日1本ずつ増えています。{'<a href="/feed.xml">RSS</a>' }</p></div>
 {feature(chunk[0]) if chunk else ''}{rows(chunk[1:]) if len(chunk) > 1 else ''}{pager(n, pages, "/")}</section>
-<section class="dark" id="apps"><div class="in"><div class="sec-h" data-r><p class="kicker"><span>02</span>Practice</p><h2>読んだら、手と耳で覚える。</h2><p class="sec-l">記事で出会ったことばを、3つのアプリで練習できます。記録はこの端末の中だけに残ります。</p></div>
-{app_panels(WORDSETS) if WORDSETS else ''}</div></section>
-<section class="sec in" id="langs"><div class="sec-h" data-r><p class="kicker"><span>03</span>Languages</p><h2>言語から選ぶ</h2><p class="sec-l">英語のやり直しから、はじめての文字まで。</p></div><ol class="lrs">{langrows}</ol></section>
+<section class="dark" id="apps"><div class="in"><div class="sec-h" data-r><p class="kicker"><span>03</span>Practice</p><h2>読んだら、手と耳で覚える。</h2><p class="sec-l">記事で出会ったことばを、5つのアプリと辞書で。記録はこの端末の中だけに残ります。</p></div>
+{app_panels(WORDSETS, short=True) if WORDSETS else ''}</div></section>
 <section class="sec in promise"><div class="sec-h" data-r><p class="kicker"><span>04</span>Our notes</p><h2>ことばラボの4つの約束</h2></div><ol class="pm">{prom}</ol></section>"""
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "alternateName": [SITE["logo"]], "url": SITE["url"] + "/"}
-        return page(SITE["name"], top, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+        return page(SITE["name"], top, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n').replace("</body>", app_js("core", "home") + "</body>")
     body = f"""<section class="l-head"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><span>新着記事</span></p><p class="kicker">Latest · Page {n}</p><h1>新着記事 <span class="l-pg">{n}/{pages}</span></h1></div></section>
 <section class="sec in">{rows(chunk) if chunk else '<p class="empty">記事を準備中です。</p>'}{pager(n, pages, "/")}</section>"""
     return page(f"新着記事 {n}ページ目", body, path=f"/page/{n}/")
@@ -700,6 +713,59 @@ def post_page(p, prev, nxt, related):
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', img=f"/img/posts/{p['slug']}.png")
 
 
+# ---------- 言語ページの「道すじ」と学習ノート ----------
+def post_kind(p):
+    """記事を道すじの段階に分ける(スラッグで決める)。当てはまらなければ None。"""
+    for kind, rx in (("letters", r"pronunciation|alphabet|cyrillic|hangul|tones|letter-sounds|th-sound|consonants"), ("greet", r"greetings"), ("numbers", r"numbers"), ("self", r"self-intro|ask-repeat")):
+        if re.search(rx, p["slug"]):
+            return kind
+    return None
+
+
+def path_block(lang, posts):
+    """はじめての人がどの順番で進めばよいかを7段階で見せる。進み具合は assets/app/path.js が端末の記録から出す。"""
+    import json
+    en, ja, hello, code, color, _ = LANGS[lang]
+    words = WORDSETS[lang]
+    at = {w["id"]: w for w in words}
+    first = [i for i in FIRST100 if i in at]
+    themes = {i for i in at if word_levels.theme_of(i, at[i]["p"]) == "tm"}
+    ex = EXAMS[lang][0][2][0][0]
+    np = len(PHRASES[lang]["ja"])
+    ph = {s["id"]: s["p"] for s in PHRASES[lang]["scenes"]}
+    n = nfmt(len(words))
+    steps = [
+        ("letters", LET_TITLE[lang].replace("の表", "を知る"), "まずは音から。表をながめて、10問の練習を何回か。", [(f"/apps/letters-{lang}/", "表と練習")], {"k": "letters", "n": LETTER_N[lang]}),
+        ("greet", "あいさつを声に出す", "いちばんよく使うひとことを、カナと音声で。", [(f"/apps/phrases-{lang}/#s-greet", "あいさつとお礼のフレーズ")], {"k": "phr", "ids": ph["greet"] + ph["thanks"]}),
+        ("first", "はじめの100語を覚える", "旅やあいさつですぐ使う語だけを集めました。1回10語、10回で一周します。", [(f"/apps/words-{lang}/?book=x-first", "クイズで覚える"), (f"/apps/flash-{lang}/?book=x-first", "カードで覚える")], {"k": "words", "ids": first}),
+        ("numbers", "数と時間を言う", "買い物、待ち合わせ、切符。数がわかると、できることが増えます。", [(f"/apps/words-{lang}/?book=t-tm", "数と時間の単語")], {"k": "words", "ids": sorted(i for j, i in enumerate(at) if i in themes and word_levels.level_of(i, at[i]["p"], j) == 1)}),
+        ("self", "自分のことを話し、聞き返す", "名前と出身が言えて、聞き返せれば、会話が続きます。", [(f"/apps/phrases-{lang}/#s-self", "自己紹介のフレーズ"), (f"/apps/phrases-{lang}/#s-basic", "聞き返すフレーズ")], {"k": "phr", "ids": ph["self"] + ph["basic"]}),
+        ("listen", "文を耳で聞き取る", "覚えた100語の例文で、聞こえた単語を並べます。", [(f"/apps/listen-{lang}/?book=x-first", "はじめの100語の聞き取り")], {"k": "listen", "ids": first}),
+        ("next", f"次の単語帳へ({ex})", f"全部で{n}語。覚えた単語は、忘れかけるころに「きょうの復習」に出てきます。", [(f"/apps/words-{lang}/?book=" + quote("x-" + ex), ex), (f"/apps/phrases-{lang}/", f"フレーズ{np}個")], {"k": "all", "n": 163 if lang == "en" else 326}),
+    ]
+    used, li = set(), ""
+    for i, (kind, t, d, links, prog) in enumerate(steps):
+        arts = sorted((p for p in posts if post_kind(p) == kind), key=lambda p: p["date"])
+        used |= {p["slug"] for p in arts}
+        a = "".join(f'<li><a href="/posts/{esc(p["slug"])}/"><small>記事</small>{esc(p["title"])}</a></li>' for p in arts)
+        b = "".join(f'<a class="pt-b" href="{esc(u)}">{esc(x)} →</a>' for u, x in links)
+        li += (f'<li class="pt" data-p="{esc(json.dumps(prog, ensure_ascii=False, separators=(",", ":")))}"><span class="pt-no">{i + 1}</span><div class="pt-m"><h3>{esc(t)}</h3><p>{esc(d)}</p>'
+               f'{f"<ul class=\"pt-a\">{a}</ul>" if a else ""}<p class="pt-l">{b}</p></div><p class="pt-g" hidden></p></li>')
+    return (f'<section class="in pts" style="--c:{color}" data-lang="{lang}"><div class="pt-h"><h2>{esc(ja)}の道すじ</h2><p>どこから始めてもかまいません。迷ったら、上から順に。進み具合はこの端末に残ります。</p><p class="pt-due" hidden></p></div><ol>{li}</ol></section>'), used
+
+
+def note_page(posts):
+    import json
+    ks = [k for k in LANGS if k in WORDSETS]
+    data = json.dumps({"langs": [[k, LANGS[k][1], LANGS[k][4], LETTER_N[k]] for k in ks], "nph": len(PHRASES["en"]["ja"]), "nw": len(WORDSETS["en"]), "first": FIRST100,
+                       "posts": {p["slug"]: [p["title"], p["lang"]] for p in posts}}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    body = f"""<section class="l-head nt-h"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><span>学習ノート</span></p><p class="kicker"><span>N</span>Notebook</p><h1>学習ノート</h1>
+<p class="lh-lead">きょう復習する単語、続けた日、言語ごとの進み具合。全部のアプリの記録を、ここで1つに見られます。</p></div></section>
+<section class="sec in nt"><div id="nt">{LOADING}</div></section>
+<script type="application/json" id="ntd">{data}</script>"""
+    return page("学習ノート", body, "ことばラボのアプリの記録をまとめて見るページ。きょうの復習、続けた日のカレンダー、11言語の進み具合、ほかの端末への引き継ぎ。登録なしで、記録はこの端末の中だけに残ります。", "/note/", fx=False).replace("</body>", app_js("core", "sync", "note") + "</body>")
+
+
 def list_page(title, kicker, lead, posts, path, color=None, desc="", lang=None):
     style = f' style="--c:{color}"' if color else ""
     big = ""
@@ -709,11 +775,14 @@ def list_page(title, kicker, lead, posts, path, color=None, desc="", lang=None):
         big = (f'<p class="lh-g" lang="{esc(code or "en")}" dir="auto">{esc(g[0])}</p>'
                + (f'<p class="lh-r">{esc(g[1])}{(" · " + esc(g[2])) if g[2] else ""} — {esc(g[3])} {say_btn(g[0], code, cls="say sm")}</p>' if code else ""))
     crumb = f'<p class="crumb"><a href="/">ことばラボ</a><span>{esc(title)}</span></p>'
+    url, path = path, path_block(lang, posts)[0] if lang and lang in WORDSETS else ""
     body = f"""<section class="l-head{' lh-lang' if lang else ''}"{style}><div class="in">{crumb}<p class="kicker">{esc(kicker)}</p>{big}<h1>{esc(title)}</h1><p class="lh-lead">{esc(lead)}</p>
 <p class="lh-n"><b>{len(posts)}</b>本の記事</p></div></section>
-{f'<section class="in lh-apps">{app_strip(lang, WORDSETS)}</section>' if lang and lang in WORDSETS else ''}
-<section class="sec in">{grid(posts) if posts else '<p class="empty">この言語の記事はこれから増えていきます。</p>'}</section>"""
-    return page(title, body, desc or lead, path)
+{path}
+<section class="sec in">{f'<div class="sec-h"><p class="kicker"><span>{len(posts)}</span>Articles</p><h2>{esc(LANGS[lang][1])}の記事</h2></div>' if path else ''}{grid(posts) if posts else '<p class="empty">この言語の記事はこれから増えていきます。</p>'}</section>
+{f'<section class="in lh-apps lh-apps2">{app_strip(lang, WORDSETS)}</section>' if path else ''}"""
+    out = page(title, body, desc or lead, url)
+    return out.replace("</body>", app_js("core", "path") + "</body>") if path else out
 
 
 def static_page(title, kicker, inner, desc, path):
@@ -726,7 +795,8 @@ def not_found():
         [("en", "Sorry?"), ("ko", "네?"), ("zh", "什么？"), ("fr", "Pardon ?"), ("es", "¿Cómo?"), ("de", "Wie bitte?")]))
     return page("ページが見つかりません", f'<section class="nf"><div class="in"><p class="kicker"><span>404</span>Lost in translation</p><p class="nf-w" aria-hidden="true">{words}</p>'
                 f'<h1>ページが見つかりません</h1><p>アドレスが変わったか、ページがなくなったようです。</p><p class="hero-cta"><a class="btn" href="/">トップページへ戻る<span aria-hidden="true">→</span></a><a class="btn-l" href="/apps/">アプリを見る</a></p></div></section>', path="/404.html")
-ABOUT = """<p>ことばラボは、大人になってから外国語を学び直す人のための読みものサイトです。英語のやり直しから、韓国語・中国語・スペイン語・フランス語・ドイツ語・イタリア語のはじめの一歩まで、毎日少しずつ記事を増やしています。</p>
+ABOUT = """<p>ことばラボは、大人になってから外国語を学び直す人のための読みものサイトです。英語のやり直しから、韓国語・中国語・スペイン語・フランス語・ドイツ語・イタリア語・ヒンディー語・アラビア語・ロシア語・ポルトガル語のはじめの一歩まで、毎日少しずつ記事を増やしています。</p>
+<p>記事で読んだことは、<a href="/apps/">無料のアプリ</a>で練習できます。文字と音の表、旅のひとことフレーズ、イラストつきの単語クイズとカード、例文の聞き取り、<a href="/apps/kurabe/">11言語をならべた辞書</a>。覚えた単語は忘れかけるころに復習として出てきて、記録は<a href="/note/">学習ノート</a>で見られます(この端末の中だけに残ります)。</p>
 <h2>大切にしていること</h2><ul><li><strong>理屈から。</strong>丸暗記ではなく、「なぜそう言うのか」を短く説明します。</li>
 <li><strong>声に出す。</strong>例文はタップすると音声で聞けます(ブラウザの読み上げ機能を使っています)。</li>
 <li><strong>続けられる量で。</strong>1記事で覚えるのは、使える表現を数個だけ。</li>
@@ -1343,8 +1413,8 @@ def phrases_page(key):
 
     def line(pid, who=""):
         t, ro, ka, note = P["by"][pid]
-        return (f'<div class="ph-l"{f" data-g=\"{who}\"" if who else ""}><button type="button" class="ph-s" data-say="{esc(t)}" aria-label="聞く: {esc(t)}"><i>▶</i></button>'
-                f'<div class="ph-t">{f"<small class=\"ph-g\">{"女性が言うとき" if who == "f" else "男性が言うとき"}</small>" if who else ""}<b lang="{code}"{rtl}>{esc(t)}</b><span>{esc(ka)}</span>{f"<em>{esc(ro)}</em>" if ro else ""}</div></div>'), note
+        return (f'<div class="hk-l"{f" data-g=\"{who}\"" if who else ""}><button type="button" class="hk-s" data-say="{esc(t)}" aria-label="聞く: {esc(t)}"><i>▶</i></button>'
+                f'<div class="hk-t">{f"<small class=\"hk-g\">{"女性が言うとき" if who == "f" else "男性が言うとき"}</small>" if who else ""}<b lang="{code}"{rtl}>{esc(t)}</b><span>{esc(ka)}</span>{f"<em>{esc(ro)}</em>" if ro else ""}</div></div>'), note
     secs = ""
     for s in P["scenes"]:
         li = ""
@@ -1355,13 +1425,13 @@ def phrases_page(key):
                 b, n2 = line(pid + "-f", "f")
                 a, note = a + b, note or n2.replace("発音は同じ", "つづりはちがいますが、発音は同じです")
             hint = P["hint"][pid]
-            li += (f'<li id="p-{pid}" data-p="{pid}"><div class="ph-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="ph-b">{a}{f"<p class=\"ph-n\">{esc(note)}</p>" if note else ""}</div>'
-                   f'<div class="ph-a"><button type="button" class="ph-w">見せる</button><button type="button" class="ph-ok" aria-pressed="false">言えた</button></div></li>')
-        secs += f'<section class="ph-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="ph">{li}</ul></section>'
+            li += (f'<li id="p-{pid}" data-p="{pid}"><div class="hk-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="hk-b">{a}{f"<p class=\"hk-n\">{esc(note)}</p>" if note else ""}</div>'
+                   f'<div class="hk-a"><button type="button" class="hk-w">見せる</button><button type="button" class="hk-ok" aria-pressed="false">言えた</button></div></li>')
+        secs += f'<section class="hk-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="hk">{li}</ul></section>'
     gender = any(i.endswith("-f") for i in P["by"])
     data = json.dumps({"lang": key, "tts": code, "name": ja, "n": n, "g": gender}, ensure_ascii=False)
     body = app_head("phrases", key, title, f"旅行や出会いの場面でそのまま使える{ja}のひとことを、カナと音声つきで。困ったときは「見せる」で大きく表示して、相手に見せられます。") + f"""
-<section class="sec in lt-app ph-app" style="--c:{color}"><div id="pq" class="ph-q"></div>
+<section class="sec in lt-app hk-app" style="--c:{color}"><div id="pq" class="hk-q"></div>
 <nav class="lt-nav" aria-label="場面を選ぶ">{"".join(f'<a href="#s-{s["id"]}">{esc(s["t"])}</a>' for s in P["scenes"])}</nav>
 {secs}<p class="small lt-note">カタカナは、おおよその目安です。音声は端末の読み上げ機能を使うため、電波のない場所では声が出ないことがあります。緊急の電話番号や決まりごとは変わることがあるので、旅の前に確かめてください。</p></section>
 <script type="application/json" id="phd">{data}</script>"""
@@ -1559,14 +1629,15 @@ def apps_index(sets, scenes=None):
                         f'<span class="app-t">{esc(scenes_title(k))}</span><span class="app-d">動画{len(scenes[k])}本・{sum(len(v["scenes"]) for v in scenes[k])}場面。VOA の英語動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める聞き取り練習。</span>'
                         f'<span class="app-open">はじめる</span></a>' for k in scenes)
     vs = f'<div class="app-grid">{vcard}</div>' if vcard else ""
-    steps = "".join(f'<li><span>{no}</span><b>{t}</b>{d}</li>' for no, t, d in (
-        ("01", "聞く", "例文を耳で聞き取って、文を組み立てる"), ("02", "めくる", "絵から単語を思い出して、めくって確かめる"), ("03", "選ぶ", "4つの答えから選んで、覚えたかを確かめる")))
+    steps = "".join(f'<li><a href="#app-{sl}"><span>{no}</span><b>{t}</b>{d}</a></li>' for no, t, d, sl in (
+        ("01", "読む", "文字と音のしくみを知る", "letters"), ("02", "言う", "旅のひとことを声に出す", "phrases"), ("03", "選ぶ", "4択で単語を覚える", "words"),
+        ("04", "めくる", "絵から単語を思い出す", "flash"), ("05", "聞く", "例文を耳で組み立てる", "listen"), ("06", "引く", "11言語をならべて調べる", "kurabe")))
     body = f"""<section class="l-head lh-apps-h"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><span>アプリ</span></p><p class="kicker"><span>{len(ks)}</span>Languages · Free</p>
 <h1 class="h-big"><span class="ln"><span>聞いて、めくって、</span></span><span class="ln"><span><em class="hl">選んで</em>覚える。</span></span></h1>
 <p class="lh-lead">記事で読んだことばを、手と耳で覚えるための無料アプリです。登録はいりません。記録はこの端末の中だけに残り、ほかの端末にはリンクで引き継げます。</p>
-<ol class="ah-steps">{steps}</ol><p class="ah-guide"><a href="/apps/illust-eitango/">TANZAMのようにイラストで英単語を覚えたい人へ: ちがいの比較 →</a></p></div></section>
+<ol class="ah-steps">{steps}</ol><p class="ah-guide"><a href="/note/">学習ノートで、きょうの復習と記録を見る →</a><br><a href="/apps/illust-eitango/">TANZAMのようにイラストで英単語を覚えたい人へ: ちがいの比較 →</a></p></div></section>
 <section class="dark dark-flat"><div class="in">{vs}{app_panels(sets, "h2")}</div></section>"""
-    return page("アプリ", body, f"ことばラボの無料学習アプリ。{"動画シーン聞き取り・" if scenes else ""}例文聞き取りパズル・単語イラストフラッシュカード・単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
+    return page("アプリ", body, f"ことばラボの無料学習アプリ。文字と音の表・旅のひとことフレーズ・11言語の辞書・{"動画シーン聞き取り・" if scenes else ""}例文聞き取りパズル・単語イラストフラッシュカード・単語イラスト4択クイズ({len(ks)}言語)。", "/apps/")
 
 
 def build():
@@ -1600,7 +1671,7 @@ def build():
         urls.append((f"/posts/{p['slug']}/", p.get("updated") or p["date"]))
     for k, (en, ja, hello, code, color, desc) in LANGS.items():
         lp = [p for p in posts if p["lang"] == k]
-        write(f"/lang/{k}/", list_page(ja if k == "study" else f"{ja}の記事", en, desc, lp, f"/lang/{k}/", color, lang=k))
+        write(f"/lang/{k}/", list_page(ja if k == "study" else f"{ja}の学び方と記事", en, desc, lp, f"/lang/{k}/", color, lang=k))
         urls.append((f"/lang/{k}/", lp[0]["date"] if lp else None))
     tags = sorted({t for p in posts for t in p["tags"]})
     for t in tags:
@@ -1609,6 +1680,9 @@ def build():
     write("/about/", static_page("このサイトについて", "ABOUT", ABOUT, SITE["tagline"], "/about/"))
     write("/privacy/", static_page("プライバシーポリシー", "PRIVACY", PRIVACY, "ことばラボのプライバシーポリシー。", "/privacy/"))
     write("/404.html", not_found())
+    if WORDSETS:
+        write("/note/", note_page(posts))
+        urls.append(("/note/", None))
     # 例文の絵は言語にかかわらず共通(英語のキーごとに1枚)
     shutil.rmtree(os.path.join(ROOT, "img", "words"), ignore_errors=True)
     os.makedirs(os.path.join(ROOT, "img", "words", "ex"))

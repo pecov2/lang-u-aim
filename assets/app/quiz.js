@@ -8,7 +8,7 @@ let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>W[i]).filter(Boole
 try{const b=findB(K.bookParam()||localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
 /* 段階を変える(習得済みにしたら復習の予定を付け、外したら予定も消す) */
 const setMem=(w,v)=>{mem[w.id]=v;save(mem);if(v>=2)K.fresh(D.lang,[w.id]);else K.ensure(D.lang)};
-const dueW=()=>{const ix=new Map(WB.map(w=>[w.id,w]));return K.due(D.lang).map(id=>ix.get(id)).filter(Boolean)};
+const dueW=()=>{const ix=new Map(W.map(w=>[w.id,w]));return K.due(D.lang).map(id=>ix.get(id)).filter(Boolean)};
 const learned=()=>WB.filter(isDone).length;
 const SK='kq-'+D.lang+'-seen';let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
 Object.keys(mem).forEach(id=>seen.add(id));const saveSeen=()=>{try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(_){}};
@@ -184,4 +184,4 @@ function syncAsk(d){kqSync.ask(app,d,()=>{mem=load();seen=new Set();try{seen=new
  try{const sv=localStorage.getItem('kq-vol');if(sv!==null)VOL=Math.min(1,Math.max(0,+sv))}catch(_){}renderList();home()},()=>home())}
 const chk=async()=>{const d=window.kqSync?await kqSync.fromHash(IDS):null;if(d){syncAsk(d);return true}return false};
 window.addEventListener('hashchange',()=>{chk().then(ok=>{if(ok)scrollTo({top:app.getBoundingClientRect().top+scrollY-80})})});
-chk().then(ok=>{if(!ok)home()})})();
+chk().then(ok=>{if(ok)return;home();if(/[?&]review=1/.test(location.search)&&dueW().length){history.replaceState(null,'',location.pathname);review()}})})();
