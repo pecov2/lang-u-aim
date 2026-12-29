@@ -56,6 +56,7 @@
 
 ## 3. ファイルを作る
 `content/posts/YYYY-MM-DD-<slug>.md`(日付は日本時間の今日。slug は `言語-内容` の半角英小文字とハイフン。例 `ko-hangul-batchim`)。
+文字・発音・あいさつ・数字・自己紹介の記事は、slug に `alphabet` / `pronunciation` / `greetings` / `numbers` / `self-intro` を入れる(例 `it-numbers`)。言語ページの「道すじ」の合う段階に自動で入る。
 
 ```
 ---
