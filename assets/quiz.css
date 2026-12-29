@@ -231,3 +231,5 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .qr-f .q-go{word-break:keep-all}.qz-keys{display:flex;flex-wrap:wrap;gap:0 14px}.qz-keys span{white-space:nowrap}
 .qz-prev{height:36px;font-size:.86rem;letter-spacing:0}
 @media (max-width:760px){.kr .ah .crumb{display:none}.kr .ah h1{font-size:1.16rem}}
+.qr-t .qz-back{background:var(--card);box-shadow:0 0 0 1.5px var(--line),0 6px 16px -8px rgba(21,25,42,.4);margin-left:-4px;margin-top:4px}
+.q-home .q-next{text-wrap:balance}
