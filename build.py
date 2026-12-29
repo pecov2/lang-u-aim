@@ -21,6 +21,8 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import word_levels  # noqa: E402  単語帳(試験のレベル・テーマ)の振り分け
 JST = timezone(timedelta(hours=9))
 WORDSETS = {}
+ALL_POSTS = []
+LETTER_N = {}   # 言語 → 文字と音の表の項目数
 esc = lambda s: html.escape(str(s), quote=True)
 
 SITE = {
@@ -507,6 +509,7 @@ def nfmt(n):
 
 # ---------- アプリの案内(トップと /apps/ で共通) ----------
 APPS = [
+    ("letters", "00", "READ", "文字と音の表", "#7A5AC8", "その言語の文字とつづりの読み方を、音声と絵つきの表で。そのまま練習クイズもできます。", "項目"),
     ("listen", "01", "LISTEN", "例文聞き取りパズル", "#1F9A8A", "例文の音声を聞いて、聞こえた単語をカードから順に選び、文を組み立てます。ゆっくり再生つき。", "文"),
     ("flash", "02", "FLIP", "イラストフラッシュカード", "#D9822B", "絵を見て単語を思い出し、タップでめくって確かめる。覚えた単語は4択クイズと同期します。", "語"),
     ("words", "03", "CHOOSE", "単語イラスト4択クイズ", "#3D6AE0", "全単語にイラストつき。絵・意味・例文の3つの形で出題し、まちがえた単語は少しあとにもう一度出ます。", "語"),
@@ -516,6 +519,9 @@ APPS = [
 def _demo(slug, sets):
     """アプリの小さな見本(CSS で動く。中身は本物の単語データ)。"""
     en = {w["id"]: w for w in sets.get("en", [])}
+    if slug == "letters":
+        cs = (("ko", "한", "ハン"), ("ru", "Я", "ヤ"), ("hi", "क", "カ"), ("ar", "ب", "ブ"), ("zh", "mǎ", "3声"), ("es", "ñ", "ニャ"), ("fr", "eau", "オ"), ("de", "ö", "オ+エ"), ("en", "th", "θ"))
+        return '<div class="dm dm-lt">' + "".join(f'<span style="--i:{i};--lc:{LANGS[k][4]}"><b lang="{LANGS[k][3]}">{g}</b><small>{r}</small></span>' for i, (k, g, r) in enumerate(cs)) + "</div>"
     if slug == "listen":
         w = en.get("coffee") or next(iter(en.values()))
         toks = re.findall(r"[\w']+|[^\w\s]", w.get("e", w["w"]))
@@ -540,13 +546,13 @@ def app_panels(sets, h="h3"):
     ks = sorted(sets, key=lambda k: list(LANGS).index(k))
     out = []
     for slug, no, en, title, color, desc, unit in APPS:
-        n = max(sum(1 for w in sets[k] if w.get("e")) for k in ks) if slug == "listen" else max(len(sets[k]) for k in ks)
+        n = sum(LETTER_N.values()) if slug == "letters" else max(sum(1 for w in sets[k] if w.get("e")) for k in ks) if slug == "listen" else max(len(sets[k]) for k in ks)
         langs = "".join(f'<li><a href="/apps/{slug}-{k}/" style="--lc:{LANGS[k][4]}"><span class="ap-g" lang="{LANGS[k][3]}">{esc(GREET.get(k, (LANGS[k][2],))[0])}</span>'
                         f'<span class="ap-ln">{esc(LANGS[k][1])}</span></a></li>' for k in ks)
         out.append(f"""<article class="ap" style="--c:{color}" id="app-{slug}">
 <div class="ap-demo" aria-hidden="true">{_demo(slug, sets)}</div>
 <div class="ap-txt"><p class="ap-no"><span>{no}</span>{en}</p><{h}><a href="/apps/{slug}-en/">{title}</a></{h}><p class="ap-d">{desc}</p>
-<p class="ap-stat"><span><b class="cnt" data-n="{len(ks)}">{len(ks)}</b>言語</span><span><b class="cnt" data-n="{n}">{nfmt(n)}</b>{unit}ずつ</span><span>無料・登録なし</span></p>
+<p class="ap-stat"><span><b class="cnt" data-n="{len(ks)}">{len(ks)}</b>言語</span><span><b class="cnt" data-n="{n}">{nfmt(n)}</b>{unit}{'' if slug == 'letters' else 'ずつ'}</span><span>無料・登録なし</span></p>
 <p class="ap-lh">言語を選んではじめる</p><ul class="ap-langs">{langs}</ul></div></article>""")
     return '<div class="aps">' + "".join(out) + "</div>"
 
@@ -829,6 +835,16 @@ THEME_ICON = {"an": "🐾", "pl": "🌿", "wx": "☀️", "tm": "🕒", "fd": "�
               "tr": "🚃", "pc": "🏙️", "sp": "⚽", "ar": "🎵", "fa": "🐉", "ab": "💬", "ps": "🧭", "vb": "🏃", "ad": "✨", "ss": "🔬"}
 
 
+# どの言語でも最初に開く単語帳。旅や自己紹介ですぐ使う語を、場面ごとに並べた(並びの順に出る)
+FIRST100 = """hello sorry friend family mother father child man woman baby teacher doctor name
+water bread rice egg milk tea coffee meat fish fruit vegetable apple breakfast lunch dinner
+house room door school shop station hospital park city bathroom kitchen train bus car bike ticket
+book phone money bag shoe clothes key chair bed umbrella dog cat flower tree sea mountain rain snow sun
+today tomorrow yesterday now morning night day one two three four five
+eat drink go come see listen speak read write buy walk sleep like help
+big small hot cold good new cheap expensive beautiful easy busy""".split()
+
+
 def _short(title, group):
     """一覧の丸い印に入れる短い名前(例: 英検3級→3級、TOEIC 600点→600点)。"""
     t = title.replace(group, "").strip()
@@ -844,6 +860,7 @@ def make_books(key, words, en_words):
     for i, w in enumerate(words):
         pos, ei = info.get(w["id"], (w["p"], i))
         meta.append((word_levels.level_of(w["id"], pos, ei), word_levels.theme_of(w["id"], pos), ei))
+        w["l"] = meta[-1][0]
 
     def pick(lv, themes):
         if isinstance(lv, str):   # "1a"/"1b" や "4a"/"4b": そのレベルを追加順で前半・後半に分ける
@@ -853,7 +870,8 @@ def make_books(key, words, en_words):
             return idx[:half] if lv[1] == "a" else idx[half:]
         return [i for i, m in enumerate(meta) if m[0] in lv and (themes is None or m[1] in themes)]
 
-    groups = []
+    at = {w["id"]: i for i, w in enumerate(words)}
+    groups = [{"g": "はじめの一歩", "c": "#15192A", "b": [{"id": "x-first", "t": "はじめの100語", "s": "旅やあいさつですぐ使う語から", "k": "100", "ids": [at[i] for i in FIRST100 if i in at]}]}]
     for g, color, items in EXAMS.get(key, []):
         bs = []
         for j, (t, sub, lv, th) in enumerate(items):
@@ -872,226 +890,35 @@ def make_books(key, words, en_words):
 
 
 # ---- 引き継ぎ(端末間の同期)。四択クイズ(kq-)・フラッシュカード(kf-)・聞き取りパズル(kl-)の記録をまとめて1つのリンクにする ----
-SYNC_JS = r"""<script>
-window.kqSync=(()=>{const LS=localStorage;
-const b64e=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
-const b64d=t=>{t=t.replace(/-/g,'+').replace(/_/g,'/');const s=atob(t+'==='.slice((t.length+3)%4));const u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
-const pipe=async(u,cs)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(cs)).arrayBuffer());
-const get=k=>{try{return JSON.parse(LS.getItem(k))}catch(_){return null}};
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-// 単語は全言語で同じ並び(IDS)なので、番号の位置で記録を詰める: m=クイズの段階(.=なし), s=出題済みのビット列, f=フラッシュカードの段階, k=聞き取りパズルの星
-const enc=(m,IDS)=>IDS.map(id=>id in m?String(Math.min(9,Math.max(0,m[id]|0))):'.').join('').replace(/\.+$/,'');
-const dec=(s,IDS)=>{const m={};(s||'').split('').forEach((c,j)=>{if(c!=='.'&&IDS[j])m[IDS[j]]=+c});return m};
-function pack(IDS){const langs=new Set(),l={};for(let i=0;i<LS.length;i++){const g=(LS.key(i)||'').match(/^k[qflv]-([a-z]{2})$/);if(g)langs.add(g[1])}
- langs.forEach(lg=>{const x={};if(LS.getItem('kq-'+lg)!==null){const ss=new Set(get('kq-'+lg+'-seen')||[]);const bits=new Uint8Array(Math.ceil(IDS.length/8));IDS.forEach((id,j)=>{if(ss.has(id))bits[j>>3]|=1<<(j&7)});x.m=enc(get('kq-'+lg)||{},IDS);x.s=b64e(bits)}
-  const f=get('kf-'+lg);if(f&&Object.keys(f).length)x.f=enc(f,IDS);const L=get('kl-'+lg);if(L&&Object.keys(L).length)x.k=enc(L,IDS);
-  const Vv=get('kv-'+lg);if(Vv&&Object.keys(Vv).length){const g={};for(const key in Vv){const c=key.lastIndexOf(':'),yt=key.slice(0,c),i=+key.slice(c+1);if(!(i>=0&&i<200))continue;const a=(g[yt]||'').split('');while(a.length<=i)a.push('.');a[i]=String(Math.min(9,Vv[key]|0));g[yt]=a.join('')}x.v=g}
-  if('m' in x||'f' in x||'k' in x||'v' in x)l[lg]=x});
- const o={v:2,f:1,k:1,vv:1,l};const v=LS.getItem('kq-vol');if(v!==null)o.vol=v;return o}
-function unpack(o,IDS){if(o.v===1)return o.d;const d={};for(const lg in o.l||{}){const x=o.l[lg];
-  if('m' in x||'s' in x){const sn=[];const bits=x.s?b64d(x.s):new Uint8Array(0);IDS.forEach((id,j)=>{if(bits[j>>3]&(1<<(j&7)))sn.push(id)});d['kq-'+lg]=JSON.stringify(dec(x.m,IDS));d['kq-'+lg+'-seen']=JSON.stringify(sn)}
-  if(x.f)d['kf-'+lg]=JSON.stringify(dec(x.f,IDS));if(x.k)d['kl-'+lg]=JSON.stringify(dec(x.k,IDS));
-  if(x.v){const m={};for(const yt in x.v)x.v[yt].split('').forEach((c,i)=>{if(c!=='.')m[yt+':'+i]=+c});d['kv-'+lg]=JSON.stringify(m)}}
- if(o.f)d.__f=1;if(o.k)d.__k=1;if(o.vv)d.__v=1;if(o.vol!=null)d['kq-vol']=o.vol;return d}
-async function make(IDS){const raw=new TextEncoder().encode(JSON.stringify(pack(IDS)));
- if(window.CompressionStream){try{return 'z'+b64e(await pipe(raw,new CompressionStream('deflate-raw')))}catch(_){}}return 'j'+b64e(raw)}
-async function read(t,IDS){t=(t||'').trim();const m=t.match(/[#&]sync=([A-Za-z0-9_-]+)/);if(m)t=m[1];if(!/^[zj][A-Za-z0-9_-]+$/.test(t))throw 0;
- let u=b64d(t.slice(1));if(t[0]==='z'){if(!window.DecompressionStream)throw 1;u=await pipe(u,new DecompressionStream('deflate-raw'))}
- const o=JSON.parse(new TextDecoder().decode(u));if(!o||!(o.d||o.l))throw 0;return unpack(o,IDS)}
-const isQ=k=>/^kq-[a-z]{2}$/.test(k),isF=k=>/^kf-[a-z]{2}$/.test(k),isL=k=>/^kl-[a-z]{2}$/.test(k),isV=k=>/^kv-[a-z]{2}$/.test(k);
-const count=(src,isK,min)=>Object.keys(src).filter(isK).reduce((a,k)=>{try{return a+Object.values(typeof src[k]==='string'?JSON.parse(src[k]):src[k]).filter(v=>v>=min).length}catch(_){return a}},0);
-function describe(d){const langs=new Set(Object.keys(d).filter(k=>isQ(k)||isF(k)||isL(k)||isV(k)).map(k=>k.slice(3)));return {langs:langs.size,q:count(d,isQ,2),f:count(d,isF,1),k:count(d,isL,3),v:count(d,isV,3)}}
-// over=true: この端末の記録を置きかえる。フラッシュカード・聞き取りパズルの記録を持たない古いリンクでは、その記録はそのまま残す
-function apply(d,over){if(over){const rm=[];for(let i=0;i<LS.length;i++){const k=LS.key(i);if(!k||k in d)continue;if((k.startsWith('kq-')&&k!=='kq-vol')||(d.__f&&isF(k))||(d.__k&&isL(k))||(d.__v&&isV(k)))rm.push(k)}rm.forEach(k=>LS.removeItem(k))}
- for(const k in d){if(!(k.startsWith('kq-')||isF(k)||isL(k)||isV(k)))continue;const v=d[k];
-  if(k==='kq-vol'){if(over)LS.setItem(k,v);continue}
-  if(k.endsWith('-seen')){let a=[];try{a=over?[]:JSON.parse(LS.getItem(k)||'[]')}catch(_){}LS.setItem(k,JSON.stringify([...new Set([...a,...JSON.parse(v)])]));continue}
-  let cur={};try{cur=over?{}:JSON.parse(LS.getItem(k)||'{}')||{}}catch(_){}const inc=JSON.parse(v);for(const id in inc){if(!over&&(cur[id]||0)>=inc[id])continue;cur[id]=inc[id]}
-  LS.setItem(k,JSON.stringify(cur))}
- const all={};for(let i=0;i<LS.length;i++){const k=LS.key(i);if(k&&(isQ(k)||isF(k)||isL(k)||isV(k)))all[k]=LS.getItem(k)}return {q:count(all,isQ,2),f:count(all,isF,1),k:count(all,isL,3),v:count(all,isV,3)}}
-const sum=r=>`四択クイズの習得済み ${r.q}語、フラッシュカードの「覚えた」${r.f}枚、聞き取りパズルの全部聞き取れた文 ${r.k||0}${r.v?`、動画シーンの全部聞き取れた場面 ${r.v}`:''}`;
-const panel=()=>`<details class="q-sync"><summary>ほかの端末に引き継ぐ</summary>
-<p class="q-sync-d">スマホとパソコンなどで記録をそろえられます。全言語の四択クイズ・フラッシュカード・聞き取りパズル・動画シーン聞き取りの記録を、1つのリンクでまとめて引き継ぎます。</p>
-<p class="q-lbl">この端末の記録を送る</p><button type="button" class="q-sync-b" id="sx">引き継ぎリンクを作る</button><div id="sxo"></div>
-<p class="q-lbl">ほかの端末の記録を読み込む</p><p class="q-sync-d">引き継ぎリンクをこの端末で開くか、リンク(コード)をここに貼り付けてください。</p>
-<textarea id="sxi" rows="2" placeholder="引き継ぎリンクまたはコード"></textarea><button type="button" class="q-sync-b" id="sxr">読み込む</button></details>`;
-function bind(IDS,onRead){const $=s=>document.querySelector(s),sx=$('#sx');if(!sx)return;
- sx.onclick=async()=>{const code=await make(IDS);const url=location.origin+location.pathname+'#sync='+code;const o=$('#sxo');
-  o.innerHTML=`<textarea readonly rows="3"></textarea><div class="q-sync-row"><button type="button" class="q-sync-b" id="sxc">コピー</button>${navigator.share?'<button type="button" class="q-sync-b" id="sxs">共有</button>':''}</div><p class="q-sync-d">このリンクをLINEやメールで自分に送って、ほかの端末で開いてください。記録はリンクの中だけに入っていて、サーバーには送られません。</p>`;
-  const ta=o.querySelector('textarea');ta.value=url;
-  $('#sxc').onclick=async()=>{try{await navigator.clipboard.writeText(url)}catch(_){ta.select();document.execCommand('copy')}$('#sxc').textContent='コピーしました'};
-  const sh=$('#sxs');if(sh)sh.onclick=()=>navigator.share({title:'ことばラボの引き継ぎリンク',url}).catch(()=>{})};
- $('#sxr').onclick=async()=>{const b=$('#sxr');try{onRead(await read($('#sxi').value,IDS))}catch(_){b.textContent='読み込めませんでした。もう一度確かめてください'}}}
-// 引き継ぎの確認画面。after(r) は読み込んだあと(r=全言語の件数)、cancel() はやめたとき
-function ask(app,d,after,cancel){const s=describe(d),$=x=>app.querySelector(x),clr=()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}};
- app.innerHTML=`<div class="q-card q-home q-sync-ask"><p class="q-stat">引き継ぎデータがあります</p><p class="q-how">${s.langs}言語ぶん、${esc(sum(s))}の記録です。この端末の記録とどうしますか？</p>
-<button class="q-go" type="button" id="sm">この端末の記録と合わせる</button><button class="q-sync-b" type="button" id="so">この端末の記録を置きかえる</button><button class="q-reset" type="button" id="sc">やめる</button></div>`;
- const done=over=>{const r=apply(d,over);if(window.kqLink)kqLink.unifyAll();clr();after(r);const h=document.querySelector('.q-home');if(h){const p=document.createElement('p');p.className='q-sync-ok';p.textContent=`引き継ぎました(全言語で ${sum(r)})`;h.prepend(p)}};
- $('#sm').onclick=()=>done(false);$('#so').onclick=()=>done(true);$('#sc').onclick=()=>{clr();cancel()}}
-async function fromHash(IDS){if(!/[#&]sync=/.test(location.hash))return null;try{return await read(location.hash,IDS)}catch(_){return null}}
-return {make,read,apply,describe,panel,bind,ask,fromHash}})();
-/* 四択クイズの「習得済み」(kq 2以上)とフラッシュカードの「覚えた」(kf 1以上)を同じにする */
-window.kqLink=(()=>{const g=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(_){return{}}},p=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
-const seenAdd=(lg,ids)=>{if(!ids.length)return;const k='kq-'+lg+'-seen';let a=[];try{a=JSON.parse(localStorage.getItem(k)||'[]')}catch(_){}const s=new Set(a);ids.forEach(i=>s.add(i));p(k,[...s])};
-/* どちらかで覚えていれば両方に付ける(読み込み時・引き継ぎ後) */
-function unify(lg){const q=g('kq-'+lg),f=g('kf-'+lg),aq=[];let cf=0;
- for(const id in f)if(f[id]>=1&&(q[id]||0)<2){q[id]=2;aq.push(id)}
- for(const id in q)if(q[id]>=2&&(f[id]||0)<1){f[id]=1;cf=1}
- if(aq.length){p('kq-'+lg,q);seenAdd(lg,aq)}if(cf)p('kf-'+lg,f)}
-function unifyAll(){const ls=new Set();for(let i=0;i<localStorage.length;i++){const m=/^k[qf]-([a-z]{2})$/.exec(localStorage.key(i));if(m)ls.add(m[1])}ls.forEach(unify)}
-/* クイズで記録したとき: 習得済みになった語は「覚えた」に、外れた語は「覚えた」を外す */
-function fromQ(lg,q){const f=g('kf-'+lg);let c=0;for(const id in q){if(q[id]>=2&&(f[id]||0)<1){f[id]=1;c=1}}for(const id in f){if(f[id]>=1&&(q[id]||0)<2){f[id]=0;c=1}}if(c)p('kf-'+lg,f)}
-/* フラッシュカードで付け外ししたとき: クイズの習得済みも同じにする */
-function fromF(lg,f){const q=g('kq-'+lg),aq=[];let c=0;for(const id in f){if(f[id]>=1&&(q[id]||0)<2){q[id]=2;aq.push(id);c=1}}for(const id in q){if(q[id]>=2&&(f[id]||0)<1){q[id]=0;c=1}}if(c)p('kq-'+lg,q);seenAdd(lg,aq)}
-return {unify,unifyAll,fromQ,fromF}})();
-</script>"""
+# アプリの JS は assets/app/ にある(core=共通・復習の予定、sync=引き継ぎ、quiz / flash / listen / letters / dict / note)。
+# 単語データは言語ごとに1つのファイル(/apps/data/<言語>.js)にして、4つのアプリで共有する。
+def app_js(*names):
+    """assets/app/<名前>.js と /apps/data/<言語>.js を読み込むタグ。中身が変わると ?v= が変わる。"""
+    out = []
+    for n in names:
+        path = f"/apps/data/{n[5:]}.js" if n.startswith("data:") else f"/assets/app/{n}.js"
+        h = hashlib.md5(open(os.path.join(ROOT, path.strip("/")), "rb").read()).hexdigest()[:8]
+        out.append(f'<script defer src="{path}?v={h}"></script>')
+    return "\n".join(out) + "\n"
 
 
-QUIZ_JS = r"""<script>
-(()=>{const D=JSON.parse(document.getElementById('qdata').textContent);const W=D.words,KEY='kq-'+D.lang;
-const $=s=>document.querySelector(s),app=$('#qa');let st={};
-const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){return{}}},save=m=>{try{localStorage.setItem(KEY,JSON.stringify(m))}catch(_){}if(window.kqLink)kqLink.fromQ(D.lang,m)};
-if(window.kqLink)kqLink.unify(D.lang);let mem=load();const isDone=w=>(mem[w.id]||0)>=2;
-/* 単語帳: 選んだ単語帳の単語だけを出題・一覧表示する(選択はこの端末に保存) */
-const BOOKS=D.books||[],BK='kq-'+D.lang+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>W[i]).filter(Boolean):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
-const learned=()=>WB.filter(isDone).length;
-const SK='kq-'+D.lang+'-seen';let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
-Object.keys(mem).forEach(id=>seen.add(id));const saveSeen=()=>{try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(_){}};
-const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
-const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
-let VOL=1;try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}
-const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol input').forEach(r=>{r.value=v});document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
-const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
-const bindVol=root=>root.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value);r.onchange=()=>say(D.words[0].w)});
-const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.9;u.volume=VOL;S.speak(u)};
-const hasVoice=()=>{const vs=S?S.getVoices():[];return !vs.length||vs.some(v=>v.lang.replace('_','-').toLowerCase().startsWith(D.tts.slice(0,2)))};
-const voiceNote=()=>{if(!S||hasVoice()||document.querySelector('.q-voice'))return;const iOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-app.insertAdjacentHTML('beforebegin',`<p class="q-voice">この端末には${esc(D.name)}の読み上げの声が入っていないため、音声が出ません。${iOS?'iPhone・iPad は「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」から'+esc(D.name)+'の声を追加すると聞けるようになります。':'端末やブラウザの設定で'+esc(D.name)+'の音声(読み上げ)を追加するか、Chrome などほかのブラウザでお試しください。'}</p>`)};
-if(S){voiceNote();S.addEventListener&&S.addEventListener('voiceschanged',voiceNote)}
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','giu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','giu');
-const hl=w=>esc(w.e).replace(re_(w),m=>`<b class="qz-hl">${m}</b>`);
-const ic={ok:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-hint:'<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
-vol:'<svg viewBox="0 0 24 24"><path d="M4 8h4M4 16h4M12 8h8M12 16h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="16" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
-spk:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'};
-/* 絵の先読みは、いま出ている問題と次の2問のぶんだけ(全単語を一度に読むとサーバーの制限にかかる) */
-const pre=new Set(),preload=u=>{if(!u||pre.has(u))return;pre.add(u);const im=new Image();im.src=u};
-const optsOf=c=>{if(c.opts)return c.opts;const w=c.w,k=c.k;
-const ok_=x=>x.id!==w.id&&x.w.toLowerCase()!==w.w.toLowerCase()&&x.m!==w.m&&(k==='txt'||k==='ear'||x.xi);const same=W.filter(x=>x.p===w.p&&ok_(x));const pool=same.length>=3?same:W.filter(ok_);
-return c.opts=shuf([w,...shuf(pool).slice(0,3)])};
-const warm=c=>{if(!c)return;preload(c.w.xi);if(c.k==='pic'||c.k==='ex')optsOf(c).forEach(o=>preload(o.xi))};
-const ROUNDS=['pic','txt','ex'],SET=10;
-function home(){const n=learned();app.innerHTML=`<div class="q-card q-home">
-${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
-<p class="q-stat">習得済み <b>${n}</b> / ${WB.length}語<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
-<p class="q-how">1回で<b>${SET}語</b>を覚えます。1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。まちがえた問題は、少しあとにもう一度出ます。ときどき習得済みの単語も復習で出ます。</p>
-<p class="q-lbl">読み上げの音量</p>${volUI()}
-<button class="q-go" type="button" id="go">はじめる</button>
-${window.kqSync?kqSync.panel():''}
-${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-const bk=$('#bk');if(bk)bk.onclick=books;bindVol(app);bindSync();$('#go').onclick=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}pickSet()};
-const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.map(i=>W[i]).filter(Boolean):W,d=ws.filter(isDone).length,on=cur===(b?b.id:''),k=b?b.k:'全';
- return `<button type="button" class="bk2-r${on?' on':''}" style="--bc:${g?g.c:'#4A5468'}" data-b="${b?esc(b.id):''}" aria-pressed="${on}"><span class="bk2-k${k.length>3?' sm':''}">${esc(k)}</span><span class="bk2-m"><span class="bk2-t">${esc(b?b.t:'すべての単語')}${on?'<em>学習中</em>':''}</span>${b&&b.s?`<span class="bk2-s">${esc(b.s)}</span>`:''}<span class="bk2-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span></span><span class="bk2-c"><b>${d}</b>/${ws.length}語</span></button>`};
-app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
-<div class="bk2-list">${row(null,null)}</div>
-${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
-<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。同じ単語が別の単語帳に入っていることもあります。習得済みの記録は単語帳どうしで共通です。</p></div>`;
-app.querySelector('.qz-back').onclick=home;
-app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);renderList();home();scrollTo({top:app.getBoundingClientRect().top+scrollY-80})});
-scrollTo({top:app.getBoundingClientRect().top+scrollY-80})}
-function pickSet(){const fresh=shuf(WB.filter(w=>!isDone(w))),done_=shuf(WB.filter(isDone));
- // 習得済みの単語は、ときどき(およそ2回に1回、1〜2語)復習として混ぜる。未習得が足りないときは習得済みで埋める
- let nRev=done_.length?(Math.random()<.5?(done_.length>=20&&Math.random()<.5?2:1):0):0;if(fresh.length<SET)nRev=Math.max(nRev,SET-fresh.length);
- nRev=Math.min(nRev,done_.length);start(fresh.slice(0,SET-nRev),done_.slice(0,nRev))}
-function start(words,rev=[]){let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
-rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.length|0],rev:1})});
-for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
-st={words,rev,qs,i:0,ok:0,miss:{},revBack:[],done:false,prev:null};q()}
-function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;st.k=k;st.hint=0;
-const opts=optsOf(cur);
-const pv=st.prev?`<div class="qz-prev ${st.prev.ok?'g':'b'}"><span class="qz-mk">${st.prev.ok?'○':'×'}</span><span><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>(${D.ps[st.prev.w.p]}) ${esc(st.prev.w.m)}</small></span></div>`:'<div class="qz-prev"></div>';
-const prompt=k==='ex'?`<p class="qz-sent" lang="${D.tts}">${hl(w)}</p>`
- :k==='ear'?`<button class="qz-ear" type="button" aria-label="もう一度聞く">${ic.spk}</button>`
- :`<p class="qz-word" lang="${D.tts}">${esc(w.w)}</p>${w.ipa?`<p class="qz-ipa">${esc(w.ipa)}</p>`:''}`;
-const ob=o=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)}"><img src="${o.xi}" alt="" width="400" height="300"></button>`
- :k==='pic'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)}"><img src="${o.xi}" alt="" width="400" height="300"><span class="qz-cap">${esc(o.m)}</span></button>`
- :`<button type="button" class="qz-o txt" data-w="${esc(o.id)}">${esc(o.m)}</button>`;
-app.innerHTML=`<div class="qz">
-<div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button>${pv}</div>
-<div class="qz-prog"><i style="width:${st.i/st.qs.length*100}%"></i></div><p class="qz-cnt">${st.i+1} / ${st.qs.length}</p>
-<div class="qz-stage"><div class="qz-card">${cur.rev?'<span class="qz-rev">復習</span>':''}${prompt}<p class="qz-hint" hidden></p></div>
-<div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}">${opts.map(ob).join('')}</div>
-<div class="qz-fb" role="dialog" aria-live="polite"></div></div>
-<div class="qz-bar"><button type="button" class="qz-b" data-a="know" aria-label="もう覚えた">${ic.ok}<small>覚えた</small></button><button type="button" class="qz-b" data-a="hint" aria-label="ヒント">${ic.hint}<small>ヒント</small></button><button type="button" class="qz-b" data-a="spk" aria-label="音声">${ic.spk}<small>音声</small></button><button type="button" class="qz-b" data-a="vol" aria-label="音量">${ic.vol}<small>音量</small></button></div><div class="qz-volbox" hidden>${volUI()}</div></div>`;
-warm(cur);warm(st.qs[st.i+1]);warm(st.qs[st.i+2]);
-setTimeout(()=>say(k==='ex'?w.e:w.w),200);
-app.querySelector('.qz-back').onclick=home;bindVol(app);const ear=app.querySelector('.qz-ear');if(ear)ear.onclick=()=>say(w.w);
-app.querySelectorAll('.qz-b').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
- if(a==='spk')say(k==='ex'?w.e:w.w);
- if(a==='vol'){const vb=app.querySelector('.qz-volbox');vb.hidden=!vb.hidden;b.classList.toggle('on',!vb.hidden)}
- if(a==='hint'){const h=app.querySelector('.qz-hint');st.hint++;h.hidden=false;h.innerHTML=k==='ex'?esc(w.t||''):w.e?`<span lang="${D.tts}">${esc(w.e)}</span><br>${esc(w.t)}`:`${esc(D.pos[w.p])}・${esc(w.w[0])}…`}
- if(a==='know'&&!st.done){mem[w.id]=2;save(mem);renderList();st.qs=st.qs.filter((x,j)=>j<=st.i||x.w!==w);answer(w,true,null,true)}});
-app.querySelectorAll('.qz-o').forEach(b=>b.onclick=()=>{if(st.done)return;answer(w,b.dataset.w===w.id,b)});st.done=false}
-function answer(w,good,btn,skip){st.done=true;app.querySelectorAll('.qz-o').forEach(x=>{x.disabled=true;if(x.dataset.w===w.id)x.classList.add('ok')});
-if(btn&&!good)btn.classList.add('ng');
-if(good)st.ok++;else{st.miss[w.id]=(st.miss[w.id]||0)+1;if(st.qs[st.i].rev&&isDone(w)){mem[w.id]=0;save(mem);st.revBack.push(w)}if(st.miss[w.id]<=2)st.qs.splice(Math.min(st.i+4,st.qs.length),0,{w,k:st.qs[st.i].k})}
-st.prev={w,ok:good};const first=!skip&&!seen.has(w.id);seen.add(w.id);saveSeen();
-const nx=()=>{st.i++;st.i<st.qs.length?q():done()};
-if(good&&!first){say(w.w);app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');setTimeout(nx,skip?250:850);return}
-if(good)app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');
-say(w.w);const fb=app.querySelector('.qz-fb');fb.innerHTML=`${first?'<p class="qz-new">はじめての単語</p>':''}<div class="qz-ans${good?' ok':''}">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<div><p class="qz-aw"><b lang="${D.tts}">${esc(w.w)}</b> ${w.ipa?`<span>${esc(w.ipa)}</span>`:''}</p><p class="qz-am">(${D.ps[w.p]}) ${esc(w.m)}</p>${w.e?`<p class="qz-ae" lang="${D.tts}">${hl(w)}</p><p class="qz-at">${esc(w.t)}</p>`:''}</div></div><button type="button" class="q-go">次へ →</button>`;
-const go=fb.querySelector('.q-go');go.onclick=nx;try{go.focus({preventScroll:true})}catch(_){}}
-function done(){
-st.words.forEach(w=>{if(isDone(w)&&!st.miss[w.id])return;mem[w.id]=st.miss[w.id]?0:(mem[w.id]||0)+1});save(mem);renderList();
-const perfect=st.words.filter(w=>!st.miss[w.id]).length,n=st.words.length;
-const msg=perfect===n?'パーフェクト！':perfect>=8?'よくできました！':perfect>=5?'あと少し！':'くり返すほど、覚えられます。';
-app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${perfect}</b> / ${n}語</p><p class="q-msg">${msg}</p><p class="small">一度もまちがえなかった単語の数です(全${st.qs.length}問)。</p>
-<ul class="q-miss">${st.words.map(w=>`<li class="${st.miss[w.id]?'b':'g'}"><span class="q-mk">${st.miss[w.id]?'×':'○'}</span>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48">`:''}<div class="q-mw"><p><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p>${w.e?`<p class="q-mx" lang="${D.tts}">${esc(w.e)}</p>`:''}</div></li>`).join('')}</ul>
-${st.rev.length?`<p class="q-lbl">復習した習得済みの単語</p><ul class="q-miss">${st.rev.map(w=>`<li class="${st.miss[w.id]?'b':'g'}"><span class="q-mk">${st.miss[w.id]?'×':'○'}</span><div class="q-mw"><p><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span></p><p class="q-mx">${st.miss[w.id]?'まちがえたので「まだ覚えていない単語」に戻しました':'習得済みのままです'}</p></div></li>`).join('')}</ul>`:''}${Object.keys(st.miss).length?'<button class="q-go" type="button" id="again">まちがえた単語をもう一度</button>':''}<button class="q-go" type="button" id="next">次の10語へ</button>
-<button class="q-sub" type="button" id="back">最初の画面へ</button><p class="small">1回の学習で一度もまちがえなかった単語は、2回そろうと「習得済み」になります(✓「覚えた」を押した単語はすぐに)。習得済みの単語もときどき復習で出て、まちがえると「まだ覚えていない単語」に戻ります。記録はこの端末のブラウザにだけ保存されます。</p></div>`;
-const a=$('#again');if(a)a.onclick=()=>start([...st.words,...st.rev].filter(w=>st.miss[w.id]));$('#next').onclick=()=>$('#go')?0:(home(),$('#go').click());$('#back').onclick=home}
-function renderList(){const box=document.getElementById('qlist');if(!box)return;
-const row=w=>`<li data-w="${esc(w.id)}" tabindex="0" role="button" aria-label="${esc(w.w)} のカードを開く"><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="読み上げる">▶</button>${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<div class="ql-w"><p><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${esc(w.ipa)}</span>`:''}<span class="ql-m">(${D.ps[w.p]}) ${esc(w.m)}</span></p></div><button type="button" class="ql-mv" data-w="${esc(w.id)}">${isDone(w)?'未習得に戻す':'習得済みにする'}</button></li>`;
-const a=WB.filter(w=>!isDone(w)),d=WB.filter(isDone),op=box.dataset.open||'todo';
-box.innerHTML=`<div class="ql-tabs"><button type="button" data-t="todo" class="${op==='todo'?'on':''}">まだ覚えていない単語 <b>${a.length}</b></button><button type="button" data-t="done" class="${op==='done'?'on':''}">習得済み <b>${d.length}</b></button></div>
-<ul class="ql">${(op==='todo'?a:d).map(row).join('')||`<li class="ql-empty">${op==='todo'?'すべて習得済みです！':'まだありません。クイズで覚えるか、「習得済みにする」を押すとここに入ります。'}</li>`}</ul>`;
-box.querySelectorAll('.ql-tabs button').forEach(t=>t.onclick=()=>{box.dataset.open=t.dataset.t;renderList()});
-box.querySelectorAll('.ql-mv').forEach(m=>m.onclick=e=>{e.stopPropagation();const w=W.find(x=>x.id===m.dataset.w);mem[w.id]=isDone(w)?0:2;save(mem);renderList();if(document.querySelector('.q-home'))home()});
-const list=op==='todo'?a:d;
-box.querySelectorAll('.ql li[data-w]').forEach(li=>{const go=()=>wcard(list,list.findIndex(x=>x.id===li.dataset.w));li.onclick=e=>{if(e.target.closest('.say,.ql-mv'))return;go()};li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})}
-/* 単語カード(一覧からタップで開く) */
-let wcEl=null,wcBack=null;
-function wcClose(){if(!wcEl)return;wcEl.remove();wcEl=null;document.body.classList.remove('wc-open');document.removeEventListener('keydown',wcKey);if(wcBack)try{wcBack.focus({preventScroll:true})}catch(_){}}
-function wcKey(e){if(!wcEl)return;if(e.key==='Escape')wcClose();else if(e.key==='ArrowRight')wcEl.querySelector('.wc-nx')?.click();else if(e.key==='ArrowLeft')wcEl.querySelector('.wc-pv')?.click()}
-function wcard(list,i){if(i<0||!list[i])return;const w=list[i];if(!wcEl){wcBack=document.activeElement;wcEl=document.createElement('div');wcEl.className='wc';wcEl.setAttribute('role','dialog');wcEl.setAttribute('aria-modal','true');document.body.appendChild(wcEl);document.body.classList.add('wc-open');document.addEventListener('keydown',wcKey)}
-wcEl.innerHTML=`<div class="wc-bg"></div><div class="wc-card"><button type="button" class="wc-x" aria-label="閉じる">×</button>
-${w.xi?`<img class="wc-img" src="${w.xi}" alt="">`:''}
-<div class="wc-body"><p class="wc-w"><b lang="${D.tts}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>
-${w.ipa?`<p class="wc-ipa">${esc(w.ipa)}</p>`:''}<p class="wc-m"><span>${D.ps[w.p]}</span>${esc(w.m)}</p>
-${w.e?`<div class="wc-ex"><p lang="${D.tts}"><span>${hl(w)}</span><button class="say sm" type="button" data-say="${esc(w.e)}" data-lang="${D.tts}" aria-label="例文を読み上げる">▶</button></p><p class="wc-t">${esc(w.t)}</p></div>`:''}
-<button type="button" class="wc-mv">${isDone(w)?'未習得に戻す':'✓ 習得済みにする'}</button></div>
-<div class="wc-nav"><button type="button" class="wc-pv" ${i?'':'disabled'} aria-label="前の単語">‹</button><span>${i+1} / ${list.length}</span><button type="button" class="wc-nx" ${i<list.length-1?'':'disabled'} aria-label="次の単語">›</button></div></div>`;
-wcEl.querySelector('.wc-bg').onclick=wcClose;wcEl.querySelector('.wc-x').onclick=wcClose;
-wcEl.querySelector('.wc-pv').onclick=()=>wcard(list,i-1);wcEl.querySelector('.wc-nx').onclick=()=>wcard(list,i+1);
-wcEl.querySelector('.wc-mv').onclick=()=>{mem[w.id]=isDone(w)?0:2;save(mem);const b=wcEl.querySelector('.wc-mv');b.textContent=isDone(w)?'未習得に戻す':'✓ 習得済みにする';b.classList.toggle('on',isDone(w));renderList();if(document.querySelector('.q-home'))home()};
-let sx=null;const c=wcEl.querySelector('.wc-card');c.ontouchstart=e=>{sx=e.touches[0].clientX};c.ontouchend=e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)wcard(list,dx<0?i+1:i-1)};
-try{wcEl.querySelector('.wc-x').focus({preventScroll:true})}catch(_){};say(w.w)}
-renderList();
-/* 引き継ぎ(端末間の同期): 中身は kqSync(四択クイズとフラッシュカードの記録をまとめる) */
-const IDS=W.map(w=>w.id);
-const bindSync=()=>{if(window.kqSync)kqSync.bind(IDS,syncAsk)};
-function syncAsk(d){kqSync.ask(app,d,()=>{mem=load();seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}Object.keys(mem).forEach(id=>seen.add(id));
- try{const sv=localStorage.getItem('kq-vol');if(sv!==null)VOL=Math.min(1,Math.max(0,+sv))}catch(_){}renderList();home()},()=>home())}
-const chk=async()=>{const d=window.kqSync?await kqSync.fromHash(IDS):null;if(d){syncAsk(d);return true}return false};
-window.addEventListener('hashchange',()=>{chk().then(ok=>{if(ok)scrollTo({top:app.getBoundingClientRect().top+scrollY-80})})});
-chk().then(ok=>{if(!ok)home()})})();
-</script>"""
+def write_word_data(key, words, books):
+    """/apps/data/<言語>.js。1語 = [id, ことば, 意味, 品詞, 発音, 例文, 訳, 形, レベル](後ろの空きは省く)"""
+    import json
+    rows = []
+    for w in words:
+        r = [w["id"], w["w"], w["m"], w["p"], w.get("ipa", ""), w.get("e", ""), w.get("t", ""), w.get("f", ""), w.get("l") or 0]
+        while r and not r[-1]:
+            r.pop()
+        rows.append(r)
+    en, ja, hello, code, color, _ = LANGS[key]
+    d = {"lang": key, "tts": code, "name": ja, "pos": POS, "ps": POS_S, "books": books, "words": rows}
+    p = os.path.join(ROOT, "apps", "data", f"{key}.js")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8").write("window.KW=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
+
+
+LOADING = '<p class="q-load">単語を読み込んでいます…</p><noscript>このアプリは JavaScript をオンにすると使えます。</noscript>'
 
 
 def _exam_names(key):
@@ -1121,7 +948,6 @@ def word_app_page(key, words, books=None):
     import json
     name = WORD_APP_TITLE[key]
     n = len(words)
-    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "pos": POS, "ps": POS_S, "books": books or []}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     h1 = f"イラストで覚える{name} 4択クイズ"
     title = f"イラストで覚える{name}アプリ｜4択クイズ{nfmt(n)}語・無料"
     exams = _exam_names(key)
@@ -1129,7 +955,8 @@ def word_app_page(key, words, books=None):
     ex_txt = f"{ex_s}のレベル別やテーマ別の単語帳" if key in ("en",) or exams[:1] != ["CEFRレベル"] else "レベル別(A1〜C1)やテーマ別の単語帳"
     desc = (f"全{nfmt(n)}語にイラスト・例文・音声つき。{ex_txt}から、絵を見て4択で覚える無料の{'英' if key == 'en' else ja}単語アプリ。"
             "インストール・登録なし、1日に覚える語数の制限もありません。")
-    lists = "".join(f'<tr><th lang="{code}"><button class="say sm" type="button" data-say="{esc(w["w"])}" data-lang="{code}" aria-label="読み上げる">▶</button>{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}{f'<img class="v-xpic" src="{w["xi"]}" alt="" width="120" height="90" loading="lazy">' if w.get("xi") else ""}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in words)
+    first = [w for w in words if w.get("l") == 1][:120]   # 読み込み前と検索エンジン向けの見本。JS が動くと検索つきの一覧に置きかわる
+    lists = "".join(f'<tr><th lang="{code}">{esc(w["w"])}<span class="v-ipa">{esc(w.get("ipa", ""))}</span></th><td>{esc(w["m"])}</td><td class="v-memo">{POS[w["p"]]}</td></tr>' for w in first)
     feats = [
         ("全単語にイラスト", f"{nfmt(n)}語のすべてに、例文の場面を描いた絵がついています。絵と一緒に覚えるので、単語の意味が場面ごと残ります。"),
         ("絵・意味・例文の3つの形で4択", "1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で、ばらばらの順番に出ます。"),
@@ -1149,9 +976,8 @@ def word_app_page(key, words, books=None):
     faq_html, faq_ld = _faq(qa)
     more = (f'<p>絵から単語を思い出す練習は<a href="/apps/flash-{key}/">イラストフラッシュカード</a>、例文を耳で聞き取る練習は<a href="/apps/listen-{key}/">例文聞き取りパズル</a>でできます。どちらも同じ{nfmt(n)}語で、覚えた記録はクイズと同期します。</p>')
     body = app_head("words", key, h1, f"{name}{nfmt(n)}語。全単語にイラスト・例文・音声つきで、{ex_txt}から選べます。1回10語を、絵・意味・例文の3つの形でランダムに出題します。") + f"""
-<section class="sec in quiz-app" style="--c:{color}"><div id="qa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
-<script type="application/json" id="qdata">{data}</script>
-<div id="qlist"><details class="q-list"><summary>収録している{n}語の一覧</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>
+<section class="sec in quiz-app" style="--c:{color}"><div id="qa">{LOADING}</div>
+<div id="qlist"><details class="q-list"><summary>最初に覚える単語の一覧({len(first)}語)</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>
 <article class="post static app-about"><div class="in p-wrap"><div class="p-body">
 <h2>イラストで覚える{esc(name)}クイズの特徴</h2>{feat_html}{more}
 <h2>よくある質問</h2>{faq_html}</div></div></article>"""
@@ -1162,7 +988,7 @@ def word_app_page(key, words, books=None):
               "featureList": [t for t, _d in feats], "educationalUse": "単語の暗記",
               "about": {"@type": "Language", "name": ja}, "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/"}}
     head = _ld(app_ld, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (h1, f"/apps/words-{key}/")), faq_ld)
-    return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", SYNC_JS + QUIZ_JS + "\n</body>")
+    return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", app_js("data:" + key, "core", "sync", "quiz") + "</body>")
 
 
 ILLUST_DATE = "2026-12-14"   # TANZAM の内容を App Store・Google Play で確かめた日
@@ -1230,125 +1056,134 @@ def app_head(slug, key, title, desc):
             f'<nav class="ah-langs" aria-label="ほかの言語で練習する">{langs}</nav></div></div></section>')
 
 
+# ---------- アプリ: 文字と音の表 ----------
+LET_TITLE = {"en": "英語のつづりと音の表", "ko": "ハングルの読み方の表", "zh": "中国語のピンインと声調の表", "es": "スペイン語の読み方の表", "fr": "フランス語の読み方の表",
+             "de": "ドイツ語の読み方の表", "it": "イタリア語の読み方の表", "hi": "ヒンディー語(デーヴァナーガリー)文字表", "ar": "アラビア文字の一覧表", "ru": "ロシア語のキリル文字表", "pt": "ポルトガル語の読み方の表"}
+LET_LEAD = {
+    "en": "同じ文字でも、並び方で音が変わります。つづりと音の約束を先に知っておくと、はじめての単語も読めるようになります。",
+    "ko": "ハングルは、子音と母音の部品を組み立てる文字です。部品の音がわかれば、意味を知らない単語も読めます。",
+    "zh": "ピンインは、漢字の読みをローマ字で書いたもの。ローマ字読みとずれるところと、4つの声調をここでつかみます。",
+    "es": "スペイン語は、つづりの約束さえ知れば、はじめて見る単語もほぼ正しく読めます。",
+    "fr": "フランス語は「読まない文字」と「2文字で1つの音」がわかると、急に読めるようになります。",
+    "de": "ドイツ語は、つづりと音がほぼ1対1。英語とずれるところだけ先に覚えましょう。",
+    "it": "イタリア語は、ほぼローマ字読み。c と g の読み分けと、つまる音に気をつければ大丈夫です。",
+    "hi": "横線の下にぶら下がるように書く文字です。子音の文字に「ア」がはじめから入っていて、ほかの母音は記号でつけ足します。",
+    "ar": "右から左へ、つなげて書く28文字。点の数と位置で見分けます。",
+    "ru": "33文字のうち、英語と同じように読めるのは一部だけ。形にだまされやすい文字を先に覚えましょう。",
+    "pt": "ブラジルのポルトガル語の読み方です。語末の o と e、ti と di、r の音が、日本語のローマ字読みとずれます。",
+}
+_ART = {"es": r"^(el|la|los|las|un|una) ", "fr": r"^(le |la |les |l'|un |une )", "de": r"^(der|die|das) ", "it": r"^(il |lo |la |i |gli |le |l'|un |uno |una )", "pt": r"^(o|a|os|as|um|uma) ", "ar": r"^ال"}
+
+
+def bare(key, w):
+    return re.sub(_ART.get(key, r"^$"), "", w)
+
+
+def _hangul_first(ch):
+    c = ord(ch) - 0xAC00
+    return (c // 588, (c % 588) // 28, c % 28) if 0 <= c < 11172 else None
+
+
+def load_letters(key, words):
+    """data/letters/<言語>.txt を読む。例の単語は、やさしい順(レベル→収録順)に当てはまるものを2つまで選ぶ。"""
+    p = os.path.join(ROOT, "data", "letters", f"{key}.txt")
+    if not os.path.exists(p):
+        return []
+    ix = {w["id"]: w for w in words}
+    pool = sorted((w for w in words if w.get("e") and w.get("xi")), key=lambda w: (w.get("l") or 9, len(bare(key, w["w"])) > 9))
+    pool = [w for w in pool if (w.get("l") or 9) <= 4]
+    used, secs = {}, []
+
+    def pick(test, n=2):
+        c = [w for w in pool if test(w)][:40]
+        c.sort(key=lambda w: (used.get(w["id"], 0), w.get("l") or 9))
+        out = []
+        for w in c:
+            if len(out) < n and w["w"] not in [o["w"] for o in out]:
+                out.append(w)
+                used[w["id"]] = used.get(w["id"], 0) + 1
+        return out
+
+    for ln in open(p, encoding="utf-8"):
+        ln = ln.rstrip("\n")
+        if not ln.strip() or ln.startswith("#"):
+            continue
+        c = [x.strip() for x in ln.split(" | ")] if not ln.startswith("@") else None
+        if c is None:
+            a = [x.strip() for x in ln[1:].split("|")] + ["", ""]
+            secs.append({"id": a[0], "t": a[1], "d": a[2], "items": []})
+            continue
+        c = [x.strip(" |") for x in c] + [""] * 6
+        g, ro, kana, note, say, ex = c[:6]
+        if ex == "-":
+            exs = []
+        elif ex.startswith("~"):
+            rx = re.compile(ex[1:])
+            exs = pick(lambda w: rx.search(bare(key, w["w"]).lower()))
+        elif ex:
+            miss = [i for i in ex.split(";") if i not in ix]
+            if miss:
+                raise SystemExit(f"data/letters/{key}.txt: {g} の例 {miss} は単語にありません")
+            exs = [ix[i] for i in ex.split(";")][:3]
+        elif key == "ko":
+            hv = _hangul_first(g[0])
+            vowel = secs[-1]["id"] in ("v", "d")
+            test = (lambda w: any((_hangul_first(x) or (-1, -1))[1] == hv[1] for x in w["w"])) if vowel else (lambda w: (_hangul_first(w["w"][0]) or (-1,))[0] == hv[0])
+            first = pick(lambda w: (_hangul_first(w["w"][0]) or (-1, -1))[1 if vowel else 0] == hv[1 if vowel else 0])
+            exs = first if len(first) == 2 else pick(test)
+        elif key == "zh":
+            sy = g.split(" ")[0]
+            alt = re.findall(r"\((\w+)\)", g)
+            strip = lambda x: "".join(ch for ch in unicodedata.normalize("NFD", x.lower()) if unicodedata.category(ch) != "Mn" or ch == "\u0308")
+            sy = unicodedata.normalize("NFD", sy)
+            if secs[-1]["id"] == "i":
+                exs = pick(lambda w: strip(w["ipa"]).startswith(sy) and (len(sy) > 1 or not (sy in "zcs" and strip(w["ipa"])[1:2] == "h")))
+            else:
+                # j q x y のあとの u は ü と読む。zh ch sh r z c s のあとの i は「イ」ではないので例にしない
+                uu = sy.startswith("u\u0308")
+                ini = "[jqxy]" if uu else "(?:[bpmfdtnlgkh]|[zcs]h?|r)" if sy in ("u", "uan", "un") else "[bpmdtnljqx]" if sy == "i" else "(?:[bpmfdtnlgkhjqxzcsrwy]h?)?"
+                body_ = sy.replace("u\u0308", "(?:u\u0308|u)")
+                rx = re.compile(ini + body_ + ("|[nl]" + sy if uu else "") + "".join("|" + a for a in alt))
+                exs = pick(lambda w: any(rx.fullmatch(s) for s in re.split(r"[\s']", strip(w["ipa"]))) and len(w["w"]) <= 2)
+        else:
+            lo = g.split(" ")[-1].lower()
+            exs = pick(lambda w: bare(key, w["w"]).lower().startswith(lo)) or pick(lambda w: lo in w["w"].lower())
+        secs[-1]["items"].append({"g": g, "r": ro, "k": kana, "n": note, "s": say, "x": [[w["id"], w["w"], w["m"], w.get("ipa", "")] for w in exs]})
+    return secs
+
+
+def letters_page(key, words):
+    import json
+    secs = load_letters(key, words)
+    en, ja, hello, code, color, _ = LANGS[key]
+    n = sum(len(s["items"]) for s in secs)
+    title, native = LET_TITLE[key], key in ("ko", "zh", "hi", "ar", "ru")
+    out, k = [], 0
+    for s in secs:
+        cells = ""
+        for it in s["items"]:
+            ex = "".join(f'<span class="lt-x" lang="{code}">{esc(x[1])}</span>' for x in it["x"][:1])
+            cells += (f'<li><button type="button" class="lt" data-i="{k}"><b lang="{code}"{" dir=\"auto\"" if key == "ar" else ""}>{esc(it["g"])}</b>'
+                      f'<span class="lt-r">{esc(it["r"])}</span><span class="lt-k">{esc(it["k"])}</span>{ex}</button></li>')
+            k += 1
+        out.append(f'<section class="lt-sec" id="s-{esc(s["id"])}"><div class="lt-h"><h2>{esc(s["t"])}</h2><button type="button" class="lt-q" data-s="{esc(s["id"])}">この{len(s["items"])}つで練習</button></div>'
+                   f'<p class="lt-d">{esc(s["d"])}</p><ul class="lt-g{"" if native else " wide"}">{cells}</ul></section>')
+    data = json.dumps({"lang": key, "tts": code, "name": ja, "secs": secs}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    arts = [p for p in ALL_POSTS if p["lang"] == key and re.search(r"pronunciation|alphabet|cyrillic|hangul|tones|letter-sounds|th-sound|consonants", p["slug"])]
+    links = "".join(f'<li><a href="/posts/{esc(p["slug"])}/">{esc(p["title"])}</a></li>' for p in sorted(arts, key=lambda p: p["date"]))
+    more = f'<section class="lt-more"><h2>くわしく読む</h2><ul>{links}</ul></section>' if links else ""
+    desc = f"{ja}の文字と音を{n}項目の表にまとめました。タップで音声と例の単語が出て、そのまま読み方の練習クイズもできます。無料・登録なし。"
+    body = app_head("letters", key, title, LET_LEAD[key]) + f"""
+<section class="sec in lt-app" style="--c:{color}"><div id="lq" class="lt-quiz"></div><div id="lw"></div>
+<nav class="lt-nav" aria-label="表の中の移動">{"".join(f'<a href="#s-{esc(s["id"])}">{esc(s["t"])}</a>' for s in secs)}</nav>
+{"".join(out)}{more}<p class="small lt-note">カタカナは、おおよその目安です。実際の音は ▶ で確かめてください。音声は端末の読み上げ機能を使うため、{"文字1つだけでは実際の授業での読み方と少しちがって聞こえることがあります。" if native else "声や発音が端末によって変わることがあります。"}</p></section>
+<script type="application/json" id="ltd">{data}</script>"""
+    head = _ld(_crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (title, f"/apps/letters-{key}/")))
+    return page(f"{title}｜音声つき・練習クイズ", body, desc, f"/apps/letters-{key}/", fx=False, extra_head=head).replace("</body>", app_js("core", "letters") + "</body>")
+
+
 # ---------- アプリ: 単語イラストのフラッシュカード ----------
 # 四択クイズと同じ単語・同じイラスト(img/words/ex/)を使う。記録は kf-<言語> に別に保存(クイズの習得済みとは別)。
-FLASH_JS = r"""<script>
-(()=>{const D=JSON.parse(document.getElementById('fdata').textContent);const W=D.words.filter(w=>w.xi),KEY='kf-'+D.lang,IDS=D.words.map(w=>w.id);
-const $=s=>document.querySelector(s),app=$('#fa');
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
-if(window.kqLink)kqLink.unify(D.lang);let mem=get(KEY,{})||{};const known=w=>(mem[w.id]||0)>=1,save=()=>{put(KEY,mem);if(window.kqLink)kqLink.fromF(D.lang,mem)};
-let opt=Object.assign({ord:'rnd'},get('kf-opt',{}));
-/* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
-const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
-const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-/* 読み上げ(音量はクイズと共通) */
-const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
-const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
-let VOL=1;const loadVol=()=>{try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}};loadVol();
-const S=window.speechSynthesis;const say=t=>{if(!S||!t)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.95;u.volume=VOL;S.speak(u)};
-const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
-const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
-const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','giu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','giu');
-const hl=w=>esc(w.e).replace(re_(w),m=>`<b class="qz-hl">${m}</b>`);
-const pre=new Set(),preload=w=>{if(!w||pre.has(w.xi))return;pre.add(w.xi);const im=new Image();im.src=w.xi};
-const ORDS=[['rnd','ランダム'],['seq','単語帳の順']];
-const seg=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${opt[k]===v?'on':''}" aria-pressed="${opt[k]===v}">${t}</button>`).join('')}</div>`;
-const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});
-let st={on:false},last=null;
-function home(){st.on=false;const n=WB.filter(known).length,todo=WB.length-n;
-app.innerHTML=`<div class="q-card q-home fc-home">
-${last&&last.n?`<p class="q-sync-ok">さっきは ${last.n}枚めくりました${last.ok>0?`(「覚えた」${last.ok}枚)`:''}</p>`:''}
-${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
-<p class="q-stat">覚えたカード <b>${n}</b> / ${WB.length}枚<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
-${todo?`<button class="q-go" type="button" id="go">はじめる<small>まだ覚えていない${todo}枚を、続けてめくります</small></button>`:'<p class="fc-all">この単語帳のカードは、すべて覚えました！</p>'}
-${n?`<button class="q-go fc-go2" type="button" id="rv">覚えたカードを見直す<small>${n}枚</small></button>`:''}
-<p class="q-how">絵が出ると単語を読み上げます。タップするたびに 絵 → 答え → 次の絵 と進むので、止まらずに次々めくれます(左にスワイプで次へ、右にスワイプか「‹ 前へ」で戻る)。覚えたカードは「覚えた」を押しておくと、次からは出なくなります。押さなくても、そのまま次へ進めます。やめたいときは「‹ 戻る」。パソコンでは スペースか → で進む・← で戻る・↑ で覚えた。</p>
-<p class="q-lbl">出す順番</p>${seg('ord',ORDS)}
-<p class="q-lbl">読み上げの音量</p>${volUI()}
-<p class="fc-quiz"><a href="/apps/words-${D.lang}/">覚えたら、四択クイズで確かめる →</a></p>
-${window.kqSync?kqSync.panel():''}
-${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-const bk=$('#bk');if(bk)bk.onclick=books;
-app.querySelectorAll('.fc-seg button').forEach(b=>b.onclick=()=>{opt[b.parentNode.dataset.k]=b.dataset.v;put('kf-opt',opt);app.querySelectorAll('.fc-seg button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})});
-app.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value);r.onchange=()=>say(WB[0]&&WB[0].w)});
-const unlock=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}};
-const go=$('#go');if(go)go.onclick=()=>{unlock();start('new')};const rv=$('#rv');if(rv)rv.onclick=()=>{unlock();start('rev')};
-if(window.kqSync)kqSync.bind(IDS,syncAsk);
-const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save();last=null;home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function syncAsk(d){kqSync.ask(app,d,()=>{mem=get(KEY,{})||{};loadVol();home()},home);top_()}
-function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W,d=ws.filter(known).length,on=cur===(b?b.id:''),k=b?b.k:'全';
- return `<button type="button" class="bk2-r${on?' on':''}" style="--bc:${g?g.c:'#4A5468'}" data-b="${b?esc(b.id):''}" aria-pressed="${on}"><span class="bk2-k${k.length>3?' sm':''}">${esc(k)}</span><span class="bk2-m"><span class="bk2-t">${esc(b?b.t:'すべての単語')}${on?'<em>学習中</em>':''}</span>${b&&b.s?`<span class="bk2-s">${esc(b.s)}</span>`:''}<span class="bk2-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span></span><span class="bk2-c"><b>${d}</b>/${ws.length}枚</span></button>`};
-app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
-<div class="bk2-list">${row(null,null)}</div>
-${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
-<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。</p></div>`;
-app.querySelector('.qz-back').onclick=home;
-app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);home();top_()});top_()}
-/* 枚数は決めずに、山札から続けてめくる。タップで 絵→答え→次へ。「覚えた」は流れを止めない別ボタン */
-function start(mode){let ws=mode==='rev'?shuf(WB.filter(known)).sort((a,b)=>(mem[a.id]||0)-(mem[b.id]||0)):WB.filter(w=>!known(w));if(mode!=='rev'&&opt.ord==='rnd')ws=shuf(ws);
- if(!ws.length)return home();st={on:true,mode,pool:ws,i:0,ok:0,total:ws.length,flip:false,busy:false};last={n:0,ok:0};card(true);top_()}
-function front(w){return `<div class="fc-face fc-f"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><button class="say fc-say" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="もう一度聞く">▶</button></div>`}
-function back(w){return `<div class="fc-face fc-b"><div class="fc-bd">
-<p class="wc-w"><b lang="${D.tts}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>
-${w.ipa?`<p class="wc-ipa">${esc(w.ipa)}</p>`:''}<p class="wc-m"><span>${D.ps[w.p]}</span>${esc(w.m)}</p>
-${w.e?`<div class="wc-ex"><p lang="${D.tts}"><span>${hl(w)}</span><button class="say sm" type="button" data-say="${esc(w.e)}" data-lang="${D.tts}" aria-label="例文を読み上げる">▶</button></p><p class="wc-t">${esc(w.t)}</p></div>`:''}</div></div>`}
-const cur=()=>st.pool[st.i];
-function acts(){const a=app.querySelector('.fc-acts');if(!a)return;const on=known(cur());
- const can=st.flip||st.i>0;
- a.innerHTML=`<button type="button" class="fc-pv"${can?'':' disabled'} aria-label="前へ">‹ 前へ<small>←</small></button><button type="button" class="fc-mk${on?' on':''}" aria-pressed="${on}">${on?'✓ 覚えた':'覚えた'}<small>↑</small></button><button type="button" class="q-go fc-nx">${st.flip?'次へ ›':'めくる'}<small>${st.flip?'→':'スペース'}</small></button>`;
- a.querySelector('.fc-pv').onclick=prev;a.querySelector('.fc-mk').onclick=mark;a.querySelector('.fc-nx').onclick=step}
-function head(){st.ok=st.pool.filter(known).length;return `<p class="fc-cnt"><span class="fc-ok-n">覚えた <b>${st.ok}</b></span><span>のこり <b>${st.total-st.i}</b>枚</span></p>`}
-function card(first,face,from){const w=cur();st.flip=!!face;st.busy=false;
-if(first||!app.querySelector('.fc')){app.innerHTML=`<div class="fc"><div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button><div class="fc-head"></div></div>
-<div class="qz-prog"><i></i></div><div class="fc-stage"><div class="fc-card" tabindex="0" role="button"></div></div><div class="fc-acts"></div></div>`;
- app.querySelector('.qz-back').onclick=home;bindCard()}
-app.querySelector('.fc-head').innerHTML=head();app.querySelector('.qz-prog i').style.width=(st.i/st.total*100)+'%';
-const c=app.querySelector('.fc-card');c.style.transition='none';c.style.transform='';c.style.opacity='';c.className='fc-card '+(from?'inl':'in');
-c.setAttribute('aria-label',st.flip?'次のカードへ':'カードをめくる');c.innerHTML=st.flip?back(w):front(w);
-void c.offsetWidth;c.style.transition='';acts();
-st.pool.slice(st.i+1,st.i+5).forEach(preload);if(!st.flip)say(w.w);
-try{c.focus({preventScroll:true})}catch(_){}}
-function bindCard(){const c=app.querySelector('.fc-card');
-let sx=null,sy=0,dx=0,drag=false;
-c.onpointerdown=e=>{if(st.busy||e.target.closest('button')||e.button>0)return;sx=e.clientX;sy=e.clientY;dx=0;drag=false};
-c.onpointermove=e=>{if(sx===null)return;dx=e.clientX-sx;if(!drag&&Math.abs(dx)>10&&Math.abs(dx)>Math.abs(e.clientY-sy)){drag=true;try{c.setPointerCapture(e.pointerId)}catch(_){}}
- if(drag){c.style.transition='none';c.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`}};
-c.onpointerup=()=>{if(sx===null)return;const was=drag;sx=null;c.style.transition='';
- if(!was){step();return}if(dx<-70)next(-1);else if(dx>70&&(st.flip||st.i>0))prev();else c.style.transform=''};
-c.onpointercancel=()=>{sx=null;c.style.transition='';c.style.transform=''};
-c.onkeydown=e=>{if(e.target===c&&e.key==='Enter'){e.preventDefault();step()}}}
-/* タップ1回ごとに進む: 表なら裏へ、裏なら次の絵へ */
-function step(){if(st.busy||!st.on)return;st.flip?next(-1):flip()}
-function flip(to){if(to===undefined)to=true;if(st.busy||!st.on||st.flip===to)return;const c=app.querySelector('.fc-card');if(!c)return;const w=cur();st.busy=true;c.classList.remove('in','inl');c.classList.add('turn');
- setTimeout(()=>{st.flip=to;c.innerHTML=to?back(w):front(w);c.setAttribute('aria-label',to?'次のカードへ':'カードをめくる');
-  c.classList.remove('turn');c.classList.add('turn2');acts();st.busy=false;if(!to)say(w.w)},70);
- setTimeout(()=>c.classList.remove('turn2'),160)}
-function next(dir){if(st.busy||!st.on)return;st.busy=true;const c=app.querySelector('.fc-card');
- c.style.transition='transform .12s ease-in,opacity .12s';c.style.transform=`translateX(${dir>0?120:-120}%) rotate(${dir>0?12:-12}deg)`;c.style.opacity='0';
- st.i++;last.n=Math.max(last.n,st.i);setTimeout(()=>st.i<st.total?card():finish(),120)}
-/* 戻る: 裏なら表へ、表なら前のカードの答えへ */
-function prev(){if(st.busy||!st.on)return;if(st.flip){flip(false);return}if(st.i<1){const c=app.querySelector('.fc-card');if(c)c.style.transform='';return}
- st.busy=true;const c=app.querySelector('.fc-card');c.style.transition='transform .12s ease-in,opacity .12s';c.style.transform='translateX(120%) rotate(12deg)';c.style.opacity='0';
- st.i--;setTimeout(()=>card(false,true,1),120)}
-/* 「覚えた」はいつでも付け外しできる。押しても次へは進まない */
-function mark(){if(!st.on)return;const w=cur();if(known(w)){mem[w.id]=0;last.ok--}else{mem[w.id]=Math.max(1,mem[w.id]||0);last.ok++}save();acts();app.querySelector('.fc-head').innerHTML=head();
- const b=app.querySelector('.fc-mk');if(b){b.classList.add('pop');setTimeout(()=>b.classList.remove('pop'),180)}}
-function finish(){st.on=false;app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${st.total}</b>枚</p><p class="q-msg">${st.mode==='rev'?'覚えたカードを、ひととおり見直しました！':'この単語帳のカードを、ひととおりめくりました！'}</p>
-<p class="small">「覚えた」が付いているカードは${st.pool.filter(known).length}枚です。覚えたカードは、いつでも「覚えたカードを見直す」で復習できます。</p>
-<button class="q-go" type="button" id="back">最初の画面へ</button><p class="fc-quiz"><a href="/apps/words-${D.lang}/">四択クイズで確かめる →</a></p></div>`;last=null;$('#back').onclick=home;top_()}
-document.addEventListener('keydown',e=>{if(!st.on||e.altKey||e.ctrlKey||e.metaKey)return;const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
- if((e.key===' '&&!(t&&t.tagName==='BUTTON'))||e.key==='ArrowRight'){e.preventDefault();step()}else if(e.key==='ArrowLeft'){e.preventDefault();prev()}else if(e.key==='ArrowUp'){e.preventDefault();mark()}});
-if(!W.length){app.innerHTML='<p class="small">カードがありません。</p>';return}
-const chk=async()=>{const d=window.kqSync?await kqSync.fromHash(IDS):null;if(d){syncAsk(d);return true}return false};
-window.addEventListener('hashchange',()=>chk());
-chk().then(ok=>{if(!ok)home()})})();
-</script>"""
-
-
 def flash_title(key):
     return f"{WORD_APP_TITLE[key]}イラストフラッシュカード"
 
@@ -1357,137 +1192,15 @@ def flash_app_page(key, words, books=None):
     en, ja, hello, code, color, _ = LANGS[key]
     import json
     name = WORD_APP_TITLE[key]
-    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": words, "ps": POS_S, "books": books or []}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     title = flash_title(key)
     n = sum(1 for w in words if w.get("xi"))
     body = app_head("flash", key, title, f"基本の{name}{n}語を、イラストのカードで覚えます。絵を見て思い出し、めくって答えを確かめるだけ。発音の音声と例文つきです。") + f"""
-<section class="sec in quiz-app fc-app" style="--c:{color}"><div id="fa"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
-<script type="application/json" id="fdata">{data}</script></section>"""
-    return page(title, body, f"基本の{name}{n}語をイラストのフラッシュカードで覚える無料アプリ。絵を見て思い出し、めくって確かめるだけ。音声と例文つきで、覚えた/まだを記録できます。", f"/apps/flash-{key}/", fx=False).replace("</body>", SYNC_JS + FLASH_JS + "\n</body>")
+<section class="sec in quiz-app fc-app" style="--c:{color}"><div id="fa">{LOADING}</div></section>"""
+    return page(title, body, f"基本の{name}{n}語をイラストのフラッシュカードで覚える無料アプリ。絵を見て思い出し、めくって確かめるだけ。音声と例文つきで、覚えた/まだを記録できます。", f"/apps/flash-{key}/", fx=False).replace("</body>", app_js("data:" + key, "core", "sync", "flash") + "</body>")
 
 
 # ---------- アプリ: 例文の聞き取りパズル ----------
 # 四択クイズと同じ単語の例文を読み上げ、文の単語をすべて穴にして、カードから順に選んで組み立てる。記録は kl-<言語>(id → 1〜3 の星。3 = 全部1回で聞き取れた)
-LISTEN_JS = r"""<script>
-(()=>{const D=JSON.parse(document.getElementById('ldata').textContent);const W=D.words.filter(w=>w.e),KEY='kl-'+D.lang,IDS=D.words.map(w=>w.id);
-const $=s=>document.querySelector(s),app=$('#la');
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const get=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(_){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
-let rec=get(KEY,{})||{};const best=w=>rec[w.id]||0,perfect=w=>best(w)>=3,save=()=>put(KEY,rec);
-let opt=Object.assign({ord:'rnd'},get('kl-opt',{}));
-/* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
-const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.e):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
-const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-/* 読み上げ(音量はクイズと共通) */
-const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
-const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
-let VOL=1;const loadVol=()=>{try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}};loadVol();
-const S=window.speechSynthesis;const say=(t,r)=>{if(!S||!t)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=r||.95;u.volume=VOL;S.speak(u)};
-const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
-const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
-/* 文を単語に分ける。中国語は単語リストの語を長い順に当てて区切る */
-const ZH=D.lang==='zh',HAN=/\p{Script=Han}/u,WRE=/[\p{L}\p{M}\p{N}]+(?:['’\-][\p{L}\p{M}\p{N}]+)*/gu;
-const DICT=new Set();let ML=1;if(ZH)D.words.forEach(w=>[w.w,w.f].forEach(x=>{if(x&&x.length>1&&x.length<=6&&[...x].every(c=>HAN.test(c))){DICT.add(x);ML=Math.max(ML,x.length)}}));
-const seg=s=>{const r=[];let i=0;while(i<s.length){let n=1;if(HAN.test(s[i]))for(let k=Math.min(ML,s.length-i);k>1;k--){if(DICT.has(s.substr(i,k))){n=k;break}}r.push([i,i+n]);i+=n}return r};
-const SG=ZH&&window.Intl&&Intl.Segmenter?new Intl.Segmenter('zh-CN',{granularity:'word'}):null,cut=s=>{if(!SG)return seg(s);const a=[...SG.segment(s)].map(x=>[x.index,x.index+x.segment.length]),r=[];
- for(let i=0;i<a.length;){let k=Math.min(a.length,i+4);for(;k>i+1;k--)if(DICT.has(s.slice(a[i][0],a[k-1][1])))break;r.push([a[i][0],a[k-1][1]]);i=k}return r};   /* ブラウザの区切りに、単語リストの語(冲浪板など)をつなぎ直す */
-const TK=new Map();
-function toks(w){if(TK.has(w.id))return TK.get(w.id);const s=w.e,out=[];let p=0;const push=(a,b,x)=>{if(b>a)out.push({t:s.slice(a,b),a,b,w:x})};
- for(const m of s.matchAll(WRE)){const a=m.index,b=a+m[0].length;push(p,a,false);if(ZH&&HAN.test(m[0]))cut(m[0]).forEach(([x,y])=>push(a+x,a+y,true));else push(a,b,true);p=b}
- push(p,s.length,false);TK.set(w.id,out);return out}
-const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','iu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','iu');
-const low=s=>s.toLocaleLowerCase();
-/* 1問をつくる: 文の単語はすべて穴に。カードは文の単語 + ほかの文の単語2つ */
-function make(w){const tk=toks(w),wi=tk.map((t,j)=>t.w?j:-1).filter(j=>j>=0);
- const blanks=wi,have=new Set(tk.filter(t=>t.w).map(t=>low(t.t))),dis=[];
- for(let g=0;dis.length<2&&g<60;g++){const o=W[Math.random()*W.length|0];if(o===w)continue;const ot=toks(o).filter(t=>t.w&&(ZH||t.t.length>1));if(!ot.length)continue;const c=ot[Math.random()*ot.length|0].t;if(have.has(low(c))||dis.some(d=>low(d)===low(c)))continue;dis.push(c)}
- return {w,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map(j=>({t:tk[j].t,u:0})),...dis.map(t=>({t,u:0}))]),done:!blanks.length,stars:blanks.length?0:3}}
-const ORDS=[['rnd','ランダム'],['seq','単語帳の順']];
-const segUI=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${opt[k]===v?'on':''}" aria-pressed="${opt[k]===v}">${t}</button>`).join('')}</div>`;
-const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});
-const starS=n=>'★'.repeat(n)+'☆'.repeat(3-n);
-let st={on:false},last=null;
-function home(){st.on=false;const n=WB.filter(perfect).length,todo=WB.length-n;
-app.innerHTML=`<div class="q-card q-home fc-home">
-${last&&last.n?`<p class="q-sync-ok">さっきは ${last.n}文を聞き取りました${last.ok>0?`(全部聞き取れた文 ${last.ok})`:''}</p>`:''}
-${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
-<p class="q-stat">全部聞き取れた文 <b>${n}</b> / ${WB.length}<span class="q-bar"><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
-${todo?`<button class="q-go" type="button" id="go">はじめる<small>まだ聞き取れていない${todo}文を、続けて出します</small></button>`:'<p class="fc-all">この単語帳の文は、すべて聞き取れました！</p>'}
-${n?`<button class="q-go fc-go2" type="button" id="rv">聞き取れた文をもう一度<small>${n}文</small></button>`:''}
-<p class="q-how">例文が読み上げられます。聞こえた単語を、文の頭から順番に下のカードから選んでください。文に出てこない単語も2つまぎれています。同じところで2回まちがえると、そこの答えが出ます。パソコンでは スペースでもう一度聞く・↓でゆっくり・←で前へ・→で次へ。</p>
-<p class="q-lbl">出す順番</p>${segUI('ord',ORDS)}
-<p class="q-lbl">読み上げの音量</p>${volUI()}
-<p class="fc-quiz"><a href="/apps/flash-${D.lang}/">単語をフラッシュカードで覚える →</a></p>
-${window.kqSync?kqSync.panel():''}
-${n||Object.keys(rec).length?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-const bk=$('#bk');if(bk)bk.onclick=books;
-app.querySelectorAll('.fc-seg button').forEach(b=>b.onclick=()=>{opt[b.parentNode.dataset.k]=b.dataset.v;put('kl-opt',opt);b.parentNode.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})});
-app.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value);r.onchange=()=>say(WB[0]&&WB[0].w)});
-const unlock=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}};
-const go=$('#go');if(go)go.onclick=()=>{unlock();start('new')};const rv=$('#rv');if(rv)rv.onclick=()=>{unlock();start('rev')};
-if(window.kqSync)kqSync.bind(IDS,syncAsk);
-const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){rec={};save();last=null;home()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
-function syncAsk(d){kqSync.ask(app,d,()=>{rec=get(KEY,{})||{};loadVol();home()},home);top_()}
-function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.e):W,d=ws.filter(perfect).length,on=cur===(b?b.id:''),k=b?b.k:'全';
- return `<button type="button" class="bk2-r${on?' on':''}" style="--bc:${g?g.c:'#4A5468'}" data-b="${b?esc(b.id):''}" aria-pressed="${on}"><span class="bk2-k${k.length>3?' sm':''}">${esc(k)}</span><span class="bk2-m"><span class="bk2-t">${esc(b?b.t:'すべての単語')}${on?'<em>学習中</em>':''}</span>${b&&b.s?`<span class="bk2-s">${esc(b.s)}</span>`:''}<span class="bk2-bar"><i style="width:${ws.length?d/ws.length*100:0}%"></i></span></span><span class="bk2-c"><b>${d}</b>/${ws.length}文</span></button>`};
-app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
-<div class="bk2-list">${row(null,null)}</div>
-${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
-<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。</p></div>`;
-app.querySelector('.qz-back').onclick=home;
-app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);home();top_()});top_()}
-/* 問題数は決めずに続けて出す。前の問題にも戻れる */
-function start(mode){let ws=mode==='rev'?shuf(WB.filter(perfect)):WB.filter(w=>!perfect(w));if(mode!=='rev'&&opt.ord==='rnd')ws=shuf(ws);
- if(!ws.length)return home();st={on:true,mode,pool:ws,pz:[],i:0,total:ws.length};last={n:0,ok:0};show(true);top_()}
-const pz=()=>st.pz[st.i]||(st.pz[st.i]=make(st.pool[st.i]));
-function sent(p){const cur=p.done?-1:p.blanks[p.at];return p.tk.map((t,j)=>{if(!p.blanks.includes(j))return esc(t.t);
- if(p.fill[j])return `<span class="ls-f ${p.fill[j]}">${esc(t.t)}</span>`;return `<span class="ls-b${j===cur?' cur':''}" role="img" aria-label="空欄"><span aria-hidden="true">${esc(t.t)}</span></span>`}).join('')}
-function res(p){const w=p.w;return `<p class="ls-st s${p.stars}"><span aria-label="星${p.stars}つ">${starS(p.stars)}</span>${p.stars===3?'全部聞き取れました':p.stars===2?'聞き取れました':'赤いところを聞き直そう'}</p>
-<p class="ls-t">${esc(w.t||'')}</p><p class="ls-w"><b lang="${D.tts}">${esc(w.w)}</b>${esc(w.m)}</p>`}
-function show(first){const p=pz(),w=p.w;
- if(first||!app.querySelector('.ls')){app.innerHTML=`<div class="fc ls"><div class="qz-top"><button type="button" class="qz-back">‹ 戻る</button><div class="fc-head"></div></div>
-<div class="qz-prog"><i></i></div><div class="ls-card"><img class="ls-pic" alt="" width="400" height="300"><div class="ls-play"><button type="button" class="ls-say" data-r=".95">▶ もう一度</button><button type="button" class="ls-say ls-slow" data-r=".6">ゆっくり</button></div>
-<p class="ls-sent" lang="${D.tts}" dir="auto"></p></div><div class="ls-bot"><div class="ls-chips" dir="auto"></div><div class="ls-res"></div></div><div class="fc-acts"></div></div>`;
- app.querySelector('.qz-back').onclick=home;app.querySelectorAll('.ls-say').forEach(b=>b.onclick=()=>say(pz().w.e,+b.dataset.r))}
- const ok=st.pool.filter(perfect).length;app.querySelector('.fc-head').innerHTML=`<p class="fc-cnt"><span class="fc-ok-n">全部聞き取れた <b>${ok}</b></span><span>のこり <b>${st.total-st.i}</b>文</span></p>`;
- app.querySelector('.qz-prog i').style.width=(st.i/st.total*100)+'%';
- const im=app.querySelector('.ls-pic');if(w.xi){im.src=w.xi;im.hidden=false}else im.hidden=true;
- const c=app.querySelector('.ls-card');c.classList.remove('in');void c.offsetWidth;c.classList.add('in');draw();say(w.e);
- st.pool.slice(st.i+1,st.i+4).forEach(x=>{if(x.xi){const i=new Image();i.src=x.xi}})}
-function draw(){const p=pz(),ls=app.querySelector('.ls');ls.classList.toggle('done',p.done);
- ls.querySelector('.ls-sent').innerHTML=sent(p);ls.querySelector('.ls-res').innerHTML=p.done?res(p):'';
- const ch=ls.querySelector('.ls-chips');ch.innerHTML=p.done?'':p.chips.map((c,i)=>`<button type="button" class="ls-c" data-i="${i}"${c.u?' disabled':''} lang="${D.tts}">${esc(c.t)}</button>`).join('');
- ch.querySelectorAll('.ls-c').forEach(b=>b.onclick=()=>tap(+b.dataset.i,b));
- ls.querySelector('.fc-acts').innerHTML=`<button type="button" class="fc-pv"${st.i>0?'':' disabled'}>‹ 前へ<small>←</small></button>${p.done?'<button type="button" class="q-go fc-nx" id="nx">次へ ›<small>→</small></button>':'<button type="button" class="fc-pv ls-ans" id="an">答えを見る</button>'}`;
- ls.querySelector('.fc-pv').onclick=prev;const nx=ls.querySelector('#nx');if(nx)nx.onclick=next;const an=ls.querySelector('#an');if(an)an.onclick=reveal}
-function tap(i,b){const p=pz();if(p.done||!st.on)return;const c=p.chips[i];if(c.u)return;const j=p.blanks[p.at];
- if(low(c.t)===low(p.tk[j].t)){c.u=1;p.fill[j]=p.miss[j]?'late':'ok';adv(p);return}
- p.miss[j]=(p.miss[j]||0)+1;if(p.miss[j]>=2){use(p,j);p.fill[j]='miss';adv(p);return}
- b.classList.remove('ng');void b.offsetWidth;b.classList.add('ng')}
-const use=(p,j)=>{const c=p.chips.find(c=>!c.u&&low(c.t)===low(p.tk[j].t));if(c)c.u=1};
-function adv(p){p.at++;if(p.at>=p.blanks.length)fin(p);else draw()}
-function reveal(){const p=pz();if(p.done)return;while(p.at<p.blanks.length){const j=p.blanks[p.at];use(p,j);p.fill[j]='miss';p.at++}fin(p)}
-function fin(p){p.done=true;const v=Object.values(p.fill);p.stars=v.includes('miss')?1:v.includes('late')?2:3;
- const was=best(p.w);if(p.stars>was){rec[p.w.id]=p.stars;save()}last.n=Math.max(last.n,st.i+1);if(p.stars===3&&was<3)last.ok++;
- draw();app.querySelector('.fc-head').innerHTML=`<p class="fc-cnt"><span class="fc-ok-n">全部聞き取れた <b>${st.pool.filter(perfect).length}</b></span><span>のこり <b>${st.total-st.i-1}</b>文</span></p>`;say(p.w.e)}
-function next(){if(!st.on||!pz().done)return;st.i++;if(st.i>=st.total)return finish();show()}
-function prev(){if(!st.on||st.i<1)return;st.i--;show()}
-function finish(){st.on=false;const ok=st.pool.filter(perfect).length;app.innerHTML=`<div class="q-card q-res"><p class="q-score"><b>${st.total}</b>文</p><p class="q-msg">${st.mode==='rev'?'聞き取れた文を、ひととおり聞き直しました！':'この単語帳の文を、ひととおり聞き取りました！'}</p>
-<p class="small">全部聞き取れた文は${ok}文です。まだの文は、次の「はじめる」でもう一度出ます。</p>
-<button class="q-go" type="button" id="back">最初の画面へ</button><p class="fc-quiz"><a href="/apps/words-${D.lang}/">四択クイズで単語を確かめる →</a></p></div>`;last=null;$('#back').onclick=home;top_()}
-document.addEventListener('keydown',e=>{if(!st.on||e.altKey||e.ctrlKey||e.metaKey)return;const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
- if(e.key===' '&&!(t&&t.tagName==='BUTTON')){e.preventDefault();pz().done?next():say(pz().w.e)}else if(e.key==='ArrowDown'){e.preventDefault();say(pz().w.e,.6)}
- else if(e.key==='ArrowRight'||e.key==='Enter'&&!(t&&t.tagName==='BUTTON')){e.preventDefault();next()}else if(e.key==='ArrowLeft'){e.preventDefault();prev()}});
-if(!W.length){app.innerHTML='<p class="small">問題がありません。</p>';return}
-const chk=async()=>{const d=window.kqSync?await kqSync.fromHash(IDS):null;if(d){syncAsk(d);return true}return false};
-window.addEventListener('hashchange',()=>chk());
-chk().then(ok=>{if(!ok)home()})})();
-</script>"""
-
-
 def listen_title(key):
     return f"{LANGS[key][1]}の例文聞き取りパズル"
 
@@ -1495,15 +1208,11 @@ def listen_title(key):
 def listen_app_page(key, words, books=None):
     en, ja, hello, code, color, _ = LANGS[key]
     import json
-    keep = ("id", "w", "m", "p", "e", "t", "f", "xi")
-    data = json.dumps({"lang": key, "tts": code, "name": ja, "words": [{k: w[k] for k in keep if k in w} for w in words], "books": books or []},
-                      ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     title = listen_title(key)
     n = sum(1 for w in words if w.get("e"))
     body = app_head("listen", key, title, f"{ja}の例文{n}文を聞いて、聞こえた単語をカードから順番に選び、文を組み立てる聞き取り練習です。イラストつき、ゆっくり再生もできます。") + f"""
-<section class="sec in quiz-app fc-app ls-app" style="--c:{color}"><div id="la"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
-<script type="application/json" id="ldata">{data}</script></section>"""
-    return page(title, body, f"{ja}の例文{n}文を聞いて、聞こえた単語をカードで並べて文を組み立てる無料の聞き取り練習アプリ。イラストとゆっくり再生つき、聞き取れた文を記録できます。", f"/apps/listen-{key}/", fx=False).replace("</body>", SYNC_JS + LISTEN_JS + "\n</body>")
+<section class="sec in quiz-app fc-app ls-app" style="--c:{color}"><div id="la">{LOADING}</div></section>"""
+    return page(title, body, f"{ja}の例文{n}文を聞いて、聞こえた単語をカードで並べて文を組み立てる無料の聞き取り練習アプリ。イラストとゆっくり再生つき、聞き取れた文を記録できます。", f"/apps/listen-{key}/", fx=False).replace("</body>", app_js("data:" + key, "core", "sync", "listen") + "</body>")
 
 
 SCENE_JS = r"""<script>
@@ -1652,7 +1361,7 @@ def scenes_app_page(key, videos, ids):
 <section class="sec in quiz-app fc-app ls-app vs-app" style="--c:{color}"><div id="va"><noscript>このアプリは JavaScript をオンにすると使えます。</noscript></div>
 <script type="application/json" id="vdata">{data}</script>
 <p class="small vs-note">動画は Voice of America(VOA Learning English)が制作し YouTube で公開しているものを、YouTube の埋め込みプレーヤーで再生しています(このページは YouTube API サービスを使っています)。文字は VOA が公開している英文をもとにしています。<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 利用規約</a>・<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>・<a href="/privacy/">当サイトのプライバシーポリシー</a></p></section>"""
-    return page(title, body, f"{ja}の動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める無料の聞き取り練習アプリ。ゆっくり再生つき。", f"/apps/scenes-{key}/", ads=False).replace("</body>", SYNC_JS + SCENE_JS + "\n</body>")
+    return page(title, body, f"{ja}の動画の場面を1文ずつ聞いて、抜けた単語をカードで埋める無料の聞き取り練習アプリ。ゆっくり再生つき。", f"/apps/scenes-{key}/", ads=False).replace("</body>", app_js("core", "sync") + SCENE_JS + "\n</body>")
 
 
 def apps_index(sets, scenes=None):
@@ -1675,13 +1384,16 @@ def apps_index(sets, scenes=None):
 
 def build():
     posts = load_posts()
-    global WORDSETS
+    global WORDSETS, ALL_POSTS
+    ALL_POSTS = posts
     WORDSETS = load_wordsets()
     POSTNO.clear()
     POSTNO.update({p["slug"]: i + 1 for i, p in enumerate(sorted(posts, key=lambda q: (q["date"], q["slug"])))})
     for d in ("posts", "lang", "tags", "page", "apps"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     os.makedirs(os.path.join(ROOT, "img", "posts"), exist_ok=True)
+    LETTER_N.clear()
+    LETTER_N.update({k: sum(1 for ln in open(os.path.join(ROOT, "data", "letters", f"{k}.txt"), encoding="utf-8") if ln.strip() and ln[0] not in "#@") for k in WORDSETS})
     urls = [("/", posts[0]["date"] if posts else None)]
     pages = max(1, -(-len(posts) // SITE["per_page"]))
     for n in range(1, pages + 1):
@@ -1724,9 +1436,12 @@ def build():
                 made.add(key)
             x["xi"] = f"/img/words/ex/{fn}.svg"
         books = make_books(k, w, WORDSETS["en"])
+        write_word_data(k, w, books)
         write(f"/apps/words-{k}/", word_app_page(k, w, books))
         write(f"/apps/flash-{k}/", flash_app_page(k, w, books))
         write(f"/apps/listen-{k}/", listen_app_page(k, w, books))
+        write(f"/apps/letters-{k}/", letters_page(k, w))
+        urls.append((f"/apps/letters-{k}/", None))
         urls += [(f"/apps/words-{k}/", None), (f"/apps/flash-{k}/", None), (f"/apps/listen-{k}/", None)]
     scenes = {}
     for k in LANGS:

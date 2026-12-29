@@ -1,0 +1,45 @@
+@ a | 短い母音 5 | アルファベットの「名前」ではなく「音」です。日本語の「ア」にあたる音がいくつもあるのがポイント。
+a | æ | アとエの間 | 「エ」の口で「ア」 |  | cat;bag;hat
+e | e | エ | 日本語の「エ」に近い |  | bed;red;leg
+i | ɪ | イとエの間 | 力を抜いた短い「イ」。「イー」とは別の音 |  | milk;fish
+o | ɑː | ア(口を大きく) | アメリカ英語の音。イギリスでは「オ」に近い |  | box;clock;frog
+u | ʌ | ア(短く) | 口をあまり開けない「アッ」 |  | cup;run;sun
+@ b | 最後の e で「名前読み」 | 最後の e は読まず、前の母音を長い「名前読み」にする合図になります。
+a_e | eɪ | エイ | 「エー」とのばさない |  | ~^[^aeiou]+a[^aeiour]e$
+i_e | aɪ | アイ |  |  | bike;time;ice
+o_e | oʊ | オウ | 「オー」とのばさない |  | nose;phone;close
+u_e | juː / uː | ユー・ウー |  |  | cute;use;flute
+@ c | 2文字で1つの母音 | 
+ee・ea | iː | イー | 口を横に引いて長く |  | tree;tea;green;eat
+ai・ay | eɪ | エイ |  |  | train;rain;day;play
+oa・ow | oʊ | オウ | ow は「アウ」のこともある |  | boat;snow;yellow
+oo | uː / ʊ | ウー・ウ | 長い音と短い音がある |  | moon;zoo;book;cook
+ou・ow | aʊ | アウ |  |  | house;cloud;cow;town
+oi・oy | ɔɪ | オイ |  |  | boy;coin;toy
+au・aw | ɔː | オー | 口をたてに開く |  | autumn;draw;saw
+igh | aɪ | アイ | gh は読まない |  | night;light;high
+@ d | r のつく母音 | 舌を丸めながら発音します。
+ar | ɑːr | アー(ル) | 口を大きく開けてから舌を丸める |  | car;park;arm;star
+er・ir・ur | ɜːr | ア(ル) | 口をあまり開けず、はじめから舌を丸める |  | girl;bird;shirt;nurse
+or | ɔːr | オー(ル) |  |  | horse;morning;short
+air・are | er | エア |  |  | hair;chair;bear
+ear・eer | ɪr | イア |  |  | ear;deer;beard
+@ e | 日本語にない子音 | 口の形から入ると、早く区別できます。
+th | θ | ス(歯の間から) | 舌先を歯に軽くあてて息を出す |  | three;mouth;bath;math
+th | ð | ズ(歯の間から) | 同じ口で声を出す |  | mother;father;brother
+r | r | ル(巻く) | 舌先はどこにもつけない |  | red;rain;rabbit
+l | l | ル(つける) | 舌先を上の歯ぐきにつける |  | lion;leg;lemon
+v | v | ヴ | 上の歯を下唇にあてて声を出す |  | video;river;seven
+f・ph | f | フ | 上の歯を下唇にあてて息を出す |  | fish;foot;phone
+w・wh | w | ウ | 唇を突き出してから開く |  | water;window;white
+sh | ʃ | シュ |  |  | shoe;shop;fish
+ch・tch | tʃ | チ |  |  | chair;child;kitchen
+j・g(e)・dge | dʒ | ヂ |  |  | juice;orange;bridge
+ng | ŋ | ン(グ) | 鼻に抜く。最後に「グ」と言わない |  | sing;king;song
+c(e, i, y) | s | ス | e・i・y の前の c は「ス」 |  | city;face;ice;circle
+@ f | 書いても読まない文字 | 
+k(n) | — | (読まない) | 語のはじめの kn |  | knee;knife;know
+w(r) | — | (読まない) | 語のはじめの wr |  | write;wrist;wrap
+(m)b | — | (読まない) | 語の終わりの mb |  | thumb;climb;lamb
+(a)l(k) | — | (読まない) | alk の l |  | walk;chalk
+h | — | (読まない) | hour などごく一部 |  | hour;honest
