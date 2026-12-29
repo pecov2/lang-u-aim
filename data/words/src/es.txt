@@ -995,7 +995,7 @@ proudly|con orgullo|/kon oɾˈɣuʎo/|Nos enseñó su medalla con orgullo.|con o
 tightly|fuerte|/ˈfweɾte/|Agárrame fuerte la mano.|fuerte
 deeply|profundamente|/pɾoˌfundaˈmente/|El bebé duerme profundamente.|profundamente
 regularly|con regularidad|/kon reɣulaɾiˈðað/|Hago ejercicio con regularidad.|con regularidad
-seriously|en serio|/en ˈseɾjo/|Escucha en serio, por favor.|en serio
+seriously|en serio|/en ˈseɾjo/|Tómatelo en serio, por favor.|en serio
 hardly|casi no|/ˈkasi no/|Anoche casi no pude dormir.|casi no
 unfortunately|por desgracia|/poɾ desˈɣɾaθja/|Por desgracia, la tienda estaba cerrada.|Por desgracia
 king|el rey|/rej/|El rey vive en un castillo grande.|rey
@@ -1868,7 +1868,7 @@ lie down|tumbarse|/tumˈbaɾse/|Túmbate y descansa.|Túmbate
 squat|ponerse en cuclillas|/poˈneɾse en kuˈkliʎas/|Él se puso en cuclillas para ver la hormiga.|cuclillas
 trudge|caminar con dificultad|/kamiˈnaɾ kon difikulˈtað/|Caminamos con dificultad por la nieve profunda.|con dificultad
 glide|deslizarse|/desliˈθaɾse/|El cisne se deslizó por el lago.|deslizó
-soar|planear|/planeˈaɾ/|El águila planeó alto en el cielo.|planeó
+soar|elevarse|/e.leˈβaɾ.se/|El águila se elevó en el cielo.|elevó
 swoop|lanzarse en picado|/lanˈθaɾse en piˈkaðo/|El búho se lanzó en picado sobre el ratón.|en picado
 pant|jadear|/xaðeˈaɾ/|El perro jadea por el calor.|jadea
 growl|gruñir|/ɡɾuˈɲiɾ/|El perro le gruñó al desconocido.|gruñó
@@ -2338,7 +2338,7 @@ noon|el mediodía|/me.ðjoˈði.a/|Comemos a mediodía.|mediodía
 afternoon|la tarde|/ˈtaɾ.ðe/|Jugamos en el parque por la tarde.|tarde
 evening|el atardecer|/a.taɾ.ðeˈθeɾ/|Al atardecer el cielo es naranja.|atardecer
 hello|hola|/ˈo.la/|Ella le dijo hola a su amiga.|hola
-sorry|perdón (lo siento)|/peɾˈðon/|Lo siento, rompí tu juguete.|Lo siento
+sorry|perdón|/peɾˈðon/|Perdón, he roto tu juguete.|Perdón
 welcome|bienvenido|/bjem.beˈni.ðo/|¡Bienvenido a nuestra casa!|Bienvenido
 baseball|el béisbol|/ˈbejs.βol/|Están jugando al béisbol.|béisbol
 basketball|el baloncesto|/ba.lonˈθes.to/|Él juega bien al baloncesto.|baloncesto
@@ -2391,7 +2391,7 @@ leg|la pierna (pata)|/ˈpjeɾ.na/|La jirafa tiene las patas largas.|patas
 orange|la naranja|/naˈɾaŋ.xa/|Ella pela una naranja.|naranja
 rice ball|la bola de arroz|/ˈbo.la ðe aˈroθ/|Comí una bola de arroz en el almuerzo.|bola de arroz
 sign|la señal|/seˈɲal/|La señal dice que hay que parar.|señal
-far|lejano|/leˈxa.no/|La montaña está muy lejana.|lejana
+far|lejos|/ˈle.xos/|La montaña está muy lejos.|lejos
 happen|pasar (ocurrir)|/paˈsaɾ/|¿Qué le pasó al florero?|pasó
 hurt|doler|/doˈleɾ/|Me duele la rodilla.|duele
 pass|pasar (la pelota)|/paˈsaɾ/|¡Pásame la pelota!|Pásame
@@ -2851,7 +2851,7 @@ surprise|sorprender|/soɾ.pɾenˈdeɾ/|Sorprendimos a mamá con un pastel.|Sorpr
 applaud|ovacionar|/o.βa.θjoˈnaɾ/|El público ovacionó con fuerza.|ovacionó
 download|descargarse (un archivo)|/des.kaɾˈɣaɾ.se/|Me descargué un juego nuevo.|descargué
 scan|escanear|/es.ka.neˈaɾ/|El cajero escaneó la leche.|escaneó
-get up|levantarse de la cama|/le.βanˈtaɾ.se/|Me levanto de la cama a las seis todos los días.|levanto de la cama
+get up|levantarse de la cama|/le.βanˈtaɾ.se ðe la ˈka.ma/|Me levanto de la cama a las seis todos los días.|levanto de la cama
 look up|consultar|/kon.sulˈtaɾ/|Consulta la palabra en el diccionario.|Consulta
 watch out|¡cuidado!|/kwiˈða.ðo/|¡Cuidado! Viene un coche.|Cuidado
 come across|dar con|/daɾ kon/|Di con una foto vieja en una caja.|Di con
@@ -2943,10 +2943,10 @@ punish|castigar|/kas.tiˈɣaɾ/|Su madre lo castigó por mentir.|castigó
 remain|permanecer|/peɾ.ma.neˈθeɾ/|Por favor, permanezcan sentados.|permanezcan
 settle|establecerse|/es.ta.βleˈθeɾ.se/|La familia se estableció en un pueblo pequeño.|estableció
 surround|rodear|/ro.ðeˈaɾ/|Los árboles rodean el lago.|rodean
-appreciate|valorar|/ba.loˈɾaɾ/|Valoro tu ayuda.|Valoro
+appreciate|agradecer|/a.ɣɾa.ðeˈθeɾ/|Te agradezco tu ayuda.|agradezco
 edit|editar|/e.ðiˈtaɾ/|Está editando un video.|editando
 swap|intercambiar|/in.teɾ.kamˈbjaɾ/|Intercambiemos los asientos.|Intercambiemos
-look for|estar buscando|/esˈtaɾ βusˈkan.do/|Estoy buscando mis llaves.|Estoy buscando
+look for|buscar|/busˈkaɾ/|Estoy buscando mis llaves.|buscando
 put off|posponer (aplazar)|/a.plaˈθaɾ/|No aplaces los deberes.|aplaces
 write down|anotar|/a.noˈtaɾ/|Anota tu nombre.|Anota
 figure out|resolver (descifrar)|/des.θiˈfɾaɾ/|No logro descifrar este rompecabezas.|descifrar
@@ -2977,7 +2977,7 @@ currently|actualmente|/ak.twalˈmen.te/|Actualmente está en Londres.|Actualment
 honestly|sinceramente|/sin.θe.ɾaˈmen.te/|Sinceramente, no me gusta.|Sinceramente
 rapidly|rápidamente|/ˈra.pi.ða.men.te/|El hielo se derrite rápidamente.|rápidamente
 earrings|los pendientes|/penˈdjen.tes/|Lleva pendientes de oro.|pendientes
-video|el video|/ˈbi.ðeo/|Veamos un video divertido.|video
+video|el vídeo|/ˈbi.ðeo/|Veamos un vídeo divertido.|vídeo
 report|el informe|/imˈfoɾ.me/|Escribí un informe sobre las abejas.|informe
 flight|el vuelo|/ˈbwe.lo/|Nuestro vuelo sale al mediodía.|vuelo
 cinema|el cine|/ˈθi.ne/|Vamos al cine.|cine
@@ -3126,7 +3126,7 @@ west|el oeste|/oˈes.te/|El sol se pone por el oeste.|oeste
 bangs|el flequillo|/fleˈki.ʎo/|Se cortó el flequillo corto.|flequillo
 become|llegar a ser|/ʎeˈɣaɾ a seɾ/|Quiere llegar a ser médica.|llegar a ser
 control|controlar|/kon.tɾoˈlaɾ/|Controla el dron con el móvil.|Controla
-discuss|hablar de (discutir)|/dis.kuˈtiɾ/|Discutamos el plan.|Discutamos
+discuss|hablar de|/aˈβlaɾ ðe/|Hablemos del plan.|Hablemos
 ignore|ignorar|/iɣ.noˈɾaɾ/|El gato me ignoró.|ignoró
 own|ser dueño de|/ˈdwe.ɲo/|Mi tío es dueño de una panadería.|dueño
 reach|llegar a|/ʎeˈɣaɾ a/|No llego al estante de arriba.|llego
@@ -3232,7 +3232,7 @@ bully|acosar|/a.koˈsaɾ/|Nunca acoses a otros niños.|acoses
 explode|explotar|/eks.ploˈtaɾ/|Los fuegos artificiales explotaron en el cielo.|explotaron
 give up|rendirse|/renˈdiɾ.se/|¡No te rindas!|rindas
 carry on|proseguir|/pɾo.seˈɣiɾ/|Prosigue con tu trabajo.|Prosigue
-grow up|criarse|/kɾiˈaɾ.se/|Me crié en un pueblo pequeño.|crié
+grow up|criarse|/kɾiˈaɾ.se/|Me crie en un pueblo pequeño.|crie
 quit|renunciar|/re.nunˈθjaɾ/|Renunció a su trabajo.|Renunció
 let down|decepcionar|/de.θep.θjoˈnaɾ/|No me decepciones.|decepciones
 get off|bajarse|/baˈxaɾ.se/|Bájate del autobús en la próxima parada.|Bájate
@@ -3616,7 +3616,7 @@ sandbox|el arenero|/a.ɾeˈne.ɾo/|Los niños juegan en el arenero.|arenero
 jungle gym|la estructura para trepar|/es.tɾukˈtu.ɾa ˈpa.ɾa tɾeˈpaɾ/|Subió a lo alto de la estructura para trepar.|estructura para trepar
 set off|ponerse en camino|/poˈneɾ.se en kaˈmi.no/|Nos pusimos en camino temprano por la mañana.|pusimos en camino
 shower cap|el gorro de ducha|/ˈɡo.ro ðe ˈðu.tʃa/|Se pone un gorro de ducha en la ducha.|gorro de ducha
-tide pool|la poza de marea|/ˈpo.θa ðe ˈma.ɾe.a/|Encontramos un cangrejo en la poza de marea.|poza de marea
+tide pool|la poza de marea|/ˈpo.θa ðe maˈɾe.a/|Encontramos un cangrejo en la poza de marea.|poza de marea
 show off|presumir de|/pɾe.suˈmiɾ ðe/|Le gusta presumir de su bici nueva.|presumir de
 coral reef|el arrecife de coral|/a.reˈθi.fe ðe koˈɾal/|Peces de colores viven en el arrecife de coral.|arrecife de coral
 silver|plateado|/pla.teˈa.ðo/|Tiene una bici plateada.|plateada
@@ -4464,7 +4464,7 @@ train driver|el maquinista|/ma.kiˈnis.ta/|El maquinista nos saludó con la mano
 ski slope|la pista de esquí|/ˈpis.ta ðe esˈki/|La pista de esquí está cubierta de nieve.|pista de esquí
 bowling ball|la bola de bolos|/ˈbo.la ðe ˈβo.los/|Esta bola de bolos pesa mucho.|bola de bolos
 golf ball|la pelota de golf|/peˈlo.ta ðe ɡolf/|La pelota de golf entró en el hoyo.|pelota de golf
-chef hat|el gorro de cocinero|/ˈgo.ro ðe ko.θiˈne.ɾo/|El cocinero lleva un gorro de cocinero alto.|gorro de cocinero
+chef hat|el gorro de cocinero|/ˈɡo.ro ðe ko.θiˈne.ɾo/|El cocinero lleva un gorro de cocinero alto.|gorro de cocinero
 scenic|pintoresco|/pin.toˈɾes.ko/|Tomamos una carretera pintoresca por la costa.|pintoresca
 golf club|el palo de golf|/ˈpa.lo ðe ɡolf/|Balanceó el palo de golf.|palo de golf
 troublesome|engorroso|/eŋ.ɡoˈro.so/|Este nudo es engorroso.|engorroso
@@ -4799,7 +4799,7 @@ metropolitan|metropolitano|/me.tɾo.po.liˈta.no/|Tokio es una enorme área metr
 herbal tea|la infusión|/in.fuˈsjon/|La infusión me ayuda a relajarme.|infusión
 obsolete|obsoleto|/oβ.soˈle.to/|Este teléfono viejo está obsoleto.|obsoleto
 exam room|la sala de consulta|/ˈsa.la ðe kon.sulˈta/|La enfermera me llevó a la sala de consulta.|sala de consulta
-globe stand|el soporte del globo|/soˈpoɾ.te ðel ˈɣlo.βo/|El globo gira sobre su soporte.|soporte
+globe stand|el soporte del globo terráqueo|/soˈpoɾ.te ðel ˈɣlo.βo teˈra.ke.o/|El globo terráqueo gira sobre su soporte.|soporte
 primitive|primitivo|/pɾi.miˈti.βo/|La gente vivía en chozas primitivas.|primitivas
 home run|el jonrón|/xonˈron/|Ella bateó un jonrón en la última entrada.|jonrón
 lane rope|la corchera|/koɾˈtʃe.ɾa/|Nada cerca de la corchera.|corchera
@@ -4844,7 +4844,7 @@ surplus|el excedente|/eks.θeˈðen.te/|La granja vendió su excedente de manzan
 gym mat|la colchoneta|/kol.tʃoˈne.ta/|Hicimos volteretas en la colchoneta.|colchoneta
 balance beam|la barra de equilibrio|/ˈba.ra ðe e.kiˈli.βɾjo/|Cruzó la barra de equilibrio.|barra de equilibrio
 climbing rope|la cuerda de trepar|/ˈkweɾ.ða ðe tɾeˈpaɾ/|Subió hasta arriba de la cuerda de trepar.|cuerda de trepar
-climbing wall|el rocódromo|/roˈko.ðɾo.mo/|Los niños subieron corriendo el rocódromo.|rocódromo
+climbing wall|el rocódromo|/roˈko.ðɾo.mo/|Los niños echaron una carrera en el rocódromo.|rocódromo
 weather station|la estación meteorológica|/es.taˈθjon me.te.o.ɾoˈlo.xi.ka/|La estación meteorológica mide el viento y la lluvia.|estación meteorológica
 ski boot|la bota de esquí|/ˈbo.ta ðe esˈki/|Estas botas de esquí pesan mucho.|botas de esquí
 hockey stick|el palo de hockey|/ˈpa.lo ðe ˈxo.kej/|Él movió su palo de hockey.|palo de hockey
@@ -4879,7 +4879,7 @@ cherry tree|el cerezo|/θeˈɾe.θo/|Hicimos un pícnic bajo el cerezo.|cerezo
 maple tree|el arce|/ˈaɾ.θe/|El arce se pone rojo en otoño.|arce
 idle|parado|/paˈɾa.ðo/|Las máquinas estuvieron paradas todo el fin de semana.|paradas
 dentist chair|el sillón del dentista|/siˈʎon del denˈtis.ta/|Me senté en el sillón del dentista y abrí la boca.|sillón del dentista
-main dish|el plato principal|/ˈpla.to pɾin.θiˈpal/|El plato principal de hoy es pollo asado.|plato principal
+main dish|el plato principal|/ˈpla.to pɾin.θiˈpal/|El plato principal de esta noche es pollo asado.|plato principal
 intricate|intrincado|/in.tɾinˈka.ðo/|La alfombra tiene un dibujo intrincado.|intrincado
 school concert|el concierto escolar|/konˈθjeɾ.to es.koˈlaɾ/|Toqué el tambor en el concierto escolar.|concierto escolar
 koi pond|el estanque de carpas|/esˈtaŋ.ke ðe ˈkaɾ.pas/|Dimos de comer a los peces del estanque de carpas.|estanque de carpas
@@ -5284,14 +5284,14 @@ notary|el notario|/noˈta.ɾjo/|El notario selló el documento.|notario
 loyalty card|la tarjeta de fidelidad|/taɾˈxe.ta ðe fi.ðe.liˈðað/|Muestra tu tarjeta de fidelidad para sumar puntos.|tarjeta de fidelidad
 diversify|diversificar|/di.βeɾ.si.fiˈkaɾ/|La granja decidió diversificar sus cultivos.|diversificar
 itinerary|el itinerario|/i.ti.neˈɾa.ɾjo/|Mira el itinerario para ver los horarios de vuelo.|itinerario
-proofread|corregir pruebas|/ko.reˈxiɾ ˈpɾwe.βas/|Corrige las pruebas de la carta antes de enviarla.|Corrige las pruebas
+proofread|corregir|/ko.reˈxiɾ/|Corrige la carta antes de enviarla.|Corrige
 domestic|doméstico|/doˈmes.ti.ko/|Los vuelos domésticos salen de la terminal 2.|domésticos
 dispatch|despachar|/des.paˈtʃaɾ/|Despacharemos su pedido hoy.|Despacharemos
 validate|validar|/ba.liˈðaɾ/|Valide su billete antes de subir.|Valide
 reduction|la reducción|/re.ðukˈθjon/|Vimos una reducción de los costes.|reducción
 workforce|la fuerza laboral|/ˈfweɾ.θa la.βoˈɾal/|La mitad de nuestra fuerza laboral trabaja desde casa.|fuerza laboral
 supplier|el proveedor|/pɾo.βeˈðoɾ/|Nuestro proveedor entrega papel cada semana.|proveedor
-hardware|el hardware|/ˈxaɾ.wer/|El hardware del ordenador es viejo.|hardware
+hardware|el hardware|/ˈxaɾ.weɾ/|El hardware del ordenador es viejo.|hardware
 parking permit|el permiso de aparcamiento|/peɾˈmi.so ðe a.paɾ.kaˈmjen.to/|Deja el permiso de aparcamiento en el salpicadero.|permiso de aparcamiento
 defective|defectuoso|/de.fekˈtwo.so/|Devolvimos la impresora defectuosa.|defectuosa
 inventory|el inventario|/im.benˈta.ɾjo/|Hacemos inventario cada mes.|inventario
@@ -5767,7 +5767,7 @@ administer|administrar|/að.mi.nisˈtɾaɾ/|El ayuntamiento administra el parque
 tax form|el formulario de impuestos|/foɾ.muˈla.ɾjo ðe imˈpwes.tos/|Anoche rellené el formulario de impuestos.|formulario de impuestos
 retailer|el minorista|/mi.noˈɾis.ta/|El minorista vende zapatos por internet.|minorista
 hand truck|la carretilla de mano|/ka.reˈti.ʎa ðe ˈma.no/|Movió las cajas con una carretilla de mano.|carretilla de mano
-writing desk|el escritorio de madera|/es.kɾiˈto.ɾjo ðe maˈðe.ɾa/|Escribía cartas en su escritorio de madera.|escritorio de madera
+writing desk|el secreter|/se.kɾeˈteɾ/|Escribía cartas en su secreter.|secreter
 web designer|el diseñador web|/di.seˈɲa.ðoɾ ɣweβ/|Un diseñador web hizo nuestra nueva página.|diseñador web
 internet access|el acceso a internet|/akˈθe.so a in.teɾˈnet/|El hotel ofrece acceso a internet gratis.|acceso a internet
 consignment|la consignación|/kon.siɣ.naˈθjon/|La tienda vende ropa usada en consignación.|consignación
@@ -5836,7 +5836,7 @@ payday|el día de pago|/ˈdi.a ðe ˈpa.ɣo/|El día de pago es el 25.|día de p
 rooftop|la azotea|/a.θoˈte.a/|Almorzamos en la azotea.|azotea
 evacuation route|la ruta de evacuación|/ˈru.ta ðe e.βa.kwaˈθjon/|La ruta de evacuación está en el mapa junto a la puerta.|ruta de evacuación
 side entrance|la entrada lateral|/enˈtɾa.ða la.teˈɾal/|Después de las ocho, use la entrada lateral.|entrada lateral
-insight|la perspicacia|/peɾs.piˈka.θja/|El informe nos dio nueva perspicacia sobre los clientes.|perspicacia
+insight|la visión|/biˈsjon/|El informe nos dio una nueva visión de los clientes.|visión
 expiration|el vencimiento|/ben.θiˈmjen.to/|El vencimiento del contrato es el mes que viene.|vencimiento
 purchase order|la orden de compra|/ˈoɾ.ðen de ˈkom.pɾa/|El gerente firmó la orden de compra.|orden de compra
 video conference|la videoconferencia|/bi.ðe.o.kon.feˈɾen.θja/|Tuvimos una videoconferencia con la oficina de Tokio.|videoconferencia
@@ -6788,7 +6788,7 @@ help wanted|se busca personal|/se ˈβus.ka peɾ.soˈnal/|En la ventana de la ca
 reception area|la zona de recepción|/ˈθo.na ðe re.θepˈθjon/|Por favor, espere en la zona de recepción.|zona de recepción
 social event|el evento social|/eˈβen.to soˈθjal/|La empresa organiza un evento social cada verano.|evento social
 utility room|el cuarto de servicio|/ˈkwaɾ.to ðe seɾˈβi.θjo/|La lavadora está en el cuarto de servicio.|cuarto de servicio
-automatically|automáticamente|/au̯.toˈma.ti.kaˌmen.te/|Las puertas se abren automáticamente.|automáticamente
+automatically|automáticamente|/au̯.toˌma.ti.kaˈmen.te/|Las puertas se abren automáticamente.|automáticamente
 fraud|el fraude|/ˈfɾau̯.ðe/|El banco advirtió a sus clientes del fraude con tarjetas de crédito.|fraude
 plant manager|el jefe de planta|/ˈxe.fe ðe ˈplan.ta/|El jefe de planta nos enseñó la fábrica.|jefe de planta
 importer|el importador|/im.poɾ.taˈðoɾ/|La empresa es un gran importador de café.|importador
@@ -7385,7 +7385,7 @@ excavator|la excavadora|/eks.ka.βaˈðo.ɾa/|Una excavadora está cavando un ho
 acclaimed|aclamado|/a.klaˈma.ðo/|El restaurante lo dirige un chef aclamado.|aclamado
 deli|la charcutería|/tʃaɾ.ku.teˈɾi.a/|Compré bocadillos en la charcutería.|charcutería
 consist of|constar de|/konsˈtaɾ ðe/|El equipo consta de cinco ingenieros.|consta de
-prescription bottle|el frasco de receta|/ˈfɾas.ko ðe reˈθe.ta/|Lee la etiqueta del frasco de receta.|frasco de receta
+prescription bottle|el frasco de medicamento|/ˈfɾas.ko ðe me.ði.kaˈmen.to/|Lee la etiqueta del frasco de medicamento.|frasco de medicamento
 operating room|el quirófano|/kiˈɾo.fa.no/|Llevaron al paciente al quirófano.|quirófano
 sales report|el informe de ventas|/inˈfoɾ.me ðe ˈβen.tas/|El informe de ventas muestra un gran aumento en mayo.|informe de ventas
 excessive|excesivo|/eks.θeˈsi.βo/|Evita el uso excesivo de papel.|excesivo
@@ -8016,7 +8016,7 @@ makeup remover|el desmaquillante|/des.ma.kiˈʎan.te/|Se limpió la cara con des
 eyelash curler|el rizador de pestañas|/ri.θaˈðoɾ ðe pesˈta.ɲas/|Se rizó las pestañas con un rizador de pestañas.|rizador de pestañas
 staple gun|la grapadora de pistola|/ɡɾa.paˈðo.ɾa ðe pisˈto.la/|Fija el póster al tablero con la grapadora de pistola.|grapadora de pistola
 wire cutters|los alicates de corte|/a.liˈka.tes ðe ˈkoɾ.te/|Corta el cable con los alicates de corte.|alicates de corte
-sheet music|la partitura|/paɾ.tiˈtu.ɾa/|El pianista pasó la partitura.|partitura
+sheet music|la partitura|/paɾ.tiˈtu.ɾa/|El pianista pasó la página de la partitura.|partitura
 music stand|el atril de partituras|/aˈtɾil de paɾ.tiˈtu.ɾas/|Pon la partitura en el atril de partituras.|atril de partituras
 tuning fork|el diapasón|/dja.paˈson/|Afinó la guitarra con un diapasón.|diapasón
 drumstick|la baqueta|/baˈke.ta/|El batería lanzó una baqueta al público.|baqueta
@@ -8100,7 +8100,7 @@ focaccia|la focaccia|/foˈka.tʃa/|La focaccia olía a romero.|focaccia
 calzone|el calzone|/kalˈθo.ne/|Pedí un calzone de jamón.|calzone
 wood glue|la cola para madera|/ˈko.la ˈpa.ɾa maˈðe.ɾa/|Arregla la pata de la silla con cola para madera.|cola para madera
 wood stain|el tinte para madera|/ˈtin.te ˈpa.ɾa maˈðe.ɾa/|Aplicamos un tinte para madera oscuro a la mesa.|tinte para madera
-varnish|el barniz|/barˈniθ/|El barniz hace brillar el suelo.|barniz
+varnish|el barniz|/baɾˈniθ/|El barniz hace brillar el suelo.|barniz
 primer|la imprimación|/im.pɾi.maˈθjon/|Pon una capa de imprimación antes de pintar.|imprimación
 paint tray|la bandeja de pintura|/banˈde.xa ðe pinˈtu.ɾa/|Echa un poco de pintura en la bandeja de pintura.|bandeja de pintura
 sanding block|el taco de lijar|/ˈta.ko ðe liˈxaɾ/|Alisa el borde con un taco de lijar.|taco de lijar
@@ -8200,7 +8200,7 @@ stunt double|el doble de acción|/ˈdo.βle ðe akˈθjon/|Un doble de acción s
 dubbing|el doblaje|/doˈβla.xe/|El doblaje de la película se hizo en español.|doblaje
 cobbler|el zapatero remendón|/θa.paˈte.ɾo re.menˈdon/|El zapatero remendón arregló el tacón de mi bota.|zapatero remendón
 fishmonger|el pescadero|/pes.kaˈðe.ɾo/|El pescadero me vendió salmón fresco.|pescadero
-jeweler|el joyero de oficio|/xoˈʝe.ɾo ðe oˈfi.θjo/|El joyero de oficio examinó el diamante con una lupa.|joyero de oficio
+jeweler|el joyero|/xoˈʝe.ɾo/|El joyero examinó el diamante con una lupa.|joyero
 midwife|la comadrona|/ko.maˈðɾo.na/|Una comadrona ayudó a dar a luz al bebé.|comadrona
 deckhand|el marinero de cubierta|/ma.ɾiˈne.ɾo ðe kuˈβjeɾ.ta/|El marinero de cubierta amarró el barco al muelle.|marinero de cubierta
 chauffeur|el chófer|/ˈt͡ʃo.feɾ/|El chófer le abrió la puerta del coche.|chófer
@@ -8305,7 +8305,7 @@ wedge heels|las cuñas|/ˈku.ɲas/|Las cuñas son más cómodas que los tacones 
 mezzanine|el entresuelo|/en.tɾeˈswe.lo/|La cafetería está en el entresuelo sobre el vestíbulo.|entresuelo
 nose ring|el aro de nariz|/ˈa.ɾo ðe naˈɾiθ/|Lleva un pequeño aro de nariz de plata.|aro de nariz
 demotion|la degradación de puesto|/de.ɣɾa.ðaˈθjon de ˈpwes.to/|Aceptó una degradación de puesto para conservar el empleo.|degradación de puesto
-severance|la indemnización por despido|/in.dem.ni.θaˈθjon poɾ desˈpi.ðo/|Recibió seis meses de indemnización por despido.|indemnización por despido
+severance|la indemnización por despido|/in.dem.ni.θaˈθjon poɾ desˈpi.ðo/|Recibió seis meses de indemnización por despido cuando cerró la fábrica.|indemnización por despido
 resignation letter|la carta de renuncia|/ˈkaɾ.ta ðe reˈnun.θja/|Entregó su carta de renuncia al jefe.|carta de renuncia
 kimono|el quimono|/kiˈmo.no/|Llevó un quimono de seda a la ceremonia.|quimono
 ankle boots|los botines|/boˈti.nes/|Estos botines quedan bien con vaqueros.|botines
@@ -8329,7 +8329,7 @@ espadrilles|las alpargatas|/al.paɾˈɣa.tas/|Estas alpargatas son perfectas par
 kilt|la falda escocesa|/ˈfal.da es.koˈθe.sa/|Llevó una falda escocesa en el festival.|falda escocesa
 poncho|el poncho|/ˈpon.t͡ʃo/|Ponte el poncho si empieza a llover.|poncho
 fedora|el sombrero de fieltro|/somˈbɾe.ɾo ðe ˈfjel.tɾo/|El detective llevaba un sombrero de fieltro gris.|sombrero de fieltro
-bucket hat|el gorro de pescador|/ˈgo.ro ðe pes.kaˈðoɾ/|Un gorro de pescador te protege la cara del sol.|gorro de pescador
+bucket hat|el gorro de pescador|/ˈɡo.ro ðe pes.kaˈðoɾ/|Un gorro de pescador te protege la cara del sol.|gorro de pescador
 platform shoes|los zapatos de plataforma|/θaˈpa.tos ðe pla.taˈfoɾ.ma/|Se puso zapatos de plataforma para parecer más alta.|zapatos de plataforma
 clogs|los zuecos|/ˈθwe.kos/|La enfermera usa zuecos en el trabajo.|zuecos
 fanny pack|la riñonera|/ri.ɲoˈne.ɾa/|Lleva el móvil en la riñonera durante la excursión.|riñonera

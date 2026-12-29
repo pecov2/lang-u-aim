@@ -89,7 +89,7 @@ cheap|billig|/ˈbɪlɪç/|Dieses Hemd war sehr billig.|billig
 expensive|teuer|/ˈtɔɪ̯ɐ/|Hotels in Tokio sind teuer.|teuer
 beautiful|schön|/ʃøːn/|Was für eine schöne Aussicht!|schöne
 busy|beschäftigt|/bəˈʃɛftɪçt/|Ich bin diese Woche beschäftigt.|beschäftigt
-hungry|hungrig|/ˈhʊŋʁɪç/|Ich habe Hunger. Lass uns zu Mittag essen.|Hunger
+hungry|hungrig|/ˈhʊŋʁɪç/|Ich bin hungrig. Lass uns zu Mittag essen.|hungrig
 tired|müde|/ˈmyːdə/|Nach der Arbeit bin ich müde.|müde
 young|jung|/jʊŋ/|Sie ist jung und voller Energie.|jung
 kind|nett|/nɛt/|Danke, das ist sehr nett von Ihnen.|nett
@@ -154,7 +154,7 @@ dance|tanzen|/ˈtant͡sn̩/|Lass uns zusammen tanzen!|tanzen
 draw|zeichnen|/ˈt͡saɪ̯çnən/|Meine Tochter zeichnet gern Tiere.|zeichnet
 laugh|lachen|/ˈlaxn̩/|Alle haben über seinen Witz gelacht.|gelacht
 cry|weinen|/ˈvaɪ̯nən/|Das Baby weint.|weint
-sit|sich setzen|/ˈzɛt͡sn̩/|Setz dich bitte.|Setz
+sit|sich setzen|/zɪç ˈzɛt͡sn̩/|Setz dich bitte.|Setz
 stand|aufstehen|/ˈaʊ̯fʃteːən/|Steh bitte auf.|Steh
 jump|springen|/ˈʃpʁɪŋən/|Die Katze ist auf den Tisch gesprungen.|gesprungen
 fly|fliegen|/ˈfliːɡn̩/|Im Winter fliegen die Vögel nach Süden.|fliegen
@@ -745,12 +745,12 @@ comb|kämmen|/ˈkɛmən/|Sie kämmt sich die Haare.|kämmt
 wipe|abwischen|/ˈapvɪʃn̩/|Wisch bitte den Tisch ab.|Wisch
 squeeze|auspressen|/ˈaʊ̯spʁɛsn̩/|Press die Zitrone aus.|Press
 stir|umrühren|/ˈʊmʁyːʁən/|Rühr die Suppe langsam um.|Rühr
-measure|messen|/ˈmɛsn̩/|Lass uns das Zimmer messen.|messen
+measure|messen|/ˈmɛsn̩/|Lass uns die Größe des Zimmers messen.|messen
 weigh|wiegen|/ˈviːɡn̩/|Wiegen Sie bitte diese Tasche.|Wiegen
 bark|bellen|/ˈbɛlən/|Der Hund bellt nachts.|bellt
 crawl|krabbeln|/ˈkʁabl̩n/|Das Baby krabbelt.|krabbelt
 hop|hoppeln|/ˈhɔpl̩n/|Der Hase ist weggehoppelt.|weggehoppelt
-spin|sich drehen|/ˈdʁeːən/|Die Tänzerin dreht sich im Kreis.|dreht
+spin|sich drehen|/zɪç ˈdʁeːən/|Die Tänzerin dreht sich im Kreis.|dreht
 bounce|springen|/ˈʃpʁɪŋən/|Der Ball ist hoch gesprungen.|gesprungen
 kneel|knien|/ˈkniːən/|Er kniete sich hin und machte ihr einen Antrag.|kniete
 lean|sich lehnen|/ˈleːnən/|Lehn dich nicht an die Tür.|Lehn
@@ -956,7 +956,7 @@ hunt|jagen|/ˈjaːɡn̩/|Katzen jagen Mäuse.|jagen
 escape|entkommen|/ɛntˈkɔmən/|Der Vogel ist aus dem Käfig entkommen.|entkommen
 attack|angreifen|/ˈanɡʁaɪ̯fn̩/|Der Hai hat den Fisch angegriffen.|angegriffen
 wink|zwinkern|/ˈt͡svɪŋkɐn/|Sie hat mir zugezwinkert.|zugezwinkert
-shrug|mit den Schultern zucken|/ˈʃʊltɐn ˈt͡sʊkn̩/|Er zuckte mit den Schultern und sagte: „Keine Ahnung.“|zuckte mit den Schultern
+shrug|mit den Schultern zucken|/mɪt deːn ˈʃʊltɐn ˈt͡sʊkn̩/|Er zuckte mit den Schultern und sagte: „Keine Ahnung.“|zuckte mit den Schultern
 stare|anstarren|/ˈanʃtaʁən/|Starr die Leute nicht an.|Starr
 peek|gucken|/ˈɡʊkn̩/|Nicht gucken!|gucken
 sniff|schnüffeln|/ˈʃnʏfl̩n/|Der Hund schnüffelt an der Tasche.|schnüffelt
@@ -2334,11 +2334,11 @@ last|letzter|/ˈlɛt͡stɐ/|Er war der letzte Läufer.|letzte
 next|nächster|/ˈnɛːçstɐ/|Du bist als Nächster dran.|Nächster
 half|die Hälfte|/ˈhɛlftə/|Sie hat den Apfel in zwei Hälften geschnitten.|Hälften
 o'clock|Uhr (volle Stunde)|/uːɐ̯/|Es ist drei Uhr.|drei Uhr
-noon|der Mittag|/ˈmɪtaːk/|Wir essen zu Mittag um zwölf.|Mittag
+noon|der Mittag|/ˈmɪtaːk/|Wir essen um zwölf zu Mittag.|Mittag
 afternoon|der Nachmittag|/ˈnaːxmɪtaːk/|Am Nachmittag spielen wir im Park.|Nachmittag
 evening|der Abend|/ˈaːbn̩t/|Am Abend ist der Himmel orange.|Abend
 hello|hallo|/haˈloː/|Sie hat ihrer Freundin hallo gesagt.|hallo
-sorry|Entschuldigung (es tut mir leid)|/ɛs tuːt miːɐ̯ laɪ̯t/|Es tut mir leid, dass ich dein Spielzeug kaputt gemacht habe.|Es tut mir leid
+sorry|es tut mir leid|/ɛs tuːt miːɐ̯ laɪ̯t/|Es tut mir leid, dass ich dein Spielzeug kaputt gemacht habe.|Es tut mir leid
 welcome|willkommen|/vɪlˈkɔmən/|Willkommen bei uns!|Willkommen
 baseball|der Baseball|/ˈbeːsbɔːl/|Sie spielen Baseball.|Baseball
 basketball|der Basketball|/ˈbaːskətbal/|Er ist gut im Basketball.|Basketball
@@ -2356,7 +2356,7 @@ English|das Englisch|/ˈɛŋlɪʃ/|Wir lernen in der Schule Englisch.|Englisch
 art|die Kunst|/kʊnst/|Kunst ist mein Lieblingsfach.|Kunst
 language|die Sprache|/ˈʃpʁaːxə/|Sie spricht drei Sprachen.|Sprachen
 class|die Klasse|/ˈklasə/|Unsere Klasse macht einen Ausflug.|Klasse
-classmate|der Klassenkamerad|/ˈklasn̩kaməˌʁaːt/|Er ist mein Klassenkamerad.|Klassenkamerad
+classmate|der Klassenkamerad|/ˈklasn̩kaməˌʁaːt/|Sie ist meine Klassenkameradin.|Klassenkameradin
 dictionary|das Wörterbuch|/ˈvœʁtɐˌbuːx/|Schlag das Wort im Wörterbuch nach.|Wörterbuch
 page|die Seite|/ˈzaɪ̯tə/|Blättere die Seite um.|Seite
 uniform|die Uniform|/uniˈfɔʁm/|In der Schule tragen wir eine Uniform.|Uniform
@@ -2736,7 +2736,7 @@ pantry|die Speisekammer|/ˈʃpaɪ̯zəˌkamɐ/|Die Dosen sind in der Speisekamme
 teaspoon|der Teelöffel|/ˈteːˌlœfl̩/|Gib einen Teelöffel Zucker dazu.|Teelöffel
 wiper|der Scheibenwischer|/ˈʃaɪ̯bn̩ˌvɪʃɐ/|Die Scheibenwischer bewegen sich im Regen.|Scheibenwischer
 siren|die Sirene|/ziˈʁeːnə/|Ich höre eine Sirene.|Sirene
-mail|die Briefpost|/ˈbʁiːfˌpɔst/|Die Briefpost ist heute Morgen gekommen.|Briefpost
+mail|die Post|/pɔst/|Die Post ist heute Morgen gekommen.|Post
 supper|das Abendbrot|/ˈaːbn̩tˌbʁoːt/|Wir essen um sechs Uhr Abendbrot.|Abendbrot
 grandson|der Enkel|/ˈɛŋkl̩/|Der alte Mann spielt mit seinem Enkel.|Enkel
 confusion|das Durcheinander|/dʊʁçʔaɪ̯ˈnandɐ/|Im vollen Bahnhof herrschte Durcheinander.|Durcheinander
@@ -2841,7 +2841,7 @@ north|der Norden|/ˈnɔʁdn̩/|Im Frühling fliegen die Vögel nach Norden.|Nord
 heater|die Heizung|/ˈhaɪ̯t͡sʊŋ/|Mach die Heizung an. Es ist kalt.|Heizung
 attend|anwesend sein|/ˈanveːzn̩t zaɪ̯n/|Viele Leute waren bei der Besprechung anwesend.|anwesend
 confuse|verwirren|/fɛɐ̯ˈvɪʁən/|Die Karte hat mich verwirrt.|verwirrt
-develop|heranwachsen|/hɛˈʁanˌvaksn̩/|Das Dorf ist zu einer großen Stadt herangewachsen.|herangewachsen
+develop|sich entwickeln|/zɪç ɛntˈvɪkl̩n/|Das Dorf hat sich zu einer großen Stadt entwickelt.|entwickelt
 gain|zulegen|/ˈt͡suːˌleːɡn̩/|Meine Katze hat diesen Winter zugelegt.|zugelegt
 obey|gehorchen|/ɡəˈhɔʁçn̩/|Der Hund gehorcht seinem Besitzer.|gehorcht
 provide|bereitstellen (bieten)|/ˈbiːtn̩/|Das Hotel bietet kostenloses Frühstück.|bietet
@@ -2851,7 +2851,7 @@ surprise|überraschen|/yːbɐˈʁaʃn̩/|Wir haben Mama mit einem Kuchen überra
 applaud|applaudieren|/aplaʊ̯ˈdiːʁən/|Das Publikum hat laut applaudiert.|applaudiert
 download|herunterladen|/hɛˈʁʊntɐˌlaːdn̩/|Ich habe ein neues Spiel heruntergeladen.|heruntergeladen
 scan|scannen|/ˈskɛnən/|Der Kassierer hat die Milch gescannt.|gescannt
-get up|aus dem Bett kommen|/aʊ̯s deːm bɛt ˈkɔmən/|Ich komme jeden Tag um sechs aus dem Bett.|aus dem Bett
+get up|aufstehen|/ˈaʊ̯fˌʃteːən/|Ich stehe jeden Tag um sechs auf.|stehe
 look up|nachschlagen|/ˈnaːxˌʃlaːɡn̩/|Schlag das Wort im Wörterbuch nach.|Schlag
 watch out|Pass auf!|/pas ˈaʊ̯f/|Pass auf! Ein Auto kommt.|Pass auf
 come across|stoßen auf|/ˈʃtoːsn̩ aʊ̯f/|Ich bin in einer Kiste auf ein altes Foto gestoßen.|gestoßen
@@ -2945,7 +2945,7 @@ settle|sich niederlassen|/zɪç ˈniːdɐˌlasn̩/|Die Familie hat sich in einer
 surround|umgeben|/ʊmˈɡeːbn̩/|Bäume umgeben den See.|umgeben
 appreciate|zu schätzen wissen|/t͡suː ˈʃɛt͡sn̩ ˈvɪsn̩/|Ich weiß deine Hilfe zu schätzen.|zu schätzen
 edit|bearbeiten|/bəˈʔaʁbaɪ̯tn̩/|Sie bearbeitet ein Video.|bearbeitet
-swap|vertauschen|/fɛɐ̯ˈtaʊ̯ʃn̩/|Lass uns die Plätze vertauschen.|vertauschen
+swap|tauschen|/ˈtaʊ̯ʃn̩/|Lass uns die Plätze tauschen.|tauschen
 look for|nach etwas suchen|/naːx ˈʔɛtvas ˈzuːxn̩/|Ich suche nach meinen Schlüsseln.|suche nach
 put off|aufschieben|/ˈaʊ̯fˌʃiːbn̩/|Schieb deine Hausaufgaben nicht auf.|Schieb
 write down|aufschreiben|/ˈaʊ̯fˌʃʁaɪ̯bn̩/|Schreib deinen Namen auf.|Schreib
@@ -3088,7 +3088,7 @@ lesson|der Unterricht|/ˈʊntɐˌʁɪçt/|Ich habe heute Klavierunterricht.|Klav
 pair|das Paar|/paːɐ̯/|Ich brauche ein neues Paar Schuhe.|Paar
 step|der Schritt|/ʃʁɪt/|Das Baby hat seinen ersten Schritt gemacht.|Schritt
 agreement|die Vereinbarung|/fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/|Sie haben die Vereinbarung per Handschlag besiegelt.|Vereinbarung
-bottom|der Beckengrund|/ˈbɛkn̩ˌɡʁʊnt/|Die Münze ist auf den Beckengrund gesunken.|Beckengrund
+bottom|der Grund (Boden)|/ɡʁʊnt/|Die Münze ist auf den Grund des Schwimmbeckens gesunken.|Grund
 charity|die Wohltätigkeitsorganisation|/ˈvoːltɛːtɪçkaɪ̯ts/|Wir haben Geld an eine Wohltätigkeitsorganisation gespendet.|Wohltätigkeitsorganisation
 confidence|das Selbstvertrauen|/ˈzɛlpstfɛɐ̯ˌtʁaʊ̯ən/|Sie hat mit Selbstvertrauen gesungen.|Selbstvertrauen
 destination|das Reiseziel|/ˈʁaɪ̯zəˌt͡siːl/|Wir haben endlich unser Reiseziel erreicht.|Reiseziel
@@ -3149,7 +3149,7 @@ clear|klar|/klaːɐ̯/|Das Wasser im See ist klar.|klar
 familiar|bekannt|/bəˈkant/|Das Gesicht kommt mir bekannt vor.|bekannt
 ill|erkrankt|/ɛɐ̯ˈkʁaŋkt/|Sie war eine Woche lang erkrankt.|erkrankt
 odd|unpaarig|/ˈʊnpaːʁɪç/|Er trägt unpaarige Socken.|unpaarige
-regular|kontinuierlich|/kɔntinuˈiːɐ̯lɪç/|Kontinuierlicher Sport ist gut für dich.|Kontinuierlicher
+regular|regelmäßig|/ˈʁeːɡl̩ˌmɛːsɪç/|Regelmäßiger Sport ist gut für dich.|Regelmäßiger
 chubby|pausbäckig|/ˈpaʊ̯sˌbɛkɪç/|Das Baby ist pausbäckig.|pausbäckig
 vast|ausgedehnt|/ˈaʊ̯sɡəˌdeːnt/|Die Wüste ist ausgedehnt.|ausgedehnt
 bold|kühn|/kyːn/|Der kühne Ritter kämpfte gegen den Drachen.|kühne
@@ -3199,7 +3199,7 @@ reaction|die Reaktion|/ʁeakˈt͡sjoːn/|Seine Reaktion war lustig.|Reaktion
 section|der Bereich|/bəˈʁaɪ̯ç/|Der Kinderbereich ist oben.|Kinderbereich
 software|die Software|/ˈsɔftvɛːɐ̯/|Installiere die neue Software.|Software
 stress|der Stress|/ʃtʁɛs/|Prüfungen verursachen viel Stress.|Stress
-tax|die Steuer|/ˈʃtɔɪ̯ɐ/|Wir zahlen Steuer auf alles, was wir kaufen.|Steuer
+tax|die Steuer|/ˈʃtɔɪ̯ɐ/|Wir zahlen Steuern auf alles, was wir kaufen.|Steuern
 track|die Laufbahn|/ˈlaʊ̯fˌbaːn/|Die Läufer sind auf der Laufbahn.|Laufbahn
 variety|die Vielfalt|/ˈfiːlˌfalt/|Der Laden hat eine große Vielfalt an Tees.|Vielfalt
 zone|die Zone|/ˈt͡soːnə/|Das ist eine Parkverbotszone.|Parkverbotszone
@@ -3373,7 +3373,7 @@ meal|die Mahlzeit|/ˈmaːlˌt͡saɪ̯t/|Wir essen drei Mahlzeiten am Tag.|Mahlze
 piece|das Kuchenstück|/ˈkuːxn̩ˌʃtʏk/|Kann ich ein Kuchenstück haben?|Kuchenstück
 tradition|die Tradition|/tʁadiˈt͡si̯oːn/|Reiskuchen zu machen ist eine Neujahrstradition.|Neujahrstradition
 appointment|der Termin|/tɛʁˈmiːn/|Ich habe um drei einen Termin beim Zahnarzt.|Termin
-bunch|das Bündel|/ˈbʏndl̩/|Er hat ein Bündel Bananen gekauft.|Bündel
+bunch|das Bund|/bʊnt/|Er hat ein Bund Bananen gekauft.|Bund
 clue|die Spur|/ʃpuːɐ̯/|Der Detektiv hat eine Spur gefunden.|Spur
 cover|der Einband|/ˈaɪ̯nˌbant/|Das Buch hat einen roten Einband.|Einband
 discovery|die Entdeckung|/ɛntˈdɛkʊŋ/|Die alten Knochen zu finden war eine große Entdeckung.|Entdeckung
@@ -3502,7 +3502,7 @@ midnight|die Mitternacht|/ˈmɪtɐˌnaxt/|Die Uhr schlug Mitternacht.|Mitternach
 loneliness|die Einsamkeit|/ˈaɪ̯nzaːmkaɪ̯t/|Der alte Mann fühlte tiefe Einsamkeit.|Einsamkeit
 attachment|der Anhang|/ˈanˌhaŋ/|Ich habe das Foto als Anhang geschickt.|Anhang
 terminal|das Terminal|/ˈtœʁmɪnl̩/|Unser Flug geht vom Terminal 2.|Terminal
-quiz|das Quiz|/kvɪs/|Wir hatten ein Quiz im Naturkundeunterricht.|Quiz
+quiz|der Kurztest|/ˈkʊʁt͡sˌtɛst/|Wir hatten einen Kurztest im Naturkundeunterricht.|Kurztest
 admit|zugeben|/ˈt͡suːˌɡeːbn̩/|Er hat zugegeben, dass er die Vase zerbrochen hat.|zugegeben
 burn|anbrennen lassen|/ˈanˌbʁɛnən/|Ich habe den Toast wieder anbrennen lassen.|anbrennen
 deal|umgehen mit|/ˈʊmˌɡeːən mɪt/|Wie gehst du mit Stress um?|gehst
@@ -4144,7 +4144,7 @@ veil|der Schleier|/ˈʃlaɪ̯ɐ/|Die Braut trug einen langen weißen Schleier.|S
 counselor|der Schulberater|/ˈʃuːlbəˌʁaːtɐ/|Ich sprach mit dem Schulberater.|Schulberater
 parka|der Parka|/ˈpaʁka/|Zieh im Schnee deinen Parka an.|Parka
 mixing bowl|die Rührschüssel|/ˈʁyːɐ̯ˌʃʏsl̩/|Schlag die Eier in die Rührschüssel.|Rührschüssel
-grilled cheese|das Käsetoastbrot|/ˈkɛːzəˌtoːstbʁoːt/|Ich machte mir ein Käsetoastbrot zum Mittag.|Käsetoastbrot
+grilled cheese|der Käsetoast|/ˈkɛːzəˌtoːst/|Ich machte mir einen Käsetoast zum Mittagessen.|Käsetoast
 sugar bowl|die Zuckerdose|/ˈt͡sʊkɐˌdoːzə/|Die Zuckerdose steht neben der Teekanne.|Zuckerdose
 jelly bean|die Jelly Bean|/ˈdʒɛli biːn/|Die roten Jelly Beans mag ich am liebsten.|Jelly Beans
 lemon tart|die Zitronentarte|/t͡siˈtʁoːnənˌtaʁt/|Die Zitronentarte ist süß und sauer.|Zitronentarte
@@ -4330,7 +4330,7 @@ mole hill|der Maulwurfshügel|/ˈmaʊ̯lvʊʁfsˌhyːɡl̩/|Ein Maulwurfshügel 
 ice floe|die Eisscholle|/ˈaɪ̯sˌʃɔlə/|Eine Robbe ruht auf einer Eisscholle.|Eisscholle
 sea foam|die Gischt|/ɡɪʃt/|Weiße Gischt bedeckte den Sand.|Gischt
 back door|die Hintertür|/ˈhɪntɐˌtyːɐ̯/|Der Hund ging durch die Hintertür hinaus.|Hintertür
-tree ring|der Jahresring|/ˈjaːʁəsˌʁɪŋ/|Zähl die Jahresringe, um das Alter zu kennen.|Jahresringe
+tree ring|der Jahresring|/ˈjaːʁəsˌʁɪŋ/|Zähl die Jahresringe, um das Alter zu bestimmen.|Jahresringe
 willow tree|der Weidenbaum|/ˈvaɪ̯dn̩ˌbaʊ̯m/|Ein Weidenbaum hängt über dem Teich.|Weidenbaum
 apple tree|der Apfelbaum|/ˈapfl̩ˌbaʊ̯m/|Wir pflückten Äpfel vom Apfelbaum.|Apfelbaum
 bridge tower|der Brückenpfeiler|/ˈbʁʏkn̩ˌpfaɪ̯lɐ/|Die Seile hängen am Brückenpfeiler.|Brückenpfeiler
@@ -4494,7 +4494,7 @@ bike rack|der Fahrradständer|/ˈfaːɐ̯ʁaːtˌʃtɛndɐ/|Schließ dein Rad am
 cat bed|das Katzenbett|/ˈkat͡sn̩ˌbɛt/|Die Katze schläft in ihrem Katzenbett.|Katzenbett
 ink bottle|das Tintenfass|/ˈtɪntn̩ˌfas/|Tauch die Feder ins Tintenfass.|Tintenfass
 sketchbook|der Skizzenblock|/ˈskɪt͡sn̩ˌblɔk/|Sie zeichnete einen Vogel in ihren Skizzenblock.|Skizzenblock
-luggage tag|der Kofferanhänger|/ˈkɔfɐʔanˌhɛŋɐ/|Schreib deinen Namen auf den Kofferanhänger.|Kofferanhänger
+luggage tag|der Kofferanhänger|/ˈkɔfɐˌʔanhɛŋɐ/|Schreib deinen Namen auf den Kofferanhänger.|Kofferanhänger
 cruise ship|das Kreuzfahrtschiff|/ˈkʁɔɪ̯t͡sfaːɐ̯tˌʃɪf/|Das Kreuzfahrtschiff verließ den Hafen.|Kreuzfahrtschiff
 tension|die Spannung|/ˈʃpanʊŋ/|Man spürte die Spannung im Raum.|Spannung
 tribe|der Stamm|/ʃtam/|Der Stamm lebt am Fluss.|Stamm
@@ -4982,7 +4982,7 @@ fire pit|die Feuerschale|/ˈfɔɪ̯ɐˌʃaːlə/|Abends saßen wir um die Feuers
 sleeping pad|die Isomatte|/ˈiːzoˌmatə/|Leg die Isomatte unter deinen Schlafsack.|Isomatte
 bike basket|der Fahrradkorb|/ˈfaːɐ̯ʁaːtˌkɔʁp/|Mein Welpe fährt im Fahrradkorb mit.|Fahrradkorb
 surgical|chirurgisch|/çiˈʁʊʁɡɪʃ/|Der Arzt trug eine chirurgische Maske.|chirurgische
-tedious|mühsam|/ˈmyːzaːm/|Die Münzen zu sortieren war mühsame Arbeit.|mühsame
+tedious|eintönig|/ˈaɪ̯nˌtøːnɪç/|Die Münzen zu sortieren war eintönige Arbeit.|eintönige
 baby carrier|die Babytrage|/ˈbeːbiˌtʁaːɡə/|Mama trug das Baby in einer Babytrage.|Babytrage
 vague|verschwommen|/fɛɐ̯ˈʃvɔmən/|Ich sah eine verschwommene Form im Nebel.|verschwommene
 vigorous|kräftig|/ˈkʁɛftɪç/|Nach kräftigem Training schwitzte er.|kräftigem
@@ -5255,7 +5255,7 @@ preferred|erwünscht|/ɛɐ̯ˈvʏnʃt/|Erfahrung ist erwünscht, aber nicht nöt
 name plate|das Namensschild an der Tür|/ˈnaːmənsˌʃɪlt an deːɐ̯ tyːɐ̯/|Ihr Namensschild an der Tür ist neu.|Namensschild an der Tür
 versatile|vielseitig|/ˈfiːlˌzaɪ̯tɪç/|Dieses Messer ist sehr vielseitig.|vielseitig
 circulate|in Umlauf bringen|ɪn ˈʊmlaʊ̯f ˈbʁɪŋən|Bitte bringen Sie diese Notiz im Team in Umlauf.|in Umlauf
-coverage|die Berichterstattung|/bəˈʁɪçtʔɛɐ̯ˌʃtatʊŋ/|Die Wahl bekam viel Berichterstattung.|Berichterstattung
+coverage|die Berichterstattung|/bəˈʁɪçtˌʔɛɐ̯ʃtatʊŋ/|Über die Wahl gab es ausführliche Berichterstattung.|Berichterstattung
 correction tape|der Korrekturroller|/kɔʁɛkˈtuːɐ̯ˌʁɔlɐ/|Ich verbesserte den Fehler mit dem Korrekturroller.|Korrekturroller
 franchise|die Franchisefiliale|/ˈfʁɛnt͡ʃaɪ̯sfiˌli̯aːlə/|Er eröffnete eine Kaffee-Franchisefiliale in der Stadt.|Kaffee-Franchisefiliale
 office supplies|der Bürobedarf|/byˈʁoːbəˌdaʁf/|Wir bestellten Stifte und anderen Bürobedarf.|Bürobedarf
@@ -5441,7 +5441,7 @@ sick leave|die Krankschreibung|/ˈkʁaŋkˌʃʁaɪ̯bʊŋ/|Er hat diese Woche ei
 outstanding|herausragend|/hɛˈʁaʊ̯sˌʁaːɡn̩t/|Sie bekam einen Preis für herausragende Arbeit.|herausragende
 job title|die Berufsbezeichnung|/bəˈʁuːfsbəˌt͡saɪ̯çnʊŋ/|Schreib Namen und Berufsbezeichnung auf das Formular.|Berufsbezeichnung
 approximately|ungefähr|/ˈʊnɡəˌfɛːɐ̯/|Die Fahrt dauert ungefähr zwei Stunden.|ungefähr
-sightseeing|die Besichtigung|/bəˈzɪçtɪɡʊŋ/|Wir machten eine Besichtigung in Rom.|Besichtigung
+sightseeing|das Sightseeing|/ˈsaɪ̯tˌsiːɪŋ/|Wir haben in Rom Sightseeing gemacht.|Sightseeing
 office manager|der Büroleiter|/byˈʁoːˌlaɪ̯tɐ/|Der Büroleiter bestellte neue Schreibtische.|Büroleiter
 announcement|die Bekanntgabe|/bəˈkantˌɡaːbə/|Der Chef machte eine wichtige Bekanntgabe.|Bekanntgabe
 refreshment|die Erfrischungen|/ɛɐ̯ˈfʁɪʃʊŋən/|Nach dem Vortrag gibt es Erfrischungen.|Erfrischungen
@@ -5451,7 +5451,7 @@ identification|der Ausweis|/ˈaʊ̯sˌvaɪ̯s/|Bitte zeigen Sie am Empfang einen
 resignation|die Kündigung|/ˈkʏndɪɡʊŋ/|Er reichte seine Kündigung ein.|Kündigung
 facilitate|erleichtern|/ɛɐ̯ˈlaɪ̯çtɐn/|Die neue Brücke wird den Handel erleichtern.|erleichtern
 late fee|die Säumnisgebühr|/ˈzɔɪ̯mnɪsɡəˌbyːɐ̯/|Ich zahlte eine Säumnisgebühr für das Bibliotheksbuch.|Säumnisgebühr
-intermission|die Pause im Theater|/ˈpaʊ̯zə ɪm teˈaːtɐ/|Wir kauften Getränke in der Pause im Theater.|Pause im Theater
+intermission|die Theaterpause|/teˈaːtɐˌpaʊ̯zə/|In der Theaterpause kauften wir Getränke.|Theaterpause
 arrangement|die Vorkehrungen|/ˈfoːɐ̯ˌkeːʁʊŋən/|Ich traf Vorkehrungen für die Reise.|Vorkehrungen
 exchange rate|der Wechselkurs|/ˈvɛksl̩ˌkʊʁs/|Prüf den Wechselkurs vor der Reise.|Wechselkurs
 seating chart|der Sitzplan|/ˈzɪt͡sˌplaːn/|Schau auf den Sitzplan, um deinen Tisch zu finden.|Sitzplan
@@ -5563,7 +5563,7 @@ contract worker|der Zeitarbeiter|/ˈt͡saɪ̯tˌʔaʁbaɪ̯tɐ/|Er arbeitet als 
 payment method|die Zahlungsart|/ˈt͡saːlʊŋsˌʔaːɐ̯t/|Wähle an der Kasse eine Zahlungsart.|Zahlungsart
 senior|leitend|/ˈlaɪ̯tn̩t/|Sie ist leitende Ingenieurin.|leitende
 online banking|das Onlinebanking|/ˈɔnlaɪ̯nˌbɛŋkɪŋ/|Ich bezahle Rechnungen per Onlinebanking.|Onlinebanking
-photo ID|der Lichtbildausweis|/ˈlɪçtbɪltʔaʊ̯sˌvaɪ̯s/|Zum Einsteigen brauchst du einen Lichtbildausweis.|Lichtbildausweis
+photo ID|der Lichtbildausweis|/ˈlɪçtbɪltˌʔaʊ̯svaɪ̯s/|Zum Einsteigen brauchst du einen Lichtbildausweis.|Lichtbildausweis
 accommodate|fassen|/ˈfasn̩/|Der Saal kann 300 Gäste fassen.|fassen
 cover charge|das Gedeck|/ɡəˈdɛk/|Die Jazzbar verlangt ein Gedeck.|Gedeck
 control room|der Kontrollraum|/kɔnˈtʁɔlˌʁaʊ̯m/|Ingenieure beobachten die Bildschirme im Kontrollraum.|Kontrollraum
@@ -5705,7 +5705,7 @@ wholesaler|der Großhändler|/ˈɡʁoːsˌhɛndlɐ/|Der Laden kauft Reis bei ein
 project manager|der Projektleiter|/pʁoˈjɛktˌlaɪ̯tɐ/|Der Projektleiter prüfte den Zeitplan.|Projektleiter
 rental fee|die Leihgebühr|/ˈlaɪ̯ɡəˌbyːɐ̯/|Die Leihgebühr für das Rad beträgt zehn Dollar am Tag.|Leihgebühr
 business plan|der Geschäftsplan|/ɡəˈʃɛft͡sˌplaːn/|Sie zeigte der Bank ihren Geschäftsplan.|Geschäftsplan
-heating system|die Heizungsanlage|/ˈhaɪ̯t͡sʊŋsʔanˌlaːɡə/|Das alte Gebäude braucht eine neue Heizungsanlage.|Heizungsanlage
+heating system|die Heizungsanlage|/ˈhaɪ̯t͡sʊŋsˌʔanlaːɡə/|Das alte Gebäude braucht eine neue Heizungsanlage.|Heizungsanlage
 phone bill|die Telefonrechnung|/teleˈfoːnˌʁɛçnʊŋ/|Meine Telefonrechnung war letzten Monat sehr hoch.|Telefonrechnung
 chain store|die Ladenkette|/ˈlaːdn̩ˌkɛtə/|Die Ladenkette hat 500 Filialen im Land.|Ladenkette
 water heater|der Warmwasserbereiter|/ˈvaʁmvasɐbəˌʁaɪ̯tɐ/|Der Klempner reparierte den Warmwasserbereiter.|Warmwasserbereiter
@@ -5836,7 +5836,7 @@ payday|der Zahltag|/ˈt͡saːlˌtaːk/|Der Zahltag ist am 25.|Zahltag
 rooftop|die Dachterrasse|/ˈdaxtɛˌʁasə/|Wir aßen auf der Dachterrasse zu Mittag.|Dachterrasse
 evacuation route|der Fluchtweg|/ˈflʊxtˌveːk/|Der Fluchtweg ist auf dem Plan neben der Tür eingezeichnet.|Fluchtweg
 side entrance|der Seiteneingang|/ˈzaɪ̯tn̩ʔaɪ̯nˌɡaŋ/|Nach 20 Uhr benutzen Sie bitte den Seiteneingang.|Seiteneingang
-insight|die Einsicht|/ˈaɪ̯nˌzɪçt/|Der Bericht gab uns neue Einsicht in unsere Kunden.|Einsicht
+insight|die Erkenntnis|/ɛɐ̯ˈkɛntnɪs/|Der Bericht brachte uns neue Erkenntnisse über unsere Kunden.|Erkenntnisse
 expiration|der Ablauf|/ˈapˌlaʊ̯f/|Der Ablauf des Vertrags ist nächsten Monat.|Ablauf
 purchase order|die Bestellung|/bəˈʃtɛlʊŋ/|Der Leiter unterschrieb die Bestellung.|Bestellung
 video conference|die Videokonferenz|/ˈviːdeokɔnfeˌʁɛnt͡s/|Wir hatten eine Videokonferenz mit dem Büro in Tokio.|Videokonferenz
@@ -6050,7 +6050,7 @@ successor|der Nachfolger|/ˈnaːxˌfɔlɡɐ/|Sie schulte ihren Nachfolger, bevor
 overnight stay|die Übernachtung|/yːbɐˈnaxtʊŋ/|Der Preis beinhaltet eine Übernachtung.|Übernachtung
 focus group|die Fokusgruppe|/ˈfoːkʊsˌɡʁʊpə/|Eine Fokusgruppe testete den neuen Snack.|Fokusgruppe
 installation fee|die Installationsgebühr|/ɪnstalaˈt͡si̯oːnsɡəˌbyːɐ̯/|Für die Klimaanlage gibt es keine Installationsgebühr.|Installationsgebühr
-grievance|die Beschwerde beim Betriebsrat|/bəˈʃveːɐ̯də baɪ̯m bəˈtʁiːpsʁaːt/|Die Arbeiter reichten eine Beschwerde beim Betriebsrat ein.|Beschwerde beim Betriebsrat
+grievance|die Beschwerde|/bəˈʃveːɐ̯də/|Die Arbeiter reichten bei der Gewerkschaft eine Beschwerde ein.|Beschwerde
 outperform|leistungsmäßig übertreffen|/ˈlaɪ̯stʊŋsˌmɛːsɪç yːbɐˈtʁɛfn̩/|Das neue Modell übertraf das alte leistungsmäßig.|leistungsmäßig
 debit|die Abbuchung|/ˈapˌbuːxʊŋ/|Die Abbuchung stand auf meinem Kontoauszug.|Abbuchung
 glass bottle|die Glasflasche|/ˈɡlaːsˌflaʃə/|Wirf die Glasflasche in den Recyclingbehälter.|Glasflasche
@@ -6089,7 +6089,7 @@ dairy product|das Milchprodukt|/ˈmɪlçpʁoˌdʊkt/|Käse ist ein beliebtes Mil
 train conductor|der Zugbegleiter|/ˈt͡suːkbəˌɡlaɪ̯tɐ/|Der Zugbegleiter sagte die nächste Station an.|Zugbegleiter
 work boots|die Arbeitsstiefel|/ˈaʁbaɪ̯t͡sˌʃtiːfl̩/|Auf der Baustelle trägt er Arbeitsstiefel.|Arbeitsstiefel
 press release|die Pressemitteilung|/ˈpʁɛsəmɪtˌtaɪ̯lʊŋ/|Die Firma gab eine Pressemitteilung zur Fusion heraus.|Pressemitteilung
-price comparison|der Preisvergleich|/ˈpʁaɪ̯sfɛɐ̯ˌɡlaɪ̯ç/|Vor dem Einkauf nutze ich eine Seite für Preisvergleich.|Preisvergleich
+price comparison|der Preisvergleich|/ˈpʁaɪ̯sfɛɐ̯ˌɡlaɪ̯ç/|Vor dem Einkauf nutze ich eine Seite für Preisvergleiche.|Preisvergleiche
 reportedly|angeblich|/ˈanɡeːplɪç/|Der Sänger kommt angeblich nach Japan.|angeblich
 bike courier|der Fahrradkurier|/ˈfaːɐ̯ʁaːtkuˌʁiːɐ̯/|Ein Fahrradkurier lieferte die Unterlagen.|Fahrradkurier
 sales region|das Vertriebsgebiet|/fɛɐ̯ˈtʁiːpsɡəˌbiːt/|Unser Vertriebsgebiet umfasst drei Städte.|Vertriebsgebiet
@@ -6536,7 +6536,7 @@ company website|die Firmenwebsite|/ˈfɪʁmənˌvɛpsaɪ̯t/|Stellenangebote ste
 skeptical|skeptisch|/ˈskɛptɪʃ/|Einige Investoren waren skeptisch gegenüber dem Plan.|skeptisch
 free parking|das kostenlose Parken|/ˈkɔstn̩loːzə ˈpaʁkn̩/|Das Einkaufszentrum bietet am Wochenende kostenloses Parken.|kostenloses Parken
 hotel manager|der Hoteldirektor|/hoˈtɛldiˌʁɛktoːɐ̯/|Der Hoteldirektor entschuldigte sich für den Lärm.|Hoteldirektor
-farm worker|der Landarbeiter|/ˈlantʔaʁˌbaɪ̯tɐ/|Die Landarbeiter pflückten die Äpfel.|Landarbeiter
+farm worker|der Landarbeiter|/ˈlantˌʔaʁbaɪ̯tɐ/|Die Landarbeiter pflückten die Äpfel.|Landarbeiter
 department head|der Bereichsleiter|/bəˈʁaɪ̯çsˌlaɪ̯tɐ/|Der Bereichsleiter unterschrieb den Antrag.|Bereichsleiter
 digital camera|die Digitalkamera|/diɡiˈtaːlˌkaməʁa/|Ich machte die Fotos mit einer Digitalkamera.|Digitalkamera
 incident report|der Vorfallsbericht|/ˈfoːɐ̯falsbəˌʁɪçt/|Der Wachmann schrieb einen Vorfallsbericht.|Vorfallsbericht
@@ -6637,7 +6637,7 @@ home repair|die Heimwerkerreparatur|/ˈhaɪ̯mvɛʁkɐʁepaʁaˌtuːɐ̯/|Er sch
 wooden bridge|die Holzbrücke|/ˈhɔlt͡sˌbʁʏkə/|Wir überquerten den Bach auf einer kleinen Holzbrücke.|Holzbrücke
 specialty|die Spezialität des Hauses|/ʃpet͡si̯aliˈtɛːt dɛs ˈhaʊ̯zəs/|Gegrillter Fisch ist die Spezialität des Hauses.|Spezialität des Hauses
 randomly|nach dem Zufallsprinzip|/naːx deːm ˈt͡suːfalspʁɪnˌt͡siːp/|Zehn Kunden wurden nach dem Zufallsprinzip ausgewählt.|nach dem Zufallsprinzip
-vocalist|der Sänger der Band|/ˈzɛŋɐ deːɐ̯ bɛnt/|Die Band fand einen neuen Sänger der Band.|Sänger der Band
+vocalist|der Leadsänger|/ˈliːtˌzɛŋɐ/|Die Band fand einen neuen Leadsänger.|Leadsänger
 royalty|die Tantieme|/tanˈti̯eːmə/|Der Autor bekommt eine Tantieme für jedes Buch.|Tantieme
 utility company|die Stadtwerke|/ˈʃtatˌvɛʁkə/|Ruf die Stadtwerke an, wenn der Strom ausfällt.|Stadtwerke
 alphabetical|alphabetisch|/alfaˈbeːtɪʃ/|Die Namen stehen in alphabetischer Reihenfolge.|alphabetischer
@@ -7051,7 +7051,7 @@ humidifier|der Luftbefeuchter|/ˈlʊftbəˌfɔɪ̯çtɐ/|Im Winter benutzen wir 
 outsourcing|das Outsourcing|/ˈaʊ̯tˌsɔːɐ̯sɪŋ/|Das Outsourcing half der Firma, Kosten zu senken.|Outsourcing
 homeowner|der Hausbesitzer|/ˈhaʊ̯sbəˌzɪtsɐ/|Der Hausbesitzer hat den Zaun selbst repariert.|Hausbesitzer
 fast food|das Fast Food|/ˈfaːst ˈfuːt/|Ich versuche, nicht zu viel Fast Food zu essen.|Fast Food
-road worker|der Straßenarbeiter|/ˈʃtʁaːsn̩ʔaʁˌbaɪ̯tɐ/|Ein Straßenarbeiter hielt ein Stoppschild.|Straßenarbeiter
+road worker|der Straßenarbeiter|/ˈʃtʁaːsn̩ˌʔaʁbaɪ̯tɐ/|Ein Straßenarbeiter hielt ein Stoppschild.|Straßenarbeiter
 lemon squeezer|die Zitronenpresse|/tsiˈtʁoːnənˌpʁɛsə/|Press die Zitrone mit der Zitronenpresse aus.|Zitronenpresse
 confer|sich beraten|/zɪç bəˈʁaːtn̩/|Die Ärzte haben sich vor der Operation beraten.|beraten
 wet floor sign|das Schild „Rutschgefahr“|/ʃɪlt ˈʁʊtʃɡəˌfaːɐ̯/|Der Hausmeister stellte ein Rutschgefahr-Schild auf.|Rutschgefahr-Schild
@@ -7789,7 +7789,7 @@ windbreaker|die Windjacke|/ˈvɪntˌjakə/|Zieh auf dem Boot eine Windjacke an.|
 loafers|die Slipper|/ˈslɪpɐ/|Er trug braune Slipper ins Büro.|Slipper
 hoe|die Hacke|/ˈhakə/|Sie grub die Erde mit einer Hacke um.|Hacke
 pruning shears|die Gartenschere|/ˈɡaʁtn̩ˌʃeːʁə/|Schneide die toten Äste mit der Gartenschere ab.|Gartenschere
-densely|dicht besiedelt|/dɪçt bəˈziːdl̩t/|Tokio ist eine dicht besiedelte Stadt.|dicht besiedelte
+densely|dicht|/dɪçt/|Tokio ist eine dicht besiedelte Stadt.|dicht
 turn signal|der Blinker|/ˈblɪŋkɐ/|Setz den Blinker, wenn du die Spur wechselst.|Blinker
 gas pedal|das Gaspedal|/ˈɡaːspeˌdaːl/|Tritt sanft aufs Gaspedal.|Gaspedal
 odometer|der Kilometerzähler|/kiloˈmeːtɐˌtsɛːlɐ/|Der Kilometerzähler zeigt 50.000 Kilometer.|Kilometerzähler
@@ -8305,7 +8305,7 @@ wedge heels|die Keilabsätze|/ˈkaɪ̯lʔapˌzɛt͡sə/|Keilabsätze sind bequem
 mezzanine|das Zwischengeschoss|/ˈt͡svɪʃn̩ɡəˌʃɔs/|Das Café liegt im Zwischengeschoss über der Lobby.|Zwischengeschoss
 nose ring|der Nasenring|/ˈnaːzn̩ˌʁɪŋ/|Sie trägt einen kleinen silbernen Nasenring.|Nasenring
 demotion|die Herabstufung|/hɛˈʁapˌʃtuːfʊŋ/|Er nahm eine Herabstufung an, um seinen Job zu behalten.|Herabstufung
-severance|die Abfindung|/ˈapfɪndʊŋ/|Sie erhielt eine Abfindung von sechs Monatsgehältern.|Abfindung
+severance|die Abfindung|/ˈapfɪndʊŋ/|Als die Fabrik geschlossen wurde, erhielt sie eine Abfindung von sechs Monatsgehältern.|Abfindung
 resignation letter|das Kündigungsschreiben|/ˈkʏndɪɡʊŋsˌʃʁaɪ̯bn̩/|Er übergab sein Kündigungsschreiben dem Chef.|Kündigungsschreiben
 kimono|der Kimono|/kiˈmoːno/|Sie trug einen Kimono aus Seide zur Zeremonie.|Kimono
 ankle boots|die Stiefeletten|/ʃtiːfəˈlɛtn̩/|Diese Stiefeletten passen gut zu Jeans.|Stiefeletten

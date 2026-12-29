@@ -5,7 +5,7 @@
 素材ファイル: 1行 = 絵(英語のキー)|ことば|発音|例文|例文の中での形
 意味・品詞・例文の訳は en.tsv のものを使い、下の OVERRIDE で言語ごとに上書きする。
 """
-import os, sys
+import json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALL = {"head": {"t": "頭が痛いです。"}, "rain": {"m": "雨が降る", "p": "v"}}
@@ -23,6 +23,10 @@ OVERRIDE = {
     "zh": {"radish": {"m": "大根"}, "lap": {"m": "ひざの上"}, "score": {"m": "ゴールを決める"}, "drip": {"m": "したたる"}, "rake": {"m": "熊手でかき集める"}, "mop": {"m": "モップでふく"}, "ocean": {"t": "海は地球の大部分をおおっています。"}, "warn": {"t": "彼に道の氷に気をつけるよう注意しました。"}, "battery": {"t": "スマホの電池がもうすぐ切れます。"}, "boots": {"m": "雨靴・ブーツ"}, "apart": {"m": "離れている", "t": "私たちは遠く離れた2つの町に住んでいます。"}, "instead": {"m": "代わりに(〜に変える)"}, "aunt": {"m": "おば・おばさん"}, "cousin": {"m": "いとこ(年上の男性)"}, "jealous": {"t": "うちの犬はその猫にやきもちを焼いています。"}, "downstairs": {"t": "台所は下の階にあります。"}, "shine": {"m": "照る・照らす", "t": "日の光が大地を照らしています。"}, "hurry": {"m": "急いで・早く", "p": "d"}, "juice": {"m": "ジュース・果汁"}, "move": {"m": "引っ越す"}, "cup": {"m": "コップ・カップ", "t": "コップを1つください。"}, "same": {"t": "私たちのかばんは同じです。"}, "question": {"m": "質問・問題"}, "bed": {"t": "11時にベッドに入って寝ます。"}, "smell": {"m": "においをかぐ"}, "taste": {"m": "味わう・味見する", "t": "このスープはいい味がします。"}, "before": {"m": "前", "t": "食事の前には手を洗いましょう。"}, "bring": {"m": "持ってくる"}, "pull": {"t": "ドアを引いてください。"}, "dark": {"m": "暗い・黒い"}, "delicious": {"t": "この料理はおいしい！"}, "soon": {"t": "またすぐに会おうね！"}, "drive": {"m": "車を運転する"}, "live": {"m": "住む"}, "cold": {"m": "冷たい・涼しい"}, "train": {"m": "電車"}, "day": {"m": "1日"}, "sleep": {"m": "眠る"},
            "cook": {"m": "料理する・ご飯を作る"}, "teacher": {"t": "私たちの英語の先生はカナダ人です。"}},
 }
+
+# 点検で直した意味・品詞・訳(data/words/gloss.json。言語 → 英語のキー → m/p/t)。上の OVERRIDE より優先する
+_G = os.path.join(ROOT, "data", "words", "gloss.json")
+GLOSS = json.load(open(_G, encoding="utf-8")) if os.path.exists(_G) else {}
 
 
 def main(lang, src):
@@ -45,7 +49,7 @@ def main(lang, src):
         if key in seen:
             sys.exit(f"{src} {i}行目: {key} が2回出てきます")
         seen.add(key)   # 同じ綴りの単語(例: alto=高い/背が高い)は、英語のキーで区別する
-        d = dict(en[key]); d.update(ALL.get(key, {})); d.update(OVERRIDE.get(lang, {}).get(key, {}))
+        d = dict(en[key]); d.update(ALL.get(key, {})); d.update(OVERRIDE.get(lang, {}).get(key, {})); d.update(GLOSS.get(lang, {}).get(key, {}))
         out.append("\t".join([word, pron, d["m"], d["p"], ex, d["t"], form, key]) + "\n")
     if len(out) - 1 != len(en) and "--partial" not in sys.argv:
         sys.exit(f"{len(out)-1}語しかありません({len(en)}語必要)")

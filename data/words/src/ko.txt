@@ -14,7 +14,7 @@ time|시간|sigan|실례지만, 지금 시간 좀 알려 주시겠어요?|시간
 day|하루|haru|좋은 하루 보내세요!|하루
 night|밤|bam|저는 밤에 영어를 공부해요.|밤
 morning|아침|achim|아침에는 커피를 마셔요.|아침
-food|음식|eumsik|일본 음식은 아주 건강해요.|음식
+food|음식|eumsik|일본 음식은 건강에 아주 좋아요.|음식
 city|도시|dosi|도쿄는 아주 큰 도시예요.|도시
 country|나라|nara|어느 나라에서 오셨어요?|나라
 room|방|bang|제 방은 2층에 있어요.|방
@@ -42,7 +42,7 @@ eat|먹다|meokda|뭐 먹고 싶어요?|먹
 drink|마시다|masida|저는 매일 차를 마셔요.|마셔요
 go|가다|gada|바다에 갑시다!|갑시다
 come|오다|oda|파티에 올 수 있어요?|올
-see|보다|boda|여기서 산이 보여요.|보여요
+see|보다|boda|여기서 산을 볼 수 있어요.|볼
 listen|듣다|deutda|전철에서 음악을 들어요.|들어요
 speak|말하다|malhada|영어로 말할 수 있어요?|말할
 read|읽다|ikda|매일 아침 뉴스를 읽어요.|읽어요
@@ -65,7 +65,7 @@ give|주다|juda|그녀에게 생일 선물을 줬어요.|줬어요
 take|가져가다|gajyeogada|우산을 가져가세요.|가져가세요
 make|만들다|mandeulda|같이 케이크를 만들어요!|만들어요
 know|알다|alda|좋은 식당을 알아요.|알아요
-think|생각하다|saenggakhada|내일 비가 올 거라고 생각해요.|생각해요
+think|생각하다|saenggakada|내일 비가 올 거라고 생각해요.|생각해요
 live|살다|salda|저는 오사카에 살아요.|살아요
 forget|잊다|itda|여권 잊지 마세요.|잊지
 big|크다|keuda|저건 큰 개예요.|큰
@@ -145,7 +145,7 @@ work|일하다|ilhada|아버지는 은행에서 일해요.|일해요
 call|전화하다|jeonhwahada|오늘 밤에 전화할게요.|전화할게요
 send|보내다|bonaeda|이메일 보내 주세요.|보내
 use|쓰다|sseuda|펜 좀 써도 돼요?|써도
-find|찾다|chatda|길에서 동전을 찾았어요.|찾았어요
+find|발견하다|balgyeonhada|길에서 동전을 발견했어요.|발견했어요
 lose|잃어버리다|ireobeorida|지갑을 잃어버렸어요.|잃어버렸어요
 carry|들다|deulda|이 상자 좀 들어 줄 수 있어요?|들어
 wash|씻다|ssitda|저녁 먹고 그릇을 씻어요.|씻어요
@@ -507,7 +507,7 @@ rainbow|무지개|mujigae|봐! 무지개가 떴어!|무지개
 ice|얼음|eoreum|음료에 얼음 좀 넣어 주시겠어요?|얼음
 storm|폭풍|pokpung|큰 폭풍이 오고 있어요.|폭풍
 world|세계|segye|세계 여행을 하고 싶어요.|세계
-museum|박물관|bangmulgwan|박물관에 가자.|박물관
+museum|미술관|misulgwan|미술관에 가자.|미술관에
 zoo|동물원|dongmurwon|동물원에서 판다를 봤어요.|동물원
 post office|우체국|ucheguk|우체국이 어디예요?|우체국
 supermarket|슈퍼마켓|syupeomaket|매일 슈퍼마켓에 가요.|슈퍼마켓
@@ -554,7 +554,7 @@ hang|걸다|geolda|코트는 여기에 거세요.|거세요
 pack|짐을 싸다|jimeul ssada|여행 가방에 짐을 싸야 해요.|짐을 싸야
 swing|그네를 타다|geunereul tada|아이들이 공원에서 그네를 타고 있어요.|그네를 타고
 skate|스케이트를 타다|seukeiteureul tada|스케이트 탈 줄 알아요?|스케이트
-ski|스키를 타다|seukireul tada|우리는 매년 겨울에 스키를 타요.|스키를
+ski|스키를 타다|seukireul tada|우리는 매년 겨울에 스키를 타요.|스키를 타요
 sneeze|재채기하다|jaechaegihada|재채기가 멈추지 않아요.|재채기
 yawn|하품하다|hapumhada|그는 수업 중에 하품했어요.|하품했어요
 nod|고개를 끄덕이다|gogaereul kkeudeogida|그녀는 고개를 끄덕이며 웃었어요.|끄덕이며
@@ -750,7 +750,7 @@ weigh|무게를 달다|mugereul dalda|이 가방 무게 좀 달아 주세요.|�
 bark|짖다|jitda|그 개는 밤에 짖어요.|짖어요
 crawl|기다|gida|아기가 기어 다니고 있어요.|기어
 hop|깡충깡충 뛰다|kkangchungkkangchung ttwida|토끼가 깡충깡충 뛰어갔어요.|깡충깡충
-spin|빙글빙글 돌다|binggeulbinggeul dolda|무용수가 빙글빙글 돌고 있어요.|빙글빙글
+spin|빙글빙글 돌다|binggeulbinggeul dolda|무용수가 빙글빙글 돌고 있어요.|빙글빙글 돌고
 bounce|튀다|twida|공이 높이 튀었어요.|튀었어요
 kneel|무릎을 꿇다|mureupeul kkulta|그는 무릎을 꿇고 청혼했어요.|무릎을 꿇고
 lean|기대다|gidaeda|문에 기대지 마.|기대지
@@ -839,7 +839,7 @@ rocket|로켓|roket|로켓이 우주로 날아갔어요.|로켓
 coin|동전|dongjeon|길에서 동전을 주웠어요.|동전
 crown|왕관|wanggwan|왕은 금 왕관을 쓰고 있어요.|왕관
 sigh|한숨을 쉬다|hansumeul swida|그녀는 깊은 한숨을 쉬었어요.|한숨을
-whistle|휘파람을 불다|hwiparameul bulda|그는 일하면서 휘파람을 불어요.|휘파람을
+whistle|휘파람을 불다|hwiparameul bulda|그는 일하면서 휘파람을 불어요.|휘파람을 불어요
 hum|흥얼거리다|heungeolgeorida|엄마는 요리할 때 흥얼거려요.|흥얼거려요
 tickle|간지럽히다|ganjireopida|간지럽히지 마!|간지럽히지
 pinch|꼬집다|kkojipda|나 좀 꼬집어 봐. 이거 꿈이야?|꼬집어
@@ -870,7 +870,7 @@ bloom|피다|pida|장미가 피어 있어요.|피어
 freeze|얼다|eolda|물은 0도에서 얼어요.|얼어요
 red|빨간|ppalgan|그녀는 빨간 우산을 가지고 있어요.|빨간
 blue|파랗다|parata|오늘은 하늘이 파래요.|파래요
-green|초록색|chorokssaek|여름에는 나뭇잎이 초록색이에요.|초록색
+green|초록색|choroksaek|여름에는 나뭇잎이 초록색이에요.|초록색
 yellow|노란|noran|노란 비옷을 샀어요.|노란
 white|하얗다|hayata|눈은 하얘요.|하얘요
 black|검은|geomeun|검은 고양이를 키워요.|검은
@@ -956,7 +956,7 @@ hunt|사냥하다|sanyanghada|고양이는 쥐를 사냥해요.|사냥해요
 escape|도망가다|domanggada|새가 새장에서 도망갔어요.|도망갔어요
 attack|공격하다|gonggyeokada|상어가 물고기를 공격했어요.|공격했어요
 wink|윙크하다|wingkeuhada|그녀가 나에게 윙크했어요.|윙크했어요
-shrug|어깨를 으쓱하다|eokkaereul eusseukada|그는 어깨를 으쓱하며 "몰라"라고 했어요.|으쓱하며
+shrug|어깨를 으쓱하다|eokkaereul eusseukada|그는 어깨를 으쓱하며 "몰라"라고 했어요.|어깨를 으쓱하며
 stare|빤히 쳐다보다|ppanhi chyeodaboda|사람을 빤히 쳐다보지 마.|빤히
 peek|엿보다|yeotboda|엿보면 안 돼!|엿보면
 sniff|킁킁거리다|keungkeunggeorida|개가 가방 냄새를 킁킁 맡고 있어요.|킁킁
@@ -1090,7 +1090,7 @@ extra|하나 더|hana deo|베개 하나 더 주시겠어요?|하나 더
 whole|통째로|tongjjaero|그는 피자를 통째로 다 먹었어요.|통째로
 slightly|살짝|saljjak|문이 살짝 열려 있어요.|살짝
 completely|완전히|wanjeonhi|완전히 잊어버렸어요.|완전히
-mostly|대체로|daecheoro|하늘이 대체로 맑아요.|대체로
+mostly|대체로|daechero|하늘이 대체로 맑아요.|대체로
 daily|매일|maeil|매일 이메일을 확인해요.|매일
 occasionally|가끔|gakkeum|우리는 가끔 외식해요.|가끔
 indoors|실내에서|silnae-eseo|아이들은 실내에서 놀았어요.|실내에서
@@ -1145,7 +1145,7 @@ flip|뒤집다|dwijipda|팬케이크를 뒤집어.|뒤집어
 crack|깨다|kkaeda|달걀 두 개를 그릇에 깨 넣어.|깨
 whisk|휘젓다|hwijeotda|크림을 걸쭉해질 때까지 휘저어.|휘저어
 heat|데우다|deuda|냄비에 우유를 데워.|데워
-rinse|헹구다|henggda|쌀을 세 번 헹구세요.|헹구세요
+rinse|헹구다|hengguda|쌀을 세 번 헹구세요.|헹구세요
 polish|닦다|dakda|그는 구두를 닦고 있어요.|닦고
 vacuum|청소기를 돌리다|cheongsogireul dollida|일요일마다 방에 청소기를 돌려요.|청소기를
 scrub|문지르다|munjireuda|솔로 욕조를 박박 문질러.|문질러
@@ -1254,7 +1254,7 @@ violin|바이올린|baiollin|그녀는 바이올린을 아름답게 켜요.|바�
 trumpet|트럼펫|teureompet|그는 트럼펫을 크게 불고 있어요.|트럼펫
 flute|플루트|peulluteu|플루트를 배우고 있어요.|플루트
 rake|갈퀴로 긁어모으다|galkwiro geulgeomoeuda|마당의 낙엽을 갈퀴로 긁어모았어요.|긁어모았어요
-mop|대걸레로 닦다|daegeolle-ro dakda|그는 대걸레로 바닥을 닦고 있어요.|대걸레로
+mop|대걸레로 닦다|daegeollero dakda|그는 대걸레로 바닥을 닦고 있어요.|대걸레로
 stack|쌓다|ssata|접시를 테이블 위에 쌓아.|쌓아
 paddle|노를 젓다|noreul jeotda|노를 저어서 호수를 건넜어요.|노를 저어서
 roar|으르렁거리다|eureureonggeorida|사자가 크게 으르렁거렸어요.|으르렁거렸어요
@@ -1283,7 +1283,7 @@ soggy|눅눅한|nungnukan|시리얼이 눅눅해졌어요.|눅눅해졌어요
 greasy|기름진|gireumjin|이 감자튀김은 너무 기름져요.|기름져요
 tangled|엉킨|eongkin|전선이 다 엉켜 있어요.|엉켜
 wrinkled|구겨진|gugyeojin|셔츠가 구겨졌어요.|구겨졌어요
-checkered|체크무늬의|chekeumunui|그녀는 체크무늬 치마가 있어요.|체크무늬
+checkered|체크무늬의|chekeumunuiui|그녀는 체크무늬 치마가 있어요.|체크무늬
 bald|대머리인|daemeori-in|할아버지는 대머리예요.|대머리예요
 muscular|근육질의|geunyukjirui|그는 팔이 근육질이에요.|근육질이에요
 pale|창백한|changbaekan|얼굴이 창백해 보여.|창백해
@@ -1565,7 +1565,7 @@ scribble|휘갈겨 쓰다|hwigalgyeo sseuda|아기가 벽에 휘갈겨 그렸어
 weed|잡초를 뽑다|japchoreul ppopda|정원의 잡초를 뽑았어요.|잡초를 뽑았어요
 prune|가지치기하다|gajichigihada|아빠가 나무를 가지치기하고 있어요.|가지치기하고
 roast|굽다|gupda|모닥불에 고구마를 구웠어요.|구웠어요
-simmer|뭉근히 끓이다|munggeunhi kkeurida|수프를 한 시간 동안 뭉근히 끓여.|뭉근히
+simmer|뭉근히 끓이다|munggeunhi kkeurida|수프를 한 시간 동안 뭉근히 끓여.|뭉근히 끓여
 slurp|후루룩 먹다|hururuk meokda|그는 면을 후루룩 먹었어요.|후루룩
 munch|우적우적 먹다|ujeogujeok meokda|토끼가 상추를 우적우적 먹고 있어요.|우적우적
 hiccup|딸꾹질하다|ttalkkukjilhada|딸꾹질이 멈추지 않아요.|딸꾹질
@@ -1627,7 +1627,7 @@ zucchini|애호박|aehobak|엄마가 애호박을 동그랗게 썰었어요.|애
 asparagus|아스파라거스|aseuparageoseu|아스파라거스를 구웠어요.|아스파라거스
 almond|아몬드|amondeu|매일 아몬드를 조금씩 먹어요.|아몬드
 walnut|호두|hodu|다람쥐가 호두를 깼어요.|호두
-brownie|브라우니|beuraunii|그녀는 초콜릿 브라우니를 구웠어요.|브라우니
+brownie|브라우니|beurauni|그녀는 초콜릿 브라우니를 구웠어요.|브라우니
 flour|밀가루|milgaru|밀가루와 달걀을 섞어.|밀가루
 dough|반죽|banjuk|그는 반죽을 밀고 있어요.|반죽
 chipmunk|줄다람쥐|juldaramjwi|줄다람쥐가 볼에 도토리를 가득 넣고 있어요.|줄다람쥐
@@ -1666,7 +1666,7 @@ shampoo|머리를 감다|meorireul gamda|그녀는 머리를 감고 있어요.|�
 blow-dry|드라이하다|deuraihada|그는 머리를 드라이로 말렸어요.|드라이로
 tuck|넣다|neota|셔츠를 바지 안에 넣어.|넣어
 squint|눈을 찡그리다|nuneul jjinggeurida|그녀는 눈부신 햇살에 눈을 찡그렸어요.|찡그렸어요
-gaze|바라보다|barabooda|우리는 별을 가만히 바라봤어요.|바라봤어요
+gaze|바라보다|baraboda|우리는 별을 가만히 바라봤어요.|바라봤어요
 glance|힐끗 보다|hilkkeut boda|그는 시계를 힐끗 봤어요.|힐끗
 limp|절뚝거리다|jeolttukgeorida|그는 발을 다쳐서 절뚝거리고 있어요.|절뚝거리고
 stomp|쿵쿵 구르다|kungkung gureuda|남자아이는 화가 나서 발을 쿵쿵 굴렀어요.|쿵쿵
@@ -1739,7 +1739,7 @@ clam|조개|jogae|해변에서 조개를 캤어요.|조개
 shrimp|새우|saeu|새우튀김을 좋아해요.|새우
 tadpole|올챙이|olchaengi|연못에 올챙이가 있어요.|올챙이
 bamboo|대나무|daenamu|판다가 대나무를 먹고 있어요.|대나무
-vine|덩굴|denggul|덩굴이 벽을 타고 올라가고 있어요.|덩굴
+vine|덩굴|deonggul|덩굴이 벽을 타고 올라가고 있어요.|덩굴
 log|통나무|tongnamu|강가의 통나무에 앉았어요.|통나무
 stump|그루터기|geuruteogi|다람쥐가 그루터기 위에 앉아 있어요.|그루터기
 twig|잔가지|jangaji|새가 잔가지를 나르고 있어요.|잔가지
@@ -1784,9 +1784,9 @@ cloudless|구름 한 점 없는|gureum han jeom eomneun|구름 한 점 없는 �
 chipped|이가 빠진|iga ppajin|이 컵은 이가 빠졌어요.|이가 빠졌어요
 scratched|긁힌|geukhin|차 문이 긁혔어요.|긁혔어요
 patched|덧댄|deotdaen|그는 천을 덧댄 청바지를 입어요.|덧댄
-polka-dotted|물방울무늬의|mulbangulmunui|그녀는 물방울무늬 우산을 가지고 있어요.|물방울무늬
-plaid|체크무늬의|chekeumunui|그는 체크무늬 셔츠를 입고 있어요.|체크무늬
-flowery|꽃무늬의|kkonmunui|그녀는 꽃무늬 원피스를 입고 있어요.|꽃무늬
+polka-dotted|물방울무늬의|mulbangulmunuiui|그녀는 물방울무늬 우산을 가지고 있어요.|물방울무늬
+plaid|체크무늬의|chekeumunuiui|그는 체크무늬 셔츠를 입고 있어요.|체크무늬
+flowery|꽃무늬의|kkonmunuiui|그녀는 꽃무늬 원피스를 입고 있어요.|꽃무늬
 feathery|깃털 같은|gitteol gateun|병아리는 깃털 같은 날개가 있어요.|깃털 같은
 scaly|비늘이 있는|bineuri inneun|도마뱀은 비늘이 있는 피부를 가졌어요.|비늘이 있는
 hoarse|목이 쉰|mogi swin|노래를 많이 불러서 목이 쉬었어요.|목이 쉬었어요
@@ -1867,7 +1867,7 @@ roll over|뒹굴다|dwinggulda|개가 잔디 위에서 뒹굴었어요.|뒹굴�
 lie down|눕다|nupda|누워서 쉬어.|누워서
 squat|쪼그려 앉다|jjogeuryeo anda|그는 개미를 보려고 쪼그려 앉았어요.|쪼그려
 trudge|터벅터벅 걷다|teobeokteobeok geotda|깊은 눈 속을 터벅터벅 걸었어요.|터벅터벅
-glide|미끄러지듯 나아가다|mikkeureojideut naagada|백조가 호수를 미끄러지듯 나아갔어요.|미끄러지듯
+glide|미끄러지듯 나아가다|mikkeureojideut naagada|백조가 호수를 미끄러지듯 나아갔어요.|미끄러지듯 나아갔어요
 soar|높이 날아오르다|nopi naraoreuda|독수리가 하늘 높이 날아올랐어요.|날아올랐어요
 swoop|덮치다|deopchida|부엉이가 쥐를 덮쳤어요.|덮쳤어요
 pant|헐떡이다|heoltteogida|더위에 개가 헐떡이고 있어요.|헐떡이고
@@ -1903,7 +1903,7 @@ mermaid|인어|ineo|인어가 바위 위에 앉아 있어요.|인어
 wizard|마법사|mabeopsa|마법사가 지팡이를 흔들었어요.|마법사
 wardrobe|장롱|jangnong|코트는 장롱 안에 있어요.|장롱
 highchair|아기 의자|agi uija|아기가 아기 의자에서 먹고 있어요.|아기 의자
-armchair|안락의자|allagwija|할아버지가 안락의자에서 책을 읽고 있어요.|안락의자
+armchair|안락의자|allaguija|할아버지가 안락의자에서 책을 읽고 있어요.|안락의자
 ladle|국자|gukja|그녀는 국자로 수프를 뜨고 있어요.|국자
 spatula|뒤집개|dwijipgae|뒤집개로 팬케이크를 뒤집으세요.|뒤집개
 rolling pin|밀대|mildae|그는 밀대로 반죽을 밀고 있어요.|밀대
@@ -2075,7 +2075,7 @@ herd|몰다|molda|개가 양들을 몰고 있어요.|몰고
 shred|잘게 찢다|jalge jjitda|그는 종이를 잘게 찢었어요.|잘게 찢었어요
 snip|싹둑 자르다|ssakduk jareuda|그녀는 리본을 싹둑 잘랐어요.|싹둑
 lather|거품을 내다|geopumeul naeda|손으로 비누 거품을 내세요.|거품을 내세요
-gasp|헉 하고 놀라다|heok hago nollada|그녀는 커다란 케이크를 보고 헉 하고 놀랐어요.|헉 하고
+gasp|헉 하고 놀라다|heok hago nollada|그녀는 커다란 케이크를 보고 헉 하고 놀랐어요.|헉 하고 놀랐어요
 glare|노려보다|noryeoboda|고양이가 개를 노려봤어요.|노려봤어요
 wriggle|꿈틀거리다|kkumteulgeorida|지렁이가 땅에서 꿈틀거렸어요.|꿈틀거렸어요
 wrestle|뒤엉켜 싸우다|dwieongkyeo ssauda|강아지들이 바닥에서 뒤엉켜 싸우고 있어요.|뒤엉켜
@@ -2256,7 +2256,7 @@ tuna|참치|chamchi|큰 참치가 빠르게 헤엄치고 있어요.|참치
 sardine|정어리|jeong-eori|정어리들이 함께 헤엄치고 있어요.|정어리
 mussel|홍합|honghap|바위에 홍합이 붙어 있어요.|홍합
 scallop|가리비|garibi|그녀는 가리비 껍데기를 발견했어요.|가리비
-barnacle|따개비|ttaegaebi|보트에 따개비가 붙어 있어요.|따개비
+barnacle|따개비|ttagaebi|보트에 따개비가 붙어 있어요.|따개비
 coral|산호|sanho|알록달록한 물고기들이 산호 주위를 헤엄쳐요.|산호
 anemone|말미잘|malmijal|흰동가리가 말미잘 속에 숨어 있어요.|말미잘
 iguana|이구아나|iguana|이구아나가 햇볕 아래 엎드려 있어요.|이구아나
@@ -2288,7 +2288,7 @@ cuddly|껴안고 싶은|kkyeoango sipeun|강아지는 부드러워서 껴안고 
 jet ski|수상 오토바이|susang otobai|그는 수상 오토바이를 타고 있어요.|수상 오토바이
 chariot|전차(고대의)|jeoncha|말 두 마리가 전차를 끌고 있어요.|전차
 glider|글라이더|geullaideo|글라이더가 엔진 없이 날고 있어요.|글라이더
-speedboat|모터보트|moteobouteu|모터보트가 호수를 빠르게 달리고 있어요.|모터보트
+speedboat|모터보트|moteoboteu|모터보트가 호수를 빠르게 달리고 있어요.|모터보트
 ringmaster|서커스 단장|seokeoseu danjang|서커스 단장은 빨간 윗옷을 입고 있어요.|서커스 단장
 stilts|죽마|jungma|남자아이가 죽마를 타고 걷고 있어요.|죽마
 ogre|도깨비(식인 거인)|dokkaebi|도깨비는 동굴에 살아요.|도깨비
@@ -2355,10 +2355,10 @@ history|역사|yeoksa|나는 역사를 배우는 것을 좋아해요.|역사
 English|영어|yeong-eo|우리는 학교에서 영어를 공부해요.|영어
 art|미술|misul|미술은 내가 가장 좋아하는 수업이에요.|미술
 language|언어|eoneo|그녀는 세 가지 언어를 할 수 있어요.|언어
-class|학급|hakgeup|우리 학급은 견학을 가요.|학급
+class|학급|hakgeup|우리 학급은 소풍을 가요.|학급
 classmate|반 친구|ban chingu|그녀는 내 반 친구예요.|반 친구
 dictionary|사전|sajeon|그 단어를 사전에서 찾아봐.|사전
-page|쪽(페이지)|jjok|페이지를 넘겨.|페이지
+page|페이지|peiji|페이지를 넘겨.|페이지
 uniform|교복|gyobok|학교에서는 교복을 입어요.|교복
 group|모둠|modum|우리는 모둠으로 활동하고 있어요.|모둠
 people|사람들|saramdeul|많은 사람들이 버스를 기다리고 있어요.|사람들
@@ -2373,9 +2373,9 @@ dress|원피스|wonpiseu|그녀는 빨간 원피스를 입고 있어요.|원피�
 sweater|스웨터|seuweteo|이 스웨터는 따뜻해요.|스웨터
 size|크기(사이즈)|keugi|이 신발은 사이즈가 안 맞아요.|사이즈
 card|카드|kadeu|엄마에게 생일 카드를 만들었어요.|카드
-glass|유리잔|yurijan|그녀는 우유를 한 유리잔 마셨어요.|유리잔
+glass|유리잔|yurijan|그녀는 유리잔으로 우유를 한 잔 마셨어요.|유리잔
 bath|목욕|mogyok|나는 매일 밤 목욕을 해요.|목욕
-bedroom|침실|chimsil|내 침실은 이 층에 있어요.|침실
+bedroom|침실|chimsil|내 침실은 2층에 있어요.|침실
 living room|거실|geosil|우리는 거실에서 텔레비전을 봐요.|거실
 building|건물|geonmul|저 건물은 아주 높아요.|건물
 town|동네|dongne|나는 작은 동네에 살아요.|동네
@@ -2397,7 +2397,7 @@ hurt|아프다(통증)|apeuda|무릎이 아파요.|아파요
 pass|패스하다|paeseuhada|나한테 공을 패스해!|패스해
 left|왼쪽|oenjjok|모퉁이에서 왼쪽으로 도세요.|왼쪽
 up|위(쪽으로)|wi|엘리베이터가 위로 가요.|위로 가요
-down|아래(쪽으로)|arae|그녀는 계단을 걸어 내려가고 있어요.|내려가고
+down|아래(쪽으로)|arae|그녀는 계단 아래로 내려가고 있어요.|아래로
 experiment|실험|silheom|학생들이 실험을 하고 있어요.|실험
 laboratory|연구소|yeonguso|그녀는 연구소에서 일해요.|연구소
 research|연구|yeongu|그는 고래를 연구하고 있어요.|연구
@@ -2482,7 +2482,7 @@ arctic|북극의|bukgeugui|북극의 바람은 아주 차가워요.|북극의
 dense|울창하다|ulchanghada|울창한 숲속을 걸었어요.|울창한
 rare|희귀하다|huigwihada|이건 희귀한 새예요.|희귀한
 abundant|풍부하다|pungbuhada|이 강에는 물고기가 풍부해요.|풍부해요
-solid|고체|gochae|얼음은 고체 상태의 물이에요.|고체
+solid|고체|goche|얼음은 고체 상태의 물이에요.|고체
 liquid|액체|aekche|물은 실온에서 액체예요.|액체
 vertical|수직의|sujigui|등반가가 수직 벽에 매달려 있어요.|수직
 accurate|정확하다|jeonghwakada|이 저울은 아주 정확해요.|정확해요
@@ -2851,7 +2851,7 @@ surprise|깜짝 놀라게 하다|kkamjjak nollage hada|우리는 케이크로 �
 applaud|갈채를 보내다|galchaereul bonaeda|관객들이 크게 갈채를 보냈어요.|갈채를
 download|다운로드하다|daunrodeuhada|새 게임을 다운로드했어요.|다운로드했어요
 scan|스캔하다|seukaenhada|계산원이 우유를 스캔했어요.|스캔했어요
-get up|기상하다|gisanghada|저는 매일 6시에 기상해요.|기상해요
+get up|일어나다|ireonada|저는 매일 6시에 일어나요.|일어나요
 look up|찾아보다|chajaboda|그 단어를 사전에서 찾아보세요.|찾아보세요
 watch out|주의하다|juuihada|주의해! 차가 와.|주의해
 come across|우연히 발견하다|uyeonhi balgyeonhada|상자에서 오래된 사진을 우연히 발견했어요.|우연히 발견했어요
@@ -2862,7 +2862,7 @@ use up|다 쓰다|da sseuda|우유를 다 써 버렸어요.|다 써
 public|공공의|gonggongui|여기는 공공 공원이에요.|공공
 aware|알아차린|aracharin|그녀는 위험을 알아차리지 못했어요.|알아차리지
 exact|정확한|jeonghwakan|정확한 시간이 몇 시예요?|정확한
-helpful|도움을 잘 주는|doumeul jal juneun|우리 이웃은 도움을 잘 줘요.|도움을 잘
+helpful|도움을 잘 주는|doumeul jal juneun|우리 이웃은 도움을 잘 줘요.|도움을 잘 줘요
 missing|없어진|eopseojin|퍼즐 조각 하나가 없어졌어요.|없어졌어요
 pure|순수한|sunsuhan|이 반지는 순금으로 만들어졌어요.|순금으로
 stupid|바보 같은|babo gateun|그건 바보 같은 실수였어요.|바보 같은
@@ -2883,7 +2883,7 @@ highly|강력히|gangnyeoki|이 책은 강력히 추천해요.|강력히
 properly|제대로|jedaero|손을 제대로 씻으세요.|제대로
 suit|정장|jeongjang|그는 정장을 입고 출근해요.|정장을
 album|앨범|aelbeom|할머니가 사진 앨범을 보여 주셨어요.|앨범을
-project|과제 (프로젝트)|peurojekteu|우리 반 프로젝트는 화산에 관한 거예요.|프로젝트는
+project|프로젝트|peurojekteu|우리 반 프로젝트는 화산에 관한 거예요.|프로젝트는
 luggage|짐|jim|여기에 짐을 두고 가지 마세요.|짐을
 downtown|시내 중심가|sinae jungsimga|시내 중심가는 밤에도 북적여요.|시내 중심가는
 pork|돼지고기|dwaejigogi|저는 돼지고기를 안 먹어요.|돼지고기를
@@ -2928,7 +2928,7 @@ timer|타이머|taimeo|타이머를 10분으로 맞춰 줘.|타이머를
 yarn|털실|teolsil|할머니는 빨간 털실로 뜨개질을 해요.|털실로
 vitamin|비타민|bitamin|오렌지에는 비타민 C가 많아요.|비타민
 planner|플래너|peullaeneo|저는 일정을 플래너에 적어요.|플래너에
-picnic|소풍|sopung|공원에서 소풍을 하자.|소풍을
+picnic|소풍|sopung|공원으로 소풍 가자.|소풍
 grandparent|조부모|jobumo|조부모님은 시골에 사세요.|조부모님은
 accountant|회계사|hoegyesa|우리 이모는 회계사예요.|회계사예요
 selfie|셀카|selka|같이 셀카 찍자.|셀카
@@ -2943,14 +2943,14 @@ punish|벌주다|beoljuda|엄마는 거짓말을 한 그를 벌주었어요.|벌
 remain|그대로 있다|geudaero itda|자리에 그대로 앉아 계세요.|그대로
 settle|정착하다|jeongchakada|그 가족은 작은 마을에 정착했어요.|정착했어요
 surround|둘러싸다|dulleossada|나무들이 호수를 둘러싸고 있어요.|둘러싸고
-appreciate|고맙게 여기다|gomapge yeogida|도와줘서 정말 고맙게 여겨요.|고맙게
+appreciate|고맙게 여기다|gomapge yeogida|도와준 것을 정말 고맙게 여겨요.|고맙게 여겨요
 edit|편집하다|pyeonjipada|그녀는 동영상을 편집하고 있어요.|편집하고
 swap|자리를 바꾸다|jarireul bakkuda|우리 자리 바꾸자.|자리 바꾸자
-look for|찾아 헤매다|chaja hemaeda|열쇠를 찾아 헤매고 있어요.|찾아 헤매고
+look for|찾다|chatda|열쇠를 찾고 있어요.|찾고
 put off|미루다|miruda|숙제를 미루지 마.|미루지
 write down|적다|jeokda|이름을 적으세요.|적으세요
 figure out|알아내다|aranaeda|이 퍼즐을 못 풀겠어요.|못 풀겠어요
-cut down|베어 넘기다|bee neomgida|그들은 오래된 나무를 베어 넘겼어요.|베어 넘겼어요
+cut down|베어 넘기다|beeo neomgida|그들은 오래된 나무를 베어 넘겼어요.|베어 넘겼어요
 slow down|속도를 줄이다|sokdoreul jurida|속도 좀 줄여! 너무 빨라.|속도 좀 줄여
 eat out|외식하다|oesikada|우리는 금요일마다 외식해요.|외식해요
 wash up|손을 씻다|soneul ssitda|저녁 먹기 전에 손을 씻어.|손을 씻어
@@ -2967,7 +2967,7 @@ countless|셀 수 없이 많은|sel su eopsi maneun|하늘에는 셀 수 없이 
 extreme|극심한|geuksimhan|사막은 더위가 극심해요.|극심해요
 harmful|해로운|haeroun|담배는 건강에 해로워요.|해로워요
 joyful|기쁨에 찬|gippeume chan|그건 기쁨에 찬 축하 자리였어요.|기쁨에 찬
-naughty|장난꾸러기의|jangnankkureogi|장난꾸러기 고양이가 꽃병을 넘어뜨렸어요.|장난꾸러기
+naughty|장난꾸러기의|jangnankkureogiui|장난꾸러기 고양이가 꽃병을 넘어뜨렸어요.|장난꾸러기
 pleased|흡족한|heupjokan|선생님은 제 작품에 흡족해하셨어요.|흡족해하셨어요
 romantic|로맨틱한|romaentikan|두 사람은 로맨틱한 저녁을 먹었어요.|로맨틱한
 stunning|눈부시게 아름다운|nunbusige areumdaun|노을이 눈부시게 아름다웠어요.|눈부시게
@@ -3067,7 +3067,7 @@ edible|먹을 수 있는|meogeul su inneun|이 버섯은 먹을 수 있어요?|�
 scientific|과학적인|gwahakjeogin|그들은 과학 실험을 했어요.|과학
 successful|성공적인|seonggongjeogin|로켓 발사는 성공적이었어요.|성공적이었어요
 unexpected|뜻밖의|tteutbakkui|뜻밖의 손님이 왔어요.|뜻밖의
-weird|이상한 (기묘한)|gimyohan|저 물고기는 기묘하게 생겼네.|기묘하게
+weird|기묘한|gimyohan|저 물고기는 기묘하게 생겼네.|기묘하게
 directly|곧장|gotjang|방과 후에 곧장 집에 가.|곧장
 hopefully|바라건대|barageondae|바라건대 내일은 맑았으면 좋겠어요.|바라건대
 similarly|비슷하게|biseutage|쌍둥이는 비슷하게 옷을 입었어요.|비슷하게
@@ -3096,7 +3096,7 @@ emotion|감정|gamjeong|기쁨과 분노는 감정이에요.|감정이에요
 figure|숫자|sutja|그 숫자를 칸에 쓰세요.|숫자를
 height|높이|nopi|이 탑의 높이는 얼마예요?|높이는
 invention|발명|balmyeong|전화는 대단한 발명이었어요.|발명이었어요
-material|소재|soje|이 가방은 무슨 소재로 만들었어요?|소재로
+material|소재|sojae|이 가방은 무슨 소재로 만들었어요?|소재로
 officer|장교|janggyo|장교가 병사들에게 명령을 내렸어요.|장교가
 permission|허가|heoga|이 방에 들어가려면 허가가 필요해요.|허가가
 prayer|기도|gido|그녀는 저녁 식사 전에 기도를 했어요.|기도를
@@ -3153,9 +3153,9 @@ regular|규칙적인|gyuchikjeogin|규칙적인 운동은 몸에 좋아요.|규�
 chubby|통통한|tongtonghan|아기는 볼이 통통해요.|통통해요
 vast|광대한|gwangdaehan|사막은 광대해요.|광대해요
 bold|대담한|daedamhan|대담한 기사가 용과 싸웠어요.|대담한
-eager|몹시 ~하고 싶어 하는|mopsi|아이들은 선물을 몹시 열어 보고 싶어 해요.|몹시
-faint|희미한|himihan|희미한 소리가 들렸어요.|희미한
-hopeful|희망에 찬|himange chan|우리는 미래에 대해 희망에 차 있어요.|희망에 차
+eager|몹시 ~하고 싶어 하는|mopsi ~hago sipeo haneun|아이들은 선물을 몹시 열어 보고 싶어 해요.|몹시
+faint|희미한|huimihan|희미한 소리가 들렸어요.|희미한
+hopeful|희망에 찬|huimange chan|우리는 미래에 대해 희망에 차 있어요.|희망에 차
 magnificent|장엄한|jangeomhan|그 궁전은 장엄해요.|장엄해요
 nutritious|영양가 높은|yeongyangga nopeun|달걀은 영양가가 높아요.|영양가가 높아요
 polar|극지의|geukjiui|극지방은 아주 추워요.|극지방은
@@ -3228,7 +3228,7 @@ react|반응하다|baneunghada|그녀는 그 소식에 어떻게 반응했어요
 request|요청하다|yocheonghada|그녀는 창가 자리를 요청했어요.|요청했어요
 split|나눠 먹다|nanwo meokda|피자를 나눠 먹자.|나눠 먹자
 unite|단결하다|dangyeolhada|마을 사람들은 단결해서 다리를 고쳤어요.|단결해서
-bully|괴롭히다|goerophida|다른 아이들을 절대 괴롭히지 마.|괴롭히지
+bully|괴롭히다|goeropida|다른 아이들을 절대 괴롭히지 마.|괴롭히지
 explode|폭발하다|pokbalhada|불꽃이 하늘에서 폭발했어요.|폭발했어요
 give up|포기하다|pogihada|포기하지 마!|포기하지
 carry on|이어서 하다|ieoseo hada|하던 일을 이어서 하세요.|이어서 하세요
@@ -3255,7 +3255,7 @@ marvelous|경이로운|gyeongiroun|정말 경이로운 경치다!|경이로운
 obvious|뻔한|ppeonhan|답은 뻔해요.|뻔해요
 portable|휴대용의|hyudaeyongui|이건 휴대용 스피커예요.|휴대용
 sensible|현명한|hyeonmyeonghan|코트를 입은 건 현명한 선택이었어요.|현명한
-superb|훌륭한 (일품인)|ilpumin|요리사가 일품인 요리를 만들었어요.|일품인
+superb|일품인|ilpumin|요리사가 일품인 요리를 만들었어요.|일품인
 unfamiliar|낯선|nasseon|이 거리는 나에게 낯설어요.|낯설어요
 willing|기꺼이 하는|gikkeoi haneun|그는 기꺼이 도와줘요.|기꺼이
 equally|똑같이|ttokgachi|사탕을 똑같이 나눠.|똑같이
@@ -3283,7 +3283,7 @@ prince|왕자|wangja|왕자는 성에 살아요.|왕자는
 course|강좌|gangjwa|저는 요리 강좌를 듣고 있어요.|강좌를
 discount|할인|harin|이 신발은 할인 중이에요.|할인
 equipment|장비|jangbi|캠핑 장비가 필요해요.|장비가
-form|서식 (신청서)|sincheongseo|이 신청서를 작성해 주세요.|신청서를
+form|신청서|sincheongseo|이 신청서를 작성해 주세요.|신청서를
 hint|힌트|hinteu|힌트 좀 줄래?|힌트
 item|물건|mulgeon|모든 물건이 1달러예요.|물건이
 method|방법|bangbeop|이건 빵을 만드는 쉬운 방법이에요.|방법이에요
@@ -3358,7 +3358,7 @@ mainly|주로|juro|판다는 주로 대나무를 먹어요.|주로
 surely|분명히|bunmyeonghi|분명히 너는 답을 알 거야!|분명히
 laptop|노트북|noteubuk|그녀는 노트북으로 일해요.|노트북으로
 speaker|연사|yeonsa|연사가 무대에 섰어요.|연사가
-fever|발열|bareol|아들에게 발열 증상이 있어요.|발열
+fever|발열|baryeol|아들에게 발열 증상이 있어요.|발열
 stove|가스레인지|gaseureinji|수프가 가스레인지 위에 있어요.|가스레인지
 palace|궁전|gungjeon|왕은 궁전에 살아요.|궁전에
 apartment|아파트|apateu|우리는 5층 아파트에 살아요.|아파트에
@@ -3471,7 +3471,7 @@ argument|말다툼|maldatum|형제가 말다툼을 했어요.|말다툼을
 career|경력|gyeongnyeok|그녀는 간호사로서 오랜 경력을 가졌어요.|경력을
 collection|수집품|sujippum|그는 동전 수집품이 많아요.|수집품이
 crew|승무원|seungmuwon|배의 승무원들이 우리에게 손을 흔들었어요.|승무원들이
-discussion|토론 (의논)|uinon|우리는 소풍에 대해 의논했어요.|의논했어요
+discussion|의논|uinon|우리는 소풍에 대해 의논했어요.|의논했어요
 example|예|ye|예를 하나 들어 줄래?|예를
 friendship|우정|ujeong|그들의 우정은 50년 동안 이어졌어요.|우정은
 hunger|굶주림|gumjurim|겨울에는 많은 동물이 굶주림으로 죽어요.|굶주림으로
@@ -3603,7 +3603,7 @@ cancel|취소하다|chwisohada|경기는 비 때문에 취소됐어요.|취소�
 water slide|워터 슬라이드|woteo seullaideu|아이들은 워터 슬라이드를 아주 좋아해요.|워터 슬라이드를
 exist|존재하다|jonjaehada|유령은 정말 존재할까?|존재할까
 lead|이끌다|ikkeulda|가이드가 우리를 숲속으로 이끌었어요.|이끌었어요
-pretend|~인 척하다|cheokada|고양이는 자는 척했어요.|자는 척했어요
+pretend|~인 척하다|~in cheokada|고양이는 자는 척했어요.|자는 척했어요
 record|녹음하다|nogeumhada|그녀는 휴대폰으로 노래를 녹음했어요.|녹음했어요
 reward|상을 주다|sangeul juda|엄마가 상으로 아이스크림을 줬어요.|상으로
 suffer|고통받다|gotongbatda|건조한 여름에 식물들이 고통받았어요.|고통받았어요
@@ -3617,7 +3617,7 @@ jungle gym|정글짐|jeonggeuljim|그는 정글짐 꼭대기까지 올라갔어�
 set off|출발하다|chulbalhada|우리는 아침 일찍 길을 떠났어요.|길을 떠났어요
 shower cap|샤워캡|syawokaep|그녀는 샤워할 때 샤워캡을 써요.|샤워캡을
 tide pool|조수 웅덩이|josu ungdeongi|조수 웅덩이에서 게를 찾았어요.|조수 웅덩이에서
-show off|자랑하다 (과시하다)|gwasihada|그는 새 자전거를 과시하는 걸 좋아해요.|과시하는
+show off|과시하다|gwasihada|그는 새 자전거를 과시하는 걸 좋아해요.|과시하는
 coral reef|산호초|sanhocho|산호초에는 알록달록한 물고기가 살아요.|산호초에는
 silver|은색의|eunsaegui|그녀는 은색 자전거를 가지고 있어요.|은색
 deaf|귀가 먼|gwiga meon|할아버지는 귀가 조금 어두워요.|귀가 조금 어두워요
@@ -3673,7 +3673,7 @@ bath mat|욕실 매트|yoksil maeteu|목욕 후에는 욕실 매트 위에 서.|
 biologist|생물학자|saengmulhakja|생물학자는 개구리를 연구하고 있어요.|생물학자는
 monk|스님|seunim|그 스님은 산속 절에 살아요.|스님은
 therapist|치료사|chiryosa|치료사는 그가 다시 걷도록 도와주었어요.|치료사는
-booth|부스 (가판대)|gapandae|우리는 가판대에서 레모네이드를 샀어요.|가판대에서
+booth|가판대|gapandae|우리는 가판대에서 레모네이드를 샀어요.|가판대에서
 clothesline|빨랫줄|ppallaetjul|셔츠가 빨랫줄에서 마르고 있어요.|빨랫줄에서
 fleet|선단|seondan|선단이 항구로 들어왔어요.|선단이
 nail clippers|손톱깎이|sontopkkakki|손톱깎이로 손톱을 깎아.|손톱깎이로
@@ -3729,7 +3729,7 @@ numerous|수많은|sumaneun|하늘에는 수많은 별이 있어요.|수많은
 permanent|영구적인|yeonggujeogin|이 마커는 지워지지 않는 영구용이에요.|영구용이에요
 profitable|수익성 있는|suikseong inneun|레모네이드 가판대는 수익이 좋았어요.|수익이 좋았어요
 repetitive|반복적인|banbokjeogin|이 노래는 아주 반복적이에요.|반복적이에요
-sentimental|감상적인 (추억이 깃든)|chueogi gitdeun|이 낡은 곰 인형은 추억이 깃든 물건이에요.|추억이 깃든
+sentimental|추억이 깃든|chueogi gitdeun|이 낡은 곰 인형은 추억이 깃든 물건이에요.|추억이 깃든
 lily pad|연잎|yeonip|개구리가 연잎 위에 앉아 있어요.|연잎
 pine tree|소나무|sonamu|공원에 키 큰 소나무가 있어요.|소나무가
 oak tree|참나무|chamnamu|다람쥐가 참나무에 살아요.|참나무에
@@ -3764,7 +3764,7 @@ beach towel|비치 타월|bichi tawol|햇볕 아래 비치 타월 위에 누웠�
 flip-flops|조리|jori|해변에서는 조리를 신어요.|조리를
 swim cap|수영모|suyeongmo|수영하기 전에 수영모를 써.|수영모를
 bodyguard|경호원|gyeonghowon|그 가수에게는 덩치 큰 경호원이 있어요.|경호원이
-operator|운전 기사 (조작자)|jojakja|크레인 조작자가 철골을 들어 올렸어요.|조작자가
+operator|조작자|jojakja|크레인 조작자가 철골을 들어 올렸어요.|조작자가
 vendor|노점상|nojeomsang|노점상이 핫도그를 팔아요.|노점상이
 bumper|범퍼|beompeo|차 범퍼가 찌그러졌어요.|범퍼가
 cockpit|조종석|jojongseok|조종사는 조종석에 앉아요.|조종석에
@@ -3813,7 +3813,7 @@ guide dog|안내견|annaegyeon|안내견이 시각 장애인을 도와.|안내�
 enthusiastic|열광적인|yeolgwangjeogin|팬들은 열광적이었어.|열광적이었어
 dead end|막다른 길|makdareun gil|이 길은 막다른 길이야.|막다른 길이야
 hasty|성급한|seonggeuphan|성급한 결정은 하지 마.|성급한
-hermit crab|소라게|soragae|소라게는 껍데기 안에 살아.|소라게는
+hermit crab|소라게|sorage|소라게는 껍데기 안에 살아.|소라게는
 inspiring|감동적인|gamdongjeogin|그녀의 연설은 감동적이었어.|감동적이었어
 crossroads|사거리|sageori|사거리에서 왼쪽으로 돌아.|사거리에서
 magnetic|자석이 붙는|jaseogi butneun|그 보드는 자석이 붙어.|자석이 붙어
@@ -3973,7 +3973,7 @@ yearbook|졸업 앨범|joreop aelbeom|친구들이 내 졸업 앨범에 사인�
 boxing gloves|권투 장갑|gwontu janggap|그는 빨간 권투 장갑을 꼈어.|권투 장갑을
 generate|만들어 내다|mandeureo naeda|풍력 발전기는 전기를 만들어 내.|만들어 내
 impress|감명을 주다|gammyeongeul juda|그녀의 그림은 선생님께 감명을 줬어.|감명을
-install|장착하다|jangchakada|그들이 새 에어컨을 장착할 거야.|장착할
+install|설치하다|seolchihada|그들이 새 에어컨을 설치할 거야.|설치할
 justify|정당화하다|jeongdanghwahada|사람을 때리는 건 정당화할 수 없어.|정당화할
 monitor|감시하다|gamsihada|간호사들이 환자의 심장을 감시해.|감시해
 offend|기분 상하게 하다|gibun sanghage hada|널 기분 상하게 할 생각은 없었어.|기분 상하게
@@ -4001,7 +4001,7 @@ spelling test|받아쓰기 시험|badasseugi siheom|받아쓰기 시험에서 10
 dog tag|개 이름표|gae ireumpyo|개 이름표에 내 전화번호가 있어.|개 이름표에
 legal|합법적인|hapbeopjeogin|여기 주차하는 게 합법적인가요?|합법적인가요
 manual|수동의|sudongui|이건 수동 깡통 따개야.|수동
-moderate|적절한|jeokjeolhan|매일 적절한 운동을 해.|적절한
+moderate|적당한|jeokdanghan|매일 적당한 운동을 해.|적당한
 oral|구두의|guduui|영어 구두 시험이 있어.|구두
 political|정치적인|jeongchijeogin|그들은 정치 뉴스에 대해 이야기했어.|정치
 rebellious|반항적인|banhangjeogin|그 십대는 반항적이었어.|반항적이었어
@@ -4264,7 +4264,7 @@ subscribe|구독하다|gudokada|과학 잡지를 구독하고 있어.|구독하�
 first aid kit|구급상자|gugeupsangja|구급상자 가져와!|구급상자
 heating pad|찜질 패드|jjimjil paedeu|등에 찜질 패드를 대.|찜질 패드를
 subway map|지하철 노선도|jihacheol noseondo|가기 전에 지하철 노선도를 확인해.|지하철 노선도를
-artificial|인공의|ingongui|이 꽃들은 조화야.|조화야
+artificial|인조의|injoui|이 꽃들은 인조 꽃이야.|인조
 ceremonial|의식용의|uisigyongui|왕은 의식용 예복을 입었어.|의식용
 diving mask|수경|sugyeong|수경을 써.|수경을
 bike bell|자전거 벨|jajeongeo bel|자전거 벨을 울려.|자전거 벨을
@@ -4322,7 +4322,7 @@ surf shop|서핑 숍|seoping syop|서핑 숍에서 보드를 빌렸어.|서핑 �
 dome|돔|dom|그 건물에는 금빛 돔이 있어.|돔이
 javelin|창|chang|그녀는 창을 멀리 던졌어.|창을
 pillar|기둥|gidung|그 신전에는 돌기둥이 있어.|돌기둥이
-usb stick|USB 메모리|yuesbi memori|파일을 USB 메모리에 복사해.|USB 메모리에
+usb stick|USB 메모리|yueseubi memori|파일을 USB 메모리에 복사해.|USB 메모리에
 mascara|마스카라|maseukara|그녀는 마스카라를 발랐어.|마스카라를
 fleece|플리스|peulliseu|이 플리스는 부드럽고 따뜻해.|플리스는
 warranty|보증|bojeung|그 텔레비전은 2년 보증이 있어.|보증이
@@ -4585,7 +4585,7 @@ bird watcher|탐조가|tamjoga|탐조가가 쌍안경을 들여다봤어.|탐조
 cake stand|케이크 스탠드|keikeu seutaendeu|컵케이크가 케이크 스탠드에 놓여 있어.|케이크 스탠드에
 measuring spoon|계량스푼|gyeryangseupun|소금은 계량스푼으로 재.|계량스푼으로
 juice box|팩 주스|paek juseu|도시락 가방에 팩 주스를 넣었어.|팩 주스를
-cereal box|시리얼 상자|siriel sangja|시리얼 상자가 거의 비었어.|시리얼 상자가
+cereal box|시리얼 상자|sirieol sangja|시리얼 상자가 거의 비었어.|시리얼 상자가
 place card|자리 이름표|jari ireumpyo|테이블에서 네 자리 이름표를 찾아.|자리 이름표를
 houseboat|하우스보트|hauseuboteu|그들은 강 위 하우스보트에서 살아.|하우스보트에서
 picnic blanket|돗자리|dotjari|잔디밭에 돗자리를 펴.|돗자리를
@@ -4692,7 +4692,7 @@ chocolate chip|초코칩|chokochip|이 쿠키에는 초코칩이 들어 있어.|
 potato salad|감자 샐러드|gamja saelleodeu|엄마가 소풍용 감자 샐러드를 만들었어.|감자 샐러드를
 boiled egg|삶은 달걀|salmeun dalgyal|삶은 달걀 껍질을 깠어.|삶은 달걀
 egg yolk|노른자|noreunja|노른자를 흰자에서 분리해.|노른자를
-egg white|흰자|hinja|흰자를 폭신해질 때까지 거품 내.|흰자를
+egg white|흰자|huinja|흰자를 폭신해질 때까지 거품 내.|흰자를
 bread basket|빵 바구니|ppang baguni|빵 바구니 좀 건네줘.|빵 바구니
 cheese slice|슬라이스 치즈|seullaiseu chijeu|토스트에 슬라이스 치즈를 올려.|슬라이스 치즈를
 ham sandwich|햄 샌드위치|haem saendeuwichi|점심으로 햄 샌드위치를 먹었어.|햄 샌드위치를
@@ -4896,7 +4896,7 @@ bamboo forest|대나무 숲|daenamu sup|조용한 대나무 숲을 걸었어.|�
 sunflower field|해바라기 밭|haebaragi bat|해바라기 밭은 밝은 노란색이었어.|해바라기 밭은
 corn maze|옥수수밭 미로|oksusubat miro|우리는 옥수수밭 미로에서 길을 잃었어.|옥수수밭 미로에서
 egg hunt|달걀 찾기|dalgyal chatgi|아이들이 달걀 찾기에서 달걀 열 개를 찾았어.|달걀 찾기에서
-flag pole|국기 게양대|gukgi gyeyangdae|국기 게양대에 깃발을 올렸어.|국기 게양대에
+flag pole|국기 게양대|gukgi geyangdae|국기 게양대에 깃발을 올렸어.|국기 게양대에
 stone bridge|돌다리|doldari|오래된 돌다리가 강을 가로질러 놓여 있어.|돌다리가
 game show|퀴즈 프로그램|kwijeu peurogeuraem|그는 퀴즈 프로그램에서 차를 탔어.|퀴즈 프로그램에서
 fun house|요술의 집|yosurui jip|요술의 집 바닥은 기울어져 있어.|요술의 집
@@ -4984,7 +4984,7 @@ bike basket|자전거 바구니|jajeongeo baguni|내 강아지는 자전거 바�
 surgical|수술용|susuryong|의사는 수술용 마스크를 쓰고 있었어.|수술용
 tedious|지루한|jiruhan|동전 분류는 지루한 일이었어.|지루한
 baby carrier|아기띠|agitti|엄마가 아기띠로 아기를 안고 있었어.|아기띠로
-vague|어렴풋한|eoryeompeutan|안개 속에 어렴풋한 형체가 보였어.|어렴풋한
+vague|어렴풋한|eoryeomputan|안개 속에 어렴풋한 형체가 보였어.|어렴풋한
 vigorous|격렬한|gyeongnyeolhan|격렬한 운동 후에 그는 땀을 흘렸어.|격렬한
 plunger|뚫어뻥|ttureoppeong|아빠가 뚫어뻥으로 싱크대를 고쳤어.|뚫어뻥으로
 baby bath|아기 욕조|agi yokjo|아빠가 아기 욕조에서 아기를 씻겼어.|아기 욕조에서
@@ -5016,7 +5016,7 @@ suite|스위트룸|seuwiteurum|호텔이 큰 스위트룸을 내줬어.|스위�
 endorse|홍보하다|hongbohada|유명한 선수가 새 신발을 홍보할 거야.|홍보할
 unveil|공개하다|gonggaehada|그 회사는 오늘 신차를 공개해.|공개해
 outage|정전|jeongjeon|정전으로 모든 컴퓨터가 멈췄어.|정전으로
-agent|대리인|daerin|우리 여행사 담당 대리인이 호텔을 예약했어.|대리인이
+agent|대리인|daeriin|우리 여행사 담당 대리인이 호텔을 예약했어.|대리인이
 device|기기|gigi|모든 전자 기기의 전원을 꺼 주세요.|기기의
 porter|짐꾼|jimkkun|짐꾼이 가방을 방까지 옮겨 줬어.|짐꾼이
 realtor|부동산 중개인|budongsan junggaein|부동산 중개인이 집을 세 채 보여 줬어.|부동산 중개인이
@@ -5028,7 +5028,7 @@ prolong|질질 끌다|jiljil kkeulda|회의를 질질 끌지 마.|질질 끌지
 expire|만료되다|mallyodoeda|내 여권은 다음 달에 만료돼.|만료돼
 obtain|얻다|eotta|여기 주차하려면 허가를 얻어야 해.|얻어야
 audit|회계 감사|hoegye gamsa|회계 감사에서 장부의 오류는 발견되지 않았어.|회계 감사에서
-consent|동의|dongi|사진을 찍기 전에 당신의 동의가 필요해.|동의가
+consent|동의|dongui|사진을 찍기 전에 당신의 동의가 필요해.|동의가
 clinic|의원|uiwon|의원은 9시에 문을 열어.|의원은
 agenda|안건|angeon|첫 번째 안건은 예산이야.|안건은
 memo|회람|hoeram|부장님이 전 직원에게 회람을 보냈어.|회람을
@@ -5071,7 +5071,7 @@ analyst|분석가|bunseokga|분석가가 매출 자료를 살펴봤어.|분석�
 webinar|웨비나|webina|300명 넘게 웨비나에 참가했어.|웨비나에
 ongoing|진행 중인|jinhaeng jungin|수리는 진행 중이야.|진행 중이야
 publish|출판하다|chulpanhada|그녀의 책은 5월에 출판될 거야.|출판될
-rental|렌털|rentel|공항에서 렌터카를 빌렸어.|렌터카를
+rental|렌털|renteol|공항에서 렌터카를 빌렸어.|렌터카를
 gadget|신기한 도구|singihan dogu|그는 새로운 부엌 도구를 아주 좋아해.|도구를
 commerce|상업|sangeop|그 항구는 상업의 중심지야.|상업의
 assess|평가하다|pyeonggahada|전문가가 피해를 평가하러 왔어.|평가하러
@@ -5812,7 +5812,7 @@ oil change|오일 교환|oil gyohwan|내 차는 오일 교환이 필요해.|오�
 company car|회사 차|hoesa cha|그는 회사 차로 고객을 방문해.|회사 차로
 bilingual|2개 국어를 하는|dugae gugeoreul haneun|그녀는 영어와 스페인어 2개 국어를 해.|2개 국어를
 testimonial|추천 후기|chucheon hugi|웹사이트에 만족한 고객의 추천 후기가 있어.|추천 후기가
-nominate|후보로 지명하다|hubo-ro jimyeonghada|그들은 그녀를 그 상의 후보로 지명했어.|후보로 지명했어
+nominate|후보로 지명하다|huboro jimyeonghada|그들은 그녀를 그 상의 후보로 지명했어.|후보로 지명했어
 email address|이메일 주소|imeil juso|여기에 이메일 주소를 써 주세요.|이메일 주소를
 factor|요인|yoin|가격은 구매자에게 중요한 요인이야.|요인이야
 portfolio|포트폴리오|poteupollio|그 디자이너는 우리에게 포트폴리오를 보여 줬어.|포트폴리오를
@@ -5827,7 +5827,7 @@ line graph|꺾은선 그래프|kkeokkeunseon geuraepeu|꺾은선 그래프는 1�
 checking account|입출금 계좌|ipchulgeum gyejwa|월급은 입출금 계좌로 들어와.|입출금 계좌로
 clothing rack|옷걸이 행거|otgeori haengeo|셔츠가 옷걸이 행거에 걸려 있어.|옷걸이 행거에
 employer|고용주|goyongju|고용주가 내 정기권 비용을 내 줘.|고용주가
-stationery store|문구점|munguijeom|문구점에서 펜을 샀어.|문구점에서
+stationery store|문구점|mungujeom|문구점에서 펜을 샀어.|문구점에서
 hardware store|철물점|cheolmuljeom|그는 철물점에서 못을 샀어.|철물점에서
 home office|재택 사무실|jaetaek samusil|그녀는 금요일엔 재택 사무실에서 일해.|재택 사무실에서
 public transportation|대중교통|daejunggyotong|많은 사람이 대중교통으로 출근해.|대중교통으로
@@ -5859,7 +5859,7 @@ office party|회사 파티|hoesa pati|연말에 회사 파티를 했어.|회사 
 balance sheet|대차대조표|daechadaejopyo|회계사가 대차대조표를 확인했어.|대차대조표를
 sales event|판매 행사|panmae haengsa|그 가게는 이번 주말에 큰 판매 행사를 해.|판매 행사를
 weekly meeting|주간 회의|jugan hoeui|주간 회의는 월요일 아침이야.|주간 회의는
-web browser|웹 브라우저|wep beurauje|웹 브라우저로 그 사이트를 열어.|웹 브라우저로
+web browser|웹 브라우저|wep beuraujeo|웹 브라우저로 그 사이트를 열어.|웹 브라우저로
 manuscript|원고|wongo|작가가 출판사에 원고를 보냈어.|원고를
 household|가정|gajeong|모든 가정에 시에서 편지가 왔어.|가정에
 itemize|항목별로 적다|hangmokbyeollo jeokda|이 양식에 경비를 항목별로 적어 주세요.|항목별로 적어
@@ -6051,7 +6051,7 @@ overnight stay|1박|ilbak|요금에 1박 숙박이 포함돼 있어.|1박
 focus group|포커스 그룹|pokeoseu geurup|포커스 그룹이 새 과자를 시식했어.|포커스 그룹이
 installation fee|설치비|seolchibi|에어컨 설치비는 들지 않아.|설치비는
 grievance|고충 신청|gochung sincheong|노동자들은 노조에 고충 신청을 했어.|고충 신청을
-outperform|능가하다|nenggahada|새 모델이 옛 모델을 능가했어.|능가했어
+outperform|능가하다|neunggahada|새 모델이 옛 모델을 능가했어.|능가했어
 debit|출금 내역|chulgeum naeyeok|그 출금 내역이 통장 명세서에 찍혀 있었어.|출금 내역이
 glass bottle|유리병|yuribyeong|유리병은 재활용함에 넣어.|유리병은
 rotation|순환 근무|sunhwan geunmu|간호사들은 순환 근무로 일해.|순환 근무로
@@ -6228,7 +6228,7 @@ commend|표창하다|pyochanghada|시장은 소방관들을 표창했어.|표창
 thoroughly|꼼꼼히|kkomkkomhi|손을 꼼꼼히 씻어.|꼼꼼히
 footage|영상 자료|yeongsang jaryo|경찰이 카메라 영상 자료를 확인했어.|영상 자료를
 day trip|당일치기 여행|dangilchigi yeohaeng|호수로 당일치기 여행을 갔어.|당일치기 여행을
-list price|정가표 가격|jeonggapyo gagyeok|정가표 가격이 세일 가격보다 비싸.|정가표 가격이
+list price|정가|jeongga|정가가 세일 가격보다 비싸.|정가가
 scrutinize|면밀히 조사하다|myeonmilhi josahada|감사관이 모든 영수증을 면밀히 조사했어.|면밀히 조사했어
 yoga mat|요가 매트|yoga maeteu|그녀는 바닥에 요가 매트를 깔았어.|요가 매트를
 prestige|위신|wisin|그 학교는 위신이 높아.|위신이
@@ -6245,7 +6245,7 @@ ski resort|스키장|seukijang|스키장에서 일주일을 보냈어.|스키장
 online order|온라인 주문|ollain jumun|온라인 주문한 물건이 이틀 만에 왔어.|온라인 주문한
 hiking club|등산 동호회|deungsan donghohoe|그는 직장 등산 동호회에 가입했어.|등산 동호회에
 depreciate|가치가 떨어지다|gachiga tteoreojida|새 차는 금방 가치가 떨어져.|가치가 떨어져
-dog park|반려견 놀이터|banryeogyeon norito|주말마다 개를 반려견 놀이터에 데려가.|반려견 놀이터에
+dog park|반려견 놀이터|banryeogyeon noriteo|주말마다 개를 반려견 놀이터에 데려가.|반려견 놀이터에
 fuel cost|연료비|yeollyobi|올해 연료비가 올랐어.|연료비가
 efficiently|효율적으로|hyoyuljeogeuro|새 기계는 효율적으로 작동해.|효율적으로
 daily report|업무 일지|eommu ilji|작업자는 모두 업무 일지를 써.|업무 일지를
@@ -6502,7 +6502,7 @@ finance department|재무부|jaemubu|재무부가 예산을 승인했어.|재무
 backdrop|배경막|baegyeongmak|가수는 파란 배경막 앞에 섰어.|배경막
 public speaking|대중 연설|daejung yeonseol|그녀는 대중 연설 수업을 들었어.|대중 연설
 research department|연구부|yeongubu|그는 연구부에서 일해.|연구부에서
-express train|급행열차|geupaengnyeolcha|급행열차는 여기에 서지 않아.|급행열차는
+express train|급행열차|geuphaengnyeolcha|급행열차는 여기에 서지 않아.|급행열차는
 team meeting|팀 회의|tim hoeui|매주 금요일에 팀 회의가 있어.|팀 회의가
 loft|로프트|ropeuteu|그 화가는 시내의 로프트에 살아.|로프트에
 container ship|컨테이너선|keonteineoseon|컨테이너선이 항구에 도착했어.|컨테이너선이
@@ -6660,7 +6660,7 @@ excursion|소풍 여행|sopung yeohaeng|호텔이 섬으로 가는 소풍 여행
 flower market|꽃시장|kkotsijang|꽃시장에서 튤립을 샀어.|꽃시장에서
 food tour|먹방 투어|meokbang tueo|오사카에서 먹방 투어에 참가했어.|먹방 투어에
 reimbursement form|경비 정산서|gyeongbi jeongsanseo|영수증을 경비 정산서에 첨부하세요.|경비 정산서에
-sales agent|영업 대리인|yeongeop daerin|영업 대리인이 새 모델을 보여 줬어.|영업 대리인이
+sales agent|영업 대리인|yeongeop daeriin|영업 대리인이 새 모델을 보여 줬어.|영업 대리인이
 intensify|거세지다|geosejida|폭풍이 밤사이 거세졌어.|거세졌어
 desk calendar|탁상 달력|taksang dallyeok|그녀는 탁상 달력에 회의를 표시했어.|탁상 달력에
 ferry service|페리 운항|peri unhang|강풍 때문에 페리 운항이 취소됐어.|페리 운항이
@@ -6895,7 +6895,7 @@ standing desk|스탠딩 책상|seutaending chaeksang|그는 스탠딩 책상에�
 studio apartment|원룸|wollum|그녀는 시내의 작은 원룸에 살아.|원룸에
 garbage disposal|음식물 분쇄기|eumsingmul bunswaegi|음식물 분쇄기에 뼈를 넣지 마.|음식물 분쇄기에
 reference number|조회 번호|johoe beonho|조회 번호를 알려 주세요.|조회 번호를
-pressure washer|고압 세척기|goap sechoekgi|그는 고압 세척기로 진입로를 청소했어.|고압 세척기로
+pressure washer|고압 세척기|goap secheokgi|그는 고압 세척기로 진입로를 청소했어.|고압 세척기로
 training course|연수 과정|yeonsu gwajeong|응급 처치 연수 과정에 등록했어.|연수 과정에
 hedge trimmer|전동 울타리 가위|jeondong ultari gawi|이웃은 전동 울타리 가위로 생울타리를 깎아.|전동 울타리 가위로
 air traffic controller|항공 관제사|hanggong gwanjesa|항공 관제사는 관제탑에서 비행기를 안내해.|항공 관제사는
@@ -7007,7 +7007,7 @@ seniority|근속 연수|geunsok yeonsu|휴가 일수는 근속 연수에 따라 
 software company|소프트웨어 회사|sopeuteuweeo hoesa|형은 소프트웨어 회사에서 일해.|소프트웨어 회사에서
 annual meeting|연례 총회|yeollye chonghoe|연례 총회는 4월에 열려.|연례 총회는
 drop cloth|페인트 보호 시트|peinteu boho siteu|칠하기 전에 바닥에 페인트 보호 시트를 깔아.|페인트 보호 시트를
-cup holder|컵홀더|keophoeldeo|커피는 컵홀더에 놓아.|컵홀더에
+cup holder|컵홀더|keopholdeo|커피는 컵홀더에 놓아.|컵홀더에
 support staff|지원 인력|jiwon illyeok|지원 인력이 방 준비를 도왔어.|지원 인력이
 educate|계몽하다|gyemonghada|그 캠페인은 재활용에 대해 사람들을 계몽하는 것이 목표야.|계몽하는
 mark down|가격을 내리다|gagyeogeul naerida|그 가게는 겨울 코트 가격을 모두 내렸어.|가격을 모두 내렸어
@@ -7048,7 +7048,7 @@ chronological|연대순의|yeondaesunui|사건들을 연대순으로 나열해.|
 customer survey|고객 설문 조사|gogaek seolmun josa|고객 설문 조사에 응답해 주세요.|고객 설문 조사에
 combine|합치다|hapchida|볼에 밀가루와 설탕을 합쳐.|합쳐
 humidifier|가습기|gaseupgi|겨울에는 가습기를 써.|가습기를
-outsourcing|외주|weju|외주 덕분에 회사는 비용을 줄였어.|외주
+outsourcing|외주|oeju|외주 덕분에 회사는 비용을 줄였어.|외주
 homeowner|주택 소유자|jutaek soyuja|주택 소유자가 직접 담장을 고쳤어.|주택 소유자가
 fast food|패스트푸드|paeseuteupudeu|패스트푸드를 너무 많이 먹지 않으려고 해.|패스트푸드를
 road worker|도로 작업자|doro jageopja|도로 작업자가 정지 표지판을 들고 있었어.|도로 작업자가
@@ -7058,7 +7058,7 @@ wet floor sign|바닥 미끄럼 주의 표지판|badak mikkeureom juui pyojipan|
 gravy boat|소스 그릇|soseu geureut|소스 그릇을 식탁 너머로 건네 줄래?|소스 그릇을
 introduction|도입|doip|새 시스템 도입에 한 달이 걸렸어.|도입에
 cable tie|케이블 타이|keibeul tai|그는 케이블 타이로 전선을 묶었어.|케이블 타이로
-insulation|단열재|daneoljae|좋은 단열재는 집을 따뜻하게 유지해.|단열재는
+insulation|단열재|danyeoljae|좋은 단열재는 집을 따뜻하게 유지해.|단열재는
 exemplary|모범적인|mobeomjeogin|그녀의 업무 태도는 모범적이야.|모범적이야
 pavilion|파빌리온|pabillion|엑스포에서 일본 파빌리온을 방문했어.|파빌리온을
 aggregate|합산의|hapsanui|합산 점수로 우승자가 정해져.|합산
@@ -7420,7 +7420,7 @@ sales representative|영업 담당자|yeongeop damdangja|내일 영업 담당자
 outbox|보낸편지함|bonaenpyeonjiham|그 이메일은 아직 보낸편지함에 있어.|보낸편지함에
 platform screen door|스크린도어|seukeurindoeo|스크린도어는 승객의 안전을 지켜 줘.|스크린도어는
 rewards points|적립 포인트|jeongnip pointeu|적립 포인트로 커피를 살 수 있어.|적립 포인트로
-steak knife|스테이크 나이프|seteikeu naipeu|웨이터가 스테이크 나이프를 가져다줬어.|스테이크 나이프를
+steak knife|스테이크 나이프|seuteikeu naipeu|웨이터가 스테이크 나이프를 가져다줬어.|스테이크 나이프를
 packing peanuts|완충재|wanchungjae|꽃병은 스티로폼 완충재에 싸여 있었어.|완충재에
 integral|없어서는 안 될|eopseoseoneun an doel|고객 서비스는 우리 사업에 없어서는 안 될 부분이야.|없어서는 안 될
 set designer|무대 미술가|mudae misulga|무대 미술가가 무대 위에 숲을 만들었어.|무대 미술가가
@@ -7693,7 +7693,7 @@ bottleneck|병목|byeongmok|포장 라인이 병목이야.|병목이야
 disclaimer|면책 조항|myeonchaek johang|서명하기 전에 면책 조항을 읽어.|면책 조항을
 formality|형식적인 절차|hyeongsikjeogin jeolcha|면접은 형식적인 절차일 뿐이야.|형식적인 절차일
 expedition|탐험|tamheom|그들은 북극 탐험을 떠났어.|탐험을
-deputy|부책임자|bucheagimja|부책임자인 부점장이 회의를 진행할 거야.|부책임자인
+deputy|부책임자|buchaegimja|부책임자인 부점장이 회의를 진행할 거야.|부책임자인
 dignity|존엄성|joneomseong|모든 고객을 존엄성 있게 대해.|존엄성
 ambiguity|모호함|mohoham|그 계약에는 모호함이 좀 있어.|모호함이
 analogy|비유|biyu|그는 쉬운 비유로 그걸 설명했어.|비유로
@@ -7720,7 +7720,7 @@ bungee cord|고무 고정줄|gomu gojeongjul|고무 고정줄로 짐을 묶어.|
 hacksaw|쇠톱|soetop|쇠톱으로 파이프를 잘라.|쇠톱으로
 imbalance|불균형|bulgyunhyeong|수요와 공급 사이에 불균형이 있어.|불균형이
 thereby|그로써|geurosseo|그는 열심히 훈련했고, 그로써 속도를 높였어.|그로써
-stand out|눈에 띄다|nune ttwida|그녀의 빨간 코트는 사람들 속에서 눈에 띄어.|눈에 띄어
+stand out|눈에 띄다|nune ttuida|그녀의 빨간 코트는 사람들 속에서 눈에 띄어.|눈에 띄어
 end up|결국 ~하게 되다|gyeolguk hage doeda|우리는 결국 택시를 타게 됐어.|결국
 speak up|크게 말하다|keuge malhada|모두 들을 수 있게 크게 말해 주세요.|크게 말해
 move up|일정을 앞당기다|iljeongeul apdanggida|회의 일정을 월요일로 앞당겼어.|일정을 월요일로 앞당겼어
@@ -7773,7 +7773,7 @@ furnished|가구가 딸린|gaguga ttallin|우리는 가구가 딸린 아파트�
 unfurnished|가구가 없는|gaguga eomneun|그 집은 가구가 없어.|가구가 없어
 contradictory|모순된|mosundoen|두 보고서는 서로 모순돼.|모순돼
 questionnaire|설문지|seolmunji|이 설문지를 작성해 주세요.|설문지를
-glue gun|글루건|geulleugeon|글루건으로 장식을 붙여.|글루건으로
+glue gun|글루건|geullugeon|글루건으로 장식을 붙여.|글루건으로
 social media post|SNS 게시물|eseuenseu gesimul|그녀의 SNS 게시물이 '좋아요'를 많이 받았어.|SNS 게시물이
 influencer|인플루언서|inpeullueonseo|그 브랜드는 유명한 인플루언서를 기용했어.|인플루언서를
 index card|색인 카드|saegin kadeu|발표 메모를 색인 카드에 써.|색인 카드에
@@ -7985,7 +7985,7 @@ corned beef|콘비프|konbipeu|그는 콘비프 샌드위치를 만들었어.|�
 pastrami|파스트라미|paseuteurami|그 델리는 파스트라미로 유명해.|파스트라미로
 salami|살라미|sallami|살라미를 얇게 썰어.|살라미를
 prosciutto|프로슈토|peurosyuto|멜론을 프로슈토로 감싸.|프로슈토로
-chorizo|초리소|chooriso|파에야에 초리소를 조금 넣어.|초리소를
+chorizo|초리소|choriso|파에야에 초리소를 조금 넣어.|초리소를
 pepperoni|페퍼로니|pepeoroni|페퍼로니 피자 주세요.|페퍼로니
 kebab|케밥|kebap|우리는 양고기 케밥을 구웠어.|케밥을
 shawarma|샤와르마|syawareuma|샤와르마 노점은 항상 붐벼.|샤와르마
@@ -8094,7 +8094,7 @@ tortellini|토르텔리니|toreutellini|토르텔리니가 크림소스에 담�
 carbonara|카르보나라|kareubonara|그는 달걀과 치즈로 카르보나라를 만들어.|카르보나라를
 pesto|페스토|peseuto|파스타를 페스토에 버무려.|페스토에
 bolognese|볼로네제|bolloneje|아이들은 스파게티 볼로네제를 아주 좋아해.|볼로네제를
-minestrone|미네스트로네|mineseuturone|미네스트로네 한 그릇에 몸이 따뜻해졌어.|미네스트로네
+minestrone|미네스트로네|mineseuteurone|미네스트로네 한 그릇에 몸이 따뜻해졌어.|미네스트로네
 bruschetta|브루스케타|beuruseuketa|브루스케타 위에 토마토가 올라가 있었어.|브루스케타
 focaccia|포카치아|pokachia|포카치아에서 로즈메리 향이 났어.|포카치아에서
 calzone|칼초네|kalchone|햄이 든 칼초네를 주문했어.|칼초네를
@@ -8370,7 +8370,7 @@ birch|자작나무|jajangnamu|자작나무는 하얀 껍질을 가졌어.|자작
 cedar|삼나무|samnamu|그 오래된 삼나무는 절보다 키가 커.|삼나무는
 cypress|사이프러스|saipeureoseu|문 옆에 키 큰 사이프러스가 서 있어.|사이프러스가
 redwood|레드우드|redeuudeu|레드우드는 지구에서 가장 키 큰 나무 중 하나야.|레드우드는
-eucalyptus|유칼립투스|yukallipteuseu|코알라는 유칼립투스 잎을 먹어.|유칼립투스
+eucalyptus|유칼립투스|yukaliptuseu|코알라는 유칼립투스 잎을 먹어.|유칼립투스
 magnolia|목련|mongnyeon|목련에는 크고 하얀 꽃이 피어.|목련에는
 camellia|동백꽃|dongbaekkkot|빨간 동백꽃은 겨울에 피어.|동백꽃은
 azalea|진달래|jindallae|분홍색 진달래가 길을 따라 피어 있어.|진달래가
@@ -8430,7 +8430,7 @@ walk-in closet|드레스룸|deureseurum|그 침실에는 큰 드레스룸이 있
 sunroom|선룸|seonrum|선룸에서는 식물이 잘 자라.|선룸에서는
 baseboard|걸레받이|georrebaji|걸레받이를 따라 먼지가 쌓여.|걸레받이를
 parquet|쪽마루|jjongmaru|오래된 도서관에는 아름다운 쪽마루 바닥이 있어.|쪽마루
-zip line|짚라인|jipnain|우리는 짚라인을 타고 계곡을 건넜어.|짚라인을
+zip line|짚라인|jimnain|우리는 짚라인을 타고 계곡을 건넜어.|짚라인을
 townhouse|타운하우스|taunhauseu|그들은 3층짜리 타운하우스를 빌려 살아.|타운하우스를
 mansion|대저택|daejeotaek|그 배우는 거대한 대저택에 살아.|대저택에
 ski wax|스키 왁스|seuki waksseu|스키 바닥에 스키 왁스를 발라.|스키 왁스를
@@ -8452,7 +8452,7 @@ caulk gun|코킹건|kokinggeon|욕조 주위 틈을 코킹건으로 메워.|코�
 utility knife|커터칼|keoteokal|커터칼로 상자를 잘라.|커터칼로
 carabiner|카라비너|karabineo|카라비너로 로프를 하네스에 걸어.|카라비너로
 weatherstrip|문풍지|munpungji|외풍을 막으려고 문 둘레에 문풍지를 붙여.|문풍지를
-cinder block|시멘트 블록|siment beullok|그 담은 시멘트 블록으로 지어졌어.|시멘트 블록으로
+cinder block|시멘트 블록|simenteu beullok|그 담은 시멘트 블록으로 지어졌어.|시멘트 블록으로
 asphalt|아스팔트|aseupalteu|작업자들이 도로에 뜨거운 아스팔트를 깔았어.|아스팔트를
 grout|줄눈|julnun|타일 사이 줄눈을 청소해.|줄눈을
 ladder rung|사다리 가로대|sadari garodae|사다리 가로대 하나가 부러졌어.|사다리 가로대

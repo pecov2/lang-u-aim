@@ -145,7 +145,7 @@ work|工作|gōngzuò|我爸爸在银行工作。|工作
 call|打电话|dǎ diànhuà|我今晚给你打电话。|打电话
 send|发|fā|请给我发邮件。|发
 use|用|yòng|我可以用你的笔吗？|用
-find|找到|zhǎodào|我在路上找到了一枚硬币。|找到
+find|发现|fāxiàn|我在路上发现了一枚硬币。|发现
 lose|丢|diū|我把钱包丢了。|丢
 carry|搬|bān|你能帮我搬这个箱子吗？|搬
 wash|洗|xǐ|晚饭后我洗碗。|洗
@@ -427,7 +427,7 @@ salt|盐|yán|请把盐递给我。|盐
 soup|汤|tāng|这碗汤太烫了。|汤
 sandwich|三明治|sānmíngzhì|我午饭做了一个三明治。|三明治
 ice cream|冰淇淋|bīngqílín|我们吃冰淇淋吧！|冰淇淋
-juice|果汁|guǒzhī|我要一杯橙汁。|橙汁
+juice|果汁|guǒzhī|我要一杯果汁。|果汁
 banana|香蕉|xiāngjiāo|猴子很喜欢香蕉。|香蕉
 potato|土豆|tǔdòu|请把土豆削皮。|土豆
 cheese|奶酪|nǎilào|我很喜欢奶酪。|奶酪
@@ -507,7 +507,7 @@ rainbow|彩虹|cǎihóng|快看！有彩虹！|彩虹
 ice|冰块|bīngkuài|饮料里能加点儿冰块吗？|冰块
 storm|暴风雨|bàofēngyǔ|一场大暴风雨要来了。|暴风雨
 world|世界|shìjiè|我想去环游世界。|世界
-museum|博物馆|bówùguǎn|我们去博物馆吧。|博物馆
+museum|美术馆|měishùguǎn|我们去美术馆吧。|美术馆
 zoo|动物园|dòngwùyuán|我们在动物园看到了熊猫。|动物园
 post office|邮局|yóujú|邮局在哪儿？|邮局
 supermarket|超市|chāoshì|我每天都去超市。|超市
@@ -1031,7 +1031,7 @@ feather|羽毛|yǔmáo|这根羽毛很软。|羽毛
 puzzle|拼图|pīntú|我们一起完成了拼图。|拼图
 secret|秘密|mìmì|你能保守秘密吗？|秘密
 prize|奖|jiǎng|她得了一等奖。|奖
-race|比赛|bǐsài|谁赢了赛跑比赛？|比赛
+race|赛跑|sàipǎo|谁赢了这场赛跑？|赛跑
 noise|声音|shēngyīn|那是什么声音？|声音
 sound|声|shēng|我很喜欢下雨的声音。|声
 message|消息|xiāoxi|我给她发了消息。|消息
@@ -2131,7 +2131,7 @@ drawbridge|吊桥|diàoqiáo|城堡的吊桥正在放下来。|吊桥
 moat|护城河|hùchénghé|城堡周围的护城河里有水。|护城河
 throne|王座|wángzuò|国王坐在王座上。|王座
 tiara|小皇冠|xiǎo huángguān|公主戴着小皇冠。|小皇冠
-jester|小丑弄臣|xiǎochǒu nòngchén|小丑弄臣逗得国王哈哈大笑。|小丑弄臣
+jester|弄臣|nòngchén|弄臣逗得国王哈哈大笑。|弄臣
 cauldron|大锅|dàguō|女巫正在搅大锅。|大锅
 broomstick|魔法扫帚|mófǎ sàozhou|女巫骑着魔法扫帚飞。|魔法扫帚
 crystal ball|占卜水晶球|zhānbǔ shuǐjīngqiú|她正在看占卜水晶球。|占卜水晶球
@@ -2306,7 +2306,7 @@ between|在…之间|zài…zhījiān|球在两个箱子之间。|之间
 near|在…附近|zài…fùjìn|池塘附近有一张长椅。|附近
 above|在…上方|zài…shàngfāng|飞机在云的上方飞。|上方
 below|在…下方|zài…xiàfāng|船的下方有鱼在游。|下方
-across|横穿|héngchuān|我们横穿马路吧。|横穿
+across|穿过|chuānguò|我们穿过马路吧。|穿过
 along|沿着|yánzhe|我们沿着河走了。|沿着
 around|在…周围|zài…zhōuwéi|我们坐在桌子周围。|周围
 into|进（…里）|jìn|他跳进了游泳池。|进
@@ -2416,7 +2416,7 @@ scholarship|奖学金|jiǎngxuéjīn|她获得了奖学金。|奖学金
 semester|学期|xuéqī|新学期四月开始。|学期
 graduation|毕业典礼|bìyè diǎnlǐ|我们在毕业典礼上把帽子抛向空中。|毕业典礼
 deadline|截止日期|jiézhǐ rìqī|截止日期是星期五。|截止日期
-essay|论文|lùnwén|我正在写论文。|论文
+essay|作文|zuòwén|我正在写作文。|作文
 analyze|分析|fēnxī|她正在分析数据。|分析
 observe|观察|guānchá|我们每天早上观察鸟。|观察
 predict|预测|yùcè|你能预测明天的天气吗？|预测
@@ -2879,7 +2879,7 @@ stubborn|倔强的|juéjiàng de|倔强的驴子不肯动。|倔强
 traditional|传统的|chuántǒng de|她穿着传统服装。|传统
 vivid|鲜艳的|xiānyàn de|那幅画的颜色很鲜艳。|鲜艳
 constantly|老是|lǎoshì|那个婴儿老是哭。|老是
-highly|高度地|gāodù de|这本书受到高度推荐。|高度
+highly|强烈|qiángliè|我强烈推荐这本书。|强烈
 properly|好好地|hǎohǎo de|好好地洗手。|好好
 suit|西装|xīzhuāng|他穿西装去上班。|西装
 album|相册|xiàngcè|奶奶给我看了她的相册。|相册
@@ -3095,7 +3095,7 @@ destination|目的地|mùdìdì|我们终于到达了目的地。|目的地
 emotion|情感|qínggǎn|快乐和愤怒都是情感。|情感
 figure|数字|shùzì|把那个数字写在框里。|数字
 height|高度|gāodù|这座塔的高度是多少？|高度
-invention|发明物|fāmíngwù|电话是伟大的发明物。|发明物
+invention|发明|fāmíng|电话是伟大的发明。|发明
 material|材料|cáiliào|这个包是用什么材料做的？|材料
 officer|军官|jūnguān|军官向士兵们下达了命令。|军官
 permission|许可|xǔkě|进这个房间需要许可。|许可
@@ -3338,14 +3338,14 @@ electric|电动的|diàndòng de|他开电动汽车。|电动
 complete|完整的|wánzhěng de|我的邮票收藏完整了。|完整
 fine|细的|xì de|这片海滩的沙子很细。|细
 latest|最新的|zuìxīn de|这是最新的型号。|最新
-original|原作的|yuánzuò de|这是原作，不是复制品。|原作
+original|原作|yuánzuò|这是原作，不是复制品。|原作
 royal|王室的|wángshì de|王室一家住在宫殿里。|王室
 terrific|了不起的|liǎobuqǐ de|你干得真了不起！|了不起
 weekly|每周的|měizhōu de|我们每周一有例会。|每周
 brilliant|绝妙的|juémiào de|她想到了一个绝妙的主意。|绝妙
 embarrassing|丢脸的|diūliǎn de|在台上摔倒真丢脸。|丢脸
 fluent|流利的|liúlì de|她能流利地说三种语言。|流利
-impatient|不耐烦的|bú nàifán de|孩子们等午饭等得不耐烦了。|不耐烦
+impatient|迫不及待|pòbùjídài|孩子们迫不及待地想吃午饭。|迫不及待
 medical|医疗的|yīliáo de|他需要医疗护理。|医疗
 opposite|对面的|duìmiàn de|银行在街对面。|对面
 practical|实用的|shíyòng de|这双靴子很实用。|实用
@@ -3480,7 +3480,7 @@ movement|一举一动|yī jǔ yī dòng|猫盯着老鼠的一举一动。|一举
 owner|饲主|sìzhǔ|狗跑向了它的饲主。|饲主
 poem|诗|shī|她写了一首关于大海的诗。|诗
 pressure|胎压|tāiyā|检查一下轮胎的胎压。|胎压
-relief|松了一口气|sōngle yī kǒu qì|我松了一口气！钥匙找到了。|松了一口气
+relief|松了一口气|sōngle yì kǒu qì|我松了一口气！钥匙找到了。|松了一口气
 parking lot|停车场|tíngchēchǎng|停车场满了。|停车场
 speed|速度|sùdù|列车高速行驶，速度很快。|速度
 subject|科目|kēmù|数学是我喜欢的科目。|科目
@@ -3535,7 +3535,7 @@ alien|外星人|wàixīngrén|那部电影讲的是外星人。|外星人
 charming|迷人的|mírén de|我们住在一个迷人的小村庄。|迷人
 energetic|精力充沛的|jīnglì chōngpèi de|小狗精力充沛。|精力充沛
 name tag|名牌(胸卡)|xiōngkǎ|大家都戴着胸卡。|胸卡
-impressive|令人印象深刻的|lìng rén yìnxiàng shēnkè|那座城堡令人印象深刻。|印象深刻
+impressive|令人印象深刻的|lìng rén yìnxiàng shēnkè de|那座城堡令人印象深刻。|印象深刻
 miserable|凄惨|qīcǎn|在冷雨中我感觉很凄惨。|凄惨
 ice pack|冰袋|bīngdài|在膝盖上敷个冰袋。|冰袋
 punctual|守时的|shǒushí de|我们老师总是很守时。|守时
@@ -3607,7 +3607,7 @@ pretend|假装|jiǎzhuāng|猫假装睡着了。|假装
 record|录音|lùyīn|她用手机录了一首歌。|录
 reward|奖励|jiǎnglì|妈妈奖励我们吃冰淇淋。|奖励
 suffer|受苦|shòukǔ|干燥的夏天里植物受了苦。|受了苦
-amaze|使惊叹|jīngtàn|那个魔术让大家惊叹不已。|惊叹
+amaze|使惊叹|shǐ jīngtàn|那个魔术让大家惊叹不已。|惊叹
 concentrate|集中注意力|jízhōng zhùyìlì|这么吵，我无法集中注意力。|集中注意力
 pause|暂停|zàntíng|请暂停视频。|暂停
 turn on|开灯|kāi dēng|请开灯。|开灯
@@ -3717,7 +3717,7 @@ gas pump|加油机|jiāyóujī|爸爸在加油机前给车加了油。|加油机
 car wash|洗车场|xǐchēchǎng|去过洗车场后我们的车很干净。|洗车场
 toll gate|收费站|shōufèizhàn|我们在高速公路收费站停了下来。|收费站
 fishing boat|渔船|yúchuán|渔船满载着鱼回来了。|渔船
-emotional|情绪激动的|qíngxù jīdòng|她在婚礼上情绪激动。|情绪激动
+emotional|情绪激动的|qíngxù jīdòng de|她在婚礼上情绪激动。|情绪激动
 flexible|柔软的|róuruǎn de|体操运动员身体很柔软。|柔软
 dog bowl|狗碗|gǒuwǎn|往狗碗里加水。|狗碗
 imaginary|想象中的|xiǎngxiàng zhōng de|妹妹有一个想象中的朋友。|想象中
@@ -3787,7 +3787,7 @@ measuring cup|量杯|liángbēi|用量杯量牛奶。|量杯
 egg timer|煮蛋计时器|zhǔdàn jìshíqì|把煮蛋计时器倒过来。|煮蛋计时器
 envy|羡慕|xiànmù|我羡慕你的长假。|羡慕
 oven mitt|隔热手套|gérè shǒutào|拿热烤盘要戴隔热手套。|隔热手套
-frustrate|使沮丧|jǔsàng|那个难解的拼图让他很沮丧。|沮丧
+frustrate|使沮丧|shǐ jǔsàng|那个难解的拼图让他很沮丧。|沮丧
 dish rack|沥水架|lìshuǐjià|把干净的盘子放到沥水架上。|沥水架
 iced tea|冰茶|bīngchá|请给我一杯冰茶。|冰茶
 soda|汽水|qìshuǐ|喝太多汽水对牙齿不好。|汽水
@@ -4789,7 +4789,7 @@ diverse|多元的|duōyuán de|我们班非常多元。|多元
 equivalent|相当于|xiāngdāngyú|一公斤相当于一千克。|相当于
 instant noodle|方便面|fāngbiànmiàn|往方便面里倒热水。|方便面
 curry rice|咖喱饭|gālífàn|咖喱饭是我最爱的晚饭。|咖喱饭
-miso soup|味噌汤|wèizēngtāng|我每天早上喝味噌汤。|味噌汤
+miso soup|味噌汤|wèicēngtāng|我每天早上喝味噌汤。|味噌汤
 identical|一模一样的|yìmú yíyàng de|双胞胎穿着一模一样的衬衫。|一模一样
 chicken nugget|鸡块|jīkuài|把鸡块蘸上酱。|鸡块
 fruit punch|水果宾治|shuǐguǒ bīnzhì|水果宾治里有草莓。|水果宾治
@@ -4982,7 +4982,7 @@ fire pit|火坑|huǒkēng|晚上我们围着火坑坐着。|火坑
 sleeping pad|防潮垫|fángcháodiàn|在睡袋下面铺上防潮垫。|防潮垫
 bike basket|车筐|chēkuāng|我的小狗坐在车筐里。|车筐
 surgical|外科的|wàikē de|医生戴着外科口罩。|外科
-tedious|乏味的|fáwèi de|分硬币是一件乏味的工作。|乏味
+tedious|乏味的|fáwèi de|给硬币分类是一件乏味的工作。|乏味
 baby carrier|婴儿背带|yīng'ér bēidài|妈妈用婴儿背带抱着宝宝。|婴儿背带
 vague|模糊的|móhu de|我在雾里看到一个模糊的影子。|模糊
 vigorous|剧烈的|jùliè de|剧烈运动后，他满身是汗。|剧烈
@@ -5685,7 +5685,7 @@ food delivery|外卖|wàimài|我们午饭叫了外卖。|外卖
 aptitude|天资|tiānzī|她在语言方面很有天资。|天资
 customer service|客服|kèfú|东西坏了就打电话给客服。|客服
 mission statement|使命宣言|shǐmìng xuānyán|大厅里挂着公司的使命宣言。|使命宣言
-referral|推荐介绍|tuījiàn jièshào|我是通过朋友的推荐介绍找到这份工作的。|推荐介绍
+referral|介绍|jièshào|我是通过朋友的介绍找到这份工作的。|介绍
 description|商品说明|shāngpǐn shuōmíng|仔细阅读商品说明。|商品说明
 complaint form|投诉表|tóusùbiǎo|在服务台填写投诉表。|投诉表
 utility bill|水电费账单|shuǐdiànfèi zhàngdān|水电费账单我在网上付。|水电费账单
@@ -6654,7 +6654,7 @@ conversion|改建|gǎijiàn|把谷仓改建成咖啡馆花了一年。|改建
 car door|车门|chēmén|离开前锁好车门。|车门
 back order|缺货待补|quēhuò dàibǔ|蓝色衬衫目前缺货待补。|缺货待补
 waterfront|滨水区|bīnshuǐqū|滨水区有很多餐厅。|滨水区
-wine bar|葡萄酒吧|pútáo jiǔbā|我们在一家小葡萄酒吧见面。|葡萄酒吧
+wine bar|葡萄酒吧|pútao jiǔbā|我们在一家小葡萄酒吧见面。|葡萄酒吧
 seed packet|种子袋|zhǒngzidài|她打开种子袋播下了种子。|种子袋
 excursion|短途游览|duǎntú yóulǎn|酒店提供去岛上的短途游览。|短途游览
 flower market|花市|huāshì|我们在花市买了郁金香。|花市
@@ -6772,7 +6772,7 @@ subsidize|资助|zīzhù|市政府资助学生的公交票。|资助
 biannual|一年两次的|yì nián liǎng cì de|一年两次的大减价在六月和十二月开始。|一年两次的
 soup bowl|汤碗|tāngwǎn|她把热汤倒进了汤碗。|汤碗
 sea wall|防波堤|fángbōdī|海浪拍打着防波堤。|防波堤
-professionally|专业地|zhuānyè de|她是专业的钢琴演奏家。|专业
+professionally|专业的|zhuānyè de|她是专业的钢琴演奏家。|专业
 digitize|数字化|shùzìhuà|那家图书馆正在把旧书数字化。|数字化
 biweekly|隔周的|gézhōu de|周一有隔周的会议。|隔周的
 garnish|点缀|diǎnzhuì|厨师用柠檬点缀了鱼。|点缀
@@ -6848,7 +6848,7 @@ track record|业绩记录|yèjì jìlù|这家公司在安全方面有良好的�
 farmhouse|农舍|nóngshè|我们住在乡下的一座老农舍里。|农舍
 craftsmanship|工艺|gōngyì|这张桌子展现了精湛的工艺。|工艺
 simulation|模拟|mónǐ|飞行员通过飞行模拟进行练习。|模拟
-redemption|兑现|duìxiàn|这张优惠券五月前都可以兑现。|兑现
+redemption|兑换|duìhuàn|这张优惠券五月底前都可以兑换。|兑换
 purchase|所购商品|suǒ gòu shāngpǐn|请保留所购商品的收据。|所购商品
 consumer goods|消费品|xiāofèipǐn|那家工厂生产肥皂等消费品。|消费品
 buffer|缓冲|huǎnchōng|我们多加了两天作为缓冲。|缓冲
@@ -6869,7 +6869,7 @@ bike shop|自行车店|zìxíngchē diàn|为了修轮胎，我把自行车送�
 quarry|采石场|cǎishíchǎng|那座建筑的石头来自当地的采石场。|采石场
 national holiday|法定节假日|fǎdìng jiéjiàrì|银行在法定节假日休息。|法定节假日
 hourly rate|每小时费用|měi xiǎoshí fèiyòng|那位水管工每小时费用是五十美元。|每小时费用
-oil rig|石油钻井平台|shíyóu zuànjǐng píngtái|他在海上的石油钻井平台工作。|石油钻井平台
+oil rig|石油钻井平台|shíyóu zuānjǐng píngtái|他在海上的石油钻井平台工作。|石油钻井平台
 encore|返场|fǎnchǎng|乐队返场演奏了两首歌。|返场
 enthusiasm|热忱|rèchén|她满怀热忱地谈论自己的工作。|热忱
 pipeline|输气管道|shūqì guǎndào|这条输气管道把天然气输送到全国。|输气管道
@@ -7943,7 +7943,7 @@ earlobe|耳垂|ěrchuí|她的耳垂上有一颗小痣。|耳垂
 knuckle|指关节|zhǐguānjié|他用指关节敲了敲门。|指关节
 shin|小腿前侧|xiǎotuǐ qiáncè|我的小腿前侧撞到了桌子。|小腿前侧
 thigh|大腿|dàtuǐ|跑步运动员的大腿很有力。|大腿
-hip|腰胯|yāokuà|她双手叉在腰胯上。|腰胯
+hip|胯|kuà|她把手放在胯上。|胯
 rib|肋骨|lèigǔ|他摔倒时摔断了一根肋骨。|肋骨
 spine|脊柱|jǐzhù|坐直以保护脊柱。|脊柱
 skull|头骨|tóugǔ|头盔保护头骨。|头骨

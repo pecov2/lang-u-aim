@@ -120,7 +120,7 @@ star|la stella|/ˈstella/|Vedo tante stelle.|stelle
 park|il parco|/ˈparko/|Pranziamo al parco!|parco
 hospital|l'ospedale|/ospeˈdaːle/|Mia nonna è in ospedale.|ospedale
 doctor|il medico|/ˈmɛːdiko/|Dovresti andare dal medico.|medico
-bus|l'autobus|/ˈaːutobus/|L'autobus è di nuovo in ritardo.|autobus
+bus|l'autobus|/ˈautobus/|L'autobus è di nuovo in ritardo.|autobus
 bike|la bicicletta|/bitʃiˈkletta/|Vado a scuola in bicicletta.|bicicletta
 plane|l'aereo|/aˈɛːreo/|L'aereo parte alle dieci.|aereo
 ticket|il biglietto|/biʎˈʎetto/|Due biglietti, per favore.|biglietti
@@ -188,7 +188,7 @@ delicious|delizioso|/delitˈtsjoːso/|Questa zuppa è deliziosa!|deliziosa
 interesting|interessante|/interesˈsante/|È un'idea interessante.|interessante
 angry|arrabbiato|/arrabˈbjaːto/|Il mio capo è arrabbiato.|arrabbiato
 sleepy|avere sonno|/aˈveːre ˈsonno/|Ho sonno.|sonno
-never|mai|/ˈmaːi/|Non sono mai stato a Parigi.|mai
+never|mai|/ˈmai/|Non sono mai stato a Parigi.|mai
 sometimes|a volte|/a ˈvɔlte/|A volte preparo la cena.|A volte
 usually|di solito|/di ˈsɔːlito/|Di solito vado al lavoro a piedi.|Di solito
 early|presto|/ˈprɛsto/|Mi alzo presto.|presto
@@ -2298,7 +2298,7 @@ goblet|il calice|/ˈkaːlitʃe/|Il re beve da un calice d'oro.|calice
 potion|la pozione|/potˈtsjoːne/|La strega ha preparato una pozione verde.|pozione
 costume|il costume|/kosˈtuːme/|Lei indossa un costume da gatto.|costume
 haunted house|la casa stregata|/ˈkaːza streˈɡaːta/|Nella casa stregata vive un fantasma.|casa stregata
-on|sopra|/ˈsopra/|Il libro è sopra la scrivania.|sopra
+on|sopra|/ˈsoːpra/|Il libro è sopra la scrivania.|sopra
 in|in (nel, nella)|/in/|Il gatto è nella scatola.|nella
 under|sotto|/ˈsotto/|Il cane è sotto il tavolo.|sotto
 behind|dietro|/ˈdjɛːtro/|Il bambino si nasconde dietro l'albero.|dietro
@@ -2317,7 +2317,7 @@ two|due|/ˈduːe/|Lei ha due gatti.|due
 three|tre|/tre/|Sul filo ci sono tre uccelli.|tre
 four|quattro|/ˈkwattro/|Un tavolo ha quattro gambe.|quattro
 five|cinque|/ˈtʃiŋkwe/|Ho cinque dita in ogni mano.|cinque
-six|sei|/ˈsɛːi/|Nella scatola ci sono sei uova.|sei
+six|sei|/ˈsɛi/|Nella scatola ci sono sei uova.|sei
 seven|sette|/ˈsɛtte/|L'arcobaleno ha sette colori.|sette
 eight|otto|/ˈɔtto/|Un ragno ha otto zampe.|otto
 nine|nove|/ˈnɔːve/|Una squadra di baseball ha nove giocatori.|nove
@@ -2374,7 +2374,7 @@ sweater|il maglione|/maʎˈʎoːne/|Questo maglione è caldo.|maglione
 size|la taglia|/ˈtaʎʎa/|Queste scarpe sono della taglia sbagliata.|taglia
 card|il biglietto (di auguri)|/biʎˈʎetto/|Ho fatto un biglietto di compleanno per la mamma.|biglietto
 glass|il bicchiere|/bikˈkjɛːre/|Lei ha bevuto un bicchiere di latte.|bicchiere
-bath|il bagnetto|/baɲˈɲetto/|Faccio il bagnetto ogni sera.|bagnetto
+bath|il bagno|/ˈbaɲɲo/|Faccio il bagno ogni sera.|bagno
 bedroom|la camera da letto|/ˈkaːmera da ˈlɛtto/|La mia camera da letto è al piano di sopra.|camera da letto
 living room|il soggiorno|/sodˈdʒorno/|Guardiamo la TV in soggiorno.|soggiorno
 building|l'edificio|/ediˈfiːtʃo/|Quell'edificio è altissimo.|edificio
@@ -2513,7 +2513,7 @@ crime|il reato|/reˈato/|Rubare è un reato.|reato
 enemy|il nemico|/ˈnemiko/|Il gatto e il topo sono nemici.|nemici
 human|l'essere umano|/ˈɛssere uˈmano/|Gli esseri umani e i cani sono buoni amici.|esseri umani
 mistake|l'errore|/erˈrore/|Ho fatto un errore nel compito.|errore
-reason|il motivo|/moˈtivo/|Dimmi il motivo del tuo ritardo.|motivo
+reason|il motivo|/moˈtiːvo/|Dimmi il motivo del tuo ritardo.|motivo
 truth|la verità|/veriˈta/|Per favore, dimmi la verità.|verità
 arrival|l'arrivo|/arˈrivo/|Aspettiamo l'arrivo del treno.|arrivo
 center|il centro|/ˈtʃɛntro/|C'è una fontana al centro del parco.|centro
@@ -2521,7 +2521,7 @@ comedy|la commedia|/komˈmɛdja/|Abbiamo visto una commedia divertente.|commedia
 custom|l'usanza|/uˈzantsa/|L'inchino è un'usanza giapponese.|usanza
 display|l'esposizione|/espozitˈtsjone/|Le torte sono in esposizione in vetrina.|esposizione
 exhibition|la mostra|/ˈmostra/|Siamo andati a una mostra d'arte.|mostra
-grade|il voto|/ˈvoto/|Ha preso un bel voto in matematica.|voto
+grade|il voto|/ˈvoːto/|Ha preso un bel voto in matematica.|voto
 image|l'immagine|/imˈmadʒine/|L'immagine sullo schermo è molto nitida.|immagine
 lawyer|l'avvocato|/avvoˈkato/|L'avvocato sta parlando con il giudice.|avvocato
 nation|la nazione|/natˈtsjone/|Molte nazioni hanno partecipato alle Olimpiadi.|nazioni
@@ -2534,7 +2534,7 @@ spirit|il morale|/moˈrale/|Dopo la vittoria la squadra ha il morale alto.|moral
 surgeon|la chirurga (il chirurgo)|/kiˈrurɡa/|La chirurga si lava le mani.|chirurga
 thief|il ladro|/ˈladro/|Il ladro è scappato con una borsa.|ladro
 trick|il trucco|/ˈtrukko/|Il mago ci ha mostrato un trucco con le carte.|trucco
-vocabulary|il vocabolario (lessico)|/vokaboˈlarjo/|Leggere libri aiuta il vocabolario a crescere.|vocabolario
+vocabulary|il vocabolario (lessico)|/vokaboˈlaːrjo/|Leggere libri aiuta il vocabolario a crescere.|vocabolario
 coworker|il collega|/kolˈlɛɡa/|Ho pranzato con i miei colleghi.|colleghi
 researcher|la ricercatrice (il ricercatore)|/ritʃerkaˈtritʃe/|La ricercatrice sta osservando una pianta.|ricercatrice
 banner|lo striscione|/striʃˈʃone/|I tifosi tengono uno striscione grande.|striscione
@@ -2544,7 +2544,7 @@ menu|il menù|/meˈnu/|Posso vedere il menù, per favore?|menù
 sunscreen|la crema solare|/ˈkrɛma soˈlare/|In spiaggia mettiti la crema solare.|crema solare
 windowsill|il davanzale|/davanˈtsale/|Un gatto dorme sul davanzale.|davanzale
 commuter|il pendolare|/pendoˈlare/|Il treno è pieno di pendolari.|pendolari
-note|il bigliettino|/biʎʎetˈtino/|Ha lasciato un bigliettino sul tavolo.|bigliettino
+note|il bigliettino|/biʎʎetˈtiːno/|Ha lasciato un bigliettino sul tavolo.|bigliettino
 brunch|il brunch|/branʃ/|Domenica abbiamo fatto il brunch in un bar.|brunch
 moonlight|il chiaro di luna|/ˈkjaro di ˈluna/|Il lago brilla al chiaro di luna.|chiaro di luna
 boredom|la noia|/ˈnɔja/|Ha sbadigliato per la noia.|noia
@@ -2641,7 +2641,7 @@ swimsuit|il costume da bagno|/kosˈtume da ˈbaɲɲo/|Si è messa il costume da 
 windshield|il parabrezza|/paraˈbreddza/|C'è una foglia sul parabrezza.|parabrezza
 barbecue|la grigliata|/ɡriʎˈʎata/|Abbiamo fatto una grigliata in giardino.|grigliata
 postcard|la cartolina|/kartoˈlina/|Ho mandato una cartolina da Parigi.|cartolina
-snack|lo spuntino|/spunˈtino/|Mangio una mela come spuntino.|spuntino
+snack|lo spuntino|/spunˈtiːno/|Mangio una mela come spuntino.|spuntino
 sunlight|la luce del sole|/ˈlutʃe del ˈsole/|Le piante hanno bisogno della luce del sole per crescere.|luce del sole
 curiosity|la curiosità|/kurjoziˈta/|Il gatto ha guardato nella scatola con curiosità.|curiosità
 podcast|il podcast|/ˈpɔdkast/|Ascolto un podcast in treno.|podcast
@@ -2752,7 +2752,7 @@ prove|dimostrare|/dimosˈtrare/|Puoi dimostrarlo?|dimostrarlo
 release|liberare|/libeˈrare/|Hanno liberato l'uccello nel cielo.|liberato
 scare|spaventare|/spavenˈtare/|Il rumore forte ha spaventato il gatto.|spaventato
 suppose|supporre|/supˈporre/|Suppongo che tu abbia fame.|Suppongo
-annoy|infastidire|/infastiˈdire/|La mosca mi sta infastidendo.|infastidendo
+annoy|infastidire|/infastiˈdiːre/|La mosca mi sta infastidendo.|infastidendo
 delete|eliminare|/elimiˈnare/|Ho eliminato le foto vecchie.|eliminato
 retire|andare in pensione|/anˈdare in penˈsjone/|Mio nonno è andato in pensione l'anno scorso.|in pensione
 take off|togliersi|/ˈtɔʎʎersi/|Togliti le scarpe, per favore.|Togliti
@@ -2808,7 +2808,7 @@ challenge|la sfida|/ˈsfida/|Scalare questo muro è una vera sfida.|sfida
 competition|il concorso|/konˈkorso/|Ha vinto il concorso di canto.|concorso
 department|il reparto|/reˈparto/|Il reparto giocattoli è al terzo piano.|reparto
 drama|il dramma|/ˈdramma/|Abbiamo visto un dramma triste in TV.|dramma
-favor|il favore|/faˈvore/|Mi puoi fare un favore?|favore
+favor|il favore|/faˈvoːre/|Mi puoi fare un favore?|favore
 ground|il suolo|/ˈswɔlo/|Il suolo è bagnato dopo la pioggia.|suolo
 instruction|le istruzioni|/istrutˈtsjoni/|Leggi le istruzioni prima di cominciare.|istruzioni
 loss|la sconfitta|/skonˈfitta/|La squadra era triste dopo la sconfitta.|sconfitta
@@ -2862,7 +2862,7 @@ use up|consumare|/konsuˈmare/|Abbiamo consumato tutto il latte.|consumato
 public|comunale|/komuˈnale/|Questo è un parco comunale.|comunale
 aware|consapevole|/konsaˈpevole/|Non era consapevole del pericolo.|consapevole
 exact|esatto|/eˈzatto/|Qual è l'ora esatta?|esatta
-helpful|disponibile|/dispoˈnibile/|Il nostro vicino è molto disponibile.|disponibile
+helpful|disponibile|/dispoˈniːbile/|Il nostro vicino è molto disponibile.|disponibile
 missing|mancante|/manˈkante/|C'è un pezzo mancante nel puzzle.|mancante
 pure|puro|/ˈpuro/|Questo anello è d'oro puro.|puro
 stupid|stupido|/ˈstupido/|È stato un errore stupido.|stupido
@@ -2943,19 +2943,19 @@ punish|punire|/puˈnire/|Sua madre lo ha punito per aver mentito.|punito
 remain|rimanere|/rimaˈnere/|Per favore, rimanete seduti.|rimanete
 settle|stabilirsi|/stabiˈlirsi/|La famiglia si è stabilita in una piccola città.|stabilita
 surround|circondare|/tʃirkonˈdare/|Gli alberi circondano il lago.|circondano
-appreciate|apprezzare|/apprettˈtsare/|Apprezzo il tuo aiuto.|Apprezzo
+appreciate|apprezzare|/appretˈtsaːre/|Apprezzo il tuo aiuto.|Apprezzo
 edit|editare|/ediˈtare/|Sta editando un video.|editando
 swap|fare cambio|/ˈfare ˈkambjo/|Facciamo cambio di posto.|Facciamo cambio
-look for|essere in cerca di|/ˈɛssere in ˈtʃerka di/|Sono in cerca delle mie chiavi.|in cerca
+look for|cercare|/tʃerˈkaːre/|Sto cercando le mie chiavi.|cercando
 put off|rimandare|/rimanˈdare/|Non rimandare i compiti.|rimandare
-write down|annotare (scrivere)|/annoˈtare/|Annota il tuo nome.|Annota
+write down|annotare (scrivere)|/annoˈtaːre/|Annota il tuo nome.|Annota
 figure out|risolvere|/riˈsɔlvere/|Non riesco a risolvere questo rompicapo.|risolvere
 cut down|abbattere|/abˈbattere/|Hanno abbattuto il vecchio albero.|abbattuto
 slow down|rallentare|/rallenˈtare/|Rallenta! Vai troppo veloce.|Rallenta
 eat out|mangiare fuori|/manˈdʒare ˈfwɔri/|Il venerdì mangiamo fuori.|mangiamo fuori
 wash up|lavarsi le mani|/laˈvarsi le ˈmani/|Lavati le mani prima di cena.|Lavati le mani
 private|privato|/priˈvato/|Questa è una spiaggia privata.|privata
-basic|di base|/di ˈbaze/|Conosco lo spagnolo di base.|di base
+basic|di base|/di ˈbaːze/|Conosco lo spagnolo di base.|di base
 fair|equo|/ˈɛkwo/|Non è equo!|equo
 helpless|indifeso|/indiˈfezo/|L'uccellino è indifeso.|indifeso
 negative|negativo|/neɡaˈtivo/|Non essere così negativo.|negativo
@@ -2966,7 +2966,7 @@ available|libero|/ˈlibero/|Questo posto è libero?|libero
 countless|innumerevole|/innumeˈrevole/|Nel cielo ci sono innumerevoli stelle.|innumerevoli
 extreme|estremo|/esˈtrɛmo/|Il deserto ha un caldo estremo.|estremo
 harmful|dannoso|/danˈnozo/|Fumare è dannoso per la salute.|dannoso
-joyful|gioioso|/dʒoˈjozo/|È stata una festa gioiosa.|gioiosa
+joyful|gioioso|/dʒoˈjoːzo/|È stata una festa gioiosa.|gioiosa
 naughty|birichino|/biriˈkino/|Il gatto birichino ha rovesciato il vaso.|birichino
 pleased|soddisfatto|/soddisˈfatto/|La maestra era soddisfatta del mio lavoro.|soddisfatta
 romantic|romantico|/roˈmantiko/|Hanno fatto una cena romantica.|romantica
@@ -2977,7 +2977,7 @@ currently|attualmente|/attualˈmente/|Attualmente è a Londra.|Attualmente
 honestly|sinceramente|/sintʃeraˈmente/|Sinceramente, non mi piace.|Sinceramente
 rapidly|rapidamente|/rapidaˈmente/|Il ghiaccio si scioglie rapidamente.|rapidamente
 earrings|gli orecchini|/orekˈkini/|Porta degli orecchini d'oro.|orecchini
-video|il video|/ˈvideo/|Guardiamo un video divertente.|video
+video|il video|/ˈviːdeo/|Guardiamo un video divertente.|video
 report|la relazione|/relatˈtsjone/|Ho scritto una relazione sulle api.|relazione
 flight|il volo|/ˈvolo/|Il nostro volo parte a mezzogiorno.|volo
 cinema|il cinema|/ˈtʃinema/|Andiamo al cinema.|cinema
@@ -3005,7 +3005,7 @@ marriage|la vita coniugale|/ˈvita konjuˈɡale/|Hanno una vita coniugale felice
 occasion|la circostanza|/tʃirkoˈstantsa/|Indossa questo vestito nelle circostanze speciali.|circostanze
 performance|l'esibizione|/ezibitˈtsjone/|I ballerini hanno fatto una grande esibizione.|esibizione
 powder|il preparato in polvere|/prepaˈrato in ˈpolvere/|Mescola il preparato in polvere con l'acqua.|preparato in polvere
-radio|la radio|/ˈradjo/|Papà ascolta la radio in macchina.|radio
+radio|la radio|/ˈraːdjo/|Papà ascolta la radio in macchina.|radio
 sauce|il sugo|/ˈsuɡo/|Versa un po' di sugo sulla pasta.|sugo
 situation|la situazione|/situatˈtsjone/|Siamo in una situazione difficile.|situazione
 statement|la dichiarazione|/dikjaratˈtsjone/|La polizia ha rilasciato una dichiarazione.|dichiarazione
@@ -3053,12 +3053,12 @@ national|nazionale|/nattsjoˈnale/|Questa è la nostra bandiera nazionale.|nazio
 certain|convinto|/konˈvinto/|Sono convinto di aver chiuso la porta.|convinto
 false|errato|/erˈrato/|Questa frase è vera o errata?|errata
 ideal|ideale|/ideˈale/|Questo è un posto ideale per un picnic.|ideale
-nice|alla mano|/ˈalla ˈmano/|La nuova maestra è molto alla mano.|alla mano
+nice|simpatico|/simˈpaːtiko/|La nuova maestra è molto simpatica.|simpatica
 recent|recente|/reˈtʃɛnte/|Questa è una foto recente del mio cane.|recente
-super|super (fantastico)|/fanˈtastiko/|La festa è stata fantastica!|fantastica
+super|fantastico|/fanˈtastiko/|La festa è stata fantastica!|fantastica
 various|vario|/ˈvarjo/|Il negozio vende vari tipi di pane.|vari
 awkward|imbarazzante|/imbaratˈtsante/|C'è stato un silenzio imbarazzante.|imbarazzante
-current|attuale|/attuˈale/|Qual è la temperatura attuale?|attuale
+current|attuale|/attuˈaːle/|Qual è la temperatura attuale?|attuale
 fabulous|favoloso|/favoˈlozo/|Stai favolosa con quel vestito!|favolosa
 hilarious|esilarante|/ezilaˈrante/|Il pagliaccio era esilarante.|esilarante
 lively|animato|/aniˈmato/|Il mercato è molto animato.|animato
@@ -3084,7 +3084,7 @@ battle|la battaglia|/batˈtaʎʎa/|Il cavaliere ha vinto la battaglia.|battaglia
 college|l'università|/universiˈta/|Mia sorella va all'università.|università
 direction|la direzione|/diretˈtsjone/|In che direzione è la stazione?|direzione
 fashion|la moda|/ˈmɔda/|Adora la moda.|moda
-lesson|il corso|/ˈkorso/|Oggi ho il corso di pianoforte.|corso
+lesson|la lezione|/letˈtsjoːne/|Oggi ho lezione di pianoforte.|lezione
 pair|il paio|/ˈpajo/|Mi serve un paio di scarpe nuove.|paio
 step|il passo|/ˈpasso/|La bambina ha fatto il primo passo.|passo
 agreement|l'accordo|/akˈkɔrdo/|Si sono stretti la mano sull'accordo.|accordo
@@ -3095,7 +3095,7 @@ destination|la destinazione|/destinatˈtsjone/|Finalmente siamo arrivati a desti
 emotion|l'emozione|/emotˈtsjone/|La gioia e la rabbia sono emozioni.|emozioni
 figure|la cifra|/ˈtʃifra/|Scrivi la cifra nella casella.|cifra
 height|l'altezza|/alˈtettsa/|Qual è l'altezza di questa torre?|altezza
-invention|l'invenzione|/invenˈtsjone/|Il telefono è stato una grande invenzione.|invenzione
+invention|l'invenzione|/invenˈtsjoːne/|Il telefono è stato una grande invenzione.|invenzione
 material|il materiale|/mateˈrjale/|Di che materiale è questa borsa?|materiale
 officer|l'ufficiale dell'esercito|/uffiˈtʃale/|L'ufficiale ha dato ordini ai soldati.|ufficiale
 permission|il permesso|/perˈmesso/|Serve il permesso per entrare in questa stanza.|permesso
@@ -3126,7 +3126,7 @@ west|l'ovest|/ˈɔvest/|Il sole tramonta a ovest.|ovest
 bangs|la frangia|/ˈfrandʒa/|Si è tagliata la frangia corta.|frangia
 become|diventare|/divenˈtare/|Vuole diventare medico.|diventare
 control|comandare|/komanˈdare/|Comanda il drone con il telefono.|Comanda
-discuss|discutere|/disˈkutere/|Discutiamo il piano.|Discutiamo
+discuss|discutere|/disˈkuːtere/|Discutiamo il piano.|Discutiamo
 ignore|ignorare|/iɲɲoˈrare/|Il gatto mi ha ignorato.|ignorato
 own|possedere|/posseˈdere/|Mio zio possiede una panetteria.|possiede
 reach|arrivare a|/arriˈvare a/|Non arrivo al ripiano più alto.|arrivo
@@ -3199,7 +3199,7 @@ reaction|la reazione|/reatˈtsjone/|La sua reazione è stata divertente.|reazion
 section|la sezione|/setˈtsjone/|La sezione per bambini è al piano di sopra.|sezione
 software|il software|/ˈsɔftwer/|Installa il nuovo software.|software
 stress|lo stress|/strɛs/|Gli esami causano molto stress.|stress
-tax|la tassa|/ˈtassa/|Paghiamo la tassa su tutto ciò che compriamo.|tassa
+tax|le tasse|/ˈtasse/|Paghiamo le tasse su tutto ciò che compriamo.|tasse
 track|la pista|/ˈpista/|I corridori sono sulla pista.|pista
 variety|la varietà|/varjeˈta/|Il negozio ha una grande varietà di tè.|varietà
 zone|il settore|/setˈtore/|Questo è un settore di divieto di sosta.|settore
@@ -3228,11 +3228,11 @@ react|reagire|/reaˈdʒire/|Come ha reagito alla notizia?|reagito
 request|richiedere|/riˈkjɛdere/|Ha richiesto un posto vicino al finestrino.|richiesto
 split|dividersi|/diˈvidersi/|Dividiamoci la pizza.|Dividiamoci
 unite|unire le forze|/uˈnire le ˈfɔrtse/|Gli abitanti hanno unito le forze per riparare il ponte.|unito le forze
-bully|fare il bullo|/ˈfare il ˈbullo/|Non fare mai il bullo con gli altri bambini.|fare mai il bullo
+bully|fare il bullo|/ˈfaːre il ˈbullo/|Non fare mai il bullo con gli altri bambini.|fare mai il bullo
 explode|esplodere|/esˈplɔdere/|I fuochi d'artificio sono esplosi nel cielo.|esplosi
 give up|arrendersi|/arˈrɛndersi/|Non arrenderti!|arrenderti
 carry on|proseguire|/proseˈɡwire/|Prosegui con il tuo lavoro.|Prosegui
-grow up|diventare grande|/divenˈtare ˈɡrande/|Sono diventato grande in un paesino.|diventato grande
+grow up|crescere|/ˈkreʃʃere/|Sono cresciuto in una piccola città.|cresciuto
 quit|licenziarsi|/litʃenˈtsjarsi/|Si è licenziato dal lavoro.|licenziato
 let down|deludere|/deˈludere/|Non deludermi.|deludermi
 get off|scendere|/ˈʃendere/|Scendi dall'autobus alla prossima fermata.|Scendi
@@ -3272,10 +3272,10 @@ seatbelt|la cintura di sicurezza|/tʃinˈtura di sikuˈrettsa/|Allaccia la cintu
 activity|l'attività|/attiviˈta/|Il nuoto è la mia attività preferita.|attività
 blood|il sangue|/ˈsaŋɡwe/|L'infermiera mi ha preso il sangue dal braccio.|sangue
 condition|le condizioni|/kondiˈtsjoni/|La vecchia auto è in buone condizioni.|condizioni
-duty|il dovere|/doˈvere/|Portare fuori il cane è il mio dovere.|dovere
+duty|il dovere|/doˈveːre/|Portare fuori il cane è il mio dovere.|dovere
 goal|il gol|/ɡɔl/|Ha segnato un gol.|gol
 luck|la fortuna|/forˈtuna/|Buona fortuna per l'esame!|fortuna
-person|la persona|/perˈsona/|È una persona molto gentile.|persona
+person|la persona|/perˈsoːna/|È una persona molto gentile.|persona
 talent|il talento|/taˈlɛnto/|Ha talento per la musica.|talento
 apology|le scuse|/ˈskuze/|Ha chiesto scusa all'amico, ha fatto le scuse.|scuse
 breeze|la brezza|/ˈbreddza/|Soffia una brezza fresca.|brezza
@@ -3338,11 +3338,11 @@ electric|elettrico|/eˈlɛttriko/|Guida un'auto elettrica.|elettrica
 complete|completo|/komˈplɛto/|La mia collezione di francobolli è completa.|completa
 fine|fine (sottile)|/ˈfine/|La sabbia di questa spiaggia è molto fine.|fine
 latest|il più recente|/il pju reˈtʃɛnte/|Questo è il modello più recente.|più recente
-original|originale|/oridʒiˈnale/|Questo è il quadro originale, non una copia.|originale
+original|originale|/oridʒiˈnaːle/|Questo è il quadro originale, non una copia.|originale
 royal|reale|/reˈale/|La famiglia reale vive nel palazzo.|reale
 terrific|fantastico|/fanˈtastiko/|Hai fatto un lavoro fantastico!|fantastico
 weekly|settimanale|/settimaˈnale/|Abbiamo una riunione settimanale il lunedì.|settimanale
-brilliant|geniale|/dʒeˈnjale/|Ha avuto un'idea geniale.|geniale
+brilliant|geniale|/dʒeˈnjaːle/|Ha avuto un'idea geniale.|geniale
 embarrassing|umiliante|/umiˈljante/|Cadere sul palco è stato umiliante.|umiliante
 fluent|fluente|/fluˈɛnte/|Parla tre lingue in modo fluente.|fluente
 impatient|smanioso|/zmaˈnjozo/|I bambini sono smaniosi di pranzare.|smaniosi
@@ -3371,7 +3371,7 @@ effort|lo sforzo|/ˈsfɔrtso/|Ha fatto un grande sforzo per passare l'esame.|sfo
 government|il governo|/ɡoˈvɛrno/|Il governo ha costruito un ponte nuovo.|governo
 meal|il pasto|/ˈpasto/|Facciamo tre pasti al giorno.|pasti
 piece|il pezzo di torta|/ˈpɛttso di ˈtorta/|Posso avere un pezzo di torta?|pezzo di torta
-tradition|la tradizione|/tradidˈtsjone/|Fare i dolci di riso è una tradizione di Capodanno.|tradizione
+tradition|la tradizione|/traditˈtsjoːne/|Fare i dolci di riso è una tradizione di Capodanno.|tradizione
 appointment|l'appuntamento|/appuntaˈmento/|Ho un appuntamento dal dentista alle tre.|appuntamento
 bunch|il grappolo|/ˈɡrappolo/|Ha comprato un grappolo di banane.|grappolo
 clue|la traccia|/ˈtrattʃa/|Il detective ha trovato una traccia.|traccia
@@ -3393,7 +3393,7 @@ temper|il caratteraccio|/karatteˈrattʃo/|Ha un caratteraccio.|caratteraccio
 treasure|il tesoro|/teˈzɔro/|I pirati hanno sepolto il loro tesoro.|tesoro
 version|la versione|/verˈsjone/|Aggiorna l'app alla nuova versione.|versione
 architect|l'architetto|/arkiˈtetto/|L'architetto ha disegnato la pianta della casa.|architetto
-programmer|il programmatore|/proɡrammaˈtore/|Mia sorella è programmatrice.|programmatrice
+programmer|il programmatore|/proɡrammaˈtoːre/|Mia sorella è programmatrice.|programmatrice
 atlas|l'atlante|/aˈtlante/|Cerca il Giappone nell'atlante.|atlante
 cellar|la cantina|/kanˈtina/|Teniamo le patate in cantina.|cantina
 diaper|il pannolino|/pannoˈlino/|Il bambino ha bisogno di un pannolino nuovo.|pannolino
@@ -3416,11 +3416,11 @@ inform|avvisare|/avviˈzare/|Avvisaci se arrivi in ritardo.|Avvisaci
 persuade|convincere|/konˈvintʃere/|Ha convinto il papà a comprare un cucciolo.|convinto
 fire extinguisher|l'estintore|/estinˈtore/|C'è un estintore in cucina.|estintore
 respect|rispettare|/rispetˈtare/|Tutti rispettano il vecchio medico.|rispettano
-steal|rubare|/ruˈbare/|Qualcuno mi ha rubato la bici.|rubato
+steal|rubare|/ruˈbaːre/|Qualcuno mi ha rubato la bici.|rubato
 wonder|chiedersi|/ˈkjɛdersi/|Mi chiedo cosa ci sia nella scatola.|chiedo
 communicate|comunicare|/komuniˈkare/|I delfini comunicano con i suoni.|comunicano
 insult|insultare|/insulˈtare/|Non insultare i tuoi compagni.|insultare
-sleeping bag|il sacco a pelo|/ˈsakko a ˈpelo/|Al campeggio ho dormito nel sacco a pelo.|sacco a pelo
+sleeping bag|il sacco a pelo|/ˈsakko a ˈpeːlo/|Al campeggio ho dormito nel sacco a pelo.|sacco a pelo
 cutting board|il tagliere|/taʎˈʎɛre/|Metti le carote sul tagliere.|tagliere
 hold on|tenersi forte|/teˈnersi ˈfɔrte/|Tieniti forte!|Tieniti
 look forward to|non vedere l'ora|/non veˈdere ˈlora/|Non vedo l'ora che arrivino le vacanze estive.|vedo l'ora
@@ -3434,7 +3434,7 @@ crazy|pazzo|/ˈpattso/|È un'idea pazza!|pazza
 fit|andare bene (taglia)|/anˈdare ˈbɛne/|Queste scarpe non mi vanno bene.|vanno bene
 main|principale|/printʃiˈpale/|Questo è l'ingresso principale.|principale
 pencil case|l'astuccio|/asˈtuttʃo/|Il mio astuccio è pieno di penne.|astuccio
-flower shop|il negozio di fiori|/neˈɡɔttsjo di ˈfjori/|Ho comprato delle rose al negozio di fiori.|negozio di fiori
+flower shop|il negozio di fiori|/neˈɡɔttsjo di ˈfjoːri/|Ho comprato delle rose al negozio di fiori.|negozio di fiori
 total|totale|/toˈtale/|Il costo totale è di venti dollari.|totale
 worth|valere|/vaˈlere/|Questa vecchia moneta vale molti soldi.|vale
 bottle opener|l'apribottiglie|/apribotˈtiʎʎe/|Mi passi l'apribottiglie?|apribottiglie
@@ -3517,7 +3517,7 @@ commute|fare il pendolare|/ˈfare il pendoˈlare/|Mio padre fa il pendolare in t
 invest|investire|/invesˈtire/|Ha investito i suoi soldi in un piccolo negozio.|investito
 photo booth|la cabina per fototessere|/kaˈbina per fotoˈtɛssere/|Abbiamo fatto foto buffe nella cabina per fototessere.|cabina per fototessere
 tea bag|la bustina di tè|/busˈtina di ˈtɛ/|Metti una bustina di tè nella tazza.|bustina di tè
-keep up|stare al passo|/ˈstare al ˈpasso/|Più piano! Non riesco a stare al passo.|stare al passo
+keep up|stare al passo|/ˈstaːre al ˈpasso/|Più piano! Non riesco a stare al passo.|stare al passo
 put away|mettere via|/ˈmettere ˈvia/|Metti via i libri.|Metti via
 put out|spegnere l'incendio|/ˈspeɲɲere lin ˈtʃɛndjo/|I pompieri hanno spento l'incendio.|spento l'incendio
 go ahead|prego (fai pure)|/fai ˈpure/|Posso sedermi qui? —Fai pure.|Fai pure
@@ -3589,7 +3589,7 @@ clipboard|il portablocco|/portaˈblɔkko/|L'allenatore ha scritto sul portablocc
 escalator|la scala mobile|/ˈskala ˈmɔbile/|Prendi la scala mobile fino al primo piano.|scala mobile
 medal|la medaglia|/meˈdaʎʎa/|Ha vinto una medaglia d'oro.|medaglia
 string|lo spago|/ˈspaɡo/|Lega la scatola con lo spago.|spago
-wand|la bacchetta magica|/bakˈketta ˈmadʒika/|La fata ha agitato la bacchetta magica.|bacchetta magica
+wand|la bacchetta magica|/bakˈketta ˈmaːdʒika/|La fata ha agitato la bacchetta magica.|bacchetta magica
 rice cooker|il cuociriso|/kwɔtʃiˈrizo/|Il riso è nel cuociriso.|cuociriso
 shopping|fare la spesa|/ˈfare la ˈspeza/|La mamma è andata a fare la spesa.|fare la spesa
 fur|il pelo (pelliccia)|/pelˈlittʃa/|Il gatto ha una pelliccia morbida.|pelliccia
@@ -3632,10 +3632,10 @@ rain cloud|la nuvola di pioggia|/ˈnuvola di ˈpjɔddʒa/|Arrivano nuvole di pio
 furious|furioso|/fuˈrjozo/|Papà era furioso per la finestra rotta.|furioso
 snowstorm|la tempesta di neve|/temˈpɛsta di ˈneve/|La tempesta di neve ha chiuso le strade.|tempesta di neve
 heat wave|l'ondata di caldo|/onˈdata di ˈkaldo/|Questa settimana c'è un'ondata di caldo.|ondata di caldo
-overweight|in sovrappeso|/in sovrapˈpeso/|Il veterinario ha detto che il nostro gatto è in sovrappeso.|in sovrappeso
+overweight|in sovrappeso|/in sovrapˈpeːso/|Il veterinario ha detto che il nostro gatto è in sovrappeso.|in sovrappeso
 realistic|realistico|/reaˈlistiko/|Questo disegno di una mela è molto realistico.|realistico
 skilled|qualificato|/kwalifiˈkato/|È un falegname qualificato.|qualificato
-thoughtful|premuroso|/premuˈrozo/|È stato premuroso portare dei fiori.|premuroso
+thoughtful|premuroso|/premuˈroːzo/|È stato premuroso portare dei fiori.|premuroso
 unpleasant|sgradevole|/zɡraˈdevole/|La spazzatura ha un odore sgradevole.|sgradevole
 ice rink|la pista di pattinaggio|/ˈpista di pattiˈnaddʒo/|Siamo andati a pattinare alla pista di pattinaggio.|pista di pattinaggio
 paper plane|l'aeroplanino di carta|/aeroplaˈnino di ˈkarta/|Ha lanciato un aeroplanino di carta nella stanza.|aeroplanino di carta
@@ -3847,8 +3847,8 @@ nutrition|la nutrizione|/nutritˈtsjone/|Una buona nutrizione aiuta i bambini a 
 panel|il pannello|/panˈnɛllo/|Ci sono pannelli solari sul tetto.|pannelli
 pitch|l'altezza del suono|/alˈtettsa del ˈswɔno/|La sua voce ha un'altezza del suono elevata.|altezza del suono
 water park|il parco acquatico|/ˈparko akˈkwatiko/|Abbiamo passato la giornata al parco acquatico.|parco acquatico
-proposal|la proposta di matrimonio|/proˈposta di matriˈmɔnjo/|Ha accettato la sua proposta di matrimonio.|proposta di matrimonio
-fish market|il mercato del pesce|/merˈkato del ˈpeʃʃe/|Il mercato del pesce apre presto.|mercato del pesce
+proposal|la proposta di matrimonio|/proˈposta di matriˈmɔːnjo/|Ha accettato la sua proposta di matrimonio.|proposta di matrimonio
+fish market|il mercato del pesce|/merˈkaːto del ˈpeʃʃe/|Il mercato del pesce apre presto.|mercato del pesce
 romance|la storia d'amore|/ˈstɔrja daˈmore/|È stata una storia d'amore estiva.|storia d'amore
 flea market|il mercatino delle pulci|/merkaˈtino ˈdelle ˈpultʃi/|Ho comprato una lampada al mercatino delle pulci.|mercatino delle pulci
 bean sprout|il germoglio di soia|/dʒerˈmɔʎʎo di ˈsɔja/|Aggiungi germogli di soia ai noodles.|germogli di soia
@@ -3864,7 +3864,7 @@ city hall|il municipio|/muniˈtʃipjo/|Sono andato in municipio per un modulo.|m
 megaphone|il megafono|/meˈɡafono/|L'allenatore ha gridato con un megafono.|megafono
 rag|lo straccio|/ˈstrattʃo/|Pulisci il tavolo con uno straccio.|straccio
 stretcher|la barella|/baˈrɛlla/|Lo hanno portato su una barella.|barella
-scrambled eggs|le uova strapazzate|/ˈwɔva strapatˈtsate/|Ho mangiato uova strapazzate a colazione.|uova strapazzate
+scrambled eggs|le uova strapazzate|/ˈwɔːva strapatˈtsaːte/|Ho mangiato uova strapazzate a colazione.|uova strapazzate
 fried rice|il riso fritto|/ˈriso ˈfritto/|Papà ha fatto il riso fritto stasera.|riso fritto
 hemisphere|l'emisfero|/emisˈfɛro/|L'Australia è nell'emisfero australe.|emisfero
 adopt|adottare|/adotˈtare/|Vogliono adottare un bambino.|adottare
@@ -3930,7 +3930,7 @@ expression|l'espressione del viso|/espresˈsjone del ˈvizo/|Aveva un'espression
 toy car|la macchinina|/makkiˈnina/|Ha spinto la macchinina sul pavimento.|macchinina
 generation|la generazione|/dʒeneratˈtsjone/|In questa casa vivono tre generazioni.|generazioni
 harmony|l'armonia|/armoˈnia/|Il coro canta in armonia.|armonia
-import|importare|/imporˈtare/|Il Giappone importa molto petrolio.|importa
+import|importare|/imporˈtaːre/|Il Giappone importa molto petrolio.|importa
 investment|l'investimento|/investiˈmento/|Una casa è un grande investimento.|investimento
 league|il campionato|/kampjoˈnato/|La nostra squadra ha vinto il campionato.|campionato
 loyalty|la lealtà|/lealˈta/|I cani sono famosi per la loro lealtà.|lealtà
@@ -3973,9 +3973,9 @@ yearbook|l'annuario|/annuˈarjo/|I miei amici hanno firmato il mio annuario.|ann
 boxing gloves|i guantoni da boxe|/ɡwanˈtoni da ˈbɔks/|Si è messo dei guantoni da boxe rossi.|guantoni da boxe
 generate|generare|/dʒeneˈrare/|Le turbine eoliche generano elettricità.|generano
 impress|impressionare|/impressjoˈnare/|Il suo disegno ha impressionato la maestra.|impressionato
-install|installare|/instalˈlare/|Installeranno un nuovo condizionatore.|Installeranno
+install|installare|/instalˈlaːre/|Installeranno un nuovo condizionatore.|Installeranno
 justify|giustificare|/dʒustifiˈkare/|Non puoi giustificare il picchiare qualcuno.|giustificare
-monitor|monitorare|/monitoˈrare/|Le infermiere monitorano il cuore del paziente.|monitorano
+monitor|monitorare|/monitoˈraːre/|Le infermiere monitorano il cuore del paziente.|monitorano
 offend|offendere|/ofˈfɛndere/|Non volevo offenderti.|offenderti
 school uniform|la divisa scolastica|/diˈviza skoˈlastika/|Indossiamo la divisa scolastica.|divisa scolastica
 locker room|lo spogliatoio|/spoʎʎaˈtojo/|La squadra si è cambiata nello spogliatoio.|spogliatoio
@@ -4001,7 +4001,7 @@ spelling test|il dettato|/detˈtato/|Ho preso dieci su dieci nel dettato.|dettat
 dog tag|la medaglietta del cane|/medaʎˈʎetta del ˈkane/|La medaglietta del cane ha il mio numero.|medaglietta del cane
 legal|legale|/leˈɡale/|È legale parcheggiare qui?|legale
 manual|manuale|/manuˈale/|È un apriscatole manuale.|manuale
-moderate|moderato|/modeˈrato/|Fai esercizio moderato ogni giorno.|moderato
+moderate|moderato|/modeˈraːto/|Fai esercizio moderato ogni giorno.|moderato
 oral|orale|/oˈrale/|Abbiamo un esame orale d'inglese.|orale
 political|politico|/poˈlitiko/|Hanno parlato di notizie politiche.|politiche
 rebellious|ribelle|/riˈbɛlle/|L'adolescente era ribelle.|ribelle
@@ -4024,8 +4024,8 @@ helipad|l'eliporto|/eliˈpɔrto/|L'elicottero è atterrato sull'eliporto.|elipor
 bike helmet|il casco da bici|/ˈkasko da ˈbitʃi/|Metti sempre il casco da bici.|casco da bici
 impression|l'impressione|/impresˈsjone/|Ha fatto una buona prima impressione.|impressione
 shin guards|i parastinchi|/paraˈstiŋki/|I calciatori indossano i parastinchi.|parastinchi
-beach umbrella|l'ombrellone|/ombrelˈlone/|Ci siamo seduti sotto l'ombrellone.|ombrellone
-deck chair|la sdraio|/ˈzdrajo/|Il nonno fa un pisolino sulla sdraio.|sdraio
+beach umbrella|l'ombrellone|/ombrelˈloːne/|Ci siamo seduti sotto l'ombrellone.|ombrellone
+deck chair|la sdraio|/ˈzdraːjo/|Il nonno fa un pisolino sulla sdraio.|sdraio
 mission|la missione|/misˈsjone/|Gli astronauti hanno completato la missione.|missione
 full moon|la luna piena|/ˈluna ˈpjɛna/|Stanotte c'è la luna piena.|luna piena
 paragraph|il paragrafo|/paˈraɡrafo/|Leggi il primo paragrafo.|paragrafo
@@ -4045,7 +4045,7 @@ shoe box|la scatola delle scarpe|/ˈskatola ˈdelle ˈskarpe/|Tengo le lettere i
 canvas|la tela|/ˈtɛːla/|Il pittore ha dipinto su una grande tela.|tela
 crate|la cassetta|/kasˈsetta/|Le mele sono in una cassetta di legno.|cassetta
 funnel|l'imbuto|/imˈbuto/|Usa un imbuto per versare l'olio.|imbuto
-space suit|la tuta spaziale|/ˈtuta spatˈtsjale/|L'astronauta ha indossato la tuta spaziale.|tuta spaziale
+space suit|la tuta spaziale|/ˈtuːta spatˈtsjaːle/|L'astronauta ha indossato la tuta spaziale.|tuta spaziale
 space station|la stazione spaziale|/statˈtsjone spatˈtsjale/|La stazione spaziale orbita intorno alla Terra.|stazione spaziale
 trowel|la paletta da giardino|/paˈletta da dʒarˈdino/|Scava una piccola buca con la paletta da giardino.|paletta da giardino
 tuxedo|lo smoking|/ˈzmɔkin/|Lo sposo indossava uno smoking nero.|smoking
@@ -4057,7 +4057,7 @@ flight attendant|l'assistente di volo|/assisˈtɛnte di ˈvolo/|L'assistente di 
 compensate|risarcire|/rizarˈtʃire/|L'azienda ti risarcirà per il danno.|risarcirà
 consist|consistere|/konˈsistere/|L'acqua consiste di idrogeno e ossigeno.|consiste
 umbrella stand|il portaombrelli|/portaomˈbrɛlli/|Lascia l'ombrello nel portaombrelli.|portaombrelli
-deny|negare|/neˈɡare/|Ha negato di aver mangiato la torta.|negato
+deny|negare|/neˈɡaːre/|Ha negato di aver mangiato la torta.|negato
 night light|la lucina notturna|/luˈtʃina notˈturna/|Una lucina notturna brilla nella cameretta.|lucina notturna
 drain|scolare|/skoˈlare/|Scola la pasta nel lavandino.|Scola
 floor lamp|la lampada da terra|/ˈlampada da ˈtɛrra/|Accanto al divano c'è una lampada da terra.|lampada da terra
@@ -4066,7 +4066,7 @@ fade|sbiadire|/zbjaˈdire/|I colori sbiadiscono al sole.|sbiadiscono
 cuckoo clock|l'orologio a cucù|/oroˈlɔdʒo a kuˈku/|L'orologio a cucù canta ogni ora.|orologio a cucù
 imprison|imprigionare|/impridʒoˈnare/|Il re ha imprigionato il ladro.|imprigionato
 grandfather clock|l'orologio a pendolo|/oroˈlɔdʒo a ˈpɛndolo/|L'orologio a pendolo è più alto di me.|orologio a pendolo
-address book|la rubrica|/ˈrubrika/|Scrivi il suo numero nella rubrica.|rubrica
+address book|la rubrica|/ruˈbriːka/|Scrivi il suo numero nella rubrica.|rubrica
 sticky note|il post-it|/pɔst ˈit/|Ho lasciato un post-it sul frigo.|post-it
 control tower|la torre di controllo|/ˈtorre di konˈtrɔllo/|La torre di controllo guida gli aerei.|torre di controllo
 notepad|il blocchetto|/blokˈketto/|Scrivilo sul blocchetto.|blocchetto
@@ -4086,7 +4086,7 @@ gift card|la carta regalo|/ˈkarta reˈɡalo/|Ho ricevuto una carta regalo per i
 corporate|aziendale|/addzjenˈdale/|Lavora nella sede aziendale.|aziendale
 detailed|dettagliato|/dettaʎˈʎato/|Ha disegnato una mappa dettagliata.|dettagliata
 bus pass|l'abbonamento dell'autobus|/abbonaˈmento delˈlautobus/|Mostra l'abbonamento dell'autobus all'autista.|abbonamento dell'autobus
-experimental|sperimentale|/sperimenˈtale/|Questa è un'auto sperimentale.|sperimentale
+experimental|sperimentale|/sperimenˈtaːle/|Questa è un'auto sperimentale.|sperimentale
 ticket machine|la biglietteria automatica|/biʎʎetteˈria autoˈmatika/|Compra il biglietto alla biglietteria automatica.|biglietteria automatica
 historic|storico|/ˈstɔriko/|Abbiamo visitato un castello storico.|storico
 indirect|indiretto|/indiˈrɛtto/|La pianta riceve luce indiretta.|indiretta
@@ -4112,7 +4112,7 @@ solar eclipse|l'eclissi solare|/eˈklissi soˈlare/|Abbiamo guardato l'eclissi s
 northern lights|l'aurora boreale|/auˈrɔra boreˈale/|Abbiamo visto l'aurora boreale in Finlandia.|aurora boreale
 faith|la fiducia|/fiˈdutʃa/|Ho fiducia nella mia squadra.|fiducia
 milky way|la Via Lattea|/ˈvia ˈlattea/|La Via Lattea è bellissima stanotte.|Via Lattea
-apple pie|la torta di mele|/ˈtorta di ˈmele/|La nonna ha fatto una torta di mele.|torta di mele
+apple pie|la torta di mele|/ˈtorta di ˈmeːle/|La nonna ha fatto una torta di mele.|torta di mele
 headline|il titolo di giornale|/ˈtitolo di dʒorˈnale/|Il titolo di giornale era a caratteri grandi.|titolo di giornale
 independence|l'indipendenza|/indipenˈdɛntsa/|Il paese ha ottenuto l'indipendenza.|indipendenza
 jewel|il gioiello|/dʒoˈjɛllo/|La corona ha un gioiello rosso.|gioiello
@@ -4178,7 +4178,7 @@ competitive|competitivo|/kompetiˈtivo/|Mio fratello è molto competitivo.|compe
 steamed bun|il panino al vapore|/paˈnino al vaˈpore/|Ho comprato un panino al vapore caldo.|panino al vapore
 sugar cube|la zolletta di zucchero|/dzolˈletta di ˈdzukkero/|Metti una zolletta di zucchero nel tè.|zolletta di zucchero
 dynamic|dinamico|/diˈnamiko/|È una ballerina dinamica.|dinamica
-sweet potato|la patata dolce|/paˈtata ˈdoltʃe/|Abbiamo arrostito una patata dolce.|patata dolce
+sweet potato|la patata dolce|/paˈtaːta ˈdoltʃe/|Abbiamo arrostito una patata dolce.|patata dolce
 tomato sauce|il sugo di pomodoro|/ˈsuɡo di pomoˈdɔro/|Versa il sugo di pomodoro sulla pasta.|sugo di pomodoro
 vegetable soup|la minestra di verdure|/miˈnɛstra di verˈdure/|Questa minestra di verdure ha carote e fagioli.|minestra di verdure
 industrial|industriale|/industriˈale/|Questa è una zona industriale.|industriale
@@ -4264,7 +4264,7 @@ subscribe|abbonarsi|/abboˈnarsi/|Sono abbonato a una rivista di scienza.|abbona
 first aid kit|la cassetta del pronto soccorso|/kasˈsetta del ˈpronto sokˈkorso/|Prendi la cassetta del pronto soccorso!|cassetta del pronto soccorso
 heating pad|il cuscinetto termico|/kuʃʃiˈnetto ˈtɛrmiko/|Metti il cuscinetto termico sulla schiena.|cuscinetto termico
 subway map|la mappa della metro|/ˈmappa ˈdella ˈmɛtro/|Controlla la mappa della metro prima di uscire.|mappa della metro
-artificial|artificiale|/artifiˈtʃale/|Questi fiori sono artificiali.|artificiali
+artificial|artificiale|/artifiˈtʃaːle/|Questi fiori sono artificiali.|artificiali
 ceremonial|cerimoniale|/tʃerimoˈnjale/|Il re indossava un abito cerimoniale.|cerimoniale
 diving mask|la maschera da sub|/ˈmaskera da sub/|Mettiti la maschera da sub.|maschera da sub
 bike bell|il campanello della bici|/kampaˈnɛllo ˈdella ˈbitʃi/|Suona il campanello della bici.|campanello della bici
@@ -4276,7 +4276,7 @@ holy|sacro|/ˈsakro/|Questo è un luogo sacro.|sacro
 car horn|il clacson|/ˈklakson/|L'autista ha suonato il clacson.|clacson
 flat tire|la gomma a terra|/ˈɡomma a ˈtɛrra/|La mia bici ha la gomma a terra.|gomma a terra
 bean bag|il pouf a sacco|/puf a ˈsakko/|Sono sprofondato nel pouf a sacco.|pouf a sacco
-sewing machine|la macchina da cucire|/ˈmakkina da kuˈtʃire/|La nonna ha fatto un vestito con la macchina da cucire.|macchina da cucire
+sewing machine|la macchina da cucire|/ˈmakkina da kuˈtʃiːre/|La nonna ha fatto un vestito con la macchina da cucire.|macchina da cucire
 monthly|mensile|/menˈsile/|Pago una quota mensile per la palestra.|mensile
 car key|la chiave della macchina|/ˈkjave ˈdella ˈmakkina/|Non trovo la chiave della macchina.|chiave della macchina
 pregnant|incinta|/inˈtʃinta/|Mia zia è incinta.|incinta
@@ -4296,7 +4296,7 @@ toy soldier|il soldatino|/soldaˈtino/|Un soldatino è sulla mensola.|soldatino
 spinning top|la trottola|/ˈtrɔttola/|La trottola ha girato a lungo.|trottola
 ski mask|il passamontagna|/passamonˈtaɲɲa/|Indossava un passamontagna nella neve.|passamontagna
 water gun|la pistola ad acqua|/pisˈtɔla ad ˈakkwa/|D'estate giocavamo con le pistole ad acqua.|pistole ad acqua
-play mat|il tappeto gioco|/tapˈpeto ˈdʒɔko/|Il bimbo è sul tappeto gioco.|tappeto gioco
+play mat|il tappeto gioco|/tapˈpeːto ˈdʒɔːko/|Il bimbo è sdraiato sul tappeto gioco.|tappeto gioco
 bath towel|l'asciugamano da bagno|/aʃʃuɡaˈmano da ˈbaɲɲo/|Avvolgiti nell'asciugamano da bagno.|asciugamano da bagno
 train ticket|il biglietto del treno|/biʎˈʎetto del ˈtrɛno/|Ho comprato un biglietto del treno per Kyoto.|biglietto del treno
 beaver dam|la diga dei castori|/ˈdiːɡa dei kasˈtɔri/|I castori hanno costruito una diga dei castori.|diga dei castori
@@ -4322,7 +4322,7 @@ surf shop|il negozio di surf|/neˈɡɔttsjo di ˈsɛrf/|Abbiamo noleggiato le ta
 dome|la cupola|/ˈkupola/|L'edificio ha una cupola dorata.|cupola
 javelin|il giavellotto|/dʒavelˈlɔtto/|Ha lanciato il giavellotto lontano.|giavellotto
 pillar|il pilastro|/piˈlastro/|Il tempio ha pilastri di pietra.|pilastri
-usb stick|la chiavetta USB|/kjaˈvetta uɛsˈbi/|Copia il file sulla chiavetta USB.|chiavetta USB
+usb stick|la chiavetta USB|/kjaˈvetta uˌɛsseˈbi/|Copia il file sulla chiavetta USB.|chiavetta USB
 mascara|il mascara|/maˈskara/|Si è messa il mascara.|mascara
 fleece|il pile|/ˈpaile/|Questo pile è morbido e caldo.|pile
 warranty|la garanzia|/ɡaranˈtsia/|La TV ha due anni di garanzia.|garanzia
@@ -4342,7 +4342,7 @@ berry bush|il cespuglio di bacche|/tʃesˈpuʎʎo di ˈbakke/|Gli uccelli mangia
 groan|gemere|/ˈdʒɛmere/|Ha gemuto vedendo i compiti.|gemuto
 inherit|ereditare|/erediˈtare/|Ha ereditato gli occhi della madre.|ereditato
 interact|interagire|/interaˈdʒire/|I bambini interagiscono con gli animali.|interagiscono
-daisy chain|la coroncina di margherite|/koronˈtʃina di marɡeˈrite/|Ha fatto una coroncina di margherite.|coroncina di margherite
+daisy chain|la coroncina di margherite|/koronˈtʃiːna di marɡeˈriːte/|Ha fatto una coroncina di margherite.|coroncina di margherite
 castle gate|la porta del castello|/ˈpɔrta del kasˈtɛllo/|Le guardie stavano alla porta del castello.|porta del castello
 four-leaf clover|il quadrifoglio|/kwadriˈfɔʎʎo/|Ho trovato un quadrifoglio!|quadrifoglio
 sunflower seed|il seme di girasole|/ˈseːme di dʒiraˈsole/|Il criceto ha mangiato un seme di girasole.|seme di girasole
@@ -5034,7 +5034,7 @@ agenda|l'ordine del giorno|/ˈordine del ˈdʒorno/|Il primo punto all'ordine de
 memo|la comunicazione interna|/komunikatˈtsjoːne inˈtɛrna/|Il direttore ha inviato una comunicazione interna a tutto il personale.|comunicazione interna
 bargain|l'affare|/afˈfaːre/|Questa giacca è stata un vero affare.|affare
 lounge|la sala VIP|/ˈsaːla vi.aiˈpi/|Abbiamo aspettato nella sala VIP dell'aeroporto.|sala VIP
-dismiss|congedare|/kondʒeˈdaːre/|La maestra congederà la classe prima.|congederà
+dismiss|congedare|/kondʒeˈdaːre/|La maestra congederà la classe in anticipo.|congederà
 freight|la merce|/ˈmɛrtʃe/|Il treno trasporta merce in tutto il paese.|merce
 valet|il parcheggiatore|/parkeddʒaˈtoːre/|Il parcheggiatore dell'albergo ha parcheggiato l'auto.|parcheggiatore
 deficit|il deficit|/ˈdɛːfitʃit/|L'azienda ha avuto un deficit l'anno scorso.|deficit
@@ -5129,7 +5129,7 @@ forum|il forum|/ˈfɔːrum/|Il comune ha organizzato un forum sul nuovo parco.|f
 cubicle|il cubicolo|/kuˈbiːkolo/|La mia scrivania è in un piccolo cubicolo.|cubicolo
 demand|la domanda di mercato|/doˈmanda di ˈmerkato/|C'è molta domanda di mercato per le auto elettriche.|domanda di mercato
 timesheet|il foglio presenze|/ˈfɔʎʎo preˈzɛntse/|Compila il foglio presenze ogni venerdì.|foglio presenze
-verify|verificare|/verifiˈkaːre/|Si prega di verificare il suo indirizzo email.|verificare
+verify|verificare|/verifiˈkaːre/|Si prega di verificare il proprio indirizzo email.|verificare
 comply|attenersi|/atteˈnersi/|Tutto il personale deve attenersi alle norme di sicurezza.|attenersi
 break room|la sala relax|/ˈsaːla reˈlaks/|Abbiamo pranzato nella sala relax.|sala relax
 lodging|l'alloggio|/alˈlɔddʒo/|Il prezzo comprende pasti e alloggio.|alloggio
@@ -5694,7 +5694,7 @@ performance review|la revisione delle prestazioni|/reviˈzjoːne ˈdelle prestat
 duty-free shop|il duty free|/ˈdjuːti friː/|Ha comprato un profumo al duty free.|duty free
 package tour|il viaggio organizzato|/ˈvjaddʒo orɡanidˈdzaːto/|Siamo andati alle Hawaii con un viaggio organizzato.|viaggio organizzato
 meeting point|il punto d'incontro|/ˈpunto diŋˈkontro/|Il punto d'incontro è davanti al cancello.|punto d'incontro
-location|la posizione|/poziˈtsjoːne/|Il negozio ha un'ottima posizione.|posizione
+location|la posizione|/pozitˈtsjoːne/|Il negozio ha un'ottima posizione.|posizione
 compact|compatto|/komˈpatto/|Questa fotocamera compatta sta in tasca.|compatta
 bottled water|l'acqua in bottiglia|/ˈakkwa in botˈtiʎʎa/|L'albergo offre acqua in bottiglia gratis.|acqua in bottiglia
 zip code|il codice postale|/ˈkɔːditʃe posˈtaːle/|Non dimenticare di scrivere il codice postale.|codice postale
@@ -5837,7 +5837,7 @@ rooftop|la terrazza sul tetto|/terˈrattsa sul ˈtetto/|Abbiamo pranzato sulla t
 evacuation route|la via di fuga|/ˈviːa di ˈfuːɡa/|La via di fuga è indicata sulla mappa vicino alla porta.|via di fuga
 side entrance|l'ingresso laterale|/inˈɡrɛsso lateˈraːle/|Dopo le 20 usate l'ingresso laterale.|ingresso laterale
 insight|l'intuizione|/intuitˈtsjoːne/|Il rapporto ci ha dato una nuova intuizione sui clienti.|intuizione
-expiration|la cessazione|/tʃessatˈtsjoːne/|La cessazione del contratto è il mese prossimo.|cessazione
+expiration|la scadenza|/skaˈdɛntsa/|La scadenza del contratto è il mese prossimo.|scadenza
 purchase order|l'ordine d'acquisto|/ˈordine dakˈkwisto/|Il direttore ha firmato l'ordine d'acquisto.|ordine d'acquisto
 video conference|la videoconferenza|/videokonfeˈrɛntsa/|Abbiamo fatto una videoconferenza con l'ufficio di Tokyo.|videoconferenza
 cold call|la chiamata a freddo|/kjaˈmaːta a ˈfreddo/|Ha fatto una chiamata a freddo a una nuova azienda.|chiamata a freddo
@@ -6050,7 +6050,7 @@ successor|il successore|/suttʃesˈsoːre/|Ha formato il suo successore prima di
 overnight stay|il pernottamento|/pernottaˈmento/|Il prezzo include un pernottamento.|pernottamento
 focus group|il focus group|/ˈfɔːkus ɡrup/|Un focus group ha provato il nuovo snack.|focus group
 installation fee|il costo di installazione|/ˈkɔsto di installatˈtsjoːne/|Non c'è costo di installazione per il condizionatore.|costo di installazione
-grievance|la vertenza|/verˈtɛntsa/|I lavoratori hanno aperto una vertenza con il sindacato.|vertenza
+grievance|il reclamo|/reˈklaːmo/|I lavoratori hanno presentato un reclamo al sindacato.|reclamo
 outperform|superare in prestazioni|/supeˈraːre in prestatˈtsjoːni/|Il nuovo modello ha superato in prestazioni il vecchio.|superato in prestazioni
 debit|l'addebito|/adˈdeːbito/|L'addebito compariva sul mio estratto conto.|addebito
 glass bottle|la bottiglia di vetro|/botˈtiʎʎa di ˈveːtro/|Metti la bottiglia di vetro nel bidone del riciclo.|bottiglia di vetro
@@ -6637,7 +6637,7 @@ home repair|le riparazioni domestiche|/riparatˈtsjoːni doˈmɛstike/|Guarda vi
 wooden bridge|il ponte di legno|/ˈponte di ˈleɲɲo/|Abbiamo attraversato il ruscello su un ponte di legno.|ponte di legno
 specialty|la specialità della casa|/spetʃaliˈta ˈdella ˈkaːza/|Il pesce alla griglia è la specialità della casa.|specialità della casa
 randomly|casualmente|/kazualˈmente/|Dieci clienti sono stati scelti casualmente.|casualmente
-vocalist|il cantante del gruppo|/kanˈtante del ˈɡruppo/|Il gruppo ha trovato un nuovo cantante del gruppo.|cantante del gruppo
+vocalist|il cantante (del gruppo)|/kanˈtante/|Il gruppo ha trovato un nuovo cantante.|cantante
 royalty|la royalty|/ˈrɔialti/|Lo scrittore riceve una royalty per ogni libro.|royalty
 utility company|la società elettrica|/sotʃeˈta eˈlɛttrika/|Chiama la società elettrica se manca la corrente.|società elettrica
 alphabetical|alfabetico|/alfaˈbɛːtiko/|I nomi sono in ordine alfabetico.|alfabetico
@@ -6709,8 +6709,8 @@ unanimously|all'unanimità|/allunanimiˈta/|Il consiglio ha approvato il piano a
 invaluable|di valore inestimabile|/di vaˈloːre inestiˈmaːbile/|Il suo consiglio è stato di valore inestimabile per la nostra squadra.|di valore inestimabile
 sales staff|il personale di vendita|/personˈaːle di ˈvendita/|Il personale di vendita indossa divise blu.|personale di vendita
 thoughtfully|premurosamente|/premurozaˈmente/|Ha premurosamente tenuto la porta all'anziana signora.|premurosamente
-architecture|l'architettura|/larkitetˈtuːra/|I turisti vengono a vedere l'antica architettura della città.|architettura
-networking event|l'evento di networking|/leˈvɛnto di ˈnɛtwɔrkin/|Ho conosciuto molti nuovi clienti all'evento di networking.|evento di networking
+architecture|l'architettura|/arkitetˈtuːra/|I turisti vengono a vedere l'antica architettura della città.|architettura
+networking event|l'evento di networking|/eˈvɛnto di ˈnɛtwɔrkin/|Ho conosciuto molti nuovi clienti all'evento di networking.|evento di networking
 evacuation plan|il piano di evacuazione|/ˈpjaːno di evakuatˈtsjoːne/|Il piano di evacuazione è affisso accanto all'ascensore.|piano di evacuazione
 social media|i social media|/ˈsoʃal ˈmidja/|L'azienda ha annunciato i saldi sui social media.|social media
 customer service department|il reparto assistenza clienti|/reˈparto assisˈtɛntsa ˈkljɛnti/|Chiamate il reparto assistenza clienti se avete bisogno di aiuto.|reparto assistenza clienti
@@ -6731,7 +6731,7 @@ body shop|la carrozzeria|/karrottseˈriːa/|Dopo l'incidente ho portato la macch
 progress report|il resoconto sui progressi|/rezoˈkonto ˈsui proˈɡrɛssi/|La squadra ha presentato un resoconto sui progressi alla riunione.|resoconto sui progressi
 wine glass|il bicchiere da vino|/bikˈkjɛːre da ˈviːno/|Il cameriere ha riempito il mio bicchiere da vino.|bicchiere da vino
 air filter|il filtro dell'aria|/ˈfiltro delˈlaːrja/|Conviene cambiare il filtro dell'aria ogni tre mesi.|filtro dell'aria
-irrigation|l'irrigazione|/lirriɡatˈtsjoːne/|Questa fattoria usa l'acqua del fiume per l'irrigazione.|irrigazione
+irrigation|l'irrigazione|/irriɡatˈtsjoːne/|Questa fattoria usa l'acqua del fiume per l'irrigazione.|irrigazione
 running shoes|le scarpe da corsa|/ˈskarpe da ˈkorsa/|Ho comprato scarpe da corsa nuove per la maratona.|scarpe da corsa
 newsletter|il notiziario|/notitˈtsjaːrjo/|L'azienda invia ogni mese un notiziario ai suoi clienti.|notiziario
 instrumental|determinante|/determiˈnante/|È stata determinante per ottenere il contratto.|determinante
@@ -6744,7 +6744,7 @@ requisition|la richiesta di materiale|/riˈkjɛsta di mateˈrjaːle/|Compilate u
 birth rate|il tasso di natalità|/ˈtasso di nataliˈta/|Il tasso di natalità del paese è in calo.|tasso di natalità
 sales meeting|la riunione commerciale|/riuˈnjoːne kommerˈtʃaːle/|La riunione commerciale inizia lunedì alle nove.|riunione commerciale
 warranty card|il certificato di garanzia|/tʃertifiˈkaːto di ɡaˈrantsja/|Conservate il certificato di garanzia in un luogo sicuro.|certificato di garanzia
-eye doctor|l'oculista|/lokuˈlista/|L'oculista mi ha controllato la vista.|oculista
+eye doctor|l'oculista|/okuˈlista/|L'oculista mi ha controllato la vista.|oculista
 living expenses|le spese di mantenimento|/ˈspeːze di mantenimento/|Le spese di mantenimento in città sono molto alte.|spese di mantenimento
 plummet|precipitare|/pretʃipiˈtaːre/|Il prezzo delle azioni dell'azienda è precipitato ieri.|precipitato
 landfill|la discarica|/disˈkaːrika/|Quei rifiuti finiscono in discarica.|discarica
@@ -6752,7 +6752,7 @@ compose|comporre|/komˈporre/|Ha composto una canzone per l'anniversario dell'az
 roofer|il conciatetti|/kontʃaˈtetti/|Il conciatetti ha riparato il tetto dopo la tempesta.|conciatetti
 expiration date|il termine minimo di conservazione|/ˈtɛrmine ˈmiːnimo di konservatˈtsjoːne/|Controlla il termine minimo di conservazione del latte.|termine minimo di conservazione
 outlet mall|l'outlet|/ˈautlet/|Abbiamo comprato scarpe economiche all'outlet.|outlet
-aviation|l'aviazione|/laviatˈtsjoːne/|Lavora nell'aviazione da vent'anni.|aviazione
+aviation|l'aviazione|/aviatˈtsjoːne/|Lavora nell'aviazione da vent'anni.|aviazione
 rally|il raduno|/raˈduːno/|Migliaia di persone hanno partecipato al raduno nel parco.|raduno
 curtain call|la chiamata alla ribalta|/kjaˈmaːta ˈalla riˈbalta/|Gli attori si sono inchinati alla chiamata alla ribalta.|chiamata alla ribalta
 petition|la petizione|/petitˈtsjoːne/|Molti residenti hanno firmato una petizione per salvare il parco.|petizione
@@ -6763,9 +6763,9 @@ welder|il saldatore|/saldaˈtoːre/|Il saldatore ha messo la maschera e ha unito
 paramount|fondamentale|/fondamenˈtaːle/|In questa fabbrica la sicurezza è fondamentale.|fondamentale
 attendance record|il registro delle presenze|/reˈdʒistro ˈdelle preˈzɛntse/|Quest'anno ha un registro delle presenze perfetto.|registro delle presenze
 clothing store|il negozio di abbigliamento|/neˈɡɔttsjo di abbiʎʎaˈmento/|In via principale ha aperto un nuovo negozio di abbigliamento.|negozio di abbigliamento
-mailing address|l'indirizzo postale|/lindiˈrittso posˈtaːle/|Scrivete il vostro indirizzo postale sul modulo.|indirizzo postale
+mailing address|l'indirizzo postale|/indiˈrittso posˈtaːle/|Scrivete il vostro indirizzo postale sul modulo.|indirizzo postale
 team building|il team building|/tim ˈbildin/|Siamo andati a fare un'escursione come attività di team building.|team building
-define|delineare|/delineˈaːre/|Prima dobbiamo delineare gli obiettivi del progetto.|delineare
+define|definire|/defiˈniːre/|Prima dobbiamo definire gli obiettivi del progetto.|definire
 engagement|il fidanzamento|/fidantsaˈmento/|Hanno annunciato il loro fidanzamento alla festa.|fidanzamento
 realign|riallineare|/riallineˈaːre/|Il meccanico ha riallineato le ruote della mia auto.|riallineato
 subsidize|sovvenzionare|/sovventsjoˈnaːre/|Il comune sovvenziona i biglietti dell'autobus per gli studenti.|sovvenziona
@@ -6786,12 +6786,12 @@ engine room|la sala macchine|/ˈsaːla ˈmakkine/|Il macchinista lavora nella sa
 welcome kit|il kit di benvenuto|/kit di benveˈnuːto/|I nuovi dipendenti ricevono un kit di benvenuto il primo giorno.|kit di benvenuto
 help wanted|cercasi personale|/ˈtʃerkazi personˈaːle/|Sulla vetrina del bar c'è un cartello «cercasi personale».|cercasi personale
 reception area|l'area reception|/ˈaːrea reˈsɛpʃon/|Si accomodi nell'area reception, per favore.|area reception
-social event|l'evento conviviale|/leˈvɛnto konviˈvjaːle/|L'azienda organizza un evento conviviale ogni estate.|evento conviviale
+social event|l'evento conviviale|/eˈvɛnto konviˈvjaːle/|L'azienda organizza un evento conviviale ogni estate.|evento conviviale
 utility room|il locale di servizio|/loˈkaːle di serˈvittsjo/|La lavatrice è nel locale di servizio.|locale di servizio
 automatically|automaticamente|/automatikaˈmente/|Le porte si aprono automaticamente.|automaticamente
 fraud|la frode|/ˈfrɔːde/|La banca ha avvertito i clienti delle frodi con carta di credito.|frodi
 plant manager|il direttore di stabilimento|/diretˈtoːre di stabiliˈmento/|Il direttore di stabilimento ci ha mostrato la fabbrica.|direttore di stabilimento
-importer|l'importatore|/limportaˈtoːre/|L'azienda è un grande importatore di caffè.|importatore
+importer|l'importatore|/importaˈtoːre/|L'azienda è un grande importatore di caffè.|importatore
 archway|il passaggio ad arco|/pasˈsaddʒo ad ˈarko/|Siamo passati sotto un vecchio passaggio ad arco di pietra.|passaggio ad arco
 ideally|idealmente|/idealˈmente/|Idealmente, la riunione dovrebbe finire entro mezzogiorno.|Idealmente
 part-time job|il lavoretto part-time|/lavoˈretto parˈtaim/|Ha un lavoretto part-time in una panetteria.|lavoretto part-time
@@ -6801,7 +6801,7 @@ inevitable|inevitabile|/ineviˈtaːbile/|Alcuni ritardi sono inevitabili durante
 paternity leave|il congedo di paternità|/konˈdʒɛːdo di paterniˈta/|Ha preso il congedo di paternità dopo la nascita della figlia.|congedo di paternità
 porch light|la luce del portico|/ˈluːtʃe del ˈpɔrtiko/|Lascia accesa la luce del portico per gli ospiti.|luce del portico
 cordially|cordialmente|/kordjalˈmente/|Siete cordialmente invitati alla nostra festa di inaugurazione.|cordialmente
-economist|l'economista|/lekonoˈmista/|L'economista prevede un aumento dei prezzi l'anno prossimo.|economista
+economist|l'economista|/ekonoˈmista/|L'economista prevede un aumento dei prezzi l'anno prossimo.|economista
 wellness program|il programma benessere|/proˈɡramma beneˈsɛːre/|La nostra azienda offre un programma benessere con corsi di yoga gratuiti.|programma benessere
 wholesale price|il prezzo all'ingrosso|/ˈprɛttso allinˈɡrɔsso/|I negozi comprano la merce al prezzo all'ingrosso.|prezzo all'ingrosso
 application fee|la tassa di iscrizione alla domanda|/ˈtassa di iskritˈtsjoːne ˈalla doˈmanda/|La tassa di iscrizione alla domanda è di trenta dollari.|tassa di iscrizione alla domanda
@@ -6825,9 +6825,9 @@ flowchart|il diagramma di flusso|/djaˈɡramma di ˈflusso/|Il diagramma di flus
 musician|il musicista|/muziˈtʃista/|Un musicista suonava il violino per strada.|musicista
 endurance|la resistenza|/rezisˈtɛntsa/|Correre una maratona richiede molta resistenza.|resistenza
 training manual|il manuale di formazione|/manuˈaːle di formatˈtsjoːne/|Ogni nuovo dipendente riceve un manuale di formazione.|manuale di formazione
-org chart|l'organigramma|/lorɡaniˈɡramma/|L'organigramma mostra chi riferisce a chi.|organigramma
-dental plan|l'assicurazione dentale|/lassikuratˈtsjoːne denˈtaːle/|La nostra assicurazione dentale copre due controlli all'anno.|assicurazione dentale
-auction|l'asta|/ˈlasta/|Il quadro è stato venduto all'asta.|asta
+org chart|l'organigramma|/orɡaniˈɡramma/|L'organigramma mostra chi riferisce a chi.|organigramma
+dental plan|l'assicurazione dentale|/assikuratˈtsjoːne denˈtaːle/|La nostra assicurazione dentale copre due controlli all'anno.|assicurazione dentale
+auction|l'asta|/ˈasta/|Il quadro è stato venduto all'asta.|asta
 trademark|il marchio registrato|/ˈmarkjo redʒisˈtraːto/|L'azienda ha registrato il logo come marchio registrato.|marchio registrato
 feasibility|la fattibilità|/fattibiliˈta/|Stiamo studiando la fattibilità del progetto.|fattibilità
 reusable bag|la borsa riutilizzabile|/ˈborsa riutilidˈdzaːbile/|Porto sempre una borsa riutilizzabile al supermercato.|borsa riutilizzabile
@@ -6835,7 +6835,7 @@ science fair|la fiera della scienza|/ˈfjɛːra ˈdella ˈʃɛntsa/|Mio figlio h
 toll-free number|il numero gratuito|/ˈnuːmero ɡraˈtuːito/|Per assistenza chiamate il nostro numero gratuito.|numero gratuito
 charging cable|il cavetto di ricarica|/kaˈvetto di riˈkaːrika/|Mi presti il tuo cavetto di ricarica?|cavetto di ricarica
 laptop stand|il supporto per portatile|/supˈpɔrto per portaˈtiːle/|Ho comprato un supporto per portatile per non avere mal di collo.|supporto per portatile
-accuracy|l'accuratezza|/lakkuraˈtettsa/|Controllate l'accuratezza di questi numeri.|accuratezza
+accuracy|l'accuratezza|/akkuraˈtettsa/|Controllate l'accuratezza di questi numeri.|accuratezza
 dress rehearsal|la prova generale|/ˈprɔːva dʒeneˈraːle/|Gli attori hanno indossato i costumi per la prova generale.|prova generale
 specialist|lo specialista|/speˈtʃaˈlista/|Il mio medico mi ha mandato da uno specialista del cuore.|specialista
 standing room|i posti in piedi|/ˈpɔsti in ˈpjɛːdi/|Per il concerto erano rimasti solo posti in piedi.|posti in piedi
@@ -6849,20 +6849,20 @@ farmhouse|il casale|/kaˈsaːle/|Abbiamo alloggiato in un vecchio casale di camp
 craftsmanship|la maestria artigianale|/maesˈtriːa artidʒaˈnaːle/|Questo tavolo mostra una grande maestria artigianale.|maestria artigianale
 simulation|la simulazione|/simulatˈtsjoːne/|I piloti si esercitano con una simulazione di volo.|simulazione
 redemption|il riscatto|/risˈkatto/|Il buono è valido per il riscatto fino a maggio.|riscatto
-purchase|l'acquisto|/lakˈkwisto/|Conservate lo scontrino del vostro acquisto.|acquisto
+purchase|l'acquisto|/akˈkwisto/|Conservate lo scontrino del vostro acquisto.|acquisto
 consumer goods|i beni di consumo|/ˈbɛːni di konˈsuːmo/|La fabbrica produce beni di consumo come il sapone.|beni di consumo
 buffer|il margine di sicurezza|/ˈmardʒine di sikuˈrettsa/|Abbiamo aggiunto due giorni in più come margine di sicurezza.|margine di sicurezza
 cookbook|il libro di cucina|/ˈliːbro di kuˈtʃiːna/|Ho trovato questa ricetta in un vecchio libro di cucina.|libro di cucina
-paralegal|l'assistente legale|/lassisˈtɛnte leˈɡaːle/|L'assistente legale ha preparato i documenti per l'avvocato.|assistente legale
+paralegal|l'assistente legale|/assisˈtɛnte leˈɡaːle/|L'assistente legale ha preparato i documenti per l'avvocato.|assistente legale
 awareness|la consapevolezza|/konsapevoˈlettsa/|La campagna ha aumentato la consapevolezza sul riciclo.|consapevolezza
 livestock|il bestiame|/besˈtjaːme/|Il contadino dà da mangiare al bestiame ogni mattina.|bestiame
 press kit|la cartella stampa|/karˈtɛlla ˈstampa/|I giornalisti hanno ricevuto una cartella stampa all'evento.|cartella stampa
 fishery|il settore della pesca|/setˈtoːre ˈdella ˈpeska/|L'economia del paese dipende dal settore della pesca.|settore della pesca
 staff room|la sala professori|/ˈsaːla profesˈsoːri/|Gli insegnanti pranzano nella sala professori.|sala professori
 fire door|la porta tagliafuoco|/ˈpɔrta taʎʎaˈfwɔːko/|Tenete sempre chiusa la porta tagliafuoco.|porta tagliafuoco
-circuit breaker|l'interruttore automatico|/linterrutˈtoːre autoˈmaːtiko/|Le luci si sono spente quando è scattato l'interruttore automatico.|interruttore automatico
+circuit breaker|l'interruttore automatico|/interrutˈtoːre autoˈmaːtiko/|Le luci si sono spente quando è scattato l'interruttore automatico.|interruttore automatico
 translation|la traduzione|/tradutˈtsjoːne/|La traduzione del manuale ha richiesto una settimana.|traduzione
-supply list|l'elenco del materiale|/leˈlɛŋko del mateˈrjaːle/|La scuola ci ha mandato l'elenco del materiale per il nuovo anno.|elenco del materiale
+supply list|l'elenco del materiale|/eˈlɛŋko del mateˈrjaːle/|La scuola ci ha mandato l'elenco del materiale per il nuovo anno.|elenco del materiale
 bargain bin|il cesto delle offerte|/ˈtʃesto ˈdelle ofˈfɛrte/|Ho trovato questo DVD nel cesto delle offerte a un dollaro.|cesto delle offerte
 sawmill|la segheria|/seɡeˈriːa/|I tronchi vengono tagliati in assi alla segheria.|segheria
 bike shop|il negozio di biciclette|/neˈɡɔttsjo di bitʃiˈklette/|Ho portato la bici al negozio di biciclette per riparare la gomma.|negozio di biciclette
@@ -6871,16 +6871,16 @@ national holiday|la festa nazionale|/ˈfɛsta nattsjoˈnaːle/|Le banche sono ch
 hourly rate|la tariffa oraria|/taˈriffa oˈraːrja/|La tariffa oraria dell'idraulico è di cinquanta dollari.|tariffa oraria
 oil rig|la piattaforma petrolifera|/pjattaˈforma petroˈliːfera/|Lavora su una piattaforma petrolifera in mare.|piattaforma petrolifera
 encore|il bis|/bis/|La band ha suonato due canzoni come bis.|bis
-enthusiasm|l'entusiasmo|/lentuˈzjazmo/|Parla del suo lavoro con entusiasmo.|entusiasmo
+enthusiasm|l'entusiasmo|/entuˈzjazmo/|Parla del suo lavoro con entusiasmo.|entusiasmo
 pipeline|il gasdotto|/ɡazˈdotto/|Il gasdotto trasporta gas in tutto il paese.|gasdotto
 handyman|il tuttofare|/tuttoˈfaːre/|Abbiamo chiamato un tuttofare per riparare la mensola rotta.|tuttofare
 bricklayer|il muratore|/muraˈtoːre/|Il muratore ha costruito un muro intorno al giardino.|muratore
 product manager|il product manager|/ˈprɔdakt ˈmɛnadʒer/|Il product manager ha presentato il nuovo telefono.|product manager
-intention|l'intenzione|/lintenˈtsjoːne/|Non ho nessuna intenzione di trasferirmi.|intenzione
+intention|l'intenzione|/intenˈtsjoːne/|Non ho nessuna intenzione di trasferirmi.|intenzione
 top floor|l'ultimo piano|/ˈultimo ˈpjaːno/|Il ristorante è all'ultimo piano dell'edificio.|ultimo piano
 apartment complex|il complesso residenziale|/komˈplɛsso residenˈtsjaːle/|Il nuovo complesso residenziale ha una piscina e una palestra.|complesso residenziale
 depreciation|il deprezzamento|/deprettsaˈmento/|Un'auto nuova perde valore per il deprezzamento.|deprezzamento
-car insurance|l'assicurazione auto|/lassikuratˈtsjoːne ˈauto/|La settimana scorsa ho rinnovato l'assicurazione auto.|assicurazione auto
+car insurance|l'assicurazione auto|/assikuratˈtsjoːne ˈauto/|La settimana scorsa ho rinnovato l'assicurazione auto.|assicurazione auto
 supply room|il magazzino del materiale|/maɡadˈdziːno del mateˈrjaːle/|Prendi altra carta dal magazzino del materiale.|magazzino del materiale
 sculptor|lo scultore|/skulˈtoːre/|Lo scultore ha realizzato una statua di un cavallo.|scultore
 manhole|il pozzetto|/potˈtsetto/|Gli operai hanno aperto un pozzetto in strada.|pozzetto
@@ -6889,7 +6889,7 @@ lavish|sontuoso|/sontuˈoːzo/|Hanno offerto una cena sontuosa agli ospiti.|sont
 train station|la stazione ferroviaria|/statˈtsjoːne ferroˈvjaːrja/|L'albergo è vicino alla stazione ferroviaria.|stazione ferroviaria
 paperweight|il fermacarte|/fermaˈkarte/|Metti il fermacarte così i fogli non volano via.|fermacarte
 refund request|la richiesta di rimborso|/riˈkjɛsta di rimˈborso/|La sua richiesta di rimborso è stata approvata.|richiesta di rimborso
-scrutiny|l'esame attento|/leˈzaːme atˈtɛnto/|La nuova legge è sotto l'esame attento dell'opinione pubblica.|esame attento
+scrutiny|l'esame attento|/eˈzaːme atˈtɛnto/|La nuova legge è sotto l'esame attento dell'opinione pubblica.|esame attento
 collector|il collezionista|/kollettsjoˈnista/|È un collezionista di monete antiche.|collezionista
 standing desk|la scrivania in piedi|/skrivaˈniːa in ˈpjɛːdi/|Lavora in piedi a una scrivania in piedi.|scrivania in piedi
 studio apartment|il monolocale|/monoloˈkaːle/|Vive in un piccolo monolocale in centro.|monolocale
@@ -6903,7 +6903,7 @@ walkthrough|la dimostrazione passo passo|/dimostratˈtsjoːne ˈpasso ˈpasso/|I
 upsell|proporre un prodotto superiore|/proˈporre un proˈdotto supeˈrjoːre/|Il commesso ha cercato di propormi un prodotto superiore, una TV più grande.|propormi un prodotto superiore
 error message|il messaggio di errore|/mesˈsaddʒo di erˈroːre/|Sullo schermo è apparso un messaggio di errore.|messaggio di errore
 effectively|efficacemente|/effikatʃeˈmente/|Gestisce il suo tempo efficacemente.|efficacemente
-kickoff|l'avvio|/lavˈviːo/|L'avvio del progetto è lunedì prossimo.|avvio
+kickoff|l'avvio|/avˈviːo/|L'avvio del progetto è lunedì prossimo.|avvio
 door frame|lo stipite|/ˈstiːpite/|Ha sbattuto la testa contro lo stipite.|stipite
 copilot|il copilota|/kopiˈlɔːta/|Il copilota ha salutato i passeggeri.|copilota
 incidentally|a proposito|/a propoˈziːto/|A proposito, hai visto le mie chiavi?|A proposito
@@ -6911,10 +6911,10 @@ hangar|l'hangar|/ˈanɡar/|L'aereo è in riparazione nell'hangar.|hangar
 red-eye flight|il volo notturno|/ˈvoːlo notˈturno/|Ho preso un volo notturno e sono arrivato alle sei del mattino.|volo notturno
 write-off|la perdita totale|/ˈpɛrdita toˈtaːle/|Dopo l'incidente, l'auto era una perdita totale.|perdita totale
 windfall|il guadagno inatteso|/ɡwaˈdaɲɲo inatˈteːzo/|L'azienda ha ottenuto un guadagno inatteso dalla vendita del terreno.|guadagno inatteso
-immigration officer|l'agente dell'immigrazione|/laˈdʒɛnte dellimmiɡratˈtsjoːne/|L'agente dell'immigrazione ha controllato il mio passaporto.|agente dell'immigrazione
+immigration officer|l'agente dell'immigrazione|/aˈdʒɛnte dellimmiɡratˈtsjoːne/|L'agente dell'immigrazione ha controllato il mio passaporto.|agente dell'immigrazione
 welcome party|la festa di benvenuto|/ˈfɛsta di benveˈnuːto/|Abbiamo organizzato una festa di benvenuto per il nuovo personale.|festa di benvenuto
 metal detector|il metal detector|/ˈmɛtal deˈtɛktor/|Passate attraverso il metal detector, per favore.|metal detector
-fax machine|l'apparecchio fax|/lapparˈrekkjo faks/|Pochi uffici usano ancora l'apparecchio fax.|apparecchio fax
+fax machine|l'apparecchio fax|/apparˈrekkjo faks/|Pochi uffici usano ancora l'apparecchio fax.|apparecchio fax
 chat room|la chat room|/tʃat ˈrum/|Gli studenti fanno domande nella chat room online.|chat room
 drop-down menu|il menu a tendina|/meˈnu a tenˈdiːna/|Scegliete il vostro paese dal menu a tendina.|menu a tendina
 workflow|il flusso di lavoro|/ˈflusso di laˈvoːro/|Il nuovo sistema ha migliorato il nostro flusso di lavoro.|flusso di lavoro
@@ -6929,7 +6929,7 @@ platform number|il numero del binario|/ˈnuːmero del biˈnaːrjo/|Controlla il 
 luggage scale|la bilancia pesavaligie|/biˈlantʃa pezavaˈliːdʒe/|Ho pesato la valigia con una bilancia pesavaligie.|bilancia pesavaligie
 money belt|il marsupio antifurto|/marˈsuːpjo antiˈfurto/|Tengo il passaporto in un marsupio antifurto.|marsupio antifurto
 seat assignment|l'assegnazione del posto|/assenɲatˈtsjoːne del ˈpɔsto/|L'assegnazione del posto avviene al check-in.|assegnazione del posto
-travel adapter|l'adattatore da viaggio|/ladattaˈtoːre da ˈvjaddʒo/|Non dimenticare l'adattatore da viaggio per il caricabatterie.|adattatore da viaggio
+travel adapter|l'adattatore da viaggio|/adattaˈtoːre da ˈvjaddʒo/|Non dimenticare l'adattatore da viaggio per il caricabatterie.|adattatore da viaggio
 excess baggage|il bagaglio in eccedenza|/baˈɡaʎʎo in ettʃeˈdɛntsa/|Ho pagato cinquanta dollari per il bagaglio in eccedenza.|bagaglio in eccedenza
 sleeping car|il vagone letto|/vaˈɡoːne ˈlɛtto/|Abbiamo viaggiato di notte in vagone letto.|vagone letto
 strategic|strategico|/straˈtɛːdʒiko/|L'azienda ha preso la decisione strategica di espandersi all'estero.|strategica
@@ -6942,13 +6942,13 @@ bankruptcy|il fallimento|/falliˈmento/|Il negozio ha chiuso dopo il fallimento.
 response rate|il tasso di risposta|/ˈtasso di risˈposta/|Il sondaggio ha avuto un tasso di risposta del quaranta per cento.|tasso di risposta
 e-ticket|il biglietto elettronico|/biʎˈʎetto eletˈtrɔːniko/|Mostrate il biglietto elettronico sul telefono al gate.|biglietto elettronico
 jet bridge|il pontile d'imbarco|/ponˈtiːle dimˈbarko/|I passeggeri hanno attraversato il pontile d'imbarco fino all'aereo.|pontile d'imbarco
-priority boarding|l'imbarco prioritario|/limˈbarko prioriˈtaːrjo/|Le famiglie con bambini hanno l'imbarco prioritario.|imbarco prioritario
+priority boarding|l'imbarco prioritario|/imˈbarko prioriˈtaːrjo/|Le famiglie con bambini hanno l'imbarco prioritario.|imbarco prioritario
 gate number|il numero del gate|/ˈnuːmero del ɡeit/|Il numero del gate è stampato sulla carta d'imbarco.|numero del gate
 employee discount|lo sconto dipendenti|/ˈskonto dipenˈdɛnti/|Il personale ha uno sconto dipendenti del venti per cento.|sconto dipendenti
 laser pointer|il puntatore laser|/puntaˈtoːre ˈlaːzer/|Il relatore ha usato un puntatore laser per indicare il grafico.|puntatore laser
 read receipt|la conferma di lettura|/konˈferma di letˈtuːra/|Ho ricevuto la conferma di lettura, quindi so che ha aperto la mia email.|conferma di lettura
 staple remover|il levapunti|/levaˈpunti/|Ho usato il levapunti per separare le pagine.|levapunti
-privacy policy|l'informativa sulla privacy|/linformaˈtiːva ˈsulla ˈprivasi/|Leggete la nostra informativa sulla privacy prima di iscrivervi.|informativa sulla privacy
+privacy policy|l'informativa sulla privacy|/informaˈtiːva ˈsulla ˈprivasi/|Leggete la nostra informativa sulla privacy prima di iscrivervi.|informativa sulla privacy
 postmark|il timbro postale|/ˈtimbro posˈtaːle/|Il timbro postale mostra che la lettera è stata spedita a maggio.|timbro postale
 airmail|la posta aerea|/ˈpɔsta aˈɛːrea/|Ho spedito la lettera per posta aerea.|posta aerea
 slot machine|la slot machine|/zlɔt maˈʃiːn/|Ha vinto cinquanta dollari alla slot machine.|slot machine
@@ -6973,38 +6973,38 @@ one-way ticket|il biglietto di sola andata|/biʎˈʎetto di ˈsoːla anˈdaːta/
 pop-up window|la finestra pop-up|/fiˈnɛstra pɔpˈap/|Chiudete la finestra pop-up per continuare.|finestra pop-up
 commendable|lodevole|/loˈdeːvole/|Il suo impegno nell'aiutare gli altri è lodevole.|lodevole
 refrigerated truck|il camion frigorifero|/ˈkaːmjon friɡoˈriːfero/|Il pesce fresco viene consegnato con un camion frigorifero.|camion frigorifero
-tanker truck|l'autocisterna|/lautotʃiˈstɛrna/|Un'autocisterna ha portato il carburante al distributore.|autocisterna
+tanker truck|l'autocisterna|/autotʃiˈstɛrna/|Un'autocisterna ha portato il carburante al distributore.|autocisterna
 video call|la videochiamata|/videokjaˈmaːta/|Parlo con i miei genitori in videochiamata ogni settimana.|videochiamata
 fire blanket|la coperta antincendio|/koˈpɛrta antinˈtʃɛndjo/|Quando la padella ha preso fuoco, l'ho coperta con una coperta antincendio.|coperta antincendio
 group chat|la chat di gruppo|/tʃat di ˈɡruppo/|Ho condiviso le foto nella chat di gruppo.|chat di gruppo
 streaming service|il servizio di streaming|/serˈvittsjo di ˈstriːmin/|Guardiamo film su un servizio di streaming.|servizio di streaming
 training center|il centro di formazione|/ˈtʃɛntro di formatˈtsjoːne/|I nuovi dipendenti passano una settimana al centro di formazione.|centro di formazione
-office worker|l'impiegato|/limpjeˈɡaːto/|Molti impiegati pranzano nel parco.|impiegati
+office worker|l'impiegato|/impjeˈɡaːto/|Molti impiegati pranzano nel parco.|impiegati
 noise level|il livello di rumore|/liˈvɛllo di ruˈmoːre/|Tenete basso il livello di rumore dopo le dieci.|livello di rumore
-business casual|l'abbigliamento business casual|/labbiʎʎaˈmento ˈbiznes ˈkɛʒual/|In ufficio si richiede l'abbigliamento business casual.|abbigliamento business casual
+business casual|l'abbigliamento business casual|/abbiʎʎaˈmento ˈbiznes ˈkɛʒual/|In ufficio si richiede l'abbigliamento business casual.|abbigliamento business casual
 town meeting|l'assemblea cittadina|/assemˈblɛːa tʃittaˈdiːna/|I residenti hanno discusso della nuova strada all'assemblea cittadina.|assemblea cittadina
 phase in|introdurre gradualmente|/introˈdurre ɡradualˈmente/|Le nuove regole saranno introdotte gradualmente in due anni.|introdotte gradualmente
 auto-reply|la risposta automatica|/risˈposta autoˈmaːtika/|In vacanza imposto una risposta automatica.|risposta automatica
-lab equipment|l'attrezzatura di laboratorio|/lattrettsaˈtuːra di laboraˈtɔːrjo/|La scuola ha comprato nuova attrezzatura di laboratorio.|attrezzatura di laboratorio
+lab equipment|l'attrezzatura di laboratorio|/attrettsaˈtuːra di laboraˈtɔːrjo/|La scuola ha comprato nuova attrezzatura di laboratorio.|attrezzatura di laboratorio
 paid leave|le ferie retribuite|/ˈfɛːrje retriˈbuːite/|I dipendenti hanno venti giorni di ferie retribuite all'anno.|ferie retribuite
 ratify|ratificare|/ratifiˈkaːre/|I due paesi hanno ratificato l'accordo commerciale.|ratificato
 search bar|la barra di ricerca|/ˈbarra di riˈtʃerka/|Digitate il nome del prodotto nella barra di ricerca.|barra di ricerca
 QR code|il codice QR|/ˈkɔːditʃe kuˈɛrre/|Scansionate il codice QR per vedere il menù.|codice QR
-exhibitor|l'espositore|/lespoziˈtoːre/|Più di duecento espositori hanno partecipato alla fiera.|espositori
+exhibitor|l'espositore|/espoziˈtoːre/|Più di duecento espositori hanno partecipato alla fiera.|espositori
 lesson plan|il piano delle lezioni|/ˈpjaːno ˈdelle letˈtsjoːni/|L'insegnante ha scritto il piano delle lezioni della settimana.|piano delle lezioni
 file name|il nome del file|/ˈnoːme del ˈfail/|Cambiate il nome del file prima di inviarlo.|nome del file
 locally|localmente|/lokalˈmente/|Tutte le nostre verdure sono coltivate localmente.|localmente
 download link|il link per il download|/link per il ˈdaunlod/|Clicca sul link per il download per ottenere il file.|link per il download
 distinguish|distinguere|/disˈtiŋɡwere/|Riesci a distinguere i gemelli?|distinguere
-water supply|l'approvvigionamento idrico|/lapprovviddʒonaˈmento ˈiːdriko/|L'approvvigionamento idrico è stato interrotto per due ore.|approvvigionamento idrico
+water supply|l'approvvigionamento idrico|/approvviddʒonaˈmento ˈiːdriko/|L'approvvigionamento idrico è stato interrotto per due ore.|approvvigionamento idrico
 subway station|la stazione della metropolitana|/statˈtsjoːne ˈdella metropoliˈtaːna/|L'ufficio è accanto alla stazione della metropolitana.|stazione della metropolitana
 interfere|interferire|/interfeˈriːre/|La musica alta interferisce con il mio lavoro.|interferisce
 diagnosis|la diagnosi|/djaˈɲɔːzi/|La dottoressa mi ha comunicato la diagnosi dopo l'esame.|diagnosi
 street sweeper|la spazzatrice|/spattsaˈtriːtʃe/|Ogni mattina una spazzatrice pulisce la strada.|spazzatrice
 crowd barrier|la transenna|/tranˈsɛnna/|I fan hanno aspettato dietro la transenna.|transenna
 discounted|scontato|/skonˈtaːto/|Ho comprato un biglietto scontato online.|scontato
-seniority|l'anzianità|/lantsjaniˈta/|I giorni di ferie dipendono dall'anzianità.|anzianità
-software company|l'azienda di software|/ladˈdzjɛnda di ˈsɔftwer/|Mio fratello lavora per un'azienda di software.|azienda di software
+seniority|l'anzianità|/antsjaniˈta/|I giorni di ferie dipendono dall'anzianità.|anzianità
+software company|l'azienda di software|/adˈdzjɛnda di ˈsɔftwer/|Mio fratello lavora per un'azienda di software.|azienda di software
 annual meeting|l'assemblea annuale|/assemˈblɛːa annuˈaːle/|L'assemblea annuale si terrà ad aprile.|assemblea annuale
 drop cloth|il telo di protezione|/ˈtɛːlo di protetˈtsjoːne/|Stendi un telo di protezione sul pavimento prima di dipingere.|telo di protezione
 cup holder|il portabicchiere|/portabikˈkjɛːre/|Metti il caffè nel portabicchiere.|portabicchiere
@@ -7018,7 +7018,7 @@ noticeably|sensibilmente|/sensibilˈmente/|Oggi fa sensibilmente più caldo.|sen
 facilities manager|il responsabile delle strutture|/responˈsaːbile ˈdelle strutˈtuːre/|Il responsabile delle strutture ha riparato il riscaldamento.|responsabile delle strutture
 tie clip|il fermacravatta|/fermakraˈvatta/|Ha fissato la cravatta con un fermacravatta.|fermacravatta
 stand mixer|la planetaria|/planeˈtaːrja/|Ha fatto l'impasto del pane con la planetaria.|planetaria
-exporter|l'esportatore|/lesportaˈtoːre/|Il paese è un grande esportatore di riso.|esportatore
+exporter|l'esportatore|/esportaˈtoːre/|Il paese è un grande esportatore di riso.|esportatore
 certified|abilitato|/abiliˈtaːto/|È una commercialista abilitata.|abilitata
 pest control|la disinfestazione|/dizinfestatˈtsjoːne/|Abbiamo chiamato la disinfestazione per i topi.|disinfestazione
 cufflinks|i gemelli|/dʒeˈmɛlli/|Al matrimonio ha messo dei gemelli d'argento.|gemelli
@@ -7026,7 +7026,7 @@ clerical|impiegatizio|/impjeɡaˈtittsjo/|Fa un lavoro impiegatizio in uno studi
 muffin tin|lo stampo per muffin|/ˈstampo per ˈmaffin/|Versa l'impasto nello stampo per muffin.|stampo per muffin
 masking tape|il nastro di carta|/ˈnastro di ˈkarta/|Usa il nastro di carta per proteggere il telaio della finestra.|nastro di carta
 range hood|la cappa aspirante|/ˈkappa aspiˈrante/|Accendi la cappa aspirante quando cucini il pesce.|cappa aspirante
-sales office|l'ufficio commerciale|/lufˈfiːtʃo kommerˈtʃaːle/|L'azienda ha aperto un nuovo ufficio commerciale a Osaka.|ufficio commerciale
+sales office|l'ufficio commerciale|/ufˈfiːtʃo kommerˈtʃaːle/|L'azienda ha aperto un nuovo ufficio commerciale a Osaka.|ufficio commerciale
 sincerely|con tutto il cuore|/kon ˈtutto il ˈkwɔːre/|La ringrazio con tutto il cuore per il suo aiuto.|con tutto il cuore
 reasonably|ragionevolmente|/radʒonevolˈmente/|Le camere dell'albergo hanno prezzi ragionevolmente bassi.|ragionevolmente
 hiring committee|la commissione di selezione|/kommisˈsjoːne di seletˈtsjoːne/|La commissione di selezione ha intervistato cinque persone.|commissione di selezione
@@ -7039,7 +7039,7 @@ favorably|favorevolmente|/favorevolˈmente/|I critici hanno giudicato favorevolm
 preservation|la salvaguardia|/salvaˈɡwardja/|Il gruppo lavora per la salvaguardia dei vecchi edifici.|salvaguardia
 negotiable|trattabile|/tratˈtaːbile/|Lo stipendio è trattabile.|trattabile
 business center|il business center|/ˈbiznes ˈsɛnter/|Potete stampare documenti nel business center dell'albergo.|business center
-food poisoning|l'intossicazione alimentare|/lintossikatˈtsjoːne alimenˈtaːre/|Ha avuto un'intossicazione alimentare per dei frutti di mare avariati.|intossicazione alimentare
+food poisoning|l'intossicazione alimentare|/intossikatˈtsjoːne alimenˈtaːre/|Ha avuto un'intossicazione alimentare per dei frutti di mare avariati.|intossicazione alimentare
 draw up|redigere|/reˈdiːdʒere/|L'avvocato ha redatto il contratto.|redatto
 intuitive|intuitivo|/intuiˈtiːvo/|L'app ha un design intuitivo.|intuitivo
 optimal|ottimale|/ottiˈmaːle/|La primavera è il momento ottimale per piantare alberi.|ottimale
@@ -7047,8 +7047,8 @@ principle|il principio|/prinˈtʃiːpjo/|L'onestà è il principio fondamentale 
 chronological|cronologico|/kronoˈlɔːdʒiko/|Elenca gli eventi in ordine cronologico.|cronologico
 customer survey|il sondaggio clienti|/sonˈdaddʒo ˈkljɛnti/|Compilate il nostro sondaggio clienti, per favore.|sondaggio clienti
 combine|unire|/uˈniːre/|Unisci la farina e lo zucchero in una ciotola.|Unisci
-humidifier|l'umidificatore|/lumidifikaˈtoːre/|In inverno usiamo un umidificatore.|umidificatore
-outsourcing|l'esternalizzazione|/lesternaliddzatˈtsjoːne/|L'esternalizzazione ha aiutato l'azienda a ridurre i costi.|esternalizzazione
+humidifier|l'umidificatore|/umidifikaˈtoːre/|In inverno usiamo un umidificatore.|umidificatore
+outsourcing|l'esternalizzazione|/esternaliddzatˈtsjoːne/|L'esternalizzazione ha aiutato l'azienda a ridurre i costi.|esternalizzazione
 homeowner|il proprietario di casa|/proprjeˈtaːrjo di ˈkaːza/|Il proprietario di casa ha riparato la recinzione da solo.|proprietario di casa
 fast food|il fast food|/fast ˈfud/|Cerco di non mangiare troppo fast food.|fast food
 road worker|l'operaio stradale|/opeˈraːjo straˈdaːle/|Un operaio stradale teneva un cartello di stop.|operaio stradale
@@ -7056,16 +7056,16 @@ lemon squeezer|lo spremiagrumi|/spremjaˈɡruːmi/|Spremi il limone con lo sprem
 confer|consultarsi|/konsulˈtarsi/|I medici si sono consultati prima dell'intervento.|consultati
 wet floor sign|il cartello pavimento bagnato|/karˈtɛllo paviˈmento baɲˈɲaːto/|Il custode ha messo un cartello pavimento bagnato.|cartello pavimento bagnato
 gravy boat|la salsiera|/salˈsjɛːra/|Mi passi la salsiera?|salsiera
-introduction|l'introduzione|/lintrodutˈtsjoːne/|L'introduzione del nuovo sistema ha richiesto un mese.|introduzione
+introduction|l'introduzione|/introdutˈtsjoːne/|L'introduzione del nuovo sistema ha richiesto un mese.|introduzione
 cable tie|la fascetta|/faʃˈʃetta/|Ha legato i cavi con una fascetta.|fascetta
-insulation|l'isolamento termico|/lizolaˈmento ˈtɛrmiko/|Un buon isolamento termico mantiene la casa calda.|isolamento termico
+insulation|l'isolamento termico|/izolaˈmento ˈtɛrmiko/|Un buon isolamento termico mantiene la casa calda.|isolamento termico
 exemplary|esemplare|/ezemˈplaːre/|Il suo lavoro è stato esemplare.|esemplare
 pavilion|il padiglione|/padiʎˈʎoːne/|Abbiamo visitato il padiglione del Giappone all'expo.|padiglione
 aggregate|complessivo|/komplesˈsiːvo/|Il punteggio complessivo decide il vincitore.|complessivo
 wine rack|la cantinetta|/kantiˈnetta/|Nella cantinetta ci sono dieci bottiglie.|cantinetta
 business model|il modello di business|/moˈdɛllo di ˈbiznes/|Il loro modello di business dipende dalla pubblicità online.|modello di business
 crowbar|il piede di porco|/ˈpjɛːde di ˈpɔrko/|Ha aperto la cassa di legno con un piede di porco.|piede di porco
-special event|l'evento speciale|/leˈvɛnto speˈtʃaːle/|Il centro commerciale organizza un evento speciale questo fine settimana.|evento speciale
+special event|l'evento speciale|/eˈvɛnto speˈtʃaːle/|Il centro commerciale organizza un evento speciale questo fine settimana.|evento speciale
 brokerage|la società di intermediazione|/sotʃeˈta di intermedjatˈtsjoːne/|Ha aperto un conto presso una società di intermediazione.|società di intermediazione
 cocktail shaker|lo shaker|/ˈʃeiker/|Il barista ha agitato lo shaker.|shaker
 security guard|la guardia giurata|/ˈɡwardja dʒuˈraːta/|La guardia giurata ha controllato la mia borsa.|guardia giurata
@@ -7074,7 +7074,7 @@ privately|in privato|/in priˈvaːto/|Possiamo parlare in privato un attimo?|in 
 office complex|il complesso di uffici|/komˈplɛsso di ufˈfiːtʃi/|In centro si sta costruendo un nuovo complesso di uffici.|complesso di uffici
 sanitation|i servizi igienici|/serˈvittsi iˈdʒɛːnitʃi/|Buoni servizi igienici prevengono le malattie.|servizi igienici
 garlic press|lo spremiaglio|/spremiˈaʎʎo/|Schiaccia l'aglio con lo spremiaglio.|spremiaglio
-hot water|l'acqua calda|/ˈlakkwa ˈkalda/|Nella doccia non c'è acqua calda.|acqua calda
+hot water|l'acqua calda|/ˈakkwa ˈkalda/|Nella doccia non c'è acqua calda.|acqua calda
 knife block|il ceppo portacoltelli|/ˈtʃeppo portakolˈtɛlli/|Metti i coltelli nel ceppo portacoltelli.|ceppo portacoltelli
 brewery|il birrificio|/birriˈfiːtʃo/|Abbiamo visitato un birrificio locale.|birrificio
 stir stick|la palettina|/paletˈtiːna/|Prendi una palettina per il caffè.|palettina
@@ -7087,7 +7087,7 @@ price gun|la prezzatrice|/prettsaˈtriːtʃe/|Il commesso ha prezzato le lattine
 cash discount|lo sconto per contanti|/ˈskonto per konˈtanti/|Il negozio fa uno sconto per contanti del cinque per cento.|sconto per contanti
 strictly|severamente|/severaˈmente/|È severamente vietato fumare.|severamente
 dining table|il tavolo da pranzo|/ˈtaːvolo da ˈprandzo/|La famiglia si è seduta intorno al tavolo da pranzo.|tavolo da pranzo
-personal assistant|l'assistente personale|/lassisˈtɛnte persoˈnaːle/|Il suo assistente personale gestisce gli impegni.|assistente personale
+personal assistant|l'assistente personale|/assisˈtɛnte persoˈnaːle/|Il suo assistente personale gestisce gli impegni.|assistente personale
 retail price|il prezzo al dettaglio|/ˈprɛttso al detˈtaʎʎo/|Il prezzo al dettaglio del telefono è di 500 dollari.|prezzo al dettaglio
 doggy bag|la doggy bag|/ˈdɔɡi bɛɡ/|Posso avere una doggy bag per gli avanzi?|doggy bag
 technical problem|il problema tecnico|/proˈblɛːma ˈtɛkniko/|Il volo è stato ritardato per un problema tecnico.|problema tecnico
@@ -7099,14 +7099,14 @@ unusually|insolitamente|/insolitaˈmente/|Fa insolitamente freddo per essere mag
 ice cream shop|la gelateria|/dʒelateˈriːa/|I bambini sono entrati di corsa in gelateria.|gelateria
 drummer|il batterista|/batteˈrista/|Il batterista ha tenuto un ritmo costante.|batterista
 tongs|le pinze da cucina|/ˈpintse da kuˈtʃiːna/|Gira la carne con le pinze da cucina.|pinze da cucina
-artwork|l'opera d'arte|/ˈlɔːpera ˈdarte/|La hall è decorata con opere d'arte locali.|opere d'arte
+artwork|l'opera d'arte|/ˈɔːpera ˈdarte/|La hall è decorata con opere d'arte locali.|opere d'arte
 hair straightener|la piastra per capelli|/ˈpjastra per kaˈpelli/|Si è stirata i capelli con la piastra per capelli.|piastra per capelli
 creamer|la panna per caffè|/ˈpanna per kafˈfɛ/|Metti la panna per caffè nel caffè?|panna per caffè
 summer intern|lo stagista estivo|/staˈdʒista esˈtiːvo/|Quest'anno abbiamo assunto due stagisti estivi.|stagisti estivi
 costly|costoso|/kosˈtoːzo/|Riparare il tetto sarà costoso.|costoso
-infrastructure|l'infrastruttura|/linfrastrutˈtuːra/|La città sta investendo in nuove infrastrutture.|infrastrutture
+infrastructure|l'infrastruttura|/infrastrutˈtuːra/|La città sta investendo in nuove infrastrutture.|infrastrutture
 recognition|il riconoscimento pubblico|/rikonoʃʃiˈmento ˈpubbliko/|Ha ricevuto un riconoscimento pubblico per il suo impegno.|riconoscimento pubblico
-data analysis|l'analisi dei dati|/laˈnaːlizi ˈdei ˈdaːti/|Il rapporto si basa su un'attenta analisi dei dati.|analisi dei dati
+data analysis|l'analisi dei dati|/aˈnaːlizi ˈdei ˈdaːti/|Il rapporto si basa su un'attenta analisi dei dati.|analisi dei dati
 sizable|cospicuo|/kosˈpiːkuo/|L'azienda ha fatto una cospicua donazione all'ospedale.|cospicua
 suggestion|il suggerimento|/suddʒeriˈmento/|Hai qualche suggerimento per la festa?|suggerimento
 complement|esaltare|/ezalˈtaːre/|Il vino esalta perfettamente il pesce.|esalta
@@ -7126,20 +7126,20 @@ brand manager|il brand manager|/brend ˈmɛnadʒer/|Il brand manager ha scelto i
 gratefully|con gratitudine|/kon ɡratiˈtuːdine/|Accettiamo con gratitudine la sua offerta.|con gratitudine
 backup plan|il piano di riserva|/ˈpjaːno di riˈzɛrva/|Se piove, abbiamo un piano di riserva.|piano di riserva
 cancellation fee|la penale di cancellazione|/peˈnaːle di kantʃellatˈtsjoːne/|C'è una penale di cancellazione di venti dollari.|penale di cancellazione
-paper cutter|la taglierina|/taʎʎeˈriːna/|Taglia le carte dritte con la taglierina.|taglierina
+paper cutter|la taglierina|/taʎʎeˈriːna/|Taglia le carte in linea retta con la taglierina.|taglierina
 energy cost|il costo dell'energia|/ˈkɔsto dellenerˈdʒiːa/|Il costo dell'energia è aumentato quest'inverno.|costo dell'energia
-launch event|l'evento di lancio|/leˈvɛnto di ˈlantʃo/|Centinaia di fan sono venuti all'evento di lancio.|evento di lancio
-accumulation|l'accumulo|/lakˈkuːmulo/|Durante la notte c'è stato un forte accumulo di neve.|accumulo
+launch event|l'evento di lancio|/eˈvɛnto di ˈlantʃo/|Centinaia di fan sono venuti all'evento di lancio.|evento di lancio
+accumulation|l'accumulo|/akˈkuːmulo/|Durante la notte c'è stato un forte accumulo di neve.|accumulo
 innovate|innovare|/innoˈvaːre/|Le aziende devono innovare per sopravvivere.|innovare
 environmentally|ecologicamente|/ekolodʒikaˈmente/|Usiamo imballaggi ecologicamente sostenibili.|ecologicamente
 cost reduction|la riduzione dei costi|/ridutˈtsjoːne ˈdei ˈkɔsti/|La nuova macchina ha portato a una forte riduzione dei costi.|riduzione dei costi
 concise|conciso|/konˈtʃiːzo/|Per favore, siate concisi nelle risposte.|concisi
-marketer|l'esperto di marketing|/lesˈpɛrto di ˈmarketin/|L'esperto di marketing ha studiato cosa comprano i giovani.|esperto di marketing
+marketer|l'esperto di marketing|/esˈpɛrto di ˈmarketin/|L'esperto di marketing ha studiato cosa comprano i giovani.|esperto di marketing
 butter dish|il portaburro|/portaˈburro/|Rimetti il burro nel portaburro.|portaburro
 curriculum|il programma scolastico|/proˈɡramma skoˈlastiko/|La scuola ha aggiunto la programmazione al programma scolastico.|programma scolastico
 punching bag|il sacco da boxe|/ˈsakko da ˈbɔks/|Ha colpito il sacco da boxe per un'ora.|sacco da boxe
 cooling rack|la griglia per dolci|/ˈɡriʎʎa per ˈdoltʃi/|Lascia raffreddare i biscotti sulla griglia per dolci.|griglia per dolci
-napkin ring|l'anello portatovagliolo|/laˈnɛllo portatovaʎˈʎɔːlo/|Infila il tovagliolo nell'anello portatovagliolo.|anello portatovagliolo
+napkin ring|l'anello portatovagliolo|/aˈnɛllo portatovaʎˈʎɔːlo/|Infila il tovagliolo nell'anello portatovagliolo.|anello portatovagliolo
 mobilize|mobilitare|/mobiliˈtaːre/|Il comune ha mobilitato volontari per pulire la spiaggia.|mobilitato
 refusal|il rifiuto|/riˈfjuːto/|Il suo rifiuto di firmare il contratto ci ha sorpresi.|rifiuto
 exchange policy|la politica di cambio|/poˈliːtika di ˈkambjo/|La nostra politica di cambio consente cambi entro trenta giorni.|politica di cambio
@@ -7147,20 +7147,20 @@ alteration|la modifica sartoriale|/moˈdiːfika sartoˈrjaːle/|L'abito ha bisog
 ranger station|il posto della guardia forestale|/ˈpɔsto ˈdella ˈɡwardja foresˈtaːle/|Chiedi una mappa dei sentieri al posto della guardia forestale.|posto della guardia forestale
 doorstop|il fermaporta|/fermaˈpɔrta/|Metti un fermaporta per tenere la porta aperta.|fermaporta
 gear shift|la leva del cambio|/ˈlɛːva del ˈkambjo/|Metti la leva del cambio in parcheggio.|leva del cambio
-interruption|l'interruzione|/linterrutˈtsjoːne/|Scusate l'interruzione.|interruzione
+interruption|l'interruzione|/interrutˈtsjoːne/|Scusate l'interruzione.|interruzione
 navigate|orientarsi|/orjenˈtarsi/|Ho usato il telefono per orientarmi in città.|orientarmi
 car loan|il prestito auto|/ˈprɛstito ˈauto/|Ha chiesto un prestito auto per comprare una macchina nuova.|prestito auto
 hubcap|il copricerchio|/kopriˈtʃerkjo/|In autostrada è caduto un copricerchio.|copricerchio
 maintenance fee|le spese condominiali|/ˈspeːze kondomiˈnjaːli/|L'appartamento ha spese condominiali mensili.|spese condominiali
-interpreter|l'interprete|/linˈtɛrprete/|Un interprete ha aiutato durante la riunione.|interprete
+interpreter|l'interprete|/inˈtɛrprete/|Un interprete ha aiutato durante la riunione.|interprete
 pay off|estinguere|/esˈtiŋɡwere/|L'anno scorso ha estinto il prestito universitario.|estinto
 domestic flight|il volo nazionale|/ˈvoːlo nattsjoˈnaːle/|I voli nazionali partono dal Terminal 1.|voli nazionali
 conceal|dissimulare|/dissimuˈlaːre/|Ha cercato di dissimulare la sorpresa.|dissimulare
 reversal|il ribaltamento|/ribaltaˈmento/|La decisione del tribunale è stata un completo ribaltamento.|ribaltamento
-security system|l'impianto di sicurezza|/limˈpjanto di sikuˈrettsa/|Abbiamo installato un impianto di sicurezza in casa.|impianto di sicurezza
+security system|l'impianto di sicurezza|/imˈpjanto di sikuˈrettsa/|Abbiamo installato un impianto di sicurezza in casa.|impianto di sicurezza
 tire iron|la chiave a croce|/ˈkjaːve a ˈkroːtʃe/|Ha allentato i bulloni con la chiave a croce.|chiave a croce
 belt buckle|la fibbia della cintura|/ˈfibbja ˈdella tʃinˈtuːra/|La sua fibbia della cintura ha la forma di un cavallo.|fibbia della cintura
-pocket watch|l'orologio da tasca|/loroˈlɔːdʒo da ˈtaska/|Mio nonno portava un orologio da tasca d'oro.|orologio da tasca
+pocket watch|l'orologio da tasca|/oroˈlɔːdʒo da ˈtaska/|Mio nonno portava un orologio da tasca d'oro.|orologio da tasca
 processing fee|la commissione di elaborazione|/kommisˈsjoːne di elaboratˈtsjoːne/|A ogni ordine si aggiunge una piccola commissione di elaborazione.|commissione di elaborazione
 delivery van|il furgoncino|/furɡonˈtʃiːno/|Il furgoncino delle consegne si è fermato davanti a casa.|furgoncino
 handkerchief|il fazzoletto di stoffa|/fattsoˈletto di ˈstɔffa/|Si è asciugata il viso con un fazzoletto di stoffa.|fazzoletto di stoffa
@@ -7170,10 +7170,10 @@ maintenance schedule|il programma di manutenzione|/proˈɡramma di manutenˈtsjo
 mediate|fare da mediatore|/ˈfaːre da medjaˈtoːre/|Un responsabile ha fatto da mediatore nella lite tra i due dipendenti.|fatto da mediatore
 travel policy|la politica di viaggio|/poˈliːtika di ˈvjaddʒo/|La nostra politica di viaggio prevede la classe economica.|politica di viaggio
 discretion|la discrezione|/diskretˈtsjoːne/|La mancia è a discrezione del cliente.|discrezione
-adoption|l'adozione|/ladotˈtsjoːne/|L'adozione del nuovo sistema ha fatto risparmiare tempo.|adozione
+adoption|l'adozione|/adotˈtsjoːne/|L'adozione del nuovo sistema ha fatto risparmiare tempo.|adozione
 traditionally|tradizionalmente|/tradittsjonalˈmente/|Tradizionalmente si mangia la torta ai compleanni.|Tradizionalmente
 table runner|il runner da tavola|/ˈranner da ˈtaːvola/|Ha steso un runner da tavola al centro.|runner da tavola
-integrity|l'integrità|/linteɡriˈta/|Ci serve un leader con integrità.|integrità
+integrity|l'integrità|/inteɡriˈta/|Ci serve un leader con integrità.|integrità
 spice jar|il barattolo delle spezie|/baˈrattolo ˈdelle ˈspɛttsje/|Ho messo le etichette sui barattoli delle spezie.|barattoli delle spezie
 drainage|il drenaggio|/dreˈnaddʒo/|Il cattivo drenaggio ha allagato la strada.|drenaggio
 nursing home|la casa di riposo|/ˈkaːza di riˈpɔːzo/|Mia nonna vive in una casa di riposo.|casa di riposo
@@ -7195,19 +7195,19 @@ nail file|la limetta per unghie|/liˈmetta per ˈuŋɡje/|Si è limata le unghie
 preferably|preferibilmente|/preferibilˈmente/|Chiamami domani, preferibilmente di mattina.|preferibilmente
 wellness|il benessere|/beˈnɛssere/|La spa punta sul benessere e sul relax.|benessere
 makeup bag|la pochette per il trucco|/poˈketta per il ˈtrukko/|Tiene il rossetto nella pochette per il trucco.|pochette per il trucco
-drinking water|l'acqua potabile|/ˈlakkwa poˈtaːbile/|Porta abbastanza acqua potabile per l'escursione.|acqua potabile
+drinking water|l'acqua potabile|/ˈakkwa poˈtaːbile/|Porta abbastanza acqua potabile per l'escursione.|acqua potabile
 willingly|volentieri|/volenˈtjɛːri/|Ha aiutato volentieri la vicina a traslocare.|volentieri
 coherent|coerente|/koeˈrɛnte/|La sua relazione era chiara e coerente.|coerente
 bungalow|il bungalow|/ˈbunɡalo/|Abbiamo affittato un piccolo bungalow vicino alla spiaggia.|bungalow
 serial number|il numero di serie|/ˈnuːmero di ˈsɛːrje/|Il numero di serie è sul retro della stampante.|numero di serie
-alliance|l'alleanza|/lalleˈantsa/|Le due compagnie aeree hanno stretto un'alleanza.|alleanza
+alliance|l'alleanza|/alleˈantsa/|Le due compagnie aeree hanno stretto un'alleanza.|alleanza
 medical staff|il personale medico|/persoˈnaːle ˈmɛːdiko/|Il personale medico ha lavorato tutta la notte.|personale medico
 mechanical pencil|il portamine|/portaˈmiːne/|Scrivo sempre gli appunti con il portamine.|portamine
 meticulous|meticoloso|/metikoˈloːzo/|È meticolosa nel controllare ogni numero.|meticolosa
 intermediate|intermedio|/interˈmɛːdjo/|Seguo un corso di spagnolo di livello intermedio.|intermedio
 layout|la disposizione|/dispozitˈtsjoːne/|Abbiamo cambiato la disposizione dell'ufficio.|disposizione
 consistently|costantemente|/kostanteˈmente/|Arriva costantemente in orario.|costantemente
-fabric softener|l'ammorbidente|/lammorbiˈdɛnte/|Aggiungi l'ammorbidente all'ultimo risciacquo.|ammorbidente
+fabric softener|l'ammorbidente|/ammorbiˈdɛnte/|Aggiungi l'ammorbidente all'ultimo risciacquo.|ammorbidente
 lender|il finanziatore|/finantsjaˈtoːre/|Il finanziatore ha approvato il nostro mutuo.|finanziatore
 thrift shop|il negozio dell'usato|/neˈɡɔttsjo dellˈuzaːto/|Ho comprato questa giacca in un negozio dell'usato.|negozio dell'usato
 generator|il generatore|/dʒeneraˈtoːre/|L'ospedale ha un generatore di riserva.|generatore
@@ -7217,8 +7217,8 @@ handling fee|le spese di gestione|/ˈspeːze di dʒesˈtjoːne/|Per ogni pacco s
 junk mail|la posta pubblicitaria|/ˈpɔsta pubblitʃiˈtaːrja/|La mia cassetta è piena di posta pubblicitaria.|posta pubblicitaria
 watch strap|il cinturino dell'orologio|/tʃintuˈriːno dellorolˈɔːdʒo/|Il cinturino dell'orologio è di pelle.|cinturino dell'orologio
 sophisticated|sofisticato|/sofistiˈkaːto/|La fabbrica usa macchinari sofisticati.|sofisticati
-local business|l'attività locale|/lattivitˈta loˈkaːle/|Per favore, sostenete le attività locali.|attività locali
-training room|l'aula di formazione|/ˈlaula di formatˈtsjoːne/|I nuovi dipendenti si riuniscono nell'aula di formazione.|aula di formazione
+local business|l'attività locale|/attivitˈta loˈkaːle/|Per favore, sostenete le attività locali.|attività locali
+training room|l'aula di formazione|/ˈaula di formatˈtsjoːne/|I nuovi dipendenti si riuniscono nell'aula di formazione.|aula di formazione
 greeting card|il biglietto di auguri illustrato|/biʎˈʎetto di auˈɡuːri illusˈtraːto/|Mi ha mandato un biglietto di auguri illustrato per il compleanno.|biglietto di auguri illustrato
 overwhelm|sopraffare|/sopraffaːre/|La quantità di lavoro lo ha sopraffatto.|sopraffatto
 exponential|esponenziale|/esponenˈtsjaːle/|L'azienda ha avuto una crescita esponenziale.|esponenziale
@@ -7233,9 +7233,9 @@ elevator button|il pulsante dell'ascensore|/pulˈsante dellaʃʃenˈsoːre/|Prem
 automatic door|la porta automatica|/ˈpɔrta autoˈmaːtika/|La porta automatica si è aperta quando siamo entrati.|porta automatica
 legally|legalmente|/leɡalˈmente/|Bisogna avere diciotto anni per guidare legalmente.|legalmente
 respectfully|rispettosamente|/rispettozaˈmente/|Gli studenti si sono inchinati rispettosamente.|rispettosamente
-maintenance department|l'ufficio manutenzione|/lufˈfiːtʃo manutenˈtsjoːne/|Chiama l'ufficio manutenzione per la luce rotta.|ufficio manutenzione
+maintenance department|l'ufficio manutenzione|/ufˈfiːtʃo manutenˈtsjoːne/|Chiama l'ufficio manutenzione per la luce rotta.|ufficio manutenzione
 commemorate|commemorare|/kommemoˈraːre/|La statua commemora il fondatore della città.|commemora
-contact list|l'elenco dei contatti|/leˈlɛŋko dei konˈtatti/|Aggiungi il suo numero all'elenco dei contatti.|elenco dei contatti
+contact list|l'elenco dei contatti|/eˈlɛŋko dei konˈtatti/|Aggiungi il suo numero all'elenco dei contatti.|elenco dei contatti
 folding table|il tavolo pieghevole|/ˈtaːvolo pjeˈɡeːvole/|Abbiamo montato un tavolo pieghevole in giardino.|tavolo pieghevole
 detect|rilevare|/rileˈvaːre/|L'allarme rileva subito il fumo.|rileva
 travel kit|il kit da viaggio|/kit da ˈvjaddʒo/|Il kit da viaggio contiene uno spazzolino e un dentifricio piccoli.|kit da viaggio
@@ -7256,20 +7256,20 @@ first aid|il primo soccorso|/ˈpriːmo sokˈkorso/|Gli ha prestato il primo socc
 shortlist|la rosa dei finalisti|/ˈrɔːza dei finaˈlisti/|Nella rosa dei finalisti ci sono tre candidati.|rosa dei finalisti
 transparency|la trasparenza|/traspaˈrɛntsa/|La gente vuole più trasparenza dal governo.|trasparenza
 comparable|paragonabile|/paraɡoˈnaːbile/|I due hotel hanno prezzi paragonabili.|paragonabili
-community event|l'evento di quartiere|/leˈvɛnto di kwarˈtjɛːre/|La biblioteca organizza un evento di quartiere ogni mese.|evento di quartiere
+community event|l'evento di quartiere|/eˈvɛnto di kwarˈtjɛːre/|La biblioteca organizza un evento di quartiere ogni mese.|evento di quartiere
 wear out|consumarsi|/konsuˈmarsi/|Le mie scarpe si sono consumate in un anno.|consumate
 desk organizer|l'organizer da scrivania|/orɡaˈnaizer da skrivaˈniːa/|Tieni le penne nell'organizer da scrivania.|organizer da scrivania
 machine operator|l'operatore di macchina|/operaˈtoːre di ˈmakkina/|L'operatore di macchina ha controllato i comandi.|operatore di macchina
 keyboard tray|il ripiano per tastiera|/riˈpjaːno per tasˈtjɛːra/|Estrai il ripiano per tastiera sotto la scrivania.|ripiano per tastiera
 radio show|il programma radiofonico|/proˈɡramma radjoˈfɔːniko/|Conduce un programma radiofonico al mattino.|programma radiofonico
 monitor stand|il supporto per monitor|/supˈpɔrto per ˈmɔːnitor/|Un supporto per monitor alza lo schermo all'altezza degli occhi.|supporto per monitor
-information session|l'incontro informativo|/linˈkontro informaˈtiːvo/|L'azienda tiene un incontro informativo per gli studenti.|incontro informativo
+information session|l'incontro informativo|/inˈkontro informaˈtiːvo/|L'azienda tiene un incontro informativo per gli studenti.|incontro informativo
 handlebar|il manubrio della bici|/maˈnuːbrjo della ˈbiːtʃi/|Tieni il manubrio della bici con entrambe le mani.|manubrio della bici
 filing system|il sistema di archiviazione|/sisˈtɛːma di arkivjatˈtsjoːne/|Il nuovo sistema di archiviazione rende facile trovare i documenti.|sistema di archiviazione
 bank account|il conto bancario|/ˈkonto banˈkaːrjo/|Lo stipendio sarà versato sul tuo conto bancario.|conto bancario
 squeegee|il tergivetro|/terdʒiˈveːtro/|L'addetto ha pulito il vetro con un tergivetro.|tergivetro
 advance notice|il preavviso|/preavˈviːzo/|Vi preghiamo di darci un preavviso di due settimane.|preavviso
-dental appointment|l'appuntamento dal dentista|/lappuntaˈmento dal denˈtista/|Ho un appuntamento dal dentista alle tre.|appuntamento dal dentista
+dental appointment|l'appuntamento dal dentista|/appuntaˈmento dal denˈtista/|Ho un appuntamento dal dentista alle tre.|appuntamento dal dentista
 disclosure|la divulgazione|/divulɡatˈtsjoːne/|La legge richiede la divulgazione di tutte le commissioni.|divulgazione
 privilege|il privilegio|/priviˈlɛːdʒo/|È un privilegio lavorare con te.|privilegio
 pergola|il pergolato|/perɡoˈlaːto/|L'uva cresce sul pergolato del giardino.|pergolato
@@ -7291,10 +7291,10 @@ online form|il modulo online|/ˈmɔːdulo onˈlain/|Compila il modulo online per
 lost luggage|il bagaglio smarrito|/baˈɡaʎʎo zmarˈriːto/|Denuncia il bagaglio smarrito al banco della compagnia.|bagaglio smarrito
 breach|la violazione|/vjolatˈtsjoːne/|Condividere la password è una violazione delle regole.|violazione
 remarkably|straordinariamente|/straordinarjaˈmente/|Il nuovo telefono è straordinariamente sottile.|straordinariamente
-family business|l'azienda di famiglia|/ladˈdzjɛnda di faˈmiʎʎa/|La panetteria è un'azienda di famiglia.|azienda di famiglia
+family business|l'azienda di famiglia|/adˈdzjɛnda di faˈmiʎʎa/|La panetteria è un'azienda di famiglia.|azienda di famiglia
 monthly report|il resoconto mensile|/rezoˈkonto menˈsiːle/|Consegna il resoconto mensile entro venerdì.|resoconto mensile
 breakfast menu|il menù della colazione|/meˈnu della kolatˈtsjoːne/|I pancake sono nel menù della colazione.|menù della colazione
-addendum|l'addendum|/ladˈdɛndum/|Al contratto è stato allegato un addendum.|addendum
+addendum|l'addendum|/adˈdɛndum/|Al contratto è stato allegato un addendum.|addendum
 withdrawal fee|la commissione di prelievo|/kommisˈsjoːne di preˈljɛːvo/|Il bancomat applica una commissione di prelievo di due dollari.|commissione di prelievo
 counter space|lo spazio sul piano cucina|/ˈspattsjo sul ˈpjaːno kuˈtʃiːna/|Questa cucina ha molto spazio sul piano cucina.|spazio sul piano cucina
 air vent|la bocchetta dell'aria|/bokˈketta ˈdellˈaːrja/|Dalla bocchetta dell'aria esce aria fredda.|bocchetta dell'aria
@@ -7303,10 +7303,10 @@ suffice|bastare|/basˈtaːre/|Basterà una breve e-mail.|Basterà
 tolerance|la tolleranza|/tolleˈrantsa/|La nostra scuola ha tolleranza zero verso il bullismo.|tolleranza
 pesticide|il pesticida|/pestiˈtʃiːda/|Queste verdure sono coltivate senza pesticidi.|pesticidi
 run low|scarseggiare|/skarsedˈdʒaːre/|La carta per la stampante comincia a scarseggiare.|scarseggiare
-steel mill|l'acciaieria|/lattʃajeˈriːa/|Mio padre ha lavorato trent'anni all'acciaieria.|acciaieria
+steel mill|l'acciaieria|/attʃajeˈriːa/|Mio padre ha lavorato trent'anni all'acciaieria.|acciaieria
 ward|il reparto di degenza|/reˈparto di deˈdʒɛntsa/|Lavora come infermiera nel reparto di degenza pediatrico.|reparto di degenza
 glove compartment|il vano portaoggetti|/ˈvaːno portaodˈdʒɛtti/|Il libretto dell'auto è nel vano portaoggetti.|vano portaoggetti
-enclosure|l'area recintata|/ˈlaːrea rintʃinˈtaːta/|I leoni vivono in una grande area recintata.|area recintata
+enclosure|l'area recintata|/ˈaːrea rintʃinˈtaːta/|I leoni vivono in una grande area recintata.|area recintata
 background check|il controllo dei precedenti|/konˈtrɔllo dei pretʃeˈdɛnti/|Tutti i nuovi dipendenti devono superare il controllo dei precedenti.|controllo dei precedenti
 tax return|la dichiarazione dei redditi|/dikjaratˈtsjoːne dei ˈrɛdditi/|Ho fatto la dichiarazione dei redditi online.|dichiarazione dei redditi
 debit card|la carta di debito|/ˈkarta di ˈdeːbito/|Qui puoi pagare con la carta di debito.|carta di debito
@@ -7332,14 +7332,14 @@ audit report|la relazione di revisione|/relatˈtsjoːne di reviˈzjoːne/|La rel
 lifeboat|la scialuppa di salvataggio|/ʃaˈluppa di salvaˈtaddʒo/|La nave ha abbastanza scialuppe di salvataggio per tutti.|scialuppe di salvataggio
 negligible|trascurabile|/traskuˈraːbile/|La differenza di prezzo è trascurabile.|trascurabile
 marketing director|il direttore marketing|/diretˈtoːre ˈmarketin/|Il direttore marketing ha presentato la nuova campagna.|direttore marketing
-downpour|l'acquazzone|/lakkwatˈtsoːne/|Siamo stati sorpresi da un acquazzone improvviso.|acquazzone
-porthole|l'oblò|/loˈblɔ/|Dall'oblò si vedeva il mare.|oblò
+downpour|l'acquazzone|/akkwatˈtsoːne/|Siamo stati sorpresi da un acquazzone improvviso.|acquazzone
+porthole|l'oblò|/oˈblɔ/|Dall'oblò si vedeva il mare.|oblò
 disrupt|perturbare|/perturˈbaːre/|La tempesta ha perturbato il servizio ferroviario.|perturbato
 suspension|la sospensione|/sospenˈsjoːne/|La sospensione del servizio di autobus è durata due giorni.|sospensione
 weather forecast|le previsioni del tempo|/previˈzjoːni del ˈtɛmpo/|Le previsioni del tempo dicono che domani nevicherà.|previsioni del tempo
 gangway|la scaletta d'imbarco|/skaˈletta dimˈbarko/|I passeggeri sono saliti dalla scaletta d'imbarco.|scaletta d'imbarco
-free gift|l'omaggio|/loˈmaddʒo/|Oggi ogni cliente riceve un omaggio.|omaggio
-lecture hall|l'aula universitaria|/ˈlaula universiˈtaːrja/|L'aula universitaria contiene trecento studenti.|aula universitaria
+free gift|l'omaggio|/oˈmaddʒo/|Oggi ogni cliente riceve un omaggio.|omaggio
+lecture hall|l'aula universitaria|/ˈaula universiˈtaːrja/|L'aula universitaria contiene trecento studenti.|aula universitaria
 binder|il raccoglitore ad anelli|/rakkoʎʎiˈtoːre ad aˈnɛlli/|Tieni gli appunti in un raccoglitore ad anelli.|raccoglitore ad anelli
 recall|ritirare dal mercato|/ritiˈraːre dal merˈkaːto/|L'azienda ha ritirato dal mercato le stufe difettose.|ritirato dal mercato
 reserved parking|il parcheggio riservato|/parˈkeddʒo riserˈvaːto/|Questo è un parcheggio riservato ai visitatori.|parcheggio riservato
@@ -7350,7 +7350,7 @@ precaution|la precauzione|/prekautˈtsjoːne/|Per precauzione abbiamo salvato tu
 duty-free|esente da dazio|/eˈzɛnte da ˈdattsjo/|Ho comprato un profumo nel negozio esente da dazio.|esente da dazio
 frost|la brina|/ˈbriːna/|Stamattina c'era la brina sui finestrini dell'auto.|brina
 column|la rubrica settimanale|/ˈruːbrika settimaˈnaːle/|Scrive una rubrica settimanale per il giornale.|rubrica settimanale
-appendix|l'appendice|/lapˈpɛnditʃe/|Le tabelle dei dati sono nell'appendice.|appendice
+appendix|l'appendice|/apˈpɛnditʃe/|Le tabelle dei dati sono nell'appendice.|appendice
 bibliography|la bibliografia|/bibljoɡraˈfiːa/|Elenca tutte le fonti nella bibliografia.|bibliografia
 volunteer program|il programma di volontariato|/proˈɡramma di volontaˈrjaːto/|L'ospedale gestisce un programma di volontariato per studenti.|programma di volontariato
 termination|la risoluzione|/rizolutˈtsjoːne/|La risoluzione del contratto è stata inaspettata.|risoluzione
@@ -7360,12 +7360,12 @@ sufficiently|sufficientemente|/suffitʃenteˈmente/|La stanza era sufficientemen
 restoration|il restauro|/resˈtauro/|Il restauro della vecchia chiesa è durato due anni.|restauro
 service charge|il coperto e servizio|/koˈpɛrto e serˈvittsjo/|Al conto si aggiunge il coperto e servizio del dieci per cento.|coperto e servizio
 swerve|sterzare bruscamente|/sterˈtsaːre bruskaˈmente/|L'autista ha sterzato bruscamente per evitare un cane.|sterzato bruscamente
-employment agency|l'agenzia per il lavoro|/ladʒenˈtsiːa per il laˈvoːro/|Ha trovato lavoro tramite un'agenzia per il lavoro.|agenzia per il lavoro
+employment agency|l'agenzia per il lavoro|/adʒenˈtsiːa per il laˈvoːro/|Ha trovato lavoro tramite un'agenzia per il lavoro.|agenzia per il lavoro
 boat rental|il noleggio barche|/noˈleddʒo ˈbarke/|Il noleggio barche costa venti dollari all'ora.|noleggio barche
 electronically|elettronicamente|/elettronikaˈmente/|Si prega di inviare la relazione elettronicamente.|elettronicamente
 moor|ormeggiare|/ormedˈdʒaːre/|Hanno ormeggiato la barca al pontile.|ormeggiato
-humidity|l'umidità|/lumidiˈta/|A luglio l'umidità è molto alta.|umidità
-city planning|l'urbanistica|/lurbaˈnistika/|Ha studiato urbanistica all'università.|urbanistica
+humidity|l'umidità|/umidiˈta/|A luglio l'umidità è molto alta.|umidità
+city planning|l'urbanistica|/urbaˈnistika/|Ha studiato urbanistica all'università.|urbanistica
 plywood|il compensato|/kompenˈsaːto/|Gli operai hanno coperto le finestre con il compensato.|compensato
 drywall|il cartongesso|/kartonˈdʒɛsso/|Le pareti nuove sono in cartongesso.|cartongesso
 nomination|la candidatura|/kandidaˈtuːra/|Il film ha ottenuto cinque candidature.|candidature
@@ -7376,12 +7376,12 @@ regionally|a livello regionale|/a liˈvɛllo redʒoˈnaːle/|I prezzi variano a 
 water the plants|annaffiare le piante|/annafˈfjaːre le ˈpjante/|Per favore, annaffia le piante mentre sono via.|annaffia le piante
 router|il router|/ˈrauter/|Se internet è lento, riavvia il router.|router
 inadequate|inadeguato|/inadeˈɡwaːto/|Il parcheggio è inadeguato per i grandi eventi.|inadeguato
-departure time|l'orario di partenza|/loˈraːrjo di parˈtɛntsa/|L'orario di partenza è stato cambiato alle 9:40.|orario di partenza
+departure time|l'orario di partenza|/oˈraːrjo di parˈtɛntsa/|L'orario di partenza è stato cambiato alle 9:40.|orario di partenza
 adaptable|adattabile|/adatˈtaːbile/|I buoni dipendenti sono adattabili ai cambiamenti.|adattabili
-shipping department|l'ufficio spedizioni|/lufˈfiːtʃo spedit'tsjoːni/|L'ufficio spedizioni invia gli ordini ogni pomeriggio.|ufficio spedizioni
+shipping department|l'ufficio spedizioni|/ufˈfiːtʃo spedit'tsjoːni/|L'ufficio spedizioni invia gli ordini ogni pomeriggio.|ufficio spedizioni
 glossary|il glossario|/ɡlosˈsaːrjo/|I termini difficili sono spiegati nel glossario.|glossario
 dash cam|la dashcam|/ˈdɛʃkam/|La dashcam ha registrato l'incidente.|dashcam
-excavator|l'escavatore|/leskavaˈtoːre/|Un escavatore sta scavando una buca per le fondamenta.|escavatore
+excavator|l'escavatore|/eskavaˈtoːre/|Un escavatore sta scavando una buca per le fondamenta.|escavatore
 acclaimed|acclamato|/akklaˈmaːto/|Il ristorante è gestito da uno chef acclamato.|acclamato
 deli|la salumeria|/salumeˈriːa/|Ho comprato dei panini in salumeria.|salumeria
 consist of|essere composto da|/ˈɛssere komˈposto da/|La squadra è composta da cinque ingegneri.|composta da
@@ -7410,7 +7410,7 @@ wet wipes|le salviette umidificate|/salˈvjɛtte umidifiˈkaːte/|Metti le salvi
 heart rate|la frequenza cardiaca|/freˈkwɛntsa karˈdiːaka/|L'orologio misura la frequenza cardiaca.|frequenza cardiaca
 imperative|imperativo|/imperaˈtiːvo/|È imperativo finire entro venerdì.|imperativo
 copywriter|il copywriter|/kopiˈraiter/|Il copywriter ha scritto uno slogan accattivante.|copywriter
-cloud storage|l'archiviazione cloud|/larkivjatˈtsjoːne klaud/|Salviamo tutte le foto nell'archiviazione cloud.|archiviazione cloud
+cloud storage|l'archiviazione cloud|/arkivjatˈtsjoːne klaud/|Salviamo tutte le foto nell'archiviazione cloud.|archiviazione cloud
 park and ride|il parcheggio di interscambio|/parˈkeddʒo di interˈskambjo/|Usa il parcheggio di interscambio per evitare il traffico del centro.|parcheggio di interscambio
 site visit|il sopralluogo|/sopralˈlwɔːɡo/|Gli ingegneri hanno fatto un sopralluogo prima dei lavori.|sopralluogo
 dessert fork|la forchetta da dessert|/forˈketta da desˈsɛr/|La forchetta da dessert si mette sopra il piatto.|forchetta da dessert
@@ -7428,9 +7428,9 @@ e-learning|l'e-learning|/iˈlɛrninɡ/|L'azienda offre corsi di e-learning al pe
 dental floss|il filo interdentale|/ˈfiːlo interdenˈtaːle/|Usa il filo interdentale dopo aver lavato i denti.|filo interdentale
 pre-order|il preordine|/preˈordine/|I preordini del nuovo gioco iniziano oggi.|preordini
 booster seat|il rialzo per bambini|/riˈaltso per bamˈbiːni/|Il ristorante ha il rialzo per bambini.|rialzo per bambini
-emergency stop|l'arresto di emergenza|/larˈrɛsto di emerˈdʒɛntsa/|Premi l'arresto di emergenza se la macchina si blocca.|arresto di emergenza
+emergency stop|l'arresto di emergenza|/arˈrɛsto di emerˈdʒɛntsa/|Premi l'arresto di emergenza se la macchina si blocca.|arresto di emergenza
 entail|comportare|/komporˈtaːre/|Il lavoro comporta molti viaggi.|comporta
-manufacturer|l'azienda produttrice|/ladˈdzjɛnda produtˈtriːtʃe/|Per la riparazione contatta l'azienda produttrice.|azienda produttrice
+manufacturer|l'azienda produttrice|/adˈdzjɛnda produtˈtriːtʃe/|Per la riparazione contatta l'azienda produttrice.|azienda produttrice
 thesis|la tesi di laurea|/ˈtɛːzi di ˈlaurea/|Sta scrivendo la tesi di laurea sul cambiamento climatico.|tesi di laurea
 monorail|la monorotaia|/monoroˈtaːja/|Prendi la monorotaia per l'aeroporto.|monorotaia
 out of stock|esaurito|/ezauˈriːto/|Mi dispiace, quella taglia è esaurita.|esaurita
@@ -7447,7 +7447,7 @@ toll collector|il casellante|/kazelˈlante/|Il casellante mi ha dato il resto.|c
 syllabus|il programma del corso|/proˈɡramma del ˈkorso/|Il programma del corso elenca tutte le letture.|programma del corso
 safety manual|il manuale di sicurezza|/maˈnwaːle di sikurˈrettsa/|Leggi il manuale di sicurezza prima di usare la macchina.|manuale di sicurezza
 sous chef|il sous-chef|/suˈʃɛf/|Il sous-chef gestisce la cucina quando manca lo chef.|sous-chef
-ultrasound|l'ecografia|/lekoɡraˈfiːa/|Il medico ha prescritto un'ecografia.|ecografia
+ultrasound|l'ecografia|/ekoɡraˈfiːa/|Il medico ha prescritto un'ecografia.|ecografia
 respective|rispettivo|/rispetˈtiːvo/|Gli ospiti sono tornati nelle rispettive camere.|rispettive
 dean|il preside di facoltà|/ˈprɛːside di fakolˈta/|Il preside di facoltà ha accolto le nuove matricole.|preside di facoltà
 lab report|la relazione di laboratorio|/relatˈtsjoːne di laboraˈtɔːrjo/|Devo finire la relazione di laboratorio stasera.|relazione di laboratorio
@@ -7455,14 +7455,14 @@ speakerphone|il vivavoce|/vivaˈvoːtʃe/|Mettiamo la chiamata in vivavoce.|viva
 pastry chef|il pasticciere|/pastitˈtʃɛːre/|Il pasticciere ha preparato una torta bellissima.|pasticciere
 insurance card|la tessera sanitaria|/ˈtɛssera saniˈtaːrja/|Mostri la tessera sanitaria all'accettazione.|tessera sanitaria
 tabulate|tabulare|/tabuˈlaːre/|Abbiamo tabulato i risultati del sondaggio.|tabulato
-archivist|l'archivista|/larkiˈvista/|L'archivista ha trovato le vecchie mappe della città.|archivista
+archivist|l'archivista|/arkiˈvista/|L'archivista ha trovato le vecchie mappe della città.|archivista
 group project|il lavoro di gruppo|/laˈvoːro di ˈɡruppo/|Abbiamo fatto un lavoro di gruppo in classe.|lavoro di gruppo
 screen sharing|la condivisione dello schermo|/kondiviˈzjoːne dello ˈskermo/|Attiva la condivisione dello schermo per mostrare le slide.|condivisione dello schermo
 food critic|il critico gastronomico|/ˈkriːtiko ɡastroˈnɔːmiko/|Un famoso critico gastronomico ha elogiato il nuovo ristorante.|critico gastronomico
 pediatrician|il pediatra|/peˈdjaːtra/|Porta il bambino dal pediatra per il controllo.|pediatra
 supplementary|integrativo|/inteɡraˈtiːvo/|I materiali integrativi sono disponibili online.|integrativi
 camera operator|l'operatore di ripresa|/operaˈtoːre di riˈpreːza/|L'operatore di ripresa ha filmato tutto il concerto.|operatore di ripresa
-adapter|l'adattatore|/ladattaˈtoːre/|All'estero ti serve un adattatore per questa spina.|adattatore
+adapter|l'adattatore|/adattaˈtoːre/|All'estero ti serve un adattatore per questa spina.|adattatore
 exit row|la fila dell'uscita di emergenza|/ˈfiːla dellˌuʃˈʃiːta di emerˈdʒɛntsa/|I passeggeri nella fila dell'uscita di emergenza devono essere disposti ad aiutare.|fila dell'uscita di emergenza
 to-go cup|il bicchiere da asporto|/bikˈkjɛːre da asˈpɔrto/|Posso avere il caffè in un bicchiere da asporto?|bicchiere da asporto
 dermatologist|il dermatologo|/dermaˈtɔːloɡo/|Fatti vedere dal dermatologo per l'eruzione.|dermatologo
@@ -7476,7 +7476,7 @@ fare box|la cassetta delle monete|/kasˈsetta delle moˈneːte/|Metti le monete 
 water taxi|il taxi acqueo|/ˈtaksi ˈakkweo/|Abbiamo attraversato la baia con un taxi acqueo.|taxi acqueo
 breakout session|la sessione parallela|/sesˈsjoːne paralˈlɛːla/|Nel pomeriggio ci sono sessioni parallele in piccoli gruppi.|sessioni parallele
 host stand|il leggio d'accoglienza|/ˈleddʒo dakkoʎˈʎɛntsa/|Aspetti al leggio d'accoglienza per essere accompagnato al tavolo.|leggio d'accoglienza
-side effect|l'effetto collaterale|/lefˈfɛtto kollateˈraːle/|Questo farmaco può avere effetti collaterali.|effetti collaterali
+side effect|l'effetto collaterale|/efˈfɛtto kollateˈraːle/|Questo farmaco può avere effetti collaterali.|effetti collaterali
 evacuate|evacuare|/evakuˈaːre/|Il personale ha evacuato l'edificio durante l'esercitazione.|evacuato
 harbor master|il capitano di porto|/kapiˈtaːno di ˈpɔrto/|Il capitano di porto ha ordinato alle barche di restare in porto.|capitano di porto
 city pass|la card turistica|/kard tuˈristika/|Con la card turistica si entra in cinque musei.|card turistica
@@ -7493,9 +7493,9 @@ conditioner|il balsamo|/ˈbalsamo/|Usa il balsamo dopo lo shampoo.|balsamo
 maintenance request|la richiesta di intervento|/riˈkjɛːsta di interˈvɛnto/|Gli inquilini possono inviare una richiesta di intervento online.|richiesta di intervento
 poolside|il bordo piscina|/ˈbordo piʃˈʃiːna/|Le bevande sono servite a bordo piscina.|bordo piscina
 garbage chute|il canale della spazzatura|/kaˈnaːle della spattsaˈtuːra/|Butta il sacco nel canale della spazzatura.|canale della spazzatura
-hot tub|l'idromassaggio|/lidromasˈsaddʒo/|Dopo lo sci ci siamo rilassati nell'idromassaggio.|idromassaggio
+hot tub|l'idromassaggio|/idromasˈsaddʒo/|Dopo lo sci ci siamo rilassati nell'idromassaggio.|idromassaggio
 sauna|la sauna|/ˈsauna/|La palestra ha una sauna e una piscina.|sauna
-penthouse|l'attico|/ˈlattiko/|Vivono in un attico con una vista splendida.|attico
+penthouse|l'attico|/ˈattiko/|Vivono in un attico con una vista splendida.|attico
 packing cubes|gli organizer da valigia|/orɡaˈnaizer da vaˈliːdʒa/|Gli organizer da valigia rendono più facile fare i bagagli.|organizer da valigia
 size chart|la tabella delle taglie|/taˈbɛlla delle ˈtaʎʎe/|Controlla la tabella delle taglie prima di ordinare.|tabella delle taglie
 on-call|reperibile|/repeˈriːbile/|Ogni notte c'è un medico reperibile.|reperibile
@@ -7503,17 +7503,17 @@ weight limit|il limite di peso|/ˈliːmite di ˈpeːzo/|Il limite di peso per il
 counter seat|il posto al bancone|/ˈposto al banˈkoːne/|Ci siamo seduti al bancone a guardare lo chef.|bancone
 joint account|il conto cointestato|/ˈkonto kointesˈtaːto/|La coppia ha aperto un conto cointestato.|conto cointestato
 year-end bonus|la tredicesima|/trediˈtʃɛːzima/|Tutti hanno ricevuto la tredicesima.|tredicesima
-fragile sticker|l'etichetta fragile|/letiˈketta ˈfraːdʒile/|Metti l'etichetta fragile sulla scatola.|etichetta fragile
+fragile sticker|l'etichetta fragile|/etiˈketta ˈfraːdʒile/|Metti l'etichetta fragile sulla scatola.|etichetta fragile
 private room|la saletta riservata|/saˈletta riserˈvaːta/|Abbiamo prenotato una saletta riservata per la cena.|saletta riservata
 credit score|il punteggio di credito|/punˈteddʒo di ˈkreːdito/|Un buon punteggio di credito aiuta a ottenere un prestito.|punteggio di credito
 phone interview|il colloquio telefonico|/kolˈlɔːkwjo teleˈfɔːniko/|Il primo turno è un colloquio telefonico.|colloquio telefonico
-gate agent|l'addetto all'imbarco|/ladˈdetto allimˈbarko/|L'addetto all'imbarco ha scansionato le carte d'imbarco.|addetto all'imbarco
+gate agent|l'addetto all'imbarco|/adˈdetto allimˈbarko/|L'addetto all'imbarco ha scansionato le carte d'imbarco.|addetto all'imbarco
 corner table|il tavolo d'angolo|/ˈtaːvolo ˈdaŋɡolo/|Possiamo avere il tavolo d'angolo vicino alla finestra?|tavolo d'angolo
 overdraft fee|la commissione di scoperto|/kommisˈsjoːne di skoˈpɛrto/|La banca mi ha addebitato una commissione di scoperto.|commissione di scoperto
 notice period|il periodo di preavviso|/peˈriːodo di preavˈviːzo/|Il mio periodo di preavviso è di un mese.|periodo di preavviso
 seat map|la mappa dei posti|/ˈmappa dei ˈposti/|Scegli il posto sulla mappa dei posti.|mappa dei posti
 table for two|il tavolo per due|/ˈtaːvolo per ˈduːe/|Un tavolo per due, per favore.|tavolo per due
-direct debit|l'addebito diretto|/ladˈdeːbito diˈrɛtto/|Pago il gas con addebito diretto.|addebito diretto
+direct debit|l'addebito diretto|/adˈdeːbito diˈrɛtto/|Pago il gas con addebito diretto.|addebito diretto
 exit interview|il colloquio di uscita|/kolˈlɔːkwjo di uʃˈʃiːta/|L'ufficio personale ha fatto il colloquio di uscita l'ultimo giorno.|colloquio di uscita
 middle seat|il posto centrale|/ˈposto tʃenˈtraːle/|Non mi piace stare sul posto centrale.|posto centrale
 soup of the day|la zuppa del giorno|/ˈtsuppa del ˈdʒorno/|La zuppa del giorno è di zucca.|zuppa del giorno
@@ -7526,7 +7526,7 @@ one-on-one|il colloquio individuale|/kolˈlɔːkwjo individuˈaːle/|Ho un collo
 armrest|il bracciolo|/bratˈtʃɔːlo/|Ha appoggiato il braccio sul bracciolo.|bracciolo
 decaf|il decaffeinato|/dekaffeiˈnaːto/|Un decaffeinato, per favore.|decaffeinato
 corkage fee|il diritto di tappo|/diˈritto di ˈtappo/|Il ristorante applica il diritto di tappo sul vino.|diritto di tappo
-action item|l'attività da svolgere|/lattiviˈta da ˈzvɔldʒere/|Ripassiamo le attività da svolgere decise in riunione.|attività da svolgere
+action item|l'attività da svolgere|/attiviˈta da ˈzvɔldʒere/|Ripassiamo le attività da svolgere decise in riunione.|attività da svolgere
 reading light|la luce di lettura|/ˈluːtʃe di letˈtuːra/|Premi il pulsante per accendere la luce di lettura.|luce di lettura
 espresso|il caffè espresso|/kafˈfɛ esˈprɛsso/|Dopo pranzo beve un caffè espresso.|caffè espresso
 nonrefundable|non rimborsabile|/non rimborˈsaːbile/|Questo biglietto non è rimborsabile.|non è rimborsabile
@@ -7535,21 +7535,21 @@ in-flight meal|il pasto a bordo|/ˈpasto a ˈbordo/|Il pasto a bordo era pollo o
 latte|il caffellatte|/kaffelˈlatte/|Ha ordinato un caffellatte grande.|caffellatte
 prepaid|prepagato|/prepaˈɡaːto/|Ho comprato una scheda telefonica prepagata.|prepagata
 reply-all|rispondi a tutti|/riˈspondi a ˈtutti/|Per favore, non usare rispondi a tutti per questo messaggio.|rispondi a tutti
-in-flight entertainment|l'intrattenimento a bordo|/lintratteniˈmento a ˈbordo/|L'intrattenimento a bordo offre molti film nuovi.|intrattenimento a bordo
+in-flight entertainment|l'intrattenimento a bordo|/intratteniˈmento a ˈbordo/|L'intrattenimento a bordo offre molti film nuovi.|intrattenimento a bordo
 cappuccino|il cappuccino|/kapputˈtʃiːno/|Un cappuccino con tanta schiuma, per favore.|cappuccino
 missed call|la chiamata persa|/kjaˈmaːta ˈpɛrsa/|Avevo tre chiamate perse dal capo.|chiamate perse
-intranet|l'intranet aziendale|/ˈlintranet addzjenˈdaːle/|I moduli sono sull'intranet aziendale.|intranet aziendale
+intranet|l'intranet aziendale|/ˈintranet addzjenˈdaːle/|I moduli sono sull'intranet aziendale.|intranet aziendale
 headrest|il poggiatesta|/poddʒaˈtɛsta/|Regola il poggiatesta in base all'altezza.|poggiatesta
-sparkling water|l'acqua frizzante|/ˈlakkwa fritˈtsante/|Preferisce acqua naturale o frizzante?|frizzante
+sparkling water|l'acqua frizzante|/ˈakkwa fritˈtsante/|Preferisce acqua naturale o frizzante?|frizzante
 hold the line|restare in linea|/resˈtaːre in ˈliːnea/|Resti in linea mentre controllo.|Resti in linea
-company directory|l'elenco interno|/leˈlɛŋko inˈtɛrno/|Cerca il suo interno nell'elenco interno.|elenco interno
+company directory|l'elenco interno|/eˈlɛŋko inˈtɛrno/|Cerca il suo interno nell'elenco interno.|elenco interno
 galley|la cambusa|/kamˈbuːza/|Gli assistenti di volo hanno preparato le bevande nella cambusa.|cambusa
-tap water|l'acqua del rubinetto|/ˈlakkwa del rubiˈnetto/|Si può bere l'acqua del rubinetto qui?|acqua del rubinetto
+tap water|l'acqua del rubinetto|/ˈakkwa del rubiˈnetto/|Si può bere l'acqua del rubinetto qui?|acqua del rubinetto
 transfer a call|trasferire una chiamata|/trasfeˈriːre una kjaˈmaːta/|Le trasferisco la chiamata all'ufficio vendite.|trasferisco la chiamata
 code of conduct|il codice di condotta|/ˈkɔːditʃe di konˈdotta/|Tutto il personale deve rispettare il codice di condotta.|codice di condotta
-wing|l'ala|/ˈlaːla/|Il mio posto era proprio sopra l'ala.|ala
+wing|l'ala|/ˈaːla/|Il mio posto era proprio sopra l'ala.|ala
 dressing|il condimento per insalata|/kondiˈmento per insaˈlaːta/|Che condimento per insalata desidera?|condimento per insalata
-caller ID|l'identificativo del chiamante|/lidentifikaˈtiːvo del kjaˈmante/|L'identificativo del chiamante mostrava un numero sconosciuto.|identificativo del chiamante
+caller ID|l'identificativo del chiamante|/identifikaˈtiːvo del kjaˈmante/|L'identificativo del chiamante mostrava un numero sconosciuto.|identificativo del chiamante
 visitor log|il registro visitatori|/reˈdʒistro vizitaˈtoːri/|Scriva il suo nome nel registro visitatori.|registro visitatori
 tarmac|il piazzale|/pjatˈtsaːle/|L'aereo ha atteso un'ora sul piazzale.|piazzale
 butter knife|il coltello da burro|/kolˈtɛllo da ˈburro/|Usa il coltello da burro per il pane.|coltello da burro
@@ -7560,23 +7560,23 @@ cake server|la paletta per torte|/paˈletta per ˈtorte/|Usa la paletta per tort
 ringtone|la suoneria|/swoneˈriːa/|Ho cambiato la suoneria con una melodia tranquilla.|suoneria
 open office|l'open space|/ˈɔpen speis/|Il nostro team lavora in un open space.|open space
 travel document|i documenti di viaggio|/dokuˈmenti di ˈvjaddʒo/|Tieni i documenti di viaggio in un posto sicuro.|documenti di viaggio
-wine pairing|l'abbinamento vini|/labbinaˈmento ˈviːni/|Il menù include l'abbinamento vini.|abbinamento vini
+wine pairing|l'abbinamento vini|/abbinaˈmento ˈviːni/|Il menù include l'abbinamento vini.|abbinamento vini
 hot desk|la postazione condivisa|/postatˈtsjoːne kondiˈviːza/|In ufficio uso una postazione condivisa.|postazione condivisa
 arrival card|la carta di sbarco|/ˈkarta di ˈzbarko/|Compila la carta di sbarco prima dell'atterraggio.|carta di sbarco
 sommelier|il sommelier|/somˈmɛlje/|Il sommelier ha consigliato un vino rosso.|sommelier
 courier service|il servizio di corriere|/serˈvittsjo di korˈrjɛːre/|Abbiamo spedito il contratto con un servizio di corriere.|servizio di corriere
-ride-hailing app|l'app di ride sharing|/lap di raid ˈʃɛrinɡ/|Ho prenotato un'auto con l'app di ride sharing.|app di ride sharing
+ride-hailing app|l'app di ride sharing|/ap di raid ˈʃɛrinɡ/|Ho prenotato un'auto con l'app di ride sharing.|app di ride sharing
 deep fryer|la friggitrice|/friddʒiˈtriːtʃe/|Le patatine si cuociono nella friggitrice.|friggitrice
 express mail|la posta celere|/ˈpɔsta ˈtʃɛːlere/|Spedisci i documenti con posta celere.|posta celere
 baggage carousel|il nastro bagagli|/ˈnastro baˈɡaʎʎi/|Le valigie sono arrivate sul nastro bagagli 3.|nastro bagagli
 griddle|la piastra|/ˈpjastra/|Il cuoco ha fatto i pancake sulla piastra.|piastra
-fiscal year|l'esercizio finanziario|/lezerˈtʃittsjo finanˈtsjaːrjo/|L'esercizio finanziario inizia ad aprile.|esercizio finanziario
+fiscal year|l'esercizio finanziario|/ezerˈtʃittsjo finanˈtsjaːrjo/|L'esercizio finanziario inizia ad aprile.|esercizio finanziario
 shower gel|il gel doccia|/dʒɛl ˈdottʃa/|L'hotel fornisce gel doccia e shampoo.|gel doccia
 cost-effective|conveniente|/konveˈnjɛnte/|La pubblicità online è più conveniente.|conveniente
 income statement|il conto economico|/ˈkonto ekoˈnɔːmiko/|Il conto economico mostra una piccola perdita.|conto economico
 rollaway bed|il letto aggiunto|/ˈlɛtto adˈdʒunto/|Abbiamo chiesto un letto aggiunto per nostro figlio.|letto aggiunto
 understaffed|a corto di personale|/a ˈkorto di persoˈnaːle/|Il negozio è a corto di personale nei weekend.|a corto di personale
-gross profit|l'utile lordo|/ˈluːtile ˈlordo/|L'utile lordo è salito del dieci per cento.|utile lordo
+gross profit|l'utile lordo|/ˈuːtile ˈlordo/|L'utile lordo è salito del dieci per cento.|utile lordo
 connecting rooms|le camere comunicanti|/ˈkaːmere komuniˈkanti/|La famiglia ha alloggiato in camere comunicanti.|camere comunicanti
 unpaid|non pagato|/non paˈɡaːto/|Ci sono due fatture non pagate.|non pagate
 fixed cost|il costo fisso|/ˈkɔsto ˈfisso/|L'affitto è il nostro costo fisso più alto.|costo fisso
@@ -7597,7 +7597,7 @@ incoming|in arrivo|/in arˈriːvo/|Ha una chiamata in arrivo.|in arrivo
 student discount|lo sconto studenti|/ˈskonto stuˈdɛnti/|Mostra il tesserino per lo sconto studenti.|sconto studenti
 hospitable|ospitale|/ospiˈtaːle/|Gli abitanti del villaggio sono stati molto ospitali.|ospitali
 gift receipt|lo scontrino regalo|/skonˈtriːno reˈɡaːlo/|Può mettere uno scontrino regalo?|scontrino regalo
-extended warranty|l'estensione di garanzia|/lestenˈsjoːne di ɡaˈrantsja/|Ho preso l'estensione di garanzia per il portatile.|estensione di garanzia
+extended warranty|l'estensione di garanzia|/estenˈsjoːne di ɡaˈrantsja/|Ho preso l'estensione di garanzia per il portatile.|estensione di garanzia
 remote|sperduto|/sperˈduːto/|Vivono in un paese sperduto.|sperduto
 lenient|indulgente|/indulˈdʒɛnte/|Il professore è indulgente con i compiti.|indulgente
 logical|logico|/ˈlɔːdʒiko/|È il passo logico successivo.|logico
@@ -7607,9 +7607,9 @@ partial|parziale|/parˈtsjaːle/|Abbiamo ricevuto un rimborso parziale.|parziale
 input|il contributo|/kontriˈbuːto/|Grazie per il tuo contributo.|contributo
 maximum|il massimo|/ˈmassimo/|La stanza ospita al massimo dieci persone.|massimo
 majority|la maggioranza|/maddʒoˈrantsa/|La maggioranza del personale ha votato sì.|maggioranza
-exception|l'eccezione|/lettʃetˈtsjoːne/|Sono venuti tutti, con un'eccezione.|eccezione
+exception|l'eccezione|/ettʃetˈtsjoːne/|Sono venuti tutti, con un'eccezione.|eccezione
 framework|il quadro|/ˈkwaːdro/|Ci serve un quadro chiaro per il progetto.|quadro
-interval|l'intervallo di tempo|/linterˈvallo di ˈtɛmpo/|Gli autobus passano con un intervallo di tempo di dieci minuti.|intervallo di tempo
+interval|l'intervallo di tempo|/interˈvallo di ˈtɛmpo/|Gli autobus passano con un intervallo di tempo di dieci minuti.|intervallo di tempo
 clarity|la chiarezza|/kjaˈrettsa/|Per favore, scrivi con chiarezza.|chiarezza
 discipline|la disciplina|/diʃʃiˈpliːna/|Correre ogni giorno richiede disciplina.|disciplina
 mechanism|il meccanismo|/mekkaˈnizmo/|L'orologio ha un meccanismo semplice.|meccanismo
@@ -7620,8 +7620,8 @@ ethical|etico|/ˈɛːtiko/|L'azienda segue pratiche commerciali etiche.|etiche
 bias|la distorsione|/distorˈsjoːne/|I risultati del sondaggio mostrano una chiara distorsione.|distorsione
 minority|la minoranza|/minoˈrantsa/|Solo una minoranza era contraria.|minoranza
 summit|la vetta|/ˈvetta/|Abbiamo raggiunto la vetta a mezzogiorno.|vetta
-whereabouts|l'ubicazione|/lubikatˈtsjoːne/|La sua ubicazione è ancora sconosciuta.|ubicazione
-literacy|l'alfabetizzazione|/lalfabetiddzatˈtsjoːne/|L'associazione promuove l'alfabetizzazione dei bambini.|alfabetizzazione
+whereabouts|l'ubicazione|/ubikatˈtsjoːne/|La sua ubicazione è ancora sconosciuta.|ubicazione
+literacy|l'alfabetizzazione|/alfabetiddzatˈtsjoːne/|L'associazione promuove l'alfabetizzazione dei bambini.|alfabetizzazione
 lottery|la lotteria|/lotteˈriːa/|Ha vinto alla lotteria la settimana scorsa.|lotteria
 chore|la faccenda|/fatˈtʃɛnda/|Lavare i piatti è la faccenda che odio di più.|faccenda
 caption|la didascalia|/didasˈkaːlja/|Aggiungi una breve didascalia sotto la foto.|didascalia
@@ -7688,16 +7688,16 @@ niche|la nicchia di mercato|/ˈnikkja di merˈkaːto/|Il negozio ha trovato una 
 nuisance|il fastidio|/fasˈtiːdjo/|Il rumore è un vero fastidio.|fastidio
 loophole|la scappatoia|/skappaˈtoːja/|Hanno trovato una scappatoia nelle regole.|scappatoia
 hierarchy|la gerarchia|/dʒerarˈkiːa/|L'azienda ha una gerarchia rigida.|gerarchia
-friction|l'attrito|/latˈtriːto/|C'è stato attrito tra le due squadre.|attrito
+friction|l'attrito|/atˈtriːto/|C'è stato attrito tra le due squadre.|attrito
 bottleneck|il collo di bottiglia|/ˈkɔllo di botˈtiʎʎa/|La linea di imballaggio è il collo di bottiglia.|collo di bottiglia
 disclaimer|la clausola di esclusione di responsabilità|/ˈklaːuzola di eskluˈzjoːne di responsabiliˈta/|Leggi la clausola di esclusione di responsabilità prima di firmare.|clausola di esclusione di responsabilità
 formality|la pura formalità|/ˈpuːra formaliˈta/|Il colloquio è una pura formalità.|pura formalità
 expedition|la spedizione esplorativa|/speditˈtsjoːne esploraˈtiːva/|Sono partiti per una spedizione esplorativa nell'Artico.|spedizione esplorativa
 deputy|il vice|/ˈviːtʃe/|Il vice direttore guiderà la riunione.|vice
 dignity|la dignità|/diɲɲiˈta/|Tratta ogni cliente con dignità.|dignità
-ambiguity|l'ambiguità|/lambiɡuiˈta/|Il contratto presenta una certa ambiguità.|ambiguità
-analogy|l'analogia|/lanaloˈdʒiːa/|Ha usato una semplice analogia per spiegarlo.|analogia
-irony|l'ironia|/liroˈniːa/|L'ironia è che la caserma dei pompieri è bruciata.|ironia
+ambiguity|l'ambiguità|/ambiɡuiˈta/|Il contratto presenta una certa ambiguità.|ambiguità
+analogy|l'analogia|/analoˈdʒiːa/|Ha usato una semplice analogia per spiegarlo.|analogia
+irony|l'ironia|/iroˈniːa/|L'ironia è che la caserma dei pompieri è bruciata.|ironia
 full-time|a tempo pieno|/a ˈtɛmpo ˈpjɛːno/|Ha un lavoro a tempo pieno in banca.|a tempo pieno
 long-term|a lungo termine|/a ˈluŋɡo ˈtɛrmine/|Ci serve un piano a lungo termine.|a lungo termine
 short-term|a breve termine|/a ˈbrɛːve ˈtɛrmine/|È solo una soluzione a breve termine.|a breve termine
@@ -7738,7 +7738,7 @@ wi-fi password|la password del wi-fi|/ˈpasswɔrd del ˈwaifai/|Qual è la passw
 download speed|la velocità di download|/velotʃiˈta di ˈdaunlod/|Oggi la velocità di download è molto bassa.|velocità di download
 software license|la licenza software|/liˈtʃɛntsa ˈsɔftwer/|La nostra licenza software scade il mese prossimo.|licenza software
 two-step verification|la verifica in due passaggi|/veˈriːfika in ˈduːe pasˈsaddʒi/|Attiva la verifica in due passaggi sull'account.|verifica in due passaggi
-shared drive|l'unità condivisa|/luniˈta kondiˈviːza/|Salva il file nell'unità condivisa.|unità condivisa
+shared drive|l'unità condivisa|/uniˈta kondiˈviːza/|Salva il file nell'unità condivisa.|unità condivisa
 spam folder|la cartella spam|/karˈtɛlla spam/|Controlla la cartella spam.|cartella spam
 out-of-office reply|la risposta automatica di assenza|/risˈposta autoˈmaːtika di asˈsɛntsa/|Ho ricevuto la sua risposta automatica di assenza.|risposta automatica di assenza
 mute button|il tasto muto|/ˈtasto ˈmuːto/|Premi il tasto muto durante la chiamata.|tasto muto
@@ -7748,14 +7748,14 @@ parental leave|il congedo parentale|/konˈdʒɛːdo parenˈtaːle/|Ha preso il c
 retirement plan|il piano pensionistico|/ˈpjaːno pensjoˈnistiko/|L'azienda offre un buon piano pensionistico.|piano pensionistico
 farewell party|la festa d'addio|/ˈfɛsta dadˈdiːo/|Abbiamo fatto una festa d'addio per la signora Lee.|festa d'addio
 accounts payable|la contabilità fornitori|/kontabiliˈta forniˈtoːri/|Manda la fattura alla contabilità fornitori.|contabilità fornitori
-net profit|l'utile netto|/ˈluːtile ˈnetto/|Il nostro utile netto è raddoppiato quest'anno.|utile netto
+net profit|l'utile netto|/ˈuːtile ˈnetto/|Il nostro utile netto è raddoppiato quest'anno.|utile netto
 bookkeeping|la tenuta dei libri contabili|/teˈnuːta dei ˈliːbri konˈtaːbili/|Si occupa della tenuta dei libri contabili di un piccolo negozio.|tenuta dei libri contabili
 distributor|il distributore|/distribuˈtoːre/|Cerchiamo un distributore in Asia.|distributore
 cardboard box|lo scatolone|/skatoˈloːne/|Metti i libri in uno scatolone.|scatolone
 half price|metà prezzo|/meˈta ˈprɛttso/|Oggi tutte le camicie sono a metà prezzo.|metà prezzo
 sawhorse|il cavalletto da lavoro|/kavalˈletto da laˈvoːro/|Appoggia l'asse su due cavalletti da lavoro.|cavalletti da lavoro
 cash on delivery|il pagamento in contrassegno|/paɡaˈmento in kontrasˈseɲɲo/|Può pagare con il pagamento in contrassegno.|pagamento in contrassegno
-return label|l'etichetta di reso|/letiˈketta di ˈreːzo/|Stampa l'etichetta di reso e attaccala alla scatola.|etichetta di reso
+return label|l'etichetta di reso|/etiˈketta di ˈreːzo/|Stampa l'etichetta di reso e attaccala alla scatola.|etichetta di reso
 return counter|il banco resi|/ˈbaŋko ˈreːzi/|Porta l'articolo al banco resi.|banco resi
 steel-toed boots|gli scarponi antinfortunistici|/skarˈpoːni antinfortuˈnistitʃi/|Gli operai devono indossare scarponi antinfortunistici.|scarponi antinfortunistici
 sim card|la scheda SIM|/ˈskɛːda sim/|Ho comprato una scheda SIM all'aeroporto.|scheda SIM
@@ -7765,7 +7765,7 @@ nail gun|la sparachiodi|/sparaˈkjɔːdi/|Ha fissato le assi in fretta con la sp
 federal|federale|/fedeˈraːle/|Lavora per il governo federale.|federale
 local train|il treno locale|/ˈtrɛːno loˈkaːle/|Il treno locale ferma in tutte le stazioni.|treno locale
 appointment card|il tesserino degli appuntamenti|/tesseˈriːno deʎʎi appuntaˈmenti/|La prossima volta porti il tesserino degli appuntamenti.|tesserino degli appuntamenti
-painkiller|l'antidolorifico|/lantidoloˈriːfiko/|Ha preso un antidolorifico per il mal di testa.|antidolorifico
+painkiller|l'antidolorifico|/antidoloˈriːfiko/|Ha preso un antidolorifico per il mal di testa.|antidolorifico
 cough syrup|lo sciroppo per la tosse|/ʃiˈrɔppo per la ˈtosse/|Prendi un cucchiaio di sciroppo per la tosse prima di dormire.|sciroppo per la tosse
 flu shot|il vaccino antinfluenzale|/vatˈtʃiːno antinfluenˈtsaːle/|La settimana scorsa ho fatto il vaccino antinfluenzale.|vaccino antinfluenzale
 sick note|il certificato di malattia|/tʃertifiˈkaːto di malatˈtiːa/|Porta un certificato di malattia del medico.|certificato di malattia
@@ -7784,14 +7784,14 @@ toaster oven|il fornetto elettrico|/forˈnetto eˈlɛttriko/|Scalda il pane nel 
 saucepan|il pentolino|/pentoˈliːno/|Scalda il latte in un pentolino.|pentolino
 zip bag|il sacchetto con zip|/sakˈketto kon dzip/|Tieni gli snack in un sacchetto con zip.|sacchetto con zip
 cuff|il polsino della camicia|/polˈsiːno ˈdella kaˈmiːtʃa/|C'è una macchia sul polsino della camicia.|polsino della camicia
-hem|l'orlo|/ˈlorlo/|L'orlo della mia gonna si sta scucendo.|orlo
+hem|l'orlo|/ˈorlo/|L'orlo della mia gonna si sta scucendo.|orlo
 windbreaker|la giacca a vento|/ˈdʒakka a ˈvɛnto/|Metti una giacca a vento sulla barca.|giacca a vento
 loafers|i mocassini|/mokasˈsiːni/|È andato in ufficio con mocassini marroni.|mocassini
 hoe|la zappa|/ˈtsappa/|Ha scavato la terra con una zappa.|zappa
 pruning shears|le cesoie da giardino|/tʃeˈzoːje da dʒarˈdiːno/|Taglia i rami secchi con le cesoie da giardino.|cesoie da giardino
 densely|densamente|/densaˈmente/|Tokyo è una città densamente popolata.|densamente
-turn signal|l'indicatore di direzione|/lindikaˈtoːre di diretˈtsjoːne/|Usa l'indicatore di direzione quando cambi corsia.|indicatore di direzione
-gas pedal|l'acceleratore|/lattʃeleraˈtoːre/|Premi piano l'acceleratore.|acceleratore
+turn signal|l'indicatore di direzione|/indikaˈtoːre di diretˈtsjoːne/|Usa l'indicatore di direzione quando cambi corsia.|indicatore di direzione
+gas pedal|l'acceleratore|/attʃeleraˈtoːre/|Premi piano l'acceleratore.|acceleratore
 odometer|il contachilometri|/kontakiˈlɔːmetri/|Il contachilometri segna 50.000 chilometri.|contachilometri
 cold front|il fronte freddo|/ˈfronte ˈfreddo/|Un fronte freddo porterà pioggia domani.|fronte freddo
 scoreboard|il tabellone segnapunti|/tabelˈloːne seɲɲaˈpunti/|Guarda il tabellone segnapunti!|tabellone segnapunti
@@ -7801,15 +7801,15 @@ kettlebell|il kettlebell|/ˈkɛtlbel/|Si allena con il kettlebell ogni mattina.|
 barista|il barista|/baˈrista/|Il barista mi ha preparato un latte perfetto.|barista
 bartender|il barman|/ˈbarman/|Il barman ci ha preparato due drink.|barman
 takoyaki|i takoyaki|/takoˈjaːki/|Abbiamo mangiato takoyaki alla festa.|takoyaki
-optician|l'ottico|/ˈlɔttiko/|L'ottico mi ha aiutato a scegliere la montatura.|ottico
+optician|l'ottico|/ˈɔttiko/|L'ottico mi ha aiutato a scegliere la montatura.|ottico
 physical therapist|il fisioterapista|/fizjoteraˈpista/|Il fisioterapista mi ha mostrato alcuni allungamenti.|fisioterapista
 landscaper|il paesaggista|/paezadˈdʒista/|Abbiamo assunto un paesaggista per rifare il giardino.|paesaggista
 wedding planner|il wedding planner|/ˈwɛddiŋ ˈplɛnner/|Il wedding planner ha prenotato la location.|wedding planner
 statistician|lo statistico|/staˈtistiko/|Lo statistico ha analizzato i dati del sondaggio.|statistico
-actuary|l'attuario|/lattuˈaːrjo/|Un attuario calcola i rischi assicurativi.|attuario
+actuary|l'attuario|/attuˈaːrjo/|Un attuario calcola i rischi assicurativi.|attuario
 dim sum|i dim sum|/dim sum/|Domenica siamo andati a mangiare dim sum.|dim sum
 nail salon|il centro unghie|/ˈtʃɛntro ˈuŋɡje/|Si è fatta le unghie al centro unghie.|centro unghie
-botanical garden|l'orto botanico|/ˈlɔrto boˈtaːniko/|All'orto botanico abbiamo visto fiori rari.|orto botanico
+botanical garden|l'orto botanico|/ˈɔrto boˈtaːniko/|All'orto botanico abbiamo visto fiori rari.|orto botanico
 pawn shop|il banco dei pegni|/ˈbaŋko dei ˈpeɲɲi/|Ha venduto la vecchia chitarra al banco dei pegni.|banco dei pegni
 skate park|lo skatepark|/ˈskeitpark/|I bambini sono allo skatepark.|skatepark
 coworking space|lo spazio di coworking|/ˈspattsjo di koˈwɔrkiŋ/|Affitta una scrivania in uno spazio di coworking.|spazio di coworking
@@ -7820,16 +7820,16 @@ playing cards|il mazzo di carte|/ˈmattso di ˈkarte/|Ha mescolato il mazzo di c
 magic trick|il trucco di magia|/ˈtrukko di ˈmaːdʒa/|Ci ha mostrato un trucco di magia con una moneta.|trucco di magia
 checkers|la dama|/ˈdaːma/|Il nonno mi ha insegnato a giocare a dama.|dama
 bubble tea|il bubble tea|/ˈbabbol ˈtiː/|Abbiamo fatto la fila per il bubble tea.|bubble tea
-origami|l'origami|/loriˈɡaːmi/|Ha piegato una gru con l'origami.|origami
+origami|l'origami|/oriˈɡaːmi/|Ha piegato una gru con l'origami.|origami
 embroidery|il ricamo|/riˈkaːmo/|Il cuscino ha un bel ricamo.|ricamo
-watercolor|l'acquerello|/lakkweˈrɛllo/|Ha dipinto il lago ad acquerello.|acquerello
+watercolor|l'acquerello|/akkweˈrɛllo/|Ha dipinto il lago ad acquerello.|acquerello
 iced coffee|il caffè freddo|/kafˈfɛ ˈfreddo/|Un caffè freddo, per favore.|caffè freddo
 club sandwich|il club sandwich|/klab ˈsɛndwitʃ/|A pranzo ho ordinato un club sandwich.|club sandwich
 edamame|gli edamame|/edaˈmaːme/|Abbiamo ordinato edamame con le bevande.|edamame
 garlic bread|il pane all'aglio|/ˈpaːne alˈlaʎʎo/|La pasta è servita con pane all'aglio.|pane all'aglio
 baked potato|la patata al forno|/paˈtaːta al ˈforno/|Vorrei una patata al forno con panna acida.|patata al forno
-caesar salad|l'insalata Caesar|/linsaˈlaːta ˈtʃezar/|Ha ordinato un'insalata Caesar.|insalata Caesar
-poached egg|l'uovo in camicia|/ˈlwɔːvo in kaˈmiːtʃa/|Ho mangiato un uovo in camicia sul pane tostato.|uovo in camicia
+caesar salad|l'insalata Caesar|/insaˈlaːta ˈtʃezar/|Ha ordinato un'insalata Caesar.|insalata Caesar
+poached egg|l'uovo in camicia|/ˈwɔːvo in kaˈmiːtʃa/|Ho mangiato un uovo in camicia sul pane tostato.|uovo in camicia
 frozen yogurt|lo yogurt gelato|/ˈjɔɡurt dʒeˈlaːto/|Andiamo a prendere uno yogurt gelato.|yogurt gelato
 cinnamon roll|la girella alla cannella|/dʒiˈrɛlla alla kanˈnɛlla/|Il forno vende girelle alla cannella calde.|girelle alla cannella
 danish pastry|la sfogliatina danese|/sfoʎʎaˈtiːna daˈneːze/|Ho mangiato una sfogliatina danese con il caffè.|sfogliatina danese
@@ -7839,7 +7839,7 @@ whole wheat bread|il pane integrale|/ˈpaːne inteˈɡraːle/|Preferisco il pane
 ciabatta|la ciabatta|/tʃaˈbatta/|Il panino è fatto con la ciabatta.|ciabatta
 flatbread|la piadina|/pjaˈdiːna/|Abbiamo mangiato il curry con una piadina calda.|piadina
 pita|la pita|/ˈpiːta/|Riempi la pita con l'insalata.|pita
-hummus|l'hummus|/ˈlummus/|Intingi le carote nell'hummus.|hummus
+hummus|l'hummus|/ˈummus/|Intingi le carote nell'hummus.|hummus
 falafel|il falafel|/faˈlaːfel/|Ho ordinato un wrap con falafel.|falafel
 kimchi|il kimchi|/ˈkimtʃi/|Questo kimchi è molto piccante.|kimchi
 udon|gli udon|/ˈuːdon/|A pranzo ho mangiato udon caldi.|udon
@@ -7900,7 +7900,7 @@ transcribe|trascrivere|/traˈskriːvere/|Per favore, trascrivi l'intervista.|tra
 wasabi|il wasabi|/waˈzaːbi/|Ho messo troppo wasabi.|wasabi
 typhoon|il tifone|/tiˈfoːne/|Il tifone ha fatto cancellare tutti i voli.|tifone
 tornado|il tornado|/torˈnaːdo/|Un tornado ha danneggiato diverse case.|tornado
-hurricane|l'uragano|/luraˈɡaːno/|L'uragano ha colpito la costa ieri sera.|uragano
+hurricane|l'uragano|/uraˈɡaːno/|L'uragano ha colpito la costa ieri sera.|uragano
 monsoon|il monsone|/monˈsoːne/|Il monsone porta forti piogge ogni estate.|monsone
 sleet|il nevischio|/neˈviskjo/|Nel pomeriggio la pioggia è diventata nevischio.|nevischio
 dew|la rugiada|/ruˈdʒaːda/|L'erba era bagnata di rugiada.|rugiada
@@ -7910,14 +7910,14 @@ new moon|la luna nuova|/ˈluːna ˈnwɔːva/|Con la luna nuova il cielo è molto
 meteor shower|lo sciame meteorico|/ˈʃaːme meteˈɔːriko/|Ieri sera abbiamo visto uno sciame meteorico.|sciame meteorico
 constellation|la costellazione|/kostellatˈtsjoːne/|Riesci a trovare la costellazione di Orione?|costellazione
 wind chill|la temperatura percepita|/temperaˈtuːra pertʃeˈpiːta/|La temperatura percepita è di meno dieci.|temperatura percepita
-uv index|l'indice UV|/ˈlinditʃe u ˈvu/|Oggi l'indice UV è alto.|indice UV
+uv index|l'indice UV|/ˈinditʃe u ˈvu/|Oggi l'indice UV è alto.|indice UV
 pollen count|la concentrazione di pollini|/kontʃentratˈtsjoːne di ˈpɔllini/|Questa settimana la concentrazione di pollini è alta.|concentrazione di pollini
 rapids|le rapide|/ˈraːpide/|Abbiamo disceso le rapide in gommone.|rapide
 plateau|l'altopiano|/altoˈpjaːno/|Il paese sorge su un altopiano.|altopiano
 ridge|il crinale|/kriˈnaːle/|Abbiamo camminato lungo il crinale.|crinale
-archipelago|l'arcipelago|/lartʃiˈpɛːlaɡo/|Il Giappone è un arcipelago.|arcipelago
+archipelago|l'arcipelago|/artʃiˈpɛːlaɡo/|Il Giappone è un arcipelago.|arcipelago
 delta|il delta|/ˈdɛlta/|Il riso cresce bene nel delta del fiume.|delta
-estuary|l'estuario|/lestuˈaːrjo/|Molti uccelli si nutrono nell'estuario.|estuario
+estuary|l'estuario|/estuˈaːrjo/|Molti uccelli si nutrono nell'estuario.|estuario
 crater|il cratere|/kraˈtɛːre/|C'è un lago nel cratere.|cratere
 foothill|le pendici|/penˈdiːtʃi/|Il paese si trova alle pendici delle Alpi.|pendici
 tundra|la tundra|/ˈtundra/|Nella tundra crescono pochi alberi.|tundra
@@ -7925,14 +7925,14 @@ savanna|la savana|/saˈvaːna/|I leoni vivono nella savana africana.|savana
 mangrove|la mangrovia|/maŋˈɡrɔːvja/|I granchi si nascondono tra le radici della mangrovia.|mangrovia
 sunburn|la scottatura|/skottaˈtuːra/|Mi sono preso una brutta scottatura in spiaggia.|scottatura
 hangover|i postumi della sbornia|/ˈpɔstumi della ˈzbɔrnja/|Dopo la festa aveva i postumi della sbornia.|postumi della sbornia
-insomnia|l'insonnia|/linˈsɔnnja/|Il caffè la sera può causare insonnia.|insonnia
-migraine|l'emicrania|/lemiˈkraːnja/|È rimasta a casa per l'emicrania.|emicrania
+insomnia|l'insonnia|/inˈsɔnnja/|Il caffè la sera può causare insonnia.|insonnia
+migraine|l'emicrania|/emiˈkraːnja/|È rimasta a casa per l'emicrania.|emicrania
 sprain|la storta|/ˈstɔrta/|Non è una frattura, solo una storta.|storta
 fracture|la frattura|/fratˈtuːra/|La radiografia ha mostrato una piccola frattura.|frattura
 hay fever|il raffreddore da fieno|/raffredˈdoːre da ˈfjɛːno/|Starnutisco molto per il raffreddore da fieno.|raffreddore da fieno
 pulse|il battito del polso|/ˈbattito del ˈpolso/|L'infermiera mi ha misurato il battito del polso.|battito del polso
 reflex|i riflessi|/riˈflɛssi/|I portieri hanno bisogno di riflessi rapidi.|riflessi
-hearing aid|l'apparecchio acustico|/lappaˈrekkjo aˈkustiko/|La nonna porta l'apparecchio acustico.|apparecchio acustico
+hearing aid|l'apparecchio acustico|/appaˈrekkjo aˈkustiko/|La nonna porta l'apparecchio acustico.|apparecchio acustico
 nasal spray|lo spray nasale|/ˈsprai naˈzaːle/|Usa lo spray nasale due volte al giorno.|spray nasale
 knee brace|la ginocchiera|/dʒinokˈkjɛːra/|Quando corre porta la ginocchiera.|ginocchiera
 pierogi|i pierogi|/pjeˈrɔːɡi/|La nonna ha fatto i pierogi di patate.|pierogi
@@ -7960,7 +7960,7 @@ churro|il churro|/ˈtʃurro/|Ho comprato un churro al luna park.|churro
 fudge|il fudge|/fadʒ/|La nonna fa il fudge al cioccolato a Natale.|fudge
 nougat|il torrone morbido|/torˈroːne ˈmɔrbido/|Questa barretta ha dentro torrone morbido.|torrone morbido
 macaron|il macaron|/makaˈron/|Ha comprato una scatola di macaron colorati.|macaron
-eclair|l'éclair|/leˈklɛr/|Ho mangiato un éclair al cioccolato col tè.|éclair
+eclair|l'éclair|/eˈklɛr/|Ho mangiato un éclair al cioccolato col tè.|éclair
 tiramisu|il tiramisù|/tiramiˈsu/|Come dolce prendo il tiramisù.|tiramisù
 panna cotta|la panna cotta|/ˈpanna ˈkɔtta/|La panna cotta era servita con salsa ai frutti di bosco.|panna cotta
 creme brulee|la crème brûlée|/krɛm bruˈle/|Batti il cucchiaio sulla crème brûlée.|crème brûlée
@@ -7970,7 +7970,7 @@ parfait|la coppa parfait|/ˈkɔppa parˈfɛ/|La coppa parfait alle fragole era e
 sundae|la coppa gelato|/ˈkɔppa dʒeˈlaːto/|Ha ordinato una coppa gelato con cioccolato caldo.|coppa gelato
 root beer|la root beer|/rut biːr/|Hai mai assaggiato la root beer?|root beer
 ginger ale|il ginger ale|/ˈdʒindʒer ɛl/|Un ginger ale, per favore.|ginger ale
-tonic water|l'acqua tonica|/ˈlakkwa ˈtɔːnika/|Mescola il succo con acqua tonica.|acqua tonica
+tonic water|l'acqua tonica|/ˈakkwa ˈtɔːnika/|Mescola il succo con acqua tonica.|acqua tonica
 kombucha|la kombucha|/komˈbuːtʃa/|Si prepara la kombucha in casa.|kombucha
 cold brew|il cold brew|/kold bru/|D'estate preferisco il cold brew.|cold brew
 chai|il chai|/tʃai/|Il bar serve chai speziato.|chai
@@ -8016,12 +8016,12 @@ makeup remover|lo struccante|/strukˈkante/|Si è pulita il viso con lo struccan
 eyelash curler|il piegaciglia|/pjeɡaˈtʃiʎʎa/|Si è piegata le ciglia con il piegaciglia.|piegaciglia
 staple gun|la sparapunti|/sparaˈpunti/|Fissa il poster al pannello con la sparapunti.|sparapunti
 wire cutters|il tronchesino|/trokeˈziːno/|Taglia il filo con il tronchesino.|tronchesino
-sheet music|lo spartito|/sparˈtiːto/|Il pianista ha girato lo spartito.|spartito
+sheet music|lo spartito|/sparˈtiːto/|Il pianista ha girato la pagina dello spartito.|spartito
 music stand|il leggio musicale|/ledˈdʒiːo muziˈkaːle/|Metti lo spartito sul leggio musicale.|leggio musicale
 tuning fork|il diapason|/ˈdjaːpazon/|Ha accordato la chitarra con il diapason.|diapason
 drumstick|la bacchetta|/bakˈketta/|Il batterista ha lanciato una bacchetta al pubblico.|bacchetta
 guitar pick|il plettro|/ˈplɛttro/|Ho perso di nuovo il plettro.|plettro
-amplifier|l'amplificatore|/lamplifikaˈtoːre/|Collega la chitarra all'amplificatore.|amplificatore
+amplifier|l'amplificatore|/amplifikaˈtoːre/|Collega la chitarra all'amplificatore.|amplificatore
 headphone jack|il jack per le cuffie|/dʒɛk per le ˈkuffje/|Questo telefono non ha il jack per le cuffie.|jack per le cuffie
 record player|il giradischi|/dʒiraˈdiski/|Papà usa ancora il suo vecchio giradischi.|giradischi
 orchestra pit|la buca dell'orchestra|/ˈbuːka dellorˈkɛstra/|I musicisti suonano nella buca dell'orchestra.|buca dell'orchestra
@@ -8067,14 +8067,14 @@ breakfast burrito|il burrito per colazione|/burˈriːto per kolatˈtsjoːne/|Ho 
 bagel sandwich|il bagel farcito|/ˈbeiɡel farˈtʃiːto/|Ha ordinato un bagel farcito al salmone.|bagel farcito
 fruit cup|la coppetta di frutta|/kopˈpetta di ˈfrutta/|Ogni bambino ha ricevuto una coppetta di frutta.|coppetta di frutta
 acai bowl|l'açaí bowl|/asaˈi boul/|A colazione ha mangiato un'açaí bowl.|açaí bowl
-overnight oats|l'avena in ammollo|/laˈveːna in amˈmɔllo/|Preparo l'avena in ammollo prima di dormire.|avena in ammollo
+overnight oats|l'avena in ammollo|/aˈveːna in amˈmɔllo/|Preparo l'avena in ammollo prima di dormire.|avena in ammollo
 bratwurst|la salsiccia tedesca|/salˈsittʃa teˈdeska/|Alla festa abbiamo grigliato salsicce tedesche.|salsicce tedesche
 tuna sandwich|il panino al tonno|/paˈniːno al ˈtonno/|Ho portato un panino al tonno per pranzo.|panino al tonno
-egg salad|l'insalata di uova|/linsaˈlaːta di ˈwɔːva/|Ha preparato l'insalata di uova per il picnic.|insalata di uova
-coleslaw|l'insalata di cavolo|/linsaˈlaːta di ˈkaːvolo/|Il pollo è servito con insalata di cavolo.|insalata di cavolo
-pasta salad|l'insalata di pasta|/linsaˈlaːta di ˈpasta/|Porta un'insalata di pasta alla festa.|insalata di pasta
-greek salad|l'insalata greca|/linsaˈlaːta ˈɡrɛːka/|L'insalata greca ha feta e olive.|insalata greca
-cobb salad|l'insalata Cobb|/linsaˈlaːta kɔb/|Ho ordinato un'insalata Cobb con pollo.|insalata Cobb
+egg salad|l'insalata di uova|/insaˈlaːta di ˈwɔːva/|Ha preparato l'insalata di uova per il picnic.|insalata di uova
+coleslaw|l'insalata di cavolo|/insaˈlaːta di ˈkaːvolo/|Il pollo è servito con insalata di cavolo.|insalata di cavolo
+pasta salad|l'insalata di pasta|/insaˈlaːta di ˈpasta/|Porta un'insalata di pasta alla festa.|insalata di pasta
+greek salad|l'insalata greca|/insaˈlaːta ˈɡrɛːka/|L'insalata greca ha feta e olive.|insalata greca
+cobb salad|l'insalata Cobb|/insaˈlaːta kɔb/|Ho ordinato un'insalata Cobb con pollo.|insalata Cobb
 wonton|il wonton|/ˈwonton/|La zuppa di wonton era deliziosa.|wonton
 banh mi|il bánh mì|/ban mi/|Il bánh mì aveva carote sottaceto.|bánh mì
 tteokbokki|il tteokbokki|/tokˈbɔkki/|Il tteokbokki è un cibo di strada coreano piccante.|tteokbokki
@@ -8100,7 +8100,7 @@ focaccia|la focaccia|/foˈkattʃa/|La focaccia profumava di rosmarino.|focaccia
 calzone|il calzone|/kalˈtsoːne/|Ho ordinato un calzone al prosciutto.|calzone
 wood glue|la colla vinilica|/ˈkɔlla viˈniːlika/|Ripara la gamba della sedia con la colla vinilica.|colla vinilica
 wood stain|il mordente per legno|/morˈdɛnte per ˈleɲɲo/|Abbiamo dato un mordente per legno scuro al tavolo.|mordente per legno
-varnish|la vernice|/verˈniːt͡ʃe/|La vernice fa brillare il pavimento.|vernice
+varnish|la vernice|/verˈniːtʃe/|La vernice fa brillare il pavimento.|vernice
 primer|il fondo aggrappante|/ˈfondo aɡɡrapˈpante/|Dai una mano di fondo aggrappante prima di dipingere.|fondo aggrappante
 paint tray|la vaschetta per vernice|/vasˈketta per verˈniːt͡ʃe/|Versa un po' di pittura nella vaschetta per vernice.|vaschetta per vernice
 sanding block|il tampone abrasivo|/tamˈpoːne abraˈziːvo/|Leviga il bordo con un tampone abrasivo.|tampone abrasivo
@@ -8125,8 +8125,8 @@ homecoming|la festa del ritorno|/ˈfɛsta del riˈtorno/|Ogni autunno gli ex stu
 alumni|gli ex alunni|/ʎi ɛks aˈlunni/|Molti ex alunni hanno fatto donazioni alla scuola.|ex alunni
 dormitory|il dormitorio|/dormiˈtɔːrjo/|Gli studenti del primo anno vivono nel dormitorio.|dormitorio
 orientation day|la giornata di orientamento|/dʒorˈnaːta di orjentaˈmento/|I nuovi studenti hanno ricevuto il tesserino nella giornata di orientamento.|giornata di orientamento
-midterm|l'esame di metà semestre|/leˈzaːme di meˈta seˈmɛstre/|Domani ho l'esame di metà semestre di matematica.|esame di metà semestre
-final exam|l'esame finale|/leˈzaːme fiˈnaːle/|L'esame finale copre tutto il libro.|esame finale
+midterm|l'esame di metà semestre|/eˈzaːme di meˈta seˈmɛstre/|Domani ho l'esame di metà semestre di matematica.|esame di metà semestre
+final exam|l'esame finale|/eˈzaːme fiˈnaːle/|L'esame finale copre tutto il libro.|esame finale
 pop quiz|l'interrogazione a sorpresa|/interroɡatˈt͡sjoːne a sorˈpreːsa/|Oggi il prof ci ha fatto un'interrogazione a sorpresa.|interrogazione a sorpresa
 construction paper|il cartoncino colorato|/kartonˈt͡ʃiːno koloˈraːto/|I bambini hanno ritagliato stelle dal cartoncino colorato.|cartoncino colorato
 scrapbook|l'album dei ricordi|/ˈalbum dei riˈkɔrdi/|Tiene i biglietti dei viaggi nell'album dei ricordi.|album dei ricordi
@@ -8174,8 +8174,8 @@ accordion|la fisarmonica|/fizarˈmɔːnika/|Suonava la fisarmonica per strada.|f
 xylophone|lo xilofono|/ksiˈlɔːfono/|Il bambino ha colpito lo xilofono con una bacchetta.|xilofono
 tambourine|il tamburello|/tambuˈrɛllo/|Scuoteva il tamburello a ritmo.|tamburello
 triangle|il triangolo musicale|/triˈaŋɡolo muziˈkaːle/|Alla fine della canzone ha suonato il triangolo musicale.|triangolo musicale
-ukulele|l'ukulele|/lukuˈlɛːle/|Ha imparato a suonare l'ukulele alle Hawaii.|ukulele
-oboe|l'oboe|/ˈlɔːboe/|L'oboe dà la prima nota per accordare.|oboe
+ukulele|l'ukulele|/ukuˈlɛːle/|Ha imparato a suonare l'ukulele alle Hawaii.|ukulele
+oboe|l'oboe|/ˈɔːboe/|L'oboe dà la prima nota per accordare.|oboe
 bassoon|il fagotto|/faˈɡɔtto/|Il fagotto ha un suono molto grave.|fagotto
 french horn|il corno francese|/ˈkɔrno franˈtʃeːze/|Suona il corno francese nell'orchestra.|corno francese
 trombone|il trombone|/tromˈboːne/|Ha allungato il trombone per suonare una nota grave.|trombone
