@@ -674,7 +674,7 @@ smooth|glatt|/ɡlat/|Dieser Stein ist sehr glatt.|glatt
 crispy|knusprig|/ˈknʊspʁɪç/|Ich mag knuspriges frittiertes Hähnchen.|knuspriges
 juicy|saftig|/ˈzaftɪç/|Diese Wassermelone ist saftig.|saftig
 raw|roh|/ʁoː/|Kannst du rohen Fisch essen?|rohen
-ripe|reif|/ʁaɪ̯f/|Diese Bananen sind noch nicht reif.|reif
+ripe|reif|/ʁaɪ̯f/|Diese Bananen sind reif.|reif
 frozen|zugefroren|/ˈt͡suːɡəˌfʁoːʁən/|Der See ist zugefroren.|zugefroren
 salty|salzig|/ˈzalt͡sɪç/|Diese Suppe ist zu salzig.|salzig
 bitter|bitter|/ˈbɪtɐ/|Diese Medizin ist bitter.|bitter

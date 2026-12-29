@@ -674,7 +674,7 @@ smooth|lisse|/lis/|Cette pierre est très lisse.|lisse
 crispy|croustillant|/kʁustijɑ̃/|J'aime le poulet frit croustillant.|croustillant
 juicy|juteux|/ʒytø/|Cette pastèque est juteuse.|juteuse
 raw|cru|/kʁy/|Tu peux manger du poisson cru ?|cru
-ripe|mûr|/myʁ/|Ces bananes ne sont pas encore mûres.|mûres
+ripe|mûr|/myʁ/|Ces bananes sont mûres.|mûres
 frozen|gelé|/ʒəle/|Le lac est gelé.|gelé
 salty|salé|/sale/|Cette soupe est trop salée.|salée
 bitter|amer|/amɛʁ/|Ce médicament est amer.|amer

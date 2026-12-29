@@ -675,7 +675,7 @@ liscio	/ˈliʃʃo/	なめらかな・すべすべの	a	Questa pietra è molto li
 croccante	/krokˈkante/	パリパリの・カリカリの	a	Mi piace il pollo fritto croccante.	カリカリのフライドチキンが好きです。	croccante	crispy
 succoso	/sukˈkoːzo/	果汁の多い・ジューシーな	a	Questa anguria è succosa.	このスイカは果汁たっぷりです。	succosa	juicy
 crudo	/ˈkruːdo/	生の	a	Riesci a mangiare il pesce crudo?	生の魚は食べられますか？	crudo	raw
-maturo	/maˈtuːro/	熟した	a	Queste banane non sono ancora mature.	このバナナはまだ熟していません。	mature	ripe
+maturo	/maˈtuːro/	熟した	a	Queste banane sono mature.	このバナナは熟しています。	mature	ripe
 ghiacciato	/ɡjatˈtʃaːto/	凍った	a	Il lago è ghiacciato.	湖が凍っています。	ghiacciato	frozen
 salato	/saˈlaːto/	しょっぱい	a	Questa zuppa è troppo salata.	このスープはしょっぱすぎます。	salata	salty
 amaro	/aˈmaːro/	苦い	a	Questa medicina è amara.	この薬は苦いです。	amara	bitter
@@ -4091,7 +4091,7 @@ sperimentale	/sperimenˈtaːle/	実験的な	a	Questa è un'auto sperimentale.	�
 la biglietteria automatica	/biʎʎetteˈria autoˈmatika/	券売機	n	Compra il biglietto alla biglietteria automatica.	券売機で切符を買って。	biglietteria automatica	ticket machine
 storico	/ˈstɔriko/	歴史的な	a	Abbiamo visitato un castello storico.	歴史的な城を訪れた。	storico	historic
 indiretto	/indiˈrɛtto/	間接的な	a	La pianta riceve luce indiretta.	その植物は間接光を受けている。	indiretta	indirect
-interattivo	/interatˈtivo/	対話型の	a	Il museo ha mostre interattive.	その博物館には体験型の展示がある。	interattive	interactive
+interattivo	/interatˈtivo/	対話型の・体験型の	a	Il museo ha mostre interattive.	その博物館には体験型の展示がある。	interattive	interactive
 il tornello	/torˈnɛllo/	回転式改札	n	Passa attraverso il tornello.	回転式改札を押して通って。	tornello	turnstile
 marino	/maˈrino/	海の	a	Studia gli animali marini.	彼女は海洋生物を研究している。	marini	marine
 i binari	/biˈnari/	線路	n	Non camminare mai sui binari.	線路の上を歩いてはいけない。	binari	train track
@@ -6751,7 +6751,7 @@ precipitare	/pretʃipiˈtaːre/	急落する	v	Il prezzo delle azioni dell'azien
 la discarica	/disˈkaːrika/	ごみ埋め立て地	n	Quei rifiuti finiscono in discarica.	そのごみは最後にごみ埋め立て地に行く。	discarica	landfill
 comporre	/komˈporre/	作曲する	v	Ha composto una canzone per l'anniversario dell'azienda.	彼は会社の記念日のために曲を作曲した。	composto	compose
 il conciatetti	/kontʃaˈtetti/	屋根職人	n	Il conciatetti ha riparato il tetto dopo la tempesta.	嵐のあと屋根職人が屋根を直した。	conciatetti	roofer
-il termine minimo di conservazione	/ˈtɛrmine ˈmiːnimo di konservatˈtsjoːne/	有効期限	n	Controlla il termine minimo di conservazione del latte.	牛乳の有効期限を確認して。	termine minimo di conservazione	expiration date
+il termine minimo di conservazione	/ˈtɛrmine ˈmiːnimo di konservatˈtsjoːne/	賞味期限・有効期限	n	Controlla il termine minimo di conservazione del latte.	牛乳の賞味期限を確認して。	termine minimo di conservazione	expiration date
 l'outlet	/ˈautlet/	アウトレットモール	n	Abbiamo comprato scarpe economiche all'outlet.	アウトレットモールで安い靴を買った。	outlet	outlet mall
 l'aviazione	/aviatˈtsjoːne/	航空(業)	n	Lavora nell'aviazione da vent'anni.	彼は20年間航空業界で働いている。	aviazione	aviation
 il raduno	/raˈduːno/	集会	n	Migliaia di persone hanno partecipato al raduno nel parco.	何千人もの人が公園での集会に参加した。	raduno	rally
@@ -6941,7 +6941,7 @@ il tasso di successo	/ˈtasso di sutˈtʃɛsso/	成功率	n	La nuova cura ha un 
 il citofono	/tʃiˈtɔːfono/	インターホン	n	Il visitatore mi ha chiamato al citofono.	訪問者がインターホンで私の名前を呼んだ。	citofono	intercom
 il fallimento	/falliˈmento/	倒産(破産)	n	Il negozio ha chiuso dopo il fallimento.	その店は倒産して閉店した。	fallimento	bankruptcy
 il tasso di risposta	/ˈtasso di risˈposta/	回答率	n	Il sondaggio ha avuto un tasso di risposta del quaranta per cento.	その調査の回答率は40パーセントだった。	tasso di risposta	response rate
-il biglietto elettronico	/biʎˈʎetto eletˈtrɔːniko/	電子航空券(eチケット)	n	Mostrate il biglietto elettronico sul telefono al gate.	ゲートで電話のeチケットを見せてください。	biglietto elettronico	e-ticket
+il biglietto elettronico	/biʎˈʎetto eletˈtrɔːniko/	電子航空券(eチケット)	n	Mostrate il biglietto elettronico sul telefono al gate.	ゲートでスマホのeチケットを見せてください。	biglietto elettronico	e-ticket
 il pontile d'imbarco	/ponˈtiːle dimˈbarko/	搭乗橋(ボーディングブリッジ)	n	I passeggeri hanno attraversato il pontile d'imbarco fino all'aereo.	乗客は搭乗橋を通って飛行機に向かった。	pontile d'imbarco	jet bridge
 l'imbarco prioritario	/imˈbarko prioriˈtaːrjo/	優先搭乗	n	Le famiglie con bambini hanno l'imbarco prioritario.	子ども連れの家族は優先搭乗ができる。	imbarco prioritario	priority boarding
 il numero del gate	/ˈnuːmero del ɡeit/	搭乗口番号	n	Il numero del gate è stampato sulla carta d'imbarco.	搭乗口番号は搭乗券に印刷されている。	numero del gate	gate number

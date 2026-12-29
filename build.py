@@ -1358,7 +1358,7 @@ def letters_page(key, words):
             cells += (f'<li><button type="button" class="lt" data-i="{k}"><b lang="{code}"{" dir=\"auto\"" if key == "ar" else ""}>{esc(it["g"])}</b>'
                       f'<span class="lt-r">{esc(it["r"])}</span><span class="lt-k">{esc(it["k"])}</span>{ex}</button></li>')
             k += 1
-        out.append(f'<section class="lt-sec" id="s-{esc(s["id"])}"><div class="lt-h"><h2>{esc(s["t"])}</h2><button type="button" class="lt-q" data-s="{esc(s["id"])}">この{len(s["items"])}つで練習</button></div>'
+        out.append(f'<section class="lt-sec" id="s-{esc(s["id"])}"><div class="lt-h"><h2>{esc(s["t"])}</h2><button type="button" class="lt-q" data-s="{esc(s["id"])}">この{str(len(s["items"])) + ("つ" if len(s["items"]) < 10 else "個")}で練習</button></div>'
                    f'<p class="lt-d">{esc(s["d"])}</p><ul class="lt-g{"" if native else " wide"}">{cells}</ul></section>')
     data = json.dumps({"lang": key, "tts": code, "name": ja, "secs": secs}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     arts = [p for p in ALL_POSTS if p["lang"] == key and re.search(r"pronunciation|alphabet|cyrillic|hangul|tones|letter-sounds|th-sound|consonants", p["slug"])]
@@ -1490,8 +1490,14 @@ def phrases_page(key):
             li += (f'<li id="p-{pid}" data-p="{pid}"><div class="hk-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="hk-b">{a}{f"<p class=\"hk-n\">{esc(note)}</p>" if note else ""}</div>'
                    f'<div class="hk-a"><button type="button" class="hk-w">相手に見せる</button><button type="button" class="hk-ok" aria-pressed="false">言えた</button></div></li>')
         secs += f'<section class="hk-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="hk">{li}</ul></section>'
-    khr = "".join(f'<tr><th>{esc(m_)}</th><td><button class="say sm" type="button" data-say="{esc(kihon_say(c_[key][0]))}" data-lang="{code}" aria-label="読み上げる">▶</button><b lang="{code}"{rtl}>{esc(c_[key][0])}</b>{f"<span>{esc(c_[key][1])}</span>" if c_[key][1] else ""}</td><td>{esc(c_[key][2])}</td></tr>' for _i, m_, _s, c_ in KIHON)
-    secs += (f'<section class="hk-sec" id="kihon"><h2>骨組みのことば</h2><p class="lt-d">「〜です」「私」「〜の」「〜から」など、絵にはしにくいけれど、どの文にも出てくる{len(KIHON)}語です。一度に覚えなくて大丈夫。文の中で見かけるたびに、ここで確かめてください。</p>'
+    kh_ = [(m_, *c_[key]) for _i, m_, _s, c_ in KIHON]
+    if key == "ko":   # 韓国語は助詞が骨組みなので、先に4つ足す
+        kh_ = [("〜は", "은 / 는", "eun / neun", "子音で終わる語には 은、母音で終わる語には 는: 이름은(ireumeun)・저는(jeoneun)"),
+               ("〜が", "이 / 가", "i / ga", "子音のあとは 이、母音のあとは 가: 물이(muri)・친구가(chinguga)"),
+               ("〜を", "을 / 를", "eul / reul", "子音のあとは 을、母音のあとは 를: 밥을(babeul)・커피를(keopireul)。会話ではよく省く"),
+               ("〜も", "도", "do", "どの語にもそのままつける: 저도(jeodo)=私も")] + kh_
+    khr = "".join(f'<tr><th>{esc(m_)}</th><td><button class="say sm" type="button" data-say="{esc(kihon_say(a_))}" data-lang="{code}" aria-label="読み上げる">▶</button><b lang="{code}"{rtl}>{esc(a_)}</b>{f"<span>{esc(b_)}</span>" if b_ else ""}</td><td>{esc(n_)}</td></tr>' for m_, a_, b_, n_ in kh_)
+    secs += (f'<section class="hk-sec" id="kihon"><h2>骨組みのことば</h2><p class="lt-d">「〜です」「私」「〜の」「〜から」など、絵にはしにくいけれど、どの文にも出てくる{len(kh_)}語です。一度に覚えなくて大丈夫。文の中で見かけるたびに、ここで確かめてください。</p>'
              f'<div class="vocab-wrap kh-w" tabindex="0"><table class="vocab kh"><tbody>{khr}</tbody></table></div><p class="small"><a href="/apps/kurabe/?t=kh">11言語でならべて見る →</a></p></section>')
     gender = any(i.endswith("-f") for i in P["by"])
     data = json.dumps({"lang": key, "tts": code, "name": ja, "n": n, "g": gender}, ensure_ascii=False)

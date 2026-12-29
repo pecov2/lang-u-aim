@@ -675,7 +675,7 @@ liso	/ˈlizu/	なめらかな・すべすべの	a	Esta pedra é muito lisa.	こ�
 crocante	/kɾoˈkɐ̃tʃi/	パリパリの・カリカリの	a	Eu gosto de frango frito crocante.	カリカリのフライドチキンが好きです。	crocante	crispy
 suculento	/sukuˈlẽtu/	果汁の多い・ジューシーな	a	Esta melancia está suculenta.	このスイカは果汁たっぷりです。	suculenta	juicy
 cru	/ˈkɾu/	生の	a	Você consegue comer peixe cru?	生の魚は食べられますか？	cru	raw
-maduro	/maˈduɾu/	熟した	a	Estas bananas ainda não estão maduras.	このバナナはまだ熟していません。	maduras	ripe
+maduro	/maˈduɾu/	熟した	a	Estas bananas estão maduras.	このバナナは熟しています。	maduras	ripe
 congelado	/kõʒeˈladu/	凍った	a	O lago está congelado.	湖が凍っています。	congelado	frozen
 salgado	/sawˈɡadu/	しょっぱい	a	Esta sopa está salgada demais.	このスープはしょっぱすぎます。	salgada	salty
 amargo	/aˈmaʁɡu/	苦い	a	Este remédio é amargo.	この薬は苦いです。	amargo	bitter
@@ -4091,7 +4091,7 @@ experimental	/ispeɾimẽˈtaw/	実験的な	a	Este é um carro experimental.	�
 a máquina de bilhetes	/ˈmakinɐ dʒi biˈʎetʃis/	券売機	n	Compre a passagem na máquina de bilhetes.	券売機で切符を買って。	máquina de bilhetes	ticket machine
 histórico	/isˈtɔɾiku/	歴史的な	a	Visitamos um castelo histórico.	歴史的な城を訪れた。	histórico	historic
 indireto	/ĩdʒiˈɾɛtu/	間接的な	a	A planta recebe luz indireta.	その植物は間接光を受けている。	indireta	indirect
-interativo	/ĩteɾaˈtʃivu/	対話型の	a	O museu tem exposições interativas.	その博物館には体験型の展示がある。	interativas	interactive
+interativo	/ĩteɾaˈtʃivu/	対話型の・体験型の	a	O museu tem exposições interativas.	その博物館には体験型の展示がある。	interativas	interactive
 a catraca	/kaˈtɾakɐ/	回転式改札	n	Passe pela catraca.	回転式改札を押して通って。	catraca	turnstile
 marinho	/maˈɾĩɲu/	海の	a	Ela estuda animais marinhos.	彼女は海洋生物を研究している。	marinhos	marine
 os trilhos	/ˈtɾiʎus/	線路	n	Nunca ande nos trilhos.	線路の上を歩いてはいけない。	trilhos	train track
@@ -6751,7 +6751,7 @@ cair a pique	/kaˈiʁ a ˈpiki/	急落する	v	As ações da empresa caíram a p
 o aterro sanitário	/aˈteʁu sɐniˈtaɾju/	ごみ埋め立て地	n	Esse lixo acaba no aterro sanitário.	そのごみは最後にごみ埋め立て地に行く。	aterro sanitário	landfill
 compor	/kõˈpoʁ/	作曲する	v	Ele compôs uma música para o aniversário da empresa.	彼は会社の記念日のために曲を作曲した。	compôs	compose
 o telhadista	/teʎaˈdʒistɐ/	屋根職人	n	O telhadista consertou o telhado depois da tempestade.	嵐のあと屋根職人が屋根を直した。	telhadista	roofer
-a data de validade	/ˈdatɐ dʒi validˈadʒi/	有効期限	n	Confira a data de validade do leite.	牛乳の有効期限を確認して。	data de validade	expiration date
+a data de validade	/ˈdatɐ dʒi validˈadʒi/	賞味期限・有効期限	n	Confira a data de validade do leite.	牛乳の賞味期限を確認して。	data de validade	expiration date
 o shopping outlet	/ˈʃɔpĩ ˈawtlɛtʃi/	アウトレットモール	n	Compramos sapatos baratos no shopping outlet.	アウトレットモールで安い靴を買った。	shopping outlet	outlet mall
 a aviação	/avjaˈsɐ̃w̃/	航空(業)	n	Ele trabalha na aviação há vinte anos.	彼は20年間航空業界で働いている。	aviação	aviation
 a manifestação	/manifestaˈsɐ̃w̃/	集会	n	Milhares de pessoas participaram da manifestação no parque.	何千人もの人が公園での集会に参加した。	manifestação	rally
@@ -6941,7 +6941,7 @@ a taxa de sucesso	/ˈtaʃɐ dʒi suˈsɛsu/	成功率	n	O novo tratamento tem um
 o interfone	/ĩteʁˈfoni/	インターホン	n	A visita me chamou pelo interfone.	訪問者がインターホンで私の名前を呼んだ。	interfone	intercom
 a falência	/faˈlẽsjɐ/	倒産(破産)	n	A loja fechou após a falência.	その店は倒産して閉店した。	falência	bankruptcy
 a taxa de resposta	/ˈtaʃɐ dʒi ʁesˈpɔstɐ/	回答率	n	A pesquisa teve uma taxa de resposta de quarenta por cento.	その調査の回答率は40パーセントだった。	taxa de resposta	response rate
-o bilhete eletrônico	/biˈʎetʃi eleˈtɾoniku/	電子航空券(eチケット)	n	Mostre o bilhete eletrônico no celular no portão.	ゲートで電話のeチケットを見せてください。	bilhete eletrônico	e-ticket
+o bilhete eletrônico	/biˈʎetʃi eleˈtɾoniku/	電子航空券(eチケット)	n	Mostre o bilhete eletrônico no celular no portão.	ゲートでスマホのeチケットを見せてください。	bilhete eletrônico	e-ticket
 a ponte de embarque	/ˈpõtʃi dʒi ẽˈbaʁki/	搭乗橋(ボーディングブリッジ)	n	Os passageiros passaram pela ponte de embarque até o avião.	乗客は搭乗橋を通って飛行機に向かった。	ponte de embarque	jet bridge
 o embarque prioritário	/ẽˈbaʁki pɾjoɾiˈtaɾju/	優先搭乗	n	Famílias com crianças têm embarque prioritário.	子ども連れの家族は優先搭乗ができる。	embarque prioritário	priority boarding
 o número do portão	/ˈnumeɾu du poʁˈtɐ̃w̃/	搭乗口番号	n	O número do portão está impresso no cartão de embarque.	搭乗口番号は搭乗券に印刷されている。	número do portão	gate number

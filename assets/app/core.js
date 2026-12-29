@@ -12,7 +12,9 @@ const day=(t=new Date())=>Math.floor((t.getTime()-t.getTimezoneOffset()*6e4)/864
 const GAP=[1,3,7,16,35,90,180],gap=s=>GAP[Math.min(GAP.length-1,Math.max(0,s))];
 const slug=id=>id.normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/['’]/g,'').replace(/ /g,'-');
 /* 単語データ: [id,ことば,意味,品詞,発音,例文,訳,形,レベル] → 使いやすい形に */
-function expand(D){D.words=D.words.map(a=>{const o={id:a[0],w:a[1],m:a[2],p:a[3],l:a[8]||9};if(a[4])o.ipa=a[4];if(a[5]){o.e=a[5];o.t=a[6];o.xi='/img/words/ex/'+slug(a[0])+'.svg'}if(a[7])o.f=a[7];return o});return D}
+function expand(D){const ko=D.lang==='ko';D.words=D.words.map(a=>{const o={id:a[0],w:a[1],m:a[2],p:a[3],l:a[8]||9};if(a[4])o.ipa=a[4];if(a[5]){o.e=a[5];o.t=a[6];o.xi='/img/words/ex/'+slug(a[0])+'.svg'}if(a[7])o.f=a[7];
+ /* 韓国語: 例文が「〜요・〜니다」で終わらないときは、友だち言葉だと書きそえる */
+ if(ko&&o.e){const e=o.e.replace(/[^가-힣]+$/,'');if(!/(요|다|니까|시오|죠)$/.test(e))o.t+=' (友だち言葉)'}return o});return D}
 const sget=lg=>get('ks-'+lg,{}),sput=(lg,m)=>put('ks-'+lg,m);
 /* 習得済みの語すべてに復習日を付ける。予定のない語(前から覚えていた語)は1日20語ずつに分けて並べる */
 function ensure(lg){const q=get('kq-'+lg,{}),s=sget(lg),t=day();let c=0;const no=[];

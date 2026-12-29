@@ -3201,7 +3201,7 @@ def _(): return S("M-60 20A60 60 0 0 0 60 20Z", "#5BAA5B") + S("M-52 20A52 52 0 
 @sc("raw")
 def _(): return plate(0, 30, 1.6) + "".join(S(f"M{x} 20q14 -14 28 0q-14 10 -28 0Z", c) for x, c in [(-40, "#F28B6E"), (-10, "#F4A6BD"), (14, "#F28B6E")]) + ln("M50 -40L20 20M60 -36L30 22", 3, "#B5794A") + fig(-90, GROUND, .5, "point", pick(G, BLUE), "open") + bubble(-70, -50, "?", 14)
 @sc("ripe")
-def _(): return "".join(banana(x, y, 1.6, r) for x, y, r in [(-20, 0, -20), (0, 16, -10), (20, 30, 0)]).replace(Y, "#B7D46A") + fig(-90, GROUND, .55, "point", pick(O, P), "open") + wall_clock(70, -60, .7, 60, 120)
+def _(): return "".join(banana(x, y, 1.6, r) for x, y, r in [(-20, 0, -20), (0, 16, -10), (20, 30, 0)]) + fig(-90, GROUND, .55, "point", pick(O, P), "smile") + sparkle(84, -50, 14, Y) + sparkle(64, -76, 9, Y)
 @sc("frozen")
 def _(): return S(ed(0, 30, 100, 26), "#DDEFFF") + ln("M-60 20l20 10M10 30l30 -6M-20 40l10 6", 2, C) + fig(0, 30, .7, "wave", pick(RED, O), "open", kid=True) + "".join(snowflake(x, y, 6) for x, y in [(-80, -60), (70, -70), (30, -90)]) + tree(-90, GROUND - 60, .5)
 @sc("salty")

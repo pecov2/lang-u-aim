@@ -674,7 +674,7 @@ smooth|매끈하다|maekkeunhada|이 돌은 아주 매끈해요.|매끈해요
 crispy|바삭하다|basakada|바삭한 프라이드치킨을 좋아해요.|바삭한
 juicy|즙이 많다|jeubi manta|이 수박은 즙이 많아요.|즙이 많아요
 raw|날것의|nalgeosui|날생선 먹을 수 있어요?|날생선
-ripe|익다|ikda|이 바나나는 아직 안 익었어요.|익었어요
+ripe|익다|ikda|이 바나나는 잘 익었어요.|익었어요
 frozen|얼다|eolda|호수가 얼었어요.|얼었어요
 salty|짜다|jjada|이 수프는 너무 짜요.|짜요
 bitter|쓰다|sseuda|이 약은 써요.|써요

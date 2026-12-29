@@ -675,7 +675,7 @@ lisse	/lis/	なめらかな・すべすべの	a	Cette pierre est très lisse.	�
 croustillant	/kʁustijɑ̃/	パリパリの・カリカリの	a	J'aime le poulet frit croustillant.	カリカリのフライドチキンが好きです。	croustillant	crispy
 juteux	/ʒytø/	果汁の多い・ジューシーな	a	Cette pastèque est juteuse.	このスイカは果汁たっぷりです。	juteuse	juicy
 cru	/kʁy/	生の	a	Tu peux manger du poisson cru ?	生の魚は食べられますか？	cru	raw
-mûr	/myʁ/	熟した	a	Ces bananes ne sont pas encore mûres.	このバナナはまだ熟していません。	mûres	ripe
+mûr	/myʁ/	熟した	a	Ces bananes sont mûres.	このバナナは熟しています。	mûres	ripe
 gelé	/ʒəle/	凍った	a	Le lac est gelé.	湖が凍っています。	gelé	frozen
 salé	/sale/	しょっぱい	a	Cette soupe est trop salée.	このスープはしょっぱすぎます。	salée	salty
 amer	/amɛʁ/	苦い	a	Ce médicament est amer.	この薬は苦いです。	amer	bitter
@@ -4091,7 +4091,7 @@ expérimental	/ɛkspeʁimɑ̃tal/	実験的な	a	C'est une voiture expérimental
 le distributeur de billets	/distʁibytœʁ də bijɛ/	券売機	n	Achète ton ticket au distributeur de billets.	券売機で切符を買って。	distributeur de billets	ticket machine
 historique	/istɔʁik/	歴史的な	a	Nous avons visité un château historique.	歴史的な城を訪れた。	historique	historic
 indirect	/ɛ̃diʁɛkt/	間接的な	a	La plante reçoit une lumière indirecte.	その植物は間接光を受けている。	indirecte	indirect
-interactif	/ɛ̃tɛʁaktif/	対話型の	a	Le musée a des expositions interactives.	その博物館には体験型の展示がある。	interactives	interactive
+interactif	/ɛ̃tɛʁaktif/	対話型の・体験型の	a	Le musée a des expositions interactives.	その博物館には体験型の展示がある。	interactives	interactive
 le tourniquet	/tuʁnikɛ/	回転式改札	n	Passe par le tourniquet.	回転式改札を押して通って。	tourniquet	turnstile
 de la mer	/də la mɛʁ/	海の	a	Elle étudie les animaux de la mer.	彼女は海洋生物を研究している。	de la mer	marine
 la voie ferrée	/vwa fɛʁe/	線路	n	Ne marche jamais sur la voie ferrée.	線路の上を歩いてはいけない。	voie ferrée	train track
@@ -6751,7 +6751,7 @@ s'effondrer	/sefɔ̃dʁe/	急落する	v	Le cours de l'action de l'entreprise s'
 la décharge	/deʃaʁʒ/	ごみ埋め立て地	n	Ces déchets finissent à la décharge.	そのごみは最後にごみ埋め立て地に行く。	décharge	landfill
 composer	/kɔ̃poze/	作曲する	v	Il a composé une chanson pour l'anniversaire de l'entreprise.	彼は会社の記念日のために曲を作曲した。	composé	compose
 le couvreur	/kuvʁœʁ/	屋根職人	n	Le couvreur a réparé le toit après la tempête.	嵐のあと屋根職人が屋根を直した。	couvreur	roofer
-la date de péremption	/dat də peʁɑ̃psjɔ̃/	有効期限	n	Vérifie la date de péremption du lait.	牛乳の有効期限を確認して。	date de péremption	expiration date
+la date de péremption	/dat də peʁɑ̃psjɔ̃/	賞味期限・有効期限	n	Vérifie la date de péremption du lait.	牛乳の賞味期限を確認して。	date de péremption	expiration date
 le centre de magasins d'usine	/sɑ̃tʁ də maɡazɛ̃ dyzin/	アウトレットモール	n	Nous avons acheté des chaussures pas chères au centre de magasins d'usine.	アウトレットモールで安い靴を買った。	centre de magasins d'usine	outlet mall
 l'aviation	/avjasjɔ̃/	航空(業)	n	Il travaille dans l'aviation depuis vingt ans.	彼は20年間航空業界で働いている。	aviation	aviation
 le rassemblement	/ʁasɑ̃bləmɑ̃/	集会	n	Des milliers de personnes ont participé au rassemblement dans le parc.	何千人もの人が公園での集会に参加した。	rassemblement	rally
@@ -6941,7 +6941,7 @@ le taux de réussite	/to də ʁeysit/	成功率	n	Le nouveau traitement a un tau
 l'interphone	/ɛ̃tɛʁfɔn/	インターホン	n	Le visiteur m'a appelé à l'interphone.	訪問者がインターホンで私の名前を呼んだ。	interphone	intercom
 la faillite	/fajit/	倒産(破産)	n	Le magasin a fermé après sa faillite.	その店は倒産して閉店した。	faillite	bankruptcy
 le taux de réponse	/to də ʁepɔ̃s/	回答率	n	L'enquête a eu un taux de réponse de quarante pour cent.	その調査の回答率は40パーセントだった。	taux de réponse	response rate
-le billet électronique	/bijɛ elɛktʁɔnik/	電子航空券(eチケット)	n	Présentez le billet électronique sur votre téléphone à la porte.	ゲートで電話のeチケットを見せてください。	billet électronique	e-ticket
+le billet électronique	/bijɛ elɛktʁɔnik/	電子航空券(eチケット)	n	Présentez le billet électronique sur votre téléphone à la porte.	ゲートでスマホのeチケットを見せてください。	billet électronique	e-ticket
 la passerelle d'embarquement	/pasʁɛl dɑ̃baʁkəmɑ̃/	搭乗橋(ボーディングブリッジ)	n	Les passagers ont emprunté la passerelle d'embarquement jusqu'à l'avion.	乗客は搭乗橋を通って飛行機に向かった。	passerelle d'embarquement	jet bridge
 l'embarquement prioritaire	/ɑ̃baʁkəmɑ̃ pʁijɔʁitɛʁ/	優先搭乗	n	Les familles avec enfants ont droit à l'embarquement prioritaire.	子ども連れの家族は優先搭乗ができる。	embarquement prioritaire	priority boarding
 le numéro de porte	/nymeʁo də pɔʁt/	搭乗口番号	n	Le numéro de porte est imprimé sur la carte d'embarquement.	搭乗口番号は搭乗券に印刷されている。	numéro de porte	gate number

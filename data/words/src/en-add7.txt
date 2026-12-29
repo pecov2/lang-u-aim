@@ -74,7 +74,7 @@ smooth|/smuːð/|なめらかな・すべすべの|a|This stone is very smooth.|
 crispy|/ˈkrɪspi/|パリパリの・カリカリの|a|I like crispy fried chicken.|カリカリのフライドチキンが好きです。|
 juicy|/ˈdʒuːsi/|果汁の多い・ジューシーな|a|This watermelon is juicy.|このスイカは果汁たっぷりです。|
 raw|/rɔː/|生の|a|Can you eat raw fish?|生の魚は食べられますか？|
-ripe|/raɪp/|熟した|a|These bananas are not ripe yet.|このバナナはまだ熟していません。|
+ripe|/raɪp/|熟した|a|These bananas are ripe.|このバナナは熟しています。|
 frozen|/ˈfroʊzən/|凍った|a|The lake is frozen.|湖が凍っています。|
 salty|/ˈsɔːlti/|しょっぱい|a|This soup is too salty.|このスープはしょっぱすぎます。|
 bitter|/ˈbɪtər/|苦い|a|This medicine is bitter.|この薬は苦いです。|

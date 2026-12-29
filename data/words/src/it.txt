@@ -674,7 +674,7 @@ smooth|liscio|/ˈliʃʃo/|Questa pietra è molto liscia.|liscia
 crispy|croccante|/krokˈkante/|Mi piace il pollo fritto croccante.|croccante
 juicy|succoso|/sukˈkoːzo/|Questa anguria è succosa.|succosa
 raw|crudo|/ˈkruːdo/|Riesci a mangiare il pesce crudo?|crudo
-ripe|maturo|/maˈtuːro/|Queste banane non sono ancora mature.|mature
+ripe|maturo|/maˈtuːro/|Queste banane sono mature.|mature
 frozen|ghiacciato|/ɡjatˈtʃaːto/|Il lago è ghiacciato.|ghiacciato
 salty|salato|/saˈlaːto/|Questa zuppa è troppo salata.|salata
 bitter|amaro|/aˈmaːro/|Questa medicina è amara.|amara

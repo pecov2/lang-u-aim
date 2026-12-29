@@ -674,7 +674,7 @@ smooth|liso|/ˈliso/|Esta piedra es muy lisa.|lisa
 crispy|crujiente|/kɾuˈxjente/|Me gusta el pollo frito crujiente.|crujiente
 juicy|jugoso|/xuˈɣoso/|Esta sandía está jugosa.|jugosa
 raw|crudo|/ˈkɾuðo/|¿Puedes comer pescado crudo?|crudo
-ripe|maduro|/maˈðuɾo/|Estos plátanos todavía no están maduros.|maduros
+ripe|maduro|/maˈðuɾo/|Estos plátanos están maduros.|maduros
 frozen|congelado|/koŋxeˈlaðo/|El lago está congelado.|congelado
 salty|salado|/saˈlaðo/|Esta sopa está demasiado salada.|salada
 bitter|amargo|/aˈmaɾɣo/|Esta medicina es amarga.|amarga

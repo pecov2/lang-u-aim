@@ -675,7 +675,7 @@
 바삭하다	basakada	パリパリの・カリカリの	a	바삭한 프라이드치킨을 좋아해요.	カリカリのフライドチキンが好きです。	바삭한	crispy
 즙이 많다	jeubi manta	果汁の多い・ジューシーな	a	이 수박은 즙이 많아요.	このスイカは果汁たっぷりです。	즙이 많아요	juicy
 날것의	nalgeosui	生の	a	날생선 먹을 수 있어요?	生の魚は食べられますか？	날생선	raw
-익다	ikda	熟した	a	이 바나나는 아직 안 익었어요.	このバナナはまだ熟していません。	익었어요	ripe
+익다	ikda	熟した	a	이 바나나는 잘 익었어요.	このバナナは熟しています。	익었어요	ripe
 얼다	eolda	凍った	a	호수가 얼었어요.	湖が凍っています。	얼었어요	frozen
 짜다	jjada	しょっぱい	a	이 수프는 너무 짜요.	このスープはしょっぱすぎます。	짜요	salty
 쓰다	sseuda	苦い	a	이 약은 써요.	この薬は苦いです。	써요	bitter
@@ -4091,7 +4091,7 @@
 발권기	balgwongi	券売機	n	발권기에서 표를 사.	券売機で切符を買って。	발권기에서	ticket machine
 역사적인	yeoksajeogin	歴史的な	a	역사적인 성을 방문했어.	歴史的な城を訪れた。	역사적인	historic
 간접적인	ganjeopjeogin	間接的な	a	그 식물은 간접광을 받아.	その植物は間接光を受けている。	간접광을	indirect
-체험형의	cheheomhyeongui	対話型の	a	그 박물관에는 체험형 전시가 있어.	その博物館には体験型の展示がある。	체험형	interactive
+체험형의	cheheomhyeongui	体験型の	a	그 박물관에는 체험형 전시가 있어.	その博物館には体験型の展示がある。	체험형	interactive
 회전식 개찰구	hoejeonsik gaechalgu	回転式改札	n	회전식 개찰구를 밀고 지나가.	回転式改札を押して通って。	회전식 개찰구를	turnstile
 해양의	haeyangui	海の	a	그녀는 해양 동물을 연구해.	彼女は海洋生物を研究している。	해양	marine
 철로	cheollo	線路	n	절대 철로 위를 걷지 마.	線路の上を歩いてはいけない。	철로	train track
@@ -6751,7 +6751,7 @@ IT 부서	aiti buseo	IT部門	n	노트북 수리는 IT 부서에 부탁해.	ノ�
 쓰레기 매립지	sseuregi maeripji	ごみ埋め立て地	n	그 쓰레기는 결국 쓰레기 매립지로 가.	そのごみは最後にごみ埋め立て地に行く。	쓰레기 매립지로	landfill
 작곡하다	jakgokada	作曲する	v	그는 회사 기념일을 위해 곡을 작곡했어.	彼は会社の記念日のために曲を作曲した。	작곡했어	compose
 지붕 수리공	jibung surigong	屋根職人	n	지붕 수리공이 폭풍 후 지붕을 고쳤어.	嵐のあと屋根職人が屋根を直した。	지붕 수리공이	roofer
-유통기한	yutonggihan	有効期限	n	우유 유통기한을 확인해.	牛乳の有効期限を確認して。	유통기한을	expiration date
+유통기한	yutonggihan	賞味期限・有効期限	n	우유 유통기한을 확인해.	牛乳の賞味期限を確認して。	유통기한을	expiration date
 아웃렛 몰	aunnet mol	アウトレットモール	n	아웃렛 몰에서 싼 신발을 샀어.	アウトレットモールで安い靴を買った。	아웃렛 몰에서	outlet mall
 항공업	hanggongeop	航空(業)	n	그는 20년 동안 항공업에서 일해 왔어.	彼は20年間航空業界で働いている。	항공업에서	aviation
 집회	jiphoe	集会	n	수천 명이 공원 집회에 참가했어.	何千人もの人が公園での集会に参加した。	집회에	rally
@@ -6941,7 +6941,7 @@ IT 부서	aiti buseo	IT部門	n	노트북 수리는 IT 부서에 부탁해.	ノ�
 인터폰	inteopon	インターホン	n	손님이 인터폰으로 내 이름을 불렀어.	訪問者がインターホンで私の名前を呼んだ。	인터폰으로	intercom
 파산	pasan	倒産(破産)	n	그 가게는 파산 후 문을 닫았어.	その店は倒産して閉店した。	파산	bankruptcy
 응답률	eungdamnyul	回答率	n	그 조사의 응답률은 40퍼센트였어.	その調査の回答率は40パーセントだった。	응답률은	response rate
-전자 항공권	jeonja hanggonggwon	電子航空券(eチケット)	n	탑승구에서 휴대폰의 전자 항공권을 보여 주세요.	ゲートで電話のeチケットを見せてください。	전자 항공권을	e-ticket
+전자 항공권	jeonja hanggonggwon	電子航空券(eチケット)	n	탑승구에서 휴대폰의 전자 항공권을 보여 주세요.	ゲートでスマホのeチケットを見せてください。	전자 항공권을	e-ticket
 탑승교	tapseunggyo	搭乗橋(ボーディングブリッジ)	n	승객들은 탑승교를 지나 비행기로 갔어.	乗客は搭乗橋を通って飛行機に向かった。	탑승교를	jet bridge
 우선 탑승	useon tapseung	優先搭乗	n	아이를 동반한 가족은 우선 탑승을 할 수 있어.	子ども連れの家族は優先搭乗ができる。	우선 탑승을	priority boarding
 탑승구 번호	tapseunggu beonho	搭乗口番号	n	탑승구 번호는 탑승권에 인쇄되어 있어.	搭乗口番号は搭乗券に印刷されている。	탑승구 번호는	gate number

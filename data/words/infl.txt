@@ -250,7 +250,7 @@ ko|마시다|마셔요 마셨어요
 ko|보다@see,look,watch|봐요 봤어요 봅니다
 ko|듣다|들어요 들었어요
 ko|걷다|걸어요 걸었어요
-ko|춥다|추워요 추웠어요|寒い
+ko|춥다|추워요 추웠어요 추운|寒い
 ko|덥다|더워요 더웠어요
 ko|맵다|매워요
 ko|어렵다|어려워요
@@ -270,3 +270,28 @@ ko|있다|있어요 있습니다 있었어요
 ko|할 수 있다|할 수 있어요
 ko|알다|알아요 알겠습니다
 ru|должен|должна должны
+ko|모르다|몰라요 몰랐어요|知らない・わからない
+de|aufstehen|aufgestanden
+de|anrufen|angerufen
+de|ankommen|angekommen
+de|mitnehmen|mitgenommen
+de|mitbringen|mitgebracht
+de|anfangen|angefangen
+de|umziehen|umgezogen
+de|anziehen|angezogen
+de|ausziehen|ausgezogen
+de|einsteigen|eingestiegen
+de|aussteigen|ausgestiegen
+de|aussprechen|ausgesprochen
+de|aufschreiben|aufgeschrieben
+de|zurückgeben|zurückgegeben
+de|zurückkommen|zurückgekommen
+de|anbieten|angeboten
+de|annehmen|angenommen
+de|einschlafen|eingeschlafen
+de|ausleihen|ausgeliehen
+de|hinfallen|hingefallen
+de|vorschlagen|vorgeschlagen
+de|aufwachsen|aufgewachsen
+de|wegwerfen|weggeworfen
+de|Auto fahren|gefahren

@@ -26,6 +26,8 @@ const NOJ='اأإآدذرزوؤةىء';const arForms=c=>{const z='\u200d',nj=NOJ
 /* 練習クイズ: 音を聞いて文字を選ぶ / 文字を見て読みを選ぶ */
 const Q=$('#lq');let st=null;
 function home(){const n=all.filter(ok_).length;st=null;Q.innerHTML=`<div class="lt-qh"><div><p class="q-stat">読めるようになった文字 <b>${n}</b> / ${all.length}<span class="q-bar"><i style="width:${n/all.length*100}%"></i></span></p><p class="lt-qd">2回正解した文字に色がつきます。下の表をながめてから始めても、いきなり始めても大丈夫です。</p></div><button type="button" class="q-go" id="lgo">${n?'つづきから練習':'読み方を練習する'}<small>10問</small></button></div>`;$('#lgo').onclick=()=>start()}
+/* いまの韓国語でほとんど同じ音になる文字は、選択肢にいっしょに出さない */
+const TW=['애에','얘예','왜외웨','ㅐㅔ','ㅒㅖ','ㅙㅚㅞ'],twin=(a,b)=>a.g!==b.g&&TW.some(t=>t.includes(a.g[0])&&t.includes(b.g[0])&&a.g.length===1&&b.g.length===1);
 function start(sec){const pool=all.filter(i=>(!sec||i.sec===sec));if(!pool.length)return;let a=shuf(pool.filter(i=>!ok_(i)));if(!sec){a.sort((x,y)=>all.indexOf(x)-all.indexOf(y));a=shuf(a.slice(0,14))}
  if(a.length<10)a=[...a,...shuf(pool.filter(i=>!a.includes(i)))];a=a.slice(0,10);st={qs:a.map(it=>({it})),i:0,ok:0,miss:[],sec};q();Q.scrollIntoView({block:'start',behavior:'smooth'})}
 const read=i=>i.r+' '+i.k;
@@ -33,7 +35,7 @@ const read=i=>i.r+' '+i.k;
 const SAME=({ko:['애에','왜외웨','얘예'],hi:['शष']})[LG]||[],same=(a,b)=>SAME.some(s=>s.includes(a.g[0])&&s.includes(b.g[0]));
 function q(){const c=st.qs[st.i],it=c.it;if(!c.k){c.k=it.s&&hasVoice()&&Math.random()<.5&&it.k?'ear':'eye';
   const near=all.filter(x=>x!==it&&x.sec===it.sec&&read(x)!==read(it)&&x.g!==it.g&&!(c.k==='ear'&&(x.s===it.s||same(x,it)))),far=all.filter(x=>x!==it&&x.sec!==it.sec&&read(x)!==read(it)&&x.g!==it.g);
-  const o=[it];for(const x of [...shuf(near),...shuf(far)]){if(o.length>3)break;if(!o.some(y=>c.k==='eye'?read(y)===read(x):y.g===x.g))o.push(x)}c.o=shuf(o)}
+  const o=[it];for(const x of [...shuf(near),...shuf(far)]){if(o.length>3)break;if(!o.some(y=>twin(y,x)||(c.k==='eye'?read(y)===read(x):y.g===x.g)))o.push(x)}c.o=shuf(o)}
  Q.innerHTML=`<div class="lt-qz"><div class="qz-top"><button type="button" class="qz-back">‹ やめる</button><span class="qz-cnt">${st.i+1} / ${st.qs.length}</span></div><div class="qz-prog"><i style="width:${st.i/st.qs.length*100}%"></i></div>
 <p class="lt-ask">${c.k==='ear'?'聞こえた音の文字はどれ？':'この'+(/^[-(]/.test(it.g)||it.g.length>2?'つづり':'文字')+'の読み方は？'}</p>
 <div class="lt-pr">${c.k==='ear'?'<button type="button" class="qz-ear" aria-label="もう一度聞く">▶</button>':`<b lang="${D.tts}"${LG==='ar'?' dir="auto"':''}>${esc(it.g)}</b>${!it.s&&it.x[0]?`<small lang="${D.tts}">${esc(it.x[0][1])}</small>`:''}`}</div>

@@ -1251,3 +1251,4 @@ header nav a:nth-child(4),header nav a:nth-child(5){display:block}header nav a{p
 @media (max-width:760px){.kh,.kh tbody{display:block;min-width:0;width:100%}.kh tr{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:0 10px;padding:10px 0;border-bottom:1px solid var(--line)}.kh th,.kh td{border:0;padding:0;width:auto!important;white-space:normal}.kh td:last-child{grid-column:2;padding-left:38px}.kh th{font-size:.88rem;line-height:1.6}}
 .vocab.kh th{white-space:normal;vertical-align:top;overflow-wrap:anywhere}.vocab.kh td:first-of-type{white-space:nowrap}.vocab.kh td span{white-space:normal}
 @media (max-width:760px){.vocab.kh td:first-of-type{white-space:normal}}
+.nt-l2{margin-top:18px}.nt-l2 b{font-family:var(--serif);font-size:1.4rem;margin:0 2px 0 6px}

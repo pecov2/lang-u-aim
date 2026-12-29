@@ -674,7 +674,7 @@ smooth|光滑|guānghuá|这块石头很光滑。|光滑
 crispy|脆|cuì|我喜欢脆脆的炸鸡。|脆
 juicy|多汁|duōzhī|这个西瓜很多汁。|多汁
 raw|生|shēng|你能吃生鱼吗？|生
-ripe|熟|shú|这些香蕉还没熟。|熟
+ripe|熟|shú|这些香蕉熟了。|熟
 frozen|结冰|jiébīng|湖面结冰了。|结冰
 salty|咸|xián|这汤太咸了。|咸
 bitter|苦|kǔ|这药很苦。|苦

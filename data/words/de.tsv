@@ -675,7 +675,7 @@ glatt	/ɡlat/	なめらかな・すべすべの	a	Dieser Stein ist sehr glatt.	�
 knusprig	/ˈknʊspʁɪç/	パリパリの・カリカリの	a	Ich mag knuspriges frittiertes Hähnchen.	カリカリのフライドチキンが好きです。	knuspriges	crispy
 saftig	/ˈzaftɪç/	果汁の多い・ジューシーな	a	Diese Wassermelone ist saftig.	このスイカは果汁たっぷりです。	saftig	juicy
 roh	/ʁoː/	生の	a	Kannst du rohen Fisch essen?	生の魚は食べられますか？	rohen	raw
-reif	/ʁaɪ̯f/	熟した	a	Diese Bananen sind noch nicht reif.	このバナナはまだ熟していません。	reif	ripe
+reif	/ʁaɪ̯f/	熟した	a	Diese Bananen sind reif.	このバナナは熟しています。	reif	ripe
 zugefroren	/ˈt͡suːɡəˌfʁoːʁən/	凍った	a	Der See ist zugefroren.	湖が凍っています。	zugefroren	frozen
 salzig	/ˈzalt͡sɪç/	しょっぱい	a	Diese Suppe ist zu salzig.	このスープはしょっぱすぎます。	salzig	salty
 bitter	/ˈbɪtɐ/	苦い	a	Diese Medizin ist bitter.	この薬は苦いです。	bitter	bitter
@@ -4091,7 +4091,7 @@ experimentell	/ɛkspeʁimɛnˈtɛl/	実験的な	a	Das ist ein experimentelles A
 der Fahrkartenautomat	/ˈfaːɐ̯kaʁtn̩ʔaʊ̯toˌmaːt/	券売機	n	Kauf die Fahrkarte am Fahrkartenautomaten.	券売機で切符を買って。	Fahrkartenautomaten	ticket machine
 historisch	/hɪsˈtoːʁɪʃ/	歴史的な	a	Wir besuchten eine historische Burg.	歴史的な城を訪れた。	historische	historic
 indirekt	/ˈɪndiʁɛkt/	間接的な	a	Die Pflanze bekommt indirektes Licht.	その植物は間接光を受けている。	indirektes	indirect
-interaktiv	/ɪntɐʔakˈtiːf/	対話型の	a	Das Museum hat interaktive Ausstellungen.	その博物館には体験型の展示がある。	interaktive	interactive
+interaktiv	/ɪntɐʔakˈtiːf/	対話型の・体験型の	a	Das Museum hat interaktive Ausstellungen.	その博物館には体験型の展示がある。	interaktive	interactive
 das Drehkreuz	/ˈdʁeːˌkʁɔɪ̯t͡s/	回転式改札	n	Geh durch das Drehkreuz.	回転式改札を押して通って。	Drehkreuz	turnstile
 Meeres-	/ˈmeːʁəs/	海の	a	Sie erforscht Meerestiere.	彼女は海洋生物を研究している。	Meerestiere	marine
 die Bahngleise	/ˈbaːnˌɡlaɪ̯zə/	線路	n	Lauf nie auf den Bahngleisen.	線路の上を歩いてはいけない。	Bahngleisen	train track
@@ -6751,7 +6751,7 @@ abstürzen	/ˈapˌʃtʏʁtsn̩/	急落する	v	Der Aktienkurs der Firma ist gest
 die Mülldeponie	/ˈmʏldepoˌniː/	ごみ埋め立て地	n	Dieser Müll landet auf der Mülldeponie.	そのごみは最後にごみ埋め立て地に行く。	Mülldeponie	landfill
 komponieren	/kɔmpoˈniːʁən/	作曲する	v	Er hat ein Lied zum Firmenjubiläum komponiert.	彼は会社の記念日のために曲を作曲した。	komponiert	compose
 der Dachdecker	/ˈdaxˌdɛkɐ/	屋根職人	n	Der Dachdecker hat das Dach nach dem Sturm repariert.	嵐のあと屋根職人が屋根を直した。	Dachdecker	roofer
-das Haltbarkeitsdatum	/ˈhaltbaːɐ̯kaɪ̯tsˌdaːtʊm/	有効期限	n	Prüf das Haltbarkeitsdatum der Milch.	牛乳の有効期限を確認して。	Haltbarkeitsdatum	expiration date
+das Haltbarkeitsdatum	/ˈhaltbaːɐ̯kaɪ̯tsˌdaːtʊm/	賞味期限・有効期限	n	Prüf das Haltbarkeitsdatum der Milch.	牛乳の賞味期限を確認して。	Haltbarkeitsdatum	expiration date
 das Outlet-Center	/ˈaʊ̯tlɛtˌsɛntɐ/	アウトレットモール	n	Wir haben im Outlet-Center günstige Schuhe gekauft.	アウトレットモールで安い靴を買った。	Outlet-Center	outlet mall
 die Luftfahrt	/ˈlʊftˌfaːɐ̯t/	航空(業)	n	Er arbeitet seit zwanzig Jahren in der Luftfahrt.	彼は20年間航空業界で働いている。	Luftfahrt	aviation
 die Kundgebung	/ˈkʊntˌɡeːbʊŋ/	集会	n	Tausende Menschen nahmen an der Kundgebung im Park teil.	何千人もの人が公園での集会に参加した。	Kundgebung	rally
@@ -6941,7 +6941,7 @@ die Erfolgsquote	/ɛɐ̯ˈfɔlksˌkvoːtə/	成功率	n	Die neue Behandlung hat 
 die Gegensprechanlage	/ˈɡeːɡn̩ʃpʁɛçˌʔanlaːɡə/	インターホン	n	Der Besucher rief mich über die Gegensprechanlage.	訪問者がインターホンで私の名前を呼んだ。	Gegensprechanlage	intercom
 die Insolvenz	/ɪnzɔlˈvɛnts/	倒産(破産)	n	Das Geschäft schloss nach seiner Insolvenz.	その店は倒産して閉店した。	Insolvenz	bankruptcy
 die Rücklaufquote	/ˈʁʏklaʊ̯fˌkvoːtə/	回答率	n	Die Umfrage hatte eine Rücklaufquote von vierzig Prozent.	その調査の回答率は40パーセントだった。	Rücklaufquote	response rate
-das E-Ticket	/ˈeːˌtɪkət/	電子航空券(eチケット)	n	Zeigen Sie am Gate das E-Ticket auf Ihrem Handy.	ゲートで電話のeチケットを見せてください。	E-Ticket	e-ticket
+das E-Ticket	/ˈeːˌtɪkət/	電子航空券(eチケット)	n	Zeigen Sie am Gate das E-Ticket auf Ihrem Handy.	ゲートでスマホのeチケットを見せてください。	E-Ticket	e-ticket
 die Fluggastbrücke	/ˈfluːkɡastˌbʁʏkə/	搭乗橋(ボーディングブリッジ)	n	Die Passagiere gingen über die Fluggastbrücke zum Flugzeug.	乗客は搭乗橋を通って飛行機に向かった。	Fluggastbrücke	jet bridge
 das bevorzugte Boarding	/bəˈfoːɐ̯tsuːktə ˈbɔːʁdɪŋ/	優先搭乗	n	Familien mit Kindern haben bevorzugtes Boarding.	子ども連れの家族は優先搭乗ができる。	bevorzugtes Boarding	priority boarding
 die Gate-Nummer	/ˈɡeɪ̯tˌnʊmɐ/	搭乗口番号	n	Die Gate-Nummer steht auf der Bordkarte.	搭乗口番号は搭乗券に印刷されている。	Gate-Nummer	gate number
