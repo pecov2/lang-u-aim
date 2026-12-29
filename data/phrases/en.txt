@@ -1,0 +1,82 @@
+# 英語(アメリカ)のひとことフレーズ。id | ことば | (空) | カタカナ | 補足
+hello | Hello! |  | ハロー | 店などでは「Hi!」(ハイ)もよく使う
+morning | Good morning! |  | グッド モーニング |
+evening | Good evening. |  | グッド イーブニング | ややあらたまった言い方。ふだんは夜も「Hi!」でよい
+bye | Bye! |  | バイ | 店を出るときは「Thank you, bye!」。「Goodbye」は少しかたい
+seeyou | See you later! |  | シー ユー レイター |
+night | Good night! |  | グッド ナイト | 寝る前のほか、夜に別れるときにも使う
+nice | Nice to meet you. |  | ナイス トゥ ミート ユー | 初対面のときだけ。2回目からは「Nice to see you.」
+howare | How are you? |  | ハウ アー ユー | 軽いあいさつ。聞かれたら「Good, and you?」と返す
+thanks | Thank you. |  | サンキュー |
+thankyou | Thank you so much! |  | サンキュー ソー マッチ |
+welcome | You're welcome. |  | ユア ウェルカム |
+sorry | I'm sorry. |  | アイム ソーリー | 軽くぶつかったくらいなら「Sorry!」だけでよい
+excuse | Excuse me. |  | エクスキューズ ミー | 人の前を通るときにも使う
+noproblem | No problem. |  | ノー プロブレム | お礼を言われたときの返事にも使う
+yes | Yes. |  | イエス |
+no | No. |  | ノー | 何かをすすめられて断るときは「No, thank you.」
+please | Please. |  | プリーズ | 頼みごとのあとにつける。「いりますか」と聞かれたら「Yes, please.」
+ok | Sure. |  | シュア | 頼みごとを引き受けるとき
+dontknow | I don't know. |  | アイ ドント ノウ | 「I'm not sure.」(アイム ノット シュア)のほうがやわらかい
+dontunderstand | Sorry, I don't understand. |  | ソーリー アイ ドント アンダースタンド |
+again | Could you say that again, please? |  | クジュー セイ ザット アゲン プリーズ |
+slowly | Could you speak a little more slowly? |  | クジュー スピーク ア リトル モア スローリー |
+english | Do you speak English? |  | ドゥ ユー スピーク イングリッシュ | 英語圏ではない旅先で、英語が通じるか聞くとき
+little | I only speak a little English. |  | アイ オンリー スピーク ア リトル イングリッシュ | 「英語は少ししか話せません」という言い方
+write | Could you write that down? |  | クジュー ライト ザット ダウン | 紙やスマホを出しながら
+wait | One moment, please. |  | ワン モーメント プリーズ |
+name | My name is Hana. |  | マイ ネーム イズ ハナ | ふだんの会話では「I'm Hana.」もよく使う
+japan | I'm from Japan. |  | アイム フロム ジャパン |
+first | It's my first time here. |  | イッツ マイ ファースト タイム ヒア |
+study | I'm studying English. |  | アイム スタディイング イングリッシュ |
+this | I'll take this, please. |  | アイル テイク ディス プリーズ |
+howmuch | How much is this? |  | ハウ マッチ イズ ディス | アメリカの値札は税抜きがふつう
+card | Do you take credit cards? |  | ドゥ ユー テイク クレジット カーズ |
+expensive | That's a little expensive. |  | ザッツ ア リトル イクスペンシブ | ふつうの店では値切らない
+looking | I'm just looking, thanks. |  | アイム ジャスト ルッキング サンクス | 店員さんに声をかけられたとき
+receipt | Can I get a receipt, please? |  | キャナイ ゲット ア リシート プリーズ |
+bag | Can I get a bag, please? |  | キャナイ ゲット ア バッグ プリーズ | 有料の店もある
+bigger | Do you have a bigger one? |  | ドゥ ユー ハブ ア ビガー ワン | 服や靴なら「Do you have this in a bigger size?」
+two | Two, please. |  | トゥー プリーズ | 自分から言うときは「A table for two, please.」
+menu | Can I see the menu, please? |  | キャナイ シー ザ メニュー プリーズ |
+recommend | What do you recommend? |  | ワット ドゥ ユー レコメンド |
+water | Can I have some water, please? |  | キャナイ ハブ サム ウォーター プリーズ | アメリカでは、水道水(tap water)なら無料の店が多い
+notspicy | Could you make it not spicy, please? |  | クジュー メイク イット ノット スパイシー プリーズ |
+allergy | I'm allergic to peanuts. |  | アイム アラージック トゥ ピーナッツ | 注文の前に。画面も見せると確実
+delicious | This is really good! |  | ディス イズ リアリー グッド | 会話では「delicious」よりふつうの言い方
+cheers | Cheers! |  | チアーズ |
+check | Can I get the check, please? |  | キャナイ ゲット ザ チェック プリーズ | イギリスでは「check」を「bill」(ビル)と言う
+takeout | To go, please. |  | トゥ ゴー プリーズ | 「For here or to go?」と聞かれたときの返事にも。イギリスでは「Takeaway, please.」
+station | Where's the train station? |  | ウェアズ ザ トレイン ステーション | 地下鉄の駅は「subway station」
+toilet | Where's the restroom? |  | ウェアズ ザ レストルーム | アメリカでの言い方。イギリスでは「toilet」でよい
+goto | I'd like to go here. |  | アイド ライク トゥ ゴー ヒア |
+ticket | One ticket, please. |  | ワン チケット プリーズ | 行き先を言うなら「One ticket to Boston, please.」
+whattime | What time does it leave? |  | ワット タイム ダズ イット リーブ |
+howlong | How long does it take? |  | ハウ ロング ダズ イット テイク |
+stop | Could you stop here, please? |  | クジュー ストップ ヒア プリーズ |
+lost | I'm lost. |  | アイム ロスト |
+checkin | I'd like to check in, please. |  | アイド ライク トゥ チェック イン プリーズ |
+wifi | What's the Wi-Fi password? |  | ワッツ ザ ワイファイ パスワード |
+luggage | Could I leave my bags here? |  | クダイ リーブ マイ バッグズ ヒア | チェックインの前やチェックアウトのあとに、フロントで
+broken | The air conditioner isn't working. |  | ジ エア コンディショナー イズント ワーキング | 「air conditioner」をほかの物に変えても使える
+help | Help! |  | ヘルプ | 危険なときの叫び。手を貸してほしいだけなら「Could you help me?」
+doctor | Please call a doctor. |  | プリーズ コール ア ドクター | 救急車は「ambulance」(アンビュランス)。アメリカの電話は911番
+police | Please call the police. |  | プリーズ コール ザ ポリース | アメリカの電話は911番
+hurts | It hurts here. |  | イット ハーツ ヒア |
+passport | I lost my passport. |  | アイ ロスト マイ パスポート |
+photo | Is it okay to take a picture? |  | イズ イット オーケー トゥ テイク ア ピクチャー | 相手の人を撮りたいときは「Can I take your picture?」
+takephoto | Could you take a picture of me? |  | クジュー テイク ア ピクチャー オブ ミー | 2人以上なら「of us」(オブ アス)
+beautiful | It's so beautiful! |  | イッツ ソー ビューティフル |
+like | I really like this. |  | アイ リアリー ライク ディス |
+birthday | Happy birthday! |  | ハッピー バースデー |
+congrats | Congratulations! |  | コングラチュレーションズ | 最後の「s」を忘れずに
+me | I |  | アイ | 文の頭の形。「私を・私に」は me(ミー)
+you | You |  | ユー |
+what | What |  | ワット |
+where | Where |  | ウェア |
+when | When |  | ウェン |
+who | Who |  | フー |
+why | Why |  | ワイ |
+which | Which |  | ウィッチ | 「どれ」は Which one(ウィッチ ワン)とも
+here | Here |  | ヒア |
+there | Over there |  | オーバー ゼア |

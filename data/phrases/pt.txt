@@ -1,0 +1,86 @@
+# ポルトガル語(ブラジル)。id | ことば | (空) | カタカナ | 補足
+hello | Olá |  | オラ | 気軽なOi(オイ)もよく使う
+morning | Bom dia |  | ボン ジーア | 昼の12時ごろまで。午後はBoa tarde(ボア タルジ)
+evening | Boa noite |  | ボア ノイチ | 暗くなってから
+bye | Tchau |  | チャウ | 店の人などにも使える。Adeusは長い別れのことば
+seeyou | Até logo |  | アテ ローゴ |
+night | Boa noite |  | ボア ノイチ | 「こんばんは」と同じことば
+nice | Muito prazer |  | ムイント プラゼール |
+howare | Tudo bem? |  | トゥード ベン | 答えるときも同じTudo bemでよい
+thanks | Obrigado |  | オブリガード | 男性が言うとき
+thanks-f | Obrigada |  | オブリガーダ | 女性が言うとき
+thankyou | Muito obrigado |  | ムイント オブリガード | 男性が言うとき
+thankyou-f | Muito obrigada |  | ムイント オブリガーダ | 女性が言うとき
+welcome | De nada |  | ジ ナーダ |
+sorry | Desculpe |  | デスクウピ |
+excuse | Com licença |  | コン リセンサ | 前を通してもらうときにも使う
+noproblem | Não tem problema |  | ナウン テン プロブレーマ |
+yes | Sim |  | シン |
+no | Não |  | ナウン |
+please | Por favor |  | ポル ファヴォール |
+ok | Tudo bem |  | トゥード ベン | 気軽なTá bom(タ ボン)もよく使う
+dontknow | Não sei |  | ナウン セイ |
+dontunderstand | Não entendi |  | ナウン エンテンジ |
+again | Pode repetir, por favor? |  | ポージ ヘペチール ポル ファヴォール |
+slowly | Pode falar mais devagar, por favor? |  | ポージ ファラール マイス デヴァガール ポル ファヴォール |
+english | Você fala inglês? |  | ヴォセ ファーラ イングレス |
+little | Falo só um pouco de português |  | ファーロ ソ ウン ポウコ ジ ポルトゥゲス |
+write | Pode escrever para mim, por favor? |  | ポージ エスクレヴェール パラ ミン ポル ファヴォール |
+wait | Um momento, por favor |  | ウン モメント ポル ファヴォール |
+name | Meu nome é Hana |  | メウ ノーミ エ ハナ | ポルトガル語では語頭のhを読まないので「アナ」と読まれやすい
+japan | Sou do Japão |  | ソウ ドゥ ジャパウン |
+first | É a minha primeira vez aqui |  | エ ア ミーニャ プリメイラ ヴェス アキ |
+study | Estou estudando português |  | エストウ エストゥダンド ポルトゥゲス |
+this | Quero este aqui, por favor |  | ケーロ エスチ アキ ポル ファヴォール |
+howmuch | Quanto custa? |  | クアント クスタ |
+card | Posso pagar com cartão? |  | ポッソ パガール コン カルタウン |
+expensive | Está um pouco caro |  | エスタ ウン ポウコ カーロ | 「少し高いです」とやわらげた言い方
+looking | Só estou olhando, obrigado |  | ソ エストウ オリャンド オブリガード | 男性が言うとき
+looking-f | Só estou olhando, obrigada |  | ソ エストウ オリャンド オブリガーダ | 女性が言うとき
+receipt | Pode me dar a nota fiscal, por favor? |  | ポージ ミ ダール ア ノータ フィスカウ ポル ファヴォール | カードの控えはcomprovante(コンプロヴァンチ)
+bag | Pode me dar uma sacola, por favor? |  | ポージ ミ ダール ウーマ サコーラ ポル ファヴォール |
+bigger | Tem um maior? |  | テン ウン マイオール | 服ならTem um tamanho maior?(テン ウン タマーニョ マイオール)
+two | Duas pessoas, por favor |  | ドゥーアス ペソーアス ポル ファヴォール |
+menu | O cardápio, por favor |  | ウ カルダーピオ ポル ファヴォール |
+recommend | O que você recomenda? |  | ウ キ ヴォセ ヘコメンダ |
+water | Uma água, por favor |  | ウーマ アーグア ポル ファヴォール | 炭酸なしはsem gás(セン ガス)、炭酸入りはcom gás(コン ガス)
+notspicy | Sem pimenta, por favor |  | セン ピメンタ ポル ファヴォール |
+allergy | Tenho alergia a amendoim |  | テーニョ アレルジーア ア アメンドイン |
+delicious | Está uma delícia |  | エスタ ウーマ デリーシア |
+cheers | Saúde! |  | サウージ |
+check | A conta, por favor |  | ア コンタ ポル ファヴォール |
+takeout | Para viagem, por favor |  | パラ ヴィアージェン ポル ファヴォール |
+station | Onde fica a estação? |  | オンジ フィーカ ア エスタサウン |
+toilet | Onde fica o banheiro? |  | オンジ フィーカ ウ バニェイロ |
+goto | Quero ir para este lugar |  | ケーロ イール パラ エスチ ルガール |
+ticket | Uma passagem, por favor |  | ウーマ パサージェン ポル ファヴォール | バスや飛行機の切符。地下鉄ではbilhete(ビリェーチ)
+whattime | A que horas sai? |  | ア キ オーラス サイ |
+howlong | Quanto tempo leva? |  | クアント テンポ レーヴァ |
+stop | Pode parar aqui, por favor? |  | ポージ パラール アキ ポル ファヴォール |
+lost | Estou perdido |  | エストウ ペルジード | 男性が言うとき
+lost-f | Estou perdida |  | エストウ ペルジーダ | 女性が言うとき
+checkin | Gostaria de fazer o check-in, por favor |  | ゴスタリーア ジ ファゼール ウ チェッキン ポル ファヴォール |
+wifi | Qual é a senha do Wi-Fi? |  | クアウ エ ア セーニャ ドゥ ワイファイ |
+luggage | Vocês podem guardar minha bagagem, por favor? |  | ヴォセス ポーデン グアルダール ミーニャ バガージェン ポル ファヴォール |
+broken | O ar-condicionado não está funcionando |  | ウ アール コンジシオナード ナウン エスタ フンシオナンド |
+help | Socorro! |  | ソコーホ | 緊急のときのさけび。手伝ってほしいだけならPode me ajudar?(ポージ ミ アジュダール)
+doctor | Chame um médico, por favor |  | シャーミ ウン メージコ ポル ファヴォール | ブラジルの救急番号は192
+police | Chame a polícia, por favor |  | シャーミ ア ポリーシア ポル ファヴォール | ブラジルの警察の番号は190
+hurts | Está doendo aqui |  | エスタ ドエンド アキ |
+passport | Perdi meu passaporte |  | ペルジ メウ パサポルチ |
+photo | Posso tirar uma foto? |  | ポッソ チラール ウーマ フォート |
+takephoto | Você pode tirar uma foto minha, por favor? |  | ヴォセ ポージ チラール ウーマ フォート ミーニャ ポル ファヴォール | 2人以上で写るならminhaをnossa(ノッサ)に
+beautiful | Que lindo! |  | キ リンド |
+like | Eu gosto disso |  | エウ ゴスト ジッソ | 見て気に入ったときはGostei!(ゴステイ)
+birthday | Feliz aniversário! |  | フェリス アニヴェルサーリオ |
+congrats | Parabéns! |  | パラベンス | 誕生日にも使う
+me | Eu |  | エウ |
+you | Você |  | ヴォセ | 年上の人には o senhor(ウ セニョール)、a senhora(ア セニョーラ)
+what | O quê |  | ウ ケ |
+where | Onde |  | オンジ |
+when | Quando |  | クアンド |
+who | Quem |  | ケン |
+why | Por quê |  | ポル ケ |
+which | Qual |  | クアウ |
+here | Aqui |  | アキ |
+there | Ali |  | アリ |

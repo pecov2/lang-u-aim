@@ -1,0 +1,84 @@
+# イタリア語。id | ことば | (空) | カタカナ | 補足
+hello | Buongiorno |  | ブオンジョルノ | 朝から午後まで使える。Ciao(チャオ)は親しい人に
+morning | Buongiorno |  | ブオンジョルノ | 「こんにちは」と同じことば
+evening | Buonasera |  | ブオナセーラ | 夕方の早い時間から使う
+bye | Arrivederci |  | アリヴェデルチ |
+seeyou | A presto |  | ア プレスト |
+night | Buonanotte |  | ブオナノッテ | 寝る前や、夜おそくの別れぎわに
+nice | Piacere |  | ピアチェーレ |
+howare | Come sta? |  | コーメ スタ | 親しい人にはCome stai?(コーメ スタイ)
+thanks | Grazie |  | グラーツィエ |
+thankyou | Grazie mille |  | グラーツィエ ミッレ |
+welcome | Prego |  | プレーゴ |
+sorry | Mi dispiace |  | ミ ディスピアーチェ | 軽くぶつかったときなどはMi scusi(ミ スクージ)
+excuse | Mi scusi |  | ミ スクージ | 人の間を通るときはPermesso(ペルメッソ)
+noproblem | Non c'è problema |  | ノン チェ プロブレーマ |
+yes | Sì |  | シ |
+no | No |  | ノ | 断るときはNo, grazie(ノ グラーツィエ)
+please | Per favore |  | ペル ファヴォーレ |
+ok | Va bene |  | ヴァ ベーネ |
+dontknow | Non lo so |  | ノン ロ ソ |
+dontunderstand | Non capisco |  | ノン カピスコ |
+again | Può ripetere, per favore? |  | プオ リペーテレ ペル ファヴォーレ |
+slowly | Può parlare più lentamente, per favore? |  | プオ パルラーレ ピウ レンタメンテ ペル ファヴォーレ |
+english | Parla inglese? |  | パルラ イングレーゼ |
+little | Parlo solo un po' di italiano |  | パルロ ソーロ ウン ポ ディ イタリアーノ |
+write | Me lo può scrivere, per favore? |  | メ ロ プオ スクリーヴェレ ペル ファヴォーレ |
+wait | Un momento, per favore |  | ウン モメント ペル ファヴォーレ |
+name | Mi chiamo Hana |  | ミ キアーモ ハナ | イタリア語ではhを読まないので「アナ」と読まれやすい
+japan | Vengo dal Giappone |  | ヴェンゴ ダル ジャッポーネ |
+first | È la prima volta che vengo qui |  | エ ラ プリーマ ヴォルタ ケ ヴェンゴ クイ |
+study | Sto studiando italiano |  | スト ストゥディアンド イタリアーノ |
+this | Vorrei questo, per favore |  | ヴォレイ クエスト ペル ファヴォーレ |
+howmuch | Quanto costa? |  | クアント コスタ |
+card | Posso pagare con la carta? |  | ポッソ パガーレ コン ラ カルタ |
+expensive | È un po' caro |  | エ ウン ポ カーロ | 「少し高いです」とやわらげた言い方
+looking | Sto solo guardando, grazie |  | スト ソーロ グアルダンド グラーツィエ |
+receipt | Posso avere lo scontrino, per favore? |  | ポッソ アヴェーレ ロ スコントリーノ ペル ファヴォーレ |
+bag | Posso avere un sacchetto, per favore? |  | ポッソ アヴェーレ ウン サッケット ペル ファヴォーレ | スーパーではたいてい有料
+bigger | Ne ha uno più grande? |  | ネ ア ウーノ ピウ グランデ | 服ならHa una taglia più grande?(ア ウナ ターリャ ピウ グランデ)
+two | Siamo in due |  | シアーモ イン ドゥーエ |
+menu | Posso avere il menù, per favore? |  | ポッソ アヴェーレ イル メヌ ペル ファヴォーレ |
+recommend | Cosa mi consiglia? |  | コーザ ミ コンシーリャ |
+water | Acqua naturale, per favore |  | アックア ナトゥラーレ ペル ファヴォーレ | 炭酸なしの水。炭酸入りはacqua frizzante(アックア フリッザンテ)
+notspicy | Non piccante, per favore |  | ノン ピッカンテ ペル ファヴォーレ |
+allergy | Sono allergico alle arachidi |  | ソーノ アッレルジコ アッレ アラーキディ | 男性が言うとき
+allergy-f | Sono allergica alle arachidi |  | ソーノ アッレルジカ アッレ アラーキディ | 女性が言うとき
+delicious | È buonissimo |  | エ ブオニッシモ |
+cheers | Salute! |  | サルーテ |
+check | Il conto, per favore |  | イル コント ペル ファヴォーレ |
+takeout | Da portare via, per favore |  | ダ ポルターレ ヴィーア ペル ファヴォーレ |
+station | Dov'è la stazione? |  | ドヴェ ラ スタツィオーネ |
+toilet | Dov'è il bagno? |  | ドヴェ イル バーニョ |
+goto | Vorrei andare qui |  | ヴォレイ アンダーレ クイ |
+ticket | Un biglietto, per favore |  | ウン ビリエット ペル ファヴォーレ |
+whattime | A che ora parte? |  | ア ケ オーラ パルテ |
+howlong | Quanto tempo ci vuole? |  | クアント テンポ チ ヴオーレ |
+stop | Può fermarsi qui, per favore? |  | プオ フェルマルシ クイ ペル ファヴォーレ |
+lost | Mi sono perso |  | ミ ソーノ ペルソ | 男性が言うとき
+lost-f | Mi sono persa |  | ミ ソーノ ペルサ | 女性が言うとき
+checkin | Vorrei fare il check-in, per favore |  | ヴォレイ ファーレ イル チェッキン ペル ファヴォーレ |
+wifi | Qual è la password del Wi-Fi? |  | クアレ ラ パスワード デル ワイファイ |
+luggage | Posso lasciare qui i bagagli? |  | ポッソ ラシャーレ クイ イ バガーリ |
+broken | L'aria condizionata non funziona |  | ラーリア コンディツィオナータ ノン フンツィオーナ |
+help | Aiuto! |  | アユート | 緊急のときのさけび。手伝ってほしいだけならMi può aiutare?(ミ プオ アユターレ)
+doctor | Chiami un medico, per favore |  | キアーミ ウン メーディコ ペル ファヴォーレ | イタリアの緊急番号は112
+police | Chiami la polizia, per favore |  | キアーミ ラ ポリツィーア ペル ファヴォーレ | イタリアの緊急番号は112
+hurts | Mi fa male qui |  | ミ ファ マーレ クイ |
+passport | Ho perso il passaporto |  | オ ペルソ イル パッサポルト |
+photo | Posso fare una foto? |  | ポッソ ファーレ ウナ フォート |
+takephoto | Mi può fare una foto, per favore? |  | ミ プオ ファーレ ウナ フォート ペル ファヴォーレ | 2人以上で写るならMiをCi(チ)に
+beautiful | È bellissimo! |  | エ ベッリッシモ |
+like | Mi piace questo |  | ミ ピアーチェ クエスト |
+birthday | Buon compleanno! |  | ブオン コンプレアンノ |
+congrats | Congratulazioni! |  | コングラトゥラツィオーニ |
+me | Io |  | イーオ | 動詞の形で「私」とわかるので、ふだんは省くことが多い
+you | Lei |  | レーイ | ていねいな言い方。親しい人には tu(トゥ)
+what | Che cosa |  | ケ コーザ |
+where | Dove |  | ドーヴェ |
+when | Quando |  | クアンド |
+who | Chi |  | キ |
+why | Perché |  | ペルケ |
+which | Quale |  | クアーレ |
+here | Qui |  | クイ |
+there | Là |  | ラ |

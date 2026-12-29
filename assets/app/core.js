@@ -2,7 +2,8 @@
    記録(localStorage):
      kq-<言語>  四択クイズの段階(2以上=習得済み)   kf-<言語>  フラッシュカードの「覚えた」   kl-<言語>  聞き取りパズルの星
      ks-<言語>  次に復習する日 {id:[段階,日]}       kd          日ごとの学習量 {日:{言語:[クイズ,カード,聞き取り,復習]}}
-     ka-<言語>  文字と音の表で聞き分けた文字        k-read      読んだ記事 {slug:日}
+     ka-<言語>  文字と音の表で聞き分けた文字        kp-<言語>  ひとことフレーズの「言えた」 {id:1}
+     k-read      読んだ記事 {slug:日}
    「日」は端末の時刻で数えた通し番号(1970-01-01 が 0) */
 window.K=(()=>{
 const LS=localStorage,get=(k,d)=>{try{const v=JSON.parse(LS.getItem(k));return v==null?d:v}catch(_){return d}},put=(k,v)=>{try{LS.setItem(k,JSON.stringify(v))}catch(_){}};
@@ -30,7 +31,7 @@ function plan(lg,n=7){const s=ensure(lg),t=day(),r=Array(n).fill(0);for(const id
 function log(lg,kind,n=1){const d=get('kd',{}),t=day();const r=(d[t]=d[t]||{})[lg]=d[t][lg]||[0,0,0,0];r[kind]+=n;const ks=Object.keys(d);if(ks.length>420)ks.map(Number).sort((a,b)=>a-b).slice(0,ks.length-400).forEach(k=>delete d[k]);put('kd',d)}
 const total=x=>x?Object.values(x).reduce((a,r)=>a+r[0]+r[1]+r[2],0):0;
 function streak(){const d=get('kd',{}),t=day();let i=total(d[t])?t:t-1,n=0;while(total(d[i])){n++;i--}return {n,today:total(d[t])}}
-const langs=()=>{const r=new Set();for(let i=0;i<LS.length;i++){const m=/^k[qfla]-([a-z]{2})$/.exec(LS.key(i)||'');if(m&&Object.keys(get(m[0],{})).length)r.add(m[1])}return [...r]};
+const langs=()=>{const r=new Set();for(let i=0;i<LS.length;i++){const m=/^k[qflap]-([a-z]{2})$/.exec(LS.key(i)||'');if(m&&Object.keys(get(m[0],{})).length)r.add(m[1])}return [...r]};
 const learned=lg=>Object.values(get('kq-'+lg,{})).filter(v=>v>=2).length;
 /* 単語帳: ?book=<id> で開くと、その単語帳が選ばれた状態にする */
 const bookParam=()=>{const m=/[?&]book=([^&#]+)/.exec(location.search);return m?decodeURIComponent(m[1]):null};

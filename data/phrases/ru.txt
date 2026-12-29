@@ -1,0 +1,85 @@
+# ロシア語: id | ことば | ローマ字 | カタカナ | 補足
+hello | Здравствуйте! | zdrávstvuyte | ズドラーストヴイチェ |
+morning | Доброе утро! | dóbroye útro | ドーブラエ ウートラ |
+evening | Добрый вечер! | dóbryy vécher | ドーブルイ ヴェーチル |
+bye | До свидания! | do svidániya | ダスヴィダーニヤ |
+seeyou | До встречи! | do vstréchi | ダフストレーチ |
+night | Спокойной ночи! | spokóynoy nóchi | スパコーイナイ ノーチ |
+nice | Очень приятно! | óchen' priyátno | オーチニ プリヤートナ |
+howare | Как у вас дела? | kak u vas delá | カク ウ ヴァス ヂラー |
+thanks | Спасибо! | spasíbo | スパシーバ |
+thankyou | Большое спасибо! | bol'shóye spasíbo | バリショーエ スパシーバ |
+welcome | Пожалуйста! | pozháluysta | パジャールスタ | 「お願いします」と同じことば
+sorry | Простите, пожалуйста. | prostíte, pozháluysta | プラスチーチェ パジャールスタ |
+excuse | Извините! | izviníte | イズヴィニーチェ |
+noproblem | Ничего страшного. | nichegó stráshnogo | ニチヴォー ストラーシュナヴァ | г はここでは v の音で読む
+yes | Да. | da | ダー |
+no | Нет. | net | ニェート |
+please | Пожалуйста. | pozháluysta | パジャールスタ |
+ok | Хорошо. | khoroshó | ハラショー |
+dontknow | Я не знаю. | ya ne znáyu | ヤ ニ ズナーユ |
+dontunderstand | Я не понимаю. | ya ne ponimáyu | ヤ ニ パニマーユ |
+again | Повторите, пожалуйста. | povtoríte, pozháluysta | パフタリーチェ パジャールスタ |
+slowly | Говорите помедленнее, пожалуйста. | govoríte pomédlenneye, pozháluysta | ガヴァリーチェ パメードリンニエ パジャールスタ |
+english | Вы говорите по-английски? | vy govoríte po-anglíyski | ヴィ ガヴァリーチェ パアングリースキ |
+little | Я немного говорю по-русски. | ya nemnógo govoryú po-rússki | ヤ ニムノーガ ガヴァリュー パルースキ |
+write | Напишите, пожалуйста. | napishíte, pozháluysta | ナピシーチェ パジャールスタ |
+wait | Подождите минутку, пожалуйста. | podozhdíte minútku, pozháluysta | パダジヂーチェ ミヌートク パジャールスタ |
+name | Меня зовут Хана. | menyá zovút Khána | ミニャー ザヴート ハナ |
+japan | Я из Японии. | ya iz Yapónii | ヤ イズ ヤポーニイ |
+first | Я здесь впервые. | ya zdes' vpervýye | ヤ ズヂェーシ フピルヴィーエ |
+study | Я учу русский язык. | ya uchú rússkiy yazýk | ヤ ウチュー ルースキイ イズィーク |
+this | Мне вот это, пожалуйста. | mne vot éto, pozháluysta | ムニェ ヴォート エータ パジャールスタ |
+howmuch | Сколько это стоит? | skól'ko éto stóit | スコーリカ エータ ストーイト |
+card | Можно оплатить картой? | mózhno oplatít' kártoy | モージナ アプラチーチ カールタイ | 日本で発行したカードは使えないことが多いので、現金も用意する
+expensive | Для меня это дорого. | dlya menyá éto dórogo | ドリャ ミニャー エータ ドーラガ | 「私には高いです」という言い方
+looking | Я просто смотрю, спасибо. | ya prósto smotryú, spasíbo | ヤ プロースタ スマトリュー スパシーバ |
+receipt | Можно чек, пожалуйста? | mózhno chek, pozháluysta | モージナ チェーク パジャールスタ |
+bag | Можно пакет, пожалуйста? | mózhno pakét, pozháluysta | モージナ パケート パジャールスタ |
+bigger | У вас есть побольше? | u vas yest' poból'she | ウ ヴァス イェースチ パボーリシェ |
+two | Нас двое. | nas dvóye | ナス ドヴォーエ |
+menu | Можно меню, пожалуйста? | mózhno menyú, pozháluysta | モージナ ミニュー パジャールスタ |
+recommend | Что вы посоветуете? | chto vy posovétuyete | シトー ヴィ パサヴェートゥイチェ |
+water | Воду без газа, пожалуйста. | vódu bez gáza, pozháluysta | ヴォードゥ ビズ ガーザ パジャールスタ | 炭酸なしの水
+notspicy | Только не острое, пожалуйста. | tól'ko ne óstroye, pozháluysta | トーリカ ニ オーストラエ パジャールスタ |
+allergy | У меня аллергия на арахис. | u menyá allergíya na arákhis | ウ ミニャー アレルギーヤ ナ アラーヒス |
+delicious | Очень вкусно! | óchen' vkúsno | オーチニ フクースナ |
+cheers | За ваше здоровье! | za váshe zdoróv'ye | ザ ヴァーシェ ズダローヴィエ |
+check | Счёт, пожалуйста. | shchyot, pozháluysta | シショート パジャールスタ |
+takeout | С собой, пожалуйста. | s sobóy, pozháluysta | スサボーイ パジャールスタ |
+station | Где находится вокзал? | gde nakhóditsya vokzál | グヂェ ナホーヂッツァ ヴァグザール | 地下鉄の駅は станция метро
+toilet | Где здесь туалет? | gde zdes' tualét | グヂェ ズヂェーシ トゥアレート |
+goto | Мне нужно сюда. | mne núzhno syudá | ムニェ ヌージナ シュダー |
+ticket | Один билет, пожалуйста. | odín bilét, pozháluysta | アヂーン ビレート パジャールスタ |
+whattime | Во сколько отправление? | vo skól'ko otpravléniye | ヴァ スコーリカ アトプラヴレーニエ |
+howlong | Сколько времени это займёт? | skól'ko vrémeni éto zaymyót | スコーリカ ヴレーミニ エータ ザイミョート |
+stop | Остановите здесь, пожалуйста. | ostanovíte zdes', pozháluysta | アスタナヴィーチェ ズヂェーシ パジャールスタ |
+lost | Я заблудился. | ya zabludílsya | ヤ ザブルヂールシャ | 男性が言うとき
+lost-f | Я заблудилась. | ya zabludílas' | ヤ ザブルヂーラシ | 女性が言うとき
+checkin | Я хотел бы заселиться. | ya khotél by zaselít'sya | ヤ ハチェール ブイ ザシリーッツァ | 男性が言うとき
+checkin-f | Я хотела бы заселиться. | ya khotéla by zaselít'sya | ヤ ハチェーラ ブイ ザシリーッツァ | 女性が言うとき
+wifi | Подскажите, пожалуйста, пароль от Wi-Fi. | podskazhíte, pozháluysta, paról' ot vay-fáy | パツカジーチェ パジャールスタ パローリ アト ヴァイファーイ |
+luggage | Можно оставить у вас багаж? | mózhno ostávit' u vas bagázh | モージナ アスターヴィチ ウ ヴァス バガーシュ |
+broken | Кондиционер не работает. | konditsionér ne rabótayet | カンヂツィアネール ニ ラボータエト |
+help | Помогите! | pomogíte | パマギーチェ |
+doctor | Вызовите врача, пожалуйста! | výzovite vrachá, pozháluysta | ヴィーザヴィチェ ヴラチャー パジャールスタ | ロシアの救急は103番。112番でもつながる
+police | Вызовите полицию, пожалуйста! | výzovite polítsiyu, pozháluysta | ヴィーザヴィチェ パリーツィユ パジャールスタ | ロシアの警察は102番。112番でもつながる
+hurts | У меня болит вот здесь. | u menyá bolít vot zdes' | ウ ミニャー バリート ヴォート ズヂェーシ |
+passport | Я потерял паспорт. | ya poteryál pásport | ヤ パチリャール パースパルト | 男性が言うとき
+passport-f | Я потеряла паспорт. | ya poteryála pásport | ヤ パチリャーラ パースパルト | 女性が言うとき
+photo | Можно сфотографировать? | mózhno sfotografírovat' | モージナ スファタグラフィーラヴァチ |
+takephoto | Вы не могли бы меня сфотографировать? | vy ne moglí by menyá sfotografírovat' | ヴィ ニ マグリー ブイ ミニャー スファタグラフィーラヴァチ |
+beautiful | Очень красиво! | óchen' krasívo | オーチニ クラシーヴァ |
+like | Мне это нравится. | mne éto nrávitsya | ムニェ エータ ヌラーヴィッツァ |
+birthday | С днём рождения! | s dnyom rozhdéniya | ズドニョーム ラジヂェーニヤ |
+congrats | Поздравляю! | pozdravlyáyu | パズドラヴリャーユ |
+me | Я | ya | ヤ |
+you | Вы | vy | ヴィ | ていねいな言い方。親しい人には ты(トィ)
+what | Что | chto | シトー | つづりは ch だが「シ」と読む
+where | Где | gde | グヂェ |
+when | Когда | kogdá | カグダー |
+who | Кто | kto | クトー |
+why | Почему | pochemú | パチムー |
+which | Какой | kakóy | カコーイ | ものの性によって какая、какое にもなる
+here | Здесь | zdes' | ズヂェーシ |
+there | Там | tam | ターム |

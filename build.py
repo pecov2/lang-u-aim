@@ -22,6 +22,7 @@ import word_levels  # noqa: E402  単語帳(試験のレベル・テーマ)の�
 JST = timezone(timedelta(hours=9))
 WORDSETS = {}
 ALL_POSTS = []
+PHRASES = {}    # 言語 → ひとことフレーズ(load_phrases)
 LETTER_N = {}   # 言語 → 文字と音の表の項目数
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -509,10 +510,11 @@ def nfmt(n):
 
 # ---------- アプリの案内(トップと /apps/ で共通) ----------
 APPS = [
-    ("letters", "00", "READ", "文字と音の表", "#7A5AC8", "その言語の文字とつづりの読み方を、音声と絵つきの表で。そのまま練習クイズもできます。", "項目"),
-    ("listen", "01", "LISTEN", "例文聞き取りパズル", "#1F9A8A", "例文の音声を聞いて、聞こえた単語をカードから順に選び、文を組み立てます。ゆっくり再生つき。", "文"),
-    ("flash", "02", "FLIP", "イラストフラッシュカード", "#D9822B", "絵を見て単語を思い出し、タップでめくって確かめる。覚えた単語は4択クイズと同期します。", "語"),
-    ("words", "03", "CHOOSE", "単語イラスト4択クイズ", "#3D6AE0", "全単語にイラストつき。絵・意味・例文の3つの形で出題し、まちがえた単語は少しあとにもう一度出ます。", "語"),
+    ("letters", "01", "READ", "文字と音の表", "#7A5AC8", "その言語の文字とつづりの読み方を、音声と絵つきの表で。そのまま練習クイズもできます。", "項目"),
+    ("phrases", "02", "SAY", "ひとことフレーズ", "#D2477A", "あいさつ、買い物、食事、困ったとき。旅先でそのまま使うひとことを、カナと音声つきで。相手に見せる画面にもなります。", "フレーズ"),
+    ("words", "03", "CHOOSE", "単語イラスト4択クイズ", "#3D6AE0", "絵・意味・例文の3つの形で出題。覚えた単語は、忘れかける日に「きょうの復習」として出てきます。", "語"),
+    ("flash", "04", "FLIP", "イラストフラッシュカード", "#D9822B", "絵を見て単語を思い出し、タップでめくって確かめる。覚えた単語は4択クイズと同期します。", "語"),
+    ("listen", "05", "LISTEN", "例文聞き取りパズル", "#1F9A8A", "例文の音声を聞いて、聞こえた単語をカードから順に選び、文を組み立てます。ゆっくり再生つき。", "文"),
 ]
 
 
@@ -522,6 +524,9 @@ def _demo(slug, sets):
     if slug == "letters":
         cs = (("ko", "한", "ハン"), ("ru", "Я", "ヤ"), ("hi", "क", "カ"), ("ar", "ب", "ブ"), ("zh", "mǎ", "3声"), ("es", "ñ", "ニャ"), ("fr", "eau", "オ"), ("de", "ö", "オ+エ"), ("en", "th", "θ"))
         return '<div class="dm dm-lt">' + "".join(f'<span style="--i:{i};--lc:{LANGS[k][4]}"><b lang="{LANGS[k][3]}">{g}</b><small>{r}</small></span>' for i, (k, g, r) in enumerate(cs)) + "</div>"
+    if slug == "phrases":
+        ps = [("fr", "toilet"), ("ko", "howmuch"), ("es", "check")]
+        return '<div class="dm dm-ph">' + "".join(f'<p style="--i:{i};--lc:{LANGS[k][4]}"><small>{esc(PHRASES[k]["ja"][pid])}</small><b lang="{LANGS[k][3]}">{esc(PHRASES[k]["by"][pid][0])}</b><i>{esc(PHRASES[k]["by"][pid][2])}</i></p>' for i, (k, pid) in enumerate(ps)) + "</div>"
     if slug == "listen":
         w = en.get("coffee") or next(iter(en.values()))
         toks = re.findall(r"[\w']+|[^\w\s]", w.get("e", w["w"]))
@@ -546,7 +551,7 @@ def app_panels(sets, h="h3"):
     ks = sorted(sets, key=lambda k: list(LANGS).index(k))
     out = []
     for slug, no, en, title, color, desc, unit in APPS:
-        n = sum(LETTER_N.values()) if slug == "letters" else max(sum(1 for w in sets[k] if w.get("e")) for k in ks) if slug == "listen" else max(len(sets[k]) for k in ks)
+        n = sum(LETTER_N.values()) if slug == "letters" else len(PHRASES["en"]["ja"]) if slug == "phrases" else max(sum(1 for w in sets[k] if w.get("e")) for k in ks) if slug == "listen" else max(len(sets[k]) for k in ks)
         langs = "".join(f'<li><a href="/apps/{slug}-{k}/" style="--lc:{LANGS[k][4]}"><span class="ap-g" lang="{LANGS[k][3]}">{esc(GREET.get(k, (LANGS[k][2],))[0])}</span>'
                         f'<span class="ap-ln">{esc(LANGS[k][1])}</span></a></li>' for k in ks)
         out.append(f"""<article class="ap" style="--c:{color}" id="app-{slug}">
@@ -918,6 +923,61 @@ def write_word_data(key, words, books):
     open(p, "w", encoding="utf-8").write("window.KW=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 
+# ---------- 辞書(11言語ことばくらべ)のデータ ----------
+def gloss_terms(m):
+    """「切符・チケット」「(入場の)チケット」→ 検索に使う1語ずつ。"""
+    m = re.sub(r"[(（][^)）]*[)）]", "", m)
+    return [t for t in (x.strip(" 〜~…") for x in re.split(r"[・、,／/]", m)) if t]
+
+
+# 図鑑ではカタカナが多い動物などを、漢字でも引けるようにする
+KANJI = dict(x.split(":") for x in """チョウ:蝶 トンボ:蜻蛉 カエル:蛙 ヘビ:蛇 ネズミ:鼠 サル:猿 ウサギ:兎 クマ:熊 キツネ:狐 タヌキ:狸 オオカミ:狼 シカ:鹿 ゾウ:象 トラ:虎 ウマ:馬 ウシ:牛 ブタ:豚 ヒツジ:羊 ヤギ:山羊 ニワトリ:鶏 カメ:亀 クジラ:鯨 イルカ:海豚 サメ:鮫 タコ:蛸 イカ:烏賊 カニ:蟹 エビ:海老 アリ:蟻 ハチ:蜂 クモ:蜘蛛 カ:蚊 ハエ:蠅 セミ:蝉 ワニ:鰐 リス:栗鼠 カラス:烏 ハト:鳩 ツバメ:燕 スズメ:雀 フクロウ:梟 ワシ:鷲 タカ:鷹 ツル:鶴 アヒル:家鴨 バラ:薔薇 ユリ:百合 サクラ:桜 ヒマワリ:向日葵 マツ:松 タケ:竹 りんご:林檎 みかん:蜜柑 ぶどう:葡萄 いちご:苺 もも:桃 レモン:檸檬 にんじん:人参 じゃがいも:芋 たまねぎ:玉葱 きのこ:茸 とうがらし:唐辛子 かばん:鞄 くつ:靴 めがね:眼鏡 はさみ:鋏 いす:椅子 ほうき:箒 かぎ:鍵 くし:櫛 りゅう:竜 ドラゴン:竜 タオル:手拭い""".split())
+
+
+def write_dict_data(sets):
+    """/apps/data/x/: index.json(検索)、<番号>.json(50語ずつの11言語の対訳と例文)、forms.json(外国語から引くとき)。"""
+    import json
+    d = os.path.join(ROOT, "apps", "data", "x")
+    os.makedirs(d, exist_ok=True)
+    yp = os.path.join(ROOT, "data", "words", "yomi.tsv")
+    yomi = dict(ln.rstrip("\n").split("\t") for ln in open(yp, encoding="utf-8")) if os.path.exists(yp) else {}
+    ks = [k for k in LANGS if k in sets]
+    by = {k: {w["id"]: w for w in sets[k]} for k in ks}
+    index, ids = [], [w["id"] for w in sets["en"]]
+    for w in sets["en"]:
+        main = w["m"]
+        terms = gloss_terms(main)
+        n0 = len(terms)
+        for k in ks[0:]:
+            x = by[k].get(w["id"])
+            for t in gloss_terms(x["m"]) if x else ():
+                if t not in terms:
+                    terms.append(t)
+        extra = [t for t in terms[n0:]]
+        ys = []
+        for i, t in enumerate(terms):
+            for y in [yomi.get(t, ""), KANJI.get(t, "")]:
+                if y and y not in ys:
+                    ys.append(y)
+        index.append([w["id"], w["w"] if w["w"] != w["id"] else "", main, " ".join(extra), " ".join(ys), w.get("l") or 9, word_levels.theme_of(w["id"], w["p"]), w["p"]])
+    # ひとことフレーズは単語のあとに続ける(id は p-<フレーズの id>)。絵はない
+    syn = {"thanks": "感謝 サンキュー", "toilet": "お手洗い おてあらい", "howmuch": "値段 ねだん いくら", "sorry": "すみません 謝る ごめん", "excuse": "ちょっと", "check": "会計 かいけい", "help": "たすけて 緊急", "me": "わたし ぼく おれ 自分", "what": "なに なん", "who": "だれ 誰", "which": "どっち どちら", "there": "あれ それ", "here": "これ", "why": "どうして なんで", "yes": "ええ", "no": "ちがいます",
+           "station": "えき", "delicious": "おいしい 美味しい", "expensive": "たかい", "night": "おやすみ", "morning": "おはよう", "doctor": "いしゃ", "police": "けいさつ", "photo": "しゃしん", "congrats": "おめでとうございます", "bye": "さよなら バイバイ", "cheers": "かんぱい", "water": "みず", "english": "えいご", "nice": "よろしく", "where": "どちら", "howlong": "どれくらい"}
+    fsc = [(pid, s_["t"]) for s_ in PHRASES["en"]["scenes"] for pid in s_["p"]] if PHRASES else []
+    for pid, st in fsc:
+        ja_ = PHRASES["en"]["ja"][pid]
+        index.append(["p-" + pid, PHRASES["en"]["by"][pid][0], ja_, st, syn.get(pid, ""), 1, "ph", "ph"])
+    dump = lambda name, o: open(os.path.join(d, name), "w", encoding="utf-8").write(json.dumps(o, ensure_ascii=False, separators=(",", ":")))
+    dump("index.json", {"n": 50, "langs": ks, "words": index})
+    dump("forms.json", {k: [(by[k][i]["w"] + (" " + by[k][i].get("ipa", "") if k in ("ko", "zh", "ru", "hi", "ar") else "")) if i in by[k] else "" for i in ids]
+                          + [re.sub(r"[?!¿¡？！؟]", "", PHRASES[k]["by"][pid][0]).strip() + (" " + re.sub(r"[?!]", "", PHRASES[k]["by"][pid][1]) if k in ("ko", "zh", "ru", "hi", "ar") else "") for pid, _s in fsc] for k in ks if k != "en"})
+    rows = [[[x["w"], x.get("ipa", ""), x["m"], x.get("e", ""), x.get("t", "")] if (x := by[k].get(i)) else 0 for k in ks] for i in ids]
+    rows += [[[PHRASES[k]["by"][pid][0], " ・ ".join(x for x in PHRASES[k]["by"][pid][1:3] if x), PHRASES[k]["ja"][pid], "", ""] for k in ks] for pid, _s in fsc]
+    for s in range(0, len(rows), 50):
+        dump(f"{s // 50}.json", rows[s:s + 50])
+    return len(ids)
+
+
 LOADING = '<p class="q-load">単語を読み込んでいます…</p><noscript>このアプリは JavaScript をオンにすると使えます。</noscript>'
 
 
@@ -1182,6 +1242,133 @@ def letters_page(key, words):
     return page(f"{title}｜音声つき・練習クイズ", body, desc, f"/apps/letters-{key}/", fx=False, extra_head=head).replace("</body>", app_js("core", "letters") + "</body>")
 
 
+# ---------- 辞書: 11言語ことばくらべ ----------
+KURABE_TITLE = "11言語ことばくらべ"
+# 並べるとわかる、ことばのつながり。(単語の id, 見出し, 言語の組 [(ラベル, [言語…])], 説明)
+TALES = [
+    ("tea", "お茶は「チャ」か「テ」", [("チャの仲間", ["zh", "ko", "hi", "ar", "ru", "pt"]), ("テの仲間", ["en", "es", "fr", "it", "de"])],
+     "もとはどちらも中国のことばです。陸の道で伝わった地域は「チャ」、福建の港から船で伝わった地域は「テ」に近い音になりました。西ヨーロッパでポルトガル語だけがチャなのは、マカオとの取り引きで覚えたからだといわれます。日本語の「お茶」もチャの仲間です。"),
+    ("nose", "「鼻」はみんな n で始まる", [("よく似た形", ["en", "de", "fr", "es", "pt", "it", "ru", "hi"]), ("別の系統", ["ko", "zh", "ar"])],
+     "英語からヒンディー語まで似ているのは偶然ではありません。大昔の同じことばから分かれた「インド・ヨーロッパ語族」の親戚どうしだからです。体の部分や家族、数は、こうした昔の形が残りやすいところです。"),
+    ("sugar", "砂糖の旅", [("sukkar に近い形", ["ar", "hi", "it", "de", "fr", "en", "ru"]), ("頭に a がつく", ["es", "pt"]), ("漢字の「糖」", ["zh", "ko"])],
+     "インドの古いことばがもとで、多くはアラビア語の sukkar を通ってヨーロッパに広まりました。スペイン語とポルトガル語の頭の a は、アラビア語の「al-(その)」がくっついたまま入ったなごりです。"),
+    ("pineapple", "パイナップルは「アナナス」", [("アナナスの仲間", ["fr", "it", "de", "ru", "ar", "hi"]), ("ちがう名前", ["en", "ko", "es", "pt", "zh"])],
+     "南アメリカの先住民のことばがもとで、多くの言語では「アナナス」です。英語の pineapple は「松ぼっくり」を指すことばから、スペイン語の piña も同じく松ぼっくりに見立てた名前です。"),
+    ("library", "図書館を分解する", [("漢字のことば", ["ko", "zh"]), ("biblio- の仲間", ["es", "pt", "fr", "it", "de", "ru"]), ("本＋場所", ["ar", "hi"])],
+     "韓国語の도서관は「図書館」の漢字をハングルで読んだ形です。biblio- はギリシャ語の「本」。アラビア語は「書く」と同じ根 k-t-b から、ヒンディー語は「本(पुस्तक)」に「建物・場所」を表す部分をつけた形です。"),
+    ("tomato", "トマトは「黄金のりんご」?", [("トマトの仲間", ["en", "ko", "es", "pt", "fr", "de", "hi", "ar"]), ("別の見立て", ["it", "ru", "zh"])],
+     "もとはメキシコの先住民のことばです。イタリア語の pomodoro は「黄金のりんご」という意味で、ロシア語はそこから来ました。中国語の西红柿は「西の赤い柿」です。"),
+]
+
+
+def kurabe_page(sets):
+    import json
+    ks = [k for k in LANGS if k in sets]
+    by = {k: {w["id"]: w for w in sets[k]} for k in ks}
+    n = len(sets["en"])
+    h = hashlib.md5()
+    for f in sorted(os.listdir(os.path.join(ROOT, "apps", "data", "x"))):
+        h.update(open(os.path.join(ROOT, "apps", "data", "x", f), "rb").read())
+    themes = {"ph": "ひとことフレーズ", **word_levels.THEME_NAMES}
+    data = json.dumps({"v": h.hexdigest()[:8], "langs": [[k, LANGS[k][1], LANGS[k][3], LANGS[k][4]] for k in ks], "pos": {**POS, "ph": "フレーズ"}, "themes": themes,
+                       "first": [i for i in FIRST100 if i in by["en"]]}, ensure_ascii=False, separators=(",", ":"))
+    chips = '<button type="button" data-t="first" aria-pressed="true">はじめの100語</button>' + "".join(f'<button type="button" data-t="{c}" aria-pressed="false">{THEME_ICON.get(c, "🗣️")} {esc(t)}</button>' for c, t in themes.items())
+    tales = ""
+    for wid, t, groups, txt in TALES:
+        g = "".join(f'<div class="kt-g"><p>{esc(lb)}</p><ul>' + "".join(f'<li style="--c:{LANGS[k][4]}"><small>{esc(LANGS[k][1])}</small><b lang="{LANGS[k][3]}">{esc(by[k][wid]["w"])}</b><span>{esc(by[k][wid].get("ipa", ""))}</span></li>' for k in ls) + "</ul></div>" for lb, ls in groups)
+        tales += f'<article class="kt"><h3>{esc(t)}</h3><p class="kt-t">{esc(txt)}</p>{g}<a href="#{wid}" data-w="{wid}">11言語をならべて聞く →</a></article>'
+    head_r = "".join(f"<th>{esc(LANGS[k][1])}</th>" for k in ks)
+    rows_ = "".join(f'<tr><th>{esc(by["en"][i]["m"])}</th>' + "".join(f'<td lang="{LANGS[k][3]}">{esc(by[k][i]["w"])}</td>' if i in by[k] else "<td></td>" for k in ks) + "</tr>" for i in FIRST100 if i in by["en"])
+    body = f"""<section class="l-head ah kb-h"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><a href="/apps/">アプリ</a><span>{KURABE_TITLE}</span></p>
+<p class="kicker"><span>{len(ks)}</span>Dictionary · {nfmt(n)} words</p><h1>{KURABE_TITLE}</h1><p class="lh-lead">1つのことばを、絵と一緒に{len(ks)}言語でならべて見る・聞く辞書です。{nfmt(n)}語。日本語でも英語でも、調べたい外国語のつづりでも引けます。</p>
+<form class="kb-q" id="kf" role="search"><input type="search" id="kq" placeholder="例: ねこ、water、감사、merci" aria-label="ことばを探す" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit">探す</button></form><button type="button" class="kb-rnd" id="kx">おまかせで1語</button></div></section>
+<section class="sec in kb-app"><div id="kc" class="kb-c" hidden></div><div id="kt" class="kb-ts" role="group" aria-label="テーマで見る">{chips}</div><div id="kr">{LOADING}</div></section>
+<section class="kb-tales"><div class="in"><h2>ならべると見えてくること</h2><div class="kt-w">{tales}</div></div></section>
+<section class="sec in"><details class="q-list"><summary>はじめの100語を{len(ks)}言語の表で見る</summary><div class="vocab-wrap kb-tb" tabindex="0"><table class="vocab"><thead><tr><th>日本語</th>{head_r}</tr></thead><tbody>{rows_}</tbody></table></div></details>
+<p class="small lt-note">訳語は、絵の場面に合う代表的な1語です。ほかの言い方があることもあります。音声は端末の読み上げ機能を使うので、その言語の声が入っていない端末では鳴らないことがあります。</p></section>
+<script type="application/json" id="kbd">{data}</script>"""
+    head = _ld(_crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (KURABE_TITLE, "/apps/kurabe/")),
+               {"@context": "https://schema.org", "@type": "WebApplication", "name": KURABE_TITLE, "url": SITE["url"] + "/apps/kurabe/", "applicationCategory": "EducationalApplication",
+                "operatingSystem": "Web ブラウザ", "inLanguage": "ja", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}})
+    return page(f"{KURABE_TITLE}｜1つの単語を{len(ks)}言語で一度に調べる辞書", body, f"日本語や英語で1語を探すと、英語・韓国語・中国語・スペイン語・フランス語など{len(ks)}言語の言い方が絵と音声つきでならぶ無料の多言語辞書。{nfmt(n)}語。", "/apps/kurabe/", fx=False, extra_head=head).replace("</body>", app_js("core", "dict") + "</body>")
+
+
+# ---------- アプリ: ひとことフレーズ ----------
+def load_phrases():
+    """data/phrases/: scenes.txt(場面と日本語)と <言語>.txt。→ {言語: {"scenes": [...], "ja": {id: 日本語}, "by": {id: [ことば, ローマ字, カナ, 補足]}}}"""
+    d = os.path.join(ROOT, "data", "phrases")
+
+    def lines(fn):
+        for i, ln in enumerate(open(os.path.join(d, fn), encoding="utf-8"), 1):
+            ln = ln.strip()
+            if ln and not ln.startswith("#"):
+                yield i, ln
+    scenes, ja, hint = [], {}, {}
+    for i, ln in lines("scenes.txt"):
+        c = [x.strip() for x in ln.lstrip("@ ").split("|")]
+        if ln.startswith("@"):
+            scenes.append({"id": c[0], "t": c[1], "d": c[2], "p": []})
+        else:
+            scenes[-1]["p"].append(c[0])
+            ja[c[0]], hint[c[0]] = c[1], c[2]
+    out = {}
+    for k in LANGS:
+        if not os.path.exists(os.path.join(d, k + ".txt")):
+            continue
+        by = {}
+        for i, ln in lines(k + ".txt"):
+            c = [x.strip(" ") for x in ln.split("|")]
+            if len(c) != 5 or not c[1] or not c[3]:
+                raise SystemExit(f"data/phrases/{k}.txt {i}行目: 「id | ことば | ローマ字 | カタカナ | 補足」の形にしてください")
+            t = re.sub(r"[.。]$", "", c[1])
+            by[c[0]] = [t, c[2], c[3], re.sub(r"^(男性|女性)が言うとき[。]?", "", c[4])]
+        miss = [i for i in ja if i not in by]
+        if miss:
+            raise SystemExit(f"data/phrases/{k}.txt: 足りない id: {miss}")
+        out[k] = {"scenes": scenes, "ja": ja, "hint": hint, "by": by}
+    return out
+
+
+def phrases_title(key):
+    return f"{LANGS[key][1]}のひとことフレーズ{len(PHRASES[key]['ja'])}"
+
+
+def phrases_page(key):
+    import json
+    en, ja, hello, code, color, _ = LANGS[key]
+    P = PHRASES[key]
+    n = len(P["ja"])
+    title = phrases_title(key)
+    rtl = ' dir="rtl"' if key == "ar" else ""
+
+    def line(pid, who=""):
+        t, ro, ka, note = P["by"][pid]
+        return (f'<div class="ph-l"{f" data-g=\"{who}\"" if who else ""}><button type="button" class="ph-s" data-say="{esc(t)}" aria-label="聞く: {esc(t)}"><i>▶</i></button>'
+                f'<div class="ph-t">{f"<small class=\"ph-g\">{"女性が言うとき" if who == "f" else "男性が言うとき"}</small>" if who else ""}<b lang="{code}"{rtl}>{esc(t)}</b><span>{esc(ka)}</span>{f"<em>{esc(ro)}</em>" if ro else ""}</div></div>'), note
+    secs = ""
+    for s in P["scenes"]:
+        li = ""
+        for pid in s["p"]:
+            two = pid + "-f" in P["by"]
+            a, note = line(pid, "m" if two else "")
+            if two:
+                b, n2 = line(pid + "-f", "f")
+                a, note = a + b, note or n2.replace("発音は同じ", "つづりはちがいますが、発音は同じです")
+            hint = P["hint"][pid]
+            li += (f'<li id="p-{pid}" data-p="{pid}"><div class="ph-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="ph-b">{a}{f"<p class=\"ph-n\">{esc(note)}</p>" if note else ""}</div>'
+                   f'<div class="ph-a"><button type="button" class="ph-w">見せる</button><button type="button" class="ph-ok" aria-pressed="false">言えた</button></div></li>')
+        secs += f'<section class="ph-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="ph">{li}</ul></section>'
+    gender = any(i.endswith("-f") for i in P["by"])
+    data = json.dumps({"lang": key, "tts": code, "name": ja, "n": n, "g": gender}, ensure_ascii=False)
+    body = app_head("phrases", key, title, f"旅行や出会いの場面でそのまま使える{ja}のひとことを、カナと音声つきで。困ったときは「見せる」で大きく表示して、相手に見せられます。") + f"""
+<section class="sec in lt-app ph-app" style="--c:{color}"><div id="pq" class="ph-q"></div>
+<nav class="lt-nav" aria-label="場面を選ぶ">{"".join(f'<a href="#s-{s["id"]}">{esc(s["t"])}</a>' for s in P["scenes"])}</nav>
+{secs}<p class="small lt-note">カタカナは、おおよその目安です。音声は端末の読み上げ機能を使うため、電波のない場所では声が出ないことがあります。緊急の電話番号や決まりごとは変わることがあるので、旅の前に確かめてください。</p></section>
+<script type="application/json" id="phd">{data}</script>"""
+    head = _ld(_crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (title, f"/apps/phrases-{key}/")))
+    return page(f"{title}｜カナ・音声つき、見せて使える", body, f"{ja}の旅行・日常フレーズ{n}個を、カタカナ読みと音声つきで。あいさつ、買い物、レストラン、駅、ホテル、困ったとき。スマホの画面を見せて使え、かくして覚える練習もできます。", f"/apps/phrases-{key}/", fx=False, extra_head=head).replace("</body>", app_js("core", "phrases") + "</body>")
+
+
 # ---------- アプリ: 単語イラストのフラッシュカード ----------
 # 四択クイズと同じ単語・同じイラスト(img/words/ex/)を使う。記録は kf-<言語> に別に保存(クイズの習得済みとは別)。
 def flash_title(key):
@@ -1392,6 +1579,8 @@ def build():
     for d in ("posts", "lang", "tags", "page", "apps"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     os.makedirs(os.path.join(ROOT, "img", "posts"), exist_ok=True)
+    PHRASES.clear()
+    PHRASES.update(load_phrases())
     LETTER_N.clear()
     LETTER_N.update({k: sum(1 for ln in open(os.path.join(ROOT, "data", "letters", f"{k}.txt"), encoding="utf-8") if ln.strip() and ln[0] not in "#@") for k in WORDSETS})
     urls = [("/", posts[0]["date"] if posts else None)]
@@ -1441,6 +1630,8 @@ def build():
         write(f"/apps/flash-{k}/", flash_app_page(k, w, books))
         write(f"/apps/listen-{k}/", listen_app_page(k, w, books))
         write(f"/apps/letters-{k}/", letters_page(k, w))
+        write(f"/apps/phrases-{k}/", phrases_page(k))
+        urls.append((f"/apps/phrases-{k}/", None))
         urls.append((f"/apps/letters-{k}/", None))
         urls += [(f"/apps/words-{k}/", None), (f"/apps/flash-{k}/", None), (f"/apps/listen-{k}/", None)]
     scenes = {}
@@ -1456,6 +1647,9 @@ def build():
         write("/apps/", apps_index(WORDSETS, scenes))
         urls.append(("/apps/", None))
         if "en" in WORDSETS:
+            write_dict_data(WORDSETS)
+            write("/apps/kurabe/", kurabe_page(WORDSETS))
+            urls.append(("/apps/kurabe/", None))
             write("/apps/illust-eitango/", illust_page(WORDSETS))
             urls.append(("/apps/illust-eitango/", ILLUST_DATE))
     urls += [("/about/", None), ("/privacy/", None)]

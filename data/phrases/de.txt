@@ -1,0 +1,82 @@
+# ドイツ語: id | ことば | (空) | カタカナ | 補足
+hello | Guten Tag! |  | グーテン ターク |
+morning | Guten Morgen! |  | グーテン モルゲン |
+evening | Guten Abend! |  | グーテン アーベント |
+bye | Auf Wiedersehen! |  | アオフ ヴィーダーゼーエン |
+seeyou | Bis bald! |  | ビス バルト |
+night | Gute Nacht! |  | グーテ ナハト | 寝る前に使う
+nice | Freut mich! |  | フロイト ミヒ |
+howare | Wie geht es Ihnen? |  | ヴィー ゲート エス イーネン |
+thanks | Danke! |  | ダンケ |
+thankyou | Vielen Dank! |  | フィーレン ダンク |
+welcome | Gern geschehen! |  | ゲルン ゲシェーエン |
+sorry | Es tut mir leid. |  | エス トゥート ミーア ライト |
+excuse | Entschuldigung! |  | エントシュルディグング |
+noproblem | Kein Problem. |  | カイン プロブレーム |
+yes | Ja. |  | ヤー |
+no | Nein. |  | ナイン |
+please | Bitte. |  | ビッテ |
+ok | In Ordnung. |  | イン オルドヌング |
+dontknow | Das weiß ich leider nicht. |  | ダス ヴァイス イヒ ライダー ニヒト | leider は「残念ながら」
+dontunderstand | Das verstehe ich leider nicht. |  | ダス フェアシュテーエ イヒ ライダー ニヒト |
+again | Können Sie das bitte wiederholen? |  | ケネン ズィー ダス ビッテ ヴィーダーホーレン |
+slowly | Können Sie bitte langsamer sprechen? |  | ケネン ズィー ビッテ ラングザーマー シュプレッヒェン |
+english | Sprechen Sie Englisch? |  | シュプレッヒェン ズィー エングリッシュ |
+little | Ich spreche nur ein bisschen Deutsch. |  | イヒ シュプレッヒェ ヌーア アイン ビスヒェン ドイチュ |
+write | Können Sie das bitte aufschreiben? |  | ケネン ズィー ダス ビッテ アオフシュライベン |
+wait | Einen Moment, bitte. |  | アイネン モメント ビッテ |
+name | Ich heiße Hana. |  | イヒ ハイセ ハナ |
+japan | Ich komme aus Japan. |  | イヒ コメ アオス ヤーパン |
+first | Ich bin zum ersten Mal hier. |  | イヒ ビン ツム エーアステン マール ヒーア |
+study | Ich lerne Deutsch. |  | イヒ レルネ ドイチュ |
+this | Ich hätte gern das hier. |  | イヒ ヘッテ ゲルン ダス ヒーア |
+howmuch | Wie viel kostet das? |  | ヴィー フィール コステト ダス |
+card | Kann ich mit Karte zahlen? |  | カン イヒ ミット カルテ ツァーレン |
+expensive | Das ist mir etwas zu teuer. |  | ダス イスト ミーア エトヴァス ツー トイアー | 「私には少し高いです」とやわらかく言う形
+looking | Ich schaue mich nur um, danke. |  | イヒ シャオエ ミヒ ヌーア ウム ダンケ |
+receipt | Könnte ich bitte den Kassenbon haben? |  | ケンテ イヒ ビッテ デン カッセンボン ハーベン |
+bag | Könnte ich bitte eine Tüte haben? |  | ケンテ イヒ ビッテ アイネ テューテ ハーベン |
+bigger | Haben Sie das auch größer? |  | ハーベン ズィー ダス アオホ グレーサー |
+two | Wir sind zu zweit. |  | ヴィーア ズィント ツー ツヴァイト |
+menu | Könnte ich bitte die Speisekarte haben? |  | ケンテ イヒ ビッテ ディー シュパイゼカルテ ハーベン | Menü は「定食・コース」のこと
+recommend | Was können Sie empfehlen? |  | ヴァス ケネン ズィー エンプフェーレン |
+water | Ein stilles Wasser, bitte. |  | アイン シュティレス ヴァッサー ビッテ | 炭酸なしの水。ふつう有料
+notspicy | Bitte nicht scharf. |  | ビッテ ニヒト シャルフ |
+allergy | Ich bin allergisch gegen Erdnüsse. |  | イヒ ビン アレルギシュ ゲーゲン エーアトニュッセ |
+delicious | Es schmeckt sehr gut! |  | エス シュメックト ゼーア グート |
+cheers | Prost! |  | プロースト | ワインのときは Zum Wohl! もよく使う
+check | Die Rechnung, bitte. |  | ディー レヒヌング ビッテ |
+takeout | Zum Mitnehmen, bitte. |  | ツム ミットネーメン ビッテ |
+station | Wo ist der Bahnhof? |  | ヴォー イスト デア バーンホーフ |
+toilet | Wo ist die Toilette? |  | ヴォー イスト ディー トアレッテ |
+goto | Ich möchte hierhin. |  | イヒ メヒテ ヒーアヒン |
+ticket | Eine Fahrkarte, bitte. |  | アイネ ファールカルテ ビッテ |
+whattime | Wann ist die Abfahrt? |  | ヴァン イスト ディー アプファールト |
+howlong | Wie lange dauert das? |  | ヴィー ランゲ ダオアート ダス |
+stop | Können Sie bitte hier anhalten? |  | ケネン ズィー ビッテ ヒーア アンハルテン |
+lost | Ich habe mich verlaufen. |  | イヒ ハーベ ミヒ フェアラオフェン | 歩いていて迷ったとき
+checkin | Ich würde gern einchecken. |  | イヒ ヴュルデ ゲルン アインチェッケン |
+wifi | Können Sie mir bitte das WLAN-Passwort geben? |  | ケネン ズィー ミーア ビッテ ダス ヴェーラーン パスヴォルト ゲーベン | Wi-Fi はドイツ語で WLAN
+luggage | Könnte ich mein Gepäck hierlassen? |  | ケンテ イヒ マイン ゲペック ヒーアラッセン |
+broken | Die Klimaanlage funktioniert nicht. |  | ディー クリーマアンラーゲ フンクツィオニーアト ニヒト |
+help | Hilfe! |  | ヒルフェ |
+doctor | Rufen Sie bitte einen Arzt! |  | ルーフェン ズィー ビッテ アイネン アールツト | ドイツの救急は112番
+police | Rufen Sie bitte die Polizei! |  | ルーフェン ズィー ビッテ ディー ポリツァイ | ドイツの警察は110番
+hurts | Hier tut es weh. |  | ヒーア トゥート エス ヴェー |
+passport | Ich habe meinen Pass verloren. |  | イヒ ハーベ マイネン パス フェアローレン |
+photo | Darf ich ein Foto machen? |  | ダルフ イヒ アイン フォート マッヘン |
+takephoto | Könnten Sie bitte ein Foto von mir machen? |  | ケンテン ズィー ビッテ アイン フォート フォン ミーア マッヘン |
+beautiful | Das ist wunderschön! |  | ダス イスト ヴンダーシェーン |
+like | Das gefällt mir. |  | ダス ゲフェルト ミーア | 物や景色が気に入ったとき
+birthday | Alles Gute zum Geburtstag! |  | アレス グーテ ツム ゲブーアツターク | 誕生日より前に言うのは縁起が悪いとされる
+congrats | Herzlichen Glückwunsch! |  | ヘルツリヒェン グリュックヴンシュ |
+me | Ich |  | イヒ |
+you | Sie |  | ズィー | ていねいな言い方。親しい人には du(ドゥー)
+what | Was |  | ヴァス |
+where | Wo |  | ヴォー |
+when | Wann |  | ヴァン |
+who | Wer |  | ヴェア | 英語の where と似ているが「だれ」
+why | Warum |  | ヴァルム |
+which | Welches |  | ヴェルヒェス | ものの性によって welcher、welche にもなる
+here | Hier |  | ヒーア |
+there | Dort |  | ドルト |

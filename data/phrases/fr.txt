@@ -1,0 +1,85 @@
+# フランス語: id | ことば | (空) | カタカナ | 補足
+hello | Bonjour ! |  | ボンジュール |
+morning | Bonjour ! |  | ボンジュール | 朝も昼も同じあいさつ
+evening | Bonsoir ! |  | ボンソワール |
+bye | Au revoir ! |  | オ ルヴォワール |
+seeyou | À bientôt ! |  | ア ビヤント |
+night | Bonne nuit ! |  | ボヌ ニュイ | 寝る前だけに使う
+nice | Enchanté. |  | アンシャンテ | 男性が言うとき
+nice-f | Enchantée. |  | アンシャンテ | 女性が言うとき。発音は同じ
+howare | Comment allez-vous ? |  | コマン タレ ヴ |
+thanks | Merci. |  | メルスィ |
+thankyou | Merci beaucoup. |  | メルスィ ボク |
+welcome | Je vous en prie. |  | ジュ ヴ ザン プリ |
+sorry | Je suis désolé. |  | ジュ スュイ デゾレ | 男性が言うとき
+sorry-f | Je suis désolée. |  | ジュ スュイ デゾレ | 女性が言うとき。発音は同じ
+excuse | Excusez-moi. |  | エクスキュゼ モワ |
+noproblem | Ce n'est pas grave. |  | ス ネ パ グラーヴ |
+yes | Oui. |  | ウィ |
+no | Non. |  | ノン |
+please | S'il vous plaît. |  | スィル ヴ プレ |
+ok | D'accord. |  | ダコール |
+dontknow | Je ne sais pas. |  | ジュ ヌ セ パ |
+dontunderstand | Je ne comprends pas. |  | ジュ ヌ コンプラン パ |
+again | Vous pouvez répéter, s'il vous plaît ? |  | ヴ プヴェ レペテ スィル ヴ プレ |
+slowly | Vous pouvez parler plus lentement, s'il vous plaît ? |  | ヴ プヴェ パルレ プリュ ラントマン スィル ヴ プレ |
+english | Vous parlez anglais ? |  | ヴ パルレ アングレ |
+little | Je parle un peu français. |  | ジュ パルル アン プー フランセ |
+write | Vous pouvez l'écrire, s'il vous plaît ? |  | ヴ プヴェ レクリール スィル ヴ プレ |
+wait | Un instant, s'il vous plaît. |  | アン ナンスタン スィル ヴ プレ |
+name | Je m'appelle Hana. |  | ジュ マペル ハナ |
+japan | Je viens du Japon. |  | ジュ ヴィヤン デュ ジャポン |
+first | C'est la première fois que je viens ici. |  | セ ラ プルミエール フォワ ク ジュ ヴィヤン イスィ |
+study | J'apprends le français. |  | ジャプラン ル フランセ |
+this | Je voudrais ça, s'il vous plaît. |  | ジュ ヴドレ サ スィル ヴ プレ |
+howmuch | C'est combien ? |  | セ コンビヤン |
+card | Je peux payer par carte ? |  | ジュ プー ペイエ パル カルト |
+expensive | C'est un peu cher. |  | セ タン プー シェール | 「少し高いです」とやわらかく言う形
+looking | Je regarde juste, merci. |  | ジュ ルガルド ジュスト メルスィ |
+receipt | Je peux avoir le ticket de caisse, s'il vous plaît ? |  | ジュ プー アヴォワール ル ティケ ドゥ ケス スィル ヴ プレ |
+bag | Je peux avoir un sac, s'il vous plaît ? |  | ジュ プー アヴォワール アン サック スィル ヴ プレ |
+bigger | Vous l'avez en plus grand ? |  | ヴ ラヴェ アン プリュ グラン |
+two | Nous sommes deux. |  | ヌ ソム ドゥ |
+menu | Je peux avoir la carte, s'il vous plaît ? |  | ジュ プー アヴォワール ラ カルト スィル ヴ プレ | menu は「定食・コース」のこと
+recommend | Qu'est-ce que vous me conseillez ? |  | ケス ク ヴ ム コンセイエ |
+water | Une carafe d'eau, s'il vous plaît. |  | ユヌ カラフ ドー スィル ヴ プレ | 水差しに入った無料の水道水
+notspicy | Pas épicé, s'il vous plaît. |  | パ エピセ スィル ヴ プレ |
+allergy | Je suis allergique aux cacahuètes. |  | ジュ スュイ アレルジック オ カカウエット |
+delicious | C'est délicieux ! |  | セ デリスィユー |
+cheers | Santé ! |  | サンテ |
+check | L'addition, s'il vous plaît. |  | ラディスィヨン スィル ヴ プレ |
+takeout | À emporter, s'il vous plaît. |  | ア アンポルテ スィル ヴ プレ |
+station | Où est la gare, s'il vous plaît ? |  | ウ エ ラ ガール スィル ヴ プレ | 地下鉄の駅は la station de métro
+toilet | Où sont les toilettes, s'il vous plaît ? |  | ウ ソン レ トワレット スィル ヴ プレ |
+goto | Je voudrais aller ici, s'il vous plaît. |  | ジュ ヴドレ アレ イスィ スィル ヴ プレ |
+ticket | Un billet, s'il vous plaît. |  | アン ビエ スィル ヴ プレ | 地下鉄やバスの切符は un ticket
+whattime | Ça part à quelle heure ? |  | サ パール ア ケ ルール |
+howlong | Ça prend combien de temps ? |  | サ プラン コンビヤン ドゥ タン |
+stop | Arrêtez-vous ici, s'il vous plaît. |  | アレテ ヴ イスィ スィル ヴ プレ |
+lost | Je suis perdu. |  | ジュ スュイ ペルデュ | 男性が言うとき
+lost-f | Je suis perdue. |  | ジュ スュイ ペルデュ | 女性が言うとき。発音は同じ
+checkin | Je voudrais faire le check-in, s'il vous plaît. |  | ジュ ヴドレ フェール ル チェッキン スィル ヴ プレ |
+wifi | Quel est le mot de passe du Wi-Fi, s'il vous plaît ? |  | ケ レ ル モ ドゥ パス デュ ウィフィ スィル ヴ プレ | Wi-Fi は「ウィフィ」と読む
+luggage | Est-ce que je peux laisser mes bagages ici ? |  | エス ク ジュ プー レセ メ バガージュ イスィ |
+broken | La climatisation ne marche pas. |  | ラ クリマティザスィヨン ヌ マルシュ パ |
+help | À l'aide ! |  | ア レッド |
+doctor | Appelez un médecin, s'il vous plaît ! |  | アプレ アン メドサン スィル ヴ プレ | フランスの救急は15番。112番でもつながる
+police | Appelez la police, s'il vous plaît ! |  | アプレ ラ ポリス スィル ヴ プレ | フランスの警察は17番。112番でもつながる
+hurts | J'ai mal ici. |  | ジェ マル イスィ |
+passport | J'ai perdu mon passeport. |  | ジェ ペルデュ モン パスポール |
+photo | Je peux prendre une photo ? |  | ジュ プー プランドル ユヌ フォト |
+takephoto | Vous pourriez me prendre en photo, s'il vous plaît ? |  | ヴ プリエ ム プランドル アン フォト スィル ヴ プレ |
+beautiful | C'est magnifique ! |  | セ マニフィック |
+like | J'aime beaucoup ça. |  | ジェム ボク サ |
+birthday | Joyeux anniversaire ! |  | ジョワイユ ザニヴェルセール |
+congrats | Félicitations ! |  | フェリスィタスィヨン |
+me | Moi |  | モワ | 1語で言うとき。文の頭では je(ジュ)
+you | Vous |  | ヴ | ていねいな言い方。親しい人には tu(テュ)
+what | Quoi |  | コワ | 1語で言うとき。ていねいに聞き返すなら Pardon ?(パルドン)
+where | Où |  | ウ |
+when | Quand |  | カン |
+who | Qui |  | キ |
+why | Pourquoi |  | プルコワ |
+which | Lequel |  | ル ケル | 女性名詞のものなら laquelle(ラ ケル)
+here | Ici |  | イスィ |
+there | Là-bas |  | ラ バ |

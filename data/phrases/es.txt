@@ -1,0 +1,84 @@
+# スペイン語(スペインの標準。中南米でよく変わるところだけ補足に書く)。id | ことば | (空) | カタカナ | 補足
+hello | Hola |  | オーラ | 店に入るときにもひとこと
+morning | Buenos días |  | ブエノス ディーアス | 昼食の時間、午後2時ごろまで使う
+evening | Buenas noches |  | ブエナス ノーチェス | 暗くなってから。明るいうちはBuenas tardes(ブエナス タルデス)
+bye | Adiós |  | アディオス |
+seeyou | Hasta luego |  | アスタ ルエゴ | もう会わない店の人にも使う
+night | Buenas noches |  | ブエナス ノーチェス | 「こんばんは」と同じことば
+nice | Encantado |  | エンカンタード | 男性が言うとき。中南米ではMucho gusto(ムーチョ グスト)が多く、男女同じ形
+nice-f | Encantada |  | エンカンターダ | 女性が言うとき
+howare | ¿Cómo está? |  | コーモ エスタ | 親しい人には¿Qué tal?(ケ タル)
+thanks | Gracias |  | グラシアス |
+thankyou | Muchas gracias |  | ムーチャス グラシアス |
+welcome | De nada |  | デ ナーダ |
+sorry | Lo siento |  | ロ シエント | 軽くぶつかったときなどはPerdón(ペルドン)
+excuse | Perdone |  | ペルドーネ | 中南米ではDisculpe(ディスクルペ)が多い
+noproblem | No pasa nada |  | ノ パーサ ナーダ |
+yes | Sí |  | シ |
+no | No |  | ノ | 断るときはNo, gracias(ノ グラシアス)
+please | Por favor |  | ポル ファボール |
+ok | Vale |  | バーレ | スペインの言い方。中南米ではEstá bien(エスタ ビエン)
+dontknow | No lo sé |  | ノ ロ セ |
+dontunderstand | No entiendo |  | ノ エンティエンド |
+again | ¿Puede repetir, por favor? |  | プエデ レペティール ポル ファボール |
+slowly | ¿Puede hablar más despacio, por favor? |  | プエデ アブラール マス デスパーシオ ポル ファボール |
+english | ¿Habla inglés? |  | アーブラ イングレス |
+little | Hablo solo un poco de español |  | アーブロ ソーロ ウン ポーコ デ エスパニョール |
+write | ¿Me lo puede escribir, por favor? |  | メ ロ プエデ エスクリビール ポル ファボール |
+wait | Un momento, por favor |  | ウン モメント ポル ファボール |
+name | Me llamo Hana |  | メ ジャーモ ハナ | スペイン語ではhを読まないので「アナ」と読まれやすい
+japan | Soy de Japón |  | ソイ デ ハポン |
+first | Es la primera vez que vengo |  | エス ラ プリメーラ ベス ケ ベンゴ |
+study | Estoy estudiando español |  | エストイ エストゥディアンド エスパニョール |
+this | Esto, por favor |  | エスト ポル ファボール |
+howmuch | ¿Cuánto cuesta? |  | クアント クエスタ |
+card | ¿Puedo pagar con tarjeta? |  | プエド パガール コン タルヘータ |
+expensive | Es un poco caro |  | エス ウン ポーコ カーロ | 「少し高いです」とやわらげた言い方
+looking | Solo estoy mirando, gracias |  | ソーロ エストイ ミランド グラシアス |
+receipt | ¿Me da el tique, por favor? |  | メ ダ エル ティーケ ポル ファボール | 中南米ではtiqueをrecibo(レシーボ)に
+bag | ¿Me da una bolsa, por favor? |  | メ ダ ウナ ボルサ ポル ファボール | スペインではレジ袋は有料
+bigger | ¿Tiene uno más grande? |  | ティエネ ウーノ マス グランデ | 服なら¿Tiene una talla más grande?(ティエネ ウナ タージャ マス グランデ)
+two | Somos dos |  | ソーモス ドス |
+menu | ¿Me trae la carta, por favor? |  | メ トラーエ ラ カルタ ポル ファボール | スペインでmenúは定食のこと。中南米ではメニューをmenú(メヌ)と言う
+recommend | ¿Qué me recomienda? |  | ケ メ レコミエンダ |
+water | ¿Me trae agua, por favor? |  | メ トラーエ アーグア ポル ファボール | 有料のびん入りが出ることが多い。水道水はagua del grifo(アーグア デル グリーフォ)
+notspicy | Sin picante, por favor |  | シン ピカンテ ポル ファボール |
+allergy | Soy alérgico a los cacahuetes |  | ソイ アレルヒコ ア ロス カカウエーテス | 男性が言うとき。中南米ではピーナッツをmaní(マニ)、メキシコではcacahuate(カカウアーテ)と言う
+allergy-f | Soy alérgica a los cacahuetes |  | ソイ アレルヒカ ア ロス カカウエーテス | 女性が言うとき
+delicious | Está muy rico |  | エスタ ムイ リーコ |
+cheers | ¡Salud! |  | サルー | 最後のdはほとんど聞こえない
+check | La cuenta, por favor |  | ラ クエンタ ポル ファボール |
+takeout | Para llevar, por favor |  | パラ ジェバール ポル ファボール |
+station | ¿Dónde está la estación? |  | ドンデ エスタ ラ エスタシオン |
+toilet | ¿Dónde está el baño? |  | ドンデ エスタ エル バーニョ | 表示はASEOSやSERVICIOSのことも多い
+goto | Quiero ir aquí |  | キエロ イール アキ |
+ticket | Un billete, por favor |  | ウン ビジェーテ ポル ファボール | 中南米ではboleto(ボレート)やpasaje(パサーヘ)
+whattime | ¿A qué hora sale? |  | ア ケ オーラ サーレ |
+howlong | ¿Cuánto se tarda? |  | クアント セ タルダ |
+stop | Pare aquí, por favor |  | パーレ アキ ポル ファボール |
+lost | Me he perdido |  | メ エ ペルディード | 男女同じ形。中南米ではMe perdí(メ ペルディ)
+checkin | Quería hacer el check-in, por favor |  | ケリーア アセール エル チェキン ポル ファボール |
+wifi | ¿Cuál es la contraseña del wifi? |  | クアル エス ラ コントラセーニャ デル ウィーフィ | 「ワイファイ」ではなく「ウィーフィ」と読む
+luggage | ¿Me pueden guardar el equipaje, por favor? |  | メ プエデン グアルダール エル エキパーヘ ポル ファボール |
+broken | El aire acondicionado no funciona |  | エル アイレ アコンディシオナード ノ フンシオーナ |
+help | ¡Ayuda! |  | アジューダ | 緊急のときのさけび。手伝ってほしいだけなら¿Me puede ayudar?(メ プエデ アジュダール)
+doctor | Llame a un médico, por favor |  | ジャーメ ア ウン メーディコ ポル ファボール | スペインの緊急番号は112
+police | Llame a la policía, por favor |  | ジャーメ ア ラ ポリシーア ポル ファボール | スペインの緊急番号は112
+hurts | Me duele aquí |  | メ ドゥエレ アキ |
+passport | He perdido el pasaporte |  | エ ペルディード エル パサポルテ |
+photo | ¿Puedo hacer una foto? |  | プエド アセール ウナ フォート | 中南米ではhacerをtomar(トマール)に
+takephoto | ¿Me puede hacer una foto, por favor? |  | メ プエデ アセール ウナ フォート ポル ファボール | 2人以上で写るならMeをNos(ノス)に。中南米ではhacerをtomar(トマール)に
+beautiful | ¡Qué bonito! |  | ケ ボニート |
+like | Me gusta esto |  | メ グスタ エスト |
+birthday | ¡Feliz cumpleaños! |  | フェリス クンプレアーニョス |
+congrats | ¡Enhorabuena! |  | エノラブエナ | 中南米では¡Felicidades!(フェリシダーデス)
+me | Yo |  | ジョ | 動詞の形で「私」とわかるので、ふだんは省くことが多い
+you | Usted |  | ウステ | ていねいな言い方。親しい人には Tú(トゥ)
+what | Qué |  | ケ |
+where | Dónde |  | ドンデ |
+when | Cuándo |  | クアンド |
+who | Quién |  | キエン |
+why | Por qué |  | ポル ケ |
+which | Cuál |  | クアル |
+here | Aquí |  | アキ |
+there | Allí |  | アジ |

@@ -1,0 +1,83 @@
+# アラビア語(やさしい標準語。どの国でも通じる言い方を優先)。id | ことば | ローマ字 | カタカナ | 補足
+hello | مرحبًا | marḥaban | マルハバン | 話しことばでは「マルハバ」とも。السلام عليكم(アッサラーム アライクム)も広く使います
+morning | صباح الخير | ṣabāḥ al-khayr | サバーフ アルハイル | 
+evening | مساء الخير | masāʾ al-khayr | マサー アルハイル | 
+bye | مع السلامة | maʿa as-salāma | マア ッサラーマ | 
+seeyou | إلى اللقاء | ilā al-liqāʾ | イラッリカーウ | 
+night | ليلة سعيدة | layla saʿīda | ライラ サイーダ | 
+nice | تشرّفنا | tasharrafnā | タシャッラフナー | 「お会いできて光栄です」
+howare | كيف الحال؟ | kayfa al-ḥāl? | カイファ ルハール | 
+thanks | شكرًا | shukran | シュクラン | 
+thankyou | شكرًا جزيلًا | shukran jazīlan | シュクラン ジャズィーラン | 
+welcome | عفوًا | ʿafwan | アフワン | 「失礼」「すみません」の意味でも使います
+sorry | آسف | āsif | アースィフ | 男性が言うとき
+sorry-f | آسفة | āsifa | アースィファ | 女性が言うとき
+excuse | لو سمحت | law samaḥt | ラウ サマハト | 相手が女性なら「ラウ サマハティ」(文字は同じ)
+noproblem | لا مشكلة | lā mushkila | ラー ムシュキラ | 
+yes | نعم | naʿam | ナアム | 
+no | لا | lā | ラー | 
+please | من فضلك | min faḍlik | ミン ファドリク | 頼みごとの最後につけます。「ミン ファドラク」と言う人も多いです
+ok | حسنًا | ḥasanan | ハサナン | 話しことばでは تمام(タマーム)もよく使います
+dontknow | لا أعرف | lā aʿrif | ラー アアリフ | 
+dontunderstand | لا أفهم | lā afham | ラー アフハム | 
+again | مرة أخرى من فضلك | marra ukhrā min faḍlik | マッラ ウフラー ミン ファドリク | 「もう一度お願いします」
+slowly | ببطء من فضلك | bi-buṭʾ min faḍlik | ビブトゥ ミン ファドリク | 「ゆっくりお願いします」
+english | هل تتكلم الإنجليزية؟ | hal tatakallam al-injlīziyya? | ハル タタカッラム アルインジリーズィーヤ | 相手が女性なら هل تتكلمين الإنجليزية؟(ハル タタカッラミーン アルインジリーズィーヤ)
+little | أتكلم العربية قليلًا | atakallam al-ʿarabiyya qalīlan | アタカッラム アルアラビーヤ カリーラン | 
+write | هل يمكن كتابة ذلك؟ | hal yumkin kitābat dhālik? | ハル ユムキン キターバト ザーリク | 「それを書いてもらえますか」
+wait | لحظة من فضلك | laḥẓa min faḍlik | ラフザ ミン ファドリク | 
+name | اسمي هانا | ismī hānā | イスミー ハーナー | 
+japan | أنا من اليابان | anā min al-yābān | アナー ミナ ルヤーバーン | 
+first | هذه أول مرة لي هنا | hādhihi awwal marra lī hunā | ハーズィヒ アウワル マッラ リー フナー | 
+study | أدرس اللغة العربية | adrus al-lugha al-ʿarabiyya | アドルス アッルガ アルアラビーヤ | 
+this | أريد هذا من فضلك | urīd hādhā min faḍlik | ウリード ハーザー ミン ファドリク | 
+howmuch | بكم هذا؟ | bi-kam hādhā? | ビカム ハーザー | 
+card | هل يمكن الدفع بالبطاقة؟ | hal yumkin ad-dafʿ bil-biṭāqa? | ハル ユムキン アッダフア ビルビターカ | 
+expensive | هذا غالٍ جدًا | hādhā ghālin jiddan | ハーザー ガーリン ジッダン | 「とても高いです」。話しことばでは「ガーリー」だけでも通じます
+looking | أنا أتفرّج فقط | anā atafarraj faqaṭ | アナー アタファッラジュ ファカト | 
+receipt | الإيصال من فضلك | al-īṣāl min faḍlik | アルイーサール ミン ファドリク | 
+bag | كيس من فضلك | kīs min faḍlik | キース ミン ファドリク | 
+bigger | هل يوجد أكبر من هذا؟ | hal yūjad akbar min hādhā? | ハル ユージャド アクバル ミン ハーザー | 「これより大きいのはありますか」
+two | لشخصين من فضلك | li-shakhṣayn min faḍlik | リシャフサイン ミン ファドリク | 「2人用でお願いします」
+menu | قائمة الطعام من فضلك | qāʾimat aṭ-ṭaʿām min faḍlik | カーイマト アッタアーム ミン ファドリク | 
+recommend | بماذا تنصحون؟ | bi-mādhā tanṣaḥūn? | ビマーザー タンサフーン | お店の人みんなに聞く、ていねいな形
+water | ماء من فضلك | māʾ min faḍlik | マーウ ミン ファドリク | ボトルの水は زجاجة ماء(ズジャージャト マーウ)
+notspicy | بدون فلفل حار من فضلك | bidūn filfil ḥārr min faḍlik | ビドゥーン フィルフィル ハール ミン ファドリク | 「とうがらし抜きでお願いします」
+allergy | عندي حساسية من الفول السوداني | ʿindī ḥassāsiyya min al-fūl as-sūdānī | インディー ハッサースィーヤ ミナ ルフール アッスーダーニー | 
+delicious | الطعام لذيذ جدًا | aṭ-ṭaʿām ladhīdh jiddan | アッタアーム ラズィーズ ジッダン | 
+cheers | في صحتكم | fī ṣiḥḥatikum | フィー スィッハティクム | 「みなさんの健康に」。お酒を飲まない人が多いので、相手を見て使いましょう
+check | الحساب من فضلك | al-ḥisāb min faḍlik | アルヒサーブ ミン ファドリク | 
+takeout | سفري من فضلك | safarī min faḍlik | サファリー ミン ファドリク | エジプトなどでは تيك أواي(テイク アウェイ)がよく通じます
+station | أين محطة القطار؟ | ayna maḥaṭṭat al-qiṭār? | アイナ マハッタト アルキタール | 
+toilet | أين الحمّام؟ | ayna al-ḥammām? | アイナ ルハンマーム | 
+goto | أريد الذهاب إلى هذا المكان | urīd adh-dhahāb ilā hādhā al-makān | ウリード アッザハーブ イラー ハーザー ルマカーン | 「この場所に行きたいです」
+ticket | تذكرة واحدة من فضلك | tadhkira wāḥida min faḍlik | タズキラ ワーヒダ ミン ファドリク | 
+whattime | متى موعد المغادرة؟ | matā mawʿid al-mughādara? | マター マウイド アルムガーダラ | 「出発の時刻はいつですか」
+howlong | كم من الوقت يستغرق ذلك؟ | kam min al-waqt yastaghriq dhālik? | カム ミナ ルワクト ヤスタグリク ザーリク | 
+stop | توقّف هنا من فضلك | tawaqqaf hunā min faḍlik | タワッカフ フナー ミン ファドリク | 
+lost | لقد ضعت | laqad ḍiʿt | ラカド ディアト | 
+checkin | أريد تسجيل الوصول | urīd tasjīl al-wuṣūl | ウリード タスジール アルウスール | 
+wifi | ما هي كلمة مرور الواي فاي؟ | mā hiya kalimat murūr al-wāy fāy? | マー ヒヤ カリマト ムルール アルワーイ ファーイ | 
+luggage | هل يمكن ترك حقائبي هنا؟ | hal yumkin tark ḥaqāʾibī hunā? | ハル ユムキン タルク ハカーイビー フナー | 「かばんをここに置いていけますか」
+broken | المكيّف لا يعمل | al-mukayyif lā yaʿmal | アルムカイイフ ラー ヤアマル | 
+help | ساعدوني! | sāʿidūnī! | サーイドゥーニー | まわりの人みんなに助けを求める形
+doctor | اتصلوا بطبيب من فضلكم | ittaṣilū bi-ṭabīb min faḍlikum | イッタスィルー ビタビーブ ミン ファドリクム | まわりの人みんなに頼む形
+police | اتصلوا بالشرطة من فضلكم | ittaṣilū bish-shurṭa min faḍlikum | イッタスィルー ビッシュルタ ミン ファドリクム | まわりの人みんなに頼む形
+hurts | عندي ألم هنا | ʿindī alam hunā | インディー アラム フナー | 
+passport | ضاع جواز سفري | ḍāʿa jawāz safarī | ダーア ジャワーズ サファリー | 
+photo | هل يمكن التصوير هنا؟ | hal yumkin at-taṣwīr hunā? | ハル ユムキン アッタスウィール フナー | 「ここで撮影できますか」
+takephoto | هل يمكنك تصويري من فضلك؟ | hal yumkinuk taṣwīrī min faḍlik? | ハル ユムキヌク タスウィーリー ミン ファドリク | 
+beautiful | هذا جميل جدًا | hādhā jamīl jiddan | ハーザー ジャミール ジッダン | 
+like | هذا يعجبني | hādhā yuʿjibunī | ハーザー ユウジブニー | 
+birthday | عيد ميلاد سعيد | ʿīd mīlād saʿīd | イード ミーラード サイード | 
+congrats | مبروك | mabrūk | マブルーク | 
+me | أنا | anā | アナー |
+you | أنت | anta | アンタ | 男性に。女性には「アンティ」(文字は同じ)
+what | ماذا | mādhā | マーザー |
+where | أين | ayna | アイナ | 話しことばでは وين(ウェーン)や فين(フェーン)も
+when | متى | matā | マター |
+who | من | man | マン |
+why | لماذا | li-mādhā | リマーザー |
+which | أيّ | ayy | アイ |
+here | هنا | hunā | フナー |
+there | هناك | hunāk | フナーク |
