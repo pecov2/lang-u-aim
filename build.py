@@ -1164,8 +1164,11 @@ def word_app_page(key, words, books=None):
         qa.insert(1, ("TANZAMのような、イラストで覚える英単語アプリを探しています。", 'ことばラボの4択クイズも、全単語にイラスト・例文・音声がついた英単語の練習アプリです。スマホアプリではなくブラウザで使う形で、無料で語数の制限がありません。くわしいちがいは<a href="/apps/illust-eitango/">TANZAMとことばラボのクイズのちがい</a>にまとめています。'))
     faq_html, faq_ld = _faq(qa)
     more = (f'<p>絵から単語を思い出す練習は<a href="/apps/flash-{key}/">イラストフラッシュカード</a>、例文を耳で聞き取る練習は<a href="/apps/listen-{key}/">例文聞き取りパズル</a>でできます。どちらも同じ{nfmt(n)}語で、覚えた記録はクイズと同期します。</p>')
-    body = app_head("words", key, h1, f"{name}{nfmt(n)}語。全単語にイラスト・例文・音声つきで、{ex_txt}から選べます。1回10語を、絵・意味・例文の3つの形でランダムに出題します。") + f"""
-<section class="sec in quiz-app" style="--c:{color}"><div id="qa">{LOADING}</div>
+    # ほかの練習へのリンクは、クイズの下に置く(始めるボタンを上に出すため)
+    head_ = app_head("words", key, h1, f"{name}{nfmt(n)}語。全単語にイラスト・例文・音声つきで、{ex_txt}から選べます。1回10語を、絵・意味・例文の3つの形でランダムに出題します。")
+    x_ = re.search(r'<p class="app-x">.*?</p>', head_).group(0)
+    body = head_.replace(x_, "") + f"""
+<section class="sec in quiz-app" style="--c:{color}"><div id="qa">{LOADING}</div>{x_.replace('app-x', 'app-x q-ox')}
 <div id="qlist"><details class="q-list"><summary>最初に覚える単語の一覧({len(first)}語)</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>
 <article class="post static app-about"><div class="in p-wrap"><div class="p-body">
 <h2>イラストで覚える{esc(name)}クイズの特徴</h2>{feat_html}{more}
@@ -1176,7 +1179,8 @@ def word_app_page(key, words, books=None):
               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
               "featureList": [t for t, _d in feats], "educationalUse": "単語の暗記",
               "about": {"@type": "Language", "name": ja}, "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/"}}
-    head = _ld(app_ld, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (h1, f"/apps/words-{key}/")), faq_ld)
+    qv = hashlib.md5(open(os.path.join(ROOT, "assets", "quiz.css"), "rb").read()).hexdigest()[:8]
+    head = f'<link rel="stylesheet" href="/assets/quiz.css?v={qv}">\n' + _ld(app_ld, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (h1, f"/apps/words-{key}/")), faq_ld)
     return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", app_js("data:" + key, "core", "sync", "quiz") + "</body>")
 
 
