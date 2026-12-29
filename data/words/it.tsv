@@ -90,7 +90,7 @@ economico	/ekoˈnɔːmiko/	(値段が)安い	a	Questa camicia era molto economic
 caro	/ˈkaːro/	(値段が)高い	a	Gli hotel di Tokyo sono cari.	東京のホテルは高いです。	cari	expensive
 bello	/ˈbɛllo/	美しい	a	Che bel panorama!	なんてきれいな景色でしょう！	bel	beautiful
 occupato	/okkuˈpaːto/	忙しい	a	Questa settimana sono occupato.	今週は忙しいです。	occupato	busy
-avere fame	/aˈveːre ˈfaːme/	お腹がすく	a	Ho fame. Andiamo a pranzo.	お腹がすきました。お昼にしましょう。	fame	hungry
+avere fame	/aˈveːre ˈfaːme/	お腹がすく	v	Ho fame. Andiamo a pranzo.	お腹がすきました。お昼にしましょう。	fame	hungry
 stanco	/ˈstaŋko/	疲れた	a	Dopo il lavoro sono stanco.	仕事のあとは疲れています。	stanco	tired
 giovane	/ˈdʒoːvane/	若い	a	Lei è giovane e piena di energia.	彼女は若くて元気いっぱいです。	giovane	young
 gentile	/dʒenˈtiːle/	親切な・やさしい	a	Grazie, sei molto gentile.	ありがとう。とても親切ですね。	gentile	kind
@@ -2338,9 +2338,9 @@ la metà	/meˈta/	半分	n	Lei ha tagliato la mela a metà.	彼女はりんご�
 mezzogiorno	/meddzoˈdʒorno/	正午	n	Pranziamo a mezzogiorno.	わたしたちは正午に昼ごはんを食べます。	mezzogiorno	noon
 il pomeriggio	/pomeˈriddʒo/	午後	n	Di pomeriggio giochiamo al parco.	わたしたちは午後に公園で遊びます。	pomeriggio	afternoon
 la sera	/ˈseːra/	夕方・晩	n	La sera il cielo è arancione.	夕方は空がオレンジ色です。	sera	evening
-ciao	/ˈtʃaːo/	やあ(友だちに)	d	Lei ha detto ciao alla sua amica.	彼女は友だちにこんにちはと言いました。	ciao	hello
-scusa	/ˈskuːza/	ごめん(友だちに)	d	Scusa, ho rotto il tuo giocattolo.	おもちゃをこわしてごめんなさい。	Scusa	sorry
-benvenuto	/benveˈnuːto/	ようこそ・歓迎する	v	Benvenuto a casa nostra!	わが家へようこそ!	Benvenuto	welcome
+ciao	/ˈtʃaːo/	やあ(友だちに)	x	Lei ha detto ciao alla sua amica.	彼女は友だちにこんにちはと言いました。	ciao	hello
+scusa	/ˈskuːza/	ごめん(友だちに)	x	Scusa, ho rotto il tuo giocattolo.	おもちゃをこわしてごめんなさい。	Scusa	sorry
+benvenuto	/benveˈnuːto/	ようこそ・歓迎する	x	Benvenuto a casa nostra!	わが家へようこそ!	Benvenuto	welcome
 il baseball	/ˈbeizbol/	野球	n	Stanno giocando a baseball.	彼らは野球をしています。	baseball	baseball
 la pallacanestro	/pallakaˈnɛstro/	バスケットボール	n	Lui è bravo a pallacanestro.	彼はバスケットボールが得意です。	pallacanestro	basketball
 il calcio	/ˈkaltʃo/	サッカー	n	Giochiamo a calcio dopo la scuola.	わたしたちは放課後にサッカーをします。	calcio	soccer
@@ -2854,7 +2854,7 @@ fare il download	/ˈfare il ˈdaunlod/	ダウンロードする	v	Ho fatto il do
 scansionare	/skansjoˈnare/	スキャンする・読み取る	v	Il cassiere ha scansionato il latte.	レジの人が牛乳を読み取りました。	scansionato	scan
 alzarsi dal letto	/alˈtsarsi dal ˈlɛtto/	起きる	v	Mi alzo dal letto alle sei ogni giorno.	私は毎日6時に起きます。	alzo dal letto	get up
 consultare il dizionario	/konsulˈtare il dittsjoˈnarjo/	辞書で調べる	v	Consulta il dizionario per quella parola.	その単語を辞書で調べなさい。	Consulta il dizionario	look up
-attento!	/atˈtɛnto/	気をつけて！	d	Attento! Arriva una macchina.	気をつけて!車が来るよ。	Attento	watch out
+attento!	/atˈtɛnto/	気をつけて！	x	Attento! Arriva una macchina.	気をつけて!車が来るよ。	Attento	watch out
 trovare per caso	/troˈvare per ˈkazo/	偶然見つける	v	Ho trovato per caso una vecchia foto in una scatola.	箱の中で古い写真を偶然見つけました。	per caso	come across
 riscaldarsi	/riskalˈdarsi/	準備運動をする	v	I giocatori si stanno riscaldando prima della partita.	選手たちは試合前に準備運動をしています。	riscaldando	warm up
 esaurirsi	/ezauˈrirsi/	売り切れる	v	I biglietti si sono esauriti in un'ora.	チケットは1時間で売り切れました。	esauriti	sell out
@@ -3521,7 +3521,7 @@ la bustina di tè	/busˈtina di ˈtɛ/	ティーバッグ	n	Metti una bustina di
 stare al passo	/ˈstaːre al ˈpasso/	遅れずについていく	v	Più piano! Non riesco a stare al passo.	ゆっくり!ついていけないよ。	stare al passo	keep up
 mettere via	/ˈmettere ˈvia/	しまう	v	Metti via i libri.	本をしまいなさい。	Metti via	put away
 spegnere l'incendio	/ˈspeɲɲere lin ˈtʃɛndjo/	(火を)消す	v	I pompieri hanno spento l'incendio.	消防士たちが火を消しました。	spento l'incendio	put out
-prego (fai pure)	/fai ˈpure/	どうぞ(先に進む)	v	Posso sedermi qui? —Fai pure.	ここに座ってもいい?—どうぞ。	Fai pure	go ahead
+prego (fai pure)	/fai ˈpure/	どうぞ(先に進む)	x	Posso sedermi qui? —Fai pure.	ここに座ってもいい?—どうぞ。	Fai pure	go ahead
 girarsi	/dʒiˈrarsi/	振り向く	v	Si è girata e ha sorriso.	彼女は振り向いてほほえみました。	girata	turn around
 posare	/poˈzare/	下に置く	v	Posa quella scatola pesante.	その重い箱を下に置いて。	Posa	put down
 rilassato	/rilasˈsato/	くつろいだ	a	Nel bagno mi sento rilassato.	お風呂でくつろいだ気分になります。	rilassato	relaxed
@@ -5034,7 +5034,7 @@ l'ambulatorio medico	/ambulaˈtɔːrjo ˈmɛːdiko/	診療所	n	L'ambulatorio me
 l'ordine del giorno	/ˈordine del ˈdʒorno/	議題	n	Il primo punto all'ordine del giorno è il bilancio.	議題の最初は予算だ。	ordine del giorno	agenda
 la comunicazione interna	/komunikatˈtsjoːne inˈtɛrna/	社内連絡	n	Il direttore ha inviato una comunicazione interna a tutto il personale.	部長が全社員に社内連絡を送った。	comunicazione interna	memo
 l'affare	/afˈfaːre/	お買い得品	n	Questa giacca è stata un vero affare.	この上着は本当にお買い得だった。	affare	bargain
-la sala VIP	/ˈsaːla vi.aiˈpi/	ラウンジ	n	Abbiamo aspettato nella sala VIP dell'aeroporto.	空港のラウンジで待った。	sala VIP	lounge
+la sala VIP	/ˈsaːla viaiˈpi/	ラウンジ	n	Abbiamo aspettato nella sala VIP dell'aeroporto.	空港のラウンジで待った。	sala VIP	lounge
 congedare	/kondʒeˈdaːre/	解散させる	v	La maestra congederà la classe in anticipo.	先生はクラスを早めに解散させるだろう。	congederà	dismiss
 la merce	/ˈmɛrtʃe/	貨物	n	Il treno trasporta merce in tutto il paese.	その列車は国中に貨物を運ぶ。	merce	freight
 il parcheggiatore	/parkeddʒaˈtoːre/	駐車係	n	Il parcheggiatore dell'albergo ha parcheggiato l'auto.	ホテルの駐車係が車をとめてくれた。	parcheggiatore	valet

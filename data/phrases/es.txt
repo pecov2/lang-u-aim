@@ -1,5 +1,5 @@
 # スペイン語(スペインの標準。中南米でよく変わるところだけ補足に書く)。id | ことば | (空) | カタカナ | 補足
-hello | Hola |  | オーラ | 店に入るときにもひとこと
+hello | Hola |  | オラ | 店に入るときにもひとこと
 morning | Buenos días |  | ブエノス ディーアス | 昼食の時間、午後2時ごろまで使う
 evening | Buenas noches |  | ブエナス ノーチェス | 暗くなってから。明るいうちはBuenas tardes(ブエナス タルデス)
 bye | Adiós |  | アディオス |
@@ -53,7 +53,7 @@ station | ¿Dónde está la estación? |  | ドンデ エスタ ラ エスタシ
 toilet | ¿Dónde está el baño? |  | ドンデ エスタ エル バーニョ | 表示はASEOSやSERVICIOSのことも多い
 goto | Quiero ir aquí |  | キエロ イール アキ |
 ticket | Un billete, por favor |  | ウン ビジェーテ ポル ファボール | 中南米ではboleto(ボレート)やpasaje(パサーヘ)
-whattime | ¿A qué hora sale? |  | ア ケ オーラ サーレ |
+whattime | ¿A qué hora sale? |  | ア ケ オラ サーレ |
 howlong | ¿Cuánto se tarda? |  | クアント セ タルダ |
 stop | Pare aquí, por favor |  | パーレ アキ ポル ファボール |
 lost | Me he perdido |  | メ エ ペルディード | 男女同じ形。中南米ではMe perdí(メ ペルディ)

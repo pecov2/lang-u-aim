@@ -786,7 +786,7 @@ gemütlich	/ɡəˈmyːtlɪç/	居心地のいい	a	Dieses Café ist klein und ge
 ordentlich	/ˈɔʁdn̩tlɪç/	きちんと片づいた	a	Ihr Zimmer ist immer ordentlich.	彼女の部屋はいつも片づいています。	ordentlich	tidy
 schwindlig	/ˈʃvɪndlɪç/	めまいがする	a	Mir ist schwindlig.	めまいがします。	schwindlig	dizzy
 furchtbar	/ˈfʊʁçtbaːɐ̯/	ひどい	a	Das Wetter war furchtbar.	天気はひどいものでした。	furchtbar	awful
-Muskelkater haben	/ˈmʊskl̩ˌkaːtɐ/	筋肉痛だ	a	Vom Laufen habe ich Muskelkater in den Beinen.	走ったせいで足が痛いです。	Muskelkater	sore
+Muskelkater haben	/ˈmʊskl̩ˌkaːtɐ/	筋肉痛だ	v	Vom Laufen habe ich Muskelkater in den Beinen.	走ったせいで足が痛いです。	Muskelkater	sore
 ausgezeichnet	/ˈaʊ̯sɡəˌt͡saɪ̯çnət/	すばらしい・優秀な	a	Dein Englisch ist ausgezeichnet!	あなたの英語はすばらしい！	ausgezeichnet	excellent
 weit	/vaɪ̯t/	ゆるい	a	Diese Hose ist zu weit.	このズボンはゆるすぎます。	weit	loose
 eigentlich	/ˈaɪ̯ɡn̩tlɪç/	実は	d	Eigentlich war ich noch nie dort.	実は、そこに行ったことはありません。	Eigentlich	actually
@@ -984,7 +984,7 @@ schockiert	/ʃɔˈkiːɐ̯t/	ショックを受けた	a	Wir waren über die Nach
 gefälscht	/ɡəˈfɛlʃt/	偽物の	a	Diese Tasche ist gefälscht.	このバッグは偽物です。	gefälscht	fake
 älter	/ˈɛltɐ/	年配の	a	Bitte überlasst älteren Menschen euren Platz.	お年寄りに席をゆずってください。	älteren	elderly
 hohl	/hoːl/	中が空洞の	a	Dieser Baum ist innen hohl.	この木は中が空洞です。	hohl	hollow
-einen Bärenhunger haben	/ˈbɛːʁənˌhʊŋɐ/	おなかがぺこぺこの	a	Ich habe einen Bärenhunger! Lass uns essen.	おなかぺこぺこ！食べよう。	Bärenhunger	starving
+einen Bärenhunger haben	/ˈbɛːʁənˌhʊŋɐ/	おなかがぺこぺこの	v	Ich habe einen Bärenhunger! Lass uns essen.	おなかぺこぺこ！食べよう。	Bärenhunger	starving
 rau	/ʁaʊ̯/	ざらざらした	a	Die Wand fühlt sich rau an.	壁はざらざらしています。	rau	rough
 stinken	/ˈʃtɪŋkn̩/	くさい(においがする)	v	Diese Socken stinken!	この靴下くさい！	stinken	smelly
 eng	/ɛŋ/	きつい	a	Diese Schuhe sind zu eng.	この靴はきつすぎます。	eng	tight
@@ -1184,7 +1184,7 @@ herrisch	/ˈhɛʁɪʃ/	いばった・仕切りたがる	a	Meine große Schweste
 zuckersüß	/ˈt͡sʊkɐˌzyːs/	とてもかわいい	a	Was für ein zuckersüßer Welpe!	なんてかわいい子犬！	zuckersüßer	adorable
 traumhaft	/ˈtʁaʊ̯mhaft/	とても美しい	a	Die Aussicht ist traumhaft.	景色がとても美しいです。	traumhaft	gorgeous
 Riesen-	/ˈʁiːzn̩/	巨大な(巨人のような)	a	Im Park steht ein Riesenbaum.	公園に巨大な木があります。	Riesenbaum	giant
-ein dickes Fell haben	/fɛl/	毛がふさふさだ(dickes Fell)	a	Meine Katze hat ein dickes Fell.	うちの猫は毛がふさふさです。	dickes Fell	furry
+ein dickes Fell haben	/fɛl/	毛がふさふさだ(dickes Fell)	v	Meine Katze hat ein dickes Fell.	うちの猫は毛がふさふさです。	dickes Fell	furry
 brandneu	/ˈbʁantˈnɔɪ̯/	新品の	a	Ich habe ein brandneues Fahrrad gekauft.	新品の自転車を買いました。	brandneues	brand-new
 gebraucht	/ɡəˈbʁaʊ̯xt/	中古の	a	Das ist ein gebrauchtes Buch.	これは古本です。	gebrauchtes	secondhand
 wasserdicht	/ˈvasɐˌdɪçt/	防水の	a	Diese Uhr ist wasserdicht.	この時計は防水です。	wasserdicht	waterproof
@@ -2338,9 +2338,9 @@ Uhr (volle Stunde)	/uːɐ̯/	〜時(ちょうど)	d	Es ist drei Uhr.	3時です�
 der Mittag	/ˈmɪtaːk/	正午	n	Wir essen um zwölf zu Mittag.	わたしたちは正午に昼ごはんを食べます。	Mittag	noon
 der Nachmittag	/ˈnaːxmɪtaːk/	午後	n	Am Nachmittag spielen wir im Park.	わたしたちは午後に公園で遊びます。	Nachmittag	afternoon
 der Abend	/ˈaːbn̩t/	夕方・晩	n	Am Abend ist der Himmel orange.	夕方は空がオレンジ色です。	Abend	evening
-hallo	/haˈloː/	こんにちは	d	Sie hat ihrer Freundin hallo gesagt.	彼女は友だちにこんにちはと言いました。	hallo	hello
-es tut mir leid	/ɛs tuːt miːɐ̯ laɪ̯t/	ごめんなさい・すまなく思って	a	Es tut mir leid, dass ich dein Spielzeug kaputt gemacht habe.	おもちゃをこわしてごめんなさい。	Es tut mir leid	sorry
-willkommen	/vɪlˈkɔmən/	ようこそ・歓迎する	v	Willkommen bei uns!	わが家へようこそ!	Willkommen	welcome
+hallo	/haˈloː/	こんにちは	x	Sie hat ihrer Freundin hallo gesagt.	彼女は友だちにこんにちはと言いました。	hallo	hello
+es tut mir leid	/ɛs tuːt miːɐ̯ laɪ̯t/	ごめんなさい・すまなく思って	x	Es tut mir leid, dass ich dein Spielzeug kaputt gemacht habe.	おもちゃをこわしてごめんなさい。	Es tut mir leid	sorry
+willkommen	/vɪlˈkɔmən/	ようこそ・歓迎する	x	Willkommen bei uns!	わが家へようこそ!	Willkommen	welcome
 der Baseball	/ˈbeːsbɔːl/	野球	n	Sie spielen Baseball.	彼らは野球をしています。	Baseball	baseball
 der Basketball	/ˈbaːskətbal/	バスケットボール	n	Er ist gut im Basketball.	彼はバスケットボールが得意です。	Basketball	basketball
 der Fußball	/ˈfuːsbal/	サッカー	n	Wir spielen nach der Schule Fußball.	わたしたちは放課後にサッカーをします。	Fußball	soccer
@@ -2833,7 +2833,7 @@ das Plakat	/plaˈkaːt/	ポスター	n	An der Wand hängt ein Filmplakat.	壁に
 die Fliese	/ˈfliːzə/	タイル	n	Das Bad hat blaue Fliesen.	浴室には青いタイルが貼ってあります。	Fliesen	tile
 die Verpackung	/fɛɐ̯ˈpakʊŋ/	包み紙	n	Wirf die Bonbonverpackung in den Müll.	あめの包み紙はごみ箱に入れてね。	Bonbonverpackung	wrapper
 das Rezept (vom Arzt)	/ʁeˈt͡sɛpt/	処方箋	n	Der Arzt hat mir ein Rezept gegeben.	医者は私に処方箋をくれました。	Rezept	prescription
-das Festnetztelefon	/ˈfɛstnɛt͡s.teleˌfoːn/	電話機(固定電話)	n	Das Festnetztelefon auf dem Schreibtisch klingelt.	机の上の電話が鳴っています。	Festnetztelefon	telephone
+das Festnetztelefon	/ˈfɛstnɛt͡steleˌfoːn/	電話機(固定電話)	n	Das Festnetztelefon auf dem Schreibtisch klingelt.	机の上の電話が鳴っています。	Festnetztelefon	telephone
 das Festmahl	/ˈfɛstˌmaːl/	ごちそう・祝宴	n	Der König gab ein großes Festmahl.	王様は盛大な宴を開きました。	Festmahl	feast
 die Enkelin	/ˈɛŋkəlɪn/	孫娘	n	Oma liest ihrer Enkelin vor.	おばあちゃんが孫娘に本を読んであげています。	Enkelin	granddaughter
 die Verlegenheit	/fɛɐ̯ˈleːɡn̩haɪ̯t/	恥ずかしさ	n	Er wurde rot vor Verlegenheit.	彼は恥ずかしさで顔が真っ赤になりました。	Verlegenheit	embarrassment
@@ -2854,7 +2854,7 @@ herunterladen	/hɛˈʁʊntɐˌlaːdn̩/	ダウンロードする	v	Ich habe ein 
 scannen	/ˈskɛnən/	スキャンする・読み取る	v	Der Kassierer hat die Milch gescannt.	レジの人が牛乳を読み取りました。	gescannt	scan
 aufstehen	/ˈaʊ̯fˌʃteːən/	起きる	v	Ich stehe jeden Tag um sechs auf.	私は毎日6時に起きます。	stehe	get up
 nachschlagen	/ˈnaːxˌʃlaːɡn̩/	調べる	v	Schlag das Wort im Wörterbuch nach.	その単語を辞書で調べなさい。	Schlag	look up
-Pass auf!	/pas ˈaʊ̯f/	気をつける	v	Pass auf! Ein Auto kommt.	気をつけて!車が来るよ。	Pass auf	watch out
+Pass auf!	/pas ˈaʊ̯f/	気をつける	x	Pass auf! Ein Auto kommt.	気をつけて!車が来るよ。	Pass auf	watch out
 stoßen auf	/ˈʃtoːsn̩ aʊ̯f/	偶然見つける	v	Ich bin in einer Kiste auf ein altes Foto gestoßen.	箱の中で古い写真を偶然見つけました。	gestoßen	come across
 sich aufwärmen	/zɪç ˈaʊ̯fˌvɛʁmən/	準備運動をする	v	Die Spieler wärmen sich vor dem Spiel auf.	選手たちは試合前に準備運動をしています。	wärmen	warm up
 ausverkauft sein	/ˈaʊ̯sfɛɐ̯ˌkaʊ̯ft/	売り切れる	v	Die Karten waren in einer Stunde ausverkauft.	チケットは1時間で売り切れました。	ausverkauft	sell out
@@ -3521,7 +3521,7 @@ der Teebeutel	/ˈteːˌbɔɪ̯tl̩/	ティーバッグ	n	Leg einen Teebeutel in 
 mithalten	/ˈmɪtˌhaltn̩/	遅れずについていく	v	Langsamer! Ich kann nicht mithalten.	ゆっくり!ついていけないよ。	mithalten	keep up
 wegräumen	/ˈvɛkˌʁɔɪ̯mən/	しまう	v	Räum deine Bücher weg.	本をしまいなさい。	Räum	put away
 das Feuer löschen	/ˈfɔɪ̯ɐ ˈlœʃn̩/	(火を)消す	v	Die Feuerwehr hat das Feuer gelöscht.	消防士たちが火を消しました。	Feuer gelöscht	put out
-nur zu	/nuːɐ̯ t͡suː/	どうぞ(先に進む)	v	Darf ich mich hier hinsetzen? —Nur zu.	ここに座ってもいい?—どうぞ。	Nur zu	go ahead
+nur zu	/nuːɐ̯ t͡suː/	どうぞ(先に進む)	x	Darf ich mich hier hinsetzen? —Nur zu.	ここに座ってもいい?—どうぞ。	Nur zu	go ahead
 sich umdrehen	/zɪç ˈʊmˌdʁeːən/	振り向く	v	Sie hat sich umgedreht und gelächelt.	彼女は振り向いてほほえみました。	umgedreht	turn around
 abstellen	/ˈapˌʃtɛlən/	下に置く	v	Stell die schwere Kiste ab.	その重い箱を下に置いて。	Stell	put down
 entspannt	/ɛntˈʃpant/	くつろいだ	a	In der Badewanne fühle ich mich entspannt.	お風呂でくつろいだ気分になります。	entspannt	relaxed
@@ -4037,7 +4037,7 @@ der Wintermantel	/ˈvɪntɐˌmantl̩/	冬のコート	n	Zieh deinen Wintermantel
 das Gerücht	/ɡəˈʁʏçt/	うわさ	n	Ich hörte ein Gerücht über den neuen Lehrer.	新しい先生のうわさを聞いた。	Gerücht	rumor
 die Sitzung	/ˈzɪt͡sʊŋ/	会合	n	Die Trainingssitzung dauert eine Stunde.	その練習会は1時間続く。	Trainingssitzung	session
 der Zuschauer	/ˈt͡suːˌʃaʊ̯ɐ/	観客	n	Die Zuschauer jubelten laut.	観客は大声で声援を送った。	Zuschauer	spectator
-die Lebenserhaltung	/ˈleːbn̩s.ʔɛɐ̯ˌhaltʊŋ/	生存	n	Wasser ist für die Lebenserhaltung nötig.	水は生存に必要だ。	Lebenserhaltung	survival
+die Lebenserhaltung	/ˈleːbn̩sʔɛɐ̯ˌhaltʊŋ/	生存	n	Wasser ist für die Lebenserhaltung nötig.	水は生存に必要だ。	Lebenserhaltung	survival
 der Tourismus	/tuˈʁɪsmʊs/	観光業	n	Der Tourismus ist wichtig für diese Insel.	この島にとって観光業は重要だ。	Tourismus	tourism
 die Skijacke	/ˈʃiːˌjakə/	スキーウェア	n	Meine Skijacke ist warm und wasserdicht.	私のスキーウェアは暖かくて防水だ。	Skijacke	ski jacket
 der Erziehungsberechtigte	/ɛɐ̯ˈt͡siːʊŋsbəˌʁɛçtɪçtə/	保護者	n	Ein Elternteil oder Erziehungsberechtigter muss unterschreiben.	親または保護者がこれに署名しなければならない。	Erziehungsberechtigter	guardian
@@ -6761,7 +6761,7 @@ die Vorliebe	/ˈfoːɐ̯ˌliːbə/	好み	n	Haben Sie eine Vorliebe für einen F
 die Geldsendung	/ˈɡɛltˌzɛndʊŋ/	送金	n	Wir haben Ihre Geldsendung heute Morgen erhalten.	今朝ご送金を受け取りました。	Geldsendung	remittance
 der Situation entsprechend	/deːɐ̯ zituaˈtsi̯oːn ɛntˈʃpʁɛçn̩t/	ふさわしく	d	Bitte kleiden Sie sich für das Vorstellungsgespräch der Situation entsprechend.	面接にふさわしく服装を整えてください。	der Situation entsprechend	suitably
 der Schweißer	/ˈʃvaɪ̯sɐ/	溶接工	n	Der Schweißer setzte seine Maske auf und verband die Stahlplatten.	溶接工はマスクをつけて鋼板をつなぎ合わせた。	Schweißer	welder
-oberste Priorität haben	/ˈoːbɐstə pʁi̯oʁiˈtɛːt ˈhaːbn̩/	最も重要な	a	In dieser Fabrik hat Sicherheit oberste Priorität.	この工場では安全が最も重要だ。	oberste Priorität	paramount
+oberste Priorität haben	/ˈoːbɐstə pʁi̯oʁiˈtɛːt ˈhaːbn̩/	最も重要な	v	In dieser Fabrik hat Sicherheit oberste Priorität.	この工場では安全が最も重要だ。	oberste Priorität	paramount
 die Anwesenheitsliste	/ˈanveːzn̩haɪ̯tsˌlɪstə/	出勤記録	n	Ihre Anwesenheitsliste ist dieses Jahr lückenlos.	彼女は今年の出勤記録が皆勤だ。	Anwesenheitsliste	attendance record
 das Bekleidungsgeschäft	/bəˈklaɪ̯dʊŋsɡəˌʃɛft/	衣料品店	n	In der Hauptstraße hat ein neues Bekleidungsgeschäft eröffnet.	メイン通りに新しい衣料品店が開店した。	Bekleidungsgeschäft	clothing store
 die Postanschrift	/ˈpɔstʔanˌʃʁɪft/	郵送先住所	n	Bitte tragen Sie Ihre Postanschrift in das Formular ein.	用紙に郵送先住所を書いてください。	Postanschrift	mailing address
@@ -8107,7 +8107,7 @@ die Farbwanne	/ˈfaʁpˌvanə/	塗料皿	n	Gieß etwas Farbe in die Farbwanne.	�
 der Schleifklotz	/ˈʃlaɪ̯fˌklɔt͡s/	サンディングブロック	n	Glätte die Kante mit einem Schleifklotz.	サンディングブロックで角をなめらかにして。	Schleifklotz	sanding block
 das Lot	/loːt/	下げ振り	n	Prüf mit einem Lot, ob die Wand gerade ist.	下げ振りで壁がまっすぐか確かめて。	Lot	plumb line
 der Fleckentferner	/ˈflɛkʔɛntˌfɛʁnɐ/	染み抜き剤	n	Dieser Fleckentferner wirkt bei Kaffeeflecken.	この染み抜き剤はコーヒーのこぼれに効く。	Fleckentferner	stain remover
-der Medizinschrank	/me.diˈt͡siːnˌʃʁaŋk/	薬棚	n	Das Aspirin ist im Medizinschrank.	アスピリンは薬棚にある。	Medizinschrank	medicine cabinet
+der Medizinschrank	/mediˈt͡siːnˌʃʁaŋk/	薬棚	n	Das Aspirin ist im Medizinschrank.	アスピリンは薬棚にある。	Medizinschrank	medicine cabinet
 das Doppelbett	/ˈdɔpl̩ˌbɛt/	ダブルベッド	n	Das Zimmer hat ein Doppelbett.	その部屋にはダブルベッドが1台ある。	Doppelbett	double bed
 das Einzelbett	/ˈaɪ̯nt͡sl̩ˌbɛt/	シングルベッド(ツインの片方)	n	Jedes Kind schläft in einem Einzelbett.	子どもたちはそれぞれシングルベッドで寝ている。	Einzelbett	twin bed
 der Stubenwagen	/ˈʃtuːbn̩ˌvaːɡn̩/	新生児用ベッド	n	Das Baby schläft im Stubenwagen.	赤ちゃんは新生児用ベッドで眠っている。	Stubenwagen	bassinet

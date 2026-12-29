@@ -2832,7 +2832,7 @@ poster|das Plakat|/plaˈkaːt/|An der Wand hängt ein Filmplakat.|Filmplakat
 tile|die Fliese|/ˈfliːzə/|Das Bad hat blaue Fliesen.|Fliesen
 wrapper|die Verpackung|/fɛɐ̯ˈpakʊŋ/|Wirf die Bonbonverpackung in den Müll.|Bonbonverpackung
 prescription|das Rezept (vom Arzt)|/ʁeˈt͡sɛpt/|Der Arzt hat mir ein Rezept gegeben.|Rezept
-telephone|das Festnetztelefon|/ˈfɛstnɛt͡s.teleˌfoːn/|Das Festnetztelefon auf dem Schreibtisch klingelt.|Festnetztelefon
+telephone|das Festnetztelefon|/ˈfɛstnɛt͡steleˌfoːn/|Das Festnetztelefon auf dem Schreibtisch klingelt.|Festnetztelefon
 feast|das Festmahl|/ˈfɛstˌmaːl/|Der König gab ein großes Festmahl.|Festmahl
 granddaughter|die Enkelin|/ˈɛŋkəlɪn/|Oma liest ihrer Enkelin vor.|Enkelin
 embarrassment|die Verlegenheit|/fɛɐ̯ˈleːɡn̩haɪ̯t/|Er wurde rot vor Verlegenheit.|Verlegenheit
@@ -4036,7 +4036,7 @@ winter coat|der Wintermantel|/ˈvɪntɐˌmantl̩/|Zieh deinen Wintermantel an.|W
 rumor|das Gerücht|/ɡəˈʁʏçt/|Ich hörte ein Gerücht über den neuen Lehrer.|Gerücht
 session|die Sitzung|/ˈzɪt͡sʊŋ/|Die Trainingssitzung dauert eine Stunde.|Trainingssitzung
 spectator|der Zuschauer|/ˈt͡suːˌʃaʊ̯ɐ/|Die Zuschauer jubelten laut.|Zuschauer
-survival|die Lebenserhaltung|/ˈleːbn̩s.ʔɛɐ̯ˌhaltʊŋ/|Wasser ist für die Lebenserhaltung nötig.|Lebenserhaltung
+survival|die Lebenserhaltung|/ˈleːbn̩sʔɛɐ̯ˌhaltʊŋ/|Wasser ist für die Lebenserhaltung nötig.|Lebenserhaltung
 tourism|der Tourismus|/tuˈʁɪsmʊs/|Der Tourismus ist wichtig für diese Insel.|Tourismus
 ski jacket|die Skijacke|/ˈʃiːˌjakə/|Meine Skijacke ist warm und wasserdicht.|Skijacke
 guardian|der Erziehungsberechtigte|/ɛɐ̯ˈt͡siːʊŋsbəˌʁɛçtɪçtə/|Ein Elternteil oder Erziehungsberechtigter muss unterschreiben.|Erziehungsberechtigter
@@ -8106,7 +8106,7 @@ paint tray|die Farbwanne|/ˈfaʁpˌvanə/|Gieß etwas Farbe in die Farbwanne.|Fa
 sanding block|der Schleifklotz|/ˈʃlaɪ̯fˌklɔt͡s/|Glätte die Kante mit einem Schleifklotz.|Schleifklotz
 plumb line|das Lot|/loːt/|Prüf mit einem Lot, ob die Wand gerade ist.|Lot
 stain remover|der Fleckentferner|/ˈflɛkʔɛntˌfɛʁnɐ/|Dieser Fleckentferner wirkt bei Kaffeeflecken.|Fleckentferner
-medicine cabinet|der Medizinschrank|/me.diˈt͡siːnˌʃʁaŋk/|Das Aspirin ist im Medizinschrank.|Medizinschrank
+medicine cabinet|der Medizinschrank|/mediˈt͡siːnˌʃʁaŋk/|Das Aspirin ist im Medizinschrank.|Medizinschrank
 double bed|das Doppelbett|/ˈdɔpl̩ˌbɛt/|Das Zimmer hat ein Doppelbett.|Doppelbett
 twin bed|das Einzelbett|/ˈaɪ̯nt͡sl̩ˌbɛt/|Jedes Kind schläft in einem Einzelbett.|Einzelbett
 bassinet|der Stubenwagen|/ˈʃtuːbn̩ˌvaːɡn̩/|Das Baby schläft im Stubenwagen.|Stubenwagen

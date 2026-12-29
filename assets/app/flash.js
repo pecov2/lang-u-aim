@@ -50,11 +50,11 @@ function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.ma
 app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
 <div class="bk2-list">${row(null,null)}</div>
 ${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
-<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。</p></div>`;
+<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。be動詞・代名詞・前置詞のような絵にしにくい語は入っていません。<a href="/apps/phrases-${D.lang}/#kihon">骨組みのことば</a>にまとめてあります。</p></div>`;
 app.querySelector('.qz-back').onclick=home;
 app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);home();top_()});top_()}
 /* 枚数は決めずに、山札から続けてめくる。タップで 絵→答え→次へ。「覚えた」は流れを止めない別ボタン */
-function start(mode){const ks=mode==='rev'?K.ensure(D.lang):{},dd=w=>ks[w.id]?ks[w.id][1]:0;let ws=mode==='rev'?shuf(WB.filter(known)).sort((a,b)=>dd(a)-dd(b)):WB.filter(w=>!known(w));if(mode!=='rev'&&opt.ord!=='seq')ws=shuf(ws);if(mode!=='rev'&&opt.ord==='lv')ws.sort((a,b)=>a.l-b.l);
+function start(mode){try{if(book&&!localStorage.getItem(BK))localStorage.setItem(BK,book.id)}catch(_){}const ks=mode==='rev'?K.ensure(D.lang):{},dd=w=>ks[w.id]?ks[w.id][1]:0;let ws=mode==='rev'?shuf(WB.filter(known)).sort((a,b)=>dd(a)-dd(b)):WB.filter(w=>!known(w));if(mode!=='rev'&&opt.ord!=='seq')ws=shuf(ws);if(mode!=='rev'&&opt.ord==='lv')ws.sort((a,b)=>a.l-b.l);
  if(!ws.length)return home();st={on:true,mode,pool:ws,i:0,ok:0,total:ws.length,flip:false,busy:false};last={n:0,ok:0};card(true);top_()}
 function front(w){return `<div class="fc-face fc-f"><img class="fc-img" src="${w.xi}" alt="" width="400" height="300"><button class="say fc-say" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="もう一度聞く">▶</button></div>`}
 function back(w){return `<div class="fc-face fc-b"><div class="fc-bd">

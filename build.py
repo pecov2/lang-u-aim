@@ -739,7 +739,7 @@ def path_block(lang, posts):
         ("greet", "あいさつを声に出す", "いちばんよく使うひとことを、カナと音声で。", [(f"/apps/phrases-{lang}/#s-greet", "あいさつとお礼のフレーズ")], {"k": "phr", "ids": ph["greet"] + ph["thanks"]}),
         ("first", "はじめの100語を覚える", "くらしと旅ですぐ使う単語だけを集めました。1回10語、10回で一周します。", [(f"/apps/words-{lang}/?book=x-first", "クイズで覚える"), (f"/apps/flash-{lang}/?book=x-first", "カードで覚える")], {"k": "words", "ids": first}),
         ("numbers", "数と時間を言う", "買い物、待ち合わせ、切符。数がわかると、できることが増えます。", [(f"/apps/words-{lang}/?book=t-tm", "数と時間の単語")], {"k": "words", "ids": sorted(i for j, i in enumerate(at) if i in themes and word_levels.level_of(i, at[i]["p"], j) == 1)}),
-        ("self", "自分のことを話し、聞き返す", "名前と出身が言えて、聞き返せれば、会話が続きます。", [(f"/apps/phrases-{lang}/#s-self", "自己紹介のフレーズ"), (f"/apps/phrases-{lang}/#s-basic", "聞き返すフレーズ")], {"k": "phr", "ids": ph["self"] + ph["basic"]}),
+        ("self", "自分のことを話し、聞き返す", "名前と出身が言えて、聞き返せれば、会話が続きます。", [(f"/apps/phrases-{lang}/#s-self", "自己紹介のフレーズ"), (f"/apps/phrases-{lang}/#s-basic", "聞き返すフレーズ"), (f"/apps/phrases-{lang}/#kihon", "骨組みのことば")], {"k": "phr", "ids": ph["self"] + ph["basic"]}),
         ("listen", "文を耳で聞き取る", "覚えた100語の例文で、聞こえた単語を並べます。", [(f"/apps/listen-{lang}/?book=x-first", "はじめの100語の聞き取り")], {"k": "listen", "ids": first}),
         ("next", f"次の単語帳へ({ex})", f"全部で{n}語。覚えた単語は、忘れかけるころに「きょうの復習」に出てきます。", [(f"/apps/words-{lang}/?book=" + quote("x-" + ex), ex), (f"/apps/phrases-{lang}/", f"フレーズ{np}個")], {"k": "all", "n": 163 if lang == "en" else 326}),
     ]
@@ -845,8 +845,8 @@ def png_of(svg_path, png_path):
 
 
 # ---------- アプリ: 単語の四択クイズ ----------
-POS = {"n": "名詞", "v": "動詞", "a": "形容詞", "d": "副詞など"}
-POS_S = {"n": "名", "v": "動", "a": "形", "d": "副"}
+POS = {"n": "名詞", "v": "動詞", "a": "形容詞", "d": "副詞など", "x": "表現"}
+POS_S = {"n": "名", "v": "動", "a": "形", "d": "副", "x": "表現"}
 WORD_APP_TITLE = {"en": "英単語", "ko": "韓国語の単語", "zh": "中国語の単語", "es": "スペイン語の単語",
                   "fr": "フランス語の単語", "de": "ドイツ語の単語", "it": "イタリア語の単語",
                   "hi": "ヒンディー語の単語", "ar": "アラビア語の単語", "ru": "ロシア語の単語", "pt": "ポルトガル語の単語"}
@@ -1012,6 +1012,28 @@ def gloss_terms(m):
 KANJI = dict(x.split(":") for x in """チョウ:蝶 トンボ:蜻蛉 カエル:蛙 ヘビ:蛇 ネズミ:鼠 サル:猿 ウサギ:兎 クマ:熊 キツネ:狐 タヌキ:狸 オオカミ:狼 シカ:鹿 ゾウ:象 トラ:虎 ウマ:馬 ウシ:牛 ブタ:豚 ヒツジ:羊 ヤギ:山羊 ニワトリ:鶏 カメ:亀 クジラ:鯨 イルカ:海豚 サメ:鮫 タコ:蛸 イカ:烏賊 カニ:蟹 エビ:海老 アリ:蟻 ハチ:蜂 クモ:蜘蛛 カ:蚊 ハエ:蠅 セミ:蝉 ワニ:鰐 リス:栗鼠 カラス:烏 ハト:鳩 ツバメ:燕 スズメ:雀 フクロウ:梟 ワシ:鷲 タカ:鷹 ツル:鶴 アヒル:家鴨 バラ:薔薇 ユリ:百合 サクラ:桜 ヒマワリ:向日葵 マツ:松 タケ:竹 りんご:林檎 みかん:蜜柑 ぶどう:葡萄 いちご:苺 もも:桃 レモン:檸檬 にんじん:人参 じゃがいも:芋 たまねぎ:玉葱 きのこ:茸 とうがらし:唐辛子 かばん:鞄 くつ:靴 めがね:眼鏡 はさみ:鋏 いす:椅子 ほうき:箒 かぎ:鍵 くし:櫛 りゅう:竜 ドラゴン:竜 おいしい:美味しい きれい:綺麗 きれいな:綺麗な かわいい:可愛い うれしい:嬉しい たくさん:沢山 たくさんの:沢山 さびしい:寂しい おもしろい:面白い 楽しい:愉しい こわい:怖い ありがとう:有難う おはよう:お早う すごい:凄い やさしい:優しい ねむい:眠い かゆい:痒い まぶしい:眩しい うるさい:煩い ごはん:ご飯 パン:麺麭 コーヒー:珈琲 タバコ:煙草 ズボン:洋袴 ふとん:布団 ろうそく:蝋燭 ほこり:埃 ごみ:塵 あいさつ:挨拶 けんか:喧嘩 うそ:嘘 いす:椅子 めまい:眩暈 せき:咳 くしゃみ:嚏 あくび:欠伸 ひげ:髭 あご:顎 ひざ:膝 ひじ:肘 まゆ:眉 かかと:踵""".split())
 
 
+KH_KS = ["en", "ko", "zh", "es", "fr", "de", "it", "hi", "ar", "ru", "pt"]
+
+
+def load_kihon():
+    """data/words/kihon.txt: be動詞・代名詞・前置詞など、絵にしにくい語。[(id, 意味, さがすことば, {言語: (ことば, 読み・主な形, ひとこと)})]"""
+    p, out = os.path.join(ROOT, "data", "words", "kihon.txt"), []
+    for ln in open(p, encoding="utf-8") if os.path.exists(p) else ():
+        c = [x.strip() for x in ln.rstrip("\n").split(" | ")]
+        if ln.startswith("#") or len(c) != 14:
+            continue
+        out.append((c[0], c[1], c[2], {k: tuple((c[3 + i].split("~") + ["", ""])[j].strip() for j in range(3)) for i, k in enumerate(KH_KS)}))
+    return out
+
+
+KIHON = load_kihon()
+
+
+def kihon_say(t):
+    """読み上げに使うのは、かっこと区切りを除いたことば"""
+    return re.sub(r"\s*[/・]\s*", ", ", re.sub(r"\([^)]*\)|…|ـ", "", t)).strip()
+
+
 def write_dict_data(sets):
     """/apps/data/x/: index.json(検索)、<番号>.json(50語ずつの11言語の対訳と例文)、forms.json(外国語から引くとき)。"""
     import json
@@ -1045,10 +1067,14 @@ def write_dict_data(sets):
     for pid, st in fsc:
         ja_ = PHRASES["en"]["ja"][pid]
         index.append(["p-" + pid, PHRASES["en"]["by"][pid][0], ja_, st, syn.get(pid, ""), 1, "ph", "ph"])
+    for kid, m_, s_, _c in KIHON:   # 骨組みのことば(id は k-〜)
+        index.append(["k-" + kid, _c["en"][0], m_, "", s_, 1, "kh", "kh"])
     dump = lambda name, o: open(os.path.join(d, name), "w", encoding="utf-8").write(json.dumps(o, ensure_ascii=False, separators=(",", ":")))
     dump("index.json", {"n": 50, "langs": ks, "words": index})
     dump("forms.json", {k: [(by[k][i]["w"] + (" " + by[k][i].get("ipa", "") if k in ("ko", "zh", "ru", "hi", "ar") else "")) if i in by[k] else "" for i in ids]
-                          + [re.sub(r"[?!¿¡？！؟]", "", PHRASES[k]["by"][pid][0]).strip() + (" " + re.sub(r"[?!]", "", PHRASES[k]["by"][pid][1]) if k in ("ko", "zh", "ru", "hi", "ar") else "") for pid, _s in fsc] for k in ks if k != "en"})
+                          + [re.sub(r"[?!¿¡？！؟]", "", PHRASES[k]["by"][pid][0]).strip() + (" " + re.sub(r"[?!]", "", PHRASES[k]["by"][pid][1]) if k in ("ko", "zh", "ru", "hi", "ar") else "") for pid, _s in fsc]
+                          + [[x.strip() for part in (c_[k][0], c_[k][1] if k in ("ko", "zh", "ru", "hi", "ar") else "") for x in re.split(r"[/・…]", re.sub(r"\([^)]*\)", "", part)) if x.strip(" ـ-")] for _i, _m, _s, c_ in KIHON]
+                       for k in ks if k != "en"})
     # infl.json: 活用した形 → 単語(例文に出てくる形 + data/words/infl.txt の不規則な形)
     infl, pos_ = {k: {} for k in ks}, {i: n for n, i in enumerate(ids)}
     bare = lambda t: re.sub(r"\s*\([^)]*\)", "", t).strip().lower()
@@ -1063,13 +1089,18 @@ def write_dict_data(sets):
         c_ = ln.rstrip("\n").split("|")
         if ln.startswith("#") or len(c_) < 3 or c_[0] not in ks:
             continue
+        c_[1], _at, only = c_[1].partition("@")
         hit = [pos_[i] for i in ids if i in by[c_[0]] and bare(by[c_[0]][i]["w"]) == c_[1].lower()]
+        hit += [len(ids) + len(fsc) + n for n, x in enumerate(KIHON) if c_[1].lower() in [y.strip().lower() for y in x[3][c_[0]][0].split("/")]]
+        if only:
+            hit = [n for n in hit if (ids[n] if n < len(ids) else "k-" + KIHON[n - len(ids) - len(fsc)][0]) in only.split(",")]
         for f_ in c_[2].split() if c_[0] != "ko" or " " not in c_[1] else [c_[2]]:
             v_ = infl[c_[0]].setdefault(f_.lower(), [])
             v_[:0] = [n for n in hit if n not in v_] or ([[c_[1], c_[3]]] if len(c_) > 3 and not hit else [])
     dump("infl.json", infl)
     rows = [[[x["w"], x.get("ipa", ""), x["m"], x.get("e", ""), x.get("t", "")] if (x := by[k].get(i)) else 0 for k in ks] for i in ids]
     rows += [[[PHRASES[k]["by"][pid][0], " ・ ".join(x for x in PHRASES[k]["by"][pid][1:3] if x), PHRASES[k]["ja"][pid], "", ""] for k in ks] for pid, _s in fsc]
+    rows += [[[c_[k][0], c_[k][1], c_[k][2] or m_, "", ""] for k in ks] for _i, m_, _s, c_ in KIHON]
     for s in range(0, len(rows), 50):
         dump(f"{s // 50}.json", rows[s:s + 50])
     return len(ids)
@@ -1370,10 +1401,10 @@ def kurabe_page(sets):
     h = hashlib.md5()
     for f in sorted(os.listdir(os.path.join(ROOT, "apps", "data", "x"))):
         h.update(open(os.path.join(ROOT, "apps", "data", "x", f), "rb").read())
-    themes = {"ph": "ひとことフレーズ", **word_levels.THEME_NAMES}
-    data = json.dumps({"v": h.hexdigest()[:8], "langs": [[k, LANGS[k][1], LANGS[k][3], LANGS[k][4]] for k in ks], "pos": {**POS, "ph": "フレーズ"}, "themes": themes,
+    themes = {"kh": "骨組みのことば", "ph": "ひとことフレーズ", **word_levels.THEME_NAMES}
+    data = json.dumps({"v": h.hexdigest()[:8], "langs": [[k, LANGS[k][1], LANGS[k][3], LANGS[k][4]] for k in ks], "pos": {**POS, "ph": "フレーズ", "kh": "文法のことば"}, "themes": themes,
                        "first": [i for i in FIRST100 if i in by["en"]]}, ensure_ascii=False, separators=(",", ":"))
-    chips = '<button type="button" data-t="first" aria-pressed="true">はじめの100語</button>' + "".join(f'<button type="button" data-t="{c}" aria-pressed="false">{THEME_ICON.get(c, "🗣️")} {esc(t)}</button>' for c, t in themes.items())
+    chips = '<button type="button" data-t="first" aria-pressed="true">はじめの100語</button>' + "".join(f'<button type="button" data-t="{c}" aria-pressed="false">{THEME_ICON.get(c, "🧩" if c == "kh" else "🗣️")} {esc(t)}</button>' for c, t in themes.items())
     tales = ""
     for wid, t, groups, txt in TALES:
         g = "".join(f'<div class="kt-g"><p>{esc(lb)}</p><ul>' + "".join(f'<li style="--c:{LANGS[k][4]}"><small>{esc(LANGS[k][1])}</small><b lang="{LANGS[k][3]}">{esc(by[k][wid]["w"])}</b><span>{esc(by[k][wid].get("ipa", ""))}</span></li>' for k in ls) + "</ul></div>" for lb, ls in groups)
@@ -1459,11 +1490,14 @@ def phrases_page(key):
             li += (f'<li id="p-{pid}" data-p="{pid}"><div class="hk-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="hk-b">{a}{f"<p class=\"hk-n\">{esc(note)}</p>" if note else ""}</div>'
                    f'<div class="hk-a"><button type="button" class="hk-w">相手に見せる</button><button type="button" class="hk-ok" aria-pressed="false">言えた</button></div></li>')
         secs += f'<section class="hk-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="hk">{li}</ul></section>'
+    khr = "".join(f'<tr><th>{esc(m_)}</th><td><button class="say sm" type="button" data-say="{esc(kihon_say(c_[key][0]))}" data-lang="{code}" aria-label="読み上げる">▶</button><b lang="{code}"{rtl}>{esc(c_[key][0])}</b>{f"<span>{esc(c_[key][1])}</span>" if c_[key][1] else ""}</td><td>{esc(c_[key][2])}</td></tr>' for _i, m_, _s, c_ in KIHON)
+    secs += (f'<section class="hk-sec" id="kihon"><h2>骨組みのことば</h2><p class="lt-d">「〜です」「私」「〜の」「〜から」など、絵にはしにくいけれど、どの文にも出てくる{len(KIHON)}語です。一度に覚えなくて大丈夫。文の中で見かけるたびに、ここで確かめてください。</p>'
+             f'<div class="vocab-wrap kh-w" tabindex="0"><table class="vocab kh"><tbody>{khr}</tbody></table></div><p class="small"><a href="/apps/kurabe/?t=kh">11言語でならべて見る →</a></p></section>')
     gender = any(i.endswith("-f") for i in P["by"])
     data = json.dumps({"lang": key, "tts": code, "name": ja, "n": n, "g": gender}, ensure_ascii=False)
     body = app_head("phrases", key, title, f"旅行や出会いの場面でそのまま使える{ja}のひとことを、カナと音声つきで。困ったときは「相手に見せる」で大きく表示して、相手に見せられます。") + f"""
 <section class="sec in lt-app hk-app" style="--c:{color}"><div id="pq" class="hk-q"></div>
-<nav class="lt-nav" aria-label="場面を選ぶ">{"".join(f'<a href="#s-{s["id"]}">{esc(s["t"])}</a>' for s in P["scenes"])}</nav>
+<nav class="lt-nav" aria-label="場面を選ぶ">{"".join(f'<a href="#s-{s["id"]}">{esc(s["t"])}</a>' for s in P["scenes"])}<a href="#kihon">骨組みのことば</a></nav>
 {secs}<p class="small lt-note">カタカナは、おおよその目安です。音声は端末の読み上げ機能を使うため、電波のない場所では声が出ないことがあります。緊急の電話番号や決まりごとは変わることがあるので、旅の前に確かめてください。</p></section>
 <script type="application/json" id="phd">{data}</script>"""
     head = _ld(_crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (title, f"/apps/phrases-{key}/")))

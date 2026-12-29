@@ -10,7 +10,7 @@ family|家人|jiārén|我和家人住在一起。|家人
 school|学校|xuéxiào|我儿子坐公交车去学校。|学校
 teacher|老师|lǎoshī|我们的英语老师是加拿大人。|老师
 money|钱|qián|我现在没有多少钱。|钱
-time|时间|shíjiān|现在是什么时间？|时间
+time|时间|shíjiān|你有时间吗？|时间
 day|一天|yì tiān|祝你度过愉快的一天！|一天
 night|晚上|wǎnshang|我晚上学英语。|晚上
 morning|早上|zǎoshang|我早上喝咖啡。|早上
@@ -3213,7 +3213,7 @@ treadmill|跑步机|pǎobùjī|她在跑步机上跑步。|跑步机
 makeup|化妆|huàzhuāng|女演员正在化妆。|化妆
 vaccine|疫苗|yìmiáo|护士给我打了疫苗。|疫苗
 underwear|内衣|nèiyī|旅行要带够内衣。|内衣
-handful|一把|yī bǎ|她吃了一把坚果。|一把
+handful|一把|yì bǎ|她吃了一把坚果。|一把
 stranger|陌生人|mòshēngrén|不要跟陌生人说话。|陌生人
 compost|堆肥|duīféi|我们用厨余垃圾做堆肥。|堆肥
 coupon|优惠券|yōuhuìquàn|我用优惠券打了折。|优惠券
@@ -3476,7 +3476,7 @@ example|例子|lìzi|你能举个例子吗？|例子
 friendship|友谊|yǒuyì|他们的友谊持续了五十年。|友谊
 hunger|饥饿|jī'è|冬天很多动物死于饥饿。|饥饿
 fingerprint|指纹|zhǐwén|警察在玻璃杯上发现了指纹。|指纹
-movement|一举一动|yī jǔ yī dòng|猫盯着老鼠的一举一动。|一举一动
+movement|一举一动|yì jǔ yí dòng|猫盯着老鼠的一举一动。|一举一动
 owner|饲主|sìzhǔ|狗跑向了它的饲主。|饲主
 poem|诗|shī|她写了一首关于大海的诗。|诗
 pressure|胎压|tāiyā|检查一下轮胎的胎压。|胎压
@@ -3529,7 +3529,7 @@ cruel|残忍的|cánrěn de|打动物是残忍的。|残忍
 price tag|价格标签|jiàgé biāoqiān|价格标签上写着十美元。|价格标签
 male|雄性的|xióngxìng de|雄狮有很大的鬃毛。|雄
 pleasant|惬意的|qièyì de|我们沿着河边惬意地散步。|惬意
-single|单一的(一丝)|yīsī|天上一丝云也没有。|一丝
+single|单一的(一丝)|yìsī|天上一丝云也没有。|一丝
 traffic cone|交通锥|jiāotōngzhuī|一个交通锥挡住了道路。|交通锥
 alien|外星人|wàixīngrén|那部电影讲的是外星人。|外星人
 charming|迷人的|mírén de|我们住在一个迷人的小村庄。|迷人
@@ -4208,7 +4208,7 @@ graduate|毕业|bìyè|姐姐三月毕业。|毕业
 horizon|地平线|dìpíngxiàn|太阳落到地平线下了。|地平线
 snow boots|雪地靴|xuědìxuē|出去玩时穿上雪地靴。|雪地靴
 justice|正义|zhèngyì|那位英雄为正义而战。|正义
-lifetime|一辈子|yībèizi|那是一辈子只有一次的旅行。|一辈子
+lifetime|一辈子|yíbèizi|那是一辈子只有一次的旅行。|一辈子
 down jacket|羽绒服|yǔróngfú|我的羽绒服又轻又暖和。|羽绒服
 rocking horse|摇摇木马|yáoyáo mùmǎ|孩子骑着摇摇木马。|摇摇木马
 organ|管风琴|guǎnfēngqín|她在教堂弹管风琴。|管风琴
@@ -5967,7 +5967,7 @@ limit|限制|xiànzhì|这里的限制速度是每小时四十公里。|限制
 door code|门禁密码|ménjìn mìmǎ|输入门禁密码才能进去。|门禁密码
 event planner|活动策划人|huódòng cèhuàrén|活动策划人为派对挑选了花。|活动策划人
 keypad|数字键盘|shùzì jiànpán|用数字键盘输入数字。|数字键盘
-day pass|一日通票|yīrì tōngpiào|有一日通票就能全天乘坐任何公交车。|一日通票
+day pass|一日通票|yírì tōngpiào|有一日通票就能全天乘坐任何公交车。|一日通票
 action plan|行动计划|xíngdòng jìhuà|我们制定了下个月的行动计划。|行动计划
 board meeting|董事会会议|dǒngshìhuì huìyì|董事会会议九点开始。|董事会会议
 certify|证实|zhèngshí|这份文件证实你通过了课程。|证实
@@ -6047,7 +6047,7 @@ home delivery|送货上门|sònghuò shàngmén|那家店提供免费送货上�
 leave request|请假单|qǐngjiàdān|请假单要提前两周提交。|请假单
 customary|习惯上的|xíguàn shàng de|带礼物去是习惯上的做法。|习惯上
 successor|继任者|jìrènzhě|她离职前培训了继任者。|继任者
-overnight stay|一晚住宿|yī wǎn zhùsù|价格包含一晚住宿。|一晚住宿
+overnight stay|一晚住宿|yì wǎn zhùsù|价格包含一晚住宿。|一晚住宿
 focus group|焦点小组|jiāodiǎn xiǎozǔ|焦点小组试吃了新零食。|焦点小组
 installation fee|安装费|ānzhuāngfèi|空调不收安装费。|安装费
 grievance|申诉|shēnsù|工人们向工会提出了申诉。|申诉
@@ -6227,7 +6227,7 @@ reconsider|重新考虑|chóngxīn kǎolǜ|请重新考虑您的决定。|重新
 commend|表彰|biǎozhāng|市长表彰了消防员们。|表彰
 thoroughly|彻底地|chèdǐ de|把手彻底洗干净。|彻底
 footage|录像|lùxiàng|警察查看了摄像头录像。|录像
-day trip|一日游|yīrìyóu|我们去湖边一日游。|一日游
+day trip|一日游|yírìyóu|我们去湖边一日游。|一日游
 list price|标价|biāojià|标价比促销价高。|标价
 scrutinize|仔细审查|zǐxì shěnchá|审计员仔细审查了每张收据。|仔细审查
 yoga mat|瑜伽垫|yújiā diàn|她在地板上铺开了瑜伽垫。|瑜伽垫

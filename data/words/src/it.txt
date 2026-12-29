@@ -5033,7 +5033,7 @@ clinic|l'ambulatorio medico|/ambulaˈtɔːrjo ˈmɛːdiko/|L'ambulatorio medico 
 agenda|l'ordine del giorno|/ˈordine del ˈdʒorno/|Il primo punto all'ordine del giorno è il bilancio.|ordine del giorno
 memo|la comunicazione interna|/komunikatˈtsjoːne inˈtɛrna/|Il direttore ha inviato una comunicazione interna a tutto il personale.|comunicazione interna
 bargain|l'affare|/afˈfaːre/|Questa giacca è stata un vero affare.|affare
-lounge|la sala VIP|/ˈsaːla vi.aiˈpi/|Abbiamo aspettato nella sala VIP dell'aeroporto.|sala VIP
+lounge|la sala VIP|/ˈsaːla viaiˈpi/|Abbiamo aspettato nella sala VIP dell'aeroporto.|sala VIP
 dismiss|congedare|/kondʒeˈdaːre/|La maestra congederà la classe in anticipo.|congederà
 freight|la merce|/ˈmɛrtʃe/|Il treno trasporta merce in tutto il paese.|merce
 valet|il parcheggiatore|/parkeddʒaˈtoːre/|Il parcheggiatore dell'albergo ha parcheggiato l'auto.|parcheggiatore

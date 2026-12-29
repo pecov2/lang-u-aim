@@ -379,7 +379,7 @@ especial	/ispesiˈaw/	特別な	a	Hoje é um dia especial.	今日は特別な日
 entediado	/ẽtediˈadu/	退屈した	a	Estou entediado.	退屈です。	entediado	bored
 animado	/aniˈmadu/	わくわくした	a	As crianças estão animadas.	子どもたちはわくわくしています。	animadas	excited
 surpreso	/suʁˈpɾezu/	驚いた	a	Eu fiquei surpreso com a notícia.	そのニュースに驚きました。	surpreso	surprised
-ter medo	/teʁ ˈmedu/	怖がって	a	Eu tenho medo de cachorros.	私は犬が怖いです。	medo	afraid
+ter medo	/teʁ ˈmedu/	怖がって	v	Eu tenho medo de cachorros.	私は犬が怖いです。	medo	afraid
 nervoso	/neʁˈvozu/	緊張した	a	Estou nervoso antes da prova.	テストの前は緊張します。	nervoso	nervous
 cuidadoso	/kujdaˈdozu/	注意深い	a	Seja cuidadoso!	気をつけて！	cuidadoso	careful
 saudável	/sawˈdavew/	健康な	a	Os legumes são saudáveis.	野菜は体にいいです。	saudáveis	healthy
@@ -2338,9 +2338,9 @@ horas (no relógio)	/ˈɔɾɐs/	〜時(ちょうど)	d	São três horas.	3時で
 o meio-dia	/ˌmejuˈdʒiɐ/	正午	n	Nós almoçamos ao meio-dia.	わたしたちは正午に昼ごはんを食べます。	meio-dia	noon
 a tarde	/ˈtaʁdʒi/	午後	n	Nós brincamos no parque à tarde.	わたしたちは午後に公園で遊びます。	tarde	afternoon
 o fim de tarde	/fĩ dʒi ˈtaʁdʒi/	夕方・晩	n	O céu fica laranja no fim de tarde.	夕方は空がオレンジ色です。	fim de tarde	evening
-olá	/oˈla/	こんにちは	d	Ela disse olá para a amiga.	彼女は友だちにこんにちはと言いました。	olá	hello
-desculpa	/dʒisˈkuwpɐ/	ごめんなさい・すまなく思って	a	Desculpa, eu quebrei o seu brinquedo.	おもちゃをこわしてごめんなさい。	Desculpa	sorry
-bem-vindo	/bẽjˈvĩdu/	ようこそ・歓迎する	v	Bem-vindo à nossa casa!	わが家へようこそ!	Bem-vindo	welcome
+olá	/oˈla/	こんにちは	x	Ela disse olá para a amiga.	彼女は友だちにこんにちはと言いました。	olá	hello
+desculpa	/dʒisˈkuwpɐ/	ごめんなさい・すまなく思って	x	Desculpa, eu quebrei o seu brinquedo.	おもちゃをこわしてごめんなさい。	Desculpa	sorry
+bem-vindo	/bẽjˈvĩdu/	ようこそ・歓迎する	x	Bem-vindo à nossa casa!	わが家へようこそ!	Bem-vindo	welcome
 o beisebol	/bejsiˈbɔw/	野球	n	Eles estão jogando beisebol.	彼らは野球をしています。	beisebol	baseball
 o basquete	/basˈkɛtʃi/	バスケットボール	n	Ele é bom de basquete.	彼はバスケットボールが得意です。	basquete	basketball
 o futebol	/futʃiˈbɔw/	サッカー	n	Nós jogamos futebol depois da escola.	わたしたちは放課後にサッカーをします。	futebol	soccer
@@ -2854,7 +2854,7 @@ baixar	/bajˈʃaʁ/	ダウンロードする	v	Eu baixei um jogo novo.	新しい
 escanear	/eskaneˈaʁ/	スキャンする・読み取る	v	O caixa escaneou o leite.	レジの人が牛乳を読み取りました。	escaneou	scan
 levantar da cama	/levɐ̃ˈtaʁ da ˈkɐ̃mɐ/	起きる	v	Eu levanto da cama às seis todos os dias.	私は毎日6時に起きます。	levanto da cama	get up
 procurar (no dicionário)	/pɾokuˈɾaʁ/	調べる	v	Procure a palavra no dicionário.	その単語を辞書で調べなさい。	Procure	look up
-cuidado!	/kujˈdadu/	気をつけて！	d	Cuidado! Vem um carro.	気をつけて!車が来るよ。	Cuidado	watch out
+cuidado!	/kujˈdadu/	気をつけて！	x	Cuidado! Vem um carro.	気をつけて!車が来るよ。	Cuidado	watch out
 dar com	/daʁ kõ/	偶然見つける	v	Eu dei com uma foto antiga numa caixa.	箱の中で古い写真を偶然見つけました。	dei com	come across
 aquecer	/akeˈseʁ/	準備運動をする	v	Os jogadores estão aquecendo antes do jogo.	選手たちは試合前に準備運動をしています。	aquecendo	warm up
 esgotar	/izɡoˈtaʁ/	売り切れる	v	Os ingressos esgotaram em uma hora.	チケットは1時間で売り切れました。	esgotaram	sell out
@@ -3521,7 +3521,7 @@ o saquinho de chá	/saˈkiɲu dʒi ˈʃa/	ティーバッグ	n	Coloque um saquin
 acompanhar	/akõpɐˈɲaʁ/	遅れずについていく	v	Mais devagar! Não consigo acompanhar.	ゆっくり!ついていけないよ。	acompanhar	keep up
 guardar	/ɡwaʁˈdaʁ/	しまう	v	Guarde os seus livros.	本をしまいなさい。	Guarde	put away
 apagar o fogo	/apaˈɡaʁ u ˈfoɡu/	(火を)消す	v	Os bombeiros apagaram o fogo.	消防士たちが火を消しました。	apagaram o fogo	put out
-fique à vontade	/ˈfiki a võˈtadʒi/	どうぞ(先に進む)	v	Posso me sentar aqui? —Fique à vontade.	ここに座ってもいい?—どうぞ。	Fique à vontade	go ahead
+fique à vontade	/ˈfiki a võˈtadʒi/	どうぞ(先に進む)	x	Posso me sentar aqui? —Fique à vontade.	ここに座ってもいい?—どうぞ。	Fique à vontade	go ahead
 virar-se	/viˈɾaʁsi/	振り向く	v	Ela se virou e sorriu.	彼女は振り向いてほほえみました。	virou	turn around
 pôr no chão	/poʁ nu ˈʃɐ̃w̃/	下に置く	v	Ponha essa caixa pesada no chão.	その重い箱を下に置いて。	no chão	put down
 relaxado	/ʁelaˈʃadu/	くつろいだ	a	Eu me sinto relaxado no banho.	お風呂でくつろいだ気分になります。	relaxado	relaxed
@@ -5775,7 +5775,7 @@ a consignação	/kõsiɡnaˈsɐ̃w̃/	委託販売	n	A loja vende roupas usadas 
 a higiene	/iʒiˈeni/	衛生	n	A higiene é importante na cozinha.	台所では衛生がとても大切だ。	higiene	hygiene
 o quiosque de lanches	/kiˈɔski dʒi ˈlɐ̃ʃis/	軽食堂	n	Compramos cachorro-quente no quiosque de lanches.	軽食堂でホットドッグを買った。	quiosque de lanches	snack bar
 o gerente de vendas	/ʒeˈɾẽtʃi dʒi ˈvẽdɐs/	営業部長	n	O gerente de vendas definiu novas metas.	営業部長が新しい目標を決めた。	gerente de vendas	sales manager
-a tripulação de voo	/tɾipulaˈsɐ̃w dʒi ˈvo.u/	乗務員	n	A tripulação de voo atravessou o aeroporto.	乗務員たちが空港を歩いて通った。	tripulação de voo	flight crew
+a tripulação de voo	/tɾipulaˈsɐ̃w dʒi ˈvou/	乗務員	n	A tripulação de voo atravessou o aeroporto.	乗務員たちが空港を歩いて通った。	tripulação de voo	flight crew
 a entrega no dia seguinte	/ẽˈtɾeɡɐ nu ˈdʒiɐ seˈɡĩtʃi/	翌日配達	n	Pagamos pela entrega no dia seguinte.	翌日配達の料金を払った。	entrega no dia seguinte	overnight delivery
 a bolsa de viagem	/ˈbowsɐ dʒi viˈaʒẽj/	旅行かばん	n	Ela arrumou a bolsa de viagem na noite anterior.	彼女は前の晩に旅行かばんに荷物を詰めた。	bolsa de viagem	travel bag
 a placa de saída	/ˈplakɐ dʒi saˈidɐ/	非常口の表示	n	Em emergência, siga a placa de saída.	非常時には非常口の表示に従って。	placa de saída	exit sign
@@ -6010,7 +6010,7 @@ o endereço do remetente	/ẽdeˈɾesu du ʁemeˈtẽtʃi/	差出人の住所	n	
 fazer o acompanhamento	/faˈzeʁ u akõpɐɲaˈmẽtu/	追って連絡する	v	Amanhã vou fazer o acompanhamento por e-mail.	明日メールで追って連絡します。	fazer o acompanhamento	follow up
 o trabalhador temporário	/tɾabaʎaˈdoʁ tẽpoˈɾaɾju/	派遣社員	n	Contratamos um trabalhador temporário para a alta temporada.	繁忙期に派遣社員を雇った。	trabalhador temporário	temporary worker
 pôr de lado	/poʁ dʒi ˈladu/	(お金や時間を)取っておく	v	Ponho de lado um pouco de dinheiro todo mês.	毎月いくらかお金を取っておく。	de lado	set aside
-o voo direto	/ˈvo.u dʒiˈɾɛtu/	直行便	n	Pegamos um voo direto para Paris.	私たちはパリへの直行便に乗った。	voo direto	direct flight
+o voo direto	/ˈvou dʒiˈɾɛtu/	直行便	n	Pegamos um voo direto para Paris.	私たちはパリへの直行便に乗った。	voo direto	direct flight
 prontamente	/pɾõtaˈmẽtʃi/	迅速に	d	A equipe respondeu prontamente à minha pergunta.	スタッフは私の質問に迅速に答えた。	prontamente	promptly
 fica para a próxima	/ˈfikɐ paɾɐ a ˈpɾɔsimɐ/	後日の約束	n	O jantar fica para a próxima?	夕食はまた後日でもいい?	fica para a próxima	rain check
 o camping	/kɐ̃ˈpĩ/	キャンプ場	n	Montamos a barraca no camping.	キャンプ場でテントを張った。	camping	camping site
@@ -6149,7 +6149,7 @@ o gasto público	/ˈɡastu ˈpubliku/	支出	n	A cidade cortou o gasto público 
 o compartimento	/kõpaʁtʃiˈmẽtu/	仕切られた区画	n	Coloque a bolsa no compartimento de cima.	かばんは頭上の収納棚に入れて。	compartimento	compartment
 o preço normal	/ˈpɾesu noʁˈmaw/	通常価格	n	O preço normal é cinquenta dólares, mas hoje é trinta.	通常価格は50ドルだが、今日は30ドルだ。	preço normal	regular price
 o açougue do mercado	/aˈsowɡi du meʁˈkadu/	精肉売り場	n	Comprei frango no açougue do mercado.	精肉売り場で鶏肉を買った。	açougue do mercado	meat counter
-o atraso do voo	/aˈtɾazu du ˈvo.u/	飛行機の遅延	n	O atraso do voo foi causado pela neve.	飛行機の遅延は雪のせいだった。	atraso do voo	flight delay
+o atraso do voo	/aˈtɾazu du ˈvou/	飛行機の遅延	n	O atraso do voo foi causado pela neve.	飛行機の遅延は雪のせいだった。	atraso do voo	flight delay
 a cota de vendas	/ˈkɔtɐ dʒi ˈvẽdɐs/	販売ノルマ	n	Ele bateu a cota de vendas do mês.	彼はその月の販売ノルマを達成した。	cota de vendas	sales quota
 o designer gráfico	/dʒiˈzajneʁ ˈɡɾafiku/	グラフィックデザイナー	n	Um designer gráfico fez nosso novo logo.	グラフィックデザイナーが新しいロゴを作った。	designer gráfico	graphic designer
 a fachada da loja	/faˈʃadɐ da ˈlɔʒɐ/	店先	n	Eles pintaram a fachada da loja de azul vivo.	彼らは店の正面を明るい青に塗った。	fachada da loja	storefront

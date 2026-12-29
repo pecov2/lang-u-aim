@@ -5774,7 +5774,7 @@ consignment|a consignação|/kõsiɡnaˈsɐ̃w̃/|A loja vende roupas usadas em 
 hygiene|a higiene|/iʒiˈeni/|A higiene é importante na cozinha.|higiene
 snack bar|o quiosque de lanches|/kiˈɔski dʒi ˈlɐ̃ʃis/|Compramos cachorro-quente no quiosque de lanches.|quiosque de lanches
 sales manager|o gerente de vendas|/ʒeˈɾẽtʃi dʒi ˈvẽdɐs/|O gerente de vendas definiu novas metas.|gerente de vendas
-flight crew|a tripulação de voo|/tɾipulaˈsɐ̃w dʒi ˈvo.u/|A tripulação de voo atravessou o aeroporto.|tripulação de voo
+flight crew|a tripulação de voo|/tɾipulaˈsɐ̃w dʒi ˈvou/|A tripulação de voo atravessou o aeroporto.|tripulação de voo
 overnight delivery|a entrega no dia seguinte|/ẽˈtɾeɡɐ nu ˈdʒiɐ seˈɡĩtʃi/|Pagamos pela entrega no dia seguinte.|entrega no dia seguinte
 travel bag|a bolsa de viagem|/ˈbowsɐ dʒi viˈaʒẽj/|Ela arrumou a bolsa de viagem na noite anterior.|bolsa de viagem
 exit sign|a placa de saída|/ˈplakɐ dʒi saˈidɐ/|Em emergência, siga a placa de saída.|placa de saída
@@ -6009,7 +6009,7 @@ return address|o endereço do remetente|/ẽdeˈɾesu du ʁemeˈtẽtʃi/|Escrev
 follow up|fazer o acompanhamento|/faˈzeʁ u akõpɐɲaˈmẽtu/|Amanhã vou fazer o acompanhamento por e-mail.|fazer o acompanhamento
 temporary worker|o trabalhador temporário|/tɾabaʎaˈdoʁ tẽpoˈɾaɾju/|Contratamos um trabalhador temporário para a alta temporada.|trabalhador temporário
 set aside|pôr de lado|/poʁ dʒi ˈladu/|Ponho de lado um pouco de dinheiro todo mês.|de lado
-direct flight|o voo direto|/ˈvo.u dʒiˈɾɛtu/|Pegamos um voo direto para Paris.|voo direto
+direct flight|o voo direto|/ˈvou dʒiˈɾɛtu/|Pegamos um voo direto para Paris.|voo direto
 promptly|prontamente|/pɾõtaˈmẽtʃi/|A equipe respondeu prontamente à minha pergunta.|prontamente
 rain check|fica para a próxima|/ˈfikɐ paɾɐ a ˈpɾɔsimɐ/|O jantar fica para a próxima?|fica para a próxima
 camping site|o camping|/kɐ̃ˈpĩ/|Montamos a barraca no camping.|camping
@@ -6148,7 +6148,7 @@ expenditure|o gasto público|/ˈɡastu ˈpubliku/|A cidade cortou o gasto públi
 compartment|o compartimento|/kõpaʁtʃiˈmẽtu/|Coloque a bolsa no compartimento de cima.|compartimento
 regular price|o preço normal|/ˈpɾesu noʁˈmaw/|O preço normal é cinquenta dólares, mas hoje é trinta.|preço normal
 meat counter|o açougue do mercado|/aˈsowɡi du meʁˈkadu/|Comprei frango no açougue do mercado.|açougue do mercado
-flight delay|o atraso do voo|/aˈtɾazu du ˈvo.u/|O atraso do voo foi causado pela neve.|atraso do voo
+flight delay|o atraso do voo|/aˈtɾazu du ˈvou/|O atraso do voo foi causado pela neve.|atraso do voo
 sales quota|a cota de vendas|/ˈkɔtɐ dʒi ˈvẽdɐs/|Ele bateu a cota de vendas do mês.|cota de vendas
 graphic designer|o designer gráfico|/dʒiˈzajneʁ ˈɡɾafiku/|Um designer gráfico fez nosso novo logo.|designer gráfico
 storefront|a fachada da loja|/faˈʃadɐ da ˈlɔʒɐ/|Eles pintaram a fachada da loja de azul vivo.|fachada da loja

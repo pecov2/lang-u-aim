@@ -45,7 +45,7 @@ app.innerHTML=`<div class="q-card q-home">
 ${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b>${book&&book.s?`<small>${esc(book.s)}</small>`:''}<span class="q-book-c">変更 ›</span></button>`:''}
 <p class="q-stat">習得済み <b>${n}</b> / ${WB.length.toLocaleString()}語${inP?`<span class="q-inp">練習中 ${inP}語</span>`:''}<span class="q-bar"><i class="p" style="width:${WB.length?(n+inP)/WB.length*100:0}%"></i><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
 ${dw.length?`<button class="q-go q-rv" type="button" id="rv"><span>きょうの復習</span><b>${dw.length}<small>語</small></b><small>${dw.length>20?'古いものから20語ずつ出します':'覚えたか、1語1問で確かめます'}</small></button>`:''}
-<button class="q-go${dw.length?' q-go2':''}" type="button" id="go">${n||inP?'新しい単語を覚える':'はじめる'}<small>1回10語</small></button>
+<button class="q-go${dw.length?' q-go2':''}" type="button" id="go">${n||inP?'新しい単語を覚える':'はじめる'}<small>1回10語・約30問</small></button>
 ${book&&n===WB.length?`<p class="q-next">この単語帳は、ぜんぶ習得済みです。<button type="button" class="q-sub" id="nb">次の単語帳を選ぶ</button></p>`:''}
 ${n&&!dw.length?`<p class="q-next">きょうの復習は終わっています。${nextDay>0?`次は${nextDay===1?'あした':nextDay+'日後'}に${pl[nextDay]}語。`:''}</p>`:''}
 ${sk.today?`<p class="q-next">きょうは${sk.today}問${sk.n>1?`・${sk.n}日連続`:''} <a href="/note/">学習ノート →</a></p>`:''}
@@ -62,7 +62,7 @@ function books(){const cur=book?book.id:'';const row=(b,g)=>{const ws=b?b.ids.ma
 app.innerHTML=`<div class="bk2"><div class="bk-top"><button type="button" class="qz-back">‹ 戻る</button><p>単語帳を選ぶ</p></div>
 <div class="bk2-list">${row(null,null)}</div>
 ${BOOKS.map(g=>`<section class="bk2-sec" style="--bc:${g.c}"><h3 class="bk2-h">${esc(g.g)}<small>${g.b.length}冊</small></h3><div class="bk2-list">${g.b.map(b=>row(b,g)).join('')}</div></section>`).join('')}
-<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。同じ単語が別の単語帳に入っていることもあります。習得済みの記録は単語帳どうしで共通です。</p></div>`;
+<p class="small bk-note">試験別の単語帳は、CEFR(A1〜C1)をもとにした難しさの目安で分けたもので、各試験の公式の単語リストではありません。be動詞・代名詞・前置詞のような絵にしにくい語は入っていません。<a href="/apps/phrases-${D.lang}/#kihon">骨組みのことば</a>にまとめてあります。同じ単語が別の単語帳に入っていることもあります。習得済みの記録は単語帳どうしで共通です。</p></div>`;
 app.querySelector('.qz-back').onclick=home;
 app.querySelectorAll('.bk2-r').forEach(c=>c.onclick=()=>{setBook(c.dataset.b?findB(c.dataset.b):null);renderList();home();scrollTo({top:app.getBoundingClientRect().top+scrollY-80})});
 scrollTo({top:app.getBoundingClientRect().top+scrollY-80})}
@@ -79,7 +79,9 @@ function pickSet(){const ks=K.get('ks-'+D.lang,{}),t=K.day(),und=WB.filter(w=>!i
 function review(){const dw=dueW();if(!dw.length)return home();start([],dw.slice(0,20))}
 /* 出題の画面が見える位置まで動かす */
 const top_=()=>{const y=app.getBoundingClientRect().top;if(y<0||y>120)scrollTo({top:y+scrollY-(innerWidth<760?66:80),behavior:'instant'})};
-function start(words,rev=[]){let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+/* おまかせで選ばれた単語帳は、始めたときに決まりにする */
+const fix=()=>{try{if(book&&!localStorage.getItem(BK))localStorage.setItem(BK,book.id)}catch(_){}};
+function start(words,rev=[]){fix();let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
 rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.length|0],rev:1})});
 for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
 /* 例文の問題は、その単語の絵・意味の問題のあとに出す */

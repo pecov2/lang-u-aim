@@ -1,5 +1,6 @@
 # ことばくらべ(辞書)で、活用した形からも引けるようにする表。
 # 言語|単語ファイルにある形|活用した形(空白区切り)。例文に出てくる形は build.py が自動で足すので、ここには不規則なものだけ書く。
+# 同じつづりの別の語があるときは「can@k-can」のように、絵のキー(骨組みのことばは k-id)で決める。
 # 単語ファイルにない語は、4つめに意味を書く(「〜の活用形です」と出る)
 en|be|am is are was were been being|〜である・いる
 en|have|has had having|持っている・〜がある
@@ -73,7 +74,7 @@ en|shine|shone
 en|shoot|shot|撃つ・(写真を)とる
 en|feed|fed
 en|read|reads reading
-en|lie|lay lain lying
+en|lie|lied lying
 en|fall|fell fallen
 en|become|became
 en|blow|blew blown
@@ -91,7 +92,7 @@ en|knife|knives
 en|wife|wives
 en|good|better best
 en|bad|worse worst
-en|can|could
+en|can@k-can|could
 es|ser|soy eres es somos sois son era fui fue fueron|〜である(性質・身分)
 es|estar|estoy estás está estamos estáis están estaba estuve estuvo|いる・〜の状態である
 es|ir|voy vas va vamos vais van iba fui fue
@@ -101,7 +102,7 @@ es|querer|quiero quieres quiere queremos quieren quise quisiera
 es|poder|puedo puedes puede podemos pueden pude pudo podría|〜できる
 es|decir|digo dices dice decimos dicen dije dijo dicho
 es|venir|vengo vienes viene venimos vienen vine vino
-es|saber|sé sabes sabe sabemos saben supe supo
+es|saber@k-knowf|sé sabes sabe sabemos saben supe supo
 es|ver|veo ves ve vemos ven vi vio visto
 es|dar|doy das da damos dan di dio
 es|dormir|duermo duermes duerme duermen durmió
@@ -163,7 +164,7 @@ de|nehmen|nehme nimmst nimmt nahm genommen
 de|geben|gebe gibst gibt gab gegeben
 de|wissen|weiß weißt wusste gewusst|知っている
 de|können|kann kannst könnt konnte gekonnt|〜できる
-de|wollen|will willst wollt wollte
+de|wollen@want|will willst wollt wollte
 de|müssen|muss musst müsst musste|〜しなければならない
 de|mögen|mag magst mögt möchte möchten mochte
 de|schreiben|schreibe schreibst schreibt schrieb geschrieben
@@ -226,7 +227,7 @@ ru|хотеть|хочу хочешь хочет хотим хотите хот�
 ru|мочь|могу можешь может можем можете могут мог могла|〜できる
 ru|идти|иду идёшь идёт идём идёте идут шёл шла шли
 ru|ехать|еду едешь едет едем едете едут ехал|(乗り物で)行く
-ru|есть|ем ешь ест едим едите едят ел ела
+ru|есть@eat|ем ешь ест едим едите едят ел ела
 ru|пить|пью пьёшь пьёт пьём пьёте пьют пил
 ru|говорить|говорю говоришь говорит говорим говорите говорят говорил
 ru|сказать|скажу скажешь скажет скажите сказал сказала
@@ -242,12 +243,11 @@ ru|читать|читаю читаешь читает читают читал
 ru|человек|люди людей
 ru|друг|друзья друзей друга
 ru|ребёнок|дети детей
-ru|ванна|ванная
 ko|가다|가요 갔어요 갑니다 가세요 갈게요
 ko|오다|와요 왔어요 옵니다 오세요
 ko|먹다|먹어요 먹었어요 먹습니다
 ko|마시다|마셔요 마셨어요
-ko|보다|봐요 봤어요 봅니다
+ko|보다@see,look,watch|봐요 봤어요 봅니다
 ko|듣다|들어요 들었어요
 ko|걷다|걸어요 걸었어요
 ko|춥다|추워요 추웠어요|寒い
@@ -265,3 +265,8 @@ ko|사다|사요 샀어요
 ko|만나다|만나요 만났어요
 ko|배우다|배워요 배웠어요
 ko|마음에 들다|마음에 들어요|気に入る
+ko|이다|이에요 예요 입니다
+ko|있다|있어요 있습니다 있었어요
+ko|할 수 있다|할 수 있어요
+ko|알다|알아요 알겠습니다
+ru|должен|должна должны
