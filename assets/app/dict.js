@@ -7,31 +7,38 @@ let seq=0;const clean=t=>t.replace(/\s*[（(][^）)]*[）)]/g,'');
 const say=(t,l,end)=>{if(!S)return end&&end();S.cancel();const u=new SpeechSynthesisUtterance(clean(t));u.lang=l;const v=pick(l);if(v)u.voice=v;u.rate=.85;u.volume=+K.get('kq-vol',1);if(end){u.onend=end;u.onerror=end}S.speak(u)};
 /* 文字をそろえる: 全角半角・大文字小文字・カタカナ・アクセント記号 */
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const norm=s=>hira(s.normalize('NFKC').toLowerCase()).trim(),flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʾʿ'’]/g,'').normalize('NFC').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ё/g,'е').trim();
-const strip=s=>s.replace(/^(el|la|los|las|le|les|il|lo|i|gli|der|die|das|o|a|os|as|un|une|una|the|an) (?=\S)/,'').replace(/^(l|un)['’]/,'').replace(/^ال(?=..)/,'');
+const norm=s=>hira(s.normalize('NFKC').toLowerCase()).trim(),flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʾʿ'’]/g,'').normalize('NFC').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ё/g,'е').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ß/g,'ss').trim();
+const strip=s=>s.replace(/^(el|la|los|las|le|les|il|lo|i|gli|der|die|das|o|a|os|as|un|une|una|the|an) (?=\S)/,'').replace(/^(l|un|d|s)['’](?=\S)/,'').replace(/^(se|sich) (?=\S)/,'').replace(/^ال(?=..)/,'');const key=s=>flat(strip(s.normalize('NFC').toLowerCase().trim()));
 let W=null,at={},forms=null,list=[],cur=-1,limit=60;const parts={};
 const j=u=>fetch(X+u+V).then(r=>{if(!r.ok)throw r.status;return r.json()});
 const ready=j('index.json').then(d=>{W=d.words.map((a,i)=>{const w={i,id:a[0],en:a[1]||a[0],m:a[2],l:a[5],th:a[6],p:a[7]};w.a=a[2].replace(/[(（][^)）]*[)）]/g,'').split(/[・、,／/]/).map(norm).filter(Boolean);w.b=(a[3]+' '+a[4]).split(' ').map(norm).filter(Boolean);w.e=flat(w.en);at[w.id]=i;return w})}).catch(()=>{box.innerHTML='<p class="q-load">単語を読み込めませんでした。通信を確かめて、もう一度開いてください。</p>'});
 const isJa=q=>/[\u3041-\u30ff\u4e00-\u9fff々]/.test(q);
-function find(q){const n=norm(q),e=strip(flat(q)),ja=isJa(q);const r=[];
+function find(q){const n=norm(q),e=key(q),ja=isJa(q);const r=[];
  for(const w of W){let s=0;if(ja){if(w.a.includes(n))s=100;else if(w.b.includes(n))s=88;else if(w.a.some(t=>t.startsWith(n)))s=60;else if(w.b.some(t=>t.startsWith(n)))s=50;else if(n.length>1&&w.a.some(t=>t.includes(n)))s=40;else if(n.length>1&&w.b.some(t=>t.includes(n)))s=25}
   else{if(w.e===e)s=100;else if(w.e.startsWith(e))s=60;else if(e.length>1&&w.e.split(' ').some(t=>t.startsWith(e)))s=45;else if(e.length>2&&w.e.includes(e))s=20}
   if(s)r.push([s-w.l*3-Math.min(9,w.m.length/3),w.i])}
  return r}
-function findF(q){const e=strip(flat(q)),r=[];for(const k in forms)forms[k].forEach((t,i)=>{if(!t)return;let s=0;for(const x of t.f)if(x===e){s=96;break}else if(e.length>1&&x.startsWith(e))s=Math.max(s,42);if(s)r.push([s-W[i].l*3,i,k])});return r}
+function findF(q){const e=key(q),r=[];for(const k in forms)forms[k].forEach((t,i)=>{if(!t)return;let s=0;for(const x of t.f)if(x===e){s=96;break}else if(e.length>1&&x.startsWith(e))s=Math.max(s,42);else if(e.length>2&&x.includes(' ')&&x.split(' ').includes(e))s=Math.max(s,30);if(s)r.push([s-W[i].l*3,i,k])});return r}
 function merge(r){const m=new Map();r.sort((a,b)=>b[0]-a[0]).forEach(x=>{const o=m.get(x[1]);if(!o)m.set(x[1],{i:x[1],ks:x[2]?[x[2]]:[]});else if(x[2])o.ks.push(x[2])});return [...m.values()]}
-async function loadForms(){if(forms)return;const d=await j('forms.json');forms={};for(const k in d)forms[k]=d[k].map(t=>{if(!t)return null;const v=new Set();v.add(strip(flat(t)));const b=t.replace(/[（(][^）)]*[）)]/g,'');if('ko zh ru hi ar'.includes(k)){const m=/^([^\u0020-\u024f\u1e00-\u1eff]+(?: [^\u0020-\u024f\u1e00-\u1eff]+)*)\s*(.*)$/.exec(b);if(m){v.add(strip(flat(m[1])));if(m[2]){v.add(flat(m[2]));v.add(flat(m[2]).replace(/ /g,''))}}}else{v.add(strip(flat(b)));b.split(/[,/]/).forEach(x=>v.add(strip(flat(x))))}return {f:[...v].filter(Boolean)}})}
+async function loadForms(){if(forms)return;const d=await j('forms.json');forms={};for(const k in d)forms[k]=d[k].map(t=>{if(!t)return null;const v=new Set();v.add(key(t));const b=t.replace(/[（(][^）)]*[）)]/g,'');if('ko zh ru hi ar'.includes(k)){const m=/^([^\u0020-\u024f\u1e00-\u1eff]+(?: [^\u0020-\u024f\u1e00-\u1eff]+)*)\s*(.*)$/.exec(b);if(m){v.add(key(m[1]));if(m[2]){v.add(flat(m[2]));v.add(flat(m[2]).replace(/ /g,''))}}}else{v.add(key(b));b.split(/[,/]/).forEach(x=>v.add(key(x)))}return {f:[...v].filter(Boolean)}})}
+/* 活用した形から、辞書にのっている形の候補を作る */
+const jaBase=q=>{const o=[],s=q.replace(/(ました|ません|ます|たい|なかった|ない)$/,'\u0001');const E={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',に:'ぬ',び:'ぶ',み:'む',り:'る',か:'く',が:'ぐ',さ:'す',た:'つ',な:'ぬ',ば:'ぶ',ま:'む',ら:'る',わ:'う'};if(s!==q){const b=s.slice(0,-1);o.push(b+'る',b+'する');const l=b.slice(-1);if(E[l])o.push(b.slice(0,-1)+E[l]);if(l==='し')o.push(b.slice(0,-1)+'する')}
+ else if(/(った|って)$/.test(q)){const b=q.slice(0,-2);o.push(b+'う',b+'つ',b+'る',b+'く',b+'い')}else if(/(んだ|んで)$/.test(q)){const b=q.slice(0,-2);o.push(b+'む',b+'ぶ',b+'ぬ')}else if(/(いた|いて)$/.test(q)){const b=q.slice(0,-2);o.push(b+'く',b+'いる')}else if(/(した|して)$/.test(q)){const b=q.slice(0,-2);o.push(b+'する',b+'す')}else if(/[たて]$/.test(q))o.push(q.slice(0,-1)+'る');
+ if(/かった$/.test(q))o.unshift(q.slice(0,-3)+'い');if(/く(ない|て)$/.test(q))o.unshift(q.replace(/く(ない|て)$/,'い'));if(/い[だで]$/.test(q))o.push(q.slice(0,-2)+'ぐ');if(/く$/.test(q))o.push(q.slice(0,-1)+'い');return o};
+const foBase=q=>{const o=[];if(/[가-힣]/.test(q)){const b=q.replace(/[.!?]/g,'').trim();o.push(b+'다');for(const [r,t] of [[/(했어요|합니다|해요|했다|해)$/,'하다'],[/(어요|아요|었어요|았어요|습니다|는다|고|지)$/,'다'],[/요$/,'다'],[/(워요|웠어요)$/,'ㅂ다']])if(r.test(b))o.push(b.replace(r,t));}
+ else if(/^[a-zà-ÿœ' -]+$/i.test(q)){const e=key(q);if(e.length>4){for(const n of [1,2,3])if(e.length-n>2)o.push('\u0002'+e.slice(0,-n))}}return o};
 let tk=0,theme='',label='';
-async function search(q){q=q.trim();const me=++tk;await ready;if(!W||me!==tk)return;limit=60;if(!q){browse(theme||'first');return}
- let r=find(q);if(!r.length){const q2=q.replace(/^[おご御](?=.)/,'').replace(/(さん|さま|ちゃん|する|な|の|です|ます)$/,'');if(q2&&q2!==q)r=find(q2)}const ja=isJa(q),han=/^[\u4e00-\u9fff]+$/.test(q);list=merge(r);label=`「${q}」`;draw(!ja);
- if(!ja||(!list.length&&han)){try{await loadForms()}catch(_){return}if(me!==tk)return;list=merge([...r,...findF(q)]);draw()}}
+const url=()=>{const q=inp.value.trim(),p=q?'?q='+encodeURIComponent(q):theme&&theme!=='first'?'?t='+theme:'';return location.pathname+p};
+async function search(q){q=q.trim();try{history.replaceState(history.state,'',url()+location.hash)}catch(_){}const me=++tk;await ready;if(!W||me!==tk)return;limit=60;if(!q){browse(theme||'first');return}
+ const jb=()=>{if(isJa(q))for(const c of jaBase(q)){const z=find(c).filter(x=>x[0]>60);if(z.length)return z}return []};let r=find(q);if(!r.some(x=>x[0]>60)&&/[ぁ-ん]$/.test(q)){const z=jb();if(z.length)r=[...z,...r]}if(!r.length){const q2=q.replace(/^[おご御](?=.)/,'').replace(/(さん|さま|ちゃん|する|な|の|です|ます)$/,'');if(q2&&q2!==q)r=find(q2)}const ja=isJa(q),han=/^[\u4e00-\u9fff]+$/.test(q);list=merge(r);label=`「${q}」`;draw(!ja);
+ if(!ja||(!list.length&&han)){try{await loadForms()}catch(_){return}if(me!==tk)return;let f=findF(q);if(!r.length&&!f.length)for(const c of foBase(q)){if(c[0]==='\u0002'){const x=c.slice(1);f=[...find(x).filter(y=>y[0]>80),...findF(x).filter(y=>y[0]>80)]}else f=findF(c).filter(y=>y[0]>60);if(f.length){label=`「${q}」に近い形`;break}}list=merge([...r,...f]);draw()}}
 function browse(t){theme=t;list=(t==='first'?C.first.map(id=>at[id]):W.filter(w=>w.th===t).sort((a,b)=>a.l-b.l||a.i-b.i).map(w=>w.i)).map(i=>({i,ks:[]}));label=t==='first'?'はじめの100語':(C.themes[t]||'');$$('#kt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t&&!inp.value.trim()));draw()}
 function draw(wait){if(inp.value.trim())$$('#kt button').forEach(b=>b.setAttribute('aria-pressed',false));const n=list.length;
  box.innerHTML=`<p class="kb-n" aria-live="polite">${esc(label)} <b>${n}</b>語${wait?'<span>・ほかの言語も探しています…</span>':''}</p>`+(n?`<ul class="kb-g">${list.slice(0,limit).map((o,j)=>{const w=W[o.i];return `<li><button type="button" data-j="${j}"${cur===o.i?' class="on"':''}>${w.th==='ph'?'<em class="kb-ph" aria-hidden="true">“ ”</em>':`<img src="/img/words/ex/${K.slug(w.id)}.svg" alt="" loading="lazy" width="120" height="90">`}<b>${esc(w.m)}</b><span lang="en">${esc(w.en)}</span>${o.ks.length?`<i>${o.ks.slice(0,3).map(k=>L.find(x=>x[0]===k)[1]).join('・')}で一致</i>`:''}</button></li>`}).join('')}</ul>${n>limit?`<button type="button" class="q-sub kb-m">つづきを見る(あと${n-limit}語)</button>`:''}`:wait?'':`<p class="kb-e">見つかりませんでした。別の言い方(「医者」→「医師」など)や、短い形でも試してみてください。</p>`);
  $$('.kb-g button',box).forEach(b=>b.onclick=()=>open(list[+b.dataset.j].i,true));const m=$('.kb-m',box);if(m)m.onclick=()=>{limit+=60;draw()}}
 const load=n=>parts[n]||(parts[n]=j(n+'.json').catch(e=>{delete parts[n];throw e}));
 let hide=new Set(K.get('k-dl',[]));
-async function open(i,push){cur=i;seq++;if(S)S.cancel();const w=W[i];const id='#'+encodeURIComponent(w.id);if(push&&location.hash!==id)history.pushState(null,'',id);let d;try{d=(await load(i/50|0))[i%50]}catch(_){card.innerHTML='<p class="q-load">読み込めませんでした。もう一度押してください。</p>';card.hidden=false;return}if(cur!==i)return;
+async function open(i,push){cur=i;seq++;if(S)S.cancel();const w=W[i];const id='#'+encodeURIComponent(w.id);if(push&&location.hash!==id)history.pushState(null,'',url()+id);let d;try{d=(await load(i/50|0))[i%50]}catch(_){card.innerHTML='<p class="q-load">読み込めませんでした。もう一度押してください。</p>';card.hidden=false;return}if(cur!==i)return;
  const on=L.map((l,j)=>[l,d[j]]).filter(x=>x[1]),pos=list.findIndex(o=>o.i===i);card.hidden=false;
  card.innerHTML=`<div class="kb-l">${w.th==='ph'?'<em class="kb-ph" aria-hidden="true">“ ”</em>':`<img src="/img/words/ex/${K.slug(w.id)}.svg" alt="${esc(w.m)}" width="320" height="240">`}<h2>${esc(w.m)}</h2><p class="kb-p">${esc(C.pos[w.p]||'')}<span>${esc(C.themes[w.th]||'')}</span></p>
 <button type="button" class="q-go kb-all">▶ 続けて聞く<small>${on.length-on.filter(x=>hide.has(x[0][0])).length}言語</small></button>
@@ -42,15 +49,15 @@ async function open(i,push){cur=i;seq++;if(S)S.cancel();const w=W[i];const id='#
  on.forEach(([l,r])=>{const e=row(l[0]);$('.kb-s',e).onclick=()=>{seq++;mark();say(r[0],l[2])};const ex=$('.say',e);if(ex)ex.onclick=()=>{seq++;mark();say(r[3],l[2])}});
  const mark=k=>$$('.kb-w li',card).forEach(e=>e.classList.toggle('now',e.dataset.l===k));
  $('.kb-all',card).onclick=()=>{const me=++seq;const q=on.filter(x=>!hide.has(x[0][0]));let n=0;const go=()=>{if(me!==seq)return;if(n>=q.length){mark();return}const [l,r]=q[n++];mark(l[0]);let ok=0;const nx=()=>{if(!ok&&me===seq){ok=1;setTimeout(go,350)}};say(r[0],l[2],nx);setTimeout(nx,5000)};go()};
- $('.p',card).onclick=()=>open(list[pos-1].i,true);$('.n',card).onclick=()=>open(list[pos+1].i,true);$('.x',card).onclick=()=>{seq++;if(S)S.cancel();card.hidden=true;cur=-1;history.pushState(null,'',location.pathname);$$('.kb-g .on',box).forEach(b=>b.classList.remove('on'))};
+ $('.p',card).onclick=()=>open(list[pos-1].i,true);$('.n',card).onclick=()=>open(list[pos+1].i,true);$('.x',card).onclick=()=>{seq++;if(S)S.cancel();card.hidden=true;cur=-1;history.pushState(null,'',url());$$('.kb-g .on',box).forEach(b=>b.classList.remove('on'))};
  $$('.kb-f input',card).forEach(c=>c.onchange=()=>{const v=$$('.kb-f input',card).filter(x=>!x.checked).map(x=>x.value);if(v.length===L.length){c.checked=true;return}hide=new Set(v);K.put('k-dl',v);on.forEach(([l])=>row(l[0]).hidden=hide.has(l[0]));$('.kb-all small',card).textContent=on.filter(x=>!hide.has(x[0][0])).length+'言語'});
  $$('.kb-g button',box).forEach(b=>b.classList.toggle('on',list[+b.dataset.j].i===i));
  const y=card.getBoundingClientRect().top;if(y<0||y>innerHeight*.45)card.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 let deb;inp.oninput=()=>{clearTimeout(deb);deb=setTimeout(()=>search(inp.value),140)};$('#kf').onsubmit=e=>{e.preventDefault();clearTimeout(deb);search(inp.value).then(()=>{if(list[0]){inp.blur();open(list[0].i,true)}})};
-$$('#kt button').forEach(b=>b.onclick=async()=>{inp.value='';await ready;limit=60;browse(b.dataset.t)});
+$$('#kt button').forEach(b=>b.onclick=async()=>{inp.value='';await ready;limit=60;browse(b.dataset.t);try{history.replaceState(history.state,'',url()+location.hash)}catch(_){}});
 $('#kx').onclick=async()=>{await ready;const p=W.filter(w=>w.l<=2&&w.th!=='ph');open(p[Math.random()*p.length|0].i,true)};
 $$('[data-w]').forEach(b=>b.onclick=async e=>{e.preventDefault();await ready;open(at[b.dataset.w],true)});
 const byHash=async()=>{await ready;if(!W)return;let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch(_){}if(id in at)open(at[id]);else if(!id)card.hidden=true};
 window.addEventListener('popstate',byHash);window.addEventListener('hashchange',byHash);
-ready.then(()=>{if(!W)return;const q=new URLSearchParams(location.search).get('q');if(q){inp.value=q;search(q)}else browse('first');byHash()});
+ready.then(()=>{if(!W)return;const u=new URLSearchParams(location.search),q=u.get('q'),t=u.get('t');if(q){inp.value=q;search(q)}else browse(t&&C.themes[t]?t:'first');byHash()});
 })();

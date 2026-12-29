@@ -29,8 +29,10 @@ function home(){const n=all.filter(ok_).length;st=null;Q.innerHTML=`<div class="
 function start(sec){const pool=all.filter(i=>(!sec||i.sec===sec));if(!pool.length)return;let a=shuf(pool.filter(i=>!ok_(i)));if(!sec){a.sort((x,y)=>all.indexOf(x)-all.indexOf(y));a=shuf(a.slice(0,14))}
  if(a.length<10)a=[...a,...shuf(pool.filter(i=>!a.includes(i)))];a=a.slice(0,10);st={qs:a.map(it=>({it})),i:0,ok:0,miss:[],sec};q();Q.scrollIntoView({block:'start',behavior:'smooth'})}
 const read=i=>i.r+' '+i.k;
+/* 耳では区別しにくい(同じ音の)組: 聞き取り問題で一緒に出さない */
+const SAME=({ko:['애에','왜외웨','얘예'],hi:['शष']})[LG]||[],same=(a,b)=>SAME.some(s=>s.includes(a.g[0])&&s.includes(b.g[0]));
 function q(){const c=st.qs[st.i],it=c.it;if(!c.k){c.k=it.s&&hasVoice()&&Math.random()<.5&&it.k?'ear':'eye';
-  const near=all.filter(x=>x!==it&&x.sec===it.sec&&read(x)!==read(it)&&x.g!==it.g&&!(c.k==='ear'&&x.s===it.s)),far=all.filter(x=>x!==it&&x.sec!==it.sec&&read(x)!==read(it)&&x.g!==it.g);
+  const near=all.filter(x=>x!==it&&x.sec===it.sec&&read(x)!==read(it)&&x.g!==it.g&&!(c.k==='ear'&&(x.s===it.s||same(x,it)))),far=all.filter(x=>x!==it&&x.sec!==it.sec&&read(x)!==read(it)&&x.g!==it.g);
   const o=[it];for(const x of [...shuf(near),...shuf(far)]){if(o.length>3)break;if(!o.some(y=>c.k==='eye'?read(y)===read(x):y.g===x.g))o.push(x)}c.o=shuf(o)}
  Q.innerHTML=`<div class="lt-qz"><div class="qz-top"><button type="button" class="qz-back">‹ やめる</button><span class="qz-cnt">${st.i+1} / ${st.qs.length}</span></div><div class="qz-prog"><i style="width:${st.i/st.qs.length*100}%"></i></div>
 <p class="lt-ask">${c.k==='ear'?'聞こえた音の文字はどれ？':'この'+(/^[-(]/.test(it.g)||it.g.length>2?'つづり':'文字')+'の読み方は？'}</p>
@@ -69,23 +71,24 @@ const NM={ko,ru,hi,ar}[LG];if(NM){const el=document.createElement('div');Wd.appe
 function mora(s){s=s.normalize('NFKC').replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96));if(!/^[ァ-ヶー]+$/.test(s))throw 0;
  const R={'':'アイウエオ',k:'カキクケコ',s:'サシスセソ',t:'タチツテト',n:'ナニヌネノ',h:'ハヒフヘホ',m:'マミムメモ',y:'ヤ ユ ヨ',r:'ラリルレロ',w:'ワ   ヲ',g:'ガギグゲゴ',z:'ザジズゼゾ',d:'ダヂヅデド',b:'バビブベボ',p:'パピプペポ',v:'  ヴ  '};const o=[];
  for(let i=0;i<s.length;i++){const c=s[i],n=s[i+1];if(c==='ン'){o.push({N:1});continue}if(c==='ッ'){o.push({Q:1});continue}if(c==='ー'){if(o.length)o[o.length-1].l=1;continue}
-  let hit=null;for(const k in R){const j=R[k].indexOf(c);if(j>=0&&c!==' '){hit={c:k,v:'aiueo'[j]};break}}if(!hit)continue;
+  let hit=null;for(const k in R){const j=R[k].indexOf(c);if(j>=0&&c!==' '){hit={c:k,v:'aiueo'[j]};if(c==='ヲ')hit.h=1;break}}if(!hit)continue;
   if(n&&'ャュョ'.includes(n)&&hit.v==='i'){hit.y=1;hit.v={ャ:'a',ュ:'u',ョ:'o'}[n];i++}
+  if(n&&'ァィゥェォ'.includes(n)){const q={ァ:'a',ィ:'i',ゥ:'u',ェ:'e',ォ:'o'}[n],k=c==='フ'?'f':c==='ヴ'?'v':c==='ウ'?'w':c==='テ'||c==='ト'?'T':c==='デ'||c==='ド'?'D':c==='ツ'?'ts':null;if(k){hit={c:k,v:q};i++}else if('シジチ'.includes(c)&&q==='e'){hit.v='e';hit.y=1;i++}}else if(n==='ュ'&&(c==='テ'||c==='デ')){hit={c:c==='テ'?'T':'D',v:'u'};i++}else if('ァィゥェォャュョ'.includes(c))throw 0;
   const p=o[o.length-1];/* のばす音: オ段+ウ / オ、ウ段+ウ、イ段+イ。ノウエ(井上)のように次がエのときはのばさない */
   if(hit.c===''&&p&&p.v&&!p.l&&((hit.v==='u'&&(p.v==='o'||p.v==='u')&&s[i+1]!=='エ')||(hit.v==='o'&&p.v==='o')||(hit.v==='i'&&p.v==='i'))){p.l=1;continue}o.push(hit)}
  return o}
-function ko(m){const V={a:0,i:20,u:13,e:5,o:8},Y={a:2,u:17,o:12},ini={'':11,k:15,s:9,t:16,n:2,h:18,m:6,r:5,g:0,z:12,d:3,b:7,p:17,v:7};let r=[];m.forEach((x,i)=>{const first=i===0;if(x.N||x.Q){if(r.length){r[r.length-1]+=x.N?4:19}else if(x.N)r.push(0xac00+11*588+18*28+4);return}
+function ko(m){const V={a:0,i:20,u:13,e:5,o:8},Y={a:2,u:17,o:12},ini={'':11,k:15,s:9,t:16,n:2,h:18,m:6,r:5,g:0,z:12,d:3,b:7,p:17,v:7,f:17,T:16,D:3,ts:14};let r=[];m.forEach((x,i)=>{const first=i===0;if(x.N||x.Q){if(r.length){r[r.length-1]+=x.N?4:19}else if(x.N)r.push(0xac00+11*588+18*28+4);return}
  let c=ini[x.c],v=V[x.v];if(first&&x.c==='k')c=0;if(first&&x.c==='t')c=3;
- if(x.c==='t'&&(x.v==='i'||x.y)){c=first?12:14}if(x.c==='t'&&x.v==='u'&&!x.y){c=10;v=18}if(x.c==='s'&&x.v==='u'&&!x.y)v=18;if(x.c==='z'&&x.v==='u'&&!x.y)v=18;if(x.c==='d'&&x.v==='i')c=12;if(x.c==='d'&&x.v==='u'){c=12;v=18}
- if(x.c==='y'){c=11;v=Y[x.v]}if(x.c==='w'){if(x.v==='a'){c=11;v=9}else c=11}if(x.y){v=(x.c==='t'||x.c==='z'||x.c==='d')?{a:0,u:13,o:8}[x.v]:Y[x.v]}
+ if(x.c==='t'&&(x.v==='i'||x.y)){c=first&&x.v!=='e'?12:14}if(x.c==='t'&&x.v==='u'&&!x.y){c=10;v=18}if(x.c==='s'&&x.v==='u'&&!x.y)v=18;if(x.c==='z'&&x.v==='u'&&!x.y)v=18;if(x.c==='d'&&x.v==='i')c=12;if(x.c==='d'&&x.v==='u'){c=12;v=18}
+ if(x.c==='y'){c=11;v=Y[x.v]}if(x.c==='w'){c=11;v={a:9,i:16,e:15,o:14}[x.v]||V[x.v];if(x.v==='o'&&x.h)v=8}if(x.y){v=(x.c==='t'||x.c==='z'||x.c==='d')?{a:0,u:13,o:8,e:5}[x.v]:x.v==='e'?7:Y[x.v]}
  r.push(0xac00+c*588+v*28)});return r.map(n=>String.fromCharCode(n)).join('')}
-function ru(m){const V={a:'а',i:'и',u:'у',e:'э',o:'о'},Y={a:'я',u:'ю',o:'ё'},C={'':'',k:'к',s:'с',t:'т',n:'н',h:'х',m:'м',r:'р',w:'в',g:'г',z:'дз',d:'д',b:'б',p:'п',v:'в'};let r='';m.forEach((x,i)=>{const n=m[i+1];if(x.N){r+=n&&n.c!==undefined&&'bpm'.includes(n.c)&&n.c?'м':n&&(n.c===''||n.c==='y')?'нъ':'н';return}if(x.Q){if(n&&n.c)r+=C[n.c][0];return}
- let c=C[x.c],v=V[x.v];if(x.c==='h'&&x.v==='u')c='ф';if(x.c==='t'&&x.v==='u'&&!x.y)c='ц';if(x.c==='t'&&x.v==='i')c='т';if(x.c==='d'&&(x.v==='i'||x.v==='u'))c='дз';if(x.c==='y'){c='';v=Y[x.v]}if(x.c==='w'&&x.v!=='a')c='';if(x.y)v=Y[x.v];if(x.c===''&&x.v==='i'&&i&&m[i-1].v)v='й';r+=c+v});return r.replace(/^./,c=>c.toUpperCase())}
-function hi(m){const I={a:'अ',i:'इ',u:'उ',e:'ए',o:'ओ'},M={a:'ा',i:'ि',u:'ु',e:'े',o:'ो'},C={k:'क',s:'स',t:'त',n:'न',h:'ह',m:'म',y:'य',r:'र',l:'ल',w:'व',g:'ग',z:'ज़',d:'द',b:'ब',p:'प',v:'व'};let r='';m.forEach((x,i)=>{const n=m[i+1],last=i===m.length-1;if(x.N){r+=n&&n.c?'न्':'न';return}if(x.Q){if(n&&n.c)r+=(n.c==='t'&&(n.v==='i'||n.y)?'च':n.c==='s'&&(n.v==='i'||n.y)?'श':C[n.c])+'्';return}
+function ru(m){const V={a:'а',i:'и',u:'у',e:'э',o:'о'},Y={a:'я',u:'ю',o:'ё'},C={'':'',k:'к',s:'с',t:'т',n:'н',h:'х',m:'м',r:'р',w:'в',g:'г',z:'дз',d:'д',b:'б',p:'п',v:'в',f:'ф',T:'т',D:'д',ts:'ц'};let r='';m.forEach((x,i)=>{const n=m[i+1];if(x.N){r+=n&&n.c!==undefined&&'bpm'.includes(n.c)&&n.c?'м':n&&(n.c===''||n.c==='y')?'нъ':'н';return}if(x.Q){if(n&&n.c)r+=C[n.c][0];return}
+ let c=C[x.c],v=V[x.v];if(x.c==='h'&&x.v==='u')c='ф';if(x.c==='t'&&x.v==='u'&&!x.y)c='ц';if(x.c==='t'&&x.v==='i')c='т';if(x.c==='d'&&(x.v==='i'||x.v==='u'))c='дз';if(x.c==='y'){c='';v=Y[x.v]}if(x.c==='w'&&x.v!=='a'&&x.h)c='';if(x.y){v=Y[x.v];if(x.v==='e'){c={s:'ш',z:'дж',t:'ч'}[x.c];v='е'}}if(x.c===''&&x.v==='i'&&i&&m[i-1].v)v='й';r+=c+v});return r.replace(/^./,c=>c.toUpperCase())}
+function hi(m){const I={a:'अ',i:'इ',u:'उ',e:'ए',o:'ओ'},M={a:'ा',i:'ि',u:'ु',e:'े',o:'ो'},C={k:'क',s:'स',t:'त',n:'न',h:'ह',m:'म',y:'य',r:'र',l:'ल',w:'व',g:'ग',z:'ज़',d:'द',b:'ब',p:'प',v:'व',f:'फ़',T:'ट',D:'ड',ts:'त्स'};let r='';m.forEach((x,i)=>{const n=m[i+1],last=i===m.length-1;if(x.N){r+=n&&n.c?'न्':'न';return}if(x.Q){if(n&&n.c)r+=(n.c==='t'&&(n.v==='i'||n.y)?'च':n.c==='s'&&(n.v==='i'||n.y)?'श':C[n.c])+'्';return}
  if(x.c===''){r+=x.v==='a'&&(last||x.l)?'आ':x.v==='i'&&(last||x.l)?'ई':x.v==='u'&&x.l?'ऊ':i===0&&x.v==='a'?'आ':I[x.v];return}
  let c=C[x.c];if(x.c==='s'&&(x.v==='i'||x.y))c='श';if(x.c==='t'&&(x.v==='i'||x.y))c='च';if(x.c==='t'&&x.v==='u'&&!x.y)c='त्स';if((x.c==='z'||x.c==='d')&&(x.v==='i'||x.y))c='ज';if(x.c==='h'&&x.v==='u'&&!x.y)c='फ़';if(x.y&&!'stzd'.includes(x.c))c+='्य';
  r+=c+(x.v==='i'&&(x.l||last)?'ी':x.v==='u'&&x.l?'ू':M[x.v])});return r}
-function ar(m){const V={a:'ا',i:'ي',u:'و',e:'ي',o:'و'},I={a:'أ',i:'إي',u:'أو',e:'إي',o:'أو'},C={k:'ك',s:'س',t:'ت',n:'ن',h:'ه',m:'م',y:'ي',r:'ر',w:'و',g:'غ',z:'ز',d:'د',b:'ب',p:'ب',v:'ف'};let r='';m.forEach((x,i)=>{const n=m[i+1];if(x.N){r+=i?'ن':'ن';return}if(x.Q)return;
+function ar(m){const V={a:'ا',i:'ي',u:'و',e:'ي',o:'و'},I={a:'أ',i:'إي',u:'أو',e:'إي',o:'أو'},C={k:'ك',s:'س',t:'ت',n:'ن',h:'ه',m:'م',y:'ي',r:'ر',w:'و',g:'غ',z:'ز',d:'د',b:'ب',p:'ب',v:'ف',f:'ف',T:'ت',D:'د',ts:'تس'};let r='';m.forEach((x,i)=>{const n=m[i+1];if(x.N){r+=i?'ن':'ن';return}if(x.Q)return;
  if(x.c===''){r+=i===0?(x.v==='a'&&n&&n.c===''&&n.v==='i'?'آ':I[x.v]):x.v==='a'?'ا':V[x.v];return}let c=C[x.c];if(x.c==='s'&&(x.v==='i'||x.y))c='ش';if(x.c==='t'&&(x.v==='i'||x.y))c='تش';if(x.c==='t'&&x.v==='u'&&!x.y)c='تس';if((x.c==='z'||x.c==='d')&&(x.v==='i'||x.y))c='ج';if(x.c==='h'&&x.v==='u'&&!x.y)c='ف';if(x.y&&!'stzd'.includes(x.c))c+='ي';if(x.c==='h'&&x.v==='a'&&i===m.length-1){r+=c+'ا';return}r+=c+V[x.v]});return r}
 window.KN={mora,ko,ru,hi,ar};
 })();

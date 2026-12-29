@@ -2,7 +2,7 @@
 hello | 안녕하세요. | annyeonghaseyo | アンニョンハセヨ | 朝・昼・夜、いつでも使える
 morning | 좋은 아침이에요. | joeun achimieyo | チョウン アチミエヨ | 顔見知りや同僚に。お店などでは、朝も「アンニョンハセヨ」がふつう
 evening | 안녕하세요. | annyeonghaseyo | アンニョンハセヨ | 「こんばんは」だけの言い方はなく、夜も同じあいさつを使う
-bye | 안녕히 계세요. | annyeonghi gyeseyo | アンニョンヒ ゲセヨ | 自分が去るとき、残る人に。去る人を見送るときは「안녕히 가세요」(アンニョンヒ ガセヨ)
+bye | 안녕히 계세요. | annyeonghi gyeseyo | アンニョンヒ ケセヨ | 自分が去るとき、残る人に。去る人を見送るときは「안녕히 가세요」(アンニョンヒ カセヨ)
 seeyou | 또 봐요. | tto bwayo | ト ブァヨ | 親しくなった人に
 night | 안녕히 주무세요. | annyeonghi jumuseyo | アンニョンヒ ジュムセヨ | ていねい。友だちには「잘 자요」(チャル ジャヨ)
 nice | 처음 뵙겠습니다. | cheoeum boepgetseumnida | チョウム ペプケッスムニダ | あらたまった言い方

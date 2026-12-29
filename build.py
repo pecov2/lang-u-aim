@@ -448,7 +448,7 @@ def page(title, body, desc="", path="/", og_type="website", extra_head="", img=N
 <main id="main">
 {body}
 </main>
-{footer()}
+{footer() if fx else footer().replace('class="f-word"', 'class="f-word on"')}
 {SCRIPT}{SITE_FX if fx else ""}
 </body>
 </html>
@@ -737,7 +737,7 @@ def path_block(lang, posts):
     steps = [
         ("letters", LET_TITLE[lang].replace("の表", "を知る"), "まずは音から。表をながめて、10問の練習を何回か。", [(f"/apps/letters-{lang}/", "表と練習")], {"k": "letters", "n": LETTER_N[lang]}),
         ("greet", "あいさつを声に出す", "いちばんよく使うひとことを、カナと音声で。", [(f"/apps/phrases-{lang}/#s-greet", "あいさつとお礼のフレーズ")], {"k": "phr", "ids": ph["greet"] + ph["thanks"]}),
-        ("first", "はじめの100語を覚える", "旅やあいさつですぐ使う語だけを集めました。1回10語、10回で一周します。", [(f"/apps/words-{lang}/?book=x-first", "クイズで覚える"), (f"/apps/flash-{lang}/?book=x-first", "カードで覚える")], {"k": "words", "ids": first}),
+        ("first", "はじめの100語を覚える", "くらしと旅ですぐ使う単語だけを集めました。1回10語、10回で一周します。", [(f"/apps/words-{lang}/?book=x-first", "クイズで覚える"), (f"/apps/flash-{lang}/?book=x-first", "カードで覚える")], {"k": "words", "ids": first}),
         ("numbers", "数と時間を言う", "買い物、待ち合わせ、切符。数がわかると、できることが増えます。", [(f"/apps/words-{lang}/?book=t-tm", "数と時間の単語")], {"k": "words", "ids": sorted(i for j, i in enumerate(at) if i in themes and word_levels.level_of(i, at[i]["p"], j) == 1)}),
         ("self", "自分のことを話し、聞き返す", "名前と出身が言えて、聞き返せれば、会話が続きます。", [(f"/apps/phrases-{lang}/#s-self", "自己紹介のフレーズ"), (f"/apps/phrases-{lang}/#s-basic", "聞き返すフレーズ")], {"k": "phr", "ids": ph["self"] + ph["basic"]}),
         ("listen", "文を耳で聞き取る", "覚えた100語の例文で、聞こえた単語を並べます。", [(f"/apps/listen-{lang}/?book=x-first", "はじめの100語の聞き取り")], {"k": "listen", "ids": first}),
@@ -946,7 +946,7 @@ def make_books(key, words, en_words):
         return [i for i, m in enumerate(meta) if m[0] in lv and (themes is None or m[1] in themes)]
 
     at = {w["id"]: i for i, w in enumerate(words)}
-    groups = [{"g": "はじめの一歩", "c": "#15192A", "b": [{"id": "x-first", "t": "はじめの100語", "s": "旅やあいさつですぐ使う語から", "k": "100", "ids": [at[i] for i in FIRST100 if i in at]}]}]
+    groups = [{"g": "はじめの一歩", "c": "#15192A", "b": [{"id": "x-first", "t": "はじめの100語", "s": "くらしと旅ですぐ使う単語から", "k": "100", "ids": [at[i] for i in FIRST100 if i in at]}]}]
     for g, color, items in EXAMS.get(key, []):
         bs = []
         for j, (t, sub, lv, th) in enumerate(items):
@@ -1001,7 +1001,7 @@ def gloss_terms(m):
 
 
 # 図鑑ではカタカナが多い動物などを、漢字でも引けるようにする
-KANJI = dict(x.split(":") for x in """チョウ:蝶 トンボ:蜻蛉 カエル:蛙 ヘビ:蛇 ネズミ:鼠 サル:猿 ウサギ:兎 クマ:熊 キツネ:狐 タヌキ:狸 オオカミ:狼 シカ:鹿 ゾウ:象 トラ:虎 ウマ:馬 ウシ:牛 ブタ:豚 ヒツジ:羊 ヤギ:山羊 ニワトリ:鶏 カメ:亀 クジラ:鯨 イルカ:海豚 サメ:鮫 タコ:蛸 イカ:烏賊 カニ:蟹 エビ:海老 アリ:蟻 ハチ:蜂 クモ:蜘蛛 カ:蚊 ハエ:蠅 セミ:蝉 ワニ:鰐 リス:栗鼠 カラス:烏 ハト:鳩 ツバメ:燕 スズメ:雀 フクロウ:梟 ワシ:鷲 タカ:鷹 ツル:鶴 アヒル:家鴨 バラ:薔薇 ユリ:百合 サクラ:桜 ヒマワリ:向日葵 マツ:松 タケ:竹 りんご:林檎 みかん:蜜柑 ぶどう:葡萄 いちご:苺 もも:桃 レモン:檸檬 にんじん:人参 じゃがいも:芋 たまねぎ:玉葱 きのこ:茸 とうがらし:唐辛子 かばん:鞄 くつ:靴 めがね:眼鏡 はさみ:鋏 いす:椅子 ほうき:箒 かぎ:鍵 くし:櫛 りゅう:竜 ドラゴン:竜 タオル:手拭い""".split())
+KANJI = dict(x.split(":") for x in """チョウ:蝶 トンボ:蜻蛉 カエル:蛙 ヘビ:蛇 ネズミ:鼠 サル:猿 ウサギ:兎 クマ:熊 キツネ:狐 タヌキ:狸 オオカミ:狼 シカ:鹿 ゾウ:象 トラ:虎 ウマ:馬 ウシ:牛 ブタ:豚 ヒツジ:羊 ヤギ:山羊 ニワトリ:鶏 カメ:亀 クジラ:鯨 イルカ:海豚 サメ:鮫 タコ:蛸 イカ:烏賊 カニ:蟹 エビ:海老 アリ:蟻 ハチ:蜂 クモ:蜘蛛 カ:蚊 ハエ:蠅 セミ:蝉 ワニ:鰐 リス:栗鼠 カラス:烏 ハト:鳩 ツバメ:燕 スズメ:雀 フクロウ:梟 ワシ:鷲 タカ:鷹 ツル:鶴 アヒル:家鴨 バラ:薔薇 ユリ:百合 サクラ:桜 ヒマワリ:向日葵 マツ:松 タケ:竹 りんご:林檎 みかん:蜜柑 ぶどう:葡萄 いちご:苺 もも:桃 レモン:檸檬 にんじん:人参 じゃがいも:芋 たまねぎ:玉葱 きのこ:茸 とうがらし:唐辛子 かばん:鞄 くつ:靴 めがね:眼鏡 はさみ:鋏 いす:椅子 ほうき:箒 かぎ:鍵 くし:櫛 りゅう:竜 ドラゴン:竜 おいしい:美味しい きれい:綺麗 きれいな:綺麗な かわいい:可愛い うれしい:嬉しい たくさん:沢山 たくさんの:沢山 さびしい:寂しい おもしろい:面白い 楽しい:愉しい こわい:怖い ありがとう:有難う おはよう:お早う すごい:凄い やさしい:優しい ねむい:眠い かゆい:痒い まぶしい:眩しい うるさい:煩い ごはん:ご飯 パン:麺麭 コーヒー:珈琲 タバコ:煙草 ズボン:洋袴 ふとん:布団 ろうそく:蝋燭 ほこり:埃 ごみ:塵 あいさつ:挨拶 けんか:喧嘩 うそ:嘘 いす:椅子 めまい:眩暈 せき:咳 くしゃみ:嚏 あくび:欠伸 ひげ:髭 あご:顎 ひざ:膝 ひじ:肘 まゆ:眉 かかと:踵""".split())
 
 
 def write_dict_data(sets):
@@ -1427,11 +1427,11 @@ def phrases_page(key):
                 a, note = a + b, note or n2.replace("発音は同じ", "つづりはちがいますが、発音は同じです")
             hint = P["hint"][pid]
             li += (f'<li id="p-{pid}" data-p="{pid}"><div class="hk-j"><b>{esc(P["ja"][pid])}</b>{f"<small>{esc(hint)}</small>" if hint else ""}</div><div class="hk-b">{a}{f"<p class=\"hk-n\">{esc(note)}</p>" if note else ""}</div>'
-                   f'<div class="hk-a"><button type="button" class="hk-w">見せる</button><button type="button" class="hk-ok" aria-pressed="false">言えた</button></div></li>')
+                   f'<div class="hk-a"><button type="button" class="hk-w">相手に見せる</button><button type="button" class="hk-ok" aria-pressed="false">言えた</button></div></li>')
         secs += f'<section class="hk-sec" id="s-{s["id"]}"><h2>{esc(s["t"])}</h2><p class="lt-d">{esc(s["d"])}</p><ul class="hk">{li}</ul></section>'
     gender = any(i.endswith("-f") for i in P["by"])
     data = json.dumps({"lang": key, "tts": code, "name": ja, "n": n, "g": gender}, ensure_ascii=False)
-    body = app_head("phrases", key, title, f"旅行や出会いの場面でそのまま使える{ja}のひとことを、カナと音声つきで。困ったときは「見せる」で大きく表示して、相手に見せられます。") + f"""
+    body = app_head("phrases", key, title, f"旅行や出会いの場面でそのまま使える{ja}のひとことを、カナと音声つきで。困ったときは「相手に見せる」で大きく表示して、相手に見せられます。") + f"""
 <section class="sec in lt-app hk-app" style="--c:{color}"><div id="pq" class="hk-q"></div>
 <nav class="lt-nav" aria-label="場面を選ぶ">{"".join(f'<a href="#s-{s["id"]}">{esc(s["t"])}</a>' for s in P["scenes"])}</nav>
 {secs}<p class="small lt-note">カタカナは、おおよその目安です。音声は端末の読み上げ機能を使うため、電波のない場所では声が出ないことがあります。緊急の電話番号や決まりごとは変わることがあるので、旅の前に確かめてください。</p></section>

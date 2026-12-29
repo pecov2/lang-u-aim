@@ -1092,7 +1092,7 @@ body.wc-open{overflow:hidden}
 .lb{padding:18px 16px}.lb-g,.lb-a,.lb-n{grid-template-columns:minmax(0,1fr);gap:12px}.lb-out{min-height:130px}.lb-r{grid-template-columns:minmax(0,1fr);gap:2px}.lb-r>span{padding:0}.lb-g .lb-s{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.lb-g .lb-s button{flex:none}.lb-t{grid-template-columns:1fr 1fr}.lb-ed{margin-left:0}.lt-qz{padding:14px 14px 18px}}
 @media (max-width:360px){.lt-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* アプリの頭: 小さな画面ではすぐ使えるように短く */
-@media (max-width:760px){.ah .lh-lead{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ah{padding:16px 0 18px}.ah .crumb{margin-bottom:12px}.ah h1{font-size:1.5rem}.ah .ah-g{gap:14px}}
+@media (max-width:760px){.ah .lh-lead{font-size:.84rem;line-height:1.75}.ah{padding:16px 0 18px}.ah .crumb{margin-bottom:12px}.ah h1{font-size:1.5rem}.ah .ah-g{gap:14px}}
 .dm-lt{display:grid;grid-template-columns:repeat(3,84px);gap:12px;justify-content:center}
 .dm-lt span{background:#fff;border-radius:16px;height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;color:var(--ink);animation:dmlt 4.5s calc(var(--i)*.5s) infinite}
 .dm-lt b{font-family:var(--sans);font-size:1.9rem;color:var(--lc)}.dm-lt small{font-size:.72rem;color:var(--sub)}
@@ -1238,3 +1238,5 @@ header nav a:nth-child(4),header nav a:nth-child(5){display:block}header nav a{p
 .as-l{grid-template-columns:repeat(5,minmax(0,1fr))}.as-i{padding:16px 18px 30px}.as-go{top:auto!important;bottom:2px;transform:none!important}
 @media (max-width:1000px){.as-l{grid-template-columns:repeat(2,minmax(0,1fr))}.as-i{border-bottom:1px solid var(--line)}}
 @media (max-width:760px){.as-l{grid-template-columns:minmax(0,1fr)}.as-i{padding:12px 44px 12px 18px}.as-go{bottom:auto;top:50%!important;transform:translateY(-50%)!important}}
+.nt-pl .pr{order:2;background:#B9C6EE;border-radius:5px 5px 0 0}.nt-pl li:first-child .pr{background:#9AA0B4}.nt-pl .pr+i{border-radius:0}.nt-pl .pr[style*="height:0"]+i{border-radius:5px 5px 0 0}.nt-key{display:inline-flex;align-items:center;gap:6px;margin-right:14px}.nt-key i{width:12px;height:12px;border-radius:3px;background:#2F5BD3}.nt-key.pr i{background:#B9C6EE}.nt-due .nt-s a{color:#fff}
+.f-word{line-height:1.05;margin-top:30px}
