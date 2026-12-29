@@ -29,13 +29,15 @@ function due(lg){const s=ensure(lg),t=day();return Object.keys(s).filter(id=>s[i
 function plan(lg,n=7,prac){const s=ensure(lg),t=day(),r=Array(n).fill(0);for(const id in s)if(prac?s[id][0]<1:s[id][0]>=1){const d=Math.max(0,s[id][1]-t);if(d<n)r[d]++}return r}
 /* 日ごとの学習量 */
 function log(lg,kind,n=1){const d=get('kd',{}),t=day();const r=(d[t]=d[t]||{})[lg]=d[t][lg]||[0,0,0,0];r[kind]+=n;const ks=Object.keys(d);if(ks.length>420)ks.map(Number).sort((a,b)=>a-b).slice(0,ks.length-400).forEach(k=>delete d[k]);put('kd',d)}
+/* 読み上げるときは、補足のかっこを読まない */
+const bare=t=>String(t).replace(/\s*[（(][^）)]*[）)]/g,'')||t;
 const total=x=>x?Object.values(x).reduce((a,r)=>a+r[0]+r[1]+r[2],0):0;
 function streak(){const d=get('kd',{}),t=day();let i=total(d[t])?t:t-1,n=0;while(total(d[i])){n++;i--}return {n,today:total(d[t])}}
-const langs=()=>{const r=new Set();for(let i=0;i<LS.length;i++){const m=/^k[qflap]-([a-z]{2})$/.exec(LS.key(i)||'');if(m&&Object.keys(get(m[0],{})).length)r.add(m[1])}return [...r]};
+const langs=()=>{const r=new Set();for(let i=0;i<LS.length;i++){const m=/^k[qflap]-([a-z]{2})(?:-seen)?$/.exec(LS.key(i)||'');if(m&&Object.keys(get(m[0],{})).length)r.add(m[1])}return [...r]};
 /* 練習中(出題ずみで、まだ習得済みでない語)の数と、そのうちきょう出せる数 */
 const practicing=lg=>{const s=sget(lg),t=day();let n=0,d=0;for(const id in s)if(s[id][0]<1){n++;if(s[id][1]<=t)d++}return {n,d}};
 const learned=lg=>Object.values(get('kq-'+lg,{})).filter(v=>v>=2).length;
 /* 単語帳: ?book=<id> で開くと、その単語帳が選ばれた状態にする */
 const bookParam=()=>{const m=/[?&]book=([^&#]+)/.exec(location.search);return m?decodeURIComponent(m[1]):null};
-return {get,put,day,gap,slug,expand,ensure,fresh,set,up,due,plan,log,total,streak,langs,learned,practicing,bookParam}})();
+return {bare,get,put,day,gap,slug,expand,ensure,fresh,set,up,due,plan,log,total,streak,langs,learned,practicing,bookParam}})();
 if(window.KW)K.expand(window.KW);

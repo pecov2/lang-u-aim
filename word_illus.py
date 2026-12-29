@@ -1164,7 +1164,7 @@ def _(): return put("city", 0, -10, .85) + sparkle(-80, -70, 12, C) + sparkle(84
 @sc("country")
 def _(): return PP(-44, -8, 1, "smile") + bubble(-30, -78, "?", 28) + put("country", 56, -6, .55)
 @sc("room")
-def _(): return put("house", -40, 0, .62) + arrow(30, 40, 6, -2, pick(O, RED), 8) + num(64, 44, "2F", 30)
+def _(): return S(rd(-174, -131, 348, 201, 0), "#EAF1E4") + S(ed(20, 66, 120, 7), "#D9775F") + window2_(-10, -44, 84, 76, False) + door_(-118, GROUND, .8) + S(rd(62, 6, 92, 9, 3), "#8B5A3C") + S(rd(70, 15, 8, 53, 0), "#8B5A3C") + S(rd(138, 15, 8, 53, 0), "#8B5A3C") + lamp_(92, 6, .55) + S(rd(114, -14, 10, 20, 1), RED) + S(rd(125, -18, 9, 24, 1), BLUE) + S(rd(70, -72, 76, 7, 2), "#8B5A3C") + S(rd(78, -92, 10, 20, 1), G) + S(rd(90, -96, 9, 24, 1), Y) + S(cd(126, -84, 11), pick(O, P)) + fig(20, GROUND, 1.0, "stand", pick(BLUE, G), "smile")
 @sc("door")
 def _(): return put("door", -24, 0, .62) + PP(58, -4, .95, "smile") + hand(36, -60, 22, pick(Y, C), -20)
 @sc("window")

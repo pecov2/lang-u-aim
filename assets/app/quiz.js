@@ -4,14 +4,14 @@ const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){re
 if(window.kqLink)kqLink.unify(D.lang);let mem=load();const isDone=w=>(mem[w.id]||0)>=2;
 /* 単語帳: 選んだ単語帳の単語だけを出題・一覧表示する(選択はこの端末に保存) */
 const BOOKS=D.books||[],BK='kq-'+D.lang+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>W[i]).filter(Boolean):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(K.bookParam()||localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
+let book=null,WB=W;const setBook=(b,auto)=>{book=b;WB=b?b.ids.map(i=>W[i]).filter(Boolean):W;try{if(!auto||K.bookParam())localStorage.setItem(BK,b?b.id:'all')}catch(_){}};
 /* 段階を変える(習得済みにしたら復習の予定を付け、外したら予定も消す) */
 const setMem=(w,v)=>{mem[w.id]=v;save(mem);if(v>=2)K.fresh(D.lang,[w.id]);else K.ensure(D.lang)};
 const dueW=()=>{const ix=new Map(W.map(w=>[w.id,w]));return K.due(D.lang).map(id=>ix.get(id)).filter(Boolean)};
 const learned=()=>WB.filter(isDone).length;
 const SK='kq-'+D.lang+'-seen';let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
 Object.keys(mem).forEach(id=>seen.add(id));const saveSeen=()=>{try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(_){}};
+try{const s=localStorage.getItem(BK),b=findB(K.bookParam()||s)||(!s&&!seen.size?findB('x-first'):null);if(b)setBook(b,1)}catch(_){}
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
 const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
@@ -19,7 +19,7 @@ let VOL=1;try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,
 const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol input').forEach(r=>{r.value=v});document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
 const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
 const bindVol=root=>root.querySelectorAll('.q-vol input').forEach(r=>{r.oninput=()=>setVol(+r.value);r.onchange=()=>say(D.words[0].w)});
-const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.9;u.volume=VOL;S.speak(u)};
+const S=window.speechSynthesis;const say=t=>{if(!S)return;S.cancel();const u=new SpeechSynthesisUtterance(K.bare(t));u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.9;u.volume=VOL;S.speak(u)};
 const hasVoice=()=>{const vs=S?S.getVoices():[];return !vs.length||vs.some(v=>v.lang.replace('_','-').toLowerCase().startsWith(D.tts.slice(0,2)))};
 const voiceNote=()=>{if(!S||hasVoice()||document.querySelector('.q-voice'))return;const iOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 app.insertAdjacentHTML('beforebegin',`<p class="q-voice">この端末には${esc(D.name)}の読み上げの声が入っていないため、音声が出ません。${iOS?'iPhone・iPad は「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」から'+esc(D.name)+'の声を追加すると聞けるようになります。':'端末やブラウザの設定で'+esc(D.name)+'の音声(読み上げ)を追加するか、Chrome などほかのブラウザでお試しください。'}</p>`)};
@@ -46,13 +46,14 @@ ${BOOKS.length?`<button type="button" class="q-book" id="bk" style="--bc:${book?
 <p class="q-stat">習得済み <b>${n}</b> / ${WB.length.toLocaleString()}語${inP?`<span class="q-inp">練習中 ${inP}語</span>`:''}<span class="q-bar"><i class="p" style="width:${WB.length?(n+inP)/WB.length*100:0}%"></i><i style="width:${WB.length?n/WB.length*100:0}%"></i></span></p>
 ${dw.length?`<button class="q-go q-rv" type="button" id="rv"><span>きょうの復習</span><b>${dw.length}<small>語</small></b><small>${dw.length>20?'古いものから20語ずつ出します':'覚えたか、1語1問で確かめます'}</small></button>`:''}
 <button class="q-go${dw.length?' q-go2':''}" type="button" id="go">${n||inP?'新しい単語を覚える':'はじめる'}<small>1回10語</small></button>
+${book&&n===WB.length?`<p class="q-next">この単語帳は、ぜんぶ習得済みです。<button type="button" class="q-sub" id="nb">次の単語帳を選ぶ</button></p>`:''}
 ${n&&!dw.length?`<p class="q-next">きょうの復習は終わっています。${nextDay>0?`次は${nextDay===1?'あした':nextDay+'日後'}に${pl[nextDay]}語。`:''}</p>`:''}
 ${sk.today?`<p class="q-next">きょうは${sk.today}問${sk.n>1?`・${sk.n}日連続`:''} <a href="/note/">学習ノート →</a></p>`:''}
 <details class="q-help"${n||inP?'':' open'}><summary>進み方</summary><ul><li>1つの単語が「絵で選ぶ」「意味を選ぶ」「例文に合う絵を選ぶ」の3つの形で出ます。まちがえた問題は、少しあとにもう一度出ます。はじめて見る単語は、まず勘で答えてかまいません(まちがいに数えません)。</li><li>まちがえずにできた単語は、次の日以降にもう一度出て、それもできると習得済みになります。</li><li>習得済みの単語は 3日後 → 1週間後 → 16日後 → 1か月後…と、忘れかけたころに復習で出ます。(<a href="/posts/study-spacing/">なぜ間をあけるの？</a>)</li><li>「すべての単語」では、やさしい単語から順に出ます。</li></ul></details>
 <p class="q-lbl">読み上げの音量</p>${volUI()}
 ${window.kqSync?kqSync.panel():''}
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-const bk=$('#bk');if(bk)bk.onclick=books;bindVol(app);bindSync();
+const bk=$('#bk'),nb=$('#nb');if(bk)bk.onclick=books;if(nb)nb.onclick=books;bindVol(app);bindSync();
 const unlock=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}};
 $('#go').onclick=()=>{unlock();pickSet()};const rv=$('#rv');if(rv)rv.onclick=()=>{unlock();review()};
 const r=$('#rs');if(r)r.onclick=()=>{if(r.dataset.ok){mem={};save(mem);K.put('ks-'+D.lang,{});home();renderList()}else{r.dataset.ok=1;r.textContent='もう一度押すと消えます'}}}
@@ -83,7 +84,7 @@ rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.le
 for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
 /* 例文の問題は、その単語の絵・意味の問題のあとに出す */
 words.forEach(w=>{const at=[];qs.forEach((x,j)=>{if(x.w===w&&!x.rev)at.push(j)});const e=at.find(j=>qs[j].k==='ex'),l=at[at.length-1];if(e!==undefined&&e!==l){const k=qs[e].k;qs[e].k=qs[l].k;qs[l].k=k}});
-st={words,rev,ups:{},qs,i:0,ok:0,miss:{},revBack:[],done:false,prev:null};q();top_()}
+st={words,rev,base:Object.fromEntries(words.map(w=>[w.id,mem[w.id]||0])),ans:{},ups:{},qs,i:0,ok:0,miss:{},revBack:[],done:false,prev:null};q();top_()}
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;st.k=k;st.hint=0;
 const opts=optsOf(cur);
 const pv=st.prev?`<div class="qz-prev ${st.prev.ok?'g':'b'}"><span class="qz-mk">${st.prev.ok?'○':'×'}</span><span><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>(${D.ps[st.prev.w.p]}) ${esc(st.prev.w.m)}</small></span></div>`:'<div class="qz-prev"></div>';
@@ -102,7 +103,7 @@ app.innerHTML=`<div class="qz">
 <div class="qz-bar"><button type="button" class="qz-b" data-a="know" aria-label="もう覚えた">${ic.ok}<small>覚えた</small></button><button type="button" class="qz-b" data-a="hint" aria-label="ヒント">${ic.hint}<small>ヒント</small></button><button type="button" class="qz-b" data-a="spk" aria-label="音声">${ic.spk}<small>音声</small></button><button type="button" class="qz-b" data-a="vol" aria-label="音量">${ic.vol}<small>音量</small></button></div><div class="qz-volbox" hidden>${volUI()}</div></div>`;
 warm(cur);warm(st.qs[st.i+1]);warm(st.qs[st.i+2]);
 setTimeout(()=>say(k==='ex'?w.e:w.w),200);
-app.querySelector('.qz-back').onclick=()=>{home();top_()};bindVol(app);const ear=app.querySelector('.qz-ear');if(ear)ear.onclick=()=>say(w.w);
+app.querySelector('.qz-back').onclick=()=>{keep();st={};renderList();home();top_()};bindVol(app);const ear=app.querySelector('.qz-ear');if(ear)ear.onclick=()=>say(w.w);
 app.querySelectorAll('.qz-b').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
  if(a==='spk')say(k==='ex'?w.e:w.w);
  if(a==='vol'){const vb=app.querySelector('.qz-volbox');vb.hidden=!vb.hidden;b.classList.toggle('on',!vb.hidden)}
@@ -115,15 +116,20 @@ if(!skip)K.log(D.lang,st.qs[st.i].rev?3:0);if(!skip&&st.qs[st.i].rev)K.log(D.lan
 if(good&&st.qs[st.i].rev&&!st.miss[w.id]&&isDone(w)&&!st.ups[w.id])st.ups[w.id]=K.up(D.lang,w.id);
 const first=!skip&&!seen.has(w.id);/* はじめて見た単語の1問目は、まちがいに数えない */
 if(good)st.ok++;else if(first){if(st.qs.filter((x,j)=>j>st.i&&x.w===w).length<3)st.qs.splice(Math.min(st.i+4,st.qs.length),0,{w,k:st.qs[st.i].k})}else{st.miss[w.id]=(st.miss[w.id]||0)+1;if(st.qs[st.i].rev&&isDone(w)){setMem(w,0);K.set(D.lang,w.id,-1);st.revBack.push(w)}if(st.miss[w.id]<=2)st.qs.splice(Math.min(st.i+4,st.qs.length),0,{w,k:st.qs[st.i].k})}
-st.prev={w,ok:good};seen.add(w.id);saveSeen();
+st.prev={w,ok:good};st.ans[w.id]=1;seen.add(w.id);saveSeen();
 const nx=()=>{st.i++;st.i<st.qs.length?q():done()};
 if(good&&!first){say(w.w);app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');setTimeout(nx,skip?250:850);return}
 if(good)app.querySelector('.qz-card').insertAdjacentHTML('beforeend','<span class="qz-maru">○</span>');
 say(w.w);const fb=app.querySelector('.qz-fb');fb.innerHTML=`${first?'<p class="qz-new">はじめての単語</p>':''}<div class="qz-ans${good?' ok':''}">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<div><p class="qz-aw"><b lang="${D.tts}">${esc(w.w)}</b> ${w.ipa?`<span>${esc(w.ipa)}</span>`:''}</p><p class="qz-am">(${D.ps[w.p]}) ${esc(w.m)}</p>${w.e?`<p class="qz-ae" lang="${D.tts}">${hl(w)}</p><p class="qz-at">${esc(w.t)}</p>`:''}</div></div><button type="button" class="q-go">次へ →</button>`;
 const go=fb.querySelector('.q-go');go.onclick=nx;try{go.focus({preventScroll:true})}catch(_){}}
+/* 答えたぶんを記録する。何度呼んでも同じ結果になるように、始めたときの段階(st.base)から数える。
+   全部の形に答えた語は1段階上がり、途中の語・まちがえた語は「練習中」のまま、次の10語でまた出る */
+function keep(all){if(!st.words||st.kept)return;const newly=[],left=new Set(all?[]:st.qs.slice(st.i+(st.done?1:0)).map(x=>x.w.id));
+st.words.forEach(w=>{const id=w.id;if(!st.ans[id]||(isDone(w)&&!st.miss[id]))return;if(st.miss[id])mem[id]=0;else if(left.has(id)){mem[id]=st.base[id]}else{mem[id]=st.base[id]+1;if(mem[id]>=2)newly.push(id)}});save(mem);
+st.words.forEach(w=>{const id=w.id;if(!st.ans[id])return;if(st.miss[id]||(left.has(id)&&(mem[id]||0)<2))K.set(D.lang,id,-1);else if(mem[id]===1)K.set(D.lang,id,0)});K.fresh(D.lang,newly);K.ensure(D.lang);if(all)st.kept=true}
+addEventListener('pagehide',()=>keep());document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')keep()});
 function done(){
-const newly=[];st.words.forEach(w=>{if(isDone(w)&&!st.miss[w.id])return;mem[w.id]=st.miss[w.id]?0:(mem[w.id]||0)+1;if(mem[w.id]>=2)newly.push(w.id)});save(mem);
-st.words.forEach(w=>{if(st.miss[w.id])K.set(D.lang,w.id,-1);else if(mem[w.id]===1)K.set(D.lang,w.id,0)});K.fresh(D.lang,newly);K.ensure(D.lang);renderList();
+keep(true);renderList();
 if(!st.words.length)return revDone();
 const perfect=st.words.filter(w=>!st.miss[w.id]).length,n=st.words.length;
 const msg=perfect===n?'パーフェクト！':perfect>=8?'よくできました！':perfect>=5?'あと少し！':'くり返すほど、覚えられます。';
@@ -142,7 +148,7 @@ const rv=$('#rv');if(rv)rv.onclick=review;$('#next').onclick=pickSet;$('#back').
 const LS_={t:'all',q:'',n:60};
 const norm=t=>t.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652]/g,'').normalize('NFC');
 function renderList(){const box=document.getElementById('qlist');if(!box)return;
-if(!box.querySelector('.ql-s')){box.innerHTML=`<h2 class="ql-h">単語をさがす</h2><div class="ql-s"><input type="search" id="qls" placeholder="${esc(D.name)}・日本語・英語でさがす" autocomplete="off" autocapitalize="off" aria-label="単語をさがす"></div><div class="ql-tabs"></div><p class="ql-c" aria-live="polite"></p><ul class="ql"></ul><button type="button" class="ql-more">もっと見る</button>`;
+if(!box.querySelector('.ql-s')){box.innerHTML=`<h2 class="ql-h">単語をさがす</h2><div class="ql-s"><input type="search" id="qls" placeholder="${D.lang==='en'?'英語・日本語':esc(D.name)+'・日本語・英語'}でさがす" autocomplete="off" autocapitalize="off" aria-label="単語をさがす"></div><div class="ql-tabs"></div><p class="ql-c" aria-live="polite"></p><ul class="ql"></ul><button type="button" class="ql-more">もっと見る</button>`;
  const inp=box.querySelector('#qls');inp.oninput=()=>{LS_.q=inp.value.trim();LS_.n=60;renderList()};
  box.querySelector('.ql-more').onclick=()=>{LS_.n+=60;renderList()};
  const ul=box.querySelector('.ql');

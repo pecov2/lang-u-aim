@@ -11,7 +11,7 @@ school|l'école|/e.kɔl/|Mon fils va à l'école en bus.|école
 teacher|le professeur|/pʁɔ.fɛ.sœʁ/|Notre professeur d'anglais vient du Canada.|professeur
 money|l'argent|/aʁ.ʒɑ̃/|Je n'ai pas beaucoup d'argent en ce moment.|argent
 time|l'heure|/œʁ/|Quelle heure est-il ?|heure
-day|la journée|/ʒuʁ.ne/|Bonne journée !|journée
+day|le jour (journée)|/ʒuʁ/|Bonne journée !|journée
 night|la nuit|/nɥi/|J'étudie l'anglais la nuit.|nuit
 morning|le matin|/ma.tɛ̃/|Le matin, je bois du café.|matin
 food|la nourriture|/nu.ʁi.tyʁ/|La nourriture japonaise est très saine.|nourriture
@@ -2387,7 +2387,7 @@ hobby|le passe-temps|/pas.tɑ̃/|Mon passe-temps, c'est la photo.|passe-temps
 health|la santé|/sɑ̃.te/|Les légumes sont bons pour la santé.|santé
 life|le cycle de vie|/sikl də vi/|Voici le cycle de vie d'un papillon.|cycle de vie
 air|l'air|/ɛʁ/|Allons respirer l'air frais.|air
-leg|la patte (jambe)|/pat/|La girafe a de longues pattes.|pattes
+leg|la jambe (patte)|/ʒɑ̃b/|La girafe a de longues pattes.|pattes
 orange|l'orange|/ɔ.ʁɑ̃ʒ/|Elle épluche une orange.|orange
 rice ball|la boulette de riz|/bu.lɛt də ʁi/|J'ai mangé une boulette de riz à midi.|boulette de riz
 sign|le panneau|/pa.no/|Le panneau indique qu'il faut s'arrêter.|panneau

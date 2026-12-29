@@ -6,14 +6,14 @@ if(window.kqLink)kqLink.unify(D.lang);let mem=get(KEY,{})||{};const known=w=>(me
 let opt=Object.assign({ord:'lv'},get('kf-opt',{}));
 /* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
 const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(K.bookParam()||localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
+let book=null,WB=W;const setBook=(b,auto)=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.xi):W;try{if(!auto||K.bookParam())localStorage.setItem(BK,b?b.id:'all')}catch(_){}};
+try{const s=localStorage.getItem(BK),b=findB(K.bookParam()||s)||(!s&&!Object.keys(get(KEY,{})||{}).length?findB('x-first'):null);if(b)setBook(b,1)}catch(_){}
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 /* 読み上げ(音量はクイズと共通) */
 const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
 const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
 let VOL=1;const loadVol=()=>{try{const s=localStorage.getItem('kq-vol');if(s!==null)VOL=Math.min(1,Math.max(0,+s))}catch(_){}};loadVol();
-const S=window.speechSynthesis;const say=t=>{if(!S||!t)return;S.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.95;u.volume=VOL;S.speak(u)};
+const S=window.speechSynthesis;const say=t=>{if(!S||!t)return;S.cancel();const u=new SpeechSynthesisUtterance(K.bare(t));u.lang=D.tts;const v=pickVoice(S.getVoices(),D.tts);if(v)u.voice=v;u.rate=.95;u.volume=VOL;S.speak(u)};
 const setVol=v=>{VOL=v;try{localStorage.setItem('kq-vol',String(v))}catch(_){};document.querySelectorAll('.q-vol output').forEach(o=>{o.textContent=Math.round(v*100)})};
 const volUI=()=>`<label class="q-vol"><span aria-hidden="true">🔈</span><input type="range" min="0" max="1" step="0.05" value="${VOL}" aria-label="音量"><span aria-hidden="true">🔊</span><output>${Math.round(VOL*100)}</output></label>`;
 const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

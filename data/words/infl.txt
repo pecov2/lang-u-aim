@@ -1,0 +1,267 @@
+# ことばくらべ(辞書)で、活用した形からも引けるようにする表。
+# 言語|単語ファイルにある形|活用した形(空白区切り)。例文に出てくる形は build.py が自動で足すので、ここには不規則なものだけ書く。
+# 単語ファイルにない語は、4つめに意味を書く(「〜の活用形です」と出る)
+en|be|am is are was were been being|〜である・いる
+en|have|has had having|持っている・〜がある
+en|do|does did done doing|する
+en|go|goes went gone going
+en|come|came coming comes
+en|eat|ate eaten eats eating
+en|drink|drank drunk
+en|see|saw seen
+en|buy|bought
+en|bring|brought
+en|think|thought
+en|teach|taught
+en|catch|caught
+en|fight|fought
+en|sell|sold
+en|tell|told
+en|say|said says
+en|speak|spoke spoken
+en|break|broke broken
+en|take|took taken
+en|make|made making
+en|give|gave given giving
+en|get|got gotten getting
+en|forget|forgot forgotten
+en|know|knew known
+en|grow|grew grown
+en|throw|threw thrown
+en|fly|flew flown flies
+en|draw|drew drawn
+en|write|wrote written writing
+en|ride|rode ridden riding
+en|drive|drove driven driving
+en|rise|rose risen
+en|hide|hid hidden
+en|bite|bit bitten
+en|sing|sang sung
+en|ring|rang rung
+en|swim|swam swum swimming
+en|begin|began begun beginning|始まる・始める
+en|run|ran running
+en|sit|sat sitting
+en|stand|stood
+en|understand|understood
+en|find|found
+en|hold|held
+en|hear|heard
+en|leave|left leaving
+en|meet|met
+en|feel|felt
+en|keep|kept
+en|sleep|slept
+en|sweep|swept
+en|lose|lost losing
+en|send|sent
+en|spend|spent
+en|build|built
+en|lend|lent
+en|pay|paid
+en|wear|wore worn
+en|tear|tore torn
+en|steal|stole stolen
+en|choose|chose chosen
+en|freeze|froze frozen
+en|wake up|woke woken|目を覚ます
+en|win|won winning
+en|dig|dug
+en|hang|hung
+en|stick|stuck
+en|shine|shone
+en|shoot|shot|撃つ・(写真を)とる
+en|feed|fed
+en|read|reads reading
+en|lie|lay lain lying
+en|fall|fell fallen
+en|become|became
+en|blow|blew blown
+en|shake|shook shaken
+en|child|children
+en|man|men
+en|woman|women
+en|foot|feet
+en|tooth|teeth
+en|mouse|mice
+en|goose|geese
+en|person|people
+en|leaf|leaves
+en|knife|knives
+en|wife|wives
+en|good|better best
+en|bad|worse worst
+en|can|could
+es|ser|soy eres es somos sois son era fui fue fueron|〜である(性質・身分)
+es|estar|estoy estás está estamos estáis están estaba estuve estuvo|いる・〜の状態である
+es|ir|voy vas va vamos vais van iba fui fue
+es|tener|tengo tienes tiene tenemos tenéis tienen tuve tuvo tenía|持っている
+es|hacer|hago haces hace hacemos hacen hice hizo hecho
+es|querer|quiero quieres quiere queremos quieren quise quisiera
+es|poder|puedo puedes puede podemos pueden pude pudo podría|〜できる
+es|decir|digo dices dice decimos dicen dije dijo dicho
+es|venir|vengo vienes viene venimos vienen vine vino
+es|saber|sé sabes sabe sabemos saben supe supo
+es|ver|veo ves ve vemos ven vi vio visto
+es|dar|doy das da damos dan di dio
+es|dormir|duermo duermes duerme duermen durmió
+es|comer|como comes come comemos comen comí comió
+es|beber|bebo bebes bebe bebemos beben bebí bebió
+es|hablar|hablo hablas habla hablamos hablan hablé habló
+es|vivir|vivo vives vive vivimos viven
+es|jugar|juego juegas juega jugamos juegan
+es|pedir|pido pides pide pidió
+es|leer|leo lees lee leyó
+es|escribir|escribo escribes escribe escrito
+es|comprar|compro compras compra compré compró
+es|salir|salgo sales sale
+es|poner|pongo pones pone puse puso puesto
+es|conocer|conozco conoces conoce
+es|pensar|pienso piensas piensa
+es|costar|cuesta cuestan
+fr|être|suis es est sommes êtes sont étais était été|〜である・いる
+fr|avoir|ai as avons avez ont avais avait eu|持っている
+fr|aller|vais vas va allons allez vont allé
+fr|faire|fais fait faisons faites font
+fr|vouloir|veux veut voulons voulez veulent voudrais voulu
+fr|pouvoir|peux peut pouvons pouvez peuvent pu|〜できる
+fr|devoir|dois doit devons devez doivent dû|〜しなければならない
+fr|savoir|sais sait savons savez savent su|知っている
+fr|venir|viens vient venons venez viennent venu
+fr|prendre|prends prend prenons prenez prennent pris
+fr|dire|dis dit disons dites disent
+fr|voir|vois voit voyons voyez voient vu
+fr|boire|bois boit buvons buvez boivent bu
+fr|manger|mange manges mangeons mangez mangent mangé
+fr|parler|parle parles parlons parlez parlent parlé
+fr|lire|lis lit lisons lisez lisent lu
+fr|écrire|écris écrit écrivons écrivez
+fr|dormir|dors dort dormons dormez dorment dormi
+fr|mettre|mets met mettons mettez mettent mis
+fr|connaître|connais connaît connaissez connu
+fr|acheter|achète achètes achetons achetez acheté
+fr|attendre|attends attend attendez attendu
+fr|l'œil|yeux
+fr|le cheval|chevaux
+fr|l'animal|animaux
+fr|beau|belle beaux belles bel
+fr|vieux|vieille vieil
+fr|nouveau|nouvelle nouvel
+de|sein|bin bist ist sind seid war waren gewesen|〜である・いる
+de|haben|habe hast hat habt hatte hatten gehabt|持っている
+de|gehen|gehe gehst geht ging gegangen
+de|kommen|komme kommst kommt kam gekommen
+de|essen|esse isst aß gegessen
+de|trinken|trinke trinkst trinkt trank getrunken
+de|sprechen|spreche sprichst spricht sprach gesprochen
+de|sehen|sehe siehst sieht sah gesehen
+de|lesen|lese liest las gelesen
+de|fahren|fahre fährst fährt fuhr gefahren
+de|schlafen|schlafe schläfst schläft schlief geschlafen
+de|laufen|laufe läufst läuft lief gelaufen
+de|nehmen|nehme nimmst nimmt nahm genommen
+de|geben|gebe gibst gibt gab gegeben
+de|wissen|weiß weißt wusste gewusst|知っている
+de|können|kann kannst könnt konnte gekonnt|〜できる
+de|wollen|will willst wollt wollte
+de|müssen|muss musst müsst musste|〜しなければならない
+de|mögen|mag magst mögt möchte möchten mochte
+de|schreiben|schreibe schreibst schreibt schrieb geschrieben
+de|kaufen|kaufe kaufst kauft kaufte gekauft
+de|denken|denke denkst denkt dachte gedacht
+de|bringen|bringe bringst bringt brachte gebracht|持ってくる・運ぶ
+de|helfen|helfe hilfst hilft half geholfen
+de|finden|finde findest findet fand gefunden
+de|das Kind|kinder kindern
+de|das Buch|bücher
+de|das Haus|häuser
+de|der Mann|männer
+de|gut|besser beste besten
+it|essere|sono sei è siamo siete ero era stato stata|〜である・いる
+it|avere|ho hai ha abbiamo avete hanno avevo avuto|持っている
+it|andare|vado vai va andiamo andate vanno andato andata
+it|fare|faccio fai fa facciamo fate fanno fatto
+it|venire|vengo vieni viene veniamo venite vengono venuto
+it|dire|dico dici dice diciamo dite dicono detto
+it|volere|voglio vuoi vuole vogliamo volete vogliono vorrei voluto
+it|potere|posso puoi può possiamo potete possono potrei potuto|〜できる
+it|dovere|devo devi deve dobbiamo dovete devono dovuto|〜しなければならない
+it|sapere|so sai sa sappiamo sapete sanno saputo|知っている
+it|bere|bevo bevi beve beviamo bevete bevono bevuto
+it|mangiare|mangio mangi mangia mangiamo mangiate mangiano mangiato
+it|parlare|parlo parli parla parliamo parlate parlano parlato
+it|dormire|dormo dormi dorme dormiamo dormono dormito
+it|vedere|vedo vedi vede vediamo vedono visto
+it|leggere|leggo leggi legge leggiamo leggono letto
+it|scrivere|scrivo scrivi scrive scriviamo scrivono scritto
+it|prendere|prendo prendi prende prendiamo prendono preso
+it|uscire|esco esci esce usciamo escono uscito
+it|stare|sto stai sta stiamo state stanno|いる・〜の調子である
+it|dare|do dai dà diamo danno dato
+it|capire|capisco capisci capisce capito
+it|comprare|compro compri compra compriamo comprato
+it|l'uomo|uomini
+it|l'uovo|uova
+it|bello|bella bei belle bel bell'
+pt|ser|sou és é somos são era fui foi|〜である(性質・身分)
+pt|estar|estou está estamos estão estava esteve|いる・〜の状態である
+pt|ir|vou vai vamos vão fui foi ia
+pt|ter|tenho tem temos têm tinha teve|持っている
+pt|fazer|faço faz fazemos fazem fiz fez feito
+pt|querer|quero quer queremos querem queria
+pt|poder|posso pode podemos podem pude pôde|〜できる
+pt|dizer|digo diz dizem disse dito
+pt|vir|venho vem vêm veio
+pt|saber|sei sabe sabemos sabem soube|知っている
+pt|ver|vejo vê vemos veem vi viu visto
+pt|dar|dou dá damos dão deu
+pt|comer|como come comemos comem comi comeu
+pt|beber|bebo bebe bebemos bebem bebi bebeu
+pt|falar|falo fala falamos falam falei falou
+pt|comprar|compro compra compramos compram comprei comprou
+pt|dormir|durmo dorme dormem dormi dormiu
+pt|ler|leio lê leem leu
+ru|быть|был была было были буду будет будем будут|〜である・いる
+ru|хотеть|хочу хочешь хочет хотим хотите хотят хотел хотела
+ru|мочь|могу можешь может можем можете могут мог могла|〜できる
+ru|идти|иду идёшь идёт идём идёте идут шёл шла шли
+ru|ехать|еду едешь едет едем едете едут ехал|(乗り物で)行く
+ru|есть|ем ешь ест едим едите едят ел ела
+ru|пить|пью пьёшь пьёт пьём пьёте пьют пил
+ru|говорить|говорю говоришь говорит говорим говорите говорят говорил
+ru|сказать|скажу скажешь скажет скажите сказал сказала
+ru|видеть|вижу видишь видит видим видите видят видел
+ru|смотреть|смотрю смотришь смотрит смотрят
+ru|жить|живу живёшь живёт живём живёте живут жил
+ru|дать|дам дашь даст дадим дайте дал
+ru|писать|пишу пишешь пишет пишут писал
+ru|спать|сплю спишь спит спят спал
+ru|любить|люблю любишь любит любим любят любил
+ru|знать|знаю знаешь знает знаем знаете знают знал
+ru|читать|читаю читаешь читает читают читал
+ru|человек|люди людей
+ru|друг|друзья друзей друга
+ru|ребёнок|дети детей
+ru|ванна|ванная
+ko|가다|가요 갔어요 갑니다 가세요 갈게요
+ko|오다|와요 왔어요 옵니다 오세요
+ko|먹다|먹어요 먹었어요 먹습니다
+ko|마시다|마셔요 마셨어요
+ko|보다|봐요 봤어요 봅니다
+ko|듣다|들어요 들었어요
+ko|걷다|걸어요 걸었어요
+ko|춥다|추워요 추웠어요|寒い
+ko|덥다|더워요 더웠어요
+ko|맵다|매워요
+ko|어렵다|어려워요
+ko|쉽다|쉬워요
+ko|쓰다|써요 썼어요
+ko|크다|커요 컸어요
+ko|예쁘다|예뻐요 예뻤어요
+ko|바쁘다|바빠요
+ko|아프다|아파요 아팠어요
+ko|자다|자요 잤어요
+ko|사다|사요 샀어요
+ko|만나다|만나요 만났어요
+ko|배우다|배워요 배웠어요
+ko|마음에 들다|마음에 들어요|気に入る

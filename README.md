@@ -18,4 +18,6 @@ https://lang.u-aim.com/ の中身です。大人の学び直しのための外�
 - 文字と音の表: `data/letters/<言語>.txt`(書き方は同じ場所の README.md)。
 - ひとことフレーズ: `data/phrases/`(同上)。
 - 辞書のかな検索: `data/words/yomi.tsv`。単語を足したら `tools/make_yomi.py` で作り直す(なくてもサイトは作れる)。
+- `data/words/infl.txt`: 辞書(ことばくらべ)を、vado や went のような活用した形からも引けるようにする表。例文に出てくる形は自動で足される
+- ロシア語のローマ字は、つづりどおりに1字ずつ直し、強く読む母音に記号をつける(молоко → molokó。発音に合わせて a に変えない。〜ого / 〜его は -ovo / -yevo)
 - 言語ページの「道すじ」は build.py の `path_block()`。記事は slug の言葉(alphabet / pronunciation / tones / greetings / numbers / self-intro など。`post_kind()`)で自動で段階に入る。

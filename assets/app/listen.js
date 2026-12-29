@@ -6,8 +6,8 @@ let rec=get(KEY,{})||{};const best=w=>rec[w.id]||0,perfect=w=>best(w)>=3,save=()
 let opt=Object.assign({ord:'lv'},get('kl-opt',{}));
 /* 単語帳(クイズと同じ分け方。選択はこの端末に保存) */
 const BOOKS=D.books||[],BK=KEY+'-book';const findB=id=>{for(const g of BOOKS)for(const b of g.b)if(b.id===id)return Object.assign({g:g.g,c:g.c},b);return null};
-let book=null,WB=W;const setBook=b=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.e):W;try{b?localStorage.setItem(BK,b.id):localStorage.removeItem(BK)}catch(_){}};
-try{const b=findB(K.bookParam()||localStorage.getItem(BK));if(b)setBook(b)}catch(_){}
+let book=null,WB=W;const setBook=(b,auto)=>{book=b;WB=b?b.ids.map(i=>D.words[i]).filter(w=>w&&w.e):W;try{if(!auto||K.bookParam())localStorage.setItem(BK,b?b.id:'all')}catch(_){}};
+try{const s=localStorage.getItem(BK),b=findB(K.bookParam()||s)||(!s&&!Object.keys(rec).length?findB('x-first'):null);if(b)setBook(b,1)}catch(_){}
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 /* 読み上げ(音量はクイズと共通) */
 const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
@@ -29,11 +29,13 @@ function toks(w){if(TK.has(w.id))return TK.get(w.id);const s=w.e,out=[];let p=0;
 const CJK=/^(ko|zh)$/.test(D.lang),ex_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const re_=w=>w.f?new RegExp(CJK?ex_(w.f):'(?<!\\p{L})'+ex_(w.f)+'(?!\\p{L})','iu'):new RegExp('(?<!\\p{L})'+ex_(w.w)+'\\p{L}*','iu');
 const low=s=>s.toLocaleLowerCase();
+/* 文のはじめの語は、大文字のままだと答えが分かってしまう。ほかの文の途中で小文字で出てくる語なら、小文字にする */
+let LOWS=null;const lead=t=>{if(ZH||t===low(t)||/^I\b/.test(t)&&D.lang==='en')return t;if(!LOWS){LOWS=new Set();W.forEach(w=>(w.e.match(WRE)||[]).slice(1).forEach(x=>{if(x===low(x))LOWS.add(x)}))}return LOWS.has(low(t))?low(t):t};
 /* 1問をつくる: 文の単語はすべて穴に。カードは文の単語 + ほかの文の単語2つ */
 function make(w){const tk=toks(w),wi=tk.map((t,j)=>t.w?j:-1).filter(j=>j>=0);
  const blanks=wi,have=new Set(tk.filter(t=>t.w).map(t=>low(t.t))),dis=[];
- for(let g=0;dis.length<2&&g<60;g++){const o=W[Math.random()*W.length|0];if(o===w)continue;const ot=toks(o).filter(t=>t.w&&(ZH||t.t.length>1));if(!ot.length)continue;const c=ot[Math.random()*ot.length|0].t;if(have.has(low(c))||dis.some(d=>low(d)===low(c)))continue;dis.push(c)}
- return {w,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map(j=>({t:tk[j].t,u:0})),...dis.map(t=>({t,u:0}))]),done:!blanks.length,stars:blanks.length?0:3}}
+ for(let g=0;dis.length<2&&g<60;g++){const o=W[Math.random()*W.length|0];if(o===w)continue;const ot=toks(o).filter(t=>t.w&&(ZH||t.t.length>1));if(!ot.length)continue;const c=ot[Math.random()*ot.length|0].t;if(have.has(low(c))||dis.some(d=>low(d)===low(c)))continue;dis.push(lead(c))}
+ return {w,tk,blanks,fill:{},miss:{},at:0,chips:shuf([...blanks.map((j,n)=>({t:n?tk[j].t:lead(tk[j].t),u:0})),...dis.map(t=>({t,u:0}))]),done:!blanks.length,stars:blanks.length?0:3}}
 const ORDS=[['lv','やさしい順'],['rnd','ランダム'],['seq','単語帳の順']];
 const segUI=(k,items)=>`<div class="fc-seg" data-k="${k}">${items.map(([v,t])=>`<button type="button" data-v="${v}" class="${opt[k]===v?'on':''}" aria-pressed="${opt[k]===v}">${t}</button>`).join('')}</div>`;
 const top_=()=>scrollTo({top:app.getBoundingClientRect().top+scrollY-80});

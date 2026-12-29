@@ -354,7 +354,7 @@ SCRIPT = """<script>
 (()=>{const NOVELTY=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Jester|Junior|Kathy|Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\\b/i;
 const pickVoice=(vs,lang)=>{const p=lang.slice(0,2).toLowerCase();let best=null,bs=-1;for(const v of vs){const l=v.lang.replace('_','-').toLowerCase();if(!l.startsWith(p))continue;let s=0;if(l===lang.toLowerCase())s+=2;if(/google|natural|online|premium|enhanced/i.test(v.name))s+=3;if(NOVELTY.test(v.name))s-=10;if(s>bs){bs=s;best=v}}return bs>-5?best:null};
 const S=window.speechSynthesis;let vs=[];const lv=()=>{vs=S?S.getVoices():[]};if(S){lv();S.onvoiceschanged=lv}else document.documentElement.classList.add('no-tts');
-document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=b.dataset.lang;const pv=pickVoice(vs.length?vs:S.getVoices(),u.lang);if(pv)u.voice=pv;try{const sv=localStorage.getItem('kq-vol');if(sv!==null)u.volume=+sv}catch(_){}u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
+document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b&&S){S.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say.replace(/\\s*[(（][^)）]*[)）]/g,'')||b.dataset.say);u.lang=b.dataset.lang;const pv=pickVoice(vs.length?vs:S.getVoices(),u.lang);if(pv)u.voice=pv;try{const sv=localStorage.getItem('kq-vol');if(sv!==null)u.volume=+sv}catch(_){}u.rate=document.documentElement.classList.contains('slow')?.7:.95;b.classList.add('on');u.onend=u.onerror=()=>b.classList.remove('on');S.speak(u);return}
 const q=e.target.closest('.aq-o button');if(q){const box=q.closest('.aq');if(box.classList.contains('done'))return;box.classList.add('done');q.classList.add(q.dataset.ok==='1'?'ok':'ng');box.querySelectorAll('button[data-ok="1"]').forEach(x=>x.classList.add('ok'));box.querySelector('.aq-e').hidden=false;return}
 const s=e.target.closest('.slow-t');if(s){const on=document.documentElement.classList.toggle('slow');s.setAttribute('aria-pressed',on);try{localStorage.setItem('slow',on?'1':'')}catch(_){}}});
 try{if(localStorage.getItem('slow')){document.documentElement.classList.add('slow');document.querySelectorAll('.slow-t').forEach(s=>s.setAttribute('aria-pressed','true'))}}catch(_){}
@@ -766,6 +766,14 @@ def note_page(posts):
     return page("学習ノート", body, "ことばラボのアプリの記録をまとめて見るページ。きょうの復習、続けた日のカレンダー、11言語の進み具合、ほかの端末への引き継ぎ。登録なしで、記録はこの端末の中だけに残ります。", "/note/", fx=False).replace("</body>", app_js("core", "sync", "note") + "</body>")
 
 
+STUDY_TOOLS = """<section class="sec in st-t"><div class="sec-h"><p class="kicker"><span>5</span>How to</p><h2>このサイトを使った、毎日の回し方</h2></div>
+<ol class="st-l"><li><b>言語を1つ選ぶ</b><p>はじめての言語なら、文字と音から。<a href="/#langs">言語のページ</a>に、7段階の道すじがあります。</p></li>
+<li><b>先に復習、あとから新しい10語</b><p><a href="/note/">学習ノート</a>を開くと、きょう思い出すとよい単語が出ています。それを片づけてから、新しい10語へ。</p></li>
+<li><b>まず思い出してから、答えを見る</b><p>絵を見て、声に出してから、めくる。<a href="/apps/">フラッシュカード</a>は、そのためのアプリです。まちがえても、思い出そうとしたぶん残ります。</p></li>
+<li><b>単語は文の中で会い直す</b><p>覚えた単語を、例文の<a href="/apps/">聞き取りパズル</a>でもう一度。耳で聞いて分かるところまでが1語です。</p></li>
+<li><b>気になったら、くらべる</b><p><a href="/apps/kurabe/">11言語ことばくらべ</a>で引くと、ほかの言語との似ている形が見つかります。つながりがあると、忘れにくくなります。</p></li></ol></section>"""
+
+
 def list_page(title, kicker, lead, posts, path, color=None, desc="", lang=None):
     style = f' style="--c:{color}"' if color else ""
     big = ""
@@ -778,7 +786,7 @@ def list_page(title, kicker, lead, posts, path, color=None, desc="", lang=None):
     url, path = path, path_block(lang, posts)[0] if lang and lang in WORDSETS else ""
     body = f"""<section class="l-head{' lh-lang' if lang else ''}"{style}><div class="in">{crumb}<p class="kicker">{esc(kicker)}</p>{big}<h1>{esc(title)}</h1><p class="lh-lead">{esc(lead)}</p>
 <p class="lh-n"><b>{len(posts)}</b>本の記事</p></div></section>
-{path}
+{path or (STUDY_TOOLS if lang == "study" else "")}
 <section class="sec in">{f'<div class="sec-h"><p class="kicker"><span>{len(posts)}</span>Articles</p><h2>{esc(LANGS[lang][1])}の記事</h2></div>' if path else ''}{grid(posts) if posts else '<p class="empty">この言語の記事はこれから増えていきます。</p>'}</section>
 {f'<section class="in lh-apps lh-apps2">{app_strip(lang, WORDSETS)}</section>' if path else ''}"""
     out = page(title, body, desc or lead, url)
@@ -1041,6 +1049,25 @@ def write_dict_data(sets):
     dump("index.json", {"n": 50, "langs": ks, "words": index})
     dump("forms.json", {k: [(by[k][i]["w"] + (" " + by[k][i].get("ipa", "") if k in ("ko", "zh", "ru", "hi", "ar") else "")) if i in by[k] else "" for i in ids]
                           + [re.sub(r"[?!¿¡？！؟]", "", PHRASES[k]["by"][pid][0]).strip() + (" " + re.sub(r"[?!]", "", PHRASES[k]["by"][pid][1]) if k in ("ko", "zh", "ru", "hi", "ar") else "") for pid, _s in fsc] for k in ks if k != "en"})
+    # infl.json: 活用した形 → 単語(例文に出てくる形 + data/words/infl.txt の不規則な形)
+    infl, pos_ = {k: {} for k in ks}, {i: n for n, i in enumerate(ids)}
+    bare = lambda t: re.sub(r"\s*\([^)]*\)", "", t).strip().lower()
+    for k in ks:
+        for i in ids:
+            x = by[k].get(i)
+            f_ = x and x.get("f")
+            if f_ and k != "zh" and len(f_) > 1 and " " not in f_.strip() and f_.lower() not in bare(x["w"]).replace("'", " ").split():
+                infl[k].setdefault(f_.lower(), []).append(pos_[i])
+    ip = os.path.join(ROOT, "data", "words", "infl.txt")
+    for ln in open(ip, encoding="utf-8") if os.path.exists(ip) else ():
+        c_ = ln.rstrip("\n").split("|")
+        if ln.startswith("#") or len(c_) < 3 or c_[0] not in ks:
+            continue
+        hit = [pos_[i] for i in ids if i in by[c_[0]] and bare(by[c_[0]][i]["w"]) == c_[1].lower()]
+        for f_ in c_[2].split() if c_[0] != "ko" or " " not in c_[1] else [c_[2]]:
+            v_ = infl[c_[0]].setdefault(f_.lower(), [])
+            v_[:0] = [n for n in hit if n not in v_] or ([[c_[1], c_[3]]] if len(c_) > 3 and not hit else [])
+    dump("infl.json", infl)
     rows = [[[x["w"], x.get("ipa", ""), x["m"], x.get("e", ""), x.get("t", "")] if (x := by[k].get(i)) else 0 for k in ks] for i in ids]
     rows += [[[PHRASES[k]["by"][pid][0], " ・ ".join(x for x in PHRASES[k]["by"][pid][1:3] if x), PHRASES[k]["ja"][pid], "", ""] for k in ks] for pid, _s in fsc]
     for s in range(0, len(rows), 50):
@@ -1179,11 +1206,14 @@ def app_head(slug, key, title, desc):
     """アプリのページの頭。ほかの練習・ほかの言語へすぐ移れる。"""
     en, ja, hello, code, color, _ = LANGS[key]
     no, e = next((a[1], a[2]) for a in APPS if a[0] == slug)
+    # スマホでは、説明の1文目だけを見せて、始めるボタンを近くする
+    i_ = desc.find("。") + 1
+    lead_ = f'{desc[:i_]}<span class="ah-m">{desc[i_:]}</span>' if 0 < i_ < len(desc) else desc
     others = "".join(f'<a href="/apps/{s}-{key}/"><span>{n}</span>{t} →</a>' for s, n, _e, t, *_ in APPS if s != slug)
     langs = "".join(f'<a href="/apps/{slug}-{k}/" style="--lc:{LANGS[k][4]}"{" aria-current=\"page\"" if k == key else ""} lang="{LANGS[k][3]}" title="{LANGS[k][1]}">{k.upper()}</a>'
                     for k in LANGS if k in WORDSETS)
     return (f'<section class="l-head ah" style="--c:{color}"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><a href="/apps/">アプリ</a><span>{esc(ja)}</span></p>'
-            f'<div class="ah-g"><div><p class="kicker"><span>{no}</span>{e} · {en}</p><h1>{esc(title)}</h1><p class="lh-lead">{desc}</p><p class="app-x">{others}</p></div>'
+            f'<div class="ah-g"><div><p class="kicker"><span>{no}</span>{e} · {en}</p><h1>{esc(title)}</h1><p class="lh-lead">{lead_}</p><p class="app-x">{others}</p></div>'
             f'<nav class="ah-langs" aria-label="ほかの言語で練習する">{langs}</nav></div></div></section>')
 
 

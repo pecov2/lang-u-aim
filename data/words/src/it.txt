@@ -3,7 +3,7 @@ book|il libro|/ˈliːbro/|Questo libro è molto interessante.|libro
 car|la macchina|/ˈmakkina/|Mio padre guida una macchina rossa.|macchina
 dog|il cane|/ˈkaːne/|Porto a spasso il mio cane al parco.|cane
 cat|il gatto|/ˈɡatto/|Il gatto dorme sul divano.|gatto
-house|la casa|/ˈkaːsa/|La loro casa è vicino al mare.|casa
+house|la casa|/ˈkaːza/|La loro casa è vicino al mare.|casa
 water|l'acqua|/ˈakkwa/|Posso avere un bicchiere d'acqua?|acqua
 friend|l'amico|/aˈmiːko/|Lei è la mia migliore amica.|amica
 family|la famiglia|/faˈmiʎʎa/|Vivo con la mia famiglia.|famiglia
@@ -11,7 +11,7 @@ school|la scuola|/ˈskwɔːla/|Mio figlio va a scuola in autobus.|scuola
 teacher|l'insegnante|/inseɲˈɲante/|Il nostro insegnante d'inglese è canadese.|insegnante
 money|i soldi|/ˈsɔldi/|Adesso non ho molti soldi.|soldi
 time|l'ora|/ˈoːra/|Che ore sono adesso?|ore
-day|la giornata|/dʒorˈnaːta/|Buona giornata!|giornata
+day|il giorno (giornata)|/ˈdʒorno/|Buona giornata!|giornata
 night|la notte|/ˈnɔtte/|Studio inglese di notte.|notte
 morning|la mattina|/matˈtiːna/|La mattina bevo il caffè.|mattina
 food|il cibo|/ˈtʃiːbo/|Il cibo giapponese è molto sano.|cibo
@@ -151,7 +151,7 @@ carry|portare|/porˈtaːre/|Puoi portare questa scatola?|portare
 wash|lavare|/laˈvaːre/|Dopo cena lavo i piatti.|lavo
 clean|pulire|/puˈliːre/|La domenica pulisco la mia camera.|pulisco
 dance|ballare|/balˈlaːre/|Balliamo insieme!|Balliamo
-draw|disegnare|/diseɲˈɲaːre/|A mia figlia piace disegnare animali.|disegnare
+draw|disegnare|/dizeɲˈɲaːre/|A mia figlia piace disegnare animali.|disegnare
 laugh|ridere|/ˈriːdere/|Tutti hanno riso alla sua battuta.|riso
 cry|piangere|/ˈpjandʒere/|Il bambino sta piangendo.|piangendo
 sit|sedersi|/seˈdersi/|Siediti, per favore.|Siediti
@@ -169,14 +169,14 @@ start|iniziare|/initˈtsjaːre/|Il film inizia alle sette.|inizia
 finish|finire|/fiˈniːre/|Ho finito i compiti.|finito
 choose|scegliere|/ˈʃeʎʎere/|Scegli una carta.|Scegli
 light|leggero|/ledˈdʒɛːro/|Questa borsa è molto leggera.|leggera
-heavy|pesante|/peˈsante/|Questa scatola è troppo pesante.|pesante
+heavy|pesante|/peˈzante/|Questa scatola è troppo pesante.|pesante
 dark|buio|/ˈbuːjo/|Si sta facendo buio.|buio
-bright|luminoso|/lumiˈnoːso/|Questa stanza è molto luminosa.|luminosa
+bright|luminoso|/lumiˈnoːzo/|Questa stanza è molto luminosa.|luminosa
 dirty|sporco|/ˈspɔrko/|Le mie scarpe sono sporche.|sporche
 full|pieno|/ˈpjɛːno/|Sono pieno.|pieno
 empty|vuoto|/ˈvwɔːto/|La scatola è vuota.|vuota
 quiet|tranquillo|/tranˈkwillo/|La biblioteca è molto tranquilla.|tranquilla
-noisy|rumoroso|/rumoˈroːso/|Questa strada è molto rumorosa.|rumorosa
+noisy|rumoroso|/rumoˈroːzo/|Questa strada è molto rumorosa.|rumorosa
 strong|forte|/ˈfɔrte/|Lui è molto forte.|forte
 weak|debole|/ˈdeːbole/|Qui il segnale è debole.|debole
 tall|alto|/ˈalto/|Mio fratello è molto alto.|alto
@@ -184,7 +184,7 @@ sick|malato|/maˈlaːto/|Oggi sono malato.|malato
 warm|mite|/ˈmiːte/|Oggi il tempo è mite.|mite
 cool|fresco|/ˈfresko/|L'aria della sera è fresca.|fresca
 sweet|dolce|/ˈdoltʃe/|Questa torta è troppo dolce.|dolce
-delicious|delizioso|/delitˈtsjoːso/|Questa zuppa è deliziosa!|deliziosa
+delicious|delizioso|/delitˈtsjoːzo/|Questa zuppa è deliziosa!|deliziosa
 interesting|interessante|/interesˈsante/|È un'idea interessante.|interessante
 angry|arrabbiato|/arrabˈbjaːto/|Il mio capo è arrabbiato.|arrabbiato
 sleepy|avere sonno|/aˈveːre ˈsonno/|Ho sonno.|sonno
@@ -277,9 +277,9 @@ thin|sottile|/sotˈtiːle/|Questo quaderno è sottile.|sottile
 wide|largo|/ˈlarɡo/|Questa strada è molto larga.|larga
 narrow|stretto|/ˈstretto/|Questa via è stretta.|stretta
 deep|profondo|/proˈfondo/|Il lago è molto profondo.|profondo
-famous|famoso|/faˈmoːso/|È un cantante famoso.|famoso
+famous|famoso|/faˈmoːzo/|È un cantante famoso.|famoso
 popular|popolare|/popoˈlaːre/|Questo gioco è popolare tra i bambini.|popolare
-dangerous|pericoloso|/perikoˈloːso/|È pericoloso nuotare qui.|pericoloso
+dangerous|pericoloso|/perikoˈloːzo/|È pericoloso nuotare qui.|pericoloso
 safe|sicuro|/siˈkuːro/|Questa città è molto sicura.|sicura
 free|gratis|/ˈɡraːtis/|Oggi il museo è gratis.|gratis
 rich|ricco|/ˈrikko/|È diventato ricco.|ricco
@@ -301,7 +301,7 @@ also|anche|/ˈanke/|Anche a me piacciono i cani.|Anche
 face|la faccia|/ˈfattʃa/|Lavati la faccia.|faccia
 mouth|la bocca|/ˈbokka/|Apri la bocca, per favore.|bocca
 ear|l'orecchio|/oˈrekkjo/|Il cane ha le orecchie grandi.|orecchie
-nose|il naso|/ˈnaːso/|Ho il naso freddo.|naso
+nose|il naso|/ˈnaːzo/|Ho il naso freddo.|naso
 hair|i capelli|/kaˈpelli/|Lei ha i capelli lunghi.|capelli
 foot|il piede|/ˈpjɛːde/|Mi fa male il piede.|piede
 arm|il braccio|/ˈbrattʃo/|Si è rotto il braccio.|braccio
@@ -312,7 +312,7 @@ summer|l'estate|/esˈtaːte/|Adoro l'estate.|estate
 autumn|l'autunno|/auˈtunno/|In autunno le foglie diventano rosse.|autunno
 winter|l'inverno|/inˈvɛrno/|In inverno nevica molto.|inverno
 year|l'anno|/ˈanno/|Buon anno!|anno
-month|il mese|/ˈmeːse/|Vado a Osaka una volta al mese.|mese
+month|il mese|/ˈmeːze/|Vado a Osaka una volta al mese.|mese
 hour|l'ora|/ˈoːra/|Il film dura due ore.|ore
 color|il colore|/koˈloːre/|Che colore ti piace?|colore
 number|il numero|/ˈnuːmero/|Qual è il tuo numero di telefono?|numero
@@ -352,7 +352,7 @@ keep|tenere|/teˈneːre/|Puoi tenerlo.|tenerlo
 borrow|prendere in prestito|/ˈprɛndere in presˈtiːto/|Posso prendere in prestito il tuo ombrello?|prendere in prestito
 lend|prestare|/presˈtaːre/|Mi presti un po' di soldi?|presti
 return|restituire|/restituˈiːre/|Restituisci il libro entro venerdì, per favore.|Restituisci
-rest|riposarsi|/ripoˈsarsi/|Riposiamoci un po'.|Riposiamoci
+rest|riposarsi|/ripoˈzarsi/|Riposiamoci un po'.|Riposiamoci
 practice|esercitarsi|/ezertʃiˈtarsi/|Mi esercito al pianoforte ogni giorno.|esercito
 check|controllare|/kontrolˈlaːre/|Controllate le risposte, per favore.|Controllate
 explain|spiegare|/spjeˈɡaːre/|Puoi spiegarlo di nuovo?|spiegarlo
@@ -377,9 +377,9 @@ true|vero|/ˈveːro/|È vero?|vero
 special|speciale|/speˈtʃaːle/|Oggi è un giorno speciale.|speciale
 bored|annoiarsi|/annoˈjarsi/|Mi annoio.|annoio
 excited|emozionato|/emottsjoˈnaːto/|I bambini sono emozionati.|emozionati
-surprised|sorpreso|/sorˈpreːso/|Sono rimasto sorpreso dalla notizia.|sorpreso
+surprised|sorpreso|/sorˈpreːzo/|Sono rimasto sorpreso dalla notizia.|sorpreso
 afraid|avere paura|/aˈveːre paˈuːra/|Ho paura dei cani.|paura
-nervous|nervoso|/nerˈvoːso/|Prima dell'esame sono nervoso.|nervoso
+nervous|nervoso|/nerˈvoːzo/|Prima dell'esame sono nervoso.|nervoso
 careful|attento|/atˈtɛnto/|Stai attento!|attento
 healthy|sano|/ˈsaːno/|La verdura è sana.|sana
 fresh|fresco|/ˈfresko/|Queste uova sono fresche.|fresche
@@ -470,8 +470,8 @@ hurry|sbrigarsi|/zbriˈɡarsi/|Sbrigati! Arriva l'autobus.|Sbrigati
 relax|rilassarsi|/rilasˈsarsi/|Mi rilasso nella vasca.|rilasso
 thirsty|avere sete|/aˈveːre ˈseːte/|Ho sete.|sete
 shy|timido|/ˈtiːmido/|Mio figlio è molto timido.|timido
-brave|coraggioso|/koradˈdʒoːso/|Il pompiere è stato molto coraggioso.|coraggioso
-proud|orgoglioso|/orɡoʎˈʎoːso/|Sono orgoglioso di te.|orgoglioso
+brave|coraggioso|/koradˈdʒoːzo/|Il pompiere è stato molto coraggioso.|coraggioso
+proud|orgoglioso|/orɡoʎˈʎoːzo/|Sono orgoglioso di te.|orgoglioso
 funny|divertente|/diverˈtɛnte/|È una storia divertente.|divertente
 smart|intelligente|/intelliˈdʒɛnte/|I delfini sono molto intelligenti.|intelligenti
 lazy|pigro|/ˈpiːɡro/|Oggi mi sento pigro.|pigro
@@ -1278,25 +1278,25 @@ underline|sottolineare|/sottolineˈaːre/|Sottolinea le parole nuove.|Sottolinea
 doze|sonnecchiare|/sonnekˈkjaːre/|Il nonno ha sonnecchiato sul divano.|sonnecchiato
 flap|sbattere le ali|/ˈzbattere le ˈaːli/|L'uccello ha sbattuto le ali.|sbattuto le ali
 drag|trascinare|/traʃʃiˈnaːre/|Lui ha trascinato la scatola pesante.|trascinato
-spiky|spinoso|/spiˈnoːso/|Il riccio ha il dorso spinoso.|spinoso
+spiky|spinoso|/spiˈnoːzo/|Il riccio ha il dorso spinoso.|spinoso
 soggy|molle|/ˈmɔlle/|I miei cereali sono diventati molli.|molli
 greasy|unto|/ˈunto/|Queste patatine sono troppo unte.|unte
 tangled|aggrovigliato|/aɡɡroviʎˈʎaːto/|I cavi sono tutti aggrovigliati.|aggrovigliati
 wrinkled|stropicciato|/stropitˈtʃaːto/|La mia camicia è stropicciata.|stropicciata
 checkered|a quadri|/a ˈkwaːdri/|Lei ha una gonna a quadri.|a quadri
 bald|calvo|/ˈkalvo/|Mio nonno è calvo.|calvo
-muscular|muscoloso|/muskoˈloːso/|Lui ha le braccia muscolose.|muscolose
+muscular|muscoloso|/muskoˈloːzo/|Lui ha le braccia muscolose.|muscolose
 pale|pallido|/ˈpallido/|Sei pallido.|pallido
 itchy|prudere|/ˈpruːdere/|Mi prude la schiena.|prude
 sweaty|sudato|/suˈdaːto/|Sono sudato dopo la corsa.|sudato
-misty|nebbioso|/nebˈbjoːso/|È una mattina nebbiosa.|nebbiosa
+misty|nebbioso|/nebˈbjoːzo/|È una mattina nebbiosa.|nebbiosa
 starry|stellato|/stelˈlaːto/|Guarda il cielo stellato.|stellato
 wavy|mosso|/ˈmɔsso/|Lei ha i capelli lunghi e mossi.|mossi
 shaggy|arruffato|/arrufˈfaːto/|Quello è un grosso cane dal pelo arruffato.|arruffato
 upward|verso l'alto|/ˈvɛrso ˈlalto/|Il palloncino è volato verso l'alto.|verso l'alto
 downward|verso il basso|/ˈvɛrso il ˈbasso/|La strada scende verso il basso fino al mare.|verso il basso
 patiently|pazientemente|/pattsjenteˈmente/|Il gatto ha aspettato pazientemente.|pazientemente
-bravely|coraggiosamente|/koraddʒosaˈmente/|Il pompiere ha salvato coraggiosamente il bambino.|coraggiosamente
+bravely|coraggiosamente|/koraddʒozaˈmente/|Il pompiere ha salvato coraggiosamente il bambino.|coraggiosamente
 calmly|con calma|/kon ˈkalma/|Ascolta con calma, per favore.|con calma
 dancer|la ballerina|/balleˈriːna/|La ballerina gira sul palco.|ballerina
 sailor|il marinaio|/mariˈnaːjo/|Il marinaio tira una corda.|marinaio
@@ -1379,7 +1379,7 @@ text|mandare un messaggio|/manˈdaːre un mesˈsaddʒo/|Ti mando un messaggio pi
 unplug|staccare la spina|/stakˈkaːre la ˈspiːna/|Stacca la spina del ferro da stiro.|spina
 sharpen|temperare|/tempeˈraːre/|Devo temperare la matita.|temperare
 fizzy|frizzante|/fridˈdzante/|Mi piacciono le bibite frizzanti.|frizzanti
-foamy|schiumoso|/skjuˈmoːso/|Il latte è schiumoso.|schiumoso
+foamy|schiumoso|/skjuˈmoːzo/|Il latte è schiumoso.|schiumoso
 crunchy|croccante|/krokˈkante/|Queste carote sono croccanti.|croccanti
 bushy|folto|/ˈfolto/|La volpe ha una coda folta.|folta
 steamy|pieno di vapore|/ˈpjɛːno di vaˈpoːre/|Il bagno è pieno di vapore.|pieno di vapore
@@ -1389,7 +1389,7 @@ puffy|gonfio|/ˈɡonfjo/|Stamattina ho gli occhi gonfi.|gonfi
 oval|ovale|/oˈvaːle/|Lo specchio è ovale.|ovale
 triangular|triangolare|/triaŋɡoˈlaːre/|Questo tramezzino è triangolare.|triangolare
 spooky|spettrale|/spetˈtraːle/|Quella vecchia casa sembra spettrale.|spettrale
-grumpy|scontroso|/skonˈtroːso/|Lui è scontroso la mattina.|scontroso
+grumpy|scontroso|/skonˈtroːzo/|Lui è scontroso la mattina.|scontroso
 barefoot|scalzo|/ˈskaltso/|I bambini corrono scalzi.|scalzi
 sleeveless|senza maniche|/ˈsɛntsa ˈmaːnike/|Lei indossa un vestito senza maniche.|senza maniche
 homemade|fatto in casa|/ˈfatto in ˈkaːza/|Questo è pane fatto in casa.|fatto in casa
@@ -1679,18 +1679,18 @@ huddle|stringersi|/ˈstrindʒersi/|I pinguini si stringono insieme per il freddo
 cuddle|coccolare|/kokkoˈlaːre/|Lei sta coccolando il suo orsacchiotto.|coccolando
 rummage|frugare|/fruˈɡaːre/|Lui ha frugato nella borsa per cercare le chiavi.|frugato
 sunburned|scottato dal sole|/skotˈtaːto dal ˈsoːle/|Ho le spalle scottate dal sole.|scottate dal sole
-hairy|peloso|/peˈloːso/|Il ragno ha le zampe pelose.|pelose
+hairy|peloso|/peˈloːzo/|Il ragno ha le zampe pelose.|pelose
 toothless|sdentato|/zdenˈtaːto/|Il bambino ha fatto un sorriso sdentato.|sdentato
 wobbly|traballante|/trabalˈlante/|Ho un dente che traballa.|traballa
-prickly|spinoso|/spiˈnoːso/|Il cactus è spinoso.|spinoso
-silky|setoso|/seˈtoːso/|Il gatto ha il pelo setoso.|setoso
+prickly|spinoso|/spiˈnoːzo/|Il cactus è spinoso.|spinoso
+silky|setoso|/seˈtoːzo/|Il gatto ha il pelo setoso.|setoso
 scratchy|che punge|/ke ˈpundʒe/|Questo maglione punge.|punge
 squishy|morbidoso|/morbiˈdoːzo/|Questo giocattolo è morbidoso.|morbidoso
 stretchy|elastico|/eˈlastiko/|Questi pantaloni sono elastici.|elastici
 bouncy|che rimbalza|/ke rimˈbaltsa/|Questa palla rimbalza tantissimo.|rimbalza
 rectangular|rettangolare|/rettaŋɡoˈlaːre/|Il tavolo è rettangolare.|rettangolare
 circular|circolare|/tʃirkoˈlaːre/|Ci siamo seduti a un tavolo circolare.|circolare
-glowing|luminoso|/lumiˈnoːso/|Ho visto un punto luminoso nel bosco.|luminoso
+glowing|luminoso|/lumiˈnoːzo/|Ho visto un punto luminoso nel bosco.|luminoso
 minty|alla menta|/ˈalla ˈmenta/|Questa gomma è alla menta.|alla menta
 smoky|pieno di fumo|/ˈpjɛːno di ˈfuːmo/|La cucina si è riempita di fumo.|fumo
 brightly|intensamente|/intensaˈmente/|Il sole splende intensamente.|intensamente
@@ -1779,7 +1779,7 @@ weave|intrecciare|/intretˈtʃaːre/|Lei sta intrecciando un cestino.|intreccian
 lace|allacciare|/allatˈtʃaːre/|Allacciati le scarpe.|Allacciati
 hoot|bubolare|/buboˈlaːre/|Un gufo ha bubolato nella notte.|bubolato
 soapy|insaponato|/insapoˈnaːto/|I piatti sono nell'acqua insaponata.|insaponata
-grassy|erboso|/erˈboːso/|Abbiamo pranzato su una collina erbosa.|erbosa
+grassy|erboso|/erˈboːzo/|Abbiamo pranzato su una collina erbosa.|erbosa
 cloudless|senza nuvole|/ˈsɛntsa ˈnuːvole/|È una giornata senza nuvole.|senza nuvole
 chipped|scheggiato|/skedˈdʒaːto/|Questa tazza è scheggiata.|scheggiata
 scratched|graffiato|/ɡrafˈfjaːto/|La portiera della macchina è graffiata.|graffiata
@@ -1788,7 +1788,7 @@ polka-dotted|a pois|/a ˈpwa/|Lei ha un ombrello a pois.|a pois
 plaid|scozzese|/skotˈtseːze/|Lui indossa una camicia scozzese.|scozzese
 flowery|a fiori|/a ˈfjoːri/|Lei indossa un vestito a fiori.|a fiori
 feathery|piumato|/pjuˈmaːto/|Il pulcino ha ali piumate.|piumate
-scaly|squamoso|/skwaˈmoːso/|La lucertola ha la pelle squamosa.|squamosa
+scaly|squamoso|/skwaˈmoːzo/|La lucertola ha la pelle squamosa.|squamosa
 hoarse|rauco|/ˈrauko/|Ho la voce rauca a forza di cantare.|rauca
 breathless|senza fiato|/ˈsɛntsa ˈfjaːto/|Ero senza fiato dopo la corsa.|senza fiato
 glittery|brillantinato|/brillantiˈnaːto/|Lei ha fatto un biglietto brillantinato.|brillantinato
@@ -1878,14 +1878,14 @@ quack|starnazzare|/starnatˈtsaːre/|Le anatre stanno starnazzando.|starnazzando
 slam|sbattere|/ˈzbattere/|Lui ha sbattuto la porta.|sbattuto
 creak|scricchiolare|/skrikkjoˈlaːre/|La vecchia scala scricchiola.|scricchiola
 rustle|frusciare|/fruʃˈʃaːre/|Le foglie frusciavano nel vento.|frusciavano
-sugary|zuccheroso|/tsukkeˈroːso/|Non mangiare troppi snack zuccherosi.|zuccherosi
-buttery|burroso|/burˈroːso/|Questo cornetto è burroso.|burroso
+sugary|zuccheroso|/tsukkeˈroːzo/|Non mangiare troppi snack zuccherosi.|zuccherosi
+buttery|burroso|/burˈroːzo/|Questo cornetto è burroso.|burroso
 cheesy|pieno di formaggio|/ˈpjɛːno di forˈmaddʒo/|Adoro la pizza piena di formaggio.|piena di formaggio
 fruity|fruttato|/frutˈtaːto/|Questo tè ha un profumo fruttato.|fruttato
 woolly|di lana|/di ˈlaːna/|Lei porta un cappello di lana.|di lana
 crumbly|friabile|/friˈaːbile/|Questo biscotto è friabile.|friabile
 mossy|coperto di muschio|/koˈpɛrto di ˈmuskjo/|Attenzione alle rocce coperte di muschio.|coperte di muschio
-thorny|spinoso|/spiˈnoːso/|Quel cespuglio è spinoso.|spinoso
+thorny|spinoso|/spiˈnoːzo/|Quel cespuglio è spinoso.|spinoso
 leafless|spoglio|/ˈspɔʎʎo/|D'inverno gli alberi sono spogli.|spogli
 newborn|neonato|/neoˈnaːto/|Il bambino neonato sta dormendo.|neonato
 puzzled|perplesso|/perˈplɛsso/|Lui sembrava perplesso.|perplesso
@@ -2387,7 +2387,7 @@ hobby|l'hobby|/ˈɔbbi/|Il mio hobby è fare foto.|hobby
 health|la salute|/saˈluːte/|La verdura fa bene alla salute.|salute
 life|il ciclo di vita|/ˈtʃiːklo di ˈviːta/|Questo è il ciclo di vita di una farfalla.|ciclo di vita
 air|l'aria|/ˈaːrja/|Prendiamo un po' d'aria fresca.|aria
-leg|la zampa (gamba)|/ˈdzampa/|La giraffa ha le zampe lunghe.|zampe
+leg|la gamba (zampa)|/ˈɡamba/|La giraffa ha le zampe lunghe.|zampe
 orange|l'arancia|/aˈrantʃa/|Lei sbuccia un'arancia.|arancia
 rice ball|la polpetta di riso|/polˈpetta di ˈriːzo/|A pranzo ho mangiato una polpetta di riso.|polpetta di riso
 sign|il cartello|/karˈtɛllo/|Il cartello dice di fermarsi.|cartello
@@ -2949,7 +2949,7 @@ swap|fare cambio|/ˈfare ˈkambjo/|Facciamo cambio di posto.|Facciamo cambio
 look for|cercare|/tʃerˈkaːre/|Sto cercando le mie chiavi.|cercando
 put off|rimandare|/rimanˈdare/|Non rimandare i compiti.|rimandare
 write down|annotare (scrivere)|/annoˈtaːre/|Annota il tuo nome.|Annota
-figure out|risolvere|/riˈsɔlvere/|Non riesco a risolvere questo rompicapo.|risolvere
+figure out|risolvere|/riˈzɔlvere/|Non riesco a risolvere questo rompicapo.|risolvere
 cut down|abbattere|/abˈbattere/|Hanno abbattuto il vecchio albero.|abbattuto
 slow down|rallentare|/rallenˈtare/|Rallenta! Vai troppo veloce.|Rallenta
 eat out|mangiare fuori|/manˈdʒare ˈfwɔri/|Il venerdì mangiamo fuori.|mangiamo fuori
@@ -3632,7 +3632,7 @@ rain cloud|la nuvola di pioggia|/ˈnuvola di ˈpjɔddʒa/|Arrivano nuvole di pio
 furious|furioso|/fuˈrjozo/|Papà era furioso per la finestra rotta.|furioso
 snowstorm|la tempesta di neve|/temˈpɛsta di ˈneve/|La tempesta di neve ha chiuso le strade.|tempesta di neve
 heat wave|l'ondata di caldo|/onˈdata di ˈkaldo/|Questa settimana c'è un'ondata di caldo.|ondata di caldo
-overweight|in sovrappeso|/in sovrapˈpeːso/|Il veterinario ha detto che il nostro gatto è in sovrappeso.|in sovrappeso
+overweight|in sovrappeso|/in sovrapˈpeːzo/|Il veterinario ha detto che il nostro gatto è in sovrappeso.|in sovrappeso
 realistic|realistico|/reaˈlistiko/|Questo disegno di una mela è molto realistico.|realistico
 skilled|qualificato|/kwalifiˈkato/|È un falegname qualificato.|qualificato
 thoughtful|premuroso|/premuˈroːzo/|È stato premuroso portare dei fiori.|premuroso
@@ -3821,7 +3821,7 @@ mental|mentale|/menˈtale/|Il sonno fa bene alla salute mentale.|mentale
 obedient|obbediente|/obbeˈdjɛnte/|Il mio cane è molto obbediente.|obbediente
 pessimistic|pessimista|/pessiˈmista/|È pessimista sulla partita.|pessimista
 protective|protettivo|/protetˈtivo/|Indossa guanti protettivi.|protettivi
-resistant|resistente|/resisˈtɛnte/|Questo orologio è resistente all'acqua.|resistente
+resistant|resistente|/rezisˈtɛnte/|Questo orologio è resistente all'acqua.|resistente
 separate|separato|/sepaˈrato/|Dormono in letti separati.|separati
 emergency exit|l'uscita di emergenza|/uʃˈʃita di emerˈdʒɛntsa/|Trova l'uscita di emergenza.|uscita di emergenza
 traffic jam|l'ingorgo|/inˈɡorɡo/|Eravamo bloccati in un ingorgo.|ingorgo
@@ -3865,7 +3865,7 @@ megaphone|il megafono|/meˈɡafono/|L'allenatore ha gridato con un megafono.|meg
 rag|lo straccio|/ˈstrattʃo/|Pulisci il tavolo con uno straccio.|straccio
 stretcher|la barella|/baˈrɛlla/|Lo hanno portato su una barella.|barella
 scrambled eggs|le uova strapazzate|/ˈwɔːva strapatˈtsaːte/|Ho mangiato uova strapazzate a colazione.|uova strapazzate
-fried rice|il riso fritto|/ˈriso ˈfritto/|Papà ha fatto il riso fritto stasera.|riso fritto
+fried rice|il riso fritto|/ˈrizo ˈfritto/|Papà ha fatto il riso fritto stasera.|riso fritto
 hemisphere|l'emisfero|/emisˈfɛro/|L'Australia è nell'emisfero australe.|emisfero
 adopt|adottare|/adotˈtare/|Vogliono adottare un bambino.|adottare
 scratching post|il tiragraffi|/tiraˈɡraffi/|Il mio gatto usa il tiragraffi.|tiragraffi
@@ -3937,7 +3937,7 @@ loyalty|la lealtà|/lealˈta/|I cani sono famosi per la loro lealtà.|lealtà
 miracle|il miracolo|/miˈrakolo/|È stato un miracolo che sia sopravvissuto.|miracolo
 toy train|il trenino|/treˈnino/|Il trenino gira in tondo.|trenino
 panic|il panico|/ˈpaniko/|La gente è scappata in preda al panico.|panico
-dollhouse|la casa delle bambole|/ˈkasa ˈdelle ˈbambole/|Ha messo un lettino nella casa delle bambole.|casa delle bambole
+dollhouse|la casa delle bambole|/ˈkaza ˈdelle ˈbambole/|Ha messo un lettino nella casa delle bambole.|casa delle bambole
 presence|la presenza|/preˈzɛntsa/|Il gatto non ha notato la mia presenza.|presenza
 puppet show|lo spettacolo di burattini|/spetˈtakolo di buratˈtini/|I bambini hanno riso allo spettacolo di burattini.|spettacolo di burattini
 scuba tank|la bombola da sub|/ˈbombola da sub/|La sub ha controllato la bombola da sub.|bombola da sub
@@ -3981,7 +3981,7 @@ school uniform|la divisa scolastica|/diˈviza skoˈlastika/|Indossiamo la divisa
 locker room|lo spogliatoio|/spoʎʎaˈtojo/|La squadra si è cambiata nello spogliatoio.|spogliatoio
 refer|fare riferimento|/ˈfare riferiˈmento/|Fai riferimento alla mappa a pagina 10.|Fai riferimento
 gym class|l'ora di ginnastica|/ˈora di dʒinˈnastika/|Abbiamo corso giri nell'ora di ginnastica.|ora di ginnastica
-resist|resistere|/reˈsistere/|Non so resistere al cioccolato.|resistere
+resist|resistere|/reˈzistere/|Non so resistere al cioccolato.|resistere
 rotate|ruotare|/rwoˈtare/|La Terra ruota una volta al giorno.|ruota
 art class|l'ora di arte|/ˈora di ˈarte/|Abbiamo dipinto fiori nell'ora di arte.|ora di arte
 music room|l'aula di musica|/ˈaula di ˈmuzika/|Il pianoforte è nell'aula di musica.|aula di musica
@@ -4076,11 +4076,11 @@ renew|rinnovare|/rinnoˈvare/|Devo rinnovare il passaporto.|rinnovare
 stamp album|l'album di francobolli|/ˈalbum di frankoˈbolli/|Tiene vecchi francobolli in un album di francobolli.|album di francobolli
 satisfy|soddisfare|/soddisˈfare/|Il pasto ha soddisfatto tutti.|soddisfatto
 price list|il listino prezzi|/lisˈtino ˈprɛttsi/|Controlla il listino prezzi sul muro.|listino prezzi
-shopping list|la lista della spesa|/ˈlista ˈdella ˈspesa/|Il latte è sulla lista della spesa.|lista della spesa
+shopping list|la lista della spesa|/ˈlista ˈdella ˈspeza/|Il latte è sulla lista della spesa.|lista della spesa
 sympathize|comprendere|/komˈprɛndere/|Comprendo il tuo problema.|Comprendo
 urge|esortare|/ezorˈtare/|Il medico lo ha esortato a riposare.|esortato
 accidental|accidentale|/attʃidenˈtale/|È stata una scoperta accidentale.|accidentale
-grocery bag|la busta della spesa|/ˈbusta ˈdella ˈspesa/|La busta della spesa è piena di verdure.|busta della spesa
+grocery bag|la busta della spesa|/ˈbusta ˈdella ˈspeza/|La busta della spesa è piena di verdure.|busta della spesa
 credit card|la carta di credito|/ˈkarta di ˈkreːdito/|Posso pagare con la carta di credito?|carta di credito
 gift card|la carta regalo|/ˈkarta reˈɡalo/|Ho ricevuto una carta regalo per il compleanno.|carta regalo
 corporate|aziendale|/addzjenˈdale/|Lavora nella sede aziendale.|aziendale
@@ -4096,7 +4096,7 @@ marine|marino|/maˈrino/|Studia gli animali marini.|marini
 train track|i binari|/biˈnari/|Non camminare mai sui binari.|binari
 organic|bio|/ˈbiːo/|Compriamo verdure bio.|bio
 level crossing|il passaggio a livello|/pasˈsaddʒo a liˈvɛllo/|Fermati al passaggio a livello.|passaggio a livello
-waiting room|la sala d'attesa|/ˈsala datˈtesa/|Eravamo seduti in sala d'attesa.|sala d'attesa
+waiting room|la sala d'attesa|/ˈsala datˈteza/|Eravamo seduti in sala d'attesa.|sala d'attesa
 luggage cart|il carrello portabagagli|/karˈrɛllo portabaˈɡaʎʎi/|Metti le valigie sul carrello portabagagli.|carrello portabagagli
 carry-on bag|il bagaglio a mano|/baˈɡaʎʎo a ˈmano/|Il mio bagaglio a mano entra sotto il sedile.|bagaglio a mano
 overhead bin|la cappelliera|/kappelˈljɛra/|Metti il cappotto nella cappelliera.|cappelliera
@@ -4135,7 +4135,7 @@ housekeeper|la governante|/ɡoverˈnante/|La governante pulisce le stanze.|gover
 baking tray|la teglia da forno|/ˈteʎʎa da ˈforno/|Metti i biscotti sulla teglia da forno.|teglia da forno
 arena|l'arena|/aˈrɛːna/|Il concerto si è tenuto in un'enorme arena.|arena
 catalog|il catalogo|/kaˈtaloɡo/|La mamma ha ordinato una lampada dal catalogo.|catalogo
-cutlery|le posate|/poˈsate/|Metti le posate in tavola.|posate
+cutlery|le posate|/poˈzate/|Metti le posate in tavola.|posate
 harness|l'imbracatura|/imbrakaˈtura/|La scalatrice ha controllato l'imbracatura.|imbracatura
 pamphlet|l'opuscolo|/oˈpuskolo/|Prendi un opuscolo sul museo.|opuscolo
 scaffold|l'impalcatura|/impalkaˈtura/|Gli operai erano sull'impalcatura.|impalcatura
@@ -4146,7 +4146,7 @@ parka|il parka|/ˈparka/|Metti il parka sulla neve.|parka
 mixing bowl|la terrina|/terˈrina/|Rompi le uova nella terrina.|terrina
 grilled cheese|il toast al formaggio|/ˈtɔst al forˈmaddʒo/|Ho fatto un toast al formaggio per pranzo.|toast al formaggio
 sugar bowl|la zuccheriera|/dzukkeˈrjɛra/|La zuccheriera è accanto alla teiera.|zuccheriera
-jelly bean|la caramella gommosa|/karaˈmɛlla ɡomˈmosa/|Le caramelle gommose rosse sono le mie preferite.|caramelle gommose
+jelly bean|la caramella gommosa|/karaˈmɛlla ɡomˈmoza/|Le caramelle gommose rosse sono le mie preferite.|caramelle gommose
 lemon tart|la crostata al limone|/krosˈtata al liˈmone/|La crostata al limone è dolce e aspra.|crostata al limone
 maple syrup|lo sciroppo d'acero|/ʃiˈrɔppo ˈdatʃero/|Versa lo sciroppo d'acero sui pancake.|sciroppo d'acero
 mashed potatoes|il purè di patate|/puˈrɛ di paˈtate/|Il purè di patate sta bene con il pollo.|purè di patate
@@ -4156,7 +4156,7 @@ peanut butter|il burro di arachidi|/ˈburro di aˈrakidi/|Spalma il burro di ara
 pork chop|la braciola di maiale|/braˈtʃɔla di maˈjale/|Papà ha grigliato una braciola di maiale.|braciola di maiale
 fascinate|affascinare|/affaʃʃiˈnare/|I dinosauri affascinano mio figlio.|affascinano
 grind|macinare|/matʃiˈnare/|Macino il caffè ogni mattina.|Macino
-rice cracker|il cracker di riso|/ˈkrɛker di ˈriso/|La nonna adora i cracker di riso col tè.|cracker di riso
+rice cracker|il cracker di riso|/ˈkrɛker di ˈrizo/|La nonna adora i cracker di riso col tè.|cracker di riso
 insure|assicurare|/assikuˈrare/|Abbiamo assicurato la macchina.|assicurato
 linger|indugiare|/induˈdʒare/|L'odore di curry indugiava in cucina.|indugiava
 multiply|moltiplicare|/moltipliˈkare/|Moltiplica tre per quattro.|Moltiplica
@@ -5110,7 +5110,7 @@ rating|la valutazione|/valutatˈtsjoːne/|L'albergo ha una valutazione di cinque
 honor|l'onore|/oˈnoːre/|È un onore ricevere questo premio.|onore
 acclaim|il plauso|/ˈplauzo/|Il suo nuovo film ha ottenuto ampio plauso.|plauso
 postage|l'affrancatura|/affrankaˈtuːra/|Quanto costa l'affrancatura di questa lettera?|affrancatura
-expense|la spesa|/ˈspeːsa/|Conserva le ricevute di ogni spesa di viaggio.|spesa
+expense|la spesa|/ˈspeːza/|Conserva le ricevute di ogni spesa di viaggio.|spesa
 bonus|il premio di produzione|/ˈprɛːmjo di produtˈtsjoːne/|Tutti hanno ricevuto un premio di produzione a fine anno.|premio di produzione
 operate|azionare|/attsjoˈnaːre/|Solo il personale formato può azionare questa macchina.|azionare
 proceed|recarsi|/reˈkarsi/|Si prega di recarsi al gate cinque.|recarsi
@@ -5142,7 +5142,7 @@ janitor|il bidello|/biˈdɛllo/|Il bidello pulisce i pavimenti ogni sera.|bidell
 tracking number|il numero di tracciamento|/ˈnuːmero di trattʃaˈmento/|Inserisci il numero di tracciamento per trovare il pacco.|numero di tracciamento
 logo|il logo|/ˈlɔːɡo/|Il logo dell'azienda è un uccello blu.|logo
 secure|aggiudicarsi|/addʒudiˈkarsi/|Abbiamo lavorato sodo per aggiudicarci il contratto.|aggiudicarci
-grocery|la spesa alimentare|/ˈspeːsa alimenˈtaːre/|Faccio la spesa alimentare il sabato.|spesa alimentare
+grocery|la spesa alimentare|/ˈspeːza alimenˈtaːre/|Faccio la spesa alimentare il sabato.|spesa alimentare
 shredder|il distruggidocumenti|/distruddʒidokuˈmenti/|Metti i vecchi documenti nel distruggidocumenti.|distruggidocumenti
 due date|la data di scadenza|/ˈdaːta di skaˈdɛntsa/|La data di scadenza di questa bolletta è il 10 maggio.|data di scadenza
 quota|la quota di vendita|/ˈkwɔːta di ˈvendita/|Ha raggiunto la quota di vendita a inizio mese.|quota di vendita
@@ -6433,7 +6433,7 @@ bus route|la linea dell'autobus|/ˈliːnea dellˈautobus/|Una nuova linea dell'a
 supply chain|la catena di approvvigionamento|/kaˈteːna di approvvidʒonaˈmento/|La tempesta ha colpito la catena di approvvigionamento.|catena di approvvigionamento
 hotel reservation|la prenotazione alberghiera|/prenotatˈtsjoːne alberˈɡjɛːra/|Ho fatto una prenotazione alberghiera per maggio.|prenotazione alberghiera
 turnover|il turnover|/ˈtɛrnover/|L'azienda ha un alto turnover del personale.|turnover
-post office box|la casella postale|/kaˈsɛlla posˈtaːle/|Invii il modulo alla nostra casella postale.|casella postale
+post office box|la casella postale|/kaˈzɛlla posˈtaːle/|Invii il modulo alla nostra casella postale.|casella postale
 sporting goods|gli articoli sportivi|/arˈtiːkoli sporˈtiːvi/|Lavora nel reparto articoli sportivi.|articoli sportivi
 blood pressure|la pressione sanguigna|/presˈsjoːne saŋˈɡwiɲɲa/|L'infermiera mi ha misurato la pressione sanguigna.|pressione sanguigna
 gift basket|il cesto regalo|/ˈtʃesto reˈɡaːlo/|Abbiamo mandato al cliente un cesto regalo di frutta.|cesto regalo
@@ -6845,7 +6845,7 @@ civic|civico|/ˈtʃiːviko/|Votare è un importante dovere civico.|civico
 letter tray|il vassoio portacarte|/vasˈsoːjo portaˈkarte/|Metti i documenti da firmare nel vassoio portacarte.|vassoio portacarte
 closing ceremony|la cerimonia di chiusura|/tʃeriˈmɔːnja di kjuˈzuːra/|I fuochi d'artificio hanno illuminato il cielo alla cerimonia di chiusura.|cerimonia di chiusura
 track record|i precedenti|/pretʃeˈdɛnti/|L'azienda ha ottimi precedenti in fatto di sicurezza.|precedenti
-farmhouse|il casale|/kaˈsaːle/|Abbiamo alloggiato in un vecchio casale di campagna.|casale
+farmhouse|il casale|/kaˈzaːle/|Abbiamo alloggiato in un vecchio casale di campagna.|casale
 craftsmanship|la maestria artigianale|/maesˈtriːa artidʒaˈnaːle/|Questo tavolo mostra una grande maestria artigianale.|maestria artigianale
 simulation|la simulazione|/simulatˈtsjoːne/|I piloti si esercitano con una simulazione di volo.|simulazione
 redemption|il riscatto|/risˈkatto/|Il buono è valido per il riscatto fino a maggio.|riscatto
@@ -6878,7 +6878,7 @@ bricklayer|il muratore|/muraˈtoːre/|Il muratore ha costruito un muro intorno a
 product manager|il product manager|/ˈprɔdakt ˈmɛnadʒer/|Il product manager ha presentato il nuovo telefono.|product manager
 intention|l'intenzione|/intenˈtsjoːne/|Non ho nessuna intenzione di trasferirmi.|intenzione
 top floor|l'ultimo piano|/ˈultimo ˈpjaːno/|Il ristorante è all'ultimo piano dell'edificio.|ultimo piano
-apartment complex|il complesso residenziale|/komˈplɛsso residenˈtsjaːle/|Il nuovo complesso residenziale ha una piscina e una palestra.|complesso residenziale
+apartment complex|il complesso residenziale|/komˈplɛsso rezidenˈtsjaːle/|Il nuovo complesso residenziale ha una piscina e una palestra.|complesso residenziale
 depreciation|il deprezzamento|/deprettsaˈmento/|Un'auto nuova perde valore per il deprezzamento.|deprezzamento
 car insurance|l'assicurazione auto|/assikuratˈtsjoːne ˈauto/|La settimana scorsa ho rinnovato l'assicurazione auto.|assicurazione auto
 supply room|il magazzino del materiale|/maɡadˈdziːno del mateˈrjaːle/|Prendi altra carta dal magazzino del materiale.|magazzino del materiale
@@ -7416,7 +7416,7 @@ site visit|il sopralluogo|/sopralˈlwɔːɡo/|Gli ingegneri hanno fatto un sopra
 dessert fork|la forchetta da dessert|/forˈketta da desˈsɛr/|La forchetta da dessert si mette sopra il piatto.|forchetta da dessert
 clean room|la camera bianca|/ˈkaːmera ˈbjaŋka/|Nella camera bianca gli operai indossano tute speciali.|camera bianca
 disburse|erogare fondi|/eroˈɡaːre ˈfondi/|Il fondo erogherà fondi alle piccole imprese.|erogherà fondi
-sales representative|il rappresentante commerciale|/rappresenˈtante kommerˈtʃaːle/|Domani la chiamerà un rappresentante commerciale.|rappresentante commerciale
+sales representative|il rappresentante commerciale|/rapprezenˈtante kommerˈtʃaːle/|Domani la chiamerà un rappresentante commerciale.|rappresentante commerciale
 outbox|la posta in uscita|/ˈpɔsta in uʃˈʃiːta/|L'e-mail è ancora nella posta in uscita.|posta in uscita
 platform screen door|la porta di banchina|/ˈpɔrta di baŋˈkiːna/|Le porte di banchina proteggono i passeggeri.|porte di banchina
 rewards points|i punti premio|/ˈpunti ˈprɛːmjo/|Puoi usare i punti premio per comprare un caffè.|punti premio
@@ -8127,13 +8127,13 @@ dormitory|il dormitorio|/dormiˈtɔːrjo/|Gli studenti del primo anno vivono nel
 orientation day|la giornata di orientamento|/dʒorˈnaːta di orjentaˈmento/|I nuovi studenti hanno ricevuto il tesserino nella giornata di orientamento.|giornata di orientamento
 midterm|l'esame di metà semestre|/eˈzaːme di meˈta seˈmɛstre/|Domani ho l'esame di metà semestre di matematica.|esame di metà semestre
 final exam|l'esame finale|/eˈzaːme fiˈnaːle/|L'esame finale copre tutto il libro.|esame finale
-pop quiz|l'interrogazione a sorpresa|/interroɡatˈt͡sjoːne a sorˈpreːsa/|Oggi il prof ci ha fatto un'interrogazione a sorpresa.|interrogazione a sorpresa
+pop quiz|l'interrogazione a sorpresa|/interroɡatˈt͡sjoːne a sorˈpreːza/|Oggi il prof ci ha fatto un'interrogazione a sorpresa.|interrogazione a sorpresa
 construction paper|il cartoncino colorato|/kartonˈt͡ʃiːno koloˈraːto/|I bambini hanno ritagliato stelle dal cartoncino colorato.|cartoncino colorato
 scrapbook|l'album dei ricordi|/ˈalbum dei riˈkɔrdi/|Tiene i biglietti dei viaggi nell'album dei ricordi.|album dei ricordi
 bleachers|le gradinate|/ɡradiˈnaːte/|Ci siamo seduti sulle gradinate a vedere la partita.|gradinate
 sprinter|il velocista|/veloˈtʃista/|Il velocista ha tagliato il traguardo per primo.|velocista
 discus|il disco|/ˈdisko/|Ha lanciato il disco a cinquanta metri.|disco
-shot put|il getto del peso|/ˈdʒɛtto del ˈpeːso/|Ha vinto una medaglia nel getto del peso.|getto del peso
+shot put|il getto del peso|/ˈdʒɛtto del ˈpeːzo/|Ha vinto una medaglia nel getto del peso.|getto del peso
 pole vault|il salto con l'asta|/ˈsalto kon ˈlasta/|L'asticella del salto con l'asta è a cinque metri.|salto con l'asta
 high jump|il salto in alto|/ˈsalto in ˈalto/|Ha superato due metri nel salto in alto.|salto in alto
 long jump|il salto in lungo|/ˈsalto in ˈluŋɡo/|Nel salto in lungo è atterrata lontano nella sabbia.|salto in lungo
@@ -8488,7 +8488,7 @@ firewood|la legna da ardere|/ˈleɲɲa da ˈardere/|Impila la legna da ardere vi
 kindling|i rametti per accendere|/raˈmetti per atˈtʃendere/|Accendi il fuoco con rametti per accendere secchi.|rametti per accendere
 bellows|il mantice|/ˈmantitʃe/|Usa il mantice per ravvivare il fuoco.|mantice
 teddy bear|l'orsacchiotto|/orsakˈkjɔtto/|La bambina ha abbracciato il suo orsacchiotto.|orsacchiotto
-jack-in-the-box|la scatola a sorpresa|/ˈskaːtola a sorˈpreːsa/|Un pagliaccio è saltato fuori dalla scatola a sorpresa.|scatola a sorpresa
+jack-in-the-box|la scatola a sorpresa|/ˈskaːtola a sorˈpreːza/|Un pagliaccio è saltato fuori dalla scatola a sorpresa.|scatola a sorpresa
 slinky|la molla magica|/ˈmɔlla ˈmaːdʒika/|La molla magica è scesa da sola dalle scale.|molla magica
 rubik's cube|il cubo di Rubik|/ˈkuːbo di ˈruːbik/|Ha risolto il cubo di Rubik in un minuto.|cubo di Rubik
 tic-tac-toe|il tris|/tris/|Abbiamo giocato a tris su un tovagliolo.|tris
