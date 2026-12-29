@@ -188,7 +188,7 @@ dolce	/ˈdoltʃe/	甘い	a	Questa torta è troppo dolce.	このケーキは甘�
 delizioso	/delitˈtsjoːso/	おいしい	a	Questa zuppa è deliziosa!	このスープはおいしい！	deliziosa	delicious
 interessante	/interesˈsante/	おもしろい・興味深い	a	È un'idea interessante.	それはおもしろい考えですね。	interessante	interesting
 arrabbiato	/arrabˈbjaːto/	怒った	a	Il mio capo è arrabbiato.	上司が怒っています。	arrabbiato	angry
-avere sonno	/aˈveːre ˈsonno/	眠い	a	Ho sonno.	眠いです。	sonno	sleepy
+avere sonno	/aˈveːre ˈsonno/	眠い	v	Ho sonno.	眠いです。	sonno	sleepy
 mai	/ˈmai/	一度も〜ない	d	Non sono mai stato a Parigi.	パリに一度も行ったことがありません。	mai	never
 a volte	/a ˈvɔlte/	ときどき	d	A volte preparo la cena.	ときどき夕食を作ります。	A volte	sometimes
 di solito	/di ˈsɔːlito/	ふだん・たいてい	d	Di solito vado al lavoro a piedi.	ふだんは歩いて仕事に行きます。	Di solito	usually
@@ -297,7 +297,7 @@ forse	/ˈforse/	たぶん・もしかしたら	d	Forse domani nevica.	もしか�
 in fretta	/in ˈfretta/	速く・急いで	d	Vieni in fretta, per favore!	急いで来てください！	in fretta	quickly
 lentamente	/lentaˈmente/	ゆっくり	d	Parla lentamente, per favore.	ゆっくり話してください。	lentamente	slowly
 prima	/ˈpriːma/	前に	d	Lavati le mani prima di mangiare.	食べる前に手を洗ってね。	prima	before
-dopo	/ˈdɔːpo/	あとで・後に	d	Andiamo a fare una passeggiata dopo cena.	夕食のあとに散歩に行こう。	dopo	after
+dopo	/ˈdoːpo/	あとで・後に	d	Andiamo a fare una passeggiata dopo cena.	夕食のあとに散歩に行こう。	dopo	after
 anche	/ˈanke/	〜も・また	d	Anche a me piacciono i cani.	私も犬が好きです。	Anche	also
 la faccia	/ˈfattʃa/	顔	n	Lavati la faccia.	顔を洗いなさい。	faccia	face
 la bocca	/ˈbokka/	口	n	Apri la bocca, per favore.	口を開けてください。	bocca	mouth
@@ -379,7 +379,7 @@ speciale	/speˈtʃaːle/	特別な	a	Oggi è un giorno speciale.	今日は特別
 annoiarsi	/annoˈjarsi/	退屈する	v	Mi annoio.	退屈です。	annoio	bored
 emozionato	/emottsjoˈnaːto/	わくわくした	a	I bambini sono emozionati.	子どもたちはわくわくしています。	emozionati	excited
 sorpreso	/sorˈpreːso/	驚いた	a	Sono rimasto sorpreso dalla notizia.	そのニュースに驚きました。	sorpreso	surprised
-avere paura	/aˈveːre paˈuːra/	怖がって	a	Ho paura dei cani.	私は犬が怖いです。	paura	afraid
+avere paura	/aˈveːre paˈuːra/	怖がる・怖い	v	Ho paura dei cani.	私は犬が怖いです。	paura	afraid
 nervoso	/nerˈvoːso/	緊張した	a	Prima dell'esame sono nervoso.	テストの前は緊張します。	nervoso	nervous
 attento	/atˈtɛnto/	注意深い	a	Stai attento!	気をつけて！	attento	careful
 sano	/ˈsaːno/	健康な	a	La verdura è sana.	野菜は体にいいです。	sana	healthy
@@ -469,7 +469,7 @@ sussurrare	/sussurˈraːre/	ささやく	v	Mi ha sussurrato all'orecchio.	彼女
 alloggiare	/allodˈdʒaːre/	泊まる・滞在する	v	Abbiamo alloggiato in un piccolo albergo.	私たちは小さなホテルに泊まりました。	alloggiato	stay
 sbrigarsi	/zbriˈɡarsi/	急ぐ	v	Sbrigati! Arriva l'autobus.	急いで！バスが来るよ。	Sbrigati	hurry
 rilassarsi	/rilasˈsarsi/	くつろぐ・リラックスする	v	Mi rilasso nella vasca.	お風呂でくつろぎます。	rilasso	relax
-avere sete	/aˈveːre ˈseːte/	のどがかわいた	a	Ho sete.	のどがかわきました。	sete	thirsty
+avere sete	/aˈveːre ˈseːte/	のどがかわいた	v	Ho sete.	のどがかわきました。	sete	thirsty
 timido	/ˈtiːmido/	恥ずかしがりの	a	Mio figlio è molto timido.	息子はとても恥ずかしがりです。	timido	shy
 coraggioso	/koradˈdʒoːso/	勇敢な	a	Il pompiere è stato molto coraggioso.	その消防士はとても勇敢でした。	coraggioso	brave
 orgoglioso	/orɡoʎˈʎoːso/	誇りに思う	a	Sono orgoglioso di te.	あなたを誇りに思います。	orgoglioso	proud
@@ -569,7 +569,7 @@ festeggiare	/festedˈdʒaːre/	祝う	v	Festeggiamo il tuo compleanno!	あなた
 ripetere	/riˈpɛːtere/	くり返す	v	Ripetete dopo di me, per favore.	私のあとについてくり返してください。	Ripetete	repeat
 collezionare	/kollettsjoˈnaːre/	集める	v	Mio figlio colleziona francobolli.	息子は切手を集めています。	colleziona	collect
 consegnare	/konseɲˈɲaːre/	配達する	v	Consegnano la pizza fino a mezzanotte.	夜12時までピザを配達してくれます。	Consegnano	deliver
-dritto	/ˈdritto/	まっすぐな	a	Vada dritto per questa strada.	この道をまっすぐ行ってください。	dritto	straight
+dritto	/ˈdritto/	まっすぐな・まっすぐに	a	Vada dritto per questa strada.	この道をまっすぐ行ってください。	dritto	straight
 riccio	/ˈrittʃo/	巻き毛の	a	Mia sorella ha i capelli ricci.	姉は巻き毛です。	ricci	curly
 addormentato	/addormenˈtaːto/	眠っている	a	Il bambino è addormentato.	赤ちゃんは眠っています。	addormentato	asleep
 piovoso	/pjoˈvoːzo/	雨の	a	Non mi piacciono i giorni piovosi.	雨の日は好きではありません。	piovosi	rainy
@@ -590,13 +590,13 @@ utile	/ˈuːtile/	役に立つ	a	Questa app è molto utile.	このアプリは�
 semplice	/ˈsempliʧe/	簡単な・シンプルな	a	Le regole sono semplici.	ルールは簡単です。	semplici	simple
 meraviglioso	/meraviʎˈʎoːzo/	すばらしい	a	Che vista meravigliosa!	なんてすばらしい景色！	meravigliosa	wonderful
 ancora	/aŋˈkoːra/	まだ(〜ない)	d	Non ho ancora mangiato.	まだ食べていません。	ancora	yet
-mai	/ˈmaːi/	今までに	d	Hai mai visto la neve?	雪を見たことはありますか？	mai	ever
+mai	/ˈmai/	今までに	d	Hai mai visto la neve?	雪を見たことはありますか？	mai	ever
 qui vicino	/kwi viˈtʃiːno/	近くに	d	C'è una stazione qui vicino?	近くに駅はありますか？	qui vicino	nearby
 via	/ˈviːa/	離れて・向こうへ	d	L'uccello è volato via.	鳥は飛んでいってしまいました。	via	away
 tornare	/torˈnaːre/	戻る	v	Torno subito.	すぐに戻ります。	Torno	back
 di sotto	/di ˈsotto/	下の階に	d	La colazione è pronta. Vieni di sotto!	朝ごはんができたよ。下りておいで！	di sotto	downstairs
 raramente	/raraˈmente/	めったに〜ない	d	Mangio raramente la carne.	私はめったに肉を食べません。	raramente	rarely
-di recente	/di reˈtʃɛnte/	最近	d	Ho iniziato yoga di recente.	最近ヨガを始めました。	di recente	recently
+di recente	/di reˈtʃɛnte/	最近	d	Ho iniziato a fare yoga di recente.	最近ヨガを始めました。	di recente	recently
 ad alta voce	/ad ˈalta ˈvoːtʃe/	大きな声で	d	Non parlate ad alta voce qui, per favore.	ここでは大きな声で話さないでください。	ad alta voce	loudly
 in silenzio	/in siˈlɛntsjo/	静かに	d	Il gatto ha camminato in silenzio.	猫は静かに歩きました。	in silenzio	quietly
 la zia	/ˈtsiːa/	おば	n	Mia zia è insegnante.	おばは先生です。	zia	aunt
@@ -2307,7 +2307,7 @@ tra	/tra/	〜の間に	d	La palla è tra le due scatole.	ボールは2つの箱�
 vicino a	/viˈtʃiːno a/	〜の近くに	d	C'è una panchina vicino allo stagno.	池の近くにベンチがあります。	vicino	near
 al di sopra di	/al di ˈsopra di/	〜の上方に	d	L'aereo vola al di sopra delle nuvole.	飛行機が雲の上を飛んでいます。	al di sopra	above
 al di sotto di	/al di ˈsotto di/	〜の下方に	d	I pesci nuotano al di sotto della barca.	ボートの下で魚が泳いでいます。	al di sotto	below
-dall'altra parte di	/dalˈlaltra ˈparte di/	〜を横切って	d	Andiamo dall'altra parte della strada.	通りを渡りましょう。	dall'altra parte	across
+dall'altra parte di	/dalˈlaltra ˈparte di/	〜の向こう側へ・〜を渡って	d	Andiamo dall'altra parte della strada.	通りを渡りましょう。	dall'altra parte	across
 lungo	/ˈluŋɡo/	〜に沿って	d	Abbiamo camminato lungo il fiume.	わたしたちは川に沿って歩きました。	lungo	along
 intorno a	/inˈtorno a/	〜のまわりに	d	Siamo seduti intorno al tavolo.	わたしたちはテーブルのまわりにすわっています。	intorno al	around
 dentro (verso l'interno)	/ˈdentro/	〜の中へ	d	Si è tuffato dentro la piscina.	彼はプールの中へ飛びこみました。	tuffato dentro	into
@@ -2364,7 +2364,7 @@ la divisa	/diˈviːza/	制服・ユニフォーム	n	A scuola portiamo la divisa
 il gruppo	/ˈɡruppo/	グループ	n	Lavoriamo in gruppo.	わたしたちはグループで作業しています。	gruppo	group
 la gente	/ˈdʒɛnte/	人々	n	Molta gente aspetta l'autobus.	たくさんの人がバスを待っています。	gente	people
 i genitori	/dʒeniˈtoːri/	親	n	La bambina cammina con i genitori.	その子は両親と歩いています。	genitori	parent
-la polizia	/politˈtsiːa/	警察	n	Il poliziotto aiuta un bambino.	警察官が子どもを助けています。	poliziotto	police
+la polizia	/politˈtsiːa/	警察	n	La polizia aiuta un bambino.	警察が子どもを助けています。	polizia	police
 il telegiornale	/teledʒorˈnaːle/	ニュース	n	Papà guarda il telegiornale.	お父さんはテレビでニュースを見ています。	telegiornale	news
 la televisione	/televiˈzjoːne/	テレビ	n	La famiglia guarda la televisione.	家族がテレビを見ています。	televisione	television
 l'e-mail	/iˈmeil/	Eメール	n	Ho mandato un'e-mail al mio amico.	友だちにEメールを送りました。	e-mail	email
@@ -2382,13 +2382,13 @@ l'edificio	/ediˈfiːtʃo/	建物・ビル	n	Quell'edificio è altissimo.	あの
 la cittadina	/tʃittaˈdiːna/	町	n	Abito in una piccola cittadina.	わたしは小さな町に住んでいます。	cittadina	town
 il minimarket	/miniˈmarket/	コンビニ	n	Ho comprato una bibita al minimarket.	コンビニで飲み物を買いました。	minimarket	convenience store
 il luna park	/luna ˈpark/	遊園地	n	Siamo andati al luna park.	わたしたちは遊園地に行きました。	luna park	amusement park
-la mensa	/ˈmensa/	食堂・カフェテリア	n	Pranziamo in mensa.	わたしたちは食堂で昼ごはんを食べます。	mensa	cafeteria
+la mensa	/ˈmɛnsa/	食堂・カフェテリア	n	Pranziamo in mensa.	わたしたちは食堂で昼ごはんを食べます。	mensa	cafeteria
 la festa (sagra)	/ˈfɛsta/	祭り	n	Siamo andati alla festa d'estate.	わたしたちは夏祭りに行きました。	festa	festival
 l'hobby	/ˈɔbbi/	趣味	n	Il mio hobby è fare foto.	わたしの趣味は写真をとることです。	hobby	hobby
 la salute	/saˈluːte/	健康	n	La verdura fa bene alla salute.	野菜は健康によいです。	salute	health
 il ciclo di vita	/ˈtʃiːklo di ˈviːta/	一生・ライフサイクル	n	Questo è il ciclo di vita di una farfalla.	これがチョウの一生です。	ciclo di vita	life
 l'aria	/ˈaːrja/	空気	n	Prendiamo un po' d'aria fresca.	新鮮な空気を吸いましょう。	aria	air
-la gamba (zampa)	/ˈɡamba/	脚(あし)	n	La giraffa ha le zampe lunghe.	キリンは長い脚をしています。	zampe	leg
+la zampa (gamba)	/ˈdzampa/	脚(あし)	n	La giraffa ha le zampe lunghe.	キリンは長い脚をしています。	zampe	leg
 l'arancia	/aˈrantʃa/	オレンジ	n	Lei sbuccia un'arancia.	彼女はオレンジの皮をむいています。	arancia	orange
 la polpetta di riso	/polˈpetta di ˈriːzo/	おにぎり	n	A pranzo ho mangiato una polpetta di riso.	お昼におにぎりを食べました。	polpetta di riso	rice ball
 il cartello	/karˈtɛllo/	標識・看板	n	Il cartello dice di fermarsi.	標識は止まれと示しています。	cartello	sign
@@ -2511,7 +2511,7 @@ la prenotazione	/prenotatˈtsjone/	予約	n	Ho fatto una prenotazione per due pe
 la zona	/ˈdzɔna/	地域・場所	n	Questa zona è piena di negozi.	この地域はお店がたくさんあります。	zona	area
 i contanti	/konˈtanti/	現金	n	Posso pagare in contanti?	現金で払えますか？	contanti	cash
 il reato	/reˈato/	犯罪	n	Rubare è un reato.	盗みは犯罪です。	reato	crime
-il nemico	/ˈnemiko/	敵	n	Il gatto e il topo sono nemici.	ネコとネズミは敵どうしです。	nemici	enemy
+il nemico	/neˈmiko/	敵	n	Il gatto e il topo sono nemici.	ネコとネズミは敵どうしです。	nemici	enemy
 l'essere umano	/ˈɛssere uˈmano/	人間	n	Gli esseri umani e i cani sono buoni amici.	人間と犬はよい友だちです。	esseri umani	human
 l'errore	/erˈrore/	まちがい	n	Ho fatto un errore nel compito.	テストでまちがえました。	errore	mistake
 il motivo	/moˈtiːvo/	理由	n	Dimmi il motivo del tuo ritardo.	遅れた理由を教えて。	motivo	reason
@@ -2575,7 +2575,7 @@ chiudere i battenti	/ˈkjudere i batˈtɛnti/	廃業する・閉鎖する	v	La f
 incredibile	/inkreˈdibile/	すばらしい・驚くほどの	a	La vista dalla cima è incredibile.	頂上からのながめはすばらしいです。	incredibile	amazing
 capace	/kaˈpatʃe/	〜できる	a	Il bambino ora è capace di camminare.	赤ちゃんはもう歩けるようになりました。	capace	able
 diretto	/diˈrɛtto/	まっすぐな・直通の	a	Questo è un volo diretto per Londra.	これはロンドンへの直行便です。	diretto	direct
-generale	/dʒeneˈrale/	一般的な・全体の	a	Questo libro è per il pubblico generale.	この本は一般の読者向けです。	generale	general
+generale	/dʒeneˈrale/	一般的な・全体の	a	Questo è un libro di cultura generale.	これは一般教養の本です。	generale	general
 dispettoso	/dispetˈtozo/	意地悪な	a	Non essere dispettoso con il tuo fratellino.	弟に意地悪しないで。	dispettoso	mean
 potente	/poˈtɛnte/	強力な・力強い	a	Questa è una calamita molto potente.	これはとても強力な磁石です。	potente	powerful
 sociale	/soˈtʃale/	社会の・人づきあいの	a	Le formiche sono insetti sociali.	アリは社会をつくる昆虫です。	sociali	social
@@ -2757,7 +2757,7 @@ infastidire	/infastiˈdiːre/	いらいらさせる	v	La mosca mi sta infastiden
 eliminare	/elimiˈnare/	削除する	v	Ho eliminato le foto vecchie.	古い写真を削除しました。	eliminato	delete
 andare in pensione	/anˈdare in penˈsjone/	引退する・退職する	v	Mio nonno è andato in pensione l'anno scorso.	祖父は去年退職しました。	in pensione	retire
 togliersi	/ˈtɔʎʎersi/	脱ぐ	v	Togliti le scarpe, per favore.	靴を脱いでください。	Togliti	take off
-consegnare i compiti	/konseɲˈɲare i ˈkompiti/	提出する	v	Consegnate i compiti entro venerdì.	金曜日までに宿題を提出しなさい。	Consegnate i compiti	hand in
+consegnare i compiti	/konseɲˈɲare i ˈkompiti/	宿題を提出する	v	Consegnate i compiti entro venerdì.	金曜日までに宿題を提出しなさい。	Consegnate i compiti	hand in
 provarsi	/proˈvarsi/	試着する	v	Posso provarmi questo cappello?	この帽子を試着してもいいですか？	provarmi	try on
 alzare (il volume)	/alˈtsare/	(音などを)大きくする	v	Alza la radio, per favore.	ラジオの音を大きくしてください。	Alza	turn up
 trasformarsi in	/trasforˈmarsi in/	〜に変わる	v	Il bruco si è trasformato in farfalla.	イモムシがチョウに変わりました。	trasformato in	turn into
@@ -2792,7 +2792,7 @@ il tablet	/ˈtɛblet/	タブレット(端末)	n	Il bambino disegna sul tablet.	�
 l'agenda	/aˈdʒɛnda/	予定(表)・スケジュール	n	Questa settimana ho l'agenda piena.	今週は予定がいっぱいです。	agenda	schedule
 l'eruzione cutanea	/eruˈtsjone kuˈtanea/	発疹・かぶれ	n	La bambina ha un'eruzione cutanea rossa sul braccio.	赤ちゃんの腕に赤い発疹があります。	eruzione cutanea	rash
 il quartiere	/kwarˈtjɛre/	近所・地域	n	Nel mio quartiere c'è un bel parco.	近所にすてきな公園があります。	quartiere	neighborhood
-il manzo	/ˈmandzo/	牛肉	n	Abbiamo mangiato lo spezzatino di manzo.	夕食にビーフシチューを食べました。	manzo	beef
+il manzo	/ˈmandzo/	牛肉	n	Abbiamo mangiato lo spezzatino di manzo.	私たちはビーフシチューを食べました。	manzo	beef
 la hall	/ɔl/	ロビー	n	Ci vediamo nella hall dell'albergo.	ホテルのロビーで会いましょう。	hall	lobby
 il motore	/moˈtore/	モーター	n	La barca ha un piccolo motore.	そのボートには小さなモーターがついています。	motore	motor
 il lenzuolo	/lenˈtswɔlo/	シーツ	n	Ha messo un lenzuolo pulito sul letto.	彼女はベッドにきれいなシーツをしきました。	lenzuolo	sheet
@@ -2853,14 +2853,14 @@ battere le mani	/ˈbattere le ˈmani/	拍手する・手をたたく	v	Il pubbli
 fare il download	/ˈfare il ˈdaunlod/	ダウンロードする	v	Ho fatto il download di un gioco nuovo.	新しいゲームをダウンロードしました。	fatto il download	download
 scansionare	/skansjoˈnare/	スキャンする・読み取る	v	Il cassiere ha scansionato il latte.	レジの人が牛乳を読み取りました。	scansionato	scan
 alzarsi dal letto	/alˈtsarsi dal ˈlɛtto/	起きる	v	Mi alzo dal letto alle sei ogni giorno.	私は毎日6時に起きます。	alzo dal letto	get up
-consultare il dizionario	/konsulˈtare il dittsjoˈnarjo/	調べる	v	Consulta il dizionario per quella parola.	その単語を辞書で調べなさい。	Consulta il dizionario	look up
+consultare il dizionario	/konsulˈtare il dittsjoˈnarjo/	辞書で調べる	v	Consulta il dizionario per quella parola.	その単語を辞書で調べなさい。	Consulta il dizionario	look up
 attento!	/atˈtɛnto/	気をつける	v	Attento! Arriva una macchina.	気をつけて!車が来るよ。	Attento	watch out
 trovare per caso	/troˈvare per ˈkazo/	偶然見つける	v	Ho trovato per caso una vecchia foto in una scatola.	箱の中で古い写真を偶然見つけました。	per caso	come across
 riscaldarsi	/riskalˈdarsi/	準備運動をする	v	I giocatori si stanno riscaldando prima della partita.	選手たちは試合前に準備運動をしています。	riscaldando	warm up
 esaurirsi	/ezauˈrirsi/	売り切れる	v	I biglietti si sono esauriti in un'ora.	チケットは1時間で売り切れました。	esauriti	sell out
-cancellare con una riga (barrare)	/barˈrare/	線で消す	v	Barra la risposta sbagliata.	まちがった答えを線で消しなさい。	Barra	cross out
+barrare (cancellare con una riga)	/barˈrare/	線で消す	v	Barra la risposta sbagliata.	まちがった答えを線で消しなさい。	Barra	cross out
 consumare	/konsuˈmare/	使い切る	v	Abbiamo consumato tutto il latte.	牛乳を全部使い切りました。	consumato	use up
-comunale	/komuˈnale/	公共の	a	Questo è un parco comunale.	ここは公共の公園です。	comunale	public
+pubblico	/ˈpubbliko/	公共の	a	Questo è un parco pubblico.	ここは公共の公園です。	pubblico	public
 consapevole	/konsaˈpevole/	気づいている	a	Non era consapevole del pericolo.	彼女は危険に気づいていませんでした。	consapevole	aware
 esatto	/eˈzatto/	正確な・ぴったりの	a	Qual è l'ora esatta?	正確な時刻は何時ですか。	esatta	exact
 disponibile	/dispoˈniːbile/	協力的な・手伝ってくれる	a	Il nostro vicino è molto disponibile.	近所の人はとても親切に手伝ってくれます。	disponibile	helpful
@@ -2882,7 +2882,7 @@ vivace	/viˈvatʃe/	鮮やかな	a	Il quadro ha colori vivaci.	その絵は色�
 continuamente	/kontinuaˈmente/	絶えず	d	Il bambino piange continuamente.	その赤ちゃんは絶えず泣いています。	continuamente	constantly
 vivamente	/vivaˈmente/	強く・心から(すすめる)	d	Questo libro è vivamente consigliato.	この本はとてもおすすめです。	vivamente	highly
 per bene	/per ˈbɛne/	きちんと・正しく	d	Lavati le mani per bene.	手をきちんと洗いなさい。	per bene	properly
-l'abito (completo)	/komˈplɛto/	スーツ	n	Indossa un completo per andare al lavoro.	彼はスーツを着て仕事に行きます。	completo	suit
+il completo (abito)	/komˈplɛto/	スーツ	n	Indossa un completo per andare al lavoro.	彼はスーツを着て仕事に行きます。	completo	suit
 l'album	/ˈalbum/	アルバム	n	La nonna mi ha mostrato il suo album di foto.	おばあちゃんが写真のアルバムを見せてくれました。	album	album
 il progetto	/proˈdʒɛtto/	研究課題・計画	n	Il progetto della nostra classe parla di vulcani.	私たちのクラスの研究課題は火山についてです。	progetto	project
 il bagaglio	/baˈɡaʎʎo/	手荷物	n	Non lasciare qui il tuo bagaglio.	手荷物をここに置いていかないでください。	bagaglio	luggage
@@ -2954,7 +2954,7 @@ risolvere	/riˈsɔlvere/	解き明かす・わかる	v	Non riesco a risolvere qu
 abbattere	/abˈbattere/	切り倒す	v	Hanno abbattuto il vecchio albero.	彼らは古い木を切り倒しました。	abbattuto	cut down
 rallentare	/rallenˈtare/	速度を落とす	v	Rallenta! Vai troppo veloce.	スピードを落として!速すぎるよ。	Rallenta	slow down
 mangiare fuori	/manˈdʒare ˈfwɔri/	外食する	v	Il venerdì mangiamo fuori.	私たちは金曜日に外食します。	mangiamo fuori	eat out
-lavarsi le mani	/laˈvarsi le ˈmani/	手や顔を洗う	v	Lavati le mani prima di cena.	夕食の前に手を洗いなさい。	Lavati le mani	wash up
+lavarsi le mani	/laˈvarsi le ˈmani/	手を洗う	v	Lavati le mani prima di cena.	夕食の前に手を洗いなさい。	Lavati le mani	wash up
 privato	/priˈvato/	私有の・個人の	a	Questa è una spiaggia privata.	ここはプライベートビーチです。	privata	private
 di base	/di ˈbaːze/	基礎の	a	Conosco lo spagnolo di base.	私は基礎的なスペイン語がわかります。	di base	basic
 equo	/ˈɛkwo/	公平な	a	Non è equo!	それは不公平だよ!	equo	fair
@@ -2985,7 +2985,7 @@ il cinema	/ˈtʃinema/	映画館	n	Andiamo al cinema.	映画館に行こう。	c
 il prosciutto	/proʃˈʃutto/	ハム	n	Vorrei un panino al prosciutto.	ハムサンドをください。	prosciutto	ham
 il cortile sul retro	/korˈtile sul ˈrɛtro/	裏庭	n	I bambini giocano nel cortile sul retro.	子どもたちは裏庭で遊んでいます。	cortile sul retro	backyard
 la ruota	/ˈrwɔta/	車輪	n	La ruota anteriore della mia bici è rotta.	自転車の前輪がこわれています。	ruota	wheel
-il cavo di ricarica	/ˈkavo di riˈkarika/	ケーブル	n	Collega il cavo di ricarica.	充電ケーブルをつないでください。	cavo di ricarica	cable
+il cavo	/ˈkavo/	ケーブル	n	Collega il cavo di ricarica.	充電ケーブルをつないでください。	cavo	cable
 la band	/bɛnd/	バンド	n	Mio fratello suona in una band rock.	兄はロックバンドで演奏しています。	band	band
 la costa	/ˈkɔsta/	海岸	n	Abbiamo guidato lungo la costa.	私たちは海岸沿いをドライブしました。	costa	coast
 la differenza	/diffeˈrɛntsa/	違い	n	Vedi la differenza?	違いがわかりますか。	differenza	difference
@@ -3035,7 +3035,7 @@ contenere	/konteˈnere/	含む・入っている	v	Questa scatola contiene vecch
 scomparire	/skompaˈrire/	消える	v	Il coniglio è scomparso nel cappello.	ウサギは帽子の中に消えました。	scomparso	disappear
 assumere	/asˈsumere/	雇う	v	Il negozio ha assunto un nuovo commesso.	その店は新しい店員を雇いました。	assunto	hire
 riordinare	/riordiˈnare/	整理する	v	Ha riordinato la sua libreria.	彼女は本棚を整理しました。	riordinato	organize
-alzare la mano	/alˈtsare la ˈmano/	上げる	v	Alza la mano se sai la risposta.	答えがわかったら手を上げて。	Alza la mano	raise
+alzare la mano	/alˈtsare la ˈmano/	手を上げる	v	Alza la mano se sai la risposta.	答えがわかったら手を上げて。	Alza la mano	raise
 rimuovere	/riˈmwɔvere/	取り除く	v	Rimuovi gli adesivi dalla scatola.	箱からシールをはがしてください。	Rimuovi	remove
 sconvolgere	/skonˈvɔldʒere/	ショックを与える	v	La notizia ha sconvolto tutti.	その知らせはみんなに衝撃を与えました。	sconvolto	shock
 sospettare	/sospetˈtare/	疑う	v	Sospetto che il cane abbia mangiato il mio panino.	犬が私のサンドイッチを食べたんじゃないかと思う。	Sospetto	suspect
@@ -3046,13 +3046,13 @@ piantare la tenda	/pjanˈtare la ˈtɛnda/	テントを張る	v	Piantiamo la ten
 allenarsi	/alleˈnarsi/	運動する・トレーニングする	v	Si allena in palestra.	彼女はジムでトレーニングをします。	allena	work out
 andare d'accordo	/anˈdare dakˈkɔrdo/	仲よくやる	v	Il mio gatto e il mio cane vanno d'accordo.	うちの猫と犬は仲がいいです。	vanno d'accordo	get along
 sbarazzarsi di	/zbaratˈtsarsi di/	処分する・取り除く	v	Ci siamo sbarazzati del vecchio divano.	古いソファを処分しました。	sbarazzati	get rid of
-accompagnare (lasciare)	/laʃˈʃare/	(車で)降ろす・届ける	v	La mamma mi lascia a scuola.	母は私を学校で降ろしてくれます。	lascia	drop off
+lasciare (accompagnare)	/laʃˈʃare/	(車で)降ろす・届ける	v	La mamma mi lascia a scuola.	母は私を学校で降ろしてくれます。	lascia	drop off
 accelerare	/attʃeleˈrare/	速度を上げる	v	Il treno sta accelerando.	電車がスピードを上げています。	accelerando	speed up
 rabboccare	/rabbokˈkare/	満タンにする	v	Rabbocca la bottiglia con l'acqua.	ボトルを水でいっぱいにして。	Rabbocca	fill up
 furbo	/ˈfurbo/	賢い・利口な	a	Il corvo furbo ha usato un bastoncino.	賢いカラスは棒を使いました。	furbo	clever
 nazionale	/nattsjoˈnale/	国の・国民の	a	Questa è la nostra bandiera nazionale.	これが私たちの国旗です。	nazionale	national
 convinto	/konˈvinto/	確信している	a	Sono convinto di aver chiuso la porta.	ドアに鍵をかけたのは確かです。	convinto	certain
-errato	/erˈrato/	誤った・まちがった	a	Questa frase è vera o errata?	この文は正しいですか、まちがっていますか。	errata	false
+errato	/erˈrato/	誤った・まちがった	a	Questa frase è corretta o errata?	この文は正しいですか、まちがっていますか。	errata	false
 ideale	/ideˈale/	理想的な	a	Questo è un posto ideale per un picnic.	ここはピクニックに理想的な場所です。	ideale	ideal
 simpatico	/simˈpaːtiko/	感じのいい・すてきな	a	La nuova maestra è molto simpatica.	新しい先生はとても感じがいいです。	simpatica	nice
 recente	/reˈtʃɛnte/	最近の	a	Questa è una foto recente del mio cane.	これはうちの犬の最近の写真です。	recente	recent
@@ -3174,7 +3174,7 @@ la ricetta di cucina	/riˈtʃɛtta di kuˈtʃina/	レシピ	n	Questa è la ricet
 la chiesa	/ˈkjɛza/	教会	n	Nel paese c'è una vecchia chiesa.	村には古い教会があります。	chiesa	church
 i fiocchi d'avena	/ˈfjɔkki daˈvena/	オートミール	n	Mangio i fiocchi d'avena a colazione.	朝ごはんにオートミールを食べます。	fiocchi d'avena	oatmeal
 la prigione	/priˈdʒone/	刑務所	n	Il ladro è finito in prigione.	どろぼうは刑務所に送られました。	prigione	prison
-il posto a sedere	/ˈposto a seˈdere/	座席	n	Prego, si accomodi al suo posto a sedere.	どうぞおかけください。	posto a sedere	seat
+il posto (a sedere)	/ˈposto/	座席	n	Prego, si accomodi al suo posto.	どうぞおかけください。	posto	seat
 l'azione	/atˈtsjone/	行動・アクション	n	Mi piacciono i film d'azione.	アクション映画が好きです。	azione	action
 la bellezza	/belˈlettsa/	美しさ	n	Abbiamo ammirato la bellezza dei fiori.	私たちは花の美しさに見とれました。	bellezza	beauty
 l'azienda	/adˈdzjɛnda/	会社	n	Mio padre lavora in una grande azienda.	父は大きな会社で働いています。	azienda	company
@@ -3432,24 +3432,24 @@ la stilografica	/stiloˈɡrafika/	万年筆	n	Il nonno scrive lettere con la sti
 impaurito	/impauˈrito/	おびえた	a	Il gattino impaurito si è nascosto sotto il letto.	おびえた子ねこはベッドの下に隠れました。	impaurito	scared
 di plastica	/di ˈplastika/	プラスチックの	a	Non usare sacchetti di plastica.	ビニール袋(プラスチックの袋)を使わないで。	di plastica	plastic
 pazzo	/ˈpattso/	めちゃくちゃな・ばかげた	a	È un'idea pazza!	それはばかげた考えだよ!	pazza	crazy
-andare bene (taglia)	/anˈdare ˈbɛne/	(サイズが)合う	a	Queste scarpe non mi vanno bene.	この靴は私に合いません。	vanno bene	fit
+andare bene (taglia)	/anˈdare ˈbɛne/	(サイズが)合う	v	Queste scarpe non mi vanno bene.	この靴は私に合いません。	vanno bene	fit
 principale	/printʃiˈpale/	主な	a	Questo è l'ingresso principale.	ここが正面(主な)入口です。	principale	main
 l'astuccio	/asˈtuttʃo/	筆箱	n	Il mio astuccio è pieno di penne.	私の筆箱はペンでいっぱいです。	astuccio	pencil case
 il negozio di fiori	/neˈɡɔttsjo di ˈfjoːri/	花屋	n	Ho comprato delle rose al negozio di fiori.	花屋でバラを買いました。	negozio di fiori	flower shop
 totale	/toˈtale/	合計の	a	Il costo totale è di venti dollari.	合計の費用は20ドルです。	totale	total
-valere	/vaˈlere/	価値がある	a	Questa vecchia moneta vale molti soldi.	この古い硬貨には大金の価値があります。	vale	worth
+valere	/vaˈlere/	価値がある	v	Questa vecchia moneta vale molti soldi.	この古い硬貨には大金の価値があります。	vale	worth
 l'apribottiglie	/apribotˈtiʎʎe/	栓抜き	n	Mi passi l'apribottiglie?	栓抜きを取ってくれる?	apribottiglie	bottle opener
 infinito (senza fine)	/inˈfinito/	果てしない	a	Il deserto sembra infinito.	砂漠は果てしなく見えます。	infinito	endless
 formale	/forˈmale/	正式な・改まった	a	Per la festa serve un abito formale.	そのパーティーには正装が必要です。	formale	formal
 i tacchi alti	/ˈtakki ˈalti/	ハイヒール	n	Con i tacchi alti non riesce a camminare veloce.	彼女はハイヒールでは速く歩けません。	tacchi alti	high heels
-Buon Natale	/bwɔn naˈtale/	陽気な	a	Buon Natale!	メリークリスマス!	Buon Natale	merry
+Buon Natale	/bwɔn naˈtale/	メリークリスマス	a	Buon Natale!	メリークリスマス!	Buon Natale	merry
 ottimista	/ottiˈmista/	楽観的な	a	È ottimista riguardo al futuro.	彼女は将来について楽観的です。	ottimista	optimistic
 inestimabile	/inestiˈmabile/	大切な・貴重な	a	Questa foto ha per me un valore inestimabile.	この写真は私にとってとても大切です。	inestimabile	precious
 simile	/ˈsimile/	似ている	a	I due gatti sono simili.	その2匹のねこは似ています。	simili	similar
 la caserma dei pompieri	/kaˈzɛrma dei pomˈpjɛri/	消防署	n	Il camion è uscito dalla caserma dei pompieri.	消防車が消防署を出発しました。	caserma dei pompieri	fire station
 improbabile	/improˈbabile/	ありそうもない	a	È improbabile che nevichi a luglio.	7月に雪が降ることはまずありません。	improbabile	unlikely
 arguto	/arˈɡuto/	機知に富んだ・気のきいた	a	Ha fatto una battuta arguta.	彼は気のきいた冗談を言いました。	arguta	witty
-la stazione di polizia	/statˈtsjone di poliˈtsia/	警察署	n	Ha portato il portafoglio smarrito alla stazione di polizia.	彼は落とし物の財布を警察署に届けました。	stazione di polizia	police station
+la stazione di polizia	/statˈtsjone di politˈtsia/	警察署	n	Ha portato il portafoglio smarrito alla stazione di polizia.	彼は落とし物の財布を警察署に届けました。	stazione di polizia	police station
 naturalmente	/naturalˈmente/	自然に	d	Ha i capelli naturalmente ricci.	彼女の髪は生まれつきカールしています。	naturalmente	naturally
 sorprendentemente	/sorprendenteˈmente/	意外にも	d	L'esame è stato sorprendentemente facile.	テストは意外にも簡単でした。	sorprendentemente	surprisingly
 lo smartphone	/ˈzmartfon/	スマートフォン	n	Ha controllato la mappa sullo smartphone.	彼女はスマートフォンで地図を確認しました。	smartphone	smartphone
@@ -3479,7 +3479,7 @@ la fame	/ˈfame/	空腹・飢え	n	D'inverno molti animali muoiono di fame.	冬�
 l'impronta digitale	/imˈpronta didʒiˈtale/	指紋	n	La polizia ha trovato un'impronta digitale sul bicchiere.	警察はグラスに指紋を見つけました。	impronta digitale	fingerprint
 il movimento	/moviˈmento/	動き	n	Il gatto osservava ogni movimento del topo.	ねこはネズミのあらゆる動きを見ていました。	movimento	movement
 il padrone	/paˈdrone/	持ち主・飼い主	n	Il cane è corso dal suo padrone.	犬は飼い主のところへ走っていきました。	padrone	owner
-la lirica	/ˈlirika/	詩	n	Ha scritto una lirica sul mare.	彼女は海についての詩を書きました。	lirica	poem
+la poesia	/poeˈzia/	詩	n	Ha scritto una poesia sul mare.	彼女は海についての詩を書きました。	poesia	poem
 la pressione	/presˈsjone/	圧力・プレッシャー	n	Controlla la pressione delle gomme.	タイヤの空気圧を確認して。	pressione	pressure
 il sollievo	/solˈljɛvo/	安心・ほっとすること	n	Che sollievo! Ho trovato le chiavi.	ああ、ほっとした!鍵が見つかった。	sollievo	relief
 il parcheggio	/parˈkeddʒo/	駐車場	n	Il parcheggio è pieno.	駐車場は満車です。	parcheggio	parking lot
@@ -3593,7 +3593,7 @@ lo spago	/ˈspaɡo/	ひも	n	Lega la scatola con lo spago.	箱をひもで結ん
 la bacchetta magica	/bakˈketta ˈmaːdʒika/	魔法の杖	n	La fata ha agitato la bacchetta magica.	妖精は魔法の杖を振りました。	bacchetta magica	wand
 il cuociriso	/kwɔtʃiˈrizo/	炊飯器	n	Il riso è nel cuociriso.	ご飯は炊飯器の中です。	cuociriso	rice cooker
 fare la spesa	/ˈfare la ˈspeza/	買い物	n	La mamma è andata a fare la spesa.	お母さんは買い物に行きました。	fare la spesa	shopping
-il pelo (pelliccia)	/pelˈlittʃa/	毛皮・(動物の)毛	n	Il gatto ha una pelliccia morbida.	そのねこは柔らかい毛をしています。	pelliccia	fur
+la pelliccia (pelo)	/pelˈlittʃa/	毛皮・(動物の)毛	n	Il gatto ha una pelliccia morbida.	そのねこは柔らかい毛をしています。	pelliccia	fur
 l'oscurità	/oskuriˈta/	暗闇	n	I bambini avevano paura dell'oscurità.	子どもたちは暗闇を怖がりました。	oscurità	darkness
 la gentilezza	/dʒentiˈlettsa/	親切	n	Grazie per la sua gentilezza.	ご親切にありがとう。	gentilezza	kindness
 il login	/ˈlɔɡin/	ログイン	n	Inserisci il login e la password.	ログインIDとパスワードを入力して。	login	login
@@ -4564,7 +4564,7 @@ il tiragraffi a torre	/tiraˈɡraffi a ˈtorre/	キャットタワー	n	Il gatto
 il bigliettino regalo	/biʎʎetˈtiːno reˈɡaːlo/	ギフトタグ	n	Scrivi un nome sul bigliettino regalo.	ギフトタグに名前を書いて。	bigliettino regalo	gift tag
 l'osservatorio	/osservaˈtɔːrjo/	天文台	n	Nell'osservatorio c'è un grande telescopio.	天文台には大きな望遠鏡がある。	osservatorio	observatory
 il rilevatore di fumo	/rilevaˈtoːre di ˈfuːmo/	煙感知器	n	Il rilevatore di fumo ha suonato.	煙感知器がピーッと鳴った。	rilevatore di fumo	smoke detector
-il pane francese dolce	/ˈpaːne franˈtʃeːze ˈdoltʃe/	フレンチトースト	n	A colazione abbiamo mangiato pane francese dolce.	朝ごはんにフレンチトーストを食べた。	pane francese dolce	french toast
+il french toast	/frɛntʃ ˈtɔst/	フレンチトースト	n	A colazione abbiamo mangiato il french toast.	朝ごはんにフレンチトーストを食べた。	french toast	french toast
 il codice a barre	/ˈkɔːditʃe a ˈbarre/	バーコード	n	La cassiera ha scansionato il codice a barre.	レジ係がバーコードを読み取った。	codice a barre	bar code
 il telaio della finestra	/teˈlaːjo ˈdella fiˈnɛstra/	窓枠	n	Ha dipinto di bianco il telaio della finestra.	彼は窓枠を白く塗った。	telaio della finestra	window frame
 il bastone per tende	/basˈtoːne per ˈtɛnde/	カーテンレール	n	Appendi la tenda al bastone per tende.	カーテンをカーテンレールに掛けて。	bastone per tende	curtain rod

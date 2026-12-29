@@ -421,10 +421,10 @@ mirror|o espelho|/isˈpeʎu/|Ela se olhou no espelho.|espelho
 student|o estudante|/istuˈdɐ̃tʃi/|Eu sou estudante universitário.|estudante
 soap|o sabonete|/saboˈnetʃi/|Lave as mãos com sabonete.|sabonete
 neighbor|o vizinho|/viˈziɲu/|O nosso vizinho é muito gentil.|vizinho
-lamp|a luminária|/luminaˈɾiɐ/|Acenda a luminária, por favor.|luminária
+lamp|a luminária|/lumiˈnaɾjɐ/|Acenda a luminária, por favor.|luminária
 sugar|o açúcar|/aˈsukaʁ/|Você põe açúcar no café?|açúcar
 salt|o sal|/ˈsaw/|Me passe o sal, por favor.|sal
-soup|a sopa|/ˈsopɐ/|Esta sopa está muito quente.|sopa
+soup|a sopa|/ˈsopɐ/|Esta sopa está quente demais.|sopa
 sandwich|o sanduíche|/sɐ̃duˈiʃi/|Eu fiz um sanduíche para o almoço.|sanduíche
 ice cream|o sorvete|/soʁˈvetʃi/|Vamos tomar sorvete!|sorvete
 juice|o suco|/ˈsuku/|Eu queria um suco de laranja.|suco
@@ -561,7 +561,7 @@ nod|acenar com a cabeça|/aseˈnaʁ kõ a kaˈbesɐ/|Ela acenou com a cabeça e 
 breathe|respirar|/ʁespiˈɾaʁ/|Respire fundo.|Respire
 agree|concordar|/kõkoʁˈdaʁ/|Eu concordo com você.|concordo
 promise|prometer|/pɾomeˈteʁ/|Eu prometo que vou chegar na hora.|prometo
-wish|o pedido|/peˈdʒidu/|Faça um pedido!|pedido
+wish|fazer um pedido|/faˈzeʁ ũ peˈdʒidu/|Faça um pedido!|Faça um pedido
 guess|adivinhar|/adʒiviˈɲaʁ/|Adivinhe o que tem na caixa.|Adivinhe
 cheer|torcer|/toʁˈseʁ/|Nós torcemos pelo nosso time.|torcemos
 celebrate|comemorar|/komemoˈɾaʁ/|Vamos comemorar o seu aniversário!|comemorar
@@ -592,11 +592,11 @@ yet|ainda (não)|/aˈĩdɐ/|Eu ainda não comi.|ainda
 ever|alguma vez|/awˈɡumɐ ˈves/|Você já viu neve alguma vez?|alguma vez
 nearby|por perto|/puʁ ˈpɛʁtu/|Tem alguma estação por perto?|por perto
 away|embora|/ẽˈbɔɾɐ/|O pássaro foi embora voando.|embora
-back|voltar|/vowˈtaʁ/|Eu já volto.|volto
-downstairs|lá embaixo|/la ẽˈbajʃu/|O café da manhã está pronto. Desça aqui embaixo!|embaixo
+back|de volta|/dʒi ˈvɔwtɐ/|Daqui a pouco estou de volta.|de volta
+downstairs|aqui embaixo|/aˈki ẽˈbajʃu/|O café da manhã está pronto. Desça aqui embaixo!|aqui embaixo
 rarely|raramente|/ʁaɾaˈmẽtʃi/|Eu raramente como carne.|raramente
 recently|recentemente|/ʁesẽtʃiˈmẽtʃi/|Eu comecei a fazer ioga recentemente.|recentemente
-loudly|falar alto|/faˈlaʁ ˈawtu/|Por favor, não fale alto aqui.|fale alto
+loudly|em voz alta|/ẽj̃ ˈvɔz ˈawtɐ/|Por favor, não fale em voz alta aqui.|em voz alta
 quietly|silenciosamente|/silẽsiozaˈmẽtʃi/|O gato andou silenciosamente.|silenciosamente
 aunt|a tia|/ˈtʃiɐ/|Minha tia é professora.|tia
 cousin|o primo|/ˈpɾimu/|Eu vou visitar o meu primo.|primo
@@ -2525,7 +2525,7 @@ grade|a nota|/ˈnɔtɐ/|Ela tirou uma nota boa em matemática.|nota
 image|a imagem|/iˈmaʒẽj̃/|A imagem na tela está muito nítida.|imagem
 lawyer|o advogado|/adʒivoˈɡadu/|O advogado está falando com o juiz.|advogado
 nation|a nação|/naˈsɐ̃w̃/|Muitas nações participaram das Olimpíadas.|nações
-parade|o desfile|/deˈzfili/|Nós vimos o desfile na rua.|desfile
+parade|o desfile|/desˈfili/|Nós vimos o desfile na rua.|desfile
 poetry|a poesia|/poeˈziɐ/|Ela gosta de ler poesia.|poesia
 priest|o padre|/ˈpadɾi/|O padre está em pé na igreja.|padre
 reminder|o lembrete|/lẽˈbɾetʃi/|Eu coloquei um lembrete na geladeira.|lembrete
@@ -2968,7 +2968,7 @@ extreme|extremo|/isˈtɾemu/|O deserto tem um calor extremo.|extremo
 harmful|prejudicial|/pɾeʒudʒisiˈaw/|Fumar é prejudicial à saúde.|prejudicial
 joyful|jubiloso|/ʒubiˈlozu/|Foi uma comemoração jubilosa.|jubilosa
 naughty|levado|/leˈvadu/|O gato levado derrubou o vaso.|levado
-pleased|agradado|/aɡɾaˈdadu/|A professora ficou agradada com o meu trabalho.|agradada
+pleased|satisfeito (com algo)|/satʃisˈfejtu/|A professora ficou satisfeita com o meu trabalho.|satisfeita
 romantic|romântico|/ʁoˈmɐ̃tʃiku/|Eles tiveram um jantar romântico.|romântico
 stunning|estonteante|/istõteˈɐ̃tʃi/|O pôr do sol estava estonteante.|estonteante
 tragic|trágico|/ˈtɾaʒiku/|O filme tem um final trágico.|trágico
@@ -3048,7 +3048,7 @@ get rid of|se livrar de|/si liˈvɾaʁ dʒi/|Nós nos livramos do sofá velho.|l
 drop off|deixar|/dejˈʃaʁ/|A mamãe me deixa na escola.|deixa
 speed up|acelerar|/aseleˈɾaʁ/|O trem está acelerando.|acelerando
 fill up|completar|/kõpleˈtaʁ/|Complete a garrafa com água.|Complete
-clever|espertalhão (sabido)|/saˈbidu/|O corvo sabido usou um graveto.|sabido
+clever|sabido|/saˈbidu/|O corvo sabido usou um graveto.|sabido
 national|nacional|/nasjoˈnaw/|Esta é a nossa bandeira nacional.|nacional
 certain|convencido|/kõvẽˈsidu/|Estou convencido de que tranquei a porta.|convencido
 false|incorreto|/ĩkoˈʁɛtu/|Esta frase é correta ou incorreta?|incorreta
@@ -3173,7 +3173,7 @@ recipe|a receita culinária|/ʁeˈsejtɐ kuliˈnaɾjɐ/|Esta é a receita de bis
 church|a igreja|/iˈɡɾeʒɐ/|Há uma igreja antiga na vila.|igreja
 oatmeal|a aveia|/aˈvejɐ/|Eu como aveia no café da manhã.|aveia
 prison|a prisão|/pɾiˈzɐ̃w̃/|O ladrão foi para a prisão.|prisão
-seat|o assento|/aˈsẽtu/|Por favor, sente-se no assento.|assento
+seat|o assento|/aˈsẽtu/|Por favor, tome assento.|assento
 action|a ação|/aˈsɐ̃w̃/|Eu gosto de filmes de ação.|ação
 beauty|a beleza|/beˈlezɐ/|Nós admiramos a beleza das flores.|beleza
 company|a empresa|/ẽˈpɾezɐ/|O meu pai trabalha numa empresa grande.|empresa
@@ -3315,7 +3315,7 @@ tip|a gorjeta|/ɡoʁˈʒetɐ/|Deixamos uma gorjeta para o garçom.|gorjeta
 shore|a margem|/ˈmaʁʒẽj̃/|Nós caminhamos pela margem.|margem
 achieve|realizar|/ʁealiˈzaʁ/|Ela realizou o seu sonho.|realizou
 belong|pertencer|/peʁtẽˈseʁ/|Esta bolsa pertence a mim.|pertence
-create|dar vida a|/daʁ ˈvidɐ a/|O artista deu vida a uma estátua enorme.|deu vida a
+create|criar|/kɾiˈaʁ/|O artista criou uma estátua enorme.|criou
 enter|entrar|/ẽˈtɾaʁ/|Bata antes de entrar.|entrar
 include|incluir|/ĩkluˈiʁ/|O preço inclui o café da manhã.|inclui
 mannequin|o manequim|/maneˈkĩ/|O manequim da vitrine veste um casaco vermelho.|manequim
@@ -3327,9 +3327,9 @@ bump|dar uma topada|/daʁ ˈumɐ toˈpadɐ/|Eu dei uma topada com a cabeça na p
 imitate|imitar|/imiˈtaʁ/|O papagaio imita a minha voz.|imita
 look after|cuidar de|/kujˈdaʁ dʒi/|Você pode cuidar do meu gato?|cuidar
 calm down|acalmar-se|/akawˈmaʁsi/|Acalme-se e respire devagar.|Acalme-se
-hang up|desligar o telefone|/dʒizliˈɡaʁ u teˈlɛfoni/|Não desligue o telefone ainda!|desligue o telefone
+hang up|desligar o telefone|/dʒizliˈɡaʁ u teleˈfoni/|Não desligue o telefone ainda!|desligue o telefone
 cheer up|animar-se|/aniˈmaʁsi/|Anime-se! Amanhã é outro dia.|Anime-se
-look around|olhar ao redor|/oˈʎaʁ aw ʁeˈdɔʁ/|Vamos olhar ao redor do mercado.|olhar ao redor
+look around|dar uma olhada|/daʁ ˈumɐ oˈʎadɐ/|Vamos dar uma olhada no mercado.|dar uma olhada
 fall asleep|adormecer|/adoʁmeˈseʁ/|O bebê adormeceu nos meus braços.|adormeceu
 dress up|fantasiar-se|/fɐ̃taziˈaʁsi/|As crianças se fantasiaram de piratas.|fantasiaram
 make sure|certificar-se|/seʁtʃifiˈkaʁsi/|Certifique-se de que a porta está trancada.|Certifique-se
@@ -3431,7 +3431,7 @@ fountain pen|a caneta-tinteiro|/kaˈnetɐ tʃĩˈtejɾu/|O vovô escreve cartas 
 scared|amedrontado|/amedɾõˈtadu/|O gatinho amedrontado se escondeu embaixo da cama.|amedrontado
 plastic|de plástico|/dʒi ˈplastʃiku/|Não use sacolas de plástico.|de plástico
 crazy|maluco|/maˈluku/|Que ideia maluca!|maluca
-fit|caber|/kaˈbeʁ/|Estes sapatos não cabem em mim.|cabem
+fit|servir|/seʁˈviʁ/|Estes sapatos não me servem.|servem
 main|principal|/pɾĩsiˈpaw/|Esta é a entrada principal.|principal
 pencil case|o estojo|/isˈtoʒu/|Meu estojo está cheio de canetas.|estojo
 flower shop|a floricultura|/floɾikuwˈtuɾɐ/|Comprei rosas na floricultura.|floricultura
@@ -3460,7 +3460,7 @@ basement|o subsolo|/subˈsɔlu/|A nossa máquina de lavar fica no subsolo.|subso
 warehouse|o armazém|/aʁmaˈzẽj̃/|As caixas ficam guardadas num armazém.|armazém
 guidebook|o guia de viagem|/ˈɡiɐ dʒi viˈaʒẽj̃/|Eu li um guia de viagem sobre Paris.|guia de viagem
 advice|o conselho|/kõˈseʎu/|Meu avô me deu um bom conselho.|conselho
-breath|o fôlego (respiração)|/ʁespiɾaˈsɐ̃w̃/|Faça uma respiração profunda.|respiração
+breath|a respiração|/ʁespiɾaˈsɐ̃w̃/|Faça uma respiração profunda.|respiração
 couple|o casal|/kaˈzaw/|Um casal de idosos está sentado no banco.|casal
 emergency|a emergência|/emeʁˈʒẽsjɐ/|Em caso de emergência, ligue para o 119.|emergência
 habit|o hábito|/ˈabitu/|Roer as unhas é um mau hábito.|hábito
@@ -3492,7 +3492,7 @@ receptionist|o recepcionista|/ʁesepsjoˈnistɐ/|A recepcionista nos deu a chave
 axe|o machado|/maˈʃadu/|Ele rachou a lenha com um machado.|machado
 chopsticks|os hashis|/aˈʃis/|Você consegue comer de hashis?|hashis
 dumbbell|o haltere|/awˈtɛɾi/|Ele levanta um haltere toda manhã.|haltere
-marker|o marcador (canetinha)|/kaneˈtʃiɲɐ/|Escreva seu nome com uma canetinha.|canetinha
+marker|a canetinha|/kaneˈtʃiɲɐ/|Escreva seu nome com uma canetinha.|canetinha
 stopwatch|o cronômetro|/kɾoˈnometɾu/|O treinador usou um cronômetro.|cronômetro
 wagon|o carrinho|/kaˈʁĩɲu/|As crianças puxavam um carrinho vermelho.|carrinho
 queue|a fila|/ˈfilɐ/|Esperamos o ônibus na fila.|fila
@@ -3592,7 +3592,7 @@ string|o barbante|/baʁˈbɐ̃tʃi/|Amarre a caixa com barbante.|barbante
 wand|a varinha mágica|/vaˈɾiɲɐ ˈmaʒikɐ/|A fada balançou a varinha mágica.|varinha mágica
 rice cooker|a panela de arroz|/paˈnɛlɐ dʒi aˈʁos/|O arroz está na panela de arroz.|panela de arroz
 shopping|as compras|/ˈkõpɾɐs/|A mamãe foi fazer compras.|compras
-fur|o pelo (pelagem)|/peˈlaʒẽj̃/|O gato tem uma pelagem macia.|pelagem
+fur|a pelagem|/peˈlaʒẽj̃/|O gato tem uma pelagem macia.|pelagem
 darkness|a escuridão|/iskuɾiˈdɐ̃w̃/|As crianças tinham medo da escuridão.|escuridão
 kindness|a gentileza|/ʒẽtʃiˈlezɐ/|Obrigado pela sua gentileza.|gentileza
 login|o login|/ˈlɔɡĩ/|Digite o seu login e a senha.|login

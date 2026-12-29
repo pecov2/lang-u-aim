@@ -2363,7 +2363,7 @@ uniform|l'uniforme|/y.ni.fɔʁm/|Nous portons un uniforme à l'école.|uniforme
 group|le groupe|/ɡʁup/|Nous travaillons en groupe.|groupe
 people|les gens|/ʒɑ̃/|Beaucoup de gens attendent le bus.|gens
 parent|les parents|/pa.ʁɑ̃/|L'enfant marche avec ses parents.|parents
-police|la police|/pɔ.lis/|Le policier aide un enfant.|policier
+police|la police|/pɔ.lis/|La police aide un enfant.|police
 news|les informations|/ɛ̃.fɔʁ.ma.sjɔ̃/|Papa regarde les informations à la télé.|informations
 television|la télévision|/te.le.vi.zjɔ̃/|La famille regarde la télévision.|télévision
 email|l'e-mail|/i.mɛl/|J'ai envoyé un e-mail à mon ami.|e-mail
@@ -2386,8 +2386,8 @@ festival|la fête (festival)|/fɛt/|Nous sommes allés à la fête d'été.|fêt
 hobby|le passe-temps|/pas.tɑ̃/|Mon passe-temps, c'est la photo.|passe-temps
 health|la santé|/sɑ̃.te/|Les légumes sont bons pour la santé.|santé
 life|le cycle de vie|/sikl də vi/|Voici le cycle de vie d'un papillon.|cycle de vie
-air|l'air|/ɛʁ/|Allons prendre l'air frais.|air
-leg|la jambe (patte)|/ʒɑ̃b/|La girafe a de longues pattes.|pattes
+air|l'air|/ɛʁ/|Allons respirer l'air frais.|air
+leg|la patte (jambe)|/pat/|La girafe a de longues pattes.|pattes
 orange|l'orange|/ɔ.ʁɑ̃ʒ/|Elle épluche une orange.|orange
 rice ball|la boulette de riz|/bu.lɛt də ʁi/|J'ai mangé une boulette de riz à midi.|boulette de riz
 sign|le panneau|/pa.no/|Le panneau indique qu'il faut s'arrêter.|panneau
@@ -2574,7 +2574,7 @@ shut down|fermer définitivement|/fɛʁ.me de.fi.ni.tiv.mɑ̃/|L'usine a fermé 
 amazing|incroyable|/ɛ̃.kʁwa.jabl/|La vue du sommet est incroyable.|incroyable
 able|capable|/ka.pabl/|Le bébé est maintenant capable de marcher.|capable
 direct|direct|/di.ʁɛkt/|C'est un vol direct pour Londres.|direct
-general|général|/ʒe.ne.ʁal/|Ce livre s'adresse au lecteur général.|général
+general|général|/ʒe.ne.ʁal/|C'est un livre de culture générale.|générale
 mean|méchant|/me.ʃɑ̃/|Ne sois pas méchant avec ton petit frère.|méchant
 powerful|puissant|/pɥi.sɑ̃/|C'est un aimant très puissant.|puissant
 social|social|/sɔ.sjal/|Les fourmis sont des insectes sociaux.|sociaux
@@ -2809,7 +2809,7 @@ competition|le concours|/kɔ̃.kuʁ/|Elle a gagné le concours de chant.|concour
 department|le rayon|/ʁɛ.jɔ̃/|Le rayon des jouets est au troisième étage.|rayon
 drama|le drame|/dʁam/|Nous avons regardé un drame triste à la télé.|drame
 favor|le service|/sɛʁ.vis/|Tu peux me rendre un service ?|service
-ground|le terrain|/tɛ.ʁɛ̃/|Le terrain est mouillé après la pluie.|terrain
+ground|le sol|/sɔl/|Le sol est mouillé après la pluie.|sol
 instruction|le mode d'emploi|/mɔd dɑ̃.plwa/|Lis le mode d'emploi avant de commencer.|mode d'emploi
 loss|la défaite|/de.fɛt/|L'équipe était triste après la défaite.|défaite
 novel|le roman|/ʁɔ.mɑ̃/|Il lit un long roman.|roman
@@ -2858,8 +2858,8 @@ come across|trouver par hasard|/tʁu.ve paʁ a.zaʁ/|J'ai trouvé par hasard une
 warm up|s'échauffer|/se.ʃo.fe/|Les joueurs s'échauffent avant le match.|échauffent
 sell out|être épuisé|/ɛtʁ e.pɥi.ze/|Les billets ont été épuisés en une heure.|épuisés
 cross out|barrer|/ba.ʁe/|Barre la mauvaise réponse.|Barre
-use up|épuiser|/e.pɥi.ze/|Nous avons épuisé tout le lait.|épuisé
-public|municipal|/my.ni.si.pal/|C'est un parc municipal.|municipal
+use up|épuiser|/e.pɥi.ze/|Nous avons épuisé notre réserve de lait.|épuisé
+public|public|/py.blik/|C'est un parc public.|public
 aware|conscient|/kɔ̃.sjɑ̃/|Elle n'était pas consciente du danger.|consciente
 exact|juste|/ʒyst/|Quelle est l'heure juste ?|juste
 helpful|serviable|/sɛʁ.vjabl/|Notre voisin est très serviable.|serviable
@@ -2893,7 +2893,7 @@ bulb|l'ampoule|/ɑ̃.pul/|L'ampoule a grillé.|ampoule
 background|l'arrière-plan|/a.ʁjɛʁ plɑ̃/|Il y a des montagnes à l'arrière-plan.|arrière-plan
 circle|le cercle|/sɛʁkl/|Dessine un cercle sur la feuille.|cercle
 diet|l'alimentation|/a.li.mɑ̃.ta.sjɔ̃/|Une alimentation saine comprend des légumes.|alimentation
-experience|l'aventure|/a.vɑ̃.tyʁ/|Le camping a été une aventure amusante.|aventure
+experience|l'expérience|/ɛks.pe.ʁjɑ̃s/|Le camping a été une expérience amusante.|expérience
 knowledge|le savoir|/sa.vwaʁ/|Les livres nous apportent le savoir.|savoir
 opinion|l'avis|/a.vi/|Quel est ton avis ?|avis
 space|l'espace|/ɛs.pas/|Les astronautes voyagent dans l'espace.|espace
@@ -2967,7 +2967,7 @@ countless|innombrable|/i.nɔ̃.bʁabl/|Il y a d'innombrables étoiles dans le ci
 extreme|extrême|/ɛks.tʁɛm/|Le désert connaît une chaleur extrême.|extrême
 harmful|nocif|/nɔ.sif/|Fumer est nocif pour la santé.|nocif
 joyful|joyeux|/ʒwa.jø/|C'était une fête joyeuse.|joyeuse
-naughty|coquin (vilain)|/vi.lɛ̃/|Le vilain chat a renversé le vase.|vilain
+naughty|vilain (coquin)|/vi.lɛ̃/|Le vilain chat a renversé le vase.|vilain
 pleased|satisfait|/sa.tis.fɛ/|La maîtresse était satisfaite de mon travail.|satisfaite
 romantic|romantique|/ʁɔ.mɑ̃.tik/|Ils ont fait un dîner romantique.|romantique
 stunning|époustouflant|/e.pus.tu.flɑ̃/|Le coucher de soleil était époustouflant.|époustouflant
@@ -3051,7 +3051,7 @@ fill up|remplir à ras bord|/ʁɑ̃.pliʁ a ʁa bɔʁ/|Remplis la bouteille d'ea
 clever|astucieux|/as.ty.sjø/|Le corbeau astucieux a utilisé un bâton.|astucieux
 national|national|/na.sjɔ.nal/|C'est notre drapeau national.|national
 certain|certain|/sɛʁ.tɛ̃/|Je suis certain d'avoir fermé la porte à clé.|certain
-false|erroné|/ɛ.ʁɔ.ne/|Cette phrase est-elle vraie ou erronée ?|erronée
+false|erroné|/ɛ.ʁɔ.ne/|Cette phrase est-elle correcte ou erronée ?|erronée
 ideal|idéal|/i.de.al/|C'est un endroit idéal pour un pique-nique.|idéal
 nice|sympa|/sɛ̃.pa/|La nouvelle maîtresse est très sympa.|sympa
 recent|récent|/ʁe.sɑ̃/|C'est une photo récente de mon chien.|récente
@@ -3081,7 +3081,7 @@ platform|le quai|/ke/|Le train part du quai numéro deux.|quai
 tire|le pneu|/pnø/|La voiture a un pneu crevé.|pneu
 keyhole|le trou de serrure|/tʁu də sɛ.ʁyʁ/|Le chat regarde par le trou de la serrure.|trou de la serrure
 battle|la bataille|/ba.taj/|Le chevalier a gagné la bataille.|bataille
-college|la fac (l'université)|/y.ni.vɛʁ.si.te/|Ma sœur va à l'université.|université
+college|l'université (la fac)|/y.ni.vɛʁ.si.te/|Ma sœur va à l'université.|université
 direction|la direction|/di.ʁɛk.sjɔ̃/|La gare est dans quelle direction ?|direction
 fashion|la mode|/mɔd/|Elle adore la mode.|mode
 lesson|le cours|/kuʁ/|J'ai cours de piano aujourd'hui.|cours
@@ -3173,7 +3173,7 @@ recipe|la recette|/ʁə.sɛt/|C'est la recette des biscuits de Mamie.|recette
 church|l'église|/e.ɡliz/|Il y a une vieille église dans le village.|église
 oatmeal|les flocons d'avoine|/flɔ.kɔ̃ da.vwan/|Je mange des flocons d'avoine au petit-déjeuner.|flocons d'avoine
 prison|la prison|/pʁi.zɔ̃/|Le voleur a été envoyé en prison.|prison
-seat|la place assise (le siège)|/sjɛʒ/|Prenez un siège, je vous en prie.|siège
+seat|le siège (la place assise)|/sjɛʒ/|Prenez un siège, je vous en prie.|siège
 action|l'action|/ak.sjɔ̃/|J'aime les films d'action.|action
 beauty|la beauté|/bo.te/|Nous avons admiré la beauté des fleurs.|beauté
 company|l'entreprise|/ɑ̃.tʁə.pʁiz/|Mon père travaille dans une grande entreprise.|entreprise
@@ -3273,8 +3273,8 @@ activity|l'activité|/ak.ti.vi.te/|La natation est mon activité préférée.|ac
 blood|le sang|/sɑ̃/|L'infirmière m'a pris du sang au bras.|sang
 condition|l'état|/e.ta/|La vieille voiture est en bon état.|état
 duty|le devoir (tâche)|/də.vwaʁ/|Promener le chien, c'est mon devoir.|devoir
-goal|le but au football|/byt o fut.bɔl/|Il a marqué un but.|but
-luck|la bonne chance|/bɔn ʃɑ̃s/|Bonne chance pour ton contrôle !|chance
+goal|le but|/byt/|Il a marqué un but.|but
+luck|la chance|/ʃɑ̃s/|Bonne chance pour ton contrôle !|chance
 person|la personne|/pɛʁ.sɔn/|C'est une personne très gentille.|personne
 talent|le talent|/ta.lɑ̃/|Elle a du talent pour la musique.|talent
 apology|les excuses|/ɛks.kyz/|Il a présenté ses excuses à son ami.|excuses
@@ -3364,7 +3364,7 @@ palace|le palais|/pa.lɛ/|Le roi vit dans un palais.|palais
 apartment|l'appartement|/a.paʁ.tə.mɑ̃/|Nous habitons un appartement au cinquième étage.|appartement
 monument|le monument|/mɔ.ny.mɑ̃/|Il y a un monument sur la place.|monument
 license|le permis de conduire|/pɛʁ.mi də kɔ̃.dɥiʁ/|Elle a eu son permis de conduire.|permis de conduire
-adventure|la grande aventure|/ɡʁɑ̃d a.vɑ̃.tyʁ/|Les garçons sont partis pour une grande aventure.|grande aventure
+adventure|l'aventure|/a.vɑ̃.tyʁ/|Les garçons sont partis pour une grande aventure.|aventure
 brain|le cerveau|/sɛʁ.vo/|Le cerveau contrôle le corps.|cerveau
 thimble|le dé à coudre|/de a kudʁ/|Mamie utilise un dé à coudre pour coudre.|dé à coudre
 effort|l'effort|/e.fɔʁ/|Il a fait un gros effort pour réussir l'examen.|effort
@@ -3431,7 +3431,7 @@ fountain pen|le stylo plume|/sti.lo plym/|Papi écrit des lettres au stylo plume
 scared|apeuré|/a.pœ.ʁe/|Le chaton apeuré s'est caché sous le lit.|apeuré
 plastic|en plastique|/ɑ̃ plas.tik/|N'utilise pas de sacs en plastique.|en plastique
 crazy|fou|/fu/|C'est une idée folle !|folle
-fit|être à la bonne taille|/ɛtʁ a la bɔn taj/|Ces chaussures ne sont pas à la bonne taille.|à la bonne taille
+fit|être à sa taille|/ɛtʁ a sa taj/|Ces chaussures ne sont pas à ma taille.|à ma taille
 main|principal|/pʁɛ̃.si.pal/|C'est l'entrée principale.|principale
 pencil case|la trousse|/tʁus/|Ma trousse est pleine de stylos.|trousse
 flower shop|la boutique de fleurs|/bu.tik də flœʁ/|J'ai acheté des roses à la boutique de fleurs.|boutique de fleurs
@@ -3441,7 +3441,7 @@ bottle opener|le décapsuleur|/de.kap.sy.lœʁ/|Tu peux me passer le décapsuleu
 endless|sans fin|/sɑ̃ fɛ̃/|Le désert semble sans fin.|sans fin
 formal|habillé (formel)|/a.bi.je/|Il faut une tenue habillée pour la fête.|habillée
 high heels|les talons hauts|/ta.lɔ̃ o/|Elle ne peut pas marcher vite en talons hauts.|talons hauts
-merry|Joyeux Noël|/ʒwa.jø nɔ.ɛl/|Joyeux Noël !|Joyeux Noël
+merry|joyeux|/ʒwa.jø/|Joyeux Noël !|Joyeux
 optimistic|optimiste|/ɔp.ti.mist/|Elle est optimiste pour l'avenir.|optimiste
 precious|inestimable|/i.nɛs.ti.mabl/|Cette photo a pour moi une valeur inestimable.|inestimable
 similar|semblable|/sɑ̃.blabl/|Les deux chats se ressemblent, ils sont semblables.|semblables
@@ -3464,7 +3464,7 @@ breath|la respiration|/ʁɛs.pi.ʁa.sjɔ̃/|Prends une grande respiration.|respi
 couple|le couple|/kupl/|Un vieux couple est assis sur le banc.|couple
 emergency|l'urgence|/yʁ.ʒɑ̃s/|En cas d'urgence, appelle le 119.|urgence
 habit|l'habitude|/a.bi.tyd/|Se ronger les ongles est une mauvaise habitude.|habitude
-memory|le bon souvenir|/bɔ̃ su.və.niʁ/|Ce voyage est mon plus beau bon souvenir.|bon souvenir
+memory|le souvenir|/su.və.niʁ/|Ce voyage est mon plus beau souvenir.|souvenir
 power|le pouvoir|/pu.vwaʁ/|Le roi avait un grand pouvoir.|pouvoir
 traffic|la circulation|/siʁ.ky.la.sjɔ̃/|Il y a beaucoup de circulation ce matin.|circulation
 argument|la dispute|/dis.pyt/|Les frères ont eu une dispute.|dispute
@@ -3496,7 +3496,7 @@ marker|le marqueur|/maʁ.kœʁ/|Écris ton nom avec un marqueur.|marqueur
 stopwatch|le chronomètre|/kʁɔ.nɔ.mɛtʁ/|L'entraîneur a utilisé un chronomètre.|chronomètre
 wagon|la charrette|/ʃa.ʁɛt/|Les enfants tiraient une charrette rouge.|charrette
 queue|la file d'attente|/fil da.tɑ̃t/|Nous avons attendu le bus dans la file d'attente.|file d'attente
-sale|les soldes|/sɔld/|Le magasin fait de grandes soldes.|soldes
+sale|les soldes|/sɔld/|Le magasin fait de grands soldes.|soldes
 leather|le cuir|/kɥiʁ/|Ce sac est en cuir.|cuir
 midnight|minuit|/mi.nɥi/|L'horloge a sonné minuit.|minuit
 loneliness|la solitude|/sɔ.li.tyd/|Le vieil homme ressentait une profonde solitude.|solitude

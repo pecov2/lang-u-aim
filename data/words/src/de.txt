@@ -333,7 +333,7 @@ fire|das Feuer|/ˈfɔɪ̯ɐ/|Sei vorsichtig mit dem Feuer.|Feuer
 wind|der Wind|/vɪnt/|Heute ist der Wind stark.|Wind
 cloud|die Wolke|/ˈvɔlkə/|Am Himmel ist keine einzige Wolke.|Wolke
 leaf|das Blatt|/blat/|Ein Blatt ist vom Baum gefallen.|Blatt
-grass|das Gras|/ɡʁaːs/|Lass uns ins Gras setzen.|Gras
+grass|das Gras|/ɡʁaːs/|Setzen wir uns ins Gras.|Gras
 stone|der Stein|/ʃtaɪ̯n/|Dieser Stein ist sehr schwer.|Stein
 gift|das Geschenk|/ɡəˈʃɛŋk/|Danke für das Geschenk!|Geschenk
 holiday|der Feiertag|/ˈfaɪ̯ɐtaːk/|Morgen ist ein Feiertag.|Feiertag
@@ -374,10 +374,10 @@ important|wichtig|/ˈvɪçtɪç/|Schlaf ist sehr wichtig.|wichtig
 right|richtig|/ˈʁɪçtɪç/|Das ist richtig!|richtig
 wrong|falsch|/falʃ/|Diese Antwort ist falsch.|falsch
 true|wahr|/vaːɐ̯/|Ist das wahr?|wahr
-special|besonders|/bəˈzɔndɐs/|Heute ist ein besonderer Tag.|besonderer
+special|besonderer|/bəˈzɔndəʁɐ/|Heute ist ein besonderer Tag.|besonderer
 bored|langweilig|/ˈlaŋvaɪ̯lɪç/|Mir ist langweilig.|langweilig
 excited|aufgeregt|/ˈaʊ̯fɡəʁeːkt/|Die Kinder sind aufgeregt.|aufgeregt
-surprised|überrascht|/yːbɐˈʁaʃt/|Die Nachricht hat mich überrascht.|überrascht
+surprised|überrascht|/yːbɐˈʁaʃt/|Ich war von der Nachricht überrascht.|überrascht
 afraid|Angst haben|/aŋst ˈhaːbn̩/|Ich habe Angst vor Hunden.|Angst
 nervous|nervös|/nɛʁˈvøːs/|Vor der Prüfung bin ich nervös.|nervös
 careful|vorsichtig|/ˈfoːɐ̯zɪçtɪç/|Sei vorsichtig!|vorsichtig
@@ -559,7 +559,7 @@ sneeze|niesen|/ˈniːzn̩/|Ich muss ständig niesen.|niesen
 yawn|gähnen|/ˈɡɛːnən/|Er hat im Unterricht gegähnt.|gegähnt
 nod|nicken|/ˈnɪkn̩/|Sie nickte und lächelte.|nickte
 breathe|atmen|/ˈaːtmən/|Atme tief ein.|Atme
-agree|einverstanden sein|/ˈaɪ̯nfɛɐ̯ʃtandn̩/|Ich bin einverstanden.|einverstanden
+agree|einverstanden sein|/ˈaɪ̯nfɛɐ̯ʃtandn̩ zaɪ̯n/|Ich bin einverstanden.|einverstanden
 promise|versprechen|/fɛɐ̯ˈʃpʁɛçn̩/|Ich verspreche, pünktlich zu sein.|verspreche
 wish|sich etwas wünschen|/ˈvʏnʃn̩/|Wünsch dir was!|Wünsch
 guess|raten|/ˈʁaːtn̩/|Rate mal, was in der Kiste ist.|Rate
@@ -671,7 +671,7 @@ forgive|verzeihen|/fɛɐ̯ˈt͡saɪ̯ən/|Bitte verzeih mir.|verzeih
 wild|wild|/vɪlt/|Im Wald haben wir wilde Hirsche gesehen.|wilde
 sticky|klebrig|/ˈkleːbʁɪç/|Meine Hände sind klebrig.|klebrig
 smooth|glatt|/ɡlat/|Dieser Stein ist sehr glatt.|glatt
-crispy|knusprig|/ˈknʊspʁɪç/|Ich mag knuspriges Brathähnchen.|knuspriges
+crispy|knusprig|/ˈknʊspʁɪç/|Ich mag knuspriges frittiertes Hähnchen.|knuspriges
 juicy|saftig|/ˈzaftɪç/|Diese Wassermelone ist saftig.|saftig
 raw|roh|/ʁoː/|Kannst du rohen Fisch essen?|rohen
 ripe|reif|/ʁaɪ̯f/|Diese Bananen sind noch nicht reif.|reif
@@ -2306,7 +2306,7 @@ between|zwischen|/ˈt͡svɪʃn̩/|Der Ball liegt zwischen den zwei Kisten.|zwisc
 near|in der Nähe von|/ɪn deːɐ̯ ˈnɛːə fɔn/|In der Nähe vom Teich steht eine Bank.|In der Nähe vom
 above|über (oberhalb)|/ˈyːbɐ/|Das Flugzeug fliegt über den Wolken.|über
 below|unterhalb|/ˈʊntɐhalp/|Fische schwimmen unterhalb des Bootes.|unterhalb
-across|über (hinüber)|/hiˈnyːbɐ/|Lass uns über die Straße gehen.|über die Straße
+across|über (hinüber)|/ˈyːbɐ/|Lass uns über die Straße gehen.|über die Straße
 along|entlang|/ɛntˈlaŋ/|Wir sind den Fluss entlang gegangen.|entlang
 around|um … herum|/ʊm … hɛˈʁʊm/|Wir sitzen um den Tisch herum.|herum
 into|in … hinein|/ɪn … hiˈnaɪ̯n/|Er ist in den Pool hineingesprungen.|hineingesprungen
@@ -2363,7 +2363,7 @@ uniform|die Uniform|/uniˈfɔʁm/|In der Schule tragen wir eine Uniform.|Uniform
 group|die Gruppe|/ˈɡʁʊpə/|Wir arbeiten in einer Gruppe.|Gruppe
 people|die Leute|/ˈlɔɪ̯tə/|Viele Leute warten auf den Bus.|Leute
 parent|die Eltern|/ˈɛltɐn/|Das Kind geht mit seinen Eltern spazieren.|Eltern
-police|die Polizei|/poliˈt͡saɪ̯/|Der Polizist hilft einem Kind.|Polizist
+police|die Polizei|/poliˈt͡saɪ̯/|Die Polizei hilft einem Kind.|Polizei
 news|die Nachrichten|/ˈnaːxʁɪçtn̩/|Papa sieht die Nachrichten im Fernsehen.|Nachrichten
 television|der Fernseher|/ˈfɛʁnˌzeːɐ/|Die Familie schaut auf den Fernseher.|Fernseher
 email|die E-Mail|/ˈiːmeɪ̯l/|Ich habe meinem Freund eine E-Mail geschickt.|E-Mail
@@ -2574,7 +2574,7 @@ shut down|stilllegen|/ˈʃtɪlˌleːɡn̩/|Die Fabrik wurde letztes Jahr stillge
 amazing|erstaunlich|/ɛɐ̯ˈʃtaʊ̯nlɪç/|Die Aussicht vom Gipfel ist erstaunlich.|erstaunlich
 able|fähig|/ˈfɛːɪç/|Das Baby ist jetzt fähig zu laufen.|fähig
 direct|direkt|/diˈʁɛkt/|Das ist ein direkter Flug nach London.|direkter
-general|allgemein|/ˈalɡəˌmaɪ̯n/|Dieses Buch ist für allgemeine Leser.|allgemeine
+general|allgemein|/ˈalɡəˌmaɪ̯n/|Dieses Buch ist für ein allgemeines Publikum.|allgemeines
 mean|gemein|/ɡəˈmaɪ̯n/|Sei nicht gemein zu deinem kleinen Bruder.|gemein
 powerful|leistungsstark|/ˈlaɪ̯stʊŋsˌʃtaʁk/|Das ist ein sehr leistungsstarker Magnet.|leistungsstarker
 social|sozial|/zoˈt͡si̯aːl/|Ameisen sind soziale Insekten.|soziale
@@ -2621,7 +2621,7 @@ grammar|die Grammatik|/ɡʁaˈmatɪk/|Die englische Grammatik ist nicht so schwe
 improvement|die Verbesserung|/fɛɐ̯ˈbɛsəʁʊŋ/|Dein Schreiben zeigt eine große Verbesserung.|Verbesserung
 leader|die Leiterin (der Leiter)|/ˈlaɪ̯təʁɪn/|Sie ist die Leiterin unseres Teams.|Leiterin
 navy|die Marine|/maˈʁiːnə/|Mein Onkel war bei der Marine.|Marine
-partner|der Partner|/ˈpaʁtnɐ/|Such dir einen Partner und tanzt zusammen.|Partner
+partner|der Partner|/ˈpaʁtnɐ/|Sucht euch einen Partner und tanzt zusammen.|Partner
 poison|das Gift|/ɡɪft/|Manche Pilze enthalten Gift.|Gift
 property|das Eigentum|/ˈaɪ̯ɡn̩tuːm/|Dieses Grundstück ist privates Eigentum.|Eigentum
 resident|der Bewohner|/bəˈvoːnɐ/|Die Bewohner der Stadt haben den Park sauber gemacht.|Bewohner
@@ -2671,7 +2671,7 @@ normal|normal|/nɔʁˈmaːl/|Seine Temperatur ist jetzt normal.|normal
 active|aktiv|/akˈtiːf/|Meine Oma ist sehr aktiv.|aktiv
 double|doppelt|/ˈdɔpl̩t/|Ich hätte gern eine doppelte Portion Eis.|doppelte
 glad|froh|/fʁoː/|Ich bin froh, dich wiederzusehen.|froh
-medium|mittel|/ˈmɪtl̩/|Ich hätte gern die mittlere Größe.|mittlere
+medium|mittlerer|/ˈmɪtləʁɐ/|Ich hätte gern die mittlere Größe.|mittlere
 previous|vorherig|/ˈfoːɐ̯heːʁɪç/|Der vorherige Besitzer hat das Haus blau gestrichen.|vorherige
 specific|bestimmt|/bəˈʃtɪmt/|Möchtest du eine bestimmte Farbe?|bestimmte
 unique|einzigartig|/ˈaɪ̯nt͡sɪçˌʔaːɐ̯tɪç/|Jede Schneeflocke ist einzigartig.|einzigartig
@@ -2746,7 +2746,7 @@ dryer|der Trockner|/ˈtʁɔknɐ/|Die Kleider sind im Trockner.|Trockner
 arrange|arrangieren|/aʁɑ̃ˈʒiːʁən/|Sie hat die Blumen in einer Vase arrangiert.|arrangiert
 compete|antreten|/ˈanˌtʁeːtn̩/|Zehn Teams treten im Rennen an.|treten
 destroy|zerstören|/t͡sɛɐ̯ˈʃtøːʁən/|Der Sturm hat die alte Brücke zerstört.|zerstört
-fail|durchfallen|/ˈdʊʁçˌfalən/|Er ist durch die Fahrprüfung gefallen.|durch
+fail|durchfallen|/ˈdʊʁçˌfalən/|Er ist bei der Fahrprüfung durchgefallen.|durchgefallen
 mention|erwähnen|/ɛɐ̯ˈvɛːnən/|Sie hat deinen Namen erwähnt.|erwähnt
 prove|beweisen|/bəˈvaɪ̯zn̩/|Kannst du das beweisen?|beweisen
 release|freilassen|/ˈfʁaɪ̯ˌlasn̩/|Sie haben den Vogel freigelassen.|freigelassen
@@ -2791,7 +2791,7 @@ tablet|das Tablet|/ˈtɛblət/|Das Kind malt auf einem Tablet.|Tablet
 schedule|der Terminplan|/tɛʁˈmiːnˌplaːn/|Mein Terminplan ist diese Woche voll.|Terminplan
 rash|der Ausschlag|/ˈaʊ̯sˌʃlaːk/|Das Baby hat einen roten Ausschlag am Arm.|Ausschlag
 neighborhood|die Nachbarschaft|/ˈnaxbaːɐ̯ʃaft/|In meiner Nachbarschaft gibt es einen schönen Park.|Nachbarschaft
-beef|das Rindfleisch|/ˈʁɪntˌflaɪ̯ʃ/|Wir haben Rindfleischeintopf mit Rindfleisch gegessen.|Rindfleisch
+beef|das Rindfleisch|/ˈʁɪntˌflaɪ̯ʃ/|Wir haben zum Abendessen Rindfleischeintopf gegessen.|Rindfleischeintopf
 lobby|die Lobby|/ˈlɔbi/|Treffen wir uns in der Hotellobby, in der Lobby.|Lobby
 motor|der Motor|/ˈmoːtoːɐ̯/|Das Boot hat einen kleinen Motor.|Motor
 sheet|das Laken|/ˈlaːkn̩/|Sie hat ein sauberes Laken aufs Bett gelegt.|Laken
@@ -2863,7 +2863,7 @@ public|öffentlich|/ˈœfn̩tlɪç/|Das ist ein öffentlicher Park.|öffentliche
 aware|bewusst|/bəˈvʊst/|Sie war sich der Gefahr nicht bewusst.|bewusst
 exact|exakt|/ɛˈksakt/|Wie spät ist es exakt?|exakt
 helpful|hilfsbereit|/ˈhɪlfsbəˌʁaɪ̯t/|Unser Nachbar ist sehr hilfsbereit.|hilfsbereit
-missing|fehlend|/ˈfeːlənt/|Ein Puzzleteil ist fehlend, es fehlt.|fehlt
+missing|fehlend|/ˈfeːlənt/|Ich suche das fehlende Puzzleteil.|fehlende
 pure|rein|/ʁaɪ̯n/|Dieser Ring ist aus reinem Gold.|reinem
 stupid|dumm|/dʊm/|Das war ein dummer Fehler.|dummer
 upper|ober|/ˈoːbɐ/|Die Tassen stehen im oberen Regal.|oberen
@@ -2893,7 +2893,7 @@ bulb|die Glühbirne|/ˈɡlyːˌbɪʁnə/|Die Glühbirne ist durchgebrannt.|Glüh
 background|der Hintergrund|/ˈhɪntɐˌɡʁʊnt/|Im Hintergrund sind Berge.|Hintergrund
 circle|der Kreis|/kʁaɪ̯s/|Zeichne einen Kreis auf das Papier.|Kreis
 diet|die Ernährung|/ɛɐ̯ˈnɛːʁʊŋ/|Eine gesunde Ernährung enthält Gemüse.|Ernährung
-experience|die Erfahrung (das Erlebnis)|/ɛɐ̯ˈleːpnɪs/|Das Zelten war ein lustiges Erlebnis.|Erlebnis
+experience|das Erlebnis|/ɛɐ̯ˈleːpnɪs/|Das Zelten war ein lustiges Erlebnis.|Erlebnis
 knowledge|das Wissen|/ˈvɪsn̩/|Bücher geben uns Wissen.|Wissen
 opinion|die Meinung|/ˈmaɪ̯nʊŋ/|Was ist deine Meinung?|Meinung
 space|der Weltraum|/ˈvɛltˌʁaʊ̯m/|Astronauten reisen im Weltraum.|Weltraum
@@ -2951,7 +2951,7 @@ put off|aufschieben|/ˈaʊ̯fˌʃiːbn̩/|Schieb deine Hausaufgaben nicht auf.|S
 write down|aufschreiben|/ˈaʊ̯fˌʃʁaɪ̯bn̩/|Schreib deinen Namen auf.|Schreib
 figure out|herausfinden (dahinterkommen)|/daˈhɪntɐˌkɔmən/|Ich komme bei diesem Rätsel nicht dahinter.|dahinter
 cut down|fällen|/ˈfɛlən/|Sie haben den alten Baum gefällt.|gefällt
-slow down|langsamer fahren|/ˈlaŋzamɐ/|Fahr langsamer! Du fährst zu schnell.|langsamer
+slow down|langsamer fahren|/ˈlaŋzaːmɐ ˈfaːʁən/|Fahr langsamer! Du fährst zu schnell.|langsamer
 eat out|essen gehen|/ˈɛsn̩ ˈɡeːən/|Freitags gehen wir essen.|gehen wir essen
 wash up|sich die Hände waschen|/zɪç diː ˈhɛndə ˈvaʃn̩/|Wasch dir vor dem Abendessen die Hände.|Wasch dir
 private|privat|/pʁiˈvaːt/|Das ist ein Privatstrand, privat.|privat
@@ -3076,7 +3076,7 @@ website|die Webseite|/ˈvɛpˌzaɪ̯tə/|Unsere Schule hat eine neue Webseite.|W
 receipt|der Kassenbon|/ˈkasn̩ˌbɔŋ/|Kann ich bitte den Kassenbon haben?|Kassenbon
 souvenir|das Andenken|/ˈanˌdɛŋkn̩/|Ich habe in Paris ein Andenken gekauft.|Andenken
 gallery|die Galerie|/ɡaləˈʁiː/|Wir haben eine Kunstgalerie besucht.|Kunstgalerie
-chili|die Chili|/ˈtʃɪli/|In dieser Suppe ist viel Chili.|Chili
+chili|der Chili|/ˈtʃɪli/|In dieser Suppe ist viel Chili.|Chili
 platform|der Bahnsteig|/ˈbaːnˌʃtaɪ̯k/|Der Zug fährt von Bahnsteig zwei ab.|Bahnsteig
 tire|der Autoreifen|/ˈaʊ̯toˌʁaɪ̯fn̩/|Der Autoreifen ist platt.|Autoreifen
 keyhole|das Schlüsselloch|/ˈʃlʏsl̩ˌlɔx/|Die Katze schaut durchs Schlüsselloch.|Schlüsselloch
@@ -3239,9 +3239,9 @@ get off|aussteigen|/ˈaʊ̯sˌʃtaɪ̯ɡn̩/|Steig an der nächsten Haltestelle 
 take after|nach jemandem kommen|/naːx ˈkɔmən/|Sie kommt nach ihrer Mutter.|kommt nach
 line up|sich anstellen|/zɪç ˈanˌʃtɛlən/|Bitte stellt euch an der Tür an.|stellt euch
 possible|möglich|/ˈmøːklɪç/|Ist es möglich, hier zu schwimmen?|möglich
-digital|digital|/diɡiˈtaːl/|Ich habe eine Digitaluhr, eine digitale Uhr.|digitale
+digital|digital|/diɡiˈtaːl/|Ich habe eine digitale Uhr.|digitale
 common|verbreitet|/fɛɐ̯ˈbʁaɪ̯tət/|Spatzen sind weit verbreitete Vögel.|verbreitete
-final|letzt (End-)|/ˈɛntʃpiːl/|Das ist das Endspiel der Saison.|Endspiel
+final|End-|/ɛnt/|Das ist das Endspiel der Saison.|Endspiel
 innocent|unschuldig|/ˈʊnʃʊldɪç/|Der Mann sagte, er sei unschuldig.|unschuldig
 official|offiziell|/ɔfiˈt͡si̯ɛl/|Das ist die offizielle Webseite.|offizielle
 responsible|zuständig|/ˈt͡suːˌʃtɛndɪç/|Ich bin für das Füttern der Fische zuständig.|zuständig
@@ -3267,8 +3267,8 @@ pill|die Tablette|/taˈblɛtə/|Nimm eine Tablette am Tag.|Tablette
 ingredient|die Zutat|/ˈt͡suːˌtaːt/|Mehl ist die wichtigste Zutat für Brot.|Zutat
 shrine|der Schrein|/ʃʁaɪ̯n/|Wir haben einen Schrein in Kyoto besucht.|Schrein
 cauliflower|der Blumenkohl|/ˈbluːmənˌkoːl/|Ich mag keinen Blumenkohl.|Blumenkohl
-court|der Platz (Tennisplatz)|/ˈtɛnɪsˌplat͡s/|Sie spielen auf dem Tennisplatz.|Tennisplatz
-seatbelt|der Sicherheitsgurt|/ˈzɪçɐhaɪ̯t͡sˌɡʊʁt/|Schnall dich an, leg den Sicherheitsgurt an.|Sicherheitsgurt
+court|der Tennisplatz|/ˈtɛnɪsˌplat͡s/|Sie spielen auf dem Tennisplatz.|Tennisplatz
+seatbelt|der Sicherheitsgurt|/ˈzɪçɐhaɪ̯t͡sˌɡʊʁt/|Leg den Sicherheitsgurt an.|Sicherheitsgurt
 activity|die Aktivität|/aktiviˈtɛːt/|Schwimmen ist meine Lieblingsaktivität.|Lieblingsaktivität
 blood|das Blut|/bluːt/|Die Krankenschwester hat mir Blut abgenommen.|Blut
 condition|der Zustand|/ˈt͡suːˌʃtant/|Das alte Auto ist in gutem Zustand.|Zustand
@@ -3309,7 +3309,7 @@ alarm|der Alarm|/aˈlaʁm/|Der Feueralarm klingelt.|Feueralarm
 checkup|die Vorsorgeuntersuchung|/ˈfoːɐ̯zɔʁɡəʔʊntɐˌzuːxʊŋ/|Ich habe heute eine Vorsorgeuntersuchung in der Praxis.|Vorsorgeuntersuchung
 cotton|die Baumwolle|/ˈbaʊ̯mˌvɔlə/|Dieses T-Shirt ist aus Baumwolle.|Baumwolle
 can|die Dose|/ˈdoːzə/|Er hat eine Dose Suppe geöffnet.|Dose
-happiness|das Glücksgefühl|/ˈɡlʏksɡəˌfyːl/|Ein Glücksgefühl kann man nicht mit Geld kaufen.|Glücksgefühl
+happiness|das Glück|/ɡlʏk/|Glück kann man nicht mit Geld kaufen.|Glück
 litter|der Abfall (auf der Straße)|/ˈapˌfal/|Bitte wirf keinen Abfall in den Park.|Abfall
 tip|das Trinkgeld|/ˈtʁɪŋkˌɡɛlt/|Wir haben dem Kellner Trinkgeld gegeben.|Trinkgeld
 shore|das Ufer|/ˈuːfɐ/|Wir sind am Ufer entlanggegangen.|Ufer
@@ -3334,7 +3334,7 @@ fall asleep|einschlafen|/ˈaɪ̯nˌʃlaːfn̩/|Das Baby ist in meinen Armen eing
 dress up|sich verkleiden|/zɪç fɛɐ̯ˈklaɪ̯dn̩/|Die Kinder haben sich als Piraten verkleidet.|verkleidet
 make sure|sich vergewissern|/zɪç fɛɐ̯ɡəˈvɪsɐn/|Vergewissere dich, dass die Tür abgeschlossen ist.|Vergewissere
 impossible|unmöglich|/ˈʊnˌmøːklɪç/|Es ist unmöglich, diesen Felsen zu heben.|unmöglich
-electric|elektrisch|/eˈlɛktʁɪʃ/|Er fährt ein Elektroauto, ein elektrisches Auto.|elektrisches
+electric|elektrisch|/eˈlɛktʁɪʃ/|Er fährt ein elektrisches Auto.|elektrisches
 complete|lückenlos|/ˈlʏkn̩loːs/|Meine Briefmarkensammlung ist lückenlos.|lückenlos
 fine|fein|/faɪ̯n/|Der Sand an diesem Strand ist sehr fein.|fein
 latest|neueste|/ˈnɔɪ̯əstə/|Das ist das neueste Modell.|neueste
@@ -3399,7 +3399,7 @@ cellar|der Keller|/ˈkɛlɐ/|Wir lagern Kartoffeln im Keller.|Keller
 diaper|die Windel|/ˈvɪndl̩/|Das Baby braucht eine neue Windel.|Windel
 lighter|das Feuerzeug|/ˈfɔɪ̯ɐˌt͡sɔɪ̯k/|Er hat die Kerze mit einem Feuerzeug angezündet.|Feuerzeug
 shoelace|der Schnürsenkel|/ˈʃnyːɐ̯ˌzɛŋkl̩/|Dein Schnürsenkel ist offen.|Schnürsenkel
-tub|die Eispackung|/ˈaɪ̯spaˌkʊŋ/|Wir haben eine ganze Eispackung gegessen.|Eispackung
+tub|der Becher|/ˈbɛçɐ/|Wir haben einen ganzen Becher Eis gegessen.|Becher
 checkout|die Kasse|/ˈkasə/|An der Kasse ist eine lange Schlange.|Kasse
 x-ray|das Röntgenbild|/ˈʁœntɡn̩ˌbɪlt/|Der Arzt hat sich das Röntgenbild meines Arms angesehen.|Röntgenbild
 safety pin|die Sicherheitsnadel|/ˈzɪçɐhaɪ̯t͡sˌnaːdl̩/|Sie hat ihren Rock mit einer Sicherheitsnadel befestigt.|Sicherheitsnadel
@@ -3428,10 +3428,10 @@ point out|hinweisen auf|/ˈhɪnˌvaɪ̯zn̩/|Die Lehrerin hat mich auf meinen Fe
 give away|verschenken|/fɛɐ̯ˈʃɛŋkn̩/|Wir haben unsere alten Spielsachen verschenkt.|verschenkt
 dish soap|das Spülmittel|/ˈʃpyːlˌmɪtl̩/|Gib etwas Spülmittel auf den Schwamm.|Spülmittel
 fountain pen|der Füller|/ˈfʏlɐ/|Opa schreibt Briefe mit dem Füller.|Füller
-scared|eingeschüchtert|/ˈaɪ̯nɡəˌʃʏçtɐt/|Das eingeschüchterte Kätzchen hat sich unter dem Bett versteckt.|eingeschüchterte
+scared|verängstigt|/fɛɐ̯ˈʔɛŋstɪçt/|Das verängstigte Kätzchen hat sich unter dem Bett versteckt.|verängstigte
 plastic|Plastik-|/ˈplastɪk/|Benutze keine Plastiktüten.|Plastiktüten
 crazy|verrückt|/fɛɐ̯ˈʁʏkt/|Das ist eine verrückte Idee!|verrückte
-fit|die richtige Größe haben|/ˈʁɪçtɪɡə ˈɡʁøːsə/|Diese Schuhe haben nicht die richtige Größe.|richtige Größe
+fit|die richtige Größe haben|/diː ˈʁɪçtɪɡə ˈɡʁøːsə ˈhaːbn̩/|Diese Schuhe haben nicht die richtige Größe.|richtige Größe
 main|Haupt-|/haʊ̯pt/|Das ist der Haupteingang.|Haupteingang
 pencil case|das Federmäppchen|/ˈfeːdɐˌmɛpçən/|Mein Federmäppchen ist voller Stifte.|Federmäppchen
 flower shop|der Blumenladen|/ˈbluːmənˌlaːdn̩/|Ich habe im Blumenladen Rosen gekauft.|Blumenladen
@@ -3441,7 +3441,7 @@ bottle opener|der Flaschenöffner|/ˈflaʃn̩ˌʔœfnɐ/|Kannst du mir den Flasc
 endless|endlos|/ˈɛntloːs/|Die Wüste scheint endlos.|endlos
 formal|förmlich|/ˈfœʁmlɪç/|Für die Party braucht man förmliche Kleidung.|förmliche
 high heels|die Stöckelschuhe|/ˈʃtœkl̩ˌʃuːə/|Mit Stöckelschuhen kann sie nicht schnell gehen.|Stöckelschuhen
-merry|frohe|/ˈfʁoːə/|Frohe Weihnachten!|Frohe
+merry|froh|/fʁoː/|Frohe Weihnachten!|Frohe
 optimistic|optimistisch|/ɔptiˈmɪstɪʃ/|Sie ist optimistisch, was die Zukunft angeht.|optimistisch
 precious|kostbar|/ˈkɔstbaːɐ̯/|Dieses Foto ist mir sehr kostbar.|kostbar
 similar|vergleichbar|/fɛɐ̯ˈɡlaɪ̯çbaːɐ̯/|Die zwei Katzen sehen vergleichbar aus.|vergleichbar
@@ -3459,12 +3459,12 @@ furniture|die Möbel|/ˈmøːbl̩/|Wir haben neue Möbel fürs Wohnzimmer gekauf
 basement|das Untergeschoss|/ˈʊntɐɡəˌʃɔs/|Unsere Waschmaschine steht im Untergeschoss.|Untergeschoss
 warehouse|das Lagerhaus|/ˈlaːɡɐˌhaʊ̯s/|Die Kisten werden in einem Lagerhaus aufbewahrt.|Lagerhaus
 guidebook|der Reiseführer|/ˈʁaɪ̯zəˌfyːʁɐ/|Ich habe einen Reiseführer über Paris gelesen.|Reiseführer
-advice|der Rat (Ratschlag)|/ˈʁaːtˌʃlaːk/|Mein Opa hat mir einen guten Ratschlag gegeben.|Ratschlag
+advice|der Ratschlag|/ˈʁaːtˌʃlaːk/|Mein Opa hat mir einen guten Ratschlag gegeben.|Ratschlag
 breath|der Atemzug|/ˈaːtəmˌt͡suːk/|Nimm einen tiefen Atemzug.|Atemzug
 couple|das Ehepaar|/ˈeːəˌpaːɐ̯/|Ein altes Ehepaar sitzt auf der Bank.|Ehepaar
 emergency|der Notfall|/ˈnoːtˌfal/|Im Notfall ruf die 119 an.|Notfall
 habit|die Angewohnheit|/ˈanɡəˌvoːnhaɪ̯t/|Nägelkauen ist eine schlechte Angewohnheit.|Angewohnheit
-memory|das Erlebnis|/ɛɐ̯ˈleːpnɪs/|Diese Reise ist mein schönstes Erlebnis.|Erlebnis
+memory|die Erinnerung|/ɛɐ̯ˈʔɪnəʁʊŋ/|Diese Reise ist meine schönste Erinnerung.|Erinnerung
 power|die Macht|/maxt/|Der König hatte große Macht.|Macht
 traffic|der Verkehr|/fɛɐ̯ˈkeːɐ̯/|Heute Morgen ist viel Verkehr.|Verkehr
 argument|der Streit|/ʃtʁaɪ̯t/|Die Brüder hatten einen Streit.|Streit
@@ -3504,7 +3504,7 @@ attachment|der Anhang|/ˈanˌhaŋ/|Ich habe das Foto als Anhang geschickt.|Anhan
 terminal|das Terminal|/ˈtœʁmɪnl̩/|Unser Flug geht vom Terminal 2.|Terminal
 quiz|der Kurztest|/ˈkʊʁt͡sˌtɛst/|Wir hatten einen Kurztest im Naturkundeunterricht.|Kurztest
 admit|zugeben|/ˈt͡suːˌɡeːbn̩/|Er hat zugegeben, dass er die Vase zerbrochen hat.|zugegeben
-burn|anbrennen lassen|/ˈanˌbʁɛnən/|Ich habe den Toast wieder anbrennen lassen.|anbrennen
+burn|anbrennen lassen|/ˈanˌbʁɛnən ˈlasn̩/|Ich habe den Toast wieder anbrennen lassen.|anbrennen
 deal|umgehen mit|/ˈʊmˌɡeːən mɪt/|Wie gehst du mit Stress um?|gehst
 exercise|sich bewegen (Sport)|/zɪç bəˈveːɡn̩/|Meine Mutter bewegt sich jeden Morgen.|bewegt sich
 can opener|der Dosenöffner|/ˈdoːzn̩ˌʔœfnɐ/|Ich brauche einen Dosenöffner für diese Dose.|Dosenöffner
@@ -3554,7 +3554,7 @@ security camera|die Überwachungskamera|/yːbɐˈvaxʊŋsˌkaməʁa/|Eine Überw
 tour guide|der Reiseleiter|/ˈʁaɪ̯zəˌlaɪ̯tɐ/|Der Reiseleiter hielt eine Fahne hoch.|Reiseleiter
 butcher|der Metzger|/ˈmɛt͡sɡɐ/|Der Metzger hat das Fleisch geschnitten.|Metzger
 hostel|die Jugendherberge|/ˈjuːɡn̩tˌhɛʁbɛʁɡə/|Wir haben in einer günstigen Jugendherberge übernachtet.|Jugendherberge
-age|das Alter|/ˈaltɐ/|Wie ist dein Alter?|Alter
+age|das Alter|/ˈaltɐ/|Darf ich nach deinem Alter fragen?|Alter
 business|das Geschäft|/ɡəˈʃɛft/|Mein Onkel führt ein kleines Geschäft.|Geschäft
 courage|der Mut|/muːt/|Es braucht Mut, vor allen zu sprechen.|Mut
 energy|die Energie|/enɛʁˈɡiː/|Kinder haben so viel Energie.|Energie
@@ -3574,7 +3574,7 @@ kingdom|das Königreich|/ˈkøːnɪkˌʁaɪ̯ç/|Die Prinzessin lebt in einem fe
 mystery|das Rätsel|/ˈʁɛːt͡sl̩/|Wo die Kekse hin sind, ist ein Rätsel.|Rätsel
 life jacket|die Schwimmweste|/ˈʃvɪmˌvɛstə/|Zieh auf dem Boot eine Schwimmweste an.|Schwimmweste
 poet|der Dichter|/ˈdɪçtɐ/|Der Dichter las sein neues Werk vor.|Dichter
-pride|das Stolzgefühl|/ˈʃtɔlt͡sɡəˌfyːl/|Sie sah ihre Medaille mit Stolzgefühl an.|Stolzgefühl
+pride|der Stolz|/ʃtɔlt͡s/|Sie sah ihre Medaille mit Stolz an.|Stolz
 religion|die Religion|/ʁeliˈɡi̯oːn/|Menschen aller Religionen besuchen diese Stadt.|Religionen
 shape|die Form|/fɔʁm/|Die Wolke hat die Form eines Herzens.|Form
 spice|das Gewürz|/ɡəˈvʏʁt͡s/|In diesem Curry sind viele Gewürze.|Gewürze

@@ -296,7 +296,7 @@ maybe|forse|/ˈforse/|Forse domani nevica.|Forse
 quickly|in fretta|/in ˈfretta/|Vieni in fretta, per favore!|in fretta
 slowly|lentamente|/lentaˈmente/|Parla lentamente, per favore.|lentamente
 before|prima|/ˈpriːma/|Lavati le mani prima di mangiare.|prima
-after|dopo|/ˈdɔːpo/|Andiamo a fare una passeggiata dopo cena.|dopo
+after|dopo|/ˈdoːpo/|Andiamo a fare una passeggiata dopo cena.|dopo
 also|anche|/ˈanke/|Anche a me piacciono i cani.|Anche
 face|la faccia|/ˈfattʃa/|Lavati la faccia.|faccia
 mouth|la bocca|/ˈbokka/|Apri la bocca, per favore.|bocca
@@ -589,13 +589,13 @@ useful|utile|/ˈuːtile/|Questa app è molto utile.|utile
 simple|semplice|/ˈsempliʧe/|Le regole sono semplici.|semplici
 wonderful|meraviglioso|/meraviʎˈʎoːzo/|Che vista meravigliosa!|meravigliosa
 yet|ancora|/aŋˈkoːra/|Non ho ancora mangiato.|ancora
-ever|mai|/ˈmaːi/|Hai mai visto la neve?|mai
+ever|mai|/ˈmai/|Hai mai visto la neve?|mai
 nearby|qui vicino|/kwi viˈtʃiːno/|C'è una stazione qui vicino?|qui vicino
 away|via|/ˈviːa/|L'uccello è volato via.|via
 back|tornare|/torˈnaːre/|Torno subito.|Torno
 downstairs|di sotto|/di ˈsotto/|La colazione è pronta. Vieni di sotto!|di sotto
 rarely|raramente|/raraˈmente/|Mangio raramente la carne.|raramente
-recently|di recente|/di reˈtʃɛnte/|Ho iniziato yoga di recente.|di recente
+recently|di recente|/di reˈtʃɛnte/|Ho iniziato a fare yoga di recente.|di recente
 loudly|ad alta voce|/ad ˈalta ˈvoːtʃe/|Non parlate ad alta voce qui, per favore.|ad alta voce
 quietly|in silenzio|/in siˈlɛntsjo/|Il gatto ha camminato in silenzio.|in silenzio
 aunt|la zia|/ˈtsiːa/|Mia zia è insegnante.|zia
@@ -2363,7 +2363,7 @@ uniform|la divisa|/diˈviːza/|A scuola portiamo la divisa.|divisa
 group|il gruppo|/ˈɡruppo/|Lavoriamo in gruppo.|gruppo
 people|la gente|/ˈdʒɛnte/|Molta gente aspetta l'autobus.|gente
 parent|i genitori|/dʒeniˈtoːri/|La bambina cammina con i genitori.|genitori
-police|la polizia|/politˈtsiːa/|Il poliziotto aiuta un bambino.|poliziotto
+police|la polizia|/politˈtsiːa/|La polizia aiuta un bambino.|polizia
 news|il telegiornale|/teledʒorˈnaːle/|Papà guarda il telegiornale.|telegiornale
 television|la televisione|/televiˈzjoːne/|La famiglia guarda la televisione.|televisione
 email|l'e-mail|/iˈmeil/|Ho mandato un'e-mail al mio amico.|e-mail
@@ -2381,13 +2381,13 @@ building|l'edificio|/ediˈfiːtʃo/|Quell'edificio è altissimo.|edificio
 town|la cittadina|/tʃittaˈdiːna/|Abito in una piccola cittadina.|cittadina
 convenience store|il minimarket|/miniˈmarket/|Ho comprato una bibita al minimarket.|minimarket
 amusement park|il luna park|/luna ˈpark/|Siamo andati al luna park.|luna park
-cafeteria|la mensa|/ˈmensa/|Pranziamo in mensa.|mensa
+cafeteria|la mensa|/ˈmɛnsa/|Pranziamo in mensa.|mensa
 festival|la festa (sagra)|/ˈfɛsta/|Siamo andati alla festa d'estate.|festa
 hobby|l'hobby|/ˈɔbbi/|Il mio hobby è fare foto.|hobby
 health|la salute|/saˈluːte/|La verdura fa bene alla salute.|salute
 life|il ciclo di vita|/ˈtʃiːklo di ˈviːta/|Questo è il ciclo di vita di una farfalla.|ciclo di vita
 air|l'aria|/ˈaːrja/|Prendiamo un po' d'aria fresca.|aria
-leg|la gamba (zampa)|/ˈɡamba/|La giraffa ha le zampe lunghe.|zampe
+leg|la zampa (gamba)|/ˈdzampa/|La giraffa ha le zampe lunghe.|zampe
 orange|l'arancia|/aˈrantʃa/|Lei sbuccia un'arancia.|arancia
 rice ball|la polpetta di riso|/polˈpetta di ˈriːzo/|A pranzo ho mangiato una polpetta di riso.|polpetta di riso
 sign|il cartello|/karˈtɛllo/|Il cartello dice di fermarsi.|cartello
@@ -2510,7 +2510,7 @@ reservation|la prenotazione|/prenotatˈtsjone/|Ho fatto una prenotazione per due
 area|la zona|/ˈdzɔna/|Questa zona è piena di negozi.|zona
 cash|i contanti|/konˈtanti/|Posso pagare in contanti?|contanti
 crime|il reato|/reˈato/|Rubare è un reato.|reato
-enemy|il nemico|/ˈnemiko/|Il gatto e il topo sono nemici.|nemici
+enemy|il nemico|/neˈmiko/|Il gatto e il topo sono nemici.|nemici
 human|l'essere umano|/ˈɛssere uˈmano/|Gli esseri umani e i cani sono buoni amici.|esseri umani
 mistake|l'errore|/erˈrore/|Ho fatto un errore nel compito.|errore
 reason|il motivo|/moˈtiːvo/|Dimmi il motivo del tuo ritardo.|motivo
@@ -2574,7 +2574,7 @@ shut down|chiudere i battenti|/ˈkjudere i batˈtɛnti/|La fabbrica ha chiuso i 
 amazing|incredibile|/inkreˈdibile/|La vista dalla cima è incredibile.|incredibile
 able|capace|/kaˈpatʃe/|Il bambino ora è capace di camminare.|capace
 direct|diretto|/diˈrɛtto/|Questo è un volo diretto per Londra.|diretto
-general|generale|/dʒeneˈrale/|Questo libro è per il pubblico generale.|generale
+general|generale|/dʒeneˈrale/|Questo è un libro di cultura generale.|generale
 mean|dispettoso|/dispetˈtozo/|Non essere dispettoso con il tuo fratellino.|dispettoso
 powerful|potente|/poˈtɛnte/|Questa è una calamita molto potente.|potente
 social|sociale|/soˈtʃale/|Le formiche sono insetti sociali.|sociali
@@ -2857,9 +2857,9 @@ watch out|attento!|/atˈtɛnto/|Attento! Arriva una macchina.|Attento
 come across|trovare per caso|/troˈvare per ˈkazo/|Ho trovato per caso una vecchia foto in una scatola.|per caso
 warm up|riscaldarsi|/riskalˈdarsi/|I giocatori si stanno riscaldando prima della partita.|riscaldando
 sell out|esaurirsi|/ezauˈrirsi/|I biglietti si sono esauriti in un'ora.|esauriti
-cross out|cancellare con una riga (barrare)|/barˈrare/|Barra la risposta sbagliata.|Barra
+cross out|barrare (cancellare con una riga)|/barˈrare/|Barra la risposta sbagliata.|Barra
 use up|consumare|/konsuˈmare/|Abbiamo consumato tutto il latte.|consumato
-public|comunale|/komuˈnale/|Questo è un parco comunale.|comunale
+public|pubblico|/ˈpubbliko/|Questo è un parco pubblico.|pubblico
 aware|consapevole|/konsaˈpevole/|Non era consapevole del pericolo.|consapevole
 exact|esatto|/eˈzatto/|Qual è l'ora esatta?|esatta
 helpful|disponibile|/dispoˈniːbile/|Il nostro vicino è molto disponibile.|disponibile
@@ -2881,7 +2881,7 @@ vivid|vivace|/viˈvatʃe/|Il quadro ha colori vivaci.|vivaci
 constantly|continuamente|/kontinuaˈmente/|Il bambino piange continuamente.|continuamente
 highly|vivamente|/vivaˈmente/|Questo libro è vivamente consigliato.|vivamente
 properly|per bene|/per ˈbɛne/|Lavati le mani per bene.|per bene
-suit|l'abito (completo)|/komˈplɛto/|Indossa un completo per andare al lavoro.|completo
+suit|il completo (abito)|/komˈplɛto/|Indossa un completo per andare al lavoro.|completo
 album|l'album|/ˈalbum/|La nonna mi ha mostrato il suo album di foto.|album
 project|il progetto|/proˈdʒɛtto/|Il progetto della nostra classe parla di vulcani.|progetto
 luggage|il bagaglio|/baˈɡaʎʎo/|Non lasciare qui il tuo bagaglio.|bagaglio
@@ -2984,7 +2984,7 @@ cinema|il cinema|/ˈtʃinema/|Andiamo al cinema.|cinema
 ham|il prosciutto|/proʃˈʃutto/|Vorrei un panino al prosciutto.|prosciutto
 backyard|il cortile sul retro|/korˈtile sul ˈrɛtro/|I bambini giocano nel cortile sul retro.|cortile sul retro
 wheel|la ruota|/ˈrwɔta/|La ruota anteriore della mia bici è rotta.|ruota
-cable|il cavo di ricarica|/ˈkavo di riˈkarika/|Collega il cavo di ricarica.|cavo di ricarica
+cable|il cavo|/ˈkavo/|Collega il cavo di ricarica.|cavo
 band|la band|/bɛnd/|Mio fratello suona in una band rock.|band
 coast|la costa|/ˈkɔsta/|Abbiamo guidato lungo la costa.|costa
 difference|la differenza|/diffeˈrɛntsa/|Vedi la differenza?|differenza
@@ -3045,13 +3045,13 @@ set up|piantare la tenda|/pjanˈtare la ˈtɛnda/|Piantiamo la tenda qui.|Pianti
 work out|allenarsi|/alleˈnarsi/|Si allena in palestra.|allena
 get along|andare d'accordo|/anˈdare dakˈkɔrdo/|Il mio gatto e il mio cane vanno d'accordo.|vanno d'accordo
 get rid of|sbarazzarsi di|/zbaratˈtsarsi di/|Ci siamo sbarazzati del vecchio divano.|sbarazzati
-drop off|accompagnare (lasciare)|/laʃˈʃare/|La mamma mi lascia a scuola.|lascia
+drop off|lasciare (accompagnare)|/laʃˈʃare/|La mamma mi lascia a scuola.|lascia
 speed up|accelerare|/attʃeleˈrare/|Il treno sta accelerando.|accelerando
 fill up|rabboccare|/rabbokˈkare/|Rabbocca la bottiglia con l'acqua.|Rabbocca
 clever|furbo|/ˈfurbo/|Il corvo furbo ha usato un bastoncino.|furbo
 national|nazionale|/nattsjoˈnale/|Questa è la nostra bandiera nazionale.|nazionale
 certain|convinto|/konˈvinto/|Sono convinto di aver chiuso la porta.|convinto
-false|errato|/erˈrato/|Questa frase è vera o errata?|errata
+false|errato|/erˈrato/|Questa frase è corretta o errata?|errata
 ideal|ideale|/ideˈale/|Questo è un posto ideale per un picnic.|ideale
 nice|simpatico|/simˈpaːtiko/|La nuova maestra è molto simpatica.|simpatica
 recent|recente|/reˈtʃɛnte/|Questa è una foto recente del mio cane.|recente
@@ -3173,7 +3173,7 @@ recipe|la ricetta di cucina|/riˈtʃɛtta di kuˈtʃina/|Questa è la ricetta de
 church|la chiesa|/ˈkjɛza/|Nel paese c'è una vecchia chiesa.|chiesa
 oatmeal|i fiocchi d'avena|/ˈfjɔkki daˈvena/|Mangio i fiocchi d'avena a colazione.|fiocchi d'avena
 prison|la prigione|/priˈdʒone/|Il ladro è finito in prigione.|prigione
-seat|il posto a sedere|/ˈposto a seˈdere/|Prego, si accomodi al suo posto a sedere.|posto a sedere
+seat|il posto (a sedere)|/ˈposto/|Prego, si accomodi al suo posto.|posto
 action|l'azione|/atˈtsjone/|Mi piacciono i film d'azione.|azione
 beauty|la bellezza|/belˈlettsa/|Abbiamo ammirato la bellezza dei fiori.|bellezza
 company|l'azienda|/adˈdzjɛnda/|Mio padre lavora in una grande azienda.|azienda
@@ -3448,7 +3448,7 @@ similar|simile|/ˈsimile/|I due gatti sono simili.|simili
 fire station|la caserma dei pompieri|/kaˈzɛrma dei pomˈpjɛri/|Il camion è uscito dalla caserma dei pompieri.|caserma dei pompieri
 unlikely|improbabile|/improˈbabile/|È improbabile che nevichi a luglio.|improbabile
 witty|arguto|/arˈɡuto/|Ha fatto una battuta arguta.|arguta
-police station|la stazione di polizia|/statˈtsjone di poliˈtsia/|Ha portato il portafoglio smarrito alla stazione di polizia.|stazione di polizia
+police station|la stazione di polizia|/statˈtsjone di politˈtsia/|Ha portato il portafoglio smarrito alla stazione di polizia.|stazione di polizia
 naturally|naturalmente|/naturalˈmente/|Ha i capelli naturalmente ricci.|naturalmente
 surprisingly|sorprendentemente|/sorprendenteˈmente/|L'esame è stato sorprendentemente facile.|sorprendentemente
 smartphone|lo smartphone|/ˈzmartfon/|Ha controllato la mappa sullo smartphone.|smartphone
@@ -3478,7 +3478,7 @@ hunger|la fame|/ˈfame/|D'inverno molti animali muoiono di fame.|fame
 fingerprint|l'impronta digitale|/imˈpronta didʒiˈtale/|La polizia ha trovato un'impronta digitale sul bicchiere.|impronta digitale
 movement|il movimento|/moviˈmento/|Il gatto osservava ogni movimento del topo.|movimento
 owner|il padrone|/paˈdrone/|Il cane è corso dal suo padrone.|padrone
-poem|la lirica|/ˈlirika/|Ha scritto una lirica sul mare.|lirica
+poem|la poesia|/poeˈzia/|Ha scritto una poesia sul mare.|poesia
 pressure|la pressione|/presˈsjone/|Controlla la pressione delle gomme.|pressione
 relief|il sollievo|/solˈljɛvo/|Che sollievo! Ho trovato le chiavi.|sollievo
 parking lot|il parcheggio|/parˈkeddʒo/|Il parcheggio è pieno.|parcheggio
@@ -3592,7 +3592,7 @@ string|lo spago|/ˈspaɡo/|Lega la scatola con lo spago.|spago
 wand|la bacchetta magica|/bakˈketta ˈmaːdʒika/|La fata ha agitato la bacchetta magica.|bacchetta magica
 rice cooker|il cuociriso|/kwɔtʃiˈrizo/|Il riso è nel cuociriso.|cuociriso
 shopping|fare la spesa|/ˈfare la ˈspeza/|La mamma è andata a fare la spesa.|fare la spesa
-fur|il pelo (pelliccia)|/pelˈlittʃa/|Il gatto ha una pelliccia morbida.|pelliccia
+fur|la pelliccia (pelo)|/pelˈlittʃa/|Il gatto ha una pelliccia morbida.|pelliccia
 darkness|l'oscurità|/oskuriˈta/|I bambini avevano paura dell'oscurità.|oscurità
 kindness|la gentilezza|/dʒentiˈlettsa/|Grazie per la sua gentilezza.|gentilezza
 login|il login|/ˈlɔɡin/|Inserisci il login e la password.|login
@@ -4563,7 +4563,7 @@ cat tree|il tiragraffi a torre|/tiraˈɡraffi a ˈtorre/|Il gatto è salito in c
 gift tag|il bigliettino regalo|/biʎʎetˈtiːno reˈɡaːlo/|Scrivi un nome sul bigliettino regalo.|bigliettino regalo
 observatory|l'osservatorio|/osservaˈtɔːrjo/|Nell'osservatorio c'è un grande telescopio.|osservatorio
 smoke detector|il rilevatore di fumo|/rilevaˈtoːre di ˈfuːmo/|Il rilevatore di fumo ha suonato.|rilevatore di fumo
-french toast|il pane francese dolce|/ˈpaːne franˈtʃeːze ˈdoltʃe/|A colazione abbiamo mangiato pane francese dolce.|pane francese dolce
+french toast|il french toast|/frɛntʃ ˈtɔst/|A colazione abbiamo mangiato il french toast.|french toast
 bar code|il codice a barre|/ˈkɔːditʃe a ˈbarre/|La cassiera ha scansionato il codice a barre.|codice a barre
 window frame|il telaio della finestra|/teˈlaːjo ˈdella fiˈnɛstra/|Ha dipinto di bianco il telaio della finestra.|telaio della finestra
 curtain rod|il bastone per tende|/basˈtoːne per ˈtɛnde/|Appendi la tenda al bastone per tende.|bastone per tende

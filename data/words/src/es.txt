@@ -169,7 +169,7 @@ start|empezar|/empeˈθaɾ/|La película empieza a las siete.|empieza
 finish|terminar|/teɾmiˈnaɾ/|He terminado los deberes.|terminado
 choose|elegir|/eleˈxiɾ/|Elige una carta.|Elige
 light|ligero|/liˈxeɾo/|Este bolso es muy ligero.|ligero
-heavy|pesado|/peˈsaðo/|Esta caja es muy pesada.|pesada
+heavy|pesado|/peˈsaðo/|Esta caja es demasiado pesada.|pesada
 dark|oscuro|/osˈkuɾo/|Ya está oscuro.|oscuro
 bright|luminoso|/lumiˈnoso/|Esta habitación es muy luminosa.|luminosa
 dirty|sucio|/ˈsuθjo/|Mis zapatos están sucios.|sucios
@@ -463,7 +463,7 @@ melt|derretirse|/dereˈtiɾse/|La nieve se derritió.|derritió
 float|flotar|/floˈtaɾ/|Las hojas flotan en el agua.|flotan
 shake|agitar|/axiˈtaɾ/|Agita bien la botella.|Agita
 point|señalar|/seɲaˈlaɾ/|No señales a la gente.|señales
-wave|saludar con la mano|/saluˈðaɾ kon la ˈmano/|Los niños se despidieron con la mano.|con la mano
+wave|saludar con la mano|/saluˈðaɾ kon la ˈmano/|Los niños nos saludaron con la mano al irse.|saludaron con la mano
 whisper|susurrar|/susuˈraɾ/|Me susurró al oído.|susurró
 stay|alojarse|/aloˈxaɾse/|Nos alojamos en un hotel pequeño.|alojamos
 hurry|darse prisa|/ˈdaɾse ˈpɾisa/|¡Date prisa! Viene el autobús.|prisa
@@ -584,7 +584,7 @@ tiny|diminuto|/dimiˈnuto/|¡Mira este bicho diminuto!|diminuto
 huge|enorme|/eˈnoɾme/|Ese barco es enorme.|enorme
 boring|aburrido|/aβuˈriðo/|Esta película es aburrida.|aburrida
 exciting|emocionante|/emoθjoˈnante/|El partido fue muy emocionante.|emocionante
-scary|de miedo|/de ˈmjeðo/|Esa película daba mucho miedo.|miedo
+scary|dar miedo|/daɾ ˈmjeðo/|Esa película daba mucho miedo.|miedo
 useful|útil|/ˈutil/|Esta aplicación es muy útil.|útil
 simple|sencillo|/senˈθiʎo/|Las reglas son sencillas.|sencillas
 wonderful|maravilloso|/maɾaβiˈʎoso/|¡Qué vista tan maravillosa!|maravillosa
@@ -596,7 +596,7 @@ back|de vuelta|/de ˈbwelta/|Enseguida estoy de vuelta.|de vuelta
 downstairs|abajo|/aˈβaxo/|El baño está abajo.|abajo
 rarely|casi nunca|/ˈkasi ˈnunka/|Casi nunca como carne.|Casi nunca
 recently|hace poco|/ˈaθe ˈpoko/|Empecé a hacer yoga hace poco.|hace poco
-loudly|en voz alta|/en βoθ ˈalta/|No hablen en voz alta aquí, por favor.|en voz alta
+loudly|en voz alta|/em ˈboθ ˈalta/|No hablen en voz alta aquí, por favor.|en voz alta
 quietly|sin hacer ruido|/sin aˈθeɾ ˈrwiðo/|El gato caminó sin hacer ruido.|sin hacer ruido
 aunt|la tía|/ˈtia/|Mi tía es profesora.|tía
 cousin|el primo|/ˈpɾimo/|Voy a visitar a mi primo.|primo
@@ -661,7 +661,7 @@ earn|ganar|/ɡaˈnaɾ/|Ella gana dinero dando clases de piano.|gana
 cost|costar|/kosˈtaɾ/|¿Cuánto cuesta esto?|cuesta
 print|imprimir|/impɾiˈmiɾ/|Imprime esta página, por favor.|Imprime
 copy|copiar|/koˈpjaɾ/|Copia las palabras en tu cuaderno.|Copia
-type|escribir a máquina|/eskɾiˈβiɾ a ˈmakina/|Ella escribe muy rápido en el ordenador.|escribe
+type|teclear|/tekleˈaɾ/|Ella teclea muy rápido en el ordenador.|teclea
 search|buscar|/busˈkaɾ/|Busqué la respuesta en internet.|Busqué
 charge|cargar|/kaɾˈɣaɾ/|Tengo que cargar el móvil.|cargar
 recycle|reciclar|/reθiˈklaɾ/|Reciclamos botellas y latas.|Reciclamos
@@ -2309,7 +2309,7 @@ below|por debajo de|/poɾ ðeˈβa.xo ðe/|Los peces nadan por debajo del barco.
 across|al otro lado de|/al ˈo.tɾo ˈla.ðo ðe/|Vamos a cruzar al otro lado de la calle.|al otro lado de
 along|a lo largo de|/a lo ˈlaɾ.ɣo ðe/|Caminamos a lo largo del río.|a lo largo del
 around|alrededor de|/al.re.ðeˈðoɾ ðe/|Estamos sentados alrededor de la mesa.|alrededor de
-into|adentro de|/aˈðen.tɾo ðe/|Él saltó adentro de la piscina.|adentro de
+into|dentro de|/ˈden.tɾo ðe/|Él saltó dentro de la piscina.|dentro de
 through|a través de|/a tɾaˈβes ðe/|El tren pasa a través del túnel.|a través del
 zero|cero|/ˈθe.ɾo/|El marcador es cero a cero.|cero a cero
 one|uno|/ˈu.no/|Tengo una manzana.|una
@@ -2621,7 +2621,7 @@ grammar|la gramática|/ɡɾaˈma.ti.ka/|La gramática inglesa no es tan difícil
 improvement|la mejora|/meˈxo.ɾa/|Hay una gran mejora en tu escritura.|mejora
 leader|la líder (el líder)|/ˈli.ðeɾ/|Ella es la líder de nuestro equipo.|líder
 navy|la marina|/maˈɾi.na/|Mi tío estuvo en la marina.|marina
-partner|la pareja|/paˈɾe.xa/|Busca una pareja y bailad juntos.|pareja
+partner|la pareja|/paˈɾe.xa/|Buscad pareja y bailad juntos.|pareja
 poison|el veneno|/beˈne.no/|Algunas setas tienen veneno.|veneno
 property|la propiedad|/pɾo.pjeˈðað/|Este terreno es propiedad privada.|propiedad
 resident|el habitante|/a.βiˈtan.te/|Los habitantes del pueblo limpiaron el parque.|habitantes
@@ -2791,12 +2791,12 @@ tablet|la tableta|/taˈβle.ta/|El niño dibuja en una tableta.|tableta
 schedule|la agenda (horario)|/aˈxen.da/|Esta semana tengo la agenda llena.|agenda
 rash|el sarpullido|/saɾ.puˈʎi.ðo/|La bebé tiene un sarpullido rojo en el brazo.|sarpullido
 neighborhood|el barrio|/ˈba.rjo/|Hay un parque bonito en mi barrio.|barrio
-beef|la carne de res|/ˈkaɾ.ne ðe res/|Cenamos estofado de carne de res.|carne de res
+beef|la ternera|/teɾˈne.ɾa/|Cenamos estofado de ternera.|ternera
 lobby|el vestíbulo|/besˈti.βu.lo/|Nos vemos en el vestíbulo del hotel.|vestíbulo
 motor|el motor|/moˈtoɾ/|La barca tiene un motor pequeño.|motor
 sheet|la sábana|/ˈsa.βa.na/|Puso una sábana limpia en la cama.|sábana
 award|el galardón|/ɡa.laɾˈðon/|Ganó un galardón por su cuadro.|galardón
-choice|la elección|/e.lekˈθjon/|Tienes a elegir entre tres postres.|elegir
+choice|la elección|/e.lekˈθjon/|Hay tres postres a tu elección.|elección
 detail|el detalle|/deˈta.ʎe/|Mira los detalles del cuadro.|detalles
 exam|el examen final|/ekˈsa.men fiˈnal/|Los exámenes finales empiezan la próxima semana.|exámenes finales
 journey|la travesía|/tɾa.βeˈsi.a/|La travesía del desierto duró tres días.|travesía
@@ -2859,7 +2859,7 @@ warm up|hacer calentamiento|/aˈθeɾ ka.len.taˈmjen.to/|Los jugadores están h
 sell out|agotarse|/a.ɣoˈtaɾ.se/|Las entradas se agotaron en una hora.|agotaron
 cross out|tachar|/taˈtʃaɾ/|Tacha la respuesta incorrecta.|Tacha
 use up|acabarse|/a.kaˈβaɾ.se/|Se nos acabó toda la leche.|acabó
-public|municipal|/mu.ni.θiˈpal/|Este es un parque municipal.|municipal
+public|público|/ˈpu.βli.ko/|Este es un parque público.|público
 aware|consciente|/konsˈθjen.te/|No era consciente del peligro.|consciente
 exact|exacto|/ekˈsak.to/|¿Cuál es la hora exacta?|exacta
 helpful|servicial|/seɾ.βiˈθjal/|Nuestro vecino es muy servicial.|servicial
@@ -2984,7 +2984,7 @@ cinema|el cine|/ˈθi.ne/|Vamos al cine.|cine
 ham|el jamón|/xaˈmon/|Quiero un sándwich de jamón.|jamón
 backyard|el patio trasero|/ˈpa.tjo tɾaˈse.ɾo/|Los niños juegan en el patio trasero.|patio trasero
 wheel|la rueda|/ˈrwe.ða/|La rueda delantera de mi bici está rota.|rueda
-cable|el cable de carga|/ˈka.βle ðe ˈkaɾ.ɣa/|Conecta el cable de carga.|cable de carga
+cable|el cable|/ˈka.βle/|Conecta el cable de carga.|cable
 band|la banda|/ˈban.da/|Mi hermano toca en una banda de rock.|banda
 coast|la costa|/ˈkos.ta/|Manejamos por la costa.|costa
 difference|la diferencia|/di.feˈɾen.θja/|¿Ves la diferencia?|diferencia
@@ -3076,17 +3076,17 @@ website|el sitio web|/ˈsi.tjo ˈweβ/|Nuestra escuela tiene un sitio web nuevo.
 receipt|el recibo (ticket)|/reˈθi.βo/|¿Me da el recibo, por favor?|recibo
 souvenir|el recuerdo (souvenir)|/reˈkweɾ.ðo/|Compré un recuerdo en París.|recuerdo
 gallery|la galería de arte|/ɡa.leˈɾi.a ðe ˈaɾ.te/|Visitamos una galería de arte.|galería de arte
-chili|el chile|/ˈtʃi.le/|Esta sopa lleva mucho chile.|chile
+chili|la guindilla|/ɡinˈdi.ʎa/|Esta sopa lleva mucha guindilla.|guindilla
 platform|el andén|/anˈden/|El tren sale del andén dos.|andén
 tire|el neumático|/new.ˈma.ti.ko/|El coche tiene un neumático pinchado.|neumático
 keyhole|el ojo de la cerradura|/ˈo.xo ðe la θe.raˈðu.ɾa/|El gato mira por el ojo de la cerradura.|ojo de la cerradura
 battle|la batalla|/baˈta.ʎa/|El caballero ganó la batalla.|batalla
 college|la universidad|/u.ni.βeɾ.siˈðað/|Mi hermana va a la universidad.|universidad
-direction|el sentido|/senˈti.ðo/|¿En qué sentido queda la estación?|sentido
+direction|la dirección|/di.ɾekˈθjon/|¿En qué dirección queda la estación?|dirección
 fashion|la moda|/ˈmo.ða/|Le encanta la moda.|moda
 lesson|la lección|/lekˈθjon/|Hoy tengo lección de piano.|lección
 pair|el par|/paɾ/|Necesito un par de zapatos nuevos.|par
-step|el paso|/ˈpa.so/|La bebé dio su primer paso.|paso
+step|el paso|/ˈpa.so/|El bebé dio su primer paso.|paso
 agreement|el acuerdo|/aˈkweɾ.ðo/|Se dieron la mano para cerrar el acuerdo.|acuerdo
 bottom|el fondo|/ˈfon.do/|La moneda se hundió hasta el fondo de la piscina.|fondo
 charity|la organización benéfica|/be.ˈne.fi.ka/|Donamos dinero a una organización benéfica.|organización benéfica
@@ -3168,7 +3168,7 @@ lately|últimamente|/ˈul.ti.ma.men.te/|Últimamente estoy muy ocupado.|Últimam
 simply|con sencillez|/kon sen.θiˈʎeθ/|Viste con sencillez.|con sencillez
 handbag|el bolso de mano|/ˈbol.so ðe ˈma.no/|Guarda las llaves en el bolso de mano.|bolso de mano
 password|la contraseña|/kon.tɾaˈse.ɲa/|No le digas a nadie tu contraseña.|contraseña
-medicine|la medicina (medicamento)|/me.ði.kaˈmen.to/|Tómate este medicamento después de comer.|medicamento
+medicine|el medicamento|/me.ði.kaˈmen.to/|Tómate este medicamento después de comer.|medicamento
 recipe|la receta de cocina|/reˈθe.ta ðe koˈθi.na/|Esta es la receta de galletas de la abuela.|receta
 church|la iglesia|/iˈɣle.sja/|Hay una iglesia antigua en el pueblo.|iglesia
 oatmeal|la avena|/aˈβe.na/|Desayuno avena.|avena
@@ -3214,7 +3214,7 @@ makeup|el maquillaje|/ma.kiˈʎa.xe/|La actriz se está poniendo maquillaje.|maq
 vaccine|la vacuna|/baˈku.na/|La enfermera me puso una vacuna.|vacuna
 underwear|la ropa interior|/ˈro.pa in.teˈɾjoɾ/|Lleva suficiente ropa interior para el viaje.|ropa interior
 handful|el puñado|/puˈɲa.ðo/|Se comió un puñado de nueces.|puñado
-stranger|el forastero|/fo.ɾasˈte.ɾo/|No hables con forasteros.|forasteros
+stranger|el desconocido|/des.ko.noˈθi.ðo/|No hables con desconocidos.|desconocidos
 compost|el compost|/komˈpost/|Hacemos compost con restos de comida.|compost
 coupon|el cupón|/kuˈpon/|Usé un cupón para tener un descuento.|cupón
 bay|la bahía|/baˈi.a/|Hay barcos navegando en la bahía.|bahía
@@ -3267,7 +3267,7 @@ pill|la pastilla|/pasˈti.ʎa/|Tómate una pastilla al día.|pastilla
 ingredient|el ingrediente|/iŋ.ɡɾeˈðjen.te/|La harina es el ingrediente principal del pan.|ingrediente
 shrine|el santuario|/san.tuˈa.ɾjo/|Visitamos un santuario en Kioto.|santuario
 cauliflower|la coliflor|/ko.liˈfloɾ/|No me gusta la coliflor.|coliflor
-court|la cancha|/ˈkan.tʃa/|Están jugando en la cancha de tenis.|cancha
+court|la pista (de tenis)|/ˈpis.ta/|Están jugando en la pista de tenis.|pista
 seatbelt|el cinturón de seguridad|/θin.tuˈɾon de se.ɣu.ɾiˈðað/|Abróchate el cinturón de seguridad.|cinturón de seguridad
 activity|la actividad|/ak.ti.βiˈðað/|Nadar es mi actividad favorita.|actividad
 blood|la sangre|/ˈsaŋ.ɡɾe/|La enfermera me sacó sangre del brazo.|sangre
@@ -3294,7 +3294,7 @@ relationship|la relación|/re.laˈθjon/|Tienen una buena relación.|relación
 sentence|la frase|/ˈfɾa.se/|Escribe una frase con esta palabra.|frase
 soil|el sustrato|/susˈtɾa.to/|Pon un poco de sustrato en la maceta.|sustrato
 stripe|la franja|/ˈfɾaŋ.xa/|La cebra tiene franjas blancas y negras.|franjas
-teenager|el adolescente|/a.ðo.leˈsen.te/|Mi hermano es un adolescente.|adolescente
+teenager|el adolescente|/a.ðo.lesˈθen.te/|Mi hermano es un adolescente.|adolescente
 trap|la trampa|/ˈtɾam.pa/|El ratón está en la trampa.|trampa
 vehicle|el vehículo|/beˈi.ku.lo/|No se permiten vehículos en el parque.|vehículos
 actress|la actriz|/akˈtɾiθ/|La actriz ganó un premio.|actriz
@@ -3361,7 +3361,7 @@ speaker|el orador|/o.ɾaˈðoɾ/|El orador subió al escenario.|orador
 fever|la fiebre|/ˈfje.βɾe/|Mi hijo tiene fiebre.|fiebre
 stove|el fogón|/foˈɣon/|La sopa está en el fogón.|fogón
 palace|el palacio|/paˈla.θjo/|El rey vive en un palacio.|palacio
-apartment|el piso (apartamento)|/a.paɾ.taˈmen.to/|Vivimos en un apartamento en el quinto piso.|apartamento
+apartment|el apartamento|/a.paɾ.taˈmen.to/|Vivimos en un apartamento en el quinto piso.|apartamento
 monument|el monumento|/mo.nuˈmen.to/|Hay un monumento en la plaza.|monumento
 license|el carné de conducir|/kaɾˈne de kon.duˈθiɾ/|Sacó el carné de conducir.|carné de conducir
 adventure|la aventura|/a.βenˈtu.ɾa/|Los chicos se fueron de aventura.|aventura
@@ -3369,7 +3369,7 @@ brain|el cerebro|/θeˈɾe.βɾo/|El cerebro controla el cuerpo.|cerebro
 thimble|el dedal|/deˈðal/|La abuela usa un dedal cuando cose.|dedal
 effort|el esfuerzo|/esˈfweɾ.θo/|Hizo un gran esfuerzo para aprobar el examen.|esfuerzo
 government|el gobierno|/ɡoˈβjeɾ.no/|El gobierno construyó un puente nuevo.|gobierno
-meal|la ración|/raˈθjon/|Hacemos tres raciones al día.|raciones
+meal|la comida|/koˈmi.ða/|Hacemos tres comidas al día.|comidas
 piece|el trozo|/ˈtɾo.θo/|¿Me das un trozo de tarta?|trozo
 tradition|la tradición|/tɾa.ðiˈθjon/|Hacer pasteles de arroz es una tradición de Año Nuevo.|tradición
 appointment|la cita|/ˈθi.ta/|Tengo cita con el dentista a las tres.|cita
@@ -3460,11 +3460,11 @@ basement|el semisótano|/se.mi.ˈso.ta.no/|Nuestra lavadora está en el semisót
 warehouse|el almacén|/al.maˈθen/|Las cajas están guardadas en un almacén.|almacén
 guidebook|la guía de viaje|/ˈɡi.a ðe ˈβja.xe/|Leí una guía de viaje sobre París.|guía de viaje
 advice|el consejo|/konˈse.xo/|Mi abuelo me dio un buen consejo.|consejo
-breath|el aliento (respiración)|/re̞s.pi.ɾaˈθjon/|Haz una respiración profunda.|respiración
-couple|los esposos|/esˈpo.sos/|Unos esposos ancianos están sentados en el banco.|esposos
+breath|la respiración|/res.pi.ɾaˈθjon/|Haz una respiración profunda.|respiración
+couple|el matrimonio|/ma.tɾiˈmo.njo/|Un matrimonio mayor está sentado en el banco.|matrimonio
 emergency|la emergencia|/e.meɾˈxen.θja/|En caso de emergencia, llama al 119.|emergencia
 habit|el hábito|/ˈa.βi.to/|Morderse las uñas es un mal hábito.|hábito
-memory|la memoria (recuerdo)|/meˈmo.ɾja/|Ese viaje vive en mi memoria como el mejor.|memoria
+memory|el recuerdo|/reˈkweɾ.ðo/|Ese viaje es mi mejor recuerdo.|recuerdo
 power|el poder|/poˈðeɾ/|El rey tenía un gran poder.|poder
 traffic|el tráfico|/ˈtɾa.fi.ko/|Hay mucho tráfico esta mañana.|tráfico
 argument|la riña|/ˈri.ɲa/|Los hermanos tuvieron una riña.|riña
@@ -3595,7 +3595,7 @@ shopping|ir de compras|/ir ðe ˈkom.pɾas/|Mamá se fue de compras.|de compras
 fur|el pelaje|/peˈla.xe/|El gato tiene un pelaje suave.|pelaje
 darkness|la oscuridad|/os.ku.ɾiˈðað/|Los niños tenían miedo de la oscuridad.|oscuridad
 kindness|la amabilidad|/a.ma.βi.liˈðað/|Gracias por su amabilidad.|amabilidad
-login|el usuario (inicio de sesión)|/i.ˈni.θjo ðe seˈsjon/|Introduce tu usuario de inicio de sesión y la contraseña.|inicio de sesión
+login|el inicio de sesión|/iˈni.θjo ðe seˈsjon/|Introduce tu usuario de inicio de sesión y la contraseña.|inicio de sesión
 runway|la pista de aterrizaje|/ˈpis.ta ðe a.te.riˈθa.xe/|El avión está en la pista de aterrizaje.|pista de aterrizaje
 riddle|la adivinanza|/a.ði.βiˈnan.θa/|¿Puedes resolver esta adivinanza?|adivinanza
 afford|permitirse|/peɾ.miˈtiɾ.se/|No podemos permitirnos un coche nuevo.|permitirnos

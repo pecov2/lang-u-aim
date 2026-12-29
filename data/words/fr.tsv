@@ -188,7 +188,7 @@ sucré	/sy.kʁe/	甘い	a	Ce gâteau est trop sucré.	このケーキは甘す�
 délicieux	/de.li.sjø/	おいしい	a	Cette soupe est délicieuse !	このスープはおいしい！	délicieuse	delicious
 intéressant	/ɛ̃.te.ʁɛ.sɑ̃/	おもしろい・興味深い	a	C'est une idée intéressante.	それはおもしろい考えですね。	intéressante	interesting
 en colère	/ɑ̃ kɔ.lɛʁ/	怒った	a	Mon patron est en colère.	上司が怒っています。	en colère	angry
-avoir sommeil	/a.vwaʁ sɔ.mɛj/	眠い	a	J'ai sommeil.	眠いです。	sommeil	sleepy
+avoir sommeil	/a.vwaʁ sɔ.mɛj/	眠い	v	J'ai sommeil.	眠いです。	sommeil	sleepy
 jamais	/ʒa.mɛ/	一度も〜ない	d	Je ne suis jamais allé à Paris.	パリに一度も行ったことがありません。	jamais	never
 parfois	/paʁ.fwa/	ときどき	d	Parfois, je prépare le dîner.	ときどき夕食を作ります。	Parfois	sometimes
 d'habitude	/da.bi.tyd/	ふだん・たいてい	d	D'habitude, je vais au travail à pied.	ふだんは歩いて仕事に行きます。	D'habitude	usually
@@ -379,9 +379,9 @@ spécial	/spe.sjal/	特別な	a	Aujourd'hui est un jour spécial.	今日は特�
 s'ennuyer	/sɑ̃.nɥi.je/	退屈する	v	Je m'ennuie.	退屈です。	ennuie	bored
 excité	/ɛk.si.te/	わくわくした	a	Les enfants sont tout excités.	子どもたちはわくわくしています。	excités	excited
 surpris	/syʁ.pʁi/	驚いた	a	J'ai été surpris par la nouvelle.	そのニュースに驚きました。	surpris	surprised
-avoir peur	/a.vwaʁ pœʁ/	怖がって	a	J'ai peur des chiens.	私は犬が怖いです。	peur	afraid
+avoir peur	/a.vwaʁ pœʁ/	怖がる・怖い	v	J'ai peur des chiens.	私は犬が怖いです。	peur	afraid
 nerveux	/nɛʁ.vø/	緊張した	a	Je suis nerveux avant l'examen.	テストの前は緊張します。	nerveux	nervous
-faire attention	/fɛʁ a.tɑ̃.sjɔ̃/	気をつける(faire attention)	v	Fais attention !	気をつけて！	attention	careful
+faire attention	/fɛʁ a.tɑ̃.sjɔ̃/	気をつける	v	Fais attention !	気をつけて！	attention	careful
 sain	/sɛ̃/	健康な	a	Les légumes sont sains.	野菜は体にいいです。	sains	healthy
 frais	/fʁɛ/	新鮮な	a	Ces œufs sont frais.	これらの卵は新鮮です。	frais	fresh
 prêt	/pʁɛ/	準備ができた	a	Tu es prêt ?	準備はできた？	prêt	ready
@@ -469,7 +469,7 @@ chuchoter	/ʃy.ʃɔ.te/	ささやく	v	Elle m'a chuchoté à l'oreille.	彼女�
 séjourner	/se.ʒuʁ.ne/	泊まる・滞在する	v	Nous avons séjourné dans un petit hôtel.	私たちは小さなホテルに泊まりました。	séjourné	stay
 se dépêcher	/sə de.pe.ʃe/	急ぐ	v	Dépêche-toi ! Le bus arrive.	急いで！バスが来るよ。	Dépêche	hurry
 se détendre	/sə de.tɑ̃dʁ/	くつろぐ・リラックスする	v	Je me détends dans le bain.	お風呂でくつろぎます。	détends	relax
-avoir soif	/a.vwaʁ swaf/	のどがかわいた	a	J'ai soif.	のどがかわきました。	soif	thirsty
+avoir soif	/a.vwaʁ swaf/	のどがかわいた	v	J'ai soif.	のどがかわきました。	soif	thirsty
 timide	/ti.mid/	恥ずかしがりの	a	Mon fils est très timide.	息子はとても恥ずかしがりです。	timide	shy
 courageux	/ku.ʁa.ʒø/	勇敢な	a	Le pompier a été très courageux.	その消防士はとても勇敢でした。	courageux	brave
 fier	/fjɛʁ/	誇りに思う	a	Je suis fier de toi.	あなたを誇りに思います。	fier	proud
@@ -569,7 +569,7 @@ fêter	/fɛ.te/	祝う	v	Fêtons ton anniversaire !	あなたの誕生日をお�
 répéter	/ʁe.pe.te/	くり返す	v	Répétez après moi, s'il vous plaît.	私のあとについてくり返してください。	Répétez	repeat
 collectionner	/kɔ.lɛk.sjɔ.ne/	集める	v	Mon fils collectionne les timbres.	息子は切手を集めています。	collectionne	collect
 livrer	/li.vʁe/	配達する	v	Ils livrent des pizzas jusqu'à minuit.	夜12時までピザを配達してくれます。	livrent	deliver
-tout droit	/tu dʁwa/	まっすぐな	a	Allez tout droit sur cette route.	この道をまっすぐ行ってください。	tout droit	straight
+tout droit	/tu dʁwa/	まっすぐ(に)	d	Allez tout droit sur cette route.	この道をまっすぐ行ってください。	tout droit	straight
 bouclé	/bu.kle/	巻き毛の	a	Ma sœur a les cheveux bouclés.	姉は巻き毛です。	bouclés	curly
 endormi	/ɑ̃.dɔʁ.mi/	眠っている	a	Le bébé est endormi.	赤ちゃんは眠っています。	endormi	asleep
 pluvieux	/ply.vjø/	雨の	a	Je n'aime pas les jours pluvieux.	雨の日は好きではありません。	pluvieux	rainy
@@ -2307,7 +2307,7 @@ entre	/ɑ̃tʁ/	〜の間に	d	Le ballon est entre les deux boîtes.	ボール�
 près de	/pʁɛ də/	〜の近くに	d	Il y a un banc près de l'étang.	池の近くにベンチがあります。	près de	near
 au-dessus de	/o.də.sy də/	〜の上方に	d	L'avion vole au-dessus des nuages.	飛行機が雲の上を飛んでいます。	au-dessus des	above
 au-dessous de	/o.də.su də/	〜の下方に	d	Des poissons nagent au-dessous du bateau.	ボートの下で魚が泳いでいます。	au-dessous du	below
-de l'autre côté de	/də lotʁ ko.te də/	〜を横切って	d	Allons de l'autre côté de la rue.	通りを渡りましょう。	de l'autre côté de	across
+de l'autre côté de	/də lotʁ ko.te də/	〜の向こう側へ・〜を渡って	d	Allons de l'autre côté de la rue.	通りを渡りましょう。	de l'autre côté de	across
 le long de	/lə lɔ̃ də/	〜に沿って	d	Nous avons marché le long de la rivière.	わたしたちは川に沿って歩きました。	le long de	along
 autour de	/o.tuʁ də/	〜のまわりに	d	Nous sommes assis autour de la table.	わたしたちはテーブルのまわりにすわっています。	autour de	around
 dans (vers l'intérieur)	/dɑ̃/	〜の中へ	d	Il a sauté dans la piscine.	彼はプールの中へ飛びこみました。	a sauté dans	into
@@ -2364,7 +2364,7 @@ l'uniforme	/y.ni.fɔʁm/	制服・ユニフォーム	n	Nous portons un uniforme 
 le groupe	/ɡʁup/	グループ	n	Nous travaillons en groupe.	わたしたちはグループで作業しています。	groupe	group
 les gens	/ʒɑ̃/	人々	n	Beaucoup de gens attendent le bus.	たくさんの人がバスを待っています。	gens	people
 les parents	/pa.ʁɑ̃/	親	n	L'enfant marche avec ses parents.	その子は両親と歩いています。	parents	parent
-la police	/pɔ.lis/	警察	n	Le policier aide un enfant.	警察官が子どもを助けています。	policier	police
+la police	/pɔ.lis/	警察	n	La police aide un enfant.	警察が子どもを助けています。	police	police
 les informations	/ɛ̃.fɔʁ.ma.sjɔ̃/	ニュース	n	Papa regarde les informations à la télé.	お父さんはテレビでニュースを見ています。	informations	news
 la télévision	/te.le.vi.zjɔ̃/	テレビ	n	La famille regarde la télévision.	家族がテレビを見ています。	télévision	television
 l'e-mail	/i.mɛl/	Eメール	n	J'ai envoyé un e-mail à mon ami.	友だちにEメールを送りました。	e-mail	email
@@ -2387,8 +2387,8 @@ la fête (festival)	/fɛt/	祭り	n	Nous sommes allés à la fête d'été.	わ�
 le passe-temps	/pas.tɑ̃/	趣味	n	Mon passe-temps, c'est la photo.	わたしの趣味は写真をとることです。	passe-temps	hobby
 la santé	/sɑ̃.te/	健康	n	Les légumes sont bons pour la santé.	野菜は健康によいです。	santé	health
 le cycle de vie	/sikl də vi/	一生・ライフサイクル	n	Voici le cycle de vie d'un papillon.	これがチョウの一生です。	cycle de vie	life
-l'air	/ɛʁ/	空気	n	Allons prendre l'air frais.	新鮮な空気を吸いましょう。	air	air
-la jambe (patte)	/ʒɑ̃b/	脚(あし)	n	La girafe a de longues pattes.	キリンは長い脚をしています。	pattes	leg
+l'air	/ɛʁ/	空気	n	Allons respirer l'air frais.	新鮮な空気を吸いましょう。	air	air
+la patte (jambe)	/pat/	脚(あし)	n	La girafe a de longues pattes.	キリンは長い脚をしています。	pattes	leg
 l'orange	/ɔ.ʁɑ̃ʒ/	オレンジ	n	Elle épluche une orange.	彼女はオレンジの皮をむいています。	orange	orange
 la boulette de riz	/bu.lɛt də ʁi/	おにぎり	n	J'ai mangé une boulette de riz à midi.	お昼におにぎりを食べました。	boulette de riz	rice ball
 le panneau	/pa.no/	標識・看板	n	Le panneau indique qu'il faut s'arrêter.	標識は止まれと示しています。	panneau	sign
@@ -2575,7 +2575,7 @@ fermer définitivement	/fɛʁ.me de.fi.ni.tiv.mɑ̃/	閉鎖する	v	L'usine a fe
 incroyable	/ɛ̃.kʁwa.jabl/	すばらしい・驚くほどの	a	La vue du sommet est incroyable.	頂上からのながめはすばらしいです。	incroyable	amazing
 capable	/ka.pabl/	〜できる	a	Le bébé est maintenant capable de marcher.	赤ちゃんはもう歩けるようになりました。	capable	able
 direct	/di.ʁɛkt/	まっすぐな・直通の	a	C'est un vol direct pour Londres.	これはロンドンへの直行便です。	direct	direct
-général	/ʒe.ne.ʁal/	一般的な・全体の	a	Ce livre s'adresse au lecteur général.	この本は一般の読者向けです。	général	general
+général	/ʒe.ne.ʁal/	一般的な・全体の	a	C'est un livre de culture générale.	これは一般教養の本です。	générale	general
 méchant	/me.ʃɑ̃/	意地悪な	a	Ne sois pas méchant avec ton petit frère.	弟に意地悪しないで。	méchant	mean
 puissant	/pɥi.sɑ̃/	強力な・力強い	a	C'est un aimant très puissant.	これはとても強力な磁石です。	puissant	powerful
 social	/sɔ.sjal/	社会の・人づきあいの	a	Les fourmis sont des insectes sociaux.	アリは社会をつくる昆虫です。	sociaux	social
@@ -2792,7 +2792,7 @@ la tablette	/ta.blɛt/	タブレット(端末)	n	L'enfant dessine sur une tablet
 l'emploi du temps	/ɑ̃.plwa dy tɑ̃/	予定(表)・スケジュール	n	Mon emploi du temps est chargé cette semaine.	今週は予定がいっぱいです。	emploi du temps	schedule
 les rougeurs	/ʁu.ʒœʁ/	発疹・かぶれ	n	Le bébé a des rougeurs sur le bras.	赤ちゃんの腕に赤い発疹があります。	rougeurs	rash
 le voisinage	/vwa.zi.naʒ/	近所・地域	n	Il y a un joli parc dans mon voisinage.	近所にすてきな公園があります。	voisinage	neighborhood
-le bœuf	/bœf/	牛肉	n	Nous avons mangé un ragoût de bœuf.	夕食にビーフシチューを食べました。	bœuf	beef
+le bœuf	/bœf/	牛肉	n	Nous avons mangé un ragoût de bœuf.	私たちはビーフシチューを食べました。	bœuf	beef
 le hall	/ol/	ロビー	n	Retrouvons-nous dans le hall de l'hôtel.	ホテルのロビーで会いましょう。	hall	lobby
 le moteur	/mɔ.tœʁ/	モーター	n	Le bateau a un petit moteur.	そのボートには小さなモーターがついています。	moteur	motor
 le drap	/dʁa/	シーツ	n	Elle a mis un drap propre sur le lit.	彼女はベッドにきれいなシーツをしきました。	drap	sheet
@@ -2810,7 +2810,7 @@ le concours	/kɔ̃.kuʁ/	コンテスト・コンクール	n	Elle a gagné le co
 le rayon	/ʁɛ.jɔ̃/	売り場	n	Le rayon des jouets est au troisième étage.	おもちゃ売り場は3階です。	rayon	department
 le drame	/dʁam/	ドラマ・劇	n	Nous avons regardé un drame triste à la télé.	私たちはテレビで悲しいドラマを見ました。	drame	drama
 le service	/sɛʁ.vis/	お願い・親切な行為	n	Tu peux me rendre un service ?	ひとつお願いしてもいいですか。	service	favor
-le terrain	/tɛ.ʁɛ̃/	地面	n	Le terrain est mouillé après la pluie.	雨のあとで地面がぬれています。	terrain	ground
+le sol	/sɔl/	地面	n	Le sol est mouillé après la pluie.	雨のあとで地面がぬれています。	sol	ground
 le mode d'emploi	/mɔd dɑ̃.plwa/	使用説明書	n	Lis le mode d'emploi avant de commencer.	始める前に説明書を読んでください。	mode d'emploi	instruction
 la défaite	/de.fɛt/	負け・敗北	n	L'équipe était triste après la défaite.	負けたあと、チームは悲しんでいました。	défaite	loss
 le roman	/ʁɔ.mɑ̃/	小説	n	Il lit un long roman.	彼は長い小説を読んでいます。	roman	novel
@@ -2859,8 +2859,8 @@ trouver par hasard	/tʁu.ve paʁ a.zaʁ/	偶然見つける	v	J'ai trouvé par h
 s'échauffer	/se.ʃo.fe/	準備運動をする	v	Les joueurs s'échauffent avant le match.	選手たちは試合前に準備運動をしています。	échauffent	warm up
 être épuisé	/ɛtʁ e.pɥi.ze/	売り切れる	v	Les billets ont été épuisés en une heure.	チケットは1時間で売り切れました。	épuisés	sell out
 barrer	/ba.ʁe/	線で消す	v	Barre la mauvaise réponse.	まちがった答えを線で消しなさい。	Barre	cross out
-épuiser	/e.pɥi.ze/	使い切る	v	Nous avons épuisé tout le lait.	牛乳を全部使い切りました。	épuisé	use up
-municipal	/my.ni.si.pal/	公共の	a	C'est un parc municipal.	ここは公共の公園です。	municipal	public
+épuiser	/e.pɥi.ze/	使い切る	v	Nous avons épuisé notre réserve de lait.	牛乳のストックを使い切りました。	épuisé	use up
+public	/py.blik/	公共の	a	C'est un parc public.	ここは公共の公園です。	public	public
 conscient	/kɔ̃.sjɑ̃/	気づいている	a	Elle n'était pas consciente du danger.	彼女は危険に気づいていませんでした。	consciente	aware
 juste	/ʒyst/	正確な・ぴったりの	a	Quelle est l'heure juste ?	正確な時刻は何時ですか。	juste	exact
 serviable	/sɛʁ.vjabl/	親切に手伝ってくれる	a	Notre voisin est très serviable.	近所の人はとても親切に手伝ってくれます。	serviable	helpful
@@ -2894,7 +2894,7 @@ l'ampoule	/ɑ̃.pul/	電球	n	L'ampoule a grillé.	電球が切れました。	a
 l'arrière-plan	/a.ʁjɛʁ plɑ̃/	背景	n	Il y a des montagnes à l'arrière-plan.	背景に山が見えます。	arrière-plan	background
 le cercle	/sɛʁkl/	円・輪	n	Dessine un cercle sur la feuille.	紙に円を描いてください。	cercle	circle
 l'alimentation	/a.li.mɑ̃.ta.sjɔ̃/	食生活・食事	n	Une alimentation saine comprend des légumes.	健康的な食事には野菜が含まれます。	alimentation	diet
-l'aventure	/a.vɑ̃.tyʁ/	経験	n	Le camping a été une aventure amusante.	キャンプは楽しい経験でした。	aventure	experience
+l'expérience	/ɛks.pe.ʁjɑ̃s/	経験	n	Le camping a été une expérience amusante.	キャンプは楽しい経験でした。	expérience	experience
 le savoir	/sa.vwaʁ/	知識	n	Les livres nous apportent le savoir.	本は私たちに知識を与えてくれます。	savoir	knowledge
 l'avis	/a.vi/	意見	n	Quel est ton avis ?	あなたの意見はどうですか。	avis	opinion
 l'espace	/ɛs.pas/	宇宙	n	Les astronautes voyagent dans l'espace.	宇宙飛行士は宇宙を旅します。	espace	space
@@ -2954,7 +2954,7 @@ piger	/pi.ʒe/	(くだけて)わかる	v	Je n'arrive pas à piger ce casse-tête
 abattre	/a.batʁ/	切り倒す	v	Ils ont abattu le vieil arbre.	彼らは古い木を切り倒しました。	abattu	cut down
 ralentir	/ʁa.lɑ̃.tiʁ/	速度を落とす	v	Ralentis ! Tu roules trop vite.	スピードを落として!速すぎるよ。	Ralentis	slow down
 manger au restaurant	/mɑ̃.ʒe o ʁɛs.tɔ.ʁɑ̃/	外食する	v	Le vendredi, nous mangeons au restaurant.	私たちは金曜日に外食します。	mangeons au restaurant	eat out
-se laver les mains	/sə la.ve le mɛ̃/	手や顔を洗う	v	Lave-toi les mains avant le dîner.	夕食の前に手を洗いなさい。	Lave-toi les mains	wash up
+se laver les mains	/sə la.ve le mɛ̃/	手を洗う	v	Lave-toi les mains avant le dîner.	夕食の前に手を洗いなさい。	Lave-toi les mains	wash up
 privé	/pʁi.ve/	私有の・個人の	a	C'est une plage privée.	ここはプライベートビーチです。	privée	private
 de base	/də baz/	基礎の	a	Je parle un espagnol de base.	私は基礎的なスペイン語がわかります。	de base	basic
 équitable	/e.ki.tabl/	公平な	a	Ce n'est pas équitable !	それは不公平だよ!	équitable	fair
@@ -2968,7 +2968,7 @@ innombrable	/i.nɔ̃.bʁabl/	数えきれない	a	Il y a d'innombrables étoiles
 extrême	/ɛks.tʁɛm/	極度の	a	Le désert connaît une chaleur extrême.	砂漠はものすごく暑いです。	extrême	extreme
 nocif	/nɔ.sif/	有害な	a	Fumer est nocif pour la santé.	たばこは健康に有害です。	nocif	harmful
 joyeux	/ʒwa.jø/	喜びに満ちた	a	C'était une fête joyeuse.	それは喜びに満ちたお祝いでした。	joyeuse	joyful
-coquin (vilain)	/vi.lɛ̃/	いたずらな	a	Le vilain chat a renversé le vase.	いたずらな猫が花びんを倒しました。	vilain	naughty
+vilain (coquin)	/vi.lɛ̃/	いたずらな	a	Le vilain chat a renversé le vase.	いたずらな猫が花びんを倒しました。	vilain	naughty
 satisfait	/sa.tis.fɛ/	満足した・喜んだ	a	La maîtresse était satisfaite de mon travail.	先生は私の作品に満足していました。	satisfaite	pleased
 romantique	/ʁɔ.mɑ̃.tik/	ロマンチックな	a	Ils ont fait un dîner romantique.	二人はロマンチックな夕食をとりました。	romantique	romantic
 époustouflant	/e.pus.tu.flɑ̃/	息をのむほど美しい	a	Le coucher de soleil était époustouflant.	夕日は息をのむほど美しかった。	époustouflant	stunning
@@ -3035,7 +3035,7 @@ contenir	/kɔ̃t.niʁ/	含む・入っている	v	Cette boîte contient de vieux
 disparaître	/dis.pa.ʁɛtʁ/	消える	v	Le lapin a disparu dans le chapeau.	ウサギは帽子の中に消えました。	disparu	disappear
 embaucher	/ɑ̃.bo.ʃe/	雇う	v	Le magasin a embauché un nouvel employé.	その店は新しい店員を雇いました。	embauché	hire
 organiser	/ɔʁ.ɡa.ni.ze/	整理する・計画する	v	Elle a organisé sa bibliothèque.	彼女は本棚を整理しました。	organisé	organize
-lever la main	/lə.ve la mɛ̃/	上げる	v	Lève la main si tu connais la réponse.	答えがわかったら手を上げて。	Lève la main	raise
+lever la main	/lə.ve la mɛ̃/	手を上げる	v	Lève la main si tu connais la réponse.	答えがわかったら手を上げて。	Lève la main	raise
 retirer	/ʁə.ti.ʁe/	取り除く	v	Retire les autocollants de la boîte.	箱からシールをはがしてください。	Retire	remove
 choquer	/ʃɔ.ke/	ショックを与える	v	La nouvelle a choqué tout le monde.	その知らせはみんなに衝撃を与えました。	choqué	shock
 soupçonner	/sup.sɔ.ne/	疑う	v	Je soupçonne le chien d'avoir mangé mon sandwich.	犬が私のサンドイッチを食べたんじゃないかと思う。	soupçonne	suspect
@@ -3052,7 +3052,7 @@ remplir à ras bord	/ʁɑ̃.pliʁ a ʁa bɔʁ/	満タンにする	v	Remplis la b
 astucieux	/as.ty.sjø/	賢い・利口な	a	Le corbeau astucieux a utilisé un bâton.	賢いカラスは棒を使いました。	astucieux	clever
 national	/na.sjɔ.nal/	国の・国民の	a	C'est notre drapeau national.	これが私たちの国旗です。	national	national
 certain	/sɛʁ.tɛ̃/	確信している	a	Je suis certain d'avoir fermé la porte à clé.	ドアに鍵をかけたのは確かです。	certain	certain
-erroné	/ɛ.ʁɔ.ne/	誤った・まちがった	a	Cette phrase est-elle vraie ou erronée ?	この文は正しいですか、まちがっていますか。	erronée	false
+erroné	/ɛ.ʁɔ.ne/	誤った・まちがった	a	Cette phrase est-elle correcte ou erronée ?	この文は正しいですか、まちがっていますか。	erronée	false
 idéal	/i.de.al/	理想的な	a	C'est un endroit idéal pour un pique-nique.	ここはピクニックに理想的な場所です。	idéal	ideal
 sympa	/sɛ̃.pa/	感じのいい・すてきな	a	La nouvelle maîtresse est très sympa.	新しい先生はとても感じがいいです。	sympa	nice
 récent	/ʁe.sɑ̃/	最近の	a	C'est une photo récente de mon chien.	これはうちの犬の最近の写真です。	récente	recent
@@ -3082,7 +3082,7 @@ le quai	/ke/	(駅の)ホーム	n	Le train part du quai numéro deux.	電車は2�
 le pneu	/pnø/	タイヤ	n	La voiture a un pneu crevé.	車のタイヤがパンクしています。	pneu	tire
 le trou de serrure	/tʁu də sɛ.ʁyʁ/	鍵穴	n	Le chat regarde par le trou de la serrure.	猫が鍵穴からのぞいています。	trou de la serrure	keyhole
 la bataille	/ba.taj/	戦い	n	Le chevalier a gagné la bataille.	騎士は戦いに勝ちました。	bataille	battle
-la fac (l'université)	/y.ni.vɛʁ.si.te/	大学	n	Ma sœur va à l'université.	姉は大学に通っています。	université	college
+l'université (la fac)	/y.ni.vɛʁ.si.te/	大学	n	Ma sœur va à l'université.	姉は大学に通っています。	université	college
 la direction	/di.ʁɛk.sjɔ̃/	方向	n	La gare est dans quelle direction ?	駅はどちらの方向ですか。	direction	direction
 la mode	/mɔd/	ファッション・流行	n	Elle adore la mode.	彼女はファッションが大好きです。	mode	fashion
 le cours	/kuʁ/	レッスン・授業	n	J'ai cours de piano aujourd'hui.	今日はピアノのレッスンがあります。	cours	lesson
@@ -3174,7 +3174,7 @@ la recette	/ʁə.sɛt/	レシピ	n	C'est la recette des biscuits de Mamie.	こ�
 l'église	/e.ɡliz/	教会	n	Il y a une vieille église dans le village.	村には古い教会があります。	église	church
 les flocons d'avoine	/flɔ.kɔ̃ da.vwan/	オートミール	n	Je mange des flocons d'avoine au petit-déjeuner.	朝ごはんにオートミールを食べます。	flocons d'avoine	oatmeal
 la prison	/pʁi.zɔ̃/	刑務所	n	Le voleur a été envoyé en prison.	どろぼうは刑務所に送られました。	prison	prison
-la place assise (le siège)	/sjɛʒ/	座席	n	Prenez un siège, je vous en prie.	どうぞおかけください。	siège	seat
+le siège (la place assise)	/sjɛʒ/	座席	n	Prenez un siège, je vous en prie.	どうぞおかけください。	siège	seat
 l'action	/ak.sjɔ̃/	行動・アクション	n	J'aime les films d'action.	アクション映画が好きです。	action	action
 la beauté	/bo.te/	美しさ	n	Nous avons admiré la beauté des fleurs.	私たちは花の美しさに見とれました。	beauté	beauty
 l'entreprise	/ɑ̃.tʁə.pʁiz/	会社	n	Mon père travaille dans une grande entreprise.	父は大きな会社で働いています。	entreprise	company
@@ -3274,8 +3274,8 @@ l'activité	/ak.ti.vi.te/	活動	n	La natation est mon activité préférée.	�
 le sang	/sɑ̃/	血	n	L'infirmière m'a pris du sang au bras.	看護師さんが腕から血をとりました。	sang	blood
 l'état	/e.ta/	状態	n	La vieille voiture est en bon état.	その古い車は状態がいいです。	état	condition
 le devoir (tâche)	/də.vwaʁ/	義務・務め	n	Promener le chien, c'est mon devoir.	犬の散歩は私の務めです。	devoir	duty
-le but au football	/byt o fut.bɔl/	(得点の)ゴール	n	Il a marqué un but.	彼はゴールを決めました。	but	goal
-la bonne chance	/bɔn ʃɑ̃s/	運	n	Bonne chance pour ton contrôle !	テスト、がんばってね!	chance	luck
+le but	/byt/	(得点の)ゴール	n	Il a marqué un but.	彼はゴールを決めました。	but	goal
+la chance	/ʃɑ̃s/	運	n	Bonne chance pour ton contrôle !	テスト、がんばってね!	chance	luck
 la personne	/pɛʁ.sɔn/	人	n	C'est une personne très gentille.	彼女はとても親切な人です。	personne	person
 le talent	/ta.lɑ̃/	才能	n	Elle a du talent pour la musique.	彼女には音楽の才能があります。	talent	talent
 les excuses	/ɛks.kyz/	謝罪	n	Il a présenté ses excuses à son ami.	彼は友だちに謝りました。	excuses	apology
@@ -3365,7 +3365,7 @@ le palais	/pa.lɛ/	宮殿	n	Le roi vit dans un palais.	王様は宮殿に住ん�
 l'appartement	/a.paʁ.tə.mɑ̃/	アパート・マンション	n	Nous habitons un appartement au cinquième étage.	私たちは5階のアパートに住んでいます。	appartement	apartment
 le monument	/mɔ.ny.mɑ̃/	記念碑	n	Il y a un monument sur la place.	広場に記念碑があります。	monument	monument
 le permis de conduire	/pɛʁ.mi də kɔ̃.dɥiʁ/	免許	n	Elle a eu son permis de conduire.	彼女は運転免許を取りました。	permis de conduire	license
-la grande aventure	/ɡʁɑ̃d a.vɑ̃.tyʁ/	冒険	n	Les garçons sont partis pour une grande aventure.	少年たちは冒険に出かけました。	grande aventure	adventure
+l'aventure	/a.vɑ̃.tyʁ/	冒険	n	Les garçons sont partis pour une grande aventure.	少年たちは冒険に出かけました。	aventure	adventure
 le cerveau	/sɛʁ.vo/	脳	n	Le cerveau contrôle le corps.	脳は体をコントロールします。	cerveau	brain
 le dé à coudre	/de a kudʁ/	指ぬき	n	Mamie utilise un dé à coudre pour coudre.	おばあちゃんは縫い物のとき指ぬきを使います。	dé à coudre	thimble
 l'effort	/e.fɔʁ/	努力	n	Il a fait un gros effort pour réussir l'examen.	彼はテストに受かるため大いに努力しました。	effort	effort
@@ -3432,17 +3432,17 @@ le stylo plume	/sti.lo plym/	万年筆	n	Papi écrit des lettres au stylo plume.
 apeuré	/a.pœ.ʁe/	おびえた	a	Le chaton apeuré s'est caché sous le lit.	おびえた子ねこはベッドの下に隠れました。	apeuré	scared
 en plastique	/ɑ̃ plas.tik/	プラスチックの	a	N'utilise pas de sacs en plastique.	ビニール袋(プラスチックの袋)を使わないで。	en plastique	plastic
 fou	/fu/	めちゃくちゃな・ばかげた	a	C'est une idée folle !	それはばかげた考えだよ!	folle	crazy
-être à la bonne taille	/ɛtʁ a la bɔn taj/	(サイズが)合う	a	Ces chaussures ne sont pas à la bonne taille.	この靴は私に合いません。	à la bonne taille	fit
+être à sa taille	/ɛtʁ a sa taj/	(サイズが)合う	v	Ces chaussures ne sont pas à ma taille.	この靴は私に合いません。	à ma taille	fit
 principal	/pʁɛ̃.si.pal/	主な	a	C'est l'entrée principale.	ここが正面(主な)入口です。	principale	main
 la trousse	/tʁus/	筆箱	n	Ma trousse est pleine de stylos.	私の筆箱はペンでいっぱいです。	trousse	pencil case
 la boutique de fleurs	/bu.tik də flœʁ/	花屋	n	J'ai acheté des roses à la boutique de fleurs.	花屋でバラを買いました。	boutique de fleurs	flower shop
 total	/tɔ.tal/	合計の	a	Le coût total est de vingt dollars.	合計の費用は20ドルです。	total	total
-valoir	/va.lwaʁ/	価値がある	a	Cette vieille pièce vaut beaucoup d'argent.	この古い硬貨には大金の価値があります。	vaut	worth
+valoir	/va.lwaʁ/	価値がある	v	Cette vieille pièce vaut beaucoup d'argent.	この古い硬貨には大金の価値があります。	vaut	worth
 le décapsuleur	/de.kap.sy.lœʁ/	栓抜き	n	Tu peux me passer le décapsuleur ?	栓抜きを取ってくれる?	décapsuleur	bottle opener
 sans fin	/sɑ̃ fɛ̃/	果てしない	a	Le désert semble sans fin.	砂漠は果てしなく見えます。	sans fin	endless
 habillé (formel)	/a.bi.je/	正式な・改まった	a	Il faut une tenue habillée pour la fête.	そのパーティーには正装が必要です。	habillée	formal
 les talons hauts	/ta.lɔ̃ o/	ハイヒール	n	Elle ne peut pas marcher vite en talons hauts.	彼女はハイヒールでは速く歩けません。	talons hauts	high heels
-Joyeux Noël	/ʒwa.jø nɔ.ɛl/	陽気な	a	Joyeux Noël !	メリークリスマス!	Joyeux Noël	merry
+joyeux	/ʒwa.jø/	陽気な	a	Joyeux Noël !	メリークリスマス!	Joyeux	merry
 optimiste	/ɔp.ti.mist/	楽観的な	a	Elle est optimiste pour l'avenir.	彼女は将来について楽観的です。	optimiste	optimistic
 inestimable	/i.nɛs.ti.mabl/	大切な・貴重な	a	Cette photo a pour moi une valeur inestimable.	この写真は私にとってとても大切です。	inestimable	precious
 semblable	/sɑ̃.blabl/	似ている	a	Les deux chats se ressemblent, ils sont semblables.	その2匹のねこは似ています。	semblables	similar
@@ -3465,7 +3465,7 @@ la respiration	/ʁɛs.pi.ʁa.sjɔ̃/	息	n	Prends une grande respiration.	深く
 le couple	/kupl/	夫婦・カップル	n	Un vieux couple est assis sur le banc.	年配の夫婦がベンチに座っています。	couple	couple
 l'urgence	/yʁ.ʒɑ̃s/	緊急事態	n	En cas d'urgence, appelle le 119.	緊急のときは119番に電話して。	urgence	emergency
 l'habitude	/a.bi.tyd/	習慣・癖	n	Se ronger les ongles est une mauvaise habitude.	爪をかむのは悪い癖です。	habitude	habit
-le bon souvenir	/bɔ̃ su.və.niʁ/	思い出	n	Ce voyage est mon plus beau bon souvenir.	あの旅行は私の一番の思い出です。	bon souvenir	memory
+le souvenir	/su.və.niʁ/	思い出	n	Ce voyage est mon plus beau souvenir.	あの旅行は私の一番の思い出です。	souvenir	memory
 le pouvoir	/pu.vwaʁ/	権力	n	Le roi avait un grand pouvoir.	王は大きな権力を持っていました。	pouvoir	power
 la circulation	/siʁ.ky.la.sjɔ̃/	交通(量)	n	Il y a beaucoup de circulation ce matin.	今朝は道がひどく混んでいます。	circulation	traffic
 la dispute	/dis.pyt/	口論	n	Les frères ont eu une dispute.	兄弟は口論をしました。	dispute	argument
@@ -3497,7 +3497,7 @@ le marqueur	/maʁ.kœʁ/	マーカーペン	n	Écris ton nom avec un marqueur.	�
 le chronomètre	/kʁɔ.nɔ.mɛtʁ/	ストップウォッチ	n	L'entraîneur a utilisé un chronomètre.	コーチはストップウォッチを使いました。	chronomètre	stopwatch
 la charrette	/ʃa.ʁɛt/	荷車・ワゴン	n	Les enfants tiraient une charrette rouge.	子どもたちが赤い荷車を引きました。	charrette	wagon
 la file d'attente	/fil da.tɑ̃t/	(順番待ちの)列	n	Nous avons attendu le bus dans la file d'attente.	私たちは列に並んでバスを待ちました。	file d'attente	queue
-les soldes	/sɔld/	セール・特売	n	Le magasin fait de grandes soldes.	その店は大セールをしています。	soldes	sale
+les soldes	/sɔld/	セール・特売	n	Le magasin fait de grands soldes.	その店は大セールをしています。	soldes	sale
 le cuir	/kɥiʁ/	革	n	Ce sac est en cuir.	このかばんは革でできています。	cuir	leather
 minuit	/mi.nɥi/	真夜中	n	L'horloge a sonné minuit.	時計が真夜中の12時を打ちました。	minuit	midnight
 la solitude	/sɔ.li.tyd/	孤独	n	Le vieil homme ressentait une profonde solitude.	老人は深い孤独を感じていました。	solitude	loneliness
@@ -3596,7 +3596,7 @@ faire les courses	/fɛʁ le kuʁs/	買い物	n	Maman est allée faire les course
 le pelage	/pə.laʒ/	(動物の)毛・毛並み	n	Le chat a un pelage doux.	そのねこは柔らかい毛をしています。	pelage	fur
 l'obscurité	/ɔp.sky.ʁi.te/	暗闇	n	Les enfants avaient peur de l'obscurité.	子どもたちは暗闇を怖がりました。	obscurité	darkness
 la gentillesse	/ʒɑ̃.ti.jɛs/	親切	n	Merci pour votre gentillesse.	ご親切にありがとう。	gentillesse	kindness
-l'identifiant	/i.dɑ̃.ti.fjɑ̃/	ログイン	n	Saisis ton identifiant et ton mot de passe.	ログインIDとパスワードを入力して。	identifiant	login
+l'identifiant	/i.dɑ̃.ti.fjɑ̃/	ログインID	n	Saisis ton identifiant et ton mot de passe.	ログインIDとパスワードを入力して。	identifiant	login
 la piste d'atterrissage	/pist da.te.ʁi.saʒ/	滑走路	n	L'avion est sur la piste d'atterrissage.	飛行機は滑走路にいます。	piste d'atterrissage	runway
 la devinette	/də.vi.nɛt/	なぞなぞ	n	Tu peux résoudre cette devinette ?	このなぞなぞが解ける?	devinette	riddle
 avoir les moyens	/a.vwaʁ le mwa.jɛ̃/	(金銭的に)余裕がある	v	Nous n'avons pas les moyens d'acheter une nouvelle voiture.	新しい車を買う余裕はありません。	les moyens	afford
@@ -4585,7 +4585,7 @@ l'emporte-pièce	/ɑ̃.pɔʁt.pjɛs/	クッキー型	n	Utilise l'emporte-pièce 
 l'ornithologue amateur	/ɔʁ.ni.tɔ.lɔɡ a.ma.tœʁ/	野鳥観察者	n	L'ornithologue amateur regardait aux jumelles.	野鳥観察者が双眼鏡をのぞいた。	ornithologue amateur	bird watcher
 le présentoir à gâteaux	/pʁe.zɑ̃.twaʁ a ɡɑ.to/	ケーキスタンド	n	Les cupcakes sont sur un présentoir à gâteaux.	カップケーキがケーキスタンドに並んでいる。	présentoir à gâteaux	cake stand
 la cuillère doseuse	/kɥi.jɛʁ do.zøz/	計量スプーン	n	Utilise une cuillère doseuse pour le sel.	塩は計量スプーンで量って。	cuillère doseuse	measuring spoon
-la brique de jus	/bʁik də ʒy/	紙パックジュース	n	J'ai mis une brique de jus dans mon sac.	お弁当袋に紙パックジュースを入れた。	brique de jus	juice box
+la brique de jus	/bʁik də ʒy/	紙パックジュース	n	J'ai mis une brique de jus dans mon sac.	かばんに紙パックジュースを入れた。	brique de jus	juice box
 la boîte de céréales	/bwat də se.ʁe.al/	シリアルの箱	n	La boîte de céréales est presque vide.	シリアルの箱はほとんど空だ。	boîte de céréales	cereal box
 le marque-place	/maʁk.plas/	席札	n	Trouve ton marque-place sur la table.	テーブルで自分の席札を探して。	marque-place	place card
 la péniche	/pe.niʃ/	ハウスボート	n	Ils habitent sur une péniche.	彼らは川のハウスボートで暮らしている。	péniche	houseboat

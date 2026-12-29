@@ -2307,7 +2307,7 @@ near|在…附近|zài…fùjìn|池塘附近有一张长椅。|附近
 above|在…上方|zài…shàngfāng|飞机在云的上方飞。|上方
 below|在…下方|zài…xiàfāng|船的下方有鱼在游。|下方
 across|穿过|chuānguò|我们穿过马路吧。|穿过
-along|沿着|yánzhe|我们沿着河走了。|沿着
+along|沿着|yánzhe|我们沿着河边散步。|沿着
 around|在…周围|zài…zhōuwéi|我们坐在桌子周围。|周围
 into|进（…里）|jìn|他跳进了游泳池。|进
 through|穿过|chuānguò|火车正穿过隧道。|穿过
@@ -2360,7 +2360,7 @@ classmate|同学|tóngxué|她是我的同学。|同学
 dictionary|词典|cídiǎn|在词典里查一下这个词。|词典
 page|页|yè|翻到下一页。|页
 uniform|制服|zhìfú|我们在学校穿制服。|制服
-group|小组|xiǎozǔ|我们在小组里一起做。|小组
+group|小组|xiǎozǔ|我们正在小组里一起合作。|小组
 people|人们|rénmen|人们在排队等公交车。|人们
 parent|父母|fùmǔ|那个孩子和父母一起走着。|父母
 police|警察（总称）|jǐngchá|警察在帮助一个孩子。|警察
@@ -2382,7 +2382,7 @@ town|小镇|xiǎozhèn|我住在一个小镇上。|小镇
 convenience store|便利店|biànlìdiàn|我在便利店买了饮料。|便利店
 amusement park|游乐园|yóulèyuán|我们去了游乐园。|游乐园
 cafeteria|食堂|shítáng|我们在食堂吃午饭。|食堂
-festival|节日庙会|jiérì miàohuì|我们去了夏天的节日庙会。|节日庙会
+festival|庆典|qìngdiǎn|我们去了夏日庆典。|庆典
 hobby|爱好|àihào|我的爱好是拍照。|爱好
 health|身体健康|shēntǐ jiànkāng|蔬菜对身体健康有好处。|身体健康
 life|一生|yìshēng|这是蝴蝶的一生。|一生
@@ -2392,7 +2392,7 @@ orange|橙子|chéngzi|她正在剥橙子。|橙子
 rice ball|饭团|fàntuán|我午饭吃了一个饭团。|饭团
 sign|标志|biāozhì|这个标志的意思是停下。|标志
 far|远|yuǎn|山离这里很远。|很远
-happen|发生|fāshēng|花瓶发生了什么事？|发生
+happen|发生|fāshēng|发生了什么事？花瓶怎么碎了？|发生
 hurt|疼|téng|我的膝盖疼。|疼
 pass|传（球）|chuán|把球传给我！|传给
 left|左|zuǒ|在拐角处向左转。|向左
@@ -2500,7 +2500,7 @@ decrease|减少|jiǎnshǎo|鱼的数量减少了。|减少
 expand|扩张|kuòzhāng|这座城市正在迅速扩张。|扩张
 jacket|夹克|jiákè|穿上夹克吧，外面很冷。|夹克
 printer|打印机|dǎyìnjī|打印机没有纸了。|打印机
-boss|老板|lǎobǎn|老板给了我一个新项目。|老板
+boss|老板|lǎobǎn|老板给我安排了一项新工作。|老板
 bruise|瘀青|yūqīng|他的膝盖上有一大块瘀青。|瘀青
 subway|地铁|dìtiě|我坐地铁上班。|地铁
 lawn|草坪|cǎopíng|孩子们在草坪上玩。|草坪
@@ -2701,7 +2701,7 @@ pipe|管道|guǎndào|水通过管道流过来。|管道
 visa|签证|qiānzhèng|去这个国家需要签证。|签证
 attention|注意|zhùyì|请大家注意。|注意
 character|人物|rénwù|那个故事的主要人物是一只狐狸。|人物
-danger|风险|fēngxiǎn|这个标志提醒有风险。|风险
+danger|危险|wēixiǎn|这个标志提醒人们有危险。|危险
 event|活动|huódòng|学校的活动非常成功。|活动
 insect|昆虫|kūnchóng|甲虫是一种昆虫。|昆虫
 mood|心情|xīnqíng|她今天心情很好。|心情
@@ -2750,7 +2750,7 @@ fail|没通过|méi tōngguò|他没通过驾照考试。|没通过
 mention|提到|tídào|她提到了你的名字。|提到
 prove|证明|zhèngmíng|你能证明吗？|证明
 release|放飞|fàngfēi|他们把鸟放飞到天空中。|放飞
-scare|吓|xià|大的声音吓到了猫。|吓
+scare|吓|xià|巨大的声音吓到了猫。|吓
 suppose|猜想|cāixiǎng|我猜想你饿了。|猜想
 annoy|烦人|fánrén|苍蝇真烦人。|烦人
 delete|删除|shānchú|我删除了旧照片。|删除
@@ -2897,7 +2897,7 @@ experience|经历|jīnglì|露营是一次愉快的经历。|经历
 knowledge|知识|zhīshi|书给我们知识。|知识
 opinion|意见|yìjiàn|你的意见是什么？|意见
 space|太空|tàikōng|宇航员在太空中旅行。|太空
-accident|事故|shìgù|路上发生了一起车祸事故。|事故
+accident|事故|shìgù|路上发生了一起交通事故。|事故
 birth|出生|chūshēng|宝宝的出生让大家都很开心。|出生
 channel|频道|píndào|请换个频道。|频道
 complaint|投诉|tóusù|顾客投诉了。|投诉
@@ -2990,7 +2990,7 @@ coast|海岸|hǎi'àn|我们沿着海岸开车。|海岸
 difference|区别|qūbié|你能看出区别吗？|区别
 fact|事实|shìshí|这里有一个关于鲸鱼的有趣事实。|事实
 law|法律|fǎlǜ|偷窃是违反法律的。|法律
-pain|疼痛|téngtòng|我背上有疼痛。|疼痛
+pain|疼痛|téngtòng|我感到背部疼痛。|疼痛
 speech|演讲|yǎnjiǎng|市长发表了演讲。|演讲
 advertisement|广告|guǎnggào|我看到了一个新手机的广告。|广告
 border|边境|biānjìng|我们越过边境进入了法国。|边境
@@ -3086,7 +3086,7 @@ direction|方向|fāngxiàng|车站在哪个方向？|方向
 fashion|时尚|shíshàng|她非常喜欢时尚。|时尚
 lesson|课|kè|我今天有钢琴课。|钢琴课
 pair|双|shuāng|我需要一双新鞋。|一双
-step|一步|yī bù|宝宝迈出了第一步。|第一步
+step|一步|yí bù|宝宝迈出了第一步。|第一步
 agreement|协议|xiéyì|他们达成协议后握了手。|协议
 bottom|底部|dǐbù|硬币沉到了泳池底部。|底部
 charity|慈善机构|císhàn jīgòu|我们给慈善机构捐了钱。|慈善机构
@@ -3140,14 +3140,14 @@ run out|用光|yòngguāng|牛奶用光了。|用光
 break down|抛锚|pāomáo|我们的车在高速公路上抛锚了。|抛锚
 get over|痊愈|quányù|她的感冒很快就痊愈了。|痊愈
 hand out|分发|fēnfā|老师分发了试卷。|分发
-fall over|倒下|dǎoxià|自行车被风吹倒了，倒下了。|倒下
+fall over|倒下|dǎoxià|风一吹，自行车就倒下了。|倒下
 stay up|熬夜|áoyè|我熬夜看书。|熬夜
 get back|到家|dàojiā|你几点到家的？|到家
 necessary|必需的|bìxū de|水是生命必需的。|必需
 international|国际的|guójì de|这是一所国际学校。|国际
 clear|清澈的|qīngchè de|湖水很清澈。|清澈
 familiar|眼熟的|yǎnshú de|那张脸看着很眼熟。|眼熟
-ill|生病的|shēngbìng de|她病了一个星期，一直生病。|生病
+ill|生病的|shēngbìng de|她整整一个星期都在生病。|生病
 odd|不成对的|bù chéngduì de|他穿着不成对的袜子。|不成对
 regular|规律的|guīlǜ de|规律的运动对身体好。|规律
 chubby|胖嘟嘟的|pàngdūdū de|宝宝的脸蛋胖嘟嘟的。|胖嘟嘟
@@ -3161,7 +3161,7 @@ nutritious|有营养的|yǒu yíngyǎng de|鸡蛋很有营养。|有营养
 polar|极地的|jídì de|极地非常寒冷。|极地
 seasonal|应季的|yìngjì de|这家店卖应季水果。|应季
 suitable|适合的|shìhé de|这部电影适合孩子看。|适合
-unfair|不公平的|bù gōngpíng de|裁判的判决不公平。|不公平
+unfair|不公平的|bù gōngpíng de|裁判的判罚不公平。|不公平
 well-known|知名的|zhīmíng de|她是一位知名歌手。|知名
 entirely|全部|quánbù|墙全部被常春藤覆盖了。|全部
 lately|近来|jìnlái|我近来很忙。|近来
@@ -3173,7 +3173,7 @@ recipe|食谱|shípǔ|这是奶奶的饼干食谱。|食谱
 church|教堂|jiàotáng|村里有一座古老的教堂。|教堂
 oatmeal|燕麦粥|yànmàizhōu|我早餐吃燕麦粥。|燕麦粥
 prison|监狱|jiānyù|小偷被送进了监狱。|监狱
-seat|座位|zuòwèi|请就座，坐到座位上。|座位
+seat|座位|zuòwèi|请坐到座位上。|座位
 action|动作|dòngzuò|我喜欢动作片。|动作
 beauty|秀美|xiùměi|我们赞叹花儿的秀美。|秀美
 company|公司|gōngsī|我爸爸在一家大公司工作。|公司
@@ -3238,8 +3238,8 @@ let down|让…失望|ràng shīwàng|别让我失望。|失望
 get off|下车|xià chē|在下一站下车。|下车
 take after|像|xiàng|她长得像她妈妈。|像
 line up|排队|páiduì|请在门口排队。|排队
-possible|可能的|kěnéng de|这里可以游泳吗？有可能吗？|可能
-digital|数字的|shùzì de|我有一块电子表，数字的。|数字
+possible|可能的|kěnéng de|在这里游泳是可能的吗？|可能
+digital|数字的|shùzì de|我有一块数字手表。|数字
 common|常见的|chángjiàn de|麻雀是常见的鸟。|常见
 final|最后的|zuìhòu de|这是本赛季最后的比赛。|最后
 innocent|无辜的|wúgū de|那个男人说他是无辜的。|无辜
@@ -3332,7 +3332,7 @@ cheer up|振作|zhènzuò|振作起来！明天又是新的一天。|振作
 look around|四处看看|sìchù kànkan|我们在市场四处看看吧。|四处看看
 fall asleep|入睡|rùshuì|宝宝在我怀里入睡了。|入睡
 dress up|装扮|zhuāngbàn|孩子们装扮成了海盗。|装扮
-make sure|务必|wùbì|务必确认门锁好了。|务必
+make sure|确认|quèrèn|务必确认门锁好了。|确认
 impossible|不可能的|bù kěnéng de|搬起这块石头是不可能的。|不可能
 electric|电动的|diàndòng de|他开电动汽车。|电动
 complete|完整的|wánzhěng de|我的邮票收藏完整了。|完整
@@ -3369,7 +3369,7 @@ brain|大脑|dànǎo|大脑控制身体。|大脑
 thimble|顶针|dǐngzhen|奶奶缝东西时用顶针。|顶针
 effort|努力|nǔlì|他为了通过考试付出了很大努力。|努力
 government|政府|zhèngfǔ|政府建了一座新桥。|政府
-meal|顿饭|dùn fàn|我们一天吃三顿饭。|三顿饭
+meal|饭|fàn|我们一天吃三顿饭。|饭
 piece|块|kuài|我可以吃一块蛋糕吗？|块
 tradition|传统|chuántǒng|打年糕是新年的传统。|传统
 appointment|预约|yùyuē|我三点有牙医预约。|预约
@@ -3432,7 +3432,7 @@ scared|惊恐的|jīngkǒng de|惊恐的小猫躲到了床底下。|惊恐
 plastic|塑料的|sùliào de|不要用塑料袋。|塑料
 crazy|疯狂的|fēngkuáng de|那是个疯狂的主意！|疯狂
 fit|合脚的|héjiǎo de|这双鞋不合脚。|合脚
-main|主要的|zhǔyào de|这是主入口。|主入口
+main|主要的|zhǔyào de|这是主要入口。|主要
 pencil case|笔袋|bǐdài|我的笔袋里装满了笔。|笔袋
 flower shop|花店|huādiàn|我在花店买了玫瑰。|花店
 total|总的|zǒng de|总费用是二十美元。|总费用
@@ -3482,7 +3482,7 @@ poem|诗|shī|她写了一首关于大海的诗。|诗
 pressure|胎压|tāiyā|检查一下轮胎的胎压。|胎压
 relief|松了一口气|sōngle yì kǒu qì|我松了一口气！钥匙找到了。|松了一口气
 parking lot|停车场|tíngchēchǎng|停车场满了。|停车场
-speed|速度|sùdù|列车高速行驶，速度很快。|速度
+speed|速度|sùdù|列车以很快的速度行驶。|速度
 subject|科目|kēmù|数学是我喜欢的科目。|科目
 textbook|课本|kèběn|打开课本第十页。|课本
 treatment|治疗|zhìliáo|他正在接受膝盖的治疗。|治疗
@@ -3576,7 +3576,7 @@ life jacket|救生衣|jiùshēngyī|在船上要穿救生衣。|救生衣
 poet|诗人|shīrén|诗人朗读了他的新作品。|诗人
 pride|自豪|zìháo|她自豪地看着奖牌。|自豪
 religion|宗教|zōngjiào|各种宗教的人都来这座城市。|宗教
-shape|形状|xíngzhuàng|那朵云是心形的形状。|形状
+shape|形状|xíngzhuàng|那朵云的形状像一颗心。|形状
 spice|香料|xiāngliào|这道咖喱放了很多香料。|香料
 summary|摘要|zhāiyào|写一篇故事的简短摘要。|摘要
 theme|主题|zhǔtí|派对的主题是海盗。|主题
@@ -3587,7 +3587,7 @@ hot spring|温泉|wēnquán|我们在温泉里放松。|温泉
 badge|徽章|huīzhāng|他的夹克上别着一枚星形徽章。|徽章
 clipboard|写字板|xiězìbǎn|教练在写字板上记录。|写字板
 escalator|自动扶梯|zìdòng fútī|坐自动扶梯上二楼。|自动扶梯
-medal|奖牌|jiǎngpái|她获得了金牌。|金牌
+medal|奖牌|jiǎngpái|她获得了一枚奖牌。|奖牌
 string|细绳|xìshéng|用细绳把箱子捆起来。|细绳
 wand|魔杖|mózhàng|仙女挥动了魔杖。|魔杖
 rice cooker|电饭煲|diànfànbāo|米饭在电饭煲里。|电饭煲
