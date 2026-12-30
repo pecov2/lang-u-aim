@@ -17,7 +17,7 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .qz-prog i.s{background:color-mix(in srgb,var(--hl) 80%,var(--paper))}
 .qz-prog b{display:block;height:100%;background:var(--pg);transform-origin:0 50%;transform:scaleX(0);transition:transform .35s var(--ease)}
 .qz-prog i.c{box-shadow:0 0 0 1.5px var(--paper),0 0 0 3px var(--ink)}
-.qz-cnt{flex:none;margin:0;font-size:min(.8rem,calc(4vw/var(--z,1)));color:var(--sub);min-width:5.2em;text-align:right;line-height:1;white-space:nowrap}
+.qz-cnt{flex:none;margin:0;font-size:min(.8rem,calc(4vw/var(--z,1)));color:var(--sub);min-width:6.2em;text-align:right;line-height:1;white-space:nowrap}
 .qz-cnt b{font-size:1.4em;color:var(--ink);margin:0 2px;font-variant-numeric:tabular-nums}
 .qz-pv{flex:none;height:32px;display:flex;align-items:center;justify-content:flex-end}
 .qz-prev{display:flex;align-items:center;gap:7px;max-width:100%;height:32px;border:0;background:none;padding:0 2px 0 8px;font-size:.82rem;line-height:1.3;color:var(--sub);white-space:nowrap;text-align:left}
@@ -278,3 +278,19 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .big .qz-stage{overflow:auto;display:block;padding-bottom:16px}.big .qz-card{max-height:none;min-height:0;margin:0 0 14px;padding-bottom:18px}.big .qz-box{container-type:normal;height:auto;overflow:visible;display:block}
 .big .qz-opts.grid{width:100%}.big .qz-opts.list{height:auto;display:grid;grid-template-rows:none}.big .qz-o.txt{padding:14px 18px;font-size:calc(24px/var(--z,1))!important}.big .qz-cap{height:auto;min-height:56px;padding:8px 6px;font-size:calc(21px/var(--z,1))!important}.big .qz-cap>span{-webkit-line-clamp:4}
 .big .qz-b{font-size:calc(17px/var(--z,1))}.big .qz-ask{font-size:calc(20px/var(--z,1))}.big .qz-rev{font-size:calc(18px/var(--z,1))}.big .qz-sent{font-size:calc(32px/var(--z,1))}.big .say{line-height:0}
+.ld .qz-o.pic{background:repeating-linear-gradient(135deg,var(--paper) 0 10px,color-mix(in srgb,var(--line) 45%,var(--paper)) 10px 20px)}
+.qz-ans.lw{gap:12px}.qz-ans.lw>img{width:min(30%,104px)!important}.qz-fh{flex-wrap:wrap}.qz-fh b{word-break:auto-phrase}
+.qr-k{display:inline-block;margin-left:8px;background:var(--hl);color:var(--ink);border-radius:99px;padding:1px 11px;font-size:.88rem}
+.qr-f.q3 .q-go{flex-basis:6.4em;padding:8px 6px;font-size:min(.94rem,4vw,20px)}.qr-f.q3 .q-go>span{line-height:1.3}
+.qz-keys{font-size:min(.82rem,16px)}
+.ah-langs a small{display:block;font:500 .72rem/1.3 var(--sans,inherit);letter-spacing:0;white-space:nowrap}.ah-langs a:has(small){padding:5px 6px;width:auto;min-width:56px}
+@media (max-width:539px) and (min-height:740px){.qz[data-k=ex]:not(.big *) .qz-card{max-height:min(270px,32vh);margin-bottom:0}.qz[data-k=ex]:not(.big *) .qz-box{margin-block:auto}.qz-ask{font-size:min(.96rem,calc(4.2vw/var(--z,1)))}.qz-word{font-size:calc(clamp(1.1rem,calc((var(--mw) - 40px)/(var(--n,5)*.6)),min(3.9rem,70px))/var(--z,1))}.qz-ipa{font-size:1.1rem}.qz-sent{font-size:calc(clamp(22px,min(2.1rem,8vw),38px)/min(var(--z,1),1.4))}}
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz-fb.sheet{top:44px;border-radius:0 18px 0 0}.qz-you img{display:none}.qz-you{padding:5px 12px}.qz-you small{display:inline;margin-right:8px}.qz-you p{display:block}.qz-fh small{display:none}
+.qz:is([data-k=pic],[data-k=ex]) .qz-card{flex-basis:50%}.qz:is([data-k=pic],[data-k=ex]) .qz-fb.sheet{width:calc(50% + 14px)}.qz:is([data-k=pic],[data-k=ex]) .qz-box{justify-items:start}
+.qr-fl{width:112px!important}.qr-p{margin-top:6px}.qr-h{font-size:1.1rem!important}.qx .q-score{margin:2px 0 0;font-size:.86rem}}
+.big .qz-b{font-size:calc(min(17px,4vw)/var(--z,1))}
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz-ai{display:inline!important;margin-right:12px!important}.qz-am{display:inline!important}.qz-fh{margin-bottom:2px}.qz-fh b{font-size:1rem}.qz-fs{padding:6px 16px 2px!important}.qz-ex{margin-top:5px;padding-top:5px}.qz-aw .say,.qz-ex .say{width:34px;height:34px}}
+.ah .ah-langs a:has(small){flex:1 0 auto}
+@media (min-width:761px) and (min-height:501px){.ah .ah-langs:has(small){display:flex;flex-wrap:wrap}.ah .ah-langs a:has(small){min-width:62px;padding:5px 7px}.ah .ah-g:has(small){grid-template-columns:minmax(0,1fr) minmax(0,470px)}}
+@media (min-width:761px) and (max-width:900px) and (min-height:501px){.ah .ah-g:has(small){grid-template-columns:minmax(0,1fr)}}
+@media (min-width:761px) and (max-width:900px) and (min-height:501px){.ah .ah-langs a:has(small){flex:0 0 auto}}

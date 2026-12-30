@@ -1249,7 +1249,7 @@ def app_head(slug, key, title, desc):
     i_ = desc.find("。") + 1
     lead_ = f'{desc[:i_]}<span class="ah-m">{desc[i_:]}</span>' if 0 < i_ < len(desc) else desc
     others = "".join(f'<a href="/apps/{s}-{key}/"><span>{n}</span>{t} →</a>' for s, n, _e, t, *_ in APPS if s != slug)
-    langs = "".join(f'<a href="/apps/{slug}-{k}/" style="--lc:{LANGS[k][4]}"{" aria-current=\"page\"" if k == key else ""} lang="{LANGS[k][3]}" title="{LANGS[k][1]}">{k.upper()}</a>'
+    langs = "".join(f'<a href="/apps/{slug}-{k}/" style="--lc:{LANGS[k][4]}"{" aria-current=\"page\"" if k == key else ""} lang="{LANGS[k][3]}" title="{LANGS[k][1]}" aria-label="{LANGS[k][1]}">{k.upper()}{"<small lang=ja>" + LANGS[k][1] + "</small>" if slug == "words" else ""}</a>'
                     for k in LANGS if k in WORDSETS)
     return (f'<section class="l-head ah" style="--c:{color}"><div class="in"><p class="crumb"><a href="/">ことばラボ</a><a href="/apps/">アプリ</a><span>{esc(ja)}</span></p>'
             f'<div class="ah-g"><div><p class="kicker"><span>{no}</span>{e} · {en}</p><h1>{esc(title)}</h1><p class="lh-lead">{lead_}</p><p class="app-x">{others}</p></div>'

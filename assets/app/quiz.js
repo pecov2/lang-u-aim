@@ -86,6 +86,11 @@ const adPad=()=>{if(!ov)return;let t=0,b=0;document.querySelectorAll('ins.adsbyg
 /* 押しまちがい防止: 前の画面で押したのと同じ場所を続けて押したときだけ、受けつけない(ほかの場所はすぐ効く) */
 let pA=null,pB=null;const press_=e=>{pA=pB;pB={x:e.clientX,y:e.clientY,t:Date.now()}};
 const echo_=()=>{const d=Date.now();if(d-st.t0<150)return true;if(!pA||!pB||d-pB.t>400)return false;const r=(pA.t<st.t0+60||pA.ig)&&pB.t-pA.t<(pA.ig?380:550)&&Math.hypot(pB.x-pA.x,pB.y-pA.y)<80;if(r)pB.ig=1;return r};
+const FIT='.qz-word,.qz-aw b,.qz-sent,.qz-ae,.q-steps i,.qr-x b,.ql-w b,.wc-w b,.qz-you b';
+function fit_(root){if(!root)return;const L=[...root.querySelectorAll(FIT)];L.forEach(e=>{e.style.fontSize='';e.style.overflowWrap='normal';e.style.minWidth='0'});
+const m=L.map(e=>{const p=getComputedStyle(e).display==='inline'?e.parentNode:e;return [p.clientWidth,p.scrollWidth,parseFloat(getComputedStyle(e).fontSize)]});
+L.forEach((e,i)=>{const [c,w,f]=m[i];if(c>20&&w>c+1){const A=e.closest('.qz-ans');if(A&&c/w<.8&&!A.classList.contains('lw')){A.classList.add('lw');return fit_(root)}const z=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z'))||1;e.style.fontSize=Math.max(c/w*.97*f,11)/(ov&&parseFloat(ov.style.getPropertyValue('--z'))||z)+'px';if(c/w*f<11)e.style.overflowWrap=''}})}
+addEventListener('resize',()=>{fit_(ov);fit_(document.getElementById('qa'))});
 const zoom_=()=>{if(!ov)return;const m=x=>{const e=document.createElement('span');e.textContent='あいうえおかきくけこ';e.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font:20px/1 sans-serif;'+x;ov.appendChild(e);const w=e.offsetWidth;e.remove();return w},z=m('')/(m('-webkit-text-size-adjust:none!important;text-size-adjust:none!important')||1);ov.style.setProperty('--z',z>1.06?Math.min(2.4,z).toFixed(2):1);ov.classList.toggle('big',Math.max(z,parseFloat(getComputedStyle(document.documentElement).fontSize)/16)>=1.45)};addEventListener('resize',zoom_);
 function openQ(){if(ov)return;app.style.minHeight=app.offsetHeight+'px';app.innerHTML='';ov=document.createElement('div');ov.className='qx google-anno-skip';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label',D.name+'の単語4択クイズ');ov.style.setProperty('--c',C_());/* 赤い色の言語では、進みぐあいが「まちがい」に見えないように墨色にする */ov.style.setProperty('--pg',/^(ko|zh|pt)$/.test(D.lang)?'var(--ink)':'var(--c)');/* 花の色。ドイツ語の色は黒に近いので金色に */ov.style.setProperty('--fl',D.lang==='de'?'#E3A92B':'var(--c)');toast();document.body.appendChild(ov);document.documentElement.classList.add('qx-on');under().forEach(x=>{x.inert=true});
 try{history.pushState({qx:1},'')}catch(_){}document.addEventListener('keydown',keys);ov.addEventListener('pointerdown',press_,true);pA=pB=null;zoom_();adPad();adT=setInterval(adPad,700)}
@@ -129,11 +134,11 @@ ${book&&n===WB.length?`<p class="q-next">この単語帳は、ぜんぶ習得済
 ${!td&&!run&&(n||inP)?`<p class="q-next">きょうの復習は終わっています。${nd.length?`次は${nd.map(([i,x])=>`${i===1?'あした':i+'日後'}に${x}語`).join('、')}。`:''}</p>`:''}
 ${sk.today?`<p class="q-next">きょうは${sk.today}問${sk.n>1?`・${sk.n}日連続`:''} <a href="/note/">学習ノート →</a></p>`:''}
 ${x&&x.xi&&y.length===3?`<div class="q-steps"><p>1つの単語を、3つの形で覚えます</p><ol><li><b>絵で選ぶ</b><span class="q-s1"><i lang="${D.tts}">${esc(x.w)}</i><span>${[y[0],x,y[1],y[2]].map(w=>`<img src="${w.xi}" alt="" width="400" height="300"${w===x?' class="on"':''}>`).join('')}</span></span></li><li><b>意味を選ぶ</b><span class="q-s2"><i lang="${D.tts}">${esc(x.w)}</i><span><em class="on">${esc(x.m)}</em><em>${esc(y[0].m)}</em></span></span></li><li><b>例文で選ぶ</b><span class="q-s3"><i lang="${D.tts}">${hl(x)}</i><img src="${x.xi}" alt="" width="400" height="300" class="on"></span></li></ol><p class="q-s0">はじめて見る単語は、勘で答えて大丈夫です。まちがいには数えません。</p></div>`:''}
-<details class="q-help"><summary>復習のしくみ</summary><ul><li>まちがえた問題は、少しあとにもう一度出ます。</li><li>まちがえずにできた単語は、次の日以降にもう一度出て、それもできると習得済みになります。</li><li>習得済みの単語は 3日後 → 1週間後 → 16日後 → 1か月後…と、忘れかけたころに復習で出ます。(<a href="/posts/study-spacing/">なぜ間をあけるの？</a>)</li><li>出題中の上の棒は、1マスが1語です。黄色は見た語で、答えるたびに色がのびます。</li><li>途中でやめても、答えたところまで記録されます。同じ日のうちなら「つづきから」で再開できます。</li><li>「すべての単語」では、やさしい単語から順に出ます。</li></ul></details>
+<details class="q-help"><summary>復習のしくみ</summary><ul><li>まちがえた問題は、少しあとにもう一度出ます。</li><li>まちがえずにできた単語は、次の日以降にもう一度出て、それもできると習得済みになります。</li><li>習得済みの単語は 3日後 → 1週間後 → 16日後 → 1か月後…と、忘れかけたころに復習で出ます。(<a href="/posts/study-spacing/">なぜ間をあけるの？</a>)</li><li>出題中の上の棒は、1マスが1語です。黄色は見た語で、正解するたびに色がのび、3つの形にぜんぶ正解すると1マスがうまります。</li><li>途中でやめても、答えたところまで記録されます。同じ日のうちなら「つづきから」で再開できます。</li><li>「すべての単語」では、やさしい単語から順に出ます。</li></ul></details>
 <button type="button" class="q-cfg" id="cfg">${ic.vol}<span>設定</span><small>音量・テンポ・1回の語数</small></button>
 ${window.kqSync?kqSync.panel():''}
 ${n?'<button class="q-reset" type="button" id="rs">記録を消す</button>':''}</div>`;
-const bk=$('#bk'),nb=$('#nb'),ct=$('#cont');{const b=ct||$('#rv')||$('#go'),t=b.querySelector('span');(t||b.querySelector('small')).insertAdjacentHTML(t?'beforeend':'beforebegin',kbd('Enter'))}if(BOOKS.length)bk.onclick=books;if(nb)nb.onclick=books;$('#cfg').onclick=settings;bindSync();
+fit_(app);const bk=$('#bk'),nb=$('#nb'),ct=$('#cont');{const b=ct||$('#rv')||$('#go'),t=b.querySelector('span');(t||b.querySelector('small')).insertAdjacentHTML(t?'beforeend':'beforebegin',kbd('Enter'))}if(BOOKS.length)bk.onclick=books;if(nb)nb.onclick=books;$('#cfg').onclick=settings;bindSync();
 const unlock=()=>{if(S){const u=new SpeechSynthesisUtterance(' ');u.lang=D.tts;u.volume=0;S.speak(u)}};
 if(ct)ct.onclick=()=>{unlock();resume()};
 $('#go').onclick=()=>{unlock();pickSet(true)};const rv=$('#rv');if(rv)rv.onclick=()=>{unlock();review()};
@@ -191,7 +196,7 @@ function prog(){const all=inOrder(),from=st.i+(st.done?1:0),rem={};st.qs.forEach
 const f=w=>Math.max(0,1-(rem[w.id]||0)/(st.n0[w.id]||1)),cls=w=>(st.miss[w.id]?'m ':'')+(f(w)>=1?'f ':'')+(st.ans[w.id]?'s ':'')+(w.id===cur?'c':'');
 const seg=ov.querySelectorAll('.qz-prog i');all.forEach((w,j)=>{seg[j].className=cls(w);seg[j].firstChild.style.transform=`scaleX(${f(w)})`});
 const p=ov.querySelector('.qz-prog');p.setAttribute('aria-valuenow',Math.round(all.reduce((a,w)=>a+f(w),0)/all.length*100));p.setAttribute('aria-valuetext',`のこり${left}問`);
-ov.querySelector('.qz-cnt').innerHTML=`<b>${Math.min(st.i+1,st.qs.length)}</b>問め`;ov.querySelector('.qz-cnt').dataset.left=left;
+ov.querySelector('.qz-cnt').innerHTML=`のこり<b>${left}</b>問`;ov.querySelector('.qz-cnt').dataset.left=left;
 ov.querySelector('.qz-rail ol').innerHTML=all.map(w=>`<li class="${cls(w)}${st.ans[w.id]?'':' u'}">${st.ans[w.id]?`<span lang="${D.tts}">${esc(w.w)}</span>`:'<span></span>'}<em>${Array.from({length:st.n0[w.id]||1},(_,j)=>`<i class="${j<Math.round(f(w)*(st.n0[w.id]||1))?'on':''}"></i>`).join('')}</em></li>`).join('')}
 /* 長いことばは、いちばん長い1語が入る大きさにする */
 const wide=t=>Math.max(...t.split(/[\s-]+/).map(x=>[...x].reduce((a,c)=>a+(/[\u1100-\u9fff\uac00-\ud7af]/.test(c)?1.75:/\p{M}/u.test(c)?.2:1),0)),t.length>16?t.length*.62:0,5);
@@ -199,7 +204,7 @@ const ASK={pic:'この単語に合う絵は？',txt:'この単語の意味は？
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;clearTimeout(st.tm);st.cur=cur;st.k=k;st.hint=0;st.slow=0;st.done=false;st.tapNext=false;st.t0=Date.now();
 const opts=optsOf(cur),root=ov.querySelector('.qz');root.dataset.k=k;root.classList.remove('dn');
 const fb=ov.querySelector('.qz-fb');fb.className='qz-fb';fb.innerHTML='';
-const pv=ov.querySelector('.qz-pv');pv.innerHTML=st.prev?`<button type="button" class="qz-prev ${['b','g','n'][+st.prev.ok]}" aria-label="ひとつ前の単語 ${esc(st.prev.w.m)} のカードを開く"><span class="qz-mk">${['×','○','!'][+st.prev.ok]}</span>${st.prev.w.xi?`<img src="${st.prev.w.xi}" alt="" width="64" height="48">`:''}<span class="qz-pt"><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>${esc(st.prev.w.m)}</small></span></button>`:`<p class="qz-lg">上の棒は1マスが1語。<wbr>${st.words.length?'<i></i>見た語 ':''}<i class="on"></i>答えた語</p>`;
+const pv=ov.querySelector('.qz-pv');pv.innerHTML=st.prev?`<button type="button" class="qz-prev ${['b','g','n'][+st.prev.ok]}" aria-label="ひとつ前の単語 ${esc(st.prev.w.m)} のカードを開く"><span class="qz-mk">${['×','○','!'][+st.prev.ok]}</span>${st.prev.w.xi?`<img src="${st.prev.w.xi}" alt="" width="64" height="48">`:''}<span class="qz-pt"><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>${esc(st.prev.w.m)}</small></span></button>`:`<p class="qz-lg">上の棒は1マスが1語。<wbr>${st.words.length?'<i></i>見た ':''}<i class="on"></i>正解した分</p>`;
 if(st.prev)pv.firstChild.onclick=()=>wcard([pv.w=st.prev.w],0);
 const card=ov.querySelector('.qz-card');card.style.cssText='';card.classList.remove('hn');card.innerHTML=`<p class="qz-ask">${cur.rev?'<span class="qz-rev">復習</span>':!seen.has(w.id)?'<span class="qz-rev n">はじめて</span>':''}${ASK[k]}</p>${k==='ex'?`<p class="qz-sent" lang="${D.tts}">${hl(w)}</p><p class="qz-tr" aria-hidden="true">${esc(w.t)}</p>`
  :k==='ear'?`<button class="qz-ear" type="button" aria-label="もう一度聞く">${ic.spk}</button>`
@@ -212,8 +217,8 @@ const ob=(o,j)=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o
 const box=ov.querySelector('.qz-box');box.style.flex='';box.scrollTop=0;box.innerHTML=`<div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}" role="group" aria-label="答えをえらぶ">${opts.map(ob).join('')}</div>`;
 box.querySelectorAll('.qz-o').forEach(b=>b.onclick=()=>{if(st.done||echo_())return;toast();st.un=null;answer(w,b.dataset.w===w.id,b)});
 const hb=ov.querySelector('.qz-b[data-a=hint]');hb.disabled=false;hb.lastChild.textContent='ヒント';ov.querySelector('.qz-b[data-a=spk]').lastChild.textContent='音声';ov.querySelectorAll('.qz-b').forEach(b=>{if(b!==hb)b.disabled=false});
-{const im=[...box.querySelectorAll('img')].filter(i=>!i.complete);if(im.length){box.classList.add('ld');let n=im.length;const one=()=>{if(--n<=0)box.classList.remove('ld')};im.forEach(i=>{i.addEventListener('load',one);i.addEventListener('error',one)});setTimeout(()=>{if(st.cur===cur)box.classList.remove('ld')},6000)}else box.classList.remove('ld')}
-prog();saveRun();warm(cur);warm(st.qs[st.i+1]);warm(st.qs[st.i+2]);focusQ();
+{const im=[...box.querySelectorAll('img')].filter(i=>!i.complete);if(im.length){box.classList.add('ld');let n=im.length;const one=()=>{if(--n<=0)box.classList.remove('ld')};im.forEach(i=>{i.addEventListener('load',one);i.addEventListener('error',one)});setTimeout(()=>{if(st.cur!==cur||st.done||!box.classList.contains('ld'))return;if(k==='ex'){im.length=0;box.querySelectorAll('.qz-o').forEach(o=>{const i=o.querySelector('img');if(i){const s=document.createElement('span');s.className='qz-alt';s.textContent=W.find(x=>x.id===o.dataset.w).m;i.replaceWith(s)}});box.classList.remove('ld')}},6000)}else box.classList.remove('ld')}
+zoom_();fit_(card);prog();saveRun();warm(cur);warm(st.qs[st.i+1]);warm(st.qs[st.i+2]);focusQ();
 const at=st.i;if(CF.auto)setTimeout(()=>{if(ov&&st.cur===cur&&st.i===at&&!st.done)say(k==='ex'?w.e:w.w)},200)}
 function act(a){const cur=st.cur,w=cur&&cur.w,k=st.k;if(a==='cfg'){clearTimeout(st.tm);settings();return}
 if(a==='spk'){const b=ov.querySelector('.qz-b[data-a=spk]').lastChild;say(k==='ex'&&!st.done?w.e:w.w,st.slow);st.slow=!st.slow;b.textContent=st.slow?'ゆっくり':'音声';return}
@@ -258,14 +263,14 @@ if(good&&(!first||CF.pace==='fast')){const self=CF.pace==='self'&&!skip;fb.class
  st.tapNext=true;st.go=()=>{clearTimeout(st.tm);st.tm=setTimeout(nx,450)};const t0=Date.now(),tick=()=>{if(CF.pace==='mid'&&!skip&&S&&S.speaking&&Date.now()-t0<1900)st.tm=setTimeout(tick,120);else nx()};st.tm=setTimeout(tick,skip?250:CF.pace==='fast'?(first?900:420):st.k==='ex'?Math.min(2200,1100+w.t.length*35):900);return}
 const ch=btn&&!good?W.find(x=>x.id===btn.dataset.w):null;
 const late=btn&&!good&&innerWidth<1100;fb.className='qz-fb sheet '+(good?'ok':first?'first':'ng')+(late?' late':'');
-fb.innerHTML=`<div class="qz-fs"><p class="qz-fh"><span class="qz-fm">${good?ic.ok:first?'!':ic.x}</span><b>${good?'正解！':first?'はじめての単語です':'正解はこちら'}</b><small>${good?'はじめての単語':first?'まちがいには数えません':more?'少しあとに、もう一度出ます':'次の回に、また出ます'}</small></p>
+fb.innerHTML=`<div class="qz-fs"><p class="qz-fh"><span class="qz-fm">${good?ic.ok:first?'!':ic.x}</span><b>${good?'正解！':`正解は<wbr>「${esc(w.m)}」`}</b><small>${good?'はじめての単語':first?'はじめての単語なので、まちがいには数えません':more?'少しあとに、もう一度出ます':'次の回に、また出ます'}</small></p>
 <div class="qz-ans">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<div><p class="qz-aw"><b lang="${D.tts}" style="--n:${wide(w.w).toFixed(1)}">${esc(w.w)}</b><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="単語を読み上げる">▶</button></p>${w.ipa?`<p class="qz-ai">${ipa_(w.ipa)}</p>`:''}<p class="qz-am"><span>${D.ps[w.p]}</span>${esc(w.m)}</p></div></div>
 ${w.e?`<div class="qz-ex"><p class="qz-ae" lang="${D.tts}">${hl(w)}</p><button class="say sm" type="button" data-say="${esc(w.e)}" data-lang="${D.tts}" aria-label="例文を読み上げる">▶</button><p class="qz-at">${esc(w.t)}</p></div>`:''}
 ${ch?`<div class="qz-you">${ch.xi?`<img src="${ch.xi}" alt="" width="400" height="300">`:''}<p><small>えらんだ答え</small><b lang="${D.tts}">${esc(ch.w)}</b> <span>${esc(ch.m)}</span></p></div>`:''}</div>
 <div class="qz-fg">${first&&good?`<button type="button" class="qz-kn">もう覚えた</button>`:''}<button type="button" class="q-go">次へ${kbd('Enter')}</button><small class="qz-any">問題の側を押しても、次へ進みます</small></div>`;
-const go=fb.querySelector('.q-go'),kn=fb.querySelector('.qz-kn');
+fit_(fb);const go=fb.querySelector('.q-go'),kn=fb.querySelector('.qz-kn');
 /* 続けて2回タップしたときに、説明を読む前に進んでしまわないように */
-go.onclick=()=>{if(Date.now()-st.t1>(late?620:260))nx()};if(kn)kn.onclick=()=>know(w);try{go.focus({preventScroll:true})}catch(_){}}
+go.onclick=()=>{if(Date.now()-st.t1>(late?460:260))nx()};if(kn)kn.onclick=()=>know(w);try{go.focus({preventScroll:true})}catch(_){}}
 /* 答えたぶんを記録する。何度呼んでも同じ結果になるように、始めたときの段階(st.base)から数える。
    全部の形に答えた語は1段階上がり、途中の語・まちがえた語は「練習中」のまま、次の回でまた出る */
 function keep(all){if(!st.words||st.kept)return;const newly=[],left=new Set(all?[]:st.qs.slice(st.i+(st.done?1:0)).map(x=>x.w.id));
@@ -279,16 +284,16 @@ const msg=ok===n?(only?'全部、おぼえていました！':'ぜんぶでき�
 const bd=w=>st.miss[w.id],kn_=w=>st.kn[w.id]&&!bd(w)&&isDone(w),kc=all.filter(kn_).length,isN=w=>isDone(w)&&(st.base[w.id]||0)<2&&!kn_(w),GR=[['b','次の回にまた出る',ws.filter(bd)],['b','練習中に戻した',rv.filter(bd)],['g','習得済みになった',ws.filter(w=>!bd(w)&&isN(w))],['g','あした もう一度',ws.filter(w=>!bd(w)&&!isDone(w)),'できれば習得済み'],['g',only?'覚えていた':'復習できた',[...ws.filter(w=>!bd(w)&&isDone(w)&&!isN(w)&&!kn_(w)),...rv.filter(w=>!bd(w)&&!kn_(w))]],['g','「もう覚えた」にした',all.filter(kn_)]].filter(g=>g[2].length);
 const list=GR.flatMap(g=>g[2]),wbn=book?book.t:'すべての単語',pc=x=>WB.length?x/WB.length*100:0;let ix=0;
 const item=w=>`<li class="${bd(w)?'b':'g'}"><button type="button" data-i="${ix++}">${w.xi?`<img src="${w.xi}" alt="" width="400" height="300">`:''}<span class="qr-m">${bd(w)?ic.x:ic.ok}</span><span class="qr-x"><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span>${rv.includes(w)&&!bd(w)?`<small>次は${when(st.ups[w.id]||3)}</small>`:''}</span></button></li>`;
-const nx_=only?'新しい単語を覚える':`次の${CF.set}語へ`,left=dueW().length+chk_().length;
-const B=[bad.length&&!only?['again',`まちがえた${bad.length}語を<wbr>もう一度`]:left?['rv',only?'つづけて<wbr>復習する':'きょうの<wbr>復習をする',`のこり${left}語`]:0,['next',nx_]].filter(Boolean);
+const nx_=only?'新しい単語を覚える':`次の${CF.set}語へ`,left=dueW().length+chk_().filter(w=>!bad.includes(w)).length;
+const B=[bad.length&&!only?['again',`まちがえた${bad.length}語を<wbr>もう一度`]:0,left?['rv',only||rv.length?'復習の<wbr>つづき':'きょうの<wbr>復習',`のこり${left}語`]:0,['next',nx_]].filter(Boolean);
 ov.innerHTML=`<div class="qr"><div class="qr-t"><button type="button" class="qz-back" id="back" aria-label="最初の画面へ">${ic.x}</button></div>
-<div class="qr-f">${B.map(([id,t,m],j)=>`<button class="q-go${j?' q-go2':''}" type="button" id="${id}"><span>${t}${j?'':kbd('Enter')}</span>${m?`<small>${m}</small>`:''}</button>`).join('')}</div>
+<div class="qr-f${B.length>2?' q3':''}">${B.map(([id,t,m],j)=>`<button class="q-go${j?' q-go2':''}" type="button" id="${id}"><span>${t}${j?'':kbd('Enter')}</span>${m?`<small>${m}</small>`:''}</button>`).join('')}</div>
 <div class="qr-b"><div class="q-res"><div class="qr-s">${flower(ok,n)}<h2 class="qr-h" tabindex="-1">${msg}</h2><p class="q-score">${kc===n?`${n}語とも「もう覚えた」にしました`:`${n}語のうち<b>${ok-kc}</b>語を${only?'思い出せました':'まちがえずに正解'}${kc?`<br>${kc}語は「もう覚えた」`:''}`}</p>
-<div class="qr-p"><p><span>${esc(wbn)}</span>${l?'習得済み':'練習中'}<b>${(l||pr).toLocaleString()}</b>/ ${WB.length.toLocaleString()}語${l>st.l0?`<em>+${l-st.l0}</em>`:''}</p><span class="q-bar"><i class="p" style="width:${pc(l+pr)}%"></i><i style="width:${pc(Math.min(l,st.l0))}%"></i></span><p class="qr-d">${pr&&l?`練習中 ${pr}語　`:''}きょうは${sk.today}問${sk.n>1?`・${sk.n}日連続`:''}</p></div></div>
+<div class="qr-p"><p><span>${esc(wbn)}</span>${l?'習得済み':'練習中'}<b>${(l||pr).toLocaleString()}</b>/ ${WB.length.toLocaleString()}語${l>st.l0?`<em>+${l-st.l0}</em>`:''}</p><span class="q-bar"><i class="p" style="width:${pc(l+pr)}%"></i><i style="width:${pc(Math.min(l,st.l0))}%"></i></span><p class="qr-d">${pr&&l?`練習中 ${pr}語　`:''}きょうは${sk.today}問${sk.n>1?`<b class="qr-k">${sk.n}日連続</b>`:''}</p></div></div>
 <div class="qr-g">${GR.map(([c,t,x,note])=>`<section class="${c}"><h3>${t}<b>${x.length}</b>語${note?`<small>${note}</small>`:''}</h3><ul class="qr-l">${x.map(item).join('')}</ul></section>`).join('')}<p class="small">単語をタップすると、例文と発音をもう一度見られます。</p></div></div></div></div>`;
 /* 最後の問題の「次へ」を2度押したときに、結果を見る前に次の回が始まらないように */
 const t2=Date.now(),ok_=f=>()=>{if(Date.now()-t2>600)f()};const o=s=>ov.querySelector(s),a=o('#again'),r=o('#rv');if(a)a.onclick=ok_(()=>start([...st.words,...st.rev].filter(w=>st.miss[w.id])));if(r)r.onclick=ok_(review);o('#next').onclick=ok_(pickSet);o('#back').onclick=leave;ov.querySelectorAll('.qr-l button').forEach(b=>b.onclick=()=>wcard(list,+b.dataset.i));
-const bar=ov.querySelectorAll('.qr-p .q-bar i')[1];if(bar)requestAnimationFrame(()=>requestAnimationFrame(()=>{bar.style.width=pc(l)+'%'}));focusQ();if(st.un)toast(...st.un)}
+const bar=ov.querySelectorAll('.qr-p .q-bar i')[1];if(bar)requestAnimationFrame(()=>requestAnimationFrame(()=>{bar.style.width=pc(l)+'%'}));fit_(ov);focusQ();if(st.un)toast(...st.un)}
 /* 単語の一覧: 検索・しぼりこみ。60語ずつ出す */
 const LS_={t:'all',q:'',n:60};
 const norm=t=>t.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652]/g,'').normalize('NFC');
@@ -299,7 +304,7 @@ if(!box.querySelector('.ql-s')){box.innerHTML=`<h2 class="ql-h">単語をさが�
  const ul=box.querySelector('.ql');
  ul.onclick=e=>{const li=e.target.closest('li[data-w]');if(!li)return;const w=W.find(x=>x.id===li.dataset.w);const mv=e.target.closest('.ql-mv');
   if(mv){const on=!isDone(w),un=flip(w);toast(on?`「${w.m}」を習得済みにしました`:`「${w.m}」を練習中に戻しました`,'元に戻す',()=>{un();renderList();if(!ov&&document.querySelector('.q-home'))home()});renderList();const m2=box.querySelector(`.ql-mv[data-w="${CSS.escape(w.id)}"]`);if(m2)m2.focus({preventScroll:true});if(document.querySelector('.q-home')&&!ov)home();return}if(e.target.closest('.say'))return;wcard(LS_.list,LS_.list.indexOf(w))};}
-const row=w=>`<li data-w="${esc(w.id)}">${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<button type="button" class="ql-w" aria-label="${esc(w.w)} ${esc(w.m)} のカードを開く"><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${ipa_(w.ipa)}</span>`:''}<span class="ql-m">${esc(w.m)}</span></button><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="${esc(w.m)} を読み上げる">▶</button><button type="button" class="ql-mv${isDone(w)?' on':seen.has(w.id)?' pr':''}" data-w="${esc(w.id)}" aria-pressed="${isDone(w)}" aria-label="${esc(w.m)}: 習得済み" title="${isDone(w)?'習得済み(押すと練習中に戻す)':seen.has(w.id)?'練習中(押すと習得済みにする)':'押すと習得済みにする'}">${ic.ok}</button></li>`;
+const row=w=>`<li data-w="${esc(w.id)}">${w.xi?`<img src="${w.xi}" alt="" width="64" height="48" loading="lazy">`:''}<button type="button" class="ql-w" aria-label="${esc(w.w)} ${esc(w.m)} のカードを開く"><b lang="${D.tts}">${esc(w.w)}</b>${w.ipa?`<span class="ql-ipa">${ipa_(w.ipa)}</span>`:''}<span class="ql-m">${esc(w.m)}</span></button><button class="say sm" type="button" data-say="${esc(w.w)}" data-lang="${D.tts}" aria-label="${esc(w.w)}(${esc(w.m)})を読み上げる">▶</button><button type="button" class="ql-mv${isDone(w)?' on':seen.has(w.id)?' pr':''}" data-w="${esc(w.id)}" aria-pressed="${isDone(w)}" aria-label="${esc(w.m)}: 習得済み" title="${isDone(w)?'習得済み(押すと練習中に戻す)':seen.has(w.id)?'練習中(押すと習得済みにする)':'押すと習得済みにする'}">${ic.ok}</button></li>`;
 const st_={all:()=>true,prac:w=>!isDone(w)&&seen.has(w.id),done:isDone},q=norm(LS_.q);
 /* 検索しているあいだは単語帳をこえて全部の語からさがす */
 const hq=hira(LS_.q);if(q&&!YM&&/[ぁ-ヶ]/.test(LS_.q))loadY();
@@ -333,7 +338,7 @@ ${w.e?`<div class="wc-ex"><p lang="${D.tts}"><span>${hl(w)}</span><button class=
 <button type="button" class="wc-mv">${isDone(w)?'未習得に戻す':'✓ 習得済みにする'}</button></div>
 <div class="wc-nav"${list.length>1?'':' hidden'}><button type="button" class="wc-pv" ${i?'':'disabled'} aria-label="前の単語">‹</button><span>${list.length>1?`${i+1} / ${list.length}`:''}</span><button type="button" class="wc-nx" ${i<list.length-1?'':'disabled'} aria-label="次の単語">›</button></div></div>`;
 wcEl.querySelector('.wc-bg').onclick=wcClose;wcEl.querySelector('.wc-x').onclick=wcClose;
-{const cx=wcEl.querySelector('.wc-ot');if(cx)cx.href='/apps/kurabe/#'+encodeURIComponent(w.id)}
+fit_(wcEl);{const cx=wcEl.querySelector('.wc-ot');if(cx)cx.href='/apps/kurabe/#'+encodeURIComponent(w.id)}
 wcEl.querySelector('.wc-pv').onclick=()=>wcard(list,i-1);wcEl.querySelector('.wc-nx').onclick=()=>wcard(list,i+1);
 wcEl.querySelector('.wc-mv').onclick=()=>{flip(w);const b=wcEl.querySelector('.wc-mv');b.textContent=isDone(w)?'未習得に戻す':'✓ 習得済みにする';b.classList.toggle('on',isDone(w));renderList();if(document.querySelector('.q-home')&&!ov)home()};
 let sx=null;const c=wcEl.querySelector('.wc-card');c.ontouchstart=e=>{sx=e.touches[0].clientX};c.ontouchend=e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)wcard(list,dx<0?i+1:i-1)};
