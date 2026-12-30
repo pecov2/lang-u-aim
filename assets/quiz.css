@@ -325,4 +325,9 @@ html.qx-on,html.qx-on body{overflow:hidden}
 @media (min-width:860px) and (min-height:760px){.qr-b{display:flex;flex-direction:column}.qx .q-res{width:100%}}
 /* 横向きのスマホ: 札の字の場所をつめて、絵を大きく */
 @media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz{--cap:28px;--gw:calc(((100dvh - 104px)/2 - var(--cap))/.75*2 + 18px)}.qz-top{height:40px}.qz-fb.sheet{top:40px}.qz-cap{font-size:.8rem}.qz-stage{padding-bottom:2px}.qz-bar{min-height:38px}.qz-opts.grid{gap:8px}}
-@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz-am{display:inline-flex!important;vertical-align:baseline}}
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz-am{display:flex!important;flex-wrap:nowrap}.qz-am b{max-width:none;flex:1 1 0}.qz-ai{display:block!important;margin:0!important;font-size:.84rem}.qz{--cap:31px!important}.qz-cap{line-height:1.14;padding:0 4px}.qz-cap.l,.qz-cap.xl{font-size:.7rem}.qz-aw .say.sm,.qz-ex .say.sm{width:38px;height:38px}}
+.ka{word-break:keep-all!important}
+.qz-prev.n .qz-mk,.qz-prev.n .qz-mk{display:inline-block;width:auto;height:auto;border-radius:99px;background:var(--hl);color:var(--ink);font-size:.72em!important;font-weight:700;padding:2px 8px;white-space:nowrap}
+.quiz-app .app-x a,.ql-empty a,.quiz-app .q-next a,.quiz-app .q-help a{color:color-mix(in srgb,var(--c) 66%,#14161f)}
+.q-fin{margin:14px 0 0;text-align:center;font-size:1.02rem;line-height:1.6;word-break:auto-phrase}.q-fin b{background:linear-gradient(transparent 62%,var(--hl) 62%)}.q-fin+.q-go{margin-top:10px}
+@media (min-width:1100px) and (min-height:781px){.qz-card{max-height:min(58vh,600px)}}
