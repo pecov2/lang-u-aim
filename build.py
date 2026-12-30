@@ -1106,11 +1106,16 @@ def write_dict_data(sets):
     return len(ids)
 
 
-LOADING = '<p class="q-load">単語を読み込んでいます…</p><noscript>このアプリは JavaScript をオンにすると使えます。</noscript>'
+LOADING = '<p class="q-load"><span>単語を読み込んでいます…</span></p><noscript>このアプリは JavaScript をオンにすると使えます。</noscript>'
 # 四択クイズ: 読み込みに失敗したとき・遅いときに、待つ人へ伝える
 LOAD_JS = """<script>(d=>{const L=()=>d.querySelector('.q-load'),ng=()=>{const e=L();if(e&&!e.querySelector('button'))e.innerHTML='単語を読み込めませんでした。電波のよい所で、もう一度お試しください。<button type="button" onclick="location.reload()">もう一度読み込む</button>'};
 addEventListener('error',e=>{const s=e.target;if(s===window?/\\/assets\\/app\\//.test(e.filename):s.tagName==='SCRIPT'&&/\\/(apps\\/data|assets\\/app)\\//.test(s.src))ng()},true);
-setTimeout(()=>{const e=L();if(e&&!e.querySelector('button'))e.textContent='単語を読み込んでいます… 回線がゆっくりのようです。このままお待ちください。'},4000)})(document)</script>"""
+setTimeout(()=>{const e=L();if(e&&!e.querySelector('button'))(e.querySelector('span')||e).textContent='単語を読み込んでいます… 回線がゆっくりのようです。このままお待ちください。'},4000)})(document)</script>"""
+# 四択クイズ: 単語データを読みながら、どこまで読めたかを棒で見せる。読めたら残りのスクリプトを順に動かす
+PROG_JS = """<script>(async(S,T)=>{const d=document,add=s=>{const e=d.createElement('script');e.src=s;e.async=false;d.body.appendChild(e)},L=d.querySelector('.q-load');
+try{const r=await fetch(S[0]);if(!r.ok||!r.body)throw 0;const g=r.body.getReader(),D=new TextDecoder();let t='',n=0,b=null;const t0=Date.now();
+for(;;){const x=await g.read();if(x.done)break;n+=x.value.length;t+=D.decode(x.value,{stream:true});if(L&&!b&&Date.now()-t0>250){b=d.createElement('span');b.className='q-lb';b.innerHTML='<i></i>';L.appendChild(b)}if(b)b.firstChild.style.width=Math.min(100,n/T*100)+'%'}
+t+=D.decode();const e=d.createElement('script');e.textContent=t;d.body.appendChild(e)}catch(_){add(S[0])}S.slice(1).forEach(add)})(%s,%d)</script>"""
 
 
 def _exam_names(key):
@@ -1185,7 +1190,13 @@ def word_app_page(key, words, books=None):
               "about": {"@type": "Language", "name": ja}, "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/"}}
     qv = hashlib.md5(open(os.path.join(ROOT, "assets", "quiz.css"), "rb").read()).hexdigest()[:8]
     head = f'<link rel="stylesheet" href="/assets/quiz.css?v={qv}">\n' + _ld(app_ld, _crumbs(("ことばラボ", "/"), ("アプリ", "/apps/"), (h1, f"/apps/words-{key}/")), faq_ld)
-    return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", app_js("data:" + key, "core", "sync", "quiz") + "</body>")
+    return page(title, body, desc, f"/apps/words-{key}/", fx=False, extra_head=head).replace("</body>", _prog_js(app_js("data:" + key, "core", "sync", "quiz")) + "</body>")
+
+
+def _prog_js(tags):
+    src = re.findall(r'src="([^"]+)"', tags)
+    n = os.path.getsize(os.path.join(ROOT, src[0].split("?")[0].lstrip("/")))
+    return "".join(f'<link rel="preload" as="script" href="{x}">' for x in src[1:]) + PROG_JS.replace("%s", str(src)).replace("%d", str(n))
 
 
 ILLUST_DATE = "2026-12-14"   # TANZAM の内容を App Store・Google Play で確かめた日

@@ -331,3 +331,23 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .quiz-app .app-x a,.ql-empty a,.quiz-app .q-next a,.quiz-app .q-help a{color:color-mix(in srgb,var(--c) 66%,#14161f)}
 .q-fin{margin:14px 0 0;text-align:center;font-size:1.02rem;line-height:1.6;word-break:auto-phrase}.q-fin b{background:linear-gradient(transparent 62%,var(--hl) 62%)}.q-fin+.q-go{margin-top:10px}
 @media (min-width:1100px) and (min-height:781px){.qz-card{max-height:min(58vh,600px)}}
+.qz-prog.t3 i{position:relative}.qz-prog.t3 i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(33.3% - .8px),var(--paper) 0 calc(33.3% + .8px),transparent 0 calc(66.6% - .8px),var(--paper) 0 calc(66.6% + .8px),transparent 0)}
+.qr-l .h button,.h .qr-l button{border-color:color-mix(in srgb,var(--fl) 55%,var(--line))}.qr-l .h .qr-m,.h .qr-l .qr-m{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.h h3{color:var(--ink)}
+.qr-fl .hf,.qr-fx i:not(.no){fill:color-mix(in srgb,var(--fl) 40%,var(--card));background:color-mix(in srgb,var(--fl) 40%,var(--card))}
+.qr-f .q-go small{font-size:.78rem;line-height:1.35}
+.hn .qz-ipa{display:block;margin:0;font-size:.92rem}.qz-hint small{display:block;font-size:.86em;color:var(--sub);line-height:1.45;font-weight:500;word-break:auto-phrase}
+.qz-card{justify-content:safe center}
+/* 意味を選ぶ問題は、縦に余裕のある画面では選択肢を大きく */
+@media (max-width:539px) and (min-height:740px){.qz[data-k=txt] .qz-box{--need:432px}.qz-opts.list{gap:12px}.qz-o.txt{font-size:min(1.16rem,6vw)}}
+@media (min-width:1100px) and (min-height:860px){.qz[data-k=txt] .qz-box{--need:430px}}
+@media (min-width:1800px) and (min-height:980px){.qx>.qz{zoom:1.18}}
+/* 横向きのスマホ: 絵の下の札を絵に重ねて、絵を大きく。板は問題の札と同じ幅 */
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz{--cap:0px!important}.qz-opts.grid{gap:7px}.qz .qz-box{align-items:center}.qz-o.pic .qz-cap{position:absolute;left:0;right:0;bottom:0;height:auto;min-height:25px;padding:3px 4px;background:rgba(255,255,255,.93);font-size:.82rem}.qz-cap.l,.qz-cap.xl{font-size:.74rem}
+.qz-fh small{display:inline;font-size:.76rem;margin-left:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.qz-fh{flex-wrap:nowrap}.qz-fh b{max-width:none;flex:none}}
+/* 文字を大きくしている人: 絵を低くして、4つがなるべく1画面に入るように */
+.big .qz-o.pic img{aspect-ratio:auto;height:max(84px,12dvh);object-fit:contain;transform:none}.big .qz-card{padding:4px 12px 10px}.big .qz-stage>*{flex:none}
+@media (max-height:760px){.big .qz-pv{display:none}}
+@media (max-width:240px){.qz-ans{display:block}.qz-ans>img{width:100%!important;margin-bottom:8px}}
+@media (prefers-reduced-motion:reduce){.qr-fl path,.qz-cnt.up b{animation:none!important}}
+.q-lb{display:block;width:min(260px,70%);height:8px;margin:14px auto 0;border-radius:9px;background:var(--line);overflow:hidden}.q-lb i{display:block;height:100%;width:0;background:var(--ink);transition:width .2s}
+@media (max-height:700px) and (max-width:1099px){.hn .qz-ask{display:none}.hn .qz-word{font-size:calc(min(1.7rem,30px)/var(--z,1))}.hn .qz-ipa{font-size:.84rem}.hn.qz-card{padding-top:6px;padding-bottom:6px}.hn .qz-hint{margin:4px 0 0;padding-top:4px;padding-bottom:4px}}
