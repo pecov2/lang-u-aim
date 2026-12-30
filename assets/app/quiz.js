@@ -30,7 +30,7 @@ const voiceNote=()=>{if(!S||hasVoice()||document.querySelector('.q-voice'))retur
 app.insertAdjacentHTML('beforebegin',`<p class="q-voice">この端末には${esc(D.name)}の読み上げの声が入っていないため、音声が出ません。${iOS?'iPhone・iPad は「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」から'+esc(D.name)+'の声を追加すると聞けるようになります。':'端末やブラウザの設定で'+esc(D.name)+'の音声(読み上げ)を追加するか、Chrome などほかのブラウザでお試しください。'}</p>`)};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* 絵を読み込めなかったときは、こわれた印を出さずに、意味の文字にかえる */
-document.addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG'||!i.closest('#qa,.qx,.wc,#qlist'))return;const o=i.closest('.qz-o'),w=o&&!o.querySelector('.qz-cap:not(.bl)')&&W.find(x=>x.id===o.dataset.w);if(w){const s=document.createElement('span');s.className='qz-alt';s.textContent=w.m;i.replaceWith(s)}else i.classList.add('ng-img')},true);
+document.addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG'||!i.closest('#qa,.qx,.wc,#qlist'))return;const o=i.closest('.qz-o'),w=o&&!o.querySelector('.qz-cap')&&W.find(x=>x.id===o.dataset.w);if(w){const s=document.createElement('span');s.className='qz-alt';s.textContent=w.m;i.replaceWith(s)}else i.classList.add('ng-img')},true);
 /* esc を使うので、esc より後に置く(その言語の声だけ無い端末で、ここで止まっていた) */
 if(S){voiceNote();S.addEventListener&&S.addEventListener('voiceschanged',voiceNote)}
 /* 発音記号の終わりの / だけが次の行に落ちないように */
@@ -66,7 +66,7 @@ ${seg('auto','問題が出たら自動で読み上げる',[[1,'読み上げる']
 ${seg('pace','正解したあと',[['fast','すぐ次へ'],['mid','ひと呼吸'],['self','自分で進む']],'待たずに進みたいときは、画面のどこかをタップします。まちがえたときは、説明を読んでから自分で進みます。')}
 ${seg('set','1回に覚える語数',[[5,'5語・15〜20問'],[10,'10語・30〜40問']],'次に始める回から変わります。')}
 ${seg('sfx','正解・まちがいの効果音',[[0,'なし'],[1,'あり']])}
-<button type="button" class="q-go qs-ok">閉じる</button></div>`;
+<div class="qs-f"><button type="button" class="q-go qs-ok">閉じる</button></div></div>`;
 document.body.appendChild(cfEl);bindVol(cfEl);push_();
 const shut=()=>{cfEl.remove();cfEl=null;pop_();cont_();document.removeEventListener('keydown',key,true);if(document.querySelector('.q-home')&&!ov)home();if(back&&back.isConnected&&!back.disabled&&back!==document.body)try{back.focus({preventScroll:true})}catch(_){}else if(ov)focusQ();else{const c=$('#cfg');if(c)c.focus({preventScroll:true})}};
 const key=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();shut()}else trap(cfEl,e)};document.addEventListener('keydown',key,true);
@@ -86,7 +86,7 @@ const adPad=()=>{if(!ov)return;let t=0,b=0;document.querySelectorAll('ins.adsbyg
 /* 押しまちがい防止: 前の画面で押したのと同じ場所を続けて押したときだけ、受けつけない(ほかの場所はすぐ効く) */
 let pA=null,pB=null;const press_=e=>{pA=pB;pB={x:e.clientX,y:e.clientY,t:Date.now()}};
 const echo_=()=>{const d=Date.now();if(d-st.t0<150)return true;if(!pA||!pB||d-pB.t>400)return false;const r=(pA.t<st.t0+60||pA.ig)&&pB.t-pA.t<(pA.ig?380:550)&&Math.hypot(pB.x-pA.x,pB.y-pA.y)<80;if(r)pB.ig=1;return r};
-const zoom_=()=>{if(!ov)return;const m=x=>{const e=document.createElement('span');e.textContent='あいうえおかきくけこ';e.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font:20px/1 sans-serif;'+x;ov.appendChild(e);const w=e.offsetWidth;e.remove();return w},z=m('')/(m('-webkit-text-size-adjust:none!important;text-size-adjust:none!important')||1);ov.style.setProperty('--z',z>1.06?Math.min(2.4,z).toFixed(2):1)};addEventListener('resize',zoom_);
+const zoom_=()=>{if(!ov)return;const m=x=>{const e=document.createElement('span');e.textContent='あいうえおかきくけこ';e.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font:20px/1 sans-serif;'+x;ov.appendChild(e);const w=e.offsetWidth;e.remove();return w},z=m('')/(m('-webkit-text-size-adjust:none!important;text-size-adjust:none!important')||1);ov.style.setProperty('--z',z>1.06?Math.min(2.4,z).toFixed(2):1);ov.classList.toggle('big',Math.max(z,parseFloat(getComputedStyle(document.documentElement).fontSize)/16)>=1.45)};addEventListener('resize',zoom_);
 function openQ(){if(ov)return;app.style.minHeight=app.offsetHeight+'px';app.innerHTML='';ov=document.createElement('div');ov.className='qx google-anno-skip';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label',D.name+'の単語4択クイズ');ov.style.setProperty('--c',C_());/* 赤い色の言語では、進みぐあいが「まちがい」に見えないように墨色にする */ov.style.setProperty('--pg',/^(ko|zh|pt)$/.test(D.lang)?'var(--ink)':'var(--c)');/* 花の色。ドイツ語の色は黒に近いので金色に */ov.style.setProperty('--fl',D.lang==='de'?'#E3A92B':'var(--c)');toast();document.body.appendChild(ov);document.documentElement.classList.add('qx-on');under().forEach(x=>{x.inert=true});
 try{history.pushState({qx:1},'')}catch(_){}document.addEventListener('keydown',keys);ov.addEventListener('pointerdown',press_,true);pA=pB=null;zoom_();adPad();adT=setInterval(adPad,700)}
 function closeQ(){if(!ov)return;const un=st.un,only=st.words&&!st.words.length,mid=st.qs&&!st.kept,n=mid?Object.keys(st.ans).length:0;clearTimeout(st.tm);if(S)S.cancel();keep();st={};toast();if(cfEl)cfEl.querySelector('.qs-x').click();wcClose();ov.remove();ov=null;clearInterval(adT);document.documentElement.classList.remove('qx-on');under().forEach(x=>{x.inert=false});document.removeEventListener('keydown',keys);renderList();home();app.style.minHeight='';top_();
@@ -118,16 +118,15 @@ return Object.assign(r,{g:id=>ix.get(id)})}
 function resume(){const r=loadRun();if(!r)return home();st={q0:r.q0||r.q.length,kn:r.kn||{},words:r.w.map(r.g),rev:r.r.map(r.g),base:r.b,ans:r.ans,ups:r.ups,qs:r.q.map(x=>Object.assign({w:r.g(x[0]),k:x[1]},x[2]?{rev:1}:{})),i:r.i,ok:r.ok,miss:r.miss,revBack:r.rb.map(r.g),n0:r.n0,l0:r.l0,o:r.o||r.w.concat(r.r),done:false,prev:r.p?{w:r.g(r.p[0]),ok:r.p[1]}:null,run:0};openQ();shell();q()}
 
 function home(){document.documentElement.classList.toggle('kr',seen.size>0);const n=learned(),dw=dueW(),pl=K.plan(D.lang,8),sk=K.streak(),inP=WB.filter(w=>!isDone(w)&&seen.has(w.id)).length,run=loadRun(),ck=chk_(),td=dw.length+ck.length,ck1=ck.filter(w=>mem[w.id]===1).length,ck0=ck.length-ck1,c1=Math.min(ck.length,CF.set),d1=Math.min(dw.length,c1?Math.max(0,20-c1*2):20),fresh=!n&&!inP,tm=K.plan(D.lang,2,1)[1];
-const nextDay=pl.findIndex((x,i)=>i&&x),pct=x=>WB.length?x/WB.length*100:0,s=(run?1:0)+(td?1:0),sub=s?' q-go2':'';
+const nd=pl.map((x,i)=>[i,x+(i===1?tm:0)]).filter(([i,x])=>i&&x).slice(0,2),pct=x=>WB.length?x/WB.length*100:0,s=(run?1:0)+(td?1:0),sub=s?' q-go2':'';
 const x=fresh?(WB.find(w=>w.xi&&w.e&&w.e.length<44&&w.p==='n')||WB[0]):null,y=x?WB.filter(w=>w!==x&&w.xi).slice(3,6):[];
 app.innerHTML=`<div class="q-card q-home">
 <button type="button" class="q-book" id="bk" style="--bc:${book?book.c:'#5A6178'}"><span class="q-book-l">単語帳</span><b>${esc(book?book.t:'すべての単語')}</b><span class="q-book-c">変更 ›</span><span class="q-bar"><i class="p" style="width:${pct(n+inP)}%"></i><i style="width:${pct(n)}%"></i></span><span class="q-stat">習得済み <b>${n.toLocaleString()}</b> / ${WB.length.toLocaleString()}語${inP?`<span class="q-inp">練習中 ${inP}語</span>`:''}</span></button>
 ${run?`<button class="q-go q-ct" type="button" id="cont"><span>つづきから</span><small>のこり${run.q.length-run.i}問${run.w.length?'':'の復習'}</small></button>`:''}
-${td?`<button class="q-go q-rv${run?' q-go2':''}" type="button" id="rv"><span>きょうの復習</span><b>${td}<small>語</small></b><small>${(dw.length?1:0)+(ck1?1:0)+(ck0?1:0)>1?[ck0&&`練習中 ${ck0}語`,ck1&&`あと1回で習得 ${ck1}語`,dw.length&&`習得済み ${dw.length}語`].filter(Boolean).join('・'):ck1?'もう一度できると習得済みになります':ck0?'まちがえた語や途中の語を、もう一度':'まだ覚えているか、確かめます'}<br>今回は${c1+d1<td?`${c1+d1}語・`:''}${c1?'約':''}${c1*3+d1}問</small></button>`:''}
+${td?`<button class="q-go q-rv${run?' q-go2':''}" type="button" id="rv"><span>きょうの復習</span><b>${td}<small>語</small></b><small>${(dw.length?1:0)+(ck1?1:0)+(ck0?1:0)>1?[ck0&&`練習中 ${ck0}語`,ck1&&`あと1回で習得 ${ck1}語`,dw.length&&`習得済み ${dw.length}語`].filter(Boolean).join('・'):ck1?'もう一度できると習得済みになります':ck0?'まちがえた語や途中の語を、もう一度':'まだ覚えているか、確かめます'}<br>今回は${c1+d1<td?`${c1+d1}語・`:''}${c1?'約':''}${ck.slice(0,c1).reduce((a,w)=>a+(mem[w.id]===1?2:3),d1)}問</small></button>`:''}
 <button class="q-go${sub}" type="button" id="go">${fresh?'はじめる':'新しい単語を覚える'}<small>1回${CF.set}語・${CF.set*3}〜${CF.set*4}問${run?'(つづきは終わりにします)':''}</small></button>
 ${book&&n===WB.length?`<p class="q-next">この単語帳は、ぜんぶ習得済みです。<button type="button" class="q-sub" id="nb">次の単語帳を選ぶ</button></p>`:''}
-${n&&!td?`<p class="q-next">きょうの復習は終わっています。${nextDay>0?`次は${nextDay===1?'あした':nextDay+'日後'}に${pl[nextDay]}語。`:''}</p>`:''}
-${tm?`<p class="q-next">あした、もう一度出る単語が${tm}語あります。できると習得済みになります。</p>`:''}
+${!td&&!run&&(n||inP)?`<p class="q-next">きょうの復習は終わっています。${nd.length?`次は${nd.map(([i,x])=>`${i===1?'あした':i+'日後'}に${x}語`).join('、')}。`:''}</p>`:''}
 ${sk.today?`<p class="q-next">きょうは${sk.today}問${sk.n>1?`・${sk.n}日連続`:''} <a href="/note/">学習ノート →</a></p>`:''}
 ${x&&x.xi&&y.length===3?`<div class="q-steps"><p>1つの単語を、3つの形で覚えます</p><ol><li><b>絵で選ぶ</b><span class="q-s1"><i lang="${D.tts}">${esc(x.w)}</i><span>${[y[0],x,y[1],y[2]].map(w=>`<img src="${w.xi}" alt="" width="400" height="300"${w===x?' class="on"':''}>`).join('')}</span></span></li><li><b>意味を選ぶ</b><span class="q-s2"><i lang="${D.tts}">${esc(x.w)}</i><span><em class="on">${esc(x.m)}</em><em>${esc(y[0].m)}</em></span></span></li><li><b>例文で選ぶ</b><span class="q-s3"><i lang="${D.tts}">${hl(x)}</i><img src="${x.xi}" alt="" width="400" height="300" class="on"></span></li></ol><p class="q-s0">はじめて見る単語は、勘で答えて大丈夫です。まちがいには数えません。</p></div>`:''}
 <details class="q-help"><summary>復習のしくみ</summary><ul><li>まちがえた問題は、少しあとにもう一度出ます。</li><li>まちがえずにできた単語は、次の日以降にもう一度出て、それもできると習得済みになります。</li><li>習得済みの単語は 3日後 → 1週間後 → 16日後 → 1か月後…と、忘れかけたころに復習で出ます。(<a href="/posts/study-spacing/">なぜ間をあけるの？</a>)</li><li>出題中の上の棒は、1マスが1語です。黄色は見た語で、答えるたびに色がのびます。</li><li>途中でやめても、答えたところまで記録されます。同じ日のうちなら「つづきから」で再開できます。</li><li>「すべての単語」では、やさしい単語から順に出ます。</li></ul></details>
@@ -161,12 +160,13 @@ function pickSet(nw){const SET=CF.set,ks=K.get('ks-'+D.lang,{}),t=K.day(),und=WB
  if(set.length<room)set=[...set,...rd.filter(w=>!set.includes(w)),...shuf(wait)].slice(0,room);
  if(set.length+rev.length<SET){const more=shuf(WB.filter(w=>isDone(w)&&!rev.includes(w)));rev.push(...more.slice(0,SET-set.length-rev.length))}
  start(shuf(set),rev)}
-function review(){const c=chk_().slice(0,CF.set),dw=dueW();if(!dw.length&&!c.length)return ov?leave():home();start(shuf(c),dw.slice(0,c.length?Math.max(0,20-c.length*2):20))}
+function review(){const c=chk_().slice(0,CF.set),dw=dueW();if(!dw.length&&!c.length)return ov?leave():home();start(shuf(c),dw.slice(0,c.length?Math.max(0,20-c.length*2):20),true)}
 /* 最初の画面に戻ったとき、見える位置まで動かす */
 const top_=()=>{const y=app.getBoundingClientRect().top;if(y<0||y>120)scrollTo({top:y+scrollY-(innerWidth<760?66:80),behavior:'instant'})};
 /* おまかせで選ばれた単語帳は、始めたときに決まりにする */
 const fix=()=>{try{if(book&&!localStorage.getItem(BK))localStorage.setItem(BK,book.id)}catch(_){}};
-function start(words,rev=[]){fix();let qs=[];ROUNDS.forEach(k=>words.forEach(w=>qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
+function start(words,rev=[],chk){fix();let qs=[];const two=new Set(chk?words.filter(w=>mem[w.id]===1&&w.xi).map(w=>[w.id,Math.random()<.5?'pic':'txt'].join()):[]);
+ROUNDS.forEach(k=>words.forEach(w=>two.has(w.id+','+k)||qs.push({w,k:(k!=='txt'&&!w.xi)?'txt':k})));
 rev.forEach(w=>{const ks=w.xi?ROUNDS:['txt'];qs.push({w,k:ks[Math.random()*ks.length|0],rev:1})});
 for(let t=0;t<50;t++){qs=shuf(qs);if(qs.every((x,j)=>!j||qs[j-1].w!==x.w))break}
 /* 例文の問題は、その単語の絵・意味の問題のあとに出す */
@@ -191,7 +191,7 @@ function prog(){const all=inOrder(),from=st.i+(st.done?1:0),rem={};st.qs.forEach
 const f=w=>Math.max(0,1-(rem[w.id]||0)/(st.n0[w.id]||1)),cls=w=>(st.miss[w.id]?'m ':'')+(f(w)>=1?'f ':'')+(st.ans[w.id]?'s ':'')+(w.id===cur?'c':'');
 const seg=ov.querySelectorAll('.qz-prog i');all.forEach((w,j)=>{seg[j].className=cls(w);seg[j].firstChild.style.transform=`scaleX(${f(w)})`});
 const p=ov.querySelector('.qz-prog');p.setAttribute('aria-valuenow',Math.round(all.reduce((a,w)=>a+f(w),0)/all.length*100));p.setAttribute('aria-valuetext',`のこり${left}問`);
-ov.querySelector('.qz-cnt').innerHTML=`<b>${Math.min(st.i+1,st.qs.length)}</b>/ ${st.qs.length}問`;
+ov.querySelector('.qz-cnt').innerHTML=`<b>${Math.min(st.i+1,st.qs.length)}</b>問め`;ov.querySelector('.qz-cnt').dataset.left=left;
 ov.querySelector('.qz-rail ol').innerHTML=all.map(w=>`<li class="${cls(w)}${st.ans[w.id]?'':' u'}">${st.ans[w.id]?`<span lang="${D.tts}">${esc(w.w)}</span>`:'<span></span>'}<em>${Array.from({length:st.n0[w.id]||1},(_,j)=>`<i class="${j<Math.round(f(w)*(st.n0[w.id]||1))?'on':''}"></i>`).join('')}</em></li>`).join('')}
 /* 長いことばは、いちばん長い1語が入る大きさにする */
 const wide=t=>Math.max(...t.split(/[\s-]+/).map(x=>[...x].reduce((a,c)=>a+(/[\u1100-\u9fff\uac00-\ud7af]/.test(c)?1.75:/\p{M}/u.test(c)?.2:1),0)),t.length>16?t.length*.62:0,5);
@@ -199,19 +199,20 @@ const ASK={pic:'この単語に合う絵は？',txt:'この単語の意味は？
 function q(){const cur=st.qs[st.i],w=cur.w,k=cur.k;clearTimeout(st.tm);st.cur=cur;st.k=k;st.hint=0;st.slow=0;st.done=false;st.tapNext=false;st.t0=Date.now();
 const opts=optsOf(cur),root=ov.querySelector('.qz');root.dataset.k=k;root.classList.remove('dn');
 const fb=ov.querySelector('.qz-fb');fb.className='qz-fb';fb.innerHTML='';
-const pv=ov.querySelector('.qz-pv');pv.innerHTML=st.prev?`<button type="button" class="qz-prev ${['b','g','n'][+st.prev.ok]}" aria-label="ひとつ前の単語 ${esc(st.prev.w.m)} のカードを開く"><span class="qz-mk">${['×','○','!'][+st.prev.ok]}</span><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>${esc(st.prev.w.m)}</small></button>`:'';
+const pv=ov.querySelector('.qz-pv');pv.innerHTML=st.prev?`<button type="button" class="qz-prev ${['b','g','n'][+st.prev.ok]}" aria-label="ひとつ前の単語 ${esc(st.prev.w.m)} のカードを開く"><span class="qz-mk">${['×','○','!'][+st.prev.ok]}</span>${st.prev.w.xi?`<img src="${st.prev.w.xi}" alt="" width="64" height="48">`:''}<span class="qz-pt"><b lang="${D.tts}">${esc(st.prev.w.w)}</b><small>${esc(st.prev.w.m)}</small></span></button>`:`<p class="qz-lg">上の棒は1マスが1語。<wbr>${st.words.length?'<i></i>見た語 ':''}<i class="on"></i>答えた語</p>`;
 if(st.prev)pv.firstChild.onclick=()=>wcard([pv.w=st.prev.w],0);
-const card=ov.querySelector('.qz-card');card.innerHTML=`<p class="qz-ask">${cur.rev?'<span class="qz-rev">復習</span>':!seen.has(w.id)?'<span class="qz-rev n">はじめて</span>':''}${ASK[k]}</p>${k==='ex'?`<p class="qz-sent" lang="${D.tts}">${hl(w)}</p>`
+const card=ov.querySelector('.qz-card');card.style.cssText='';card.classList.remove('hn');card.innerHTML=`<p class="qz-ask">${cur.rev?'<span class="qz-rev">復習</span>':!seen.has(w.id)?'<span class="qz-rev n">はじめて</span>':''}${ASK[k]}</p>${k==='ex'?`<p class="qz-sent" lang="${D.tts}">${hl(w)}</p><p class="qz-tr" aria-hidden="true">${esc(w.t)}</p>`
  :k==='ear'?`<button class="qz-ear" type="button" aria-label="もう一度聞く">${ic.spk}</button>`
  :`<p class="qz-word" lang="${D.tts}" style="--n:${wide(w.w).toFixed(1)}">${esc(w.w)}</p>${w.ipa?`<p class="qz-ipa">${ipa_(w.ipa)}</p>`:''}`}<div class="qz-hint" aria-live="polite" hidden></div>`;
 const ear=card.querySelector('.qz-ear');if(ear)ear.onclick=()=>act('spk');
 const cl=t=>t.length>17?' xl':t.length>11?' l':'';
-const ob=(o,j)=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)}" aria-label="絵${j+1}: ${esc(o.t||o.m)}"><img src="${o.xi}" alt="" width="400" height="300"><span class="qz-cap bl${cl(o.m)}"><span>${esc(o.m)}</span></span>${kbd(j+1)}</button>`
+const ob=(o,j)=>k==='ex'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)}" aria-label="絵${j+1}: ${esc(o.t||o.m)}"><img src="${o.xi}" alt="" width="400" height="300">${kbd(j+1)}</button>`
  :k==='pic'?`<button type="button" class="qz-o pic" data-w="${esc(o.id)}"><img src="${o.xi}" alt="" width="400" height="300"><span class="qz-cap${cl(o.m)}"><span>${esc(o.m)}</span></span>${kbd(j+1)}</button>`
  :`<button type="button" class="qz-o txt${o.m.length>17?' l':''}" data-w="${esc(o.id)}"><span>${esc(o.m)}</span>${kbd(j+1)}</button>`;
-const box=ov.querySelector('.qz-box');box.innerHTML=`<div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}" role="group" aria-label="答えをえらぶ">${opts.map(ob).join('')}</div>`;
+const box=ov.querySelector('.qz-box');box.style.flex='';box.scrollTop=0;box.innerHTML=`<div class="qz-opts ${k==='ex'||k==='pic'?'grid':'list'}" role="group" aria-label="答えをえらぶ">${opts.map(ob).join('')}</div>`;
 box.querySelectorAll('.qz-o').forEach(b=>b.onclick=()=>{if(st.done||echo_())return;toast();st.un=null;answer(w,b.dataset.w===w.id,b)});
 const hb=ov.querySelector('.qz-b[data-a=hint]');hb.disabled=false;hb.lastChild.textContent='ヒント';ov.querySelector('.qz-b[data-a=spk]').lastChild.textContent='音声';ov.querySelectorAll('.qz-b').forEach(b=>{if(b!==hb)b.disabled=false});
+{const im=[...box.querySelectorAll('img')].filter(i=>!i.complete);if(im.length){box.classList.add('ld');let n=im.length;const one=()=>{if(--n<=0)box.classList.remove('ld')};im.forEach(i=>{i.addEventListener('load',one);i.addEventListener('error',one)});setTimeout(()=>{if(st.cur===cur)box.classList.remove('ld')},6000)}else box.classList.remove('ld')}
 prog();saveRun();warm(cur);warm(st.qs[st.i+1]);warm(st.qs[st.i+2]);focusQ();
 const at=st.i;if(CF.auto)setTimeout(()=>{if(ov&&st.cur===cur&&st.i===at&&!st.done)say(k==='ex'?w.e:w.w)},200)}
 function act(a){const cur=st.cur,w=cur&&cur.w,k=st.k;if(a==='cfg'){clearTimeout(st.tm);settings();return}
@@ -219,7 +220,7 @@ if(a==='spk'){const b=ov.querySelector('.qz-b[data-a=spk]').lastChild;say(k==='e
 if(st.done||echo_())return;
 if(a==='dunno'){toast();st.un=null;answer(w,false,null);return}
 if(a==='hint'){st.hint++;const h=ov.querySelector('.qz-hint'),b=ov.querySelector('.qz-b[data-a=hint]');
- if(st.hint===1){h.hidden=false;h.innerHTML=k==='ex'?`<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)}`:w.e?`<span lang="${D.tts}">${hl(w)}</span>`:`${esc(D.pos[w.p])}`;b.lastChild.textContent='2択にする'}
+ if(st.hint===1){const bx=ov.querySelector('.qz-box'),cd=ov.querySelector('.qz-card');if(getComputedStyle(cd.parentNode).flexDirection==='column'&&!ov.classList.contains('big')){bx.style.flex=`0 0 ${bx.offsetHeight}px`;cd.style.cssText='flex:1 1 0;min-height:0'}cd.classList.add('hn');h.hidden=false;h.innerHTML=k==='ex'?`<b lang="${D.tts}">${esc(w.w)}</b> ＝ ${esc(w.m)}`:w.e?`<span lang="${D.tts}">${hl(w)}</span>`:`${esc(D.pos[w.p])}`;b.lastChild.textContent='2択にする'}
  else{shuf([...ov.querySelectorAll('.qz-o')].filter(x=>x.dataset.w!==w.id)).slice(0,2).forEach(x=>{x.disabled=true;x.classList.add('out')});b.disabled=true;focusQ()}return}
 if(a==='know')know(w)}
 /* 「もう覚えた」: すぐ習得済みにして次へ。次の問題に答えるまでは元に戻せる */
@@ -230,11 +231,11 @@ const back=()=>{clearTimeout(st.tm);delete st.kn[id];if(was.v===undefined)delete
 /* 結果や最初の画面に移ったあとは、その単語の記録だけを戻す */
 const undo=()=>{const live=ov&&st.words&&!st.kept;st.un=null;if(st.kn)delete st.kn[id];if(live)return back();if(was.v===undefined)delete mem[id];else mem[id]=was.v;save(mem);const s=K.get('ks-'+D.lang,{});if(was.ks)s[id]=was.ks;else delete s[id];K.put('ks-'+D.lang,s);if(!was.seen&&!was.done){seen.delete(id);saveSeen()}
  const r=K.get(RK,null);if(r&&r.m&&id in r.m){r.m[id]=mem[id]===undefined?-1:mem[id];if(!was.ans[id])delete r.ans[id];K.put(RK,r)}renderList();if(ov)done();else home()};
-const go_=was.done;st.un=['習得済みにしました','元に戻す',undo];if(go_)st.nx();else answer(w,true,null,true);
+const go_=was.done;st.un=[`「${w.w}」を習得済みにしました`,'元に戻す',undo];if(go_)st.nx();else answer(w,true,null,true);
 setTimeout(()=>{if(ov&&st.un&&!st.kept)toast(...st.un)},go_?0:260)}
 /* まちがえた問題を、少しあとに入れる。同じ単語の問題とは、あいだを2問以上あける */
-/* 結果の花: 花びら1枚が1語(4語までは1語を数枚で)。まちがえずに答えた語のぶんだけ咲く。全部なら満開(二重の花) */
-const flower=(ok0,n0)=>{const m=n0<5?Math.ceil(6/n0):1,ok=ok0*m,n=n0*m,w=68*Math.tan(Math.PI/n)*1.32,pt=(a,b,x)=>`M0 ${-a}C${x} ${-a-8} ${x} ${-b} 0 ${-b}C${-x} ${-b} ${-x} ${-a-8} 0 ${-a}Z`,g=(i,o,c,d,x,k)=>`<g transform="rotate(${(i+o)*360/n})"><path class="${c}" style="--i:${i+k}" d="${pt(30,d,x)}"/></g>`,A=[...Array(n).keys()];
+/* 結果の花: 花びら1枚が1語(少ない語数のときは1語を数枚で)。まちがえずに答えた語のぶんだけ咲く。全部なら満開(二重の花) */
+const flower=(ok0,n0)=>{const m=n0<8?Math.ceil(8/n0):1,ok=ok0*m,n=n0*m,w=68*Math.tan(Math.PI/n)*1.32,pt=(a,b,x)=>`M0 ${-a}C${x} ${-a-8} ${x} ${-b} 0 ${-b}C${-x} ${-b} ${-x} ${-a-8} 0 ${-a}Z`,g=(i,o,c,d,x,k)=>`<g transform="rotate(${(i+o)*360/n})"><path class="${c}" style="--i:${i+k}" d="${pt(30,d,x)}"/></g>`,A=[...Array(n).keys()];
 return `<svg class="qr-fl${ok===n?' full':''}" viewBox="-100 -100 200 200" aria-hidden="true">${ok===n?A.map(i=>g(i,.5,'fb',97,w,n)).join(''):''}${A.map(i=>g(i,0,i<ok?'on':'no',ok===n?86:92,w,0)).join('')}<circle r="35"${ok?'':' class="z"'}/>${ok?`<text y="13" text-anchor="middle">${ok0}</text>`:''}</svg>`};
 const again=w=>{if(st.qs.length>=st.q0+st.words.length+st.rev.length)return;let p=Math.min(st.i+4,st.qs.length);const near=p=>[p-2,p-1,p,p+1].some(j=>j>=0&&st.qs[j]&&st.qs[j].w===w);let q=p;while(q<st.qs.length&&near(q))q++;st.qs.splice(near(q)?p:q,0,{w,k:st.qs[st.i].k})};
 function answer(w,good,btn,skip){st.done=true;st.t1=Date.now();ov.querySelector('.qz').classList.add('dn');
@@ -251,7 +252,7 @@ const more=st.qs.some((x,j)=>j>st.i&&x.w===w);
 const at=st.i,nx=st.nx=()=>{if(!ov||st.i!==at||!st.done)return;clearTimeout(st.tm);st.i++;st.i<st.qs.length?q():done()};
 prog();saveRun();if(!skip)beep(good);if(CF.auto&&!skip)say(w.w);ov.querySelectorAll('.qz-b').forEach(b=>{if(b.dataset.a!=='spk')b.disabled=true});
 const fb=ov.querySelector('.qz-fb');
-if(good&&(!first||CF.pace==='fast')){const self=CF.pace==='self'&&!skip;fb.className='qz-fb strip';fb.innerHTML=`<span class="qz-fm">${ic.ok}</span><p><span class="vh">正解。</span><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span>${st.k==='ex'&&!skip?`<small>${esc(w.t)}</small>`:''}</p>${half&&more?'<em>あとで<wbr>もう一度</em>':st.run>=5&&st.run%5===0?`<em>${st.run}問<wbr>つづけて正解</em>`:''}${self?`<button type="button" class="q-go">次へ${kbd('Enter')}</button>`:''}`;
+if(good&&(!first||CF.pace==='fast')){const self=CF.pace==='self'&&!skip;fb.className='qz-fb strip';fb.innerHTML=`<span class="qz-fm">${ic.ok}</span><p><span class="vh">正解。</span><b lang="${D.tts}">${esc(w.w)}</b><span>${esc(w.m)}</span>${st.k==='ex'&&!skip?`<span class="vh">${esc(w.t)}</span>`:''}</p>${half&&more?'<em>あとで<wbr>もう一度</em>':st.run>=5&&st.run%5===0?`<em>${st.run}問<wbr>つづけて正解</em>`:''}${self?`<button type="button" class="q-go">次へ${kbd('Enter')}</button>`:''}`;
  if(self){st.tapNext=true;st.go=null;const g=fb.querySelector('.q-go');g.onclick=()=>{if(Date.now()-st.t1>260)nx()};g.focus({preventScroll:true});return}
  /* 読み上げの途中で切れないように、「ひと呼吸」では声が終わるまで少しだけ待つ */
  st.tapNext=true;st.go=()=>{clearTimeout(st.tm);st.tm=setTimeout(nx,450)};const t0=Date.now(),tick=()=>{if(CF.pace==='mid'&&!skip&&S&&S.speaking&&Date.now()-t0<1900)st.tm=setTimeout(tick,120);else nx()};st.tm=setTimeout(tick,skip?250:CF.pace==='fast'?(first?900:420):st.k==='ex'?Math.min(2200,1100+w.t.length*35):900);return}
