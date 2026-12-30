@@ -1110,7 +1110,7 @@ LOADING = '<p class="q-load">単語を読み込んでいます…</p><noscript>�
 # 四択クイズ: 読み込みに失敗したとき・遅いときに、待つ人へ伝える
 LOAD_JS = """<script>(d=>{const L=()=>d.querySelector('.q-load'),ng=()=>{const e=L();if(e&&!e.querySelector('button'))e.innerHTML='単語を読み込めませんでした。電波のよい所で、もう一度お試しください。<button type="button" onclick="location.reload()">もう一度読み込む</button>'};
 addEventListener('error',e=>{const s=e.target;if(s===window?/\\/assets\\/app\\//.test(e.filename):s.tagName==='SCRIPT'&&/\\/(apps\\/data|assets\\/app)\\//.test(s.src))ng()},true);
-setTimeout(()=>{const e=L();if(e&&!e.querySelector('button'))e.textContent='単語を読み込んでいます… 回線がゆっくりのようです。このままお待ちください。'},6000)})(document)</script>"""
+setTimeout(()=>{const e=L();if(e&&!e.querySelector('button'))e.textContent='単語を読み込んでいます… 回線がゆっくりのようです。このままお待ちください。'},4000)})(document)</script>"""
 
 
 def _exam_names(key):

@@ -4,7 +4,7 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .qx{position:fixed;inset:0;height:100dvh;z-index:90;background:var(--paper);color:var(--ink);--ok:#1F7A4D;--okb:#E4F2E8;--ng:#C03A2B;--ngb:#FBE7E3;touch-action:manipulation;-webkit-tap-highlight-color:transparent;overscroll-behavior:contain;animation:qxin .18s ease-out}
 @keyframes qxin{from{opacity:0}}
 .qx svg{display:block}
-.qx kbd,.qs kbd{display:none;font:600 .72rem/1 var(--mono);border:1px solid currentColor;border-radius:5px;padding:3px 6px;opacity:.65}
+.qx kbd,.qs kbd{display:none;font:600 .72rem/1 var(--mono);border:1px solid currentColor;border-radius:5px;padding:3px 6px}
 @media (hover:hover) and (pointer:fine){.qx kbd{display:inline-block}}
 
 /* ---- 問題 ---- */
@@ -312,3 +312,17 @@ html.qx-on,html.qx-on body{overflow:hidden}
 .q-set{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 0 0;font-size:.86rem;color:var(--sub)}.q-set span{margin-right:4px}.q-set button{min-height:44px;min-width:62px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-weight:700;font-size:.9rem}.q-set button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .bk2-j{position:sticky;top:64px;z-index:3;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -4px 10px;padding:7px 4px;background:var(--card,#fff)}.bk2-j button{flex:none;min-height:42px;border:1.5px solid color-mix(in srgb,var(--bc) 40%,var(--line));border-radius:99px;background:#fff;color:var(--ink);font-weight:700;font-size:.86rem;padding:0 14px}
 .big .qz-o.txt{font-size:calc(29px/var(--z,1))!important}.big .qz-ask{font-size:calc(25px/var(--z,1))}.big .qz-rev{font-size:calc(21px/var(--z,1))}.big .qz-b{font-size:calc(min(20px,4.5vw)/var(--z,1))}.big .qz-cap{font-size:calc(min(25px,6.4vw)/var(--z,1))!important}
+.qx .say.sm,.wc-w .say.sm,.wc-ex .say.sm{width:44px;height:44px}
+.qz-keys{color:var(--ink);font-size:min(.84rem,17px)}.qz-keys kbd{font-size:.8rem;border-color:var(--sub)}.qz-o kbd{font-size:.8rem}
+.qz-am b{font-weight:inherit;font-size:inherit;display:inline-block;vertical-align:top;max-width:100%;word-break:auto-phrase}.qz-am{display:flex;align-items:baseline;flex-wrap:wrap}.qz-am b{flex:0 1 auto;max-width:calc(100% - 40px)}
+.qz-cap>span,.qz-cx b{text-wrap:balance}.q-s0,.qz-at,.wc-t{word-break:auto-phrase}.q-stat,.qr-p p,.q-stat b{word-break:keep-all}
+.qr-fx .no{background:none;border-style:dashed}.qr-fx+.qr-fx{margin-top:0}
+.bk2-sec{background:none;border:0;padding:0;margin-top:26px}.bk2-r{border:1.5px solid var(--line);box-shadow:none;border-radius:14px}.bk2-r.on{border:2px solid var(--ink)}.bk2-h{color:var(--ink);font-family:var(--mincho);font-weight:900}.bk2-t em{background:var(--ink)}.bk2-c b{color:var(--ink)}
+.bk2-j{margin:0 -20px 12px;padding:9px 20px;background:var(--paper);box-shadow:0 1px 0 var(--line)}.bk2-j button{border-color:var(--line)}.bk2-j button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.ah-langs a small{font-size:.8rem}
+.big .qz-cnt{font-size:calc(min(20px,4.6vw)/var(--z,1));min-width:0}.big .qz-lg{font-size:calc(min(21px,5vw)/var(--z,1))}.big .qz-fb.strip b{font-size:calc(28px/var(--z,1))}.big .qz-fb.strip p>span{font-size:calc(25px/var(--z,1))}.big .qz-prev{font-size:calc(20px/var(--z,1))}.big .qz-pv{height:auto;min-height:44px}
+.qx .q-res{margin-block:auto}
+@media (min-width:860px) and (min-height:760px){.qr-b{display:flex;flex-direction:column}.qx .q-res{width:100%}}
+/* 横向きのスマホ: 札の字の場所をつめて、絵を大きく */
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz{--cap:28px;--gw:calc(((100dvh - 104px)/2 - var(--cap))/.75*2 + 18px)}.qz-top{height:40px}.qz-fb.sheet{top:40px}.qz-cap{font-size:.8rem}.qz-stage{padding-bottom:2px}.qz-bar{min-height:38px}.qz-opts.grid{gap:8px}}
+@media (max-height:500px) and (min-width:540px) and (max-width:1099px){.qz-am{display:inline-flex!important;vertical-align:baseline}}
