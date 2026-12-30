@@ -1107,6 +1107,10 @@ def write_dict_data(sets):
 
 
 LOADING = '<p class="q-load">単語を読み込んでいます…</p><noscript>このアプリは JavaScript をオンにすると使えます。</noscript>'
+# 四択クイズ: 読み込みに失敗したとき・遅いときに、待つ人へ伝える
+LOAD_JS = """<script>(d=>{const L=()=>d.querySelector('.q-load'),ng=()=>{const e=L();if(e&&!e.querySelector('button'))e.innerHTML='単語を読み込めませんでした。電波のよい所で、もう一度お試しください。<button type="button" onclick="location.reload()">もう一度読み込む</button>'};
+addEventListener('error',e=>{const s=e.target;if(s===window?/\\/assets\\/app\\//.test(e.filename):s.tagName==='SCRIPT'&&/\\/(apps\\/data|assets\\/app)\\//.test(s.src))ng()},true);
+setTimeout(()=>{const e=L();if(e&&!e.querySelector('button'))e.textContent='単語を読み込んでいます… 回線がゆっくりのようです。このままお待ちください。'},6000)})(document)</script>"""
 
 
 def _exam_names(key):
@@ -1168,7 +1172,7 @@ def word_app_page(key, words, books=None):
     head_ = app_head("words", key, h1, f"{name}{nfmt(n)}語。全単語にイラスト・例文・音声つきで、{ex_txt}から選べます。1回10語を、絵・意味・例文の3つの形でランダムに出題します。")
     x_ = re.search(r'<p class="app-x">.*?</p>', head_).group(0)
     body = head_.replace(x_, "") + f"""
-<section class="sec in quiz-app" style="--c:{color}"><div id="qa">{LOADING}</div>{x_.replace('app-x', 'app-x q-ox')}
+<section class="sec in quiz-app" style="--c:{color}"><div id="qa">{LOADING}</div>{LOAD_JS}{x_.replace('app-x', 'app-x q-ox')}
 <div id="qlist"><details class="q-list"><summary>最初に覚える単語の一覧({len(first)}語)</summary><div class="vocab-wrap"><table class="vocab"><thead><tr><th>ことば</th><th>意味</th><th>品詞</th></tr></thead><tbody>{lists}</tbody></table></div></details></div></section>
 <article class="post static app-about"><div class="in p-wrap"><div class="p-body">
 <h2>イラストで覚える{esc(name)}クイズの特徴</h2>{feat_html}{more}
